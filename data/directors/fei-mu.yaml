@@ -1,0 +1,10 @@
+# 費穆
+id: fei-mu
+name: { ja: "費穆", en: "Fei Mu" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1906
+died: 1951
+line: "崩れた城壁の町で、昔の恋が戻ってくる"
+films:
+  - { year: 1948, title: { ja: "小城之春", en: "Spring in a Small Town" }, line: null }

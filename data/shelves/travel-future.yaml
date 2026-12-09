@@ -1,0 +1,17 @@
+# 棚：未来の街（旅する）　※Claude の下書き。ディストピアの街を旅する。自分の感覚で入れ替えてよい
+id: travel-future
+order: 29.7
+cut: travel   # 切り口：旅する
+name: { ja: "未来の街", en: "Cities of tomorrow" }
+about: { ja: "行ってみたいとは、あまり思わない未来へ。", en: "To futures you'd rather not visit." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["ディストピア", "未来", "管理社会", "SF", "dystopia", "future", "sci-fi"]
+directors:
+  - { id: stanley-kubrick, why: { ja: "暴力少年が、国に心を作りかえられる。", en: "A violent boy has his mind remade by the state." }, films: [{ year: 1971, ja: "時計じかけのオレンジ", en: "A Clockwork Orange" }] }
+  - { id: andrei-tarkovsky, why: { ja: "立入禁止の「ゾーン」を、三人で歩く。", en: "Three men walk into the forbidden Zone." }, films: [{ year: 1979, ja: "ストーカー", en: "Stalker" }] }
+  - { id: ridley-scott, why: { ja: "雨のやまないロサンゼルス、2019年。", en: "Los Angeles, 2019, where the rain never stops." }, films: [{ year: 1982, ja: "ブレードランナー", en: "Blade Runner" }] }
+  - { id: otomo-katsuhiro, why: { ja: "爆発から31年、ネオ東京をバイクで走る。", en: "Neo-Tokyo, 31 years after the blast, by motorbike." }, films: [{ year: 1988, ja: "AKIRA", en: "Akira" }] }
+  - { id: alfonso-cuaron, why: { ja: "子どもが生まれなくなった世界の、ひとりの妊婦。", en: "One pregnant woman in a world without births." }, films: [{ year: 2006, ja: "トゥモロー・ワールド", en: "Children of Men" }] }
+  - { id: spike-jonze, why: { ja: "近未来のロサンゼルスで、AIに恋をする。", en: "Falling for an AI in near-future Los Angeles." }, films: [{ year: 2013, ja: "her/世界でひとつの彼女", en: "Her" }] }
+  - { id: yorgos-lanthimos, why: { ja: "独り身は、動物に変えられるホテル。", en: "A hotel where the single are turned into animals." }, films: [{ year: 2015, ja: "ロブスター", en: "The Lobster" }] }
+  - { id: george-miller, why: { ja: "水を奪いあう砂漠を、ひたすら走り抜ける。", en: "Racing flat out across a desert at war over water." }, films: [{ year: 2015, ja: "マッドマックス 怒りのデス・ロード", en: "Mad Max: Fury Road" }] }

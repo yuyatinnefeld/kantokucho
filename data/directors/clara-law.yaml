@@ -1,0 +1,11 @@
+# クララ・ロー
+id: clara-law
+name: { ja: "クララ・ロー", en: "Clara Law" }
+country: HK  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1957
+died: null
+line: "居場所をなくした人たちの、静かな孤独"
+films:
+  - { year: 1992, title: { ja: "秋月", en: "Autumn Moon" }, line: null }
+  - { year: 1996, title: { ja: "浮生", en: "Floating Life" }, line: null }

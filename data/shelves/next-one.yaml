@@ -1,0 +1,16 @@
+# 棚：次の一本（この人が好きなら、次はこの一本）。※Claude の下書き。自分の感覚で入れ替えてよい
+# 監督の欄は「次に観る一本」の監督。理由の頭に「好きな監督」を書く
+id: next-one
+order: 20
+cut: next   # 切り口：一本（次の一本）
+name: { ja: "次の一本", en: "The next one" }
+about: { ja: "この人が好きなら、次はこの一本。", en: "If you love this director, watch this one next." }
+directors:
+  - { id: kogonada, why: { ja: "小津が好きなら。家族の静けさが、未来に続く。", en: "If you love Ozu: the same family stillness, in the future." }, films: [{ year: 2021, ja: "アフター・ヤン", en: "After Yang" }] }
+  - { id: bi-gan, why: { ja: "タルコフスキーが好きなら。夢の長回しへ。", en: "If you love Tarkovsky: a long take into a dream." }, films: [{ year: 2018, ja: "ロングデイズ・ジャーニー この夜の涯てへ", en: "Long Day's Journey into Night" }] }
+  - { id: okuyama-hiroshi, why: { ja: "是枝が好きなら。雪のリンクの、小さな恋。", en: "If you love Kore-eda: a small love on a snowy rink." }, films: [{ year: 2024, ja: "ぼくのお日さま", en: "My Sunshine" }] }
+  - { id: hamaguchi-ryusuke, why: { ja: "ライカートが好きなら。森と水の、静かな寓話。", en: "If you love Kelly Reichardt: a quiet fable of woods and water." }, films: [{ year: 2023, ja: "悪は存在しない", en: "Evil Does Not Exist" }] }
+  - { id: joachim-trier, why: { ja: "ベルイマンが好きなら。迷う女の、明るい自問。", en: "If you love Bergman: a woman's searching, in daylight." }, films: [{ year: 2021, ja: "わたしは最悪。", en: "The Worst Person in the World" }] }
+  - { id: aki-kaurismaki, why: { ja: "ジャームッシュが好きなら。記憶のない男の再出発。", en: "If you love Jarmusch: a man without memory starts over, gently." }, films: [{ year: 2002, ja: "過去のない男", en: "The Man Without a Past" }] }
+  - { id: josh-safdie, why: { ja: "スコセッシが好きなら。止まらない賭けのNY。", en: "If you love Scorsese: a New York bet that never stops." }, films: [{ year: 2019, ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }] }
+  - { id: jordan-peele, why: { ja: "ヒッチコックが好きなら。空を見上げる恐怖。", en: "If you love Hitchcock: the terror of looking up." }, films: [{ year: 2022, ja: "NOPE/ノープ", en: "Nope" }] }

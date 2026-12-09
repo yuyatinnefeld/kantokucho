@@ -1,0 +1,12 @@
+# ジャック・リヴェット
+id: jacques-rivette
+name: { ja: "ジャック・リヴェット", en: "Jacques Rivette" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1928
+died: 2016
+line: "遊びのような長い時間に、謎と芝居が溶ける"
+films:
+  - { year: 1961, title: { ja: "パリはわれらのもの", en: "Paris Belongs to Us" }, line: null }
+  - { year: 1974, title: { ja: "セリーヌとジュリーは舟でゆく", en: "Céline and Julie Go Boating" }, line: null }
+  - { year: 1991, title: { ja: "美しき諍い女", en: "La Belle Noiseuse" }, line: null }

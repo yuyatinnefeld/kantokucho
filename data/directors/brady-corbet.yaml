@@ -1,0 +1,12 @@
+# ブラディ・コーベット
+id: brady-corbet
+name: { ja: "ブラディ・コーベット", en: "Brady Corbet" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1988
+died: null
+line: "20世紀を、巨大な建物のように撮る"
+films:
+  - { year: 2015, title: { ja: "シークレット・オブ・モンスター", en: "The Childhood of a Leader" }, line: null }
+  - { year: 2018, title: { ja: "ポップスター", en: "Vox Lux" }, line: null }
+  - { year: 2024, title: { ja: "ブルータリスト", en: "The Brutalist" }, line: null }

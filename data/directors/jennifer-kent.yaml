@@ -1,0 +1,11 @@
+# ジェニファー・ケント
+id: jennifer-kent
+name: { ja: "ジェニファー・ケント", en: "Jennifer Kent" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1969
+died: null
+line: "悲しみと怒りを、恐怖の形にする"
+films:
+  - { year: 2014, title: { ja: "ババドック 暗闇の魔物", en: "The Babadook" }, line: null }
+  - { year: 2018, title: { ja: "ナイチンゲール", en: "The Nightingale" }, line: null }

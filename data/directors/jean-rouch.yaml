@@ -1,0 +1,12 @@
+# ジャン・ルーシュ
+id: jean-rouch
+name: { ja: "ジャン・ルーシュ", en: "Jean Rouch" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1917
+died: 2004
+line: "アフリカの若者に、自分の物語を演じさせる"
+films:
+  - { year: 1955, title: { ja: "狂気の主人たち", en: "Les Maîtres fous" }, line: null }
+  - { year: 1958, title: { ja: "私は黒人", en: "Moi, un noir" }, line: null }
+  - { year: 1961, title: { ja: "ある夏の記録", en: "Chronicle of a Summer" }, line: null }

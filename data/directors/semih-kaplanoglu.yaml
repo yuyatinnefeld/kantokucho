@@ -1,0 +1,12 @@
+# セミフ・カプランオール
+id: semih-kaplanoglu
+name: { ja: "セミフ・カプランオール", en: "Semih Kaplanoğlu" }
+country: TR  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1963
+died: null
+line: "森と蜂蜜で、少年の静かな喪失を撮る"
+films:
+  - { year: 2007, title: { ja: "卵", en: "Egg" }, line: null }
+  - { year: 2008, title: { ja: "ミルク", en: "Milk" }, line: null }
+  - { year: 2010, title: { ja: "蜂蜜", en: "Honey" }, line: null }

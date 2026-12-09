@@ -1,0 +1,12 @@
+# ニュートン・アドゥアカ
+id: newton-aduaka
+name: { ja: "ニュートン・アドゥアカ", en: "Newton I. Aduaka" }
+country: NG  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1966
+died: null
+line: "少年兵の記憶を、裁きの場で問う"
+films:
+  - { year: 2001, title: { ja: "Rage", en: "Rage" }, line: null }
+  - { year: 2007, title: { ja: "Ezra", en: "Ezra" }, line: null }
+  - { year: 2011, title: { ja: "One Man’s Show", en: "One Man’s Show" }, line: null }

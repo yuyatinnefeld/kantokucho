@@ -1,0 +1,15 @@
+# セリーヌ・シアマ
+id: celine-sciamma
+wikidata: Q461350    # 2026-11-28 に Wikidata と照合
+name: { ja: セリーヌ・シアマ, en: "Céline Sciamma" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1978
+died: null
+line: "少女たちの顔と視線を、ひと夏の光で撮る"
+films:
+  - { year: 2007, title: { ja: "水の中のつぼみ", en: "Water Lilies" }, line: null }
+  - { year: 2011, title: { ja: "トムボーイ", en: "Tomboy" }, line: null }
+  - { year: 2014, title: { ja: "ガールフッド", en: "Girlhood" }, line: null }
+  - { year: 2019, title: { ja: "燃ゆる女の肖像", en: "Portrait of a Lady on Fire" }, line: null }
+  - { year: 2021, title: { ja: "秘密の森の、その向こう", en: "Petite Maman" }, line: null }

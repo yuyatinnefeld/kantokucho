@@ -1,0 +1,327 @@
+# 仲間（同じ映画運動・グループ）。線ではなく、系譜の図で監督の枠に色を付けて見せる。
+# members には監督帳にいる監督の id だけを書く。出典は運動ごとに1つ。
+# color は図で使う色。似た色が並ばないようにする。
+# first は「まずはこの一本」（入門の1本。監督は members の中から）。
+# span は仲間ページの年表に使う [始まりの年, 終わりの年]。終わりが null なら今も続いている。
+
+- id: nouvelle-vague
+  name: { ja: ヌーヴェルヴァーグ, en: French New Wave }
+  era: { ja: "1958–1960年代半ば", en: "1958–mid 1960s" }
+  span: [1958, 1965]   # 年表の帯（null は今も続く）
+  about: { ja: "批評家たちがカメラを持って街に出た、パリの若い映画", en: "Critics took cameras into the Paris streets" }
+  color: "#2E6FB7"
+  first: { director: francois-truffaut, year: 1959, ja: "大人は判ってくれない", en: "The 400 Blows" }   # まずはこの一本
+  members: [francois-truffaut, jean-luc-godard, eric-rohmer, agnes-varda, jacques-demy, alain-resnais, chris-marker, jacques-rivette]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/French_New_Wave" }
+
+- id: new-german-cinema
+  name: { ja: ニュー・ジャーマン・シネマ, en: New German Cinema }
+  era: { ja: "1962–1982", en: "1962–1982" }
+  span: [1962, 1982]   # 年表の帯（null は今も続く）
+  about: { ja: "オーバーハウゼン宣言から始まった、戦後西ドイツの作家の映画", en: "West German auteur cinema, born of the Oberhausen Manifesto" }
+  color: "#B5523B"
+  first: { director: rainer-werner-fassbinder, year: 1979, ja: "マリア・ブラウンの結婚", en: "The Marriage of Maria Braun" }   # まずはこの一本
+  members: [rainer-werner-fassbinder, werner-herzog, wim-wenders, volker-schlondorff, alexander-kluge]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/New_German_Cinema" }
+
+- id: new-hollywood
+  name: { ja: ニュー・ハリウッド, en: New Hollywood }
+  era: { ja: "1967–1980頃", en: "c. 1967–1980" }
+  span: [1967, 1980]   # 年表の帯（null は今も続く）
+  about: { ja: "撮影所の力が弱まり、若い監督が主導権を握った時代", en: "Studios weakened and young directors took control" }
+  color: "#C08A1E"
+  first: { director: martin-scorsese, year: 1976, ja: "タクシードライバー", en: "Taxi Driver" }   # まずはこの一本
+  members: [francis-ford-coppola, martin-scorsese, george-lucas, steven-spielberg, brian-de-palma, robert-altman, terrence-malick]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/New_Hollywood" }
+
+- id: italian-neorealism
+  name: { ja: ネオレアリズモ, en: Italian Neorealism }
+  era: { ja: "1943–1952頃", en: "c. 1943–1952" }
+  span: [1943, 1952]   # 年表の帯（null は今も続く）
+  about: { ja: "戦後の廃墟で、素人の役者と街そのものを撮った", en: "Postwar ruins, non-actors and real streets" }
+  color: "#6B8E23"
+  first: { director: vittorio-de-sica, year: 1948, ja: "自転車泥棒", en: "Bicycle Thieves" }   # まずはこの一本
+  members: [roberto-rossellini, vittorio-de-sica, luchino-visconti, giuseppe-de-santis, pietro-germi]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Italian_neorealism" }
+
+- id: soviet-montage
+  name: { ja: ソビエト・モンタージュ, en: Soviet Montage }
+  era: { ja: "1924–1930", en: "1924–1930" }
+  span: [1924, 1930]   # 年表の帯（null は今も続く）
+  about: { ja: "映像のつなぎ方で意味を生む、と考えたソ連の監督たち", en: "Soviet directors who made meaning out of the cut" }
+  color: "#A23B72"
+  first: { director: sergei-eisenstein, year: 1925, ja: "戦艦ポチョムキン", en: "Battleship Potemkin" }   # まずはこの一本
+  members: [lev-kuleshov, sergei-eisenstein, dziga-vertov, vsevolod-pudovkin, alexander-dovzhenko]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Soviet_montage_theory" }
+
+- id: german-expressionism
+  name: { ja: ドイツ表現主義, en: German Expressionism }
+  era: { ja: "1919–1927頃", en: "c. 1919–1927" }
+  span: [1919, 1927]   # 年表の帯（null は今も続く）
+  about: { ja: "歪んだセットと濃い影で、心の不安を形にした", en: "Distorted sets and deep shadows giving shape to unease" }
+  color: "#5B5B5B"
+  first: { director: robert-wiene, year: 1920, ja: "カリガリ博士", en: "The Cabinet of Dr. Caligari" }   # まずはこの一本
+  members: [fritz-lang, f-w-murnau, robert-wiene, paul-leni, paul-wegener]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/German_Expressionism" }
+
+- id: japanese-new-wave
+  name: { ja: 日本ヌーヴェルヴァーグ, en: Japanese New Wave }
+  era: { ja: "1959–1970年代初め", en: "1959–early 1970s" }
+  span: [1959, 1972]   # 年表の帯（null は今も続く）
+  about: { ja: "撮影所の若手が、政治と性を正面から撮った。口火を切ったのは松竹の大島・吉田・篠田（松竹ヌーヴェルヴァーグ）", en: "Young studio directors facing politics and sex head-on, led off by Shochiku’s Oshima, Yoshida and Shinoda" }
+  color: "#D1495B"
+  first: { director: oshima-nagisa, year: 1960, ja: "青春残酷物語", en: "Cruel Story of Youth" }   # まずはこの一本
+  members: [oshima-nagisa, shohei-imamura, suzuki-seijun, yoshida-kiju, shinoda-masahiro, matsumoto-toshio, masumura-yasuzo, hani-susumu, shindo-kaneto]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Japanese_New_Wave" }
+
+- id: taiwan-new-cinema
+  name: { ja: 台湾ニューシネマ, en: Taiwan New Cinema }
+  era: { ja: "1982–1990頃", en: "c. 1982–1990" }
+  span: [1982, 1990]   # 年表の帯（null は今も続く）
+  about: { ja: "台湾の普通の暮らしと歴史を、長回しで見つめた", en: "Everyday Taiwan and its history, in long takes" }
+  color: "#1F9E89"
+  first: { director: hou-hsiao-hsien, year: 1989, ja: "悲情城市", en: "A City of Sadness" }   # まずはこの一本
+  members: [hou-hsiao-hsien, edward-yang, chen-kunhou, wan-jen, wang-toon, wu-nien-jen]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Taiwanese_New_Wave" }
+
+- id: hong-kong-new-wave
+  name: { ja: 香港ニューウェーブ, en: Hong Kong New Wave }
+  era: { ja: "1979–1980年代半ば", en: "1979–mid 1980s" }
+  span: [1979, 1985]   # 年表の帯（null は今も続く）
+  about: { ja: "テレビ局で育った監督たちが、香港映画を作り変えた", en: "TV-trained directors who remade Hong Kong cinema" }
+  color: "#E07A2E"
+  first: { director: ann-hui, year: 1982, ja: "望郷 ボートピープル", en: "Boat People" }   # まずはこの一本
+  members: [john-woo, wong-kar-wai, tsui-hark, ann-hui, patrick-tam, yim-ho]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Hong_Kong_New_Wave" }
+
+- id: chinese-sixth-generation
+  name: { ja: 中国第六世代, en: Chinese Sixth Generation }
+  era: { ja: "1990年代–", en: "1990s–" }
+  span: [1990, null]   # 年表の帯（null は今も続く）
+  about: { ja: "国の許可の外で、都市の若者や取り残された人を撮った", en: "Urban youth and the left-behind, outside state approval" }
+  color: "#8C6D46"
+  first: { director: jia-zhangke, year: 2006, ja: "長江哀歌", en: "Still Life" }   # まずはこの一本
+  members: [jia-zhangke, wang-bing, zhang-yuan, wang-xiaoshuai, lou-ye]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Sixth_Generation_(film_movement)" }
+
+- id: korean-new-wave
+  name: { ja: 韓国ニューウェーブ, en: Korean New Wave }
+  era: { ja: "1990年代後半–", en: "late 1990s–" }
+  span: [1997, null]   # 年表の帯（null は今も続く）
+  about: { ja: "検閲が緩んだあと、暴力と社会を大胆に撮った", en: "After censorship eased, bold films about violence and society" }
+  color: "#3D5A98"
+  first: { director: bong-joon-ho, year: 2003, ja: "殺人の追憶", en: "Memories of Murder" }   # まずはこの一本
+  members: [park-chan-wook, bong-joon-ho, lee-chang-dong, hong-sang-soo, kim-ki-duk, im-sang-soo]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Korean_New_Wave" }
+
+- id: iranian-new-wave
+  name: { ja: イラン・ニューウェーブ, en: Iranian New Wave }
+  era: { ja: "1969–", en: "1969–" }
+  span: [1969, null]   # 年表の帯（null は今も続く）
+  about: { ja: "子どもや素人を使い、虚構と現実の境目を撮った", en: "Children and non-actors, blurring fiction and reality" }
+  color: "#2A9D8F"
+  first: { director: abbas-kiarostami, year: 1987, ja: "友だちのうちはどこ？", en: "Where Is the Friend's House?" }   # まずはこの一本
+  members: [abbas-kiarostami, jafar-panahi, dariush-mehrjui, bahram-beyzai, mohsen-makhmalbaf]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Iranian_New_Wave" }
+
+- id: romanian-new-wave
+  name: { ja: ルーマニア・ニューウェーブ, en: Romanian New Wave }
+  era: { ja: "2004–", en: "2004–" }
+  span: [2004, null]   # 年表の帯（null は今も続く）
+  about: { ja: "長回しと乾いた笑いで、体制崩壊後の国を撮る", en: "Long takes and dry humour on post-communist Romania" }
+  color: "#7A4EAB"
+  first: { director: cristian-mungiu, year: 2007, ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }   # まずはこの一本
+  members: [cristi-puiu, cristian-mungiu, corneliu-porumboiu, radu-muntean, radu-jude]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Romanian_New_Wave" }
+
+- id: berlin-school
+  name: { ja: ベルリン派, en: Berlin School }
+  era: { ja: "1990年代–", en: "1990s–" }
+  span: [1995, null]   # 年表の帯（null は今も続く）
+  about: { ja: "説明を抑え、今のドイツの空気を静かに撮る", en: "Quiet, restrained films about present-day Germany" }
+  color: "#4F7C8A"
+  first: { director: christian-petzold, year: 2012, ja: "東ベルリンから来た女", en: "Barbara" }   # まずはこの一本
+  members: [christian-petzold, maren-ade, thomas-arslan, angela-schanelec, christoph-hochhausler, maria-speth]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Berlin_School_(film)" }
+
+- id: three-amigos
+  name: { ja: スリー・アミーゴス, en: The Three Amigos }
+  era: { ja: "1990年代–", en: "1990s–" }
+  span: [1992, null]   # 年表の帯（null は今も続く）
+  about: { ja: "友人として互いの脚本を読み合う、メキシコの3人", en: "Three Mexican friends who read each other’s scripts" }
+  color: "#B8336A"
+  first: { director: guillermo-del-toro, year: 2006, ja: "パンズ・ラビリンス", en: "Pan's Labyrinth" }   # まずはこの一本
+  members: [guillermo-del-toro, alfonso-cuaron, alejandro-gonzalez-inarritu]
+  source: { name: The Hollywood Reporter, url: "https://hollywoodreporter.com/news/three-amigos-change-face-mexican-138793" }
+
+- id: british-new-wave
+  name: { ja: イギリス・ニューウェーブ, en: British New Wave }
+  era: { ja: "1958–1963", en: "1958–1963" }
+  span: [1958, 1963]   # 年表の帯（null は今も続く）
+  about: { ja: "労働者の町と怒れる若者を、ロケで撮った", en: "Working-class towns and angry young men, shot on location" }
+  color: "#8E2C2C"
+  first: { director: karel-reisz, year: 1960, ja: "土曜の夜と日曜の朝", en: "Saturday Night and Sunday Morning" }   # まずはこの一本
+  members: [tony-richardson, karel-reisz, lindsay-anderson, john-schlesinger, jack-clayton]
+  source: { name: Empire, url: "https://empireonline.com/movies/features/british-new-wave-movie-era" }
+
+- id: czech-new-wave
+  name: { ja: チェコ・ヌーヴェルヴァーグ, en: Czechoslovak New Wave }
+  era: { ja: "1962–1969", en: "1962–1969" }
+  span: [1962, 1969]   # 年表の帯（null は今も続く）
+  about: { ja: "「プラハの春」へ向かう空気の中で、皮肉と笑いで体制を描いた若い映画", en: "Young films that met the regime with irony and humour on the road to the Prague Spring" }
+  color: "#C97B2A"
+  first: { director: jiri-menzel, year: 1966, ja: "厳重に監視された列車", en: "Closely Watched Trains" }   # まずはこの一本
+  members: [milos-forman, jiri-menzel, vera-chytilova, evald-schorm]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Czechoslovak_New_Wave" }
+
+- id: african-cinema-dawn
+  name: { ja: アフリカ映画の夜明け, en: The Dawn of African Cinema }
+  era: { ja: "1963–1990年代", en: "1963–1990s" }
+  span: [1963, 1995]   # 年表の帯（null は今も続く）
+  about: { ja: "独立のあと、アフリカの人が自分たちの言葉と目でアフリカを撮りはじめた", en: "After independence, Africans began filming Africa in their own languages and through their own eyes" }
+  color: "#9C6B1E"
+  first: { director: ousmane-sembene, year: 1966, ja: "黒人女", en: "Black Girl" }   # まずはこの一本
+  members: [ousmane-sembene, djibril-diop-mambety, med-hondo, souleymane-cisse, idrissa-ouedraogo, haile-gerima]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Cinema_of_Africa" }
+
+- id: moral-anxiety
+  name: { ja: 道徳的不安の映画, en: Cinema of Moral Anxiety }
+  era: { ja: "1976–1981", en: "1976–1981" }
+  span: [1976, 1981]   # 年表の帯（null は今も続く）
+  about: { ja: "社会主義ポーランドの、うそと妥協の中で生きる人を見つめた映画", en: "Polish films about people living amid the lies and compromises of the socialist state" }
+  color: "#6D597A"
+  first: { director: andrzej-wajda, year: 1977, ja: "大理石の男", en: "Man of Marble" }   # まずはこの一本
+  members: [krzysztof-kieslowski, agnieszka-holland, andrzej-wajda]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Cinema_of_moral_anxiety" }
+
+- id: american-indies
+  name: { ja: アメリカ・インディーズ, en: American Indie Wave }
+  era: { ja: "1984–1990年代末", en: "1984–late 1990s" }
+  span: [1984, 1999]   # 年表の帯（null は今も続く）
+  about: { ja: "撮影所の外で、安く、自分の声で撮った。サンダンスの時代", en: "Cheap, personal films made outside the studios: the Sundance years" }
+  color: "#2F8F5B"
+  first: { director: steven-soderbergh, year: 1989, ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" }   # まずはこの一本
+  members: [jim-jarmusch, spike-lee, steven-soderbergh, richard-linklater, joel-coen, quentin-tarantino, todd-haynes, paul-thomas-anderson]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Independent_film" }
+
+- id: new-argentine-cinema
+  name: { ja: 新しいアルゼンチン映画, en: New Argentine Cinema }
+  era: { ja: "1995–", en: "1995–" }
+  span: [1995, null]   # 年表の帯（null は今も続く）
+  about: { ja: "経済危機のさなか、街と家の日常を少ないお金で見つめた", en: "In the middle of economic crisis, everyday streets and homes, filmed on little money" }
+  color: "#4A90A4"
+  first: { director: lucrecia-martel, year: 2001, ja: "沼地という名の町", en: "La Ciénaga" }   # まずはこの一本
+  members: [lucrecia-martel, pablo-trapero, adolfo-aristarain, juan-jose-campanella, bruno-stagnaro, adrian-caetano]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/New_Argentine_Cinema" }
+
+- id: la-rebellion
+  name: { ja: L.A.リベリオン, en: L.A. Rebellion }
+  era: { ja: "1967–1989", en: "1967–1989" }
+  span: [1967, 1989]   # 年表の帯（null は今も続く）
+  about: { ja: "UCLAの黒人学生たちが、ハリウッドと違う黒人の映画を撮った", en: "Black UCLA film students who made an alternative to Hollywood's view of Black life" }
+  color: "#8A5A3C"
+  first: { director: charles-burnett, year: 1977, ja: "キラー・オブ・シープ", en: "Killer of Sheep" }   # まずはこの一本
+  members: [charles-burnett, julie-dash, haile-gerima]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/L.A._Rebellion" }
+
+- id: indian-parallel-cinema
+  name: { ja: インドのパラレル・シネマ, en: Indian Parallel Cinema }
+  era: { ja: "1950年代–1990年頃", en: "1950s–c. 1990" }
+  span: [1952, 1992]   # 年表の帯（null は今も続く）
+  about: { ja: "歌と踊りの大作に背を向け、現実のインドを撮った作家の映画", en: "Auteur cinema that turned from song-and-dance spectacle to real India" }
+  color: "#D4A017"
+  first: { director: satyajit-ray, year: 1955, ja: "大地のうた", en: "Pather Panchali" }   # まずはこの一本
+  members: [satyajit-ray, ritwik-ghatak, mrinal-sen, shyam-benegal, adoor-gopalakrishnan, mani-kaul]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Parallel_cinema" }
+
+- id: yugoslav-black-wave
+  name: { ja: ユーゴスラビア・ブラック・ウェーブ, en: Yugoslav Black Wave }
+  era: { ja: "1960年代初め–1973", en: "early 1960s–1973" }
+  span: [1963, 1973]   # 年表の帯（null は今も続く）
+  about: { ja: "社会主義の建前の裏を、皮肉と性で暴いた。1973年に締め出された", en: "Exposed the underside of socialist ideals with irony and sex, until it was shut down in 1973" }
+  color: "#33335C"
+  first: { director: dusan-makavejev, year: 1971, ja: "WR：オルガニズムの神秘", en: "W.R.: Mysteries of the Organism" }   # まずはこの一本
+  members: [dusan-makavejev, aleksandar-petrovic, zelimir-zilnik]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Yugoslav_Black_Wave" }
+
+- id: no-wave-cinema
+  name: { ja: ノー・ウェーブ・シネマ, en: No Wave Cinema }
+  era: { ja: "1976–1987頃", en: "c. 1976–1987" }
+  span: [1976, 1987]   # 年表の帯（null は今も続く）
+  about: { ja: "パンクのニューヨーク・ダウンタウンで、安く速く撮られた映画", en: "Cheap, fast films from punk-era downtown New York" }
+  color: "#2B2B2B"
+  first: { director: lizzie-borden, year: 1983, ja: "Born in Flames", en: "Born in Flames" }   # まずはこの一本
+  members: [amos-poe, lizzie-borden, bette-gordon, susan-seidelman, kathryn-bigelow]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/No_wave_cinema" }
+
+- id: cinema-novo
+  name: { ja: シネマ・ノーヴォ, en: Cinema Novo }
+  era: { ja: "1960–1972頃", en: "c. 1960–1972" }
+  span: [1960, 1972]   # 年表の帯（null は今も続く）
+  about: { ja: "「カメラを手に、頭にアイデアを」。ブラジルの飢えと暴力を撮った", en: "“A camera in hand and an idea in the head”: Brazil’s hunger and violence on screen" }
+  color: "#65A30D"
+  first: { director: glauber-rocha, year: 1964, ja: "黒い神と白い悪魔", en: "Black God, White Devil" }   # まずはこの一本
+  members: [glauber-rocha, nelson-pereira-dos-santos, carlos-diegues, ruy-guerra, joaquim-pedro-de-andrade, leon-hirszman]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Cinema_Novo" }
+
+- id: dogme-95
+  name: { ja: ドグマ95, en: Dogme 95 }
+  era: { ja: "1995–2005", en: "1995–2005" }
+  span: [1995, 2005]   # 年表の帯（null は今も続く）
+  about: { ja: "手持ち・自然光・ロケだけ。「純潔の誓い」で映画を素に戻そうとした", en: "Handheld, natural light, real locations: a “Vow of Chastity” to strip cinema bare" }
+  color: "#0E7490"
+  first: { director: thomas-vinterberg, year: 1998, ja: "セレブレーション", en: "The Celebration" }   # まずはこの一本
+  members: [lars-von-trier, thomas-vinterberg, soren-kragh-jacobsen, kristian-levring, harmony-korine]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Dogme_95" }
+
+- id: australian-new-wave
+  name: { ja: オーストラリア・ニューウェーブ, en: Australian New Wave }
+  era: { ja: "1970年代〜80年代", en: "1970s–1980s" }
+  span: [1970, 1989]   # 年表の帯（null は今も続く）
+  about: { ja: "国の支援でよみがえった映画が、オーストラリアの大地と歴史を世界に見せた", en: "Revived by public funding, Australian film showed the world its land and history" }
+  color: "#C2410C"
+  first: { director: peter-weir, year: 1975, ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }   # まずはこの一本
+  members: [peter-weir, gillian-armstrong, bruce-beresford, fred-schepisi, phillip-noyce, george-miller]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Australian_New_Wave" }
+
+- id: philippine-second-golden-age
+  name: { ja: "フィリピン映画 第二黄金期", en: "Second Golden Age of Philippine Cinema" }
+  era: { ja: "1970〜80年代", en: "1970s–1980s" }
+  span: [1970, 1986]
+  about:
+    ja: "戒厳令下のマニラで、貧困と権力を真正面から撮った世代"
+    en: "Under martial law, a generation filmed Manila's poverty and power head-on"
+  color: "#9333EA"
+  first: { director: lino-brocka, year: 1975, ja: "マニラ・光る爪", en: "Manila in the Claws of Light" }
+  members: [lino-brocka, ishmael-bernal, mike-de-leon, kidlat-tahimik]
+  source:
+    name: "Wikipedia（Cinema of the Philippines）"
+    url: https://en.wikipedia.org/wiki/Cinema_of_the_Philippines
+
+- id: third-cinema
+  name: { ja: "第三の映画", en: "Third Cinema" }
+  era: { ja: "1968〜70年代", en: "1968–1970s" }
+  span: [1968, 1979]
+  about:
+    ja: "ハリウッドでも作家映画でもない、解放のための映画"
+    en: "Neither Hollywood nor auteur cinema: films for liberation"
+  color: "#BE123C"
+  first: { director: fernando-solanas, year: 1968, ja: "燃えたぎる時", en: "The Hour of the Furnaces" }
+  members: [fernando-solanas, octavio-getino, fernando-birri, jorge-sanjines, santiago-alvarez, julio-garcia-espinosa]
+  source:
+    name: "Wikipedia（Third Cinema）"
+    url: https://en.wikipedia.org/wiki/Third_Cinema
+
+- id: chinese-fifth-generation
+  name: { ja: "中国第五世代", en: "Chinese Fifth Generation" }
+  era: { ja: "1984〜90年代前半", en: "1984–early 1990s" }
+  span: [1984, 1993]
+  about:
+    ja: "文革後の北京電影学院から出た、映像で語る世代"
+    en: "The post-Cultural Revolution Beijing Film Academy class that told stories in images"
+  color: "#B45309"
+  first: { director: chen-kaige, year: 1984, ja: "黄色い大地", en: "Yellow Earth" }
+  members: [chen-kaige, zhang-yimou, tian-zhuangzhuang, huang-jianxin]
+  source:
+    name: "Britannica（Zhang Yimou）"
+    url: https://www.britannica.com/biography/Zhang-Yimou

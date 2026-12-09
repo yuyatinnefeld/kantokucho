@@ -1,0 +1,11 @@
+# フェルナンド・ビッリ
+id: fernando-birri
+name: { ja: "フェルナンド・ビッリ", en: "Fernando Birri" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1925
+died: 2017
+line: "新しいラテンアメリカ映画の父"
+films:
+  - { year: 1960, title: { ja: "Tire dié", en: "Tire dié" }, line: null }
+  - { year: 1962, title: { ja: "Los inundados", en: "Flooded Out" }, line: null }

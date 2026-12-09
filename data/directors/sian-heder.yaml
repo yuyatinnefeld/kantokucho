@@ -1,0 +1,11 @@
+# シアン・ヘダー
+id: sian-heder
+name: { ja: "シアン・ヘダー", en: "Sian Heder" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1977
+died: null
+line: "家族のはざまで揺れる娘を、温かく撮る"
+films:
+  - { year: 2016, title: { ja: "タルーラ 〜彼女たちの事情〜", en: "Tallulah" }, line: null }
+  - { year: 2021, title: { ja: "コーダ あいのうた", en: "CODA" }, line: null }

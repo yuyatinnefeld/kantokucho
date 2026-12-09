@@ -1,0 +1,11 @@
+# ヤスミン・アフマド
+id: yasmin-ahmad
+name: { ja: "ヤスミン・アフマド", en: "Yasmin Ahmad" }
+country: MY  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1958
+died: 2009
+line: "民族を越える恋を、やさしく撮った"
+films:
+  - { year: 2004, title: { ja: "細い目", en: "Sepet" }, line: null }
+  - { year: 2006, title: { ja: "ムクシン", en: "Mukhsin" }, line: null }

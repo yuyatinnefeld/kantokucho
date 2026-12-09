@@ -1,0 +1,11 @@
+# エドウィン
+id: edwin
+name: { ja: "エドウィン", en: "Edwin" }
+country: ID  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1978
+died: null
+line: "インドネシアの差別や暴力を、遊び心で撮る"
+films:
+  - { year: 2008, title: { ja: "空を飛びたい盲目のブタ", en: "Blind Pig Who Wants to Fly" }, line: null }
+  - { year: 2021, title: { ja: "復讐は私にまかせて", en: "Vengeance Is Mine, All Others Pay Cash" }, line: null }

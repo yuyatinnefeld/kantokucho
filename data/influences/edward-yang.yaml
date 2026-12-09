@@ -1,0 +1,44 @@
+# edward-yang が影響を受けた線（from → edward-yang）。
+# このファイルには to が edward-yang の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: michelangelo-antonioni
+  to: edward-yang
+  via: null
+  what:
+    ja: 特に強く影響を受け、後期作品に表れている
+    en: "Particularly inspired by him; it shows in his later work"
+  source:
+    name: Wikipedia（Edward Yang）
+    url: https://en.wikipedia.org/wiki/Edward_Yang
+  note: 出典は Wikipedia の要約。元のインタビューを見つけたら差し替える
+  line: null
+
+- from: hou-hsiao-hsien
+  to: edward-yang
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: 台北ストーリー
+    en: Taipei Story
+  what:
+    ja: 『台北ストーリー』で主演し、脚本にも加わり、家を抵当に入れて資金を出した
+    en: Starred in and co-wrote Taipei Story, and mortgaged his house to fund it
+  source:
+    name: Taipei Times
+    year: 2023
+    url: https://www.taipeitimes.com/News/feat/archives/2023/07/27/2003803805
+  line: null
+
+- from: wu-nien-jen
+  to: edward-yang
+  kind: work
+  via:
+    ja: "ヤンヤン 夏の想い出"
+    en: "Yi Yi"
+  what:
+    ja: "デビュー作『海辺の一日』の脚本を書き、『ヤンヤン 夏の想い出』で主人公NJを演じた"
+    en: "Wrote his debut That Day, on the Beach, and played NJ, the lead of Yi Yi"
+  source:
+    name: "Wikipedia（Wu Nien-jen）"
+    url: https://en.wikipedia.org/wiki/Wu_Nien-jen
+  line: null

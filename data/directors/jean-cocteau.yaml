@@ -1,0 +1,11 @@
+# ジャン・コクトー
+id: jean-cocteau
+name: { ja: "ジャン・コクトー", en: "Jean Cocteau" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1889
+died: 1963
+line: "詩人が鏡をくぐって、死の国へ行く"
+films:
+  - { year: 1946, title: { ja: "美女と野獣", en: "Beauty and the Beast" }, line: null }
+  - { year: 1950, title: { ja: "オルフェ", en: "Orpheus" }, line: null }

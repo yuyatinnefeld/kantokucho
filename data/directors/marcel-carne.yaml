@@ -1,0 +1,12 @@
+# マルセル・カルネ
+id: marcel-carne
+name: { ja: "マルセル・カルネ", en: "Marcel Carné" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1906
+died: 1996
+line: "霧の港で、宿命の恋が終わる"
+films:
+  - { year: 1938, title: { ja: "霧の波止場", en: "Port of Shadows" }, line: null }
+  - { year: 1939, title: { ja: "陽は昇る", en: "Le jour se lève" }, line: null }
+  - { year: 1945, title: { ja: "天井桟敷の人々", en: "Children of Paradise" }, line: null }

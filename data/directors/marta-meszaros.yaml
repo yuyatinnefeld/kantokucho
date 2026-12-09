@@ -1,0 +1,11 @@
+# マールタ・メーサーロシュ
+id: marta-meszaros
+name: { ja: "マールタ・メーサーロシュ", en: "Márta Mészáros" }
+country: HU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1931
+died: null
+line: "女たちの孤独と自由を、まっすぐに撮る"
+films:
+  - { year: 1975, title: { ja: "Adoption", en: "Adoption" }, line: null }
+  - { year: 1982, title: { ja: "Diary for My Children", en: "Diary for My Children" }, line: null }

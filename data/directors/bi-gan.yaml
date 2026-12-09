@@ -1,0 +1,13 @@
+# ビー・ガン
+id: bi-gan
+wikidata: Q24833063    # 2026-11-28 に Wikidata と照合
+name: { ja: ビー・ガン, en: "Bi Gan" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1989
+died: null
+line: "夢のような長回しで、故郷の凱里をさまよう"
+films:
+  - { year: 2015, title: { ja: "凱里ブルース", en: "Kaili Blues" }, line: null }
+  - { year: 2018, title: { ja: "ロングデイズ・ジャーニー この夜の涯てへ", en: "Long Day's Journey into Night" }, line: null }
+  - { year: 2025, title: { ja: "Resurrection", en: "Resurrection" }, line: null }

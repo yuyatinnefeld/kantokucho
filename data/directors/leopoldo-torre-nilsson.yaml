@@ -1,0 +1,11 @@
+# レオポルド・トーレ・ニルソン
+id: leopoldo-torre-nilsson
+name: { ja: "レオポルド・トーレ・ニルソン", en: "Leopoldo Torre Nilsson" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1924
+died: 1978
+line: "閉ざされた屋敷で、少女の目覚めを撮った"
+films:
+  - { year: 1957, title: { ja: "天使の家", en: "The House of the Angel" }, line: null }
+  - { year: 1961, title: { ja: "La mano en la trampa", en: "The Hand in the Trap" }, line: null }

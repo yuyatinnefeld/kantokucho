@@ -1,0 +1,11 @@
+# リジー・ボーデン
+id: lizzie-borden
+name: { ja: "リジー・ボーデン", en: "Lizzie Borden" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1958
+died: null
+line: "女たちの怒りと労働を、真正面から撮る"
+films:
+  - { year: 1983, title: { ja: "Born in Flames", en: "Born in Flames" }, line: null }
+  - { year: 1986, title: { ja: "Working Girls", en: "Working Girls" }, line: null }

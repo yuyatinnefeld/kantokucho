@@ -1,0 +1,12 @@
+# ウマルー・ガンダ
+id: oumarou-ganda
+name: { ja: "ウマルー・ガンダ", en: "Oumarou Ganda" }
+country: NE  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1935
+died: 1981
+line: "ルーシュの映画の主役から、自ら撮る側へ"
+films:
+  - { year: 1969, title: { ja: "Cabascabo", en: "Cabascabo" }, line: null }
+  - { year: 1970, title: { ja: "Le Wazzou polygame", en: "The Polygamist’s Morale" }, line: null }
+  - { year: 1980, title: { ja: "L’Exilé", en: "The Exile" }, line: null }

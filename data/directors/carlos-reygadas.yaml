@@ -1,0 +1,11 @@
+# カルロス・レイガダス
+id: carlos-reygadas
+name: { ja: "カルロス・レイガダス", en: "Carlos Reygadas" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1971
+died: null
+line: "肉体と信仰を、長回しで見つめる"
+films:
+  - { year: 2002, title: { ja: "ハポン", en: "Japón" }, line: null }
+  - { year: 2007, title: { ja: "静かな光", en: "Silent Light" }, line: null }

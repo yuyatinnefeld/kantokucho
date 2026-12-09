@@ -1,0 +1,10 @@
+# ラウ・カーリョン
+id: lau-kar-leung
+name: { ja: "ラウ・カーリョン", en: "Lau Kar-leung" }
+country: HK  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1934
+died: 2013
+line: "本物の武術を、映画にした"
+films:
+  - { year: 1978, title: { ja: "少林寺三十六房", en: "The 36th Chamber of Shaolin" }, line: null }

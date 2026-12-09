@@ -1,0 +1,266 @@
+// 文言の辞書。サイトは英語（/en/）と日本語（/ja/）を同じ扱いで書き出す。
+// 文言を変えたいときはここだけ直す。新しい言語を足すときも、ここに1セット足す。
+
+export const LANGS = ['en', 'ja'];
+
+export const T = {
+  en: {
+    htmlLang: 'en',
+    other: 'ja', otherLabel: 'JP',
+    navLabel: 'Main',
+    nav: { directors: '監督帳', lineage: 'Tree', three: 'Compare', movements: 'Waves', shelves: 'Shelf', year: 'Year', awards: 'Fests', kancho: 'List', quiz: 'Quiz' }, // 携帯でも一行に収まる短さに。監督一覧はサイト名で出す
+    subtitle: 'Kantokuchō — a notebook of directors',
+    tagline: 'From director to director.',
+    homeLead: 'The directors you love had directors they loved. Follow the lineage, and the style comes into view.',
+    worksLabel: 'Films', worksCount: (n) => `${n}`,
+    nextTitle: 'Who to meet next', nextMove: (n) => `Same movement: ${n}`, nextVia: (n) => `Through ${n}`, nextGen: 'Same country, same generation', nextShelf: (n) => `Same shelf: ${n}`, nextEra: 'Same region, same years', onShelves: 'On the shelves', noLineage: 'No lines of influence found for this director yet. We are still looking.',
+    doorsLabel: 'Where to start',
+    doors: [
+      { href: 'three/', title: 'Start from a favourite', desc: 'Pick up to five directors you love, and see who they loved.' },
+      { href: 'm/', title: 'Start from a movement', desc: 'Meet directors who moved cinema forward together, era by era.' },
+      { href: 'year/', title: 'Start from a year', desc: 'Pick a year and see what was being filmed around the world.' },
+      { href: 'quiz/', title: 'Start with a quiz', desc: 'Guess the director from a lineage, a film title or a shelf note. Five questions, different every time.', band: 'Guess the director, five questions', play: true },
+    ],
+    quizTitle: 'Quiz', quizH1: 'Who’s the director?', quizLead: 'Five questions from the lineage, film titles and shelf notes, different every time.',
+    quizJs: { qUp: 'Who influenced {x}?', qDown: 'Who was influenced by {x}?', qFilm: 'Who directed {f}?', qLine: 'From the shelf “{s}”. Who made it?', seeDirector: 'Director page →', seeShelf: 'Shelf “{s}” →', right: 'Right.', wrong: 'Not quite.', seeLineage: 'See the lineage →', next: 'Next', result: 'See result', score: '{n} of {all} right.', endLead: 'If a name caught your eye, follow it in the lineage.', again: 'Five more', answerIs: 'Answer: ', yourAnswer: 'You chose: ' },
+    mapLabel: 'All pages',
+    map: { directors: 'Every director, searchable by name, country or film', lineage: 'Who learned from whom, one director at a time', three: 'Pick a few directors and see the roots they share', movements: 'Directors who moved cinema forward together', shelves: 'Films sorted by feel, question and more', year: 'What was filmed around the world in a given year', awards: 'Festivals, their top prizes and winners', kancho: 'Your own list of films to watch', quiz: 'Guess the director from a line, a film or a note' },
+    kanTitle: 'Watchlist', kanPick: "Tonight's pick", kanPickAbout: "Can't decide? Let it pick one from your want-to-watch list.", kanPickBtn: 'Draw one', kanPickLead: 'Tonight, watch this.', kanPickAgain: 'Another one', kanLead: 'Films you want to see, kept here. Tap ＋ next to any film on a shelf or a director page: once for want to watch (green ★), again for watched (red ✓), once more to remove. Your list is saved only in this browser.', kanWant: 'Want to watch', kanSeen: 'Watched', kanEmpty: 'Nothing here yet. Tap ＋ next to a film on a shelf or a director page to add it.', kanExport: 'Copy a link to this list', kanRoots: 'Where your list comes from', kanRootsHint: 'Add films by two or more directors, and the roots they share will show up here.', kanRootsLine: (name, n, all) => `${n} of the ${all} directors on your list trace back to ${name}`,
+    description: 'Film directors, their films, and who learned from whom.',
+    foot: (api) => `Facts: Wikidata (CC0) · Lines, notes and one-liners: CC BY-NC 4.0 (commercial use by permission) · <a href="${api}">JSON</a>`,
+
+    // 監督ページ
+    features: (partial, n, a, b) => `${partial ? 'Selected features' : 'Features'}: ${n} (${a}–${b})`,
+    partialNote: 'Not a complete list',
+    unverified: 'Unverified', unverifiedNote: 'Name, country and dates not yet checked against Wikidata. No filmography yet.',
+    linesCount: (n) => `One-liners: ${n}`,
+    toLineage: 'See the lineage →',
+    sameYear: 'Other films from this year',
+    coDirected: 'with',
+    influencedBy: 'Influenced by',
+    influenced: 'Influenced',
+    madeWith: 'Made films with',
+    kind: { mentor: 'Mentor', work: 'Worked on →', mutual: 'Co-made ↔' },
+    source: 'Source',
+    via: (t) => `<i>${t}</i> · `,
+    place: (country, region) => `${country} (${region})`,
+
+    // トップ
+    directorsHeading: 'Directors',
+    verifiedHeading: 'With filmography', bornDecade: (d) => (d == null ? 'Birth year unknown' : `Born in the ${d}s`),
+    bornSpan: (y) => (y == null ? 'Birth year unknown' : `Born ${y}–${y + 29}`),
+    findLabel: 'Search by director or country', byCountry: 'By country', byRegion: 'By region', homeFindLabel: 'Search by director, country or film', homeFindPlaceholder: 'Director, country or film — e.g. Japan, Ozu, Tokyo Story', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.', allDirectors: 'All', homeHint: 'Tap All or a region to see directors.', peopleUnit: ' directors', findPlaceholder: 'Director or country — e.g. Japan, Ozu',
+    aboutHeading: 'About',
+    about: (max) => `One-liners in Japanese, ${max} characters max — only for films worth a line. No ratings. No images. Occasional spoilers.`,
+
+    // 系譜
+    lineageTitle: 'Lineage',
+    lineageH1: 'Your favorite director’s favorite director.',
+    lineageCompare: 'Compare: pick a few directors and see the roots they share →',
+    lineageLead: 'What has been handed down, from one filmmaker to the next. Left: who shaped them. Right: who they shaped. Tap a movement to light up its members.',
+    searchLabel: 'Search by director or country',
+    searchPlaceholder: 'Director or country',
+    lineageDescription: 'A map of influence between film directors. Every line has a source.',
+    js: {
+      path: 'Path:', influencedBy: 'INFLUENCED BY', influenced: 'INFLUENCED', madeWith: 'MADE FILMS WITH',
+      source: 'Source: ', toPage: 'Director page →', titleSuffix: 'Lineage — Kantokuchō',
+      topPrizes: 'Top prizes', moreN: '+ {n} more', fewer: '− Show fewer', groupsMore: '+{n} more', groupsLess: 'Fewer',
+      kind: { mentor: 'Mentor', work: 'Worked on →', mutual: 'Co-made ↔' }, legend: 'Lines: grey solid = influence · red dashed = mentor · green dotted = worked on their film (→) or co-made (↔) · coloured dot = belongs to a movement · gold dot = won a top prize', topPrizes: 'Top prizes', groups: 'Movements:', groupsAll: 'None', groupMates: 'Same movement', expand: 'Open', collapse: 'Close', groupPage: 'More on {name} →', legendItems: { influence: 'Influence', mentor: 'Mentor (taught, assistant director)', work: 'Worked on their film → (acted, wrote, produced) / Co-made ↔ (co-wrote, co-directed)', move: 'In a movement (colour per movement)', award: 'Won a top prize' },
+      graphLabel: 'Influence graph',
+      sample: 'One line, for example', sampleOpen: 'See it in the tree →', sampleNext: 'Another line', tryLabel: 'Tap “Directors” or a region to list directors.', tryAll: 'Directors', 
+    },
+
+    // 同じ年
+    yearTitle: 'Year',
+    yearH1: 'The same year, elsewhere.',
+    yearLead: 'Pick a year to see everything filmed that year across the directors here, and how old each director was.',
+    yearDescription: 'Films from the same year, side by side.',
+    yearNote: 'Films come from director filmographies and from the shelves, so some years are still thin. They fill in as more directors are checked against Wikidata.',
+    yearJs: { prev: 'Previous year', next: 'Next year', pick: 'Year', title: '{year} — Same year — Kantokuchō', count: '{n} films in {year}, youngest director first', age: 'age {n}', ageUnit: 'yrs', bornEv: 'Born this year', unknownRegion: 'Elsewhere', bornThisYear: 'Born this year:', sep: ', ', yearsOf: 'Years with films by {name}:', dCount: '{name}: {n} films', dBorn: 'Born', dDied: 'Died', dBack: 'Back to all directors in {year}', dFilmsBy: 'Only {name}', dClear: 'Stop highlighting', noMatch: 'No match' },
+
+    // 好きな5人
+    threeTitle: 'Compare lineages',
+    threeH1: 'What do your favourites have in common?',
+    threeLead: 'Pick up to five. We follow the directors your favourites looked up to, four generations back, into one family tree. Roots they share are circled in red.',
+    threeDescription: 'Pick up to five favorite directors and see where they came from.',
+    threeJs: {
+      pickLabel: 'Directors', peopleUnit: ' directors', clear: 'Clear', hint0: 'Pick a director you love.', hint1: 'Pick one more to find the roots they share.', hintMore: 'Up to five. Tap a name above to remove it.', hintFull: 'Five picked. Tap a name to remove it.', tryLabel: 'Or start from', allLabel: 'Choose from everyone', remove: 'Remove',
+      rootAll: 'All {n} of your picks lead back to {name}.', rootSome: '{k} of your {n} picks ({names}) lead back to {name}.', rootGen: 'Up to {g} generations back.', rootGen1: 'One generation back.', rootNone: 'Your picks don’t share a root yet.',
+      sharedHeading: 'Shared roots', noShared: 'No shared roots found yet.', sharedBy: 'behind {names}', all: 'All of them',
+      graphLabel: 'Merged lineage of your picks',
+      title: '{names} — Picks — Kantokuchō', legend: 'Red outline: shared by two or more of your picks. Only the lines that lead to them are shown.',
+    },
+
+
+    // 仲間（映画運動）
+    awardsTitle: 'Festivals & awards',
+    awardsH1: 'Where films meet the world.',
+    awardsLead: 'The festivals, and their top prizes, that marked turning points for these directors. Open "Every winner" to see every winning film and director, year by year.',
+    awardsDescription: 'Major film festivals and awards, from Cannes to FESPACO.',
+    awardsGroups: { big3: 'The big three', discover: 'Where new directors are found', regions: 'Gateways for each region', oscars: 'The Hollywood award', extra: 'Side trips' }, awardsExtraLead: 'Smaller, sharper festivals. Not linked to the prize badges.', awardsAlumni: 'Started here', awardsSourceLabel: 'Source: ', awardsMovement: 'Related movement',
+    topPrizes: 'Top prizes', awardsWinners: 'Winners among our directors', awardsNone: 'No winners among the directors here yet.', awardsAllWinners: 'Every winner', awardsAllNote: 'Bold rows are winners already on this site; dotted underlines link to director pages; gold marks a special prize. Source: Wikipedia', awardsWinnersSrc: 'Winners list',
+    awardsSince: 'Since', awardsPrize: 'Top prize', awardsWhen: 'When', awardsSite: 'Official site',
+    movesTitle: 'Movements',
+    movesH1: 'Directors who moved together.',
+    movesLead: 'Film movements and groups, with the directors here who belonged to them. Tap a band or a name to open the movement. Membership is our pick, with one overview source per movement.',
+    movesDescription: 'Film movements and the directors who belonged to them.',
+    movesTimeline: 'Timeline', movesAll: 'All', movesByRegion: 'Filter by region', movesTimelineNote: 'Years are approximate. A fading bar means the movement is still going.',
+    movesMembers: (n) => `${n} directors`,
+    movesFirst: 'Start with', movesFirstFilm: (film, who, y) => `<i>${film}</i> (${who}, ${y})`,
+    movesWho: 'Directors',
+    movesInside: 'Lines within the movement',
+    movesNone: 'No lines between members yet.',
+    movesBack: '← All movements',
+    movesSource: 'Source',
+    movesOnLineage: 'See them on the lineage map →',
+    movesOf: 'Movement',
+
+    // 棚
+    shelvesTitle: 'Shelves',
+    shelvesH1: 'Film shelves, sorted many ways.',
+    shelvesLead: 'Like a journey, by feel, by question. The same film looks different depending on the shelf it sits on.',
+    shelvesDescription: 'Films and directors from many angles: by feel, by question, and who is still shooting.',
+    shelvesCutsLabel: 'Angles',
+    shelvesCuts: {
+      mood: { name: 'By feel', lead: 'Find films by mood and texture.' },
+      question: { name: 'Questions', lead: 'Thinking through questions without answers, by way of film.' },
+      travel: { name: 'Travel', lead: 'Roads and cities on screen, watched like a journey.' },
+      style: { name: 'How it\'s shot', lead: 'Finding films by the camera and the cut.' },
+      sound: { name: 'Sound', lead: 'Films to enjoy with your ears.' },
+      film: { name: 'One film', lead: 'First features, the film that made the name, last films, directors who left about one, and what to watch next.' },
+      now: { name: 'Now', lead: 'People making films now: this year’s new films, recent winners, and young directors.' },
+    },
+
+    listSep: ', ',
+  },
+
+  ja: {
+    htmlLang: 'ja',
+    other: 'en', otherLabel: 'EN',
+    navLabel: 'メイン',
+    nav: { directors: '監督帳', lineage: '系譜', three: 'くらべる', movements: '仲間', shelves: '棚', year: '同年', awards: '映画祭', kancho: '観帳', quiz: 'クイズ' }, // 監督一覧はサイト名で出す
+    subtitle: 'Kantokuchō — a notebook of directors',
+    tagline: '監督から、監督へ。',
+    homeLead: '好きな監督にも、好きな監督がいた。<br>系譜を知ると、作風が見えてくる。',
+    worksLabel: '作品', worksCount: (n) => `${n}本`,
+    nextTitle: '次に会う監督', nextMove: (n) => `同じ仲間：${n}`, nextVia: (n) => `${n}を通じて`, nextGen: '同じ国・同じ世代', nextShelf: (n) => `同じ棚：${n}`, nextEra: '同じ地域・同じ時代', onShelves: 'この監督がいる棚', noLineage: 'この監督の系譜は、まだ見つかっていません。いま探しています。',
+    doorsLabel: 'はじめかた',
+    doors: [
+      { href: 'three/', title: '好きな監督から', desc: '好きな監督を5人まで選ぶと、その人たちが好きだった監督が見えてきます。' },
+      { href: 'm/', title: '時代から', desc: 'ヌーヴェルヴァーグ、台湾ニューシネマ…。同じ時代に映画を動かした仲間たちに会います。' },
+      { href: 'year/', title: '年から', desc: '生まれた年や好きな年に、世界で撮られていた映画を見ます。' },
+      { href: 'quiz/', title: 'クイズから', desc: '系譜の線、作品、棚のひとことから、監督を当てる。1回5問、毎回ちがう問題です。', band: '監督を当てる、5問', play: true },
+    ],
+    quizTitle: 'クイズ', quizH1: 'この監督は、誰？', quizLead: '系譜の線、作品の名前、棚のひとことから、毎回ちがう5問。',
+    quizJs: { qUp: '{x}が影響を受けた監督は？', qDown: '{x}から影響を受けた監督は？', qFilm: '{f}を撮った監督は？', qLine: '棚「{s}」の一本。撮った監督は？', seeDirector: '監督のページへ →', seeShelf: '棚「{s}」へ →', right: '正解。', wrong: 'ざんねん。', seeLineage: '系譜で見る →', next: '次へ', result: '結果を見る', score: '5問中{n}問、正解。', endLead: '気になった監督がいたら、系譜でたどってみてください。', again: 'もう5問', answerIs: '正解：', yourAnswer: 'あなたの答え：' },
+    mapLabel: 'このサイトのページ',
+    map: { directors: 'すべての監督。名前・国・映画で探せる', lineage: '誰が誰から学んだかを、一人ずつたどる', three: '何人か選んで、共通のルーツを見る', movements: '同じ時代に、一緒に映画を動かした監督たち', shelves: '気分や問いで並べた、映画の棚', year: 'ある年に、世界で撮られていた映画', awards: '映画祭と、その最高賞の歴代の受賞作', kancho: '観たい映画を集める、自分だけの帳', quiz: '線・作品・ひとことから、監督を当てる' },
+    kanTitle: '観帳', kanPick: '今日の一本', kanPickAbout: '何を観るか迷ったら。「観たい」の中から、かわりに一本えらびます。', kanPickBtn: '一本ひく', kanPickLead: '今日はこれを。', kanPickAgain: 'もう一本', kanLead: '観たい映画を、ここに。棚や監督のページで、作品の横の「＋」を1回押すと「観たい」（★緑）、もう1回で「観た」（✓朱）、もう1回で外れます。リストは、このブラウザの中だけに保存されます。', kanWant: '観たい', kanSeen: '観た', kanEmpty: 'まだ何も入っていません。棚や監督のページで、作品の横の「＋」を押してみてください。', kanExport: 'このリストのリンクをコピー', kanRoots: 'あなたの観帳の源流', kanRootsHint: '2人以上の監督の作品を入れると、その監督たちに共通するルーツが、ここに見えてきます。', kanRootsLine: (name, n, all) => `観帳の監督${all}人のうち${n}人が、${name}につながっています`,
+    description: '映画監督と作品、そして誰が誰から学んだか。',
+    foot: (api) => `作品データ：Wikidata（CC0）　線・説明・ひとこと：CC BY-NC 4.0（商用は要相談）　<a href="${api}">JSON</a>`,
+
+    features: (partial, n, a, b) => `${partial ? '主な長編' : '長編'} ${n}本（${a}–${b}）`,
+    partialNote: '全作品ではありません',
+    unverified: '照合前', unverifiedNote: '名前・国・生没年はまだ Wikidata で確かめていません。作品リストもまだありません。',
+    linesCount: (n) => `ひとこと ${n}本`,
+    toLineage: '系譜で見る →',
+    sameYear: '同じ年のほかの映画',
+    coDirected: '共同監督：',
+    influencedBy: '影響を受けた監督',
+    influenced: '影響を与えた監督',
+    madeWith: '共作した監督',
+    kind: { mentor: '師弟', work: '参加 →', mutual: '共作 ↔' },
+    source: '出典',
+    via: (t) => `『${t}』　`,
+    place: (country, region) => `${country}（${region}）`,
+
+    directorsHeading: '監督',
+    verifiedHeading: '作品リストあり', bornDecade: (d) => (d == null ? '生年不明' : `${d}年代生まれ`),
+    bornSpan: (y) => (y == null ? '生年不明' : `${y}〜${y + 29}年生まれ`),
+    findLabel: '監督・国で探す', byCountry: '国で選ぶ', byRegion: '地域で選ぶ', homeFindLabel: '監督・国・映画で探す', homeFindPlaceholder: '監督・国・映画（例：日本、小津、東京物語）', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。', allDirectors: '監督', homeHint: '「監督」か地域を押すと、監督が並びます。', peopleUnit: '人', findPlaceholder: '監督・国（例：日本、小津）',
+    aboutHeading: 'このサイトについて',
+    about: (max) => `ひとことは${max}字まで。書きたい作品にだけ書く。点数無し。画像無し。ネタバレを含むこと、たまに有り。`,
+
+    lineageTitle: '系譜',
+    lineageH1: '好きな監督の、好きな監督。',
+    lineageCompare: 'くらべる：何人か選んで、共通のルーツを見る →',
+    lineageLead: '監督から監督へ、引き継がれてきたもの。左に影響を受けた監督、右に影響を与えた監督。運動の名前を押すと、仲間が色で浮かび上がります。',
+    searchLabel: '監督・国で探す',
+    searchPlaceholder: '監督・国',
+    lineageDescription: '映画監督どうしの影響関係を、出典つきでたどる。',
+    js: {
+      path: '道筋：', influencedBy: '影響を受けた', influenced: '影響を与えた', madeWith: '共作した',
+      source: '出典：', toPage: '監督ページへ →', titleSuffix: '系譜｜監督帳',
+      topPrizes: '最高賞', moreN: 'ほか{n}人 ＋', fewer: 'たたむ －', groupsMore: 'ほか{n} ＋', groupsLess: 'たたむ',
+      kind: { mentor: '師弟', work: '参加 →', mutual: '共作 ↔' }, legend: '線：灰色の実線＝影響　赤の破線＝師弟（教わった・助監督）　緑の点線＝参加（→ 相手の映画に出演・脚本・製作で加わった）と共作（↔ 一緒に書いた・撮った）　色の点＝同じ運動の仲間がいる　金の点＝最高賞を受賞', topPrizes: '最高賞', groups: '仲間：', groupsAll: 'なし', groupMates: '同じ運動の仲間', expand: '開く', collapse: '閉じる', groupPage: '{name}について →', legendItems: { influence: '影響', mentor: '師弟（教わった・助監督）', work: '参加 →（相手の映画に出演・脚本・製作）／共作 ↔（共同脚本・共同監督）', move: '運動の仲間（色は運動ごと）', award: '最高賞を受賞' },
+      graphLabel: '影響の系譜図',
+      sample: 'たとえば、こんな線', sampleOpen: '図で見る →', sampleNext: '別の線', tryLabel: '「監督」か地域を押すと、監督が並びます。', tryAll: '監督', 
+    },
+
+    // 同じ年
+    yearTitle: '同年',
+    yearH1: '同じ年、ほかの場所で。',
+    yearLead: '年を選ぶと、その年にここの監督たちが撮った映画が並びます。撮ったとき何歳だったかも添えています。',
+    yearDescription: '同じ年に撮られた映画を、並べて見る。',
+    yearNote: '監督の作品リストと、棚に入っている作品から集めているので、まだ作品の少ない年があります。Wikidata での照合が進むと埋まっていきます。',
+    yearJs: { prev: '前の年', next: '次の年', pick: '年', title: '{year}年｜同じ年｜監督帳', count: '{year}年の作品 {n}本　撮った監督の若い順', age: '{n}歳', ageUnit: '歳', bornEv: 'この年に生まれる', unknownRegion: 'その他', bornThisYear: 'この年に生まれた監督：', sep: '、', yearsOf: '{name}の作品がある年：', dCount: '{name}の作品 {n}本', dBorn: '生まれる', dDied: '亡くなる', dBack: '{year}年のすべての監督に戻る', dFilmsBy: '{name}だけを見る', dClear: '太字をやめる', noMatch: '見つかりません' },
+
+    // 好きな5人
+    threeTitle: '系譜をくらべる',
+    threeH1: '好きな監督たちの、共通のルーツ。',
+    threeLead: '最大5人まで選べます。推しが推していた監督を4世代たどって、一枚の系譜にします。推し同士に共通するルーツは赤丸です。',
+    threeDescription: '推しの監督を5人まで選ぶと、推しの推しをたどった系譜が1枚になる。',
+    threeJs: {
+      pickLabel: '監督', peopleUnit: '人', clear: '選び直す', hint0: '好きな監督を1人選んでください。', hint1: 'もう1人選ぶと、共通の源流が分かります。', hintMore: '5人まで選べます。名前を押すと外せます。', hintFull: '5人選びました。名前を押すと外せます。', tryLabel: 'ここから始める', allLabel: '全員から選ぶ', remove: '外す',
+      rootAll: 'あなたの{n}人は、みんな{name}につながる。', rootSome: '{n}人のうち{k}人（{names}）は、{name}につながる。', rootGen: 'いちばん遠い推しから{g}世代さかのぼったところ。', rootGen1: 'どの推しからも、ひとつ前の世代。', rootNone: 'あなたの推しには、まだ共通の源流がありません。',
+      sharedHeading: '共通の源流', noShared: '共通の源流はまだ見つかりません。', sharedBy: '{names}の源流', all: '全員',
+      graphLabel: '選んだ監督の系譜',
+      title: '{names}｜推し｜監督帳', legend: '赤丸：推し同士に共通するルーツ。図には、そこへつながる線だけを出しています。',
+    },
+
+
+    // 仲間（映画運動）
+    awardsTitle: '映画祭',
+    awardsH1: '映画が、<br>世界と出会う場所。',
+    awardsLead: '監督たちの転機となった映画祭と、その最高賞。「歴代の最高賞」を開くと、受賞した映画と監督が年ごとに並びます。',
+    awardsDescription: 'カンヌからFESPACOまで、主な映画祭と映画賞。',
+    awardsGroups: { big3: '三大映画祭', discover: '新しい作り手に出会う', regions: '地域の入口', oscars: 'ハリウッドの賞', extra: '番外編' }, awardsExtraLead: '小さくてとがった映画祭。作品の印とはつなげていません。', awardsAlumni: 'ここから出た監督', awardsSourceLabel: '出典：', awardsMovement: '関係する仲間',
+    topPrizes: '最高賞', awardsAllWinners: '歴代の最高賞', awardsAllNote: '太字はこのサイトに登録した受賞。点線の下線は監督ページへのリンク。金茶の印は特別賞。出典：Wikipedia', awardsWinners: 'このサイトの監督の受賞', awardsNone: 'このサイトの監督の受賞は、まだありません。', awardsWinnersSrc: '受賞一覧の出典',
+    awardsSince: '開始', awardsPrize: '最高賞', awardsWhen: '時期', awardsSite: '公式サイト',
+    movesTitle: '仲間',
+    movesH1: '同じ時代を、一緒に動いた監督たち。',
+    movesLead: '映画の運動やグループと、そこにいた監督。帯や名前を押すと、その運動のページが開きます。誰を入れるかはこのサイトで決めていて、運動ごとに概要の出典を1つ付けています。',
+    movesDescription: '映画運動と、そこにいた監督たち。',
+    movesTimeline: '時代の帯', movesAll: 'すべて', movesByRegion: '地域で絞りこむ', movesTimelineNote: '年はおおよそです。右へ薄れていく帯は、今も続いている運動です。',
+    movesMembers: (n) => `${n}人`,
+    movesFirst: 'まずはこの一本', movesFirstFilm: (film, who, y) => `『${film}』（${who}、${y}）`,
+    movesWho: '監督',
+    movesInside: '仲間どうしの線',
+    movesNone: '仲間どうしの線はまだありません。',
+    movesBack: '← 仲間の一覧',
+    movesSource: '出典',
+    movesOnLineage: '系譜の図で見る →',
+    movesOf: '仲間',
+
+    // 棚
+    shelvesTitle: '棚',
+    shelvesH1: 'いろんな切り口で並べた、映画の棚。',
+    shelvesLead: '旅するように、肌ざわりで、問いで。同じ映画も、どの棚に置くかで違って見えます。',
+    shelvesDescription: '肌ざわり、問い、いま撮っている人。いろんな切り口で映画と監督を知る棚。',
+    shelvesCutsLabel: '切り口',
+    shelvesCuts: {
+      mood: { name: '肌ざわり', lead: '映画を気分や手ざわりで探す。' },
+      question: { name: '問い', lead: '映画を通して、答えのない問いを考える。' },
+      travel: { name: '旅する', lead: '画面の中の道や街を、旅するように観る。' },
+      style: { name: '撮り方', lead: 'カメラや編集の工夫で、映画を探す。' },
+      sound: { name: '音', lead: '耳で、映画を楽しむ。' },
+      film: { name: '一本', lead: '最初の長編、出世作、最後の一本、幻の一本、次の一本。' },
+      now: { name: '今', lead: 'いま映画を撮っている人たち。今年の新作、最近の受賞、若い監督の作品。' },
+    },
+
+    listSep: '、',
+  },
+};
+
+// 言語ごとの表示名（なければ日本語、日本語もなければ英語）
+export const pick = (obj, lang) => (obj ? obj[lang] ?? obj.ja ?? obj.en ?? '' : '');

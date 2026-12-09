@@ -1,0 +1,14 @@
+# 今敏
+id: kon-satoshi
+wikidata: Q333643    # 2026-11-28 に Wikidata と照合
+name: { ja: 今敏, en: "Satoshi Kon" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1963
+died: 2010
+line: "夢と現実の境目を、編集でつなぎ替える"
+films:
+  - { year: 1997, title: { ja: "PERFECT BLUE", en: "Perfect Blue" }, line: null }
+  - { year: 2001, title: { ja: "千年女優", en: "Millennium Actress" }, line: null }
+  - { year: 2003, title: { ja: "東京ゴッドファーザーズ", en: "Tokyo Godfathers" }, line: null }
+  - { year: 2006, title: { ja: "パプリカ", en: "Paprika" }, line: null }

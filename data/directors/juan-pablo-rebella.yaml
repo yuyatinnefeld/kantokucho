@@ -1,0 +1,11 @@
+# フアン・パブロ・レベージャ
+id: juan-pablo-rebella
+name: { ja: "フアン・パブロ・レベージャ", en: "Juan Pablo Rebella" }
+country: UY  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1974
+died: 2006
+line: "言葉の少ない男女の、乾いた可笑しみ"
+films:
+  - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, line: null }
+  - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, line: null }

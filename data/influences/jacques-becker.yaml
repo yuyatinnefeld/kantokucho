@@ -1,0 +1,24 @@
+# jacques-becker が影響を受けた線（from → jacques-becker）。
+# このファイルには to が jacques-becker の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: jean-renoir
+  to: jacques-becker
+  kind: mentor
+  what:
+    ja: "1930年代のルノワール作品9本で助手を務めた"
+    en: "Renoir's assistant on nine films of the 1930s"
+  source:
+    name: "Wikipedia（Jacques Becker）"
+    url: https://en.wikipedia.org/wiki/Jacques_Becker
+  line: null
+
+- from: marcel-camus
+  to: jacques-becker
+  kind: work
+  what:
+    ja: "監督になる前に、助手を務めた"
+    en: "Assisted Becker before directing"
+  source:
+    name: "Wikipedia（Marcel Camus）"
+    url: https://en.wikipedia.org/wiki/Marcel_Camus
+  line: null

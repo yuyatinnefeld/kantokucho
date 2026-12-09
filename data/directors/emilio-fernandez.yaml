@@ -1,0 +1,11 @@
+# エミリオ・フェルナンデス
+id: emilio-fernandez
+name: { ja: "エミリオ・フェルナンデス", en: "Emilio Fernández" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1904
+died: 1986
+line: "空と雲で、メキシコの顔を撮る"
+films:
+  - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, line: null }
+  - { year: 1947, title: { ja: "真珠", en: "The Pearl" }, line: null }

@@ -1,0 +1,10 @@
+# ユ・ヒョンモク
+id: yu-hyun-mok
+name: { ja: "ユ・ヒョンモク", en: "Yu Hyun-mok" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1925
+died: 2009
+line: "戦後ソウルの絶望を、真っすぐ撮った"
+films:
+  - { year: 1961, title: { ja: "誤発弾", en: "Aimless Bullet" }, line: null }

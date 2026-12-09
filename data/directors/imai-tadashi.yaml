@@ -1,0 +1,13 @@
+# 今井正
+id: imai-tadashi
+name: { ja: "今井正", en: "Tadashi Imai" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1912
+died: 1991
+line: "弱い者の側に立ち、日本の不正を撮る"
+films:
+  - { year: 1953, title: { ja: "ひめゆりの塔", en: "Tower of Lilies" }, line: null }
+  - { year: 1953, title: { ja: "にごりえ", en: "Muddy Waters" }, line: null }
+  - { year: 1957, title: { ja: "純愛物語", en: "Story of Pure Love" }, line: null }
+  - { year: 1963, title: { ja: "武士道残酷物語", en: "Bushido, Samurai Saga" }, line: null }

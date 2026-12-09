@@ -1,0 +1,14 @@
+# パウル・レニ
+id: paul-leni
+wikidata: Q77465    # 2026-11-30 に Wikidata と照合
+name: { ja: "パウル・レニ", en: "Paul Leni" }
+country: DE
+region: europe
+born: 1885
+died: 1929
+line: "美術家の目で、影と蝋人形の怖さを撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1924, title: { ja: "裏町の怪老窟", en: "Waxworks" }, line: null }
+  - { year: 1927, title: { ja: "猫とカナリヤ", en: "The Cat and the Canary" }, line: null }
+  - { year: 1928, title: { ja: "笑ふ男", en: "The Man Who Laughs" }, line: null }

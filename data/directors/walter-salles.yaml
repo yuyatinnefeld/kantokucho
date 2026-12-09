@@ -1,0 +1,19 @@
+# ウォルター・サレス
+id: walter-salles
+wikidata: Q458696    # 2026-11-28 に Wikidata と照合
+name: { ja: ウォルター・サレス, en: "Walter Salles" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1956
+died: null
+line: "旅する人の顔に、ブラジルの歴史を映す"
+partial: true   # 全作品ではない
+films:
+  - { year: 1995, title: { ja: "Foreign Land", en: "Foreign Land" }, co_directors: ["Daniela Thomas"], line: null }
+  - { year: 1998, title: { ja: "セントラル・ステーション", en: "Central Station" }, line: null }
+  - { year: 2001, title: { ja: "ビハインド・ザ・サン", en: "Behind the Sun" }, line: null }
+  - { year: 2004, title: { ja: "モーターサイクル・ダイアリーズ", en: "The Motorcycle Diaries" }, line: null }
+  - { year: 2005, title: { ja: "ダーク・ウォーター", en: "Dark Water" }, line: null }
+  - { year: 2008, title: { ja: "Linha de Passe", en: "Linha de Passe" }, co_directors: ["Daniela Thomas"], line: null }
+  - { year: 2012, title: { ja: "オン・ザ・ロード", en: "On the Road" }, line: null }
+  - { year: 2024, title: { ja: "アイム・スティル・ヒア", en: "I'm Still Here" }, line: null }

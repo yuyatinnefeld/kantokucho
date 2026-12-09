@@ -1,0 +1,11 @@
+# エリッヒ・フォン・シュトロハイム
+id: erich-von-stroheim
+name: { ja: "エリッヒ・フォン・シュトロハイム", en: "Erich von Stroheim" }
+country: AT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1885
+died: 1957
+line: "金と欲を、妥協せずに長く長く撮った"
+films:
+  - { year: 1922, title: { ja: "愚なる妻", en: "Foolish Wives" }, line: null }
+  - { year: 1924, title: { ja: "グリード", en: "Greed" }, line: null }

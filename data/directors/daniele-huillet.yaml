@@ -1,0 +1,12 @@
+# ダニエル・ユイレ
+id: daniele-huillet
+name: { ja: "ダニエル・ユイレ", en: "Danièle Huillet" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1936
+died: 2006
+line: "言葉と風景を、一切ごまかさずに置く"
+films:
+  - { year: 1968, title: { ja: "アンナ・マグダレーナ・バッハの日記", en: "Chronicle of Anna Magdalena Bach" }, line: null }
+  - { year: 1975, title: { ja: "モーゼとアロン", en: "Moses and Aaron" }, line: null }
+  - { year: 1999, title: { ja: "シチリア！", en: "Sicilia!" }, line: null }

@@ -1,0 +1,14 @@
+# 棚：ぬくもり（肌ざわり）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: warmth
+order: 6.8
+name: { ja: "ぬくもり", en: "Warmth" }
+about: { ja: "観終わると、心がじんわり温かい。", en: "When it ends, your heart feels warm." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["温かい", "ほっこり", "やさしい", "心温まる", "warm", "heartwarming", "gentle"]
+directors:
+  - { id: takahata-isao, why: { ja: "27歳の夏休み、10歳の自分と田舎へ行く。", en: "At 27, a summer trip to the country with her 10-year-old self." }, films: [{ year: 1991, ja: "おもひでぽろぽろ", en: "Only Yesterday" }] }
+  - { id: jean-pierre-jeunet, why: { ja: "モンマルトルで、こっそり人を幸せにする。", en: "Secretly making people happy in Montmartre." }, films: [{ year: 2001, ja: "アメリ", en: "Amélie" }] }
+  - { id: mike-leigh, why: { ja: "春夏秋冬、仲のいい夫婦の庭に人が集う。", en: "Through the seasons, friends gather at a kind couple's garden." }, films: [{ year: 2010, ja: "家族の庭", en: "Another Year" }] }
+  - { id: aki-kaurismaki, why: { ja: "港町の靴みがきが、難民の少年をかくまう。", en: "A harbour-town shoeshiner hides a refugee boy." }, films: [{ year: 2011, ja: "ル・アーヴルの靴みがき", en: "Le Havre" }] }
+  - { id: greta-gerwig, why: { ja: "四姉妹の、けんかと笑いの毎日。", en: "Four sisters, their quarrels and their laughter." }, films: [{ year: 2019, ja: "ストーリー・オブ・マイライフ／わたしの若草物語", en: "Little Women" }] }
+  - { id: payal-kapadia, why: { ja: "雨のムンバイで、三人の女が寄りそう。", en: "Three women lean on one another in rainy Mumbai." }, films: [{ year: 2024, ja: "私たちが光と想うすべて", en: "All We Imagine as Light" }] }

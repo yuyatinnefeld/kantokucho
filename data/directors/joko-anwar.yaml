@@ -1,0 +1,11 @@
+# ジョコ・アンワル
+id: joko-anwar
+name: { ja: "ジョコ・アンワル", en: "Joko Anwar" }
+country: ID  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1976
+died: null
+line: "インドネシアの恐怖を、娯楽に仕立てる"
+films:
+  - { year: 2017, title: { ja: "悪魔の奴隷", en: "Satan's Slaves" }, line: null }
+  - { year: 2019, title: { ja: "Impetigore", en: "Impetigore" }, line: null }

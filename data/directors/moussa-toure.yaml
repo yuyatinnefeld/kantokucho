@@ -1,0 +1,10 @@
+# ムーサ・トゥーレ
+id: moussa-toure
+name: { ja: "ムーサ・トゥーレ", en: "Moussa Touré" }
+country: SN  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1958
+died: null
+line: "小舟でヨーロッパを目指す、命がけの旅"
+films:
+  - { year: 2012, title: { ja: "La Pirogue", en: "The Pirogue" }, line: null }

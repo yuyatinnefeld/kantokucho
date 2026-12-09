@@ -1,0 +1,17 @@
+# フランク・キャプラ
+id: frank-capra
+wikidata: null
+name: { ja: フランク・キャプラ, en: "Frank Capra" }
+country: US
+region: north-america
+born: 1897
+died: 1991
+line: "ふつうの人の善意を信じた喜劇"
+partial: true   # 全作品ではない
+films:
+  - { year: 1934, title: { ja: "或る夜の出来事", en: "It Happened One Night" }, line: null }
+  - { year: 1936, title: { ja: "オペラハット", en: "Mr. Deeds Goes to Town" }, line: null }
+  - { year: 1938, title: { ja: "我が家の楽園", en: "You Can't Take It with You" }, line: null }
+  - { year: 1939, title: { ja: "スミス都へ行く", en: "Mr. Smith Goes to Washington" }, line: null }
+  - { year: 1941, title: { ja: "群衆", en: "Meet John Doe" }, line: null }
+  - { year: 1946, title: { ja: "素晴らしき哉、人生！", en: "It's a Wonderful Life" }, line: null }

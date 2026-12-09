@@ -1,0 +1,16 @@
+# 棚：くすっと　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: laugh
+order: 2
+name: { ja: "くすっと", en: "A quiet chuckle" }
+about: { ja: "声を出して笑って、少しだけ胸が痛む。", en: "Laugh out loud, then feel a small ache." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["笑い", "コメディ", "喜劇", "ユーモア", "ドタバタ", "comedy", "funny", "humor", "slapstick"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: charlie-chaplin, why: { ja: "靴を煮て、ごちそうのように食べる。", en: "Boils a shoe and eats it like a feast." }, films: [{ year: 1925, ja: "黄金狂時代", en: "The Gold Rush" }] }
+  - { id: buster-keaton, why: { ja: "笑わない顔で、機関車ごと走り抜ける。", en: "Stone-faced, he outruns an entire locomotive." }, films: [{ year: 1926, ja: "キートン将軍", en: "The General" }] }
+  - { id: billy-wilder, why: { ja: "女装した二人の、逃げ場のない一夜。", en: "Two men in drag with nowhere to hide." }, films: [{ year: 1959, ja: "お熱いのがお好き", en: "Some Like It Hot" }] }
+  - { id: jacques-tati, why: { ja: "新しすぎる家に、伯父さんだけがなじめない。", en: "A house too modern for the one uncle who visits." }, films: [{ year: 1958, ja: "ぼくの伯父さん", en: "Mon Oncle" }] }
+  - { id: itami-juzo, why: { ja: "お葬式の三日間が、だんだんおかしくなる。", en: "Three days of a funeral turn quietly absurd." }, films: [{ year: 1984, ja: "お葬式", en: "The Funeral" }] }
+  - { id: joel-coen, why: { ja: "ただラグを返してほしいだけの男。", en: "A man who just wants his rug back." }, films: [{ year: 1998, ja: "ビッグ・リボウスキ", en: "The Big Lebowski" }] }
+  - { id: ruben-ostlund, why: { ja: "豪華客船が、笑えないほど崩れていく。", en: "A luxury cruise falls apart, past the point of laughing." }, films: [{ year: 2022, ja: "逆転のトライアングル", en: "Triangle of Sadness" }] }

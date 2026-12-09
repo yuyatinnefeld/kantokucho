@@ -1,0 +1,11 @@
+# ユセフ・シェビ
+id: youssef-chebbi
+name: { ja: "ユセフ・シェビ", en: "Youssef Chebbi" }
+country: TN  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1984
+died: null
+line: "焼け跡の団地で、燃える人の謎を追う"
+films:
+  - { year: 2021, title: { ja: "Black Medusa", en: "Black Medusa" }, line: null }
+  - { year: 2022, title: { ja: "Ashkal", en: "Ashkal" }, line: null }

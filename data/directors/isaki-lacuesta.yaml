@@ -1,0 +1,12 @@
+# イサキ・ラクエスタ
+id: isaki-lacuesta
+name: { ja: "イサキ・ラクエスタ", en: "Isaki Lacuesta" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "記録と作り話のあいだを、行ったり来たりする"
+films:
+  - { year: 2006, title: { ja: "La leyenda del tiempo", en: "The Legend of Time" }, line: null }
+  - { year: 2011, title: { ja: "Los pasos dobles", en: "The Double Steps" }, line: null }
+  - { year: 2018, title: { ja: "Entre dos aguas", en: "Between Two Waters" }, line: null }

@@ -1,0 +1,17 @@
+# 棚：愛とは　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: love
+order: 7
+cut: question   # 切り口：問い
+name: { ja: "愛とは", en: "What is love" }
+about: { ja: "好きになることの、甘さと怖さ。", en: "The sweetness and terror of falling for someone." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["恋", "愛", "恋人", "片思い", "別れ", "結婚", "夫婦", "ロマンス", "love", "romance", "crush", "breakup", "marriage"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: wong-kar-wai, why: { ja: "すれ違う指先で、恋が完成する。", en: "Love, finished in fingertips that never quite touch." }, films: [{ year: 2000, ja: "花様年華", en: "In the Mood for Love" }] }
+  - { id: eric-rohmer, why: { ja: "話して、迷って、また話す恋。", en: "Talk, hesitate, talk again — that's the romance." }, films: [{ year: 1986, ja: "緑の光線", en: "The Green Ray" }] }
+  - { id: ernst-lubitsch, why: { ja: "恋の核心を、ドアの向こうに隠す。", en: "The heart of the affair, hidden behind a door." }, films: [{ year: 1932, ja: "極楽特急", en: "Trouble in Paradise" }] }
+  - { id: hamaguchi-ryusuke, why: { ja: "同じ顔の男を、二度好きになる。", en: "Falling twice for the same face." }, films: [{ year: 2018, ja: "寝ても覚めても", en: "Asako I & II" }] }
+  - { id: francois-truffaut, why: { ja: "恋に落ちる速さを、そのまま撮る。", en: "Films love at exactly the speed you fall." }, films: [{ year: 1962, ja: "突然炎のごとく", en: "Jules and Jim" }] }
+  - { id: paul-thomas-anderson, why: { ja: "不器用な恋が、突然あふれ出す。", en: "Clumsy love that suddenly bursts out." }, films: [{ year: 2002, ja: "パンチドランク・ラブ", en: "Punch-Drunk Love" }] }
+  - { id: barry-jenkins, why: { ja: "少年から大人まで、ひとりの人を想い続ける。", en: "From boyhood to adulthood, loving one person." }, films: [{ year: 2016, ja: "ムーンライト", en: "Moonlight" }] }

@@ -1,0 +1,13 @@
+# アシフ・カパディア
+id: asif-kapadia
+name: { ja: "アシフ・カパディア", en: "Asif Kapadia" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1972
+died: null
+line: "残された映像だけで、ひとりの人生を組み立てる"
+films:
+  - { year: 2001, title: { ja: "ザ・ウォリアー", en: "The Warrior" }, line: null }
+  - { year: 2010, title: { ja: "アイルトン・セナ　～音速の彼方へ", en: "Senna" }, line: null }
+  - { year: 2015, title: { ja: "AMY エイミー", en: "Amy" }, line: null }
+  - { year: 2019, title: { ja: "ディエゴ・マラドーナ　二つの顔", en: "Diego Maradona" }, line: null }

@@ -1,0 +1,10 @@
+# ウンベルト・ソラス
+id: humberto-solas
+name: { ja: "ウンベルト・ソラス", en: "Humberto Solás" }
+country: CU  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1941
+died: 2008
+line: "三つの時代の女たちで、キューバ史を描いた"
+films:
+  - { year: 1968, title: { ja: "ルシア", en: "Lucía" }, line: null }

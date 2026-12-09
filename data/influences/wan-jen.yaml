@@ -1,0 +1,31 @@
+# wan-jen が影響を受けた線（from → wan-jen）。
+# このファイルには to が wan-jen の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: hou-hsiao-hsien
+  to: wan-jen
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "坊やの人形"
+    en: "The Sandwich Man"
+  what:
+    ja: "三話のオムニバスを分けて監督した"
+    en: "Each directed a part of the same omnibus film"
+  source:
+    name: "Wikipedia（The Sandwich Man）"
+    url: https://en.wikipedia.org/wiki/The_Sandwich_Man_(1983_film)
+  line: null
+
+- from: wu-nien-jen
+  to: wan-jen
+  kind: work
+  via:
+    ja: "坊やの人形"
+    en: "The Sandwich Man"
+  what:
+    ja: "オムニバス『坊やの人形』の脚本を書いた"
+    en: "Wrote the anthology The Sandwich Man"
+  source:
+    name: "Wikipedia（Wu Nien-jen）"
+    url: https://en.wikipedia.org/wiki/Wu_Nien-jen
+  line: null

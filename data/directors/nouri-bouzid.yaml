@@ -1,0 +1,12 @@
+# ヌーリ・ブージド
+id: nouri-bouzid
+name: { ja: "ヌーリ・ブージド", en: "Nouri Bouzid" }
+country: TN  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "チュニジアの男たちの、口にできない傷"
+films:
+  - { year: 1986, title: { ja: "Man of Ashes", en: "Man of Ashes" }, line: null }
+  - { year: 1992, title: { ja: "Bezness", en: "Bezness" }, line: null }
+  - { year: 2006, title: { ja: "Making Of", en: "Making Of" }, line: null }

@@ -1,0 +1,13 @@
+# ヤン・トロエル
+id: jan-troell
+name: { ja: "ヤン・トロエル", en: "Jan Troell" }
+country: SE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1931
+died: null
+line: "移民の長い旅を、自らカメラを回して撮る"
+films:
+  - { year: 1966, title: { ja: "Here Is Your Life", en: "Here Is Your Life" }, line: null }
+  - { year: 1968, title: { ja: "Who Saw Him Die?", en: "Who Saw Him Die?" }, line: null }
+  - { year: 1971, title: { ja: "移民者たち", en: "The Emigrants" }, line: null }
+  - { year: 1972, title: { ja: "新しい土地", en: "The New Land" }, line: null }

@@ -1,0 +1,11 @@
+# 新海誠
+id: shinkai-makoto
+name: { ja: "新海誠", en: "Makoto Shinkai" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1973
+died: null
+line: "光と空で、離れた二人を描く"
+films:
+  - { year: 2007, title: { ja: "秒速5センチメートル", en: "5 Centimeters per Second" }, line: null }
+  - { year: 2016, title: { ja: "君の名は。", en: "Your Name" }, line: null }

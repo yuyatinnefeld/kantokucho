@@ -1,0 +1,11 @@
+# ルイス・オスピナ
+id: luis-ospina
+name: { ja: "ルイス・オスピナ", en: "Luis Ospina" }
+country: CO  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1949
+died: 2019
+line: "貧困を売る映画を、皮肉で撃った"
+films:
+  - { year: 1978, title: { ja: "Agarrando pueblo", en: "The Vampires of Poverty" }, line: null }
+  - { year: 1982, title: { ja: "Pura sangre", en: "Pure Blood" }, line: null }

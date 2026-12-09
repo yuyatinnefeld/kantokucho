@@ -1,0 +1,22 @@
+# リュック・ダルデンヌ
+id: luc-dardenne
+wikidata: Q3361624    # 2026-11-28 に Wikidata と照合
+name: { ja: リュック・ダルデンヌ, en: "Luc Dardenne" }
+country: BE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1954
+died: null
+line: "兄と脚本を書き、リエージュの若者を撮り続ける"
+partial: true   # 全作品ではない
+films:
+  - { year: 1996, title: { ja: "イゴールの約束", en: "La Promesse" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 1999, title: { ja: "ロゼッタ", en: "Rosetta" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2002, title: { ja: "息子のまなざし", en: "The Son" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2005, title: { ja: "ある子供", en: "L'Enfant" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2008, title: { ja: "ロルナの祈り", en: "Lorna's Silence" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2011, title: { ja: "少年と自転車", en: "The Kid with a Bike" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2014, title: { ja: "サンドラの週末", en: "Two Days, One Night" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2016, title: { ja: "午後8時の訪問者", en: "The Unknown Girl" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2019, title: { ja: "その手に触れるまで", en: "Young Ahmed" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2022, title: { ja: "トリとロキタ", en: "Tori and Lokita" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 2025, title: { ja: "Young Mothers", en: "Young Mothers" }, co_directors: ["Jean-Pierre Dardenne"], line: null }

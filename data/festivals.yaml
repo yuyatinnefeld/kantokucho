@@ -1,0 +1,226 @@
+# 映画祭と映画賞（/<lang>/awards/）。このサイトで大事な映画祭を、短い紹介文と一緒に並べる。
+# short は短い名前、badge は作品の横に出す印の文字。
+# group: big3（三大映画祭） | discover（新しい作り手に出会う） | regions（地域の入口） | oscars（ハリウッドの賞）
+# since は始まった年、when はおおよその開催時期、prize は最高賞。source は公式サイト、winners は受賞一覧の出典（data/awards.yaml）。
+- id: cannes
+  group: big3
+  short: { ja: "カンヌ", en: "Cannes" }
+  badge: { ja: "パルム・ドール", en: "Palme d'Or" }
+  name: { ja: "カンヌ国際映画祭", en: "Cannes Film Festival" }
+  place: { ja: "フランス・カンヌ", en: "Cannes, France" }
+  since: 1946
+  when: { ja: "5月", en: "May" }
+  prize: { ja: "パルム・ドール", en: "Palme d'Or" }
+  about: { ja: "毎年5月、南フランスの海辺の町カンヌで開かれる、1946年に始まった映画祭。最高賞のパルムドールは、町の紋章にあるヤシの葉にちなむ。", en: "Held every May in Cannes, a seaside town in the south of France, since 1946. Its top prize, the Palme d'Or, takes its palm from the town's coat of arms." }
+  source: { name: "Festival de Cannes", url: "https://www.festival-cannes.com/" }
+  winners: { name: "Wikipedia（Palme d'Or）", url: "https://en.wikipedia.org/wiki/Palme_d%27Or" }
+- id: venice
+  group: big3
+  short: { ja: "ヴェネツィア", en: "Venice" }
+  badge: { ja: "金獅子賞", en: "Golden Lion" }
+  name: { ja: "ヴェネツィア国際映画祭", en: "Venice Film Festival" }
+  place: { ja: "イタリア・ヴェネツィア", en: "Venice, Italy" }
+  since: 1932
+  when: { ja: "8月末〜9月", en: "Late August to September" }
+  prize: { ja: "金獅子賞", en: "Golden Lion" }
+  about: { ja: "1932年に始まった、いちばん古い映画祭。リド島で夏の終わりに開かれる。最高賞の金獅子は、街の守り神である聖マルコの獅子にちなむ。", en: "The oldest film festival, started in 1932 and held on the Lido as summer ends. Its top prize, the Golden Lion, is named after the lion of Saint Mark, the city's patron." }
+  source: { name: "La Biennale di Venezia", url: "https://www.labiennale.org/en/cinema" }
+  winners: { name: "Wikipedia（Golden Lion）", url: "https://en.wikipedia.org/wiki/Golden_Lion" }
+- id: berlin
+  group: big3
+  short: { ja: "ベルリン", en: "Berlin" }
+  badge: { ja: "金熊賞", en: "Golden Bear" }
+  name: { ja: "ベルリン国際映画祭", en: "Berlin International Film Festival" }
+  place: { ja: "ドイツ・ベルリン", en: "Berlin, Germany" }
+  since: 1951
+  when: { ja: "2月", en: "February" }
+  prize: { ja: "金熊賞", en: "Golden Bear" }
+  about: { ja: "東西に分かれた戦後のベルリンで、1951年に始まった映画祭。最高賞の金熊は、街の紋章の熊にちなむ。", en: "Founded in 1951 in a divided, postwar Berlin. Its top prize, the Golden Bear, comes from the bear on the city's coat of arms." }
+  source: { name: "Berlinale", url: "https://www.berlinale.de/en/" }
+  winners: { name: "Wikipedia（Golden Bear）", url: "https://en.wikipedia.org/wiki/Golden_Bear" }
+- id: locarno
+  group: discover
+  short: { ja: "ロカルノ", en: "Locarno" }
+  badge: { ja: "金豹賞", en: "Golden Leopard" }
+  name: { ja: "ロカルノ映画祭", en: "Locarno Film Festival" }
+  place: { ja: "スイス・ロカルノ", en: "Locarno, Switzerland" }
+  since: 1946
+  when: { ja: "8月", en: "August" }
+  prize: { ja: "金豹賞", en: "Golden Leopard" }
+  about: { ja: "湖のほとりの小さな町で、夏に開かれる。広場での大きな野外上映で知られ、新しい才能や実験的な作品に強い。最高賞の金豹は、町の紋章のライオンが地元で「豹（パルド）」と呼ばれていたことにちなむ。", en: "A summer festival in a small lakeside town, famous for huge open-air screenings in the square and strong on new talent and experiment. The Golden Leopard comes from the lion on the town's arms, locally nicknamed the pardo, or leopard." }
+  source: { name: "Locarno Film Festival", url: "https://www.locarnofestival.ch/" }
+  winners: { name: "Wikipedia（Golden Leopard）", url: "https://en.wikipedia.org/wiki/Golden_Leopard" }
+- id: san-sebastian
+  group: discover
+  short: { ja: "サン・セバスティアン", en: "San Sebastián" }
+  badge: { ja: "金の貝殻賞", en: "Golden Shell" }
+  name: { ja: "サン・セバスティアン国際映画祭", en: "San Sebastián International Film Festival" }
+  place: { ja: "スペイン・サン・セバスティアン", en: "San Sebastián, Spain" }
+  since: 1953
+  when: { ja: "9月", en: "September" }
+  prize: { ja: "金の貝殻賞", en: "Golden Shell" }
+  about: { ja: "スペイン北部、バスクの海辺の町で開かれる。スペイン語圏の映画が、世界へ出ていく入口になっている。最高賞の名前「コンチャ（貝殻）」は、町の貝殻の形をした湾と同じ名前。", en: "Held in a Basque seaside town in northern Spain. A gateway for Spanish-language cinema to the world. Its top prize, the Concha (shell), shares its name with the town's shell-shaped bay." }
+  source: { name: "San Sebastián Festival", url: "https://www.sansebastianfestival.com/" }
+  winners: { name: "Wikipedia（Golden Shell）", url: "https://en.wikipedia.org/wiki/Golden_Shell" }
+- id: rotterdam
+  group: discover
+  short: { ja: "ロッテルダム", en: "Rotterdam" }
+  badge: { ja: "タイガー・アワード", en: "Tiger Award" }
+  name: { ja: "ロッテルダム国際映画祭", en: "International Film Festival Rotterdam" }
+  place: { ja: "オランダ・ロッテルダム", en: "Rotterdam, Netherlands" }
+  since: 1972
+  when: { ja: "1〜2月", en: "January to February" }
+  prize: { ja: "タイガー・アワード", en: "Tiger Award" }
+  about: { ja: "インディーや若手、型にはまらない映画を集める冬の映画祭。まだ名前の知られていない監督が見つかる場所。", en: "A winter festival for independent, young and unclassifiable cinema. The place where unknown directors get found." }
+  source: { name: "IFFR", url: "https://iffr.com/en" }
+  winners: { name: "Wikipedia（Tiger Award）", url: "https://en.wikipedia.org/wiki/Tiger_Award" }
+- id: sundance
+  group: discover
+  short: { ja: "サンダンス", en: "Sundance" }
+  badge: { ja: "サンダンス審査員大賞", en: "Sundance Grand Jury Prize" }
+  name: { ja: "サンダンス映画祭", en: "Sundance Film Festival" }
+  place: { ja: "アメリカ・コロラド州ボルダー", en: "Boulder, Colorado, USA" }
+  since: 1978
+  when: { ja: "1月", en: "January" }
+  prize: { ja: "審査員大賞", en: "Grand Jury Prize" }
+  about: { ja: "ロバート・レッドフォードが育てた、アメリカのインディー映画の登竜門。長くユタ州パークシティで開かれ、2027年からボルダーに移る。", en: "Robert Redford's launchpad for American independent film. Long held in Park City, Utah, it moves to Boulder from 2027." }
+  source: { name: "Sundance Institute", url: "https://www.sundance.org/" }
+  winners: { name: "Wikipedia（Sundance Grand Jury Prize）", url: "https://en.wikipedia.org/wiki/Sundance_Grand_Jury_Prize" }
+- id: busan
+  group: regions
+  short: { ja: "釜山", en: "Busan" }
+  badge: { ja: "釜山アワード", en: "Busan Award" }
+  name: { ja: "釜山国際映画祭", en: "Busan International Film Festival" }
+  place: { ja: "韓国・釜山", en: "Busan, South Korea" }
+  since: 1996
+  when: { ja: "10月", en: "October" }
+  prize: { ja: "釜山アワード 最優秀作品賞", en: "Busan Award for Best Film" }
+  about: { ja: "アジアの新しい監督を世界に紹介してきた、アジア最大級の映画祭。30回目の2025年に、初めてコンペティション部門を設けた。", en: "One of Asia's largest festivals, long the place where new Asian directors meet the world. It added its first competition in 2025, its 30th edition." }
+  source: { name: "BIFF", url: "https://www.biff.kr/eng/" }
+  winners: { name: "BIFF", url: "https://www.biff.kr/eng/" }
+- id: golden-horse
+  group: regions
+  short: { ja: "金馬奨", en: "Golden Horse" }
+  badge: { ja: "金馬奨 作品賞", en: "Golden Horse Best Film" }
+  name: { ja: "金馬奨", en: "Golden Horse Awards" }
+  place: { ja: "台湾・台北", en: "Taipei, Taiwan" }
+  since: 1962
+  when: { ja: "11月", en: "November" }
+  prize: { ja: "最優秀作品賞", en: "Best Feature Film" }
+  about: { ja: "中国語圏の映画を対象にした、台湾の映画賞。同じ時期に映画祭も開かれ、台湾や香港の作り手たちの晴れ舞台になってきた。「金馬」の名は、台湾が治める二つの島、金門と馬祖から一字ずつ取った。2018年、ドキュメンタリー賞を受けた傅楡が壇上で台湾の独立に触れたことをきっかけに、中国は自国の映画の参加を止めた。", en: "Taiwan's award for Chinese-language cinema, held alongside a festival and long a showcase for filmmakers from Taiwan and Hong Kong. The name 'Golden Horse' takes one character each from Kinmen and Matsu, two islands Taiwan governs. In 2018, after documentary winner Fu Yue spoke on stage of Taiwan as an independent entity, China stopped its films from taking part." }
+  source: { name: "Golden Horse", url: "https://www.goldenhorse.org.tw/" }
+  winners: { name: "Wikipedia（金馬獎最佳劇情片）", url: "https://zh.wikipedia.org/wiki/Category:%E9%87%91%E9%A6%AC%E7%8D%8E%E6%9C%80%E4%BD%B3%E5%8A%87%E6%83%85%E7%89%87" }
+- id: fespaco
+  group: regions
+  short: { ja: "FESPACO", en: "FESPACO" }
+  badge: { ja: "金の雄馬賞", en: "Golden Stallion" }
+  name: { ja: "ワガドゥグ全アフリカ映画祭（FESPACO）", en: "FESPACO" }
+  place: { ja: "ブルキナファソ・ワガドゥグ", en: "Ouagadougou, Burkina Faso" }
+  since: 1969
+  when: { ja: "2年に一度（奇数年）", en: "Every two years (odd years)" }
+  prize: { ja: "イェネンガの金の雄馬賞", en: "Golden Stallion of Yennenga" }
+  about: { ja: "アフリカ最大の映画祭。最高賞の名前は、モシ王国の伝説の王女イェネンガにちなむ。", en: "Africa's largest film festival. Its top prize is named after Yennenga, the legendary princess of the Mossi kingdom." }
+  source: { name: "FESPACO", url: "https://fespaco.bf/en/" }
+  winners: { name: "Wikipedia（List of FESPACO award winners）", url: "https://en.wikipedia.org/wiki/List_of_FESPACO_award_winners" }
+- id: carthage
+  group: regions
+  short: { ja: "カルタゴ", en: "Carthage" }
+  badge: { ja: "金のタニト賞", en: "Tanit d'Or" }
+  name: { ja: "カルタゴ映画祭", en: "Carthage Film Festival" }
+  place: { ja: "チュニジア・チュニス", en: "Tunis, Tunisia" }
+  since: 1966
+  when: { ja: "12月ごろ（2014年から毎年）", en: "Around December (yearly since 2014)" }
+  prize: { ja: "金のタニト賞", en: "Tanit d'Or" }
+  about: { ja: "アフリカとアラブ世界で最も古い映画祭のひとつ。批評家タハール・シェリアが1966年にチュニスで始めた。最高賞の名前は、古代カルタゴの女神タニトにちなむ。", en: "One of the oldest film festivals in Africa and the Arab world, founded in Tunis in 1966 by the critic Tahar Cheriaa. Its top prize is named after Tanit, the goddess of ancient Carthage." }
+  source: { name: "Journées Cinématographiques de Carthage", url: "https://www.jcctunisie.org/" }
+  winners: { name: "Wikipedia（Carthage Film Festival）", url: "https://en.wikipedia.org/wiki/Carthage_Film_Festival" }
+- id: oscars
+  group: oscars
+  short: { ja: "アカデミー賞", en: "Academy Awards" }
+  badge: { ja: "アカデミー作品賞", en: "Oscar for Best Picture" }
+  name: { ja: "アカデミー賞", en: "Academy Awards" }
+  place: { ja: "アメリカ・ロサンゼルス", en: "Los Angeles, USA" }
+  since: 1929
+  when: { ja: "3月ごろ", en: "Around March" }
+  prize: { ja: "作品賞", en: "Best Picture" }
+  about: { ja: "ハリウッドの映画芸術科学アカデミーが毎年贈る賞。1929年、ホテルの晩餐会で始まった。映画祭ではなく、俳優や監督など1万人ほどの会員が投票で選ぶ。", en: "An award given every year by Hollywood's Academy of Motion Picture Arts and Sciences. It began in 1929 as a hotel banquet. Not a festival: some 10,000 members, actors and directors among them, vote." }
+  source: { name: "Academy of Motion Picture Arts and Sciences", url: "https://www.oscars.org/" }
+  winners: { name: "Wikipedia（Academy Award for Best Picture）", url: "https://en.wikipedia.org/wiki/Academy_Award_for_Best_Picture" }
+# ── 番外編。賞の印とはつなげず、紹介だけ。alumni は「ここから出た監督」（このサイトにいる監督だけ、出典つき）、movement は関係する仲間のページ
+- id: karlovy-vary
+  group: extra
+  name: { ja: "カルロヴィ・ヴァリ国際映画祭", en: "Karlovy Vary International Film Festival" }
+  place: { ja: "チェコ・カルロヴィ・ヴァリ", en: "Karlovy Vary, Czech Republic" }
+  since: 1946
+  when: { ja: "7月", en: "July" }
+  prize: { ja: "クリスタル・グローブ", en: "Crystal Globe" }
+  about: { ja: "温泉町で開かれる、中東欧でいちばん大きな映画祭。若い観客が多く、町じゅうが映画好きであふれる。", en: "Central and Eastern Europe's biggest festival, held in a spa town and famous for its crowds of young film lovers." }
+  source: { name: "KVIFF", url: "https://www.kviff.com/en/homepage" }
+- id: nyff
+  group: extra
+  name: { ja: "ニューヨーク映画祭（NYFF）", en: "New York Film Festival" }
+  place: { ja: "アメリカ・ニューヨーク", en: "New York, USA" }
+  since: 1963
+  when: { ja: "9〜10月", en: "September to October" }
+  about: { ja: "コンペも賞もない映画祭。その年の世界の映画祭から選び抜いた作品を上映するので、選ばれること自体が評価になる。", en: "No competition, no prizes. It gathers the year's best from festivals worldwide, so simply being selected is the honour." }
+  source: { name: "Film at Lincoln Center", url: "https://www.filmlinc.org/nyff/" }
+- id: sxsw
+  group: extra
+  name: { ja: "サウス・バイ・サウスウエスト（SXSW）", en: "SXSW" }
+  place: { ja: "アメリカ・オースティン", en: "Austin, Texas, USA" }
+  since: 1987
+  when: { ja: "3月", en: "March" }
+  about: { ja: "音楽、映画、テクノロジーが一度に集まる、テキサスのお祭り。コメディやホラーなど、観客と一緒に盛り上がる映画に強い。", en: "Music, film and tech all at once in Texas. Strong on comedies and horror that play best with a roaring crowd." }
+  source: { name: "SXSW", url: "https://www.sxsw.com/" }
+- id: sitges
+  group: extra
+  name: { ja: "シッチェス・カタロニア国際映画祭", en: "Sitges Film Festival" }
+  place: { ja: "スペイン・シッチェス", en: "Sitges, Spain" }
+  since: 1968
+  when: { ja: "10月", en: "October" }
+  about: { ja: "地中海の海辺の町で開かれる、ファンタジーとホラーの映画祭。ジャンル映画の好きな人にとってのお祭り。", en: "A Mediterranean seaside festival of fantasy and horror. A pilgrimage for genre fans." }
+  source: { name: "Sitges Film Festival", url: "https://sitgesfilmfestival.com/" }
+- id: slamdance
+  group: extra
+  name: { ja: "スラムダンス映画祭", en: "Slamdance Film Festival" }
+  place: { ja: "アメリカ・ロサンゼルス", en: "Los Angeles, USA" }
+  since: 1995
+  when: { ja: "2月", en: "February" }
+  about: { ja: "サンダンスに落ちた作り手たちが、自分たちで始めた映画祭。長くサンダンスのとなりで開かれ、2025年からロサンゼルスに移った。", en: "Started by filmmakers Sundance had turned down. Long held next door to Sundance, it moved to Los Angeles in 2025." }
+  source: { name: "Slamdance", url: "https://slamdance.com/" }
+  alumni: { directors: [christopher-nolan, bong-joon-ho, sean-baker], source: { name: "Film Threat", url: "https://filmthreat.com/news/slamdance-film-festival-sets-new-stage-in-los-angeles-for-2025/" } }
+- id: oberhausen
+  group: extra
+  name: { ja: "オーバーハウゼン国際短編映画祭", en: "International Short Film Festival Oberhausen" }
+  place: { ja: "ドイツ・オーバーハウゼン", en: "Oberhausen, Germany" }
+  since: 1954
+  when: { ja: "5月", en: "May" }
+  about: { ja: "短編映画のための、世界でも古い映画祭。1962年、若い作り手たちがここで「古い映画は死んだ」と宣言し、ニュー・ジャーマン・シネマが始まった。", en: "One of the oldest festivals for short film. In 1962 young filmmakers declared 'the old cinema is dead' here, and New German Cinema began." }
+  source: { name: "Kurzfilmtage Oberhausen", url: "https://www.kurzfilmtage.de/en/" }
+  movement: new-german-cinema
+- id: fidmarseille
+  group: extra
+  name: { ja: "FIDマルセイユ国際映画祭", en: "FIDMarseille" }
+  place: { ja: "フランス・マルセイユ", en: "Marseille, France" }
+  since: 1989
+  when: { ja: "7月", en: "July" }
+  about: { ja: "ドキュメンタリーの映画祭として始まり、いまは記録と作り話の境目を越える、実験的な映画を広く集めている。", en: "Born as a documentary festival, it now gathers experimental films that cross the line between fact and fiction." }
+  source: { name: "FIDMarseille", url: "https://fidmarseille.org/en/" }
+- id: jeonju
+  group: extra
+  name: { ja: "全州（チョンジュ）国際映画祭（JIFF）", en: "Jeonju International Film Festival" }
+  place: { ja: "韓国・全州", en: "Jeonju, South Korea" }
+  since: 2000
+  when: { ja: "4〜5月", en: "April to May" }
+  about: { ja: "インディーとオルタナティブな映画に力を入れる、韓国の映画祭。新しい作品の製作も支えている。", en: "A Korean festival devoted to independent and alternative cinema, which also helps produce new films." }
+  source: { name: "JIFF", url: "https://www.jeonjufest.kr/eng/" }
+- id: pff
+  group: extra
+  name: { ja: "ぴあフィルムフェスティバル（PFF）", en: "PIA Film Festival (PFF)" }
+  place: { ja: "日本・東京", en: "Tokyo, Japan" }
+  since: 1977
+  when: { ja: "9月", en: "September" }
+  prize: { ja: "PFFアワード グランプリ", en: "PFF Award Grand Prix" }
+  about: { ja: "自主映画のコンペティション「PFFアワード」を中心にした映画祭。日本の新人監督の入口として、200人を超えるプロの監督を送り出してきた。", en: "Built around the PFF Award for self-made films, it is the gateway for new Japanese directors and has launched over 200 professionals." }
+  source: { name: "PFF", url: "https://pff.jp/" }
+  alumni: { directors: [kurosawa-kiyoshi, lee-sang-il, yamanaka-yoko], source: { name: "ぴあ", url: "https://lp.p.pia.jp/article/news/375403/index.html" } }

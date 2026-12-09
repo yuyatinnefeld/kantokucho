@@ -1,0 +1,16 @@
+# elia-kazan が影響を受けた線（from → elia-kazan）。
+# このファイルには to が elia-kazan の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: marlon-brando
+  to: elia-kazan
+  kind: work
+  via:
+    ja: "波止場"
+    en: "On the Waterfront"
+  what:
+    ja: "『波止場』に主演し、アカデミー主演男優賞を受けた"
+    en: "Starred in On the Waterfront and won the Oscar for Best Actor"
+  source:
+    name: "Wikipedia（On the Waterfront）"
+    url: https://en.wikipedia.org/wiki/On_the_Waterfront
+  line: null

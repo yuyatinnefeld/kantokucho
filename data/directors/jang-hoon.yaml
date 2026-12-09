@@ -1,0 +1,13 @@
+# チャン・フン
+id: jang-hoon
+name: { ja: "チャン・フン", en: "Jang Hoon" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "ふつうの人が、歴史の現場に居合わせる"
+films:
+  - { year: 2008, title: { ja: "映画は映画だ", en: "Rough Cut" }, line: null }
+  - { year: 2010, title: { ja: "義兄弟 SECRET REUNION", en: "Secret Reunion" }, line: null }
+  - { year: 2011, title: { ja: "高地戦", en: "The Front Line" }, line: null }
+  - { year: 2017, title: { ja: "タクシー運転手　～約束は海を越えて～", en: "A Taxi Driver" }, line: null }

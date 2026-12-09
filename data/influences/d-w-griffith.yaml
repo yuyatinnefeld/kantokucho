@@ -1,0 +1,30 @@
+# d-w-griffith が影響を受けた線（from → d-w-griffith）。
+# このファイルには to が d-w-griffith の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: erich-von-stroheim
+  to: d-w-griffith
+  kind: work
+  via:
+    ja: "イントレランス"
+    en: "Intolerance"
+  what:
+    ja: "助監督と俳優を務めた"
+    en: "Worked as his assistant director and actor"
+  source:
+    name: "Wikipedia（Erich von Stroheim）"
+    url: https://en.wikipedia.org/wiki/Erich_von_Stroheim
+  line: null
+
+- from: raoul-walsh
+  to: d-w-griffith
+  kind: work
+  via:
+    ja: "國民の創生"
+    en: "The Birth of a Nation"
+  what:
+    ja: "俳優と助監督を務めた"
+    en: "Acted in it and assisted him"
+  source:
+    name: "Wikipedia（Raoul Walsh）"
+    url: https://en.wikipedia.org/wiki/Raoul_Walsh
+  line: null

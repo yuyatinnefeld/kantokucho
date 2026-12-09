@@ -1,0 +1,14 @@
+# ロバート・エガース
+id: robert-eggers
+wikidata: Q20826736    # 2026-11-28 に Wikidata と照合
+name: { ja: ロバート・エガース, en: "Robert Eggers" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1983
+died: null
+line: "古い言葉と道具まで再現して、伝承の恐怖を撮る"
+films:
+  - { year: 2015, title: { ja: "ウィッチ", en: "The Witch" }, line: null }
+  - { year: 2019, title: { ja: "ライトハウス", en: "The Lighthouse" }, line: null }
+  - { year: 2022, title: { ja: "ノースマン 導かれし復讐者", en: "The Northman" }, line: null }
+  - { year: 2024, title: { ja: "ノスフェラトゥ", en: "Nosferatu" }, line: null }

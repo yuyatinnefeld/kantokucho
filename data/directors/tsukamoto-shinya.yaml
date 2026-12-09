@@ -1,0 +1,11 @@
+# 塚本晋也
+id: tsukamoto-shinya
+name: { ja: "塚本晋也", en: "Shinya Tsukamoto" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1960
+died: null
+line: "都市と肉体が、鉄のように溶けあう"
+films:
+  - { year: 1989, title: { ja: "鉄男", en: "Tetsuo: The Iron Man" }, line: null }
+  - { year: 2014, title: { ja: "野火", en: "Fires on the Plain" }, line: null }

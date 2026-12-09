@@ -1,0 +1,12 @@
+# モンチョ・アルメンダリス
+id: montxo-armendariz
+name: { ja: "モンチョ・アルメンダリス", en: "Montxo Armendáriz" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1949
+died: null
+line: "山で炭を焼く男の、静かな誇り"
+films:
+  - { year: 1984, title: { ja: "Tasio", en: "Tasio" }, line: null }
+  - { year: 1990, title: { ja: "Las cartas de Alou", en: "Letters from Alou" }, line: null }
+  - { year: 1997, title: { ja: "Secretos del corazón", en: "Secrets of the Heart" }, line: null }

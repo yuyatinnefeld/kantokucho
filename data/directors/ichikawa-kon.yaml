@@ -1,0 +1,12 @@
+# 市川崑
+id: ichikawa-kon
+name: { ja: "市川崑", en: "Kon Ichikawa" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1915
+died: 2008
+line: "ビルマの土や走る選手を、新しい形で撮る"
+films:
+  - { year: 1956, title: { ja: "ビルマの竪琴", en: "The Burmese Harp" }, line: null }
+  - { year: 1959, title: { ja: "野火", en: "Fires on the Plain" }, line: null }
+  - { year: 1965, title: { ja: "東京オリンピック", en: "Tokyo Olympiad" }, line: null }

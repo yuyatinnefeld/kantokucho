@@ -1,0 +1,12 @@
+# ノラ・フィングシャイト
+id: nora-fingscheidt
+name: { ja: "ノラ・フィングシャイト", en: "Nora Fingscheidt" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1983
+died: null
+line: "手に負えない子の怒りに、最後まで付き合う"
+films:
+  - { year: 2019, title: { ja: "システム・クラッシャー", en: "System Crasher" }, line: null }
+  - { year: 2021, title: { ja: "消えない罪", en: "The Unforgivable" }, line: null }
+  - { year: 2024, title: { ja: "おくびょう鳥が歌うほうへ", en: "The Outrun" }, line: null }

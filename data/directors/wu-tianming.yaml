@@ -1,0 +1,11 @@
+# ウー・ティエンミン
+id: wu-tianming
+name: { ja: "ウー・ティエンミン", en: "Wu Tianming" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1939
+died: 2014
+line: "西安で、第五世代を世に出した"
+films:
+  - { year: 1987, title: { ja: "古井戸", en: "Old Well" }, line: null }
+  - { year: 1996, title: { ja: "變臉 この櫂に手をそえて", en: "The King of Masks" }, line: null }

@@ -1,0 +1,10 @@
+# ルイ・ゲハ
+id: ruy-guerra
+name: { ja: "ルイ・ゲハ", en: "Ruy Guerra" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1931
+died: null
+line: "飢えと暴力の土地を、冷たく撮る"
+films:
+  - { year: 1964, title: { ja: "Os Fuzis", en: "The Guns" }, line: null }

@@ -1,0 +1,14 @@
+# ロバート・シオドマク
+id: robert-siodmak
+name: { ja: "ロバート・シオドマク", en: "Robert Siodmak" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1900
+died: 1973
+line: "影と雨で、フィルム・ノワールの夜をつくる"
+films:
+  - { year: 1930, title: { ja: "日曜日の人々", en: "People on Sunday" }, line: null }
+  - { year: 1944, title: { ja: "幻の女", en: "Phantom Lady" }, line: null }
+  - { year: 1946, title: { ja: "殺人者", en: "The Killers" }, line: null }
+  - { year: 1949, title: { ja: "裏切りの街角", en: "Criss Cross" }, line: null }
+  - { year: 1955, title: { ja: "Die Ratten", en: "Die Ratten" }, line: null }

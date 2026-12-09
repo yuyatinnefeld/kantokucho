@@ -1,0 +1,12 @@
+# ブリュノ・デュモン
+id: bruno-dumont
+name: { ja: "ブリュノ・デュモン", en: "Bruno Dumont" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1958
+died: null
+line: "北フランスの野と素人の顔に、聖と獣を見る"
+films:
+  - { year: 1997, title: { ja: "ジーザスの日々", en: "The Life of Jesus" }, line: null }
+  - { year: 1999, title: { ja: "ユマニテ", en: "Humanité" }, line: null }
+  - { year: 2006, title: { ja: "フランドル", en: "Flanders" }, line: null }

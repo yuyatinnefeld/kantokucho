@@ -1,0 +1,11 @@
+# マイク・デ・レオン
+id: mike-de-leon
+name: { ja: "マイク・デ・レオン", en: "Mike de Leon" }
+country: PH  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1947
+died: 2025
+line: "家族と権力の暗部を、鋭く撮る"
+films:
+  - { year: 1976, title: { ja: "Itim", en: "Itim" }, line: null }
+  - { year: 1981, title: { ja: "Kisapmata", en: "Kisapmata" }, line: null }

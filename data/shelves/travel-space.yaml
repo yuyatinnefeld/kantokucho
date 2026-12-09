@@ -1,0 +1,16 @@
+# 棚：宇宙旅行（旅する）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-space
+order: 29.5
+cut: travel   # 切り口：旅する
+name: { ja: "宇宙旅行", en: "Into space" }
+about: { ja: "地球を離れて、いちばん遠くまで。", en: "Leaving Earth, going as far as it gets." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["宇宙", "SF", "星", "惑星", "space", "sci-fi", "stars", "planet"]
+directors:
+  - { id: stanley-kubrick, why: { ja: "木星へ向かう船で、人工知能が目をさます。", en: "On the way to Jupiter, the ship's computer wakes up." }, films: [{ year: 1968, ja: "2001年宇宙の旅", en: "2001: A Space Odyssey" }] }
+  - { id: ridley-scott, why: { ja: "長い航海の宇宙船に、何かが乗りこむ。", en: "Something boards a ship on a long haul." }, films: [{ year: 1979, ja: "エイリアン", en: "Alien" }] }
+  - { id: duncan-jones, why: { ja: "月の基地にひとり。任期の終わりが近づく。", en: "Alone on a lunar base as his contract nears its end." }, films: [{ year: 2009, ja: "月に囚われた男", en: "Moon" }] }
+  - { id: christopher-nolan, why: { ja: "娘を地球に残し、時のゆがむ星へ。", en: "Leaving his daughter on Earth for worlds where time bends." }, films: [{ year: 2014, ja: "インターステラー", en: "Interstellar" }] }
+  - { id: claire-denis, why: { ja: "罪人たちを乗せ、ブラックホールへ向かう船。", en: "A ship of convicts drifting toward a black hole." }, films: [{ year: 2018, ja: "ハイ・ライフ", en: "High Life" }] }
+  - { id: denis-villeneuve, why: { ja: "砂の惑星で、若き公子が運命に出会う。", en: "On a desert planet, a young duke meets his fate." }, films: [{ year: 2021, ja: "DUNE/デューン 砂の惑星", en: "Dune" }] }
+  - { id: phil-lord, why: { ja: "記憶をなくした男が、宇宙で異星の友と出会う。", en: "A man with no memory finds an alien friend in deep space." }, films: [{ year: 2026, ja: "プロジェクト・ヘイル・メアリー", en: "Project Hail Mary" }] }

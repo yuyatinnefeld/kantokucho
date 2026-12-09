@@ -1,0 +1,11 @@
+# シエ・フェイ
+id: xie-fei
+name: { ja: "シエ・フェイ", en: "Xie Fei" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1942
+died: null
+line: "教壇から、中国の監督たちを育てた"
+films:
+  - { year: 1990, title: { ja: "黒い雪の年", en: "Black Snow" }, line: null }
+  - { year: 1993, title: { ja: "香魂女", en: "Women from the Lake of Scented Souls" }, line: null }

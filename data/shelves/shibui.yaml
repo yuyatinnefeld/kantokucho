@@ -1,0 +1,15 @@
+# 棚：渋い　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: shibui
+order: 13
+name: { ja: "渋い", en: "Understated" }
+about: { ja: "多くを語らない。飾らない。それでも、いちばん残る。", en: "Says little, dresses nothing up, and stays with you longest." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["渋い", "渋", "いぶし銀", "寡黙", "大人", "晩年", "枯れた", "understated", "subtle", "quiet", "restrained"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: ozu-yasujiro, why: { ja: "娘を嫁に出した夜、父がひとりで酔う。", en: "The night his daughter marries, a father drinks alone." }, films: [{ year: 1962, ja: "秋刀魚の味", en: "An Autumn Afternoon" }] }
+  - { id: naruse-mikio, why: { ja: "別れきれない男と女が、ずるずると流れていく。", en: "A man and woman who can't quite part, drifting on." }, films: [{ year: 1955, ja: "浮雲", en: "Floating Clouds" }] }
+  - { id: robert-bresson, why: { ja: "手だけを見つめる。説明はいっさいしない。", en: "Eyes only on the hands; nothing is explained." }, films: [{ year: 1959, ja: "スリ", en: "Pickpocket" }] }
+  - { id: kitano-takeshi, why: { ja: "照れ隠しの暴力と、沖縄の海辺の沈黙。", en: "Violence as a cover for shyness; silence on an Okinawan beach." }, films: [{ year: 1993, ja: "ソナチネ", en: "Sonatine" }] }
+  - { id: aki-kaurismaki, why: { ja: "無口なふたりが、ラジオのそばで恋をする。", en: "Two quiet people fall in love by the radio." }, films: [{ year: 2023, ja: "枯れ葉", en: "Fallen Leaves" }] }
+  - { id: fukasaku-kinji, why: { ja: "仁義と裏切りを、手持ちカメラで殴り撮る。", en: "Honour and betrayal, shot like a punch." }, films: [{ year: 1973, ja: "仁義なき戦い", en: "Battles Without Honor and Humanity" }] }

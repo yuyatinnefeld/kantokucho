@@ -1,0 +1,12 @@
+# ペドロ・コスタ
+id: pedro-costa
+name: { ja: "ペドロ・コスタ", en: "Pedro Costa" }
+country: PT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1959
+died: null
+line: "リスボンの貧しい地区の闇に、光を当てる"
+films:
+  - { year: 1997, title: { ja: "骨", en: "Ossos" }, line: null }
+  - { year: 2000, title: { ja: "ヴァンダの部屋", en: "In Vanda’s Room" }, line: null }
+  - { year: 2006, title: { ja: "コロッサル・ユース", en: "Colossal Youth" }, line: null }

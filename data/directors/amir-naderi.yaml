@@ -1,0 +1,11 @@
+# アミール・ナデリ
+id: amir-naderi
+name: { ja: "アミール・ナデリ", en: "Amir Naderi" }
+country: IR  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1946
+died: null
+line: "走りつづける者の、執念を撮る"
+films:
+  - { year: 1984, title: { ja: "駆ける少年", en: "The Runner" }, line: null }
+  - { year: 2011, title: { ja: "CUT", en: "Cut" }, line: null }

@@ -1,0 +1,22 @@
+# ダグラス・サーク
+id: douglas-sirk
+wikidata: Q60858    # 2026-11-28 に Wikidata と照合
+name: { ja: ダグラス・サーク, en: "Douglas Sirk" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1897
+died: 1987
+line: "鏡と原色のメロドラマで、郊外の嘘を映す"
+partial: true   # 全作品ではない
+films:
+  - { year: 1935, title: { ja: "Pillars of Society", en: "Pillars of Society" }, line: null }
+  - { year: 1937, title: { ja: "To New Shores", en: "To New Shores" }, line: null }
+  - { year: 1937, title: { ja: "La Habanera", en: "La Habanera" }, line: null }
+  - { year: 1947, title: { ja: "Lured", en: "Lured" }, line: null }
+  - { year: 1953, title: { ja: "All I Desire", en: "All I Desire" }, line: null }
+  - { year: 1954, title: { ja: "心のともしび", en: "Magnificent Obsession" }, line: null }
+  - { year: 1955, title: { ja: "天はすべて許し給う", en: "All That Heaven Allows" }, line: null }
+  - { year: 1956, title: { ja: "風と共に散る", en: "Written on the Wind" }, line: null }
+  - { year: 1957, title: { ja: "翼に賭ける命", en: "The Tarnished Angels" }, line: null }
+  - { year: 1958, title: { ja: "愛する時と死する時", en: "A Time to Love and a Time to Die" }, line: null }
+  - { year: 1959, title: { ja: "悲しみは空の彼方に", en: "Imitation of Life" }, line: null }

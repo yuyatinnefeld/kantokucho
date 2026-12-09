@@ -1,0 +1,15 @@
+# カルロス・サウラ
+id: carlos-saura
+name: { ja: "カルロス・サウラ", en: "Carlos Saura" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1932
+died: 2023
+line: "少女の目と踊りで、スペインの記憶を語る"
+films:
+  - { year: 1966, title: { ja: "狩り", en: "The Hunt" }, line: null }
+  - { year: 1973, title: { ja: "アナと狼たち", en: "Ana and the Wolves" }, line: null }
+  - { year: 1976, title: { ja: "カラスの飼育", en: "Cría Cuervos" }, line: null }
+  - { year: 1981, title: { ja: "急げ、急げ", en: "Deprisa, deprisa" }, line: null }
+  - { year: 1983, title: { ja: "カルメン", en: "Carmen" }, line: null }
+  - { year: 1995, title: { ja: "フラメンコ", en: "Flamenco" }, line: null }

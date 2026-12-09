@@ -1,0 +1,11 @@
+# フェルナンド・デ・フエンテス
+id: fernando-de-fuentes
+name: { ja: "フェルナンド・デ・フエンテス", en: "Fernando de Fuentes" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1894
+died: 1958
+line: "メキシコ革命を、英雄なしに描いた"
+films:
+  - { year: 1934, title: { ja: "El compadre Mendoza", en: "Godfather Mendoza" }, line: null }
+  - { year: 1936, title: { ja: "Vámonos con Pancho Villa", en: "Let's Go with Pancho Villa" }, line: null }

@@ -1,0 +1,11 @@
+# 川島雄三
+id: kawashima-yuzo
+name: { ja: "川島雄三", en: "Yuzo Kawashima" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1918
+died: 1963
+line: "軽妙さの奥に、死の影を撮った"
+films:
+  - { year: 1957, title: { ja: "幕末太陽傳", en: "Sun in the Last Days of the Shogunate" }, line: null }
+  - { year: 1962, title: { ja: "雁の寺", en: "The Temple of Wild Geese" }, line: null }

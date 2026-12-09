@@ -1,0 +1,11 @@
+# キング・ヴィダー
+id: king-vidor
+name: { ja: "キング・ヴィダー", en: "King Vidor" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1894
+died: 1982
+line: "大都会にのまれる、ふつうの男の一生"
+films:
+  - { year: 1925, title: { ja: "ビッグ・パレード", en: "The Big Parade" }, line: null }
+  - { year: 1928, title: { ja: "群衆", en: "The Crowd" }, line: null }

@@ -1,0 +1,11 @@
+# エイモス・ポー
+id: amos-poe
+name: { ja: "エイモス・ポー", en: "Amos Poe" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1949
+died: 2025
+line: "パンクのニューヨークを、素手のカメラで"
+films:
+  - { year: 1976, title: { ja: "Unmade Beds", en: "Unmade Beds" }, line: null }
+  - { year: 1978, title: { ja: "The Foreigner", en: "The Foreigner" }, line: null }

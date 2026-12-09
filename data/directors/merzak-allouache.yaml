@@ -1,0 +1,11 @@
+# メルザック・アルアッシュ
+id: merzak-allouache
+name: { ja: "メルザック・アルアッシュ", en: "Merzak Allouache" }
+country: DZ  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1944
+died: null
+line: "アルジェの若者を、笑いと皮肉で撮る"
+films:
+  - { year: 1976, title: { ja: "Omar Gatlato", en: "Omar Gatlato" }, line: null }
+  - { year: 1996, title: { ja: "Salut cousin!", en: "Hi Cousin!" }, line: null }

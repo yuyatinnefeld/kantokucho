@@ -1,0 +1,16 @@
+# フォルカー・シュレンドルフ
+id: volker-schlondorff
+wikidata: Q57316    # 2026-11-30 に Wikidata と照合
+name: { ja: "フォルカー・シュレンドルフ", en: "Volker Schlöndorff" }
+country: DE
+region: europe
+born: 1939
+died: null
+line: "ドイツの小説を映画にし、戦後の罪を問う"
+partial: true   # 全作品ではない
+films:
+  - { year: 1966, title: { ja: "テルレスの青春", en: "Young Törless" }, line: null }
+  - { year: 1975, title: { ja: "カタリーナ・ブルームの失われた名誉", en: "The Lost Honour of Katharina Blum" }, co_directors: ["Margarethe von Trotta"], line: null }
+  - { year: 1979, title: { ja: "ブリキの太鼓", en: "The Tin Drum" }, line: null }
+  - { year: 1990, title: { ja: "侍女の物語", en: "The Handmaid's Tale" }, line: null }
+  - { year: 2014, title: { ja: "パリよ、永遠に", en: "Diplomacy" }, line: null }

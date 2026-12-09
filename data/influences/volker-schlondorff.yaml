@@ -1,0 +1,31 @@
+# volker-schlondorff が影響を受けた線（from → volker-schlondorff）。
+# このファイルには to が volker-schlondorff の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: jean-pierre-melville
+  to: volker-schlondorff
+  kind: mentor
+  via:
+    ja: "いぬ"
+    en: "Le Doulos"
+  what:
+    ja: "メルヴィルの助監督を務めた"
+    en: "Worked as Melville's assistant director"
+  source:
+    name: "Britannica"
+    url: https://www.britannica.com/biography/Volker-Schlondorff
+  line: null
+
+- from: margarethe-von-trotta
+  to: volker-schlondorff
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "カタリーナ・ブルームの失われた名誉"
+    en: "The Lost Honour of Katharina Blum"
+  what:
+    ja: "夫婦として、『カタリーナ・ブルームの失われた名誉』を共同で脚本・監督した"
+    en: "As a married couple, co-wrote and co-directed The Lost Honour of Katharina Blum"
+  source:
+    name: "Wikipedia（Margarethe von Trotta）"
+    url: https://en.wikipedia.org/wiki/Margarethe_von_Trotta
+  line: null

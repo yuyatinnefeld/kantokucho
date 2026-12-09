@@ -1,0 +1,11 @@
+# ヤンチョー・ミクローシュ
+id: miklos-jancso
+name: { ja: "ヤンチョー・ミクローシュ", en: "Miklós Jancsó" }
+country: HU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1921
+died: 2014
+line: "長回しの群像で、権力の振る舞いを描く"
+films:
+  - { year: 1965, title: { ja: "密告の砦", en: "The Round-Up" }, line: null }
+  - { year: 1972, title: { ja: "赤い賛美歌", en: "Red Psalm" }, line: null }

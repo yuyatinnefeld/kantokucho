@@ -1,0 +1,11 @@
+# オマル・アミラレイ
+id: omar-amiralay
+name: { ja: "オマル・アミラレイ", en: "Omar Amiralay" }
+country: SY  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1944
+died: 2011
+line: "シリアの村と権力を、記録で問うた"
+films:
+  - { year: 1974, title: { ja: "Everyday Life in a Syrian Village", en: "Everyday Life in a Syrian Village" }, line: null }
+  - { year: 2003, title: { ja: "A Flood in Baath Country", en: "A Flood in Baath Country" }, line: null }

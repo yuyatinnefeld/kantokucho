@@ -1,0 +1,18 @@
+# 棚：子どもの目線　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: child-eyes
+order: 21
+cut: style   # 切り口：撮り方
+name: { ja: "子どもの目線", en: "Through a child's eyes" }
+about: { ja: "大人の世界を、低い位置から見上げる。", en: "Looking up at the grown-up world from below." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["子ども", "子供", "こども", "少年", "少女", "夏休み", "成長", "青春", "child", "kid", "kids", "childhood", "coming of age"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: satyajit-ray, why: { ja: "姉と弟が、初めて汽車を見る。", en: "A sister and brother see a train for the first time." }, films: [{ year: 1955, ja: "大地のうた", en: "Pather Panchali" }] }
+  - { id: francois-truffaut, why: { ja: "逃げ出した少年が、海にたどり着く。", en: "A runaway boy who finally reaches the sea." }, films: [{ year: 1959, ja: "大人は判ってくれない", en: "The 400 Blows" }] }
+  - { id: steven-spielberg, why: { ja: "郊外の子どもが、宇宙人をかくまう。", en: "A suburban kid hides an alien." }, films: [{ year: 1982, ja: "E.T.", en: "E.T. the Extra-Terrestrial" }] }
+  - { id: abbas-kiarostami, why: { ja: "友だちのノートを返すため、村を走る。", en: "Running through villages to return a friend's notebook." }, films: [{ year: 1987, ja: "友だちのうちはどこ？", en: "Where Is the Friend's House?" }] }
+  - { id: miyazaki-hayao, why: { ja: "大人には見えない隣人が、森にいる。", en: "A neighbor in the forest that grown-ups can't see." }, films: [{ year: 1988, ja: "となりのトトロ", en: "My Neighbor Totoro" }] }
+  - { id: shinji-somai, why: { ja: "台風の夜、中学生たちが踊り狂う。", en: "Junior-high kids dancing wild on a typhoon night." }, films: [{ year: 1985, ja: "台風クラブ", en: "Typhoon Club" }] }
+  - { id: koreeda-hirokazu, why: { ja: "置き去りにされた兄弟の、静かな日々。", en: "The quiet days of siblings left behind." }, films: [{ year: 2004, ja: "誰も知らない", en: "Nobody Knows" }] }
+  - { id: sean-baker, why: { ja: "モーテル暮らしの6歳が、夏休みを駆け回る。", en: "A six-year-old runs wild through a motel summer." }, films: [{ year: 2017, ja: "フロリダ・プロジェクト 真夏の魔法", en: "The Florida Project" }] }

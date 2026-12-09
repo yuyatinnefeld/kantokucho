@@ -1,0 +1,11 @@
+# 小栗康平
+id: kohei-oguri
+name: { ja: "小栗康平", en: "Kōhei Oguri" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "戦後の川べりの子どもたちを、静かに見つめる"
+films:
+  - { year: 1981, title: { ja: "泥の河", en: "Muddy River" }, line: null }
+  - { year: 1990, title: { ja: "死の棘", en: "The Sting of Death" }, line: null }

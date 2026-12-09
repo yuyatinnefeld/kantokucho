@@ -1,0 +1,30 @@
+# mohamed-malas が影響を受けた線（from → mohamed-malas）。
+# このファイルには to が mohamed-malas の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: andrei-tarkovsky
+  to: mohamed-malas
+  via:
+    ja: "Al-Leil"
+    en: "The Night"
+  what:
+    ja: "研究がタルコフスキーの影響を論じる"
+    en: "A study traces Tarkovsky’s influence on The Night"
+  source:
+    name: "University of Latvia"
+    url: https://dspace.lu.lv/items/6bc264f4-c955-4284-822a-5843bdec5418
+  line: "批評家は、タルコフスキーの影響を見る"
+
+- from: omar-amiralay
+  to: mohamed-malas
+  kind: work
+  mutual: true
+  via:
+    ja: "Moudarres"
+    en: "Moudarres"
+  what:
+    ja: "ドキュメンタリーを一緒に撮った"
+    en: "Made documentaries together"
+  source:
+    name: "Mecfilm"
+    url: https://en.mecfilm.org/fileadmin/user_upload/documents/filmhefte/en/malas_en.pdf
+  line: null

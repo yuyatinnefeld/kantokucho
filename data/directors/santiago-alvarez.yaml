@@ -1,0 +1,11 @@
+# サンティアゴ・アルバレス
+id: santiago-alvarez
+name: { ja: "サンティアゴ・アルバレス", en: "Santiago Álvarez" }
+country: CU  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1919
+died: 1998
+line: "ニュース映画を、怒りのモンタージュに変えた"
+films:
+  - { year: 1965, title: { ja: "NOW", en: "Now!" }, line: null }
+  - { year: 1968, title: { ja: "LBJ", en: "LBJ" }, line: null }

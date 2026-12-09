@@ -1,0 +1,15 @@
+# 棚：じわじわ怖い　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: slow-dread
+order: 4
+name: { ja: "じわじわ怖い", en: "Slow dread" }
+about: { ja: "大きな音はしない。でも、ずっと何かがおかしい。", en: "No jump scares — just something wrong, all along." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["怖い", "こわい", "ホラー", "不穏", "不気味", "恐怖", "じわじわ", "ぞっと", "horror", "dread", "creepy", "uneasy", "scary"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: alfred-hitchcock, why: { ja: "観客だけが爆弾の存在を知っている。", en: "Only the audience knows about the bomb." }, films: [{ year: 1936, ja: "サボタージュ", en: "Sabotage" }] }
+  - { id: roman-polanski, why: { ja: "隣人の親切が、だんだん怖くなる。", en: "The neighbors' kindness grows more frightening." }, films: [{ year: 1968, ja: "ローズマリーの赤ちゃん", en: "Rosemary's Baby" }] }
+  - { id: john-carpenter, why: { ja: "郊外の夜道を、ゆっくり何かが歩いてくる。", en: "Something walking slowly down a suburban street." }, films: [{ year: 1978, ja: "ハロウィン", en: "Halloween" }] }
+  - { id: kurosawa-kiyoshi, why: { ja: "風に揺れるカーテンが、いちばん怖い。", en: "The scariest thing is a curtain in the wind." }, films: [{ year: 2001, ja: "回路", en: "Pulse" }] }
+  - { id: zach-cregger, why: { ja: "地下へ降りるたびに、悪い予感が当たる。", en: "Every step into the basement proves the hunch right." }, films: [{ year: 2022, ja: "バーバリアン", en: "Barbarian" }] }
+  - { id: jonathan-glazer, why: { ja: "塀の向こうの音だけが、ずっと聞こえる。", en: "Only the sounds beyond the wall, all the time." }, films: [{ year: 2023, ja: "関心領域", en: "The Zone of Interest" }] }

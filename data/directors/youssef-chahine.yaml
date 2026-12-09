@@ -1,0 +1,12 @@
+# ユーセフ・シャヒーン
+id: youssef-chahine
+name: { ja: "ユーセフ・シャヒーン", en: "Youssef Chahine" }
+country: EG  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1926
+died: 2008
+line: "歌と怒りと愛で、アラブの映画を引っぱった"
+films:
+  - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, line: null }
+  - { year: 1969, title: { ja: "大地", en: "The Land" }, line: null }
+  - { year: 1997, title: { ja: "炎のアンダルシア", en: "Destiny" }, line: null }

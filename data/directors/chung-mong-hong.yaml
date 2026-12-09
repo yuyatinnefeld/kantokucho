@@ -1,0 +1,11 @@
+# チョン・モンホン
+id: chung-mong-hong
+name: { ja: "チョン・モンホン", en: "Chung Mong-hong" }
+country: TW  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1965
+died: null
+line: "自ら撮る光で、家族の傷を描く"
+films:
+  - { year: 2010, title: { ja: "第四張畫", en: "The Fourth Portrait" }, line: null }
+  - { year: 2019, title: { ja: "陽光普照", en: "A Sun" }, line: null }

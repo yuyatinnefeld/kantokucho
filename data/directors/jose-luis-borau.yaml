@@ -1,0 +1,11 @@
+# ホセ・ルイス・ボラウ
+id: jose-luis-borau
+name: { ja: "ホセ・ルイス・ボラウ", en: "José Luis Borau" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1929
+died: 2012
+line: "森の奥の母と息子に、独裁の影を見る"
+films:
+  - { year: 1975, title: { ja: "Furtivos", en: "Poachers" }, line: null }
+  - { year: 1986, title: { ja: "Tata mía", en: "Tata mía" }, line: null }

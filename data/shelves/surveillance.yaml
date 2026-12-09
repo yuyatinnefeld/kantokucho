@@ -1,0 +1,15 @@
+# 棚：のぞき見る視点（撮り方）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: surveillance
+order: 22
+cut: style   # 切り口：撮り方
+name: { ja: "のぞき見る視点", en: "The watching eye" }
+about: { ja: "誰かが、ずっと見ている。", en: "Someone is always watching." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["防犯カメラ", "監視", "覗き", "ビデオテープ", "盗聴", "surveillance", "cctv", "voyeur", "videotape"]
+directors:
+  - { id: alfred-hitchcock, why: { ja: "窓の向こうを覗く男。監視映画の原点。", en: "A man watching through windows: where it all starts." }, films: [{ year: 1954, ja: "裏窓", en: "Rear Window" }] }
+  - { id: michael-powell, why: { ja: "カメラで女たちの最期を撮る男。", en: "A man who films women's final moments." }, films: [{ year: 1960, ja: "血を吸うカメラ", en: "Peeping Tom" }] }
+  - { id: francis-ford-coppola, why: { ja: "盗聴の名人が、自分の耳に追いつめられる。", en: "A master eavesdropper, haunted by what he hears." }, films: [{ year: 1974, ja: "カンバセーション…盗聴…", en: "The Conversation" }] }
+  - { id: krzysztof-kieslowski, why: { ja: "向かいの部屋を、望遠鏡でのぞく青年。", en: "A young man watches the flat opposite through a telescope." }, films: [{ year: 1988, ja: "愛に関する短いフィルム", en: "A Short Film About Love" }] }
+  - { id: david-lynch, why: { ja: "届くビデオに、眠る自分たちが映っている。", en: "Tapes arrive showing the couple asleep." }, films: [{ year: 1997, ja: "ロスト・ハイウェイ", en: "Lost Highway" }] }
+  - { id: michael-haneke, why: { ja: "家を映しただけのテープが、過去を暴く。", en: "Tapes of a house front dig up the past." }, films: [{ year: 2005, ja: "隠された記憶", en: "Caché" }] }

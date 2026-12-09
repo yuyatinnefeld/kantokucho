@@ -1,0 +1,11 @@
+# パブロ・ラライン
+id: pablo-larrain
+name: { ja: "パブロ・ラライン", en: "Pablo Larraín" }
+country: CL  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1976
+died: null
+line: "独裁の傷と、歴史の人物を撮る"
+films:
+  - { year: 2012, title: { ja: "NO", en: "No" }, line: null }
+  - { year: 2016, title: { ja: "ジャッキー", en: "Jackie" }, line: null }

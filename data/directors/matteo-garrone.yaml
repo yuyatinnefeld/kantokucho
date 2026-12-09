@@ -1,0 +1,12 @@
+# マッテオ・ガローネ
+id: matteo-garrone
+name: { ja: "マッテオ・ガローネ", en: "Matteo Garrone" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1968
+died: null
+line: "イタリアの裏通りを、寓話のように撮る"
+films:
+  - { year: 2008, title: { ja: "ゴモラ", en: "Gomorrah" }, line: null }
+  - { year: 2012, title: { ja: "リアリティー", en: "Reality" }, line: null }
+  - { year: 2018, title: { ja: "ドッグマン", en: "Dogman" }, line: null }

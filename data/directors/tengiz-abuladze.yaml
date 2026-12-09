@@ -1,0 +1,10 @@
+# テンギズ・アブラゼ
+id: tengiz-abuladze
+name: { ja: "テンギズ・アブラゼ", en: "Tengiz Abuladze" }
+country: GE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1924
+died: 1994
+line: "掘り返される独裁者の亡骸と、懺悔"
+films:
+  - { year: 1984, title: { ja: "懺悔", en: "Repentance" }, line: null }

@@ -1,0 +1,11 @@
+# ロベルト・ベニーニ
+id: roberto-benigni
+name: { ja: "ロベルト・ベニーニ", en: "Roberto Benigni" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1952
+died: null
+line: "収容所でも、息子のために笑わせ続ける"
+films:
+  - { year: 1991, title: { ja: "ジョニーの事情", en: "Johnny Stecchino" }, line: null }
+  - { year: 1997, title: { ja: "ライフ・イズ・ビューティフル", en: "Life Is Beautiful" }, line: null }

@@ -1,0 +1,13 @@
+# 棚：フランスの道ばた（映画で旅する）。※Claude の下書き。「あてもなく」から移した作品を含む
+id: travel-france
+order: 33
+cut: travel   # 切り口：映画で旅する
+name: { ja: "フランスの道ばた", en: "French roadsides" }
+about: { ja: "パリを出て、南の海辺と冬の畑へ。", en: "Out of Paris, toward southern beaches and winter fields." }
+directors:
+  - { id: louis-malle, why: { ja: "恋人を探して、夜のパリをさまよう。", en: "Wandering night-time Paris for her lover." }, films: [{ year: 1958, ja: "死刑台のエレベーター", en: "Elevator to the Gallows" }] }
+  - { id: jean-luc-godard, why: { ja: "パリから南の海まで、恋人と逃げる。", en: "Running off with a lover, from Paris to the southern sea." }, films: [{ year: 1965, ja: "気狂いピエロ", en: "Pierrot le Fou" }] }
+  - { id: jacques-demy, why: { ja: "港町の広場で、みんなが踊り出す。", en: "The whole harbour town dances in the square." }, films: [{ year: 1967, ja: "ロシュフォールの恋人たち", en: "The Young Girls of Rochefort" }] }
+  - { id: eric-rohmer, why: { ja: "ノルマンディーの夏、浜辺の恋のおしゃべり。", en: "A Normandy summer, beach-side talk of love." }, films: [{ year: 1983, ja: "海辺のポーリーヌ", en: "Pauline at the Beach" }] }
+  - { id: agnes-varda, why: { ja: "冬の道ばたで、ひとりの娘が凍えていく。", en: "A young drifter freezes, one winter roadside at a time." }, films: [{ year: 1985, ja: "冬の旅", en: "Vagabond" }] }
+  - { id: leos-carax, why: { ja: "セーヌの橋で暮らす、ふたりの恋。", en: "A love lived on a bridge over the Seine." }, films: [{ year: 1991, ja: "ポンヌフの恋人", en: "The Lovers on the Bridge" }] }

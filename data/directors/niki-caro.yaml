@@ -1,0 +1,11 @@
+# ニキ・カーロ
+id: niki-caro
+name: { ja: "ニキ・カーロ", en: "Niki Caro" }
+country: NZ  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1966
+died: null
+line: "しきたりに立ち向かう少女と女たち"
+films:
+  - { year: 2002, title: { ja: "クジラの島の少女", en: "Whale Rider" }, line: null }
+  - { year: 2005, title: { ja: "スタンドアップ", en: "North Country" }, line: null }

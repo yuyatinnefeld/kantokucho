@@ -1,0 +1,12 @@
+# イルディコー・エニェディ
+id: ildiko-enyedi
+name: { ja: "イルディコー・エニェディ", en: "Ildikó Enyedi" }
+country: HU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1955
+died: null
+line: "夢の中で鹿になって、ふたりは出会う"
+films:
+  - { year: 1989, title: { ja: "私の20世紀", en: "My Twentieth Century" }, line: null }
+  - { year: 2017, title: { ja: "心と体と", en: "On Body and Soul" }, line: null }
+  - { year: 2021, title: { ja: "ストーリー・オブ・マイ・ワイフ", en: "The Story of My Wife" }, line: null }

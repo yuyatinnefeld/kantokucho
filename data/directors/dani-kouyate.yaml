@@ -1,0 +1,12 @@
+# ダニ・クヤテ
+id: dani-kouyate
+name: { ja: "ダニ・クヤテ", en: "Dani Kouyaté" }
+country: BF  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1961
+died: null
+line: "グリオの語りを、映画に受けつぐ"
+films:
+  - { year: 1995, title: { ja: "Keïta! l’héritage du griot", en: "Keïta! The Heritage of the Griot" }, line: null }
+  - { year: 2001, title: { ja: "Sia, le rêve du python", en: "Sia, the Dream of the Python" }, line: null }
+  - { year: 2024, title: { ja: "Katanga, la danse des scorpions", en: "Katanga: The Dance of the Scorpions" }, line: null }

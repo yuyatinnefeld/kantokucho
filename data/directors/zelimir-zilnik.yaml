@@ -1,0 +1,11 @@
+# ジェリミール・ジルニク
+id: zelimir-zilnik
+name: { ja: "ジェリミール・ジルニク", en: "Želimir Žilnik" }
+country: RS  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1942
+died: null
+line: "労働者と移民の現実を、半ば記録で撮る"
+films:
+  - { year: 1969, title: { ja: "Early Works", en: "Early Works" }, line: null }
+  - { year: 1995, title: { ja: "Marble Ass", en: "Marble Ass" }, line: null }

@@ -1,0 +1,536 @@
+# 最高賞の受賞（このサイトの監督の分だけ）。映画祭は data/festivals.yaml の id。
+# year は映画祭の開かれた年（アカデミー賞は授賞式の年）。prize はその年の賞の名前が今と違うときだけ書く。
+# 出典は映画祭ごとに data/festivals.yaml の winners。film は監督ページの作品と同じ題名にそろえる。
+
+- { festival: cannes, year: 1946, directors: [david-lean], film: { ja: "逢びき", en: "Brief Encounter" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1946, directors: [billy-wilder], film: { ja: "失われた週末", en: "The Lost Weekend" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1946, directors: [roberto-rossellini], film: { ja: "無防備都市", en: "Rome, Open City" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1946, directors: [alf-sjoberg], film: { ja: "もだえ", en: "Torment" } }
+- { festival: cannes, year: 1947, directors: [jacques-becker], film: { ja: "幸福の設計", en: "Antoine and Antoinette" } }
+- { festival: cannes, year: 1947, directors: [rene-clement], film: { ja: "海の牙", en: "The Damned" } }
+- { festival: cannes, year: 1949, directors: [carol-reed], film: { ja: "第三の男", en: "The Third Man" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1951, directors: [vittorio-de-sica], film: { ja: "ミラノの奇蹟", en: "Miracle in Milan" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1951, directors: [alf-sjoberg], film: { ja: "令嬢ジュリー", en: "Miss Julie" } }
+- { festival: cannes, year: 1952, directors: [orson-welles], film: { ja: "オセロ", en: "Othello" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1953, directors: [henri-georges-clouzot], film: { ja: "恐怖の報酬", en: "The Wages of Fear" } }
+- { festival: cannes, year: 1954, directors: [kinugasa-teinosuke], film: { ja: "地獄門", en: "Gate of Hell" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1958, directors: [mikhail-kalatozov], film: { ja: "鶴は翔んでゆく", en: "The Cranes Are Flying" } }
+- { festival: cannes, year: 1960, directors: [federico-fellini], film: { ja: "甘い生活", en: "La Dolce Vita" } }
+- { festival: cannes, year: 1961, directors: [luis-bunuel], film: { ja: "ビリディアナ", en: "Viridiana" } }
+- { festival: cannes, year: 1963, directors: [luchino-visconti], film: { ja: "山猫", en: "The Leopard" } }
+- { festival: cannes, year: 1964, directors: [jacques-demy], film: { ja: "シェルブールの雨傘", en: "The Umbrellas of Cherbourg" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1966, directors: [pietro-germi], film: { ja: "蜜がいっぱい", en: "The Birds, the Bees and the Italians" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1966, directors: [claude-lelouch], film: { ja: "男と女", en: "A Man and a Woman" } }
+- { festival: cannes, year: 1967, directors: [michelangelo-antonioni], film: { ja: "欲望", en: "Blow-Up" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1969, directors: [lindsay-anderson], film: { ja: "if もしも….", en: "If...." }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1970, directors: [robert-altman], film: { ja: "M★A★S★H マッシュ", en: "MASH" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1971, directors: [joseph-losey], film: { ja: "恋", en: "The Go-Between" } }
+- { festival: cannes, year: 1972, directors: [francesco-rosi], film: { ja: "黒い砂漠", en: "The Mattei Affair" } }
+- { festival: cannes, year: 1972, directors: [elio-petri], film: { ja: "労働者階級は天国に入る", en: "The Working Class Goes to Heaven" } }
+- { festival: cannes, year: 1974, directors: [francis-ford-coppola], film: { ja: "カンバセーション…盗聴…", en: "The Conversation" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1976, directors: [martin-scorsese], film: { ja: "タクシードライバー", en: "Taxi Driver" } }
+- { festival: cannes, year: 1977, directors: [paolo-taviani, vittorio-taviani], film: { ja: "父／パードレ・パドローネ", en: "Padre Padrone" } }
+- { festival: cannes, year: 1978, directors: [ermanno-olmi], film: { ja: "木靴の樹", en: "The Tree of Wooden Clogs" } }
+- { festival: cannes, year: 1979, directors: [francis-ford-coppola], film: { ja: "地獄の黙示録", en: "Apocalypse Now" } }
+- { festival: cannes, year: 1979, directors: [volker-schlondorff], film: { ja: "ブリキの太鼓", en: "The Tin Drum" } }
+- { festival: cannes, year: 1980, directors: [kurosawa-akira], film: { ja: "影武者", en: "Kagemusha" } }
+- { festival: cannes, year: 1980, directors: [bob-fosse], film: { ja: "オール・ザット・ジャズ", en: "All That Jazz" } }
+- { festival: cannes, year: 1981, directors: [andrzej-wajda], film: { ja: "鉄の男", en: "Man of Iron" } }
+- { festival: cannes, year: 1982, directors: [costa-gavras], film: { ja: "ミッシング", en: "Missing" } }
+- { festival: cannes, year: 1982, directors: [yilmaz-guney], film: { ja: "路", en: "Yol" } }
+- { festival: cannes, year: 1983, directors: [shohei-imamura], film: { ja: "楢山節考", en: "The Ballad of Narayama" } }
+- { festival: cannes, year: 1984, directors: [wim-wenders], film: { ja: "パリ、テキサス", en: "Paris, Texas" } }
+- { festival: cannes, year: 1985, directors: [emir-kusturica], film: { ja: "パパは、出張中!", en: "When Father Was Away on Business" } }
+- { festival: cannes, year: 1987, directors: [maurice-pialat], film: { ja: "悪魔の陽の下に", en: "Under the Sun of Satan" } }
+- { festival: cannes, year: 1988, directors: [bille-august], film: { ja: "ペレ", en: "Pelle the Conqueror" } }
+- { festival: cannes, year: 1989, directors: [steven-soderbergh], film: { ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" } }
+- { festival: cannes, year: 1990, directors: [david-lynch], film: { ja: "ワイルド・アット・ハート", en: "Wild at Heart" } }
+- { festival: cannes, year: 1991, directors: [joel-coen, ethan-coen], film: { ja: "バートン・フィンク", en: "Barton Fink" } }
+- { festival: cannes, year: 1992, directors: [bille-august], film: { ja: "愛の風景", en: "The Best Intentions" } }
+- { festival: cannes, year: 1993, directors: [jane-campion], film: { ja: "ピアノ・レッスン", en: "The Piano" } }
+- { festival: cannes, year: 1994, directors: [quentin-tarantino], film: { ja: "パルプ・フィクション", en: "Pulp Fiction" } }
+- { festival: cannes, year: 1995, directors: [emir-kusturica], film: { ja: "アンダーグラウンド", en: "Underground" } }
+- { festival: cannes, year: 1997, directors: [shohei-imamura], film: { ja: "うなぎ", en: "The Eel" } }
+- { festival: cannes, year: 1997, directors: [abbas-kiarostami], film: { ja: "桜桃の味", en: "Taste of Cherry" } }
+- { festival: cannes, year: 1999, directors: [jean-pierre-dardenne, luc-dardenne], film: { ja: "ロゼッタ", en: "Rosetta" } }
+- { festival: cannes, year: 2000, directors: [lars-von-trier], film: { ja: "ダンサー・イン・ザ・ダーク", en: "Dancer in the Dark" } }
+- { festival: cannes, year: 2002, directors: [roman-polanski], film: { ja: "戦場のピアニスト", en: "The Pianist" } }
+- { festival: cannes, year: 2003, directors: [gus-van-sant], film: { ja: "エレファント", en: "Elephant" } }
+- { festival: cannes, year: 2005, directors: [jean-pierre-dardenne, luc-dardenne], film: { ja: "ある子供", en: "L'Enfant" } }
+- { festival: cannes, year: 2006, directors: [ken-loach], film: { ja: "麦の穂をゆらす風", en: "The Wind That Shakes the Barley" } }
+- { festival: cannes, year: 2007, directors: [cristian-mungiu], film: { ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" } }
+- { festival: cannes, year: 2009, directors: [michael-haneke], film: { ja: "白いリボン", en: "The White Ribbon" } }
+- { festival: cannes, year: 2010, directors: [apichatpong-weerasethakul], film: { ja: "ブンミおじさんの森", en: "Uncle Boonmee Who Can Recall His Past Lives" } }
+- { festival: cannes, year: 2011, directors: [terrence-malick], film: { ja: "ツリー・オブ・ライフ", en: "The Tree of Life" } }
+- { festival: cannes, year: 2012, directors: [michael-haneke], film: { ja: "愛、アムール", en: "Amour" } }
+- { festival: cannes, year: 2013, directors: [abdellatif-kechiche], film: { ja: "アデル、ブルーは熱い色", en: "Blue Is the Warmest Colour" } }
+- { festival: cannes, year: 2016, directors: [ken-loach], film: { ja: "わたしは、ダニエル・ブレイク", en: "I, Daniel Blake" } }
+- { festival: cannes, year: 2017, directors: [ruben-ostlund], film: { ja: "ザ・スクエア 思いやりの聖域", en: "The Square" } }
+- { festival: cannes, year: 2018, directors: [koreeda-hirokazu], film: { ja: "万引き家族", en: "Shoplifters" } }
+- { festival: cannes, year: 2019, directors: [bong-joon-ho], film: { ja: "パラサイト 半地下の家族", en: "Parasite" } }
+- { festival: cannes, year: 2022, directors: [ruben-ostlund], film: { ja: "逆転のトライアングル", en: "Triangle of Sadness" } }
+- { festival: cannes, year: 2024, directors: [sean-baker], film: { ja: "ANORA アノーラ", en: "Anora" } }
+- { festival: cannes, year: 2025, directors: [jafar-panahi], film: { ja: "It Was Just an Accident", en: "It Was Just an Accident" } }
+- { festival: cannes, year: 2026, directors: [cristian-mungiu], film: { ja: "Fjord", en: "Fjord" } }
+- { festival: venice, year: 1946, directors: [jean-renoir], film: { ja: "南部の人", en: "The Southerner" }, prize: { ja: "最優秀作品賞", en: "Best Film" } }
+- { festival: venice, year: 1949, directors: [henri-georges-clouzot], film: { ja: "情婦マノン", en: "Manon" } }
+- { festival: venice, year: 1951, directors: [kurosawa-akira], film: { ja: "羅生門", en: "Rashomon" } }
+- { festival: venice, year: 1952, directors: [rene-clement], film: { ja: "禁じられた遊び", en: "Forbidden Games" } }
+- { festival: venice, year: 1955, directors: [carl-theodor-dreyer], film: { ja: "奇跡", en: "Ordet" } }
+- { festival: venice, year: 1957, directors: [satyajit-ray], film: { ja: "大河のうた", en: "Aparajito" } }
+- { festival: venice, year: 1958, directors: [inagaki-hiroshi], film: { ja: "無法松の一生", en: "Rickshaw Man" } }
+- { festival: venice, year: 1959, directors: [roberto-rossellini], film: { ja: "ロベレ将軍", en: "General Della Rovere" } }
+- { festival: venice, year: 1959, directors: [mario-monicelli], film: { ja: "戦争・はだかの兵隊", en: "The Great War" } }
+- { festival: venice, year: 1961, directors: [alain-resnais], film: { ja: "去年マリエンバートで", en: "Last Year at Marienbad" } }
+- { festival: venice, year: 1962, directors: [andrei-tarkovsky], film: { ja: "僕の村は戦場だった", en: "Ivan's Childhood" } }
+- { festival: venice, year: 1963, directors: [francesco-rosi], film: { ja: "都会を動かす手", en: "Hands over the City" } }
+- { festival: venice, year: 1964, directors: [michelangelo-antonioni], film: { ja: "赤い砂漠", en: "Red Desert" } }
+- { festival: venice, year: 1965, directors: [luchino-visconti], film: { ja: "熊座の淡き星影", en: "Sandra" } }
+- { festival: venice, year: 1966, directors: [gillo-pontecorvo], film: { ja: "アルジェの戦い", en: "The Battle of Algiers" } }
+- { festival: venice, year: 1967, directors: [luis-bunuel], film: { ja: "昼顔", en: "Belle de Jour" } }
+- { festival: venice, year: 1968, directors: [alexander-kluge], film: { ja: "Artists Under the Big Top: Perplexed", en: "Artists Under the Big Top: Perplexed" } }
+- { festival: venice, year: 1980, directors: [john-cassavetes], film: { ja: "グロリア", en: "Gloria" } }
+- { festival: venice, year: 1982, directors: [wim-wenders], film: { ja: "ことの次第", en: "The State of Things" } }
+- { festival: venice, year: 1983, directors: [jean-luc-godard], film: { ja: "カルメンという名の女", en: "First Name: Carmen" } }
+- { festival: venice, year: 1985, directors: [agnes-varda], film: { ja: "冬の旅", en: "Vagabond" } }
+- { festival: venice, year: 1986, directors: [eric-rohmer], film: { ja: "緑の光線", en: "The Green Ray" } }
+- { festival: venice, year: 1989, directors: [hou-hsiao-hsien], film: { ja: "悲情城市", en: "A City of Sadness" } }
+- { festival: venice, year: 1993, directors: [robert-altman], film: { ja: "ショート・カッツ", en: "Short Cuts" } }
+- { festival: venice, year: 1993, directors: [krzysztof-kieslowski], film: { ja: "トリコロール/青の愛", en: "Three Colours: Blue" } }
+- { festival: venice, year: 1997, directors: [kitano-takeshi], film: { ja: "HANA-BI", en: "Hana-bi" } }
+- { festival: venice, year: 2000, directors: [jafar-panahi], film: { ja: "チャドルと生きる", en: "The Circle" } }
+- { festival: venice, year: 2003, directors: [andrey-zvyagintsev], film: { ja: "父、帰る", en: "The Return" } }
+- { festival: venice, year: 2005, directors: [ang-lee], film: { ja: "ブロークバック・マウンテン", en: "Brokeback Mountain" } }
+- { festival: venice, year: 2006, directors: [jia-zhangke], film: { ja: "長江哀歌", en: "Still Life" } }
+- { festival: venice, year: 2007, directors: [ang-lee], film: { ja: "ラスト、コーション", en: "Lust, Caution" } }
+- { festival: venice, year: 2008, directors: [darren-aronofsky], film: { ja: "レスラー", en: "The Wrestler" } }
+- { festival: venice, year: 2010, directors: [sofia-coppola], film: { ja: "SOMEWHERE", en: "Somewhere" } }
+- { festival: venice, year: 2011, directors: [alexander-sokurov], film: { ja: "ファウスト", en: "Faust" } }
+- { festival: venice, year: 2012, directors: [kim-ki-duk], film: { ja: "嘆きのピエタ", en: "Pietà" } }
+- { festival: venice, year: 2017, directors: [guillermo-del-toro], film: { ja: "シェイプ・オブ・ウォーター", en: "The Shape of Water" } }
+- { festival: venice, year: 2018, directors: [alfonso-cuaron], film: { ja: "ROMA/ローマ", en: "Roma" } }
+- { festival: venice, year: 2019, directors: [todd-phillips], film: { ja: "ジョーカー", en: "Joker" } }
+- { festival: venice, year: 2020, directors: [chloe-zhao], film: { ja: "ノマドランド", en: "Nomadland" } }
+- { festival: venice, year: 2023, directors: [yorgos-lanthimos], film: { ja: "哀れなるものたち", en: "Poor Things" } }
+- { festival: venice, year: 2024, directors: [pedro-almodovar], film: { ja: "ザ・ルーム・ネクスト・ドア", en: "The Room Next Door" } }
+- { festival: venice, year: 2025, directors: [jim-jarmusch], film: { ja: "ファーザー・マザー・シスター・ブラザー", en: "Father Mother Sister Brother" } }
+- { festival: berlin, year: 1953, directors: [henri-georges-clouzot], film: { ja: "恐怖の報酬", en: "The Wages of Fear" } }
+- { festival: berlin, year: 1954, directors: [david-lean], film: { ja: "ホブスンの婿選び", en: "Hobson's Choice" } }
+- { festival: berlin, year: 1956, directors: [gene-kelly], film: { ja: "舞踏への招待", en: "Invitation to the Dance" } }
+- { festival: berlin, year: 1957, directors: [sidney-lumet], film: { ja: "十二人の怒れる男", en: "12 Angry Men" } }
+- { festival: berlin, year: 1958, directors: [ingmar-bergman], film: { ja: "野いちご", en: "Wild Strawberries" } }
+- { festival: berlin, year: 1961, directors: [michelangelo-antonioni], film: { ja: "夜", en: "La Notte" } }
+- { festival: berlin, year: 1962, directors: [john-schlesinger], film: { ja: "或る種の愛情", en: "A Kind of Loving" } }
+- { festival: berlin, year: 1965, directors: [jean-luc-godard], film: { ja: "アルファヴィル", en: "Alphaville" } }
+- { festival: berlin, year: 1966, directors: [roman-polanski], film: { ja: "袋小路", en: "Cul-de-sac" } }
+- { festival: berlin, year: 1967, directors: [jerzy-skolimowski], film: { ja: "出発", en: "Le Départ" } }
+- { festival: berlin, year: 1971, directors: [vittorio-de-sica], film: { ja: "悲しみの青春", en: "The Garden of the Finzi-Continis" } }
+- { festival: berlin, year: 1972, directors: [pier-paolo-pasolini], film: { ja: "カンタベリー物語", en: "The Canterbury Tales" } }
+- { festival: berlin, year: 1973, directors: [satyajit-ray], film: { ja: "遠い雷鳴", en: "Distant Thunder" } }
+- { festival: berlin, year: 1976, directors: [robert-altman], film: { ja: "ビッグ・アメリカン", en: "Buffalo Bill and the Indians" } }
+- { festival: berlin, year: 1977, directors: [larisa-shepitko], film: { ja: "処刑の丘", en: "The Ascent" } }
+- { festival: berlin, year: 1982, directors: [rainer-werner-fassbinder], film: { ja: "ベロニカ・フォスのあこがれ", en: "Veronika Voss" } }
+- { festival: berlin, year: 1984, directors: [john-cassavetes], film: { ja: "ラヴ・ストリームス", en: "Love Streams" } }
+- { festival: berlin, year: 1993, directors: [ang-lee], film: { ja: "ウェディング・バンケット", en: "The Wedding Banquet" } }
+- { festival: berlin, year: 1996, directors: [ang-lee], film: { ja: "いつか晴れた日に", en: "Sense and Sensibility" } }
+- { festival: berlin, year: 1998, directors: [walter-salles], film: { ja: "セントラル・ステーション", en: "Central Station" } }
+- { festival: berlin, year: 1999, directors: [terrence-malick], film: { ja: "シン・レッド・ライン", en: "The Thin Red Line" } }
+- { festival: berlin, year: 2000, directors: [paul-thomas-anderson], film: { ja: "マグノリア", en: "Magnolia" } }
+- { festival: berlin, year: 2002, directors: [miyazaki-hayao], film: { ja: "千と千尋の神隠し", en: "Spirited Away" } }
+- { festival: berlin, year: 2011, directors: [asghar-farhadi], film: { ja: "別離", en: "A Separation" } }
+- { festival: berlin, year: 2015, directors: [jafar-panahi], film: { ja: "人生タクシー", en: "Taxi" } }
+- { festival: berlin, year: 2020, directors: [mohammad-rasoulof], film: { ja: "悪は存在せず", en: "There Is No Evil" } }
+- { festival: berlin, year: 2021, directors: [radu-jude], film: { ja: "アンラッキー・セックス またはイカれたポルノ", en: "Bad Luck Banging or Loony Porn" } }
+- { festival: locarno, year: 1948, directors: [roberto-rossellini], film: { ja: "ドイツ零年", en: "Germany, Year Zero" }, prize: { ja: "グランプリ", en: "Grand Prize" } }
+- { festival: locarno, year: 1950, directors: [john-ford], film: { ja: "When Willie Comes Marching Home", en: "When Willie Comes Marching Home" }, prize: { ja: "グランプリ", en: "Grand Prize" } }
+- { festival: locarno, year: 1954, directors: [kinugasa-teinosuke], film: { ja: "地獄門", en: "Gate of Hell" }, prize: { ja: "グランプリ", en: "Grand Prize" } }
+- { festival: locarno, year: 1957, directors: [michelangelo-antonioni], film: { ja: "さすらい", en: "Il Grido" }, prize: { ja: "グランプリ", en: "Grand Prize" } }
+- { festival: locarno, year: 1959, directors: [stanley-kubrick], film: { ja: "非情の罠", en: "Killer's Kiss" }, prize: { ja: "監督賞（この年の最高賞）", en: "Best Direction (that year's top prize)" } }
+- { festival: locarno, year: 1967, directors: [glauber-rocha], film: { ja: "狂乱の大地", en: "Entranced Earth" }, prize: { ja: "グランプリ", en: "Grand Prize" } }
+- { festival: locarno, year: 1984, directors: [jim-jarmusch], film: { ja: "ストレンジャー・ザン・パラダイス", en: "Stranger Than Paradise" } }
+- { festival: locarno, year: 1996, directors: [claire-denis], film: { ja: "ネネットとボニ", en: "Nénette and Boni" } }
+- { festival: locarno, year: 1997, directors: [jafar-panahi], film: { ja: "鏡", en: "The Mirror" } }
+- { festival: locarno, year: 2015, directors: [hong-sang-soo], film: { ja: "正しい日 間違えた日", en: "Right Now, Wrong Then" } }
+- { festival: locarno, year: 2017, directors: [wang-bing], film: { ja: "ファンさん", en: "Mrs. Fang" } }
+- { festival: locarno, year: 2025, directors: [miyake-sho], film: { ja: "旅と日々", en: "Two Seasons, Two Strangers" } }
+- { festival: locarno, year: 2026, directors: [florin-serban], film: { ja: "You Don't Belong Here", en: "You Don't Belong Here" } }
+- { festival: san-sebastian, year: 1955, directors: [giuseppe-de-santis], film: { ja: "Days of Love", en: "Days of Love" } }
+- { festival: san-sebastian, year: 1956, directors: [pietro-germi], film: { ja: "鉄道員", en: "The Railroad Man" } }
+- { festival: san-sebastian, year: 1957, directors: [dino-risi], film: { ja: "Oh! Sabella", en: "Oh! Sabella" } }
+- { festival: san-sebastian, year: 1960, directors: [jiri-weiss], film: { ja: "ロミオとジュリエットと闇", en: "Romeo, Juliet and Darkness" } }
+- { festival: san-sebastian, year: 1961, directors: [marlon-brando], film: { ja: "片目のジャック", en: "One-Eyed Jacks" } }
+- { festival: san-sebastian, year: 1962, directors: [damiano-damiani], film: { ja: "禁じられた恋の島", en: "Arturo's Island" } }
+- { festival: san-sebastian, year: 1963, directors: [alberto-lattuada], film: { ja: "マフィア", en: "Mafioso" } }
+- { festival: san-sebastian, year: 1964, directors: [elia-kazan], film: { ja: "アメリカ アメリカ", en: "America America" } }
+- { festival: san-sebastian, year: 1965, directors: [edward-dmytryk], film: { ja: "蜃気楼", en: "Mirage" } }
+- { festival: san-sebastian, year: 1965, directors: [otakar-vavra], film: { ja: "ズラター・レネタ", en: "Golden Queen" } }
+- { festival: san-sebastian, year: 1967, directors: [stanley-donen], film: { ja: "いつも2人で", en: "Two for the Road" } }
+- { festival: san-sebastian, year: 1969, directors: [francis-ford-coppola], film: { ja: "雨のなかの女", en: "The Rain People" } }
+- { festival: san-sebastian, year: 1971, directors: [eric-rohmer], film: { ja: "クレールの膝", en: "Claire's Knee" } }
+- { festival: san-sebastian, year: 1973, directors: [victor-erice], film: { ja: "ミツバチのささやき", en: "The Spirit of the Beehive" } }
+- { festival: san-sebastian, year: 1974, directors: [terrence-malick], film: { ja: "地獄の逃避行", en: "Badlands" } }
+- { festival: san-sebastian, year: 1977, directors: [nikita-mikhalkov], film: { ja: "機械じかけのピアノのための未完成の戯曲", en: "An Unfinished Piece for Mechanical Piano" } }
+- { festival: san-sebastian, year: 1979, directors: [georgiy-daneliya], film: { ja: "秋のマラソン", en: "Autumn Marathon" } }
+- { festival: san-sebastian, year: 1980, directors: [andrzej-wajda], film: { ja: "指揮者", en: "The Orchestra Conductor" } }
+- { festival: san-sebastian, year: 1981, directors: [marco-ferreri], film: { ja: "町でいちばんの美女", en: "Tales of Ordinary Madness" } }
+- { festival: san-sebastian, year: 1983, directors: [diane-kurys], film: { ja: "女ともだち", en: "Entre Nous" } }
+- { festival: san-sebastian, year: 1984, directors: [francis-ford-coppola], film: { ja: "ランブルフィッシュ", en: "Rumble Fish" } }
+- { festival: san-sebastian, year: 1987, directors: [michel-khleifi], film: { ja: "ガリレアの婚礼", en: "Wedding in Galilee" } }
+- { festival: san-sebastian, year: 1989, directors: [andrei-konchalovsky], film: { ja: "ホーマー＆エディ", en: "Homer and Eddie" } }
+- { festival: san-sebastian, year: 1989, directors: [jorge-sanjines], film: { ja: "地下の民", en: "The Clandestine Nation" } }
+- { festival: san-sebastian, year: 1993, directors: [dariush-mehrjui], film: { ja: "サラ", en: "Sara" } }
+- { festival: san-sebastian, year: 1993, directors: [arturo-ripstein], film: { ja: "始まりと終わり", en: "The Beginning and the End" } }
+- { festival: san-sebastian, year: 1997, directors: [claude-chabrol], film: { ja: "Rien ne va plus", en: "The Swindle" } }
+- { festival: san-sebastian, year: 2000, directors: [arturo-ripstein], film: { ja: "La perdición de los hombres", en: "The Ruination of Men" } }
+- { festival: san-sebastian, year: 2002, directors: [fernando-leon-de-aranoa], film: { ja: "月曜日にひなたぼっこ", en: "Mondays in the Sun" } }
+- { festival: san-sebastian, year: 2004, directors: [bahman-ghobadi], film: { ja: "亀も空を飛ぶ", en: "Turtles Can Fly" } }
+- { festival: san-sebastian, year: 2006, directors: [bahman-ghobadi], film: { ja: "ハーフ・ムーン", en: "Half Moon" } }
+- { festival: san-sebastian, year: 2007, directors: [wayne-wang], film: { ja: "千年の祈り", en: "A Thousand Years of Good Prayers" } }
+- { festival: san-sebastian, year: 2009, directors: [lu-chuan], film: { ja: "南京！南京！", en: "City of Life and Death" } }
+- { festival: san-sebastian, year: 2010, directors: [peter-mullan], film: { ja: "NEDS ネッズ", en: "Neds" } }
+- { festival: san-sebastian, year: 2012, directors: [francois-ozon], film: { ja: "危険なプロット", en: "In the House" } }
+- { festival: san-sebastian, year: 2014, directors: [carlos-vermut], film: { ja: "マジカル・ガール", en: "Magical Girl" } }
+- { festival: san-sebastian, year: 2016, directors: [feng-xiaogang], film: { ja: "わたしは潘金蓮じゃない", en: "I Am Not Madame Bovary" } }
+- { festival: san-sebastian, year: 2017, directors: [james-franco], film: { ja: "ディザスター・アーティスト", en: "The Disaster Artist" } }
+- { festival: san-sebastian, year: 2020, directors: [dea-kulumbegashvili], film: { ja: "ビギニング", en: "Beginning" } }
+- { festival: san-sebastian, year: 2024, directors: [albert-serra], film: { ja: "孤独の午後", en: "Afternoons of Solitude" } }
+- { festival: san-sebastian, year: 2026, directors: [mike-leigh], film: { ja: "Tender Loving Care", en: "Tender Loving Care" } }
+- { festival: rotterdam, year: 1996, directors: [zhang-yuan], film: { ja: "Sons", en: "Sons" } }
+- { festival: rotterdam, year: 1996, directors: [hashiguchi-ryosuke], film: { ja: "渚のシンドバッド", en: "Like Grains of Sand" } }
+- { festival: rotterdam, year: 1997, directors: [hong-sang-soo], film: { ja: "豚が井戸に落ちた日", en: "The Day a Pig Fell into the Well" } }
+- { festival: rotterdam, year: 1998, directors: [petr-zelenka], film: { ja: "ボタン屋", en: "Buttoners" } }
+- { festival: rotterdam, year: 1998, directors: [stefan-ruzowitzky], film: { ja: "相続人たち", en: "The Inheritors" } }
+- { festival: rotterdam, year: 1999, directors: [christopher-nolan], film: { ja: "フォロウィング", en: "Following" } }
+- { festival: rotterdam, year: 2000, directors: [lou-ye], film: { ja: "ふたりの人魚", en: "Suzhou River" } }
+- { festival: rotterdam, year: 2000, directors: [pablo-trapero], film: { ja: "クレーン・ワールド", en: "Crane World" } }
+- { festival: rotterdam, year: 2004, directors: [lee-kang-sheng], film: { ja: "不見", en: "The Missing" } }
+- { festival: rotterdam, year: 2006, directors: [kelly-reichardt], film: { ja: "オールド・ジョイ", en: "Old Joy" } }
+- { festival: sundance, year: 1985, directors: [joel-coen, ethan-coen], film: { ja: "ブラッド・シンプル", en: "Blood Simple" } }
+- { festival: sundance, year: 1989, directors: [nancy-savoca], film: { ja: "トゥルー・ラブ", en: "True Love" } }
+- { festival: sundance, year: 2013, directors: [ryan-coogler], film: { ja: "フルートベール駅で", en: "Fruitvale Station" } }
+- { festival: golden-horse, year: 1963, directors: [li-han-hsiang], film: { ja: "梁山伯と祝英台", en: "The Love Eterne" } }
+- { festival: golden-horse, year: 1965, directors: [li-hsing], film: { ja: "養鴨人家", en: "Beautiful Duckling" } }
+- { festival: golden-horse, year: 1966, directors: [li-han-hsiang], film: { ja: "西施", en: "Hsi Shih: Beauty of Beauties" } }
+- { festival: golden-horse, year: 1968, directors: [li-hsing], film: { ja: "路", en: "The Road" } }
+- { festival: golden-horse, year: 1971, directors: [li-han-hsiang], film: { ja: "緹縈", en: "The Story of Ti-Ying" } }
+- { festival: golden-horse, year: 1972, directors: [li-hsing], film: { ja: "秋決", en: "Execution in Autumn" } }
+- { festival: golden-horse, year: 1975, directors: [li-hsing], film: { ja: "吾土吾民", en: "Land of the Undaunted" } }
+- { festival: golden-horse, year: 1978, directors: [li-hsing], film: { ja: "汪洋中的一條船", en: "He Never Gives Up" } }
+- { festival: golden-horse, year: 1979, directors: [li-hsing], film: { ja: "小城故事", en: "The Story of a Small Town" } }
+- { festival: golden-horse, year: 1980, directors: [li-hsing], film: { ja: "早安台北", en: "Good Morning, Taipei" } }
+- { festival: golden-horse, year: 1983, directors: [chen-kunhou], film: { ja: "小畢的故事", en: "Growing Up" } }
+- { festival: golden-horse, year: 1986, directors: [edward-yang], film: { ja: "恐怖分子", en: "The Terrorizers" } }
+- { festival: golden-horse, year: 1987, directors: [wang-toon], film: { ja: "かかし", en: "Strawman" } }
+- { festival: golden-horse, year: 1989, directors: [stanley-kwan], film: { ja: "フルムーン・イン・ニューヨーク", en: "Full Moon in New York" } }
+- { festival: golden-horse, year: 1991, directors: [edward-yang], film: { ja: "牯嶺街少年殺人事件", en: "A Brighter Summer Day" } }
+- { festival: golden-horse, year: 1992, directors: [wang-toon], film: { ja: "無言の丘", en: "Hill of No Return" } }
+- { festival: golden-horse, year: 1993, directors: [ang-lee], film: { ja: "ウェディング・バンケット", en: "The Wedding Banquet" } }
+- { festival: golden-horse, year: 1994, directors: [tsai-ming-liang], film: { ja: "愛情萬歳", en: "Vive L'Amour" } }
+- { festival: golden-horse, year: 1995, directors: [ann-hui], film: { ja: "女人、四十。", en: "Summer Snow" } }
+- { festival: golden-horse, year: 1996, directors: [jiang-wen], film: { ja: "太陽の少年", en: "In the Heat of the Sun" } }
+- { festival: golden-horse, year: 1997, directors: [peter-chan], film: { ja: "ラヴソング", en: "Comrades: Almost a Love Story" } }
+- { festival: golden-horse, year: 1999, directors: [ann-hui], film: { ja: "千言萬語", en: "Ordinary Heroes" } }
+- { festival: golden-horse, year: 2000, directors: [ang-lee], film: { ja: "グリーン・デスティニー", en: "Crouching Tiger, Hidden Dragon" } }
+- { festival: golden-horse, year: 2004, directors: [lu-chuan], film: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" } }
+- { festival: golden-horse, year: 2005, directors: [stephen-chow], film: { ja: "カンフーハッスル", en: "Kung Fu Hustle" } }
+- { festival: golden-horse, year: 2007, directors: [ang-lee], film: { ja: "ラスト、コーション", en: "Lust, Caution" } }
+- { festival: golden-horse, year: 2008, directors: [peter-chan], film: { ja: "ウォーロード／男たちの誓い", en: "The Warlords" } }
+- { festival: golden-horse, year: 2011, directors: [wei-te-sheng], film: { ja: "セデック・バレ", en: "Seediq Bale" } }
+- { festival: golden-horse, year: 2014, directors: [lou-ye], film: { ja: "ブラインド・マッサージ", en: "Blind Massage" } }
+- { festival: golden-horse, year: 2015, directors: [hou-hsiao-hsien], film: { ja: "黒衣の刺客", en: "The Assassin" } }
+- { festival: golden-horse, year: 2018, directors: [hu-bo], film: { ja: "象は静かに座っている", en: "An Elephant Sitting Still" } }
+- { festival: golden-horse, year: 2024, directors: [lou-ye], film: { ja: "一部未完成的電影", en: "An Unfinished Film" } }
+- { festival: golden-horse, year: 2026, directors: [yeung-leung-chuen], film: { ja: "善男信女", en: "We Are Born Good" } }
+- { festival: oscars, year: 1929, directors: [william-a-wellman], film: { ja: "つばさ", en: "Wings" } }
+- { festival: oscars, year: 1930, directors: [lewis-milestone], film: { ja: "西部戦線異状なし", en: "All Quiet on the Western Front" } }
+- { festival: oscars, year: 1932, directors: [edmund-goulding], film: { ja: "グランド・ホテル", en: "Grand Hotel" } }
+- { festival: oscars, year: 1941, directors: [alfred-hitchcock], film: { ja: "レベッカ", en: "Rebecca" } }
+- { festival: oscars, year: 1942, directors: [john-ford], film: { ja: "わが谷は緑なりき", en: "How Green Was My Valley" } }
+- { festival: oscars, year: 1946, directors: [billy-wilder], film: { ja: "失われた週末", en: "The Lost Weekend" } }
+- { festival: oscars, year: 1948, directors: [elia-kazan], film: { ja: "紳士協定", en: "Gentleman's Agreement" } }
+- { festival: oscars, year: 1955, directors: [elia-kazan], film: { ja: "波止場", en: "On the Waterfront" } }
+- { festival: oscars, year: 1958, directors: [david-lean], film: { ja: "戦場にかける橋", en: "The Bridge on the River Kwai" } }
+- { festival: oscars, year: 1961, directors: [billy-wilder], film: { ja: "アパートの鍵貸します", en: "The Apartment" } }
+- { festival: oscars, year: 1963, directors: [david-lean], film: { ja: "アラビアのロレンス", en: "Lawrence of Arabia" } }
+- { festival: oscars, year: 1969, directors: [carol-reed], film: { ja: "オリバー!", en: "Oliver!" } }
+- { festival: oscars, year: 1973, directors: [francis-ford-coppola], film: { ja: "ゴッドファーザー", en: "The Godfather" } }
+- { festival: oscars, year: 1975, directors: [francis-ford-coppola], film: { ja: "ゴッドファーザー PART II", en: "The Godfather Part II" } }
+- { festival: oscars, year: 1978, directors: [woody-allen], film: { ja: "アニー・ホール", en: "Annie Hall" } }
+- { festival: oscars, year: 1993, directors: [clint-eastwood], film: { ja: "許されざる者", en: "Unforgiven" } }
+- { festival: oscars, year: 1994, directors: [steven-spielberg], film: { ja: "シンドラーのリスト", en: "Schindler's List" } }
+- { festival: oscars, year: 2001, directors: [ridley-scott], film: { ja: "グラディエーター", en: "Gladiator" } }
+- { festival: oscars, year: 2004, directors: [peter-jackson], film: { ja: "ロード・オブ・ザ・リング/王の帰還", en: "The Lord of the Rings: The Return of the King" } }
+- { festival: oscars, year: 2005, directors: [clint-eastwood], film: { ja: "ミリオンダラー・ベイビー", en: "Million Dollar Baby" } }
+- { festival: oscars, year: 2007, directors: [martin-scorsese], film: { ja: "ディパーテッド", en: "The Departed" } }
+- { festival: oscars, year: 2008, directors: [joel-coen, ethan-coen], film: { ja: "ノーカントリー", en: "No Country for Old Men" } }
+- { festival: oscars, year: 2009, directors: [danny-boyle], film: { ja: "スラムドッグ$ミリオネア", en: "Slumdog Millionaire" } }
+- { festival: oscars, year: 2015, directors: [alejandro-gonzalez-inarritu], film: { ja: "バードマン あるいは（無知がもたらす予期せぬ奇跡）", en: "Birdman" } }
+- { festival: oscars, year: 2017, directors: [barry-jenkins], film: { ja: "ムーンライト", en: "Moonlight" } }
+- { festival: oscars, year: 2018, directors: [guillermo-del-toro], film: { ja: "シェイプ・オブ・ウォーター", en: "The Shape of Water" } }
+- { festival: oscars, year: 2020, directors: [bong-joon-ho], film: { ja: "パラサイト 半地下の家族", en: "Parasite" } }
+- { festival: oscars, year: 2021, directors: [chloe-zhao], film: { ja: "ノマドランド", en: "Nomadland" } }
+- { festival: oscars, year: 2024, directors: [christopher-nolan], film: { ja: "オッペンハイマー", en: "Oppenheimer" } }
+- { festival: oscars, year: 2025, directors: [sean-baker], film: { ja: "ANORA アノーラ", en: "Anora" } }
+- { festival: oscars, year: 2026, directors: [paul-thomas-anderson], film: { ja: "ワン・バトル・アフター・アナザー", en: "One Battle After Another" } }
+- { festival: fespaco, year: 1979, directors: [souleymane-cisse], film: { ja: "Baara", en: "Baara" } }
+- { festival: fespaco, year: 1983, directors: [souleymane-cisse], film: { ja: "Finyè", en: "Finyè" } }
+- { festival: fespaco, year: 1987, directors: [med-hondo], film: { ja: "サラウニア", en: "Sarraounia" } }
+- { festival: fespaco, year: 1989, directors: [kwaw-ansah], film: { ja: "ヘリテージ・アフリカ", en: "Heritage Africa" } }
+- { festival: fespaco, year: 1991, directors: [idrissa-ouedraogo], film: { ja: "Tilaï", en: "Tilaï" } }
+- { festival: fespaco, year: 1995, directors: [cheick-oumar-sissoko], film: { ja: "ギンバ", en: "Guimba the Tyrant" } }
+- { festival: fespaco, year: 1997, directors: [gaston-kabore], film: { ja: "ブード・ヤム", en: "Buud Yam" } }
+- { festival: fespaco, year: 2001, directors: [nabil-ayouch], film: { ja: "アリ・ザウア", en: "Ali Zaoua" } }
+- { festival: fespaco, year: 2003, directors: [abderrahmane-sissako], film: { ja: "Heremakono", en: "Waiting for Happiness" } }
+- { festival: fespaco, year: 2009, directors: [haile-gerima], film: { ja: "Teza", en: "Teza" } }
+- { festival: fespaco, year: 2013, directors: [alain-gomis], film: { ja: "Tey", en: "Tey" } }
+- { festival: fespaco, year: 2017, directors: [alain-gomis], film: { ja: "Félicité", en: "Félicité" } }
+- { festival: busan, year: 2025, directors: [zhang-lu], film: { ja: "Gloaming in Luomu", en: "Gloaming in Luomu" } }
+- { festival: busan, year: 2026, directors: [majid-majidi], film: { ja: "Midday Meal", en: "Midday Meal" } }
+- { festival: sundance, year: 1991, directors: [todd-haynes], film: { ja: "ポイズン", en: "Poison" } }
+- { festival: sundance, year: 1995, directors: [edward-burns], film: { ja: "マクマレン兄弟", en: "The Brothers McMullen" } }
+- { festival: sundance, year: 1996, directors: [todd-solondz], film: { ja: "ウェルカム・ドールハウス", en: "Welcome to the Dollhouse" } }
+- { festival: sundance, year: 2000, directors: [kenneth-lonergan], film: { ja: "ユー・キャン・カウント・オン・ミー", en: "You Can Count on Me" } }
+- { festival: sundance, year: 2000, directors: [karyn-kusama], film: { ja: "ガールファイト", en: "Girlfight" } }
+- { festival: sundance, year: 2002, directors: [rebecca-miller], film: { ja: "パーソナル・ベロシティ", en: "Personal Velocity" } }
+- { festival: sundance, year: 2004, directors: [shane-carruth], film: { ja: "プライマー", en: "Primer" } }
+- { festival: sundance, year: 2005, directors: [ira-sachs], film: { ja: "フォーティ・シェイズ・オブ・ブルー", en: "Forty Shades of Blue" } }
+- { festival: sundance, year: 2009, directors: [lee-daniels], film: { ja: "プレシャス", en: "Precious" } }
+- { festival: sundance, year: 2010, directors: [debra-granik], film: { ja: "ウィンターズ・ボーン", en: "Winter's Bone" } }
+- { festival: sundance, year: 2012, directors: [benh-zeitlin], film: { ja: "ハッシュパピー バスタブ島の少女", en: "Beasts of the Southern Wild" } }
+- { festival: sundance, year: 2014, directors: [damien-chazelle], film: { ja: "セッション", en: "Whiplash" } }
+- { festival: sundance, year: 2020, directors: [lee-isaac-chung], film: { ja: "ミナリ", en: "Minari" } }
+- { festival: cannes, year: 2014, directors: [nuri-bilge-ceylan], film: { ja: "雪の轍", en: "Winter Sleep" } }
+- { festival: cannes, year: 1998, directors: [theo-angelopoulos], film: { ja: "永遠と一日", en: "Eternity and a Day" } }
+- { festival: cannes, year: 1996, directors: [mike-leigh], film: { ja: "秘密と嘘", en: "Secrets & Lies" } }
+- { festival: venice, year: 2004, directors: [mike-leigh], film: { ja: "ヴェラ・ドレイク", en: "Vera Drake" } }
+- { festival: cannes, year: 1993, directors: [chen-kaige], film: { ja: "さらば、わが愛／覇王別姫", en: "Farewell My Concubine" } }
+- { festival: cannes, year: 2001, directors: [nanni-moretti], film: { ja: "息子の部屋", en: "The Son's Room" } }
+- { festival: cannes, year: 2004, directors: [michael-moore], film: { ja: "華氏911", en: "Fahrenheit 9/11" } }
+- { festival: cannes, year: 2008, directors: [laurent-cantet], film: { ja: "パリ20区、僕たちのクラス", en: "The Class" } }
+- { festival: cannes, year: 2015, directors: [jacques-audiard], film: { ja: "ディーパンの闘い", en: "Dheepan" } }
+- { festival: cannes, year: 2021, directors: [julia-ducournau], film: { ja: "TITANE／チタン", en: "Titane" } }
+- { festival: cannes, year: 2023, directors: [justine-triet], film: { ja: "落下の解剖学", en: "Anatomy of a Fall" } }
+- { festival: berlin, year: 1988, directors: [zhang-yimou], film: { ja: "紅いコーリャン", en: "Red Sorghum" } }
+- { festival: berlin, year: 1990, directors: [jiri-menzel], film: { ja: "つながれたヒバリ", en: "Larks on a String" } }
+- { festival: berlin, year: 1990, directors: [costa-gavras], film: { ja: "ミュージック・ボックス", en: "Music Box" } }
+- { festival: berlin, year: 1994, directors: [jim-sheridan], film: { ja: "父の祈りを", en: "In the Name of the Father" } }
+- { festival: berlin, year: 2002, directors: [paul-greengrass], film: { ja: "ブラディ・サンデー", en: "Bloody Sunday" } }
+- { festival: berlin, year: 2003, directors: [michael-winterbottom], film: { ja: "イン・ディス・ワールド", en: "In This World" } }
+- { festival: venice, year: 1992, directors: [zhang-yimou], film: { ja: "秋菊の物語", en: "The Story of Qiu Ju" } }
+- { festival: venice, year: 1999, directors: [zhang-yimou], film: { ja: "あの子を探して", en: "Not One Less" } }
+- { festival: venice, year: 1994, directors: [tsai-ming-liang], film: { ja: "愛情萬歳", en: "Vive L'Amour" } }
+- { festival: venice, year: 2014, directors: [roy-andersson], film: { ja: "さよなら、人類", en: "A Pigeon Sat on a Branch Reflecting on Existence" } }
+- { festival: venice, year: 1980, directors: [louis-malle], film: { ja: "アトランティック・シティ", en: "Atlantic City" } }
+- { festival: venice, year: 1981, directors: [margarethe-von-trotta], film: { ja: "鉛の時代", en: "Marianne and Juliane" } }
+- { festival: venice, year: 1987, directors: [louis-malle], film: { ja: "さよなら子供たち", en: "Au revoir les enfants" } }
+- { festival: venice, year: 1988, directors: [ermanno-olmi], film: { ja: "聖なる酔っぱらいの伝説", en: "The Legend of the Holy Drinker" } }
+- { festival: venice, year: 1995, directors: [tran-anh-hung], film: { ja: "シクロ", en: "Cyclo" } }
+- { festival: venice, year: 1996, directors: [neil-jordan], film: { ja: "マイケル・コリンズ", en: "Michael Collins" } }
+- { festival: venice, year: 2001, directors: [mira-nair], film: { ja: "モンスーン・ウェディング", en: "Monsoon Wedding" } }
+- { festival: venice, year: 2016, directors: [lav-diaz], film: { ja: "立ち去った女", en: "The Woman Who Left" } }
+- { festival: berlin, year: 2004, directors: [fatih-akin], film: { ja: "愛より強く", en: "Head-On" } }
+- { festival: berlin, year: 2012, directors: [paolo-taviani, vittorio-taviani], film: { ja: "塀の中のジュリアス・シーザー", en: "Caesar Must Die" } }
+- { festival: berlin, year: 2014, directors: [diao-yinan], film: { ja: "薄氷の殺人", en: "Black Coal, Thin Ice" } }
+- { festival: berlin, year: 2024, directors: [mati-diop], film: { ja: "ダホメ", en: "Dahomey" } }
+- { festival: oscars, year: 1943, directors: [william-wyler], film: { ja: "ミニヴァー夫人", en: "Mrs. Miniver" } }
+- { festival: oscars, year: 1947, directors: [william-wyler], film: { ja: "我等の生涯の最良の年", en: "The Best Years of Our Lives" } }
+- { festival: oscars, year: 1960, directors: [william-wyler], film: { ja: "ベン・ハー", en: "Ben-Hur" } }
+- { festival: oscars, year: 1935, directors: [frank-capra], film: { ja: "或る夜の出来事", en: "It Happened One Night" } }
+- { festival: oscars, year: 1938, directors: [william-dieterle], film: { ja: "ゾラの生涯", en: "The Life of Emile Zola" } }
+- { festival: oscars, year: 1939, directors: [frank-capra], film: { ja: "我が家の楽園", en: "You Can't Take It with You" } }
+- { festival: oscars, year: 1976, directors: [milos-forman], film: { ja: "カッコーの巣の上で", en: "One Flew Over the Cuckoo's Nest" } }
+- { festival: oscars, year: 1985, directors: [milos-forman], film: { ja: "アマデウス", en: "Amadeus" } }
+- { festival: oscars, year: 1954, directors: [fred-zinnemann], film: { ja: "地上より永遠に", en: "From Here to Eternity" } }
+- { festival: oscars, year: 1967, directors: [fred-zinnemann], film: { ja: "わが命つきるとも", en: "A Man for All Seasons" } }
+- { festival: oscars, year: 1962, directors: [robert-wise, jerome-robbins], film: { ja: "ウエスト・サイド物語", en: "West Side Story" } }
+- { festival: oscars, year: 1966, directors: [robert-wise], film: { ja: "サウンド・オブ・ミュージック", en: "The Sound of Music" } }
+- { festival: oscars, year: 1944, directors: [michael-curtiz], film: { ja: "カサブランカ", en: "Casablanca" } }
+- { festival: oscars, year: 1951, directors: [joseph-l-mankiewicz], film: { ja: "イヴの総て", en: "All About Eve" } }
+- { festival: oscars, year: 1952, directors: [vincente-minnelli], film: { ja: "巴里のアメリカ人", en: "An American in Paris" } }
+- { festival: oscars, year: 1959, directors: [vincente-minnelli], film: { ja: "恋の手ほどき", en: "Gigi" } }
+- { festival: oscars, year: 2010, directors: [kathryn-bigelow], film: { ja: "ハート・ロッカー", en: "The Hurt Locker" } }
+- { festival: oscars, year: 2014, directors: [steve-mcqueen], film: { ja: "それでも夜は明ける", en: "12 Years a Slave" } }
+- { festival: oscars, year: 1940, directors: [victor-fleming], film: { ja: "風と共に去りぬ", en: "Gone with the Wind" } }
+- { festival: oscars, year: 1965, directors: [george-cukor], film: { ja: "マイ・フェア・レディ", en: "My Fair Lady" } }
+- { festival: oscars, year: 1945, directors: [leo-mccarey], film: { ja: "我が道を往く", en: "Going My Way" } }
+- { festival: oscars, year: 1949, directors: [laurence-olivier], film: { ja: "ハムレット", en: "Hamlet" } }
+- { festival: oscars, year: 1950, directors: [robert-rossen], film: { ja: "オール・ザ・キングスメン", en: "All the King's Men" } }
+- { festival: oscars, year: 1953, directors: [cecil-b-demille], film: { ja: "地上最大のショウ", en: "The Greatest Show on Earth" } }
+- { festival: oscars, year: 1972, directors: [william-friedkin], film: { ja: "フレンチ・コネクション", en: "The French Connection" } }
+- { festival: oscars, year: 1979, directors: [michael-cimino], film: { ja: "ディア・ハンター", en: "The Deer Hunter" } }
+- { festival: oscars, year: 1992, directors: [jonathan-demme], film: { ja: "羊たちの沈黙", en: "The Silence of the Lambs" } }
+- { festival: oscars, year: 2000, directors: [sam-mendes], film: { ja: "アメリカン・ビューティー", en: "American Beauty" } }
+- { festival: oscars, year: 2023, directors: [daniel-kwan, daniel-scheinert], film: { ja: "エブリシング・エブリウェア・オール・アット・ワンス", en: "Everything Everywhere All at Once" } }
+- { festival: oscars, year: 2012, directors: [michel-hazanavicius], film: { ja: "アーティスト", en: "The Artist" } }
+- { festival: oscars, year: 1988, directors: [bernardo-bertolucci], film: { ja: "ラストエンペラー", en: "The Last Emperor" } }
+- { festival: oscars, year: 1998, directors: [james-cameron], film: { ja: "タイタニック", en: "Titanic" } }
+- { festival: oscars, year: 1970, directors: [john-schlesinger], film: { ja: "真夜中のカーボーイ", en: "Midnight Cowboy" } }
+- { festival: oscars, year: 1964, directors: [tony-richardson], film: { ja: "トム・ジョーンズの華麗な冒険", en: "Tom Jones" } }
+- { festival: oscars, year: 1968, directors: [norman-jewison], film: { ja: "夜の大捜査線", en: "In the Heat of the Night" } }
+- { festival: oscars, year: 1974, directors: [george-roy-hill], film: { ja: "スティング", en: "The Sting" } }
+- { festival: oscars, year: 1977, directors: [john-g-avildsen], film: { ja: "ロッキー", en: "Rocky" } }
+- { festival: oscars, year: 1980, directors: [robert-benton], film: { ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" } }
+- { festival: oscars, year: 1981, directors: [robert-redford], film: { ja: "普通の人々", en: "Ordinary People" } }
+- { festival: oscars, year: 1983, directors: [richard-attenborough], film: { ja: "ガンジー", en: "Gandhi" } }
+- { festival: oscars, year: 1986, directors: [sydney-pollack], film: { ja: "愛と哀しみの果て", en: "Out of Africa" } }
+- { festival: oscars, year: 1987, directors: [oliver-stone], film: { ja: "プラトーン", en: "Platoon" } }
+- { festival: oscars, year: 1989, directors: [barry-levinson], film: { ja: "レインマン", en: "Rain Man" } }
+- { festival: oscars, year: 1991, directors: [kevin-costner], film: { ja: "ダンス・ウィズ・ウルブズ", en: "Dances with Wolves" } }
+- { festival: oscars, year: 1995, directors: [robert-zemeckis], film: { ja: "フォレスト・ガンプ／一期一会", en: "Forrest Gump" } }
+- { festival: oscars, year: 1996, directors: [mel-gibson], film: { ja: "ブレイブハート", en: "Braveheart" } }
+- { festival: oscars, year: 1997, directors: [anthony-minghella], film: { ja: "イングリッシュ・ペイシェント", en: "The English Patient" } }
+- { festival: oscars, year: 2002, directors: [ron-howard], film: { ja: "ビューティフル・マインド", en: "A Beautiful Mind" } }
+- { festival: oscars, year: 2006, directors: [paul-haggis], film: { ja: "クラッシュ", en: "Crash" } }
+- { festival: oscars, year: 2013, directors: [ben-affleck], film: { ja: "アルゴ", en: "Argo" } }
+- { festival: oscars, year: 2016, directors: [tom-mccarthy], film: { ja: "スポットライト 世紀のスクープ", en: "Spotlight" } }
+
+# 2026-12-09：三大映画祭の受賞者で、リストになかった30人を足した分
+- { festival: cannes, year: 1946, directors: [emilio-fernandez], film: { ja: "マリア・カンデラリア", en: "María Candelaria" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1956, directors: [jacques-yves-cousteau, louis-malle], film: { ja: "沈黙の世界", en: "The Silent World" } }
+- { festival: cannes, year: 1959, directors: [marcel-camus], film: { ja: "黒いオルフェ", en: "Black Orpheus" } }
+- { festival: cannes, year: 1965, directors: [richard-lester], film: { ja: "ナック", en: "The Knack ...and How to Get It" }, prize: { ja: "グランプリ", en: "Grand Prix" } }
+- { festival: cannes, year: 1975, directors: [mohammed-lakhdar-hamina], film: { ja: "Chronicle of the Years of Fire", en: "Chronicle of the Years of Fire" } }
+- { festival: cannes, year: 1986, directors: [roland-joffe], film: { ja: "ミッション", en: "The Mission" } }
+- { festival: venice, year: 1962, directors: [valerio-zurlini], film: { ja: "家族日誌", en: "Family Diary" } }
+- { festival: venice, year: 1984, directors: [krzysztof-zanussi], film: { ja: "A Year of the Quiet Sun", en: "A Year of the Quiet Sun" } }
+- { festival: venice, year: 1994, directors: [milcho-manchevski], film: { ja: "ビフォア・ザ・レイン", en: "Before the Rain" } }
+- { festival: venice, year: 1998, directors: [gianni-amelio], film: { ja: "いつか来た道", en: "The Way We Laughed" } }
+- { festival: venice, year: 2009, directors: [samuel-maoz], film: { ja: "レバノン", en: "Lebanon" } }
+- { festival: venice, year: 2013, directors: [gianfranco-rosi], film: { ja: "ローマ環状線、めぐりゆく人生たち", en: "Sacro GRA" } }
+- { festival: venice, year: 2015, directors: [lorenzo-vigas], film: { ja: "彼方から", en: "From Afar" } }
+- { festival: venice, year: 2021, directors: [audrey-diwan], film: { ja: "あのこと", en: "Happening" } }
+- { festival: venice, year: 2022, directors: [laura-poitras], film: { ja: "美と殺戮のすべて", en: "All the Beauty and the Bloodshed" } }
+- { festival: berlin, year: 1955, directors: [robert-siodmak], film: { ja: "Die Ratten", en: "Die Ratten" } }
+- { festival: berlin, year: 1963, directors: [imai-tadashi], film: { ja: "武士道残酷物語", en: "Bushido, Samurai Saga" } }
+- { festival: berlin, year: 1968, directors: [jan-troell], film: { ja: "Who Saw Him Die?", en: "Who Saw Him Die?" } }
+- { festival: berlin, year: 1975, directors: [marta-meszaros], film: { ja: "Adoption", en: "Adoption" } }
+- { festival: berlin, year: 1981, directors: [carlos-saura], film: { ja: "急げ、急げ", en: "Deprisa, deprisa" } }
+- { festival: berlin, year: 1995, directors: [bertrand-tavernier], film: { ja: "L’Appât", en: "The Bait" } }
+- { festival: berlin, year: 2001, directors: [patrice-chereau], film: { ja: "インティマシー／親密", en: "Intimacy" } }
+- { festival: berlin, year: 2006, directors: [jasmila-zbanic], film: { ja: "サラエボの花", en: "Grbavica" } }
+- { festival: berlin, year: 2008, directors: [jose-padilha], film: { ja: "エリート・スクワッド", en: "Elite Squad" } }
+- { festival: berlin, year: 2009, directors: [claudia-llosa], film: { ja: "悲しみのミルク", en: "The Milk of Sorrow" } }
+- { festival: berlin, year: 2010, directors: [semih-kaplanoglu], film: { ja: "蜂蜜", en: "Honey" } }
+- { festival: berlin, year: 2016, directors: [gianfranco-rosi], film: { ja: "海は燃えている　イタリア最南端の小さな島", en: "Fire at Sea" } }
+- { festival: berlin, year: 2017, directors: [ildiko-enyedi], film: { ja: "心と体と", en: "On Body and Soul" } }
+- { festival: berlin, year: 2019, directors: [nadav-lapid], film: { ja: "シノニムズ", en: "Synonyms" } }
+- { festival: berlin, year: 2022, directors: [carla-simon], film: { ja: "太陽と桃の歌", en: "Alcarràs" } }
+- { festival: berlin, year: 2023, directors: [nicolas-philibert], film: { ja: "アダマン号に乗って", en: "On the Adamant" } }
+
+# 2026-12-09：FESPACO・ロッテルダムの受賞者で、リストになかったアフリカとアジアの15人を足した分
+- { festival: fespaco, year: 1972, directors: [oumarou-ganda], film: { ja: "Le Wazzou polygame", en: "The Polygamist’s Morale" } }
+- { festival: fespaco, year: 1973, directors: [souheil-ben-barka], film: { ja: "Les Mille et une mains", en: "A Thousand and One Hands" } }
+- { festival: fespaco, year: 1976, directors: [jean-pierre-dikongue-pipa], film: { ja: "Muna Moto", en: "Muna Moto" } }
+- { festival: fespaco, year: 2005, directors: [zola-maseko], film: { ja: "Drum", en: "Drum" } }
+- { festival: fespaco, year: 2007, directors: [newton-aduaka], film: { ja: "Ezra", en: "Ezra" } }
+- { festival: fespaco, year: 2021, directors: [khadar-ayderus-ahmed], film: { ja: "The Gravedigger’s Wife", en: "The Gravedigger’s Wife" } }
+- { festival: fespaco, year: 2023, directors: [youssef-chebbi], film: { ja: "Ashkal", en: "Ashkal" } }
+- { festival: fespaco, year: 2025, directors: [dani-kouyate], film: { ja: "Katanga, la danse des scorpions", en: "Katanga: The Dance of the Scorpions" } }
+- { festival: rotterdam, year: 2007, directors: [tan-chui-mui], film: { ja: "Love Conquers All", en: "Love Conquers All" } }
+- { festival: rotterdam, year: 2008, directors: [aditya-assarat], film: { ja: "ワンダフル・タウン", en: "Wonderful Town" } }
+- { festival: rotterdam, year: 2009, directors: [yang-ik-june], film: { ja: "息もできない", en: "Breathless" } }
+- { festival: rotterdam, year: 2010, directors: [anocha-suwichakornpong], film: { ja: "Mundane History", en: "Mundane History" } }
+- { festival: rotterdam, year: 2011, directors: [park-jung-bum], film: { ja: "ムサン日記　白い犬", en: "The Journals of Musan" } }
+- { festival: rotterdam, year: 2014, directors: [lee-su-jin], film: { ja: "ハン・ゴンジュ　17歳の涙", en: "Han Gong-ju" } }
+- { festival: rotterdam, year: 2019, directors: [zhu-shengze], film: { ja: "Present.Perfect.", en: "Present.Perfect." } }
+
+# 2026-12-09：ロッテルダム・サン・セバスティアンの受賞者で、リストになかった中南米・スペインの14人を足した分
+- { festival: rotterdam, year: 2001, directors: [juan-pablo-rebella, pablo-stoll], film: { ja: "25 Watts", en: "25 Watts" } }
+- { festival: rotterdam, year: 2010, directors: [pedro-gonzalez-rubio], film: { ja: "Alamar", en: "Alamar" } }
+- { festival: rotterdam, year: 2012, directors: [dominga-sotomayor], film: { ja: "Thursday Till Sunday", en: "Thursday Till Sunday" } }
+- { festival: rotterdam, year: 2022, directors: [paz-encina], film: { ja: "EAMI", en: "EAMI" } }
+- { festival: san-sebastian, year: 1975, directors: [jose-luis-borau], film: { ja: "Furtivos", en: "Poachers" } }
+- { festival: san-sebastian, year: 1982, directors: [manuel-gutierrez-aragon], film: { ja: "Demonios en el jardín", en: "Demons in the Garden" } }
+- { festival: san-sebastian, year: 1986, directors: [manuel-gutierrez-aragon], film: { ja: "La mitad del cielo", en: "Half of Heaven" } }
+- { festival: san-sebastian, year: 1990, directors: [montxo-armendariz], film: { ja: "Las cartas de Alou", en: "Letters from Alou" } }
+- { festival: san-sebastian, year: 1992, directors: [adolfo-aristarain], film: { ja: "A Place in the World", en: "A Place in the World" } }
+- { festival: san-sebastian, year: 1994, directors: [imanol-uribe], film: { ja: "Días contados", en: "Running Out of Time" } }
+- { festival: san-sebastian, year: 1996, directors: [imanol-uribe], film: { ja: "Bwana", en: "Bwana" } }
+- { festival: san-sebastian, year: 2011, directors: [isaki-lacuesta], film: { ja: "Los pasos dobles", en: "The Double Steps" } }
+- { festival: san-sebastian, year: 2013, directors: [mariana-rondon], film: { ja: "Pelo malo", en: "Bad Hair" } }
+- { festival: san-sebastian, year: 2018, directors: [isaki-lacuesta], film: { ja: "Entre dos aguas", en: "Between Two Waters" } }
+- { festival: san-sebastian, year: 2022, directors: [laura-mora], film: { ja: "Los reyes del mundo", en: "The Kings of the World" } }
+- { festival: san-sebastian, year: 2025, directors: [alauda-ruiz-de-azua], film: { ja: "Los domingos", en: "Sundays" } }
+
+# 2026-12-09：ロッテルダム・サン・セバスティアンの受賞者で、リストになかったヨーロッパの7人を足した分
+- { festival: rotterdam, year: 1997, directors: [patrick-keiller], film: { ja: "Robinson in Space", en: "Robinson in Space" } }
+- { festival: rotterdam, year: 2001, directors: [maria-speth], film: { ja: "The Days Between", en: "The Days Between" } }
+- { festival: rotterdam, year: 2002, directors: [bohdan-slama], film: { ja: "Wild Bees", en: "Wild Bees" } }
+- { festival: rotterdam, year: 2005, directors: [ilya-khrzhanovsky], film: { ja: "4", en: "4" } }
+- { festival: san-sebastian, year: 2005, directors: [bohdan-slama], film: { ja: "Something Like Happiness", en: "Something Like Happiness" } }
+- { festival: san-sebastian, year: 2008, directors: [yesim-ustaoglu], film: { ja: "Pandora's Box", en: "Pandora's Box" } }
+- { festival: san-sebastian, year: 2015, directors: [runar-runarsson], film: { ja: "Sparrows", en: "Sparrows" } }
+- { festival: san-sebastian, year: 2021, directors: [alina-grigore], film: { ja: "Blue Moon", en: "Blue Moon" } }
+
+# 2026-12-09：サンダンスの受賞者で、リストになかった5人を足した分
+- { festival: sundance, year: 1992, directors: [alexandre-rockwell], film: { ja: "イン・ザ・スープ", en: "In the Soup" } }
+- { festival: sundance, year: 2018, directors: [desiree-akhavan], film: { ja: "ミスエデュケーション", en: "The Miseducation of Cameron Post" } }
+- { festival: sundance, year: 2019, directors: [chinonye-chukwu], film: { ja: "Clemency", en: "Clemency" } }
+- { festival: sundance, year: 2022, directors: [nikyatu-jusu], film: { ja: "Nanny", en: "Nanny" } }
+- { festival: sundance, year: 2023, directors: [av-rockwell], film: { ja: "A Thousand and One", en: "A Thousand and One" } }
+
+# 2026-12-09：ロカルノ（金豹賞）とカルタゴ（金のタニト賞）の受賞のうち、このサイトにいる監督の分
+- { festival: locarno, year: 1946, directors: [rene-clair], film: { ja: "そして誰もいなくなった", en: "And Then There Were None" } }
+- { festival: locarno, year: 1947, directors: [rene-clair], film: { ja: "Man About Town", en: "Man About Town" } }
+- { festival: locarno, year: 1955, directors: [otto-preminger], film: { ja: "カルメン", en: "Carmen Jones" } }
+- { festival: locarno, year: 1961, directors: [ichikawa-kon], film: { ja: "野火", en: "Fires on the Plain" } }
+- { festival: locarno, year: 1964, directors: [milos-forman], film: { ja: "Black Peter", en: "Black Peter" } }
+- { festival: locarno, year: 1966, directors: [evald-schorm], film: { ja: "Everyday Courage", en: "Everyday Courage" } }
+- { festival: locarno, year: 1969, directors: [alain-tanner], film: { ja: "Charles, Dead or Alive", en: "Charles, Dead or Alive" } }
+- { festival: locarno, year: 1972, directors: [mike-leigh], film: { ja: "Bleak Moments", en: "Bleak Moments" } }
+- { festival: locarno, year: 1973, directors: [krzysztof-zanussi], film: { ja: "The Illumination", en: "The Illumination" } }
+- { festival: locarno, year: 1974, directors: [istvan-szabo], film: { ja: "25 Fireman's Street", en: "25 Fireman's Street" } }
+- { festival: locarno, year: 1979, directors: [yilmaz-guney], film: { ja: "The Herd", en: "The Herd" } }
+- { festival: locarno, year: 1980, directors: [marco-tullio-giordana], film: { ja: "To Love the Damned", en: "To Love the Damned" } }
+- { festival: locarno, year: 1988, directors: [terence-davies], film: { ja: "遠い声、静かな暮し", en: "Distant Voices, Still Lives" } }
+- { festival: locarno, year: 1989, directors: [bae-yong-kyun], film: { ja: "達磨はなぜ東へ行ったのか", en: "Why Has Bodhi-Dharma Left for the East?" } }
+- { festival: locarno, year: 1992, directors: [clara-law], film: { ja: "秋月", en: "Autumn Moon" } }
+- { festival: locarno, year: 2011, directors: [milagros-mumenthaler], film: { ja: "Back to Stay", en: "Back to Stay" } }
+- { festival: locarno, year: 2012, directors: [jean-claude-brisseau], film: { ja: "The Girl from Nowhere", en: "The Girl from Nowhere" } }
+- { festival: locarno, year: 2013, directors: [albert-serra], film: { ja: "Story of My Death", en: "Story of My Death" } }
+- { festival: locarno, year: 2014, directors: [lav-diaz], film: { ja: "From What Is Before", en: "From What Is Before" } }
+- { festival: locarno, year: 2018, directors: [yeo-siew-hua], film: { ja: "幻土", en: "A Land Imagined" } }
+- { festival: locarno, year: 2019, directors: [pedro-costa], film: { ja: "ヴィタリナ", en: "Vitalina Varela" } }
+- { festival: locarno, year: 2021, directors: [edwin], film: { ja: "復讐は私にまかせて", en: "Vengeance Is Mine, All Others Pay Cash" } }
+- { festival: carthage, year: 1966, directors: [ousmane-sembene], film: { ja: "黒人女", en: "Black Girl" } }
+- { festival: carthage, year: 1972, directors: [tawfiq-saleh], film: { ja: "The Dupes", en: "The Dupes" } }
+- { festival: carthage, year: 1972, directors: [sarah-maldoror], film: { ja: "Sambizanga", en: "Sambizanga" } }
+- { festival: carthage, year: 1974, directors: [med-hondo], film: { ja: "Soleil O: Arabs and Niggers, Your Neighbours", en: "Soleil O: Arabs and Niggers, Your Neighbours" } }
+- { festival: carthage, year: 1974, directors: [borhane-alaouie], film: { ja: "Kafr Kasem", en: "Kafr Kasem" } }
+- { festival: carthage, year: 1976, directors: [naceur-ktari], film: { ja: "The Ambassadors", en: "The Ambassadors" } }
+- { festival: carthage, year: 1978, directors: [merzak-allouache], film: { ja: "The Adventures of a Hero", en: "The Adventures of a Hero" } }
+- { festival: carthage, year: 1980, directors: [abdellatif-ben-ammar], film: { ja: "Aziza", en: "Aziza" } }
+- { festival: carthage, year: 1982, directors: [souleymane-cisse], film: { ja: "The Wind", en: "The Wind" } }
+- { festival: carthage, year: 1984, directors: [mohamed-malas], film: { ja: "Dreams of the City", en: "Dreams of the City" } }
+- { festival: carthage, year: 1986, directors: [nouri-bouzid], film: { ja: "Man of Ashes", en: "Man of Ashes" } }
+- { festival: carthage, year: 1988, directors: [michel-khleifi], film: { ja: "Wedding in Galilee", en: "Wedding in Galilee" } }
+- { festival: carthage, year: 1990, directors: [ferid-boughedir], film: { ja: "Halfaouine: Child of the Terraces", en: "Halfaouine: Child of the Terraces" } }
+- { festival: carthage, year: 1992, directors: [mohamed-malas], film: { ja: "The Night", en: "The Night" } }
+- { festival: carthage, year: 1994, directors: [moufida-tlatli], film: { ja: "チュニスの少女", en: "The Silences of the Palace" } }
+- { festival: carthage, year: 1996, directors: [merzak-allouache], film: { ja: "Hi Cousin!", en: "Hi Cousin!" } }
+- { festival: carthage, year: 2006, directors: [nouri-bouzid], film: { ja: "Making Of", en: "Making Of" } }
+- { festival: carthage, year: 2008, directors: [haile-gerima], film: { ja: "Teza", en: "Teza" } }
+- { festival: carthage, year: 2012, directors: [moussa-toure], film: { ja: "The Pirogue", en: "The Pirogue" } }
+- { festival: carthage, year: 2014, directors: [hany-abu-assad], film: { ja: "オマールの壁", en: "Omar" } }
+- { festival: carthage, year: 2016, directors: [kaouther-ben-hania], film: { ja: "Zaineb Hates the Snow", en: "Zaineb Hates the Snow" } }
+- { festival: carthage, year: 2017, directors: [licinio-azevedo], film: { ja: "The Train of Salt and Sugar", en: "The Train of Salt and Sugar" } }
+- { festival: carthage, year: 2021, directors: [omar-el-zohairy], film: { ja: "Feathers", en: "Feathers" } }
+- { festival: carthage, year: 2022, directors: [amil-shivji], film: { ja: "Tug of War", en: "Tug of War" } }
+- { festival: carthage, year: 2025, directors: [abu-bakr-shawky], film: { ja: "The Stories", en: "The Stories" } }
+
+# 2026-12-09：受賞一覧（winners）と照らして漏れていた分と、新しく足した監督の分
+- { festival: berlin, year: 1959, directors: [claude-chabrol], film: { ja: "いとこ同志", en: "Les Cousins" } }
+- { festival: berlin, year: 1989, directors: [barry-levinson], film: { ja: "レインマン", en: "Rain Man" } }
+- { festival: berlin, year: 1991, directors: [marco-ferreri], film: { ja: "La casa del sorriso", en: "The House of Smiles" } }
+- { festival: berlin, year: 1997, directors: [milos-forman], film: { ja: "ラリー・フリント", en: "The People vs. Larry Flynt" } }
+- { festival: cannes, year: 1939, directors: [cecil-b-demille], film: { ja: "大平原", en: "Union Pacific" } }
+- { festival: cannes, year: 1947, directors: [edward-dmytryk], film: { ja: "十字砲火", en: "Crossfire" } }
+- { festival: cannes, year: 1947, directors: [vincente-minnelli], film: { ja: "ジーグフェルド・フォリーズ", en: "Ziegfeld Follies" } }
+- { festival: cannes, year: 1957, directors: [william-wyler], film: { ja: "友情ある説得", en: "Friendly Persuasion" } }
+- { festival: san-sebastian, year: 1959, directors: [fred-zinnemann], film: { ja: "尼僧物語", en: "The Nun's Story" } }
+- { festival: venice, year: 1991, directors: [nikita-mikhalkov], film: { ja: "ウルガ", en: "Close to Eden" } }
+- { festival: venice, year: 2002, directors: [peter-mullan], film: { ja: "マグダレンの祈り", en: "The Magdalene Sisters" } }
+- { festival: berlin, year: 1969, directors: [zelimir-zilnik], film: { ja: "Early Works", en: "Early Works" } }
+- { festival: sundance, year: 2021, directors: [sian-heder], film: { ja: "コーダ あいのうた", en: "CODA" } }
+- { festival: oscars, year: 2022, directors: [sian-heder], film: { ja: "コーダ あいのうた", en: "CODA" } }
+- { festival: oscars, year: 1990, directors: [bruce-beresford], film: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" } }

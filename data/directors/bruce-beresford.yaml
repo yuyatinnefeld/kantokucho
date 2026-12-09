@@ -1,0 +1,11 @@
+# ブルース・ベレスフォード
+id: bruce-beresford
+name: { ja: "ブルース・ベレスフォード", en: "Bruce Beresford" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1940
+died: null
+line: "人物をよく見て、物語を手堅く語る"
+films:
+  - { year: 1980, title: { ja: "英雄モラント", en: "Breaker Morant" }, line: null }
+  - { year: 1989, title: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" }, line: null }

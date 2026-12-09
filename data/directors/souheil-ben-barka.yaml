@@ -1,0 +1,11 @@
+# スヘイル・ベン・バルカ
+id: souheil-ben-barka
+name: { ja: "スヘイル・ベン・バルカ", en: "Souheil Ben Barka" }
+country: MA  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1942
+died: null
+line: "染物職人の手から、モロッコの格差を見る"
+films:
+  - { year: 1972, title: { ja: "Les Mille et une mains", en: "A Thousand and One Hands" }, line: null }
+  - { year: 1977, title: { ja: "La Guerre du pétrole n’aura pas lieu", en: "The Oil War Will Not Take Place" }, line: null }

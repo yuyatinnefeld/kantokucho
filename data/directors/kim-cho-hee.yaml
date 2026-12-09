@@ -1,0 +1,10 @@
+# キム・チョヒ
+id: kim-cho-hee
+name: { ja: "キム・チョヒ", en: "Kim Cho-hee" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "映画の仕事を失っても、映画を想いつづける"
+films:
+  - { year: 2019, title: { ja: "チャンシルさんには福が多いね", en: "Lucky Chan-sil" }, line: null }

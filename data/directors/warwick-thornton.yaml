@@ -1,0 +1,11 @@
+# ワーウィック・ソーントン
+id: warwick-thornton
+name: { ja: "ワーウィック・ソーントン", en: "Warwick Thornton" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1970
+died: null
+line: "先住民の目で、自分で撮って語る"
+films:
+  - { year: 2009, title: { ja: "サムソンとデリラ", en: "Samson and Delilah" }, line: null }
+  - { year: 2017, title: { ja: "スウィート・カントリー", en: "Sweet Country" }, line: null }

@@ -1,0 +1,10 @@
+# ジェニー・リヴィングストン
+id: jennie-livingston
+name: { ja: "ジェニー・リヴィングストン", en: "Jennie Livingston" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1962
+died: null
+line: "ハーレムの舞踏会で、なりたい誰かになる夜"
+films:
+  - { year: 1990, title: { ja: "パリ、夜は眠らない。", en: "Paris Is Burning" }, line: null }

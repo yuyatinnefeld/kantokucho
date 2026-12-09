@@ -1,0 +1,12 @@
+# ハーモニー・コリン
+id: harmony-korine
+name: { ja: "ハーモニー・コリン", en: "Harmony Korine" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1973
+died: null
+line: "アメリカの片隅の奇妙さを、ざらつきで"
+films:
+  - { year: 1997, title: { ja: "ガンモ", en: "Gummo" }, line: null }
+  - { year: 1999, title: { ja: "ジュリアン", en: "Julien Donkey-Boy" }, line: null }
+  - { year: 2012, title: { ja: "スプリング・ブレイカーズ", en: "Spring Breakers" }, line: null }

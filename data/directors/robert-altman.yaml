@@ -1,0 +1,27 @@
+# ロバート・アルトマン
+id: robert-altman
+wikidata: Q55163    # 2026-11-28 に Wikidata と照合
+name: { ja: ロバート・アルトマン, en: "Robert Altman" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1925
+died: 2006
+line: "重なる会話と群像で、アメリカを丸ごと撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1957, title: { ja: "The Delinquents", en: "The Delinquents" }, line: null }
+  - { year: 1970, title: { ja: "M★A★S★H マッシュ", en: "MASH" }, line: null }
+  - { year: 1971, title: { ja: "ギャンブラー", en: "McCabe & Mrs. Miller" }, line: null }
+  - { year: 1972, title: { ja: "イメージズ", en: "Images" }, line: null }
+  - { year: 1973, title: { ja: "ロング・グッドバイ", en: "The Long Goodbye" }, line: null }
+  - { year: 1974, title: { ja: "ボウイ&キーチ", en: "Thieves Like Us" }, line: null }
+  - { year: 1975, title: { ja: "ナッシュビル", en: "Nashville" }, line: null }
+  - { year: 1977, title: { ja: "三人の女", en: "3 Women" }, line: null }
+  - { year: 1978, title: { ja: "ウエディング", en: "A Wedding" }, line: null }
+  - { year: 1980, title: { ja: "ポパイ", en: "Popeye" }, line: null }
+  - { year: 1985, title: { ja: "フール・フォア・ラブ", en: "Fool for Love" }, line: null }
+  - { year: 1992, title: { ja: "ザ・プレイヤー", en: "The Player" }, line: null }
+  - { year: 1993, title: { ja: "ショート・カッツ", en: "Short Cuts" }, line: null }
+  - { year: 2001, title: { ja: "ゴスフォード・パーク", en: "Gosford Park" }, line: null }
+  - { year: 2003, title: { ja: "バレエ・カンパニー", en: "The Company" }, line: null }
+  - { year: 2006, title: { ja: "今宵、フィッツジェラルド劇場で", en: "A Prairie Home Companion" }, line: null }

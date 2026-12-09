@@ -1,0 +1,11 @@
+# チャールズ・バーネット
+id: charles-burnett
+name: { ja: "チャールズ・バーネット", en: "Charles Burnett" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1944
+died: null
+line: "ワッツの暮らしを、仕事と子どもの遊びで撮る"
+films:
+  - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, line: null }
+  - { year: 1990, title: { ja: "To Sleep with Anger", en: "To Sleep with Anger" }, line: null }

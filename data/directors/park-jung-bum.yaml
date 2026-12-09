@@ -1,0 +1,11 @@
+# パク・ジョンボム
+id: park-jung-bum
+name: { ja: "パク・ジョンボム", en: "Park Jung-bum" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1976
+died: null
+line: "脱北した青年の、ソウルの冬"
+films:
+  - { year: 2011, title: { ja: "ムサン日記　白い犬", en: "The Journals of Musan" }, line: null }
+  - { year: 2014, title: { ja: "Alive", en: "Alive" }, line: null }

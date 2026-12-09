@@ -1,0 +1,10 @@
+# エヴァルト・ショルム
+id: evald-schorm
+name: { ja: "エヴァルト・ショルム", en: "Evald Schorm" }
+country: CZ  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1931
+died: 1988
+line: "理想に疲れた若者の、毎日の勇気"
+films:
+  - { year: 1964, title: { ja: "Everyday Courage", en: "Everyday Courage" }, line: null }

@@ -1,0 +1,13 @@
+# ジャンニ・アメリオ
+id: gianni-amelio
+name: { ja: "ジャンニ・アメリオ", en: "Gianni Amelio" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "子どもと移民のそばで、イタリアの傷を見る"
+films:
+  - { year: 1992, title: { ja: "小さな旅人", en: "The Stolen Children" }, line: null }
+  - { year: 1994, title: { ja: "Lamerica", en: "Lamerica" }, line: null }
+  - { year: 1998, title: { ja: "いつか来た道", en: "The Way We Laughed" }, line: null }
+  - { year: 2004, title: { ja: "家の鍵", en: "The Keys to the House" }, line: null }

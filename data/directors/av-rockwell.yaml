@@ -1,0 +1,10 @@
+# A・V・ロックウェル
+id: av-rockwell
+name: { ja: "A・V・ロックウェル", en: "A. V. Rockwell" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: null
+died: null
+line: "消えていくニューヨークで、母が息子を守る"
+films:
+  - { year: 2023, title: { ja: "A Thousand and One", en: "A Thousand and One" }, line: null }

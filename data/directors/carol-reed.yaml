@@ -1,0 +1,19 @@
+# キャロル・リード
+id: carol-reed
+wikidata: Q95143    # 2026-11-28 に Wikidata と照合
+name: { ja: キャロル・リード, en: "Carol Reed" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1906
+died: 1976
+line: "斜めの構図と闇で、戦後のウィーンを撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1940, title: { ja: "The Stars Look Down", en: "The Stars Look Down" }, line: null }
+  - { year: 1947, title: { ja: "邪魔者は殺せ", en: "Odd Man Out" }, line: null }
+  - { year: 1948, title: { ja: "落ちた偶像", en: "The Fallen Idol" }, line: null }
+  - { year: 1949, title: { ja: "第三の男", en: "The Third Man" }, line: null }
+  - { year: 1951, title: { ja: "文化果つるところ", en: "Outcast of the Islands" }, line: null }
+  - { year: 1956, title: { ja: "空中ぶらんこ", en: "Trapeze" }, line: null }
+  - { year: 1959, title: { ja: "ハバナの男", en: "Our Man in Havana" }, line: null }
+  - { year: 1968, title: { ja: "オリバー!", en: "Oliver!" }, line: null }

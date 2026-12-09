@@ -1,0 +1,17 @@
+# jerome-robbins が影響を受けた線（from → jerome-robbins）。
+# このファイルには to が jerome-robbins の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: robert-wise
+  to: jerome-robbins
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "ウエスト・サイド物語"
+    en: "West Side Story"
+  what:
+    ja: "ワイズと共同で監督した"
+    en: "Co-directed with Wise"
+  source:
+    name: "Wikipedia（West Side Story, 1961）"
+    url: https://en.wikipedia.org/wiki/West_Side_Story_(1961_film)
+  line: null

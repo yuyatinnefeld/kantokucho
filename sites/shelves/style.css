@@ -1,0 +1,51 @@
+/* 棚だけの部品。色と文字は ichigyo.css を引き継ぐ。 */
+.top nav a[aria-current] { color: var(--accent); }
+.shelves-intro { padding: 56px 0 8px; }
+.shelves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
+.shelves-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 0 24px; }
+.chips a { padding: 6px 14px; border: 1px solid #CFC8BB; border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: #fff; }
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+.chips a[hidden] { display: none; }
+
+.shelves { display: flex; flex-direction: column; padding-bottom: 56px; }
+.shelf { border-bottom: 1px solid var(--hair); }
+.shelf[hidden] { display: none; }
+.shelf summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 18px 0; cursor: pointer; list-style: none; }
+.shelf summary::-webkit-details-marker { display: none; }
+.shelf summary::before { content: "＋"; width: 1.2em; color: #8A6A1F; font-size: 14px; } /* 棚の＋は金茶（切り口の＋は朱） */
+.shelf[open] summary::before { content: "－"; }
+.shelf .nm { font-family: var(--serif); font-size: 22px; }
+.shelf .alt { font-size: 13px; color: var(--sub); }
+.shelf summary small { font-size: 12px; color: var(--sub); }
+.shelf .about { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
+.shelf ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 28px; margin: 0 0 20px; padding: 0 0 0 1.6em; list-style: none; }
+.shelf li { padding: 10px 0; border-top: 1px solid var(--hair); }
+.shelf li a { color: var(--ink); font-size: 16px; }
+.shelf li a:hover { color: var(--accent); }
+.shelf li .sub { display: block; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.shelf li .why { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.5; }
+@media (max-width: 640px) { .shelf ul { grid-template-columns: 1fr; padding-left: 0; } .shelf .about { padding-left: 0; } }
+
+/* 棚のテーマに合う作品 */
+.shelf li .films { display: block; margin-top: 6px; }
+.shelf li .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: #fff; }
+.shelf li .film-t .y { margin-left: 6px; font-size: 11px; color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 2px; }
+.shelf li .film-t .orig { margin-left: 6px; font-size: 11px; color: var(--sub); }
+
+/* 切り口。畳んであり、＋で開く。上のチップから飛ぶと開く */
+.chips.cuts { padding: 20px 0 8px; }
+.cut { scroll-margin-top: 16px; border-top: 1px solid var(--ink); }
+.cut:last-child { border-bottom: 1px solid var(--ink); }
+.cut > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 20px 0; cursor: pointer; list-style: none; }
+.cut > summary::-webkit-details-marker { display: none; }
+.cut > summary::before { content: "＋"; width: 1.2em; color: var(--accent); font-size: 16px; }
+.cut[open] > summary::before { content: "－"; }
+.cut > summary h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; }
+.cut > summary small { font-size: 12px; color: var(--sub); }
+.cut > summary .cut-lead { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
+.cut[open] > summary { padding-bottom: 12px; }
+.cut .shelf { margin-left: 1.6em; }
+.cut .shelf:last-child { border-bottom: none; margin-bottom: 12px; }
+@media (max-width: 640px) { .cut > summary .cut-lead { padding-left: 0; } .cut .shelf { margin-left: 0; } }
+.shelf li .nolink { font-size: 16px; color: var(--ink); } /* サイトにいない監督（今年の受賞） */

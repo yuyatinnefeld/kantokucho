@@ -1,0 +1,10 @@
+# ヴェラ・ヒティロヴァ
+id: vera-chytilova
+name: { ja: "ヴェラ・ヒティロヴァ", en: "Věra Chytilová" }
+country: CZ  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1929
+died: 2014
+line: "ふたりの少女が、世界を切り刻んで遊ぶ"
+films:
+  - { year: 1966, title: { ja: "ひなぎく", en: "Daisies" }, line: null }

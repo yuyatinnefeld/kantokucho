@@ -1,0 +1,31 @@
+# robert-siodmak が影響を受けた線（from → robert-siodmak）。
+# このファイルには to が robert-siodmak の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: billy-wilder
+  to: robert-siodmak
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "日曜日の人々"
+    en: "People on Sunday"
+  what:
+    ja: "シオドマクが監督し、ワイルダーが脚本を書いた"
+    en: "Siodmak directed; Wilder wrote the script"
+  source:
+    name: "The Criterion Collection"
+    url: https://www.criterion.com/films/27625-vertigo
+  line: null
+
+- from: fred-zinnemann
+  to: robert-siodmak
+  kind: work
+  via:
+    ja: "日曜日の人々"
+    en: "People on Sunday"
+  what:
+    ja: "撮影助手として加わった"
+    en: "Worked as a camera assistant"
+  source:
+    name: "The Criterion Collection"
+    url: https://www.criterion.com/films/27625-vertigo
+  line: null

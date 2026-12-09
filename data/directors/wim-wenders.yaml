@@ -1,0 +1,47 @@
+# ヴィム・ヴェンダース
+# 作品一覧は Wikipedia 日本語版の長編（劇映画とドキュメンタリー）。短編とオムニバスの一編は除く。
+# 抜けがあるかもしれないので partial: true。2026-11-27 に Wikidata で一部の作品を照合。
+id: wim-wenders
+wikidata: Q55411
+name: { ja: ヴィム・ヴェンダース, en: Wim Wenders }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "ポラロイドを撮りながら、道の果てまで走る"
+partial: true
+films:
+  - { year: 1970, title: { ja: 都市の夏, en: Summer in the City }, line: null }
+  - { year: 1972, title: { ja: ゴールキーパーの不安, en: The Goalie's Anxiety at the Penalty Kick }, line: null }
+  - { year: 1973, title: { ja: 緋文字, en: The Scarlet Letter }, line: null }
+  - { year: 1974, title: { ja: 都会のアリス, en: Alice in the Cities }, line: null }
+  - { year: 1975, title: { ja: まわり道, en: Wrong Move }, line: null }
+  - { year: 1976, title: { ja: さすらい, en: Kings of the Road }, line: null }
+  - { year: 1977, title: { ja: アメリカの友人, en: The American Friend }, line: null }
+  - { year: 1980, title: { ja: ニックス・ムービー/水上の稲妻, en: Lightning Over Water }, co_directors: [Nicholas Ray], line: null }
+  - { year: 1982, title: { ja: ハメット, en: Hammett }, line: null }
+  - { year: 1982, title: { ja: ことの次第, en: The State of Things }, line: null }
+  - { year: 1984, title: { ja: パリ、テキサス, en: "Paris, Texas" }, line: null }
+  - { year: 1985, title: { ja: 東京画, en: Tokyo-Ga }, line: null }
+  - { year: 1987, title: { ja: ベルリン・天使の詩, en: Wings of Desire }, line: null }
+  - { year: 1989, title: { ja: 都市とモードのビデオノート, en: Notebook on Cities and Clothes }, line: null }
+  - { year: 1991, title: { ja: 夢の涯てまでも, en: Until the End of the World }, line: null }
+  - { year: 1993, title: { ja: 時の翼にのって/ファラウェイ・ソー・クロース!, en: "Faraway, So Close!" }, line: null }
+  - { year: 1994, title: { ja: リスボン物語, en: Lisbon Story }, line: null }
+  - { year: 1995, title: { ja: 愛のめぐりあい, en: Beyond the Clouds }, co_directors: [Michelangelo Antonioni], line: null }
+  - { year: 1997, title: { ja: エンド・オブ・バイオレンス, en: The End of Violence }, line: null }
+  - { year: 1999, title: { ja: ブエナ・ビスタ・ソシアル・クラブ, en: Buena Vista Social Club }, line: null }
+  - { year: 2000, title: { ja: ミリオンダラー・ホテル, en: The Million Dollar Hotel }, line: null }
+  - { year: 2002, title: { ja: Viel passiert - Der BAP-Film, en: Viel passiert – Der BAP-Film }, line: null }
+  - { year: 2003, title: { ja: ソウル・オブ・マン, en: The Soul of a Man }, line: null }
+  - { year: 2004, title: { ja: ランド・オブ・プレンティ, en: Land of Plenty }, line: null }
+  - { year: 2005, title: { ja: アメリカ、家族のいる風景, en: Don't Come Knocking }, line: null }
+  - { year: 2008, title: { ja: パレルモ・シューティング, en: Palermo Shooting }, line: null }
+  - { year: 2011, title: { ja: Pina/ピナ・バウシュ 踊り続けるいのち, en: Pina }, line: null }
+  - { year: 2014, title: { ja: セバスチャン・サルガド/地球へのラブレター, en: The Salt of the Earth }, line: null }
+  - { year: 2015, title: { ja: 誰のせいでもない, en: Every Thing Will Be Fine }, line: null }
+  - { year: 2016, title: { ja: アランフエスの麗しき日々, en: The Beautiful Days of Aranjuez }, line: null }
+  - { year: 2017, title: { ja: 世界の涯ての鼓動, en: Submergence }, line: null }
+  - { year: 2018, title: { ja: "Pope Francis: A Man of His Word", en: "Pope Francis: A Man of His Word" }, line: null }
+  - { year: 2023, title: { ja: PERFECT DAYS, en: Perfect Days }, line: null }
+  - { year: 2023, title: { ja: アンゼルム “傷ついた世界”の芸術家, en: Anselm }, line: null }

@@ -1,0 +1,11 @@
+# フェルナンド・ソラナス
+id: fernando-solanas
+name: { ja: "フェルナンド・ソラナス", en: "Fernando Solanas" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1936
+died: 2020
+line: "映画を武器に、第三世界の解放を叫んだ"
+films:
+  - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, line: null }
+  - { year: 1988, title: { ja: "スール その先は…愛", en: "South" }, line: null }

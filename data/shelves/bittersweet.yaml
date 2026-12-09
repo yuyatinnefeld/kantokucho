@@ -1,0 +1,15 @@
+# 棚：ほろ苦い（青春）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: bittersweet
+order: 6.5
+name: { ja: "ほろ苦い", en: "Bittersweet" }
+about: { ja: "あの頃は、まぶしくて、少し痛い。", en: "Back then: dazzling, and a little painful." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["青春", "若さ", "十代", "初恋", "卒業", "youth", "coming of age", "teen", "first love"]
+directors:
+  - { id: george-lucas, why: { ja: "卒業した夏の最後の夜、町を車で流す。", en: "The last night of summer, cruising the town." }, films: [{ year: 1973, ja: "アメリカン・グラフィティ", en: "American Graffiti" }] }
+  - { id: hou-hsiao-hsien, why: { ja: "幼なじみのふたりが、少しずつ離れていく。", en: "Two childhood sweethearts slowly drift apart." }, films: [{ year: 1986, ja: "恋恋風塵", en: "Dust in the Wind" }] }
+  - { id: edward-yang, why: { ja: "懐中電灯の明かりで、少年が恋をする。", en: "A boy falls in love by flashlight." }, films: [{ year: 1991, ja: "牯嶺街少年殺人事件", en: "A Brighter Summer Day" }] }
+  - { id: celine-sciamma, why: { ja: "パリ郊外の少女が、仲間と自分を探す。", en: "A girl in the Paris suburbs finds her crew and herself." }, films: [{ year: 2014, ja: "ガールフッド", en: "Girlhood" }] }
+  - { id: greta-gerwig, why: { ja: "母とけんかばかりの、高校最後の一年。", en: "A last year of high school, fighting with mom." }, films: [{ year: 2017, ja: "レディ・バード", en: "Lady Bird" }] }
+  - { id: luca-guadagnino, why: { ja: "ひと夏の恋が、一生の記憶になる。", en: "One summer's love, remembered for a lifetime." }, films: [{ year: 2017, ja: "君の名前で僕を呼んで", en: "Call Me by Your Name" }] }
+  - { id: jonah-hill, why: { ja: "13歳の少年が、スケボー仲間に居場所を見つける。", en: "A 13-year-old finds his place among skaters." }, films: [{ year: 2018, ja: "mid90s ミッドナインティーズ", en: "Mid90s" }] }

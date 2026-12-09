@@ -1,0 +1,13 @@
+# デヴィッド・ロウリー
+id: david-lowery
+name: { ja: "デヴィッド・ロウリー", en: "David Lowery" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1980
+died: null
+line: "シーツをかぶった幽霊が、時をこえて待つ"
+films:
+  - { year: 2013, title: { ja: "セインツ －約束の果て－", en: "Ain’t Them Bodies Saints" }, line: null }
+  - { year: 2017, title: { ja: "A GHOST STORY／ア・ゴースト・ストーリー", en: "A Ghost Story" }, line: null }
+  - { year: 2018, title: { ja: "さらば愛しきアウトロー", en: "The Old Man & the Gun" }, line: null }
+  - { year: 2021, title: { ja: "グリーン・ナイト", en: "The Green Knight" }, line: null }

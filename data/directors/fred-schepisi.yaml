@@ -1,0 +1,12 @@
+# フレッド・スケピシ
+id: fred-schepisi
+name: { ja: "フレッド・スケピシ", en: "Fred Schepisi" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1939
+died: null
+line: "型にはまらない人の、内側に入りこむ"
+films:
+  - { year: 1976, title: { ja: "The Devil's Playground", en: "The Devil's Playground" }, line: null }
+  - { year: 1978, title: { ja: "ジミー・ブラックスミスの歌", en: "The Chant of Jimmie Blacksmith" }, line: null }
+  - { year: 1987, title: { ja: "愛しのロクサーヌ", en: "Roxanne" }, line: null }

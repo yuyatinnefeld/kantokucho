@@ -1,0 +1,10 @@
+# アリー・エシリ
+id: arie-esiri
+name: { ja: "アリー・エシリ", en: "Arie Esiri" }
+country: NG  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1985  # The Guardian Nigeria 2020／Rialto Film
+died: null
+line: "ラゴスで、ここではないどこかを夢見る"
+films:
+  - { year: 2020, title: { ja: "Eyimofe", en: "Eyimofe (This Is My Desire)" }, line: null }

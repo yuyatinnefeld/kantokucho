@@ -1,0 +1,15 @@
+# 棚：じっと見つめる（撮り方）　※ナレーションも音楽も入れず、ただ見つめるドキュメンタリー
+id: observe
+order: 22.5
+cut: style   # 切り口：撮り方
+name: { ja: "じっと見つめる", en: "Just watching" }
+about: { ja: "説明しない。ただ、そこにいる。", en: "No explaining. Just being there." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["ドキュメンタリー", "観察", "記録", "ダイレクト・シネマ", "documentary", "observational", "direct cinema"]
+directors:
+  - { id: chantal-akerman, why: { ja: "東欧の駅や道で待つ人々を、ただ横に追う。", en: "Gliding past people waiting in Eastern Europe." }, films: [{ year: 1993, ja: "東から", en: "D'Est" }] }
+  - { id: agnes-varda, why: { ja: "畑や市場で、捨てられたものを拾う人に会う。", en: "Meeting people who pick up what others throw away." }, films: [{ year: 2000, ja: "落穂拾い", en: "The Gleaners and I" }] }
+  - { id: wang-bing, why: { ja: "崩れゆく工業地帯と、山の村の幼い三姉妹。", en: "A collapsing industrial district; three small sisters in the mountains." }, films: [{ year: 2002, ja: "鉄西区", en: "Tie Xi Qu: West of the Tracks" }, { year: 2012, ja: "三姉妹 雲南の子", en: "Three Sisters" }] }
+  - { id: abbas-kiarostami, why: { ja: "海辺の流木や犬を、固定カメラで見つめる。", en: "Driftwood and dogs on a beach, from a fixed camera." }, films: [{ year: 2003, ja: "5 five 小津安二郎に捧げる", en: "Five Dedicated to Ozu" }] }
+  - { id: frederick-wiseman, why: { ja: "小さなジムと大きな図書館に、街の暮らしが映る。", en: "A small gym and a great library mirror city life." }, films: [{ year: 2010, ja: "ボクシング・ジム", en: "Boxing Gym" }, { year: 2017, ja: "ニューヨーク公共図書館 エクス・リブリス", en: "Ex Libris: The New York Public Library" }] }
+  - { id: tsai-ming-liang, why: { ja: "13人の顔を、ただ長く見つめ続ける。", en: "Thirteen faces, simply watched for a long time." }, films: [{ year: 2018, ja: "あなたの顔", en: "Your Face" }] }

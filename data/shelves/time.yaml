@@ -1,0 +1,15 @@
+# 棚：時間とは（問い）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: time
+order: 27
+cut: question   # 切り口：問い
+name: { ja: "時間とは", en: "What is time" }
+about: { ja: "過ぎていく時間を、映画はつかまえられるか。", en: "Can a film catch time as it passes?" }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["時間", "記憶", "過去", "未来", "成長", "time", "memory", "past", "future"]
+directors:
+  - { id: alain-resnais, why: { ja: "去年の出来事が、本当にあったのか。", en: "Did last year ever really happen?" }, films: [{ year: 1961, ja: "去年マリエンバートで", en: "Last Year at Marienbad" }] }
+  - { id: chris-marker, why: { ja: "静止画だけで、過去と未来を行き来する。", en: "Only still images, moving between past and future." }, films: [{ year: 1962, ja: "ラ・ジュテ", en: "La Jetée" }] }
+  - { id: andrei-tarkovsky, why: { ja: "幼い日と今が、夢のように重なる。", en: "Childhood and the present blur like a dream." }, films: [{ year: 1975, ja: "鏡", en: "Mirror" }] }
+  - { id: christopher-nolan, why: { ja: "物語を逆さに進めて、記憶の穴をたどる。", en: "Told backwards, tracing the holes in memory." }, films: [{ year: 2000, ja: "メメント", en: "Memento" }] }
+  - { id: wong-kar-wai, why: { ja: "失われた時を取り戻せる、未来の列車。", en: "A train to a future where lost time returns." }, films: [{ year: 2004, ja: "2046", en: "2046" }] }
+  - { id: richard-linklater, why: { ja: "同じ少年を、12年かけて撮り続けた。", en: "The same boy, filmed over twelve years." }, films: [{ year: 2014, ja: "6才のボクが、大人になるまで。", en: "Boyhood" }] }

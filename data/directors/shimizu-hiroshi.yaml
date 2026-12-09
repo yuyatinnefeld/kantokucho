@@ -1,0 +1,11 @@
+# 清水宏
+id: shimizu-hiroshi
+name: { ja: "清水宏", en: "Hiroshi Shimizu" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1903
+died: 1966
+line: "子どもと旅人を、ロケの光で撮った"
+films:
+  - { year: 1937, title: { ja: "風の中の子供", en: "Children in the Wind" }, line: null }
+  - { year: 1941, title: { ja: "簪", en: "Ornamental Hairpin" }, line: null }

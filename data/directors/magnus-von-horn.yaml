@@ -1,0 +1,12 @@
+# マグヌス・フォン・ホーン
+id: magnus-von-horn
+name: { ja: "マグヌス・フォン・ホーン", en: "Magnus von Horn" }
+country: SE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1983
+died: null
+line: "白黒の悪夢で、戦後の罪を見つめる"
+films:
+  - { year: 2015, title: { ja: "The Here After", en: "The Here After" }, line: null }
+  - { year: 2020, title: { ja: "Sweat", en: "Sweat" }, line: null }
+  - { year: 2024, title: { ja: "ガール・ウィズ・ニードル", en: "The Girl with the Needle" }, line: null }

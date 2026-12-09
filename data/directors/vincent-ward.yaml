@@ -1,0 +1,11 @@
+# ヴィンセント・ウォード
+id: vincent-ward
+name: { ja: "ヴィンセント・ウォード", en: "Vincent Ward" }
+country: NZ  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1956
+died: null
+line: "霧の中の孤独を、絵のように撮る"
+films:
+  - { year: 1984, title: { ja: "Vigil", en: "Vigil" }, line: null }
+  - { year: 1988, title: { ja: "ナビゲーター", en: "The Navigator: A Medieval Odyssey" }, line: null }

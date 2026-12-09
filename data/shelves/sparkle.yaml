@@ -1,0 +1,15 @@
+# 棚：キラキラ　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: sparkle
+order: 6
+name: { ja: "キラキラ", en: "Sparkle" }
+about: { ja: "色がはじけて、画面がまぶしい。見ているだけで楽しい。", en: "Colors pop, the screen glows — fun just to look at." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["キラキラ", "きらきら", "可愛い", "かわいい", "ポップ", "カラフル", "色彩", "明るい", "ピンク", "sparkle", "pop", "colorful", "colourful", "cute", "bright", "pink"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: jacques-tati, why: { ja: "ガラスと色と音が、そのまま遊びになる。", en: "Glass, color and sound turned into play." }, films: [{ year: 1967, ja: "プレイタイム", en: "Playtime" }] }
+  - { id: agnes-varda, why: { ja: "好奇心がそのまま、色と笑顔になる。", en: "Curiosity turned straight into color and smiles." }, films: [{ year: 1965, ja: "幸福（しあわせ）", en: "Le Bonheur" }] }
+  - { id: pedro-almodovar, why: { ja: "原色の赤と、過剰なメロドラマ。", en: "Primary reds and glorious melodrama." }, films: [{ year: 1999, ja: "オール・アバウト・マイ・マザー", en: "All About My Mother" }] }
+  - { id: wes-anderson, why: { ja: "左右対称のドールハウスに、パステルの魔法。", en: "Symmetrical dollhouses, pastel magic." }, films: [{ year: 2014, ja: "グランド・ブダペスト・ホテル", en: "The Grand Budapest Hotel" }] }
+  - { id: greta-gerwig, why: { ja: "ピンクの世界で、まっすぐに悩む。", en: "Earnest doubts in a pink world." }, films: [{ year: 2023, ja: "バービー", en: "Barbie" }] }
+  - { id: jacques-demy, why: { ja: "せりふは全部歌。壁紙まで色あざやか。", en: "Every line is sung; even the wallpaper glows." }, films: [{ year: 1964, ja: "シェルブールの雨傘", en: "The Umbrellas of Cherbourg" }] }

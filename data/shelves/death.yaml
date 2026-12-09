@@ -1,0 +1,15 @@
+# 棚：死とは（問い）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: death
+order: 26
+cut: question   # 切り口：問い
+name: { ja: "死とは", en: "What is death" }
+about: { ja: "終わりを見つめると、生きることが見えてくる。", en: "Look at the end, and life comes into view." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["死", "死神", "余命", "別れ", "あの世", "death", "mortality", "afterlife", "grief"]
+directors:
+  - { id: kurosawa-akira, why: { ja: "余命を知った男が、公園を作る。", en: "Told he's dying, a man builds a playground." }, films: [{ year: 1952, ja: "生きる", en: "Ikiru" }] }
+  - { id: ingmar-bergman, why: { ja: "騎士が死神と、チェスを指す。", en: "A knight plays chess with Death." }, films: [{ year: 1957, ja: "第七の封印", en: "The Seventh Seal" }] }
+  - { id: abbas-kiarostami, why: { ja: "死に場所を探す男を、乗せてくれる人はいるか。", en: "A man seeks someone to help him die." }, films: [{ year: 1997, ja: "桜桃の味", en: "Taste of Cherry" }] }
+  - { id: koreeda-hirokazu, why: { ja: "死者の一番の思い出を、映画にする。", en: "The dead pick one memory, and it's filmed." }, films: [{ year: 1998, ja: "ワンダフルライフ", en: "After Life" }] }
+  - { id: nuri-bilge-ceylan, why: { ja: "夜の草原で、埋められた死体を探す。", en: "Searching the night steppe for a buried body." }, films: [{ year: 2011, ja: "昔々、アナトリアで", en: "Once Upon a Time in Anatolia" }] }
+  - { id: michael-haneke, why: { ja: "老いた妻を、夫が最後まで看とる。", en: "A husband cares for his wife to the very end." }, films: [{ year: 2012, ja: "愛、アムール", en: "Amour" }] }

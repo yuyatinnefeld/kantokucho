@@ -1,0 +1,31 @@
+# leon-hirszman が影響を受けた線（from → leon-hirszman）。
+# このファイルには to が leon-hirszman の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: carlos-diegues
+  to: leon-hirszman
+  kind: work
+  mutual: true
+  via:
+    ja: "Cinco Vezes Favela"
+    en: "Five Times Favela"
+  what:
+    ja: "5話の共同作品で、それぞれ一話を撮った"
+    en: "Each directed an episode of the anthology"
+  source:
+    name: "BFI"
+    url: https://www.bfi.org.uk/lists/10-great-cinema-novo-films
+  line: null
+
+- from: eduardo-coutinho
+  to: leon-hirszman
+  kind: work
+  via:
+    ja: "A Falecida"
+    en: "A Falecida"
+  what:
+    ja: "脚本を共同で書いた"
+    en: "Co-wrote the screenplay"
+  source:
+    name: "Play-Doc"
+    url: https://www.play-doc.com/en/peliculas/a-falecida/
+  line: null

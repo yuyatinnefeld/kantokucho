@@ -1,0 +1,11 @@
+# リトウィック・ガタック
+id: ritwik-ghatak
+name: { ja: "リトウィック・ガタック", en: "Ritwik Ghatak" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1925
+died: 1976
+line: "分断されたベンガルの痛みを、激しく撮る"
+films:
+  - { year: 1960, title: { ja: "雲のかげ星宿る", en: "The Cloud-Capped Star" }, line: null }
+  - { year: 1965, title: { ja: "Subarnarekha", en: "Subarnarekha" }, line: null }

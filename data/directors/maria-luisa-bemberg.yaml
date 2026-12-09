@@ -1,0 +1,11 @@
+# マリア・ルイサ・ベンベルグ
+id: maria-luisa-bemberg
+name: { ja: "マリア・ルイサ・ベンベルグ", en: "María Luisa Bemberg" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1922
+died: 1995
+line: "女たちの反逆を、歴史劇で撮った"
+films:
+  - { year: 1984, title: { ja: "カミラ", en: "Camila" }, line: null }
+  - { year: 1990, title: { ja: "Yo, la peor de todas", en: "I, the Worst of All" }, line: null }

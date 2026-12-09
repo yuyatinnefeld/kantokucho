@@ -1,0 +1,11 @@
+# エミン・アルパー
+id: emin-alper
+name: { ja: "エミン・アルパー", en: "Emin Alper" }
+country: TR  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "アナトリアの男たちの、疑いと暴力"
+films:
+  - { year: 2012, title: { ja: "Beyond the Hill", en: "Beyond the Hill" }, line: null }
+  - { year: 2022, title: { ja: "Burning Days", en: "Burning Days" }, line: null }

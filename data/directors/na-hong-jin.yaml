@@ -1,0 +1,11 @@
+# ナ・ホンジン
+id: na-hong-jin
+name: { ja: "ナ・ホンジン", en: "Na Hong-jin" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "執念の追跡を、泥くさく撮る"
+films:
+  - { year: 2008, title: { ja: "チェイサー", en: "The Chaser" }, line: null }
+  - { year: 2016, title: { ja: "哭声／コクソン", en: "The Wailing" }, line: null }

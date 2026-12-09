@@ -1,0 +1,11 @@
+# ユホ・クオスマネン
+id: juho-kuosmanen
+name: { ja: "ユホ・クオスマネン", en: "Juho Kuosmanen" }
+country: FI  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1979
+died: null
+line: "不器用で内気な人たちの、ささやかな勝利"
+films:
+  - { year: 2016, title: { ja: "オリ・マキの人生で最も幸せな日", en: "The Happiest Day in the Life of Olli Mäki" }, line: null }
+  - { year: 2021, title: { ja: "コンパートメント No.6", en: "Compartment No. 6" }, line: null }

@@ -1,0 +1,12 @@
+# バズ・ラーマン
+id: baz-luhrmann
+name: { ja: "バズ・ラーマン", en: "Baz Luhrmann" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1962
+died: null
+line: "歌と色と恋を、舞台のように盛る"
+films:
+  - { year: 1992, title: { ja: "ダンシング・ヒーロー", en: "Strictly Ballroom" }, line: null }
+  - { year: 2001, title: { ja: "ムーラン・ルージュ", en: "Moulin Rouge!" }, line: null }
+  - { year: 2022, title: { ja: "エルヴィス", en: "Elvis" }, line: null }

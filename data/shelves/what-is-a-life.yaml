@@ -1,0 +1,16 @@
+# 棚：人生とは　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: what-is-a-life
+order: 15
+cut: question   # 切り口：問い
+name: { ja: "人生とは", en: "What is a life" }
+about: { ja: "生きることの意味を、真正面から問う。", en: "Asking, head-on, what a life is for." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["人生", "生きる", "老い", "意味", "哲学", "life", "aging", "meaning", "philosophy"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: lee-chang-dong, why: { ja: "詩を書くことで、生きることを掴む。", en: "Writing a poem as a way to grasp living." }, films: [{ year: 2010, ja: "ポエトリー アグネスの詩", en: "Poetry" }] }
+  - { id: edward-yang, why: { ja: "人の後ろ頭を撮る少年が、人生を語る。", en: "A boy photographs the backs of heads — and sees life." }, films: [{ year: 2000, ja: "ヤンヤン 夏の想い出", en: "Yi Yi" }] }
+  - { id: vittorio-de-sica, why: { ja: "盗まれた自転車に、暮らしの全てがかかる。", en: "A stolen bicycle, and a whole life riding on it." }, films: [{ year: 1948, ja: "自転車泥棒", en: "Bicycle Thieves" }] }
+  - { id: terrence-malick, why: { ja: "宇宙の誕生と、一家の記憶が重なる。", en: "The birth of the universe, laid over one family's memory." }, films: [{ year: 2011, ja: "ツリー・オブ・ライフ", en: "The Tree of Life" }] }
+  - { id: federico-fellini, why: { ja: "旅芸人について行く、無垢な娘。", en: "An innocent girl follows a travelling strongman." }, films: [{ year: 1954, ja: "道", en: "La Strada" }] }
+  - { id: wim-wenders, why: { ja: "天使が、人として生きることを選ぶ。", en: "An angel chooses to live as a human." }, films: [{ year: 1987, ja: "ベルリン・天使の詩", en: "Wings of Desire" }] }

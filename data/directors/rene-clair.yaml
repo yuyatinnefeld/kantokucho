@@ -1,0 +1,11 @@
+# ルネ・クレール
+id: rene-clair
+name: { ja: "ルネ・クレール", en: "René Clair" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1898
+died: 1981
+line: "歌とおかしみで、パリの下町を軽やかに"
+films:
+  - { year: 1930, title: { ja: "巴里の屋根の下", en: "Under the Roofs of Paris" }, line: null }
+  - { year: 1931, title: { ja: "自由を我等に", en: "À nous la liberté" }, line: null }

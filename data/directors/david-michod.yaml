@@ -1,0 +1,11 @@
+# デヴィッド・ミショッド
+id: david-michod
+name: { ja: "デヴィッド・ミショッド", en: "David Michôd" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1972
+died: null
+line: "家族という名の、獣の群れを撮る"
+films:
+  - { year: 2010, title: { ja: "アニマル・キングダム", en: "Animal Kingdom" }, line: null }
+  - { year: 2014, title: { ja: "奪還者", en: "The Rover" }, line: null }

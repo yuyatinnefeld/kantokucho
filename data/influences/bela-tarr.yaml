@@ -1,0 +1,43 @@
+# bela-tarr が影響を受けた線（from → bela-tarr）。
+# このファイルには to が bela-tarr の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: rainer-werner-fassbinder
+  to: bela-tarr
+  what:
+    ja: "デビュー後にファスビンダーとカサヴェテスを知ったと語った"
+    en: "Said he later discovered Fassbinder and Cassavetes"
+  source:
+    name: "Art Press"
+    year: 2017
+    url: https://www.pressreader.com/france/artpress/20170421/281792808914722
+  note: "デビュー後に知った"
+  line: null
+
+- from: john-cassavetes
+  to: bela-tarr
+  via:
+    ja: "こわれゆく女"
+    en: "A Woman Under the Influence"
+  what:
+    ja: "デビュー後にファスビンダーとカサヴェテスを知ったと語った"
+    en: "Said he later discovered Fassbinder and Cassavetes"
+  source:
+    name: "Art Press"
+    year: 2017
+    url: https://www.pressreader.com/france/artpress/20170421/281792808914722
+  note: "デビュー後に知った"
+  line: null
+
+- from: laszlo-nemes
+  to: bela-tarr
+  kind: work
+  via:
+    ja: "倫敦から来た男"
+    en: "The Man from London"
+  what:
+    ja: "2年間、助監督を務めた"
+    en: "Was his assistant for two years"
+  source:
+    name: "Festival de Cannes"
+    url: https://www.festival-cannes.com/en/artist/laszlo-nemes
+  line: null

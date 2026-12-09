@@ -1,0 +1,11 @@
+# ローランド・ジョフィ
+id: roland-joffe
+name: { ja: "ローランド・ジョフィ", en: "Roland Joffé" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "大きな歴史の中の、ひとりの良心"
+films:
+  - { year: 1984, title: { ja: "キリング・フィールド", en: "The Killing Fields" }, line: null }
+  - { year: 1986, title: { ja: "ミッション", en: "The Mission" }, line: null }

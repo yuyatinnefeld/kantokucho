@@ -1,0 +1,10 @@
+# ジャック＝イヴ・クストー
+id: jacques-yves-cousteau
+name: { ja: "ジャック＝イヴ・クストー", en: "Jacques-Yves Cousteau" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1910
+died: 1997
+line: "海の底へ、はじめてカメラを連れていく"
+films:
+  - { year: 1956, title: { ja: "沈黙の世界", en: "The Silent World" }, line: null }

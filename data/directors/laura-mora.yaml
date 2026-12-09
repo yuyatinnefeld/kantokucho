@@ -1,0 +1,11 @@
+# ラウラ・モラ
+id: laura-mora
+name: { ja: "ラウラ・モラ", en: "Laura Mora" }
+country: CO  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1981
+died: null
+line: "土地を取りもどしに旅する、路上の少年たち"
+films:
+  - { year: 2017, title: { ja: "Killing Jesus", en: "Killing Jesus" }, line: null }
+  - { year: 2022, title: { ja: "Los reyes del mundo", en: "The Kings of the World" }, line: null }

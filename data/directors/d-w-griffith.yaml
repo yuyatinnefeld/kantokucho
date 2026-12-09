@@ -1,0 +1,12 @@
+# D・W・グリフィス
+id: d-w-griffith
+name: { ja: "D・W・グリフィス", en: "D. W. Griffith" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1875
+died: 1948
+line: "クロースアップと並行編集で、映画の文法を作った"
+films:
+  - { year: 1915, title: { ja: "國民の創生", en: "The Birth of a Nation" }, line: null }
+  - { year: 1916, title: { ja: "イントレランス", en: "Intolerance" }, line: null }
+  - { year: 1919, title: { ja: "散り行く花", en: "Broken Blossoms" }, line: null }

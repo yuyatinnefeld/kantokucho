@@ -1,0 +1,16 @@
+# 棚：海辺（旅する）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-seaside
+order: 29
+cut: travel   # 切り口：旅する
+name: { ja: "海辺", en: "By the sea" }
+about: { ja: "波の音がして、時間がゆるむ。", en: "The sound of waves, and time loosens." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["海", "浜辺", "夏", "島", "sea", "beach", "summer", "island"]
+directors:
+  - { id: jacques-tati, why: { ja: "浜辺のホテルで、ユロ氏が騒ぎを起こす。", en: "Monsieur Hulot stirs up a seaside hotel." }, films: [{ year: 1953, ja: "ぼくの伯父さんの休暇", en: "Monsieur Hulot's Holiday" }] }
+  - { id: ingmar-bergman, why: { ja: "夏の島へ、若いふたりが逃げ出す。", en: "A young couple runs off to a summer island." }, films: [{ year: 1953, ja: "不良少女モニカ", en: "Summer with Monika" }] }
+  - { id: agnes-varda, why: { ja: "漁師町を歩きながら、夫婦が話し合う。", en: "A couple talks it through, walking a fishing town." }, films: [{ year: 1955, ja: "ラ・ポワント・クールト", en: "La Pointe Courte" }] }
+  - { id: kitano-takeshi, why: { ja: "耳の聞こえない青年が、黙って波に乗る。", en: "A deaf young man rides the waves in silence." }, films: [{ year: 1991, ja: "あの夏、いちばん静かな海。", en: "A Scene at the Sea" }] }
+  - { id: eric-rohmer, why: { ja: "ブルターニュの浜で、三人の娘に揺れる夏。", en: "A Brittany summer, torn between three girls." }, films: [{ year: 1996, ja: "夏物語", en: "A Summer's Tale" }] }
+  - { id: miyazaki-hayao, why: { ja: "海から来た魚の子が、男の子に会いに走る。", en: "A fish girl from the sea runs to meet a boy." }, films: [{ year: 2008, ja: "崖の上のポニョ", en: "Ponyo" }] }
+  - { id: koreeda-hirokazu, why: { ja: "鎌倉の海の近くで、四姉妹が暮らす。", en: "Four sisters living near the sea in Kamakura." }, films: [{ year: 2015, ja: "海街diary", en: "Our Little Sister" }] }

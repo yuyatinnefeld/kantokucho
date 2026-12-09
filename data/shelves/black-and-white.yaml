@@ -1,0 +1,17 @@
+# 棚：モノクロ　※Claude の下書き。自分の感覚で入れ替えてよい
+id: black-and-white
+order: 24
+cut: style   # 切り口：撮り方
+name: { ja: "モノクロ", en: "Black and white" }
+about: { ja: "色がないから、光と影がよく見える。", en: "Without colour, light and shadow come forward." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["白黒", "モノクローム", "光と影", "black and white", "monochrome", "b&w"]
+# films：この棚のテーマに合う作品（ja/en は題名）。カラーの時代に、あえて白黒で撮った作品を中心に
+directors:
+  - { id: david-lynch, why: { ja: "見世物にされた男の、人としての尊厳。", en: "A man put on show, and his dignity." }, films: [{ year: 1980, ja: "エレファント・マン", en: "The Elephant Man" }] }
+  - { id: bela-tarr, why: { ja: "泥と雨の村を、七時間かけて見つめる。", en: "Seven hours staring at a village of mud and rain." }, films: [{ year: 1994, ja: "サタンタンゴ", en: "Sátántangó" }] }
+  - { id: jim-jarmusch, why: { ja: "白黒の西部を、死にかけた男が旅する。", en: "A dying man travels a black-and-white West." }, films: [{ year: 1995, ja: "デッドマン", en: "Dead Man" }] }
+  - { id: michael-haneke, why: { ja: "白い村に、見えない悪意が広がる。", en: "Unseen malice spreads through a white village." }, films: [{ year: 2009, ja: "白いリボン", en: "The White Ribbon" }] }
+  - { id: pawel-pawlikowski, why: { ja: "修道女見習いが、家族の過去を知る旅。", en: "A novice nun's journey into her family's past." }, films: [{ year: 2013, ja: "イーダ", en: "Ida" }] }
+  - { id: alfonso-cuaron, why: { ja: "子ども時代の家を、家政婦の目で描き直す。", en: "A childhood home, redrawn through the maid's eyes." }, films: [{ year: 2018, ja: "ROMA/ローマ", en: "Roma" }] }
+  - { id: robert-eggers, why: { ja: "嵐の灯台で、ふたりの男が狂っていく。", en: "Two men lose their minds in a stormy lighthouse." }, films: [{ year: 2019, ja: "ライトハウス", en: "The Lighthouse" }] }

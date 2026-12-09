@@ -1,0 +1,15 @@
+# 棚：何も起こらない　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: nothing-happens
+order: 12
+name: { ja: "何も起こらない", en: "Nothing happens" }
+about: { ja: "事件は起きない。それでも、目が離せない。", en: "Nothing much happens. You still can't look away." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["何も起こらない", "日常", "毎日", "暮らし", "散歩", "ルーティン", "nothing happens", "everyday", "routine", "slow"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: jim-jarmusch, why: { ja: "バスを運転して、詩を書いて、犬と散歩する。", en: "Drive the bus, write a poem, walk the dog." }, films: [{ year: 2016, ja: "パターソン", en: "Paterson" }] }
+  - { id: wim-wenders, why: { ja: "同じ朝が来て、同じ道を走る。少しだけ違う。", en: "The same morning, the same road — just slightly different." }, films: [{ year: 2023, ja: "PERFECT DAYS", en: "Perfect Days" }] }
+  - { id: hou-hsiao-hsien, why: { ja: "電車に乗って、古本屋に行って、喫茶店に座る。", en: "Take the train, visit a bookshop, sit in a café." }, films: [{ year: 2003, ja: "珈琲時光", en: "Café Lumière" }] }
+  - { id: koreeda-hirokazu, why: { ja: "法事の一日。台所と食卓と、言いそびれたこと。", en: "One memorial day: kitchen, table, and things left unsaid." }, films: [{ year: 2008, ja: "歩いても 歩いても", en: "Still Walking" }] }
+  - { id: imaizumi-rikiya, why: { ja: "下北沢をうろうろして、人と話すだけ。", en: "Wandering Shimokitazawa, just talking to people." }, films: [{ year: 2021, ja: "街の上で", en: "Over the Town" }] }
+  - { id: ozu-yasujiro, why: { ja: "子どもがテレビをねだって、口をきかなくなる。", en: "Kids want a TV, so they stop talking." }, films: [{ year: 1959, ja: "お早よう", en: "Good Morning" }] }

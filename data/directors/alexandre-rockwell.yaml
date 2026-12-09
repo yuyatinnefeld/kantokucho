@@ -1,0 +1,12 @@
+# アレクサンダー・ロックウェル
+id: alexandre-rockwell
+name: { ja: "アレクサンダー・ロックウェル", en: "Alexandre Rockwell" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1956
+died: null
+line: "ニューヨークの片隅の、夢見がちな人たち"
+films:
+  - { year: 1992, title: { ja: "イン・ザ・スープ", en: "In the Soup" }, line: null }
+  - { year: 1995, title: { ja: "フォー・ルームス", en: "Four Rooms" }, line: null }
+  - { year: 2020, title: { ja: "Sweet Thing", en: "Sweet Thing" }, line: null }

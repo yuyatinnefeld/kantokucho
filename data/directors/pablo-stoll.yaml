@@ -1,0 +1,12 @@
+# パブロ・ストール
+id: pablo-stoll
+name: { ja: "パブロ・ストール", en: "Pablo Stoll" }
+country: UY  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "言葉の少ない男女の、乾いた可笑しみ"
+films:
+  - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, line: null }
+  - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, line: null }
+  - { year: 2009, title: { ja: "Hiroshima", en: "Hiroshima" }, line: null }

@@ -1,0 +1,13 @@
+# 棚：テヘランとその外れ（映画で旅する）。※Claude の下書き
+id: travel-iran
+order: 32
+cut: travel   # 切り口：映画で旅する
+name: { ja: "テヘランとその外れ", en: "Tehran and beyond" }
+about: { ja: "車の窓から、イランの街と丘が流れていく。", en: "Iran's city and hills, passing by a car window." }
+directors:
+  - { id: abbas-kiarostami, why: { ja: "地震のあとの村へ、父と子が車で向かう。", en: "Father and son drive into villages after the quake." }, films: [{ year: 1992, ja: "そして人生はつづく", en: "And Life Goes On" }] }
+  - { id: mohsen-makhmalbaf, why: { ja: "若き日の事件を、監督自身が撮り直す。", en: "The director restages an incident from his youth." }, films: [{ year: 1996, ja: "パンと植木鉢", en: "A Moment of Innocence" }] }
+  - { id: majid-majidi, why: { ja: "一足の靴を、兄と妹が走って回す。", en: "A brother and sister share one pair of shoes." }, films: [{ year: 1997, ja: "運動靴と赤い金魚", en: "Children of Heaven" }] }
+  - { id: asghar-farhadi, why: { ja: "テヘランの家の中で、夫婦の言い分が割れる。", en: "In a Tehran flat, a couple's stories split apart." }, films: [{ year: 2011, ja: "別離", en: "A Separation" }] }
+  - { id: jafar-panahi, why: { ja: "監督がタクシーを運転して、街を乗せていく。", en: "The director drives a cab and picks up the city." }, films: [{ year: 2015, ja: "人生タクシー", en: "Taxi" }] }
+  - { id: mohammad-rasoulof, why: { ja: "死刑をめぐる四つの話が、町から村へ。", en: "Four tales of execution, from city to village." }, films: [{ year: 2020, ja: "悪は存在せず", en: "There Is No Evil" }] }

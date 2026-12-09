@@ -1,0 +1,11 @@
+# ムリナール・セーン
+id: mrinal-sen
+name: { ja: "ムリナール・セーン", en: "Mrinal Sen" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1923
+died: 2018
+line: "カルカッタの怒りと貧しさを、政治の目で"
+films:
+  - { year: 1969, title: { ja: "Bhuvan Shome", en: "Bhuvan Shome" }, line: null }
+  - { year: 1972, title: { ja: "Calcutta 71", en: "Calcutta 71" }, line: null }

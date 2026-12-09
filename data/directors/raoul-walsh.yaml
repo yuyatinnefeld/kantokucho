@@ -1,0 +1,11 @@
+# ラオール・ウォルシュ
+id: raoul-walsh
+name: { ja: "ラオール・ウォルシュ", en: "Raoul Walsh" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1887
+died: 1980
+line: "追われる男たちの、速くて熱い活劇"
+films:
+  - { year: 1939, title: { ja: "彼奴は顔役だ！", en: "The Roaring Twenties" }, line: null }
+  - { year: 1949, title: { ja: "白熱", en: "White Heat" }, line: null }

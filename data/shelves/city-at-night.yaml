@@ -1,0 +1,16 @@
+# 棚：夜の街　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: city-at-night
+order: 28
+cut: travel   # 切り口：旅する
+name: { ja: "夜の街", en: "City at night" }
+about: { ja: "眠らない街の、ネオンと孤独。", en: "Neon and loneliness in a city that never sleeps." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["夜", "夜の街", "都会", "都市", "ネオン", "深夜", "孤独", "タクシー", "night", "city", "neon", "urban", "lonely", "taxi"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: martin-scorsese, why: { ja: "タクシーの窓から見る、病んだニューヨーク。", en: "A sick New York through a cab window." }, films: [{ year: 1976, ja: "タクシードライバー", en: "Taxi Driver" }] }
+  - { id: david-lynch, why: { ja: "夜道の向こうで、日常が裏返る。", en: "Down a night road, the everyday turns inside out." }, films: [{ year: 1986, ja: "ブルーベルベット", en: "Blue Velvet" }] }
+  - { id: jim-jarmusch, why: { ja: "五つの街の、同じ夜のタクシー。", en: "Five cities, one night, five taxis." }, films: [{ year: 1991, ja: "ナイト・オン・ザ・プラネット", en: "Night on Earth" }] }
+  - { id: edward-yang, why: { ja: "台北の夜に、若者の焦りが光る。", en: "Young restlessness glowing in Taipei nights." }, films: [{ year: 1985, ja: "台北ストーリー", en: "Taipei Story" }] }
+  - { id: wong-kar-wai, why: { ja: "香港の夜を、恋の速度で走る。", en: "Hong Kong nights at the speed of a crush." }, films: [{ year: 1994, ja: "恋する惑星", en: "Chungking Express" }] }
+  - { id: david-fincher, why: { ja: "雨の降りやまない、名もない街の夜。", en: "A nameless city where it never stops raining." }, films: [{ year: 1995, ja: "セブン", en: "Se7en" }] }

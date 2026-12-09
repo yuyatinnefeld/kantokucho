@@ -1,0 +1,11 @@
+# リサンドロ・アロンソ
+id: lisandro-alonso
+name: { ja: "リサンドロ・アロンソ", en: "Lisandro Alonso" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "言葉のない男たちの、孤独な旅"
+films:
+  - { year: 2001, title: { ja: "La libertad", en: "Freedom" }, line: null }
+  - { year: 2014, title: { ja: "約束の地", en: "Jauja" }, line: null }

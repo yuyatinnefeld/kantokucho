@@ -1,0 +1,11 @@
+# ネルソン・ペレイラ・ドス・サントス
+id: nelson-pereira-dos-santos
+name: { ja: "ネルソン・ペレイラ・ドス・サントス", en: "Nelson Pereira dos Santos" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1928
+died: 2018
+line: "ブラジルの貧しさを、乾いた目で撮った父"
+films:
+  - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, line: null }
+  - { year: 1963, title: { ja: "乾いた人生", en: "Vidas Secas" }, line: null }

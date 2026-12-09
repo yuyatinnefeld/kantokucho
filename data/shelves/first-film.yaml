@@ -1,0 +1,27 @@
+# 棚：最初の長編（長編デビュー作）。※Claude の下書き。自分の感覚で入れ替えてよい
+id: first-film
+order: 17
+cut: debut   # 切り口：最初の長編
+name: { ja: "最初の長編", en: "The first feature" }
+about: { ja: "始まりの作品に、監督の素顔が出る。", en: "A first film shows the director's true face." }
+directors:
+  - { id: orson-welles, why: { ja: "25歳の初長編が、映画の文法を変えた。", en: "A 25-year-old's debut rewrote the grammar." }, films: [{ year: 1941, ja: "市民ケーン", en: "Citizen Kane" }] }
+  - { id: jean-luc-godard, why: { ja: "ジャンプカットで、映画が若返った。", en: "Jump cuts made cinema young again." }, films: [{ year: 1960, ja: "勝手にしやがれ", en: "Breathless" }] }
+  - { id: terrence-malick, why: { ja: "逃避行を、夕焼けの詩にした。", en: "A killing spree turned to sunset poetry." }, films: [{ year: 1973, ja: "地獄の逃避行", en: "Badlands" }] }
+  - { id: david-lynch, why: { ja: "5年かけた悪夢が、そのまま出発点。", en: "A five-year nightmare as a starting point." }, films: [{ year: 1977, ja: "イレイザーヘッド", en: "Eraserhead" }] }
+  - { id: jim-jarmusch, why: { ja: "卒業制作のぶらぶら歩きが、作風になった。", en: "A student film's drifting became a style." }, films: [{ year: 1980, ja: "パーマネント・バケーション", en: "Permanent Vacation" }] }
+  - { id: joel-coen, why: { ja: "低予算のノワールで、兄弟の型ができた。", en: "A cheap noir set the brothers' mould." }, films: [{ year: 1984, ja: "ブラッド・シンプル", en: "Blood Simple" }] }
+  - { id: spike-lee, why: { ja: "白黒の低予算で、黒人の恋を語った。", en: "Black love, in cheap black and white." }, films: [{ year: 1986, ja: "シーズ・ガッタ・ハヴ・イット", en: "She's Gotta Have It" }] }
+  - { id: wong-kar-wai, why: { ja: "香港ノワールの中に、もう恋の速度がある。", en: "Hong Kong noir, already at the speed of love." }, films: [{ year: 1988, ja: "いますぐ抱きしめたい", en: "As Tears Go By" }] }
+  - { id: steven-soderbergh, why: { ja: "会話だけで、インディー映画の時代を開いた。", en: "All talk, and it opened the indie era." }, films: [{ year: 1989, ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" }] }
+  - { id: quentin-tarantino, why: { ja: "強盗の場面を見せずに、強盗映画を撮った。", en: "A heist film that never shows the heist." }, films: [{ year: 1992, ja: "レザボア・ドッグス", en: "Reservoir Dogs" }] }
+  - { id: koreeda-hirokazu, why: { ja: "記録映画の目で、喪失を静かに撮った。", en: "Loss, filmed with a documentarian's eye." }, films: [{ year: 1995, ja: "幻の光", en: "Maborosi" }] }
+  - { id: bong-joon-ho, why: { ja: "団地の犬騒動に、もう皮肉が詰まっている。", en: "A dog caper in the flats, already sardonic." }, films: [{ year: 2000, ja: "ほえる犬は噛まない", en: "Barking Dogs Never Bite" }] }
+  - { id: celine-sciamma, why: { ja: "少女たちの視線を、最初から撮っていた。", en: "Girls' gazes, from the very start." }, films: [{ year: 2007, ja: "水の中のつぼみ", en: "Water Lilies" }] }
+  - { id: hamaguchi-ryusuke, why: { ja: "長い会話劇は、修了作品から始まった。", en: "The long talks began with his graduation film." }, films: [{ year: 2008, ja: "PASSION", en: "Passion" }] }
+  - { id: barry-jenkins, why: { ja: "サンフランシスコの一日を、二人で歩く。", en: "One San Francisco day, walked by two." }, films: [{ year: 2008, ja: "メランコリーの薬", en: "Medicine for Melancholy" }] }
+  - { id: xavier-dolan, why: { ja: "19歳が、母への怒りをそのまま撮った。", en: "A 19-year-old filmed his rage at his mother." }, films: [{ year: 2009, ja: "マイ・マザー", en: "I Killed My Mother" }] }
+  - { id: jordan-peele, why: { ja: "コメディアンが、笑えない恐怖で出た。", en: "A comedian's debut, horror that isn't funny." }, films: [{ year: 2017, ja: "ゲット・アウト", en: "Get Out" }] }
+  - { id: kogonada, why: { ja: "建物の町で、二人が立ち止まる。", en: "Two people pausing in a town of buildings." }, films: [{ year: 2017, ja: "コロンバス", en: "Columbus" }] }
+  - { id: ari-aster, why: { ja: "家族の悲しみを、最後まで逃さない恐怖。", en: "Grief in a family, with no way out." }, films: [{ year: 2018, ja: "ヘレディタリー／継承", en: "Hereditary" }] }
+  - { id: mati-diop, why: { ja: "海に消えた若者が、ダカールに戻ってくる。", en: "Young men lost at sea return to Dakar." }, films: [{ year: 2019, ja: "アトランティックス", en: "Atlantics" }] }

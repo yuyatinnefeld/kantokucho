@@ -1,0 +1,13 @@
+# ピーター・ウィアー
+id: peter-weir
+name: { ja: "ピーター・ウィアー", en: "Peter Weir" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1944
+died: null
+line: "大地と人のあいだの、説明できない気配"
+films:
+  - { year: 1975, title: { ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }, line: null }
+  - { year: 1981, title: { ja: "誓い", en: "Gallipoli" }, line: null }
+  - { year: 1985, title: { ja: "刑事ジョン・ブック 目撃者", en: "Witness" }, line: null }
+  - { year: 1998, title: { ja: "トゥルーマン・ショー", en: "The Truman Show" }, line: null }

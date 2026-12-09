@@ -1,0 +1,12 @@
+# ナダヴ・ラピド
+id: nadav-lapid
+name: { ja: "ナダヴ・ラピド", en: "Nadav Lapid" }
+country: IL  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "国を捨てたい怒りを、からだごと撮る"
+films:
+  - { year: 2014, title: { ja: "The Kindergarten Teacher", en: "The Kindergarten Teacher" }, line: null }
+  - { year: 2019, title: { ja: "シノニムズ", en: "Synonyms" }, line: null }
+  - { year: 2021, title: { ja: "アヘドの膝", en: "Ahed’s Knee" }, line: null }

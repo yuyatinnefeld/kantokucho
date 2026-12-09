@@ -1,0 +1,29 @@
+# edwin が影響を受けた線（from → edwin）。
+# このファイルには to が edwin の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: garin-nugroho
+  to: edwin
+  via:
+    ja: "枕の上の葉"
+    en: "Leaf on a Pillow"
+  what:
+    ja: "その映画とインタビューで、映画学校へ進んだ"
+    en: "His film and interview led Edwin to film school"
+  source:
+    name: "Whiteboard Journal"
+    url: https://whiteboardjournal.com/?p=16579
+  line: null
+
+- from: joko-anwar
+  to: edwin
+  kind: work
+  via:
+    ja: "Blind Pig Who Wants to Fly"
+    en: "Blind Pig Who Wants to Fly"
+  what:
+    ja: "俳優として出演した"
+    en: "Acted in the film"
+  source:
+    name: "The Hollywood Reporter"
+    url: https://www.hollywoodreporter.com/movies/movie-reviews/blind-pig-who-wants-fly-125863/
+  line: null

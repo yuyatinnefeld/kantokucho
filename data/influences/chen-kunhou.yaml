@@ -1,0 +1,31 @@
+# chen-kunhou が影響を受けた線（from → chen-kunhou）。
+# このファイルには to が chen-kunhou の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: hou-hsiao-hsien
+  to: chen-kunhou
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "小畢的故事"
+    en: "Growing Up"
+  what:
+    ja: "ホウが脚本と製作、チェンが監督と撮影"
+    en: "Hou wrote and produced; Chen directed and shot it"
+  source:
+    name: "Wikipedia（Growing Up）"
+    url: https://en.wikipedia.org/wiki/Growing_Up_(1983_film)
+  line: null
+
+- from: li-hsing
+  to: chen-kunhou
+  kind: work
+  via:
+    ja: "早安台北"
+    en: "Good Morning, Taipei"
+  what:
+    ja: "李行作品の撮影を担った"
+    en: "Shot Li Hsing's films"
+  source:
+    name: "国家影視聴中心（早安台北）"
+    url: https://www.tfai.org.tw/en/program/movieDetail/2c95808281fb9389018248536f8000b6
+  line: null

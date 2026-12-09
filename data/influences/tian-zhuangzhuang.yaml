@@ -1,0 +1,29 @@
+# tian-zhuangzhuang が影響を受けた線（from → tian-zhuangzhuang）。
+# このファイルには to が tian-zhuangzhuang の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: fei-mu
+  to: tian-zhuangzhuang
+  via:
+    ja: "春の惑い"
+    en: "Springtime in a Small Town"
+  what:
+    ja: "『小城之春』をリメイクした"
+    en: "Remade Spring in a Small Town"
+  source:
+    name: "Wikipedia（Springtime in a Small Town）"
+    url: https://en.wikipedia.org/wiki/Springtime_in_a_Small_Town_(2002_film)
+  line: null
+
+- from: wu-tianming
+  to: tian-zhuangzhuang
+  kind: work
+  via:
+    ja: "盗馬賊"
+    en: "The Horse Thief"
+  what:
+    ja: "西安映画製作所で製作した"
+    en: "Produced it at Xi’an Film Studio"
+  source:
+    name: "Wikipedia（Wu Tianming）"
+    url: https://en.wikipedia.org/wiki/Wu_Tianming
+  line: null

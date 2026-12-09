@@ -1,0 +1,11 @@
+# リティ・パニュ
+id: rithy-panh
+name: { ja: "リティ・パニュ", en: "Rithy Panh" }
+country: KH  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1964
+died: null
+line: "虐殺の記憶を、人形と言葉で掘る"
+films:
+  - { year: 2003, title: { ja: "S21 クメール・ルージュの虐殺者たち", en: "S-21: The Khmer Rouge Killing Machine" }, line: null }
+  - { year: 2013, title: { ja: "消えた画", en: "The Missing Picture" }, line: null }

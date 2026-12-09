@@ -1,0 +1,11 @@
+# シャーム・ベネガル
+id: shyam-benegal
+name: { ja: "シャーム・ベネガル", en: "Shyam Benegal" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1934
+died: 2024
+line: "村と力の仕組みを、静かに見つめる"
+films:
+  - { year: 1973, title: { ja: "Ankur", en: "Ankur" }, line: null }
+  - { year: 1976, title: { ja: "Manthan", en: "Manthan" }, line: null }

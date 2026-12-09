@@ -1,0 +1,41 @@
+# 黒沢清
+# 作品一覧は Wikipedia 英語版の主な長編から。Vシネマなどはまだ入れていない（partial: true）。
+# 2026-11-27 に Wikidata で一部の作品を照合。抜けている長編を足したら partial を消す。
+id: kurosawa-kiyoshi
+wikidata: Q53834
+name: { ja: 黒沢清, en: Kiyoshi Kurosawa }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1955
+died: null
+line: "揺れるカーテンの向こうに、世界の不確かさ"
+partial: true   # 全作品ではない
+films:
+  - { year: 1983, title: { ja: 神田川淫乱戦争, en: Kandagawa Wars }, line: null }
+  - { year: 1985, title: { ja: ドレミファ娘の血は騒ぐ, en: The Excitement of the Do-Re-Mi-Fa Girl }, line: null }
+  - { year: 1989, title: { ja: スウィートホーム, en: Sweet Home }, line: null }
+  - { year: 1992, title: { ja: 地獄の警備員, en: The Guard from Underground }, line: null }
+  - { year: 1996, title: { ja: DOOR III, en: Door III }, line: null }
+  - { year: 1997, title: { ja: CURE, en: Cure }, line: null }
+  - { year: 1998, title: { ja: 蛇の道, en: Serpent's Path }, line: null }
+  - { year: 1998, title: { ja: 蜘蛛の瞳, en: Eyes of the Spider }, line: null }
+  - { year: 1998, title: { ja: ニンゲン合格, en: License to Live }, line: null }
+  - { year: 1999, title: { ja: カリスマ, en: Charisma }, line: null }
+  - { year: 1999, title: { ja: 大いなる幻影, en: Barren Illusion }, line: null }
+  - { year: 2001, title: { ja: 回路, en: Pulse }, line: null }
+  - { year: 2003, title: { ja: アカルイミライ, en: Bright Future }, line: null }
+  - { year: 2003, title: { ja: ドッペルゲンガー, en: Doppelganger }, line: null }
+  - { year: 2005, title: { ja: LOFT ロフト, en: Loft }, line: null }
+  - { year: 2006, title: { ja: 叫, en: Retribution }, line: null }
+  - { year: 2008, title: { ja: トウキョウソナタ, en: Tokyo Sonata }, line: null }
+  - { year: 2013, title: { ja: リアル～完全なる首長竜の日～, en: Real }, line: null }   # Wikidata の説明は「2011年」。日本公開の2013年にしている
+  - { year: 2013, title: { ja: Seventh Code, en: Seventh Code }, line: null }
+  - { year: 2015, title: { ja: 岸辺の旅, en: Journey to the Shore }, line: null }
+  - { year: 2016, title: { ja: クリーピー 偽りの隣人, en: Creepy }, line: null }
+  - { year: 2016, title: { ja: ダゲレオタイプの女, en: Daguerrotype }, line: null }
+  - { year: 2017, title: { ja: 散歩する侵略者, en: Before We Vanish }, line: null }
+  - { year: 2019, title: { ja: 旅のおわり世界のはじまり, en: To the Ends of the Earth }, line: null }
+  - { year: 2020, title: { ja: スパイの妻, en: Wife of a Spy }, line: null }
+  - { year: 2024, title: { ja: 蛇の道（2024）, en: Serpent's Path (2024) }, line: null }
+  - { year: 2024, title: { ja: Cloud クラウド, en: Cloud }, line: null }
+  - { year: 2026, title: { ja: 黒牢城, en: The Samurai and the Prisoner }, line: null }

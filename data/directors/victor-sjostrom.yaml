@@ -1,0 +1,11 @@
+# ヴィクトル・シェストレム
+id: victor-sjostrom
+name: { ja: "ヴィクトル・シェストレム", en: "Victor Sjöström" }
+country: SE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1879
+died: 1960
+line: "大晦日の夜、死の馬車が魂を迎えに来る"
+films:
+  - { year: 1921, title: { ja: "霊魂の不滅", en: "The Phantom Carriage" }, line: null }
+  - { year: 1928, title: { ja: "風", en: "The Wind" }, line: null }

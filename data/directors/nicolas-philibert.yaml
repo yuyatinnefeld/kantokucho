@@ -1,0 +1,11 @@
+# ニコラ・フィリベール
+id: nicolas-philibert
+name: { ja: "ニコラ・フィリベール", en: "Nicolas Philibert" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1951
+died: null
+line: "教室や船の上で、人が人をケアする時間"
+films:
+  - { year: 2002, title: { ja: "ぼくの好きな先生", en: "To Be and to Have" }, line: null }
+  - { year: 2023, title: { ja: "アダマン号に乗って", en: "On the Adamant" }, line: null }

@@ -1,0 +1,17 @@
+# 棚：抵抗とは（問い）　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: anger
+order: 11
+cut: question
+name: { ja: "抵抗とは", en: "What is resistance" }
+about: { ja: "抑えつけるものに、どう抗うか。", en: "How do we stand up to what holds us down?" }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["黙っていられない", "怒り", "社会", "政治", "抵抗", "差別", "貧困", "権力", "anger", "politics", "society", "protest", "injustice"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: gillo-pontecorvo, why: { ja: "記録映画のような、独立戦争の再現。", en: "An independence war restaged like newsreel." }, films: [{ year: 1966, ja: "アルジェの戦い", en: "The Battle of Algiers" }] }
+  - { id: glauber-rocha, why: { ja: "乾いた大地で、神と悪魔が民を奪い合う。", en: "On scorched land, God and the Devil fight over the poor." }, films: [{ year: 1964, ja: "黒い神と白い悪魔", en: "Black God, White Devil" }] }
+  - { id: spike-lee, why: { ja: "いちばん暑い日、ブルックリンが燃える。", en: "On the hottest day, Brooklyn catches fire." }, films: [{ year: 1989, ja: "ドゥ・ザ・ライト・シング", en: "Do the Right Thing" }] }
+  - { id: ousmane-sembene, why: { ja: "村の女たちが、割礼から少女を守る。", en: "The women of a village shield girls from cutting." }, films: [{ year: 2004, ja: "母たちの村", en: "Moolaadé" }] }
+  - { id: cristian-mungiu, why: { ja: "禁じられた中絶の、長い一日。", en: "One long day under a ban on abortion." }, films: [{ year: 2007, ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }] }
+  - { id: ken-loach, why: { ja: "書類の山が、ひとりの大工を追いつめる。", en: "A carpenter is crushed under a mountain of forms." }, films: [{ year: 2016, ja: "わたしは、ダニエル・ブレイク", en: "I, Daniel Blake" }] }
+  - { id: mohammad-rasoulof, why: { ja: "国の怒りが、家の中にまで入り込む。", en: "The state's fury seeps into a family home." }, films: [{ year: 2024, ja: "聖なるイチジクの種", en: "The Seed of the Sacred Fig" }] }

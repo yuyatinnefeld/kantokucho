@@ -1,0 +1,11 @@
+# ローラ・ポイトラス
+id: laura-poitras
+name: { ja: "ローラ・ポイトラス", en: "Laura Poitras" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1964
+died: null
+line: "権力の秘密を、記録で暴く"
+films:
+  - { year: 2014, title: { ja: "シチズンフォー　スノーデンの暴露", en: "Citizenfour" }, line: null }
+  - { year: 2022, title: { ja: "美と殺戮のすべて", en: "All the Beauty and the Bloodshed" }, line: null }

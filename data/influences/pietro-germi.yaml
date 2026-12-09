@@ -1,0 +1,30 @@
+# pietro-germi が影響を受けた線（from → pietro-germi）。
+# このファイルには to が pietro-germi の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: federico-fellini
+  to: pietro-germi
+  kind: work
+  via:
+    ja: "法の名において"
+    en: "In the Name of the Law"
+  what:
+    ja: "フェリーニが脚本に加わった"
+    en: "Fellini co-wrote the screenplay"
+  source:
+    name: "Wikidata（In the Name of the Law）"
+    url: https://www.wikidata.org/wiki/Q2247258
+  line: null
+
+- from: mario-monicelli
+  to: pietro-germi
+  kind: work
+  via:
+    ja: "Gioventù perduta"
+    en: "Lost Youth"
+  what:
+    ja: "脚本を共に書いた"
+    en: "Co-wrote the screenplay"
+  source:
+    name: "Wikipedia（Lost Youth）"
+    url: https://en.wikipedia.org/wiki/Lost_Youth
+  line: null

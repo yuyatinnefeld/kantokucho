@@ -1,0 +1,10 @@
+# スン・ユー
+id: sun-yu
+name: { ja: "スン・ユー", en: "Sun Yu" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1900
+died: 1990
+line: "上海映画の若さと理想を撮った"
+films:
+  - { year: 1934, title: { ja: "大路", en: "The Big Road" }, line: null }

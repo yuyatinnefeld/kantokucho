@@ -1,0 +1,12 @@
+# パトリック・キーラー
+id: patrick-keiller
+name: { ja: "パトリック・キーラー", en: "Patrick Keiller" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "見えない男ロビンソンと、イギリスを歩く"
+films:
+  - { year: 1994, title: { ja: "London", en: "London" }, line: null }
+  - { year: 1997, title: { ja: "Robinson in Space", en: "Robinson in Space" }, line: null }
+  - { year: 2010, title: { ja: "Robinson in Ruins", en: "Robinson in Ruins" }, line: null }

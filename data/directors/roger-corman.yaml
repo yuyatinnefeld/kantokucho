@@ -1,0 +1,22 @@
+# ロジャー・コーマン
+id: roger-corman
+wikidata: Q318292    # 2026-11-28 に Wikidata と照合
+name: { ja: ロジャー・コーマン, en: "Roger Corman" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1926
+died: 2024
+line: "低予算で早撮りし、若い監督を何人も世に出した"
+partial: true   # 全作品ではない
+films:
+  - { year: 1955, title: { ja: "Five Guns West", en: "Five Guns West" }, line: null }
+  - { year: 1959, title: { ja: "A Bucket of Blood", en: "A Bucket of Blood" }, line: null }
+  - { year: 1960, title: { ja: "リトル・ショップ・オブ・ホラーズ", en: "The Little Shop of Horrors" }, line: null }
+  - { year: 1960, title: { ja: "アッシャー家の惨劇", en: "House of Usher" }, line: null }
+  - { year: 1961, title: { ja: "恐怖の振子", en: "The Pit and the Pendulum" }, line: null }
+  - { year: 1962, title: { ja: "The Intruder", en: "The Intruder" }, line: null }
+  - { year: 1964, title: { ja: "赤死病の仮面", en: "The Masque of the Red Death" }, line: null }
+  - { year: 1966, title: { ja: "ワイルド・エンジェル", en: "The Wild Angels" }, line: null }
+  - { year: 1967, title: { ja: "白昼の幻想", en: "The Trip" }, line: null }
+  - { year: 1970, title: { ja: "血まみれギャングママ", en: "Bloody Mama" }, line: null }
+  - { year: 1990, title: { ja: "Frankenstein Unbound", en: "Frankenstein Unbound" }, line: null }

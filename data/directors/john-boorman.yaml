@@ -1,0 +1,12 @@
+# ジョン・ブアマン
+id: john-boorman
+name: { ja: "ジョン・ブアマン", en: "John Boorman" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1933
+died: null
+line: "男たちを荒野に放り込み、神話に変える"
+films:
+  - { year: 1967, title: { ja: "殺しの分け前／ポイント・ブランク", en: "Point Blank" }, line: null }
+  - { year: 1972, title: { ja: "脱出", en: "Deliverance" }, line: null }
+  - { year: 1981, title: { ja: "エクスカリバー", en: "Excalibur" }, line: null }

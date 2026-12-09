@@ -1,0 +1,11 @@
+# 小川紳介
+id: ogawa-shinsuke
+name: { ja: "小川紳介", en: "Shinsuke Ogawa" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1936
+died: 1992
+line: "村に住みこみ、闘いと暮らしを撮った"
+films:
+  - { year: 1968, title: { ja: "日本解放戦線 三里塚の夏", en: "Summer in Narita" }, line: null }
+  - { year: 1986, title: { ja: "1000年刻みの日時計 牧野村物語", en: "Magino Village: A Tale" }, line: null }

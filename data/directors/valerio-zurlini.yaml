@@ -1,0 +1,12 @@
+# ヴァレリオ・ズルリーニ
+id: valerio-zurlini
+name: { ja: "ヴァレリオ・ズルリーニ", en: "Valerio Zurlini" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1926
+died: 1982
+line: "失われていく若さを、静かに見送る"
+films:
+  - { year: 1961, title: { ja: "鞄を持った女", en: "Girl with a Suitcase" }, line: null }
+  - { year: 1962, title: { ja: "家族日誌", en: "Family Diary" }, line: null }
+  - { year: 1976, title: { ja: "タタール人の砂漠", en: "The Desert of the Tartars" }, line: null }

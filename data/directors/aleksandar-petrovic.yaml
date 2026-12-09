@@ -1,0 +1,10 @@
+# アレクサンダル・ペトロヴィッチ
+id: aleksandar-petrovic
+name: { ja: "アレクサンダル・ペトロヴィッチ", en: "Aleksandar Petrović" }
+country: RS  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1929
+died: 1994
+line: "ユーゴの泥道で、ロマの男が羽を売る"
+films:
+  - { year: 1967, title: { ja: "ジプシーの唄をきいた", en: "I Even Met Happy Gypsies" }, line: null }

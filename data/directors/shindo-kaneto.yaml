@@ -1,0 +1,11 @@
+# 新藤兼人
+id: shindo-kaneto
+name: { ja: "新藤兼人", en: "Kaneto Shindo" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1912
+died: 2012
+line: "百歳まで、生きる人の業を撮った"
+films:
+  - { year: 1960, title: { ja: "裸の島", en: "The Naked Island" }, line: null }
+  - { year: 1964, title: { ja: "鬼婆", en: "Onibaba" }, line: null }

@@ -1,0 +1,12 @@
+# 河瀬直美
+id: naomi-kawase
+name: { ja: "河瀬直美", en: "Naomi Kawase" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1969
+died: null
+line: "奈良の森と光に、生と死の循環を見る"
+films:
+  - { year: 1997, title: { ja: "萌の朱雀", en: "Suzaku" }, line: null }
+  - { year: 2007, title: { ja: "殯の森", en: "The Mourning Forest" }, line: null }
+  - { year: 2015, title: { ja: "あん", en: "Sweet Bean" }, line: null }

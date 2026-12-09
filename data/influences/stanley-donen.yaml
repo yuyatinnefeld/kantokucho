@@ -1,0 +1,31 @@
+# stanley-donen が影響を受けた線（from → stanley-donen）。
+# このファイルには to が stanley-donen の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: gene-kelly
+  to: stanley-donen
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "雨に唄えば"
+    en: "Singin' in the Rain"
+  what:
+    ja: "ふたりで共同監督した"
+    en: "Co-directed it together"
+  source:
+    name: "Britannica"
+    url: https://www.britannica.com/topic/Singin-in-the-Rain-film-1952
+  line: null
+
+- from: bob-fosse
+  to: stanley-donen
+  kind: work
+  via:
+    ja: "星の王子さま"
+    en: "The Little Prince"
+  what:
+    ja: "『星の王子さま』でヘビを演じ、自分で振り付けた踊りを見せた"
+    en: "Played the Snake in The Little Prince, dancing his own choreography"
+  source:
+    name: "Wikipedia（Bob Fosse）"
+    url: https://en.wikipedia.org/wiki/Bob_Fosse
+  line: null

@@ -1,0 +1,10 @@
+# ベット・ゴードン
+id: bette-gordon
+name: { ja: "ベット・ゴードン", en: "Bette Gordon" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "見る女と見られる街を、夜の色で撮る"
+films:
+  - { year: 1983, title: { ja: "Variety", en: "Variety" }, line: null }

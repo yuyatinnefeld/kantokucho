@@ -1,0 +1,11 @@
+# カルロス・マヨロ
+id: carlos-mayolo
+name: { ja: "カルロス・マヨロ", en: "Carlos Mayolo" }
+country: CO  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1945
+died: 2007
+line: "カリの熱気で、熱帯ゴシックを撮った"
+films:
+  - { year: 1983, title: { ja: "Carne de tu carne", en: "Flesh of Your Flesh" }, line: null }
+  - { year: 1986, title: { ja: "La mansión de Araucaima", en: "The Mansion of Araucaima" }, line: null }

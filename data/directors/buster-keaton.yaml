@@ -1,0 +1,19 @@
+# バスター・キートン
+id: buster-keaton
+wikidata: Q103949    # 2026-11-28 に Wikidata と照合
+name: { ja: バスター・キートン, en: Buster Keaton }
+country: US
+region: north-america
+born: 1895
+died: 1966
+line: "無表情のまま、命がけのスタントを決める"
+partial: true   # 全作品ではない
+films:
+  - { year: 1923, title: { ja: "滑稽恋愛三代記", en: "Three Ages" }, co_directors: ["Edward F. Cline"], line: null }
+  - { year: 1923, title: { ja: "荒武者キートン", en: "Our Hospitality" }, co_directors: ["John G. Blystone"], line: null }
+  - { year: 1924, title: { ja: "キートンの探偵学入門", en: "Sherlock Jr." }, line: null }
+  - { year: 1924, title: { ja: "海底王キートン", en: "The Navigator" }, co_directors: ["Donald Crisp"], line: null }
+  - { year: 1925, title: { ja: "キートンのセブン・チャンス", en: "Seven Chances" }, line: null }
+  - { year: 1925, title: { ja: "キートンの栃面棒", en: "Go West" }, line: null }
+  - { year: 1926, title: { ja: "キートンの拳闘屋", en: "Battling Butler" }, line: null }
+  - { year: 1926, title: { ja: "キートン将軍", en: "The General" }, co_directors: ["Clyde Bruckman"], line: null }

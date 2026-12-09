@@ -1,0 +1,10 @@
+# ブルーノ・スタグナロ
+id: bruno-stagnaro
+name: { ja: "ブルーノ・スタグナロ", en: "Bruno Stagnaro" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1973
+died: null
+line: "ブエノスアイレスの路上の若者を撮る"
+films:
+  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, line: null }

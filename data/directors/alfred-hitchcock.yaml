@@ -1,0 +1,65 @@
+# アルフレッド・ヒッチコック
+# 作品一覧は Wikipedia 日本語版の長編53本（テレビ作品と短編は除く）。年はイギリスでの公開年。
+# 2026-11-27 に Wikidata で一部の作品を照合。
+id: alfred-hitchcock
+wikidata: Q7374
+name: { ja: アルフレッド・ヒッチコック, en: Alfred Hitchcock }
+country: GB  # 国コード（data/codes.yaml）。1955年にアメリカ国籍も取得
+region: europe  # 地域コード（data/codes.yaml）
+born: 1899
+died: 1980
+line: "ドッキリ大好きサスペンスの父"   # 自分で書いた
+films:
+  - { year: 1927, title: { ja: 快楽の園, en: The Pleasure Garden }, line: null }
+  - { year: 1927, title: { ja: 山鷲, en: The Mountain Eagle }, line: null }
+  - { year: 1927, title: { ja: 下宿人, en: The Lodger }, line: null }
+  - { year: 1927, title: { ja: ダウンヒル, en: Downhill }, line: null }
+  - { year: 1927, title: { ja: リング, en: The Ring }, line: null }
+  - { year: 1928, title: { ja: ふしだらな女, en: Easy Virtue }, line: null }
+  - { year: 1928, title: { ja: 農夫の妻, en: The Farmer's Wife }, line: null }
+  - { year: 1928, title: { ja: シャンパーニュ, en: Champagne }, line: null }
+  - { year: 1929, title: { ja: マンクスマン, en: The Manxman }, line: null }
+  - { year: 1929, title: { ja: 恐喝, en: Blackmail }, line: null }
+  - { year: 1930, title: { ja: 殺人!, en: Murder! }, line: null }
+  - { year: 1930, title: { ja: ジュノーと孔雀, en: Juno and the Paycock }, line: null }
+  - { year: 1931, title: { ja: スキン・ゲーム, en: The Skin Game }, line: null }
+  - { year: 1931, title: { ja: リッチ・アンド・ストレンジ, en: Rich and Strange }, line: null }
+  - { year: 1932, title: { ja: 第十七番, en: Number Seventeen }, line: null }
+  - { year: 1934, title: { ja: ウィンナー・ワルツ, en: Waltzes from Vienna }, line: null }
+  - { year: 1934, title: { ja: 暗殺者の家, en: The Man Who Knew Too Much }, line: null }
+  - { year: 1935, title: { ja: 三十九夜, en: The 39 Steps }, line: null }
+  - { year: 1936, title: { ja: 間諜最後の日, en: Secret Agent }, line: null }
+  - { year: 1936, title: { ja: サボタージュ, en: Sabotage }, line: null }
+  - { year: 1937, title: { ja: 第3逃亡者, en: Young and Innocent }, line: null }
+  - { year: 1938, title: { ja: バルカン超特急, en: The Lady Vanishes }, line: null }
+  - { year: 1939, title: { ja: 巌窟の野獣, en: Jamaica Inn }, line: null }
+  - { year: 1940, title: { ja: レベッカ, en: Rebecca }, line: null }
+  - { year: 1940, title: { ja: 海外特派員, en: Foreign Correspondent }, line: null }
+  - { year: 1941, title: { ja: スミス夫妻, en: Mr. & Mrs. Smith }, line: null }
+  - { year: 1941, title: { ja: 断崖, en: Suspicion }, line: null }
+  - { year: 1942, title: { ja: 逃走迷路, en: Saboteur }, line: null }
+  - { year: 1943, title: { ja: 疑惑の影, en: Shadow of a Doubt }, line: null }
+  - { year: 1944, title: { ja: 救命艇, en: Lifeboat }, line: null }
+  - { year: 1945, title: { ja: 白い恐怖, en: Spellbound }, line: null }
+  - { year: 1946, title: { ja: 汚名, en: Notorious }, line: null }
+  - { year: 1947, title: { ja: パラダイン夫人の恋, en: The Paradine Case }, line: null }
+  - { year: 1948, title: { ja: ロープ, en: Rope }, line: null }
+  - { year: 1949, title: { ja: 山羊座のもとに, en: Under Capricorn }, line: null }
+  - { year: 1950, title: { ja: 舞台恐怖症, en: Stage Fright }, line: null }
+  - { year: 1951, title: { ja: 見知らぬ乗客, en: Strangers on a Train }, line: null }
+  - { year: 1953, title: { ja: 私は告白する, en: I Confess }, line: null }
+  - { year: 1954, title: { ja: ダイヤルMを廻せ!, en: Dial M for Murder }, line: null }
+  - { year: 1954, title: { ja: 裏窓, en: Rear Window }, line: null }
+  - { year: 1955, title: { ja: 泥棒成金, en: To Catch a Thief }, line: null }
+  - { year: 1955, title: { ja: ハリーの災難, en: The Trouble with Harry }, line: null }
+  - { year: 1956, title: { ja: 知りすぎていた男, en: The Man Who Knew Too Much }, line: null }
+  - { year: 1956, title: { ja: 間違えられた男, en: The Wrong Man }, line: null }
+  - { year: 1958, title: { ja: めまい, en: Vertigo }, line: null }
+  - { year: 1959, title: { ja: 北北西に進路を取れ, en: North by Northwest }, line: null }
+  - { year: 1960, title: { ja: サイコ, en: Psycho }, line: null }
+  - { year: 1963, title: { ja: 鳥, en: The Birds }, line: null }
+  - { year: 1964, title: { ja: マーニー, en: Marnie }, line: null }
+  - { year: 1966, title: { ja: 引き裂かれたカーテン, en: Torn Curtain }, line: null }
+  - { year: 1969, title: { ja: トパーズ, en: Topaz }, line: null }
+  - { year: 1972, title: { ja: フレンジー, en: Frenzy }, line: null }
+  - { year: 1976, title: { ja: ファミリー・プロット, en: Family Plot }, line: null }

@@ -1,0 +1,44 @@
+# brian-de-palma が影響を受けた線（from → brian-de-palma）。
+# このファイルには to が brian-de-palma の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: alfred-hitchcock
+  to: brian-de-palma
+  via:
+    ja: "めまい"
+    en: "Vertigo"
+  what:
+    ja: "『めまい』から映画の道が始まり、『愛のメモリー』でそれを変奏した"
+    en: "It all started with Vertigo — later reworked as Obsession"
+  source:
+    name: "NPR"
+    year: 2016
+    url: https://www.npr.org/2016/07/01/484381681/for-filmmaker-brian-de-palma-it-all-started-with-alfred-hitchcock
+  line: null
+
+- from: orson-welles
+  to: brian-de-palma
+  via:
+    ja: "市民ケーン"
+    en: "Citizen Kane"
+  what:
+    ja: "『市民ケーン』と『めまい』を見て映画づくりに夢中になった"
+    en: "Became enraptured with filmmaking after Citizen Kane and Vertigo"
+  source:
+    name: "Wikipedia"
+    url: https://en.wikipedia.org/wiki/Brian_De_Palma
+  note: "百科事典による記述"
+  line: null
+
+- from: oliver-stone
+  to: brian-de-palma
+  kind: work
+  via:
+    ja: "スカーフェイス"
+    en: "Scarface"
+  what:
+    ja: "デ・パルマ作品の脚本を書いた"
+    en: "Wrote De Palma's screenplay"
+  source:
+    name: "Wikipedia（Scarface, 1983）"
+    url: https://en.wikipedia.org/wiki/Scarface_(1983_film)
+  line: null

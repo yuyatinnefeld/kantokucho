@@ -1,0 +1,11 @@
+# プレストン・スタージェス
+id: preston-sturges
+name: { ja: "プレストン・スタージェス", en: "Preston Sturges" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1898
+died: 1959
+line: "早口と騒ぎの中に、アメリカの皮肉"
+films:
+  - { year: 1941, title: { ja: "レディ・イヴ", en: "The Lady Eve" }, line: null }
+  - { year: 1941, title: { ja: "サリヴァンの旅", en: "Sullivan’s Travels" }, line: null }

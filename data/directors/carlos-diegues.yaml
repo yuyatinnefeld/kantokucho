@@ -1,0 +1,11 @@
+# カルロス・ジエギス
+id: carlos-diegues
+name: { ja: "カルロス・ジエギス", en: "Carlos Diegues" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1940
+died: 2025
+line: "ブラジルの民衆と歴史を、祭りの色で"
+films:
+  - { year: 1963, title: { ja: "Ganga Zumba", en: "Ganga Zumba" }, line: null }
+  - { year: 1979, title: { ja: "バイ・バイ・ブラジル", en: "Bye Bye Brazil" }, line: null }

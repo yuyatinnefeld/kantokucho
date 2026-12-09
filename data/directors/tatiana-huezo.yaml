@@ -1,0 +1,11 @@
+# タティアナ・ウエソ
+id: tatiana-huezo
+name: { ja: "タティアナ・ウエソ", en: "Tatiana Huezo" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1972
+died: null
+line: "暴力のそばで生きる人々を、静かに撮る"
+films:
+  - { year: 2011, title: { ja: "El lugar más pequeño", en: "The Tiniest Place" }, line: null }
+  - { year: 2021, title: { ja: "Noche de fuego", en: "Prayers for the Stolen" }, line: null }

@@ -1,0 +1,11 @@
+# イマノル・ウリベ
+id: imanol-uribe
+name: { ja: "イマノル・ウリベ", en: "Imanol Uribe" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "バスクの暴力を、ひとりの男の恋から見る"
+films:
+  - { year: 1994, title: { ja: "Días contados", en: "Running Out of Time" }, line: null }
+  - { year: 1996, title: { ja: "Bwana", en: "Bwana" }, line: null }

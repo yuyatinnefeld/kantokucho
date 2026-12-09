@@ -1,0 +1,15 @@
+# 棚：歌いだす（音）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: musicals
+order: 40
+cut: sound   # 切り口：音
+name: { ja: "歌いだす", en: "Breaking into song" }
+about: { ja: "気持ちがあふれると、人は歌って踊る。", en: "When feelings overflow, people sing and dance." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["ミュージカル", "歌", "踊り", "ダンス", "musical", "song", "dance"]
+directors:
+  - { id: stanley-donen, why: { ja: "どしゃ降りの夜道で、うれしくて歌う。", en: "Singing for joy down a rain-soaked street." }, films: [{ year: 1952, ja: "雨に唄えば", en: "Singin' in the Rain" }] }
+  - { id: vincente-minnelli, why: { ja: "落ち目のスターが、もう一度舞台で踊る。", en: "A fading star dances on stage once more." }, films: [{ year: 1953, ja: "バンド・ワゴン", en: "The Band Wagon" }] }
+  - { id: bob-fosse, why: { ja: "振付師が、自分の死までショーにする。", en: "A choreographer turns even his death into a show." }, films: [{ year: 1979, ja: "オール・ザット・ジャズ", en: "All That Jazz" }] }
+  - { id: lars-von-trier, why: { ja: "工場の音が、目の見えない母の歌になる。", en: "Factory noise turns into a blind mother's song." }, films: [{ year: 2000, ja: "ダンサー・イン・ザ・ダーク", en: "Dancer in the Dark" }] }
+  - { id: francois-ozon, why: { ja: "雪の屋敷で、容疑者たちが順に歌う。", en: "Snowed in, each suspect takes a turn to sing." }, films: [{ year: 2002, ja: "8人の女たち", en: "8 Women" }] }
+  - { id: tsai-ming-liang, why: { ja: "水不足の台北で、突然みんなが歌いだす。", en: "In drought-hit Taipei, everyone suddenly bursts into song." }, films: [{ year: 2005, ja: "西瓜", en: "The Wayward Cloud" }] }

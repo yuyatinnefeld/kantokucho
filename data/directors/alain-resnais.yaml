@@ -1,0 +1,24 @@
+# アラン・レネ
+id: alain-resnais
+wikidata: Q218022    # 2026-11-28 に Wikidata と照合
+name: { ja: アラン・レネ, en: "Alain Resnais" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1922
+died: 2014
+line: "記憶と時間をばらして、もう一度編む"
+partial: true   # 全作品ではない
+films:
+  - { year: 1956, title: { ja: "夜と霧", en: "Night and Fog" }, line: null }
+  - { year: 1959, title: { ja: "二十四時間の情事", en: "Hiroshima mon amour" }, line: null }
+  - { year: 1961, title: { ja: "去年マリエンバートで", en: "Last Year at Marienbad" }, line: null }
+  - { year: 1963, title: { ja: "ミュリエル", en: "Muriel" }, line: null }
+  - { year: 1966, title: { ja: "戦争は終った", en: "The War Is Over" }, line: null }
+  - { year: 1968, title: { ja: "ジュ・テーム、ジュ・テーム", en: "Je t'aime, je t'aime" }, line: null }
+  - { year: 1974, title: { ja: "薔薇のスタビスキー", en: "Stavisky" }, line: null }
+  - { year: 1977, title: { ja: "プロビデンス", en: "Providence" }, line: null }
+  - { year: 1980, title: { ja: "アメリカの伯父さん", en: "Mon oncle d'Amérique" }, line: null }
+  - { year: 1986, title: { ja: "メロ", en: "Mélo" }, line: null }
+  - { year: 1993, title: { ja: "スモーキング/ノースモーキング", en: "Smoking/No Smoking" }, line: null }
+  - { year: 1997, title: { ja: "恋するシャンソン", en: "Same Old Song" }, line: null }
+  - { year: 2009, title: { ja: "風にそよぐ草", en: "Wild Grass" }, line: null }

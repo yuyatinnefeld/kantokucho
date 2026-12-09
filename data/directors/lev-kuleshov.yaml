@@ -1,0 +1,17 @@
+# レフ・クレショフ
+id: lev-kuleshov
+wikidata: Q55199    # 2026-11-28 に Wikidata と照合
+name: { ja: レフ・クレショフ, en: "Lev Kuleshov" }
+country: SU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1899
+died: 1970
+line: "顔のあとに何をつなぐかで、意味を変える"
+partial: true   # 全作品ではない
+films:
+  - { year: 1918, title: { ja: "Engineer Prite's Project", en: "Engineer Prite's Project" }, line: null }
+  - { year: 1920, title: { ja: "On the Red Front", en: "On the Red Front" }, line: null }
+  - { year: 1924, title: { ja: "ボリシェヴィキの国におけるウェスト氏の異常な冒険", en: "The Extraordinary Adventures of Mr. West in the Land of the Bolsheviks" }, line: null }
+  - { year: 1926, title: { ja: "By the Law", en: "By the Law" }, line: null }
+  - { year: 1931, title: { ja: "Forty Hearts", en: "Forty Hearts" }, line: null }
+  - { year: 1940, title: { ja: "Siberians", en: "Siberians" }, line: null }

@@ -1,0 +1,10 @@
+# アリナ・グリゴレ
+id: alina-grigore
+name: { ja: "アリナ・グリゴレ", en: "Alina Grigore" }
+country: RO  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1984
+died: null
+line: "田舎の家族から逃げたい娘の、息苦しさ"
+films:
+  - { year: 2021, title: { ja: "Blue Moon", en: "Blue Moon" }, line: null }

@@ -1,0 +1,11 @@
+# パク・クァンス
+id: park-kwang-su
+name: { ja: "パク・クァンス", en: "Park Kwang-su" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1955
+died: null
+line: "民主化の時代を、労働者の目で撮った"
+films:
+  - { year: 1988, title: { ja: "チルスとマンス", en: "Chilsu and Mansu" }, line: null }
+  - { year: 1995, title: { ja: "美しき青年 チョン・テイル", en: "A Single Spark" }, line: null }

@@ -1,0 +1,12 @@
+# パス・エンシナ
+id: paz-encina
+name: { ja: "パス・エンシナ", en: "Paz Encina" }
+country: PY  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1971
+died: null
+line: "声だけが、戦争の記憶を運ぶ"
+films:
+  - { year: 2006, title: { ja: "Hamaca paraguaya", en: "Paraguayan Hammock" }, line: null }
+  - { year: 2016, title: { ja: "Ejercicios de memoria", en: "Memory Exercises" }, line: null }
+  - { year: 2022, title: { ja: "EAMI", en: "EAMI" }, line: null }

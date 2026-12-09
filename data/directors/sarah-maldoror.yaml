@@ -1,0 +1,10 @@
+# サラ・マルドロール
+id: sarah-maldoror
+name: { ja: "サラ・マルドロール", en: "Sarah Maldoror" }
+country: FR  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1929
+died: 2020
+line: "アンゴラ独立の闘いを、女の目で撮る"
+films:
+  - { year: 1972, title: { ja: "サンビザンガ", en: "Sambizanga" }, line: null }

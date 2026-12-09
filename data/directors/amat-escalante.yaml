@@ -1,0 +1,11 @@
+# アマト・エスカランテ
+id: amat-escalante
+name: { ja: "アマト・エスカランテ", en: "Amat Escalante" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1979
+died: null
+line: "メキシコの暴力を、冷たく突きつける"
+films:
+  - { year: 2013, title: { ja: "エリ", en: "Heli" }, line: null }
+  - { year: 2016, title: { ja: "触手", en: "The Untamed" }, line: null }

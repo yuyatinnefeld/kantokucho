@@ -1,0 +1,11 @@
+# G・W・パプスト
+id: g-w-pabst
+name: { ja: "G・W・パプスト", en: "G. W. Pabst" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1885
+died: 1967
+line: "ルイーズ・ブルックスの、危うい輝き"
+films:
+  - { year: 1925, title: { ja: "喜びなき街", en: "The Joyless Street" }, line: null }
+  - { year: 1929, title: { ja: "パンドラの箱", en: "Pandora’s Box" }, line: null }

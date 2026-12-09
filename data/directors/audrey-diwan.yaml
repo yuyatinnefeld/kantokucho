@@ -1,0 +1,11 @@
+# オードレイ・ディワン
+id: audrey-diwan
+name: { ja: "オードレイ・ディワン", en: "Audrey Diwan" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1980
+died: null
+line: "選べなかった時代の女性のからだを、すぐそばで追う"
+films:
+  - { year: 2021, title: { ja: "あのこと", en: "Happening" }, line: null }
+  - { year: 2024, title: { ja: "Emmanuelle", en: "Emmanuelle" }, line: null }

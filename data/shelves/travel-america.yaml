@@ -1,0 +1,13 @@
+# 棚：アメリカの道（映画で旅する）。※Claude の下書き。「あてもなく」から移した作品が中心
+id: travel-america
+order: 30
+cut: travel   # 切り口：映画で旅する
+name: { ja: "アメリカの荒野", en: "American wide open" }
+about: { ja: "荒野と国道を、行き先より途中で見る。", en: "Deserts and highways, seen on the way rather than at the end." }
+directors:
+  - { id: steven-spielberg, why: { ja: "荒野の一本道で、トラックに追われる。", en: "Hunted by a truck on a desert highway." }, films: [{ year: 1971, ja: "激突！", en: "Duel" }] }
+  - { id: jim-jarmusch, why: { ja: "白黒の画面を、三人がだらだら移動する。", en: "Three drifters loaf their way across a black-and-white America." }, films: [{ year: 1984, ja: "ストレンジャー・ザン・パラダイス", en: "Stranger Than Paradise" }] }
+  - { id: wim-wenders, why: { ja: "荒野から現れた男が、家族を探しに行く。", en: "A man walks out of the desert to find his family." }, films: [{ year: 1984, ja: "パリ、テキサス", en: "Paris, Texas" }] }
+  - { id: ridley-scott, why: { ja: "ふたりの女が、もう戻らない旅に出る。", en: "Two women on a road with no way back." }, films: [{ year: 1991, ja: "テルマ&ルイーズ", en: "Thelma & Louise" }] }
+  - { id: david-lynch, why: { ja: "芝刈り機に乗って、兄に会いに行く。", en: "He rides a lawn mower to see his brother." }, films: [{ year: 1999, ja: "ストレイト・ストーリー", en: "The Straight Story" }] }
+  - { id: chloe-zhao, why: { ja: "車で暮らし、季節の仕事を渡り歩く。", en: "Living in a van, drifting from one seasonal job to the next." }, films: [{ year: 2020, ja: "ノマドランド", en: "Nomadland" }] }

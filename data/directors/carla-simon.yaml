@@ -1,0 +1,12 @@
+# カルラ・シモン
+id: carla-simon
+name: { ja: "カルラ・シモン", en: "Carla Simón" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1986
+died: null
+line: "家族の夏を、子どもの目で撮る"
+films:
+  - { year: 2017, title: { ja: "悲しみに、こんにちは", en: "Summer 1993" }, line: null }
+  - { year: 2022, title: { ja: "太陽と桃の歌", en: "Alcarràs" }, line: null }
+  - { year: 2025, title: { ja: "Romería", en: "Romería" }, line: null }

@@ -1,0 +1,11 @@
+# マニ・カウル
+id: mani-kaul
+name: { ja: "マニ・カウル", en: "Mani Kaul" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1944
+died: 2011
+line: "物語より、時間と形で語る"
+films:
+  - { year: 1969, title: { ja: "Uski Roti", en: "Uski Roti" }, line: null }
+  - { year: 1973, title: { ja: "Duvidha", en: "Duvidha" }, line: null }

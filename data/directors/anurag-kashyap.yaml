@@ -1,0 +1,11 @@
+# アヌラーグ・カシャップ
+id: anurag-kashyap
+name: { ja: "アヌラーグ・カシャップ", en: "Anurag Kashyap" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1972
+died: null
+line: "インドの暴力と若さを、荒々しく撮る"
+films:
+  - { year: 2004, title: { ja: "Black Friday", en: "Black Friday" }, line: null }
+  - { year: 2012, title: { ja: "ギャング・オブ・ワッセイプル", en: "Gangs of Wasseypur" }, line: null }

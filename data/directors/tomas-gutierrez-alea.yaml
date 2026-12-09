@@ -1,0 +1,11 @@
+# トマス・グティエレス・アレア
+id: tomas-gutierrez-alea
+name: { ja: "トマス・グティエレス・アレア", en: "Tomás Gutiérrez Alea" }
+country: CU  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1928
+died: 1996
+line: "革命のキューバを、皮肉な目で見つめた"
+films:
+  - { year: 1968, title: { ja: "低開発の記憶", en: "Memories of Underdevelopment" }, line: null }
+  - { year: 1993, title: { ja: "苺とチョコレート", en: "Strawberry and Chocolate" }, line: null }

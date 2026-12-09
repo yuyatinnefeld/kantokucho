@@ -1,0 +1,15 @@
+# 棚：出世作（この一本で名前が知られた）。※Claude の下書き。自分の感覚で入れ替えてよい
+id: breakout
+order: 18
+cut: breakout   # 切り口：一本（出世作）
+name: { ja: "出世作", en: "The breakthrough" }
+about: { ja: "この一本で、名前が知られた。", en: "The film that made the name." }
+directors:
+  - { id: steven-spielberg, why: { ja: "はじめての夏の大ヒットで、一躍名が知れた。", en: "The first summer blockbuster made his name." }, films: [{ year: 1975, ja: "ジョーズ", en: "Jaws" }] }
+  - { id: pedro-almodovar, why: { ja: "色とりどりの女たちの喜劇で、世界に出た。", en: "A colourful comedy of women took him worldwide." }, films: [{ year: 1988, ja: "神経衰弱ぎりぎりの女たち", en: "Women on the Verge of a Nervous Breakdown" }] }
+  - { id: kitano-takeshi, why: { ja: "金獅子で、監督・北野武が世界に知られた。", en: "A Golden Lion made Kitano the director known worldwide." }, films: [{ year: 1997, ja: "HANA-BI", en: "Hana-bi" }] }
+  - { id: jane-campion, why: { ja: "パルムドールで、女性監督として初の頂点に。", en: "The first woman to win the Palme d'Or." }, films: [{ year: 1993, ja: "ピアノ・レッスン", en: "The Piano" }] }
+  - { id: quentin-tarantino, why: { ja: "パルムドールで、一気に時代の顔になった。", en: "A Palme d'Or made him the face of the decade." }, films: [{ year: 1994, ja: "パルプ・フィクション", en: "Pulp Fiction" }] }
+  - { id: bong-joon-ho, why: { ja: "実際の未解決事件で、名前が知られた。", en: "A real unsolved case made his name." }, films: [{ year: 2003, ja: "殺人の追憶", en: "Memories of Murder" }] }
+  - { id: park-chan-wook, why: { ja: "カンヌのグランプリで、韓国映画を世界へ。", en: "A Cannes Grand Prix took Korean cinema worldwide." }, films: [{ year: 2003, ja: "オールド・ボーイ", en: "Oldboy" }] }
+  - { id: denis-villeneuve, why: { ja: "中東の家族の秘密で、ハリウッドへの道が開いた。", en: "A family secret in the Middle East opened Hollywood's door." }, films: [{ year: 2010, ja: "灼熱の魂", en: "Incendies" }] }

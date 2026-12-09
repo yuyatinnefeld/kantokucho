@@ -1,0 +1,11 @@
+# マニ・ラトナム
+id: mani-ratnam
+name: { ja: "マニ・ラトナム", en: "Mani Ratnam" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1956
+died: null
+line: "政治と恋を、歌と光で大きく描く"
+films:
+  - { year: 1995, title: { ja: "ボンベイ", en: "Bombay" }, line: null }
+  - { year: 1998, title: { ja: "ディル・セ 心から", en: "Dil Se.." }, line: null }

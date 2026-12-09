@@ -1,0 +1,13 @@
+# ジャコ・ヴァン・ドルマル
+id: jaco-van-dormael
+name: { ja: "ジャコ・ヴァン・ドルマル", en: "Jaco Van Dormael" }
+country: BE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1957
+died: null
+line: "もしもの人生を、いくつも同時に生きる"
+films:
+  - { year: 1991, title: { ja: "トト・ザ・ヒーロー", en: "Toto the Hero" }, line: null }
+  - { year: 1996, title: { ja: "八日目", en: "The Eighth Day" }, line: null }
+  - { year: 2009, title: { ja: "ミスター・ノーバディ", en: "Mr. Nobody" }, line: null }
+  - { year: 2015, title: { ja: "神様メール", en: "The Brand New Testament" }, line: null }

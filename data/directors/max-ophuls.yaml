@@ -1,0 +1,12 @@
+# マックス・オフュルス
+id: max-ophuls
+name: { ja: "マックス・オフュルス", en: "Max Ophüls" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1902
+died: 1957
+line: "流れるカメラが、恋の輪をめぐる"
+films:
+  - { year: 1948, title: { ja: "忘れじの面影", en: "Letter from an Unknown Woman" }, line: null }
+  - { year: 1950, title: { ja: "輪舞", en: "La Ronde" }, line: null }
+  - { year: 1955, title: { ja: "歴史は女で作られる", en: "Lola Montès" }, line: null }

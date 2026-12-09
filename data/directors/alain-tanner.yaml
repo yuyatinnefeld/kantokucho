@@ -1,0 +1,11 @@
+# アラン・タネール
+id: alain-tanner
+name: { ja: "アラン・タネール", en: "Alain Tanner" }
+country: CH  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1929
+died: 2022
+line: "六八年のあとのスイスで、まだ夢を語る"
+films:
+  - { year: 1969, title: { ja: "どうなってもシャルル", en: "Charles, Dead or Alive" }, line: null }
+  - { year: 1976, title: { ja: "ジョナスは2000年に25才になる", en: "Jonah Who Will Be 25 in the Year 2000" }, line: null }

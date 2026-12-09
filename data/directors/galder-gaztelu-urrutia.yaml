@@ -1,0 +1,11 @@
+# ガルダー・ガステル＝ウルティア
+id: galder-gaztelu-urrutia
+name: { ja: "ガルダー・ガステル＝ウルティア", en: "Galder Gaztelu-Urrutia" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "上の階から、食べ残しが落ちてくる塔"
+films:
+  - { year: 2019, title: { ja: "プラットフォーム", en: "The Platform" }, line: null }
+  - { year: 2024, title: { ja: "プラットフォーム2", en: "The Platform 2" }, line: null }

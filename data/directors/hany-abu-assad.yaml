@@ -1,0 +1,11 @@
+# ハニ・アブ・アサド
+id: hany-abu-assad
+name: { ja: "ハニ・アブ・アサド", en: "Hany Abu-Assad" }
+country: PS  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1961
+died: null
+line: "壁に閉じこめられた、パレスチナの若者たち"
+films:
+  - { year: 2005, title: { ja: "パラダイス・ナウ", en: "Paradise Now" }, line: null }
+  - { year: 2013, title: { ja: "オマールの壁", en: "Omar" }, line: null }

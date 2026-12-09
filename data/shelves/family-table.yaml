@@ -1,0 +1,21 @@
+# 棚：家族とは　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: family-table
+order: 10
+cut: question   # 切り口：問い
+name: { ja: "家族とは", en: "What is a family" }
+about: { ja: "同じ食卓を囲むと、言えないことが増える。", en: "Around one table, more goes unsaid." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["家族", "食卓", "ごはん", "ご飯", "食事", "親子", "家庭", "料理", "ラーメン", "鍋", "family", "dinner", "table", "home", "food", "meal"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: ozu-yasujiro, why: { ja: "嫁ぐ娘と父の、最後の食卓。", en: "A father, a daughter about to marry, a last meal." }, films: [{ year: 1949, ja: "晩春", en: "Late Spring" }] }
+  - { id: naruse-mikio, why: { ja: "台所に立つ女の、ため息まで撮る。", en: "Films even the sigh of a woman at the stove." }, films: [{ year: 1951, ja: "めし", en: "Repast" }] }
+  - { id: koreeda-hirokazu, why: { ja: "血のつながらない家族の、温かい鍋。", en: "A warm hotpot for a family not bound by blood." }, films: [{ year: 2018, ja: "万引き家族", en: "Shoplifters" }] }
+  - { id: bong-joon-ho, why: { ja: "半地下の家族が、豪邸の居間でくつろぐ。", en: "A semi-basement family lounging in the mansion." }, films: [{ year: 2019, ja: "パラサイト 半地下の家族", en: "Parasite" }] }
+  - { id: robert-benton, why: { ja: "母が去った家で、父と息子が朝食を作る。", en: "Mother gone, a father and son make breakfast." }, films: [{ year: 1979, ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" }] }
+  - { id: walter-salles, why: { ja: "手紙の代筆屋と少年が、父を探しに出る。", en: "A letter writer and a boy set out to find his father." }, films: [{ year: 1998, ja: "セントラル・ステーション", en: "Central Station" }] }
+  - { id: nanni-moretti, why: { ja: "息子を失った家族が、少しずつ戻ってくる。", en: "A family that lost a son, slowly coming back." }, films: [{ year: 2001, ja: "息子の部屋", en: "The Son's Room" }] }
+  - { id: mike-mills, why: { ja: "伯父と甥の、白黒のふたり暮らし。", en: "An uncle and nephew, living together in black and white." }, films: [{ year: 2021, ja: "カモン カモン", en: "C'mon C'mon" }] }
+  - { id: shih-ching-tsou, why: { ja: "台北の夜市で、母と二人の娘が生きる。", en: "A mother and two daughters at a Taipei night market." }, films: [{ year: 2025, ja: "左利きの少女", en: "Left-Handed Girl" }] }
+  - { id: jim-jarmusch, why: { ja: "親ときょうだいの、ぎこちない再会が三つ。", en: "Three awkward reunions of parents and siblings." }, films: [{ year: 2025, ja: "ファーザー・マザー・シスター・ブラザー", en: "Father Mother Sister Brother" }] }
+  - { id: daniel-kwan, why: { ja: "無数の宇宙を越えて、母が娘に向きあう。", en: "Across endless universes, a mother faces her daughter." }, films: [{ year: 2022, ja: "エブリシング・エブリウェア・オール・アット・ワンス", en: "Everything Everywhere All at Once" }] }

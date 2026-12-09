@@ -1,0 +1,10 @@
+# ハイファ・アル＝マンスール
+id: haifaa-al-mansour
+name: { ja: "ハイファ・アル＝マンスール", en: "Haifaa al-Mansour" }
+country: SA  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "映画館のない国で、少女の自由を撮った"
+films:
+  - { year: 2012, title: { ja: "少女は自転車にのって", en: "Wadjda" }, line: null }

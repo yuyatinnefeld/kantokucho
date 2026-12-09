@@ -1,0 +1,11 @@
+# ルイ・フイヤード
+id: louis-feuillade
+name: { ja: "ルイ・フイヤード", en: "Louis Feuillade" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1873
+died: 1925
+line: "黒い怪盗がパリの屋根を走る、連続活劇"
+films:
+  - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, line: null }
+  - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, line: null }

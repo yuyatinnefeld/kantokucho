@@ -1,0 +1,11 @@
+# オットー・プレミンジャー
+id: otto-preminger
+name: { ja: "オットー・プレミンジャー", en: "Otto Preminger" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1905
+died: 1986
+line: "冷たい目で、法と欲と禁じられた題材に挑む"
+films:
+  - { year: 1944, title: { ja: "ローラ殺人事件", en: "Laura" }, line: null }
+  - { year: 1959, title: { ja: "或る殺人", en: "Anatomy of a Murder" }, line: null }

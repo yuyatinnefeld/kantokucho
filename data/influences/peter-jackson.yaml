@@ -1,0 +1,61 @@
+# peter-jackson が影響を受けた線（from → peter-jackson）。
+# このファイルには to が peter-jackson の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: sam-raimi
+  to: peter-jackson
+  via:
+    ja: "死霊のはらわた"
+    en: "The Evil Dead"
+  what:
+    ja: "初期のスプラッター作品はライミの影響を受けている"
+    en: "His early splatter films were shaped by Raimi"
+  source:
+    name: "Senses of Cinema"
+    year: 2008
+    url: https://www.sensesofcinema.com/2008/great-directors/peter-jackson/
+  note: "批評家による指摘"
+  line: null
+
+- from: buster-keaton
+  to: peter-jackson
+  via:
+    ja: "キートン将軍"
+    en: "The General"
+  what:
+    ja: "影響を受けた映画として『キートン将軍』が挙げられている"
+    en: "The General is listed among the films that inspired his work"
+  source:
+    name: "No Film School"
+    year: 2017
+    url: https://nofilmschool.com/2017/11/slapstick-and-zombies-films-have-inspired-peter-jacksons-work
+  line: null
+
+- from: steven-spielberg
+  to: peter-jackson
+  via:
+    ja: "ジョーズ"
+    en: "Jaws"
+  what:
+    ja: "影響を受けた映画として『ジョーズ』が挙げられている"
+    en: "Jaws is listed among the films that inspired his work"
+  source:
+    name: "No Film School"
+    year: 2017
+    url: https://nofilmschool.com/2017/11/slapstick-and-zombies-films-have-inspired-peter-jacksons-work
+  line: null
+
+- from: guillermo-del-toro
+  to: peter-jackson
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "ホビット"
+    en: "The Hobbit"
+  what:
+    ja: "監督を降りたあとも『ホビット』の脚本を共同で書いた"
+    en: "Kept co-writing The Hobbit after stepping down as director"
+  source:
+    name: "Screen Daily"
+    year: 2010
+    url: https://www.screendaily.com/production/del-toro-leaves-hobbit-directing-chair/5014491.article
+  line: null

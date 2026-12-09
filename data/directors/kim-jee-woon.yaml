@@ -1,0 +1,14 @@
+# キム・ジウン
+id: kim-jee-woon
+name: { ja: "キム・ジウン", en: "Kim Jee-woon" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1964
+died: null
+line: "ジャンルを着替えながら、美しく血を流す"
+films:
+  - { year: 1998, title: { ja: "クワイエット・ファミリー", en: "The Quiet Family" }, line: null }
+  - { year: 2003, title: { ja: "箪笥（たんす）", en: "A Tale of Two Sisters" }, line: null }
+  - { year: 2005, title: { ja: "甘い人生", en: "A Bittersweet Life" }, line: null }
+  - { year: 2008, title: { ja: "グッド・バッド・ウィアード", en: "The Good, the Bad, the Weird" }, line: null }
+  - { year: 2010, title: { ja: "悪魔を見た", en: "I Saw the Devil" }, line: null }

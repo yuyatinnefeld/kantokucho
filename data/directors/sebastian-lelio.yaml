@@ -1,0 +1,11 @@
+# セバスティアン・レリオ
+id: sebastian-lelio
+name: { ja: "セバスティアン・レリオ", en: "Sebastián Lelio" }
+country: CL  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "自分を生きる女たちを、まっすぐ撮る"
+films:
+  - { year: 2013, title: { ja: "グロリアの青春", en: "Gloria" }, line: null }
+  - { year: 2017, title: { ja: "ナチュラルウーマン", en: "A Fantastic Woman" }, line: null }

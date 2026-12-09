@@ -1,0 +1,101 @@
+/* 仲間（映画運動）だけの部品。色と文字は ichigyo.css を引き継ぐ。--g は運動の色。 */
+.top nav a[aria-current] { color: var(--accent); }
+.gdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--g); flex: none; }
+
+.moves-intro { padding: 56px 0 8px; }
+.moves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
+.moves-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
+
+.moves { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding: 24px 0 56px; border-top: 1px solid var(--ink); margin-top: 24px; }
+.mv { display: flex; flex-direction: column; gap: 4px; padding: 18px 0 18px 14px; border-bottom: 1px solid var(--hair); border-left: 3px solid var(--g); color: var(--ink); text-decoration: none; }
+.mv-head { color: var(--ink); text-decoration: none; }
+.mv-head:hover .nm { color: var(--accent); }
+.mv-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.mv-head .gdot { display: none; }
+.mv .nm { font-family: var(--serif); font-size: 21px; }
+.mv .alt { font-size: 13px; color: var(--sub); }
+.mv-meta { font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.mv-about { font-family: var(--serif); font-size: 14px; line-height: 1.5; }
+.mv-names { font-size: 13px; color: var(--sub); line-height: 1.6; }
+
+.back { margin: 24px 0 0; font-size: 13px; }
+.back a { color: var(--sub); }
+.mv-hero { padding: 24px 0 8px; }
+.mv-hero .en { margin: 0; font-size: 13px; letter-spacing: .08em; color: var(--sub); }
+.mv-hero h1 { display: flex; align-items: center; gap: 12px; margin: 6px 0 0; font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 6vw, 44px); line-height: 1.2; }
+.mv-hero h1 .gdot { width: 14px; height: 14px; }
+.mv-hero .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 12px 0 0; font-size: 13px; color: var(--sub); }
+.mv-hero .meta a { color: var(--sub); }
+.mv-hero .about { margin: 16px 0 0; font-family: var(--serif); font-size: 17px; line-height: 1.6; }
+
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 28px; margin: 0; padding: 0; list-style: none; }
+.people li { padding: 14px 0; border-top: 1px solid var(--hair); }
+.people .who { margin: 0; }
+.people .who a { color: var(--ink); font-size: 17px; }
+.people .who a:hover { color: var(--accent); }
+.people .sub { display: block; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.people .line { margin: 6px 0 0; font-family: var(--serif); font-size: 14px; line-height: 1.5; }
+.people .films { margin: 8px 0 0; }
+.people .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 12px; background: #fff; }
+.people .film-t .y { margin-left: 6px; font-size: 11px; color: var(--sub); text-decoration: underline dotted; text-underline-offset: 2px; }
+
+.edges { margin: 0; padding: 0; list-style: none; }
+.edges li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 10px 0; border-top: 1px solid var(--hair); font-size: 15px; }
+.edges a { color: var(--ink); }
+.edges a:hover { color: var(--accent); }
+.edges .arr { color: var(--sub); }
+.edges .what { flex-basis: 100%; font-size: 13px; color: var(--sub); }
+.edges .kind { margin: 0; }
+.none { font-size: 14px; color: var(--sub); }
+@media (max-width: 640px) { .people { grid-template-columns: 1fr; } }
+
+/* 時代の帯（年表） */
+.timeline { margin: 8px 0 40px; }
+.tl-axis { position: relative; height: 18px; margin-left: var(--tl-left); font-size: 11px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.tl-axis span { position: absolute; transform: translateX(-50%); }
+.tl-row { display: grid; grid-template-columns: var(--tl-left-w) 1fr; align-items: center; gap: 0; padding: 5px 0; text-decoration: none; color: inherit; }
+.timeline { --tl-left-w: 190px; --tl-left: 190px; }
+.tl-label { display: flex; flex-direction: column; padding-right: 12px; min-width: 0; }
+.tl-label .nm { font-size: 14px; line-height: 1.3; }
+.tl-label .yrs { font-size: 11px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.tl-row:hover .nm { color: var(--accent); }
+.tl-track { position: relative; height: 14px; }
+.tl-track i { position: absolute; top: -6px; bottom: -6px; width: 1px; background: var(--hair); }
+.tl-bar { position: absolute; top: 2px; height: 10px; min-width: 4px; border-radius: 999px; background: var(--g); }
+.tl-bar.open { background: linear-gradient(90deg, var(--g) 60%, transparent); }
+.tl-row:hover .tl-bar { filter: brightness(1.1); height: 12px; top: 1px; }
+.tl-note { margin-top: 10px; font-size: 12px; color: var(--sub); }
+@media (max-width: 640px) {
+  /* スマホ：名前を帯の始まりの真上に小さく置く。年は帯で分かるので省く */
+  .timeline { --tl-left-w: 1fr; --tl-left: 0px; }
+  .tl-row { grid-template-columns: 1fr; gap: 1px; padding: 2px 0; }
+  .tl-label { padding: 0 0 0 min(var(--x), calc(100% - 11em)); }
+  .tl-label { position: relative; z-index: 1; }
+  .tl-label .nm { font-size: 11px; line-height: 1.3; white-space: nowrap; background: var(--paper); padding-right: 4px; }
+  .tl-label .yrs { display: none; }
+  .tl-track { height: 10px; }
+  .tl-track i { top: -16px; bottom: -4px; }
+  .tl-bar { top: 1px; height: 8px; }
+  .tl-axis { font-size: 10px; }
+}
+
+/* まずはこの一本 */
+.mv-first, .mv-hero .first { display: block; margin-top: 8px; font-size: 14px; }
+.mv-hero .first { margin-top: 14px; font-size: 16px; }
+.mv-first .lbl, .mv-hero .first .lbl { display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: var(--g); color: #fff; font-size: 11px; vertical-align: 2px; }
+
+/* 一覧のカード：ひとことの先は ＋ で開く */
+.mv-more > summary { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; margin-top: 4px; border: 1.5px solid var(--g); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer; color: var(--g); background: #fff; list-style: none; transition: background .15s, color .15s; }
+.mv-more > summary::-webkit-details-marker { display: none; }
+.mv-more > summary::before { content: "＋"; }
+.mv-more > summary:hover, .mv-more[open] > summary { background: var(--g); color: #fff; }
+.mv-more[open] > summary::before { content: "－"; }
+.mv-more .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.mv-more .mv-names { display: block; margin-top: 2px; }
+
+/* 地域で絞りこむボタン（時代の帯と下の一覧の両方に効く） */
+.mv-filter { position: sticky; top: 0; z-index: 2; background: var(--paper); margin: 4px 0 8px; }
+.tl-row[hidden], .mv[hidden] { display: none; }
+.mv-filter { gap: 6px; padding: 6px 0 8px; }
+.mv-filter .cchip { padding: 4px 11px; font-size: 13px; gap: 4px; }
+.mv-filter .cchip small { font-size: 10px; }

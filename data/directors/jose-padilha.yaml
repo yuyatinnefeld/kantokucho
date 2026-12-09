@@ -1,0 +1,12 @@
+# ジョゼ・パジーリャ
+id: jose-padilha
+name: { ja: "ジョゼ・パジーリャ", en: "José Padilha" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1967
+died: null
+line: "リオの暴力を、内側から突きつける"
+films:
+  - { year: 2002, title: { ja: "バス174", en: "Bus 174" }, line: null }
+  - { year: 2007, title: { ja: "エリート・スクワッド", en: "Elite Squad" }, line: null }
+  - { year: 2014, title: { ja: "ロボコップ", en: "RoboCop" }, line: null }

@@ -1,0 +1,11 @@
+# ラウル・ルイス
+id: raul-ruiz
+name: { ja: "ラウル・ルイス", en: "Raúl Ruiz" }
+country: CL  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1941
+died: 2011
+line: "迷宮のような物語を、亡命先のパリで撮る"
+films:
+  - { year: 1978, title: { ja: "盗まれた絵の仮説", en: "The Hypothesis of the Stolen Painting" }, line: null }
+  - { year: 1999, title: { ja: "見出された時", en: "Time Regained" }, line: null }

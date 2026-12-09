@@ -1,0 +1,11 @@
+# ブリランテ・メンドーサ
+id: brillante-mendoza
+name: { ja: "ブリランテ・メンドーサ", en: "Brillante Mendoza" }
+country: PH  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1960
+died: null
+line: "スラムの一日を、手持ちで追いかける"
+films:
+  - { year: 2009, title: { ja: "Kinatay", en: "Kinatay" }, line: null }
+  - { year: 2016, title: { ja: "ローサは密告された", en: "Ma' Rosa" }, line: null }

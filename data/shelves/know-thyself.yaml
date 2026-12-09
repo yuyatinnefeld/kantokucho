@@ -1,0 +1,17 @@
+# 棚：自分とは　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: know-thyself
+order: 16
+cut: question   # 切り口：問い
+name: { ja: "自分とは", en: "Who am I?" }
+about: { ja: "鏡の向こうの自分は、本当に自分か。", en: "Is the one in the mirror really you?" }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["自分", "私", "アイデンティティ", "記憶", "分身", "鏡", "二重", "演じる", "哲学", "identity", "self", "memory", "double", "mirror", "philosophy"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: ingmar-bergman, why: { ja: "二人の女の顔が、ひとつに溶ける。", en: "Two women's faces melt into one." }, films: [{ year: 1966, ja: "仮面／ペルソナ", en: "Persona" }] }
+  - { id: krzysztof-kieslowski, why: { ja: "同じ顔の二人の、見えない絆。", en: "Two women with one face, bound by something unseen." }, films: [{ year: 1991, ja: "ふたりのベロニカ", en: "The Double Life of Véronique" }] }
+  - { id: andrei-tarkovsky, why: { ja: "記憶が、目の前に形をとって現れる。", en: "A memory takes shape and stands in front of you." }, films: [{ year: 1972, ja: "惑星ソラリス", en: "Solaris" }] }
+  - { id: kurosawa-kiyoshi, why: { ja: "自分の中の空洞に、何かが入り込む。", en: "Something slips into the hollow inside you." }, films: [{ year: 1997, ja: "CURE", en: "Cure" }] }
+  - { id: alfred-hitchcock, why: { ja: "死んだ女の姿に、別の女を作りかえる。", en: "Remaking one woman into a dead one." }, films: [{ year: 1958, ja: "めまい", en: "Vertigo" }] }
+  - { id: leos-carax, why: { ja: "一日に何人もの人生を、演じて回る男。", en: "A man who plays many lives in one day." }, films: [{ year: 2012, ja: "ホーリー・モーターズ", en: "Holy Motors" }] }
+  - { id: iwai-shunji, why: { ja: "名前のない少女が、円都で自分を見つける。", en: "A nameless girl finds herself in Yen Town." }, films: [{ year: 1996, ja: "スワロウテイル", en: "Swallowtail Butterfly" }] }

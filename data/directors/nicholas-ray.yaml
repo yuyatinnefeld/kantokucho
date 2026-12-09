@@ -1,0 +1,23 @@
+# ニコラス・レイ
+id: nicholas-ray
+wikidata: Q240677    # 2026-11-28 に Wikidata と照合
+name: { ja: ニコラス・レイ, en: "Nicholas Ray" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1911
+died: 1979
+line: "居場所のない若者を、シネスコの赤で撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1948, title: { ja: "夜の人々", en: "They Live by Night" }, line: null }
+  - { year: 1950, title: { ja: "孤独な場所で", en: "In a Lonely Place" }, line: null }
+  - { year: 1951, title: { ja: "危険な場所で", en: "On Dangerous Ground" }, line: null }
+  - { year: 1952, title: { ja: "The Lusty Men", en: "The Lusty Men" }, line: null }
+  - { year: 1954, title: { ja: "大砂塵", en: "Johnny Guitar" }, line: null }
+  - { year: 1955, title: { ja: "理由なき反抗", en: "Rebel Without a Cause" }, line: null }
+  - { year: 1956, title: { ja: "黒の報酬", en: "Bigger Than Life" }, line: null }
+  - { year: 1957, title: { ja: "にがい勝利", en: "Bitter Victory" }, line: null }
+  - { year: 1958, title: { ja: "Party Girl", en: "Party Girl" }, line: null }
+  - { year: 1961, title: { ja: "キング・オブ・キングス", en: "King of Kings" }, line: null }
+  - { year: 1963, title: { ja: "北京の55日", en: "55 Days at Peking" }, line: null }
+  - { year: 1980, title: { ja: "ニックス・ムービー/水上の稲妻", en: "Lightning Over Water" }, co_directors: ["Wim Wenders"], line: null }

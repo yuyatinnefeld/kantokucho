@@ -1,0 +1,11 @@
+# アベル・ガンス
+id: abel-gance
+name: { ja: "アベル・ガンス", en: "Abel Gance" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1889
+died: 1981
+line: "三面スクリーンで、ナポレオンを駆け抜ける"
+films:
+  - { year: 1923, title: { ja: "鉄路の白薔薇", en: "La Roue" }, line: null }
+  - { year: 1927, title: { ja: "ナポレオン", en: "Napoléon" }, line: null }

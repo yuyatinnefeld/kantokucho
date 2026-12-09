@@ -1,0 +1,12 @@
+# ジョン・セイルズ
+id: john-sayles
+name: { ja: "ジョン・セイルズ", en: "John Sayles" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "アメリカの片隅の共同体を、群像で描く"
+films:
+  - { year: 1979, title: { ja: "セコーカス・セブン", en: "Return of the Secaucus 7" }, line: null }
+  - { year: 1987, title: { ja: "メイトワン 1920", en: "Matewan" }, line: null }
+  - { year: 1996, title: { ja: "真実の囁き", en: "Lone Star" }, line: null }

@@ -1,0 +1,21 @@
+# サミュエル・フラー
+id: samuel-fuller
+wikidata: Q262479    # 2026-11-28 に Wikidata と照合
+name: { ja: サミュエル・フラー, en: "Samuel Fuller" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1912
+died: 1997
+line: "映画は戦場だ、と言い切る拳骨の演出"
+partial: true   # 全作品ではない
+films:
+  - { year: 1949, title: { ja: "I Shot Jesse James", en: "I Shot Jesse James" }, line: null }
+  - { year: 1951, title: { ja: "鬼軍曹ザック", en: "The Steel Helmet" }, line: null }
+  - { year: 1953, title: { ja: "拾った女", en: "Pickup on South Street" }, line: null }
+  - { year: 1955, title: { ja: "東京暗黒街・竹の家", en: "House of Bamboo" }, line: null }
+  - { year: 1957, title: { ja: "四十挺の拳銃", en: "Forty Guns" }, line: null }
+  - { year: 1959, title: { ja: "The Crimson Kimono", en: "The Crimson Kimono" }, line: null }
+  - { year: 1963, title: { ja: "ショック集団", en: "Shock Corridor" }, line: null }
+  - { year: 1964, title: { ja: "裸のキッス", en: "The Naked Kiss" }, line: null }
+  - { year: 1980, title: { ja: "最前線物語", en: "The Big Red One" }, line: null }
+  - { year: 1982, title: { ja: "ホワイト・ドッグ", en: "White Dog" }, line: null }

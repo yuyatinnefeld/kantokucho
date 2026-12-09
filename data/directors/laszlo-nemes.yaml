@@ -1,0 +1,11 @@
+# ネメシュ・ラースロー
+id: laszlo-nemes
+name: { ja: "ネメシュ・ラースロー", en: "László Nemes" }
+country: HU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1977
+died: null
+line: "ひとりの背中にカメラが張りつき、地獄を歩く"
+films:
+  - { year: 2015, title: { ja: "サウルの息子", en: "Son of Saul" }, line: null }
+  - { year: 2018, title: { ja: "サンセット", en: "Sunset" }, line: null }

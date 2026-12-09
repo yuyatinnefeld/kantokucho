@@ -1,0 +1,11 @@
+# レスター・ジェームズ・ピーリス
+id: lester-james-peries
+name: { ja: "レスター・ジェームズ・ピーリス", en: "Lester James Peries" }
+country: LK  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1919
+died: 2018
+line: "シンハラ映画を、村の真実から始めた"
+films:
+  - { year: 1956, title: { ja: "Rekava", en: "Rekava" }, line: null }
+  - { year: 1963, title: { ja: "Gamperaliya", en: "Gamperaliya" }, line: null }

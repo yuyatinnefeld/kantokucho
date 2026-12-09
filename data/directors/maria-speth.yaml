@@ -1,0 +1,12 @@
+# マリア・シュペート
+id: maria-speth
+name: { ja: "マリア・シュペート", en: "Maria Speth" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1967
+died: null
+line: "母になれない女と、型にはまらない先生"
+films:
+  - { year: 2001, title: { ja: "The Days Between", en: "The Days Between" }, line: null }
+  - { year: 2007, title: { ja: "Madonnas", en: "Madonnas" }, line: null }
+  - { year: 2021, title: { ja: "Mr. Bachmann and His Class", en: "Mr. Bachmann and His Class" }, line: null }

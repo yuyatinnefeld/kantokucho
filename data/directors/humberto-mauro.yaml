@@ -1,0 +1,10 @@
+# フンベルト・マウロ
+id: humberto-mauro
+name: { ja: "フンベルト・マウロ", en: "Humberto Mauro" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1897
+died: 1983
+line: "ブラジル映画の祖。田舎の光を撮った"
+films:
+  - { year: 1933, title: { ja: "Ganga Bruta", en: "Ganga Bruta" }, line: null }

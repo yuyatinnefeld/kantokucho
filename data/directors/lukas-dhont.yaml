@@ -1,0 +1,11 @@
+# ルーカス・ドン
+id: lukas-dhont
+name: { ja: "ルーカス・ドン", en: "Lukas Dhont" }
+country: BE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1991
+died: null
+line: "男らしさに押しつぶされる、少年たちの体"
+films:
+  - { year: 2018, title: { ja: "Girl／ガール", en: "Girl" }, line: null }
+  - { year: 2022, title: { ja: "CLOSE／クロース", en: "Close" }, line: null }

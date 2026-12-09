@@ -1,0 +1,11 @@
+# ビマル・ロイ
+id: bimal-roy
+name: { ja: "ビマル・ロイ", en: "Bimal Roy" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1909
+died: 1966
+line: "貧しい人々の暮らしを、誠実に撮った"
+films:
+  - { year: 1953, title: { ja: "Do Bigha Zamin", en: "Do Bigha Zamin" }, line: null }
+  - { year: 1958, title: { ja: "Madhumati", en: "Madhumati" }, line: null }

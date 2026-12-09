@@ -1,0 +1,11 @@
+# アトム・エゴヤン
+id: atom-egoyan
+name: { ja: "アトム・エゴヤン", en: "Atom Egoyan" }
+country: CA  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1960
+died: null
+line: "映像と記憶のすき間に、喪失を探る"
+films:
+  - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, line: null }
+  - { year: 1997, title: { ja: "スウィート ヒアアフター", en: "The Sweet Hereafter" }, line: null }

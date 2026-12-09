@@ -1,0 +1,11 @@
+# チュオン・ミン・クイ
+id: truong-minh-quy
+name: { ja: "チュオン・ミン・クイ", en: "Trương Minh Quý" }
+country: VN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1990
+died: null
+line: "地の底の炭鉱で、ふたりの若者が寄りそう"
+films:
+  - { year: 2019, title: { ja: "The Tree House", en: "The Tree House" }, line: null }
+  - { year: 2025, title: { ja: "Viet and Nam", en: "Viet and Nam" }, line: null }

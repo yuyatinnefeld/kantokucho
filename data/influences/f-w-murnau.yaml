@@ -1,0 +1,30 @@
+# f-w-murnau が影響を受けた線（from → f-w-murnau）。
+# このファイルには to が f-w-murnau の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: paul-wegener
+  to: f-w-murnau
+  via:
+    ja: "巨人ゴーレム"
+    en: "The Golem: How He Came into the World"
+  what:
+    ja: "ゴーレムの影響がムルナウのファウストに及んだ"
+    en: "The Golem left its mark on Murnau's Faust"
+  source:
+    name: "BFI"
+    url: https://www.bfi.org.uk/lists/10-great-german-expressionist-films
+  line: null
+
+- from: robert-j-flaherty
+  to: f-w-murnau
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "タブウ"
+    en: "Tabu"
+  what:
+    ja: "ふたりで撮り始めた"
+    en: "Started the film together"
+  source:
+    name: "Wikipedia（Tabu）"
+    url: https://en.wikipedia.org/wiki/Tabu_(1931_film)
+  line: null

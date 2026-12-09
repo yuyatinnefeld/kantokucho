@@ -1,0 +1,15 @@
+# 棚：気まずい　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: awkward
+order: 3
+name: { ja: "気まずい", en: "Awkward" }
+about: { ja: "その場にいたら、目のやり場に困る。", en: "You wouldn't know where to look if you were in the room." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["気まずい", "気まずさ", "居心地", "沈黙", "夫婦", "食卓", "会話", "awkward", "cringe", "uncomfortable", "silence"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: ingmar-bergman, why: { ja: "別れ話が、穏やかなまま延々と続く。", en: "A break-up talk that stays calm, and goes on and on." }, films: [{ year: 1973, ja: "ある結婚の風景", en: "Scenes from a Marriage" }] }
+  - { id: john-cassavetes, why: { ja: "来客の前で、妻の様子が少しずつずれていく。", en: "With guests in the room, the wife slowly drifts off key." }, films: [{ year: 1974, ja: "こわれゆく女", en: "A Woman Under the Influence" }] }
+  - { id: yorgos-lanthimos, why: { ja: "家の決まりごとを、誰も笑わずに守る。", en: "House rules that nobody laughs at, all obeyed." }, films: [{ year: 2009, ja: "籠の中の乙女", en: "Dogtooth" }] }
+  - { id: maren-ade, why: { ja: "父の悪ふざけに、娘が仕事場で凍りつく。", en: "A father's pranks freeze his daughter at work." }, films: [{ year: 2016, ja: "ありがとう、トニ・エルドマン", en: "Toni Erdmann" }] }
+  - { id: ruben-ostlund, why: { ja: "美術館の晩餐会が、猿芝居で凍る。", en: "A museum gala freezes during an ape act." }, films: [{ year: 2017, ja: "ザ・スクエア 思いやりの聖域", en: "The Square" }] }
+  - { id: hamaguchi-ryusuke, why: { ja: "親友の新しい恋人が、自分の元恋人だった。", en: "Your best friend's new crush turns out to be your ex." }, films: [{ year: 2021, ja: "偶然と想像", en: "Wheel of Fortune and Fantasy" }] }

@@ -1,0 +1,11 @@
+# ジョセフ・フォン・スタンバーグ
+id: josef-von-sternberg
+name: { ja: "ジョセフ・フォン・スタンバーグ", en: "Josef von Sternberg" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1894
+died: 1969
+line: "光と影で、ディートリッヒを神話にした"
+films:
+  - { year: 1930, title: { ja: "嘆きの天使", en: "The Blue Angel" }, line: null }
+  - { year: 1930, title: { ja: "モロッコ", en: "Morocco" }, line: null }

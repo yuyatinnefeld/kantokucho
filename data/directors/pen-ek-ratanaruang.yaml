@@ -1,0 +1,11 @@
+# ペンエーグ・ラッタナルアーン
+id: pen-ek-ratanaruang
+name: { ja: "ペンエーグ・ラッタナルアーン", en: "Pen-ek Ratanaruang" }
+country: TH  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1962
+died: null
+line: "孤独な男の、とぼけた夢を撮る"
+films:
+  - { year: 2001, title: { ja: "Monrak Transistor", en: "Monrak Transistor" }, line: null }
+  - { year: 2003, title: { ja: "地球で最後のふたり", en: "Last Life in the Universe" }, line: null }

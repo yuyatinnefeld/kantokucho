@@ -1,0 +1,12 @@
+# ペドロ・ゴンサレス＝ルビオ
+id: pedro-gonzalez-rubio
+name: { ja: "ペドロ・ゴンサレス＝ルビオ", en: "Pedro González-Rubio" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1976
+died: null
+line: "父と子が、海で過ごす最後の夏"
+films:
+  - { year: 2005, title: { ja: "Toro negro", en: "Toro negro" }, line: null }
+  - { year: 2009, title: { ja: "Alamar", en: "Alamar" }, line: null }
+  - { year: 2012, title: { ja: "Inori", en: "Inori" }, line: null }

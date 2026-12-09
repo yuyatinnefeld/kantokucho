@@ -1,0 +1,10 @@
+# キドラット・タヒミック
+id: kidlat-tahimik
+name: { ja: "キドラット・タヒミック", en: "Kidlat Tahimik" }
+country: PH  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1942
+died: null
+line: "手づくりの映画で、西洋の夢を笑う"
+films:
+  - { year: 1977, title: { ja: "悪夢の香り", en: "Perfumed Nightmare" }, line: null }

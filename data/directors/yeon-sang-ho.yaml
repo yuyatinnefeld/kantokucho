@@ -1,0 +1,11 @@
+# ヨン・サンホ
+id: yeon-sang-ho
+name: { ja: "ヨン・サンホ", en: "Yeon Sang-ho" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1978
+died: null
+line: "アニメから、ゾンビ映画へ走った"
+films:
+  - { year: 2011, title: { ja: "豚の王", en: "The King of Pigs" }, line: null }
+  - { year: 2016, title: { ja: "新感染 ファイナル・エクスプレス", en: "Train to Busan" }, line: null }

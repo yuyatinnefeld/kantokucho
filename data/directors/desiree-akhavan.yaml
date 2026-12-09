@@ -1,0 +1,11 @@
+# デジリー・アッカヴァン
+id: desiree-akhavan
+name: { ja: "デジリー・アッカヴァン", en: "Desiree Akhavan" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1984
+died: null
+line: "失恋も居場所のなさも、笑いに変える"
+films:
+  - { year: 2014, title: { ja: "Appropriate Behavior", en: "Appropriate Behavior" }, line: null }
+  - { year: 2018, title: { ja: "ミスエデュケーション", en: "The Miseducation of Cameron Post" }, line: null }

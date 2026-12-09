@@ -1,0 +1,11 @@
+# ハンス・ペテル・モランド
+id: hans-petter-moland
+name: { ja: "ハンス・ペテル・モランド", en: "Hans Petter Moland" }
+country: NO  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1955
+died: null
+line: "雪の中の復讐を、乾いた笑いで"
+films:
+  - { year: 2014, title: { ja: "ファイティング・ダディ　怒りの除雪車", en: "In Order of Disappearance" }, line: null }
+  - { year: 2019, title: { ja: "Out Stealing Horses", en: "Out Stealing Horses" }, line: null }

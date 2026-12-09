@@ -1,0 +1,15 @@
+# 棚：静けさ（音）　※Claude の下書き。せりふや音の少ない映画。自分の感覚で入れ替えてよい
+id: quiet
+order: 42
+cut: sound   # 切り口：音
+name: { ja: "静けさ", en: "Quiet" }
+about: { ja: "せりふが少ないほど、よく聞こえる。", en: "The fewer the words, the more you hear." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["沈黙", "無言", "せりふがない", "silence", "wordless", "quiet"]
+directors:
+  - { id: charlie-chaplin, why: { ja: "トーキーの時代に、ほとんど黙ったまま。", en: "In the talkie era, still almost silent." }, films: [{ year: 1936, ja: "モダン・タイムス", en: "Modern Times" }] }
+  - { id: aki-kaurismaki, why: { ja: "最初のせりふまで、十分以上かかる。", en: "More than ten minutes before the first line." }, films: [{ year: 1990, ja: "マッチ工場の少女", en: "The Match Factory Girl" }] }
+  - { id: tsai-ming-liang, why: { ja: "閉館の夜の映画館。雨の音だけが響く。", en: "A cinema's last night, with only the rain." }, films: [{ year: 2003, ja: "楽日", en: "Goodbye, Dragon Inn" }] }
+  - { id: kim-ki-duk, why: { ja: "主人公のふたりは、最後まで一言も話さない。", en: "The two leads never say a word." }, films: [{ year: 2004, ja: "うつせみ", en: "3-Iron" }] }
+  - { id: bela-tarr, why: { ja: "風の音のなか、父と娘が芋を食べる。", en: "In the howling wind, father and daughter eat potatoes." }, films: [{ year: 2011, ja: "ニーチェの馬", en: "The Turin Horse" }] }
+  - { id: jonathan-glazer, why: { ja: "人ではない女が、黙って街を見つめる。", en: "A woman who isn't human silently watches the city." }, films: [{ year: 2013, ja: "アンダー・ザ・スキン 種の捕食", en: "Under the Skin" }] }

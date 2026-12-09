@@ -1,0 +1,15 @@
+# 棚：掟とは（問い）　西部劇　※Claude の下書き。自分の感覚で入れ替えてよい
+id: law
+order: 27.5
+cut: question   # 切り口：問い
+name: { ja: "掟とは", en: "What is the law" }
+about: { ja: "法のない土地で、何が正しいのか。", en: "Where there is no law, what is right?" }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["西部劇", "ウェスタン", "荒野", "決闘", "western", "gunfighter"]
+directors:
+  - { id: fred-zinnemann, why: { ja: "町の誰も、保安官を助けない。", en: "No one in town will stand with the marshal." }, films: [{ year: 1952, ja: "真昼の決闘", en: "High Noon" }] }
+  - { id: john-ford, why: { ja: "男は黙って、戸口から去っていく。", en: "A man says nothing and walks out through the door." }, films: [{ year: 1956, ja: "捜索者", en: "The Searchers" }] }
+  - { id: sergio-leone, why: { ja: "鉄道が来る土地で、復讐の時を待つ。", en: "Waiting for revenge where the railroad is coming." }, films: [{ year: 1968, ja: "ウエスタン", en: "Once Upon a Time in the West" }] }
+  - { id: sam-peckinpah, why: { ja: "時代に取り残された男たちの、最後の戦い。", en: "Men left behind by their time, in a last fight." }, films: [{ year: 1969, ja: "ワイルドバンチ", en: "The Wild Bunch" }] }
+  - { id: clint-eastwood, why: { ja: "銃を捨てた男が、最後に一度だけ引き金を引く。", en: "A man who gave up the gun pulls the trigger one last time." }, films: [{ year: 1992, ja: "許されざる者", en: "Unforgiven" }] }
+  - { id: kelly-reichardt, why: { ja: "道に迷った開拓者たちが、荒野で選ぶ。", en: "Lost settlers must choose their way in the wilderness." }, films: [{ year: 2010, ja: "ミークス・カットオフ", en: "Meek's Cutoff" }] }

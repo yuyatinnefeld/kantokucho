@@ -1,0 +1,15 @@
+# 棚：手持ち（撮り方）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: handheld
+order: 23
+cut: style   # 切り口：撮り方
+name: { ja: "手持ち", en: "Handheld" }
+about: { ja: "カメラが息をして、画面がゆれる。", en: "The camera breathes, and the frame shakes." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["手持ちカメラ", "ゆれる", "ドキュメンタリー風", "ドグマ", "handheld", "shaky cam", "vérité"]
+directors:
+  - { id: john-cassavetes, why: { ja: "顔に寄ったカメラが、夫婦の夜を逃さない。", en: "A camera pressed to faces through one long night." }, films: [{ year: 1968, ja: "フェイシズ", en: "Faces" }] }
+  - { id: lars-von-trier, why: { ja: "ゆれるカメラが、祈る女に寄りそう。", en: "A shaking camera stays close to a praying woman." }, films: [{ year: 1996, ja: "奇跡の海", en: "Breaking the Waves" }] }
+  - { id: jean-pierre-dardenne, why: { ja: "仕事を探す少女の背中に、ずっと張りつく。", en: "Glued to the back of a girl hunting for work." }, films: [{ year: 1999, ja: "ロゼッタ", en: "Rosetta" }] }
+  - { id: paul-greengrass, why: { ja: "あの日の機内に、乗り合わせたように。", en: "As if you were on board that day." }, films: [{ year: 2006, ja: "ユナイテッド93", en: "United 93" }] }
+  - { id: kathryn-bigelow, why: { ja: "爆弾の前で、カメラも汗をかく。", en: "In front of the bomb, even the camera sweats." }, films: [{ year: 2008, ja: "ハート・ロッカー", en: "The Hurt Locker" }] }
+  - { id: sean-baker, why: { ja: "スマホ一台で、ロスの一日を駆け抜ける。", en: "One phone, one wild day in L.A." }, films: [{ year: 2015, ja: "タンジェリン", en: "Tangerine" }] }

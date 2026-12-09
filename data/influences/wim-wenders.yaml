@@ -1,0 +1,54 @@
+# wim-wenders が影響を受けた線（from → wim-wenders）。
+# このファイルには to が wim-wenders の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: ozu-yasujiro
+  to: wim-wenders
+  via:
+    ja: 東京画
+    en: Tokyo-Ga
+  what:
+    ja: 敬愛する小津の東京を探したドキュメンタリーを撮った
+    en: Made Tokyo-Ga in search of Ozu's Tokyo
+  source:
+    name: 映画.com
+    url: https://eiga.com/movie/20946/
+  line: null
+
+- from: john-ford
+  to: wim-wenders
+  via:
+    ja: "捜索者"
+    en: "The Searchers"
+  what:
+    ja: "パリのシネマテークでアメリカ映画、とくにフォードを発見した"
+    en: "Discovered American cinema, especially John Ford, at the Paris Cinémathèque"
+  source:
+    name: "Pulse (interview)"
+    url: https://world.pulse.rs/?p=894
+  line: null
+
+- from: howard-hawks
+  to: wim-wenders
+  what:
+    ja: "敬愛するアメリカの監督にホークスやフォードを挙げた"
+    en: "Names Hawks and Ford among the American directors he admires"
+  source:
+    name: "Far Out Magazine"
+    url: https://faroutmagazine.co.uk/wim-wenders-10-biggest-directorial-inspirations/
+  line: null
+
+- from: nicholas-ray
+  to: wim-wenders
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via: 
+    ja: アメリカの友人
+    en: "The American Friend"
+  what:
+    ja: 出演し、最後の作品を共同監督
+    en: "Acted for him and co-directed Lightning Over Water"
+  source:
+    name: Wikidata
+    year: 2026
+    url: https://www.wikidata.org/wiki/Q1624365
+  line: null

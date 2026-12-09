@@ -1,0 +1,11 @@
+# イシュマエル・ベルナル
+id: ishmael-bernal
+name: { ja: "イシュマエル・ベルナル", en: "Ishmael Bernal" }
+country: PH  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1938
+died: 1996
+line: "都市の夜と信仰を、冷静に見つめた"
+films:
+  - { year: 1980, title: { ja: "Manila by Night", en: "Manila by Night" }, line: null }
+  - { year: 1982, title: { ja: "Himala", en: "Himala" }, line: null }

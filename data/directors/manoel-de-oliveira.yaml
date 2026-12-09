@@ -1,0 +1,11 @@
+# マノエル・ド・オリヴェイラ
+id: manoel-de-oliveira
+name: { ja: "マノエル・ド・オリヴェイラ", en: "Manoel de Oliveira" }
+country: PT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1908
+died: 2015
+line: "百歳を越えても、言葉と美の映画を撮る"
+films:
+  - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, line: null }
+  - { year: 1993, title: { ja: "アブラハム渓谷", en: "Abraham’s Valley" }, line: null }

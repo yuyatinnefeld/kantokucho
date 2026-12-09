@@ -1,0 +1,11 @@
+# ドミンガ・ソトマヨール
+id: dominga-sotomayor
+name: { ja: "ドミンガ・ソトマヨール", en: "Dominga Sotomayor" }
+country: CL  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1985
+died: null
+line: "車の後部座席から、家族の終わりを見る"
+films:
+  - { year: 2012, title: { ja: "Thursday Till Sunday", en: "Thursday Till Sunday" }, line: null }
+  - { year: 2018, title: { ja: "Too Late to Die Young", en: "Too Late to Die Young" }, line: null }

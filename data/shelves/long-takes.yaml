@@ -1,0 +1,17 @@
+# 棚：長回し　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: long-takes
+order: 14
+cut: style   # 切り口：撮り方
+name: { ja: "長回し", en: "Long takes" }
+about: { ja: "カットしない勇気。時間がそのまま映っている。", en: "The nerve not to cut — time itself on screen." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["長回し", "ワンカット", "ワンシーンワンショット", "時間", "ゆっくり", "固定", "long take", "one shot", "slow", "duration"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: mizoguchi-kenji, why: { ja: "一場面一カット。流れるように動くカメラ。", en: "One scene, one shot, a camera that glides." }, films: [{ year: 1953, ja: "雨月物語", en: "Ugetsu" }] }
+  - { id: orson-welles, why: { ja: "国境の町を一気に見せる、伝説の冒頭。", en: "That legendary opening across a border town." }, films: [{ year: 1958, ja: "黒い罠", en: "Touch of Evil" }] }
+  - { id: andrei-tarkovsky, why: { ja: "蝋燭を運ぶだけの数分が、祈りになる。", en: "Minutes of carrying a candle become a prayer." }, films: [{ year: 1983, ja: "ノスタルジア", en: "Nostalghia" }] }
+  - { id: hou-hsiao-hsien, why: { ja: "固定カメラの長回しで、記憶を撮る。", en: "Fixed long takes that film memory." }, films: [{ year: 1989, ja: "悲情城市", en: "A City of Sadness" }] }
+  - { id: chantal-akerman, why: { ja: "台所仕事の時間を、そのまま見せる。", en: "Kitchen chores shown in real time." }, films: [{ year: 1975, ja: "ジャンヌ・ディエルマン", en: "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles" }] }
+  - { id: shinji-somai, why: { ja: "役者を追い込む、息の長いワンカット。", en: "One long breath of a shot that pushes the actors." }, films: [{ year: 1983, ja: "ションベン・ライダー", en: "P.P. Rider" }] }
+  - { id: alejandro-gonzalez-inarritu, why: { ja: "全編がひと続きの長回しのように見える。", en: "Made to look like one unbroken take." }, films: [{ year: 2014, ja: "バードマン あるいは（無知がもたらす予期せぬ奇跡）", en: "Birdman" }] }

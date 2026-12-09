@@ -1,0 +1,14 @@
+# 棚：おなかにしみる（食べものの映画）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: hungry
+order: 6.7
+name: { ja: "おなかにしみる", en: "Warms you inside" }
+about: { ja: "観ているだけで、温かいものが体に入っていく。", en: "Just watching, something warm goes down inside." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["おなかがすく", "食べもの", "料理", "ごはん", "食卓", "food", "cooking", "meal"]
+directors:
+  - { id: ozu-yasujiro, why: { ja: "すれ違う夫婦が、夜中にお茶漬をすする。", en: "A drifting couple shares rice and tea at midnight." }, films: [{ year: 1952, ja: "お茶漬の味", en: "The Flavor of Green Tea over Rice" }] }
+  - { id: itami-juzo, why: { ja: "トラック運転手と、ラーメン屋の修業。", en: "A trucker trains a woman to make perfect ramen." }, films: [{ year: 1985, ja: "タンポポ", en: "Tampopo" }] }
+  - { id: ang-lee, why: { ja: "日曜ごとに、父が娘たちに大ごちそう。", en: "Every Sunday, a chef father cooks a feast for his daughters." }, films: [{ year: 1994, ja: "恋人たちの食卓", en: "Eat Drink Man Woman" }] }
+  - { id: fatih-akin, why: { ja: "ハンブルクの小さな食堂が、町の居場所に。", en: "A small Hamburg diner becomes the town's living room." }, films: [{ year: 2009, ja: "ソウル・キッチン", en: "Soul Kitchen" }] }
+  - { id: kelly-reichardt, why: { ja: "開拓地で、ふたりが揚げ菓子を売る。", en: "Two men sell fried cakes on the frontier." }, films: [{ year: 2019, ja: "ファースト・カウ", en: "First Cow" }] }
+  - { id: tran-anh-hung, why: { ja: "美食家と料理人の、台所の長い時間。", en: "A gourmet and his cook, long hours in the kitchen." }, films: [{ year: 2023, ja: "ポトフ 美食家と料理人", en: "The Taste of Things" }] }

@@ -1,0 +1,24 @@
+# ジョージ・A・ロメロ
+id: george-a-romero
+wikidata: Q51511    # 2026-11-28 に Wikidata と照合
+name: { ja: ジョージ・A・ロメロ, en: "George A. Romero" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1940
+died: 2017
+line: "ゾンビの群れに、アメリカ社会を映す"
+partial: true   # 全作品ではない
+films:
+  - { year: 1968, title: { ja: "ナイト・オブ・ザ・リビングデッド", en: "Night of the Living Dead" }, line: null }
+  - { year: 1972, title: { ja: "Season of the Witch", en: "Season of the Witch" }, line: null }
+  - { year: 1973, title: { ja: "ザ・クレイジーズ", en: "The Crazies" }, line: null }
+  - { year: 1977, title: { ja: "マーティン", en: "Martin" }, line: null }
+  - { year: 1978, title: { ja: "ゾンビ", en: "Dawn of the Dead" }, line: null }
+  - { year: 1981, title: { ja: "ナイトライダーズ", en: "Knightriders" }, line: null }
+  - { year: 1982, title: { ja: "クリープショー", en: "Creepshow" }, line: null }
+  - { year: 1985, title: { ja: "死霊のえじき", en: "Day of the Dead" }, line: null }
+  - { year: 1988, title: { ja: "モンキー・シャイン", en: "Monkey Shines" }, line: null }
+  - { year: 2000, title: { ja: "Bruiser", en: "Bruiser" }, line: null }
+  - { year: 2005, title: { ja: "ランド・オブ・ザ・デッド", en: "Land of the Dead" }, line: null }
+  - { year: 2007, title: { ja: "ダイアリー・オブ・ザ・デッド", en: "Diary of the Dead" }, line: null }
+  - { year: 2009, title: { ja: "サバイバル・オブ・ザ・デッド", en: "Survival of the Dead" }, line: null }

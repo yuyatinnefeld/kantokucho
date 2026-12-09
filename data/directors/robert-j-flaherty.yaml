@@ -1,0 +1,11 @@
+# ロバート・フラハティ
+id: robert-j-flaherty
+name: { ja: "ロバート・フラハティ", en: "Robert J. Flaherty" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1884
+died: 1951
+line: "極北や島の暮らしを、記録映画の始まりに"
+films:
+  - { year: 1922, title: { ja: "極北のナヌーク", en: "Nanook of the North" }, line: null }
+  - { year: 1934, title: { ja: "アラン", en: "Man of Aran" }, line: null }

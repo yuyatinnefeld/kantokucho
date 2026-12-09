@@ -1,0 +1,10 @@
+# アミル・シヴジ
+id: amil-shivji
+name: { ja: "アミル・シヴジ", en: "Amil Shivji" }
+country: TZ  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: null
+died: null
+line: "独立前のザンジバルで、恋と闘いが交わる"
+films:
+  - { year: 2022, title: { ja: "Tug of War", en: "Tug of War" }, line: null }

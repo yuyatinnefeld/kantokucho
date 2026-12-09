@@ -1,0 +1,11 @@
+# フアン・ホセ・カンパネラ
+id: juan-jose-campanella
+name: { ja: "フアン・ホセ・カンパネラ", en: "Juan José Campanella" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1959
+died: null
+line: "記憶と愛の行方を、古典の語りで"
+films:
+  - { year: 2001, title: { ja: "Son of the Bride", en: "Son of the Bride" }, line: null }
+  - { year: 2009, title: { ja: "瞳の奥の秘密", en: "The Secret in Their Eyes" }, line: null }

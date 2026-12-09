@@ -1,0 +1,12 @@
+# ジュー・ションゾー
+id: zhu-shengze
+name: { ja: "ジュー・ションゾー", en: "Zhu Shengze" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1987
+died: null
+line: "ライブ配信に映る、中国の孤独"
+films:
+  - { year: 2016, title: { ja: "Another Year", en: "Another Year" }, line: null }
+  - { year: 2019, title: { ja: "Present.Perfect.", en: "Present.Perfect." }, line: null }
+  - { year: 2021, title: { ja: "A River Runs, Turns, Erases, Replaces", en: "A River Runs, Turns, Erases, Replaces" }, line: null }

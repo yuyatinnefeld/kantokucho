@@ -1,0 +1,19 @@
+# アラン・J・パクラ
+id: alan-j-pakula
+wikidata: Q51519    # 2026-11-28 に Wikidata と照合
+name: { ja: アラン・J・パクラ, en: "Alan J. Pakula" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1928
+died: 1998
+line: "記者の机と盗聴から、70年代の陰謀を撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1969, title: { ja: "The Sterile Cuckoo", en: "The Sterile Cuckoo" }, line: null }
+  - { year: 1971, title: { ja: "コールガール", en: "Klute" }, line: null }
+  - { year: 1974, title: { ja: "パララックス・ビュー", en: "The Parallax View" }, line: null }
+  - { year: 1976, title: { ja: "大統領の陰謀", en: "All the President's Men" }, line: null }
+  - { year: 1982, title: { ja: "ソフィーの選択", en: "Sophie's Choice" }, line: null }
+  - { year: 1990, title: { ja: "推定無罪", en: "Presumed Innocent" }, line: null }
+  - { year: 1993, title: { ja: "ペリカン文書", en: "The Pelican Brief" }, line: null }
+  - { year: 1997, title: { ja: "デビル", en: "The Devil's Own" }, line: null }

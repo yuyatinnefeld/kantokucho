@@ -1,0 +1,12 @@
+# トマス・ヴィンターベア
+id: thomas-vinterberg
+name: { ja: "トマス・ヴィンターベア", en: "Thomas Vinterberg" }
+country: DK  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1969
+died: null
+line: "家族と共同体の嘘を、手持ちで暴く"
+films:
+  - { year: 1998, title: { ja: "セレブレーション", en: "The Celebration" }, line: null }
+  - { year: 2012, title: { ja: "偽りなき者", en: "The Hunt" }, line: null }
+  - { year: 2020, title: { ja: "アナザーラウンド", en: "Another Round" }, line: null }

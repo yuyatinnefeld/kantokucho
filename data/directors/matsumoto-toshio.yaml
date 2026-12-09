@@ -1,0 +1,12 @@
+# 松本俊夫
+id: matsumoto-toshio
+name: { ja: "松本俊夫", en: "Toshio Matsumoto" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1932
+died: 2017
+line: "前衛のまなざしで、物語の形をこわす"
+films:
+  - { year: 1969, title: { ja: "薔薇の葬列", en: "Funeral Parade of Roses" }, line: null }
+  - { year: 1971, title: { ja: "修羅", en: "Demons" }, line: null }
+  - { year: 1988, title: { ja: "ドグラ・マグラ", en: "Dogra Magra" }, line: null }

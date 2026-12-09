@@ -1,0 +1,62 @@
+/* 映画祭ページだけの部品。色と文字は ichigyo.css を引き継ぐ。 */
+.awards-intro { padding: 56px 0 8px; }
+.awards-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
+.awards-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
+
+.fgroup { margin-top: 32px; }
+.fests { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding-bottom: 16px; }
+.fest { padding: 18px 0; border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
+.fest .alt { margin: 0; font-size: 12px; letter-spacing: .06em; color: var(--sub); }
+.fest h3 { margin: 4px 0 0; font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.3; }
+.fest .place { margin: 4px 0 0; font-size: 13px; color: var(--sub); }
+.fest dl { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 0; font-size: 13px; }
+.fest dl div { display: flex; gap: 6px; }
+.fest dt { color: var(--sub); }
+.fest dd { margin: 0; color: var(--ink); }
+.fest .about { margin: 10px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.65; }
+.fest .src { margin: 8px 0 0; font-size: 12px; }
+.fest .src a { color: var(--sub); }
+
+/* このサイトの監督の受賞（畳んである） */
+.winners { margin-top: 10px; border-top: 1px dotted var(--hair); }
+.winners > summary { padding: 10px 0 4px; font-size: 13px; cursor: pointer; color: var(--ink); list-style: none; }
+.winners > summary::-webkit-details-marker { display: none; }
+.winners > summary::before { content: "＋"; display: inline-block; width: 1.4em; color: var(--accent); }
+.winners[open] > summary::before { content: "－"; }
+.winners > summary small { margin-left: 8px; font-size: 12px; color: var(--sub); }
+.wins { margin: 6px 0 0; padding: 0; list-style: none; font-size: 13px; }
+.wins li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 5px 0; border-bottom: 1px solid var(--hair); }
+.wins .wy { width: 3em; color: var(--sub); font-variant-numeric: tabular-nums; }
+.wins .ww a { color: var(--ink); }
+.wins .ww a:hover { color: var(--accent); }
+.wins .wt { color: var(--sub); }
+.wins .wt::before { content: "『"; } .wins .wt::after { content: "』"; }
+.wins .wp { font-size: 11px; color: #8A6A1F; }
+.wnone { margin: 6px 0 0; font-size: 13px; color: var(--sub); }
+.fest .winners .src { margin-top: 6px; }
+html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::after { content: "”"; }
+
+/* 番外編：本編より小さめ */
+.extra-lead { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
+.fest.mini h3 { font-size: 18px; }
+.fest.mini .about { font-size: 14px; }
+.alumni { margin: 8px 0 0; font-size: 13px; }
+.alumni .lbl { margin-right: 8px; font-size: 12px; color: var(--sub); }
+.alumni a { color: var(--ink); }
+.alumni a:hover { color: var(--accent); }
+.alumni .asrc { display: block; margin-top: 2px; font-size: 11px; color: var(--sub); }
+.alumni .asrc a { color: var(--sub); }
+/* 歴代の最高賞。このサイトの監督の行だけ太字 */
+.wins li.ours .ww, .wins li.ours .wt { font-weight: 600; }
+
+/* 紹介文の中のリンク：サイトの差し色（朱）に細い下線で、本文と見分けられるように */
+.fest .about a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(176, 48, 28, .35); }
+.fest .about a:hover { text-decoration-color: currentColor; }
+/* 受賞一覧の監督リンク：墨のまま、点線の下線でリンクとわかるように */
+.wins .ww a { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+/* 特別賞（スペシャル・パルムドールなど）：最高賞と混ざらないよう、金茶の印と左の線で分ける */
+.wins li.special { padding-left: 8px; border-left: 2px solid #8A6A1F; }
+.wins li.special .wy { color: #8A6A1F; }
+.wins .wsp { font-size: 11px; color: #8A6A1F; border: 1px solid rgba(138, 106, 31, .45); border-radius: 2px; padding: 0 5px; line-height: 1.6; }
+.wins .wtk { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.wins .kan { flex: none; }

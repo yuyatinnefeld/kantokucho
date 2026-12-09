@@ -1,0 +1,11 @@
+# モハマド・マラス
+id: mohamed-malas
+name: { ja: "モハマド・マラス", en: "Mohamed Malas" }
+country: SY  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "シリアの町の記憶を、詩のように撮る"
+films:
+  - { year: 1984, title: { ja: "Dreams of the City", en: "Dreams of the City" }, line: null }
+  - { year: 1992, title: { ja: "The Night", en: "The Night" }, line: null }

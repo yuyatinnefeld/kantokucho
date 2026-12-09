@@ -1,0 +1,11 @@
+# ミシェル・フランコ
+id: michel-franco
+name: { ja: "ミシェル・フランコ", en: "Michel Franco" }
+country: MX  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1979
+died: null
+line: "静かな画面で、人の残酷さを見せる"
+films:
+  - { year: 2012, title: { ja: "父の秘密", en: "After Lucia" }, line: null }
+  - { year: 2020, title: { ja: "ニューオーダー", en: "New Order" }, line: null }

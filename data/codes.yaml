@@ -1,0 +1,103 @@
+# 国と地域の表。監督データの country（国コード）と region（地域コード）はここにあるものだけ使える。
+# 新しい国の監督を足すときは、countries に1行足す（ISO 3166-1 の2文字コード）。
+
+regions:
+  east-asia:            { ja: 東アジア, en: East Asia }
+  south-southeast-asia: { ja: 南・東南アジア, en: South & Southeast Asia }
+  middle-east:          { ja: 中東, en: Middle East }
+  europe:               { ja: ヨーロッパ, en: Europe }
+  africa:               { ja: アフリカ, en: Africa }
+  north-america:        { ja: 北米, en: North America }
+  latin-america:        { ja: 中南米, en: Latin America }
+  oceania:              { ja: オセアニア, en: Oceania }
+
+countries:
+  # 東アジア
+  JP: { ja: 日本, en: Japan }
+  KR: { ja: 韓国, en: South Korea }
+  CN: { ja: 中国, en: China }
+  TW: { ja: 台湾, en: Taiwan }
+  HK: { ja: 香港, en: Hong Kong }
+  # 南・東南アジア
+  IN: { ja: インド, en: India }
+  TH: { ja: タイ, en: Thailand }
+  PH: { ja: フィリピン, en: Philippines }
+  # 中東
+  IR: { ja: イラン, en: Iran }
+  TR: { ja: トルコ, en: Türkiye }
+  # ヨーロッパ
+  FR: { ja: フランス, en: France }
+  GB: { ja: イギリス, en: United Kingdom }
+  DE: { ja: ドイツ, en: Germany }
+  AT: { ja: オーストリア, en: Austria }
+  IT: { ja: イタリア, en: Italy }
+  ES: { ja: スペイン, en: Spain }
+  PT: { ja: ポルトガル, en: Portugal }
+  SE: { ja: スウェーデン, en: Sweden }
+  DK: { ja: デンマーク, en: Denmark }
+  FI: { ja: フィンランド, en: Finland }
+  NO: { ja: ノルウェー, en: Norway }
+  BA: { ja: ボスニア・ヘルツェゴビナ, en: Bosnia and Herzegovina }
+  PL: { ja: ポーランド, en: Poland }
+  RO: { ja: ルーマニア, en: Romania }
+  GR: { ja: ギリシャ, en: Greece }
+  BE: { ja: ベルギー, en: Belgium }
+  SU: { ja: ソ連, en: Soviet Union }   # 旧国名（ISO 3166-3）。ソ連時代の監督に使う
+  RU: { ja: ロシア, en: Russia }
+  # アフリカ
+  SN: { ja: セネガル, en: Senegal }
+  TN: { ja: チュニジア, en: Tunisia }
+  ZM: { ja: ザンビア, en: Zambia }
+  ML: { ja: マリ, en: Mali }
+  BF: { ja: ブルキナファソ, en: Burkina Faso }
+  MR: { ja: モーリタニア, en: Mauritania }
+  ET: { ja: エチオピア, en: Ethiopia }
+  HU: { ja: ハンガリー, en: Hungary }
+  CZ: { ja: チェコ, en: Czechia }
+  # 北米
+  US: { ja: アメリカ, en: USA }
+  CA: { ja: カナダ, en: Canada }
+  # 中南米
+  MX: { ja: メキシコ, en: Mexico }
+  CL: { ja: チリ, en: Chile }
+  BR: { ja: ブラジル, en: Brazil }
+  AR: { ja: アルゼンチン, en: Argentina }
+  # オセアニア
+  AU: { ja: オーストラリア, en: Australia }
+  NZ: { ja: ニュージーランド, en: New Zealand }
+  BO: { ja: ボリビア, en: Bolivia }
+  MA: { ja: モロッコ, en: Morocco }
+  PS: { ja: パレスチナ, en: Palestine }
+  GE: { ja: ジョージア, en: Georgia }
+  GH: { ja: ガーナ, en: Ghana }
+  NG: { ja: ナイジェリア, en: Nigeria }
+  VN: { ja: ベトナム, en: Vietnam }
+  IE: { ja: アイルランド, en: Ireland }
+  IL: { ja: イスラエル, en: Israel }
+  MK: { ja: 北マケドニア, en: North Macedonia }
+  DZ: { ja: アルジェリア, en: Algeria }
+  PE: { ja: ペルー, en: Peru }
+  VE: { ja: ベネズエラ, en: Venezuela }
+  NE: { ja: ニジェール, en: Niger }
+  CM: { ja: カメルーン, en: Cameroon }
+  ZA: { ja: 南アフリカ, en: South Africa }
+  MY: { ja: マレーシア, en: Malaysia }
+  SO: { ja: ソマリア, en: Somalia }
+  UY: { ja: ウルグアイ, en: Uruguay }
+  PY: { ja: パラグアイ, en: Paraguay }
+  CO: { ja: コロンビア, en: Colombia }
+  IS: { ja: アイスランド, en: Iceland }
+  RS: { ja: セルビア, en: Serbia }
+  CH: { ja: スイス, en: Switzerland }
+  SG: { ja: シンガポール, en: Singapore }
+  ID: { ja: インドネシア, en: Indonesia }
+  EG: { ja: エジプト, en: Egypt }
+  SY: { ja: シリア, en: Syria }
+  LB: { ja: レバノン, en: Lebanon }
+  TZ: { ja: タンザニア, en: Tanzania }
+  MZ: { ja: モザンビーク, en: Mozambique }
+  SA: { ja: サウジアラビア, en: Saudi Arabia }
+  KH: { ja: カンボジア, en: Cambodia }
+  BD: { ja: バングラデシュ, en: Bangladesh }
+  LK: { ja: スリランカ, en: Sri Lanka }
+  CU: { ja: キューバ, en: Cuba }

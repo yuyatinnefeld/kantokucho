@@ -1,0 +1,22 @@
+# チャールズ・チャップリン
+id: charlie-chaplin
+wikidata: Q882    # 2026-11-28 に Wikidata と照合
+name: { ja: チャールズ・チャップリン, en: Charlie Chaplin }
+country: GB
+region: europe
+born: 1889
+died: 1977
+line: "放浪紳士の笑いに、貧しさと怒りを込める"
+partial: true   # 全作品ではない
+films:
+  - { year: 1921, title: { ja: "キッド", en: "The Kid" }, line: null }
+  - { year: 1923, title: { ja: "巴里の女性", en: "A Woman of Paris" }, line: null }
+  - { year: 1925, title: { ja: "黄金狂時代", en: "The Gold Rush" }, line: null }
+  - { year: 1928, title: { ja: "サーカス", en: "The Circus" }, line: null }
+  - { year: 1931, title: { ja: "街の灯", en: "City Lights" }, line: null }
+  - { year: 1936, title: { ja: "モダン・タイムス", en: "Modern Times" }, line: null }
+  - { year: 1940, title: { ja: "独裁者", en: "The Great Dictator" }, line: null }
+  - { year: 1947, title: { ja: "殺人狂時代", en: "Monsieur Verdoux" }, line: null }
+  - { year: 1952, title: { ja: "ライムライト", en: "Limelight" }, line: null }
+  - { year: 1957, title: { ja: "ニューヨークの王様", en: "A King in New York" }, line: null }
+  - { year: 1967, title: { ja: "伯爵夫人", en: "A Countess from Hong Kong" }, line: null }

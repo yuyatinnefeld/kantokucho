@@ -1,0 +1,66 @@
+// 検証 → dist/ にサイト「監督帳」を英語（/en/）と日本語（/ja/）の両方で書き出す。JSON API は共通。
+import { rmSync, mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT, loadData } from './lib.mjs';
+import { validate } from './validate.mjs';
+import { buildIchigyo } from '../sites/ichigyo/build.mjs';
+import { buildLineage, lineageData } from '../sites/lineage/build.mjs';
+import { buildThree } from '../sites/three/build.mjs';
+import { buildShelves } from '../sites/shelves/build.mjs';
+import { buildYear } from '../sites/year/build.mjs';
+import { buildMovements } from '../sites/movements/build.mjs';
+import { buildAwards } from '../sites/awards/build.mjs';
+import { langGate } from '../sites/layout.mjs';
+import { LANGS } from '../sites/i18n.mjs';
+
+const data = loadData();
+const errors = validate(data);
+if (errors.length) {
+  console.error(`✗ データに ${errors.length} 件の問題があるのでビルドを止めました:\n` + errors.map((e) => `  - ${e}`).join('\n'));
+  process.exit(1);
+}
+
+const out = join(ROOT, 'dist');
+rmSync(out, { recursive: true, force: true });
+mkdirSync(out, { recursive: true });
+
+writeFileSync(join(out, 'index.html'), langGate()); // /  どちらの言語かを選ぶ入口（前に選んだ言語があればそちらへ）
+const pages = buildIchigyo(data, out);   // /<lang>/          監督（トップと監督ページ）
+buildLineage(data, out);                 // /<lang>/lineage/  系譜
+const three = buildThree(data, out);     // /<lang>/three/    好きな5人（選べる監督の数を返す）
+const moves = buildMovements(data, out); // /<lang>/m/       仲間（映画運動）
+const shelves = buildShelves(data, out); // /<lang>/shelves/  棚
+const yearsN = buildYear(data, out);      // /<lang>/year/     同じ年（作品のある年の数を返す）
+const fests = buildAwards(data, out);    // /<lang>/awards/   映画祭
+
+// /api/v1/ — 外部向けの JSON。形を変えるときは v2 を作る。
+const api = join(out, 'api', 'v1');
+mkdirSync(api, { recursive: true });
+const { directors, influences } = lineageData(data);
+// 利用条件。データ（線・説明・ひとこと・受賞の整理）は CC BY-NC 4.0。商用は要相談。事実の多くは Wikidata（CC0）由来
+const meta = {
+  version: 1,
+  license: {
+    data: 'CC BY-NC 4.0',
+    url: 'https://creativecommons.org/licenses/by-nc/4.0/',
+    facts: 'Wikidata (CC0)',
+    attribution: '監督帳 / Kantoku-cho',
+    terms: {
+      ja: '出典（監督帳）を表示すれば、個人・研究・非営利の利用は自由です。商用（サービスへの組み込み、販売、AIの学習データなど）は事前にご相談ください。',
+      en: 'Free for personal, research and non-commercial use with attribution (Kantoku-cho). Commercial use (embedding in a service, resale, AI training data, etc.) requires prior permission.',
+    },
+    contact: 'yuyatinnefeld@gmail.com',
+  },
+  generated: new Date().toISOString(),
+};
+writeFileSync(join(api, 'directors.json'), JSON.stringify({ ...meta, directors }, null, 2));
+writeFileSync(join(api, 'influences.json'), JSON.stringify({ ...meta, influences }, null, 2));
+
+writeFileSync(join(out, '.nojekyll'), ''); // GitHub Pages に Jekyll 処理をさせない
+// AI の「学習用」クローラーにだけ断りを入れる（強制力はない。ドメインの一番上に置いたときだけ読まれる）。
+// 検索や利用者の質問のためにページを読みに来るもの（ChatGPT-User, OAI-SearchBot, PerplexityBot, Claude-User など）は通す。
+// Google-Extended は Gemini の学習用で、Google 検索の掲載や順位には影響しない
+const AI_BOTS = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'CCBot', 'Google-Extended', 'Applebot-Extended', 'Bytespider', 'meta-externalagent', 'cohere-ai', 'Amazonbot'];
+writeFileSync(join(out, 'robots.txt'), AI_BOTS.map((b) => `User-agent: ${b}\nDisallow: /\n`).join('\n') + '\nUser-agent: *\nAllow: /\n');
+
+console.log(`✓ dist/ を書き出しました — ${LANGS.join(' / ')} それぞれに監督ページ ${pages} 枚、系譜、好きな5人（選べる監督 ${three} 人）、仲間 ${moves} 組、棚 ${shelves} 段、同じ年（${yearsN} 年分）、映画祭 ${fests} 件。API（線 ${influences.length} 本）`);

@@ -1,0 +1,11 @@
+# ジリアン・アームストロング
+id: gillian-armstrong
+name: { ja: "ジリアン・アームストロング", en: "Gillian Armstrong" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "自分の道を選ぶ女性を、まっすぐ撮る"
+films:
+  - { year: 1979, title: { ja: "わが青春の輝き", en: "My Brilliant Career" }, line: null }
+  - { year: 1994, title: { ja: "若草物語", en: "Little Women" }, line: null }

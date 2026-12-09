@@ -1,0 +1,11 @@
+# ナディーン・ラバキー
+id: nadine-labaki
+name: { ja: "ナディーン・ラバキー", en: "Nadine Labaki" }
+country: LB  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "ベイルートの女たちと子どもに寄り添う"
+films:
+  - { year: 2007, title: { ja: "キャラメル", en: "Caramel" }, line: null }
+  - { year: 2018, title: { ja: "存在のない子供たち", en: "Capernaum" }, line: null }

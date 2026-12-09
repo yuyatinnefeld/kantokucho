@@ -1,0 +1,31 @@
+# jerzy-skolimowski が影響を受けた線（from → jerzy-skolimowski）。
+# このファイルには to が jerzy-skolimowski の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: roman-polanski
+  to: jerzy-skolimowski
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "水の中のナイフ"
+    en: "Knife in the Water"
+  what:
+    ja: "ポランスキーらと脚本を共同で書いた"
+    en: "Co-wrote the screenplay with Polanski"
+  source:
+    name: "Wikipedia（Knife in the Water）"
+    url: https://en.wikipedia.org/wiki/Knife_in_the_Water
+  line: null
+
+- from: andrzej-wajda
+  to: jerzy-skolimowski
+  kind: work
+  via:
+    ja: "夜の終りに"
+    en: "Innocent Sorcerers"
+  what:
+    ja: "ワイダ作品の脚本を書き、ボクサー役で出演した"
+    en: "Co-wrote Wajda's film and played a boxer in it"
+  source:
+    name: "Wikipedia（Innocent Sorcerers）"
+    url: https://en.wikipedia.org/wiki/Innocent_Sorcerers
+  line: null

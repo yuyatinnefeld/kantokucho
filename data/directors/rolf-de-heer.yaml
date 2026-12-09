@@ -1,0 +1,11 @@
+# ロルフ・デ・ヒーア
+id: rolf-de-heer
+name: { ja: "ロルフ・デ・ヒーア", en: "Rolf de Heer" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1951
+died: null
+line: "毎回ちがう形で、はみ出し者を撮る"
+films:
+  - { year: 1993, title: { ja: "Bad Boy Bubby", en: "Bad Boy Bubby" }, line: null }
+  - { year: 2006, title: { ja: "10カヌー", en: "Ten Canoes" }, line: null }

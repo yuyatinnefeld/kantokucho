@@ -1,0 +1,10 @@
+# リンゴ・ラム
+id: ringo-lam
+name: { ja: "リンゴ・ラム", en: "Ringo Lam" }
+country: HK  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1955
+died: 2018
+line: "香港の街の暴力を、荒々しく撮った"
+films:
+  - { year: 1987, title: { ja: "友は風の彼方に", en: "City on Fire" }, line: null }

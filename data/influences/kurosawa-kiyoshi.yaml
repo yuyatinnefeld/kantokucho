@@ -1,0 +1,94 @@
+# kurosawa-kiyoshi が影響を受けた線（from → kurosawa-kiyoshi）。
+# このファイルには to が kurosawa-kiyoshi の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: ozu-yasujiro
+  to: kurosawa-kiyoshi
+  via: null
+  what:
+    ja: 蓮實重彦のもとで分析した小津とヒッチコックが映画観をつくった
+    en: Ozu and Hitchcock, studied under Shigehiko Hasumi, shaped his view of cinema
+  source:
+    name: Wikipedia（インタビューの要約）
+    url: https://en.wikipedia.org/wiki/Kiyoshi_Kurosawa
+  note: 出典は Wikipedia の要約。元のインタビューを見つけたら差し替える
+  line: null
+
+- from: alfred-hitchcock
+  to: kurosawa-kiyoshi
+  via: null
+  what:
+    ja: 蓮實重彦のもとで分析したヒッチコックと小津が映画観をつくった
+    en: Hitchcock and Ozu, studied under Shigehiko Hasumi, shaped his view of cinema
+  source:
+    name: Wikipedia（インタビューの要約）
+    url: https://en.wikipedia.org/wiki/Kiyoshi_Kurosawa
+  note: 出典は Wikipedia の要約。元のインタビューを見つけたら差し替える
+  line: null
+
+- from: john-cassavetes
+  to: kurosawa-kiyoshi
+  via: null
+  what:
+    ja: 2000年のインタビューでカサヴェテスへの畏敬を語る
+    en: Spoke of his awe at Cassavetes's films in a 2000 interview
+  source:
+    name: Wikipedia（Time 2000年のインタビューの要約）
+    url: https://en.wikipedia.org/wiki/Kiyoshi_Kurosawa
+  note: 出典は Wikipedia の要約。元のインタビューを見つけたら差し替える
+  line: null
+
+- from: shinji-somai
+  to: kurosawa-kiyoshi
+  kind: mentor
+  via: null
+  what:
+    ja: 相米作品の現場に参加したあと商業映画デビュー
+    en: "Worked on Somai's films before his commercial debut"
+  source:
+    name: 文春オンライン
+    year: 2024
+    url: https://bunshun.jp/articles/-/74568
+  line: null
+
+- from: itami-juzo
+  to: kurosawa-kiyoshi
+  kind: work
+  via:
+    ja: "スウィートホーム"
+    en: "Sweet Home"
+  what:
+    ja: "伊丹の製作で『スウィートホーム』を撮った"
+    en: "Made Sweet Home with Itami as producer"
+  source:
+    name: "クランクイン!"
+    url: https://www.crank-in.net/person/98556/filmography
+  note: "製作・共同作業によるつながり"
+  line: null
+
+- from: hasumi-shigehiko
+  to: kurosawa-kiyoshi
+  kind: mentor
+  what:
+    ja: "立教での蓮實の映画講義で人生も映画づくりもがらりと変わったと語った"
+    en: "Said Hasumi's film lectures at Rikkyo changed his whole life, filmmaking included"
+  source:
+    name: "文春オンライン"
+    url: https://bunshun.jp/articles/-/74572
+  note: "批評家（講義）とのつながり"
+  line: null
+
+- from: hamaguchi-ryusuke
+  to: kurosawa-kiyoshi
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: スパイの妻
+    en: Wife of a Spy
+  what:
+    ja: 教え子の濱口が、黒沢らと『スパイの妻』の脚本を共同で書いた
+    en: His former student Hamaguchi co-wrote Wife of a Spy
+  source:
+    name: MOVIE WALKER PRESS
+    year: 2024
+    url: https://press.moviewalker.jp/news/article/1203476/
+  line: null

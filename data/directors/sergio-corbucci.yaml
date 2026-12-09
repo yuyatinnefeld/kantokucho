@@ -1,0 +1,19 @@
+# セルジオ・コルブッチ
+id: sergio-corbucci
+wikidata: Q55443    # 2026-11-28 に Wikidata と照合
+name: { ja: セルジオ・コルブッチ, en: "Sergio Corbucci" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1927
+died: 1990
+line: "泥と雪の西部で、いちばん冷酷な銃声を撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1964, title: { ja: "Minnesota Clay", en: "Minnesota Clay" }, line: null }
+  - { year: 1966, title: { ja: "続・荒野の用心棒", en: "Django" }, line: null }
+  - { year: 1966, title: { ja: "さすらいのガンマン", en: "Navajo Joe" }, line: null }
+  - { year: 1968, title: { ja: "殺しが静かにやって来る", en: "The Great Silence" }, line: null }
+  - { year: 1968, title: { ja: "豹/ジャガー", en: "The Mercenary" }, line: null }
+  - { year: 1969, title: { ja: "The Specialists", en: "The Specialists" }, line: null }
+  - { year: 1970, title: { ja: "ガンマン大連合", en: "Compañeros" }, line: null }
+  - { year: 1978, title: { ja: "Odds and Evens", en: "Odds and Evens" }, line: null }

@@ -1,0 +1,29 @@
+# roman-polanski が影響を受けた線（from → roman-polanski）。
+# このファイルには to が roman-polanski の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: carol-reed
+  to: roman-polanski
+  via:
+    ja: "邪魔者は殺せ"
+    en: "Odd Man Out"
+  what:
+    ja: "いちばん好きな映画として何度も挙げた"
+    en: "Has repeatedly named it his favourite film"
+  source:
+    name: "Wikipedia（Carol Reed）"
+    url: https://en.wikipedia.org/wiki/Carol_Reed
+  line: null
+
+- from: john-huston
+  to: roman-polanski
+  kind: work
+  via:
+    ja: "チャイナタウン"
+    en: "Chinatown"
+  what:
+    ja: "俳優として出演した"
+    en: "Acted in it"
+  source:
+    name: "Wikipedia（Chinatown）"
+    url: https://en.wikipedia.org/wiki/Chinatown_(1974_film)
+  line: null

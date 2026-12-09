@@ -1,0 +1,10 @@
+# リシニオ・アゼヴェド
+id: licinio-azevedo
+name: { ja: "リシニオ・アゼヴェド", en: "Licínio Azevedo" }
+country: MZ  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1951
+died: null
+line: "内戦下のモザンビークを走る、塩と砂糖の列車"
+films:
+  - { year: 2016, title: { ja: "The Train of Salt and Sugar", en: "The Train of Salt and Sugar" }, line: null }

@@ -1,0 +1,11 @@
+# テレンス・デイヴィス
+id: terence-davies
+name: { ja: "テレンス・デイヴィス", en: "Terence Davies" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1945
+died: 2023
+line: "リバプールの家族の記憶を、歌でつなぐ"
+films:
+  - { year: 1988, title: { ja: "遠い声、静かな暮し", en: "Distant Voices, Still Lives" }, line: null }
+  - { year: 1992, title: { ja: "長い一日の終わり", en: "The Long Day Closes" }, line: null }

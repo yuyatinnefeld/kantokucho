@@ -1,0 +1,23 @@
+# エリア・カザン
+id: elia-kazan
+wikidata: Q72717    # 2026-11-28 に Wikidata と照合
+name: { ja: エリア・カザン, en: "Elia Kazan" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1909
+died: 2003
+line: "俳優の内側を掘り、告発と裏切りを撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1945, title: { ja: "ブルックリン横丁", en: "A Tree Grows in Brooklyn" }, line: null }
+  - { year: 1947, title: { ja: "紳士協定", en: "Gentleman's Agreement" }, line: null }
+  - { year: 1951, title: { ja: "欲望という名の電車", en: "A Streetcar Named Desire" }, line: null }
+  - { year: 1952, title: { ja: "革命児サパタ", en: "Viva Zapata!" }, line: null }
+  - { year: 1954, title: { ja: "波止場", en: "On the Waterfront" }, line: null }
+  - { year: 1955, title: { ja: "エデンの東", en: "East of Eden" }, line: null }
+  - { year: 1956, title: { ja: "ベビイドール", en: "Baby Doll" }, line: null }
+  - { year: 1957, title: { ja: "群衆の中の一つの顔", en: "A Face in the Crowd" }, line: null }
+  - { year: 1960, title: { ja: "荒れ狂う河", en: "Wild River" }, line: null }
+  - { year: 1961, title: { ja: "草原の輝き", en: "Splendor in the Grass" }, line: null }
+  - { year: 1963, title: { ja: "アメリカ アメリカ", en: "America America" }, line: null }
+  - { year: 1976, title: { ja: "ラスト・タイクーン", en: "The Last Tycoon" }, line: null }

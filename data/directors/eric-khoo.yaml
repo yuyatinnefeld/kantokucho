@@ -1,0 +1,11 @@
+# エリック・クー
+id: eric-khoo
+name: { ja: "エリック・クー", en: "Eric Khoo" }
+country: SG  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1965
+died: null
+line: "シンガポールの孤独を、世界に見せた"
+films:
+  - { year: 1995, title: { ja: "Mee Pok Man", en: "Mee Pok Man" }, line: null }
+  - { year: 1997, title: { ja: "12 Storeys", en: "12 Storeys" }, line: null }

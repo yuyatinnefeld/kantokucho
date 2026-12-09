@@ -1,0 +1,10 @@
+# クロエ・ドモン
+id: chloe-domont
+name: { ja: "クロエ・ドモン", en: "Chloé Domont" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1987  # Wikipedia（Chloe Domont）
+died: null
+line: "恋人同士の出世争いが、ふたりを壊していく"
+films:
+  - { year: 2023, title: { ja: "フェア・プレー", en: "Fair Play" }, line: null }

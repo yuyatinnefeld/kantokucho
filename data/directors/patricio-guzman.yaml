@@ -1,0 +1,11 @@
+# パトリシオ・グスマン
+id: patricio-guzman
+name: { ja: "パトリシオ・グスマン", en: "Patricio Guzmán" }
+country: CL  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1941
+died: null
+line: "チリの記憶を、生涯かけて撮りつづけた"
+films:
+  - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, line: null }
+  - { year: 2010, title: { ja: "光のノスタルジア", en: "Nostalgia for the Light" }, line: null }

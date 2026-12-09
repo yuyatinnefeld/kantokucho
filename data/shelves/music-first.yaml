@@ -1,0 +1,17 @@
+# 棚：音楽が主役（音）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: music-first
+order: 41
+cut: sound   # 切り口：音
+name: { ja: "音楽が主役", en: "Music takes the lead" }
+about: { ja: "演奏する人、歌う人。その音が、物語になる。", en: "Players and singers, whose sound becomes the story." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["音楽", "演奏", "ライブ", "ミュージシャン", "music", "concert", "musician"]
+directors:
+  - { id: oliver-laxe, why: { ja: "砂漠のレイブを追って、重低音の中を走る。", en: "Chasing desert raves through earth-shaking bass." }, films: [{ year: 2025, ja: "シラート", en: "Sirāt" }] }
+  - { id: robert-altman, why: { ja: "カントリー音楽の町に、24人が集まる。", en: "Twenty-four lives meet in a country-music town." }, films: [{ year: 1975, ja: "ナッシュビル", en: "Nashville" }] }
+  - { id: martin-scorsese, why: { ja: "ザ・バンド最後の夜を、まるごと撮る。", en: "The Band's farewell night, filmed whole." }, films: [{ year: 1978, ja: "ラスト・ワルツ", en: "The Last Waltz" }] }
+  - { id: jonathan-demme, why: { ja: "空っぽの舞台に、ひとりずつ音が増える。", en: "An empty stage, filling up one player at a time." }, films: [{ year: 1984, ja: "ストップ・メイキング・センス", en: "Stop Making Sense" }] }
+  - { id: wim-wenders, why: { ja: "忘れられたキューバの老楽師たちが、再び鳴らす。", en: "Forgotten Cuban veterans play once more." }, films: [{ year: 1999, ja: "ブエナ・ビスタ・ソシアル・クラブ", en: "Buena Vista Social Club" }] }
+  - { id: joel-coen, why: { ja: "売れないフォーク歌手の、寒い一週間。", en: "A broke folk singer's cold week." }, films: [{ year: 2013, ja: "インサイド・ルーウィン・デイヴィス", en: "Inside Llewyn Davis" }] }
+  - { id: damien-chazelle, why: { ja: "ドラムを叩く学生と、鬼の指揮者がぶつかる。", en: "A drumming student clashes with a ruthless conductor." }, films: [{ year: 2014, ja: "セッション", en: "Whiplash" }] }
+  - { id: todd-field, why: { ja: "頂点に立つ指揮者が、自分の音に追いつめられる。", en: "A conductor at the top, cornered by her own music." }, films: [{ year: 2022, ja: "TÁR/ター", en: "Tár" }] }

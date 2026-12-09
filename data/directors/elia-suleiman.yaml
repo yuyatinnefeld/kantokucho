@@ -1,0 +1,11 @@
+# エリア・スレイマン
+id: elia-suleiman
+name: { ja: "エリア・スレイマン", en: "Elia Suleiman" }
+country: PS  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1960
+died: null
+line: "無言の自分を置いて、占領の不条理を笑う"
+films:
+  - { year: 2002, title: { ja: "D.I.", en: "Divine Intervention" }, line: null }
+  - { year: 2019, title: { ja: "天国にちがいない", en: "It Must Be Heaven" }, line: null }

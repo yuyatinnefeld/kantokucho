@@ -1,0 +1,11 @@
+# ゾラ・マセコ
+id: zola-maseko
+name: { ja: "ゾラ・マセコ", en: "Zola Maseko" }
+country: ZA  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1967
+died: null
+line: "ソフィアタウンの記者たちの、ジャズと抵抗"
+films:
+  - { year: 1998, title: { ja: "The Life and Times of Sara Baartman", en: "The Life and Times of Sara Baartman" }, line: null }
+  - { year: 2004, title: { ja: "Drum", en: "Drum" }, line: null }

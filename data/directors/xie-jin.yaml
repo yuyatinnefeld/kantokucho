@@ -1,0 +1,11 @@
+# シエ・チン
+id: xie-jin
+name: { ja: "シエ・チン", en: "Xie Jin" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1923
+died: 2008
+line: "政治に翻弄される人々の、メロドラマ"
+films:
+  - { year: 1964, title: { ja: "舞台の姉妹", en: "Two Stage Sisters" }, line: null }
+  - { year: 1987, title: { ja: "芙蓉鎮", en: "Hibiscus Town" }, line: null }

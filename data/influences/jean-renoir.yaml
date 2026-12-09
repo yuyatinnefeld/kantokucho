@@ -1,0 +1,31 @@
+# jean-renoir が影響を受けた線（from → jean-renoir）。
+# このファイルには to が jean-renoir の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: jacques-rivette
+  to: jean-renoir
+  kind: work
+  via:
+    ja: "助監督"
+    en: "Assistant"
+  what:
+    ja: "1950年代に助手を務めた"
+    en: "Worked as his assistant in the 1950s"
+  source:
+    name: "La Jornada"
+    year: 2016
+    url: https://www.jornada.com.mx/2016/01/30/espectaculos/a06n1esp
+  line: null
+
+- from: jean-marie-straub
+  to: jean-renoir
+  kind: work
+  via:
+    ja: "助手"
+    en: "Assistant"
+  what:
+    ja: "助手を務めた"
+    en: "Worked as his assistant"
+  source:
+    name: "Wikipedia（Straub-Huillet）"
+    url: https://en.wikipedia.org/wiki/Straub%E2%80%93Huillet
+  line: null

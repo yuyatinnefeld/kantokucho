@@ -1,0 +1,16 @@
+# 棚：最後の一本（遺作）。※Claude の下書き。自分の感覚で入れ替えてよい
+id: last-film
+order: 18.5
+cut: last   # 切り口：一本（最後の一本）
+name: { ja: "最後の一本", en: "The last one" }
+about: { ja: "終わりの作品に、その人の行き着いた場所がある。", en: "A last film shows where a director finally arrived." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["遺作", "最後", "晩年", "last film", "final film", "swan song"]
+directors:
+  - { id: luis-bunuel, why: { ja: "ひとりの女を、ふたりの女優が演じる。", en: "One woman, played by two actresses." }, films: [{ year: 1977, ja: "欲望のあいまいな対象", en: "That Obscure Object of Desire" }] }
+  - { id: robert-bresson, why: { ja: "一枚の偽札が、人から人へ悪を運ぶ。", en: "One forged note passes evil from hand to hand." }, films: [{ year: 1983, ja: "ラルジャン", en: "L'Argent" }] }
+  - { id: andrei-tarkovsky, why: { ja: "世界を救うため、男は家に火をつける。", en: "To save the world, a man sets fire to his house." }, films: [{ year: 1986, ja: "サクリファイス", en: "The Sacrifice" }] }
+  - { id: kurosawa-akira, why: { ja: "老先生と教え子たちの、あたたかい年月。", en: "Warm years between an old teacher and his students." }, films: [{ year: 1993, ja: "まあだだよ", en: "Madadayo" }] }
+  - { id: krzysztof-kieslowski, why: { ja: "偶然が、見知らぬふたりを結びつける。", en: "Chance ties two strangers together." }, films: [{ year: 1994, ja: "トリコロール／赤の愛", en: "Three Colours: Red" }] }
+  - { id: stanley-kubrick, why: { ja: "夫婦の夜を、夢のようにさまよう。", en: "A couple's night, wandered like a dream." }, films: [{ year: 1999, ja: "アイズ ワイド シャット", en: "Eyes Wide Shut" }] }
+  - { id: agnes-varda, why: { ja: "自分の映画人生を、自分で語りおろす。", en: "She tells her own life in film, in her own words." }, films: [{ year: 2019, ja: "アニエスによるヴァルダ", en: "Varda by Agnès" }] }

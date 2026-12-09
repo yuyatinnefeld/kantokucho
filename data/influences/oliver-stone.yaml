@@ -1,0 +1,27 @@
+# oliver-stone が影響を受けた線（from → oliver-stone）。
+# このファイルには to が oliver-stone の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: martin-scorsese
+  to: oliver-stone
+  kind: mentor
+  what:
+    ja: "NYUでスコセッシに学んだ"
+    en: "Studied under Scorsese at NYU"
+  source:
+    name: "Wikipedia（Oliver Stone）"
+    url: https://en.wikipedia.org/wiki/Oliver_Stone
+  line: null
+
+- from: quentin-tarantino
+  to: oliver-stone
+  kind: work
+  via:
+    ja: "ナチュラル・ボーン・キラーズ"
+    en: "Natural Born Killers"
+  what:
+    ja: "原案を大きく書き換えて監督し、原案者に嫌われた"
+    en: "Rewrote his story heavily; Tarantino disowned it"
+  source:
+    name: "Wikipedia（Natural Born Killers）"
+    url: https://en.wikipedia.org/wiki/Natural_Born_Killers
+  line: null

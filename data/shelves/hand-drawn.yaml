@@ -1,0 +1,18 @@
+# 棚：手で描く（撮り方）　※アニメーション。絵や人形を一コマずつ動かす映画。自分の感覚で入れ替えてよい
+id: hand-drawn
+order: 24.5
+cut: style   # 切り口：撮り方
+name: { ja: "手で描く", en: "Drawn by hand" }
+about: { ja: "一枚ずつ描いた絵が、息をしはじめる。", en: "Pictures drawn one by one begin to breathe." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["アニメ", "アニメーション", "手描き", "人形", "コマ撮り", "animation", "hand-drawn", "stop-motion"]
+directors:
+  - { id: pablo-berger, why: { ja: "犬とロボットの関係を、せりふなしで描く。", en: "A dog and a robot's bond, told without a word." }, films: [{ year: 2023, ja: "ロボット・ドリームズ", en: "Robot Dreams" }] }
+  - { id: miyazaki-hayao, why: { ja: "八百万の神が集う湯屋に、少女が迷いこむ。", en: "A girl lost in a bathhouse for the gods." }, films: [{ year: 2001, ja: "千と千尋の神隠し", en: "Spirited Away" }] }
+  - { id: richard-linklater, why: { ja: "撮った映像の上に、絵を描き重ねる。", en: "Paint laid over filmed footage." }, films: [{ year: 2001, ja: "ウェイキング・ライフ", en: "Waking Life" }] }
+  - { id: kon-satoshi, why: { ja: "夢と現実の境目を、絵が軽々と越える。", en: "Drawings leap across the line between dream and waking." }, films: [{ year: 2006, ja: "パプリカ", en: "Paprika" }] }
+  - { id: marjane-satrapi, why: { ja: "白と黒の絵で、イランの少女時代を語る。", en: "Black-and-white drawings of a girlhood in Iran." }, films: [{ year: 2007, ja: "ペルセポリス", en: "Persepolis" }] }
+  - { id: wes-anderson, why: { ja: "人形を一コマずつ動かして、キツネが話す。", en: "Puppets moved frame by frame: the fox talks." }, films: [{ year: 2009, ja: "ファンタスティック Mr.FOX", en: "Fantastic Mr. Fox" }] }
+  - { id: takahata-isao, why: { ja: "筆の線が、姫の怒りとともに荒れ狂う。", en: "Brushstrokes rage along with the princess." }, films: [{ year: 2013, ja: "かぐや姫の物語", en: "The Tale of the Princess Kaguya" }] }
+  - { id: anno-hideaki, why: { ja: "手描きの線で、少年の心が崩れていく。", en: "Hand-drawn lines as a boy's mind falls apart." }, films: [{ year: 1997, ja: "新世紀エヴァンゲリオン劇場版 Air/まごころを、君に", en: "The End of Evangelion" }] }
+  - { id: sung-hsin-yin, why: { ja: "台湾の三十年を、ひとりの少女の記憶で描く。", en: "Thirty years of Taiwan, drawn through one girl's memories." }, films: [{ year: 2017, ja: "幸福路のチー", en: "On Happiness Road" }] }

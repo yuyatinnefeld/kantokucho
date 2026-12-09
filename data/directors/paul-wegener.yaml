@@ -1,0 +1,13 @@
+# パウル・ヴェゲナー
+id: paul-wegener
+wikidata: Q66410    # 2026-11-30 に Wikidata と照合
+name: { ja: "パウル・ヴェゲナー", en: "Paul Wegener" }
+country: DE
+region: europe
+born: 1874
+died: 1948
+line: "土くれの巨人ゴーレムを、自ら演じて撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1915, title: { ja: "ゴーレム", en: "The Golem" }, co_directors: ["Henrik Galeen"], line: null }
+  - { year: 1920, title: { ja: "巨人ゴーレム", en: "The Golem: How He Came into the World" }, co_directors: ["Carl Boese"], line: null }

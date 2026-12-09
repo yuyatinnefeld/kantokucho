@@ -1,0 +1,14 @@
+# 棚：才能とは（問い）　伝記　※Claude の下書き。自分の感覚で入れ替えてよい
+id: talent
+order: 27.6
+cut: question   # 切り口：問い
+name: { ja: "才能とは", en: "What is talent" }
+about: { ja: "並外れた力は、その人を救うのか、壊すのか。", en: "Does a rare gift save a person, or break them?" }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["伝記", "実話", "天才", "バイオピック", "biopic", "true story", "genius"]
+directors:
+  - { id: david-lean, why: { ja: "砂漠で英雄になった男の、引き裂かれた心。", en: "A man made a hero in the desert, torn inside." }, films: [{ year: 1962, ja: "アラビアのロレンス", en: "Lawrence of Arabia" }] }
+  - { id: andrei-tarkovsky, why: { ja: "描けなくなった画僧が、もう一度信じる。", en: "A painter-monk who lost his faith learns to believe again." }, films: [{ year: 1966, ja: "アンドレイ・ルブリョフ", en: "Andrei Rublev" }] }
+  - { id: martin-scorsese, why: { ja: "リングで勝つほど、人生で負けていく。", en: "The more he wins in the ring, the more he loses." }, films: [{ year: 1980, ja: "レイジング・ブル", en: "Raging Bull" }] }
+  - { id: milos-forman, why: { ja: "天才の音楽を、凡人の耳で聴く。", en: "A genius's music, heard through an ordinary ear." }, films: [{ year: 1984, ja: "アマデウス", en: "Amadeus" }] }
+  - { id: spike-lee, why: { ja: "言葉の力で、何度も生まれ変わった男。", en: "A man reborn again and again by the power of words." }, films: [{ year: 1992, ja: "マルコムX", en: "Malcolm X" }] }

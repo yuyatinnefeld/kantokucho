@@ -1,0 +1,11 @@
+# ボー・ヴィーデルベリ
+id: bo-widerberg
+name: { ja: "ボー・ヴィーデルベリ", en: "Bo Widerberg" }
+country: SE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1930
+died: 1997
+line: "ベルイマンに逆らい、外の光と労働者を撮る"
+films:
+  - { year: 1967, title: { ja: "みじかくも美しく燃え", en: "Elvira Madigan" }, line: null }
+  - { year: 1969, title: { ja: "Ådalen 31", en: "Ådalen 31" }, line: null }

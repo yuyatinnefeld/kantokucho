@@ -1,0 +1,11 @@
+# 田中絹代
+id: tanaka-kinuyo
+name: { ja: "田中絹代", en: "Kinuyo Tanaka" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1909
+died: 1977
+line: "大女優が、女の生き方を自ら撮った"
+films:
+  - { year: 1953, title: { ja: "恋文", en: "Love Letter" }, line: null }
+  - { year: 1955, title: { ja: "乳房よ永遠なれ", en: "Forever a Woman" }, line: null }

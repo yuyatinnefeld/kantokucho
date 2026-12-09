@@ -1,0 +1,11 @@
+# イ・スジン
+id: lee-su-jin
+name: { ja: "イ・スジン", en: "Lee Su-jin" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1977
+died: null
+line: "傷ついた少女の、静かな再出発"
+films:
+  - { year: 2013, title: { ja: "ハン・ゴンジュ　17歳の涙", en: "Han Gong-ju" }, line: null }
+  - { year: 2019, title: { ja: "Idol", en: "Idol" }, line: null }

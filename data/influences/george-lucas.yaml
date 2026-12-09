@@ -1,0 +1,28 @@
+# george-lucas が影響を受けた線（from → george-lucas）。
+# このファイルには to が george-lucas の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: kurosawa-akira
+  to: george-lucas
+  kind: work
+  via:
+    ja: "影武者"
+    en: "Kagemusha"
+  what:
+    ja: "『隠し砦』を『スター・ウォーズ』の下敷きにし、『影武者』では海外版の製作総指揮に入った"
+    en: "Drew on The Hidden Fortress for Star Wars, then executive-produced the international Kagemusha"
+  source:
+    name: "The Criterion Collection"
+    url: https://www.criterion.com/films/948-kagemusha
+  line: null
+
+- from: francis-ford-coppola
+  to: george-lucas
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  what:
+    ja: "アメリカン・ゾエトロープを共に興し、長編デビュー作『THX 1138』を製作した"
+    en: "Co-founded American Zoetrope with him and produced his debut feature, THX 1138"
+  source:
+    name: "AFI Catalog"
+    url: https://catalog.afi.com/Film/54136-THX-1138
+  line: null

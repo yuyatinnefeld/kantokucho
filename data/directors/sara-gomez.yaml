@@ -1,0 +1,10 @@
+# サラ・ゴメス
+id: sara-gomez
+name: { ja: "サラ・ゴメス", en: "Sara Gómez" }
+country: CU  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1942
+died: 1974
+line: "キューバ初の女性監督。人種と革命を問うた"
+films:
+  - { year: 1977, title: { ja: "De cierta manera", en: "One Way or Another" }, line: null }

@@ -1,0 +1,11 @@
+# フランシスコ・ロンバルディ
+id: francisco-lombardi
+name: { ja: "フランシスコ・ロンバルディ", en: "Francisco Lombardi" }
+country: PE  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1949
+died: null
+line: "ペルーの暴力と権力を、骨太に描く"
+films:
+  - { year: 1985, title: { ja: "La ciudad y los perros", en: "The City and the Dogs" }, line: null }
+  - { year: 1988, title: { ja: "La boca del lobo", en: "In the Mouth of the Wolf" }, line: null }

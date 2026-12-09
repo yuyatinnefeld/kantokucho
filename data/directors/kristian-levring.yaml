@@ -1,0 +1,11 @@
+# クリスチャン・レヴリング
+id: kristian-levring
+name: { ja: "クリスチャン・レヴリング", en: "Kristian Levring" }
+country: DK  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1957
+died: null
+line: "荒野に置かれた人間の、薄い文明"
+films:
+  - { year: 2000, title: { ja: "キング・イズ・アライヴ", en: "The King Is Alive" }, line: null }
+  - { year: 2014, title: { ja: "悪党に粛清を", en: "The Salvation" }, line: null }

@@ -1,0 +1,11 @@
+# エクトール・バベンコ
+id: hector-babenco
+name: { ja: "エクトール・バベンコ", en: "Héctor Babenco" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1946
+died: 2016
+line: "ストリートの子どもたちを、容赦なく撮った"
+films:
+  - { year: 1980, title: { ja: "ピショット", en: "Pixote" }, line: null }
+  - { year: 1985, title: { ja: "蜘蛛女のキス", en: "Kiss of the Spider Woman" }, line: null }

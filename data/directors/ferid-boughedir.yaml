@@ -1,0 +1,11 @@
+# フェリッド・ブーゲディール
+id: ferid-boughedir
+name: { ja: "フェリッド・ブーゲディール", en: "Férid Boughedir" }
+country: TN  # 国コード（data/codes.yaml）
+region: africa  # 地域コード（data/codes.yaml）
+born: 1944
+died: null
+line: "チュニスの路地で、少年が大人になる"
+films:
+  - { year: 1990, title: { ja: "Halfaouine", en: "Halfaouine: Child of the Terraces" }, line: null }
+  - { year: 1996, title: { ja: "Un été à La Goulette", en: "A Summer in La Goulette" }, line: null }

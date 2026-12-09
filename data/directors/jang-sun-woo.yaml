@@ -1,0 +1,11 @@
+# チャン・ソヌ
+id: jang-sun-woo
+name: { ja: "チャン・ソヌ", en: "Jang Sun-woo" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1952
+died: null
+line: "挑発で、韓国社会のタブーを撃つ"
+films:
+  - { year: 1993, title: { ja: "華厳経", en: "Hwa-Om-Kyung" }, line: null }
+  - { year: 1999, title: { ja: "LIES／嘘", en: "Lies" }, line: null }

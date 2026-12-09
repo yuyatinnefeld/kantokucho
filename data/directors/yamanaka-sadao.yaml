@@ -1,0 +1,11 @@
+# 山中貞雄
+id: yamanaka-sadao
+name: { ja: "山中貞雄", en: "Sadao Yamanaka" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1909
+died: 1938
+line: "人情の機微を、軽やかな時代劇で撮った"
+films:
+  - { year: 1935, title: { ja: "丹下左膳餘話 百萬両の壺", en: "Tange Sazen: The Million Ryo Pot" }, line: null }
+  - { year: 1937, title: { ja: "人情紙風船", en: "Humanity and Paper Balloons" }, line: null }

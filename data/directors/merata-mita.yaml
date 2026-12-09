@@ -1,0 +1,11 @@
+# メラタ・ミタ
+id: merata-mita
+name: { ja: "メラタ・ミタ", en: "Merata Mita" }
+country: NZ  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1942
+died: 2010
+line: "マオリの声を、マオリの手で撮った"
+films:
+  - { year: 1983, title: { ja: "Patu!", en: "Patu!" }, line: null }
+  - { year: 1988, title: { ja: "Mauri", en: "Mauri" }, line: null }

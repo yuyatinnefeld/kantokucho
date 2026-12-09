@@ -1,0 +1,11 @@
+# アリ・フォルマン
+id: ari-folman
+name: { ja: "アリ・フォルマン", en: "Ari Folman" }
+country: IL  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1962
+died: null
+line: "失われた戦争の記憶を、絵で取り戻す"
+films:
+  - { year: 2008, title: { ja: "戦場でワルツを", en: "Waltz with Bashir" }, line: null }
+  - { year: 2013, title: { ja: "コングレス未来学会議", en: "The Congress" }, line: null }

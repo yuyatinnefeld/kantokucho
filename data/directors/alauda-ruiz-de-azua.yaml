@@ -1,0 +1,11 @@
+# アラウダ・ルイス・デ・アスア
+id: alauda-ruiz-de-azua
+name: { ja: "アラウダ・ルイス・デ・アスア", en: "Alauda Ruiz de Azúa" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1978
+died: null
+line: "母と娘の、手に余るやさしさ"
+films:
+  - { year: 2022, title: { ja: "Cinco lobitos", en: "Lullaby" }, line: null }
+  - { year: 2025, title: { ja: "Los domingos", en: "Sundays" }, line: null }

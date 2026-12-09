@@ -1,0 +1,11 @@
+# チャン・ツォーチ
+id: chang-tso-chi
+name: { ja: "チャン・ツォーチ", en: "Chang Tso-chi" }
+country: TW  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1961
+died: null
+line: "台湾の底辺の家族を、温かく撮る"
+films:
+  - { year: 1996, title: { ja: "忠仔", en: "Ah Chung" }, line: null }
+  - { year: 2002, title: { ja: "美麗時光", en: "The Best of Times" }, line: null }

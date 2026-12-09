@@ -1,0 +1,11 @@
+# シーロ・ゲーラ
+id: ciro-guerra
+name: { ja: "シーロ・ゲーラ", en: "Ciro Guerra" }
+country: CO  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1981
+died: null
+line: "アマゾンの記憶を、白黒で撮った"
+films:
+  - { year: 2015, title: { ja: "彷徨える河", en: "Embrace of the Serpent" }, line: null }
+  - { year: 2018, title: { ja: "夏の鳥", en: "Birds of Passage" }, line: null }

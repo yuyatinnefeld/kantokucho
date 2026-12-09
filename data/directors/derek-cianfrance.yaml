@@ -1,0 +1,12 @@
+# デレク・シアンフランス
+id: derek-cianfrance
+name: { ja: "デレク・シアンフランス", en: "Derek Cianfrance" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "愛が壊れていく時間を、出会いの時間と並べる"
+films:
+  - { year: 2010, title: { ja: "ブルーバレンタイン", en: "Blue Valentine" }, line: null }
+  - { year: 2012, title: { ja: "プレイス・ビヨンド・ザ・パインズ／宿命", en: "The Place Beyond the Pines" }, line: null }
+  - { year: 2016, title: { ja: "光をくれた人", en: "The Light Between Oceans" }, line: null }

@@ -1,0 +1,15 @@
+# アレクサンダー・ペイン
+id: alexander-payne
+name: { ja: "アレクサンダー・ペイン", en: "Alexander Payne" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1961
+died: null
+line: "冴えない男たちの、少し苦い旅"
+films:
+  - { year: 1999, title: { ja: "ハイスクール白書／優等生ギャルに気をつけろ！", en: "Election" }, line: null }
+  - { year: 2002, title: { ja: "アバウト・シュミット", en: "About Schmidt" }, line: null }
+  - { year: 2004, title: { ja: "サイドウェイ", en: "Sideways" }, line: null }
+  - { year: 2011, title: { ja: "ファミリー・ツリー", en: "The Descendants" }, line: null }
+  - { year: 2013, title: { ja: "ネブラスカ　ふたつの心をつなぐ旅", en: "Nebraska" }, line: null }
+  - { year: 2023, title: { ja: "ホールドオーバーズ　置いてけぼりのホリディ", en: "The Holdovers" }, line: null }

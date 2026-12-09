@@ -1,0 +1,17 @@
+# ヴィクター・フレミング
+id: victor-fleming
+wikidata: null
+name: { ja: ヴィクター・フレミング, en: "Victor Fleming" }
+country: US
+region: north-america
+born: 1889
+died: 1949
+line: "1939年、二つの大作を同時に撮った"
+partial: true   # 全作品ではない
+films:
+  - { year: 1934, title: { ja: "宝島", en: "Treasure Island" }, line: null }
+  - { year: 1937, title: { ja: "我は海の子", en: "Captains Courageous" }, line: null }
+  - { year: 1939, title: { ja: "オズの魔法使", en: "The Wizard of Oz" }, line: null }
+  - { year: 1939, title: { ja: "風と共に去りぬ", en: "Gone with the Wind" }, line: null }
+  - { year: 1941, title: { ja: "ジキル博士とハイド氏", en: "Dr. Jekyll and Mr. Hyde" }, line: null }
+  - { year: 1948, title: { ja: "ジャンヌ・ダーク", en: "Joan of Arc" }, line: null }

@@ -1,0 +1,129 @@
+// 全ページ共通の外枠。ナビはどのページでも「監督帳・系譜・推し・仲間・棚・同年・映画祭」（英語版は 監督帳・Tree・Picks・Waves・Shelf・Year・Fests）。
+// 最初の項目「監督帳」がサイト名と監督の一覧（トップ）へのリンクを兼ねる。
+// ページは /en/<path> と /ja/<path> の両方に同じ形で書き出す。どちらの言語も「デフォルト」ではない。
+import { esc } from '../scripts/lib.mjs';
+import { T } from './i18n.mjs';
+
+export const SITE = '監督帳';
+
+const NAV = [
+  ['directors', ''],
+  ['lineage', 'lineage/'],
+  ['movements', 'm/'],
+  ['shelves', 'shelves/'],
+  ['awards', 'awards/'],
+  ['kancho', 'kancho/'],
+];
+// いちばん下のページ一覧は、上のメニューにないページ（同じ年）も入れる
+const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year', 'year/'], ...NAV.slice(4), ['quiz', 'quiz/']];
+
+// 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
+const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
+
+// lang    : 'en' | 'ja'
+// root    : このページからサイトのいちばん上（/）への相対パス
+// path    : 言語フォルダの中でのこのページの場所（トップは ''、監督ページは 'd/<id>/' など）
+// current : NAV のキー
+// head / tail : ページ専用の <link> やスクリプト / foot: フッターの中身（省略時は共通のもの）
+export function layout({ lang, title, root, path, body, current, description, head = '', tail = '', footNote = '' }) {
+  const t = T[lang];
+  const home = `${root}${lang}/`;
+  const nav = NAV.map(([key, p]) =>
+    // 最初の項目はサイト名「監督帳」（監督の一覧）。ほかの項目と同じ見た目
+    `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' ? ' lang="ja"' : ''}>${key === 'directors' ? SITE : t.nav[key]}</a>`).join('');
+  const alt = `${root}${t.other}/${path}`;
+  const hreflang = SITE_URL
+    ? ['en', 'ja'].map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${l}/${path}">`).join('\n')
+    : '';
+  return `<!doctype html>
+<html lang="${t.htmlLang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description || t.description)}">
+${hreflang}
+${SITE_URL ? `<meta property="og:type" content="website">
+<meta property="og:site_name" content="${SITE}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description || t.description)}">
+<meta property="og:url" content="${SITE_URL}${lang}/${path}">
+<meta property="og:image" content="${SITE_URL}assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">` : ''}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${root}assets/apple-touch-icon.png">
+<link rel="stylesheet" href="${root}assets/ichigyo.css">
+${head}
+</head>
+<body class="p-${current || 'none'}">
+<div class="wrap">
+<header class="top">
+  <nav aria-label="${t.navLabel}">${nav}<a class="lang" href="${alt}" hreflang="${t.other}" lang="${t.other}" data-lang="${t.other}">${t.otherLabel}</a></nav>
+</header>
+${body}
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="${t.mapLabel}"><p class="sitemap-h">${t.mapLabel}</p><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : t.nav[key]}</a><span>${t.map[key]}</span></li>`).join('')}</ul></nav>
+  ${footNote ? `<p>${footNote}</p>` : ''}
+  <p>${t.foot(`${root}api/v1/directors.json`)}</p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save(${JSON.stringify(lang)});
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="${root}assets/kdata.js"></script>
+<script src="${root}assets/kancho.js" data-lang="${lang}" data-home="${home}" defer></script>
+${tail}
+</body>
+</html>
+`;
+}
+
+// サイトのいちばん上（/）。どちらの言語も同じ大きさで並べるだけの入口。
+// 前に選んだ言語があれば、そちらへ自動で移る。
+export function langGate() {
+  return `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${SITE} — Kantokuchō</title>
+<meta name="description" content="${esc(T.en.description)} / ${esc(T.ja.description)}">
+<script>
+(function () {
+  try { var l = localStorage.getItem('lang'); if (l === 'en' || l === 'ja') location.replace(l + '/' + location.hash); } catch (e) {}
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/ichigyo.css">
+</head>
+<body>
+<div class="wrap gate">
+  <h1 class="site" lang="ja">${SITE}</h1>
+  <p class="tagline">${esc(T.en.subtitle)}</p>
+  <div class="gate-links">
+    <a href="en/" hreflang="en" lang="en" data-lang="en"><span class="gate-name">English</span><span class="gate-sub">${esc(T.en.tagline)}</span></a>
+    <a href="ja/" hreflang="ja" lang="ja" data-lang="ja"><span class="gate-name">日本語</span><span class="gate-sub">${esc(T.ja.tagline)}</span></a>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.gate-links a').forEach(function (a) {
+  a.addEventListener('click', function () { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (e) {} });
+});
+</script>
+</body>
+</html>
+`;
+}

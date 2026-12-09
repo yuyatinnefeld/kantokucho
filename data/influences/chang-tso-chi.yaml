@@ -1,0 +1,27 @@
+# chang-tso-chi が影響を受けた線（from → chang-tso-chi）。
+# このファイルには to が chang-tso-chi の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: yim-ho
+  to: chang-tso-chi
+  kind: mentor
+  what:
+    ja: "助監督として学んだ"
+    en: "Learned from him as an assistant"
+  source:
+    name: "IMDb"
+    url: https://m.imdb.com/name/nm0151844
+  line: null
+
+- from: hou-hsiao-hsien
+  to: chang-tso-chi
+  kind: mentor
+  via:
+    ja: "悲情城市"
+    en: "A City of Sadness"
+  what:
+    ja: "助監督を務めた"
+    en: "Was his first assistant director"
+  source:
+    name: "Wikipedia（Chang Tso-chi）"
+    url: https://en.wikipedia.org/wiki/Chang_Tso-chi
+  line: null

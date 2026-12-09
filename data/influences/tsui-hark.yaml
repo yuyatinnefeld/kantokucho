@@ -1,0 +1,12 @@
+# tsui-hark が影響を受けた線（from → tsui-hark）。
+# このファイルには to が tsui-hark の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: king-hu
+  to: tsui-hark
+  what:
+    ja: "フーの影響を語った"
+    en: "Cited Hu's influence"
+  source:
+    name: "Wikipedia（King Hu）"
+    url: https://en.wikipedia.org/wiki/King_Hu
+  line: null

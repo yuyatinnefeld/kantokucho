@@ -1,0 +1,11 @@
+# ロバン・カンピヨ
+id: robin-campillo
+name: { ja: "ロバン・カンピヨ", en: "Robin Campillo" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1962
+died: null
+line: "エイズと闘った仲間たちの、熱い議論と恋"
+films:
+  - { year: 2013, title: { ja: "Eastern Boys", en: "Eastern Boys" }, line: null }
+  - { year: 2017, title: { ja: "BPM ビート・パー・ミニット", en: "BPM (Beats per Minute)" }, line: null }

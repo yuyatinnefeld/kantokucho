@@ -1,0 +1,13 @@
+# 棚：南米とメキシコ（映画で旅する）。※Claude の下書き
+id: travel-latin-america
+order: 31
+cut: travel   # 切り口：映画で旅する
+name: { ja: "南米とメキシコ", en: "Latin America" }
+about: { ja: "国境も海岸も、若さのまま越えていく。", en: "Borders and coastlines, crossed while still young." }
+directors:
+  - { id: luis-bunuel, why: { ja: "メキシコシティの外れの、少年たち。", en: "Boys on the edge of Mexico City." }, films: [{ year: 1950, ja: "忘れられた人々", en: "Los Olvidados" }] }
+  - { id: wong-kar-wai, why: { ja: "地球の裏のブエノスアイレスで、二人がもつれる。", en: "Two men tangled up in Buenos Aires, the far side of the world." }, films: [{ year: 1997, ja: "ブエノスアイレス", en: "Happy Together" }] }
+  - { id: alejandro-gonzalez-inarritu, why: { ja: "一つの事故が、三つの人生をつなぐ。", en: "One crash ties three lives together." }, films: [{ year: 2000, ja: "アモーレス・ペロス", en: "Amores perros" }] }
+  - { id: alfonso-cuaron, why: { ja: "幻の海岸を目指す、メキシコのひと夏。", en: "One Mexican summer, driving toward a beach that may not exist." }, films: [{ year: 2001, ja: "天国の口、終りの楽園。", en: "Y Tu Mamá También" }] }
+  - { id: lucrecia-martel, why: { ja: "アルゼンチンの夏、けだるい家族。", en: "A listless family in an Argentine summer." }, films: [{ year: 2001, ja: "沼地という名の町", en: "La Ciénaga" }] }
+  - { id: walter-salles, why: { ja: "バイクで南米を縦断した、若き日のゲバラ。", en: "The young Che crosses South America on a motorbike." }, films: [{ year: 2004, ja: "モーターサイクル・ダイアリーズ", en: "The Motorcycle Diaries" }] }

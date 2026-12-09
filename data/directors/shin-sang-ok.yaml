@@ -1,0 +1,10 @@
+# シン・サンオク
+id: shin-sang-ok
+name: { ja: "シン・サンオク", en: "Shin Sang-ok" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1926
+died: 2006
+line: "韓国映画の黄金期を、撮って作った"
+films:
+  - { year: 1961, title: { ja: "成春香", en: "Seong Chunhyang" }, line: null }

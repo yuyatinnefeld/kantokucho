@@ -1,0 +1,101 @@
+# federico-fellini が影響を受けた線（from → federico-fellini）。
+# このファイルには to が federico-fellini の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: charlie-chaplin
+  to: federico-fellini
+  via:
+    ja: "街の灯"
+    en: "City Lights"
+  what:
+    ja: "『カビリアの夜』に影響があるとすれば『街の灯』だと語った"
+    en: "Said if anything influenced Nights of Cabiria it was City Lights"
+  source:
+    name: "The Criterion Collection"
+    url: https://www.criterion.com/current/posts/57-nights-of-cabiria
+  line: null
+
+- from: roberto-rossellini
+  to: federico-fellini
+  kind: mentor
+  via:
+    ja: "無防備都市"
+    en: "Rome, Open City"
+  what:
+    ja: "『無防備都市』で脚本、『戦火のかなた』で助監督を務めた"
+    en: "Co-wrote Rome, Open City and assisted on Paisan"
+  source:
+    name: "The Austin Chronicle"
+    url: https://www.austinchronicle.com/screens/a-history-of-collaboration-11707933/
+  line: null
+
+- from: pier-paolo-pasolini
+  to: federico-fellini
+  kind: work
+  via:
+    ja: "カビリアの夜"
+    en: "Nights of Cabiria"
+  what:
+    ja: "フェリーニに頼まれ、台詞づくりを手伝った"
+    en: "Helped Fellini with the dialogue"
+  source:
+    name: "Wikipedia（Nights of Cabiria）"
+    url: https://en.wikipedia.org/wiki/Nights_of_Cabiria
+  line: null
+
+- from: alberto-lattuada
+  to: federico-fellini
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "寄席の脚光"
+    en: "Variety Lights"
+  what:
+    ja: "フェリーニと共同で監督した"
+    en: "Co-directed with Fellini"
+  source:
+    name: "Wikipedia（Variety Lights）"
+    url: https://en.wikipedia.org/wiki/Variety_Lights
+  line: null
+
+- from: michelangelo-antonioni
+  to: federico-fellini
+  kind: work
+  mutual: true   # 向きのない協働（推しの源流探しには使わない）
+  via:
+    ja: "白い酋長"
+    en: "The White Sheik"
+  what:
+    ja: "フェリーニらと原案を共同で書いた"
+    en: "Co-wrote the story with Fellini"
+  source:
+    name: "Wikipedia（The White Sheik）"
+    url: https://en.wikipedia.org/wiki/The_White_Sheik
+  line: null
+
+- from: roberto-benigni
+  to: federico-fellini
+  kind: work
+  via:
+    ja: "ボイス・オブ・ムーン"
+    en: "The Voice of the Moon"
+  what:
+    ja: "遺作で主演した"
+    en: "Starred in his last film"
+  source:
+    name: "Wikipedia（Roberto Benigni）"
+    url: https://en.wikipedia.org/wiki/Roberto_Benigni
+  line: null
+
+- from: diane-kurys
+  to: federico-fellini
+  kind: work
+  via:
+    ja: "カサノバ"
+    en: "Fellini’s Casanova"
+  what:
+    ja: "俳優として出演した"
+    en: "Acted in it"
+  source:
+    name: "TCM"
+    url: https://tcm.com/tcmdb/person/106448|0/Diane-Kurys
+  line: null

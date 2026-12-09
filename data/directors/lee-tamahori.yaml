@@ -1,0 +1,10 @@
+# リー・タマホリ
+id: lee-tamahori
+name: { ja: "リー・タマホリ", en: "Lee Tamahori" }
+country: NZ  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1950
+died: 2025
+line: "マオリの家族の暴力と誇りを撮る"
+films:
+  - { year: 1994, title: { ja: "ワンス・ウォリアーズ", en: "Once Were Warriors" }, line: null }

@@ -1,0 +1,12 @@
+# ジャンフランコ・ロージ
+id: gianfranco-rosi
+name: { ja: "ジャンフランコ・ロージ", en: "Gianfranco Rosi" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1964
+died: null
+line: "境界に暮らす人々を、長く静かに見つめる"
+films:
+  - { year: 2013, title: { ja: "ローマ環状線、めぐりゆく人生たち", en: "Sacro GRA" }, line: null }
+  - { year: 2016, title: { ja: "海は燃えている　イタリア最南端の小さな島", en: "Fire at Sea" }, line: null }
+  - { year: 2020, title: { ja: "国境の夜想曲", en: "Notturno" }, line: null }

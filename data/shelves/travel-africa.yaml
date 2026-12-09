@@ -1,0 +1,15 @@
+# 棚：アフリカの道（旅する）　※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-africa
+order: 37
+cut: travel   # 切り口：旅する
+name: { ja: "アフリカの大地", en: "African land" }
+about: { ja: "砂ぼこりの道を、どこまでも行く。", en: "Down dusty roads, as far as they go." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["アフリカ", "セネガル", "マリ", "砂漠", "africa", "senegal", "mali", "desert"]
+directors:
+  - { id: ousmane-sembene, why: { ja: "荷車ひきの一日に、ダカールの街が見える。", en: "A cart driver's day shows all of Dakar." }, films: [{ year: 1963, ja: "ボロム・サレ", en: "Borom Sarret" }] }
+  - { id: djibril-diop-mambety, why: { ja: "牛の角をつけたバイクで、パリを夢見る。", en: "On a horned motorbike, dreaming of Paris." }, films: [{ year: 1973, ja: "トゥキ・ブゥキ／ハイエナの旅", en: "Touki Bouki" }] }
+  - { id: med-hondo, why: { ja: "女王が、植民地軍に立ち向かう行軍。", en: "A queen faces a colonial army on the march." }, films: [{ year: 1986, ja: "サラウニア", en: "Sarraounia" }] }
+  - { id: souleymane-cisse, why: { ja: "父から逃れて、若者が大地を旅する。", en: "Fleeing his father, a young man crosses the land." }, films: [{ year: 1987, ja: "ひかり", en: "Yeelen" }] }
+  - { id: abderrahmane-sissako, why: { ja: "砂漠の町に、音楽を禁じる者たちが来る。", en: "Men who ban music come to a desert town." }, films: [{ year: 2014, ja: "禁じられた歌声", en: "Timbuktu" }] }
+  - { id: alain-gomis, why: { ja: "キンシャサの夜を、母が息子のために走る。", en: "A mother runs through Kinshasa nights for her son." }, films: [{ year: 2017, ja: "わたしは、幸福（フェリシテ）", en: "Félicité" }] }

@@ -1,0 +1,66 @@
+# 小津安二郎
+# 作品一覧は Wikipedia 日本語版から。散逸作品も含む（観られない作品は line を null のままでよい）。
+# 2026-11-27 に Wikidata で一部の作品を照合（年はすべて一致）。全作品の照合はまだ。
+# ドキュメンタリー短編『鏡獅子』（1936）は入れていない。これを数えると54本。
+id: ozu-yasujiro
+wikidata: Q55402
+name: { ja: 小津安二郎, en: Yasujirō Ozu }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1903
+died: 1963
+line: "低いカメラで、変わらない日々の愛おしさをすくう"
+films:
+  - { year: 1927, title: { ja: 懺悔の刃, en: Sword of Penitence }, line: null }
+  - { year: 1928, title: { ja: 若人の夢, en: null }, line: null }
+  - { year: 1928, title: { ja: 女房紛失, en: null }, line: null }
+  - { year: 1928, title: { ja: カボチヤ, en: null }, line: null }
+  - { year: 1928, title: { ja: 引越し夫婦, en: null }, line: null }
+  - { year: 1928, title: { ja: 肉体美, en: null }, line: null }
+  - { year: 1929, title: { ja: 宝の山, en: null }, line: null }
+  - { year: 1929, title: { ja: 学生ロマンス 若き日, en: Days of Youth }, line: null }
+  - { year: 1929, title: { ja: 和製喧嘩友達, en: Fighting Friends Japanese Style }, line: null }
+  - { year: 1929, title: { ja: 大学は出たけれど, en: "I Graduated, But..." }, line: null }
+  - { year: 1929, title: { ja: 会社員生活, en: null }, line: null }
+  - { year: 1929, title: { ja: 突貫小僧, en: A Straightforward Boy }, line: null }
+  - { year: 1930, title: { ja: 結婚学入門, en: null }, line: null }
+  - { year: 1930, title: { ja: 朗かに歩め, en: Walk Cheerfully }, line: null }
+  - { year: 1930, title: { ja: 落第はしたけれど, en: "I Flunked, But..." }, line: null }
+  - { year: 1930, title: { ja: その夜の妻, en: That Night's Wife }, line: null }
+  - { year: 1930, title: { ja: エロ神の怨霊, en: null }, line: null }
+  - { year: 1930, title: { ja: 足に触った幸運, en: null }, line: null }
+  - { year: 1930, title: { ja: お嬢さん, en: null }, line: null }
+  - { year: 1931, title: { ja: 淑女と髯, en: The Lady and the Beard }, line: null }
+  - { year: 1931, title: { ja: 美人哀愁, en: null }, line: null }
+  - { year: 1931, title: { ja: 東京の合唱, en: Tokyo Chorus }, line: null }
+  - { year: 1932, title: { ja: 春は御婦人から, en: null }, line: null }
+  - { year: 1932, title: { ja: 生れてはみたけれど, en: "I Was Born, But..." }, line: null }
+  - { year: 1932, title: { ja: 青春の夢いまいづこ, en: Where Now Are the Dreams of Youth? }, line: null }
+  - { year: 1932, title: { ja: また逢ふ日まで, en: Until the Day We Meet Again }, line: null }
+  - { year: 1933, title: { ja: 東京の女, en: Woman of Tokyo }, line: null }
+  - { year: 1933, title: { ja: 非常線の女, en: Dragnet Girl }, line: null }
+  - { year: 1933, title: { ja: 出来ごころ, en: Passing Fancy }, line: null }
+  - { year: 1934, title: { ja: 母を恋はずや, en: A Mother Should Be Loved }, line: null }
+  - { year: 1934, title: { ja: 浮草物語, en: A Story of Floating Weeds }, line: null }
+  - { year: 1935, title: { ja: 箱入娘, en: null }, line: null }
+  - { year: 1935, title: { ja: 東京の宿, en: An Inn in Tokyo }, line: null }
+  - { year: 1936, title: { ja: 大学よいとこ, en: null }, line: null }
+  - { year: 1936, title: { ja: 一人息子, en: The Only Son }, line: null }
+  - { year: 1937, title: { ja: 淑女は何を忘れたか, en: What Did the Lady Forget? }, line: null }
+  - { year: 1941, title: { ja: 戸田家の兄妹, en: Brothers and Sisters of the Toda Family }, line: null }
+  - { year: 1942, title: { ja: 父ありき, en: There Was a Father }, line: null }
+  - { year: 1947, title: { ja: 長屋紳士録, en: Record of a Tenement Gentleman }, line: null }
+  - { year: 1948, title: { ja: 風の中の牝鶏, en: A Hen in the Wind }, line: null }
+  - { year: 1949, title: { ja: 晩春, en: Late Spring }, line: null }
+  - { year: 1950, title: { ja: 宗方姉妹, en: The Munekata Sisters }, line: null }
+  - { year: 1951, title: { ja: 麦秋, en: Early Summer }, line: null }
+  - { year: 1952, title: { ja: お茶漬の味, en: The Flavor of Green Tea over Rice }, line: null }
+  - { year: 1953, title: { ja: 東京物語, en: Tokyo Story }, line: null }
+  - { year: 1956, title: { ja: 早春, en: Early Spring }, line: null }
+  - { year: 1957, title: { ja: 東京暮色, en: Tokyo Twilight }, line: null }
+  - { year: 1958, title: { ja: 彼岸花, en: Equinox Flower }, line: null }
+  - { year: 1959, title: { ja: お早よう, en: Good Morning }, line: null }
+  - { year: 1959, title: { ja: 浮草, en: Floating Weeds }, line: null }
+  - { year: 1960, title: { ja: 秋日和, en: Late Autumn }, line: null }
+  - { year: 1961, title: { ja: 小早川家の秋, en: The End of Summer }, line: null }
+  - { year: 1962, title: { ja: 秋刀魚の味, en: An Autumn Afternoon }, line: null }

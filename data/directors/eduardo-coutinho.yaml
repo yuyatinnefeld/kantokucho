@@ -1,0 +1,11 @@
+# エドゥアルド・コウチーニョ
+id: eduardo-coutinho
+name: { ja: "エドゥアルド・コウチーニョ", en: "Eduardo Coutinho" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1933
+died: 2014
+line: "人の語りに耳を澄ます、記録映画の名手"
+films:
+  - { year: 1984, title: { ja: "Cabra Marcado para Morrer", en: "Twenty Years Later" }, line: null }
+  - { year: 2002, title: { ja: "Edifício Master", en: "Edifício Master" }, line: null }

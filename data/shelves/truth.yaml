@@ -1,0 +1,15 @@
+# 棚：本当とは（問い）　ドキュメンタリー・虚実の境界　※Claude の下書き。自分の感覚で入れ替えてよい
+id: truth
+order: 27.7
+cut: question   # 切り口：問い
+name: { ja: "本当とは", en: "What is true" }
+about: { ja: "ほんとうと、うそのあいだ。", en: "Between the true and the made-up." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["ドキュメンタリー", "虚実", "記録", "フェイク", "documentary", "fact and fiction"]
+directors:
+  - { id: dziga-vertov, why: { ja: "カメラそのものが、都市の一日を語る。", en: "The camera itself tells a city's day." }, films: [{ year: 1929, ja: "カメラを持った男", en: "Man with a Movie Camera" }] }
+  - { id: orson-welles, why: { ja: "贋作の名人を追ううちに、映画もうそをつく。", en: "Chasing a master forger, the film starts lying too." }, films: [{ year: 1973, ja: "フェイク", en: "F for Fake" }] }
+  - { id: abbas-kiarostami, why: { ja: "監督になりすました男を、本人たちが演じ直す。", en: "The real people re-enact a man posing as a director." }, films: [{ year: 1990, ja: "クローズ・アップ", en: "Close-Up" }] }
+  - { id: werner-herzog, why: { ja: "熊と暮らした男の映像に、監督が問いかける。", en: "The director questions the footage of a man who lived with bears." }, films: [{ year: 2005, ja: "グリズリーマン", en: "Grizzly Man" }] }
+  - { id: joshua-oppenheimer, why: { ja: "虐殺の加害者が、自分の罪を映画で再現する。", en: "Perpetrators of mass killing re-enact their crimes." }, films: [{ year: 2012, ja: "アクト・オブ・キリング", en: "The Act of Killing" }] }
+  - { id: sarah-polley, why: { ja: "家族の秘密を、家族みんなが語り直す。", en: "A family retells its own secret, one by one." }, films: [{ year: 2012, ja: "物語る私たち", en: "Stories We Tell" }] }

@@ -1,0 +1,77 @@
+/* 同じ年だけの部品。書体・色は ../lineage/style.css を引き継ぐ。 */
+.year-page { font-family: var(--l-sans); padding-bottom: 32px; }
+.ybar { display: flex; align-items: center; gap: 10px; padding: 6px 0 4px; }
+.ybar button { width: 44px; height: 44px; border: 1px solid #CFC8BB; border-radius: 999px; background: #fff; font-size: 18px; color: var(--ink); }
+.ybar button:disabled { opacity: .3; }
+.ybar select { font: inherit; font-size: 22px; font-weight: 600; padding: 6px 12px; border: 1px solid #CFC8BB; border-radius: 12px; background: #fff; color: var(--ink); }
+.ycount { margin: 6px 0 10px; font-size: 13px; color: var(--sub); }
+.yregion { border-bottom: 1px solid var(--hair); }
+.yregion > summary { display: flex; align-items: baseline; gap: 10px; padding: 16px 0; cursor: pointer; list-style: none; }
+.yregion > summary::-webkit-details-marker { display: none; }
+.yregion > summary::before { content: "＋"; width: 1.2em; color: var(--accent); font-size: 14px; }
+.yregion[open] > summary::before { content: "－"; }
+.yregion > summary h2 { margin: 0; font-size: 17px; font-weight: 400; }
+.yregion > summary small { font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.yregion .yfilms { margin-bottom: 12px; }
+.yfilms { list-style: none; margin: 0; padding: 0; }
+.yfilms li { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+.yfilms .ft { font-family: var(--l-serif, serif); font-size: 17px; }
+.yfilms .orig { margin-left: 8px; font-size: 13px; color: var(--sub); }
+.yfilms .by { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; color: var(--sub); }
+.yfilms .who { color: var(--ink); }
+.yfilms a.who { text-decoration: underline; text-underline-offset: 3px; }
+.yfilms .age { color: var(--green); }
+.yborn { margin: 18px 0 0; font-size: 14px; }
+.yborn .lbl { margin-right: 8px; color: var(--sub); }
+.yborn .lbl { display: block; margin-bottom: 8px; }
+.yborn .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.yborn .chip { padding: 5px 12px; border: 1px solid var(--green-hair); border-radius: 999px; background: var(--green-soft); color: var(--green); font-size: 13px; text-decoration: none; }
+.yborn a.chip:hover { border-color: var(--green); }
+.yborn span.chip { background: #fff; color: var(--sub); }
+.year-page .hint { margin-top: 24px; font-size: 12px; color: var(--sub); }
+/* 監督名・国・映画名で探す */
+.yfind { margin: 4px 0 12px; }
+.yof { margin: 0 0 12px; font-size: 14px; line-height: 2; }
+.yof[hidden] { display: none; }
+.yof .lbl { margin-right: 8px; color: var(--sub); }
+.yof a { display: inline-block; margin-right: 10px; text-decoration: underline; text-underline-offset: 3px; font-variant-numeric: tabular-nums; }
+.yfilms li.hl { background: #F6EFDD; margin: 0 -10px; padding-left: 10px; padding-right: 10px; border-radius: 8px; }
+
+/* 監督ひとりの年譜（#d=監督id） */
+.dback { margin: 0 0 12px; font-size: 14px; }
+.dback a { text-decoration: underline; text-underline-offset: 3px; }
+.dhead { margin: 0 0 8px; font-size: 18px; }
+.dhead .ctry { margin-left: 10px; font-size: 13px; color: var(--sub); }
+.yfilms.dline li { flex-direction: row; gap: 14px; align-items: baseline; }
+.yfilms.dline .evs { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.yfilms.dline .dy { flex: 0 0 3.2em; font-variant-numeric: tabular-nums; color: var(--sub); text-decoration: none; }
+.yfilms.dline .dy:hover { color: var(--green); }
+.yfilms.dline .ev { color: var(--sub); }
+.yfilms.dline .age { margin-left: 8px; font-size: 12px; color: var(--sub); }
+
+/* 検索で選んだ監督の作品を太字に */
+.yfilms li.hld .ft { font-weight: 700; }
+.yfilms li.hld .who { font-weight: 700; color: var(--green); }
+.yfilms li.hld { border-left: 3px solid var(--green); padding-left: 10px; }
+.yof .yclear { margin-left: 4px; border: 1px solid var(--hair); background: none; border-radius: 999px; width: 26px; height: 26px; line-height: 1; cursor: pointer; color: var(--sub); }
+
+/* 年齢順の一列：左に撮ったときの年齢、右に作品・監督・国 */
+.yfilms.yage li { flex-direction: row; align-items: flex-start; gap: 14px; }
+.yage .agecol { flex: 0 0 3.2em; text-align: right; color: var(--green); font-variant-numeric: tabular-nums; line-height: 1.2; padding-top: 2px; }
+.yage .agecol b { font-family: var(--l-serif, serif); font-size: 22px; font-weight: 500; }
+.yage .agecol small { margin-left: 1px; font-size: 11px; }
+.yage .yb { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.yage .orig { display: block; margin: 2px 0 0; }
+.yage .ft .kan { vertical-align: 3px; }
+.yage .by { gap: 2px 10px; }
+.yage a.who { color: var(--ink); text-decoration: underline; text-decoration-color: var(--green-hair); text-underline-offset: 3px; }
+.yage a.who:hover { color: var(--green); }
+.yfilms.yage li.hld { padding-left: 7px; }
+.yage .by { align-items: baseline; font-size: 13px; }
+.yage .by .who { font-size: 14px; font-family: var(--l-sans); }
+.yage .orig { font-family: var(--l-sans); font-size: 12px; }
+.yage .yborn0 .babies { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 2px; }
+.yage .yborn0 .baby { padding: 3px 11px; border: 1px solid var(--green-hair); border-radius: 999px; background: var(--green-soft); color: var(--green); font-size: 13px; text-decoration: none; }
+.yage .yborn0 a.baby:hover, .yage .yborn0 .baby.on { border-color: var(--green); }
+.yage .yborn0 span.baby { background: #fff; color: var(--sub); }
+.yage .yborn0 .by { margin-top: 4px; color: var(--green); font-size: 12px; }

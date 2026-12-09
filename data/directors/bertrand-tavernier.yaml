@@ -1,0 +1,13 @@
+# ベルトラン・タヴェルニエ
+id: bertrand-tavernier
+name: { ja: "ベルトラン・タヴェルニエ", en: "Bertrand Tavernier" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1941
+died: 2021
+line: "映画を愛する目で、フランスの人々を見つめる"
+films:
+  - { year: 1974, title: { ja: "サン・ポールの時計屋", en: "The Clockmaker of St. Paul" }, line: null }
+  - { year: 1984, title: { ja: "田舎の日曜日", en: "A Sunday in the Country" }, line: null }
+  - { year: 1986, title: { ja: "ラウンド・ミッドナイト", en: "Round Midnight" }, line: null }
+  - { year: 1995, title: { ja: "L’Appât", en: "The Bait" }, line: null }

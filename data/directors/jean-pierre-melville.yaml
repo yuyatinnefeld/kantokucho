@@ -1,0 +1,21 @@
+# ジャン＝ピエール・メルヴィル
+id: jean-pierre-melville
+wikidata: Q168693    # 2026-11-28 に Wikidata と照合
+name: { ja: ジャン＝ピエール・メルヴィル, en: "Jean-Pierre Melville" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1917
+died: 1973
+line: "トレンチコートの沈黙で、男の掟を撮る"
+partial: true   # 全作品ではない
+films:
+  - { year: 1947, title: { ja: "海の沈黙", en: "Le Silence de la mer" }, line: null }
+  - { year: 1950, title: { ja: "恐るべき子供たち", en: "Les Enfants terribles" }, line: null }
+  - { year: 1956, title: { ja: "賭博師ボブ", en: "Bob le flambeur" }, line: null }
+  - { year: 1961, title: { ja: "モラン神父", en: "Léon Morin, Priest" }, line: null }
+  - { year: 1962, title: { ja: "いぬ", en: "Le Doulos" }, line: null }
+  - { year: 1966, title: { ja: "ギャング", en: "Le Deuxième Souffle" }, line: null }
+  - { year: 1967, title: { ja: "サムライ", en: "Le Samouraï" }, line: null }
+  - { year: 1969, title: { ja: "影の軍隊", en: "Army of Shadows" }, line: null }
+  - { year: 1970, title: { ja: "仁義", en: "Le Cercle rouge" }, line: null }
+  - { year: 1972, title: { ja: "リスボン特急", en: "Un flic" }, line: null }

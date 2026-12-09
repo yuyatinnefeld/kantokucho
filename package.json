@@ -1,0 +1,22 @@
+{
+  "name": "film-repo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "監督帳：監督と、その系譜・映画運動・映画祭を同じYAMLから作る日英の静的サイト",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "start": "npm run build && npm run serve",
+    "unverified": "node scripts/import-wikidata.mjs --list",
+    "import": "node scripts/import-wikidata.mjs",
+    "missing": "node scripts/missing.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
+  }
+}

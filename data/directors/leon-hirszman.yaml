@@ -1,0 +1,11 @@
+# レオン・イルスマン
+id: leon-hirszman
+name: { ja: "レオン・イルスマン", en: "Leon Hirszman" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1937
+died: 1987
+line: "労働者と土地の闘いを、まっすぐ撮る"
+films:
+  - { year: 1972, title: { ja: "São Bernardo", en: "São Bernardo" }, line: null }
+  - { year: 1981, title: { ja: "Eles Não Usam Black-Tie", en: "They Don't Wear Black Tie" }, line: null }

@@ -1,0 +1,11 @@
+# 中田秀夫
+id: nakata-hideo
+name: { ja: "中田秀夫", en: "Hideo Nakata" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1961
+died: null
+line: "見えない恐怖で、Jホラーを広めた"
+films:
+  - { year: 1998, title: { ja: "リング", en: "Ring" }, line: null }
+  - { year: 2002, title: { ja: "仄暗い水の底から", en: "Dark Water" }, line: null }

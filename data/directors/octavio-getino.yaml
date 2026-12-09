@@ -1,0 +1,10 @@
+# オクタビオ・ヘティノ
+id: octavio-getino
+name: { ja: "オクタビオ・ヘティノ", en: "Octavio Getino" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1935
+died: 2012
+line: "ソラナスと「第三の映画」を宣言した"
+films:
+  - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, line: null }

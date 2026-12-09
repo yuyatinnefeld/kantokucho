@@ -1,0 +1,15 @@
+# ローレンス・オリヴィエ
+id: laurence-olivier
+wikidata: null
+name: { ja: ローレンス・オリヴィエ, en: "Laurence Olivier" }
+country: GB
+region: europe
+born: 1907
+died: 1989
+line: "名優が、シェイクスピアを映画にした"
+partial: true   # 全作品ではない
+films:
+  - { year: 1944, title: { ja: "ヘンリィ五世", en: "Henry V" }, line: null }
+  - { year: 1948, title: { ja: "ハムレット", en: "Hamlet" }, line: null }
+  - { year: 1955, title: { ja: "リチャード三世", en: "Richard III" }, line: null }
+  - { year: 1957, title: { ja: "王子と踊子", en: "The Prince and the Showgirl" }, line: null }

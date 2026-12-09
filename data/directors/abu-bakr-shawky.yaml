@@ -1,0 +1,11 @@
+# アブ・バクル・シャウキー
+id: abu-bakr-shawky
+name: { ja: "アブ・バクル・シャウキー", en: "Abu Bakr Shawky" }
+country: EG  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1985
+died: null
+line: "はじき出された人の旅を、温かく撮る"
+films:
+  - { year: 2018, title: { ja: "Yomeddine", en: "Yomeddine" }, line: null }
+  - { year: 2025, title: { ja: "The Stories", en: "The Stories" }, line: null }

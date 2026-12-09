@@ -1,0 +1,11 @@
+# マリアノ・リナス
+id: mariano-llinas
+name: { ja: "マリアノ・リナス", en: "Mariano Llinás" }
+country: AR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "物語が物語を生む、長い長い映画"
+films:
+  - { year: 2008, title: { ja: "Historias extraordinarias", en: "Extraordinary Stories" }, line: null }
+  - { year: 2018, title: { ja: "La flor", en: "La flor" }, line: null }

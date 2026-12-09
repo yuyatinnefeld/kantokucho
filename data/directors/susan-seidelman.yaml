@@ -1,0 +1,11 @@
+# スーザン・シーデルマン
+id: susan-seidelman
+name: { ja: "スーザン・シーデルマン", en: "Susan Seidelman" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1952
+died: null
+line: "ダウンタウンの女の子の、野心と迷い"
+films:
+  - { year: 1982, title: { ja: "Smithereens", en: "Smithereens" }, line: null }
+  - { year: 1985, title: { ja: "マドンナのスーザンを探して", en: "Desperately Seeking Susan" }, line: null }

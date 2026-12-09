@@ -1,0 +1,123 @@
+// データの検証。CI でも使う。問題があれば終了コード 1。
+import { pathToFileURL } from 'node:url';
+import { loadData, charCount, LINE_MAX, excludedMatcher } from './lib.mjs';
+
+export function validate(data = loadData()) {
+  const errors = [];
+  const isExcluded = excludedMatcher(data.excluded);
+  const ids = new Set();
+  const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  const checkLine = (line, where) => {
+    if (line == null) return;
+    if (typeof line !== 'string' || !line.trim()) errors.push(`${where}: line は文字列か null`);
+    else if (charCount(line) > LINE_MAX) errors.push(`${where}: ひとことが ${charCount(line)} 字（上限 ${LINE_MAX} 字）「${line}」`);
+  };
+
+  for (const d of data.directors) {
+    const where = `${d._file} / ${d.id ?? '(id なし)'}`;
+    if (!d.id || !ID.test(d.id)) errors.push(`${where}: id は小文字英数字とハイフン（例: ozu-yasujiro）`);
+    if (ids.has(d.id)) errors.push(`${where}: id が重複`);
+    ids.add(d.id);
+    if (!d.name?.ja || !d.name?.en) errors.push(`${where}: name.ja と name.en は必須`);
+    const ng = isExcluded(d);
+    if (ng) errors.push(`${where}: 「${d.name?.en || d.id}」は載せない監督の名簿にいる（${ng.why || '理由なし'}）。決まりは data/excluded.yaml の頭に`);
+    if (d.wikidata != null && !/^Q\d+$/.test(d.wikidata)) errors.push(`${where}: wikidata は Q で始まるID か null`);
+    if (!d._country) errors.push(`${where}: country「${d.country ?? ''}」が data/codes.yaml の countries にない（JP、US など2文字の国コード）`);
+    if (!d._region) errors.push(`${where}: region「${d.region ?? ''}」が data/codes.yaml の regions にない（${Object.keys(data.codes?.regions || {}).join(' / ')}）`);
+    if (d.partial != null && typeof d.partial !== 'boolean') errors.push(`${where}: partial は true / false`);
+    if (d.status != null && d.status !== 'unverified') errors.push(`${where}: status は unverified か、書かない（照合済み）`);
+    if (d.status == null && d.role !== 'critic' && !(d.films || []).length) errors.push(`${where}: 照合済みの監督には films が必要（照合前なら status: unverified）`);
+    checkLine(d.line, where);
+    for (const [i, f] of (d.films || []).entries()) {
+      const fw = `${where} / films[${i}]`;
+      if (!Number.isInteger(f.year)) errors.push(`${fw}: year は整数`);
+      if (!f.title?.ja) errors.push(`${fw}: title.ja は必須`);
+      checkLine(f.line, `${fw} (${f.title?.ja})`);
+    }
+  }
+
+  // 棚：ファイル名と id が同じ、名前と説明は日英、並べる監督は実在、理由は日本語25字以内
+  const shelfIds = new Set();
+  for (const s of data.shelves || []) {
+    const where = `shelves/${s._file}`;
+    if (s._file.replace(/\.ya?ml$/, '') !== s.id) errors.push(`${where}: id はファイル名と同じにする`);
+    if (shelfIds.has(s.id)) errors.push(`${where}: 棚の id が重複`);
+    shelfIds.add(s.id);
+    if (!s.name?.ja || !s.name?.en) errors.push(`${where}: name.ja と name.en は必須`);
+    if (!s.about?.ja || !s.about?.en) errors.push(`${where}: about.ja と about.en は必須`);
+    if (s.cut != null && !['mood', 'question', 'debut', 'breakout', 'one', 'next', 'last', 'travel', 'style', 'sound'].includes(s.cut)) errors.push(`${where}: cut（切り口）は mood・question・debut・breakout・one・next・last・travel・style・sound のどれか（書かなければ mood）`);
+    if (!Array.isArray(s.directors) || !s.directors.length) errors.push(`${where}: directors が空`);
+    const seenHere = new Set();
+    for (const [i, x] of (s.directors || []).entries()) {
+      if (!ids.has(x.id)) errors.push(`${where} / directors[${i}]: 監督「${x.id}」が data/directors にいない`);
+      if (seenHere.has(x.id)) errors.push(`${where}: 「${x.id}」が2回入っている`);
+      seenHere.add(x.id);
+      if (!x.why?.ja || !x.why?.en) errors.push(`${where} / ${x.id}: why.ja と why.en は必須`);
+      if (!Array.isArray(x.films) || !x.films.length) errors.push(`${where} / ${x.id}: films（この棚に合う作品）を1本以上`);
+      for (const f of x.films || []) if (!Number.isInteger(f.year) || !f.ja || !f.en) errors.push(`${where} / ${x.id}: films は { year, ja, en }`);
+      else checkLine(x.why.ja, `${where} / ${x.id} の理由`);
+    }
+  }
+
+  const pairs = new Set();
+  for (const e of data.influences) {
+    const where = `influences/${e._file}[${e._i}] ${e.from} → ${e.to}`;
+    if (e._file.replace(/\.ya?ml$/, '') !== e.to) errors.push(`${where}: このファイルには to が ${e._file.replace(/\.ya?ml$/, '')} の線だけを書く（to が ${e.to} の線は influences/${e.to}.yaml へ）`);
+    if (!ids.has(e.from)) errors.push(`${where}: from の監督が data/directors にいない`);
+    if (!ids.has(e.to)) errors.push(`${where}: to の監督が data/directors にいない`);
+    if (e.from === e.to) errors.push(`${where}: 自分自身への線`);
+    if (pairs.has(`${e.from}>${e.to}`)) errors.push(`${where}: 同じ線が重複`);
+    pairs.add(`${e.from}>${e.to}`);
+    if (!e.source?.name) errors.push(`${where}: source.name は必須（出典のない線は載せない）`);
+    if (e.source?.url && !/^https:\/\//.test(e.source.url)) errors.push(`${where}: source.url は https://`);
+    if (!e.what?.ja || !e.what?.en) errors.push(`${where}: what.ja と what.en は必須`);
+    if (e.kind != null && !['mentor', 'work'].includes(e.kind)) errors.push(`${where}: kind は mentor（師弟：教わった・助監督についた）か work（協働：製作・脚本・出演・機材）。影響だけの線は書かない`);
+    if (e.mutual != null && (e.mutual !== true || e.kind !== 'work')) errors.push(`${where}: mutual は kind: work の線にだけ true で付ける（脚本・原案・共同監督など、向きのない協働）`);
+    checkLine(e.line, where);
+  }
+
+  // 仲間：id は重ならない、members は監督帳にいる監督だけ、色と出典がある
+  const dirIds = new Set(data.directors.map((d) => d.id));
+  const seenMov = new Set();
+  for (const m of data.movements || []) {
+    const where = `movements.yaml ${m.id}`;
+    if (!m.id || seenMov.has(m.id)) errors.push(`${where}: id がないか重なっている`);
+    seenMov.add(m.id);
+    if (!m.name?.ja || !m.name?.en) errors.push(`${where}: name に ja と en がいる`);
+    if (!/^#[0-9A-Fa-f]{6}$/.test(m.color || '')) errors.push(`${where}: color は #RRGGBB`);
+    if (!m.source?.url) errors.push(`${where}: source.url がない`);
+    if (!Array.isArray(m.members) || m.members.length < 2) errors.push(`${where}: members は2人以上`);
+    for (const id of m.members || []) if (!dirIds.has(id)) errors.push(`${where}: ${id} は監督帳にいない`);
+    if (m.first && (!(m.members || []).includes(m.first.director) || !Number.isInteger(m.first.year) || !m.first.ja || !m.first.en)) errors.push(`${where}: first は members の監督・年・ja・en がいる`);
+  }
+  // 最高賞の受賞
+  const fests = new Set((data.festivals || []).map((f) => f.id));
+  for (const [i, a] of (data.awards || []).entries()) {
+    const where = `data/awards.yaml[${i}]`;
+    if (!fests.has(a.festival)) errors.push(`${where}: festival「${a.festival}」が data/festivals.yaml にない`);
+    if (!Number.isInteger(a.year)) errors.push(`${where}: year は整数`);
+    if (!(a.directors || []).length) errors.push(`${where}: directors は必須`);
+    for (const id of a.directors || []) if (!ids.has(id)) errors.push(`${where}: 監督「${id}」がいない`);
+    if (!a.film?.ja || !a.film?.en) errors.push(`${where}: film.ja と film.en は必須`);
+  }
+  // 歴代の最高賞（data/winners/<映画祭の id>.yaml）：年・題名・監督の3つがそろっている
+  for (const f of data.festivals || []) {
+    for (const [i, h] of (f._history || []).entries()) {
+      const where = `data/winners/${f.id}.yaml[${i}]`;
+      if (!Number.isInteger(h.year)) errors.push(`${where}: year は整数`);
+      if (!h.film || !h.by) errors.push(`${where}: film と by は必須`);
+      if (h.special != null && (!h.special.ja || !h.special.en)) errors.push(`${where}: special（特別賞の名前）は ja と en の両方を書く`);
+    }
+  }
+  return errors;
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const errors = validate();
+  if (errors.length) {
+    console.error(`✗ ${errors.length} 件の問題:\n` + errors.map((e) => `  - ${e}`).join('\n'));
+    process.exit(1);
+  }
+  const { directors, influences } = loadData();
+  console.log(`✓ OK — 監督 ${directors.length} 人、影響の線 ${influences.length} 本`);
+}

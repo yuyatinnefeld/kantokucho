@@ -1,0 +1,11 @@
+# サミュエル・マオズ
+id: samuel-maoz
+name: { ja: "サミュエル・マオズ", en: "Samuel Maoz" }
+country: IL  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1962
+died: null
+line: "戦車の中だけから、戦争を見る"
+films:
+  - { year: 2009, title: { ja: "レバノン", en: "Lebanon" }, line: null }
+  - { year: 2017, title: { ja: "運命は踊る", en: "Foxtrot" }, line: null }

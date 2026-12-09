@@ -1,0 +1,12 @@
+# タイカ・ワイティティ
+id: taika-waititi
+name: { ja: "タイカ・ワイティティ", en: "Taika Waititi" }
+country: NZ  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1975
+died: null
+line: "悲しい話を、とぼけた笑いで包む"
+films:
+  - { year: 2010, title: { ja: "ボーイ", en: "Boy" }, line: null }
+  - { year: 2016, title: { ja: "ハント・フォー・ザ・ワイルダーピープル", en: "Hunt for the Wilderpeople" }, line: null }
+  - { year: 2019, title: { ja: "ジョジョ・ラビット", en: "Jojo Rabbit" }, line: null }

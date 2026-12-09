@@ -1,0 +1,11 @@
+# 羽仁進
+id: hani-susumu
+name: { ja: "羽仁進", en: "Susumu Hani" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1928
+died: null
+line: "記録の手法で、子どもと若者を撮った"
+films:
+  - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, line: null }
+  - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, line: null }

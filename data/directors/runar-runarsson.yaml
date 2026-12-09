@@ -1,0 +1,12 @@
+# ルーナル・ルーナルソン
+id: runar-runarsson
+name: { ja: "ルーナル・ルーナルソン", en: "Rúnar Rúnarsson" }
+country: IS  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1977
+died: null
+line: "アイスランドの光の下、若者と老人の時間"
+films:
+  - { year: 2011, title: { ja: "Volcano", en: "Volcano" }, line: null }
+  - { year: 2015, title: { ja: "Sparrows", en: "Sparrows" }, line: null }
+  - { year: 2024, title: { ja: "When the Light Breaks", en: "When the Light Breaks" }, line: null }

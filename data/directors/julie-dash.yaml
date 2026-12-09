@@ -1,0 +1,11 @@
+# ジュリー・ダッシュ
+id: julie-dash
+name: { ja: "ジュリー・ダッシュ", en: "Julie Dash" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1952
+died: null
+line: "海の島に残る、黒人女性たちの記憶"
+films:
+  - { year: 1982, title: { ja: "Illusions", en: "Illusions" }, line: null }
+  - { year: 1991, title: { ja: "自由への旅立ち", en: "Daughters of the Dust" }, line: null }

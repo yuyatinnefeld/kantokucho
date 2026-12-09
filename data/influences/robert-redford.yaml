@@ -1,0 +1,30 @@
+# robert-redford が影響を受けた線（from → robert-redford）。
+# このファイルには to が robert-redford の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: sydney-pollack
+  to: robert-redford
+  kind: work
+  via:
+    ja: "大いなる勇者"
+    en: "Jeremiah Johnson"
+  what:
+    ja: "ポラック作品で何度も主演した"
+    en: "Starred in Pollack's films"
+  source:
+    name: "Wikipedia（Jeremiah Johnson）"
+    url: https://en.wikipedia.org/wiki/Jeremiah_Johnson_(film)
+  line: null
+
+- from: george-roy-hill
+  to: robert-redford
+  kind: work
+  via:
+    ja: "明日に向って撃て！"
+    en: "Butch Cassidy and the Sundance Kid"
+  what:
+    ja: "ヒル作品でサンダンス・キッドを演じた"
+    en: "Played the Sundance Kid for Hill"
+  source:
+    name: "Wikipedia（Butch Cassidy）"
+    url: https://en.wikipedia.org/wiki/Butch_Cassidy_and_the_Sundance_Kid
+  line: null

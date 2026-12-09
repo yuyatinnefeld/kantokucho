@@ -1,0 +1,11 @@
+# 押井守
+id: oshii-mamoru
+name: { ja: "押井守", en: "Mamoru Oshii" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1951
+died: null
+line: "都市と記憶を、アニメで思索する"
+films:
+  - { year: 1993, title: { ja: "機動警察パトレイバー2 the Movie", en: "Patlabor 2: The Movie" }, line: null }
+  - { year: 1995, title: { ja: "GHOST IN THE SHELL／攻殻機動隊", en: "Ghost in the Shell" }, line: null }

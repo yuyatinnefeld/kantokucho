@@ -1,0 +1,11 @@
+# イム・グォンテク
+id: im-kwon-taek
+name: { ja: "イム・グォンテク", en: "Im Kwon-taek" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1934
+died: null
+line: "韓国の伝統と痛みを、百本以上撮った"
+films:
+  - { year: 1993, title: { ja: "風の丘を越えて／西便制", en: "Sopyonje" }, line: null }
+  - { year: 2002, title: { ja: "酔画仙", en: "Chihwaseon" }, line: null }

@@ -1,0 +1,10 @@
+# ジュリオ・ブレッサーネ
+id: julio-bressane
+name: { ja: "ジュリオ・ブレッサーネ", en: "Júlio Bressane" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1946
+died: null
+line: "物語を壊す、シネマ・マージナルの旗手"
+films:
+  - { year: 1969, title: { ja: "Matou a Família e Foi ao Cinema", en: "Killed the Family and Went to the Movies" }, line: null }

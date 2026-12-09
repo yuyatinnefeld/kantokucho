@@ -1,0 +1,11 @@
+# アモス・ギタイ
+id: amos-gitai
+name: { ja: "アモス・ギタイ", en: "Amos Gitai" }
+country: IL  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "国境と亡命を、長回しで見つめる"
+films:
+  - { year: 1999, title: { ja: "カドッシュ", en: "Kadosh" }, line: null }
+  - { year: 2000, title: { ja: "キプールの記憶", en: "Kippur" }, line: null }

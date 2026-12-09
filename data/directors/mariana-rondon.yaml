@@ -1,0 +1,10 @@
+# マリアナ・ロンドン
+id: mariana-rondon
+name: { ja: "マリアナ・ロンドン", en: "Mariana Rondón" }
+country: VE  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1966
+died: null
+line: "髪をまっすぐにしたい少年と、母の不安"
+films:
+  - { year: 2013, title: { ja: "Pelo malo", en: "Bad Hair" }, line: null }

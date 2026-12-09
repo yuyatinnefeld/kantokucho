@@ -1,0 +1,11 @@
+# アトゥフ・ユルマズ
+id: atif-yilmaz
+name: { ja: "アトゥフ・ユルマズ", en: "Atıf Yılmaz" }
+country: TR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1925
+died: 2006
+line: "トルコの撮影所で、次の世代の監督を育てた"
+films:
+  - { year: 1959, title: { ja: "Alageyik", en: "Fallow Deer" }, line: null }
+  - { year: 1982, title: { ja: "Mine", en: "Mine" }, line: null }

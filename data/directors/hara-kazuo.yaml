@@ -1,0 +1,11 @@
+# 原一男
+id: hara-kazuo
+name: { ja: "原一男", en: "Kazuo Hara" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1945
+died: null
+line: "カメラで人に迫り、社会の底を撃つ"
+films:
+  - { year: 1974, title: { ja: "極私的エロス・恋歌1974", en: "Extreme Private Eros: Love Song 1974" }, line: null }
+  - { year: 1987, title: { ja: "ゆきゆきて、神軍", en: "The Emperor's Naked Army Marches On" }, line: null }

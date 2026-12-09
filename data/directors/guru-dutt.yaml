@@ -1,0 +1,11 @@
+# グル・ダット
+id: guru-dutt
+name: { ja: "グル・ダット", en: "Guru Dutt" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1925
+died: 1964
+line: "報われない芸術家の、歌と影"
+films:
+  - { year: 1957, title: { ja: "渇き", en: "Pyaasa" }, line: null }
+  - { year: 1959, title: { ja: "紙の花", en: "Kaagaz Ke Phool" }, line: null }

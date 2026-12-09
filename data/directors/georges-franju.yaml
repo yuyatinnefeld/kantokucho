@@ -1,0 +1,12 @@
+# ジョルジュ・フランジュ
+id: georges-franju
+name: { ja: "ジョルジュ・フランジュ", en: "Georges Franju" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1912
+died: 1987
+line: "美しく残酷な、白い仮面の悪夢"
+films:
+  - { year: 1949, title: { ja: "獣の血", en: "Blood of the Beasts" }, line: null }
+  - { year: 1960, title: { ja: "顔のない眼", en: "Eyes Without a Face" }, line: null }
+  - { year: 1963, title: { ja: "ジュデックス", en: "Judex" }, line: null }

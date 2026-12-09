@@ -1,0 +1,11 @@
+# ヤスミラ・ジュバニッチ
+id: jasmila-zbanic
+name: { ja: "ヤスミラ・ジュバニッチ", en: "Jasmila Žbanić" }
+country: BA  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1974
+died: null
+line: "戦争の傷を、母と娘の目で描く"
+films:
+  - { year: 2006, title: { ja: "サラエボの花", en: "Grbavica" }, line: null }
+  - { year: 2020, title: { ja: "アイダよ、何処へ？", en: "Quo Vadis, Aida?" }, line: null }

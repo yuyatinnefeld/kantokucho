@@ -1,0 +1,13 @@
+# 棚：幻の一本（長編をほぼ一本だけ残した人）。※Claude の下書き。自分の感覚で入れ替えてよい
+id: only-one
+order: 19
+cut: one   # 切り口：一本だけの監督
+name: { ja: "幻の一本", en: "The lone masterpiece" }
+about: { ja: "長編をほぼ一本だけ残して、映画史に残った人。", en: "They made about one feature, and it stayed." }
+directors:
+  - { id: jean-vigo, why: { ja: "29歳で死ぬ前に、川の上の恋を撮った。", en: "Before dying at 29, a love story on a barge." }, films: [{ year: 1934, ja: "アタラント号", en: "L'Atalante" }] }
+  - { id: charles-laughton, why: { ja: "名優が一度だけ撮った、悪夢の童話。", en: "A great actor's only film, a nightmare fairy tale." }, films: [{ year: 1955, ja: "狩人の夜", en: "The Night of the Hunter" }] }
+  - { id: marlon-brando, why: { ja: "ブランドが自分で撮った、唯一の西部劇。", en: "Brando's one turn behind the camera, a western." }, films: [{ year: 1961, ja: "片目のジャック", en: "One-Eyed Jacks" }] }
+  - { id: jerome-robbins, why: { ja: "振付師が、街の喧嘩を踊りに変えた一本。", en: "A choreographer's one film, street fights as dance." }, films: [{ year: 1961, ja: "ウエスト・サイド物語", en: "West Side Story" }] }
+  - { id: barbara-loden, why: { ja: "あてもない女を、自分で演じて撮った。", en: "She played, and filmed, a woman adrift." }, films: [{ year: 1970, ja: "WANDA／ワンダ", en: "Wanda" }] }
+  - { id: hu-bo, why: { ja: "4時間の一日を残して、29歳で去った。", en: "He left one four-hour day, and was gone at 29." }, films: [{ year: 2018, ja: "象は静かに座っている", en: "An Elephant Sitting Still" }] }

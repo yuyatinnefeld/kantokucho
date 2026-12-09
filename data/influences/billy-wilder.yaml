@@ -1,0 +1,26 @@
+# billy-wilder が影響を受けた線（from → billy-wilder）。
+# このファイルには to が billy-wilder の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: ernst-lubitsch
+  to: billy-wilder
+  what:
+    ja: "「ルビッチならどうする？」という札を、仕事場の壁に掛け続けた"
+    en: "Kept a sign over his desk: “How would Lubitsch do it?”"
+  source:
+    name: "BFI"
+    url: https://www.bfi.org.uk/features/where-begin-with-ernst-lubitsch
+  line: null
+
+- from: otto-preminger
+  to: billy-wilder
+  kind: work
+  via:
+    ja: "第十七捕虜収容所"
+    en: "Stalag 17"
+  what:
+    ja: "俳優として出演した"
+    en: "Acted in it"
+  source:
+    name: "Wikipedia（Stalag 17）"
+    url: https://en.wikipedia.org/wiki/Stalag_17
+  line: null

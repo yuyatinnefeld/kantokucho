@@ -1,0 +1,13 @@
+# 棚：日本の道（映画で旅する）。※Claude の下書き。「あてもなく」から移した作品を含む
+id: travel-japan
+order: 34
+cut: travel   # 切り口：映画で旅する
+name: { ja: "日本の町から町へ", en: "Japan, town to town" }
+about: { ja: "尾道から東京へ、広島から北海道へ、夏の海から雪の宿へ。", en: "Onomichi to Tokyo, Hiroshima to Hokkaido, a summer shore to a snowbound inn." }
+directors:
+  - { id: ozu-yasujiro, why: { ja: "尾道の老夫婦が、東京の子どもたちを訪ねる。", en: "An old couple from Onomichi visits their children in Tokyo." }, films: [{ year: 1953, ja: "東京物語", en: "Tokyo Story" }] }
+  - { id: oshima-nagisa, why: { ja: "当たり屋の一家が、日本を北へ旅する。", en: "A family of scammers heads north across Japan." }, films: [{ year: 1969, ja: "少年", en: "Boy" }] }
+  - { id: kitano-takeshi, why: { ja: "少年と怖いおじさんの、夏の寄り道。", en: "A boy and a scary man take the long way through summer." }, films: [{ year: 1999, ja: "菊次郎の夏", en: "Kikujiro" }] }
+  - { id: koreeda-hirokazu, why: { ja: "新幹線がすれ違う場所へ、兄弟が向かう。", en: "Two brothers head to where the bullet trains pass." }, films: [{ year: 2011, ja: "奇跡", en: "I Wish" }] }
+  - { id: hamaguchi-ryusuke, why: { ja: "赤い車で、広島から北海道まで黙って走る。", en: "A red car, driven in silence from Hiroshima to Hokkaido." }, films: [{ year: 2021, ja: "ドライブ・マイ・カー", en: "Drive My Car" }] }
+  - { id: miyake-sho, why: { ja: "夏の海辺から冬の雪の宿へ、言葉少なに旅する。", en: "From a summer shore to a snowbound inn, with few words." }, films: [{ year: 2025, ja: "旅と日々", en: "Two Seasons, Two Strangers" }] }

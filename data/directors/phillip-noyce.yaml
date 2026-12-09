@@ -1,0 +1,12 @@
+# フィリップ・ノイス
+id: phillip-noyce
+name: { ja: "フィリップ・ノイス", en: "Phillip Noyce" }
+country: AU  # 国コード（data/codes.yaml）
+region: oceania  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "緊張の糸を、最後まで張りつめる"
+films:
+  - { year: 1978, title: { ja: "ニュースフロント", en: "Newsfront" }, line: null }
+  - { year: 1989, title: { ja: "デッド・カーム／戦慄の航海", en: "Dead Calm" }, line: null }
+  - { year: 2002, title: { ja: "裸足の1500マイル", en: "Rabbit-Proof Fence" }, line: null }

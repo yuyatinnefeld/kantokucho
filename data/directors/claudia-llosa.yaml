@@ -1,0 +1,11 @@
+# クラウディア・リョサ
+id: claudia-llosa
+name: { ja: "クラウディア・リョサ", en: "Claudia Llosa" }
+country: PE  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1976
+died: null
+line: "母の恐怖を受けついだ娘の、からだと歌"
+films:
+  - { year: 2009, title: { ja: "悲しみのミルク", en: "The Milk of Sorrow" }, line: null }
+  - { year: 2014, title: { ja: "Aloft", en: "Aloft" }, line: null }

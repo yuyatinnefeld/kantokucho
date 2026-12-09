@@ -1,0 +1,10 @@
+# オマール・エル・ゾハイリー
+id: omar-el-zohairy
+name: { ja: "オマール・エル・ゾハイリー", en: "Omar El Zohairy" }
+country: EG  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1988
+died: null
+line: "夫がニワトリになり、妻が家を背負う"
+films:
+  - { year: 2021, title: { ja: "Feathers", en: "Feathers" }, line: null }

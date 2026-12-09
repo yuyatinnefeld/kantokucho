@@ -1,0 +1,10 @@
+# ペ・ヨンギュン
+id: bae-yong-kyun
+name: { ja: "ペ・ヨンギュン", en: "Bae Yong-kyun" }
+country: KR  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1951
+died: null
+line: "山寺の老僧と少年が、悟りを探す"
+films:
+  - { year: 1989, title: { ja: "達磨はなぜ東へ行ったのか", en: "Why Has Bodhi-Dharma Left for the East?" }, line: null }

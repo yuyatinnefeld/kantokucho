@@ -1,0 +1,12 @@
+# ホセ・ルイス・ゲリン
+id: jose-luis-guerin
+name: { ja: "ホセ・ルイス・ゲリン", en: "José Luis Guerín" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1960
+died: null
+line: "街の気配を、ただじっと見つめ続ける"
+films:
+  - { year: 1997, title: { ja: "影の列車", en: "Train of Shadows" }, line: null }
+  - { year: 2001, title: { ja: "工事中", en: "En construcción" }, line: null }
+  - { year: 2007, title: { ja: "シルビアのいる街で", en: "In the City of Sylvia" }, line: null }

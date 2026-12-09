@@ -1,0 +1,12 @@
+# ボフダン・スラーマ
+id: bohdan-slama
+name: { ja: "ボフダン・スラーマ", en: "Bohdan Sláma" }
+country: CZ  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1967
+died: null
+line: "チェコの田舎で、不器用な人たちを見守る"
+films:
+  - { year: 2001, title: { ja: "Wild Bees", en: "Wild Bees" }, line: null }
+  - { year: 2005, title: { ja: "Something Like Happiness", en: "Something Like Happiness" }, line: null }
+  - { year: 2008, title: { ja: "The Country Teacher", en: "The Country Teacher" }, line: null }

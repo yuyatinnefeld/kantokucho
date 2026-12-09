@@ -1,0 +1,12 @@
+# アリーチェ・ロルヴァケル
+id: alice-rohrwacher
+name: { ja: "アリーチェ・ロルヴァケル", en: "Alice Rohrwacher" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1981
+died: null
+line: "田舎の暮らしに、魔法と神話がまぎれこむ"
+films:
+  - { year: 2014, title: { ja: "夏をゆく人々", en: "The Wonders" }, line: null }
+  - { year: 2018, title: { ja: "幸福なラザロ", en: "Happy as Lazzaro" }, line: null }
+  - { year: 2023, title: { ja: "墓泥棒と失われた女神", en: "La Chimera" }, line: null }

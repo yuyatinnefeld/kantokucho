@@ -1,0 +1,11 @@
+# ウスマル・イスマイル
+id: usmar-ismail
+name: { ja: "ウスマル・イスマイル", en: "Usmar Ismail" }
+country: ID  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1921
+died: 1971
+line: "独立の混乱を撮った、インドネシア映画の父"
+films:
+  - { year: 1950, title: { ja: "Darah dan Doa", en: "The Long March" }, line: null }
+  - { year: 1954, title: { ja: "Lewat Djam Malam", en: "After the Curfew" }, line: null }

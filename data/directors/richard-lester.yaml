@@ -1,0 +1,12 @@
+# リチャード・レスター
+id: richard-lester
+name: { ja: "リチャード・レスター", en: "Richard Lester" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1932
+died: null
+line: "軽やかな編集で、スウィンギング・ロンドンを走る"
+films:
+  - { year: 1964, title: { ja: "ビートルズがやって来る　ヤァ！ヤァ！ヤァ！", en: "A Hard Day’s Night" }, line: null }
+  - { year: 1965, title: { ja: "ナック", en: "The Knack ...and How to Get It" }, line: null }
+  - { year: 1976, title: { ja: "ロビンとマリアン", en: "Robin and Marian" }, line: null }

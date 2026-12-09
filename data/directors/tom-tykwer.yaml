@@ -1,0 +1,22 @@
+# トム・ティクヴァ
+id: tom-tykwer
+wikidata: Q57231    # 2026-11-28 に Wikidata と照合
+name: { ja: トム・ティクヴァ, en: "Tom Tykwer" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1965
+died: null
+line: "走るローラのように、運命を何度もやり直す"
+partial: true   # 全作品ではない
+films:
+  - { year: 1993, title: { ja: "Deadly Maria", en: "Deadly Maria" }, line: null }
+  - { year: 1997, title: { ja: "ウィンタースリーパー", en: "Winter Sleepers" }, line: null }
+  - { year: 1998, title: { ja: "ラン・ローラ・ラン", en: "Run Lola Run" }, line: null }
+  - { year: 2000, title: { ja: "プリンセス・アンド・ウォリアー", en: "The Princess and the Warrior" }, line: null }
+  - { year: 2002, title: { ja: "ヘヴン", en: "Heaven" }, line: null }
+  - { year: 2006, title: { ja: "パフューム ある人殺しの物語", en: "Perfume: The Story of a Murderer" }, line: null }
+  - { year: 2009, title: { ja: "ザ・バンク 堕ちた巨像", en: "The International" }, line: null }
+  - { year: 2010, title: { ja: "Three", en: "Three" }, line: null }
+  - { year: 2012, title: { ja: "クラウド アトラス", en: "Cloud Atlas" }, co_directors: ["Lana Wachowski", "Lilly Wachowski"], line: null }
+  - { year: 2016, title: { ja: "A Hologram for the King", en: "A Hologram for the King" }, line: null }
+  - { year: 2025, title: { ja: "The Light", en: "The Light" }, line: null }

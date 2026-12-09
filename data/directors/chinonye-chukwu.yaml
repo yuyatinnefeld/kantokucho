@@ -1,0 +1,11 @@
+# チノニエ・チュク
+id: chinonye-chukwu
+name: { ja: "チノニエ・チュク", en: "Chinonye Chukwu" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1985
+died: null
+line: "死刑を執行する側の、心の重さを撮る"
+films:
+  - { year: 2019, title: { ja: "Clemency", en: "Clemency" }, line: null }
+  - { year: 2022, title: { ja: "Till", en: "Till" }, line: null }

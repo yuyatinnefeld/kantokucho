@@ -1,0 +1,11 @@
+# ラージ・カプール
+id: raj-kapoor
+name: { ja: "ラージ・カプール", en: "Raj Kapoor" }
+country: IN  # 国コード（data/codes.yaml）
+region: south-southeast-asia  # 地域コード（data/codes.yaml）
+born: 1924
+died: 1988
+line: "放浪者の歌で、インドの夢を描いた"
+films:
+  - { year: 1951, title: { ja: "放浪者", en: "Awaara" }, line: null }
+  - { year: 1955, title: { ja: "Shree 420", en: "Shree 420" }, line: null }

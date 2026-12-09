@@ -1,0 +1,11 @@
+# 山田洋次
+id: yamada-yoji
+name: { ja: "山田洋次", en: "Yoji Yamada" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1931
+died: null
+line: "寅さんで、日本の家族を撮りつづけた"
+films:
+  - { year: 1969, title: { ja: "男はつらいよ", en: "It's Tough Being a Man" }, line: null }
+  - { year: 1977, title: { ja: "幸福の黄色いハンカチ", en: "The Yellow Handkerchief" }, line: null }

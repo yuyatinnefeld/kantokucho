@@ -1,0 +1,10 @@
+# シャディ・アブデル・サラーム
+id: shadi-abdel-salam
+name: { ja: "シャディ・アブデル・サラーム", en: "Shadi Abdel Salam" }
+country: EG  # 国コード（data/codes.yaml）
+region: middle-east  # 地域コード（data/codes.yaml）
+born: 1930
+died: 1986
+line: "古代エジプトの記憶を、一本に刻んだ"
+films:
+  - { year: 1969, title: { ja: "ミイラ", en: "The Night of Counting the Years" }, line: null }

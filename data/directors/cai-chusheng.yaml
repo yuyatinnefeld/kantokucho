@@ -1,0 +1,11 @@
+# ツァイ・チューション
+id: cai-chusheng
+name: { ja: "ツァイ・チューション", en: "Cai Chusheng" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1906
+died: 1968
+line: "上海の庶民の涙を、大河に描いた"
+films:
+  - { year: 1934, title: { ja: "漁光曲", en: "Song of the Fishermen" }, line: null }
+  - { year: 1947, title: { ja: "春の河、東へ流る", en: "The Spring River Flows East" }, line: null }

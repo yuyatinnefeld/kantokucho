@@ -1,0 +1,11 @@
+# マルコ・トゥリオ・ジョルダーナ
+id: marco-tullio-giordana
+name: { ja: "マルコ・トゥリオ・ジョルダーナ", en: "Marco Tullio Giordana" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1950
+died: null
+line: "兄弟の40年に、イタリアの戦後史を重ねる"
+films:
+  - { year: 2000, title: { ja: "ペッピーノの百歩", en: "The Hundred Steps" }, line: null }
+  - { year: 2003, title: { ja: "輝ける青春", en: "The Best of Youth" }, line: null }

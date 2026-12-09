@@ -1,0 +1,11 @@
+# フェルナンド・メイレレス
+id: fernando-meirelles
+name: { ja: "フェルナンド・メイレレス", en: "Fernando Meirelles" }
+country: BR  # 国コード（data/codes.yaml）
+region: latin-america  # 地域コード（data/codes.yaml）
+born: 1955
+died: null
+line: "スラムの少年たちを、疾走する映像で描いた"
+films:
+  - { year: 2002, title: { ja: "シティ・オブ・ゴッド", en: "City of God" }, line: null }
+  - { year: 2005, title: { ja: "ナイロビの蜂", en: "The Constant Gardener" }, line: null }

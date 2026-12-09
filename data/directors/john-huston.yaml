@@ -1,0 +1,16 @@
+# ジョン・ヒューストン
+id: john-huston
+name: { ja: "ジョン・ヒューストン", en: "John Huston" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1906
+died: 1987
+line: "負けると分かっていても、宝を追う男たち"
+films:
+  - { year: 1941, title: { ja: "マルタの鷹", en: "The Maltese Falcon" }, line: null }
+  - { year: 1948, title: { ja: "黄金", en: "The Treasure of the Sierra Madre" }, line: null }
+  - { year: 1950, title: { ja: "アスファルト・ジャングル", en: "The Asphalt Jungle" }, line: null }
+  - { year: 1951, title: { ja: "アフリカの女王", en: "The African Queen" }, line: null }
+  - { year: 1961, title: { ja: "荒馬と女", en: "The Misfits" }, line: null }
+  - { year: 1975, title: { ja: "王になろうとした男", en: "The Man Who Would Be King" }, line: null }
+  - { year: 1987, title: { ja: "ザ・デッド／「ダブリン市民」より", en: "The Dead" }, line: null }

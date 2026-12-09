@@ -1,0 +1,11 @@
+# ティエン・チュアンチュアン
+id: tian-zhuangzhuang
+name: { ja: "ティエン・チュアンチュアン", en: "Tian Zhuangzhuang" }
+country: CN  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1952
+died: null
+line: "辺境と時代の傷を、静かに撮った"
+films:
+  - { year: 1986, title: { ja: "盗馬賊", en: "The Horse Thief" }, line: null }
+  - { year: 1993, title: { ja: "青い凧", en: "The Blue Kite" }, line: null }

@@ -1,0 +1,11 @@
+# イム・ホー
+id: yim-ho
+name: { ja: "イム・ホー", en: "Yim Ho" }
+country: HK  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1952
+died: null
+line: "故郷と記憶を、香港新浪潮で撮った"
+films:
+  - { year: 1984, title: { ja: "似水流年", en: "Homecoming" }, line: null }
+  - { year: 1990, title: { ja: "滾滾紅塵", en: "Red Dust" }, line: null }

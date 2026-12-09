@@ -1,0 +1,16 @@
+# 棚：夢うつつ　※デモ（Claude が下書きした棚と理由）。自分の感覚で入れ替えて、この行を消す
+id: dreams
+order: 5
+name: { ja: "夢うつつ", en: "Half-dreaming" }
+about: { ja: "眠っているのか、起きているのか。", en: "Asleep or awake? Hard to tell." }
+# 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）
+aliases: ["夢", "悪夢", "幻想", "幻", "不思議", "シュール", "奇妙", "怪物", "dream", "nightmare", "surreal", "weird", "fantasy", "monster"]
+# films：この棚のテーマに合う作品（ja/en は題名）。照合前の監督の作品は Wikidata で未確認
+directors:
+  - { id: luis-bunuel, why: { ja: "夕食が、いつまでも始まらない。", en: "A dinner that never quite begins." }, films: [{ year: 1972, ja: "ブルジョワジーの秘かな愉しみ", en: "The Discreet Charm of the Bourgeoisie" }] }
+  - { id: federico-fellini, why: { ja: "創作に行き詰まった男の、夢と記憶の大行進。", en: "A blocked director's parade of dreams and memories." }, films: [{ year: 1963, ja: "8 1/2", en: "8½" }] }
+  - { id: suzuki-seijun, why: { ja: "色と様式が暴走する、大正の幻。", en: "Taishō phantoms; color and style run riot." }, films: [{ year: 1980, ja: "ツィゴイネルワイゼン", en: "Zigeunerweisen" }] }
+  - { id: david-lynch, why: { ja: "夢の論理で進む、美しくて怖い悪夢。", en: "Beautiful, frightening nightmares that run on dream logic." }, films: [{ year: 2001, ja: "マルホランド・ドライブ", en: "Mulholland Drive" }] }
+  - { id: guillermo-del-toro, why: { ja: "怪物たちのほうが、人間より優しい。", en: "The monsters are kinder than the humans." }, films: [{ year: 2006, ja: "パンズ・ラビリンス", en: "Pan's Labyrinth" }] }
+  - { id: apichatpong-weerasethakul, why: { ja: "死者と精霊が、夕食の席にやって来る。", en: "The dead and the spirits join the dinner table." }, films: [{ year: 2010, ja: "ブンミおじさんの森", en: "Uncle Boonmee Who Can Recall His Past Lives" }] }
+  - { id: tarsem-singh, why: { ja: "病室の作り話が、世界中の景色に広がる。", en: "A hospital-bed tale spills across the whole world." }, films: [{ year: 2006, ja: "落下の王国", en: "The Fall" }] }

@@ -1,0 +1,12 @@
+# パトリス・シェロー
+id: patrice-chereau
+name: { ja: "パトリス・シェロー", en: "Patrice Chéreau" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1944
+died: 2013
+line: "舞台の熱を、肉体の映画に持ちこむ"
+films:
+  - { year: 1994, title: { ja: "王妃マルゴ", en: "Queen Margot" }, line: null }
+  - { year: 1998, title: { ja: "愛する者よ、列車に乗れ", en: "Those Who Love Me Can Take the Train" }, line: null }
+  - { year: 2001, title: { ja: "インティマシー／親密", en: "Intimacy" }, line: null }

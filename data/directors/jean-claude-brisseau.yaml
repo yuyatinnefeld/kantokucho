@@ -1,0 +1,11 @@
+# ジャン＝クロード・ブリソー
+id: jean-claude-brisseau
+name: { ja: "ジャン＝クロード・ブリソー", en: "Jean-Claude Brisseau" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1944
+died: 2019
+line: "郊外の少年の暴力と、詩のような夢"
+films:
+  - { year: 1988, title: { ja: "De bruit et de fureur", en: "Sound and Fury" }, line: null }
+  - { year: 2012, title: { ja: "La fille de nulle part", en: "The Girl from Nowhere" }, line: null }
