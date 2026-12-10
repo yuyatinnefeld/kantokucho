@@ -427,15 +427,8 @@ body:not(.p-movements) .rule { color: var(--deep); }
 .quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
 .quote-hint:not(:empty) { margin-bottom: 16px; }
 
-/* 系譜をさかのぼる：世代ごとの色。--gen-0 が本人 */
+/* 系譜の図と同い年の監督で使う色。--gen-0 が本人 */
 :root { --gen-0: var(--accent-fill); --gen-1: #C4621A; --gen-2: #94700F; --gen-3: #2F7A66; --gen-4: #2E6FB7; --gen-5: #6A4C93; --gen-6: #8C4A6B; }
-.rpath { list-style: none; margin: 18px 0 36px; padding: 0; }
-.rnode { display: inline-flex; gap: 8px; align-items: baseline; padding: 7px 14px; border-radius: 999px; font-size: 14px; border: 1.5px solid color-mix(in srgb, var(--g) 55%, transparent); background: color-mix(in srgb, var(--g) 10%, var(--card)); }
-.rnode:hover { border-color: var(--g); color: var(--ink); background: color-mix(in srgb, var(--g) 22%, var(--card)); }
-.rnode .by { font-size: 11px; color: var(--muted); }
-.rpath .rnode { font-family: var(--serif); font-size: 17px; font-weight: 600; border-width: 2px; border-color: var(--g); }
-.rstep { margin-left: 22px; padding: 14px 0 14px 22px; border-left: 3px solid var(--g); font-size: 13px; line-height: 1.7; color: var(--sub); }
-.rvia { display: block; font-size: 12px; color: var(--muted); }
 
 /* 同い年の監督：年齢の軸に作品の点を並べる */
 .peers { margin-top: 14px; }
@@ -487,3 +480,5 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
   .quote .meet-btn { flex: 1; justify-content: center; padding: 0 12px; }
   .quote .meet-btn.main { flex-basis: 100%; }
 }
+.lmap a .more { text-decoration: underline; cursor: pointer; }
+.lmap a:hover .more { fill: var(--accent); }
