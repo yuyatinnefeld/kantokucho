@@ -1,5 +1,4 @@
 /* 仲間（映画運動）だけの部品。色と文字は ichigyo.css を引き継ぐ。--g は運動の色。 */
-.top nav a[aria-current] { color: var(--accent); }
 .gdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--g); flex: none; }
 
 .moves-intro { padding: 56px 0 8px; }
@@ -99,3 +98,7 @@
 .mv-filter { gap: 6px; padding: 6px 0 8px; }
 .mv-filter .cchip { padding: 4px 11px; font-size: 13px; gap: 4px; }
 .mv-filter .cchip small { font-size: 10px; }
+
+/* 枠：細い線と紙の色でそろえる */
+.moves { gap: 14px 16px; border-top: 0; }
+.mv { padding: 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }

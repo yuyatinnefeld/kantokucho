@@ -1,5 +1,4 @@
 /* 棚だけの部品。色と文字は ichigyo.css を引き継ぐ。 */
-.top nav a[aria-current] { color: var(--accent); }
 .shelves-intro { padding: 56px 0 8px; }
 .shelves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
 .shelves-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
@@ -49,3 +48,9 @@
 .cut .shelf:last-child { border-bottom: none; margin-bottom: 12px; }
 @media (max-width: 640px) { .cut > summary .cut-lead { padding-left: 0; } .cut .shelf { margin-left: 0; } }
 .shelf li .nolink { font-size: 16px; color: var(--ink); } /* サイトにいない監督（今年の受賞） */
+
+/* 枠：切り口を一枚の紙にして、中の棚は線で区切る */
+.cut, .cut:last-child, body.p-shelves .cut, body.p-shelves .cut:last-child { margin-bottom: 10px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.cut > summary::before { color: var(--accent); }
+.cut .shelf:last-child { border-bottom: 0; }
+.chips a { border-color: var(--line); }

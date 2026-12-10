@@ -65,7 +65,11 @@
 .shared-fold > summary { list-style: none; cursor: pointer; }
 .shared-fold > summary::-webkit-details-marker { display: none; }
 .shared-fold > summary h2 { display: flex; align-items: baseline; }
-.shared-fold > summary h2::before { content: "＋"; margin-right: 8px; color: var(--green); letter-spacing: 0; }
+.shared-fold > summary h2::before { content: "＋"; margin-right: 8px; color: var(--accent); letter-spacing: 0; }
 .shared-fold[open] > summary h2::before { content: "－"; }
 .shared-fold .count { margin-left: 8px; letter-spacing: 0; }
 .try-label[hidden], .tries[hidden] { display: none; }
+
+/* 枠：細い線と紙の色でそろえる */
+.shared h2 { border-bottom-color: var(--line); }
+.choices button, .tries button { border-color: var(--line); }

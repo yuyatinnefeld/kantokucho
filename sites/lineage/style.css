@@ -7,7 +7,6 @@
 /* 英語版は欧文書体、日本語版は和文書体 */
 html[lang="en"] { --l-serif: var(--en-serif); --l-sans: var(--en-sans); }
 html[lang="ja"] { --l-serif: var(--serif); --l-sans: var(--sans); }
-.top nav a[aria-current] { color: var(--accent); }
 button { font: inherit; cursor: pointer; }
 
 .lineage-intro, .trail, .lineage { font-family: var(--l-sans); }
@@ -136,14 +135,14 @@ button { font: inherit; cursor: pointer; }
 .panel-fold > summary { list-style: none; cursor: pointer; }
 .panel-fold > summary::-webkit-details-marker { display: none; }
 .panel-fold > summary h3 { display: flex; align-items: baseline; gap: 8px; }
-.panel-fold > summary h3::before { content: "＋"; color: var(--green, #4F6B57); letter-spacing: 0; }
+.panel-fold > summary h3::before { content: "＋"; color: var(--accent); letter-spacing: 0; }
 .panel-fold[open] > summary h3::before { content: "－"; }
 .panel-fold .count { color: var(--sub, #777); font-weight: 400; letter-spacing: 0; }
 
 /* 図の「ほかN人」：点線の枠、緑の字 */
-.node.pmore rect { fill: #fff; stroke: var(--green, #4F6B57); stroke-dasharray: 4 3; }
-.node.pmore text { fill: var(--green, #4F6B57); font-size: 13px; }
-.node.pmore:hover rect { fill: var(--green-soft, #EDF1EB); }
+.node.pmore rect { fill: #fff; stroke: var(--accent); stroke-dasharray: 4 3; }
+.node.pmore text { fill: var(--accent); font-size: 13px; }
+.node.pmore:hover rect { fill: var(--accent-soft); }
 /* 仲間チップの「ほかN」 */
 .gmore { padding: 4px 10px; border: 1px dashed #CFC8BB; border-radius: 999px; background: transparent; color: var(--sub); font-size: 13px; cursor: pointer; }
 .gmore:hover { border-color: var(--ink); color: var(--ink); }
@@ -159,3 +158,11 @@ button { font: inherit; cursor: pointer; }
 .start-box .try-found { margin: 0 0 8px !important; font-size: 13px !important; color: var(--sub); }
 /* 最初の画面：検索欄の幅は、上の見本の線とそろえる */
 .lineage-intro .sbox { width: min(560px, 100%); }
+
+/* 枠：細い線と紙の色でそろえる */
+.graph-box, .sample { border-color: var(--line); border-radius: 14px; }
+.sample { background: var(--card); }
+#panel h3 { border-bottom-color: var(--line); }
+#panel .jp, .sample-act button.primary { background: var(--accent); border-color: var(--accent); }
+#graph .node.focus rect { fill: var(--accent); stroke: var(--accent); }
+.trail button.cur { color: var(--accent); }
