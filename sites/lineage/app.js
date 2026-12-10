@@ -419,7 +419,7 @@
   }
 
   // 最初の画面：図は出さず、線の見本を1本と「ここから始める」監督を見せる
-  var startEl = document.getElementById('start');
+  var startEl = document.getElementById('start'), listEl = document.getElementById('start-list');
   var lineageEl = document.querySelector('.lineage');
   var SAMPLES = DATA.influences.filter(function (e) {
     return byId[e.from] && byId[e.to] && byId[e.from].hasPage && byId[e.to].hasPage;
@@ -467,7 +467,7 @@
       .sort(function (a, b) { return b.n - a.n || pick(a.d.name).localeCompare(pick(b.d.name)); });
   })();
   function drawTries() {
-    var chips = startEl.querySelector('.try-chips');
+    var chips = listEl.querySelector('.try-chips');
     if (!chips.children.length) {
       var rm = {};
       LINKED.forEach(function (o) { var r = o.d.region; if (!r) return; (rm[r.code] = rm[r.code] || { r: r, n: 0 }).n++; });
@@ -486,15 +486,14 @@
     listTries();
   }
   function listTries() {
-    var chips = startEl.querySelector('.try-chips');
+    var chips = listEl.querySelector('.try-chips');
     Array.prototype.forEach.call(chips.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === tryOn ? 'true' : 'false'); });
-    var box = startEl.querySelector('.tries');
+    var box = listEl.querySelector('.tries');
     box.textContent = '';
     var words = norm(search.value).split(/[\s　]+/).filter(Boolean);
-    var cnt = startEl.querySelector('.try-found');
+    var cnt = listEl.querySelector('.try-found');
     if (!cnt) { cnt = h('p', 'try-found', ''); box.parentNode.insertBefore(cnt, box); }
     cnt.hidden = true;
-    startEl.querySelector('.sample').hidden = words.length > 0; // 探しているあいだは線の見本をしまう
     if (!tryOn && !words.length) return;
     var n = 0;
     LINKED.forEach(function (o) {
@@ -515,7 +514,7 @@
     cnt.hidden = false;
   }
   function showStart() {
-    startEl.hidden = false; lineageEl.hidden = true;
+    startEl.hidden = listEl.hidden = false; lineageEl.hidden = true;
     drawSample(); drawTries();
     document.title = T.titleSuffix;
   }
@@ -526,7 +525,7 @@
     if (!byId[id]) { showStart(); return; }
     // 最高賞と線の説明・出典は、その監督の頭文字のファイルにある。読んでから描く
     if (!detailed[id]) { KDATA.detail(id).then(function () { detailed[id] = true; if (decodeURIComponent(location.hash.slice(1)) === id) render(); }); return; }
-    startEl.hidden = true; lineageEl.hidden = false;
+    startEl.hidden = listEl.hidden = true; lineageEl.hidden = false;
     // 共作（向きのない線）は影響の左右に入れず、別の欄に並べる
     var ins = DATA.influences.filter(function (e) { return e.to === id && !e.mutual; });
     var outs = DATA.influences.filter(function (e) { return e.from === id && !e.mutual; });
@@ -588,7 +587,7 @@
   // Enter は一覧のいちばん上の監督へ
   search.form.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    var first = startEl.querySelector('.tries .try');
+    var first = listEl.querySelector('.tries .try');
     if (first) { search.blur(); location.hash = first.getAttribute('href').slice(1); }
   });
   window.addEventListener('hashchange', render);

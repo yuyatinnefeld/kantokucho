@@ -32,6 +32,10 @@ export function layout({ lang, title, root, path, body, current, description, he
     // 最初の項目はサイト名「監督帳」（監督の一覧）。ほかの項目と同じ見た目
     `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' ? ' lang="ja"' : ''}>${key === 'directors' ? SITE : t.nav[key]}</a>`).join('');
   const alt = `${root}${t.other}/${path}`;
+  // 言語の切り替え。並びはいつも JP・EN。今の言語は PC だけで出す
+  const toOther = `<a class="lang" href="${alt}" hreflang="${t.other}" lang="${t.other}" data-lang="${t.other}">${t.otherLabel}</a>`;
+  const here = `<span class="lang-cur" aria-current="true">${T[t.other].otherLabel}</span>`;
+  const langs = `<span class="langs">${lang === 'ja' ? here + toOther : toOther + here}</span>`;
   const hreflang = SITE_URL
     ? ['en', 'ja'].map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${l}/${path}">`).join('\n')
     : '';
@@ -60,10 +64,10 @@ ${SITE_URL ? `<meta property="og:type" content="website">
 ${head}
 </head>
 <body class="p-${current || 'none'}">
-<div class="wrap">
 <header class="top">
-  <nav aria-label="${t.navLabel}">${nav}<a class="lang" href="${alt}" hreflang="${t.other}" lang="${t.other}" data-lang="${t.other}">${t.otherLabel}</a></nav>
+  <nav aria-label="${t.navLabel}">${nav}${langs}</nav>
 </header>
+<div class="wrap">
 ${body}
 </div>
 <footer class="foot">

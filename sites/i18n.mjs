@@ -16,7 +16,7 @@ export const T = {
     nextTitle: 'Who to meet next', nextMove: (n) => `Same movement: ${n}`, nextVia: (n) => `Through ${n}`, nextGen: 'Same country, same generation', nextShelf: (n) => `Same shelf: ${n}`, nextEra: 'Same region, same years', onShelves: 'On the shelves', noLineage: 'No lines of influence found for this director yet. We are still looking.',
     doorsLabel: 'Where to start',
     doors: [
-      { href: 'three/', title: 'Start from a favourite', desc: 'Pick up to five directors you love, and see who they loved.' },
+      { href: 'lineage/', title: 'Start from a favourite', desc: 'Pick a director you love, and see who they learned from and who learned from them.' },
       { href: 'm/', title: 'Start from a movement', desc: 'Meet directors who moved cinema forward together, era by era.' },
       { href: 'year/', title: 'Start from a year', desc: 'Pick a year and see what was being filmed around the world.' },
       { href: 'quiz/', title: 'Start with a quiz', desc: 'Guess the director from a lineage, a film title or a shelf note. Five questions, different every time.', band: 'Guess the director, five questions', play: true },
@@ -43,13 +43,12 @@ export const T = {
     kind: { mentor: 'Mentor', work: 'Worked on →', mutual: 'Co-made ↔' },
     source: 'Source',
     via: (t) => `<i>${t}</i> · `,
-    place: (country, region) => `${country} (${region})`,
 
     // トップ
     directorsHeading: 'Directors',
     verifiedHeading: 'With filmography', bornDecade: (d) => (d == null ? 'Birth year unknown' : `Born in the ${d}s`),
     bornSpan: (y) => (y == null ? 'Birth year unknown' : `Born ${y}–${y + 29}`),
-    findLabel: 'Search by director or country', byCountry: 'By country', byRegion: 'By region', homeFindLabel: 'Search by director, country or film', homeFindPlaceholder: 'Director, country or film — e.g. Japan, Ozu, Tokyo Story', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.', allDirectors: 'All', homeHint: 'Tap All or a region to see directors.', peopleUnit: ' directors', findPlaceholder: 'Director or country — e.g. Japan, Ozu',
+    findLabel: 'Search by director or country', byCountry: 'By country', byRegion: 'By region', homeFindLabel: 'Search by director, country or film', homeFindPlaceholder: 'Name, country or film', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.', allDirectors: 'All', homeHint: 'Tap All or a region to see directors.', peopleUnit: ' directors', findPlaceholder: 'Director or country — e.g. Japan, Ozu',
     aboutHeading: 'About',
     about: (max) => `One-liners in Japanese, ${max} characters max — only for films worth a line. No ratings. No images. Occasional spoilers.`,
 
@@ -146,7 +145,7 @@ export const T = {
     nextTitle: '次に会う監督', nextMove: (n) => `同じ仲間：${n}`, nextVia: (n) => `${n}を通じて`, nextGen: '同じ国・同じ世代', nextShelf: (n) => `同じ棚：${n}`, nextEra: '同じ地域・同じ時代', onShelves: 'この監督がいる棚', noLineage: 'この監督の系譜は、まだ見つかっていません。いま探しています。',
     doorsLabel: 'はじめかた',
     doors: [
-      { href: 'three/', title: '好きな監督から', desc: '好きな監督を5人まで選ぶと、その人たちが好きだった監督が見えてきます。' },
+      { href: 'lineage/', title: '好きな監督から', desc: '好きな監督を一人選ぶと、その監督が影響を受けた監督と、影響を与えた監督が見えてきます。' },
       { href: 'm/', title: '時代から', desc: 'ヌーヴェルヴァーグ、台湾ニューシネマ…。同じ時代に映画を動かした仲間たちに会います。' },
       { href: 'year/', title: '年から', desc: '生まれた年や好きな年に、世界で撮られていた映画を見ます。' },
       { href: 'quiz/', title: 'クイズから', desc: '系譜の線、作品、棚のひとことから、監督を当てる。1回5問、毎回ちがう問題です。', band: '監督を当てる、5問', play: true },
@@ -172,12 +171,11 @@ export const T = {
     kind: { mentor: '師弟', work: '参加 →', mutual: '共作 ↔' },
     source: '出典',
     via: (t) => `『${t}』　`,
-    place: (country, region) => `${country}（${region}）`,
 
     directorsHeading: '監督',
     verifiedHeading: '作品リストあり', bornDecade: (d) => (d == null ? '生年不明' : `${d}年代生まれ`),
     bornSpan: (y) => (y == null ? '生年不明' : `${y}〜${y + 29}年生まれ`),
-    findLabel: '監督・国で探す', byCountry: '国で選ぶ', byRegion: '地域で選ぶ', homeFindLabel: '監督・国・映画で探す', homeFindPlaceholder: '監督・国・映画（例：日本、小津、東京物語）', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。', allDirectors: '監督', homeHint: '「監督」か地域を押すと、監督が並びます。', peopleUnit: '人', findPlaceholder: '監督・国（例：日本、小津）',
+    findLabel: '監督・国で探す', byCountry: '国で選ぶ', byRegion: '地域で選ぶ', homeFindLabel: '監督・国・映画で探す', homeFindPlaceholder: '名前・国・作品で探す', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。', allDirectors: '監督', homeHint: '「監督」か地域を押すと、監督が並びます。', peopleUnit: '人', findPlaceholder: '監督・国（例：日本、小津）',
     aboutHeading: 'このサイトについて',
     about: (max) => `ひとことは${max}字まで。書きたい作品にだけ書く。点数無し。画像無し。ネタバレを含むこと、たまに有り。`,
 

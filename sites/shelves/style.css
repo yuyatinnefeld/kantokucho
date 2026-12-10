@@ -17,21 +17,21 @@
 .shelf[open] summary::before { content: "－"; }
 .shelf .nm { font-family: var(--serif); font-size: 22px; }
 .shelf .alt { font-size: 13px; color: var(--sub); }
-.shelf summary small { font-size: 12px; color: var(--sub); }
+.shelf summary small { font-size: 13px; color: var(--sub); }
 .shelf .about { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
 .shelf ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 28px; margin: 0 0 20px; padding: 0 0 0 1.6em; list-style: none; }
 .shelf li { padding: 10px 0; border-top: 1px solid var(--hair); }
 .shelf li a { color: var(--ink); font-size: 16px; }
 .shelf li a:hover { color: var(--accent); }
-.shelf li .sub { display: block; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.shelf li .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
 .shelf li .why { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.5; }
 @media (max-width: 640px) { .shelf ul { grid-template-columns: 1fr; padding-left: 0; } .shelf .about { padding-left: 0; } }
 
 /* 棚のテーマに合う作品 */
 .shelf li .films { display: block; margin-top: 6px; }
 .shelf li .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: #fff; }
-.shelf li .film-t .y { margin-left: 6px; font-size: 11px; color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 2px; }
-.shelf li .film-t .orig { margin-left: 6px; font-size: 11px; color: var(--sub); }
+.shelf li .film-t .y { margin-left: 6px; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 2px; }
+.shelf li .film-t .orig { margin-left: 6px; font-size: 12px; color: var(--sub); }
 
 /* 切り口。畳んであり、＋で開く。上のチップから飛ぶと開く */
 .chips.cuts { padding: 20px 0 8px; }
@@ -42,7 +42,7 @@
 .cut > summary::before { content: "＋"; width: 1.2em; color: var(--accent); font-size: 16px; }
 .cut[open] > summary::before { content: "－"; }
 .cut > summary h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; }
-.cut > summary small { font-size: 12px; color: var(--sub); }
+.cut > summary small { font-size: 13px; color: var(--sub); }
 .cut > summary .cut-lead { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
 .cut[open] > summary { padding-bottom: 12px; }
 .cut .shelf { margin-left: 1.6em; }

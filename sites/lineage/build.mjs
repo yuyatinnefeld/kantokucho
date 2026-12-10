@@ -39,7 +39,9 @@ export function buildLineage(data, out) {
 <section class="lineage-intro">
   <h1>${t.lineageH1}</h1>
   <p>${t.lineageLead}</p>
-  <p class="to-compare"><a href="../three/">${t.lineageCompare}</a></p>
+  <div id="start" class="start-box" hidden>
+    <div class="sample"></div>
+  </div>
   <form class="search" role="search">
     <label for="q" class="sr">${t.searchLabel}</label>
     <div class="sbox">
@@ -47,12 +49,12 @@ export function buildLineage(data, out) {
       <ul id="sugg" class="sugg" role="listbox" hidden></ul>
     </div>
   </form>
-  <div id="start" hidden>
-    <div class="sample"></div>
+  <div id="start-list" class="start-box" hidden>
     <p class="try-label">${t.js.tryLabel}</p>
     <div class="cchips try-chips" role="group" aria-label="${t.js.tryAll}"></div>
     <ul class="names tries"></ul>
   </div>
+  <p class="to-compare"><a href="../three/">${t.lineageCompare}</a></p>
 </section>
 <div class="lineage">
   <div class="groups" role="group" aria-label="${t.js.groups.replace(/[:：]$/, '')}"></div>

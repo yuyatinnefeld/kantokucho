@@ -24,9 +24,9 @@
 #three .node.shared rect { stroke: var(--accent); stroke-width: 2; }
 #three .badge circle { fill: var(--accent); }
 #three .badge text { font: 700 11px var(--l-sans); fill: #fff; }
-.legend { margin: 10px 0 0; font-size: 12px; color: var(--sub); }
+.legend { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
 
-.shared h2 { margin: 36px 0 0; padding-bottom: 8px; font-size: 12px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }
+.shared h2 { margin: 36px 0 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }
 .shared ul { margin: 0; padding: 0; list-style: none; }
 .shared li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 14px 0; border-bottom: 1px solid var(--hair); }
 .shared li a { font-family: var(--l-serif); font-size: 19px; color: var(--ink); }
@@ -45,7 +45,7 @@
 .hint { margin: 10px 0 16px; font-size: 14px; color: var(--sub); }
 .hint.next { color: var(--accent); font-weight: 500; }
 /* ここから始める */
-.pick .try-label { margin: 4px 0 8px; font-size: 12px; letter-spacing: .12em; color: var(--sub); }
+.pick .try-label { margin: 4px 0 8px; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .tries { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 20px; }
 .tries button { padding: 7px 14px; border: 1px solid #CFC8BB; border-radius: 999px; background: #fff; color: var(--ink); font-size: 14px; }
 .tries button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 500; }
