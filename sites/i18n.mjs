@@ -27,7 +27,7 @@ export const T = {
     map: { directors: 'Every director, searchable by name, country or film', lineage: 'Who learned from whom, one director at a time', three: 'Pick a few directors and see the roots they share', movements: 'Directors who moved cinema forward together', shelves: 'Films sorted by feel, question and more', year: 'What was filmed around the world in a given year', awards: 'Festivals, their top prizes and winners', kancho: 'Your own list of films to watch', quiz: 'Guess the director from a line, a film or a note' },
     kanTitle: 'Watchlist', kanPick: "Tonight's pick", kanPickAbout: "Can't decide? Let it pick one from your want-to-watch list.", kanPickBtn: 'Draw one', kanPickLead: 'Tonight, watch this.', kanPickAgain: 'Another one', kanLead: 'Films you want to see, kept here. Tap ＋ next to any film on a shelf or a director page: once for want to watch (green ★), again for watched (red ✓), once more to remove. Your list is saved only in this browser.', kanWant: 'Want to watch', kanSeen: 'Watched', kanEmpty: 'Nothing here yet. Tap ＋ next to a film on a shelf or a director page to add it.', kanExport: 'Copy a link to this list', kanRoots: 'Where your list comes from', kanRootsHint: 'Add films by two or more directors, and the roots they share will show up here.', kanRootsLine: (name, n, all) => `${n} of the ${all} directors on your list trace back to ${name}`,
     description: 'Film directors, their films, and who learned from whom.',
-    foot: (api) => `Facts: Wikidata (CC0) · Lines, notes and one-liners: CC BY-NC 4.0 (commercial use by permission) · <a href="${api}">JSON</a>`,
+    foot: (api, mail) => `Facts: Wikidata (CC0) · Lines, notes and one-liners: CC BY-NC 4.0 (commercial use by permission) · <a href="${api}">JSON</a> · Contact: <a href="mailto:${mail}">${mail}</a>`,
 
     // 監督ページ
     features: (partial, n, a, b) => `${partial ? 'Selected features' : 'Features'}: ${n} (${a}–${b})`,
@@ -156,7 +156,7 @@ export const T = {
     map: { directors: 'すべての監督。名前・国・映画で探せる', lineage: '誰が誰から学んだかを、一人ずつたどる', three: '何人か選んで、共通のルーツを見る', movements: '同じ時代に、一緒に映画を動かした監督たち', shelves: '気分や問いで並べた、映画の棚', year: 'ある年に、世界で撮られていた映画', awards: '映画祭と、その最高賞の歴代の受賞作', kancho: '観たい映画を集める、自分だけの帳', quiz: '線・作品・ひとことから、監督を当てる' },
     kanTitle: '観帳', kanPick: '今日の一本', kanPickAbout: '何を観るか迷ったら。「観たい」の中から、かわりに一本えらびます。', kanPickBtn: '一本ひく', kanPickLead: '今日はこれを。', kanPickAgain: 'もう一本', kanLead: '観たい映画を、ここに。棚や監督のページで、作品の横の「＋」を1回押すと「観たい」（★緑）、もう1回で「観た」（✓朱）、もう1回で外れます。リストは、このブラウザの中だけに保存されます。', kanWant: '観たい', kanSeen: '観た', kanEmpty: 'まだ何も入っていません。棚や監督のページで、作品の横の「＋」を押してみてください。', kanExport: 'このリストのリンクをコピー', kanRoots: 'あなたの観帳の源流', kanRootsHint: '2人以上の監督の作品を入れると、その監督たちに共通するルーツが、ここに見えてきます。', kanRootsLine: (name, n, all) => `観帳の監督${all}人のうち${n}人が、${name}につながっています`,
     description: '映画監督と作品、そして誰が誰から学んだか。',
-    foot: (api) => `作品データ：Wikidata（CC0）　線・説明・ひとこと：CC BY-NC 4.0（商用は要相談）　<a href="${api}">JSON</a>`,
+    foot: (api, mail) => `作品データ：Wikidata（CC0）　線・説明・ひとこと：CC BY-NC 4.0（商用は要相談）　<a href="${api}">JSON</a>　連絡先：<a href="mailto:${mail}">${mail}</a>`,
 
     features: (partial, n, a, b) => `${partial ? '主な長編' : '長編'} ${n}本（${a}–${b}）`,
     partialNote: '全作品ではありません',

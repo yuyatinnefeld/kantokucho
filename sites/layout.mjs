@@ -5,6 +5,8 @@ import { esc } from '../scripts/lib.mjs';
 import { T } from './i18n.mjs';
 
 export const SITE = '監督帳';
+// 問い合わせ先。環境変数 CONTACT_EMAIL があればそちらを使う
+const CONTACT = process.env.CONTACT_EMAIL || 'contact@kantokucho.com';
 
 const NAV = [
   ['directors', ''],
@@ -73,7 +75,7 @@ ${body}
 <footer class="foot">
   <nav class="sitemap" aria-label="${t.mapLabel}"><p class="sitemap-h">${t.mapLabel}</p><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : t.nav[key]}</a><span>${t.map[key]}</span></li>`).join('')}</ul></nav>
   ${footNote ? `<p>${footNote}</p>` : ''}
-  <p>${t.foot(`${root}api/v1/directors.json`)}</p>
+  <p>${t.foot(`${root}api/v1/directors.json`, CONTACT)}</p>
 </footer>
 <script>
 // 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。

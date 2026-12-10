@@ -1,4 +1,4 @@
-# film-repo
+# Kantokucho
 
 同じYAMLデータから、静的サイト **監督帳**（Kantokuchō）を作るリポジトリです。
 
@@ -8,23 +8,25 @@
 
 | ナビ（日本語 / 英語） | パス | 中身 |
 |---|---|---|
-| **監督帳**（サイト名） | `/<lang>/`、`/<lang>/d/<id>/` | 監督の一覧（名前か国で探せる）と、監督ごとの作品・受賞・影響の線 |
+| **監督帳**（サイト名） | `/<lang>/`、`/<lang>/d/<id>/` | 監督の一覧（名前・国・映画で探せる）と、監督ごとの作品・受賞・影響の線 |
 | 系譜 / Tree | `/<lang>/lineage/` | 監督どうしの影響関係を、出典つきでたどる図 |
-| 推し / Picks | `/<lang>/three/` | 好きな監督を5人まで選ぶと、共通の源流が見える |
 | 仲間 / Waves | `/<lang>/m/`、`/<lang>/m/<id>/` | 映画運動ごとに、そこにいた監督と仲間どうしの線 |
 | 棚 / Shelf | `/<lang>/shelves/` | いろんな切り口で映画を知る棚（肌ざわり・旅する・問い・一本・今） |
+| 映画祭 / Fests | `/<lang>/awards/` | 映画祭と最高賞の歴代の受賞作 |
+| 観帳 / List | `/<lang>/kancho/` | 観たい映画・観た映画の自分のリスト（ブラウザに保存） |
+| くらべる / Compare | `/<lang>/three/` | 好きな監督を5人まで選ぶと、共通の源流が見える |
 | 同年 / Year | `/<lang>/year/` | 同じ年に撮られた作品を地域ごとに |
-| 映画祭 / Fests | `/<lang>/awards/` | 映画祭と最高賞。三大映画祭は歴代の受賞を全部 |
+| クイズ / Quiz | `/<lang>/quiz/` | 線・作品・ひとことから、監督を当てる |
 | JSON API | `/api/v1/` | `directors.json` と `influences.json`（両言語共通） |
 
-`<lang>` は `en` か `ja` です。URLは両方とも固定なので、人に送ったリンクは切れません。
+上のメニューには観帳までが並び、くらべる・同年・クイズはページ下の一覧から開きます。`<lang>` は `en` か `ja` です。URLは両方とも固定なので、人に送ったリンクは切れません。
 
-いまのデータ：監督320人（全員に監督ページ）、影響の線465本、仲間16組、棚16段、映画祭20件、このサイトの監督の最高賞237件。数は `npm run build` の最後の行でも確かめられます。
+いまのデータ（2026-12-10）：監督776人、影響の線897本、仲間31組、棚45段、映画祭21件、このサイトの監督の最高賞518件。数は `make build` の最後の行でも確かめられます。
 
 ## 構成
 
 ```
-film-repo/
+kantokucho/
 ├── data/                       ← 唯一の真実（ここだけ編集する）
 │   ├── directors/<id>.yaml     ← 監督と作品
 │   ├── influences/<id>.yaml    ← 影響の線。影響を受けた監督ごとに1ファイル。出典が必須
@@ -33,21 +35,24 @@ film-repo/
 │   ├── shelves/<id>.yaml       ← 棚
 │   ├── festivals.yaml          ← 映画祭（紹介・最高賞の名前・出典）
 │   ├── awards.yaml             ← このサイトの監督の最高賞（作品の印になる）
-│   └── winners/<映画祭>.yaml   ← 歴代の最高賞（三大映画祭）。サイトにいない監督も含む
+│   ├── excluded.yaml           ← サイトに載せない人
+│   └── winners/<映画祭>.yaml   ← 歴代の最高賞。サイトにいない監督も含む
 ├── sites/
 │   ├── i18n.mjs                ← 英語と日本語の文言（画面に出る言葉はすべてここ）
 │   ├── layout.mjs              ← 全ページ共通の外枠（ナビ・言語の切り替え・フッター）と / の入口
 │   ├── common.mjs              ← ページの書き出し、アセットのコピー、JSONの埋め込み、地域のボタン
-│   ├── ichigyo/                ← トップと監督ページ（サイト全体の色と文字もここの style.css）
+│   ├── data/                   ← ページが読むJSONの書き出し
+│   ├── ichigyo/                ← トップ・監督・観帳のページ（サイト全体の色と文字もここの style.css）
 │   ├── lineage/  three/  year/ ← 図のページ（build.mjs + app.js + style.css）
-│   └── movements/  shelves/  awards/
+│   └── movements/  shelves/  awards/  quiz/
 ├── scripts/
 │   ├── lib.mjs                 ← データの読み込みと共通ヘルパー
 │   ├── validate.mjs            ← データ検証（CIでも実行）
 │   ├── build.mjs               ← dist/ に書き出す
 │   ├── import-wikidata.mjs     ← 照合前の監督を Wikidata で確かめる
+│   ├── missing.mjs             ← サイトにいない受賞監督を出す
 │   └── serve.mjs               ← ローカル配信
-└── .github/workflows/build.yml ← GitHub Pages へのデプロイ
+└── .github/workflows/deploy.yml ← GitHub Pages へのデプロイ
 ```
 
 ページを1つ足すときは、`sites/<name>/build.mjs` で `buildXxx(data, out)` を書き、`scripts/build.mjs` から呼び、`sites/layout.mjs` の `NAV` と `sites/i18n.mjs` の `nav` に項目を足します。
@@ -57,47 +62,50 @@ film-repo/
 Node.js 20以上が必要です（`node -v` で確認）。
 
 ```bash
-npm install
-npm start
+make run
 ```
 
 - 入口 → http://localhost:4173/
 - English → http://localhost:4173/en/
 - 日本語 → http://localhost:4173/ja/
 
-`npm start` は検証、ビルド、配信を続けて行います。個別に動かすこともできます。
+`make run` は、必要ならパッケージを入れてからビルドし、裏で配信を始めます（ログは `.kantokucho.log`）。ポートを変えるなら `make run PORT=8080`。
 
 ```bash
-npm run validate   # データの検証だけ
-npm run build      # dist/ に書き出す
-npm run serve      # dist/ を配信（ポートを変えるなら PORT=8080 npm run serve）
-npm run -s missing # サイトにいない受賞監督を、受賞の多い順に出す（data/winners/ の一覧と比べる。映画祭でしぼるなら -- sundance）
+make status        # 配信が動いているか見る
+make stop          # 配信を止める
+make restart       # 止めて、ビルドし直して、また始める
+make validate      # データの検証だけ
+make build         # dist/ に書き出すだけ
+make missing       # サイトにいない受賞監督を、受賞の多い順に出す（data/winners/ の一覧と比べる。映画祭でしぼるなら ARGS=sundance）
 ```
+
+配信がもう動いているときの `make run` は、ビルドだけし直します。ブラウザを再読み込みすれば反映されます。
 
 リンクはすべて相対パスなので、`dist/en/lineage/index.html` などをブラウザで直接開いても動きます。
 
 ## GitHub Pages で公開する
 
-1. GitHubに新しいリポジトリ（例: `film-repo`）を作り、このフォルダをpushします。
+1. GitHubに新しいリポジトリ（例: `kantokucho`）を作り、このフォルダをpushします。
    ```bash
    git init && git add . && git commit -m "first commit"
    git branch -M main
-   git remote add origin git@github.com:<ユーザー名>/film-repo.git
+   git remote add origin git@github.com:<ユーザー名>/kantokucho.git
    git push -u origin main
    ```
 2. リポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。
 3. `main` にpushするたびに、検証、ビルド、デプロイが自動で走ります。
-   - `https://<ユーザー名>.github.io/film-repo/` が言語の入口、`/en/` と `/ja/` がそれぞれのトップです。
-   - 検索エンジンに英語版と日本語版の対応を伝えたい場合は、ワークフローの `npm run build` に公開URLを渡します（例：`SITE_URL=https://<ユーザー名>.github.io/film-repo/ npm run build`）。各ページに `hreflang` が付きます。
+   - `https://<ユーザー名>.github.io/kantokucho/` が言語の入口、`/en/` と `/ja/` がそれぞれのトップです。
+   - 検索エンジンに英語版と日本語版の対応を伝えたい場合は、ビルドに公開URLを `SITE_URL` で渡すと、各ページに `hreflang` が付きます。ワークフローはこれを自動で渡します。手元で確かめるなら `SITE_URL=https://kantokucho.com/ make build`。
 
-プルリクエストでは検証とビルドだけが走り、デプロイはされません。Agentに作らせたPRも、ここで止まります。
+ワークフローが走るのは `main` へのpushと手動実行だけで、プルリクエストでは何も走りません。
 
 独自ドメインを使う場合は、Settings → Pages で設定してください。リンクは相対パスなので、コードの変更は要りません。
 
 ## データの書き方
 
 ### ひとこと（`line`）
-- **25字まで。** 超えると `npm run validate` が失敗します。
+- **25字まで。** 超えると `make validate` が失敗します。
 - **作品のひとことは任意です。** 書かない作品は `null` のままで構いません。ページには題名だけが出ます。
 - **監督のひとことは1人1行。** 未記入の間はページに「—」と出ます。
 - **Agentに書かせないこと。** このサイトの価値は、ここが人間の言葉であることです。
@@ -167,7 +175,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 ## 検証で見ていること
 - 監督の `id` の形式と重複、`name.ja` と `name.en` があるか
 - `country` と `region` が `data/codes.yaml` にあるコードか
-- 影響の線の `from` と `to` が実在する監督か、同じ線の重複、自分自身への線、`kind`（mentor＝師弟 / work＝参加 →）の値。`mutual: true` を付けた work は共作 ↔ で、推しの源流探しには使わない。分け方：**参加 →**＝相手の映画に一人で加わった（出演・助監督・編集・製作・脚本や原案を一人で書いた）。**共作 ↔**＝一緒に書いた・一緒に撮った・一緒に会社を興した。一緒に仕事をしていない線（「初めて見た映画」など）には `kind` を付けない
+- 影響の線の `from` と `to` が実在する監督か、同じ線の重複、自分自身への線、`kind`（mentor＝師弟 / work＝参加 →）の値。`mutual: true` を付けた work は共作 ↔ で、くらべるの源流探しには使わない。分け方：**参加 →**＝相手の映画に一人で加わった（出演・助監督・編集・製作・脚本や原案を一人で書いた）。**共作 ↔**＝一緒に書いた・一緒に撮った・一緒に会社を興した。一緒に仕事をしていない線（「初めて見た映画」など）には `kind` を付けない
 - 出典（`source.name`）があるか、`url` が `https://` か
 - ひとことが25字以内か
 - 仲間（`data/movements.yaml`）の id の重複、members が実在する監督か、色と出典があるか
@@ -178,20 +186,17 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 - **データ**（影響の線と説明、ひとこと、受賞の整理、紹介文）：**CC BY-NC 4.0**。出典「監督帳」を表示すれば、個人・研究・非営利は自由。**商用は要相談**（サービスへの組み込み、販売、AIの学習データなど）。問い合わせ先：yuyatinnefeld@gmail.com
 - 監督と作品の事実（Wikidata由来）：CC0。事実そのものは誰でも使える
 - 条件は `/api/v1/*.json` の `license` 欄と、各ページのフッターにも書いてある
-- `robots.txt` で主なAIの**学習用**クローラー（GPTBot、ClaudeBot、CCBot、Google-Extended など）にだけ断りを入れている。検索や利用者の質問のために読みに来るもの（ChatGPT-User、OAI-SearchBot、PerplexityBot、Claude-User）と、普通の検索エンジンは通す。Google-Extended を断っても Google 検索の掲載や順位には影響しない。強制力はない。また **robots.txt はドメインの一番上（`https://<ユーザー名>.github.io/robots.txt`）に置かないと読まれない**ので、`/film-repo/` に置いても効かない。独自ドメインにするか、ユーザーサイト側にも同じものを置く
+- ページのフッターの連絡先は `sites/layout.mjs` の `CONTACT`（環境変数 `CONTACT_EMAIL` があればそちら）
+- `robots.txt` で主なAIの**学習用**クローラー（GPTBot、ClaudeBot、CCBot、Google-Extended など）にだけ断りを入れている。検索や利用者の質問のために読みに来るもの（ChatGPT-User、OAI-SearchBot、PerplexityBot、Claude-User）と、普通の検索エンジンは通す。Google-Extended を断っても Google 検索の掲載や順位には影響しない。強制力はない。また **robots.txt はドメインの一番上（`https://<ユーザー名>.github.io/robots.txt`）に置かないと読まれない**ので、`/kantokucho/` に置いても効かない。独自ドメインにするか、ユーザーサイト側にも同じものを置く
 - GitHub Pages では商用サービスを動かせない（利用規約）。有料APIを作るなら Cloud Run や Cloudflare Workers など別の場所に、APIキーと回数制限を付けて置く
-- コード：未定（例：MIT）
+- コード：未定
 
-## TODO
-
-### データの見直し
-- [ ] **弱めの線を確かめる**：本人の言葉ではなく批評家の見方や弱い出典にもとづく線。一次資料が見つかれば差し替え、見つからなければ残すか消すかを決める
-  - ミネリ → スコセッシ、ルノワール → ケシシュ、ウォン・カーウァイ → ロウ・イエ、プイウ → ムンテアン、ホン・サンス → チャン・リュル、センベーヌ → ウエドラオゴ、ラング → カーティス、フレミング → ホークス（GradeSaver）、今村昌平 → ワン・トン（ブログ）
-- [ ] **歴代の最高賞の一覧を照合する**：`data/winners/oscars.yaml` と `sundance.yaml`（2014年まで）は手で書いた一覧。FESPACO の2025年、サンダンスの2024年以降は未記入。三大映画祭も Wikipedia の要約から作ったので、公式サイトか Wikipedia の表と1行ずつ見比べる
-- [ ] **サイトの監督なのに印がない受賞を登録する**：歴代一覧で太字にならない行（例：ワイラーのカンヌ1957年『友情ある説得』）を `data/awards.yaml` に足す
-- [ ] `note` が付いている線（出典が Wikipedia などの要約）を一次資料に差し替える
-- [ ] 線のない監督（今泉力哉、ダニエルズ、ニコライディスなど9人）に、出典つきの線を見つける
-- [ ] ひとことを書く
+## ページが読むデータ
+ページに全監督のデータを埋めこまず、`assets/data/` に分けて書き出します（作り方は `sites/data/build.mjs`、読み方は `sites/data/kdata.js`）。
+- `core.json`：監督の名前・国・生没年と線の向きだけ。全ページで共有し、ブラウザがキャッシュする
+- `d/<頭文字>.json`：その頭文字の監督の最高賞・作品・線の説明と出典。系譜で監督を選んだときに読む
+- `films/<年代>.json`：10年ごとの作品。同じ年ページは、その年代だけを読む
+- 監督が2,000人を超えて `core.json` が重くなったら、`core.json` も地域ごとに分けることを考える
 
 ## 言語
 - 画面の文言は `sites/i18n.mjs` にまとまっています。言い回しを変えるときはここだけ直します。
@@ -202,10 +207,11 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 ## 照合前の監督（status: unverified）
 名前・国・生没年だけを先に登録し、まだ Wikidata で確かめていない監督には `status: unverified` を付けます。
 - 監督ページは作りますが、作品の表は出さず、「照合前／Unverified」の印を付けます。API（`/api/v1/directors.json`）にも `status` が入ります（`verified` / `unverified`）。
-- 一覧：`npm run unverified`（または `grep -l "status: unverified" data/directors/*.yaml`）
-- 照合：`npm run import`（食い違いを表示するだけ）→ 確かめて `npm run import -- --apply`（Q番号・生没年・長編の監督作を Wikidata の値で書き、`status` を外す）。1人だけなら `npm run import -- <id>`。
+- 一覧：`make unverified`（または `grep -l "status: unverified" data/directors/*.yaml`）
+- 照合：`make import`（食い違いを表示するだけ）→ 確かめて `make import ARGS="--apply"`（Q番号・生没年・長編の監督作を Wikidata の値で書き、`status` を外す）。1人だけなら `make import ARGS="<id>"`。
 - 名前と国は自分の表記を残し、食い違いだけ表示します。候補が割れたときは、ファイルの `wikidata:` に Q番号を書いて再実行します（コーエン兄弟・ウォシャウスキー姉妹など）。
 - 照合済みの監督に `films` がないと、検証で止まります。
+- `status: unverified` がなくても、`wikidata:` の Q番号が未記入の監督はいます（残りは [TODO.md](TODO.md)）。`make import` はこの人たちを対象にしません。
 
 ## 棚（/<lang>/shelves/）
 いろんな切り口で映画を知る場所です。上のチップで切り口を選びます。
@@ -225,7 +231,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 - 同じ監督でも棚によって合う作品が違うので、作品は監督のフィルモグラフィではなく棚ごとに書きます。照合前の監督の作品は、まだ Wikidata で確かめていません。
 - 気分の言葉で探す機能は外しました（`aliases` はデータに残してあります）。棚の見出しを押すと開きます（`#<id>` 付きのリンクで開いた状態にもできます）。
 
-## 推し（/<lang>/three/）
+## くらべる（/<lang>/three/）
 好きな監督を5人まで選ぶと（2人から結果が出ます）、それぞれの影響元を4世代までさかのぼり、1枚の系譜にまとめます。選んだ監督はブラウザに覚えておきます。記録もログインも要りません。
 - 選べるのは、監督ページがある監督と、影響元が1人以上いる監督です。
 - 同じ監督は1回だけ置きます。列は「選んだ監督から最も遠い道のり」で決めるので、どの線も左から右へ流れます。
@@ -251,5 +257,5 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 ## 映画祭（/<lang>/awards/）
 映画祭ごとに、紹介と最高賞を並べます。データは `data/festivals.yaml`（`group` で三大映画祭・新しい作り手・地域・アカデミー賞・番外編に分ける）。
 - **最高賞の印**：`data/awards.yaml` に書いた受賞は、監督ページの作品の横、監督名の下、系譜の金の点になります。作品は英題か邦題が同じものに結びつきます。その年だけ賞の名前が違うとき（カンヌのグランプリなど）は `prize` を書きます。アカデミー賞は授賞式の年で書きます。
-- **歴代の最高賞**：`data/winners/<映画祭の id>.yaml` があると、その映画祭は毎年の受賞を全部並べます（いまは三大映画祭）。`{ year, film, by }` の英語表記で書き、`data/awards.yaml` と年・英題が合う行は、邦題と監督ページへのリンクに置き換わります。
+- **歴代の最高賞**：`data/winners/<映画祭の id>.yaml` があると、その映画祭は毎年の受賞を全部並べます。`{ year, film, by }` の英語表記で書き、`data/awards.yaml` と年・英題が合う行は、邦題と監督ページへのリンクに置き換わります。
 - **番外編**（`group: extra`）は作品の印とつなげず、紹介と「ここから出た監督」だけを出します。

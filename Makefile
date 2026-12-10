@@ -2,7 +2,7 @@ PORT ?= 4173
 PID_FILE := .kantokucho.pid
 LOG_FILE := .kantokucho.log
 
-.PHONY: run stop restart status
+.PHONY: run stop restart status validate build missing unverified import
 
 node_modules: package.json package-lock.json
 	npm ci
@@ -53,3 +53,19 @@ status:
 	else \
 		echo "Website is not running."; \
 	fi
+
+# 引数は ARGS で渡す（例：make import ARGS="kurosawa-akira --apply"）
+validate: node_modules
+	node scripts/validate.mjs
+
+build: node_modules
+	node scripts/build.mjs
+
+missing: node_modules
+	@node scripts/missing.mjs $(ARGS)
+
+unverified: node_modules
+	@node scripts/import-wikidata.mjs --list $(ARGS)
+
+import: node_modules
+	node scripts/import-wikidata.mjs $(ARGS)
