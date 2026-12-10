@@ -17,7 +17,7 @@ const NAV = [
   ['kancho', 'kancho/'],
 ];
 // いちばん下のページ一覧は、上のメニューにないページ（同じ年）も入れる
-const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year', 'year/'], ...NAV.slice(4), ['quiz', 'quiz/']];
+const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year', 'year/'], ...NAV.slice(4), ['quiz', 'quiz/'], ['about', 'about/']];
 
 // 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
@@ -96,7 +96,7 @@ ${head}
 </head>
 <body class="p-${current || 'none'}">
 <header class="top">
-  <nav aria-label="${t.navLabel}">${nav}${langs}${themeBtn(t.themeLabel)}</nav>
+  <nav aria-label="${t.navLabel}">${nav}${langs}<span class="tools">${themeBtn(t.themeLabel)}<a class="help-btn" href="${home}about/" aria-label="${t.nav.about}" title="${t.nav.about}"${current === 'about' ? ' aria-current="page"' : ''}>?</a></span></nav>
 </header>
 <div class="wrap">
 ${body}

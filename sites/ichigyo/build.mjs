@@ -7,6 +7,7 @@ import { layout, SITE } from '../layout.mjs';
 import { writePage, regionChips, kanBtn } from '../common.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel } from '../../scripts/lib.mjs';
+import { aboutText } from '../about/build.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -137,7 +138,11 @@ ${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" h
   <div class="meet-answer" id="meetAnswer" aria-live="polite" hidden><b id="meetName"></b><span id="meetSub"></span></div>
   <div class="meet-act"><button type="button" class="meet-btn main" id="meetReveal">${t.meetReveal}</button><a class="meet-btn main" id="meetGo" hidden>${t.meetGo}</a><button type="button" class="meet-btn" id="meetNext">${t.meetNext}</button></div>
 </section>` : ''}
-<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>`;
+<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>
+<section class="about home-about" aria-labelledby="aboutLabel">
+  <h2 class="rule" id="aboutLabel">${t.nav.about}</h2>
+  ${aboutText(lang, 'h3')}
+</section>`;
   // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
   const tail = `<script>
 (function () {

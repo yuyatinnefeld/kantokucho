@@ -10,6 +10,7 @@ import { buildShelves } from '../sites/shelves/build.mjs';
 import { buildYear } from '../sites/year/build.mjs';
 import { buildMovements } from '../sites/movements/build.mjs';
 import { buildAwards } from '../sites/awards/build.mjs';
+import { buildAbout } from '../sites/about/build.mjs';
 import { langGate } from '../sites/layout.mjs';
 import { LANGS } from '../sites/i18n.mjs';
 
@@ -32,6 +33,7 @@ const moves = buildMovements(data, out); // /<lang>/m/       仲間（映画運�
 const shelves = buildShelves(data, out); // /<lang>/shelves/  棚
 const yearsN = buildYear(data, out);      // /<lang>/year/     同じ年（作品のある年の数を返す）
 const fests = buildAwards(data, out);    // /<lang>/awards/   映画祭
+buildAbout(out);                         // /<lang>/about/    このサイトについて
 
 // /api/v1/ — 外部向けの JSON。形を変えるときは v2 を作る。
 const api = join(out, 'api', 'v1');
