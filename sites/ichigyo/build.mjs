@@ -120,12 +120,6 @@ function homePage(lang, directors, linked, quote) {
   ${lang === 'en' ? `<p class="subtitle">${esc(t.subtitle)}</p>` : ''}
   <p class="home-lead">${t.homeLead}</p>
 </section>
-${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" hidden>
-  <h2 class="meet-label" id="meetLabel">${t.meetLabel}</h2>
-  <p class="meet-line" id="meetLine" lang="ja" aria-live="polite"></p>
-  <div class="meet-answer" id="meetAnswer" aria-live="polite" hidden><b id="meetName"></b><span id="meetSub"></span></div>
-  <div class="meet-act"><button type="button" class="meet-btn main" id="meetReveal">${t.meetReveal}</button><a class="meet-btn main" id="meetGo" hidden>${t.meetGo}</a><button type="button" class="meet-btn" id="meetNext">${t.meetNext}</button></div>
-</section>` : ''}
 <section>
   <div class="find">
     <label for="find" class="sr">${t.homeFindLabel}</label>
@@ -139,7 +133,13 @@ ${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" h
   <ul class="names films-found" id="flist"></ul>
 </section>
 ${quote.html}
-<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>`;
+<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>
+${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" hidden>
+  <h2 class="meet-label" id="meetLabel">${t.meetLabel}</h2>
+  <p class="meet-line" id="meetLine" lang="ja" aria-live="polite"></p>
+  <div class="meet-answer" id="meetAnswer" aria-live="polite" hidden><b id="meetName"></b><span id="meetSub"></span></div>
+  <div class="meet-act"><button type="button" class="meet-btn main" id="meetReveal">${t.meetReveal}</button><a class="meet-btn main" id="meetGo" hidden>${t.meetGo}</a><button type="button" class="meet-btn" id="meetNext">${t.meetNext}</button></div>
+</section>` : ''}`;
   // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
   const tail = `<script>
 (function () {

@@ -422,5 +422,3 @@ body:not(.p-movements) .rule { color: var(--deep); }
 /* 台詞で当てる：枠は「ひとことで出会う」と同じ */
 .quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
 .quote-hint:not(:empty) { margin-bottom: 16px; }
-/* 説明のすぐ後に置くときは、下の検索欄との間をあける */
-.home-hero + #meet { margin: 16px 0 12px; }
