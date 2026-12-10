@@ -48,7 +48,6 @@ button { font: inherit; cursor: pointer; }
 .legend .lg-work { stroke: var(--work); stroke-width: 3; stroke-dasharray: 0.5 5; stroke-linecap: round; }
 .legend .lg-box { fill: var(--field); stroke: var(--field-line); stroke-width: 1; }
 .legend .lg-move { fill: #3B5BA5; }
-.legend .lg-award { fill: #C9A24B; stroke: var(--paper); stroke-width: 1.2; }
 #panel .kind { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; font-size: 12px; border: 1px solid var(--accent); color: var(--accent); }
 #panel .kind-work { border-color: var(--work); color: var(--work); background: var(--work-soft); }
 #graph .node { cursor: pointer; outline: none; }
@@ -64,11 +63,20 @@ button { font: inherit; cursor: pointer; }
 .panel-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
 @media (max-width: 640px) { .panel-cols { grid-template-columns: 1fr; } }
 .panel-made { margin-top: 8px; }
-#panel .kicker { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
-#panel h2 { margin: 8px 0 0; font-family: var(--l-serif); font-weight: 600; font-size: 32px; line-height: 1.2; }
-/* 監督ページへのリンクは、監督ページの「系譜で見る」と同じボタン */
-#panel .jp { display: inline-block; margin-top: 16px; padding: 10px 18px; border-radius: 999px; background: var(--accent-fill); color: #fff; font-family: var(--l-sans); font-size: 14px; font-weight: 600; text-decoration: none; }
-#panel .jp:hover { opacity: .85; color: #fff; }
+/* 監督の名札（監督ページへの入口）。図の上に置く */
+#card { margin: 24px 0 20px; }
+.pcard { display: flex; align-items: stretch; overflow: hidden; border: 1px solid var(--field-line); border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
+.pcard-body { flex: 1; min-width: 0; padding: 22px 26px; border-left: 6px solid var(--accent); }
+.pcard .kicker { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
+.pcard h2 { margin: 8px 0 0; font-family: var(--l-serif); font-weight: 600; font-size: 32px; line-height: 1.2; }
+.pcard-other { margin: 4px 0 0; font-size: 13px; letter-spacing: .06em; color: var(--sub); }
+.pcard-line { margin: 14px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.7; }
+.pcard-go { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 190px; padding: 18px; background: var(--accent-fill); color: #fff; }
+.pcard-go b { font-family: var(--l-serif); font-size: 40px; font-weight: 600; line-height: 1; }
+.pcard-unit { font-size: 12px; opacity: .85; }
+.pcard-cta { margin-top: 12px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 12%, transparent); transform: translateY(-2px); }
+@media (max-width: 640px) { .pcard { flex-direction: column; } .pcard-go { flex-direction: row; align-items: baseline; justify-content: center; gap: 6px; min-width: 0; padding: 14px; } .pcard-cta { margin: 0 0 0 10px; } }
 #panel h3 { margin: 32px 0 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }
 #panel .edge { display: block; padding: 14px 0; border-bottom: 1px solid var(--hair); }
 #panel .who { border: 0; background: none; padding: 0; font-family: var(--l-serif); font-size: 19px; color: var(--ink); text-align: left; }
@@ -91,12 +99,6 @@ button { font: inherit; cursor: pointer; }
 #graph .node.in-group rect { fill: var(--g); stroke: var(--g); stroke-width: 2; }
 #graph .node.in-group text { fill: #fff; }
 #graph .node.in-group .mdot { fill: #fff; }
-#panel .mates h3 { margin-top: 24px; }
-#panel .mrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 12px 0 0; font-size: 14px; line-height: 1.6; }
-#panel .mrow .gchip { margin-right: 4px; }
-#panel .mate { border: 0; background: none; padding: 0; color: var(--ink); text-decoration: underline; text-decoration-color: var(--field-line); }
-#panel .mate:hover { color: var(--accent); }
-#panel .msrc { margin-left: 8px; font-size: 13px; color: var(--sub); text-decoration: underline; }
 
 /* 監督の外側の端の、開ける（＋）・閉じられる（－）印 */
 #graph .more { cursor: pointer; }
@@ -124,12 +126,6 @@ button { font: inherit; cursor: pointer; }
 .start-box .names.tries { display: grid; }
 .try:hover, .sample-act button:not(.primary):hover { background: var(--hover); }
 
-/* 最高賞をとった監督の印（枠の右上の金色の点）と、パネルの受賞の一覧 */
-#graph .adot { fill: #C9A24B; stroke: var(--paper, #F5F2EC); stroke-width: 1.5; pointer-events: none; }
-#panel .awards-of { display: flex; flex-direction: column; gap: 6px; margin: 10px 0 4px; padding: 0; list-style: none; font-size: 13px; }
-#panel .awards-of li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
-#panel .awards-of .award { margin-left: 0; }
-#panel .awards-of .aw-y { color: var(--sub); font-variant-numeric: tabular-nums; }
 
 /* 影響を受けた／与えた：ふだんは折りたたむ */
 .panel-fold > summary { list-style: none; cursor: pointer; }
@@ -146,8 +142,6 @@ button { font: inherit; cursor: pointer; }
 /* 仲間チップの「ほかN」 */
 .gmore { padding: 4px 10px; border: 1px dashed var(--field-line); border-radius: 999px; background: transparent; color: var(--sub); font-size: 13px; cursor: pointer; }
 .gmore:hover { border-color: var(--ink); color: var(--ink); }
-.awards-fold { margin: 6px 0 14px; }
-.awards-fold .awards-of { margin-top: 8px; }
 /* 最初の画面：「監督」と地域のボタン */
 .try-chips { margin: 0 0 12px; gap: 6px; }
 .try-chips .cchip { padding: 4px 11px; font-size: 13px; gap: 4px; }
@@ -163,6 +157,12 @@ button { font: inherit; cursor: pointer; }
 .graph-box, .sample { border-color: var(--line); border-radius: 14px; }
 .sample { background: var(--card); }
 #panel h3 { border-bottom-color: var(--line); }
-#panel .jp, .sample-act button.primary { background: var(--accent-fill); border-color: var(--accent); }
+.sample-act button.primary { background: var(--accent-fill); border-color: var(--accent); }
 #graph .node.focus rect { fill: var(--accent-fill); stroke: var(--accent); }
 .trail button.cur { color: var(--accent); }
+
+/* 同じ仲間の枠の見出しは、パネルの小見出し（h3）の見た目にしない */
+#panel .mgroup { margin-top: 16px; }
+#panel .mgroup h3 { margin: 0; padding: 0; border: 0; font-size: 19px; font-weight: 600; letter-spacing: 0; color: var(--ink); font-family: var(--serif); }
+/* 線がない側の見出し（0） */
+.panel-none h3 { display: flex; align-items: baseline; gap: 8px; }

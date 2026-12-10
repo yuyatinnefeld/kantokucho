@@ -2,7 +2,8 @@
 // データはページに埋め込むので、file:// で開いても動く。app.js と style.css は両言語で共通（/assets/lineage/）。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { hasPage, awardLabel } from '../../scripts/lib.mjs';
+import { movementGroup } from '../movements/cards.mjs';
+import { hasPage, awardLabel, index } from '../../scripts/lib.mjs';
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS } from '../i18n.mjs';
 import { writePage, copyAssets, embedJson, GRAPH_FONTS, REGION_ORDER } from '../common.mjs';
@@ -31,10 +32,14 @@ export function buildLineage(data, out) {
   copyAssets(out, 'lineage', HERE, ['app.js', 'style.css']);
   const start = data.directors.find((d) => d.id === 'alfred-hitchcock')?.id ?? data.directors.find(hasPage)?.id ?? data.directors[0].id;
 
+  const idx = index(data);
   for (const lang of LANGS) {
+    // 運動ごとの「同じ仲間」の枠。選んだ監督の分を app.js が右の欄に写す
+    const link = (id) => (hasPage(idx.byId.get(id)) ? `../d/${id}/` : `#${id}`);
+    const groups = (data.movements || []).map((m) => `<template id="mg-${m.id}">${movementGroup(m, { idx, lang, link, home: '../' })}</template>`).join('');
     const t = T[lang];
     // 監督と線は assets/data/ から読む。ここに埋めるのは文言と最初の監督だけ
-    const json = embedJson({ start, regionOrder: REGION_ORDER, lang, t: t.js });
+    const json = embedJson({ start, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
     const body = `
 <section class="lineage-intro">
   <h1>${t.lineageH1}</h1>
@@ -57,6 +62,7 @@ export function buildLineage(data, out) {
   <p class="to-compare"><a href="../three/">${t.lineageCompare}</a></p>
 </section>
 <div class="lineage">
+  <div id="card"></div>
   <div class="groups" role="group" aria-label="${t.js.groups.replace(/[:：]$/, '')}"></div>
   <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
   <ul class="legend" aria-label="${t.js.legend}">
@@ -64,10 +70,10 @@ export function buildLineage(data, out) {
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-mentor"/></svg>${t.js.legendItems.mentor}</li>
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-work"/></svg>${t.js.legendItems.work}</li>
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
-    <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="3" width="34" height="8" rx="4" class="lg-box"/><circle cx="28" cy="3" r="2.8" class="lg-award"/></svg>${t.js.legendItems.award}</li>
   </ul>
   <aside id="panel" aria-live="polite"></aside>
-</div>`;
+</div>
+${groups}`;
 
     writePage(out, [lang, 'lineage'], layout({
       lang, title: `${t.lineageTitle}｜${SITE}`, root: ROOT, path: 'lineage/', body, current: 'lineage',

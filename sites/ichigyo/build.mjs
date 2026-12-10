@@ -7,6 +7,7 @@ import { layout, SITE } from '../layout.mjs';
 import { writePage, regionChips, kanBtn } from '../common.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel } from '../../scripts/lib.mjs';
+import { movementGroup } from '../movements/cards.mjs';
 import { quoteSection } from '../quotes/section.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -20,11 +21,11 @@ const line = (text, cls = 'line') =>
 // 長いリストは折りたたむ（作品は FOLD_FILMS 本より多いとき、線は FOLD_EDGES 本より多いとき）
 const FOLD_FILMS = 0, FOLD_EDGES = 0; // 作品・線の一覧・次に会う監督は、いつも折りたたむ
 const foldOpen = (on, title) => (on ? `<details class="fold"><summary><h2 class="rule">${title}</h2></summary>` : '');
-const foldSection = (title, n, inner) => (n > FOLD_EDGES
-  ? `<details class="fold"><summary><h2 class="rule">${title}<span class="count">${n}</span></h2></summary>${inner}</details>`
+const foldSection = (title, n, inner, open = false) => (n > FOLD_EDGES
+  ? `<details class="fold"${open ? ' open' : ''}><summary><h2 class="rule">${title}<span class="count">${n}</span></h2></summary>${inner}</details>`
   : `<section><h2 class="rule">${title}</h2>${inner}</section>`);
 
-function directorPage(lang, d, idx, moves = [], next = [], shelves = []) {
+function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = []) {
   const t = T[lang];
   const root = '../../../';
   const home = `${root}${lang}/`;
@@ -42,6 +43,48 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = []) {
   <div><p class="what">${e.kind ? `<span class="kind kind-${e.kind}">${e.mutual ? t.kind.mutual : t.kind[e.kind]}</span>` : ''}${esc(pick(e.what, lang))}</p>${e.line ? `<p class="edge-line" lang="ja">${esc(e.line)}</p>` : ''}<p class="src">${via}${t.source}: ${src}</p></div>
 </article>`;
   };
+  const nameLink = (o) => `<a href="${link(o.id)}">${esc(pick(o.name, lang))}</a>`;
+  const roots = traceRoots(d.id, idx);
+  // 世代ごとの色（0＝本人）。6世代より先は最後の色
+  const gc = (g) => `style="--g:var(--gen-${Math.min(g, 6)})"`;
+  const node = (id, g) => {
+    const o = idx.byId.get(id);
+    return `<a class="rnode" ${gc(g)} href="${link(id)}"><span class="nm">${esc(pick(o.name, lang))}</span>${o.born ? `<span class="by">${o.born}</span>` : ''}</a>`;
+  };
+  // いちばん遠い道：上が古い監督。あいだに、その線で何を受け継いだかを出す
+  const step = (from, to, g) => {
+    const e = idx.incoming.get(to).find((x) => x.from === from && !x.mutual);
+    const via = pick(e.via, lang) ? `<span class="rvia">${t.via(esc(pick(e.via, lang)))}</span>` : '';
+    return `<li class="rstep" ${gc(g)}>${esc(pick(e.what, lang))}${via}</li>`;
+  };
+  // 1世代だけなら「影響を受けた」と同じなので、2世代以上さかのぼれるときに出す
+  const top = roots.path.length - 1;
+  const rootsHtml = roots.gens.length > 1
+    ? `<ol class="rpath">${roots.path.map((id, i) => `<li>${node(id, top - i)}</li>${i < top ? step(id, roots.path[i + 1], top - i) : ''}`).join('')}</ol>`
+    : '';
+  // 同い年の監督：本人を含めて、年齢の軸の上に作品を点で置く。最初の1本が早い順
+  const peersChart = () => {
+    const age = (o, f) => f.year - o.born;
+    const rows = [d, ...peers].map((o) => ({ o, ages: (o.films || []).map((f) => age(o, f)) }))
+      .sort((a, b) => !!a.o.partial - !!b.o.partial || Math.min(...a.ages, 999) - Math.min(...b.ages, 999)); // 一部の作品しかない監督は、最初の1本が分からないので後ろ
+    const all = rows.flatMap((r) => r.ages);
+    if (!all.length) return `<p class="what">${peers.map(nameLink).join(t.listSep)}</p>`;
+    const lo = Math.floor(Math.min(...all) / 10) * 10, hi = Math.ceil((Math.max(...all) + 1) / 10) * 10;
+    const x = (a) => `${(((a - lo) / (hi - lo)) * 100).toFixed(2)}%`;
+    const ticks = [];
+    for (let a = lo; a <= hi; a += 10) ticks.push(a);
+    return `<p class="src">${t.peersLead}</p>
+<div class="peers">
+<div class="prow axis" aria-hidden="true"><span></span><span class="ptrack">${ticks.map((a) => `<span class="ptick" style="left:${x(a)}">${t.peersAge(a)}</span>`).join('')}</span></div>
+${rows.map(({ o, ages }) => {
+    const first = ages.length ? Math.min(...ages) : null;
+    return `<a class="prow${o.id === d.id ? ' me' : ''}" href="${link(o.id)}"><span class="pwho"><span class="nm">${esc(pick(o.name, lang))}</span><span class="pmeta">${esc(o._country[lang])}${first != null && !o.partial ? ` ・ ${t.peersFirst(first)}` : ''}${o.partial ? ` ・ ${t.partialNote}` : ''}</span>${o.line ? `<span class="pline" lang="ja">${esc(o.line)}</span>` : ''}</span><span class="ptrack">${ticks.map((a) => `<i class="pgrid" style="left:${x(a)}"></i>`).join('')}${ages.length ? `<i class="pspan" style="left:${x(first)};width:calc(${x(Math.max(...ages))} - ${x(first)})"></i>` : ''}${(o.films || []).map((f) => `<i class="pdot${f._awards ? ' gold' : ''}" style="left:${x(age(o, f))}" title="${esc(`${t.peersAge(age(o, f))} ${(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}`)}"></i>`).join('')}</span></a>`;
+  }).join('\n')}
+</div>`;
+  };
+  const movesHtml = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
+  // 系譜の図：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）
+  const mapHtml = lineageMap(d.id, idx, lang, (id) => `${home}lineage/#${id}`);
   // 共作（向きのない線）は「影響を受けた／与えた」に入れず、「共作した監督」にまとめる
   const ins = (idx.incoming.get(d.id) || []).filter((e) => !e.mutual);
   const outs = (idx.outgoing.get(d.id) || []).filter((e) => !e.mutual);
@@ -56,7 +99,6 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = []) {
   ${line(d.line, 'director-line')}
   ${moves.length ? `<p class="moves-of">${moves.map((m) => `<a class="mchip" href="${home}m/${m.id}/" style="--g:${m.color}"><span class="gdot"></span>${esc(m.name[lang])}</a>`).join('')}</p>` : ''}${d._awards ? `<ul class="awards-of" aria-label="${t.topPrizes}">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span class="aw-y">${a.year}</span><span class="aw-t">${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul>` : ''}
   ${shelves.length ? `<p class="shelves-of"><span class="lbl">${t.onShelves}</span>${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span class="sn">${esc(sh.name[lang])}</span>${fs[0] ? `<span class="sf">${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</span>` : ''}</a>`).join('')}</p>` : ''}
-  <p class="to-lineage"><a class="btn" href="${home}lineage/#${d.id}">${t.toLineage}</a></p>
 </section>
 ${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.worksCount(films.length)}</span>`)}${byDecade(films).map((g) => `
 <section>
@@ -72,6 +114,10 @@ ${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.wo
   </article>`;
   }).join('\n  ')}
 </section>`).join('')}${films.length > FOLD_FILMS ? '</details>' : ''}
+${mapHtml ? `<details class="fold" open><summary><h2 class="rule">${t.mapTitle}</h2></summary>${mapHtml}</details>` : ''}
+${movesHtml ? foldSection(t.sameMoveTitle, new Set(moves.flatMap((m) => m.members.filter((id) => id !== d.id))).size, movesHtml, true) : ''}
+${peers.length ? foldSection(t.peersTitle(d.born), peers.length, peersChart(), true) : ''}
+${rootsHtml ? foldSection(t.rootsTitle, top, rootsHtml) : ''}
 ${!ins.length && !outs.length && !mates.length ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
 ${ins.length ? foldSection(t.influencedBy, ins.length, ins.map((e) => edgeRow(e, e.from, 'in')).join('')) : ''}
 ${outs.length ? foldSection(t.influenced, outs.length, outs.map((e) => edgeRow(e, e.to, 'out')).join('')) : ''}${mates.length ? foldSection(t.madeWith, mates.length, mates.map((e) => edgeRow(e, e.from === d.id ? e.to : e.from, 'in')).join('')) : ''}
@@ -89,9 +135,97 @@ ${next.length ? `<details class="fold next-meet"><summary><h2 class="rule">${t.n
 (function () {
   function go() { var el = location.hash && document.getElementById(location.hash.slice(1)); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } }
   go(); window.addEventListener('hashchange', go);
+  // 系譜の図が横にはみ出すときは、真ん中の監督が見える位置に寄せる
+  var map = document.querySelector('.lmap'), me = map && map.querySelector('.me rect');
+  if (me) map.scrollLeft += me.getBoundingClientRect().left + me.getBoundingClientRect().width / 2 - map.getBoundingClientRect().left - map.clientWidth / 2;
 })();
 </script>`,
   });
+}
+
+// 影響の線を過去へたどる（共作の線は向きがないので使わない）。
+// gens[i] は i+1 世代前の監督（いちばん近い世代に1回だけ数える）。path は最も遠い監督から本人までの道
+function traceRoots(id, idx) {
+  const child = new Map([[id, null]]);
+  const gens = [];
+  for (let frontier = [id]; frontier.length;) {
+    const nextGen = [];
+    for (const to of frontier) {
+      for (const e of idx.incoming.get(to) || []) {
+        if (e.mutual || child.has(e.from)) continue;
+        child.set(e.from, to);
+        nextGen.push(e.from);
+      }
+    }
+    if (nextGen.length) gens.push(nextGen);
+    frontier = nextGen;
+  }
+  const born = (x) => idx.byId.get(x).born || 9999;
+  gens.forEach((g) => g.sort((a, b) => born(a) - born(b)));
+  const path = [];
+  for (let x = gens.length ? gens[gens.length - 1][0] : null; x; x = child.get(x)) path.push(x);
+  return { gens, path };
+}
+
+// 監督ページの小さい系譜図（ビルド時に SVG にする）。列は -2, -1, 0（本人）, +1, +2
+const MAP_MAX = 10; // 1列に並べる人数。超えた分は「ほかN人」
+function lineageMap(id, idx, lang, link) {
+  const t = T[lang];
+  const born = (x) => idx.byId.get(x).born || 9999;
+  const side = (map, key) => {
+    const seen = new Set([id]);
+    const take = (from) => {
+      const groups = from.map((p) => {
+        const next = (map.get(p) || []).filter((e) => !e.mutual).map((e) => e[key]).sort((a, b) => born(a) - born(b));
+        return next.filter((c) => !seen.has(c) && seen.add(c)).map((c) => ({ id: c, parent: p }));
+      });
+      // 1人の監督の線だけで埋まらないように、親ごとに順番に1人ずつ選ぶ。並びは親の順（線が交わらないように）
+      const picked = new Set();
+      for (let i = 0; picked.size < MAP_MAX && groups.some((g) => g[i]); i++) {
+        for (const g of groups) if (g[i] && picked.size < MAP_MAX) picked.add(g[i]);
+      }
+      const all = groups.flat();
+      return { shown: all.filter((n) => picked.has(n)), more: all.length - picked.size };
+    };
+    const g1 = take([id]);
+    return [g1, take(g1.shown.map((n) => n.id))];
+  };
+  const left = side(idx.incoming, 'from'), right = side(idx.outgoing, 'to');
+  const cols = [[-2, left[1]], [-1, left[0]], [0, { shown: [{ id }], more: 0 }], [1, right[0]], [2, right[1]]]
+    .filter(([, c]) => c.shown.length);
+  if (cols.length < 2) return '';
+  const W = 162, H = 32, GX = 36, GY = 10, TOP = 28;
+  const rows = Math.max(...cols.map(([, c]) => c.shown.length + (c.more ? 1 : 0)));
+  const height = TOP + rows * (H + GY);
+  const first = cols[0][0], width = (cols[cols.length - 1][0] - first) * (W + GX) + W;
+  const pos = new Map(); // 「列:id」→ 左上の座標
+  for (const [g, c] of cols) {
+    const x = (g - first) * (W + GX), y0 = TOP + ((rows - c.shown.length - (c.more ? 1 : 0)) * (H + GY)) / 2;
+    c.shown.forEach((n, i) => pos.set(`${g}:${n.id}`, { x, y: y0 + i * (H + GY) }));
+    c.x = x; c.moreY = y0 + c.shown.length * (H + GY) + H / 2;
+  }
+  let lines = '', nodes = '';
+  for (const [g, c] of cols) {
+    const color = `style="--g:var(--gen-${Math.abs(g)})"`;
+    for (const n of c.shown) {
+      const p = pos.get(`${g}:${n.id}`), o = idx.byId.get(n.id);
+      if (g !== 0) {
+        const q = pos.get(`${g - Math.sign(g)}:${n.parent}`);
+        const [a, b] = g < 0 ? [p, q] : [q, p]; // 左（影響を与えた側）から右へ
+        const x1 = a.x + W, y1 = a.y + H / 2, x2 = b.x, y2 = b.y + H / 2, m = (x1 + x2) / 2;
+        lines += `<path ${color} d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}"/>`;
+      }
+      const name = pick(o.name, lang);
+      const size = Math.min(13, Math.floor(((W - 16) / ([...name].length * (/[^\x00-\u024f]/.test(name) ? 1 : 0.56))) * 10) / 10);
+      nodes += `<a href="${link(n.id)}" class="${g === 0 ? 'me' : ''}" ${color}><rect x="${p.x}" y="${p.y}" width="${W}" height="${H}" rx="16"/><text x="${p.x + W / 2}" y="${p.y + H / 2}" font-size="${size}">${esc(name)}</text></a>`;
+    }
+    if (c.more) nodes += `<text class="more" x="${c.x + W / 2}" y="${c.moreY}">${t.mapMore(c.more)}</text>`;
+  }
+  const heads = [[-1, t.mapIn], [1, t.mapOut]].map(([g, label]) => {
+    const c = cols.find((x) => x[0] === g);
+    return c ? `<text class="head" x="${c[1].x + W / 2}" y="10">${label}</text>` : '';
+  }).join('');
+  return `<div class="lmap"><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${t.mapTitle}">${heads}<g class="links">${lines}</g>${nodes}</svg></div>`;
 }
 
 function kanchoPage(lang) {
@@ -269,7 +403,7 @@ export function buildIchigyo(data, out) {
     const sorted = [...withPages].sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
     writePage(out, [lang], homePage(lang, sorted, linked, quoteSection(data, lang)));
     writePage(out, [lang, 'kancho'], kanchoPage(lang));
-    for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || []));
+    for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
   }
   return withPages.length;
 }

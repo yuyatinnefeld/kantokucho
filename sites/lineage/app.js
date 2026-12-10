@@ -133,8 +133,6 @@
     // 点がある枠は、名前を少し右へ寄せ、点とかぶらない幅で文字の大きさを決める
     var tw = ms ? TW - 16 : TW, tx = ms ? x + 16 + tw / 2 : x + TW / 2;
     g.appendChild(el('text', { x: tx, y: y, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(pick(d.name), tw, 13) + 'px' }, pick(d.name)));
-    // 最高賞をとった監督は、枠の右上に金色の小さな点
-    if (d.nAwards) g.appendChild(el('circle', { class: 'adot', cx: x + TW - 12, cy: y - TH / 2, r: 4 }));
     // 名前を押すと、その監督の系譜へ移る（先の層を開くのは＋の印）
     function act() { if (cls.indexOf('focus') < 0) go(id); }
     g.addEventListener('click', act);
@@ -190,8 +188,8 @@
     svg.style.minWidth = W + 'px';
     svg.setAttribute('aria-label', T.graphLabel + ' — ' + pick(byId[id].name));
 
-    if (up.maxD) svg.appendChild(el('text', { x: PAD, y: 20, class: 'col' }, T.influencedBy));
-    if (down.maxD) svg.appendChild(el('text', { x: W - PAD, y: 20, class: 'col', 'text-anchor': 'end' }, T.influenced));
+    svg.appendChild(el('text', { x: PAD, y: 20, class: 'col' }, T.influencedBy + (up.maxD ? '' : ' 0')));
+    svg.appendChild(el('text', { x: W - PAD, y: 20, class: 'col', 'text-anchor': 'end' }, T.influenced + (down.maxD ? '' : ' 0')));
 
     var lines = el('g', { class: 'lines' });
     var nodes = el('g');
@@ -309,8 +307,6 @@
   function setGroup(gid) {
     active = gid;
     drawGroups();
-    var id = decodeURIComponent(location.hash.slice(1)) || DATA.start;
-    if (byId[id]) drawMates(byId[id]);
   }
   // 選んだ運動の仲間の枠を、その運動の色で塗り、ほかを薄くする
   function light() {
@@ -322,79 +318,47 @@
       if (on) g.style.setProperty('--g', m.color); else g.style.removeProperty('--g');
     });
   }
-  // パネルに、この監督の運動と、同じ運動の仲間（図にいなくても）を出す
-  var matesFor = null, matesOpen = false;
-  function drawMates(d) {
-    var box = panel.querySelector('.mates');
-    if (box) box.remove();
-    var ms = movesOf[d.id];
-    if (!ms) return;
-    // ふだんは折りたたむ（見出しと運動の数だけ）。開いたかどうかは、同じ監督のあいだ覚えておく
-    if (matesFor !== d.id) { matesFor = d.id; matesOpen = false; }
-    box = h('details', 'mates panel-fold');
-    box.open = matesOpen;
-    box.addEventListener('toggle', function () { matesOpen = box.open; });
-    var sum = h('summary'), h3 = h('h3', null, T.groupMates);
-    h3.appendChild(h('span', 'count', String(ms.length)));
-    sum.appendChild(h3); box.appendChild(sum);
-    ms.forEach(function (m) {
-      var row = h('p', 'mrow');
-      var b = h('button', 'gchip' + (m.id === active ? ' on' : ''), null);
-      b.type = 'button';
-      b.style.setProperty('--g', m.color);
-      b.appendChild(h('span', 'gdot', null));
-      b.appendChild(document.createTextNode(pick(m.name)));
-      b.addEventListener('click', function () { setGroup(active === m.id ? null : m.id); });
-      row.appendChild(b);
-      m.members.filter(function (x) { return x !== d.id && byId[x]; }).forEach(function (x, i) {
-        if (i) row.appendChild(document.createTextNode('・'));
-        var a = h('button', 'mate', pick(byId[x].name));
-        a.type = 'button';
-        a.addEventListener('click', function () { go(x); });
-        row.appendChild(a);
-      });
-      var all = h('a', 'msrc', T.groupPage.replace('{name}', pick(m.name)));
-      all.href = '../m/' + m.id + '/';
-      row.appendChild(all);
-      box.appendChild(row);
-    });
-    var cols = panel.querySelector('.panel-cols');
-    panel.insertBefore(box, cols);
-  }
 
   function drawPanel(d, ins, outs, mates) {
     panel.textContent = '';
-    panel.appendChild(h('p', 'kicker', [pick(d.country), pick(d.region), years(d)].filter(Boolean).join(' · ').toUpperCase()));
-    panel.appendChild(h('h2', null, pick(d.name)));
-    // 最高賞。押すと映画祭のページのその映画祭へ
-    if (d.awards && d.awards.length) {
-      // ふだんは折りたたむ
-      var awd = h('details', 'panel-fold awards-fold'), aws = h('summary'), awh = h('h3', null, T.topPrizes);
-      awh.appendChild(h('span', 'count', String(d.awards.length)));
-      aws.appendChild(awh); awd.appendChild(aws);
-      var aw = h('ul', 'awards-of', null);
-      aw.setAttribute('aria-label', T.topPrizes);
-      d.awards.forEach(function (a) {
-        var li = h('li', null, null);
-        var link = h('a', 'award', pick(a.label));
-        link.href = '../awards/#' + a.festival;
-        li.appendChild(link);
-        li.appendChild(h('span', 'aw-y', String(a.year)));
-        li.appendChild(h('span', 'aw-t', pick(a.film)));
-        aw.appendChild(li);
-      });
-      awd.appendChild(aw);
-      panel.appendChild(awd);
-    }
+    // 監督の名札。監督ページがある監督は、名札全体がそのページへのリンク
+    var card = h(d.hasPage ? 'a' : 'div', 'pcard'), body = h('div', 'pcard-body');
+    if (d.hasPage) card.href = '../d/' + d.id + '/';
+    body.appendChild(h('p', 'kicker', [pick(d.country), pick(d.region), years(d)].filter(Boolean).join(' · ').toUpperCase()));
+    body.appendChild(h('h2', null, pick(d.name)));
+    var other = d.name[LANG === 'ja' ? 'en' : 'ja'];
+    if (other && other !== pick(d.name)) body.appendChild(h('p', 'pcard-other', other));
+    if (d.line) { var q = h('p', 'pcard-line', d.line); q.lang = 'ja'; body.appendChild(q); }
+    card.appendChild(body);
     if (d.hasPage) {
-      var a = h('a', 'jp', T.toPage);
-      a.href = '../d/' + d.id + '/';
-      panel.appendChild(a);
+      var go_ = h('span', 'pcard-go');
+      if (d.nFilms) { go_.appendChild(h('b', null, String(d.nFilms))); go_.appendChild(h('span', 'pcard-unit', T.filmsUnit)); }
+      go_.appendChild(h('span', 'pcard-cta', T.toPage));
+      card.appendChild(go_);
+    }
+    var slot = document.getElementById('card');
+    slot.textContent = '';
+    slot.appendChild(card);
+    // 同じ仲間：監督ページと同じ枠（本人のカードは外す）
+    var groups = movesOf[d.id] || [];
+    if (groups.length) {
+      var md = h('details', 'panel-fold panel-moves'), ms = h('summary'), mh = h('h3', null, CFG.sameMove), others = {};
+      md.open = true;
+      ms.appendChild(mh); md.appendChild(ms);
+      groups.forEach(function (m) {
+        var box = document.getElementById('mg-' + m.id).content.cloneNode(true);
+        var self = box.querySelector('.mcard[data-id="' + d.id + '"]');
+        if (self) self.parentNode.removeChild(self);
+        m.members.forEach(function (id) { if (id !== d.id) others[id] = true; });
+        md.appendChild(box);
+      });
+      mh.appendChild(h('span', 'count', String(Object.keys(others).length)));
+      panel.appendChild(md);
     }
     var cols = h('div', 'panel-cols');
     [[T.influencedBy, ins, 'from', 'in'], [T.influenced, outs, 'to', 'out']].forEach(function (s) {
       var col = h('div', 'panel-col');
-      // 線がない側は空けておく（見出しも出さない）
+      // 線がない側は、開けない見出しに 0 を出す
       // ふだんは折りたたむ（見出しと人数だけ。押すと開く）
       if (s[1].length) {
         var det = h('details', 'panel-fold'), sum = h('summary'), h3 = h('h3', null, s[0]);
@@ -402,6 +366,11 @@
         sum.appendChild(h3); det.appendChild(sum);
         s[1].forEach(function (e) { det.appendChild(edgeItem(e, e[s[2]], s[3])); });
         col.appendChild(det);
+      } else {
+        var none = h('h3', null, s[0]);
+        none.appendChild(h('span', 'count', '0'));
+        var wrap = h('div', 'panel-fold panel-none');
+        wrap.appendChild(none); col.appendChild(wrap);
       }
       cols.appendChild(col);
     });
@@ -415,7 +384,6 @@
       mc.appendChild(md);
       panel.appendChild(mc);
     }
-    drawMates(d);
   }
 
   // 最初の画面：図は出さず、線の見本を1本と「ここから始める」監督を見せる
@@ -523,7 +491,7 @@
   function render() {
     var id = decodeURIComponent(location.hash.slice(1));
     if (!byId[id]) { showStart(); return; }
-    // 最高賞と線の説明・出典は、その監督の頭文字のファイルにある。読んでから描く
+    // 線の説明・出典は、その監督の頭文字のファイルにある。読んでから描く
     if (!detailed[id]) { KDATA.detail(id).then(function () { detailed[id] = true; if (decodeURIComponent(location.hash.slice(1)) === id) render(); }); return; }
     startEl.hidden = listEl.hidden = true; lineageEl.hidden = false;
     // 共作（向きのない線）は影響の左右に入れず、別の欄に並べる
