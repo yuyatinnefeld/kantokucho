@@ -1,4 +1,4 @@
-// このサイトについて。/<lang>/about/ と、トップの下のほうの両方に同じ本文を載せる。文言は sites/i18n.mjs の aboutPage。
+// このサイトについて。/<lang>/about/。文言は sites/i18n.mjs の aboutPage。
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS } from '../i18n.mjs';
 import { writePage } from '../common.mjs';

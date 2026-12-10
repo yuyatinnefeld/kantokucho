@@ -416,8 +416,11 @@ body:not(.p-movements) .rule { color: var(--deep); }
 .about h1 { margin: 0 0 24px; font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 5vw, 36px); line-height: 1.5; }
 .about h2, .about h3 { margin: 24px 0 0; }
 .about h3 { font-size: 14px; }
-/* トップの下のほうに載せる「このサイトについて」 */
-.home-about { padding-top: 0; }
 .about-start a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--field); color: var(--accent); font-weight: 600; }
 .about-start a:hover, body:not(.p-movements) .about-start a:hover { background: var(--accent-soft); color: var(--accent); }
 .about-start { margin-top: 32px; }
+/* 台詞で当てる：枠は「ひとことで出会う」と同じ */
+.quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
+.quote-hint:not(:empty) { margin-bottom: 16px; }
+/* 説明のすぐ後に置くときは、下の検索欄との間をあける */
+.home-hero + #meet { margin: 16px 0 12px; }

@@ -27,6 +27,7 @@ export const T = {
     homeLead: 'The directors you love had directors they loved. Follow the lineage, and the style comes into view.',
     worksLabel: 'Films', worksCount: (n) => `${n}`,
     nextTitle: 'Who to meet next', nextMove: (n) => `Same movement: ${n}`, nextVia: (n) => `Through ${n}`, nextGen: 'Same country, same generation', nextShelf: (n) => `Same shelf: ${n}`, nextEra: 'Same region, same years', onShelves: 'On the shelves', noLineage: 'No lines of influence found for this director yet. We are still looking.',
+    quoteUi: { label: 'Name the director from a line', reveal: 'Show answer', hint: 'Hint', next: 'Next line', go: 'Director page →', ending: 'This is the last line of the film.' },
     meetLabel: 'Meet a director by one line', meetReveal: 'Who is it?', meetNext: 'Another one', meetGo: 'Meet this director →',
     doorsLabel: 'Where to start',
     doors: [
@@ -170,6 +171,7 @@ export const T = {
     homeLead: '好きな監督にも、好きな監督がいた。<br>系譜を知ると、作風が見えてくる。',
     worksLabel: '作品', worksCount: (n) => `${n}本`,
     nextTitle: '次に会う監督', nextMove: (n) => `同じ仲間：${n}`, nextVia: (n) => `${n}を通じて`, nextGen: '同じ国・同じ世代', nextShelf: (n) => `同じ棚：${n}`, nextEra: '同じ地域・同じ時代', onShelves: 'この監督がいる棚', noLineage: 'この監督の系譜は、まだ見つかっていません。いま探しています。',
+    quoteUi: { label: '台詞で当てる', reveal: '答えを見る', hint: 'ヒント', next: '次の台詞', go: '監督のページへ →', ending: 'これは映画の最後の台詞です。' },
     meetLabel: 'ひとことで出会う', meetReveal: '誰の映画？', meetNext: 'もう一人', meetGo: 'この監督を見る →',
     doorsLabel: 'はじめかた',
     doors: [

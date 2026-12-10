@@ -68,7 +68,9 @@ export function loadData() {
     }
   }
   for (const d of directors) if (d._awards) d._awards.sort((x, y) => x.year - y.year);
-  return { directors, influences, codes, shelves, movements, festivals, awards, excluded };
+  // 名台詞（data/quotes.yaml）。なくてもよい
+  const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
+  return { directors, influences, codes, shelves, movements, festivals, awards, excluded, quotes };
 }
 
 // 監督IDで引ける形にして、影響関係を両方向から引けるようにする

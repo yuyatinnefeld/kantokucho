@@ -7,7 +7,7 @@ import { layout, SITE } from '../layout.mjs';
 import { writePage, regionChips, kanBtn } from '../common.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel } from '../../scripts/lib.mjs';
-import { aboutText } from '../about/build.mjs';
+import { quoteSection } from '../quotes/section.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -110,7 +110,7 @@ function kanchoPage(lang) {
   return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
 }
 
-function homePage(lang, directors, linked) {
+function homePage(lang, directors, linked, quote) {
   const t = T[lang];
   const root = '../';
   // 監督は全員を名前順に1つのリストで持つ。最初は隠しておき、「監督」か地域のボタン、または名前の検索で出す
@@ -120,6 +120,12 @@ function homePage(lang, directors, linked) {
   ${lang === 'en' ? `<p class="subtitle">${esc(t.subtitle)}</p>` : ''}
   <p class="home-lead">${t.homeLead}</p>
 </section>
+${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" hidden>
+  <h2 class="meet-label" id="meetLabel">${t.meetLabel}</h2>
+  <p class="meet-line" id="meetLine" lang="ja" aria-live="polite"></p>
+  <div class="meet-answer" id="meetAnswer" aria-live="polite" hidden><b id="meetName"></b><span id="meetSub"></span></div>
+  <div class="meet-act"><button type="button" class="meet-btn main" id="meetReveal">${t.meetReveal}</button><a class="meet-btn main" id="meetGo" hidden>${t.meetGo}</a><button type="button" class="meet-btn" id="meetNext">${t.meetNext}</button></div>
+</section>` : ''}
 <section>
   <div class="find">
     <label for="find" class="sr">${t.homeFindLabel}</label>
@@ -132,17 +138,8 @@ function homePage(lang, directors, linked) {
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
 </section>
-${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" hidden>
-  <h2 class="meet-label" id="meetLabel">${t.meetLabel}</h2>
-  <p class="meet-line" id="meetLine" lang="ja" aria-live="polite"></p>
-  <div class="meet-answer" id="meetAnswer" aria-live="polite" hidden><b id="meetName"></b><span id="meetSub"></span></div>
-  <div class="meet-act"><button type="button" class="meet-btn main" id="meetReveal">${t.meetReveal}</button><a class="meet-btn main" id="meetGo" hidden>${t.meetGo}</a><button type="button" class="meet-btn" id="meetNext">${t.meetNext}</button></div>
-</section>` : ''}
-<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>
-<section class="about home-about" aria-labelledby="aboutLabel">
-  <h2 class="rule" id="aboutLabel">${t.nav.about}</h2>
-  ${aboutText(lang, 'h3')}
-</section>`;
+${quote.html}
+<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>`;
   // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
   const tail = `<script>
 (function () {
@@ -210,7 +207,7 @@ ${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" h
   }
 })();
 </script>`;
-  return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', tail });
+  return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', tail: tail + quote.tail });
 }
 
 export function buildIchigyo(data, out) {
@@ -267,7 +264,7 @@ export function buildIchigyo(data, out) {
   const linked = new Set(data.influences.flatMap((e) => [e.from, e.to]));
   for (const lang of LANGS) {
     const sorted = [...withPages].sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
-    writePage(out, [lang], homePage(lang, sorted, linked));
+    writePage(out, [lang], homePage(lang, sorted, linked, quoteSection(data, lang)));
     writePage(out, [lang, 'kancho'], kanchoPage(lang));
     for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || []));
   }

@@ -33,6 +33,7 @@ kantokucho/
 │   ├── influences/<id>.yaml    ← 影響の線。影響を受けた監督ごとに1ファイル。出典が必須
 │   ├── codes.yaml              ← 国コードと地域コードの表
 │   ├── movements.yaml          ← 仲間（映画運動）
+│   ├── quotes.yaml             ← 名台詞（トップの「台詞で当てる」）
 │   ├── shelves/<id>.yaml       ← 棚
 │   ├── festivals.yaml          ← 映画祭（紹介・最高賞の名前・出典）
 │   ├── awards.yaml             ← このサイトの監督の最高賞（作品の印になる）

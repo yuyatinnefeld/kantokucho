@@ -1,0 +1,456 @@
+# 名台詞（トップの「台詞で当てる」）。
+# quote は原語のまま。ja / en は自分で訳す（字幕の訳は写さない）。原語と同じ言語の訳は書かない。
+# director.id は data/directors/ にいれば監督ページへリンクする。いなければ名前だけ出す。
+# ending: true は映画の最後の台詞（ネタバレの注意を出す）。
+
+- quote: "Jusqu'ici, tout va bien."
+  lang: fr
+  ja: "ここまでは、まだ大丈夫。"
+  en: "So far, so good."
+  film: { ja: "憎しみ", en: "La Haine" }
+  year: 1995
+  director: { id: mathieu-kassovitz, ja: "マチュー・カソヴィッツ", en: "Mathieu Kassovitz" }
+
+- quote: "Si vous n'aimez pas la mer, si vous n'aimez pas la montagne, si vous n'aimez pas la ville… allez vous faire foutre !"
+  lang: fr
+  ja: "海が嫌いなら、山が嫌いなら、街が嫌いなら……勝手にくたばれ！"
+  en: "If you don't like the sea, if you don't like the mountains, if you don't like the city… go to hell!"
+  film: { ja: "勝手にしやがれ", en: "Breathless" }
+  year: 1960
+  director: { id: jean-luc-godard, ja: "ジャン＝リュック・ゴダール", en: "Jean-Luc Godard" }
+
+- quote: "Forget it, Jake. It's Chinatown."
+  lang: en
+  ja: "忘れろ、ジェイク。ここはチャイナタウンだ。"
+  film: { ja: "チャイナタウン", en: "Chinatown" }
+  year: 1974
+  director: { id: roman-polanski, ja: "ロマン・ポランスキー", en: "Roman Polanski" }
+  ending: true
+
+- quote: "Here's looking at you, kid."
+  lang: en
+  ja: "君の瞳に乾杯。"
+  film: { ja: "カサブランカ", en: "Casablanca" }
+  year: 1942
+  director: { id: michael-curtiz, ja: "マイケル・カーティス", en: "Michael Curtiz" }
+
+- quote: "May the Force be with you."
+  lang: en
+  ja: "フォースと共にあらんことを。"
+  film: { ja: "スター・ウォーズ", en: "Star Wars" }
+  year: 1977
+  director: { id: george-lucas, ja: "ジョージ・ルーカス", en: "George Lucas" }
+
+- quote: "I'm gonna make him an offer he can't refuse."
+  lang: en
+  ja: "奴には、断れない話を持ちかける。"
+  film: { ja: "ゴッドファーザー", en: "The Godfather" }
+  year: 1972
+  director: { id: francis-ford-coppola, ja: "フランシス・フォード・コッポラ", en: "Francis Ford Coppola" }
+
+- quote: "You talkin' to me?"
+  lang: en
+  ja: "俺に言ってるのか？"
+  film: { ja: "タクシードライバー", en: "Taxi Driver" }
+  year: 1976
+  director: { id: martin-scorsese, ja: "マーティン・スコセッシ", en: "Martin Scorsese" }
+
+- quote: "Nobody's perfect."
+  lang: en
+  ja: "完璧な人間なんていないさ。"
+  film: { ja: "お熱いのがお好き", en: "Some Like It Hot" }
+  year: 1959
+  director: { id: billy-wilder, ja: "ビリー・ワイルダー", en: "Billy Wilder" }
+  ending: true
+
+- quote: "Rosebud."
+  lang: en
+  ja: "バラのつぼみ。"
+  film: { ja: "市民ケーン", en: "Citizen Kane" }
+  year: 1941
+  director: { id: orson-welles, ja: "オーソン・ウェルズ", en: "Orson Welles" }
+
+- quote: "There's no place like home."
+  lang: en
+  ja: "おうちがいちばん。"
+  film: { ja: "オズの魔法使", en: "The Wizard of Oz" }
+  year: 1939
+  director: { id: victor-fleming, ja: "ヴィクター・フレミング", en: "Victor Fleming" }
+
+- quote: "You're gonna need a bigger boat."
+  lang: en
+  ja: "もっと大きい船が要るぞ。"
+  film: { ja: "ジョーズ", en: "Jaws" }
+  year: 1975
+  director: { id: steven-spielberg, ja: "スティーヴン・スピルバーグ", en: "Steven Spielberg" }
+
+- quote: "Open the pod bay doors, HAL."
+  lang: en
+  ja: "ポッド格納庫の扉を開けてくれ、HAL。"
+  film: { ja: "2001年宇宙の旅", en: "2001: A Space Odyssey" }
+  year: 1968
+  director: { id: stanley-kubrick, ja: "スタンリー・キューブリック", en: "Stanley Kubrick" }
+
+- quote: "All those moments will be lost in time, like tears in rain."
+  lang: en
+  ja: "そのすべての瞬間も、時の中に消えていく。雨の中の涙のように。"
+  film: { ja: "ブレードランナー", en: "Blade Runner" }
+  year: 1982
+  director: { id: ridley-scott, ja: "リドリー・スコット", en: "Ridley Scott" }
+
+- quote: "Say hello to my little friend!"
+  lang: en
+  ja: "俺の相棒に挨拶しな！"
+  film: { ja: "スカーフェイス", en: "Scarface" }
+  year: 1983
+  director: { id: brian-de-palma, ja: "ブライアン・デ・パルマ", en: "Brian De Palma" }
+
+- quote: "Life was like a box of chocolates."
+  lang: en
+  ja: "人生はチョコレートの箱のようなものだった。"
+  film: { ja: "フォレスト・ガンプ", en: "Forrest Gump" }
+  year: 1994
+  director: { id: robert-zemeckis, ja: "ロバート・ゼメキス", en: "Robert Zemeckis" }
+
+- quote: "Rome! By all means, Rome."
+  lang: en
+  ja: "ローマです。何といっても、ローマです。"
+  film: { ja: "ローマの休日", en: "Roman Holiday" }
+  year: 1953
+  director: { id: william-wyler, ja: "ウィリアム・ワイラー", en: "William Wyler" }
+
+- quote: "Why so serious?"
+  lang: en
+  ja: "なぜそんなに深刻な顔をする？"
+  film: { ja: "ダークナイト", en: "The Dark Knight" }
+  year: 2008
+  director: { id: christopher-nolan, ja: "クリストファー・ノーラン", en: "Christopher Nolan" }
+
+- quote: "Royale with Cheese."
+  lang: en
+  ja: "ロワイヤル・ウィズ・チーズ。"
+  film: { ja: "パルプ・フィクション", en: "Pulp Fiction" }
+  year: 1994
+  director: { id: quentin-tarantino, ja: "クエンティン・タランティーノ", en: "Quentin Tarantino" }
+
+- quote: "Carpe diem. Seize the day, boys."
+  lang: en
+  ja: "カルペ・ディエム。今日をつかめ、諸君。"
+  film: { ja: "いまを生きる", en: "Dead Poets Society" }
+  year: 1989
+  director: { id: peter-weir, ja: "ピーター・ウィアー", en: "Peter Weir" }
+
+- quote: "The first rule of Fight Club is: you do not talk about Fight Club."
+  lang: en
+  ja: "ファイト・クラブのルールその1。ファイト・クラブのことは口にするな。"
+  film: { ja: "ファイト・クラブ", en: "Fight Club" }
+  year: 1999
+  director: { id: david-fincher, ja: "デヴィッド・フィンチャー", en: "David Fincher" }
+
+- quote: "I'm as mad as hell, and I'm not going to take this anymore!"
+  lang: en
+  ja: "俺は猛烈に怒っている。もう我慢できない！"
+  film: { ja: "ネットワーク", en: "Network" }
+  year: 1976
+  director: { id: sidney-lumet, ja: "シドニー・ルメット", en: "Sidney Lumet" }
+
+- quote: "I coulda been a contender."
+  lang: en
+  ja: "俺は挑戦者になれたんだ。"
+  film: { ja: "波止場", en: "On the Waterfront" }
+  year: 1954
+  director: { id: elia-kazan, ja: "エリア・カザン", en: "Elia Kazan" }
+
+- quote: "All right, Mr. DeMille, I'm ready for my close-up."
+  lang: en
+  ja: "デミルさん、クローズアップの準備はできました。"
+  film: { ja: "サンセット大通り", en: "Sunset Boulevard" }
+  year: 1950
+  director: { id: billy-wilder, ja: "ビリー・ワイルダー", en: "Billy Wilder" }
+  ending: true
+
+- quote: "T'as de beaux yeux, tu sais."
+  lang: fr
+  ja: "きれいな目をしてるね。"
+  en: "You have beautiful eyes, you know."
+  film: { ja: "霧の波止場", en: "Port of Shadows" }
+  year: 1938
+  director: { id: marcel-carne, ja: "マルセル・カルネ", en: "Marcel Carné" }
+
+- quote: "Marcello, come here!"
+  lang: en
+  ja: "マルチェロ、こっちへ来て！"
+  film: { ja: "甘い生活", en: "La Dolce Vita" }
+  year: 1960
+  director: { id: federico-fellini, ja: "フェデリコ・フェリーニ", en: "Federico Fellini" }
+
+- quote: "Mittler zwischen Hirn und Händen muss das Herz sein!"
+  lang: de
+  ja: "頭脳と手をつなぐものは、心でなければならない！"
+  en: "The mediator between head and hands must be the heart!"
+  film: { ja: "メトロポリス", en: "Metropolis" }
+  year: 1927
+  director: { id: fritz-lang, ja: "フリッツ・ラング", en: "Fritz Lang" }
+  ending: true
+
+- quote: "웃어라, 온 세상이 너와 함께 웃을 것이다. 울어라, 너 혼자 울게 될 것이다."
+  lang: ko
+  ja: "笑えば、世界は君と共に笑う。泣けば、君はひとりで泣く。"
+  en: "Laugh, and the world laughs with you; weep, and you weep alone."
+  film: { ja: "オールド・ボーイ", en: "Oldboy" }
+  year: 2003
+  director: { id: park-chan-wook, ja: "パク・チャヌク", en: "Park Chan-wook" }
+
+- quote: "山守さん、弾はまだ残っとるがよ。"
+  lang: ja
+  en: "Mr. Yamamori, I still have bullets left."
+  film: { ja: "仁義なき戦い", en: "Battles Without Honor and Humanity" }
+  year: 1973
+  director: { id: fukasaku-kinji, ja: "深作欣二", en: "Kinji Fukasaku" }
+  ending: true
+
+- quote: "A census taker once tried to test me. I ate his liver with some fava beans and a nice Chianti."
+  lang: en
+  ja: "昔、国勢調査員が私を試そうとした。そいつの肝臓は、そら豆と一緒に食べたよ。上等なキャンティを添えてね。"
+  film: { ja: "羊たちの沈黙", en: "The Silence of the Lambs" }
+  year: 1991
+  director: { id: jonathan-demme, ja: "ジョナサン・デミ", en: "Jonathan Demme" }
+
+- quote: "俺たち、もう終わっちゃったのかなぁ。"
+  lang: ja
+  en: "Do you think we're already finished?"
+  film: { ja: "キッズ・リターン", en: "Kids Return" }
+  year: 1996
+  director: { id: kitano-takeshi, ja: "北野武", en: "Takeshi Kitano" }
+  ending: true
+
+- quote: "Sur cette terre, il y a une chose effroyable, c'est que tout le monde a ses raisons."
+  lang: fr
+  ja: "この世には恐ろしいことがひとつある。誰にでも、それなりの理由があるということだ。"
+  en: "The awful thing about this world is that everyone has their reasons."
+  film: { ja: "ゲームの規則", en: "The Rules of the Game" }
+  year: 1939
+  director: { id: jean-renoir, ja: "ジャン・ルノワール", en: "Jean Renoir" }
+
+- quote: "I was born when she kissed me. I died when she left me."
+  lang: en
+  ja: "彼女がキスしたとき、僕は生まれた。彼女が去ったとき、僕は死んだ。"
+  film: { ja: "孤独な場所で", en: "In a Lonely Place" }
+  year: 1950
+  director: { id: nicholas-ray, ja: "ニコラス・レイ", en: "Nicholas Ray" }
+
+- quote: "Match me, Sidney."
+  lang: en
+  ja: "火をくれ、シドニー。"
+  film: { ja: "成功の甘き香り", en: "Sweet Smell of Success" }
+  year: 1957
+  director: { id: null, ja: "アレクサンダー・マッケンドリック", en: "Alexander Mackendrick" }
+
+- quote: "He was some kind of a man."
+  lang: en
+  ja: "たいした男だったよ。"
+  film: { ja: "黒い罠", en: "Touch of Evil" }
+  year: 1958
+  director: { id: orson-welles, ja: "オーソン・ウェルズ", en: "Orson Welles" }
+  ending: true
+
+- quote: "Shut up and deal."
+  lang: en
+  ja: "黙って配って。"
+  film: { ja: "アパートの鍵貸します", en: "The Apartment" }
+  year: 1960
+  director: { id: billy-wilder, ja: "ビリー・ワイルダー", en: "Billy Wilder" }
+  ending: true
+
+- quote: "Tu m'as dit « je t'aime », je t'ai dit « attends »."
+  lang: fr
+  ja: "あなたは「愛してる」と言い、私は「待って」と言った。"
+  en: "You said \"I love you\", I said \"wait\"."
+  film: { ja: "突然炎のごとく", en: "Jules and Jim" }
+  year: 1962
+  director: { id: francois-truffaut, ja: "フランソワ・トリュフォー", en: "François Truffaut" }
+
+- quote: "Soy Ana."
+  lang: es
+  ja: "わたし、アナよ。"
+  en: "It's me, Ana."
+  film: { ja: "ミツバチのささやき", en: "The Spirit of the Beehive" }
+  year: 1973
+  director: { id: victor-erice, ja: "ビクトル・エリセ", en: "Víctor Erice" }
+
+- quote: "It's okay with me."
+  lang: en
+  ja: "僕はかまわないけどね。"
+  film: { ja: "ロング・グッドバイ", en: "The Long Goodbye" }
+  year: 1973
+  director: { id: robert-altman, ja: "ロバート・アルトマン", en: "Robert Altman" }
+
+- quote: "Let everything that's been planned come true."
+  lang: en
+  ja: "もくろまれたことが、すべて叶いますように。"
+  film: { ja: "ストーカー", en: "Stalker" }
+  year: 1979
+  director: { id: andrei-tarkovsky, ja: "アンドレイ・タルコフスキー", en: "Andrei Tarkovsky" }
+
+- quote: "The life of a repo man is always intense."
+  lang: en
+  ja: "取り立て屋の人生は、いつだって濃い。"
+  film: { ja: "レポマン", en: "Repo Man" }
+  year: 1984
+  director: { id: null, ja: "アレックス・コックス", en: "Alex Cox" }
+
+- quote: "あんまり死ぬの怖がるとな、死にたくなっちゃうんだよ。"
+  lang: ja
+  en: "When you fear death too much, you end up wanting to die."
+  film: { ja: "ソナチネ", en: "Sonatine" }
+  year: 1993
+  director: { id: kitano-takeshi, ja: "北野武", en: "Takeshi Kitano" }
+
+- quote: "나 다시 돌아갈래!"
+  lang: ko
+  ja: "俺は帰りたい！"
+  en: "I want to go back!"
+  film: { ja: "ペパーミント・キャンディー", en: "Peppermint Candy" }
+  year: 1999
+  director: { id: lee-chang-dong, ja: "イ・チャンドン", en: "Lee Chang-dong" }
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "Il n'y a pas de plus profonde solitude que celle du samouraï."
+  lang: fr
+  ja: "侍の孤独ほど深いものはない。"
+  en: "There is no solitude deeper than that of the samurai."
+  film: { ja: "サムライ", en: "Le Samouraï" }
+  year: 1967
+  director: { id: jean-pierre-melville, ja: "ジャン＝ピエール・メルヴィル", en: "Jean-Pierre Melville" }
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "I knew these people."
+  lang: en
+  ja: "ある二人を知っていたんだ。"
+  film: { ja: "パリ、テキサス", en: "Paris, Texas" }
+  year: 1984
+  director: { id: wim-wenders, ja: "ヴィム・ヴェンダース", en: "Wim Wenders" }
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "You come to someplace new, and everything looks just the same."
+  lang: en
+  ja: "新しい場所に来たのに、何もかも同じに見える。"
+  film: { ja: "ストレンジャー・ザン・パラダイス", en: "Stranger Than Paradise" }
+  year: 1984
+  director: { id: jim-jarmusch, ja: "ジム・ジャームッシュ", en: "Jim Jarmusch" }
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "È una festa la vita, viviamola insieme."
+  lang: it
+  ja: "人生は祭りだ。一緒に生きよう。"
+  en: "Life is a celebration, let us live it together."
+  film: { ja: "8 1/2", en: "8½" }
+  year: 1963
+  director: { id: federico-fellini, ja: "フェデリコ・フェリーニ", en: "Federico Fellini" }
+  ending: true
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "Das Glück ist nicht immer lustig."
+  lang: de
+  ja: "幸福は、いつも楽しいとは限らない。"
+  en: "Happiness is not always fun."
+  film: { ja: "不安は魂を食いつくす", en: "Ali: Fear Eats the Soul" }
+  year: 1974
+  director: { id: rainer-werner-fassbinder, ja: "ライナー・ヴェルナー・ファスビンダー", en: "Rainer Werner Fassbinder" }
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "A lot of people enjoy being dead."
+  lang: en
+  ja: "死んでいることを楽しんでいる人は、たくさんいる。"
+  film: { ja: "ハロルドとモード", en: "Harold and Maude" }
+  year: 1971
+  director: { id: null, ja: "ハル・アシュビー", en: "Hal Ashby" }
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "地獄も極楽もあるもんけえ。俺はまだまだ生きるんでえ。"
+  lang: ja
+  en: "To hell with heaven and hell. I'm going to go on living."
+  film: { ja: "幕末太陽傳", en: "The Sun in the Last Days of the Shogunate" }
+  year: 1957
+  director: { id: kawashima-yuzo, ja: "川島雄三", en: "Yuzo Kawashima" }
+  ending: true
+
+# 未確認：この言い回しの出典が見つかっていない
+- quote: "我要去告訴別人他們不知道的事情。"
+  lang: zh
+  ja: "みんなが知らないことを、教えてあげたい。"
+  en: "I want to tell people things they don't know."
+  film: { ja: "ヤンヤン 夏の想い出", en: "Yi Yi" }
+  year: 2000
+  director: { id: edward-yang, ja: "エドワード・ヤン", en: "Edward Yang" }
+
+- quote: "ここで働かせてください！"
+  lang: ja
+  en: "Please let me work here!"
+  film: { ja: "千と千尋の神隠し", en: "Spirited Away" }
+  year: 2001
+  director: { id: miyazaki-hayao, ja: "宮崎駿", en: "Hayao Miyazaki" }
+
+- quote: "My precious."
+  lang: en
+  ja: "いとしいしと。"
+  film: { ja: "ロード・オブ・ザ・リング／二つの塔", en: "The Lord of the Rings: The Two Towers" }
+  year: 2002
+  director: { id: peter-jackson, ja: "ピーター・ジャクソン", en: "Peter Jackson" }
+
+- quote: "I wish I knew how to quit you."
+  lang: en
+  ja: "君をあきらめる方法がわかればいいのに。"
+  film: { ja: "ブロークバック・マウンテン", en: "Brokeback Mountain" }
+  year: 2005
+  director: { id: ang-lee, ja: "アン・リー", en: "Ang Lee" }
+
+- quote: "I drink your milkshake!"
+  lang: en
+  ja: "お前のミルクシェイクは、俺が飲んでやる！"
+  film: { ja: "ゼア・ウィル・ビー・ブラッド", en: "There Will Be Blood" }
+  year: 2007
+  director: { id: paul-thomas-anderson, ja: "ポール・トーマス・アンダーソン", en: "Paul Thomas Anderson" }
+
+- quote: "What's the most you ever lost on a coin toss?"
+  lang: en
+  ja: "コイントスで、いちばん大きく負けたのは何だ？"
+  film: { ja: "ノーカントリー", en: "No Country for Old Men" }
+  year: 2007
+  director: { id: joel-coen, ja: "ジョエル＆イーサン・コーエン", en: "Joel and Ethan Coen" }
+
+- quote: "If you guys were the inventors of Facebook, you'd have invented Facebook."
+  lang: en
+  ja: "君たちがフェイスブックの発明者なら、フェイスブックを発明していたはずだ。"
+  film: { ja: "ソーシャル・ネットワーク", en: "The Social Network" }
+  year: 2010
+  director: { id: david-fincher, ja: "デヴィッド・フィンチャー", en: "David Fincher" }
+
+- quote: "Not quite my tempo."
+  lang: en
+  ja: "私のテンポとは少し違う。"
+  film: { ja: "セッション", en: "Whiplash" }
+  year: 2014
+  director: { id: damien-chazelle, ja: "デイミアン・チャゼル", en: "Damien Chazelle" }
+
+- quote: "제시카 외동딸, 일리노이 시카고, 과 선배는 김진모, 그는 네 사촌~"
+  lang: ko
+  ja: "ジェシカは一人娘、イリノイ、シカゴ。学科の先輩はキム・ジンモ、彼はあなたのいとこ～"
+  en: "Jessica, only child, Illinois, Chicago. Her senior in the department is Kim Jin-mo, and he's your cousin~"
+  film: { ja: "パラサイト 半地下の家族", en: "Parasite" }
+  year: 2019
+  director: { id: bong-joon-ho, ja: "ポン・ジュノ", en: "Bong Joon-ho" }
+
+- quote: "僕は、正しく傷つくべきだった。"
+  lang: ja
+  en: "I should have let myself be hurt, properly."
+  film: { ja: "ドライブ・マイ・カー", en: "Drive My Car" }
+  year: 2021
+  director: { id: hamaguchi-ryusuke, ja: "濱口竜介", en: "Ryusuke Hamaguchi" }
+
+- quote: "In another life, I would have really liked just doing laundry and taxes with you."
+  lang: en
+  ja: "別の人生では、君とただ洗濯をして税金の申告をして、そんなふうに暮らしたかった。"
+  film: { ja: "エブリシング・エブリウェア・オール・アット・ワンス", en: "Everything Everywhere All at Once" }
+  year: 2022
+  director: { id: daniel-kwan, ja: "ダニエルズ（ダニエル・クワン＆シャイナート）", en: "Daniels (Daniel Kwan and Daniel Scheinert)" }
