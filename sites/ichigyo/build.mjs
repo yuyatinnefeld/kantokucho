@@ -210,7 +210,7 @@ ${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" h
   }
 })();
 </script>`;
-  return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', tail: tail + quote.tail });
+  return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', description: t.homeLead.replace('<br>', ''), tail: tail + quote.tail });
 }
 
 export function buildIchigyo(data, out) {

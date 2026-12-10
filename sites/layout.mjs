@@ -22,6 +22,18 @@ const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year
 // 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
 
+// 共有したときの画像。リンクを出すアプリは URL ごとに画像を覚えているので、描き直したら番号を上げる
+const OG_IMAGE = 'assets/og.png?v=2';
+const ogTags = ({ title, description, path }) => (SITE_URL ? `<meta property="og:type" content="website">
+<meta property="og:site_name" content="${SITE}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${SITE_URL}${path}">
+<meta property="og:image" content="${SITE_URL}${OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">` : '');
+
 // 明るい・暗いの切り替え。標準は明るい画面（端末の設定には合わせない）。ボタンで選んだら覚えておく。
 // 読み込みの途中で白く光らないように、<head> の中で <html data-theme> を決める。
 const THEME_HEAD = `<script>
@@ -78,15 +90,7 @@ export function layout({ lang, title, root, path, body, current, description, he
 ${THEME_HEAD}
 <meta name="description" content="${esc(description || t.description)}">
 ${hreflang}
-${SITE_URL ? `<meta property="og:type" content="website">
-<meta property="og:site_name" content="${SITE}">
-<meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(description || t.description)}">
-<meta property="og:url" content="${SITE_URL}${lang}/${path}">
-<meta property="og:image" content="${SITE_URL}assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">` : ''}
+${ogTags({ title, description: description || t.description, path: `${lang}/${path}` })}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
@@ -133,7 +137,8 @@ export function langGate() {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${SITE} — Kantokuchō</title>
 ${THEME_HEAD}
-<meta name="description" content="${esc(T.en.description)} / ${esc(T.ja.description)}">
+<meta name="description" content="${esc(T.en.homeLead)}">
+${ogTags({ title: `${SITE} — Kantokuchō`, description: `${T.en.tagline} ${T.en.homeLead}`, path: '' })}
 <script>
 (function () {
   try { var l = localStorage.getItem('lang'); if (l === 'en' || l === 'ja') location.replace(l + '/' + location.hash); } catch (e) {}
