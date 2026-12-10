@@ -347,12 +347,11 @@ button.kan.pop { animation: kanpop .22s ease-out; }
   .cchip { flex: none; white-space: nowrap; }
 }
 
-/* 深緑：白と赤の脇役。区切りの見出し、2つめのボタン、フッター */
-:root { --deep: #2F4A3A; --deep-soft: #EEF1E9; --deep-line: #D5DDCF; }
-body:not(.p-movements) .rule, .sitemap-h { color: var(--deep); }
+/* 深緑：白と赤の脇役。区切りの見出し、2つめのボタン */
+:root { --deep: #2F4A3A; --deep-soft: #EEF1E9; }
+body:not(.p-movements) .rule { color: var(--deep); }
 .meet-btn:not(.main) { border-color: var(--deep); color: var(--deep); }
 .meet-btn:not(.main):hover { background: var(--deep-soft); color: var(--deep); }
-.foot { background: var(--deep-soft); border-top-color: var(--deep-line); }
 .door-go { color: var(--deep); }
 
 /* ナビの明るい・暗いの切り替え */
@@ -370,8 +369,8 @@ body:not(.p-movements) .rule, .sitemap-h { color: var(--deep); }
   --hair: #33302B; --line: #3A3630; --edge-ink: #A89F93; --card: #1D1B18;
   --accent: #F0816D; --accent-fill: #B8412D; --accent-soft: #33201C; --accent-hair: #5C352D;
   --ok: #9DBBA4; --ok-soft: #1F2B22;
-  --deep: #A9C7B2; --deep-soft: #1A211C; --deep-line: #2E3A30;
-  --field: #23211D; --field-line: #4A453D; --hover: #2D2A25; --foot-bg: #1A211C;
+  --deep: #A9C7B2; --deep-soft: #1A211C;
+  --field: #23211D; --field-line: #4A453D; --hover: #2D2A25; --foot-bg: #1D1B18;
   --work: #6FC0A8; --work-soft: #1B2D28;
   --gold-soft: #2E2716; --gold-ink: #DDBB6A; --gold-hover: #3D341C;
   --lang-cur: #36322C; --lang-hover: #2A2722; --select: #5C2E26; --mark: #332C1A;
