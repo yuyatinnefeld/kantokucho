@@ -92,6 +92,7 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 /* トップ（/）の言語の入口 */
 .gate { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 48px; padding-bottom: 48px; }
+.gate .seal { margin-bottom: 20px; }
 .gate h1.site { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(44px, 10vw, 72px); letter-spacing: .06em; }
 .gate .tagline { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
 .gate-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 48px; }
@@ -147,10 +148,18 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 
 /* トップ：短い見出しと、国で選ぶボタン */
-.home-hero { padding: 40px 0 8px; }
+.home-hero { display: flex; align-items: center; gap: 48px; padding: 40px 0 8px; }
+.home-seal { flex: none; }
 .home-hero h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
 .home-hero .subtitle { margin: 6px 0 0; }
 .home-hero .home-lead { margin: 12px 0 0; font-size: 15px; line-height: 1.8; color: var(--sub); }
+/* 携帯：3行が不自然に折り返さないように、落款と文字を小さくする */
+@media (max-width: 560px) {
+  .home-hero { justify-content: space-between; gap: 12px; }
+  .home-hero h1 { font-size: 23px; }
+  .home-hero .home-lead { font-size: 14px; }
+  .home-seal { width: 44px; height: 44px; }
+}
 .cchips { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 0 12px; }
 .cchip { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; }
 .cchip small { font-size: 12px; color: var(--sub); }

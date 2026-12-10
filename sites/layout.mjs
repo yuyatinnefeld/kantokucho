@@ -147,6 +147,7 @@ ${THEME_HEAD}
 </head>
 <body>
 <div class="wrap gate">
+  <img class="seal" src="assets/icon.svg" alt="" width="72" height="72">
   <h1 class="site" lang="ja">${SITE}</h1>
   <p class="tagline">${esc(T.en.subtitle)}</p>
   <div class="gate-links">

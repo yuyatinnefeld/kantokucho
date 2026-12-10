@@ -116,9 +116,12 @@ function homePage(lang, directors, linked, quote) {
   // 監督は全員を名前順に1つのリストで持つ。最初は隠しておき、「監督」か地域のボタン、または名前の検索で出す
   const body = `
 <section class="home-hero">
-  <h1>${t.tagline}</h1>
-  ${lang === 'en' ? `<p class="subtitle">${esc(t.subtitle)}</p>` : ''}
-  <p class="home-lead">${t.homeLead}</p>
+  <div>
+    <h1>${t.tagline}</h1>
+    ${lang === 'en' ? `<p class="subtitle">${esc(t.subtitle)}</p>` : ''}
+    <p class="home-lead">${t.homeLead}</p>
+  </div>
+  <img class="home-seal" src="${root}assets/icon.svg" alt="" width="112" height="112">
 </section>
 <section>
   <div class="find">
