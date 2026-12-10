@@ -6,7 +6,7 @@
 .choices { padding-bottom: 24px; border-top: 1px solid var(--hair); }
 .choices .era[hidden] { display: none; }
 .choices .row { display: flex; flex-wrap: wrap; gap: 8px; padding: 2px 0 18px; }
-.choices button { padding: 7px 14px; border: 1px solid #CFC8BB; border-radius: 999px; background: #fff; color: var(--ink); font-size: 14px; }
+.choices button { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; }
 .choices button:hover { border-color: var(--ink); }
 .choices button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 500; }
 .choices button:disabled { opacity: .35; cursor: default; }
@@ -16,13 +16,13 @@
 .result[hidden] { display: none; }
 #three { width: 100%; height: auto; display: block; }
 #three .lines path { fill: none; stroke: var(--edge); stroke-width: 1.2; }
-#three .node rect { fill: #fff; stroke: #CFC8BB; }
+#three .node rect { fill: var(--field); stroke: var(--field-line); }
 #three .node text { font-weight: 500; font-family: var(--l-sans); fill: var(--ink); }
 #three a.node:hover rect, #three a.node:focus-visible rect { stroke: var(--ink); stroke-width: 1.5; }
-#three .node.pick rect { fill: var(--accent); stroke: var(--accent); }
+#three .node.pick rect { fill: var(--accent-fill); stroke: var(--accent); }
 #three .node.pick text { fill: #fff; }
 #three .node.shared rect { stroke: var(--accent); stroke-width: 2; }
-#three .badge circle { fill: var(--accent); }
+#three .badge circle { fill: var(--accent-fill); }
 #three .badge text { font: 700 11px var(--l-sans); fill: #fff; }
 .legend { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
 
@@ -40,14 +40,14 @@
 /* 選んだ監督（押すと外れる）と、次にすることの一言 */
 .picked { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 8px 0 4px; }
 .picked[hidden] { display: none; }
-.picked button.on { padding: 8px 14px 8px 16px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent); color: #fff; font-size: 15px; font-weight: 500; }
+.picked button.on { padding: 8px 14px 8px 16px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 15px; font-weight: 500; }
 .picked button.on::after { content: " ×"; opacity: .8; }
 .hint { margin: 10px 0 16px; font-size: 14px; color: var(--sub); }
 .hint.next { color: var(--accent); font-weight: 500; }
 /* ここから始める */
 .pick .try-label { margin: 4px 0 8px; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .tries { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 20px; }
-.tries button { padding: 7px 14px; border: 1px solid #CFC8BB; border-radius: 999px; background: #fff; color: var(--ink); font-size: 14px; }
+.tries button { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; }
 .tries button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 500; }
 .tries button:disabled { opacity: .35; cursor: default; }
 /* 地域のボタンと、押すと並ぶ監督（監督帳ページと同じ） */

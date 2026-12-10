@@ -31,7 +31,7 @@
 .wins .ww a:hover { color: var(--accent); }
 .wins .wt { color: var(--sub); }
 .wins .wt::before { content: "『"; } .wins .wt::after { content: "』"; }
-.wins .wp { font-size: 12px; color: #8A6A1F; }
+.wins .wp { font-size: 12px; color: var(--gold-ink); }
 .wnone { margin: 6px 0 0; font-size: 13px; color: var(--sub); }
 .fest .winners .src { margin-top: 6px; }
 html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::after { content: "”"; }
@@ -55,9 +55,9 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 /* 受賞一覧の監督リンク：墨のまま、点線の下線でリンクとわかるように */
 .wins .ww a { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; }
 /* 特別賞（スペシャル・パルムドールなど）：最高賞と混ざらないよう、金茶の印と左の線で分ける */
-.wins li.special { padding-left: 8px; border-left: 2px solid #8A6A1F; }
-.wins li.special .wy { color: #8A6A1F; }
-.wins .wsp { font-size: 12px; color: #8A6A1F; border: 1px solid rgba(138, 106, 31, .45); border-radius: 2px; padding: 0 5px; line-height: 1.6; }
+.wins li.special { padding-left: 8px; border-left: 2px solid var(--gold-ink); }
+.wins li.special .wy { color: var(--gold-ink); }
+.wins .wsp { font-size: 12px; color: var(--gold-ink); border: 1px solid rgba(138, 106, 31, .45); border-radius: 2px; padding: 0 5px; line-height: 1.6; }
 .wins .wtk { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
 .wins .kan { flex: none; }
 

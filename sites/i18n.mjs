@@ -8,6 +8,7 @@ export const T = {
     htmlLang: 'en',
     other: 'ja', otherLabel: 'JP',
     navLabel: 'Main',
+    themeLabel: 'Dark mode',
     nav: { directors: '監督帳', lineage: 'Tree', three: 'Compare', movements: 'Waves', shelves: 'Shelf', year: 'Year', awards: 'Fests', kancho: 'List', quiz: 'Quiz' }, // 携帯でも一行に収まる短さに。監督一覧はサイト名で出す
     subtitle: 'Kantokuchō — a notebook of directors',
     tagline: 'From director to director.',
@@ -138,6 +139,7 @@ export const T = {
     htmlLang: 'ja',
     other: 'en', otherLabel: 'EN',
     navLabel: 'メイン',
+    themeLabel: 'ダークモード',
     nav: { directors: '監督帳', lineage: '系譜', three: 'くらべる', movements: '仲間', shelves: '棚', year: '同年', awards: '映画祭', kancho: '観帳', quiz: 'クイズ' }, // 監督一覧はサイト名で出す
     subtitle: 'Kantokuchō — a notebook of directors',
     tagline: '監督から、監督へ。',

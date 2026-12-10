@@ -35,7 +35,7 @@
 .people .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
 .people .line { margin: 6px 0 0; font-family: var(--serif); font-size: 14px; line-height: 1.5; }
 .people .films { margin: 8px 0 0; }
-.people .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: #fff; }
+.people .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: var(--field); }
 .people .film-t .y { margin-left: 6px; font-size: 12px; color: var(--sub); text-decoration: underline dotted; text-underline-offset: 2px; }
 
 .edges { margin: 0; padding: 0; list-style: none; }
@@ -84,7 +84,7 @@
 .mv-first .lbl, .mv-hero .first .lbl { display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: var(--g); color: #fff; font-size: 12px; vertical-align: 2px; }
 
 /* 一覧のカード：ひとことの先は ＋ で開く */
-.mv-more > summary { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; margin-top: 4px; border: 1.5px solid var(--g); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer; color: var(--g); background: #fff; list-style: none; transition: background .15s, color .15s; }
+.mv-more > summary { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; margin-top: 4px; border: 1.5px solid var(--g); border-radius: 50%; font-size: 14px; line-height: 1; cursor: pointer; color: var(--g); background: var(--field); list-style: none; transition: background .15s, color .15s; }
 .mv-more > summary::-webkit-details-marker { display: none; }
 .mv-more > summary::before { content: "＋"; }
 .mv-more > summary:hover, .mv-more[open] > summary { background: var(--g); color: #fff; }

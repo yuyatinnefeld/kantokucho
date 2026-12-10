@@ -22,6 +22,35 @@ const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year
 // 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
 
+// 明るい・暗いの切り替え。選んでいなければ端末の設定に合わせ、ボタンで選んだらそれを覚えておく。
+// 読み込みの途中で白く光らないように、<head> の中で <html data-theme> を決める。
+const THEME_HEAD = `<script>
+(function () {
+  var root = document.documentElement, mq = window.matchMedia('(prefers-color-scheme: dark)');
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark' || (chosen !== 'light' && mq.matches);
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  mq.addEventListener('change', apply);
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>`;
+
+const themeBtn = (label) => `<button type="button" class="theme-btn" aria-label="${label}" title="${label}" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>`;
+
 // lang    : 'en' | 'ja'
 // root    : このページからサイトのいちばん上（/）への相対パス
 // path    : 言語フォルダの中でのこのページの場所（トップは ''、監督ページは 'd/<id>/' など）
@@ -47,6 +76,7 @@ export function layout({ lang, title, root, path, body, current, description, he
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
+${THEME_HEAD}
 <meta name="description" content="${esc(description || t.description)}">
 ${hreflang}
 ${SITE_URL ? `<meta property="og:type" content="website">
@@ -67,7 +97,7 @@ ${head}
 </head>
 <body class="p-${current || 'none'}">
 <header class="top">
-  <nav aria-label="${t.navLabel}">${nav}${langs}</nav>
+  <nav aria-label="${t.navLabel}">${nav}${langs}${themeBtn(t.themeLabel)}</nav>
 </header>
 <div class="wrap">
 ${body}
@@ -103,6 +133,7 @@ export function langGate() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${SITE} — Kantokuchō</title>
+${THEME_HEAD}
 <meta name="description" content="${esc(T.en.description)} / ${esc(T.ja.description)}">
 <script>
 (function () {
@@ -123,6 +154,7 @@ export function langGate() {
     <a href="en/" hreflang="en" lang="en" data-lang="en"><span class="gate-name">English</span><span class="gate-sub">${esc(T.en.tagline)}</span></a>
     <a href="ja/" hreflang="ja" lang="ja" data-lang="ja"><span class="gate-name">日本語</span><span class="gate-sub">${esc(T.ja.tagline)}</span></a>
   </div>
+  ${themeBtn(`${T.en.themeLabel} / ${T.ja.themeLabel}`)}
 </div>
 <script>
 document.querySelectorAll('.gate-links a').forEach(function (a) {

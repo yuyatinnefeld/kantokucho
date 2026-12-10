@@ -3,7 +3,7 @@
 .shelves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
 .shelves-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 0 24px; }
-.chips a { padding: 6px 14px; border: 1px solid #CFC8BB; border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: #fff; }
+.chips a { padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: var(--field); }
 .chips a:hover { border-color: var(--accent); color: var(--accent); }
 .chips a[hidden] { display: none; }
 
@@ -12,7 +12,7 @@
 .shelf[hidden] { display: none; }
 .shelf summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 18px 0; cursor: pointer; list-style: none; }
 .shelf summary::-webkit-details-marker { display: none; }
-.shelf summary::before { content: "＋"; width: 1.2em; color: #8A6A1F; font-size: 14px; } /* 棚の＋は金茶（切り口の＋は朱） */
+.shelf summary::before { content: "＋"; width: 1.2em; color: var(--gold-ink); font-size: 14px; } /* 棚の＋は金茶（切り口の＋は朱） */
 .shelf[open] summary::before { content: "－"; }
 .shelf .nm { font-family: var(--serif); font-size: 22px; }
 .shelf .alt { font-size: 13px; color: var(--sub); }
@@ -28,7 +28,7 @@
 
 /* 棚のテーマに合う作品 */
 .shelf li .films { display: block; margin-top: 6px; }
-.shelf li .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: #fff; }
+.shelf li .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: var(--field); }
 .shelf li .film-t .y { margin-left: 6px; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 2px; }
 .shelf li .film-t .orig { margin-left: 6px; font-size: 12px; color: var(--sub); }
 
