@@ -22,21 +22,20 @@ const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year
 // 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
 
-// 明るい・暗いの切り替え。選んでいなければ端末の設定に合わせ、ボタンで選んだらそれを覚えておく。
+// 明るい・暗いの切り替え。標準は明るい画面（端末の設定には合わせない）。ボタンで選んだら覚えておく。
 // 読み込みの途中で白く光らないように、<head> の中で <html data-theme> を決める。
 const THEME_HEAD = `<script>
 (function () {
-  var root = document.documentElement, mq = window.matchMedia('(prefers-color-scheme: dark)');
+  var root = document.documentElement;
   function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
   var chosen = saved();
   function apply() {
-    var dark = chosen === 'dark' || (chosen !== 'light' && mq.matches);
+    var dark = chosen === 'dark';
     root.setAttribute('data-theme', dark ? 'dark' : 'light');
     var b = document.querySelector('.theme-btn');
     if (b) b.setAttribute('aria-pressed', String(dark));
   }
   apply();
-  mq.addEventListener('change', apply);
   window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
   window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
   document.addEventListener('DOMContentLoaded', apply);
