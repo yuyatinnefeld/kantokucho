@@ -27,7 +27,6 @@
 - [ ] サイトの監督なのに印がない受賞を `data/awards.yaml` に足す（歴代一覧で太字にならない行。例：ワイラーのカンヌ1957年『友情ある説得』）
 
 ## サイトまわり
-- [ ] API の JSON と README の「問い合わせ先」を contact@kantokucho.com にする（`scripts/build.mjs` の `contact`）
 - [ ] アクセス解析のツールを決める（候補：GoatCounter）
 - [ ] コードのライセンスを決める（例：MIT）
 

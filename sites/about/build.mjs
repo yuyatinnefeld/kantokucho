@@ -22,6 +22,8 @@ export function buildAbout(out) {
   <h1>${a.h1}</h1>
   ${aboutText(lang)}
   <p class="about-start"><a href="${ROOT}${lang}/">${a.start}</a></p>
+  <h2>${a.privacy.h}</h2>
+  ${a.privacy.p.map((p) => `<p>${p}</p>`).join('\n  ')}
 </article>
 `;
     writePage(out, [lang, 'about'], layout({
