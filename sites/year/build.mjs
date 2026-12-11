@@ -1,9 +1,10 @@
-// 同じ年（/<lang>/year/）。作品のある監督ぜんぶの作品と監督の生まれた年を、西暦×地域の点図にする（読むのは assets/data/）。
-// #1959 で開くとその年の前後が、#d=監督id でその監督が選ばれる。監督ページと棚の作品の年からここへ飛べる。
+// 同じ年（/<lang>/year/#1959）。1年を一枚で見せる：違う地域の作品をつないだ一文、地域ごとの作品、生まれた監督（読むのは assets/data/）。
+// 年は URL の # に入るので、リンクを送れば同じ年が開く。監督ページと棚の作品の年からここへ飛べる。
 // 作品リストがあるのは照合済みの監督（と Wikipedia から入れた監督）だけなので、データが増えるほど年が埋まっていく。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { hasPage } from '../../scripts/lib.mjs';
+import { fameScores } from './fame.mjs';
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS } from '../i18n.mjs';
 import { writePage, copyAssets, embedJson, GRAPH_FONTS } from '../common.mjs';
@@ -36,41 +37,26 @@ export function yearData(data) {
 
 export function buildYear(data, out) {
   copyAssets(out, 'year', HERE, ['app.js', 'style.css']);
+  const fame = fameScores(data); // よく知られた作品の点数（冒頭の文と並び順）
   for (const lang of LANGS) {
     const t = T[lang];
-    // 監督と作品は assets/data/ から読む。ここに埋めるのは文言だけ
-    const json = embedJson({ lang, t: t.yearJs });
+    // 監督と作品は assets/data/ から読む。ここに埋めるのは文言と作品の点数だけ
+    const json = embedJson({ lang, t: t.yearJs, fame });
     const body = `
-<section class="lineage-intro">
-  <h1>${t.yearH1}</h1>
-  <p>${t.yearLead}</p>
-</section>
 <section class="year-page">
-  <div class="yrange">
-    <button type="button" class="prev" aria-label="${t.yearJs.prev}">←</button>
-    <label class="sr" for="yfrom">${t.yearJs.from}</label>
-    <select id="yfrom"></select>
-    <span aria-hidden="true">〜</span>
-    <label class="sr" for="yto">${t.yearJs.to}</label>
-    <select id="yto"></select>
-    <button type="button" class="next" aria-label="${t.yearJs.next}">→</button>
+  <h1 class="sr">${t.yearH1}</h1>
+  <div class="yhead">
+    <button type="button" class="yprev"></button>
+    <select id="ypick" aria-label="${t.yearJs.pick}"></select>
+    <button type="button" class="ynext"></button>
   </div>
-  <div class="yrow" id="yregions" role="group" aria-label="${t.yearJs.region}"><span class="lbl">${t.yearJs.region}</span></div>
-  <div class="yrow"><label class="lbl" for="ymv">${t.yearJs.movement}</label><select id="ymv"><option value="">${t.yearJs.none}</option></select></div>
-  <form class="search yfind" role="search">
-    <label for="q" class="lbl">${t.yearJs.director}</label>
-    <div class="sbox">
-      <input id="q" type="search" placeholder="${t.findPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
-      <ul id="sugg" class="sugg" role="listbox" hidden></ul>
-    </div>
-    <button type="button" id="dirclear" class="yclear" aria-label="${t.yearJs.dClear}" hidden>×</button>
-  </form>
-  <div class="yrow" id="ykinds" role="group" aria-label="${t.yearJs.show}"><span class="lbl">${t.yearJs.show}</span></div>
-  <p class="ykey"><i></i>${t.yearJs.keyFilm}<i class="b"></i>${t.yearJs.keyBirth}</p>
-  <p class="ycount" aria-live="polite"></p>
-  <div id="ychart"></div>
-  <div id="ycard" aria-live="polite"></div>
-  <div id="ylist"></div>
+  <div class="ybars" role="group" aria-label="${t.yearJs.pick}"></div>
+  <div class="yends" aria-hidden="true"><span></span><span></span></div>
+  <p class="yline" aria-live="polite"></p>
+  <p class="ycount"></p>
+  <div class="yborn" hidden></div>
+  <div id="yregions" role="group" aria-label="${t.yearJs.region}"></div>
+  <div class="ylist"></div>
   <p class="hint">${t.yearNote}</p>
 </section>`;
     writePage(out, [lang, 'year'], layout({

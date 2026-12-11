@@ -1,0 +1,38 @@
+# 同じ年ページで、冒頭の文と各地域の最初に出したい定番の作品　※Claude の下書き。自分の感覚で足し引きして、この行を消す
+# 映画祭の賞がない古い年は、自動の点数（賞・棚・影響の線）だけでは選べないので、ここで補う。
+# 題名は監督の作品リストと同じにする（違うと npm run build が止まる）。
+- { id: robert-wiene, ja: "カリガリ博士" }
+- { id: fritz-lang, ja: "メトロポリス" }
+- { id: fritz-lang, ja: "M" }
+- { id: sergei-eisenstein, ja: "戦艦ポチョムキン" }
+- { id: carl-theodor-dreyer, ja: "裁かるゝジャンヌ" }
+- { id: charlie-chaplin, ja: "黄金狂時代" }
+- { id: charlie-chaplin, ja: "街の灯" }
+- { id: charlie-chaplin, ja: "モダン・タイムス" }
+- { id: charlie-chaplin, ja: "独裁者" }
+- { id: buster-keaton, ja: "キートン将軍" }
+- { id: jean-vigo, ja: "アタラント号" }
+- { id: jean-renoir, ja: "大いなる幻影" }
+- { id: jean-renoir, ja: "ゲームの規則" }
+- { id: marcel-carne, ja: "陽は昇る" }
+- { id: marcel-carne, ja: "天井桟敷の人々" }
+- { id: ozu-yasujiro, ja: "晩春" }
+- { id: ozu-yasujiro, ja: "東京物語" }
+- { id: mizoguchi-kenji, ja: "残菊物語" }
+- { id: mizoguchi-kenji, ja: "雨月物語" }
+- { id: naruse-mikio, ja: "浮雲" }
+- { id: kurosawa-akira, ja: "羅生門" }
+- { id: kurosawa-akira, ja: "七人の侍" }
+- { id: john-ford, ja: "駅馬車" }
+- { id: john-ford, ja: "捜索者" }
+- { id: frank-capra, ja: "スミス都へ行く" }
+- { id: orson-welles, ja: "市民ケーン" }
+- { id: michael-curtiz, ja: "カサブランカ" }
+- { id: alfred-hitchcock, ja: "めまい" }
+- { id: alfred-hitchcock, ja: "サイコ" }
+- { id: billy-wilder, ja: "サンセット大通り" }
+- { id: vittorio-de-sica, ja: "自転車泥棒" }
+- { id: ingmar-bergman, ja: "第七の封印" }
+- { id: satyajit-ray, ja: "大地のうた" }
+- { id: francois-truffaut, ja: "大人は判ってくれない" }
+- { id: jean-luc-godard, ja: "勝手にしやがれ" }

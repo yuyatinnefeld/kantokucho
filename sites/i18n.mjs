@@ -89,10 +89,9 @@ export const T = {
     // 同じ年
     yearTitle: 'Year',
     yearH1: 'The same year, elsewhere.',
-    yearLead: 'Red dots are films, blue dots are the years directors were born. Tap a dot to see that one; tap an empty spot to see everything from that year.',
     yearDescription: 'Films from the same year, side by side.',
     yearNote: 'Films come from director filmographies and from the shelves, so some years are still thin. They fill in as more directors are checked against Wikidata.',
-    yearJs: { prev: 'Earlier', next: 'Later', from: 'From year', to: 'To year', region: 'Region', all: 'All', movement: 'Group', none: 'Any', director: 'Director', dClear: 'Clear director', show: 'Show', films: 'Films', births: 'Directors born', keyFilm: 'Film', keyBirth: 'Director born', title: '{year} — Same year — Kantokuchō', dTitle: '{name} — Same year — Kantokuchō', rangeFilms: '{from}–{to}: {n} films', rangeBirths: '{from}–{to}: {n} directors born', ofGroup: ' ({n} by this group)', chartLabel: 'Films and director birth years from {from} to {to}, by region', empty: 'Nothing on this site yet', yearHead: '{year}', yearSum: 'Films: {n} · Directors born: {m}', emptyYear: 'No films or director births this year.', backYear: '← Everything in {year}', backDir: '← All by {name}', age: 'age {n}', bornEv: 'Born this year', diedEv: 'Died', noMatch: 'No match' },
+    yearJs: { pick: 'Choose a year', title: '{year} — Same year — Kantokuchō', bar: '{year}: {n} films', line1: 'The year {d1} made “{f1}”.', line2: 'The year {d1} made “{f1}”, {d2} made “{f2}”.', line3: 'The year {d1} made “{f1}”, {d2} made “{f2}” and {d3} made “{f3}”.', noFilms: 'No films from this year on the site yet.', count: 'Films: {n} · Directors born: {m}', region: 'Region', all: 'All regions', age: 'age {n}', more: '{n} more ›', less: 'Show less', bornHead: 'Born this year', bornMore: 'and {n} more', sep: ', ' },
 
     // 好きな5人
     threeTitle: 'Compare lineages',
@@ -232,10 +231,9 @@ export const T = {
     // 同じ年
     yearTitle: '同年',
     yearH1: '同じ年、ほかの場所で。',
-    yearLead: '赤い点は映画1本、青い点は監督が生まれた年です。点を押すとその1本が、点のないところを押すとその年の全部が下に出ます。',
     yearDescription: '同じ年に撮られた映画を、並べて見る。',
     yearNote: '監督の作品リストと、棚に入っている作品から集めているので、まだ作品の少ない年があります。Wikidata での照合が進むと埋まっていきます。',
-    yearJs: { prev: '前の期間', next: '次の期間', from: '開始年', to: '終了年', region: '地域', all: 'すべて', movement: '仲間', none: '指定なし', director: '監督', dClear: '監督の指定を外す', show: '表示', films: '映画', births: '生まれた監督', keyFilm: '映画', keyBirth: '監督が生まれた', title: '{year}年｜同じ年｜監督帳', dTitle: '{name}｜同じ年｜監督帳', rangeFilms: '{from}〜{to}年の作品 {n}本', rangeBirths: '{from}〜{to}年に生まれた監督 {n}人', ofGroup: '（うち仲間の作品 {n}本）', chartLabel: '{from}年から{to}年の作品と監督の生まれた年を、地域ごとに示した点図', empty: 'このサイトにはまだありません', yearHead: '{year}年', yearSum: '作品 {n}本　生まれた監督 {m}人', emptyYear: 'この年には、作品も生まれた監督もありません。', backYear: '← {year}年の全部に戻る', backDir: '← {name}の一覧に戻る', age: '{n}歳', bornEv: 'この年に生まれる', diedEv: '亡くなる', noMatch: '見つかりません' },
+    yearJs: { pick: '年を選ぶ', title: '{year}年｜同じ年｜監督帳', bar: '{year}年 {n}本', line1: '{d1}が『{f1}』を撮っていた年。', line2: '{d1}が『{f1}』を撮っていた年、{d2}は『{f2}』を撮っていた。', line3: '{d1}が『{f1}』を撮っていた年、{d2}は『{f2}』を、{d3}は『{f3}』を撮っていた。', noFilms: 'この年の作品は、まだこのサイトにありません。', count: '{n}本 ・ 生まれた監督 {m}人', region: '地域', all: 'すべての地域', age: '{n}歳', more: 'ほか {n}本 ›', less: '閉じる', bornHead: 'この年に生まれた', bornMore: 'ほか{n}人', sep: '、' },
 
     // 好きな5人
     threeTitle: '系譜をくらべる',
