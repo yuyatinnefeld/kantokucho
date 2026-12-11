@@ -17,7 +17,7 @@ export function quoteSection(data, lang) {
   <h2 class="meet-label" id="quoteLabel">${t.label}</h2>
   <p class="meet-line" id="quoteLine" aria-live="polite"></p>
   <div class="quote-hint" id="quoteHint" aria-live="polite"></div>
-  <div class="meet-answer" id="quoteAnswer" aria-live="polite" hidden><b id="quoteName"></b><span id="quoteFilm"></span></div>
+  <div class="meet-answer" id="quoteAnswer" aria-live="polite" hidden><b id="quoteFilm"></b><span id="quoteName"></span></div>
   <div class="meet-act"><button type="button" class="meet-btn main" id="quoteReveal">${t.reveal}</button><a class="meet-btn main" id="quoteGo" hidden>${t.go}</a><button type="button" class="meet-btn" id="quoteMore">${t.hint}</button><button type="button" class="meet-btn" id="quoteNext">${t.next}</button></div>
 </section>`;
   const tail = `<script>
