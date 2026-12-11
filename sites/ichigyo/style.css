@@ -431,6 +431,12 @@ body:not(.p-movements) .rule { color: var(--deep); }
 /* 系譜の図と同い年の監督で使う色。--gen-0 が本人 */
 :root { --gen-0: var(--accent-fill); --gen-1: #C4621A; --gen-2: #94700F; --gen-3: #2F7A66; --gen-4: #2E6FB7; --gen-5: #6A4C93; --gen-6: #8C4A6B; }
 
+/* 生まれた年の「同じ年」ページへのボタン */
+.year-jump { display: inline-block; margin-left: 16px; padding: 4px 14px; border: 1px solid var(--accent); border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: normal; color: var(--accent); }
+.year-jump:hover { background: var(--accent-fill); color: #fff; }
+p > .year-jump { margin-left: 0; }
+.fold > summary .rule:has(.year-jump) { flex-wrap: wrap; row-gap: 8px; }
+
 /* 同い年の監督：年齢の軸に作品の点を並べる */
 .peers { margin-top: 14px; }
 .prow { display: grid; grid-template-columns: 15em minmax(0, 1fr); gap: 0 28px; align-items: center; padding: 12px 10px; border-bottom: 1px solid var(--hair); border-radius: 8px; }

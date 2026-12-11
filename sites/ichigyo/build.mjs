@@ -21,9 +21,10 @@ const line = (text, cls = 'line') =>
 // 長いリストは折りたたむ（作品は FOLD_FILMS 本より多いとき、線は FOLD_EDGES 本より多いとき）
 const FOLD_FILMS = 0, FOLD_EDGES = 0; // 作品と線の一覧は、いつも折りたたむ
 const foldOpen = (on, title) => (on ? `<details class="fold"><summary><h2 class="rule">${title}</h2></summary>` : '');
-const foldSection = (title, n, inner, open = false) => (n > FOLD_EDGES
-  ? `<details class="fold"${open ? ' open' : ''}><summary><h2 class="rule">${title}<span class="count">${n}</span></h2></summary>${inner}</details>`
-  : `<section><h2 class="rule">${title}</h2>${inner}</section>`);
+// side は見出しの右に置くもの（なくてよい）
+const foldSection = (title, n, inner, open = false, side = '') => (n > FOLD_EDGES
+  ? `<details class="fold"${open ? ' open' : ''}><summary><h2 class="rule">${title}<span class="count">${n}</span>${side}</h2></summary>${inner}</details>`
+  : `<section><h2 class="rule">${title}${side}</h2>${inner}</section>`);
 
 function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = []) {
   const t = T[lang];
@@ -64,6 +65,9 @@ ${rows.map(({ o, ages }) => {
   }).join('\n')}
 </div>`;
   };
+  // 生まれた年の「同じ年」ページへ。作品のない年は別の年に飛んでしまうので、出さない
+  const yearJump = d.born && [...idx.byId.values()].some((o) => (o.films || []).some((f) => f.year === d.born))
+    ? `<a class="year-jump" href="${home}year/#${d.born}">${t.peersYear(d.born)}<span aria-hidden="true"> →</span></a>` : '';
   const movesHtml = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
   // 系譜の図：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）
   const mapHtml = lineageMap(d.id, idx, lang, (id) => `${home}lineage/#${id}`);
@@ -98,7 +102,7 @@ ${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.wo
 </section>`).join('')}${films.length > FOLD_FILMS ? '</details>' : ''}
 ${mapHtml ? `<details class="fold" open><summary><h2 class="rule">${t.mapTitle}</h2></summary>${mapHtml}</details>` : ''}
 ${movesHtml ? foldSection(t.sameMoveTitle, new Set(moves.flatMap((m) => m.members.filter((id) => id !== d.id))).size, movesHtml, true) : ''}
-${peers.length ? foldSection(t.peersTitle(d.born), peers.length, peersChart(), true) : ''}
+${peers.length ? foldSection(t.peersTitle(d.born), peers.length, peersChart(), true, yearJump) : yearJump && `<p>${yearJump}</p>`}
 ${!ins.length && !outs.length && !mates.length ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
 ${ins.length ? foldSection(t.influencedBy, ins.length, ins.map((e) => edgeRow(e, e.from, 'in')).join('')) : ''}
 ${outs.length ? foldSection(t.influenced, outs.length, outs.map((e) => edgeRow(e, e.to, 'out')).join('')) : ''}${mates.length ? foldSection(t.madeWith, mates.length, mates.map((e) => edgeRow(e, e.from === d.id ? e.to : e.from, 'in')).join('')) : ''}
