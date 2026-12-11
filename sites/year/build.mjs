@@ -1,5 +1,5 @@
-// 同じ年（/<lang>/year/#1959）。その年に撮られた作品を、作品リストのある監督ぜんぶから集めて年齢順に並べる（作品は assets/data/films/ から読む）。
-// 年は URL の # に入るので、リンクを送れば同じ年が開く。監督ページと棚の作品の年からここへ飛べる。
+// 同じ年（/<lang>/year/）。作品のある監督ぜんぶの作品と監督の生まれた年を、西暦×地域の点図にする（読むのは assets/data/）。
+// #1959 で開くとその年の前後が、#d=監督id でその監督が選ばれる。監督ページと棚の作品の年からここへ飛べる。
 // 作品リストがあるのは照合済みの監督（と Wikipedia から入れた監督）だけなので、データが増えるほど年が埋まっていく。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -46,23 +46,31 @@ export function buildYear(data, out) {
   <p>${t.yearLead}</p>
 </section>
 <section class="year-page">
+  <div class="yrange">
+    <button type="button" class="prev" aria-label="${t.yearJs.prev}">←</button>
+    <label class="sr" for="yfrom">${t.yearJs.from}</label>
+    <select id="yfrom"></select>
+    <span aria-hidden="true">〜</span>
+    <label class="sr" for="yto">${t.yearJs.to}</label>
+    <select id="yto"></select>
+    <button type="button" class="next" aria-label="${t.yearJs.next}">→</button>
+  </div>
+  <div class="yrow" id="yregions" role="group" aria-label="${t.yearJs.region}"><span class="lbl">${t.yearJs.region}</span></div>
+  <div class="yrow"><label class="lbl" for="ymv">${t.yearJs.movement}</label><select id="ymv"><option value="">${t.yearJs.none}</option></select></div>
   <form class="search yfind" role="search">
-    <label for="q" class="sr">${t.findLabel}</label>
+    <label for="q" class="lbl">${t.yearJs.director}</label>
     <div class="sbox">
       <input id="q" type="search" placeholder="${t.findPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
       <ul id="sugg" class="sugg" role="listbox" hidden></ul>
     </div>
+    <button type="button" id="dirclear" class="yclear" aria-label="${t.yearJs.dClear}" hidden>×</button>
   </form>
-  <p class="yof" hidden></p>
-  <div class="ybar">
-    <button type="button" class="prev" aria-label="${t.yearJs.prev}">←</button>
-    <label class="sr" for="ypick">${t.yearJs.pick}</label>
-    <select id="ypick"></select>
-    <button type="button" class="next" aria-label="${t.yearJs.next}">→</button>
-  </div>
+  <div class="yrow" id="ykinds" role="group" aria-label="${t.yearJs.show}"><span class="lbl">${t.yearJs.show}</span></div>
+  <p class="ykey"><i></i>${t.yearJs.keyFilm}<i class="b"></i>${t.yearJs.keyBirth}</p>
   <p class="ycount" aria-live="polite"></p>
-  <div class="ylist"></div>
-  <p class="yborn"></p>
+  <div id="ychart"></div>
+  <div id="ycard" aria-live="polite"></div>
+  <div id="ylist"></div>
   <p class="hint">${t.yearNote}</p>
 </section>`;
     writePage(out, [lang, 'year'], layout({

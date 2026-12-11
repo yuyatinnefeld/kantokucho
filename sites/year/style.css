@@ -1,80 +1,62 @@
 /* 同じ年だけの部品。書体・色は ../lineage/style.css を引き継ぐ。 */
+:root { --birth: #2A6FB0; }
+:root[data-theme="dark"] { --birth: #3F8FD6; }
 .year-page { font-family: var(--l-sans); padding-bottom: 32px; }
-.ybar { display: flex; align-items: center; gap: 10px; padding: 6px 0 4px; }
-.ybar button { width: 44px; height: 44px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); font-size: 18px; color: var(--ink); }
-.ybar button:disabled { opacity: .3; }
-.ybar select { font: inherit; font-size: 22px; font-weight: 600; padding: 6px 12px; border: 1px solid var(--field-line); border-radius: 12px; background: var(--field); color: var(--ink); }
-.ycount { margin: 6px 0 10px; font-size: 13px; color: var(--sub); }
-.yregion { border-bottom: 1px solid var(--hair); }
-.yregion > summary { display: flex; align-items: baseline; gap: 10px; padding: 16px 0; cursor: pointer; list-style: none; }
-.yregion > summary::-webkit-details-marker { display: none; }
-.yregion > summary::before { content: "＋"; width: 1.2em; color: var(--accent); font-size: 14px; }
-.yregion[open] > summary::before { content: "－"; }
-.yregion > summary h2 { margin: 0; font-size: 17px; font-weight: 400; }
-.yregion > summary small { font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
-.yregion .yfilms { margin-bottom: 12px; }
+
+/* 絞り込み */
+.yrange { display: flex; align-items: center; gap: 8px; padding: 6px 0 12px; }
+.yrange > button { flex: none; width: 44px; height: 44px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); font-size: 18px; color: var(--ink); }
+.yrange > button:disabled { opacity: .3; }
+.yrange select { font: inherit; font-size: 20px; font-weight: 600; padding: 6px 10px; border: 1px solid var(--field-line); border-radius: 12px; background: var(--field); color: var(--ink); }
+.yrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
+.yrow > .lbl { min-width: 3.4em; font-size: 13px; color: var(--sub); }
+.year-page .chip { padding: 6px 13px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 13px; }
+.year-page .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.yrow select { font: inherit; font-size: 14px; max-width: 100%; padding: 7px 12px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); }
+.search.yfind { flex-wrap: nowrap; margin: 0 0 10px; }
+.yfind > .lbl { min-width: 3.4em; font-size: 13px; }
+.yfind .sbox input { padding: 8px 14px; }
+.yfind .yclear { flex: none; width: 30px; height: 30px; border: 1px solid var(--hair); border-radius: 999px; background: none; color: var(--sub); }
+.yfind .yclear[hidden] { display: none; }
+
+/* 図 */
+.ykey { margin: 12px 0 0; font-size: 13px; color: var(--sub); }
+.ykey i { display: inline-block; width: 10px; height: 10px; margin: 0 5px 0 0; border-radius: 50%; background: var(--accent); }
+.ykey i.b { margin-left: 16px; background: var(--birth); }
+.ycount { margin: 4px 0 10px; font-size: 13px; color: var(--sub); }
+#ychart svg { display: block; width: 100%; touch-action: manipulation; }
+#ychart text { fill: var(--sub); font-size: 12px; }
+#ychart text.r { fill: var(--ink); font-size: 13px; }
+#ychart .grid { stroke: var(--line); stroke-dasharray: 2 4; }
+#ychart .rule { stroke: var(--line); }
+#ychart .dot { fill: var(--accent); }
+#ychart .dot.birth { fill: var(--birth); }
+#ychart .dot.dim { opacity: .18; }
+#ychart .dot.on { stroke: var(--ink); stroke-width: 2; }
+#ychart .band { fill: var(--ink); opacity: .1; }
+#ychart .area { fill: transparent; cursor: pointer; }
+
+/* 選んだ年・監督・1本の見出し。図を見ている間も下に出しておく */
+#ycard { position: sticky; bottom: 8px; z-index: 5; padding: 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+#ycard > b { font-family: var(--l-serif, serif); font-size: 19px; font-weight: 600; }
+#ycard p { margin: 4px 0 0; font-size: 14px; color: var(--sub); }
+#ycard .back { margin-top: 8px; }
+#ycard .yfilms li { border-bottom: 0; padding-top: 0; padding-bottom: 0; }
+
+/* 一覧：地域ごとの列。左の線の色は点と同じ */
+#ylist { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0 22px; margin-top: 18px; align-items: start; }
+#ylist > ul, #ylist > .none { grid-column: 1 / -1; }
+#ylist h2 { margin: 14px 0 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 15px; font-weight: 600; }
+#ylist > .none { font-size: 14px; color: var(--sub); }
 .yfilms { list-style: none; margin: 0; padding: 0; }
-.yfilms li { display: flex; flex-direction: column; gap: 3px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+.yfilms li { display: flex; flex-direction: column; gap: 3px; padding: 10px 0 10px 10px; border-left: 3px solid var(--accent); border-bottom: 1px solid var(--hair); }
+.yfilms li.birth { border-left-color: var(--birth); }
+.yfilms .yr { font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
 .yfilms .ft { font-family: var(--l-serif, serif); font-size: 17px; }
-.yfilms .orig { margin-left: 8px; font-size: 13px; color: var(--sub); }
-.yfilms .by { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; color: var(--sub); }
-.yfilms .who { color: var(--ink); }
-.yfilms a.who { text-decoration: underline; text-underline-offset: 3px; }
-.yfilms .age { color: var(--accent); }
-.yborn { margin: 18px 0 0; font-size: 14px; }
-.yborn .lbl { margin-right: 8px; color: var(--sub); }
-.yborn .lbl { display: block; margin-bottom: 8px; }
-.yborn .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.yborn .chip { padding: 5px 12px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; text-decoration: none; }
-.yborn a.chip:hover { border-color: var(--accent); }
-.yborn span.chip { background: var(--field); color: var(--sub); }
+.yfilms .ft .kan { vertical-align: 3px; }
+.yfilms .orig { display: block; margin-top: 2px; font-family: var(--l-sans); font-size: 13px; color: var(--sub); }
+.yfilms .by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 13px; color: var(--sub); }
+.yfilms .who { color: var(--ink); font-family: var(--l-sans); font-size: 14px; }
+.yfilms a.who { text-decoration: underline; text-decoration-color: var(--accent-hair); text-underline-offset: 3px; }
+.yfilms a.who:hover { color: var(--accent); }
 .year-page .hint { margin-top: 24px; font-size: 13px; color: var(--sub); }
-/* 監督名・国・映画名で探す */
-.yfind { margin: 4px 0 12px; }
-.yof { margin: 0 0 12px; font-size: 14px; line-height: 2; }
-.yof[hidden] { display: none; }
-.yof .lbl { margin-right: 8px; color: var(--sub); }
-.yof a { display: inline-block; margin-right: 10px; text-decoration: underline; text-underline-offset: 3px; font-variant-numeric: tabular-nums; }
-.yfilms li.hl { background: var(--mark); margin: 0 -10px; padding-left: 10px; padding-right: 10px; border-radius: 8px; }
-
-/* 監督ひとりの年譜（#d=監督id） */
-.dback { margin: 0 0 12px; font-size: 14px; }
-.dback a { text-decoration: underline; text-underline-offset: 3px; }
-.dhead { margin: 0 0 8px; font-size: 18px; }
-.dhead .ctry { margin-left: 10px; font-size: 13px; color: var(--sub); }
-.yfilms.dline li { flex-direction: row; gap: 14px; align-items: baseline; }
-.yfilms.dline .evs { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-.yfilms.dline .dy { flex: 0 0 3.2em; font-variant-numeric: tabular-nums; color: var(--sub); text-decoration: none; }
-.yfilms.dline .dy:hover { color: var(--accent); }
-.yfilms.dline .ev { color: var(--sub); }
-.yfilms.dline .age { margin-left: 8px; font-size: 13px; color: var(--sub); }
-
-/* 検索で選んだ監督の作品を太字に */
-.yfilms li.hld .ft { font-weight: 700; }
-.yfilms li.hld .who { font-weight: 700; color: var(--accent); }
-.yfilms li.hld { border-left: 3px solid var(--accent); padding-left: 10px; }
-.yof .yclear { margin-left: 4px; border: 1px solid var(--hair); background: none; border-radius: 999px; width: 26px; height: 26px; line-height: 1; cursor: pointer; color: var(--sub); }
-
-/* 年齢順の一列：左に撮ったときの年齢、右に作品・監督・国 */
-.yfilms.yage li { flex-direction: row; align-items: flex-start; gap: 14px; }
-.yage .agecol { flex: 0 0 3.2em; text-align: right; color: var(--accent); font-variant-numeric: tabular-nums; line-height: 1.2; padding-top: 2px; }
-.yage .agecol b { font-family: var(--l-serif, serif); font-size: 22px; font-weight: 500; }
-.yage .agecol small { margin-left: 1px; font-size: 12px; }
-.yage .yb { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
-.yage .orig { display: block; margin: 2px 0 0; }
-.yage .ft .kan { vertical-align: 3px; }
-.yage .by { gap: 2px 10px; }
-.yage a.who { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent-hair); text-underline-offset: 3px; }
-.yage a.who:hover { color: var(--accent); }
-.yfilms.yage li.hld { padding-left: 7px; }
-.yage .by { align-items: baseline; font-size: 13px; }
-.yage .by .who { font-size: 14px; font-family: var(--l-sans); }
-.yage .orig { font-family: var(--l-sans); font-size: 13px; }
-.yage .yborn0 .babies { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 2px; }
-.yage .yborn0 .baby { padding: 3px 11px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; text-decoration: none; }
-.yage .yborn0 a.baby:hover, .yage .yborn0 .baby.on { border-color: var(--accent); }
-.yage .yborn0 span.baby { background: var(--field); color: var(--sub); }
-.yage .yborn0 .by { margin-top: 4px; color: var(--accent); font-size: 13px; }
-
-/* 枠：細い線と紙の色でそろえる */
-.yregion { margin-bottom: 10px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
