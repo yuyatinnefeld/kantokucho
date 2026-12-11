@@ -206,7 +206,7 @@ function kanchoPage(lang) {
   return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
 }
 
-function homePage(lang, directors, linked, quote) {
+function homePage(lang, directors, quote) {
   const t = T[lang];
   const root = '../';
   // 監督は全員を名前順に1つのリストで持つ。最初は隠しておき、「監督」か地域のボタン、または名前の検索で出す
@@ -227,18 +227,12 @@ function homePage(lang, directors, linked, quote) {
   <p class="chip-hint">${t.homeHint}</p>
   <div class="cchips" role="group" aria-label="${t.byRegion}">${regionChips(directors, (d) => d._region, lang, t.allDirectors)}</div>
   <p class="found" id="found" hidden></p>
-  <ul class="names" id="list">${directors.map((d) => `<li hidden data-c="${d.region}"${linked.has(d.id) ? ' data-l' : ''} data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`).join('')}</ul>
+  <ul class="names" id="list">${directors.map((d) => `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
 </section>
 ${quote.html}
-<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-q" aria-hidden="true">?</span><span class="band-t">${d.title}</span><span class="band-d">${d.band}</span><span class="band-go" aria-hidden="true">→</span></a>`).join('')}</nav>
-${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" hidden>
-  <h2 class="meet-label" id="meetLabel">${t.meetLabel}</h2>
-  <p class="meet-line" id="meetLine" lang="ja" aria-live="polite"></p>
-  <div class="meet-answer" id="meetAnswer" aria-live="polite" hidden><b id="meetName"></b><span id="meetSub"></span></div>
-  <div class="meet-act"><button type="button" class="meet-btn main" id="meetReveal">${t.meetReveal}</button><a class="meet-btn main" id="meetGo" hidden>${t.meetGo}</a><button type="button" class="meet-btn" id="meetNext">${t.meetNext}</button></div>
-</section>` : ''}`;
+<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-qs" aria-hidden="true">${'<b>?</b>'.repeat(9)}</span><span class="band-main"><span class="band-d">${d.band}</span><span class="band-nums" aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<i>${n}</i>`).join('')}</span></span><span class="band-go">${d.go} <span aria-hidden="true">→</span></span></a>`).join('')}</nav>`;
   // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
   const tail = `<script>
 (function () {
@@ -285,25 +279,6 @@ ${lang === 'ja' ? `<section class="meet" id="meet" aria-labelledby="meetLabel" h
   input.addEventListener('input', run);
   if (input.value) run();
 
-  // ひとことで出会う：下の一覧から、ひとことと系譜のある監督を一人えらぶ
-  var pool = rows.filter(function (r) { return r.hasAttribute('data-l') && r.querySelector('.dline'); }), cur = null;
-  var el = function (id) { return document.getElementById(id); };
-  function show(answered) { el('meetAnswer').hidden = !answered; el('meetGo').hidden = !answered; el('meetReveal').hidden = answered; }
-  function deal() {
-    var r; do { r = pool[Math.floor(Math.random() * pool.length)]; } while (r === cur && pool.length > 1);
-    cur = r;
-    el('meetLine').textContent = r.querySelector('.dline').textContent;
-    el('meetName').textContent = r.querySelector('a').textContent;
-    el('meetSub').textContent = r.querySelector('.sub').textContent;
-    el('meetGo').href = r.querySelector('a').getAttribute('href');
-    show(false);
-  }
-  if (el('meet') && pool.length) { // ひとことは日本語だけなので、この枠は日本語ページにだけある
-    el('meet').hidden = false;
-    el('meetReveal').addEventListener('click', function () { show(true); el('meetGo').focus(); });
-    el('meetNext').addEventListener('click', deal);
-    deal();
-  }
 })();
 </script>`;
   return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', description: t.homeLead.replace('<br>', ''), tail: tail + quote.tail });
@@ -359,11 +334,9 @@ export function buildIchigyo(data, out) {
   copyFileSync(join(HERE, 'kancho.js'), join(out, 'assets', 'kancho.js')); // 観帳（全ページが読む） // 共有したときの画像（全ページ共通）
   // 全ページで分けあうデータ（assets/data/。検索・観帳・系譜・同じ年などが読む）
   buildData(data, out);
-  // 「ひとことで出会う」に出すのは、影響の線がある監督だけ
-  const linked = new Set(data.influences.flatMap((e) => [e.from, e.to]));
   for (const lang of LANGS) {
     const sorted = [...withPages].sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
-    writePage(out, [lang], homePage(lang, sorted, linked, quoteSection(data, lang)));
+    writePage(out, [lang], homePage(lang, sorted, quoteSection(data, lang)));
     writePage(out, [lang, 'kancho'], kanchoPage(lang));
     for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
   }

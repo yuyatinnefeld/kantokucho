@@ -283,15 +283,26 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .to-compare a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 22px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--field); color: var(--ink); font-weight: 700; line-height: 1.5; }
 .to-compare a:hover, body:not(.p-movements) .to-compare a:hover { background: var(--accent-soft); color: var(--ink); }
 
-/* 扉：クイズは3枚の下に、細い一行の帯 */
-.door-band { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; padding: 9px 14px; border: 1px dashed var(--accent); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: 13.5px; }
+/* 扉：クイズは3枚の下に、点線の枠。5問の番号と「はじめる」、背景にうすい「?」を散らす */
+.door-band { position: relative; overflow: hidden; grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 18px; padding: 20px 22px; border: 2px dashed var(--accent); border-radius: 14px; color: var(--ink); text-decoration: none; }
 .door-band:hover { border-style: solid; color: var(--ink); }
-/* クイズの帯は上の3枚から離す。PCでは下の「監督・国・映画」の検索欄に寄せる */
-.door-band { margin-top: 18px; }
-.band-q { flex: none; width: 20px; height: 20px; line-height: 20px; text-align: center; border-radius: 50%; background: var(--accent-fill); color: #fff; font-family: var(--serif); font-size: 13px; }
-.band-t { flex: none; font-family: var(--serif); color: var(--accent); }
-.band-d { flex: 1; min-width: 0; color: var(--sub); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.band-go { flex: none; color: var(--accent); }
+.band-qs { position: absolute; inset: 0; pointer-events: none; }
+.band-qs b { position: absolute; font-family: var(--serif); line-height: 1; color: var(--accent); }
+.band-qs b:nth-child(1) { left: 34%; top: 8%; font-size: 34px; opacity: 0.14; transform: rotate(-18deg); }
+.band-qs b:nth-child(2) { left: 42%; top: 46%; font-size: 60px; opacity: 0.09; transform: rotate(14deg); }
+.band-qs b:nth-child(3) { left: 50%; top: -6%; font-size: 46px; opacity: 0.11; transform: rotate(24deg); }
+.band-qs b:nth-child(4) { left: 56%; top: 34%; font-size: 96px; opacity: 0.08; transform: rotate(-12deg); }
+.band-qs b:nth-child(5) { left: 64%; top: 4%; font-size: 30px; opacity: 0.18; transform: rotate(10deg); }
+.band-qs b:nth-child(6) { left: 68%; top: 52%; font-size: 52px; opacity: 0.12; transform: rotate(-24deg); }
+.band-qs b:nth-child(7) { left: 73%; top: 2%; font-size: 70px; opacity: 0.09; transform: rotate(18deg); }
+.band-qs b:nth-child(8) { left: 77%; top: 58%; font-size: 30px; opacity: 0.18; transform: rotate(-8deg); }
+.band-qs b:nth-child(9) { left: 93%; top: -4%; font-size: 50px; opacity: 0.12; transform: rotate(22deg); }
+.band-main { position: relative; flex: 1; min-width: 12em; display: flex; flex-direction: column; gap: 10px; }
+.band-d { font-family: var(--serif); font-size: clamp(20px, 4.5vw, 26px); font-weight: 600; line-height: 1.4; }
+.band-nums { display: flex; gap: 8px; }
+.band-nums i { width: 30px; height: 30px; line-height: 28px; border: 1.5px solid var(--accent); border-radius: 50%; text-align: center; font-style: normal; font-size: 13px; color: var(--accent); }
+.band-go { position: relative; flex: none; padding: 10px 28px; border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 14px; font-weight: 700; }
+@media (max-width: 480px) { .band-go { flex: 1 0 100%; text-align: center; } }
 /* 今日の一本 */
 .kan-pick { margin: 0 0 24px; padding: 16px 18px 18px; border: 1px solid var(--accent-hair); border-radius: 12px; }
 .kp-h { margin: 0 0 4px; font-family: var(--serif); font-size: 17px; font-weight: 400; }
@@ -331,7 +342,7 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .gate-links a:hover, .gate-links a:focus-visible { border-color: var(--accent); color: var(--accent); }
 .next-meet a { border-color: var(--line); border-radius: 14px; background: var(--card); }
 
-/* トップ：ひとことで出会う */
+/* トップの枠（台詞で当てる） */
 .meet { margin: 28px 0 0; padding: 24px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-align: center; }
 .meet[hidden], .meet [hidden] { display: none; }
 .meet-label { margin: 0; font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--accent); }
@@ -424,7 +435,7 @@ body:not(.p-movements) .rule { color: var(--deep); }
 .about-start a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--field); color: var(--accent); font-weight: 600; }
 .about-start a:hover, body:not(.p-movements) .about-start a:hover { background: var(--accent-soft); color: var(--accent); }
 .about-start { margin-top: 32px; }
-/* 台詞で当てる：枠は「ひとことで出会う」と同じ */
+/* 台詞で当てる：原語の台詞とヒント */
 .quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
 .quote-hint:not(:empty) { margin-bottom: 16px; }
 
