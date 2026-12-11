@@ -101,7 +101,7 @@ ${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.wo
   </article>`;
   }).join('\n  ')}
 </section>`).join('')}${films.length > FOLD_FILMS ? '</details>' : ''}
-${mapHtml ? `<details class="fold" open><summary><h2 class="rule">${t.mapTitle}</h2></summary>${mapHtml}</details>` : ''}
+${mapHtml ? `<details class="fold" open><summary><h2 class="rule">${t.mapTitle}</h2></summary><p class="map-note">${t.mapNote(esc(pick(d.name, lang)))}</p>${mapHtml}</details>` : ''}
 ${movesHtml ? foldSection(t.sameMoveTitle, new Set(moves.flatMap((m) => m.members.filter((id) => id !== d.id))).size, movesHtml, true) : ''}
 ${peers.length ? foldSection(t.peersTitle(d.born), peers.length, peersChart(), true, yearJump) : yearJump && `<p>${yearJump}</p>`}
 ${!ins.length && !outs.length && !mates.length ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
@@ -192,7 +192,7 @@ function lineageMap(id, idx, lang, link) {
 }
 
 // 名画座の枠（トップと観帳で同じもの。中身は assets/kancho.js が描く）
-const meigaza = (t) => `<section class="kan-pick" id="kanPickSec"><h2 class="kp-h">${t.kanPick}</h2><p class="kp-about">${t.kanPickAbout}</p><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
+const meigaza = (t) => `<section class="kan-pick" id="kanPickSec"><h2 class="kp-h">${t.kanPick}</h2><p class="kp-about">${t.kanPickAbout}</p><p class="kp-go"><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button></p><div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
 
 function kanchoPage(lang) {
   const t = T[lang];

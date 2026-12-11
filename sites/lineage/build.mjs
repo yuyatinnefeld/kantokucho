@@ -43,6 +43,7 @@ export function buildLineage(data, out) {
     const body = `
 <section class="lineage-intro">
   <h1>${t.lineageH1}</h1>
+  <p>${t.lineageWhy}</p>
   <p>${t.lineageLead}</p>
   <div id="start" class="start-box" hidden>
     <div class="sample"></div>
