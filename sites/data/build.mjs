@@ -11,6 +11,7 @@
 //   d/<頭文字>.json   監督idの頭文字ごと。その頭文字の監督の、最高賞と作品と、その監督が端にいる線の説明・出典
 //                    a:  監督id → 最高賞の一覧
 //                    f:  監督id → [[年, 題ja, 題en, 作品の番号], …]
+//                    s:  監督id → 棚で選ばれた作品 [題ja, 題en, 棚の名前]
 //                    e:  "from>to" → [via, what, source, line]（線の両端の監督の頭文字のファイルに、同じものを入れる）
 //   films/<年代>.json 10年ごと。[題ja, 題en, 年, 監督id, 作品の番号（棚から拾った作品は null）]
 //
@@ -78,7 +79,10 @@ export function buildData(data, out) {
 
   // d/<頭文字>.json
   const chunks = {};
-  const ch = (id) => (chunks[chunkOf(id)] = chunks[chunkOf(id)] || { a: {}, f: {}, e: {} });
+  const ch = (id) => (chunks[chunkOf(id)] = chunks[chunkOf(id)] || { a: {}, f: {}, e: {}, s: {} });
+  for (const s of data.shelves || []) for (const x of s.directors || []) for (const f of x.films || []) {
+    (ch(x.id).s[x.id] = ch(x.id).s[x.id] || []).push([f.ja ?? null, f.en ?? null, s.name]);
+  }
   for (const d of data.directors) {
     const aw = (d._awards || []).map((a) => ({ festival: a.festival, year: a.year, film: a.film, label: { ja: awardLabel(a, 'ja'), en: awardLabel(a, 'en') } }));
     if (aw.length) ch(d.id).a[d.id] = aw;

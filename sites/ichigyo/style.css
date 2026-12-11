@@ -303,18 +303,34 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .band-nums i { width: 30px; height: 30px; line-height: 28px; border: 1.5px solid var(--accent); border-radius: 50%; text-align: center; font-style: normal; font-size: 13px; color: var(--accent); }
 .band-go { position: relative; flex: none; padding: 10px 28px; border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 14px; font-weight: 700; }
 @media (max-width: 480px) { .band-go { flex: 1 0 100%; text-align: center; } }
-/* 今日の一本 */
-.kan-pick { margin: 0 0 24px; padding: 16px 18px 18px; border: 1px solid var(--accent-hair); border-radius: 12px; }
+/* 名画座 */
+.kan-week { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--accent-hair); }
+.kan-week[hidden] { display: none; }
+.kw-h { margin: 0; font-family: var(--serif); font-size: clamp(20px, 4.5vw, 26px); color: var(--accent); }
+.kw-d { margin: 16px 0 0; font-family: var(--serif); font-size: 15px; }
+.kan-week ul { margin: 0; padding: 0; list-style: none; }
+.kan-week li { display: grid; grid-template-columns: 3.5em minmax(0, 1fr) auto; gap: 0 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--hair); }
+.kan-week .kl-main { display: flex; flex-direction: column; }
+.kan-week .kl-t { font-size: 14px; color: var(--deep); }
+.kan-week .kl-o { font-size: 12px; line-height: 1.5; color: var(--muted); }
+.kw-all { margin-top: 14px; }
+.kw-all:disabled { opacity: .6; cursor: default; }
+/* 監督を観帳に入れるボタン */
+.kan-dir-row { margin: 14px 0 0; }
+.kan-dir { padding: 6px 16px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--paper); color: var(--accent); font: 500 13px var(--sans); cursor: pointer; }
+.kan-dir:hover { border-color: var(--accent); }
+.kan-dir[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.kan-dir[hidden] { display: none; }
+/* 名画座の枠 */
+.kan-pick-btn:disabled { opacity: .45; cursor: default; }
+.kan-pick { margin: 24px 0; padding: 22px 20px; border: 1px solid var(--line); border-radius: 14px; text-align: center; }
+/* 見出しの両わきに小さなフィルム */
+.kan-pick .kp-h::before, .kan-pick .kp-h::after { content: ""; display: inline-block; width: 44px; height: 6px; margin: 0 12px; vertical-align: middle; opacity: .25; background: repeating-linear-gradient(90deg, var(--ink) 0 6px, transparent 6px 12px); }
+.kan-pick .kan-week { text-align: left; }
 .kp-h { margin: 0 0 4px; font-family: var(--serif); font-size: 17px; font-weight: 400; }
 .kp-about { margin: 0 0 12px; font-size: 13px; line-height: 1.6; color: var(--muted, #666); }
 .kan-pick-btn { padding: 8px 18px; font-size: 14px; background: var(--accent-fill); color: #fff; border-color: var(--accent); }
 .kan-pick-btn:hover { color: #fff; opacity: .88; }
-.kan-pick-out:not(:empty) { margin-top: 14px; padding: 14px 16px; border-radius: 10px; background: var(--accent-soft); }
-.kan-pick-out p { margin: 0; }
-.kp-lead { font-size: 13px; color: var(--muted, #666); }
-.kp-t { font-family: var(--serif); font-size: 20px; margin-top: 4px !important; }
-.kp-o { font-size: 13px; color: var(--muted, #666); }
-.kp-d { font-size: 13px; margin-top: 6px !important; }
 .kan-fold { margin-bottom: 8px; }
 
 /* 指で操作する画面：押す場所の高さを44px以上にする */
@@ -337,7 +353,6 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .cchip[aria-pressed="true"], .cchip.all[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); }
 .cchip.all { border-color: var(--line); }
 .found { border-bottom-color: var(--line); }
-.kan-pick { border-color: var(--line); border-radius: 14px; background: var(--card); }
 .gate-links a { border-color: var(--line); border-radius: 14px; background: var(--card); }
 .gate-links a:hover, .gate-links a:focus-visible { border-color: var(--accent); color: var(--accent); }
 .next-meet a { border-color: var(--line); border-radius: 14px; background: var(--card); }
@@ -500,3 +515,11 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 }
 .lmap a .more { text-decoration: underline; cursor: pointer; }
 .lmap a:hover .more { fill: var(--accent); }
+
+/* 台詞で当てる：枠をなくして上下の細い線だけ。台詞の両わきに小さな灰色の引用符 */
+.meet.quote { padding: 24px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
+.quote .meet-label { letter-spacing: .2em; }
+.quote .meet-line { margin: 14px 0 18px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
+.quote .meet-line::before, .quote .meet-line::after { flex: none; margin: 0 8px; transform: translateY(6px); font-family: Georgia, serif; font-size: 24px; line-height: 0; color: var(--muted); opacity: .35; }
+.quote .meet-line::before { content: "\201C"; }
+.quote .meet-line::after { content: "\201D"; }

@@ -81,6 +81,7 @@ ${rows.map(({ o, ages }) => {
 <section class="hero">
   <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
   <h1>${esc(pick(d.name, lang))}</h1>
+  <p class="kan-dir-row"><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden></button></p>
   <p class="meta"><span>${years(d)}${lang === 'ja' ? '・' : ' · '}${esc(d._country[lang])}</span>${films.length ? `<span>${t.features(d.partial, films.length, films[0].year, films[films.length - 1].year)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}${d.partial ? `<span class="partial">${t.partialNote}</span>` : ''}${written ? `<span>${t.linesCount(written)}</span>` : ''}</p>
   ${line(d.line, 'director-line')}
   ${moves.length ? `<p class="moves-of">${moves.map((m) => `<a class="mchip" href="${home}m/${m.id}/" style="--g:${m.color}"><span class="gdot"></span>${esc(m.name[lang])}</a>`).join('')}</p>` : ''}${d._awards ? `<ul class="awards-of" aria-label="${t.topPrizes}">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span class="aw-y">${a.year}</span><span class="aw-t">${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul>` : ''}
@@ -190,6 +191,9 @@ function lineageMap(id, idx, lang, link) {
   return `<div class="lmap"><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${t.mapTitle}">${heads}<g class="links">${lines}</g>${nodes}</svg></div>`;
 }
 
+// 名画座の枠（トップと観帳で同じもの。中身は assets/kancho.js が描く）
+const meigaza = (t) => `<section class="kan-pick" id="kanPickSec"><h2 class="kp-h">${t.kanPick}</h2><p class="kp-about">${t.kanPickAbout}</p><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
+
 function kanchoPage(lang) {
   const t = T[lang];
   const body = `
@@ -198,8 +202,9 @@ function kanchoPage(lang) {
   <p class="kan-lead">${t.kanLead}</p>
 </section>
 <p class="kan-import" id="kanImport" hidden></p>
-<section class="kan-pick" id="kanPickSec" hidden><h2 class="kp-h">${t.kanPick}</h2><p class="kp-about">${t.kanPickAbout}</p><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><div class="kan-pick-out" id="kanPickOut" aria-live="polite" data-lead="${esc(t.kanPickLead)}"></div></section>
+${meigaza(t)}
 <details class="fold kan-roots-sec"><summary><h2 class="rule">${t.kanRoots}<span class="count" id="kanRootsN"></span></h2></summary><ul class="kan-roots" id="kanRoots" data-line="${esc(t.kanRootsLine('{name}', '{n}', '{all}'))}"></ul><p class="kan-empty" id="kanRootsHint">${t.kanRootsHint}</p></details>
+<details class="fold kan-fold" id="kanDirBox" open><summary><h2 class="rule">${t.kanDirs}<span class="count" id="kanDirN"></span></h2></summary><ul class="kan-list kan-dirs" id="kanDirs"></ul><p class="kan-empty" id="kanDirEmpty" hidden>${t.kanDirEmpty}</p></details>
 <details class="fold kan-fold" id="kanWantBox" open><summary><h2 class="rule">${t.kanWant}<span class="count" id="kanWantN"></span></h2></summary><ul class="kan-list" id="kanWant"></ul><p class="kan-empty" id="kanWantEmpty" hidden>${t.kanEmpty}</p></details>
 <details class="fold kan-fold" id="kanSeenBox"><summary><h2 class="rule">${t.kanSeen}<span class="count" id="kanSeenN"></span></h2></summary><ul class="kan-list" id="kanSeen"></ul></details>
 <section class="kan-tools"><p class="kan-note">${t.kanNote}</p><button type="button" id="kanExport" class="kan-btn">${t.kanExport}</button><span id="kanExportMsg" class="kan-msg" aria-live="polite"></span></section>`;
@@ -232,6 +237,7 @@ function homePage(lang, directors, quote) {
   <ul class="names films-found" id="flist"></ul>
 </section>
 ${quote.html}
+${meigaza(t)}
 <nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-qs" aria-hidden="true">${'<b>?</b>'.repeat(9)}</span><span class="band-main"><span class="band-d">${d.band}</span><span class="band-nums" aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<i>${n}</i>`).join('')}</span></span><span class="band-go">${d.go} <span aria-hidden="true">→</span></span></a>`).join('')}</nav>`;
   // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
   const tail = `<script>

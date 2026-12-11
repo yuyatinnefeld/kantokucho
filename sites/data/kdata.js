@@ -26,7 +26,7 @@
           region: r ? { code: x[4], ja: r[0], en: r[1] } : null,
           born: x[5], died: x[6], hasPage: x[7] === 1, status: x[8], wikidata: x[9],
           nAwards: x[10], nFilms: x[11], line: x[12] || null, // ひとこと
-          awards: [], films: null, // detail() で埋まる
+          awards: [], films: null, shelf: [], // detail() で埋まる
         };
         C.directors.push(d); C.byId[d.id] = d;
       });
@@ -51,6 +51,7 @@
           merged[k] = true;
           Object.keys(j.a || {}).forEach(function (id) { if (C.byId[id]) C.byId[id].awards = j.a[id]; });
           Object.keys(j.f || {}).forEach(function (id) { if (C.byId[id]) C.byId[id].films = j.f[id]; });
+          Object.keys(j.s || {}).forEach(function (id) { if (C.byId[id]) C.byId[id].shelf = j.s[id]; });
           Object.keys(j.e || {}).forEach(function (key) {
             var e = C.edgeOf[key], v = j.e[key];
             if (e && !e.source) { e.via = v[0]; e.what = v[1]; e.source = v[2]; e.line = v[3]; }
