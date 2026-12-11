@@ -15,6 +15,8 @@ export const T = {
       lead: [
         'It is fine to simply let a film carry you away.',
         'But once you know who made it, there is one more way to enjoy it: what they keep returning to, how they frame a shot, what they took from whom. Seeing that also leads you to your next film.',
+        'Start anywhere: with the director of the film you saw last night, or one you only know by name. Follow a single line from there, and you will come across films from countries and times you never knew.',
+        'Who was influenced by whom? That story was scattered across interviews and conversations. Kantokuchō gathers it into one notebook.',
       ],
       sections: [
         { h: 'Who is in the notebook', p: ['Directors whose own voice shows in their work. Fame and budget don’t matter.', 'This is not a ranking of great directors. It is a notebook for finding your next film.'] },
@@ -159,6 +161,8 @@ export const T = {
       lead: [
         '映画の世界に、ただ身を任せるのもいい。',
         'でも、撮った人を知ると、楽しみ方がもうひとつ増えます。繰り返し描くもの、画の癖、誰から何を受け継いだのか。それが見えると、次に観たい一本も見つかります。',
+        '入口は、どこでもかまいません。昨日観た映画の監督でも、名前だけ知っている監督でも。そこから線を一本たどると、知らない国の、知らない時代の映画に出会います。',
+        '誰が誰から影響を受けたのか。インタビューや対談のあちこちに散らばっていたその話を、一冊の帳面に集めたのが、監督帳です。',
       ],
       sections: [
         { h: '載せる監督', p: ['監督帳に載せるのは、その人の色が作品に出ている監督です。有名かどうか、規模が大きいかどうかは問いません。', 'これは名監督のランキングではありません。次の一本に出会うための帳面です。'] },
