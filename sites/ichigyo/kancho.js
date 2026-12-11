@@ -14,6 +14,12 @@
   function save(db) { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {} }
   var db = load();
 
+  // ブラウザに「勝手に消さないで」と頼む（聞き入れられる保証はない）。Firefox は確認の窓が出るので頼まない
+  function keep() {
+    if (/Firefox/.test(navigator.userAgent) || !(navigator.storage && navigator.storage.persist)) return;
+    navigator.storage.persist().catch(function () {});
+  }
+
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function count() { return Object.keys(db.items).length; }
 
@@ -52,7 +58,7 @@
     if (cur && cur.seen) delete db.items[k];
     else if (cur) { cur.seen = true; cur.st = Date.now(); }
     else db.items[k] = { k: k, y: Number(b.getAttribute('data-y')), ja: b.getAttribute('data-ja'), en: b.getAttribute('data-en'), d: b.getAttribute('data-d'), dja: b.getAttribute('data-dja'), den: b.getAttribute('data-den'), seen: false, t: Date.now() };
-    save(db); sync(); render();
+    save(db); keep(); sync(); render();
     b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
   });
 
@@ -168,7 +174,7 @@
             var k = r[0] + '~' + r[1] + '~' + String(r[3] || r[2] || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}]+/gu, '');
             if (!db.items[k]) { db.items[k] = { k: k, d: r[0], y: r[1], ja: r[2], en: r[3], dja: r[4], den: r[5], seen: !!r[6], t: Date.now() }; n++; }
           });
-          save(db); render(); badge();
+          save(db); keep(); render(); badge();
           box.textContent = T.impDone(n);
           history.replaceState(null, '', location.pathname);
         });
