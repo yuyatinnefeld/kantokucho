@@ -192,7 +192,12 @@ function lineageMap(id, idx, lang, link) {
 }
 
 // 名画座の枠（観帳に置く。中身は assets/kancho.js が描く）
-const meigaza = (t) => `<section class="kan-pick" id="kanPickSec"><h2 class="kp-h">${t.kanPick}</h2><p class="kp-about">${t.kanPickAbout}</p><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
+const meigaza = (t) => `<section class="kan-pick" id="kanPickSec">
+<div class="ticket">
+  <div class="tk-main"><h2 class="kp-h">${t.kanPick}</h2><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><p class="kp-lead">${t.kanPickShort}</p><p class="kp-empty">${t.kanPickEmpty}</p><details class="kp-how"><summary>${t.kanPickHow}</summary><p>${t.kanPickAbout}</p></details></div>
+  <div class="tk-stub"><span class="tk-admit">${t.kanAdmit}</span></div>
+</div>
+<div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
 
 function kanchoPage(lang) {
   const t = T[lang];

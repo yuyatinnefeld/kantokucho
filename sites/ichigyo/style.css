@@ -293,37 +293,58 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .to-compare:hover .tc-go { background: var(--accent-fill); color: var(--paper); }
 @media (max-width: 560px) { .to-compare { flex-direction: column; gap: 16px; padding: 24px 20px; text-align: center; } .tc-go { align-self: center; } }
 
-/* 名画座 */
-.kan-week { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--accent-hair); }
-.kan-week[hidden] { display: none; }
-.kw-h { margin: 0; font-family: var(--serif); font-size: clamp(20px, 4.5vw, 26px); color: var(--accent); }
-.kw-d { margin: 24px 0 0; font-family: var(--serif); font-size: 15px; }
-.kan-week ul { margin: 0; padding: 0; list-style: none; }
-.kan-week li { display: grid; grid-template-columns: 3.5em minmax(0, 1fr) auto; gap: 0 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--hair); }
-.kan-week .kl-main { display: flex; flex-direction: column; }
-.kan-week .kl-t { font-size: 14px; color: var(--deep); }
-.kan-week .kl-o { font-size: 12px; line-height: 1.75; color: var(--muted); }
-.kw-all { margin-top: 21px; }
-.kw-all:disabled { opacity: .6; cursor: default; }
 /* 監督を観帳に入れるボタン */
 .kan-dir-row { margin: 14px 0 0; }
 .kan-dir { padding: 6px 16px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--paper); color: var(--accent); font: 500 13px var(--sans); cursor: pointer; }
 .kan-dir:hover { border-color: var(--accent); }
 .kan-dir[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
 .kan-dir[hidden] { display: none; }
-/* 名画座の枠 */
-.kan-pick-btn:disabled { opacity: .45; cursor: default; }
-.kan-pick { position: relative; margin: 36px 0; padding: 33px 20px; text-align: center; }
-/* 名画座の外わくは線ではなく■。上と下に並べる（携帯は小さく）。round で端の■が欠けないようにする */
-.kan-pick::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .07;
-  --h: linear-gradient(90deg, transparent 25%, var(--ink) 25% 75%, transparent 75%);
-  background: var(--h) 0 3px / 12px 6px round no-repeat, var(--h) 0 calc(100% - 3px) / 12px 6px round no-repeat; }
-@media (max-width: 480px) { .kan-pick::before { background-size: 8px 4px; } }
-.kan-pick .kan-week { text-align: left; }
-.kp-h { margin: 0 0 4px; font-family: var(--serif); font-size: 17px; font-weight: 400; }
-.kp-about { margin: 0 0 18px; font-size: 13px; line-height: 1.9; color: var(--muted, #666); }
-.kan-pick-btn { padding: 8px 18px; font-size: 14px; background: var(--accent-fill); color: #fff; border-color: var(--accent); }
-.kan-pick-btn:hover { color: #fff; opacity: .88; }
+/* 名画座：外わくは付けない。映画の半券が一枚 */
+.kan-pick { max-width: 860px; margin: 56px auto; text-align: center; }
+.ticket { --stub: 88px; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--stub); background: var(--field); border-radius: 10px; box-shadow: 0 10px 30px color-mix(in srgb, var(--ink) 9%, transparent); }
+/* 切り取り線の上下の、半円の切り欠き */
+.ticket::before, .ticket::after { content: ""; position: absolute; right: calc(var(--stub) - 11px); width: 22px; height: 22px; border-radius: 50%; background: var(--paper); }
+.ticket::before { top: -11px; }
+.ticket::after { bottom: -11px; }
+.tk-main { padding: 36px 20px 28px; min-width: 0; }
+.tk-stub { display: flex; align-items: center; justify-content: center; border-left: 2px dashed var(--line); }
+.tk-admit { writing-mode: vertical-rl; font-family: var(--serif); font-size: 13px; letter-spacing: .3em; color: var(--accent); }
+.kp-h { margin: 0; font-family: var(--serif); font-size: 28px; font-weight: 400; letter-spacing: .4em; text-indent: .4em; }
+.kp-h::after { content: ""; display: block; width: 24px; height: 1px; margin: 16px auto 24px; background: var(--ink); }
+.kp-lead { margin: 20px 0 0; font-family: var(--serif); font-size: 13px; color: var(--sub); }
+@media (min-width: 700px) { .ticket { --stub: 168px; min-height: 340px; } .tk-main { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 40px; } .kp-h { font-size: 36px; } .kp-lead { font-size: 15px; } .ticket .kan-pick-btn { padding: 16px 56px; font-size: 18px; } .tk-admit { font-size: 16px; } }
+@media (max-width: 480px) { .ticket { --stub: 56px; } .tk-main { padding: 28px 12px 20px; } }
+.kan-pick-btn { padding: 12px 40px; border: 1px solid var(--accent); border-radius: 6px; background: transparent; color: var(--accent); font-family: var(--serif); font-size: 16px; letter-spacing: .16em; transition: background .4s, color .4s; }
+.kan-btn.kan-pick-btn:hover:not(:disabled) { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
+.kan-pick-btn:disabled { opacity: .4; cursor: default; }
+.kp-empty { display: none; margin: 16px 0 0; font-size: 13px; color: var(--sub); }
+.kan-pick-btn:disabled ~ .kp-empty { display: block; }
+
+.kan-week { max-width: 640px; margin: 48px auto 0; text-align: left; }
+.kan-week[hidden] { display: none; }
+.kw-h { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 400; text-align: center; color: var(--accent); }
+.kw-more { margin-top: 8px; }
+.kw-more-h { margin: 0; text-align: center; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
+.kw-d { margin: 32px 0 0; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-family: var(--serif); font-size: 15px; font-weight: 400; }
+.kan-week ul { margin: 0; padding: 0; list-style: none; }
+.kan-week li { display: grid; grid-template-columns: 4em minmax(0, 1fr) auto; gap: 0 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+.kan-week .kl-y { font-size: 13px; color: var(--sub); }
+.kan-week .kl-main { display: flex; flex-direction: column; }
+.kan-week .kl-t { font-family: var(--serif); font-size: 16px; line-height: 1.6; }
+.kan-week .kl-o { font-size: 12px; line-height: 1.75; color: var(--muted); }
+.kw-all { display: block; margin: 32px auto 0; }
+.kw-all:disabled { opacity: .6; cursor: default; }
+/* ひいた番組は、上から順にゆっくり現れる */
+.kan-week > * { animation: appear 1.6s ease backwards; }
+.kan-week > :nth-child(n+3) { animation-delay: .3s; }
+.kan-week > :nth-child(n+5) { animation-delay: .6s; }
+.kan-week > :nth-child(n+7) { animation-delay: .9s; }
+@media (prefers-reduced-motion: reduce) { .kan-week > * { animation: none; } }
+
+.kp-how { margin-top: 20px; font-size: 13px; color: var(--sub); }
+.kp-how summary { cursor: pointer; list-style: none; text-decoration: underline dotted; text-underline-offset: 4px; }
+.kp-how summary::-webkit-details-marker { display: none; }
+.kp-how p { margin: 12px 0 0; text-align: left; line-height: 2; }
 .kan-fold { margin-bottom: 8px; }
 
 /* 指で操作する画面：押す場所の高さを44px以上にする */

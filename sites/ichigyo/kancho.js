@@ -6,8 +6,8 @@
   var HOME = (me && me.getAttribute('data-home')) || '/';
   var KEY = 'kancho-v1';
   var T = {
-    ja: { add: '観たいに入れる', toSeen: '観たに移す（もう一度押すと外す）', remove: '観帳から外す', seen: '観た', unseen: '観たいに戻す', del: '外す', copied: 'リンクをコピーしました。ほかの端末や、人に送れます。', copyFail: 'このリンクをコピーしてください：', imp: function (n) { return '送られてきたリストに ' + n + ' 本あります。'; }, impBtn: '観帳に取りこむ', impDone: function (n) { return n + ' 本を取りこみました。'; }, impDirs: function (n) { return '送られてきたリストに監督が ' + n + ' 人います。'; }, impDirsDone: function (n) { return '監督 ' + n + ' 人を取りこみました。'; }, dirAdd: '＋ 観帳に監督を入れる', dirOn: '✓ 観帳に入れた監督', unit: '本', week: function (n) { return n + ' 名画座'; }, weekNone: '本人の3本と、影響を受けた監督の3本がそろう組が見つかりませんでした。観帳にほかの監督や作品を入れてみてください。', weekAll: function (n) { return n + '本まとめて観帳に入れる'; }, weekDone: 'すべて観帳に入っています', weekShelf: function (s) { return '棚「' + s + '」の一本'; } },
-    en: { add: 'Add to want to watch', toSeen: 'Mark as watched (tap again to remove)', remove: 'Remove from watchlist', seen: 'Watched', unseen: 'Back to want to watch', del: 'Remove', copied: 'Link copied. Open it on another device, or send it to someone.', copyFail: 'Copy this link: ', imp: function (n) { return 'This shared list has ' + n + ' films.'; }, impBtn: 'Add them to my watchlist', impDone: function (n) { return n + ' films added.'; }, impDirs: function (n) { return 'This shared list has ' + n + ' director(s).'; }, impDirsDone: function (n) { return n + ' director(s) added.'; }, dirAdd: '＋ Add this director to my watchlist', dirOn: '✓ On your watchlist', unit: '', week: function (n) { return 'The ' + n + ' Revival House'; }, weekNone: 'No director here has three films of their own plus three from their influences. Try adding another director or film to your watchlist.', weekAll: function (n) { return 'Add all ' + n + ' to my watchlist'; }, weekDone: 'All on your watchlist', weekShelf: function (s) { return 'From the shelf “' + s + '”'; } }
+    ja: { add: '観たいに入れる', toSeen: '観たに移す（もう一度押すと外す）', remove: '観帳から外す', seen: '観た', unseen: '観たいに戻す', del: '外す', copied: 'リンクをコピーしました。ほかの端末や、人に送れます。', copyFail: 'このリンクをコピーしてください：', imp: function (n) { return '送られてきたリストに ' + n + ' 本あります。'; }, impBtn: '観帳に取りこむ', impDone: function (n) { return n + ' 本を取りこみました。'; }, impDirs: function (n) { return '送られてきたリストに監督が ' + n + ' 人います。'; }, impDirsDone: function (n) { return '監督 ' + n + ' 人を取りこみました。'; }, dirAdd: '＋ 観帳に監督を入れる', dirOn: '✓ 観帳に入れた監督', unit: '本', week: function (n) { return n + ' 名画座'; }, weekNone: '本人の3本と、影響を受けた監督の3本がそろう組が見つかりませんでした。観帳にほかの監督や作品を入れてみてください。', weekAll: function (n) { return n + '本まとめて観帳に入れる'; }, weekDone: 'すべて観帳に入っています', weekMore: function (n) { return 'この番組のすべて（' + n + '本）'; }, weekShelf: function (s) { return '棚「' + s + '」の一本'; } },
+    en: { add: 'Add to want to watch', toSeen: 'Mark as watched (tap again to remove)', remove: 'Remove from watchlist', seen: 'Watched', unseen: 'Back to want to watch', del: 'Remove', copied: 'Link copied. Open it on another device, or send it to someone.', copyFail: 'Copy this link: ', imp: function (n) { return 'This shared list has ' + n + ' films.'; }, impBtn: 'Add them to my watchlist', impDone: function (n) { return n + ' films added.'; }, impDirs: function (n) { return 'This shared list has ' + n + ' director(s).'; }, impDirsDone: function (n) { return n + ' director(s) added.'; }, dirAdd: '＋ Add this director to my watchlist', dirOn: '✓ On your watchlist', unit: '', week: function (n) { return 'The ' + n + ' Revival House'; }, weekNone: 'No director here has three films of their own plus three from their influences. Try adding another director or film to your watchlist.', weekAll: function (n) { return 'Add all ' + n + ' to my watchlist'; }, weekDone: 'All on your watchlist', weekMore: function (n) { return 'The whole programme (' + n + ')'; }, weekShelf: function (s) { return 'From the shelf “' + s + '”'; } }
   }[LANG];
 
   // items：作品、dirs：直接入れた監督
@@ -236,15 +236,16 @@
     var left = wk.films.filter(function (f) { return !db.items[f.k]; }).length;
     var groups = [];
     wk.films.forEach(function (f) { var g = groups[groups.length - 1]; if (!g || g.d !== f.d) groups.push(g = { d: f.d, name: LANG === 'ja' ? f.dja : f.den, films: [] }); g.films.push(f); });
+    function why(f) { return f.why ? (f.why.shelf ? T.weekShelf(pk(f.why)) : pk(f.why)) : ''; }
+    function add(f) { return '<button type="button" class="kan" data-k="' + esc(f.k) + '" data-y="' + f.y + '" data-ja="' + esc(f.ja || '') + '" data-en="' + esc(f.en || '') + '" data-d="' + esc(f.d) + '" data-dja="' + esc(f.dja) + '" data-den="' + esc(f.den) + '"></button>'; }
     var html = '<h2 class="kw-h">' + esc(T.week(pk(wk.name))) + '</h2>' +
+      '<div class="kw-more"><p class="kw-more-h">' + esc(T.weekMore(wk.films.length)) + '</p>' +
       groups.map(function (g) {
         return '<h3 class="kw-d"><a href="' + HOME + 'd/' + esc(g.d) + '/">' + esc(g.name) + '</a></h3><ul>' + g.films.map(function (f) {
-          var why = f.why ? (f.why.shelf ? T.weekShelf(pk(f.why)) : pk(f.why)) : '';
-          return '<li><a class="kl-y" href="' + HOME + 'year/#' + f.y + '">' + f.y + '</a><div class="kl-main"><span class="kl-t">' + esc(title(f)) + '</span>' + (why ? '<span class="kl-o">' + esc(why) + '</span>' : '') + '</div>' +
-            '<button type="button" class="kan" data-k="' + esc(f.k) + '" data-y="' + f.y + '" data-ja="' + esc(f.ja || '') + '" data-en="' + esc(f.en || '') + '" data-d="' + esc(f.d) + '" data-dja="' + esc(f.dja) + '" data-den="' + esc(f.den) + '"></button></li>';
+          return '<li><a class="kl-y" href="' + HOME + 'year/#' + f.y + '">' + f.y + '</a><div class="kl-main"><span class="kl-t">' + esc(title(f)) + '</span>' + (why(f) ? '<span class="kl-o">' + esc(why(f)) + '</span>' : '') + '</div>' + add(f) + '</li>';
         }).join('') + '</ul>';
       }).join('') +
-      '<button type="button" class="kan-btn kw-all" id="kanWeekAll"' + (left ? '' : ' disabled') + '>' + esc(left ? T.weekAll(wk.films.length) : T.weekDone) + '</button>';
+      '<button type="button" class="kan-btn kw-all" id="kanWeekAll"' + (left ? '' : ' disabled') + '>' + esc(left ? T.weekAll(wk.films.length) : T.weekDone) + '</button></div>';
     box.hidden = false;
     if (box._html !== html) { box._html = html; box.innerHTML = html; sync(); }
   }
