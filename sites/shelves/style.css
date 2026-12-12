@@ -58,3 +58,7 @@
 
 /* 切り口と棚の見出しは、行を詰めてまとまりに見せる */
 .cut > summary, .shelf summary { line-height: 1.6; row-gap: 0; }
+
+/* 切り口のボタン：ふだんは灰色の縁と黒い字。マウスを乗せると縁も字も朱 */
+body.p-shelves .chips a { background: transparent; border-color: color-mix(in srgb, var(--muted) 55%, transparent); color: var(--ink); }
+body.p-shelves .chips a:hover, body.p-shelves .chips a:focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }

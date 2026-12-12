@@ -53,8 +53,8 @@ export function buildMovements(data, out) {
     const withSpan = moves.filter((m) => Array.isArray(m.span) && Number.isInteger(m.span[0]));
     const MIN = Math.floor((Math.min(...withSpan.map((m) => m.span[0])) - 1) / 10) * 10;
     const MAX = NOW;
-    // 1960年より前は運動が少ないので、その区間は半分の幅に縮める
-    const KNEE = 1960, SQUEEZE = 0.5;
+    // 1960年より前は運動が少ないので、その区間は3割の幅に縮める
+    const KNEE = 1960, SQUEEZE = 0.3;
     const span = (y) => (y <= KNEE ? (y - MIN) * SQUEEZE : (Math.max(KNEE - MIN, 0)) * SQUEEZE + (y - KNEE));
     const pos = (y) => ((span(y) / span(MAX)) * 100).toFixed(2);
     const ticks = [];

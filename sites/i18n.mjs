@@ -108,7 +108,7 @@ export const T = {
     // 仲間（映画運動）
     awardsTitle: 'Festivals & awards',
     awardsH1: 'Where films meet the world.',
-    awardsLead: 'The festivals, and their top prizes, that marked turning points for these directors. Open "Every winner" to see every winning film and director, year by year.',
+    awardsJump: 'Jump to a group', awardsFrom: (y) => `since ${y}`, awardsLead: 'The festivals, and their top prizes, that marked turning points for these directors. Open "Every winner" to see every winning film and director, year by year.',
     awardsDescription: 'Major film festivals and awards, from Cannes to FESPACO.',
     awardsGroups: { big3: 'The big three', discover: 'Where new directors are found', regions: 'Gateways for each region', oscars: 'The Hollywood award', extra: 'Side trips' }, awardsExtraLead: 'Smaller, sharper festivals. Not linked to the prize badges.', awardsAlumni: 'Started here', awardsSourceLabel: 'Source: ', awardsMovement: 'Related movement',
     topPrizes: 'Top prizes', awardsWinners: 'Winners among our directors', awardsNone: 'No winners among the directors here yet.', awardsAllWinners: 'Every winner', awardsAllNote: 'Bold rows are winners already on this site; dotted underlines link to director pages; gold marks a special prize. Source: Wikipedia', awardsWinnersSrc: 'Winners list',
@@ -248,7 +248,7 @@ export const T = {
     // 仲間（映画運動）
     awardsTitle: '映画祭',
     awardsH1: '映画が、<br>世界と出会う場所。',
-    awardsLead: '監督たちの転機となった映画祭と、その最高賞。「歴代の最高賞」を開くと、受賞した映画と監督が年ごとに並びます。',
+    awardsJump: '区分へ移る', awardsFrom: (y) => `${y}年から`, awardsLead: '監督たちの転機となった映画祭と、その最高賞。「歴代の最高賞」を開くと、受賞した映画と監督が年ごとに並びます。',
     awardsDescription: 'カンヌからFESPACOまで、主な映画祭と映画賞。',
     awardsGroups: { big3: '三大映画祭', discover: '新しい作り手に出会う', regions: '地域の入口', oscars: 'ハリウッドの賞', extra: '番外編' }, awardsExtraLead: '小さくてとがった映画祭。作品の印とはつなげていません。', awardsAlumni: 'ここから出た監督', awardsSourceLabel: '出典：', awardsMovement: '関係する仲間',
     topPrizes: '最高賞', awardsAllWinners: '歴代の最高賞', awardsAllNote: '太字はこのサイトに登録した受賞。点線の下線は監督ページへのリンク。金茶の印は特別賞。出典：Wikipedia', awardsWinners: 'このサイトの監督の受賞', awardsNone: 'このサイトの監督の受賞は、まだありません。', awardsWinnersSrc: '受賞一覧の出典',

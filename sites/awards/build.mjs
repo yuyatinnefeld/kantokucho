@@ -74,43 +74,41 @@ export function buildAwards(data, out) {
       });
       return `<details class="winners"><summary>${t.awardsAllWinners}<small>${rows.length}</small></summary><ul class="wins">${rows.join('')}</ul><p class="src">${t.awardsAllNote}</p></details>`;
     };
+    const metaLine = (f) => [f.place?.[lang], f.prize?.[lang], f.since ? t.awardsFrom(f.since) : '', f.when?.[lang]].filter(Boolean).map((x) => esc(x)).join(' · ');
     const card = (f) => `<article class="fest" id="${f.id}">
   <p class="alt" lang="${other}">${esc(f.name[other])}</p>
   <h3>${esc(f.name[lang])}</h3>
-  <p class="place">${esc(f.place[lang])}</p>
-  <dl>
-    <div><dt>${t.awardsPrize}</dt><dd>${esc(f.prize[lang])}</dd></div>
-    <div><dt>${t.awardsSince}</dt><dd>${f.since}</dd></div>
-    <div><dt>${t.awardsWhen}</dt><dd>${esc(f.when[lang])}</dd></div>
-  </dl>
+  <p class="place">${metaLine(f)}</p>
   <p class="about">${linkNames(f.about[lang])}</p>
   <p class="src"><a href="${esc(f.source.url)}" rel="noopener">${t.awardsSite}</a></p>
   ${f._history ? history(f) : winners(f)}
 </article>`;
     const moveById = new Map((data.movements || []).map((m) => [m.id, m]));
     const mini = (f) => {
-      const meta = [esc(f.place[lang]), f.since ? `${t.awardsSince} ${f.since}` : '', f.when ? esc(f.when[lang]) : '', f.prize ? `${t.awardsPrize} ${esc(f.prize[lang])}` : ''].filter(Boolean).join(' · ');
       const alumni = f.alumni ? `<p class="alumni"><span class="lbl">${t.awardsAlumni}</span>${f.alumni.directors.map(who).join(t.listSep)}<span class="asrc">${t.awardsSourceLabel}<a href="${esc(f.alumni.source.url)}" rel="noopener">${esc(f.alumni.source.name)}</a></span></p>` : '';
       const mv = f.movement && moveById.get(f.movement) ? `<p class="alumni"><span class="lbl">${t.awardsMovement}</span><a href="../m/${f.movement}/">${esc(moveById.get(f.movement).name[lang])}</a></p>` : '';
       return `<article class="fest mini" id="${f.id}">
   <p class="alt" lang="${other}">${esc(f.name[other])}</p>
   <h3>${esc(f.name[lang])}</h3>
-  <p class="place">${meta}</p>
+  <p class="place">${metaLine(f)}</p>
   <p class="about">${esc(f.about[lang])}</p>
   ${alumni}${mv}
   <p class="src"><a href="${esc(f.source.url)}" rel="noopener">${t.awardsSite}</a></p>
 </article>`;
     };
     const extras = fests.filter((f) => f.group === 'extra');
-    const extraSection = extras.length ? `<section class="fgroup extra"><h2 class="rule">${t.awardsGroups.extra}</h2><p class="extra-lead">${t.awardsExtraLead}</p><div class="fests">${extras.map(mini).join('\n')}</div></section>` : '';
+    const extraSection = extras.length ? `<section class="fgroup extra" id="g-extra"><h2 class="rule">${t.awardsGroups.extra}</h2><p class="extra-lead">${t.awardsExtraLead}</p><div class="fests">${extras.map(mini).join('\n')}</div></section>` : '';
     const sections = GROUPS.map((g) => {
       const fs = fests.filter((f) => f.group === g);
-      return fs.length ? `<section class="fgroup"><h2 class="rule">${t.awardsGroups[g]}</h2><div class="fests">${fs.map(card).join('\n')}</div></section>` : '';
+      return fs.length ? `<section class="fgroup" id="g-${g}"><h2 class="rule">${t.awardsGroups[g]}</h2><div class="fests">${fs.map(card).join('\n')}</div></section>` : '';
     }).join('\n') + extraSection;
+    const jumps = [...GROUPS.filter((g) => fests.some((f) => f.group === g)), ...(extras.length ? ['extra'] : [])]
+      .map((g) => `<a href="#g-${g}">${t.awardsGroups[g]}</a>`).join('');
     const body = `
 <section class="awards-intro">
   <h1>${t.awardsH1}</h1>
   <p>${t.awardsLead}</p>
+  <nav class="jumps" aria-label="${t.awardsJump}">${jumps}</nav>
 </section>
 ${sections}`;
     const ROOT1 = '../../';

@@ -9,10 +9,6 @@
 .fest .alt { margin: 0; font-size: 13px; letter-spacing: .06em; color: var(--sub); }
 .fest h3 { margin: 4px 0 0; font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.3; }
 .fest .place { margin: 4px 0 0; font-size: 13px; color: var(--sub); }
-.fest dl { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 15px 0 0; font-size: 13px; }
-.fest dl div { display: flex; gap: 6px; }
-.fest dt { color: var(--sub); }
-.fest dd { margin: 0; color: var(--ink); }
 .fest .about { margin: 15px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.97; }
 .fest .src { margin: 8px 0 0; font-size: 13px; }
 .fest .src a { color: var(--sub); }
@@ -65,3 +61,11 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 .fests { gap: 16px; }
 .fest { padding: 27px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .fests { padding-top: 24px; } /* 見出しの線と、映画祭の枠の間をあける */
+
+/* 受賞一覧を開いても、横のカードは伸ばさない */
+.fests { align-items: start; }
+/* 区分へ移るボタン：棚ページの切り口と同じ見た目 */
+.jumps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.jumps a { padding: 6px 14px; border: 1px solid color-mix(in srgb, var(--muted) 55%, transparent); border-radius: 999px; font-size: 14px; color: var(--ink); }
+.jumps a:hover, .jumps a:focus-visible, body:not(.p-movements) .jumps a:hover { border-color: var(--accent); color: var(--accent); }
+.fgroup { scroll-margin-top: 16px; }
