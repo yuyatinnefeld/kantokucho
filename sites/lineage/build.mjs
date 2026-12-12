@@ -2,7 +2,6 @@
 // データはページに埋め込むので、file:// で開いても動く。app.js と style.css は両言語で共通（/assets/lineage/）。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { movementGroup } from '../movements/cards.mjs';
 import { hasPage, awardLabel, index } from '../../scripts/lib.mjs';
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS } from '../i18n.mjs';
@@ -34,9 +33,6 @@ export function buildLineage(data, out) {
 
   const idx = index(data);
   for (const lang of LANGS) {
-    // 運動ごとの「同じ仲間」の枠。選んだ監督の分を app.js が右の欄に写す
-    const link = (id) => (hasPage(idx.byId.get(id)) ? `../d/${id}/` : `#${id}`);
-    const groups = (data.movements || []).map((m) => `<template id="mg-${m.id}">${movementGroup(m, { idx, lang, link, home: '../' })}</template>`).join('');
     const t = T[lang];
     // 監督と線は assets/data/ から読む。ここに埋めるのは文言と最初の監督だけ
     const json = embedJson({ start, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
@@ -44,20 +40,8 @@ export function buildLineage(data, out) {
 <section class="page-intro lineage-intro">
   <h1>${t.lineageH1}</h1>
   <p>${t.lineageWhy}</p>
-  <p>${t.lineageLead}</p>
   <div id="start" class="start-box" hidden>
     <div class="sample"></div>
-  </div>
-  <form class="search" role="search">
-    <label for="q" class="sr">${t.homeFindLabel}</label>
-    <div class="sbox">
-      <input id="q" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
-      <ul id="sugg" class="sugg" role="listbox" hidden></ul>
-    </div>
-  </form>
-  <div id="start-list" class="start-box" hidden>
-    <div class="cchips try-chips" role="group" aria-label="${t.byRegion}" hidden></div>
-    <ul class="names tries"></ul>
   </div>
   <a class="to-compare" href="../three/">
     <svg viewBox="0 0 240 132" aria-hidden="true">
@@ -70,7 +54,17 @@ export function buildLineage(data, out) {
 </section>
 <div class="lineage">
   <div id="card"></div>
-  <div class="groups" role="group" aria-label="${t.js.groups.replace(/[:：]$/, '')}"></div>
+  <form class="search" role="search">
+    <label for="q" class="sr">${t.homeFindLabel}</label>
+    <div class="sbox">
+      <input id="q" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
+      <ul id="sugg" class="sugg" role="listbox" hidden></ul>
+    </div>
+  </form>
+  <div id="start-list" class="start-box" hidden>
+    <div class="cchips try-chips" role="group" aria-label="${t.byRegion}" hidden></div>
+    <ul class="names tries"></ul>
+  </div>
   <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
   <ul class="legend" aria-label="${t.js.legend}">
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-inf"/></svg>${t.js.legendItems.influence}</li>
@@ -79,8 +73,7 @@ export function buildLineage(data, out) {
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
   </ul>
   <aside id="panel" aria-live="polite"></aside>
-</div>
-${groups}`;
+</div>`;
 
     writePage(out, [lang, 'lineage'], layout({
       lang, title: `${t.lineageTitle}｜${SITE}`, root: ROOT, path: 'lineage/', body, current: 'lineage',

@@ -10,7 +10,7 @@ html[lang="ja"] { --l-serif: var(--serif); --l-sans: var(--sans); }
 button { font: inherit; cursor: pointer; }
 
 .lineage-intro, .trail, .lineage { font-family: var(--l-sans); }
-.search { display: flex; margin-top: 36px; }
+.search { display: flex; margin: 28px 0 16px; }
 .search input { font: inherit; font-size: 16px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--field); color: var(--ink); }
 .sbox { position: relative; width: min(480px, 100%); }
 .sbox input { width: 100%; box-sizing: border-box; }
@@ -62,16 +62,17 @@ button { font: inherit; cursor: pointer; }
 .panel-made { margin-top: 8px; }
 /* 監督の名札（監督ページへの入口）。図の上に置く */
 #card { margin: 36px 0 30px; }
+.lineage-card-help { max-width: 760px; margin: 20px 0 0; font-size: 13px; line-height: 2; color: var(--sub); }
 .pcard { display: flex; align-items: stretch; overflow: hidden; border: 1px solid var(--field-line); border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; }
-.pcard-body { flex: 1; min-width: 0; padding: 33px 26px; border-left: 6px solid var(--accent); }
+.pcard-body { flex: 1; min-width: 0; padding: 14px 26px; border-left: 6px solid var(--accent); }
 .pcard .kicker { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .pcard h2 { margin: 8px 0 0; font-family: var(--l-serif); font-weight: 600; font-size: 32px; line-height: 1.2; }
 .pcard-other { margin: 4px 0 0; font-size: 13px; letter-spacing: .06em; color: var(--sub); }
-.pcard-line { margin: 21px 0 0; font-family: var(--serif); font-size: 18px; line-height: 2.05; }
+.pcard-line { margin: 8px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.75; }
 .pcard-go { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 190px; padding: 27px 18px; background: var(--accent-fill); color: #fff; }
-.pcard-go b { font-family: var(--l-serif); font-size: 40px; font-weight: 600; line-height: 1; }
-.pcard-unit { font-size: 12px; opacity: .85; }
-.pcard-cta { margin-top: 18px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.pcard-go b { font-family: var(--l-serif); font-size: 32px; font-weight: 600; line-height: 1; }
+.pcard-unit { font-size: 11px; opacity: .85; }
+.pcard-cta { margin-top: 14px; font-size: 12px; font-weight: 700; white-space: nowrap; }
 a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 12%, transparent); }
 @media (max-width: 640px) { .pcard { flex-direction: column; } .pcard-go { flex-direction: row; align-items: baseline; justify-content: center; gap: 6px; min-width: 0; padding: 21px 14px; } .pcard-cta { margin: 0 0 0 10px; } }
 #panel h3 { margin: 48px 0 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }

@@ -324,7 +324,6 @@
     // 監督の名札。監督ページがある監督は、名札全体がそのページへのリンク
     var card = h(d.hasPage ? 'a' : 'div', 'pcard'), body = h('div', 'pcard-body');
     if (d.hasPage) card.href = '../d/' + d.id + '/';
-    body.appendChild(h('p', 'kicker', [pick(d.country), pick(d.region), years(d)].filter(Boolean).join(' · ').toUpperCase()));
     body.appendChild(h('h2', null, pick(d.name)));
     var other = d.name[LANG === 'ja' ? 'en' : 'ja'];
     if (other && other !== pick(d.name)) body.appendChild(h('p', 'pcard-other', other));
@@ -339,26 +338,10 @@
     var slot = document.getElementById('card');
     slot.textContent = '';
     slot.appendChild(card);
-    // 「くらべる」への誘いは、同じ仲間の前に置く（最初の画面のものを写す）
-    var invite = document.querySelector('.lineage-intro .to-compare').cloneNode(true);
-    invite.hidden = false;
-    panel.appendChild(invite);
-    // 同じ仲間：監督ページと同じ枠（本人のカードは外す）
-    var groups = movesOf[d.id] || [];
-    if (groups.length) {
-      var md = h('details', 'panel-fold panel-moves'), ms = h('summary'), mh = h('h3', null, CFG.sameMove), others = {};
-      md.open = true;
-      ms.appendChild(mh); md.appendChild(ms);
-      groups.forEach(function (m) {
-        var box = document.getElementById('mg-' + m.id).content.cloneNode(true);
-        var self = box.querySelector('.mcard[data-id="' + d.id + '"]');
-        if (self) self.parentNode.removeChild(self);
-        m.members.forEach(function (id) { if (id !== d.id) others[id] = true; });
-        md.appendChild(box);
-      });
-      mh.appendChild(h('span', 'count', String(Object.keys(others).length)));
-      panel.appendChild(md);
-    }
+    var help = h('p', 'lineage-card-help', CFG.lang === 'ja'
+      ? '左に影響を受けた監督、右に影響を与えた監督。運動の名前を押すと、仲間が色で浮かび上がります。監督の名前を押すと、その監督が真ん中に移り、さらに先をたどれます。「＋」を押すと枝が開き、左右それぞれ4世代先まで広がります。図の下には、直接の線ごとに、何が引き継がれたかを出典つきで並べています。'
+      : 'To the left are the directors who influenced them, and to the right are the directors they influenced. Tap a movement name to highlight its members. Tap a director name to move that director to the center and continue tracing. Tap “+” to open a branch, up to four generations on each side. Below the map, direct links explain what was handed down, with sources.');
+    slot.appendChild(help);
     var cols = h('div', 'panel-cols');
     [[T.influencedBy, ins, 'from', 'in'], [T.influenced, outs, 'to', 'out']].forEach(function (s) {
       var col = h('div', 'panel-col');
@@ -388,6 +371,10 @@
       mc.appendChild(md);
       panel.appendChild(mc);
     }
+    // 「くらべる」への誘いは、影響を受けた・与えた・共作の欄の一番下に置く
+    var invite = document.querySelector('.lineage-intro .to-compare').cloneNode(true);
+    invite.hidden = false;
+    panel.appendChild(invite);
   }
 
   // 最初の画面：図は出さず、線の見本を1本と「ここから始める」監督を見せる
@@ -581,6 +568,12 @@
   });
   window.addEventListener('hashchange', render);
   render();
+  if (new URLSearchParams(location.search).get('graph') === '1') {
+    requestAnimationFrame(function () {
+      var graph = document.querySelector('.graph-box');
+      if (graph) graph.scrollIntoView({ block: 'start' });
+    });
+  }
   if (search.value || document.activeElement === search) { wake(); listTries(); }
   });
 })();

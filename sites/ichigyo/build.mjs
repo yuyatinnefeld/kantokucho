@@ -81,7 +81,7 @@ const line = (text, cls = 'line') =>
 
 // 長いリストは折りたたむ（作品は FOLD_FILMS 本より多いとき、線は FOLD_EDGES 本より多いとき）
 const FOLD_FILMS = 0, FOLD_EDGES = 0; // 作品と線の一覧は、いつも折りたたむ
-const foldOpen = (on, title) => (on ? `<details class="fold"><summary><h2 class="rule">${title}</h2></summary>` : '');
+const foldOpen = (on, title) => (on ? `<details class="fold" open><summary><h2 class="rule">${title}</h2></summary>` : '');
 // side は見出しの右に置くもの（なくてよい）
 const foldSection = (title, n, inner, open = false, side = '') => (n > FOLD_EDGES
   ? `<details class="fold"${open ? ' open' : ''}><summary><h2 class="rule">${title}<span class="count">${n}</span>${side}</h2></summary>${inner}</details>`
@@ -131,53 +131,88 @@ ${rows.map(({ o, ages }) => {
     ? `<a class="year-jump" href="${home}year/#${d.born}">${t.peersYear(d.born)}<span aria-hidden="true"> →</span></a>` : '';
   const movesHtml = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
   // 系譜の図：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）
-  const mapHtml = lineageMap(d.id, idx, lang, (id) => `${home}lineage/#${id}`);
+  const mapHtml = lineageMap(d.id, idx, lang, (id) => `${home}lineage/?graph=1#${id}`);
   // 共作（向きのない線）は「影響を受けた／与えた」に入れず、「共作した監督」にまとめる
   const ins = (idx.incoming.get(d.id) || []).filter((e) => !e.mutual);
   const outs = (idx.outgoing.get(d.id) || []).filter((e) => !e.mutual);
   const mates = [...(idx.incoming.get(d.id) || []), ...(idx.outgoing.get(d.id) || [])].filter((e) => e.mutual);
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja;
-  const representative = films.filter((f) => f.representative);
   const genres = (d.genres || []).map((genre) => `<span class="genre-tag">${esc(genreLabel(genre, lang))}</span>`).join('');
   const themes = (d.themes || []).map((theme) => `<span class="theme-tag">${esc(themeLabel(theme, lang))}</span>`).join('');
+  const representative = films.filter((f) => f.representative).slice(0, 5);
 
-  const body = `
-<section class="hero">
-  <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
-  <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
-  <p class="meta"><span>${years(d)}${lang === 'ja' ? '・' : ' · '}${esc(d._country[lang])}</span>${films.length ? `<span>${t.features(d.partial, films.length, films[0].year, films[films.length - 1].year)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}${d.partial ? `<span class="partial">${t.partialNote}</span>` : ''}${written ? `<span>${t.linesCount(written)}</span>` : ''}</p>
-  ${line(d.line, 'director-line')}
-  ${moves.length ? `<p class="moves-of">${moves.map((m) => `<a class="mchip" href="${home}m/${m.id}/" style="--g:${m.color}"><span class="gdot"></span>${esc(m.name[lang])}</a>`).join('')}</p>` : ''}${d._awards ? `<ul class="awards-of" aria-label="${t.topPrizes}">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span class="aw-y">${a.year}</span><span class="aw-t">${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul>` : ''}
-  ${representative.length ? `<p class="representative-of"><span class="lbl">${lang === 'ja' ? '代表作品' : 'Essential films'}</span>${representative.map((f) => `<span class="representative-film"><span class="representative-year">${f.year}</span><span>${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</span></span>`).join('')}</p>` : ''}
-  ${genres ? `<p class="genre-tags" aria-label="${lang === 'ja' ? 'ジャンル' : 'Genres'}"><span class="tag-label">${lang === 'ja' ? 'ジャンル' : 'Genres'}</span>${genres}</p>` : ''}
-  ${themes ? `<p class="theme-tags" aria-label="${lang === 'ja' ? '作者テーマ' : 'Author themes'}"><span class="tag-label">${lang === 'ja' ? 'テーマ' : 'Themes'}</span>${themes}</p>` : ''}
-  ${shelves.length ? `<p class="shelves-of"><span class="lbl">${t.onShelves}</span>${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span class="sn">${esc(sh.name[lang])}</span>${fs[0] ? `<span class="sf">${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</span>` : ''}</a>`).join('')}</p>` : ''}
-</section>
-${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.worksCount(films.length)}</span>`)}${byDecade(films).map((g) => `
-<section>
-  <h2 class="rule">${g.label}</h2>
+  const representativeHtml = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(lang === 'ja' ? '代表作' : 'Essential films')}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</a>`).join('')}</div></div>` : '';
+  const awardsHtml = d._awards ? `<div class="profile-detail"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul></div>` : '';
+  const achievementsHtml = (representativeHtml || awardsHtml) ? `<div class="profile-detail profile-achievements">${representativeHtml}${awardsHtml}</div>` : '';
+  const tagsHtml = (genres || themes) ? `<div class="profile-detail profile-style">
+    ${genres ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? 'ジャンル' : 'Genres')}</span><div class="profile-tags profile-genres">${genres}</div></div>` : ''}
+    ${themes ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? 'テーマ' : 'Themes')}</span><div class="profile-tags profile-themes">${themes}</div></div>` : ''}
+  </div>` : '';
+  const shelvesHtml = shelves.length ? `<div class="profile-detail"><span class="profile-label">${esc(t.onShelves)}</span><div class="profile-shelves">${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span>${esc(sh.name[lang])}</span>${fs[0] ? `<small>${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</small>` : ''}</a>`).join('')}</div></div>` : '';
+
+  const filmographyHtml = byDecade(films).map((g) => `
+<section class="filmography-era">
+  <h4 class="filmography-label">${g.label}</h4>
   ${g.items.map((f) => {
-    // 作品名：日本語ページは邦題を大きく英題を小さく、英語ページは英題を大きく邦題を小さく（片方しかなければそれだけ）
     const [mainT, subT, subLang] = lang === 'ja' ? [f.title.ja || f.title.en, f.title.en, 'en'] : [f.title.en || f.title.ja, f.title.ja, 'ja'];
-    const title = mainT;
     const sub = subT && subT !== mainT ? `<span class="orig" lang="${subLang}">${esc(subT)}</span>` : '';
     return `<article class="film" id="f${films.indexOf(f)}">
     <a class="year" href="../../year/#${f.year}" title="${t.sameYear}">${f.year}</a>
-    <div><p class="title${f.line ? '' : ' solo'}">${esc(title)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
+    <div><p class="title${f.line ? '' : ' solo'}">${esc(mainT)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
   </article>`;
   }).join('\n  ')}
-</section>`).join('')}${films.length > FOLD_FILMS ? '</details>' : ''}
-${mapHtml ? `<details class="fold" open><summary><h2 class="rule">${t.mapTitle}</h2></summary><p class="map-note">${t.mapNote(esc(pick(d.name, lang)))}</p>${mapHtml}</details>` : ''}
-${movesHtml ? foldSection(t.sameMoveTitle, new Set(moves.flatMap((m) => m.members.filter((id) => id !== d.id))).size, movesHtml, true) : ''}
-${peers.length ? foldSection(t.peersTitle(d.born), peers.length, peersChart(), true, yearJump) : yearJump && `<p>${yearJump}</p>`}
-${!ins.length && !outs.length && !mates.length ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
-${ins.length ? foldSection(t.influencedBy, ins.length, ins.map((e) => edgeRow(e, e.from, 'in')).join('')) : ''}
-${outs.length ? foldSection(t.influenced, outs.length, outs.map((e) => edgeRow(e, e.to, 'out')).join('')) : ''}${mates.length ? foldSection(t.madeWith, mates.length, mates.map((e) => edgeRow(e, e.from === d.id ? e.to : e.from, 'in')).join('')) : ''}
-${next.length ? `<details class="fold next-meet" open><summary><h2 class="rule">${t.nextTitle}<span class="count">${next.length}</span></h2></summary><ul>${next.map((c) => {
-  const o = idx.byId.get(c.id);
-  const why = c.why.kind === 'move' ? t.nextMove(esc(c.why.m.name[lang])) : c.why.kind === 'via' ? t.nextVia(esc(pick(idx.byId.get(c.why.b).name, lang))) : c.why.kind === 'shelf' ? t.nextShelf(esc(c.why.sh.name[lang])) : c.why.kind === 'era' ? t.nextEra : t.nextGen;
-  return `<li><a href="${home}d/${o.id}/"><span class="nm">${esc(pick(o.name, lang))}</span><span class="why">${why}</span>${o.line ? `<span class="nl" lang="ja">${esc(o.line)}</span>` : ''}</a></li>`;
-}).join('')}</ul></details>` : ''}
+</section>`).join('');
+
+  const nextHtml = next.length ? `<ul class="next-recommendations">${next.map((c) => {
+    const o = idx.byId.get(c.id);
+    const why = c.why.kind === 'move' ? t.nextMove(esc(c.why.m.name[lang])) : c.why.kind === 'via' ? t.nextVia(esc(pick(idx.byId.get(c.why.b).name, lang))) : c.why.kind === 'shelf' ? t.nextShelf(esc(c.why.sh.name[lang])) : c.why.kind === 'era' ? t.nextEra : t.nextGen;
+    const category = c.why.kind === 'via' ? 'Direct connection' : c.why.kind === 'move' || c.why.kind === 'shelf' || c.why.kind === 'era' ? 'Stylistic connection' : 'Unexpected discovery';
+    return `<li><a href="${home}d/${o.id}/"><span class="next-category">${esc(category)}</span><strong>${esc(pick(o.name, lang))}</strong><span class="why-detail">${esc(why)}</span>${o.line ? `<span class="nl" lang="ja">${esc(o.line)}</span>` : ''}</a></li>`;
+  }).join('')}</ul>` : '';
+
+  const body = `
+<section class="hero">
+  <h2 class="director-profile-title">${esc(t.profileTitle)}</h2>
+  <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
+  <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
+  <p class="meta"><span>${years(d)}</span><span>${esc(d._country[lang])}</span>${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}${d.partial ? `<span class="partial">${t.partialNote}</span>` : ''}</p>
+  ${line(d.line, 'director-line')}
+  <div class="profile-facts">${tagsHtml}${achievementsHtml}${shelvesHtml}</div>
+</section>
+<section class="deeper-exploration">
+  <h2 class="deeper-title">${esc(t.deeperTitle)}</h2>
+  <div class="cinema-cards">
+    <details class="cinema-card cinema-card-work">
+      <summary><span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span></span></summary>
+      <div class="cinema-card-body cinema-work-body">
+        ${filmographyHtml}
+      </div>
+    </details>
+    <details class="cinema-card">
+      <summary><span class="cinema-card-text"><strong>${esc(t.lineageTitle)}</strong><span>${esc(t.lineageCardLead)}</span></span></summary>
+      <div class="cinema-card-body">
+        ${mapHtml ? `<div class="cinema-map">${mapHtml}</div>` : ''}
+        ${mapHtml ? `<a class="lineage-open" href="${home}lineage/?graph=1#${d.id}">${esc(t.lineageOpen)}</a>` : ''}
+        ${!mapHtml ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
+      </div>
+    </details>
+    <details class="cinema-card">
+      <summary><span class="cinema-card-text"><strong>${esc(t.eraTitle)}</strong><span>${esc(t.eraLead)}</span></span></summary>
+      <div class="cinema-card-body">
+        ${movesHtml}
+      </div>
+    </details>
+    <details class="cinema-card">
+      <summary><span class="cinema-card-text"><strong>${esc(t.peersTitle(d.born))}</strong><span>${esc(lang === 'ja' ? '同じ年に生まれた監督' : 'Directors born in the same year')}</span></span></summary>
+      <div class="cinema-card-body">
+        ${peers.length ? peersChart() : yearJump && `<p>${yearJump}</p>`}
+      </div>
+    </details>
+  </div>
+  <h3 class="deep-step">${esc(t.nextWhere)}</h3>
+  <p class="next-lead">${esc(lang === 'ja' ? `『${pick(d.name, lang)}』から、次に進む道を選びます。` : `Choose where to go next from ${pick(d.name, lang)}.`)}</p>
+  ${nextHtml}
+</section>
 `;
   return layout({
     lang, title: `${pick(d.name, lang)}｜${SITE}`, root, path: `d/${d.id}/`, body, current: 'directors',
@@ -190,6 +225,12 @@ ${next.length ? `<details class="fold next-meet" open><summary><h2 class="rule">
   // 系譜の図が横にはみ出すときは、真ん中の監督が見える位置に寄せる
   var map = document.querySelector('.lmap'), me = map && map.querySelector('.me rect');
   if (me) map.scrollLeft += me.getBoundingClientRect().left + me.getBoundingClientRect().width / 2 - map.getBoundingClientRect().left - map.clientWidth / 2;
+  var cinemaMap = document.querySelector('.cinema-map');
+  var lineageOpen = document.querySelector('.lineage-open');
+  if (cinemaMap && lineageOpen) cinemaMap.addEventListener('click', function (ev) {
+    if (ev.target.closest && ev.target.closest('a')) return;
+    window.location.href = lineageOpen.getAttribute('href');
+  });
 })();
 </script>`,
   });
@@ -298,10 +339,11 @@ function homePage(lang, directors, quote) {
   <div class="cchips" id="regions" role="group" aria-label="${t.byRegion}" hidden>${regionChips(directors, (d) => d._region, lang, t.allDirectors)}</div>
   <p class="found" id="found" hidden></p>
   <ul class="names" id="list">${directors.map((d) => {
-    const representative = (d.films || []).filter((f) => f.representative).map((f) => esc(pick(f.title, lang)));
+    const representative = (d.films || []).filter((f) => f.representative).slice(0, 5).map((f) => esc(pick(f.title, lang)));
     const genres = (d.genres || []).map((genre) => `<span class="genre-tag">${esc(genreLabel(genre, lang))}</span>`).join('');
     const themes = (d.themes || []).map((theme) => `<span class="theme-tag">${esc(themeLabel(theme, lang))}</span>`).join('');
-    return `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${genres ? `<span class="director-genres"><span class="lbl">${lang === 'ja' ? 'ジャンル' : 'Genres'}</span>${genres}</span>` : ''}${themes ? `<span class="director-themes"><span class="lbl">${lang === 'ja' ? 'テーマ' : 'Themes'}</span>${themes}</span>` : ''}${representative.length ? `<span class="essential"><span class="lbl">${lang === 'ja' ? '代表作' : 'Essential'}</span>${representative.join(lang === 'ja' ? ' / ' : ' / ')}</span>` : ''}${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
+    const searchable = [...(d.genres || []).map((x) => genreLabel(x, lang)), ...(d.themes || []).map((x) => themeLabel(x, lang))];
+    return `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en, ...searchable].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${genres ? `<span class="director-genres"><span class="lbl">${lang === 'ja' ? 'ジャンル' : 'Genres'}</span>${genres}</span>` : ''}${themes ? `<span class="director-themes"><span class="lbl">${lang === 'ja' ? 'テーマ' : 'Themes'}</span>${themes}</span>` : ''}${representative.length ? `<span class="essential"><span class="lbl">${lang === 'ja' ? '代表作' : 'Essential'}</span>${representative.join(lang === 'ja' ? ' / ' : ' / ')}</span>` : ''}${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
   }).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
@@ -367,6 +409,8 @@ ${quote.html}
   // 地域のボタンは、検索の欄に触れたら出す（出したあとは隠さない）
   var regions = document.getElementById('regions');
   function showRegions() { regions.hidden = false; }
+  var tagQuery = new URLSearchParams(location.search).get('q');
+  if (tagQuery) input.value = tagQuery;
   input.addEventListener('focus', showRegions);
   input.addEventListener('input', run);
   if (input.value || document.activeElement === input) showRegions();
