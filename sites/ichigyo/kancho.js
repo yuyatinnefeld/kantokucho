@@ -6,8 +6,8 @@
   var HOME = (me && me.getAttribute('data-home')) || '/';
   var KEY = 'kancho-v1';
   var T = {
-    ja: { add: '観たいに入れる', toSeen: '観たに移す（もう一度押すと外す）', remove: '観帳から外す', seen: '観た', unseen: '観たいに戻す', del: '外す', copied: 'リンクをコピーしました。ほかの端末や、人に送れます。', copyFail: 'このリンクをコピーしてください：', imp: function (n) { return '送られてきたリストに ' + n + ' 本あります。'; }, impBtn: '観帳に取りこむ', impDone: function (n) { return n + ' 本を取りこみました。'; }, impDirs: function (n) { return '送られてきたリストに監督が ' + n + ' 人います。'; }, impDirsDone: function (n) { return '監督 ' + n + ' 人を取りこみました。'; }, dirAdd: '＋ 観帳に監督を入れる', dirOn: '✓ 観帳に入れた監督', unit: '本', week: function (n) { return n + ' 名画座'; }, weekNone: '本人の3本と、影響を受けた監督の3本がそろう組が見つかりませんでした。観帳にほかの監督や作品を入れてみてください。', weekAll: function (n) { return n + '本まとめて観帳に入れる'; }, weekDone: 'すべて観帳に入っています', weekMore: function (n) { return 'この番組のすべて（' + n + '本）'; }, weekShelf: function (s) { return '棚「' + s + '」の一本'; } },
-    en: { add: 'Add to want to watch', toSeen: 'Mark as watched (tap again to remove)', remove: 'Remove from watchlist', seen: 'Watched', unseen: 'Back to want to watch', del: 'Remove', copied: 'Link copied. Open it on another device, or send it to someone.', copyFail: 'Copy this link: ', imp: function (n) { return 'This shared list has ' + n + ' films.'; }, impBtn: 'Add them to my watchlist', impDone: function (n) { return n + ' films added.'; }, impDirs: function (n) { return 'This shared list has ' + n + ' director(s).'; }, impDirsDone: function (n) { return n + ' director(s) added.'; }, dirAdd: '＋ Add this director to my watchlist', dirOn: '✓ On your watchlist', unit: '', week: function (n) { return 'The ' + n + ' Revival House'; }, weekNone: 'No director here has three films of their own plus three from their influences. Try adding another director or film to your watchlist.', weekAll: function (n) { return 'Add all ' + n + ' to my watchlist'; }, weekDone: 'All on your watchlist', weekMore: function (n) { return 'The whole programme (' + n + ')'; }, weekShelf: function (s) { return 'From the shelf “' + s + '”'; } }
+    ja: { add: '観たいに入れる', toSeen: '観たに移す（もう一度押すと外す）', remove: '観帳から外す', seen: '観た', unseen: '観たいに戻す', del: '外す', copied: 'リンクをコピーしました。ほかの端末や、人に送れます。', copyFail: 'このリンクをコピーしてください：', imp: function (n) { return '送られてきたリストに ' + n + ' 本あります。'; }, impBtn: '観帳に取りこむ', impDone: function (n) { return n + ' 本を取りこみました。'; }, impDirs: function (n) { return '送られてきたリストに監督が ' + n + ' 人います。'; }, impDirsDone: function (n) { return '監督 ' + n + ' 人を取りこみました。'; }, dirAdd: '観帳に監督を入れる', dirOn: '観帳から監督を外す', unit: '本', week: function (n) { return n + ' 名画座'; }, weekNone: '本人の3本と、影響を受けた監督の3本がそろう組が見つかりませんでした。観帳にほかの監督や作品を入れてみてください。', weekAll: function (n) { return n + '本まとめて観帳に入れる'; }, weekDone: 'すべて観帳に入っています', weekMore: function (n) { return 'この番組のすべて（' + n + '本）'; }, weekShelf: function (s) { return '棚「' + s + '」の一本'; } },
+    en: { add: 'Add to want to watch', toSeen: 'Mark as watched (tap again to remove)', remove: 'Remove from watchlist', seen: 'Watched', unseen: 'Back to want to watch', del: 'Remove', copied: 'Link copied. Open it on another device, or send it to someone.', copyFail: 'Copy this link: ', imp: function (n) { return 'This shared list has ' + n + ' films.'; }, impBtn: 'Add them to my watchlist', impDone: function (n) { return n + ' films added.'; }, impDirs: function (n) { return 'This shared list has ' + n + ' director(s).'; }, impDirsDone: function (n) { return n + ' director(s) added.'; }, dirAdd: 'Add this director to my watchlist', dirOn: 'Remove this director from my watchlist', unit: '', week: function (n) { return 'The ' + n + ' Revival House'; }, weekNone: 'No director here has three films of their own plus three from their influences. Try adding another director or film to your watchlist.', weekAll: function (n) { return 'Add all ' + n + ' to my watchlist'; }, weekDone: 'All on your watchlist', weekMore: function (n) { return 'The whole programme (' + n + ')'; }, weekShelf: function (s) { return 'From the shelf “' + s + '”'; } }
   }[LANG];
 
   // items：作品、dirs：直接入れた監督
@@ -25,7 +25,7 @@
   }
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function count() { return Object.keys(db.items).length; }
+  function count() { return Object.keys(db.items).length + Object.keys(db.dirs).length; }
 
   // メニューの「観帳」に数を出す
   function badge() {
@@ -51,7 +51,11 @@
     });
     document.querySelectorAll('button.kan-dir').forEach(function (b) {
       var on = !!db.dirs[b.getAttribute('data-d')];
-      b.textContent = on ? T.dirOn : T.dirAdd; b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.hidden = false;
+      b.textContent = on ? '★' : '＋';
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.title = on ? T.dirOn : T.dirAdd;
+      b.setAttribute('aria-label', on ? T.dirOn : T.dirAdd);
+      b.hidden = false;
     });
     badge();
   }

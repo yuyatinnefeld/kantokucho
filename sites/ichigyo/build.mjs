@@ -76,15 +76,16 @@ ${rows.map(({ o, ages }) => {
   const outs = (idx.outgoing.get(d.id) || []).filter((e) => !e.mutual);
   const mates = [...(idx.incoming.get(d.id) || []), ...(idx.outgoing.get(d.id) || [])].filter((e) => e.mutual);
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja;
+  const representative = films.filter((f) => f.representative);
 
   const body = `
 <section class="hero">
   <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
-  <h1>${esc(pick(d.name, lang))}</h1>
-  <p class="kan-dir-row"><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden></button></p>
+  <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   <p class="meta"><span>${years(d)}${lang === 'ja' ? '・' : ' · '}${esc(d._country[lang])}</span>${films.length ? `<span>${t.features(d.partial, films.length, films[0].year, films[films.length - 1].year)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}${d.partial ? `<span class="partial">${t.partialNote}</span>` : ''}${written ? `<span>${t.linesCount(written)}</span>` : ''}</p>
   ${line(d.line, 'director-line')}
   ${moves.length ? `<p class="moves-of">${moves.map((m) => `<a class="mchip" href="${home}m/${m.id}/" style="--g:${m.color}"><span class="gdot"></span>${esc(m.name[lang])}</a>`).join('')}</p>` : ''}${d._awards ? `<ul class="awards-of" aria-label="${t.topPrizes}">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span class="aw-y">${a.year}</span><span class="aw-t">${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul>` : ''}
+  ${representative.length ? `<p class="representative-of"><span class="lbl">${lang === 'ja' ? '代表作品' : 'Essential films'}</span>${representative.map((f) => `<span class="representative-film"><span class="representative-year">${f.year}</span><span>${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</span></span>`).join('')}</p>` : ''}
   ${shelves.length ? `<p class="shelves-of"><span class="lbl">${t.onShelves}</span>${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span class="sn">${esc(sh.name[lang])}</span>${fs[0] ? `<span class="sf">${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</span>` : ''}</a>`).join('')}</p>` : ''}
 </section>
 ${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.worksCount(films.length)}</span>`)}${byDecade(films).map((g) => `
@@ -231,7 +232,10 @@ function homePage(lang, directors, quote) {
   </div>
   <div class="cchips" id="regions" role="group" aria-label="${t.byRegion}" hidden>${regionChips(directors, (d) => d._region, lang, t.allDirectors)}</div>
   <p class="found" id="found" hidden></p>
-  <ul class="names" id="list">${directors.map((d) => `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`).join('')}</ul>
+  <ul class="names" id="list">${directors.map((d) => {
+    const representative = (d.films || []).filter((f) => f.representative).map((f) => esc(pick(f.title, lang)));
+    return `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${representative.length ? `<span class="essential"><span class="lbl">${lang === 'ja' ? '代表作' : 'Essential'}</span>${representative.join(lang === 'ja' ? ' / ' : ' / ')}</span>` : ''}${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
+  }).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
 </section>

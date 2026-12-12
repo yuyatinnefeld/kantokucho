@@ -125,6 +125,8 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .names a { color: var(--ink); font-size: 15px; }
 .names a:hover { color: var(--accent); }
 .names .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.names .essential { display: block; margin-top: 4px; font-size: 13px; color: var(--ink); }
+.names .essential .lbl { margin-right: 6px; color: var(--accent); }
 .names .dline { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; }
 @media (max-width: 640px) { .names { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; } }
 /* 携帯ではサイト名とナビを一行に（幅360pxで収まる。もっと狭いときだけ折り返す） */
@@ -177,6 +179,10 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .awards-of li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
 .awards-of .award { margin-left: 0; }
 .awards-of .aw-y { color: var(--sub); font-variant-numeric: tabular-nums; }
+.representative-of { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 14px 0 0; font-size: 13px; }
+.representative-of .lbl { color: var(--accent); }
+.representative-film { display: inline-flex; gap: 5px; }
+.representative-year { color: var(--sub); font-variant-numeric: tabular-nums; }
 
 /* トップの映画検索の結果 */
 .films-found { margin-top: 8px; }
@@ -299,10 +305,11 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 @media (max-width: 560px) { .to-compare { flex-direction: column; gap: 16px; padding: 24px 20px; text-align: center; } .tc-go { align-self: center; } }
 
 /* 監督を観帳に入れるボタン */
-.kan-dir-row { margin: 14px 0 0; }
-.kan-dir { padding: 6px 16px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--paper); color: var(--accent); font: 500 13px var(--sans); cursor: pointer; }
-.kan-dir:hover { border-color: var(--accent); }
-.kan-dir[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.kan-dir-row { display: flex; align-items: center; gap: 10px; margin: 0; }
+.kan-dir-row h1 { min-width: 0; }
+.kan-dir { display: inline-flex; flex: none; align-items: center; justify-content: center; width: var(--title-size); height: var(--title-size); padding: 0; border: 1px solid var(--accent-hair); border-radius: 50%; background: transparent; color: var(--accent); font: 400 calc(var(--title-size) * .65)/1 var(--sans); cursor: pointer; }
+.kan-dir:hover { border-color: var(--accent); background: var(--accent-fill); color: #fff; }
+.kan-dir[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: #fff; }
 .kan-dir[hidden] { display: none; }
 /* 名画座：外わくは付けない。映画の半券が一枚 */
 .kan-pick { max-width: 860px; margin: 56px auto; text-align: center; }
