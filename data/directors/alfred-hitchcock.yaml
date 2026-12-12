@@ -9,6 +9,8 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1899
 died: 1980
 line: "ドッキリ大好きサスペンスの父"   # 自分で書いた
+genres: [thriller, horror, mystery, drama, crime, suspense]
+themes: [guilt, voyeurism, obsession, paranoia, identity, control]
 films:
   - { year: 1927, title: { ja: 快楽の園, en: The Pleasure Garden }, line: null }
   - { year: 1927, title: { ja: 山鷲, en: The Mountain Eagle }, line: null }

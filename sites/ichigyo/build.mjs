@@ -12,6 +12,67 @@ import { quoteSection } from '../quotes/section.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
+const GENRES = {
+  action: { ja: 'アクション', en: 'Action' },
+  horror: { ja: 'ホラー', en: 'Horror' },
+  drama: { ja: 'ドラマ', en: 'Drama' },
+  history: { ja: '歴史', en: 'History' },
+  war: { ja: '戦争', en: 'War' },
+  epic: { ja: '叙事詩', en: 'Epic' },
+  crime: { ja: '犯罪', en: 'Crime' },
+  thriller: { ja: 'スリラー', en: 'Thriller' },
+  mystery: { ja: 'ミステリー', en: 'Mystery' },
+  suspense: { ja: 'サスペンス', en: 'Suspense' },
+  comedy: { ja: 'コメディ', en: 'Comedy' },
+  satire: { ja: '風刺', en: 'Satire' },
+  romance: { ja: 'ロマンス', en: 'Romance' },
+  fantasy: { ja: 'ファンタジー', en: 'Fantasy' },
+  surrealism: { ja: 'シュルレアリスム', en: 'Surrealism' },
+  family: { ja: '家族', en: 'Family' },
+  social: { ja: '社会劇', en: 'Social drama' },
+  journey: { ja: '旅', en: 'Journey' },
+  revenge: { ja: '復讐', en: 'Revenge' },
+  scifi: { ja: 'SF / 宇宙', en: 'Sci-Fi / Space' },
+  food: { ja: '食', en: 'Food' },
+  dystopia: { ja: 'デストピア', en: 'Dystopia' },
+  'art-house': { ja: 'アート', en: 'Art-house' }
+};
+const genreLabel = (genre, lang) => GENRES[genre]?.[lang] || genre;
+
+const THEMES = {
+  guilt: { ja: '罪責', en: 'Guilt' },
+  voyeurism: { ja: '覗き見', en: 'Voyeurism' },
+  obsession: { ja: '執着', en: 'Obsession' },
+  paranoia: { ja: '被害妄想', en: 'Paranoia' },
+  identity: { ja: 'アイデンティティ', en: 'Identity' },
+  control: { ja: '支配', en: 'Control' },
+  'human-nature': { ja: '人間の業', en: 'Human nature' },
+  power: { ja: '権力', en: 'Power' },
+  honor: { ja: '名誉', en: 'Honor' },
+  fate: { ja: '運命', en: 'Fate' },
+  death: { ja: '死', en: 'Death' },
+  'social-conflict': { ja: '社会的対立', en: 'Social conflict' },
+  class: { ja: '階級', en: 'Class' },
+  inequality: { ja: '格差', en: 'Inequality' },
+  family: { ja: '家族', en: 'Family' },
+  marriage: { ja: '結婚', en: 'Marriage' },
+  corruption: { ja: '腐敗', en: 'Corruption' },
+  surveillance: { ja: '監視', en: 'Surveillance' },
+  memory: { ja: '記憶', en: 'Memory' },
+  loneliness: { ja: '孤独', en: 'Loneliness' },
+  time: { ja: '時間', en: 'Time' },
+  desire: { ja: '欲望', en: 'Desire' },
+  city: { ja: '都市', en: 'City' },
+  'missed-connection': { ja: 'すれ違い', en: 'Missed connection' },
+  dream: { ja: '夢', en: 'Dream' },
+  spectacle: { ja: '見世物', en: 'Spectacle' },
+  religion: { ja: '宗教', en: 'Religion' },
+  tradition: { ja: '伝統', en: 'Tradition' },
+  'everyday-life': { ja: '日常', en: 'Everyday life' },
+  'generational-change': { ja: '世代交代', en: 'Generational change' }
+};
+const themeLabel = (theme, lang) => THEMES[theme]?.[lang] || theme;
+
 // 監督のひとことは未記入なら「—」。作品のひとことは任意なので、ないときは何も出さない。
 // ひとことは日本語で書くので、英語版でも lang="ja" を付けて出す。
 const line = (text, cls = 'line') =>
@@ -77,6 +138,8 @@ ${rows.map(({ o, ages }) => {
   const mates = [...(idx.incoming.get(d.id) || []), ...(idx.outgoing.get(d.id) || [])].filter((e) => e.mutual);
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja;
   const representative = films.filter((f) => f.representative);
+  const genres = (d.genres || []).map((genre) => `<span class="genre-tag">${esc(genreLabel(genre, lang))}</span>`).join('');
+  const themes = (d.themes || []).map((theme) => `<span class="theme-tag">${esc(themeLabel(theme, lang))}</span>`).join('');
 
   const body = `
 <section class="hero">
@@ -86,6 +149,8 @@ ${rows.map(({ o, ages }) => {
   ${line(d.line, 'director-line')}
   ${moves.length ? `<p class="moves-of">${moves.map((m) => `<a class="mchip" href="${home}m/${m.id}/" style="--g:${m.color}"><span class="gdot"></span>${esc(m.name[lang])}</a>`).join('')}</p>` : ''}${d._awards ? `<ul class="awards-of" aria-label="${t.topPrizes}">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span class="aw-y">${a.year}</span><span class="aw-t">${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul>` : ''}
   ${representative.length ? `<p class="representative-of"><span class="lbl">${lang === 'ja' ? '代表作品' : 'Essential films'}</span>${representative.map((f) => `<span class="representative-film"><span class="representative-year">${f.year}</span><span>${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</span></span>`).join('')}</p>` : ''}
+  ${genres ? `<p class="genre-tags" aria-label="${lang === 'ja' ? 'ジャンル' : 'Genres'}"><span class="tag-label">${lang === 'ja' ? 'ジャンル' : 'Genres'}</span>${genres}</p>` : ''}
+  ${themes ? `<p class="theme-tags" aria-label="${lang === 'ja' ? '作者テーマ' : 'Author themes'}"><span class="tag-label">${lang === 'ja' ? 'テーマ' : 'Themes'}</span>${themes}</p>` : ''}
   ${shelves.length ? `<p class="shelves-of"><span class="lbl">${t.onShelves}</span>${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span class="sn">${esc(sh.name[lang])}</span>${fs[0] ? `<span class="sf">${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</span>` : ''}</a>`).join('')}</p>` : ''}
 </section>
 ${foldOpen(films.length > FOLD_FILMS, `${t.worksLabel}<span class="count">${t.worksCount(films.length)}</span>`)}${byDecade(films).map((g) => `
@@ -234,7 +299,9 @@ function homePage(lang, directors, quote) {
   <p class="found" id="found" hidden></p>
   <ul class="names" id="list">${directors.map((d) => {
     const representative = (d.films || []).filter((f) => f.representative).map((f) => esc(pick(f.title, lang)));
-    return `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${representative.length ? `<span class="essential"><span class="lbl">${lang === 'ja' ? '代表作' : 'Essential'}</span>${representative.join(lang === 'ja' ? ' / ' : ' / ')}</span>` : ''}${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
+    const genres = (d.genres || []).map((genre) => `<span class="genre-tag">${esc(genreLabel(genre, lang))}</span>`).join('');
+    const themes = (d.themes || []).map((theme) => `<span class="theme-tag">${esc(themeLabel(theme, lang))}</span>`).join('');
+    return `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${genres ? `<span class="director-genres"><span class="lbl">${lang === 'ja' ? 'ジャンル' : 'Genres'}</span>${genres}</span>` : ''}${themes ? `<span class="director-themes"><span class="lbl">${lang === 'ja' ? 'テーマ' : 'Themes'}</span>${themes}</span>` : ''}${representative.length ? `<span class="essential"><span class="lbl">${lang === 'ja' ? '代表作' : 'Essential'}</span>${representative.join(lang === 'ja' ? ' / ' : ' / ')}</span>` : ''}${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
   }).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>

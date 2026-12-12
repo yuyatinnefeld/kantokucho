@@ -8,6 +8,8 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1969
 died: null
 line: "ジャンルを壊して、階段の上下で格差を描く"
+genres: [drama, thriller, comedy, horror, satire, crime]
+themes: [class, inequality, family, corruption, surveillance, social-conflict]
 films:
   - { year: 2000, title: { ja: ほえる犬は噛まない, en: Barking Dogs Never Bite }, line: null }
   - { year: 2003, title: { ja: 殺人の追憶, en: Memories of Murder }, line: null }

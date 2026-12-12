@@ -51,6 +51,12 @@ a:hover { color: var(--accent); }
 .tagline { margin: 24px 0 0; font-family: var(--serif); font-size: 20px; color: var(--sub); }
 .meta { margin: 30px 0 0; font-size: 14px; color: var(--sub); display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .director-line { margin: 72px 0 0; font-family: var(--serif); font-size: clamp(22px, 5vw, 30px); line-height: 1.9; color: var(--ink); }
+.genre-tags, .theme-tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; margin: 18px 0 0; }
+.theme-tags { margin-top: 8px; }
+.genre-tags .tag-label, .theme-tags .tag-label { margin-right: 2px; color: var(--sub); font-size: 12px; }
+.genre-tag, .theme-tag { display: inline-block; padding: 2px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; font-size: 12px; }
+.genre-tag { color: var(--accent); }
+.theme-tag { color: var(--ink); }
 
 .rule { margin: 0; padding: 48px 0 18px; font-size: 13px; font-weight: 500; letter-spacing: .16em; color: var(--sub); border-bottom: 1px solid var(--ink); }
 .film { display: grid; grid-template-columns: 4.5em minmax(0, 1fr); gap: 0 16px; padding: 30px 0; border-bottom: 1px solid var(--hair); }
@@ -125,6 +131,11 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .names a { color: var(--ink); font-size: 15px; }
 .names a:hover { color: var(--accent); }
 .names .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.names .director-genres, .names .director-themes { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; margin-top: 5px; }
+.names .director-genres { font-size: 12px; }
+.names .director-genres .lbl,
+.names .director-themes .lbl { margin-right: 5px; color: var(--sub); }
+.names .director-themes { display: block; margin-top: 2px; font-size: 12px; color: var(--ink); }
 .names .essential { display: block; margin-top: 4px; font-size: 13px; color: var(--ink); }
 .names .essential .lbl { margin-right: 6px; color: var(--accent); }
 .names .dline { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; }

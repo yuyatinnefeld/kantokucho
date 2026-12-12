@@ -10,6 +10,8 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1903
 died: 1963
 line: "低いカメラで、変わらない日々の愛おしさをすくう"
+genres: [drama, family, comedy, romance, social, art-house]
+themes: [marriage, memory, tradition, everyday-life, loneliness, generational-change]
 films:
   - { year: 1927, title: { ja: 懺悔の刃, en: Sword of Penitence }, line: null }
   - { year: 1928, title: { ja: 若人の夢, en: null }, line: null }
@@ -51,11 +53,11 @@ films:
   - { year: 1942, title: { ja: 父ありき, en: There Was a Father }, line: null }
   - { year: 1947, title: { ja: 長屋紳士録, en: Record of a Tenement Gentleman }, line: null }
   - { year: 1948, title: { ja: 風の中の牝鶏, en: A Hen in the Wind }, line: null }
-  - { year: 1949, title: { ja: 晩春, en: Late Spring }, line: null }
+  - { year: 1949, title: { ja: 晩春, en: Late Spring }, representative: true, line: null }
   - { year: 1950, title: { ja: 宗方姉妹, en: The Munekata Sisters }, line: null }
   - { year: 1951, title: { ja: 麦秋, en: Early Summer }, line: null }
   - { year: 1952, title: { ja: お茶漬の味, en: The Flavor of Green Tea over Rice }, line: null }
-  - { year: 1953, title: { ja: 東京物語, en: Tokyo Story }, line: null }
+  - { year: 1953, title: { ja: 東京物語, en: Tokyo Story }, representative: true, line: null }
   - { year: 1956, title: { ja: 早春, en: Early Spring }, line: null }
   - { year: 1957, title: { ja: 東京暮色, en: Tokyo Twilight }, line: null }
   - { year: 1958, title: { ja: 彼岸花, en: Equinox Flower }, line: null }
@@ -63,4 +65,4 @@ films:
   - { year: 1959, title: { ja: 浮草, en: Floating Weeds }, line: null }
   - { year: 1960, title: { ja: 秋日和, en: Late Autumn }, line: null }
   - { year: 1961, title: { ja: 小早川家の秋, en: The End of Summer }, line: null }
-  - { year: 1962, title: { ja: 秋刀魚の味, en: An Autumn Afternoon }, line: null }
+  - { year: 1962, title: { ja: 秋刀魚の味, en: An Autumn Afternoon }, representative: true, line: null }
