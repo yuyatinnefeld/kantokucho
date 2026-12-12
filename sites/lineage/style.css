@@ -10,9 +10,6 @@ html[lang="ja"] { --l-serif: var(--serif); --l-sans: var(--sans); }
 button { font: inherit; cursor: pointer; }
 
 .lineage-intro, .trail, .lineage { font-family: var(--l-sans); }
-.lineage-intro { padding: 84px 0 24px; }
-.lineage-intro h1 { margin: 0; font-family: var(--l-serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.lineage-intro p { margin: 18px 0 0; font-size: 15px; color: var(--sub); }
 .search { display: flex; margin-top: 36px; }
 .search input { font: inherit; font-size: 16px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--field); color: var(--ink); }
 .sbox { position: relative; width: min(480px, 100%); }

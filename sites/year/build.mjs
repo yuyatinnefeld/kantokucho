@@ -43,8 +43,11 @@ export function buildYear(data, out) {
     // 監督と作品は assets/data/ から読む。ここに埋めるのは文言と作品の点数だけ
     const json = embedJson({ lang, t: t.yearJs, fame });
     const body = `
+<section class="page-intro year-intro">
+  <h1>${t.yearH1}</h1>
+  <p>${t.yearLead}</p>
+</section>
 <section class="year-page">
-  <h1 class="sr">${t.yearH1}</h1>
   <div class="yhead">
     <button type="button" class="yprev"></button>
     <select id="ypick" aria-label="${t.yearJs.pick}"></select>

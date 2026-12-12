@@ -7,6 +7,7 @@ import { esc, hasPage, awardLabel, normKey } from '../../scripts/lib.mjs';
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { writePage, copyAssets, otherLang, kanBtn } from '../common.mjs';
+import { motif } from './motifs.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GROUPS = ['big3', 'discover', 'regions', 'oscars'];
@@ -54,9 +55,10 @@ export function buildAwards(data, out) {
       }
       return html;
     };
-    const history = (f) => {
+    // 歴代一覧の1行。カードの表の「直近の受賞」でも同じ形で使う
+    const historyRow = (f) => {
       const mine = (data.awards || []).filter((a) => a.festival === f.id);
-      const rows = [...f._history].sort((a, b) => b.year - a.year).map((h) => {
+      return (h) => {
         const a = mine.find((x) => x.year === h.year && normKey(x.film.en) === normKey(h.film));
         const title = a ? (lang === 'ja' ? a.film.ja : a.film.en) : h.film;
         const by = a ? a.directors.map(who).join(t.listSep) : h.by.split(/\s*;\s*/).map(whoByName).join(t.listSep);
@@ -71,16 +73,29 @@ export function buildAwards(data, out) {
           if (d) kb = kanFor(d, h.year, h.film, h.film);
         }
         return `<li${cls ? ` class="${cls}"` : ''}><span class="wy">${h.year}</span><span class="ww">${by}</span><span class="wtk"><span class="wt">${esc(title)}</span>${kb}</span>${tag}</li>`;
-      });
+      };
+    };
+    // 直近の回の受賞（特別賞を除く）。歴代の一覧がそろっている映画祭だけに出す
+    const latest = (f) => {
+      const main = (f._history || []).filter((h) => !h.special);
+      if (!main.length) return '';
+      const year = Math.max(...main.map((h) => h.year));
+      const rows = main.filter((h) => h.year === year).map(historyRow(f));
+      return `<div class="latest"><p class="lbl">${t.awardsLatest(esc(f.prize[lang]))}</p><ul class="wins">${rows.join('')}</ul></div>`;
+    };
+    const history = (f) => {
+      const rows = [...f._history].sort((a, b) => b.year - a.year).map(historyRow(f));
       return `<details class="winners"><summary>${t.awardsAllWinners}<small>${rows.length}</small></summary><ul class="wins">${rows.join('')}</ul><p class="src">${t.awardsAllNote}</p></details>`;
     };
     const metaLine = (f) => [f.place?.[lang], f.prize?.[lang], f.since ? t.awardsFrom(f.since) : '', f.when?.[lang]].filter(Boolean).map((x) => esc(x)).join(' · ');
     const card = (f) => `<article class="fest" id="${f.id}">
+  ${motif(f.id)}
   <p class="alt" lang="${other}">${esc(f.name[other])}</p>
   <h3>${esc(f.name[lang])}</h3>
   <p class="place">${metaLine(f)}</p>
   <p class="about">${linkNames(f.about[lang])}</p>
   <p class="src"><a href="${esc(f.source.url)}" rel="noopener">${t.awardsSite}</a></p>
+  ${latest(f)}
   ${f._history ? history(f) : winners(f)}
 </article>`;
     const moveById = new Map((data.movements || []).map((m) => [m.id, m]));
@@ -105,7 +120,7 @@ export function buildAwards(data, out) {
     const jumps = [...GROUPS.filter((g) => fests.some((f) => f.group === g)), ...(extras.length ? ['extra'] : [])]
       .map((g) => `<a href="#g-${g}">${t.awardsGroups[g]}</a>`).join('');
     const body = `
-<section class="awards-intro">
+<section class="page-intro awards-intro">
   <h1>${t.awardsH1}</h1>
   <p>${t.awardsLead}</p>
   <nav class="jumps" aria-label="${t.awardsJump}">${jumps}</nav>

@@ -99,7 +99,7 @@ ${c.shelves.map(shelfHtml).join('\n')}
 </details>`).join('\n');
 
     const body = `
-<section class="shelves-intro">
+<section class="page-intro shelves-intro">
   <h1>${t.shelvesH1}</h1>
   <p>${t.shelvesLead}</p>
   ${chips}

@@ -86,7 +86,8 @@ export const T = {
 
     // 同じ年
     yearQuiz: { q: 'Who’s the director?', go: 'Open the five-question quiz' }, yearTitle: 'Year',
-    yearH1: 'The same year, elsewhere.',
+    yearH1: 'That year,<br>what was happening where?',
+    yearLead: 'Pick a year to see the films being made around the world at the time, and who was making them.',
     yearDescription: 'Films from the same year, side by side.',
     yearNote: 'Films come from director filmographies and from the shelves, so some years are still thin. They fill in as more directors are checked against Wikidata.',
     yearJs: { pick: 'Choose a year', title: '{year} — Same year — Kantokuchō', bar: '{year}: {n} films', line1: 'The year {d1} made “{f1}”.', line2: 'The year {d1} made “{f1}”, {d2} made “{f2}”.', line3: 'The year {d1} made “{f1}”, {d2} made “{f2}” and {d3} made “{f3}”.', noFilms: 'No films from this year on the site yet.', count: 'Films: {n} · Directors born: {m}', region: 'Region', all: 'All regions', age: 'age {n}', more: '{n} more ›', less: 'Show less', bornHead: 'Born this year', bornMore: 'and {n} more', sep: ', ' },
@@ -108,6 +109,7 @@ export const T = {
     // 仲間（映画運動）
     awardsTitle: 'Festivals & awards',
     awardsH1: 'Where films meet the world.',
+    awardsLatest: (prize) => `Latest ${prize}`,
     awardsJump: 'Jump to a group', awardsFrom: (y) => `since ${y}`, awardsLead: 'The festivals, and their top prizes, that marked turning points for these directors. Open "Every winner" to see every winning film and director, year by year.',
     awardsDescription: 'Major film festivals and awards, from Cannes to FESPACO.',
     awardsGroups: { big3: 'The big three', discover: 'Where new directors are found', regions: 'Gateways for each region', oscars: 'The Hollywood award', extra: 'Side trips' }, awardsExtraLead: 'Smaller, sharper festivals. Not linked to the prize badges.', awardsAlumni: 'Started here', awardsSourceLabel: 'Source: ', awardsMovement: 'Related movement',
@@ -226,7 +228,8 @@ export const T = {
 
     // 同じ年
     yearQuiz: { q: 'この監督は、誰？', go: '5問のクイズをひらく' }, yearTitle: '同年',
-    yearH1: '同じ年、ほかの場所で。',
+    yearH1: 'その年、どこで<br>何が起きていたのか。',
+    yearLead: '年を選ぶと、そのころ世界のあちこちで撮られていた映画と、その監督が並びます。',
     yearDescription: '同じ年に撮られた映画を、並べて見る。',
     yearNote: '監督の作品リストと、棚に入っている作品から集めているので、まだ作品の少ない年があります。Wikidata での照合が進むと埋まっていきます。',
     yearJs: { pick: '年を選ぶ', title: '{year}年｜同じ年｜監督帳', bar: '{year}年 {n}本', line1: '{d1}が『{f1}』を撮っていた年。', line2: '{d1}が『{f1}』を撮っていた年、{d2}は『{f2}』を撮っていた。', line3: '{d1}が『{f1}』を撮っていた年、{d2}は『{f2}』を、{d3}は『{f3}』を撮っていた。', noFilms: 'この年の作品は、まだこのサイトにありません。', count: '{n}本 ・ 生まれた監督 {m}人', region: '地域', all: 'すべての地域', age: '{n}歳', more: 'ほか {n}本 ›', less: '閉じる', bornHead: 'この年に生まれた', bornMore: 'ほか{n}人', sep: '、' },
@@ -248,6 +251,7 @@ export const T = {
     // 仲間（映画運動）
     awardsTitle: '映画祭',
     awardsH1: '映画が、<br>世界と出会う場所。',
+    awardsLatest: (prize) => `直近の${prize}`,
     awardsJump: '区分へ移る', awardsFrom: (y) => `${y}年から`, awardsLead: '監督たちの転機となった映画祭と、その最高賞。「歴代の最高賞」を開くと、受賞した映画と監督が年ごとに並びます。',
     awardsDescription: 'カンヌからFESPACOまで、主な映画祭と映画賞。',
     awardsGroups: { big3: '三大映画祭', discover: '新しい作り手に出会う', regions: '地域の入口', oscars: 'ハリウッドの賞', extra: '番外編' }, awardsExtraLead: '小さくてとがった映画祭。作品の印とはつなげていません。', awardsAlumni: 'ここから出た監督', awardsSourceLabel: '出典：', awardsMovement: '関係する仲間',

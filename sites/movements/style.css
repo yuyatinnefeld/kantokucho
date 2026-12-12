@@ -1,9 +1,6 @@
 /* 仲間（映画運動）だけの部品。色と文字は ichigyo.css を引き継ぐ。--g は運動の色。 */
 .gdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--g); flex: none; }
 
-.moves-intro { padding: 84px 0 8px; }
-.moves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.moves-intro p { margin: 18px 0 0; font-size: 15px; color: var(--sub); }
 
 .moves { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding: 36px 0 84px; border-top: 1px solid var(--ink); margin-top: 36px; }
 .mv { display: flex; flex-direction: column; gap: 4px; padding: 27px 0 27px 14px; border-bottom: 1px solid var(--hair); border-left: 3px solid var(--g); color: var(--ink); text-decoration: none; }
@@ -21,7 +18,7 @@
 .back a { color: var(--sub); }
 .mv-hero { padding: 36px 0 8px; }
 .mv-hero .en { margin: 0; font-size: 13px; letter-spacing: .08em; color: var(--sub); }
-.mv-hero h1 { display: flex; align-items: center; gap: 12px; margin: 6px 0 0; font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 6vw, 44px); line-height: 1.2; }
+.mv-hero h1 { display: flex; align-items: center; gap: 12px; margin: 6px 0 0; }
 .mv-hero h1 .gdot { width: 14px; height: 14px; }
 .mv-hero .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 18px 0 0; font-size: 13px; color: var(--sub); }
 .mv-hero .meta a { color: var(--sub); }

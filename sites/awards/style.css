@@ -1,7 +1,4 @@
 /* 映画祭ページだけの部品。色と文字は ichigyo.css を引き継ぐ。 */
-.awards-intro { padding: 56px 0 8px; }
-.awards-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.awards-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
 
 .fgroup { margin-top: 48px; }
 .fests { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding-bottom: 24px; }
@@ -69,3 +66,14 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 .jumps a { padding: 6px 14px; border: 1px solid color-mix(in srgb, var(--muted) 55%, transparent); border-radius: 999px; font-size: 14px; color: var(--ink); }
 .jumps a:hover, .jumps a:focus-visible, body:not(.p-movements) .jumps a:hover { border-color: var(--accent); color: var(--accent); }
 .fgroup { scroll-margin-top: 16px; }
+
+/* カードの顔：線画を上に、名前と場所は中央に */
+.fest:not(.mini) .motif { display: block; width: 56px; height: 56px; margin: 0 auto 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.fest:not(.mini) > .alt, .fest:not(.mini) > h3, .fest:not(.mini) > .place { text-align: center; }
+/* 直近の受賞：開かなくても1本は見える */
+.latest { margin-top: 15px; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); }
+.latest .lbl { margin: 0; font-size: 12px; letter-spacing: .08em; color: var(--accent); }
+.latest .wins li { display: grid; grid-template-columns: 3em minmax(0, 1fr); column-gap: 10px; padding: 4px 0 0; border: 0; }
+.latest .wins .wtk { grid-area: 1 / 2; }
+.latest .wins .ww { grid-area: 2 / 2; }
+.latest .wins .wt { font-family: var(--serif); font-size: 16px; color: var(--ink); }

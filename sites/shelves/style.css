@@ -1,7 +1,4 @@
 /* 棚だけの部品。色と文字は ichigyo.css を引き継ぐ。 */
-.shelves-intro { padding: 84px 0 8px; }
-.shelves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.shelves-intro p { margin: 18px 0 0; font-size: 15px; color: var(--sub); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 0 24px; }
 .chips a { padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: var(--field); }
 .chips a:hover { border-color: var(--accent); color: var(--accent); }

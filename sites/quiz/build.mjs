@@ -29,7 +29,7 @@ export function buildQuiz(data, out) {
   for (const lang of LANGS) {
     const t = T[lang];
     const body = `
-<section class="quiz-intro">
+<section class="page-intro quiz-intro">
   <h1>${t.quizH1}</h1>
   <p>${t.quizLead}</p>
 </section>

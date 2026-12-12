@@ -76,7 +76,7 @@ ${bars}
   <p class="tl-note">${t.movesTimelineNote}</p>
 </section>` : '';
     const listBody = `
-<section class="moves-intro">
+<section class="page-intro moves-intro">
   <h1>${t.movesH1}</h1>
   <p>${t.movesLead}</p>
 </section>

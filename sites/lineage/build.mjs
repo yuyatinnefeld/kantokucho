@@ -41,7 +41,7 @@ export function buildLineage(data, out) {
     // 監督と線は assets/data/ から読む。ここに埋めるのは文言と最初の監督だけ
     const json = embedJson({ start, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
     const body = `
-<section class="lineage-intro">
+<section class="page-intro lineage-intro">
   <h1>${t.lineageH1}</h1>
   <p>${t.lineageWhy}</p>
   <p>${t.lineageLead}</p>

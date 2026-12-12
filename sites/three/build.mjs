@@ -31,7 +31,7 @@ export function buildThree(data, out) {
     // 地域のボタン（監督帳ページと同じ並び）。押すとその地域の監督が並ぶ。最初は誰も出さない
     const chips = regionChips(choices, (d) => d.region, lang, t.allDirectors);
     const body = `
-<section class="lineage-intro">
+<section class="page-intro lineage-intro">
   <h1>${t.threeH1}</h1>
   <p>${t.threeLead}</p>
 </section>
