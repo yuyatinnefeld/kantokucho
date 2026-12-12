@@ -49,18 +49,24 @@ export function buildLineage(data, out) {
     <div class="sample"></div>
   </div>
   <form class="search" role="search">
-    <label for="q" class="sr">${t.searchLabel}</label>
+    <label for="q" class="sr">${t.homeFindLabel}</label>
     <div class="sbox">
-      <input id="q" type="search" placeholder="${t.searchPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
+      <input id="q" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
       <ul id="sugg" class="sugg" role="listbox" hidden></ul>
     </div>
   </form>
   <div id="start-list" class="start-box" hidden>
-    <p class="try-label">${t.js.tryLabel}</p>
-    <div class="cchips try-chips" role="group" aria-label="${t.js.tryAll}"></div>
+    <div class="cchips try-chips" role="group" aria-label="${t.byRegion}" hidden></div>
     <ul class="names tries"></ul>
   </div>
-  <p class="to-compare"><a href="../three/">${t.lineageCompare}</a></p>
+  <a class="to-compare" href="../three/">
+    <svg viewBox="0 0 240 132" aria-hidden="true">
+      <path d="M40 94C40 62 120 70 120 42M120 94V42M200 94C200 62 120 70 120 42"/>
+      <circle class="root" cx="120" cy="26" r="16"/><text class="rt" x="156" y="30">${t.lineageCompare.root}</text>
+      ${[40, 120, 200].map((x) => `<circle cx="${x}" cy="102" r="8"/><text x="${x}" y="128" text-anchor="middle">${t.lineageCompare.fav}</text>`).join('')}
+    </svg>
+    <span class="tc-body"><span class="tc-t">${t.threeH1}</span><span class="tc-d">${t.lineageCompare.desc}</span><span class="tc-go">${t.lineageCompare.go} <span aria-hidden="true">→</span></span></span>
+  </a>
 </section>
 <div class="lineage">
   <div id="card"></div>

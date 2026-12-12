@@ -1,5 +1,6 @@
 // 全ページ共通の外枠。ナビはどのページでも「監督帳・系譜・推し・仲間・棚・同年・映画祭」（英語版は 監督帳・Tree・Picks・Waves・Shelf・Year・Fests）。
 // 最初の項目「監督帳」がサイト名と監督の一覧（トップ）へのリンクを兼ねる。
+// いつも見えるのは「監督帳」だけ。ほかは「＋」で開き「×」で閉じる（開け閉めは覚えておく）。今いるページの項目は閉じていても出す。
 // ページは /en/<path> と /ja/<path> の両方に同じ形で書き出す。どちらの言語も「デフォルト」ではない。
 import { esc } from '../scripts/lib.mjs';
 import { T } from './i18n.mjs';
@@ -16,6 +17,7 @@ const NAV = [
   ['awards', 'awards/'],
   ['kancho', 'kancho/'],
 ];
+const ALWAYS = ['directors'];
 // いちばん下のページ一覧は、上のメニューにないページ（同じ年）も入れる
 const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year', 'year/'], ...NAV.slice(4), ['quiz', 'quiz/'], ['about', 'about/']];
 
@@ -60,6 +62,27 @@ const THEME_HEAD = `<script>
 })();
 </script>`;
 
+// ナビの開け閉め。標準は閉じる。描画の前に <html data-nav> を決めて、ちらつかないようにする。
+const NAV_HEAD = `<script>
+(function () {
+  var root = document.documentElement, open = false;
+  try { open = localStorage.getItem('nav') === 'open'; } catch (e) {}
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.nav-btn')) return;
+    open = !open;
+    try { localStorage.setItem('nav', open ? 'open' : 'closed'); } catch (x) {}
+    apply();
+  });
+})();
+</script>`;
+
 const themeBtn = (label) => `<button type="button" class="theme-btn" aria-label="${label}" title="${label}" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>`;
 
 // アクセス解析（GoatCounter）。全ページに入れる。localhost では数えない。送る情報を変えたら About の「プライバシー」も直す
@@ -74,9 +97,11 @@ const ANALYTICS = `<script data-goatcounter="https://kantokucho.goatcounter.com/
 export function layout({ lang, title, root, path, body, current, description, head = '', tail = '', footNote = '' }) {
   const t = T[lang];
   const home = `${root}${lang}/`;
-  const nav = NAV.map(([key, p]) =>
-    // 最初の項目はサイト名「監督帳」（監督の一覧）。ほかの項目と同じ見た目
-    `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' ? ' lang="ja"' : ''}>${key === 'directors' ? SITE : t.nav[key]}</a>`).join('');
+  // 最初の項目はサイト名「監督帳」（監督の一覧）。ほかの項目と同じ見た目
+  const nav = NAV.map(([key, p]) => {
+    const a = `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' ? ' lang="ja"' : ''}>${key === 'directors' ? SITE : t.nav[key]}</a>`;
+    return ALWAYS.includes(key) ? a : `<span class="nav-more">${a}</span>`;
+  }).join('') + `<button type="button" class="nav-btn" aria-label="${t.navMore}" title="${t.navMore}" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>`;
   const alt = `${root}${t.other}/${path}`;
   // 言語の切り替え。並びはいつも JP・EN。今の言語は PC だけで出す
   const toOther = `<a class="lang" href="${alt}" hreflang="${t.other}" lang="${t.other}" data-lang="${t.other}">${t.otherLabel}</a>`;
@@ -92,6 +117,7 @@ export function layout({ lang, title, root, path, body, current, description, he
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 ${THEME_HEAD}
+${NAV_HEAD}
 <meta name="description" content="${esc(description || t.description)}">
 ${hreflang}
 ${ogTags({ title, description: description || t.description, path: `${lang}/${path}` })}
@@ -110,7 +136,7 @@ ${head}
 ${body}
 </div>
 <footer class="foot">
-  <nav class="sitemap" aria-label="${t.mapLabel}"><p class="sitemap-h">${t.mapLabel}</p><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : t.nav[key]}</a><span>${t.map[key]}</span></li>`).join('')}</ul></nav>
+  <nav class="sitemap" aria-label="${t.mapLabel}"><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : t.nav[key]}</a></li>`).join('')}</ul></nav>
   ${footNote ? `<p>${footNote}</p>` : ''}
   <p>${t.foot(`${root}api/v1/directors.json`, CONTACT)}</p>
 </footer>

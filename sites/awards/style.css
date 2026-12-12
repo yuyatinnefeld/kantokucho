@@ -3,22 +3,22 @@
 .awards-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
 .awards-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
 
-.fgroup { margin-top: 32px; }
-.fests { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding-bottom: 16px; }
-.fest { padding: 18px 0; border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
+.fgroup { margin-top: 48px; }
+.fests { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding-bottom: 24px; }
+.fest { padding: 27px 0; border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
 .fest .alt { margin: 0; font-size: 13px; letter-spacing: .06em; color: var(--sub); }
 .fest h3 { margin: 4px 0 0; font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.3; }
 .fest .place { margin: 4px 0 0; font-size: 13px; color: var(--sub); }
-.fest dl { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 0; font-size: 13px; }
+.fest dl { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 15px 0 0; font-size: 13px; }
 .fest dl div { display: flex; gap: 6px; }
 .fest dt { color: var(--sub); }
 .fest dd { margin: 0; color: var(--ink); }
-.fest .about { margin: 10px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.65; }
+.fest .about { margin: 15px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.97; }
 .fest .src { margin: 8px 0 0; font-size: 13px; }
 .fest .src a { color: var(--sub); }
 
 /* このサイトの監督の受賞（畳んである） */
-.winners { margin-top: 10px; border-top: 1px dotted var(--hair); }
+.winners { margin-top: 15px; border-top: 1px dotted var(--hair); }
 .winners > summary { padding: 10px 0 4px; font-size: 13px; cursor: pointer; color: var(--ink); list-style: none; }
 .winners > summary::-webkit-details-marker { display: none; }
 .winners > summary::before { content: "＋"; display: inline-block; width: 1.4em; color: var(--accent); }
@@ -37,7 +37,7 @@
 html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::after { content: "”"; }
 
 /* 番外編：本編より小さめ */
-.extra-lead { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
+.extra-lead { margin: 15px 0 0; font-size: 13px; color: var(--sub); }
 .fest.mini h3 { font-size: 18px; }
 .fest.mini .about { font-size: 14px; }
 .alumni { margin: 8px 0 0; font-size: 13px; }
@@ -57,11 +57,11 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 /* 特別賞（スペシャル・パルムドールなど）：最高賞と混ざらないよう、金茶の印と左の線で分ける */
 .wins li.special { padding-left: 8px; border-left: 2px solid var(--gold-ink); }
 .wins li.special .wy { color: var(--gold-ink); }
-.wins .wsp { font-size: 12px; color: var(--gold-ink); border: 1px solid rgba(138, 106, 31, .45); border-radius: 2px; padding: 0 5px; line-height: 1.6; }
+.wins .wsp { font-size: 12px; color: var(--gold-ink); border: 1px solid rgba(138, 106, 31, .45); border-radius: 2px; padding: 0 5px; line-height: 1.9; }
 .wins .wtk { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
 .wins .kan { flex: none; }
 
 /* 枠：細い線と紙の色でそろえる */
 .fests { gap: 16px; }
-.fest { padding: 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-.fests { padding-top: 16px; } /* 見出しの線と、映画祭の枠の間をあける */
+.fest { padding: 27px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.fests { padding-top: 24px; } /* 見出しの線と、映画祭の枠の間をあける */

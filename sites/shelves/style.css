@@ -1,13 +1,13 @@
 /* 棚だけの部品。色と文字は ichigyo.css を引き継ぐ。 */
-.shelves-intro { padding: 56px 0 8px; }
+.shelves-intro { padding: 84px 0 8px; }
 .shelves-intro h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.shelves-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
+.shelves-intro p { margin: 18px 0 0; font-size: 15px; color: var(--sub); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 0 24px; }
 .chips a { padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: var(--field); }
 .chips a:hover { border-color: var(--accent); color: var(--accent); }
 .chips a[hidden] { display: none; }
 
-.shelves { display: flex; flex-direction: column; padding-bottom: 56px; }
+.shelves { display: flex; flex-direction: column; padding-bottom: 84px; }
 .shelf { border-bottom: 1px solid var(--hair); }
 .shelf[hidden] { display: none; }
 .shelf summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 18px 0; cursor: pointer; list-style: none; }
@@ -18,12 +18,12 @@
 .shelf .alt { font-size: 13px; color: var(--sub); }
 .shelf summary small { font-size: 13px; color: var(--sub); }
 .shelf .about { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
-.shelf ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 28px; margin: 0 0 20px; padding: 0 0 0 1.6em; list-style: none; }
-.shelf li { padding: 10px 0; border-top: 1px solid var(--hair); }
+.shelf ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 28px; margin: 0 0 30px; padding: 0 0 0 1.6em; list-style: none; }
+.shelf li { padding: 15px 0; border-top: 1px solid var(--hair); }
 .shelf li a { color: var(--ink); font-size: 16px; }
 .shelf li a:hover { color: var(--accent); }
 .shelf li .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
-.shelf li .why { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.5; }
+.shelf li .why { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.75; }
 @media (max-width: 640px) { .shelf ul { grid-template-columns: 1fr; padding-left: 0; } .shelf .about { padding-left: 0; } }
 
 /* 棚のテーマに合う作品 */
@@ -43,14 +43,18 @@
 .cut > summary h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; }
 .cut > summary small { font-size: 13px; color: var(--sub); }
 .cut > summary .cut-lead { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
-.cut[open] > summary { padding-bottom: 12px; }
+.cut[open] > summary { padding-bottom: 0; }
+.cut > summary + .shelf > summary { padding-top: 6px; }
 .cut .shelf { margin-left: 1.6em; }
-.cut .shelf:last-child { border-bottom: none; margin-bottom: 12px; }
+.cut .shelf:last-child { border-bottom: none; margin-bottom: 18px; }
 @media (max-width: 640px) { .cut > summary .cut-lead { padding-left: 0; } .cut .shelf { margin-left: 0; } }
 .shelf li .nolink { font-size: 16px; color: var(--ink); } /* サイトにいない監督（今年の受賞） */
 
 /* 枠：切り口を一枚の紙にして、中の棚は線で区切る */
-.cut, .cut:last-child, body.p-shelves .cut, body.p-shelves .cut:last-child { margin-bottom: 10px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.cut, .cut:last-child, body.p-shelves .cut, body.p-shelves .cut:last-child { margin-bottom: 15px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .cut > summary::before { color: var(--accent); }
 .cut .shelf:last-child { border-bottom: 0; }
 .chips a { border-color: var(--line); }
+
+/* 切り口と棚の見出しは、行を詰めてまとまりに見せる */
+.cut > summary, .shelf summary { line-height: 1.6; row-gap: 0; }

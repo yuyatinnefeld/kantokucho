@@ -67,7 +67,6 @@
     else if (cur) { cur.seen = true; cur.st = Date.now(); }
     else db.items[k] = { k: k, y: Number(b.getAttribute('data-y')), ja: b.getAttribute('data-ja'), en: b.getAttribute('data-en'), d: b.getAttribute('data-d'), dja: b.getAttribute('data-dja'), den: b.getAttribute('data-den'), seen: false, t: Date.now() };
     save(db); keep(); sync(); render();
-    b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
   });
 
   // 監督ページの「監督を入れる」。もう一度押すと外れる
@@ -136,7 +135,7 @@
   }
 
   // ---- 名画座 ----
-  // 観帳の監督1人を主役に、影響元の監督2人から2本ずつ、本人から3本。「一本ひく」で出し、「もう一本」で次の組へ。
+  // 観帳の監督1人を主役に、影響元の監督2人から2本ずつ、本人から3本。「今日の一本」で出し、「別の一本」で次の組へ。
   // 週の最初の組は誰が主役かが週で決まる。最後に出した組は、その週のあいだ覚えておく
   var WKEY = 'kancho-week-v1', weekBusy = false;
   function pk(o) { return (o && (o[LANG] || o.ja || o.en)) || ''; }
@@ -260,7 +259,7 @@
     if (shown && ids.indexOf(shown.base) < 0) { shown = null; var b = document.getElementById('kanPick'); b.textContent = b.getAttribute('data-first'); }
     drawWeek(shown);
   }
-  // 一本ひく：この週に出していた組があれば、それを出す。もう一本：次の組を作る
+  // 今日の一本：この週に出していた組があれば、それを出す。もう一本：次の組を作る
   function draw() {
     if (weekBusy || !window.KDATA) return;
     var w = weekNo(), saved = savedWeek(), ids = mine();

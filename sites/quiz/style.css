@@ -1,20 +1,20 @@
 /* クイズ */
 .quiz-intro h1 { font-family: var(--serif); }
-.quiz { padding: 8px 0 56px; }
+.quiz { padding: 8px 0 84px; }
 .qz-n { font-size: 13px; color: var(--sub); letter-spacing: .08em; margin: 0 0 6px; }
-.qz-q { font-family: var(--serif); font-size: 21px; line-height: 1.6; margin: 0 0 18px; }
+.qz-q { font-family: var(--serif); font-size: 21px; line-height: 1.9; margin: 0 0 27px; }
 .qz-opts { display: grid; gap: 8px; }
 .qz-opts button { padding: 12px 16px; border: 1px solid var(--accent-hair); border-radius: 10px; background: var(--field); color: var(--ink); font-size: 15px; text-align: left; cursor: pointer; }
 .qz-opts button:hover:not(:disabled) { border-color: var(--accent); }
 .qz-opts button:disabled { cursor: default; opacity: .55; }
 .qz-opts button.ok { opacity: 1; border-color: var(--ok); background: var(--ok-soft); color: var(--ok); font-weight: 500; }
 .qz-opts button.ng { opacity: 1; border-color: var(--accent); color: var(--accent); }
-.qz-after { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--hair); }
+.qz-after { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--hair); }
 .qz-after[hidden] { display: none; }
 .qz-verdict { font-weight: 500; margin: 0 0 6px; }
 .qz-line { margin: 0 0 8px; }
 .qz-line span { display: block; font-size: 13px; color: var(--sub); margin-top: 2px; }
-.qz-links { font-size: 13px; margin: 0 0 14px; }
+.qz-links { font-size: 13px; margin: 0 0 21px; }
 .qz-links a { color: var(--accent); }
 .qz-next { padding: 10px 20px; border: 0; border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 14px; cursor: pointer; }
 .qz-end { color: var(--sub); font-size: 14px; }
@@ -26,12 +26,12 @@ html[lang="en"] .qz-quote::before { content: '“'; } html[lang="en"] .qz-quote:
 .qz-who::after { content: ' ↗'; font-size: .7em; vertical-align: .15em; }
 .qz-who:hover { border-color: var(--accent); }
 /* 結果のふりかえり */
-.qz-review { list-style: none; margin: 0 0 20px; padding: 0; border-top: 1px solid var(--hair); }
-.qz-review li { display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--hair); }
-.qz-r-mark { flex: none; width: 22px; font-size: 16px; line-height: 1.6; text-align: center; }
+.qz-review { list-style: none; margin: 0 0 30px; padding: 0; border-top: 1px solid var(--hair); }
+.qz-review li { display: flex; gap: 12px; padding: 21px 0; border-bottom: 1px solid var(--hair); }
+.qz-r-mark { flex: none; width: 22px; font-size: 16px; line-height: 1.9; text-align: center; }
 .r-ok .qz-r-mark { color: var(--ok); } .r-ng .qz-r-mark { color: var(--accent); }
 .qz-review div { min-width: 0; }
-.qz-r-q { margin: 0 0 4px; font-size: 14.5px; line-height: 1.7; }
+.qz-r-q { margin: 0 0 4px; font-size: 14.5px; line-height: 2.05; }
 .qz-r-q .qz-quote { display: inline; } .qz-r-q .qz-sub { margin-top: 2px; font-size: 13px; }
 .qz-r-q .qz-who { padding: 0 9px 1px; margin: 0 2px 2px 0; font-size: 13.5px; }
 .qz-r-a { margin: 0; font-size: 13.5px; }
@@ -40,4 +40,4 @@ html[lang="en"] .qz-quote::before { content: '“'; } html[lang="en"] .qz-quote:
 .qz-r-you { display: block; color: var(--accent); font-size: 13px; }
 
 /* 枠：細い線と紙の色でそろえる */
-.quiz { margin-bottom: 40px; padding: 24px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.quiz { margin-bottom: 60px; padding: 36px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }

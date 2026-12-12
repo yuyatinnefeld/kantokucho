@@ -10,16 +10,16 @@ html[lang="ja"] { --l-serif: var(--serif); --l-sans: var(--sans); }
 button { font: inherit; cursor: pointer; }
 
 .lineage-intro, .trail, .lineage { font-family: var(--l-sans); }
-.lineage-intro { padding: 56px 0 16px; }
+.lineage-intro { padding: 84px 0 24px; }
 .lineage-intro h1 { margin: 0; font-family: var(--l-serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.lineage-intro p { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
-.search { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 24px; font-size: 14px; color: var(--sub); }
-.search input { font: inherit; font-size: 16px; padding: 10px 16px; width: min(320px, 100%); border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); }
-.sbox { position: relative; width: min(320px, 100%); }
+.lineage-intro p { margin: 18px 0 0; font-size: 15px; color: var(--sub); }
+.search { display: flex; margin-top: 36px; }
+.search input { font: inherit; font-size: 16px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--field); color: var(--ink); }
+.sbox { position: relative; width: min(480px, 100%); }
 .sbox input { width: 100%; box-sizing: border-box; }
 .sugg { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + 6px); margin: 0; padding: 6px 0; list-style: none; background: var(--field); border: 1px solid var(--field-line); border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.08); max-height: 60vh; overflow-y: auto; }
 .sugg[hidden] { display: none; }
-.sugg li { display: flex; flex-direction: column; gap: 2px; padding: 10px 16px; cursor: pointer; color: var(--ink); }
+.sugg li { display: flex; flex-direction: column; gap: 2px; padding: 15px 16px; cursor: pointer; color: var(--ink); }
 .sugg li[aria-selected="true"], .sugg li:hover { background: var(--hover); }
 .sugg li .n { font-size: 15px; }
 .sugg li .o { font-size: 13px; color: var(--sub); }
@@ -27,14 +27,14 @@ button { font: inherit; cursor: pointer; }
 .sugg li.film .n { font-family: var(--l-serif, serif); }
 .search input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-.trail { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 8px 0 20px; font-size: 13px; color: var(--sub); }
+.trail { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 8px 0 30px; font-size: 13px; color: var(--sub); }
 .trail[hidden] { display: none; }
 .trail button { border: 0; background: none; padding: 4px 0; color: var(--sub); text-decoration: underline; }
 .trail button.cur { color: var(--accent); }
 
-.lineage { padding-bottom: 56px; }
+.lineage { padding-bottom: 84px; }
 /* 図は横に長くなるので、この枠の中だけ横にスクロールする */
-.graph-box { overflow-x: auto; background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 12px; }
+.graph-box { overflow-x: auto; background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 18px 12px; }
 #graph { width: 100%; height: auto; display: block; }
 #graph .col { font: 500 13px var(--l-sans); letter-spacing: .12em; fill: var(--sub); }
 #graph .lines path { fill: none; stroke: var(--edge); stroke-width: 1.2; }
@@ -59,34 +59,34 @@ button { font: inherit; cursor: pointer; }
 #graph .node.dup rect { stroke-dasharray: 3 3; }
 #graph .node.dup text { fill: var(--sub); }
 
-#panel { margin-top: 32px; }
+#panel { margin-top: 48px; }
 .panel-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
 @media (max-width: 640px) { .panel-cols { grid-template-columns: 1fr; } }
 .panel-made { margin-top: 8px; }
 /* 監督の名札（監督ページへの入口）。図の上に置く */
-#card { margin: 24px 0 20px; }
-.pcard { display: flex; align-items: stretch; overflow: hidden; border: 1px solid var(--field-line); border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s, transform .15s; }
-.pcard-body { flex: 1; min-width: 0; padding: 22px 26px; border-left: 6px solid var(--accent); }
+#card { margin: 36px 0 30px; }
+.pcard { display: flex; align-items: stretch; overflow: hidden; border: 1px solid var(--field-line); border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; }
+.pcard-body { flex: 1; min-width: 0; padding: 33px 26px; border-left: 6px solid var(--accent); }
 .pcard .kicker { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .pcard h2 { margin: 8px 0 0; font-family: var(--l-serif); font-weight: 600; font-size: 32px; line-height: 1.2; }
 .pcard-other { margin: 4px 0 0; font-size: 13px; letter-spacing: .06em; color: var(--sub); }
-.pcard-line { margin: 14px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.7; }
-.pcard-go { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 190px; padding: 18px; background: var(--accent-fill); color: #fff; }
+.pcard-line { margin: 21px 0 0; font-family: var(--serif); font-size: 18px; line-height: 2.05; }
+.pcard-go { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 190px; padding: 27px 18px; background: var(--accent-fill); color: #fff; }
 .pcard-go b { font-family: var(--l-serif); font-size: 40px; font-weight: 600; line-height: 1; }
 .pcard-unit { font-size: 12px; opacity: .85; }
-.pcard-cta { margin-top: 12px; font-size: 14px; font-weight: 700; white-space: nowrap; }
-a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 12%, transparent); transform: translateY(-2px); }
-@media (max-width: 640px) { .pcard { flex-direction: column; } .pcard-go { flex-direction: row; align-items: baseline; justify-content: center; gap: 6px; min-width: 0; padding: 14px; } .pcard-cta { margin: 0 0 0 10px; } }
-#panel h3 { margin: 32px 0 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }
-#panel .edge { display: block; padding: 14px 0; border-bottom: 1px solid var(--hair); }
+.pcard-cta { margin-top: 18px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 12%, transparent); }
+@media (max-width: 640px) { .pcard { flex-direction: column; } .pcard-go { flex-direction: row; align-items: baseline; justify-content: center; gap: 6px; min-width: 0; padding: 21px 14px; } .pcard-cta { margin: 0 0 0 10px; } }
+#panel h3 { margin: 48px 0 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }
+#panel .edge { display: block; padding: 21px 0; border-bottom: 1px solid var(--hair); }
 #panel .who { border: 0; background: none; padding: 0; font-family: var(--l-serif); font-size: 19px; color: var(--ink); text-align: left; }
 #panel .who:hover { color: var(--accent); }
-#panel .what { margin: 4px 0 0; font-size: 14px; line-height: 1.5; }
+#panel .what { margin: 4px 0 0; font-size: 14px; line-height: 1.75; }
 #panel .src { margin: 2px 0 0; font-size: 13px; color: var(--sub); }
 #panel .src a { text-decoration: underline; }
 
 /* 仲間（同じ運動）：線ではなく色で見せる */
-.groups { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 10px; font-size: 13px; color: var(--sub); }
+.groups { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 15px; font-size: 13px; color: var(--sub); }
 .groups[hidden] { display: none; }
 .gchip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 13px; }
 .gchip .gdot { width: 8px; height: 8px; border-radius: 50%; background: var(--g); }
@@ -110,18 +110,17 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 
 /* 最初の画面：線の見本と「ここから始める」 */
 .start-box[hidden], .lineage[hidden] { display: none; }
-#start { margin-top: 28px; }
-.sample { background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 18px 20px; max-width: 560px; }
+#start { margin-top: 42px; }
+.sample { background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 27px 20px; max-width: 560px; }
 .sample p { margin: 0; }
 .start-box .sample-label { font-size: 13px; letter-spacing: .12em; color: var(--sub); }
-.start-box .sample-names { margin-top: 8px !important; font-family: var(--l-serif); font-size: 22px; line-height: 1.35; color: var(--ink); }
+.start-box .sample-names { margin-top: 8px !important; font-family: var(--l-serif); font-size: 22px; line-height: 1.53; color: var(--ink); }
 .start-box .sample-names .arrow { color: var(--accent); }
 .start-box .sample-what { margin-top: 8px !important; font-size: 15px; color: var(--ink); }
 .start-box .sample-src { margin-top: 6px !important; font-size: 13px; color: var(--sub); }
-.sample-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.sample-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 21px; }
 .sample-act button, .try { border: 1px solid var(--field-line); background: var(--field); color: var(--ink); border-radius: 999px; padding: 8px 14px; font-size: 14px; }
 .sample-act button.primary { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
-.start-box .try-label { margin: 24px 0 8px !important; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .tries:not(.names) { display: flex; flex-wrap: wrap; gap: 8px; }
 .start-box .names.tries { display: grid; }
 .try:hover, .sample-act button:not(.primary):hover { background: var(--hover); }
@@ -143,9 +142,7 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .gmore { padding: 4px 10px; border: 1px dashed var(--field-line); border-radius: 999px; background: transparent; color: var(--sub); font-size: 13px; cursor: pointer; }
 .gmore:hover { border-color: var(--ink); color: var(--ink); }
 /* 最初の画面：「監督」と地域のボタン */
-.try-chips { margin: 0 0 12px; gap: 6px; }
-.try-chips .cchip { padding: 4px 11px; font-size: 13px; gap: 4px; }
-.try-chips .cchip small { font-size: 10px; }
+.try-chips { padding-top: 16px; }
 /* 一覧はメインページの .names と同じ形。ボタン風の見た目は外す */
 .start-box .tries a.try { border: 0; background: none; padding: 0; border-radius: 0; font-size: 15px; color: var(--ink); }
 .start-box .tries a.try:hover { background: none; }
@@ -162,7 +159,7 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .trail button.cur { color: var(--accent); }
 
 /* 同じ仲間の枠の見出しは、パネルの小見出し（h3）の見た目にしない */
-#panel .mgroup { margin-top: 16px; }
+#panel .mgroup { margin-top: 24px; }
 #panel .mgroup h3 { margin: 0; padding: 0; border: 0; font-size: 19px; font-weight: 600; letter-spacing: 0; color: var(--ink); font-family: var(--serif); }
 /* 線がない側の見出し（0） */
 .panel-none h3 { display: flex; align-items: baseline; gap: 8px; }

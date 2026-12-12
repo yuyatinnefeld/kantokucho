@@ -1,32 +1,33 @@
+/* 色は和紙と墨。画面の地に純白・真っ黒は使わない */
 :root {
-  --paper: #FCFBF9;
-  --ink: #1A1A1A;
-  --sub: #4A4A4A;
-  --muted: #6F6A61;
-  --hair: #DDD8CE;
-  --line: #D8D2C6;      /* 枠の線 */
+  --paper: #EFEBE0;
+  --ink: #2B2925;
+  --sub: #4F4B44;
+  --muted: #655F55;
+  --hair: #D9D3C4;
+  --line: #CFC8B7;      /* 枠の線 */
   --edge-ink: #6B6259;  /* 印の線 */
-  --card: #FFFFFF;      /* 枠の中の紙の色 */
+  --card: #F4F1E8;      /* 枠の中の紙の色 */
   --accent: #B0301C;
   --accent-fill: var(--accent); /* 白い字をのせる面 */
-  --field: #FFFFFF;     /* 入力欄やチップの地 */
+  --field: #F5F2EA;     /* 入力欄やチップの地 */
   --field-line: #CFC8BB;
-  --hover: #F3EFE7;
+  --hover: #E6E1D3;
   --work: #2F7A66;
   --work-soft: #EAF3EF;
   --gold-soft: #FBF5E6;
   --gold-ink: #8A6A1F;
   --gold-hover: #F4E8C8;
-  --lang-cur: #EAE7E1;
-  --lang-hover: #F4F2EE;
-  --foot-bg: #F7F5F2;
+  --lang-cur: #E0DACC;
+  --lang-hover: #E8E4D8;
+  --foot-bg: #E9E5D9;
   --select: #F3DAD5;
   --mark: #F6EFDD;
   --serif: 'Noto Serif JP', serif;
   --sans: 'Noto Sans JP', system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.8; }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
 /* 本文の幅は全ページ共通。ページ別の CSS では変えない */
@@ -37,16 +38,16 @@ a:hover { color: var(--accent); }
 .top nav { display: flex; flex-wrap: wrap; row-gap: 8px; gap: 24px; font-size: 14px; color: var(--sub); }
 .top nav a[aria-current] { color: var(--accent); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 7px; } /* 今いるページ：色と細い下線 */
 
-.hero { padding: 88px 0 56px; }
-.hero .en { margin: 0 0 16px; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
+.hero { padding: 112px 0 84px; }
+.hero .en { margin: 0 0 24px; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .hero h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(32px, 7vw, 44px); line-height: 1.3; letter-spacing: .03em; }
 .hero h1.site { font-size: clamp(36px, 8vw, 56px); }
-.tagline { margin: 16px 0 0; font-family: var(--serif); font-size: 20px; color: var(--sub); }
-.meta { margin: 20px 0 0; font-size: 14px; color: var(--sub); display: flex; flex-wrap: wrap; gap: 6px 20px; }
-.director-line { margin: 48px 0 0; font-family: var(--serif); font-size: clamp(22px, 5vw, 30px); line-height: 1.6; color: var(--ink); }
+.tagline { margin: 24px 0 0; font-family: var(--serif); font-size: 20px; color: var(--sub); }
+.meta { margin: 30px 0 0; font-size: 14px; color: var(--sub); display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.director-line { margin: 72px 0 0; font-family: var(--serif); font-size: clamp(22px, 5vw, 30px); line-height: 1.9; color: var(--ink); }
 
-.rule { margin: 0; padding: 32px 0 12px; font-size: 13px; font-weight: 500; letter-spacing: .16em; color: var(--sub); border-bottom: 1px solid var(--ink); }
-.film { display: grid; grid-template-columns: 4.5em minmax(0, 1fr); gap: 0 16px; padding: 20px 0; border-bottom: 1px solid var(--hair); }
+.rule { margin: 0; padding: 48px 0 18px; font-size: 13px; font-weight: 500; letter-spacing: .16em; color: var(--sub); border-bottom: 1px solid var(--ink); }
+.film { display: grid; grid-template-columns: 4.5em minmax(0, 1fr); gap: 0 16px; padding: 30px 0; border-bottom: 1px solid var(--hair); }
 .year { font-size: 14px; color: var(--sub); padding-top: 2px; font-variant-numeric: tabular-nums; }
 a.year { text-decoration: underline dotted; text-underline-offset: 3px; }
 a.year:hover { color: var(--accent); }
@@ -54,21 +55,21 @@ a.year:hover { color: var(--accent); }
 .title a { color: var(--ink); font-size: 16px; }
 .co { margin-left: 12px; font-size: 13px; }
 .title.solo { font-family: var(--serif); font-size: 17px; color: var(--ink); }
-.line { margin: 6px 0 0; font-family: var(--serif); font-size: 20px; line-height: 1.6; }
+.line { margin: 6px 0 0; font-family: var(--serif); font-size: 20px; line-height: 1.9; }
 .empty { color: var(--muted); }
 
-.edge { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid var(--hair); }
-.who { font-family: var(--serif); font-size: 19px; line-height: 1.5; color: var(--accent); }
-.what { margin: 0; font-size: 15px; line-height: 1.6; }
+.edge { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 4px 24px; padding: 27px 0; border-bottom: 1px solid var(--hair); }
+.who { font-family: var(--serif); font-size: 19px; line-height: 1.75; color: var(--accent); }
+.what { margin: 0; font-size: 15px; line-height: 1.9; }
 .kind { display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 999px; font-size: 12px; vertical-align: 2px; border: 1px solid var(--accent); color: var(--accent); }
 .kind-work { border-color: var(--work); color: var(--work); background: var(--work-soft); }
 .edge-line { margin: 4px 0 0; font-family: var(--serif); font-size: 17px; }
 .src { margin: 2px 0 0; font-size: 13px; color: var(--sub); }
 .src a { text-decoration: underline; }
-.prose { font-size: 15px; line-height: 1.9; }
+.prose { font-size: 15px; line-height: 2.3; }
 
 /* フッターは .wrap の外に置き、画面の幅いっぱいに広げる */
-.foot { padding: 64px 24px 80px; font-size: 13px; line-height: 1.9; color: var(--sub); }
+.foot { padding: 96px 24px 112px; font-size: 13px; line-height: 2.3; color: var(--sub); }
 .foot p { margin: 0; }
 .foot a { text-decoration: underline; }
 
@@ -83,9 +84,8 @@ a.year:hover { color: var(--accent); }
 .top nav .langs { display: inline-flex; align-self: center; }
 .top nav .lang-cur { display: none; }
 .top nav a.lang { position: relative; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: 4px 8px; color: var(--muted); font-size: 12px; font-weight: 500; }
-.map-note { margin: 12px 0 4px; font-size: 13px; color: var(--sub); }
+.map-note { margin: 18px 0 4px; font-size: 13px; color: var(--sub); }
 .title .orig { margin-left: 10px; font-size: 13px; color: var(--sub); font-family: var(--sans); }
-.subtitle { margin: 8px 0 0; font-size: 14px; color: var(--sub); }
 html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 /* トップ（/）の言語の入口 */
@@ -110,11 +110,11 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 /* トップ：生まれた年代ごとに畳み、名前を段組みで並べる */
 .dgroup[hidden], .era[hidden], .names li[hidden] { display: none; }
-.dgroup .hint { margin: 10px 0 0; font-size: 13px; color: var(--sub); }
+.dgroup .hint { margin: 15px 0 0; font-size: 13px; color: var(--sub); }
 .era { border-bottom: 1px solid var(--hair); }
 .era summary { padding: 14px 0; cursor: pointer; font-family: var(--serif); font-size: 17px; }
 .era summary small { margin-left: 10px; font-family: var(--sans); font-size: 13px; color: var(--sub); }
-.names { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0 28px; margin: 0 0 16px; padding: 0; list-style: none; }
+.names { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0 28px; margin: 0 0 24px; padding: 0; list-style: none; }
 .names li { padding: 8px 0; border-top: 1px solid var(--hair); }
 .names a { color: var(--ink); font-size: 15px; }
 .names a:hover { color: var(--accent); }
@@ -138,32 +138,26 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 }
 
 /* 監督ページの「仲間」（入っている映画運動） */
-.moves-of { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.moves-of { display: flex; flex-wrap: wrap; gap: 8px; margin: 21px 0 0; }
 .mchip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border: 1px solid var(--g); border-radius: 999px; font-size: 13px; color: var(--ink); text-decoration: none; background: var(--field); }
 .mchip:hover { background: var(--g); color: #fff; }
 .mchip .gdot { width: 8px; height: 8px; border-radius: 50%; background: var(--g); }
 .mchip:hover .gdot { background: #fff; }
 
 
-/* トップ：短い見出しと、国で選ぶボタン */
-.home-hero { display: flex; align-items: center; gap: 48px; padding: 40px 0 8px; }
-.home-seal { flex: none; }
-.home-hero h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; }
-.home-hero .subtitle { margin: 6px 0 0; }
-.home-hero .home-lead { margin: 12px 0 0; font-size: 15px; line-height: 1.8; color: var(--sub); }
-/* 携帯：3行が不自然に折り返さないように、落款と文字を小さくする */
-@media (max-width: 560px) {
-  .home-hero { justify-content: space-between; gap: 12px; }
-  .home-hero h1 { font-size: 23px; }
-  .home-hero .home-lead { font-size: 14px; }
-  .home-seal { width: 44px; height: 44px; }
-}
+/* トップ：最初の画面は、一行の言葉と検索の欄だけ。続きは下へ */
+.home-first { padding: 10vh 0 56px; }
+.home-seal { display: block; margin: 0 auto 28px; opacity: .9; }
+.home-first h1 { margin: 0 0 24px; text-align: center; font-family: var(--serif); font-weight: 400; font-size: clamp(24px, 5vw, 36px); line-height: 1.75; letter-spacing: .06em; }
+.home-lead { margin: 0 0 40px; text-align: center; font-family: var(--serif); font-size: 15px; line-height: 2.2; color: var(--sub); }
+.home-first .find { max-width: 480px; margin: 0 auto; }
+.home-first .cchips { justify-content: center; padding-top: 16px; }
+.cchips[hidden] { display: none; }
+.home-rest > .meet { margin-top: 0; }
 .cchips { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 0 12px; }
 .cchip { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; }
-.cchip small { font-size: 12px; color: var(--sub); }
 .cchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-.cchip[aria-pressed="true"] small { color: #ddd; }
-.found { margin: 4px 0 0; padding-bottom: 12px; border-bottom: 1px solid var(--ink); font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.found { margin: 4px 0 0; padding-bottom: 18px; border-bottom: 1px solid var(--ink); font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
 .chip-hint { margin: 10px 0 8px; font-size: 13px; color: var(--sub); }
 .found[hidden] { display: none; }
 .cchip.all { border-color: var(--ink); }
@@ -181,46 +175,49 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 /* トップの映画検索の結果 */
 .films-found { margin-top: 8px; }
 .films-found .more { grid-column: 1 / -1; font-size: 13px; color: var(--sub); border-top: 0; }
-#ffound { margin-top: 20px; }
+#ffound { margin-top: 30px; }
 
 /* 白と赤が基本。緑（--ok）は「観たい」と「正解」だけ。仲間ページは色が多いので、ここの色は使わない */
 :root { --accent-soft: #FBEFEC; --accent-hair: #EBD0CA; --ok: #4F6B57; --ok-soft: #EDF1EB; }
 .top { border-bottom-color: var(--line); }
 body:not(.p-movements) .rule { color: var(--accent); border-bottom-color: var(--line); }
 body:not(.p-movements) a:hover, body:not(.p-movements) .names a:hover, body:not(.p-movements) a.year:hover { color: var(--accent); }
-.foot { margin-top: 48px; padding-top: 28px; padding-bottom: 40px; background: var(--foot-bg); border-top: 1px solid var(--line); }
+.foot { margin-top: 72px; padding-top: 42px; padding-bottom: 60px; background: var(--foot-bg); border-top: 1px solid var(--line); }
 ::selection { background: var(--select); }
 body:not(.p-movements) .chips a { background: var(--accent-soft); border-color: var(--accent-hair); }
 body:not(.p-movements) .chips a:hover { border-color: var(--accent); color: var(--accent); }
 body.p-shelves .cut { border-top-color: var(--accent); }
 body.p-shelves .cut:last-child { border-bottom-color: var(--accent); }
 
-/* トップの「はじめかた」：3つの入口 */
-.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 24px 0 40px; }
-.door { position: relative; display: block; padding: 20px 44px 20px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); text-decoration: none; transition: border-color .15s, translate .15s; }
-.door:hover { border-color: var(--accent); color: var(--ink); translate: 0 -2px; }
-.door-mark { display: grid; place-items: center; width: 34px; height: 34px; margin-bottom: 12px; border: 1px solid var(--accent); border-radius: 50%; font-family: var(--serif); font-size: 16px; color: var(--accent); }
-.door-t { display: block; font-family: var(--serif); font-size: 19px; }
-.door-d { display: block; margin-top: 4px; font-size: 13px; line-height: 1.7; color: var(--sub); }
-.door-go { position: absolute; right: 16px; top: 22px; color: var(--edge-ink); font-size: 18px; }
-@media (min-width: 760px) { .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* トップの「はじめかた」：3つの入口。枠は付けず、細い線で仕切った短冊にする */
+.doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 720px; margin: 0 auto 48px; }
+.doors-h { margin: 88px 0 32px; text-align: center; font-family: var(--serif); font-weight: 400; font-size: 15px; letter-spacing: .24em; color: var(--sub); }
+.door { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 8px 16px; border-left: 1px solid var(--line); text-align: center; color: var(--ink); }
+.door:last-child { border-right: 1px solid var(--line); }
+.door-t { font-family: var(--serif); font-size: 20px; letter-spacing: .24em; }
+html[lang="ja"] .door-t { writing-mode: vertical-rl; min-height: 6em; }
+.door-t::after { content: ""; display: block; background: var(--accent); }
+html[lang="ja"] .door-t::after { width: 1px; height: 24px; margin: 8px auto 0; }
+html[lang="en"] .door-t::after { width: 24px; height: 1px; margin: 12px auto 0; }
+.door-d { max-width: 16em; font-size: 12px; line-height: 2; color: var(--sub); }
+.door:hover, .door:focus-visible { color: var(--accent); }
+html[lang="en"] .door-t { font-size: 18px; letter-spacing: .04em; line-height: 1.5; }
+.door-kanji { font-family: var(--serif); font-size: 40px; line-height: 1.2; color: var(--accent); }
+@media (max-width: 640px) { .door { padding: 8px 10px; } .door-d { display: none; } html[lang="en"] .door-t { font-size: 14px; } .door-kanji { font-size: 38px; } }
 
-/* いちばん下の、ページの一覧と一行説明 */
-.sitemap { margin: 0 0 24px; }
-.sitemap-h { margin: 0 0 10px !important; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
-.sitemap ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 6px 24px; }
-.sitemap li { font-size: 13px; line-height: 1.6; }
-.sitemap li a { margin-right: 8px; color: var(--ink); text-decoration: none; font-weight: 500; }
-.sitemap li a:hover { color: var(--accent); }
-.sitemap li span { color: var(--sub); }
+/* いちばん下の、ページの一覧（名前だけ） */
+.sitemap { margin: 0 0 30px; }
+.sitemap ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.foot .sitemap li a { color: var(--ink); text-decoration: none; }
+.foot .sitemap li a:hover { color: var(--accent); }
 
 /* 監督ページの最後：次に会う監督 */
-.next-meet ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; padding-top: 16px; }
-.next-meet a { display: block; height: 100%; box-sizing: border-box; padding: 14px 16px; border: 1px solid var(--accent-hair); border-radius: 10px; background: var(--accent-soft); color: var(--ink); text-decoration: none; }
+.next-meet ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; padding-top: 24px; }
+.next-meet a { display: block; height: 100%; box-sizing: border-box; padding: 21px 16px; border: 1px solid var(--accent-hair); border-radius: 10px; background: var(--accent-soft); color: var(--ink); text-decoration: none; }
 .next-meet a:hover { border-color: var(--accent); color: var(--ink); }
 .next-meet .nm { display: block; font-family: var(--serif); font-size: 18px; }
 .next-meet .why { display: block; margin-top: 2px; font-size: 13px; color: var(--accent); }
-.next-meet .nl { display: block; margin-top: 8px; font-family: var(--serif); font-size: 14px; line-height: 1.6; color: var(--sub); }
+.next-meet .nl { display: block; margin-top: 8px; font-family: var(--serif); font-size: 14px; line-height: 1.9; color: var(--sub); }
 
 /* 監督ページの折りたたみ（長い作品リストと、線の多い一覧） */
 .fold > summary { list-style: none; cursor: pointer; }
@@ -228,17 +225,17 @@ body.p-shelves .cut:last-child { border-bottom-color: var(--accent); }
 .fold > summary .rule { display: flex; align-items: baseline; }
 .fold > summary .rule::before { content: "＋"; margin-right: 8px; color: var(--accent); letter-spacing: 0; }
 .fold[open] > summary .rule::before { content: "－"; }
-.fold > section:first-of-type .rule { padding-top: 20px; }
+.fold > section:first-of-type .rule { padding-top: 30px; }
 
 /* この監督がいる棚 */
-.shelves-of { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin: 20px 0 0; }
+.shelves-of { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin: 30px 0 0; }
 .shelves-of .lbl { flex-basis: 100%; font-size: 13px; letter-spacing: .08em; color: var(--sub); }
 .shelves-of a { display: inline-flex; gap: 6px; align-items: baseline; padding: 5px 12px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--accent-soft); font-size: 13px; color: var(--ink); text-decoration: none; }
 .shelves-of a:hover { border-color: var(--accent); color: var(--ink); }
 .shelves-of .sn { color: var(--accent); }
 .shelves-of .sf { font-size: 13px; color: var(--sub); }
 /* 系譜の線がまだない監督 */
-.no-lineage { margin: 32px 0 0; padding: 14px 16px; border-left: 3px solid var(--accent-hair); font-size: 13px; line-height: 1.7; color: var(--sub); }
+.no-lineage { margin: 48px 0 0; padding: 21px 16px; border-left: 3px solid var(--accent-hair); font-size: 13px; line-height: 2.05; color: var(--sub); }
 
 /* 観帳：作品の横の＋ボタン */
 button.kan { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-left: 8px; padding: 0; border: 1px solid var(--accent-hair); border-radius: 50%; background: transparent; color: var(--accent); font-size: 13px; line-height: 1; cursor: pointer; vertical-align: 2px; }
@@ -249,17 +246,15 @@ button.kan[data-s="want"] { background: var(--ok); border-color: var(--ok); colo
 button.kan[data-s="seen"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
 button.kan[data-s="want"] .kan-off, button.kan[data-s="seen"] .kan-off { display: none; }
 button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { display: inline; }
-button.kan.pop { animation: kanpop .22s ease-out; }
-@keyframes kanpop { 50% { transform: scale(1.25); } }
 .top nav .kan-n { display: inline-block; min-width: 14px; margin-left: 2px; padding: 0 3px; border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 10px; line-height: 16px; text-align: center; vertical-align: 2px; }
 /* 観帳のページ */
 /* 冒頭は、棚・仲間・映画祭などのページと同じ形 */
-.hero.kan-hero { padding: 56px 0 24px; }
+.hero.kan-hero { padding: 84px 0 36px; }
 .hero.kan-hero h1 { font-weight: 400; font-size: clamp(28px, 5vw, 40px); line-height: 1.2; letter-spacing: normal; }
-.kan-lead { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
-.kan-import { margin: 0 0 16px; padding: 12px 16px; border-radius: 10px; background: var(--accent-soft); font-size: 14px; }
+.kan-lead { margin: 18px 0 0; font-size: 15px; color: var(--sub); }
+.kan-import { margin: 0 0 24px; padding: 18px 16px; border-radius: 10px; background: var(--accent-soft); font-size: 14px; }
 .kan-list { list-style: none; margin: 0; padding: 0; }
-.kan-list li { display: grid; grid-template-columns: 3.4em 1fr auto; gap: 12px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--hair); }
+.kan-list li { display: grid; grid-template-columns: 3.4em 1fr auto; gap: 12px; align-items: baseline; padding: 21px 0; border-bottom: 1px solid var(--hair); }
 .kan-list .kl-y { color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 3px; }
 .kan-list .kl-t { display: block; font-family: var(--serif); font-size: 17px; }
 .kan-list .kl-o { display: block; font-size: 13px; color: var(--sub); }
@@ -268,53 +263,47 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .kan-list button, .kan-btn { padding: 4px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--paper); color: var(--ink); font-family: inherit; font-size: 13px; cursor: pointer; }
 .kan-list button:hover, .kan-btn:hover { border-color: var(--accent); color: var(--accent); }
 .kan-list .kl-seen[aria-pressed="true"] { color: var(--sub); }
-.kan-empty { padding: 16px 0; font-size: 14px; color: var(--sub); }
-.kan-tools { margin: 32px 0 0; }
-.kan-note { margin: 0 0 12px; font-size: 13px; color: var(--sub); }
-.kan-msg { display: block; margin-top: 10px; font-size: 13px; color: var(--sub); word-break: break-all; }
+.kan-empty { padding: 24px 0; font-size: 14px; color: var(--sub); }
+.kan-tools { margin: 48px 0 0; }
+.kan-note { margin: 0 0 18px; font-size: 13px; color: var(--sub); }
+.kan-msg { display: block; margin-top: 15px; font-size: 13px; color: var(--sub); word-break: break-all; }
 
 /* 観帳の源流 */
 .kan-roots { list-style: none; margin: 0; padding: 0; }
-.kan-roots li { padding: 14px 0; border-bottom: 1px solid var(--hair); }
+.kan-roots li { padding: 21px 0; border-bottom: 1px solid var(--hair); }
 .kan-roots .kr-name { font-family: var(--serif); font-size: 20px; color: var(--accent); text-decoration: none; }
 .kan-roots .kr-line { display: block; margin-top: 4px; font-size: 13px; color: var(--ink); }
 .kan-roots .kr-who { display: block; margin-top: 2px; font-size: 13px; color: var(--sub); }
 /* 系譜ページから「くらべる」へ */
-.to-compare { margin: 24px 0 0; font-size: 14px; }
-.to-compare a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 22px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--field); color: var(--ink); font-weight: 700; line-height: 1.5; }
-.to-compare a:hover, body:not(.p-movements) .to-compare a:hover { background: var(--accent-soft); color: var(--ink); }
+.to-compare { display: flex; align-items: center; gap: 32px; max-width: 640px; margin-top: 56px; padding: 28px 32px; border: 1px solid var(--accent); border-radius: 14px; color: var(--ink); }
+.to-compare:hover, body:not(.p-movements) a.to-compare:hover { color: var(--ink); background: var(--card); }
+.to-compare svg { flex: none; width: 200px; height: auto; }
+.to-compare path { fill: none; stroke: var(--accent); stroke-width: 1.2; opacity: .55; }
+.to-compare circle { fill: var(--paper); stroke: var(--edge-ink); stroke-width: 1.2; }
+.to-compare circle.root { fill: var(--accent-fill); stroke: var(--accent-fill); }
+.to-compare text { fill: var(--sub); font-size: 12px; }
+.to-compare text.rt { fill: var(--accent); }
+.to-compare[hidden] { display: none; }
+#panel .to-compare { margin-top: 0; }
+.to-compare.to-lineage { margin: 88px auto 24px; }
+.tc-body { display: flex; flex-direction: column; gap: 10px; }
+.tc-t { font-family: var(--serif); font-size: 20px; line-height: 1.6; }
+.tc-d { font-size: 13px; line-height: 1.9; color: var(--sub); }
+.tc-go { align-self: flex-start; margin-top: 4px; padding: 6px 20px; border: 1px solid var(--accent); border-radius: 999px; font-size: 14px; font-weight: 700; color: var(--accent); }
+.to-compare:hover .tc-go { background: var(--accent-fill); color: var(--paper); }
+@media (max-width: 560px) { .to-compare { flex-direction: column; gap: 16px; padding: 24px 20px; text-align: center; } .tc-go { align-self: center; } }
 
-/* 扉：クイズは3枚の下に、点線の枠。5問の番号と「はじめる」、背景にうすい「?」を散らす */
-.door-band { position: relative; overflow: hidden; grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 18px; padding: 20px 22px; border: 2px dashed var(--accent); border-radius: 14px; color: var(--ink); text-decoration: none; }
-.door-band:hover { border-style: solid; color: var(--ink); }
-.band-qs { position: absolute; inset: 0; pointer-events: none; }
-.band-qs b { position: absolute; font-family: var(--serif); line-height: 1; color: var(--accent); }
-.band-qs b:nth-child(1) { left: 34%; top: 8%; font-size: 34px; opacity: 0.14; transform: rotate(-18deg); }
-.band-qs b:nth-child(2) { left: 42%; top: 46%; font-size: 60px; opacity: 0.09; transform: rotate(14deg); }
-.band-qs b:nth-child(3) { left: 50%; top: -6%; font-size: 46px; opacity: 0.11; transform: rotate(24deg); }
-.band-qs b:nth-child(4) { left: 56%; top: 34%; font-size: 96px; opacity: 0.08; transform: rotate(-12deg); }
-.band-qs b:nth-child(5) { left: 64%; top: 4%; font-size: 30px; opacity: 0.18; transform: rotate(10deg); }
-.band-qs b:nth-child(6) { left: 68%; top: 52%; font-size: 52px; opacity: 0.12; transform: rotate(-24deg); }
-.band-qs b:nth-child(7) { left: 73%; top: 2%; font-size: 70px; opacity: 0.09; transform: rotate(18deg); }
-.band-qs b:nth-child(8) { left: 77%; top: 58%; font-size: 30px; opacity: 0.18; transform: rotate(-8deg); }
-.band-qs b:nth-child(9) { left: 93%; top: -4%; font-size: 50px; opacity: 0.12; transform: rotate(22deg); }
-.band-main { position: relative; flex: 1; min-width: 12em; display: flex; flex-direction: column; gap: 10px; }
-.band-d { font-family: var(--serif); font-size: clamp(20px, 4.5vw, 26px); font-weight: 600; line-height: 1.4; }
-.band-nums { display: flex; gap: 8px; }
-.band-nums i { width: 30px; height: 30px; line-height: 28px; border: 1.5px solid var(--accent); border-radius: 50%; text-align: center; font-style: normal; font-size: 13px; color: var(--accent); }
-.band-go { position: relative; flex: none; padding: 10px 28px; border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 14px; font-weight: 700; }
-@media (max-width: 480px) { .band-go { flex: 1 0 100%; text-align: center; } }
 /* 名画座 */
-.kan-week { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--accent-hair); }
+.kan-week { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--accent-hair); }
 .kan-week[hidden] { display: none; }
 .kw-h { margin: 0; font-family: var(--serif); font-size: clamp(20px, 4.5vw, 26px); color: var(--accent); }
-.kw-d { margin: 16px 0 0; font-family: var(--serif); font-size: 15px; }
+.kw-d { margin: 24px 0 0; font-family: var(--serif); font-size: 15px; }
 .kan-week ul { margin: 0; padding: 0; list-style: none; }
 .kan-week li { display: grid; grid-template-columns: 3.5em minmax(0, 1fr) auto; gap: 0 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--hair); }
 .kan-week .kl-main { display: flex; flex-direction: column; }
 .kan-week .kl-t { font-size: 14px; color: var(--deep); }
-.kan-week .kl-o { font-size: 12px; line-height: 1.5; color: var(--muted); }
-.kw-all { margin-top: 14px; }
+.kan-week .kl-o { font-size: 12px; line-height: 1.75; color: var(--muted); }
+.kw-all { margin-top: 21px; }
 .kw-all:disabled { opacity: .6; cursor: default; }
 /* 監督を観帳に入れるボタン */
 .kan-dir-row { margin: 14px 0 0; }
@@ -324,7 +313,7 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .kan-dir[hidden] { display: none; }
 /* 名画座の枠 */
 .kan-pick-btn:disabled { opacity: .45; cursor: default; }
-.kan-pick { position: relative; margin: 24px 0; padding: 22px 20px; text-align: center; }
+.kan-pick { position: relative; margin: 36px 0; padding: 33px 20px; text-align: center; }
 /* 名画座の外わくは線ではなく■。上と下に並べる（携帯は小さく）。round で端の■が欠けないようにする */
 .kan-pick::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .07;
   --h: linear-gradient(90deg, transparent 25%, var(--ink) 25% 75%, transparent 75%);
@@ -332,7 +321,7 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 @media (max-width: 480px) { .kan-pick::before { background-size: 8px 4px; } }
 .kan-pick .kan-week { text-align: left; }
 .kp-h { margin: 0 0 4px; font-family: var(--serif); font-size: 17px; font-weight: 400; }
-.kp-about { margin: 0 0 12px; font-size: 13px; line-height: 1.6; color: var(--muted, #666); }
+.kp-about { margin: 0 0 18px; font-size: 13px; line-height: 1.9; color: var(--muted, #666); }
 .kan-pick-btn { padding: 8px 18px; font-size: 14px; background: var(--accent-fill); color: #fff; border-color: var(--accent); }
 .kan-pick-btn:hover { color: #fff; opacity: .88; }
 .kan-fold { margin-bottom: 8px; }
@@ -362,17 +351,18 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 .next-meet a { border-color: var(--line); border-radius: 14px; background: var(--card); }
 
 /* トップの枠（台詞で当てる） */
-.meet { margin: 28px 0 0; padding: 24px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-align: center; }
+.meet { margin: 42px 0 0; padding: 36px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-align: center; }
 .meet[hidden], .meet [hidden] { display: none; }
 .meet-label { margin: 0; font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--accent); }
-.meet-line { display: flex; align-items: center; justify-content: center; min-height: 3.2em; margin: 16px 0; font-family: var(--serif); font-size: clamp(20px, 4vw, 30px); line-height: 1.6; }
-.meet-answer { max-width: 520px; margin: 0 auto 16px; padding: 12px; border-block: 1px solid var(--line); }
+.meet-line { display: flex; align-items: center; justify-content: center; min-height: 3.2em; margin: 24px 0; font-family: var(--serif); font-size: clamp(20px, 4vw, 30px); line-height: 1.9; }
+.meet-answer { max-width: 520px; margin: 0 auto 24px; padding: 18px 12px; border-block: 1px solid var(--line); }
 .meet-answer b { display: block; font-family: var(--serif); font-size: 24px; font-weight: 600; }
 .meet-answer span { font-size: 13px; color: var(--sub); }
 .meet-act { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .meet-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border: 1px solid var(--line); border-radius: 999px; background: var(--field); color: var(--ink); font: 500 14px var(--sans); cursor: pointer; }
 .meet-btn:hover { border-color: var(--edge-ink); color: var(--ink); }
-.meet-btn.main, body a.meet-btn.main:hover { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.meet-btn.main, body a.meet-btn.main:hover { background: transparent; border-color: var(--accent); color: var(--accent); }
+.meet-btn.main:hover, body a.meet-btn.main:hover { border-color: var(--accent); color: var(--accent); }
 
 /* 監督ページ：ひとことは左に細い線 */
 .director-line:not(.empty) { padding-left: 16px; border-left: 3px solid var(--accent); }
@@ -380,6 +370,7 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 @media (max-width: 640px) {
   .cchips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .cchip { flex: none; white-space: nowrap; }
+  .home-first .cchips { justify-content: flex-start; }
 }
 
 /* 深緑：白と赤の脇役。区切りの見出し、2つめのボタン */
@@ -387,7 +378,6 @@ button.kan.pop { animation: kanpop .22s ease-out; }
 body:not(.p-movements) .rule { color: var(--deep); }
 .meet-btn:not(.main) { border-color: var(--deep); color: var(--deep); }
 .meet-btn:not(.main):hover { background: var(--deep-soft); color: var(--deep); }
-.door-go { color: var(--deep); }
 
 /* ナビの明るい・暗いの切り替え */
 .theme-btn { display: inline-flex; align-items: center; justify-content: center; align-self: center; width: 28px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--sub); cursor: pointer; }
@@ -400,15 +390,15 @@ body:not(.p-movements) .rule { color: var(--deep); }
 /* 暗い画面：色の変数だけを差し替える。<html data-theme="dark"> は layout.mjs が付ける */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #151412; --ink: #ECE8E1; --sub: #BDB7AC; --muted: #9C968B;
-  --hair: #33302B; --line: #3A3630; --edge-ink: #A89F93; --card: #1D1B18;
+  --paper: #1D1C19; --ink: #E3DED3; --sub: #BDB7AC; --muted: #9C968B;
+  --hair: #33302B; --line: #3A3630; --edge-ink: #A89F93; --card: #262421;
   --accent: #F0816D; --accent-fill: #B8412D; --accent-soft: #33201C; --accent-hair: #5C352D;
   --ok: #9DBBA4; --ok-soft: #1F2B22;
   --deep: #A9C7B2; --deep-soft: #1A211C;
-  --field: #23211D; --field-line: #4A453D; --hover: #2D2A25; --foot-bg: #1D1B18;
+  --field: #2A2824; --field-line: #4A453D; --hover: #33302A; --foot-bg: #23221E;
   --work: #6FC0A8; --work-soft: #1B2D28;
   --gold-soft: #2E2716; --gold-ink: #DDBB6A; --gold-hover: #3D341C;
-  --lang-cur: #36322C; --lang-hover: #2A2722; --select: #5C2E26; --mark: #332C1A;
+  --lang-cur: #3B372F; --lang-hover: #302D27; --select: #5C2E26; --mark: #332C1A;
   --edge: #5E584E;
 }
 :root[data-theme="dark"] button.kan[data-s="want"] { background: #4F6B57; border-color: #4F6B57; }
@@ -447,16 +437,16 @@ body:not(.p-movements) .rule { color: var(--deep); }
 :root[data-theme="dark"] .mv-more[open] > summary { color: #fff; }
 
 /* このサイトについて */
-.about { max-width: 640px; padding: 56px 0 16px; font-size: 15px; line-height: 2; }
-.about h1 { margin: 0 0 24px; font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 5vw, 36px); line-height: 1.5; }
-.about h2, .about h3 { margin: 24px 0 0; }
-.about h3 { font-size: 14px; }
+article.about { max-width: 640px; padding: 84px 0 24px; font-size: 15px; line-height: 2.3; }
+article.about h1 { margin: 0 0 36px; font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 5vw, 36px); line-height: 1.75; }
+article.about h2, article.about h3 { margin: 36px 0 0; }
+article.about h3 { font-size: 14px; }
 .about-start a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--field); color: var(--accent); font-weight: 600; }
 .about-start a:hover, body:not(.p-movements) .about-start a:hover { background: var(--accent-soft); color: var(--accent); }
 .about-start { margin-top: 32px; }
 /* 台詞で当てる：原語の台詞とヒント */
 .quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
-.quote-hint:not(:empty) { margin-bottom: 16px; }
+.quote-hint:not(:empty) { margin-bottom: 24px; }
 
 /* 系譜の図と同い年の監督で使う色。--gen-0 が本人 */
 :root { --gen-0: var(--accent-fill); --gen-1: #C4621A; --gen-2: #94700F; --gen-3: #2F7A66; --gen-4: #2E6FB7; --gen-5: #6A4C93; --gen-6: #8C4A6B; }
@@ -468,8 +458,8 @@ p > .year-jump { margin-left: 0; }
 .fold > summary .rule:has(.year-jump) { flex-wrap: wrap; row-gap: 8px; }
 
 /* 同い年の監督：年齢の軸に作品の点を並べる */
-.peers { margin-top: 14px; }
-.prow { display: grid; grid-template-columns: 15em minmax(0, 1fr); gap: 0 28px; align-items: center; padding: 12px 10px; border-bottom: 1px solid var(--hair); border-radius: 8px; }
+.peers { margin-top: 21px; }
+.prow { display: grid; grid-template-columns: 15em minmax(0, 1fr); gap: 0 28px; align-items: center; padding: 18px 10px; border-bottom: 1px solid var(--hair); border-radius: 8px; }
 a.prow:hover { background: var(--hover); color: var(--ink); }
 .prow.me { background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .prow.axis { border-bottom: 0; padding-bottom: 0; }
@@ -477,7 +467,7 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 .pwho .nm { font-family: var(--serif); font-weight: 600; font-size: 16px; }
 .prow.me .nm { color: var(--accent); }
 .pmeta { font-size: 11px; color: var(--muted); }
-.pline { font-family: var(--serif); font-size: 12px; line-height: 1.5; color: var(--sub); }
+.pline { font-family: var(--serif); font-size: 12px; line-height: 1.75; color: var(--sub); }
 .ptrack { position: relative; display: block; height: 22px; }
 .ptick { position: absolute; transform: translateX(-50%); font-size: 11px; color: var(--muted); white-space: nowrap; }
 .pgrid { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--hair); }
@@ -489,18 +479,18 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 @media (max-width: 640px) { .prow { grid-template-columns: 1fr; gap: 8px; } .prow.axis > span:first-child { display: none; } }
 
 /* 同じ仲間：運動の色（--g）の帯に、仲間のカードを並べる */
-.mgroup { margin: 16px 0; padding: 18px; border-top: 4px solid var(--g); border-radius: 4px 4px 12px 12px; background: color-mix(in srgb, var(--g) 7%, transparent); }
+.mgroup { margin: 24px 0; padding: 27px 18px; border-top: 4px solid var(--g); border-radius: 4px 4px 12px 12px; background: color-mix(in srgb, var(--g) 7%, transparent); }
 .mgroup h3 { margin: 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; font-family: var(--serif); font-size: 19px; }
 .mgroup h3 span { font-family: var(--sans); font-size: 12px; font-weight: 400; color: var(--muted); }
 .mabout { margin: 6px 0 0; font-size: 13px; color: var(--sub); }
-.mcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-top: 14px; }
-.mcard { display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; align-content: start; align-items: baseline; padding: 12px 14px; border-radius: 10px; background: var(--card); border: 1px solid color-mix(in srgb, var(--g) 35%, transparent); }
+.mcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-top: 21px; }
+.mcard { display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; align-content: start; align-items: baseline; padding: 18px 14px; border-radius: 10px; background: var(--card); border: 1px solid color-mix(in srgb, var(--g) 35%, transparent); }
 .mcard:hover { border-color: var(--g); color: var(--ink); }
 .mcard .nm { font-family: var(--serif); font-weight: 600; font-size: 15px; }
 .mcard .by { font-size: 11px; color: var(--muted); }
-.mcard .mf, .mcard .ml { grid-column: 1 / -1; font-size: 12px; line-height: 1.5; color: var(--sub); }
+.mcard .mf, .mcard .ml { grid-column: 1 / -1; font-size: 12px; line-height: 1.75; color: var(--sub); }
 .mcard .ml { font-family: var(--serif); }
-.mmore { margin: 12px 0 0; font-size: 13px; text-align: right; }
+.mmore { margin: 18px 0 0; font-size: 13px; text-align: right; }
 
 /* 監督ページの小さい系譜図 */
 .lmap { overflow-x: auto; padding: 16px 0 8px; }
@@ -521,9 +511,34 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 .lmap a:hover .more { fill: var(--accent); }
 
 /* 台詞で当てる：枠をなくして上下の細い線だけ。台詞の両わきに小さな灰色の引用符 */
-.meet.quote { padding: 24px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
+.meet.quote { padding: 36px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
 .quote .meet-label { letter-spacing: .2em; }
-.quote .meet-line { margin: 14px 0 18px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
+.quote .meet-line { margin: 21px 0 27px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
 .quote .meet-line::before, .quote .meet-line::after { flex: none; margin: 0 8px; transform: translateY(6px); font-family: Georgia, serif; font-size: 24px; line-height: 0; color: var(--muted); opacity: .35; }
 .quote .meet-line::before { content: "\201C"; }
 .quote .meet-line::after { content: "\201D"; }
+
+/* ナビの折りたたみ：監督帳と観帳のほかは「＋」で開く。今いるページは閉じていても出す */
+.top nav .nav-more { display: contents; }
+:root[data-nav="closed"] .top nav .nav-more a:not([aria-current]) { display: none; }
+.nav-btn { display: none; align-self: center; justify-content: center; align-items: center; position: relative; width: 28px; height: 28px; padding: 0; border: 1.5px solid var(--accent); border-radius: 50%; background: var(--accent-soft); color: var(--accent); cursor: pointer; }
+.nav-btn svg { width: 18px; height: 18px; stroke-width: 2; }
+.nav-btn .i-x, .nav-btn[aria-expanded="true"] .i-plus { display: none; }
+.nav-btn[aria-expanded="true"] .i-x { display: inline; }
+:root[data-nav] .nav-btn { display: inline-flex; }
+.nav-btn:hover { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
+.nav-btn::after { content: ""; position: absolute; inset: -8px -4px; }
+
+/* 段落の間はゆったりと */
+article.about p, .prose p { margin: 1.5em 0; }
+
+/* 動きは、図の線がゆっくり現れることだけ。動きを減らす設定の端末では止める */
+@keyframes appear { from { opacity: 0; } }
+#graph path, #three path, .lmap .links path { animation: appear 2.4s ease backwards; }
+@media (prefers-reduced-motion: reduce) { #graph path, #three path, .lmap .links path { animation: none; } }
+
+/* ヘッダーの部品は枠を付けない。今の言語は字の濃さで見分ける */
+.top nav .langs, .theme-btn, .top nav a.help-btn, .top nav a.help-btn:hover, .top nav a.help-btn[aria-current], .theme-btn:hover { border: 0; }
+.top nav .lang-cur { background: transparent; }
+.top nav a.lang::before { content: none; }
+.top nav a[aria-current] { text-decoration-thickness: 1px; }

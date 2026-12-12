@@ -281,9 +281,6 @@
   }
 
   function render() {
-    // 「ここから始める」は、1人選んだら隠す
-    var hide = picks.length > 0;
-    document.querySelectorAll('.try-label, .tries').forEach(function (el) { el.hidden = hide; });
     // 選んだ監督だけを並べる。押すと外れる
     pickedEl.textContent = '';
     picks.forEach(function (id) {

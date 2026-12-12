@@ -30,19 +30,17 @@ export const embedJson = (obj) => JSON.stringify(obj).replaceAll('<', '\\u003c')
 // 地域のボタンの並び（地図の並び：東アジアから西回り、最後に南北アメリカとオセアニア）
 export const REGION_ORDER = ['east-asia', 'south-southeast-asia', 'middle-east', 'europe', 'africa', 'north-america', 'latin-america', 'oceania'];
 
-// 「監督（全員）」と地域ごとのボタン。regionOf(d) は { code, ja, en } か null を返す
+// 「監督（全員）」と地域ごとのボタン（人数は付けない）。regionOf(d) は { code, ja, en } か null を返す
 export function regionChips(list, regionOf, lang, allLabel) {
   const rm = new Map();
   for (const d of list) {
     const r = regionOf(d);
-    if (!r) continue;
-    if (!rm.has(r.code)) rm.set(r.code, [r.code, r[lang], 0]);
-    rm.get(r.code)[2]++;
+    if (r && !rm.has(r.code)) rm.set(r.code, [r.code, r[lang]]);
   }
   const rank = (c) => REGION_ORDER.indexOf(c) + 1 || 99;
   const regions = [...rm.values()].sort((a, b) => rank(a[0]) - rank(b[0]));
-  return `<button type="button" class="cchip all" data-c="*" aria-pressed="false">${allLabel}<small>${list.length}</small></button>`
-    + regions.map(([c, label, n]) => `<button type="button" class="cchip" data-c="${c}" aria-pressed="false">${esc(label)}<small>${n}</small></button>`).join('');
+  return `<button type="button" class="cchip all" data-c="*" aria-pressed="false">${allLabel}</button>`
+    + regions.map(([c, label]) => `<button type="button" class="cchip" data-c="${c}" aria-pressed="false">${esc(label)}</button>`).join('');
 }
 
 // 観帳（自分の観たいリスト）に入れるボタン。データはブラウザの中（localStorage）だけに保存する。

@@ -191,7 +191,7 @@ function lineageMap(id, idx, lang, link) {
   return `<div class="lmap"><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${t.mapTitle}">${heads}<g class="links">${lines}</g>${nodes}</svg></div>`;
 }
 
-// 名画座の枠（トップと観帳で同じもの。中身は assets/kancho.js が描く）
+// 名画座の枠（観帳に置く。中身は assets/kancho.js が描く）
 const meigaza = (t) => `<section class="kan-pick" id="kanPickSec"><h2 class="kp-h">${t.kanPick}</h2><p class="kp-about">${t.kanPickAbout}</p><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
 
 function kanchoPage(lang) {
@@ -214,32 +214,37 @@ ${meigaza(t)}
 function homePage(lang, directors, quote) {
   const t = T[lang];
   const root = '../';
-  // 監督は全員を名前順に1つのリストで持つ。最初は隠しておき、「監督」か地域のボタン、または名前の検索で出す
+  // 監督は全員を名前順に1つのリストで持つ。最初の画面は一行の言葉と検索の欄だけ。欄に触れると地域のボタンが出て、ボタンか検索で監督を出す
   const body = `
-<section class="home-hero">
-  <div>
-    <h1>${t.tagline}</h1>
-    ${lang === 'en' ? `<p class="subtitle">${esc(t.subtitle)}</p>` : ''}
-    <p class="home-lead">${t.homeLead}</p>
-  </div>
-  <img class="home-seal" src="${root}assets/icon.svg" alt="" width="112" height="112">
-</section>
-<section>
+<section class="home-first">
+  <img class="home-seal" src="${root}assets/icon.svg" alt="" width="56" height="56">
+  <h1>${t.tagline}</h1>
+  <p class="home-lead">${t.homeLead}</p>
   <div class="find">
     <label for="find" class="sr">${t.homeFindLabel}</label>
     <input id="find" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off">
   </div>
-  <p class="chip-hint">${t.homeHint}</p>
-  <div class="cchips" role="group" aria-label="${t.byRegion}">${regionChips(directors, (d) => d._region, lang, t.allDirectors)}</div>
+  <div class="cchips" id="regions" role="group" aria-label="${t.byRegion}" hidden>${regionChips(directors, (d) => d._region, lang, t.allDirectors)}</div>
   <p class="found" id="found" hidden></p>
   <ul class="names" id="list">${directors.map((d) => `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
 </section>
+<div class="home-rest">
 ${quote.html}
-<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => !d.play).map((d) => `<a class="door" href="${d.href}"><span class="door-mark" aria-hidden="true">${d.mark}</span><span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span><span class="door-go" aria-hidden="true">→</span></a>`).join('')}</nav>
-${meigaza(t)}
-<nav class="doors" aria-label="${t.doorsLabel}">${t.doors.filter((d) => d.play).map((d) => `<a class="door-band" href="${d.href}"><span class="band-qs" aria-hidden="true">${'<b>?</b>'.repeat(9)}</span><span class="band-main"><span class="band-d">${d.band}</span><span class="band-nums" aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<i>${n}</i>`).join('')}</span></span><span class="band-go">${d.go} <span aria-hidden="true">→</span></span></a>`).join('')}</nav>`;
+<h2 class="doors-h" id="doorsH">${t.doorsLabel}</h2>
+<nav class="doors" aria-labelledby="doorsH">${t.doors.map((d) => `<a class="door" href="${d.href}">${lang === 'en' ? `<span class="door-kanji" lang="ja" aria-hidden="true">${d.mark}</span>` : ''}<span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span></a>`).join('')}</nav>
+<a class="to-compare to-lineage" href="lineage/">
+  <svg viewBox="0 0 240 132" aria-hidden="true">
+    <path d="M36 30C78 30 78 62 120 62M36 94C78 94 78 62 120 62M120 62C162 62 162 30 204 30M120 62C162 62 162 94 204 94"/>
+    <circle cx="36" cy="30" r="8"/><circle cx="36" cy="94" r="8"/><circle cx="204" cy="30" r="8"/><circle cx="204" cy="94" r="8"/>
+    <circle class="root" cx="120" cy="62" r="16"/>
+    <text class="rt" x="120" y="98" text-anchor="middle">${t.homeLineage.me}</text>
+    <text x="36" y="122" text-anchor="middle">${t.homeLineage.from}</text><text x="204" y="122" text-anchor="middle">${t.homeLineage.to}</text>
+  </svg>
+  <span class="tc-body"><span class="tc-t">${t.homeLineage.t}</span><span class="tc-d">${t.homeLineage.desc}</span><span class="tc-go">${t.homeLineage.go} <span aria-hidden="true">→</span></span></span>
+</a>
+</div>`;
   // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
   const tail = `<script>
 (function () {
@@ -283,7 +288,12 @@ ${meigaza(t)}
       return '<li><a href="d/' + x[3] + '/#f' + x[4] + '">' + esc(title) + '</a><span class="sub">' + x[2] + ' · ' + esc(LANG === 'ja' ? dn[0] : dn[1]) + '</span></li>';
     }).join('') + (hits.length > MAX ? '<li class="more">' + ${JSON.stringify(t.filmsMore)} + '</li>' : '');
   }
+  // 地域のボタンは、検索の欄に触れたら出す（出したあとは隠さない）
+  var regions = document.getElementById('regions');
+  function showRegions() { regions.hidden = false; }
+  input.addEventListener('focus', showRegions);
   input.addEventListener('input', run);
+  if (input.value || document.activeElement === input) showRegions();
   if (input.value) run();
 
 })();
