@@ -61,6 +61,7 @@ const THEMES = {
   desire: { ja: '欲望', en: 'Desire' },
   'missed-connection': { ja: 'すれ違い', en: 'Missed connection' },
   dream: { ja: '夢', en: 'Dream' },
+  youth: { ja: '青春', en: 'Youth' },
   religion: { ja: '宗教', en: 'Religion' },
   tradition: { ja: '伝統', en: 'Tradition' },
   'everyday-life': { ja: '日常', en: 'Everyday life' },
@@ -84,7 +85,7 @@ const ARTISTIC_IDENTITIES = {
   existentialism: { ja: '実存主義', en: 'Existentialism' },
   realism: { ja: '現実主義', en: 'Realism' },
   surrealism: { ja: '超現実主義', en: 'Surrealism' },
-  minimalism: { ja: 'ミニマリズム・抑制', en: 'Minimalism' },
+  minimalism: { ja: 'ミニマリズム', en: 'Minimalism' },
   expressionism: { ja: '表現主義', en: 'Expressionism' },
   absurdism: { ja: '不条理主義', en: 'Absurdism' },
   poetic: { ja: '詩的映画表現', en: 'Poetic Cinema' },
@@ -189,14 +190,22 @@ ${rows.map(({ o, ages }) => {
 
   const nextHtml = next.length ? `<ul class="next-recommendations">${next.map((c) => {
     const o = idx.byId.get(c.id);
-    const why = c.why.kind === 'move' ? t.nextMove(esc(c.why.m.name[lang])) : c.why.kind === 'via' ? t.nextVia(esc(pick(idx.byId.get(c.why.b).name, lang))) : c.why.kind === 'shelf' ? t.nextShelf(esc(c.why.sh.name[lang])) : c.why.kind === 'era' ? t.nextEra : t.nextGen;
-    const category = c.why.kind === 'via' ? 'Direct connection' : c.why.kind === 'move' || c.why.kind === 'shelf' || c.why.kind === 'era' ? 'Stylistic connection' : 'Unexpected discovery';
-    return `<li><a href="${home}d/${o.id}/"><span class="next-category">${esc(category)}</span><strong>${esc(pick(o.name, lang))}</strong><span class="why-detail">${esc(why)}</span>${o.line ? `<span class="nl" lang="ja">${esc(o.line)}</span>` : ''}</a></li>`;
+    const why = c.why.kind === 'identity'
+      ? t.nextIdentity(c.why.identities.map((identity) => esc(artisticIdentityLabel(identity, lang))).join(lang === 'ja' ? '・' : ', '))
+      : c.why.kind === 'style'
+        ? [...c.why.shelves.map((shelf) => t.nextShelf(esc(shelf.name[lang]))), ...(c.why.genres.length ? [t.nextGenres(c.why.genres.map((genre) => esc(genreLabel(genre, lang))).join(lang === 'ja' ? '・' : ', '))] : [])].join(lang === 'ja' ? ' / ' : ' · ')
+        : c.why.kind === 'move'
+          ? t.nextMove(c.why.movements.map((movement) => esc(movement.name[lang])).join(lang === 'ja' ? '・' : ', '))
+          : '';
+    const category = c.why.kind === 'influence' ? t.nextInfluenceCategory
+      : c.why.kind === 'identity' ? t.nextIdentityCategory
+        : c.why.kind === 'style' ? t.nextStyleCategory
+          : t.nextMoveCategory;
+    return `<li><a href="${home}d/${o.id}/"><span class="next-category">${esc(category)}</span><strong>${esc(pick(o.name, lang))}</strong>${why ? `<span class="why-detail">${esc(why)}</span>` : ''}${o.line ? `<span class="nl" lang="ja">${esc(o.line)}</span>` : ''}</a></li>`;
   }).join('')}</ul>` : '';
 
   const body = `
 <section class="hero">
-  <h2 class="director-profile-title">${esc(t.profileTitle)}</h2>
   <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   <p class="meta"><span>${years(d)}</span><span>${esc(d._country[lang])}</span>${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}${d.partial ? `<span class="partial">${t.partialNote}</span>` : ''}</p>
@@ -350,7 +359,18 @@ ${meigaza(t)}
 function homePage(lang, directors, quote) {
   const t = T[lang];
   const root = '../';
-  // 監督は全員を名前順に1つのリストで持つ。最初の画面は一行の言葉と検索の欄だけ。欄に触れると地域のボタンが出て、ボタンか検索で監督を出す
+  const facets = [
+    { id: 'genre', field: 'genres', title: lang === 'ja' ? 'ジャンル' : 'Genre', label: genreLabel },
+    { id: 'identity', field: 'artistic_identities', title: lang === 'ja' ? '表現上の個性' : 'Artistic identity', label: artisticIdentityLabel }
+  ];
+  const facetGroup = (facet) => {
+    const values = [...new Set(directors.flatMap((d) => d[facet.field] || []))]
+      .sort((a, b) => facet.label(a, lang).localeCompare(facet.label(b, lang), lang));
+    const chips = values.map((value) => `<button type="button" class="cchip tag-filter" data-facet="${facet.id}" data-value="${esc(value)}" aria-pressed="false">${esc(facet.label(value, lang))}</button>`).join('');
+    return `<section class="facet-group" aria-labelledby="facet-${facet.id}-title"><h2 class="facet-title" id="facet-${facet.id}-title">${facet.title}</h2><div class="cchips facet-chips" role="group" aria-labelledby="facet-${facet.id}-title">${chips}</div></section>`;
+  };
+  const [genreFacet, ...advancedFacets] = facets;
+  // 監督は名前順の1リスト。検索欄に触れるとGenre・地域・詳細タグの絞り込みを表示する
   const body = `
 <section class="home-first">
   <img class="home-seal" src="${root}assets/icon.svg" alt="" width="56" height="56">
@@ -360,63 +380,83 @@ function homePage(lang, directors, quote) {
     <label for="find" class="sr">${t.homeFindLabel}</label>
     <input id="find" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off">
   </div>
-  <div class="cchips" id="regions" role="group" aria-label="${t.byRegion}" hidden>${regionChips(directors, (d) => d._region, lang, t.allDirectors)}</div>
+  <div class="home-filters" id="homeFilters" hidden>
+    ${facetGroup(genreFacet)}
+    <details class="advanced-facets">
+      <summary>${lang === 'ja' ? 'その他のタグで絞り込む' : 'More tag filters'} <span id="extraTagCount" class="filter-count" hidden></span></summary>
+      <section class="facet-group" aria-labelledby="facet-region-title">
+        <h2 class="facet-title" id="facet-region-title">${t.byRegion}</h2>
+        <div class="cchips facet-chips" id="regions" role="group" aria-labelledby="facet-region-title">${regionChips(directors, (d) => d._region, lang, t.allDirectors, false)}</div>
+      </section>
+      ${advancedFacets.map(facetGroup).join('')}
+    </details>
+  </div>
   <p class="found" id="found" hidden></p>
   <ul class="names" id="list">${directors.map((d) => {
-    const representative = (d.films || []).filter((f) => f.representative).slice(0, 5).map((f) => esc(pick(f.title, lang)));
-    const genres = (d.genres || []).map((genre) => `<span class="genre-tag">${esc(genreLabel(genre, lang))}</span>`).join('');
-    const themes = (d.themes || []).map((theme) => `<span class="theme-tag">${esc(themeLabel(theme, lang))}</span>`).join('');
-    const settings = (d.settings || []).map((setting) => `<span class="setting-tag">${esc(settingLabel(setting, lang))}</span>`).join('');
-    const artisticIdentities = (d.artistic_identities || []).map((identity) => `<span class="artistic-identity-tag">${esc(artisticIdentityLabel(identity, lang))}</span>`).join('');
-    const searchable = [
-      ...(d.genres || []).map((x) => genreLabel(x, lang)),
-      ...(d.themes || []).map((x) => themeLabel(x, lang)),
-      ...(d.settings || []).map((x) => settingLabel(x, lang)),
-      ...(d.artistic_identities || []).map((x) => artisticIdentityLabel(x, lang))
-    ];
-    return `<li hidden data-c="${d.region}" data-find="${esc([d.name.ja, d.name.en, d._country?.ja, d._country?.en, ...searchable].filter(Boolean).join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${genres ? `<span class="director-genres"><span class="lbl">${lang === 'ja' ? 'ジャンル' : 'Genres'}</span>${genres}</span>` : ''}${themes ? `<span class="director-themes"><span class="lbl">${lang === 'ja' ? 'テーマ' : 'Themes'}</span>${themes}</span>` : ''}${settings ? `<span class="director-settings"><span class="lbl">${lang === 'ja' ? '世界観' : 'Setting'}</span>${settings}</span>` : ''}${artisticIdentities ? `<span class="director-artistic-identities"><span class="lbl">${lang === 'ja' ? '表現上の個性' : 'Artistic identity'}</span>${artisticIdentities}</span>` : ''}${representative.length ? `<span class="essential"><span class="lbl">${lang === 'ja' ? '代表作' : 'Essential'}</span>${representative.join(lang === 'ja' ? ' / ' : ' / ')}</span>` : ''}${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
+    const tags = {
+      genre: d.genres || [],
+      identity: d.artistic_identities || []
+    };
+    const find = [d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' ');
+    return `<li hidden data-region="${esc(d.region)}" data-find="${esc(find)}" data-genre="${esc(tags.genre.join(' '))}" data-identity="${esc(tags.identity.join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
   }).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
 </section>
 <div class="home-rest">
 ${quote.html}
-<h2 class="doors-h" id="doorsH">${t.doorsLabel}</h2>
-<nav class="doors" aria-labelledby="doorsH">${t.doors.map((d) => `<a class="door" href="${d.href}">${lang === 'en' ? `<span class="door-kanji" lang="ja" aria-hidden="true">${d.mark}</span>` : ''}<span class="door-t">${d.title}</span><span class="door-d">${d.desc}</span></a>`).join('')}</nav>
-<a class="to-compare to-lineage" href="lineage/">
-  <svg viewBox="0 0 240 132" aria-hidden="true">
-    <path d="M36 30C78 30 78 62 120 62M36 94C78 94 78 62 120 62M120 62C162 62 162 30 204 30M120 62C162 62 162 94 204 94"/>
-    <circle cx="36" cy="30" r="8"/><circle cx="36" cy="94" r="8"/><circle cx="204" cy="30" r="8"/><circle cx="204" cy="94" r="8"/>
-    <circle class="root" cx="120" cy="62" r="16"/>
-    <text class="rt" x="120" y="98" text-anchor="middle">${t.homeLineage.me}</text>
-    <text x="36" y="122" text-anchor="middle">${t.homeLineage.from}</text><text x="204" y="122" text-anchor="middle">${t.homeLineage.to}</text>
-  </svg>
-  <span class="tc-body"><span class="tc-t">${t.homeLineage.t}</span><span class="tc-d">${t.homeLineage.desc}</span><span class="tc-go">${t.homeLineage.go} <span aria-hidden="true">→</span></span></span>
-</a>
 </div>`;
-  // 名前か国（日英）で探す。アクセントや大文字小文字は区別しない。地域のボタンと組み合わせられる
+  // 監督名・国名で検索し、地域とタグの絞り込みを組み合わせる
   const tail = `<script>
 (function () {
   var input = document.getElementById('find'), found = document.getElementById('found');
+  var filtersBox = document.getElementById('homeFilters'), extraTagCount = document.getElementById('extraTagCount');
   var rows = [].slice.call(document.querySelectorAll('#list li'));
   function norm(s) { return s.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/澤/g, '沢').replace(/[邊邉]/g, '辺').replace(/[﨑嵜]/g, '崎').replace(/髙/g, '高'); } // 旧字体も同じ字として探す
-  rows.forEach(function (r) { r._k = norm(r.getAttribute('data-find')); r._c = r.getAttribute('data-c'); });
-  var cc = null, chips = [].slice.call(document.querySelectorAll('.cchip'));
-  chips.forEach(function (b) {
+  rows.forEach(function (r) {
+    r._k = norm(r.getAttribute('data-find'));
+    r._region = r.getAttribute('data-region');
+    r._tags = {
+      genre: new Set(r.getAttribute('data-genre').split(' ').filter(Boolean)),
+      identity: new Set(r.getAttribute('data-identity').split(' ').filter(Boolean))
+    };
+  });
+  var cc = null, regionChips = [].slice.call(document.querySelectorAll('#regions .cchip'));
+  regionChips.forEach(function (b) {
     b.addEventListener('click', function () {
       cc = cc === b.getAttribute('data-c') ? null : b.getAttribute('data-c');
-      chips.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-c') === cc ? 'true' : 'false'); });
+      regionChips.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-c') === cc ? 'true' : 'false'); });
       run();
     });
   });
+  var selected = { genre: new Set(), identity: new Set() };
+  [].slice.call(document.querySelectorAll('.tag-filter')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      var group = selected[b.getAttribute('data-facet')], value = b.getAttribute('data-value');
+      if (group.has(value)) group.delete(value); else group.add(value);
+      b.setAttribute('aria-pressed', group.has(value) ? 'true' : 'false');
+      run();
+    });
+  });
+  function matchesFacet(values, active) {
+    return !active.size || Array.from(active).some(function (value) { return values.has(value); });
+  }
   function run() {
     var words = norm(input.value).split(/[\\s　]+/).filter(Boolean), n = 0;
-    var any = cc || words.length;
+    var hasTags = Object.keys(selected).some(function (key) { return selected[key].size > 0; });
+    var any = !!(cc || words.length || hasTags);
     rows.forEach(function (r) {
-      var hit = any && (!cc || cc === '*' || r._c === cc) && words.every(function (w) { return r._k.indexOf(w) >= 0; });
+      var hit = any
+        && (!cc || cc === '*' || r._region === cc)
+        && words.every(function (w) { return r._k.indexOf(w) >= 0; })
+        && matchesFacet(r._tags.genre, selected.genre)
+        && matchesFacet(r._tags.identity, selected.identity);
       r.hidden = !hit; if (hit) n++;
     });
     found.textContent = any ? n + ${JSON.stringify(t.peopleUnit)} : ''; found.hidden = !any;
+    var advancedSelected = (cc ? 1 : 0) + selected.identity.size;
+    extraTagCount.textContent = advancedSelected ? ${JSON.stringify(lang === 'ja' ? '選択中 ' : 'selected ')} + advancedSelected : '';
+    extraTagCount.hidden = !advancedSelected;
     lastN = n; films(words);
   }
   // 映画は名前で探す。データは最初に文字を打ったときに読みこむ（assets/data/films/ の年代ごとのファイル）
@@ -429,7 +469,7 @@ ${quote.html}
       if (!loading) { loading = true; Promise.all([KDATA.core(), KDATA.films('all')]).then(function (r) { var C = r[0], d = {}; C.directors.forEach(function (x) { if (x.hasPage) d[x.id] = [x.name.ja || x.name.en, x.name.en || x.name.ja, x.region ? x.region.code : '']; }); var ord = {}; C.directors.forEach(function (x, i) { ord[x.id] = i; }); fdata = { d: d, f: r[1].filter(function (x) { return x[4] !== null && d[x[3]]; }).sort(function (a, b) { return ord[a[3]] - ord[b[3]] || a[4] - b[4]; }) }; fdata.f.forEach(function (x) { x._k = norm((x[0] || '') + ' ' + (x[1] || '')); }); run(); }).catch(function () {}); }
       return;
     }
-    var hits = fdata.f.filter(function (x) { var dc = fdata.d[x[3]]; return (!cc || cc === '*' || dc[2] === cc) && words.every(function (w) { return x._k.indexOf(w) >= 0; }); });
+    var hits = fdata.f.filter(function (x) { var d = fdata.d[x[3]]; return (!cc || cc === '*' || d[2] === cc) && words.every(function (w) { return x._k.indexOf(w) >= 0; }); });
     ffound.textContent = hits.length ? ${JSON.stringify(t.filmsHead)} + ' ' + hits.length + ${JSON.stringify(t.filmsUnit)} : ''; ffound.hidden = !hits.length;
     if (hits.length && !lastN) found.hidden = true; // 監督が0人で映画が見つかったときは「0人」を出さない
     flist.innerHTML = hits.slice(0, MAX).map(function (x) {
@@ -437,14 +477,13 @@ ${quote.html}
       return '<li><a href="d/' + x[3] + '/#f' + x[4] + '">' + esc(title) + '</a><span class="sub">' + x[2] + ' · ' + esc(LANG === 'ja' ? dn[0] : dn[1]) + '</span></li>';
     }).join('') + (hits.length > MAX ? '<li class="more">' + ${JSON.stringify(t.filmsMore)} + '</li>' : '');
   }
-  // 地域のボタンは、検索の欄に触れたら出す（出したあとは隠さない）
-  var regions = document.getElementById('regions');
-  function showRegions() { regions.hidden = false; }
+  // 絞り込みは、検索の欄に触れたら出す（出したあとは隠さない）
+  function showFilters() { filtersBox.hidden = false; }
   var tagQuery = new URLSearchParams(location.search).get('q');
   if (tagQuery) input.value = tagQuery;
-  input.addEventListener('focus', showRegions);
+  input.addEventListener('focus', showFilters);
   input.addEventListener('input', run);
-  if (input.value || document.activeElement === input) showRegions();
+  if (input.value || document.activeElement === input) showFilters();
   if (input.value) run();
 
 })();
@@ -467,30 +506,54 @@ export function buildIchigyo(data, out) {
     if (!shelvesOf.has(row.id)) shelvesOf.set(row.id, []);
     shelvesOf.get(row.id).push({ sh, films: row.films || [] });
   }
-  // 次に会う監督：直接の線でつながっていない人から、同じ仲間・系譜で2つ先・同じ国の同世代を点数にして3人選ぶ
-  const nb = new Map();
-  const addNb = (a, b) => { if (!nb.has(a)) nb.set(a, new Set()); nb.get(a).add(b); };
-  for (const e of data.influences) { addNb(e.from, e.to); addNb(e.to, e.from); }
+  // 次に会う監督は、影響先・作家性・棚/ジャンル・同じ運動の順に1人ずつ選ぶ
   const pageIds = new Set(withPages.map((x) => x.id));
   const hash = (str) => { let h = 2166136261; for (const ch of str) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
   const nextOf = new Map();
   for (const d of withPages) {
-    const near = nb.get(d.id) || new Set();
-    const cand = new Map();
-    const bump = (id, pts, why) => {
-      if (id === d.id || near.has(id) || !pageIds.has(id)) return;
-      const c = cand.get(id) || { id, score: 0, why: null, rank: 9 };
-      c.score += pts;
-      if (why.rank < c.rank) { c.why = why; c.rank = why.rank; }
-      cand.set(id, c);
+    const selected = new Set();
+    const recommendations = [];
+    const add = (candidate, why) => {
+      if (!candidate || candidate.id === d.id || selected.has(candidate.id) || !pageIds.has(candidate.id)) return false;
+      selected.add(candidate.id);
+      recommendations.push({ id: candidate.id, why });
+      return true;
     };
-    for (const m of movesOf.get(d.id) || []) for (const id of m.members) bump(id, 4, { rank: 0, kind: 'move', m });
-    for (const b of near) for (const id of nb.get(b) || []) if (pageIds.has(b)) bump(id, 2, { rank: 1, kind: 'via', b });
-    for (const { sh } of shelvesOf.get(d.id) || []) for (const row of sh.directors || []) bump(row.id, 2, { rank: 2, kind: 'shelf', sh });
-    for (const o of withPages) if (o.country && o.country === d.country && d.born && o.born && Math.abs(o.born - d.born) <= 10) bump(o.id, 1, { rank: 3, kind: 'gen' });
-    const first = (x) => (x.films && x.films[0] ? x.films[0].year : null);
-    for (const o of withPages) if (o.region === d.region && first(o) && first(d) && Math.abs(first(o) - first(d)) <= 5) bump(o.id, 0.5, { rank: 4, kind: 'era' });
-    nextOf.set(d.id, [...cand.values()].sort((x, y) => y.score - x.score || hash(d.id + x.id) - hash(d.id + y.id)).slice(0, 3));
+
+    const influence = (idx.incoming.get(d.id) || [])
+      .map((edge) => ({ id: edge.from }))
+      .filter((candidate) => pageIds.has(candidate.id))
+      .sort((a, b) => hash(d.id + a.id) - hash(d.id + b.id))[0];
+    add(influence, { kind: 'influence' });
+
+    const identityMatches = withPages.map((o) => ({
+      id: o.id,
+      identities: (d.artistic_identities || []).filter((identity) => (o.artistic_identities || []).includes(identity)),
+    })).filter((o) => o.id !== d.id && o.identities.length)
+      .sort((a, b) => b.identities.length - a.identities.length || hash(d.id + a.id) - hash(d.id + b.id));
+    const similar = identityMatches.find((candidate) => !selected.has(candidate.id));
+    if (similar) add(similar, { kind: 'identity', identities: similar.identities });
+
+    const shelfIds = new Set((shelvesOf.get(d.id) || []).map(({ sh }) => sh.id));
+    const styleMatches = withPages.map((o) => ({
+      id: o.id,
+      shelves: (shelvesOf.get(o.id) || []).filter(({ sh }) => shelfIds.has(sh.id)).map(({ sh }) => sh),
+      genres: (d.genres || []).filter((genre) => (o.genres || []).includes(genre)),
+    })).filter((o) => o.id !== d.id && (o.shelves.length || o.genres.length))
+      .sort((a, b) => (b.shelves.length * 2 + b.genres.length) - (a.shelves.length * 2 + a.genres.length) || hash(d.id + a.id) - hash(d.id + b.id));
+    const style = styleMatches.find((candidate) => !selected.has(candidate.id));
+    if (style) add(style, { kind: 'style', shelves: style.shelves, genres: style.genres });
+
+    const currentMovements = movesOf.get(d.id) || [];
+    const movementMatches = withPages.map((o) => ({
+      id: o.id,
+      movements: currentMovements.filter((movement) => movement.members.includes(o.id)),
+    })).filter((o) => o.id !== d.id && o.movements.length)
+      .sort((a, b) => b.movements.length - a.movements.length || hash(d.id + a.id) - hash(d.id + b.id));
+    const movement = movementMatches.find((candidate) => !selected.has(candidate.id));
+    if (movement) add(movement, { kind: 'move', movements: movement.movements });
+
+    nextOf.set(d.id, recommendations);
   }
   // 共通のスタイル（全ページが読む）は assets/ のいちばん上に置く
   mkdirSync(join(out, 'assets'), { recursive: true });

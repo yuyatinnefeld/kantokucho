@@ -46,7 +46,6 @@ a:hover { color: var(--accent); }
 .page-intro p { margin: 12px 0 0; font-family: var(--sans); font-size: 15px; color: var(--sub); }
 
 .hero { padding: var(--title-top) 0 32px; }
-.director-profile-title { margin: 0 0 36px; font: 700 12px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--sub); }
 .deeper-exploration { margin-top: 0; padding-top: 28px; border-top: 0; }
 .deeper-title { margin: 0 0 28px; font-family: var(--serif); font-size: clamp(24px, 4vw, 34px); font-weight: 400; line-height: 1.3; letter-spacing: normal; color: var(--ink); }
 .deep-step { margin: 44px 0 28px; font-family: var(--serif); font-size: clamp(24px, 4vw, 34px); font-weight: 400; line-height: 1.3; letter-spacing: normal; color: var(--ink); }
@@ -97,7 +96,7 @@ a:hover { color: var(--accent); }
 .profile-shelves small { display: block; margin-top: 2px; font-family: var(--sans); font-size: 11px; color: var(--sub); }
 .filmography-era { border-bottom: 1px solid var(--hair); }
 .filmography-label { margin: 28px 0 0; font-size: 12px; font-weight: 700; letter-spacing: .12em; color: var(--sub); }
-.next-recommendations { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.next-recommendations { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
 .next-recommendations a { display: flex; flex-direction: column; min-height: 170px; height: 100%; box-sizing: border-box; padding: 20px; border: 1px solid var(--hair); border-radius: 12px; color: var(--ink); text-decoration: none; background: var(--card); }
 .next-recommendations a:hover { border-color: var(--accent); }
 .next-recommendations .next-category { margin-bottom: 18px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
@@ -240,6 +239,14 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .home-first .find { max-width: 480px; margin: 0 auto; }
 .home-first .cchips { justify-content: center; padding-top: 16px; }
 .cchips[hidden] { display: none; }
+.home-filters { max-width: 760px; margin: 0 auto; padding-top: 14px; }
+.home-filters .cchips { justify-content: flex-start; }
+.facet-title { margin: 0; font-size: 12px; font-weight: 600; color: var(--sub); }
+.facet-chips { padding: 5px 0 9px; }
+.advanced-facets { margin-top: 2px; border-top: 1px solid var(--hair); }
+.advanced-facets > summary { padding: 10px 0 6px; color: var(--sub); font-size: 13px; cursor: pointer; }
+.filter-count { margin-left: 6px; color: var(--accent); font-size: 12px; }
+.facet-group + .facet-group { margin-top: 8px; }
 .home-rest > .meet { margin-top: 0; }
 .cchips { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 0 12px; }
 .cchip { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; }
@@ -284,21 +291,6 @@ body.p-shelves .cut { border-top-color: var(--accent); }
 body.p-shelves .cut:last-child { border-bottom-color: var(--accent); }
 
 /* トップの「はじめかた」：3つの入口。枠は付けず、細い線で仕切った短冊にする */
-.doors { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 720px; margin: 0 auto 48px; }
-.doors-h { margin: 88px 0 32px; text-align: center; font-family: var(--serif); font-weight: 400; font-size: 15px; letter-spacing: .24em; color: var(--sub); }
-.door { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 8px 16px; border-left: 1px solid var(--line); text-align: center; color: var(--ink); }
-.door:last-child { border-right: 1px solid var(--line); }
-.door-t { font-family: var(--serif); font-size: 20px; letter-spacing: .24em; }
-html[lang="ja"] .door-t { writing-mode: vertical-rl; min-height: 6em; }
-.door-t::after { content: ""; display: block; background: var(--accent); }
-html[lang="ja"] .door-t::after { width: 1px; height: 24px; margin: 8px auto 0; }
-html[lang="en"] .door-t::after { width: 24px; height: 1px; margin: 12px auto 0; }
-.door-d { max-width: 16em; font-size: 12px; line-height: 2; color: var(--sub); }
-.door:hover, .door:focus-visible { color: var(--accent); }
-html[lang="en"] .door-t { font-size: 18px; letter-spacing: .04em; line-height: 1.5; }
-.door-kanji { font-family: var(--serif); font-size: 40px; line-height: 1.2; color: var(--accent); }
-@media (max-width: 640px) { .door { padding: 8px 10px; } .door-d { display: none; } html[lang="en"] .door-t { font-size: 14px; } .door-kanji { font-size: 38px; } }
-
 /* いちばん下の、ページの一覧（名前だけ） */
 .sitemap { margin: 0 0 30px; }
 .sitemap ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; }
@@ -378,7 +370,6 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .to-compare text.rt { fill: var(--accent); }
 .to-compare[hidden] { display: none; }
 #panel .to-compare { margin-top: 56px; }
-.to-compare.to-lineage { margin: 88px auto 24px; }
 .tc-body { display: flex; flex-direction: column; gap: 10px; }
 .tc-t { font-family: var(--serif); font-size: 20px; line-height: 1.6; }
 .tc-d { font-size: 13px; line-height: 1.9; color: var(--sub); }

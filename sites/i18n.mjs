@@ -7,7 +7,7 @@ export const T = {
   en: {
     htmlLang: 'en',
     other: 'ja', otherLabel: 'JP',
-    navLabel: 'Main', navMore: 'Menu', homeLineage: { t: 'Start from a favourite', desc: 'Pick a director you love, and see who they learned from and who learned from them.', go: 'Follow the lineage', from: 'teacher', me: 'favourite', to: 'heir' },
+    navLabel: 'Main', navMore: 'Menu',
     themeLabel: 'Dark mode',
     nav: { directors: '監督帳', lineage: 'Tree', three: 'Compare', movements: 'Waves', shelves: 'Shelf', year: 'Year', awards: 'Fests', kancho: 'List', quiz: 'Quiz', about: 'About' }, // 携帯でも一行に収まる短さに。監督一覧はサイト名で出す
     aboutPage: {
@@ -29,15 +29,9 @@ export const T = {
     tagline: 'From director to director.',
     homeLead: 'The directors you love had directors they loved. Follow the lineage, and the style comes into view.',
     peersTitle: (y) => `Born in the same year (${y})`, peersYear: (y) => `What else happened in ${y}?`, peersLead: 'Who made films at what age. Dots are films (same-year films overlap); gold marks a top prize. Ages are release year minus birth year.', peersFirst: (n) => `First at ${n}`, peersAge: (n) => `${n}`, sameMoveTitle: 'Same movement', sameMovePage: 'About this movement →', mapTitle: 'Lineage map', mapNote: (n) => `${n} is in the middle. To the left are the directors who shaped them, to the right the ones they shaped, up to two steps each way. Tap a name to follow it further on the Tree page.`, mapIn: '← Influenced by', mapOut: 'Influenced →', mapMore: (n) => `+${n} more`, worksLabel: 'Films', worksCount: (n) => `${n}`, deeperTitle: 'Deeper exploration',
-    profileTitle: '00 — Director profile', profileStart: '01 — Start here', careerTitle: 'Explore works', workLead: 'Works and filmography', cinemaTitle: '03 — Understand his cinema', nextWhere: 'Where to go next', lineageTitle: 'Lineage', eraTitle: 'Same movement', eraLead: 'Other directors in the same movement', lineageCardLead: 'Open the lineage page.', lineageOpen: 'Open lineage page →', connectionsTitle: 'Connections', connectionsLead: 'Similar filmmakers',
-    nextTitle: 'Who to meet next', nextMove: (n) => `Same movement: ${n}`, nextVia: (n) => `Through ${n}`, nextGen: 'Same country, same generation', nextShelf: (n) => `Same shelf: ${n}`, nextEra: 'Same region, same years', onShelves: 'On the shelves', noLineage: 'No lines of influence found for this director yet. We are still looking.',
+    profileStart: '01 — Start here', careerTitle: 'Explore works', workLead: 'Works and filmography', cinemaTitle: '03 — Understand his cinema', nextWhere: 'Where to go next', lineageTitle: 'Lineage', eraTitle: 'Same movement', eraLead: 'Other directors in the same movement', lineageCardLead: 'Open the lineage page.', lineageOpen: 'Open lineage page →', connectionsTitle: 'Connections', connectionsLead: 'Similar filmmakers',
+    nextTitle: 'Who to meet next', nextInfluenceCategory: 'Influenced by', nextIdentityCategory: 'Similar artistic identity', nextIdentity: (n) => `Shared artistic identity: ${n}`, nextStyleCategory: 'Stylistic connection', nextShelf: (n) => `Same shelf: ${n}`, nextGenres: (n) => `Shared genres: ${n}`, nextMoveCategory: 'Same movement', nextMove: (n) => `Movement: ${n}`, onShelves: 'On the shelves', noLineage: 'No lines of influence found for this director yet. We are still looking.',
     quoteUi: { label: 'Name the director from a line', reveal: 'The answer', hint: 'Hint', next: 'Next line', go: 'Director page →', ending: 'This is the last line of the film.' },
-    doorsLabel: 'Start from',
-    doors: [
-      { href: 'm/', mark: '時', title: 'A movement', desc: 'Meet directors who moved cinema forward together, era by era.' },
-      { href: 'year/', mark: '年', title: 'A year', desc: 'Pick a year and see what was being filmed around the world.' },
-      { href: 'shelves/', mark: '棚', title: 'A theme', desc: 'Travel, a mood, a question, a sound. Pick a shelf that catches your eye.' },
-    ],
     quizTitle: 'Quiz', quizH1: 'Who’s the director?', quizLead: 'Five questions on influences, films, awards, birth years and movements, different every time.',
     quizJs: { qUp: 'Who influenced {x}?', qDown: 'Who was influenced by {x}?', qFilm: 'Who directed {f}?', qLine: 'From the shelf “{s}”. Who made it?', qOscar: 'Who directed the Best Picture winner at the {y} Oscars?', qFest: 'Who won the top prize at the {f} in {y}?', qBorn: 'Which director was born in {y}?', qMove: 'Which director belongs to {m}?', seeMove: 'See the waves →', qYear: 'What year is {d}’s {f} from?', qOdd: 'Which of these does not belong to {m}?', qDecadeCountry: 'Which director from {c} was born in the {d}s?', qDecadeFest: 'Which director born in the {d}s {w}?', qCountryFest: 'Which director from {c} {w}?', wonOscar: 'made a Best Picture Oscar winner', wonFest: 'won the top prize at the {f}', seeDirector: 'Director page →', seeShelf: 'Shelf “{s}” →', right: 'Right.', wrong: 'Not quite.', seeLineage: 'See the lineage →', next: 'Next', result: 'See result', score: '{n} of {all} right.', endLead: 'If a name caught your eye, follow it in the lineage.', again: 'Five more', answerIs: 'Answer: ', yourAnswer: 'You chose: ' },
     mapLabel: 'All pages',
@@ -153,7 +147,7 @@ export const T = {
   ja: {
     htmlLang: 'ja',
     other: 'en', otherLabel: 'EN',
-    navLabel: 'メイン', navMore: 'メニュー', homeLineage: { t: '好きな監督から。', desc: '一人選ぶと、その監督が影響を受けた監督と、影響を与えた監督が見えてきます。', go: '系譜をたどる', from: '受けた', me: '推し', to: '与えた' },
+    navLabel: 'メイン', navMore: 'メニュー',
     themeLabel: 'ダークモード',
     nav: { directors: '監督帳', lineage: '系譜', three: 'くらべる', movements: '仲間', shelves: '棚', year: '同年', awards: '映画祭', kancho: '観帳', quiz: 'クイズ', about: 'このサイトについて' }, // 監督一覧はサイト名で出す
     aboutPage: {
@@ -175,15 +169,9 @@ export const T = {
     tagline: '監督から、監督へ。',
     homeLead: '好きな監督にも、好きな監督がいた。<br>系譜を知ると、作風が見えてくる。',
     peersTitle: (y) => `同い年の監督（${y}年生まれ）`, peersYear: (y) => `${y}年には、ほかに何があった？`, peersLead: '何歳で撮ったかを並べました。点は作品で（同じ年の作品は重なります）、金色は最高賞です。年齢は公開年 − 生年です。', peersFirst: (n) => `最初の1本 ${n}歳`, peersAge: (n) => `${n}歳`, sameMoveTitle: '同じ仲間', sameMovePage: 'この運動のページへ →', mapTitle: '系譜の図', mapNote: (n) => `真ん中が${n}。左は影響を受けた監督、右は影響を与えた監督で、それぞれ2世代先までです。名前を押すと、系譜のページでその先をたどれます。`, mapIn: '← 影響を受けた', mapOut: '影響を与えた →', mapMore: (n) => `ほか${n}人`, worksLabel: '作品', worksCount: (n) => `${n}本`, deeperTitle: 'さらに深くたどる',
-    profileTitle: '00 — 監督プロフィール', profileStart: '01 — ここからはじめる', careerTitle: '作品でたどる', workLead: '作品とフィルモグラフィー', cinemaTitle: '03 — 作家性を理解する', nextWhere: '次にどこへ', lineageTitle: '系譜', eraTitle: '同じ仲間', eraLead: '同じ運動にいる監督', lineageCardLead: '系譜ページを開く。', lineageOpen: '系譜ページを開く →', connectionsTitle: 'つながり', connectionsLead: '似た監督',
-    nextTitle: '次に会う監督', nextMove: (n) => `同じ仲間：${n}`, nextVia: (n) => `${n}を通じて`, nextGen: '同じ国・同じ世代', nextShelf: (n) => `同じ棚：${n}`, nextEra: '同じ地域・同じ時代', onShelves: 'この監督がいる棚', noLineage: 'この監督の系譜は、まだ見つかっていません。いま探しています。',
+    profileStart: '01 — ここからはじめる', careerTitle: '作品でたどる', workLead: '作品とフィルモグラフィー', cinemaTitle: '03 — 作家性を理解する', nextWhere: '次にどこへ', lineageTitle: '系譜', eraTitle: '同じ仲間', eraLead: '同じ運動にいる監督', lineageCardLead: '系譜ページを開く。', lineageOpen: '系譜ページを開く →', connectionsTitle: 'つながり', connectionsLead: '似た監督',
+    nextTitle: '次に会う監督', nextInfluenceCategory: '影響を受けた監督', nextIdentityCategory: '表現上の個性が近い', nextIdentity: (n) => `共通する表現上の個性：${n}`, nextStyleCategory: '作風のつながり', nextShelf: (n) => `同じ棚：${n}`, nextGenres: (n) => `共通するジャンル：${n}`, nextMoveCategory: '同じ仲間', nextMove: (n) => `同じ運動：${n}`, onShelves: 'この監督がいる棚', noLineage: 'この監督の系譜は、まだ見つかっていません。いま探しています。',
     quoteUi: { label: '台詞で当てる', reveal: '答えをひらく', hint: 'ヒント', next: '次の台詞', go: '監督のページへ →', ending: 'これは映画の最後の台詞です。' },
-    doorsLabel: 'はじまりは',
-    doors: [
-      { href: 'm/', mark: '時', title: '時代', desc: 'ヌーヴェルヴァーグ、台湾ニューシネマ…。同じ時代に映画を動かした仲間たちに会います。' },
-      { href: 'year/', mark: '年', title: '年', desc: '生まれた年や好きな年に、世界で撮られていた映画を見ます。' },
-      { href: 'shelves/', mark: '棚', title: '切り口', desc: '旅、気分、問い、音。気になる棚から、映画に出会います。' },
-    ],
     quizTitle: 'クイズ', quizH1: 'この監督は、誰？', quizLead: '系譜、作品、受賞、生まれ年、映画運動から、毎回ちがう5問。',
     quizJs: { qUp: '{x}が影響を受けた監督は？', qDown: '{x}から影響を受けた監督は？', qFilm: '{f}を撮った監督は？', qLine: '棚「{s}」の一本。撮った監督は？', qOscar: '{y}年の授賞式で、アカデミー作品賞をとった映画の監督は？', qFest: '{y}年の{f}で最高賞をとった監督は？', qBorn: '{y}年生まれの監督は？', qMove: '「{m}」の監督は？', seeMove: '仲間のページへ →', qYear: '{d}の{f}は、何年の映画？', qOdd: 'この中で「{m}」ではない監督は？', qDecadeCountry: '{d}年代生まれの、{c}の監督は？', qDecadeFest: '{d}年代生まれで、{w}監督は？', qCountryFest: '{c}の監督で、{w}のは？', wonOscar: 'アカデミー作品賞をとった', wonFest: '{f}で最高賞をとった', seeDirector: '監督のページへ →', seeShelf: '棚「{s}」へ →', right: '正解。', wrong: 'ざんねん。', seeLineage: '系譜で見る →', next: '次へ', result: '結果を見る', score: '5問中{n}問、正解。', endLead: '気になった監督がいたら、系譜でたどってみてください。', again: 'もう5問', answerIs: '正解：', yourAnswer: 'あなたの答え：' },
     mapLabel: 'このサイトのページ',
