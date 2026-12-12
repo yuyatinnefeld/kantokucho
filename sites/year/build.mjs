@@ -58,6 +58,7 @@ export function buildYear(data, out) {
   <div id="yregions" role="group" aria-label="${t.yearJs.region}"></div>
   <div class="ylist"></div>
   <p class="hint">${t.yearNote}</p>
+  <p class="yquiz"><span>${t.yearQuiz.q}</span><a href="../quiz/">${t.yearQuiz.go} <span aria-hidden="true">→</span></a></p>
 </section>`;
     writePage(out, [lang, 'year'], layout({
       lang, title: `${t.yearTitle}｜${SITE}`, root: ROOT, path: 'year/', body, current: 'year',

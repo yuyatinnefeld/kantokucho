@@ -85,7 +85,7 @@ export const T = {
     },
 
     // 同じ年
-    yearTitle: 'Year',
+    yearQuiz: { q: 'Who’s the director?', go: 'Open the five-question quiz' }, yearTitle: 'Year',
     yearH1: 'The same year, elsewhere.',
     yearDescription: 'Films from the same year, side by side.',
     yearNote: 'Films come from director filmographies and from the shelves, so some years are still thin. They fill in as more directors are checked against Wikidata.',
@@ -225,7 +225,7 @@ export const T = {
     },
 
     // 同じ年
-    yearTitle: '同年',
+    yearQuiz: { q: 'この監督は、誰？', go: '5問のクイズをひらく' }, yearTitle: '同年',
     yearH1: '同じ年、ほかの場所で。',
     yearDescription: '同じ年に撮られた映画を、並べて見る。',
     yearNote: '監督の作品リストと、棚に入っている作品から集めているので、まだ作品の少ない年があります。Wikidata での照合が進むと埋まっていきます。',

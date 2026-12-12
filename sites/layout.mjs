@@ -15,11 +15,12 @@ const NAV = [
   ['movements', 'm/'],
   ['shelves', 'shelves/'],
   ['awards', 'awards/'],
+  ['year', 'year/'],
   ['kancho', 'kancho/'],
 ];
 const ALWAYS = ['directors'];
-// いちばん下のページ一覧は、上のメニューにないページ（同じ年）も入れる
-const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2, 4), ['year', 'year/'], ...NAV.slice(4), ['quiz', 'quiz/'], ['about', 'about/']];
+// いちばん下のページ一覧は、上のメニューにないページ（くらべる・クイズなど）も入れる
+const SITEMAP = [NAV[0], NAV[1], ['three', 'three/'], ...NAV.slice(2), ['quiz', 'quiz/'], ['about', 'about/']];
 
 // 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
 const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
