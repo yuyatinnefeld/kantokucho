@@ -89,7 +89,7 @@ a:hover { color: var(--accent); }
 .profile-tags { display: flex; flex-wrap: wrap; gap: 5px; }
 .profile-tag-group + .profile-tag-group { margin-top: 14px; }
 .profile-genres .genre-tag { border-color: var(--accent-hair); color: var(--accent); }
-.profile-themes .theme-tag { border-color: var(--hair); color: var(--ink); }
+.profile-themes .theme-tag, .profile-themes .setting-tag, .profile-themes .artistic-identity-tag { border-color: var(--hair); color: var(--ink); }
 .profile-awards { margin: 0; padding: 0; list-style: none; font-size: 12px; }
 .profile-awards li { display: grid; grid-template-columns: auto 3em minmax(0, 1fr); gap: 6px; align-items: baseline; margin-bottom: 5px; }
 .profile-shelves { display: flex; flex-direction: column; gap: 7px; }
@@ -120,7 +120,7 @@ a:hover { color: var(--accent); }
 .genre-tags, .theme-tags { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; margin: 18px 0 0; }
 .theme-tags { margin-top: 8px; }
 .genre-tags .tag-label, .theme-tags .tag-label { margin-right: 2px; color: var(--sub); font-size: 12px; }
-.genre-tag, .theme-tag { display: inline-block; padding: 2px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; font-size: 12px; }
+.genre-tag, .theme-tag, .setting-tag, .artistic-identity-tag { display: inline-block; padding: 2px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; font-size: 12px; }
 .genre-tag { color: var(--accent); }
 .theme-tag { color: var(--ink); }
 
@@ -197,11 +197,13 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .names a { color: var(--ink); font-size: 15px; }
 .names a:hover { color: var(--accent); }
 .names .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
-.names .director-genres, .names .director-themes { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; margin-top: 5px; }
+.names .director-genres, .names .director-themes, .names .director-settings, .names .director-artistic-identities { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; margin-top: 5px; }
 .names .director-genres { font-size: 12px; }
 .names .director-genres .lbl,
-.names .director-themes .lbl { margin-right: 5px; color: var(--sub); }
-.names .director-themes { display: block; margin-top: 2px; font-size: 12px; color: var(--ink); }
+.names .director-themes .lbl,
+.names .director-settings .lbl,
+.names .director-artistic-identities .lbl { margin-right: 5px; color: var(--sub); }
+.names .director-themes, .names .director-settings, .names .director-artistic-identities { margin-top: 2px; font-size: 12px; color: var(--ink); }
 .names .essential { display: block; margin-top: 4px; font-size: 13px; color: var(--ink); }
 .names .essential .lbl { margin-right: 6px; color: var(--accent); }
 .names .dline { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; }

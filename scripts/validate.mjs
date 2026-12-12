@@ -12,6 +12,19 @@ export function validate(data = loadData()) {
     if (typeof line !== 'string' || !line.trim()) errors.push(`${where}: line は文字列か null`);
     else if (charCount(line) > LINE_MAX) errors.push(`${where}: ひとことが ${charCount(line)} 字（上限 ${LINE_MAX} 字）「${line}」`);
   };
+  const genres = new Set(['action', 'horror', 'drama', 'history', 'war', 'epic', 'crime', 'thriller', 'mystery', 'comedy', 'satire', 'romance', 'fantasy', 'social', 'scifi']);
+  const settings = new Set(['urban', 'rural', 'coastal', 'historical', 'dystopian', 'post-apocalyptic', 'war-torn']);
+  const artisticIdentities = new Set(['humanism', 'existentialism', 'realism', 'surrealism', 'minimalism', 'expressionism', 'absurdism', 'poetic', 'social-critical', 'formalism']);
+  const checkTags = (tags, key, where) => {
+    if (tags == null) return [];
+    if (!Array.isArray(tags)) {
+      errors.push(`${where}: ${key} は複数選択用の配列にする`);
+      return [];
+    }
+    if (tags.length > 5) errors.push(`${where}: ${key} は最大5個（現在 ${tags.length} 個）`);
+    if (new Set(tags).size !== tags.length) errors.push(`${where}: ${key} に同じタグが重複`);
+    return tags;
+  };
 
   for (const d of data.directors) {
     const where = `${d._file} / ${d.id ?? '(id なし)'}`;
@@ -27,6 +40,10 @@ export function validate(data = loadData()) {
     if (d.partial != null && typeof d.partial !== 'boolean') errors.push(`${where}: partial は true / false`);
     if (d.status != null && d.status !== 'unverified') errors.push(`${where}: status は unverified か、書かない（照合済み）`);
     if (d.status == null && d.role !== 'critic' && !(d.films || []).length) errors.push(`${where}: 照合済みの監督には films が必要（照合前なら status: unverified）`);
+    for (const genre of checkTags(d.genres, 'genres', where)) if (!genres.has(genre)) errors.push(`${where}: 未対応のgenre「${genre}」（GENRESの定義にある値を使う）`);
+    for (const theme of checkTags(d.themes, 'themes', where)) if (['city', 'spectacle'].includes(theme)) errors.push(`${where}: theme「${theme}」は廃止。setting または artistic_identities に移す`);
+    for (const setting of checkTags(d.settings, 'settings', where)) if (!settings.has(setting)) errors.push(`${where}: 未対応のsetting「${setting}」`);
+    for (const identity of checkTags(d.artistic_identities, 'artistic_identities', where)) if (!artisticIdentities.has(identity)) errors.push(`${where}: 未対応のartistic_identity「${identity}」`);
     checkLine(d.line, where);
     for (const [i, f] of (d.films || []).entries()) {
       const fw = `${where} / films[${i}]`;

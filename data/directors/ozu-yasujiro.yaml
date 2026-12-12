@@ -10,8 +10,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1903
 died: 1963
 line: "低いカメラで、変わらない日々の愛おしさをすくう"
-genres: [drama, family, comedy, romance, social, art-house]
-themes: [marriage, memory, tradition, everyday-life, loneliness, generational-change]
+genres: [drama, comedy, romance, social]
+themes: [marriage, tradition, everyday-life, loneliness, generational-change]
+settings: [urban]
+artistic_identities: [minimalism]
 films:
   - { year: 1927, title: { ja: 懺悔の刃, en: Sword of Penitence }, line: null }
   - { year: 1928, title: { ja: 若人の夢, en: null }, line: null }
