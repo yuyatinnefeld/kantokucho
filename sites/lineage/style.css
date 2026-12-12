@@ -163,3 +163,9 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 #panel .mgroup h3 { margin: 0; padding: 0; border: 0; font-size: 19px; font-weight: 600; letter-spacing: 0; color: var(--ink); font-family: var(--serif); }
 /* 線がない側の見出し（0） */
 .panel-none h3 { display: flex; align-items: baseline; gap: 8px; }
+
+/* 線の見本のボタン：透明な地に細い縁。マウスを乗せると色が変わる */
+.sample-act button, .sample-act button.primary { background: transparent; border-color: color-mix(in srgb, var(--muted) 55%, transparent); color: var(--ink); transition: background .4s, color .4s, border-color .4s; }
+.sample-act button.primary { border-color: var(--accent); color: var(--accent); }
+.sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }
+.sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
