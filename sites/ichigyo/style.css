@@ -74,18 +74,17 @@ a:hover { color: var(--accent); }
 .connections-lead, .next-lead { margin: 8px 0 12px; font-size: 13px; color: var(--sub); }
 .tag-search { display: inline-block; margin: 0 6px 6px 0; padding: 2px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; color: var(--accent); font-size: 12px; text-decoration: none; }
 .tag-search:hover { border-color: var(--accent); background: var(--accent-soft); }
-.profile-facts { display: grid; grid-template-columns: 1fr; gap: 0 24px; margin-top: 36px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
-.profile-facts.has-profile-details { grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); }
+.profile-facts { margin-top: 36px; border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair); }
 .profile-representative-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .profile-representative-list a { display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 12px 0 14px; border-top: 0; color: var(--ink); font-family: var(--serif); font-size: 15px; text-decoration: none; }
 .profile-representative-list a:hover { color: var(--accent); }
-.profile-detail { min-width: 0; padding: 20px 0 22px; }
-.profile-detail + .profile-detail { border-left: 1px solid var(--hair); padding-left: 24px; }
-.profile-metadata { display: grid; align-content: center; gap: 8px; }
-.profile-meta-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
-.profile-meta-label { color: var(--sub); font-size: 11px; letter-spacing: .04em; }
-.profile-meta-value { font-size: 14px; }
+.profile-detail { min-width: 0; padding: 0; }
+.profile-metadata { padding: 14px 0; }
+.profile-meta-primary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-size: 16px; }
+.profile-meta-age { color: inherit; font-size: inherit; }
+.profile-meta-value { font-size: inherit; }
 .profile-meta-separator { color: var(--sub); }
+.profile-genre-detail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding: 18px 0 20px; }
 .profile-label { display: block; margin-bottom: 10px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--sub); }
 .profile-tags { display: flex; flex-wrap: wrap; gap: 5px; }
 .profile-identity-list { display: grid; gap: 12px; }
@@ -98,7 +97,7 @@ a:hover { color: var(--accent); }
 .profile-genres a.genre-tag { text-decoration: underline; text-decoration-color: var(--accent-hair); text-underline-offset: 3px; }
 .profile-genres a.genre-tag:hover { border-color: var(--accent); color: var(--accent); text-decoration-color: var(--accent); }
 .work-highlights { margin: 18px 0 28px; }
-.profile-awards-block.after-genres { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--hair); }
+.profile-awards-block.after-genres { margin: 0; padding: 0; border: 0; }
 .deep-profile-block { padding: 14px 0; }
 .deep-profile-block + .deep-profile-block { margin-top: 10px; border-top: 1px solid var(--hair); }
 .cinema-work-body > .meta { margin: 16px 0 0; font-size: 12px; }
@@ -142,15 +141,9 @@ a:hover { color: var(--accent); }
 .next-recommendations strong { font-family: var(--serif); font-size: 19px; font-weight: 400; }
 .next-recommendations .why-detail { margin-top: 5px; font-size: 12px; color: var(--sub); }
 .next-recommendations .nl { margin-top: auto; padding-top: 14px; font-family: var(--serif); font-size: 13px; line-height: 1.8; color: var(--sub); }
-@media (max-width: 900px) {
-  .profile-facts.has-profile-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .profile-detail:nth-child(2n + 1) { border-left: 0; padding-left: 0; }
-}
 @media (max-width: 700px) {
-  .profile-facts { grid-template-columns: 1fr; }
-  .profile-facts.has-profile-details { grid-template-columns: 1fr; }
+  .profile-genre-detail { grid-template-columns: 1fr; }
   .profile-representative-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .profile-detail + .profile-detail { border-left: 0; border-top: 1px solid var(--hair); padding-left: 0; }
   .tag-guide-list { grid-template-columns: 1fr; }
   .next-recommendations { grid-template-columns: 1fr; }
   .cinema-cards { grid-template-columns: 1fr; }

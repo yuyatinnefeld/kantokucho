@@ -395,12 +395,12 @@ ${rows.map(({ o, ages }) => {
 
   const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
   const profileMetaHtml = `<div class="profile-detail profile-metadata">
-    <div class="profile-meta-line">
+    <div class="profile-meta-primary">
       <span class="profile-meta-value">${esc(d._country[lang])}</span>
       <span class="profile-meta-separator" aria-hidden="true">·</span>
       <span class="profile-meta-value">${esc(years(d))}</span>
+      ${age == null ? '' : `<span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">${lang === 'ja' ? `約${age}歳` : `About ${age} years old`}${d.died ? '†' : ''}</span>`}
     </div>
-    ${age == null ? '' : `<div class="profile-meta-line"><span class="profile-meta-label">${lang === 'ja' ? '年齢' : 'Age'}</span><span class="profile-meta-value">${lang === 'ja' ? `約${age}歳` : `About ${age} years old`}${d.died ? '†' : ''}</span></div>`}
   </div>`;
   const awardsHtml = d._awards?.length ? `<div class="profile-awards-block${genres ? ' after-genres' : ''}"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul></div>` : '';
   const profileGenresHtml = (genres || awardsHtml) ? `<div class="profile-detail profile-genre-detail">
@@ -455,7 +455,7 @@ ${rows.map(({ o, ages }) => {
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   ${themeSentence}
   ${line(d.line, 'director-line')}
-  <div class="profile-facts${profileGenresHtml ? ' has-profile-details' : ''}">${profileMetaHtml}${profileGenresHtml}</div>
+  <div class="profile-facts">${profileMetaHtml}${profileGenresHtml}</div>
 </section>
 <section class="deeper-exploration">
   <h2 class="deeper-title">${esc(t.deeperTitle)}</h2>
