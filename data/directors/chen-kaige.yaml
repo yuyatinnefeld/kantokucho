@@ -4,13 +4,17 @@ wikidata: Q202597    # 2026-12-03 に照合
 name: { ja: チェン・カイコー, en: "Chen Kaige" }
 country: CN
 region: east-asia
+genres: [drama, romance, history, epic, social]
+themes: [family, identity, love, social-conflict, tradition]
+settings: [historical, urban, rural]
+artistic_identities: [poetic, expressionism, realism, social-critical]
 born: 1952
 died: null
 line: "京劇と激動の中国を、絢爛に撮る"
 partial: true   # 全作品ではない
 films:
-  - { year: 1984, title: { ja: "黄色い大地", en: "Yellow Earth" }, line: null }
+  - { year: 1984, title: { ja: "黄色い大地", en: "Yellow Earth" }, representative: true, line: null }
   - { year: 1987, title: { ja: "子供たちの王様", en: "King of the Children" }, line: null }
-  - { year: 1991, title: { ja: "人生は琴の弦のように", en: "Life on a String" }, line: null }
-  - { year: 1993, title: { ja: "さらば、わが愛／覇王別姫", en: "Farewell My Concubine" }, line: null }
+  - { year: 1991, title: { ja: "人生は琴の弦のように", en: "Life on a String" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "さらば、わが愛／覇王別姫", en: "Farewell My Concubine" }, representative: true, line: null }
   - { year: 1996, title: { ja: "花の影", en: "Temptress Moon" }, line: null }

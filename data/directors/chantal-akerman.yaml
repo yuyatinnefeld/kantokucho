@@ -4,13 +4,17 @@ wikidata: Q239823    # 2026-11-28 に Wikidata と照合
 name: { ja: シャンタル・アケルマン, en: Chantal Akerman }
 country: BE
 region: europe
+genres: [drama, romance, social]
+themes: [identity, loneliness, time, relationship, everyday-life]
+settings: [urban, coastal]
+artistic_identities: [formalism, minimalism, realism]
 born: 1950
 died: 2015
 line: "じゃがいもを剥く時間まで、そのまま映す"
 films:
-  - { year: 1974, title: { ja: "私、あなた、彼、彼女", en: "Je Tu Il Elle" }, line: null }
+  - { year: 1974, title: { ja: "私、あなた、彼、彼女", en: "Je Tu Il Elle" }, representative: true, line: null }
   - { year: 1975, title: { ja: "ジャンヌ・ディエルマン ブリュッセル1080、コメルス河畔通り23番地", en: "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles" }, line: null }
-  - { year: 1976, title: { ja: "ニュース・フロム・ホーム", en: "News from Home" }, line: null }
+  - { year: 1976, title: { ja: "ニュース・フロム・ホーム", en: "News from Home" }, representative: true, line: null }
   - { year: 1978, title: { ja: "アンナの出会い", en: "Les Rendez-vous d'Anna" }, line: null }
   - { year: 1982, title: { ja: "Toute une nuit", en: "Toute une nuit" }, line: null }
   - { year: 1986, title: { ja: "ゴールデン・エイティーズ", en: "Golden Eighties" }, line: null }

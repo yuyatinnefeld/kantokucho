@@ -4,6 +4,10 @@ wikidata: Q84199    # 2026-11-28 に Wikidata と照合
 name: { ja: ミヒャエル・ハネケ, en: Michael Haneke }
 country: AT
 region: europe
+genres: [drama, thriller, mystery, crime]
+themes: [morality, guilt, surveillance, family, social-conflict]
+settings: [urban, rural, historical]
+artistic_identities: [social-critical, formalism, realism, existentialism]
 born: 1942
 died: null
 line: "答えを渡さずに、観客の安心を奪う"
@@ -15,8 +19,8 @@ films:
   - { year: 2000, title: { ja: "コード・アンノウン", en: "Code Unknown" }, line: null }
   - { year: 2001, title: { ja: "ピアニスト", en: "The Piano Teacher" }, line: null }
   - { year: 2003, title: { ja: "タイム・オブ・ザ・ウルフ", en: "Time of the Wolf" }, line: null }
-  - { year: 2005, title: { ja: "隠された記憶", en: "Caché" }, line: null }
+  - { year: 2005, title: { ja: "隠された記憶", en: "Caché" }, representative: true, line: null }
   - { year: 2007, title: { ja: "ファニーゲーム U.S.A.", en: "Funny Games" }, line: null }
-  - { year: 2009, title: { ja: "白いリボン", en: "The White Ribbon" }, line: null }
-  - { year: 2012, title: { ja: "愛、アムール", en: "Amour" }, line: null }
+  - { year: 2009, title: { ja: "白いリボン", en: "The White Ribbon" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "愛、アムール", en: "Amour" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ハッピーエンド", en: "Happy End" }, line: null }

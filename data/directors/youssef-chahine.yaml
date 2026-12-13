@@ -3,10 +3,14 @@ id: youssef-chahine
 name: { ja: "ユーセフ・シャヒーン", en: "Youssef Chahine" }
 country: EG  # 国コード（data/codes.yaml）
 region: middle-east  # 地域コード（data/codes.yaml）
+genres: [drama, romance, comedy, social, history]
+themes: [identity, love, power, social-conflict, desire]
+settings: [urban, historical, coastal]
+artistic_identities: [humanism, expressionism, social-critical, realism]
 born: 1926
 died: 2008
 line: "歌と怒りと愛で、アラブの映画を引っぱった"
 films:
-  - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, line: null }
-  - { year: 1969, title: { ja: "大地", en: "The Land" }, line: null }
-  - { year: 1997, title: { ja: "炎のアンダルシア", en: "Destiny" }, line: null }
+  - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "大地", en: "The Land" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "炎のアンダルシア", en: "Destiny" }, representative: true, line: null }

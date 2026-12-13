@@ -54,24 +54,17 @@ export function buildLineage(data, out) {
 </section>
 <div class="lineage">
   <div id="card"></div>
-  <form class="search" role="search">
-    <label for="q" class="sr">${t.homeFindLabel}</label>
-    <div class="sbox">
-      <input id="q" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
-      <ul id="sugg" class="sugg" role="listbox" hidden></ul>
-    </div>
-  </form>
   <div id="start-list" class="start-box" hidden>
-    <div class="cchips try-chips" role="group" aria-label="${t.byRegion}" hidden></div>
+    <div class="cchips try-chips" role="group" aria-label="${t.byRegion}"></div>
     <ul class="names tries"></ul>
   </div>
-  <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
   <ul class="legend" aria-label="${t.js.legend}">
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-inf"/></svg>${t.js.legendItems.influence}</li>
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-mentor"/></svg>${t.js.legendItems.mentor}</li>
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-work"/></svg>${t.js.legendItems.work}</li>
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
   </ul>
+  <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
   <aside id="panel" aria-live="polite"></aside>
 </div>`;
 

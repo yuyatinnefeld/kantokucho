@@ -4,6 +4,10 @@ wikidata: Q26372   # 2026-11-28 に Wikidata の人物ページで照合（Q番�
 name: { ja: 北野武, en: Takeshi Kitano }
 country: JP
 region: east-asia
+genres: [crime, drama, action, comedy, romance]
+themes: [death, honor, relationship, loneliness, desire]
+settings: [urban, coastal]
+artistic_identities: [minimalism, absurdism, expressionism, formalism]
 born: 1947
 died: null
 line: "長い静寂のあと、乾いた青と唐突な暴力"
@@ -11,11 +15,11 @@ line: "長い静寂のあと、乾いた青と唐突な暴力"
 films:
   - { year: 1989, title: { ja: その男、凶暴につき, en: Violent Cop }, line: null }
   - { year: 1990, title: { ja: "3-4x10月", en: Boiling Point }, line: null }
-  - { year: 1991, title: { ja: あの夏、いちばん静かな海。, en: A Scene at the Sea }, line: null }
-  - { year: 1993, title: { ja: ソナチネ, en: Sonatine }, line: null }
+  - { year: 1991, title: { ja: あの夏、いちばん静かな海。, en: A Scene at the Sea }, representative: true, line: null }
+  - { year: 1993, title: { ja: ソナチネ, en: Sonatine }, representative: true, line: null }
   - { year: 1995, title: { ja: みんな〜やってるか！, en: Getting Any? }, line: null }
   - { year: 1996, title: { ja: キッズ・リターン, en: Kids Return }, line: null }
-  - { year: 1997, title: { ja: HANA-BI, en: Hana-bi }, line: null }
+  - { year: 1997, title: { ja: HANA-BI, en: Hana-bi }, representative: true, line: null }
   - { year: 1999, title: { ja: 菊次郎の夏, en: Kikujiro }, line: null }
   - { year: 2000, title: { ja: BROTHER, en: Brother }, line: null }
   - { year: 2002, title: { ja: Dolls, en: Dolls }, line: null }

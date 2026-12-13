@@ -6,6 +6,10 @@ wikidata: Q55411
 name: { ja: ヴィム・ヴェンダース, en: Wim Wenders }
 country: DE  # 国コード（data/codes.yaml）
 region: europe  # 地域コード（data/codes.yaml）
+genres: [drama, crime, romance]
+themes: [identity, loneliness, memory, relationship, communication]
+settings: [urban, rural, coastal]
+artistic_identities: [poetic, existentialism, humanism]
 born: 1945
 died: null
 line: "ポラロイドを撮りながら、道の果てまで走る"
@@ -14,16 +18,16 @@ films:
   - { year: 1970, title: { ja: 都市の夏, en: Summer in the City }, line: null }
   - { year: 1972, title: { ja: ゴールキーパーの不安, en: The Goalie's Anxiety at the Penalty Kick }, line: null }
   - { year: 1973, title: { ja: 緋文字, en: The Scarlet Letter }, line: null }
-  - { year: 1974, title: { ja: 都会のアリス, en: Alice in the Cities }, line: null }
+  - { year: 1974, title: { ja: 都会のアリス, en: Alice in the Cities }, representative: true, line: null }
   - { year: 1975, title: { ja: まわり道, en: Wrong Move }, line: null }
   - { year: 1976, title: { ja: さすらい, en: Kings of the Road }, line: null }
   - { year: 1977, title: { ja: アメリカの友人, en: The American Friend }, line: null }
   - { year: 1980, title: { ja: ニックス・ムービー/水上の稲妻, en: Lightning Over Water }, co_directors: [Nicholas Ray], line: null }
   - { year: 1982, title: { ja: ハメット, en: Hammett }, line: null }
   - { year: 1982, title: { ja: ことの次第, en: The State of Things }, line: null }
-  - { year: 1984, title: { ja: パリ、テキサス, en: "Paris, Texas" }, line: null }
+  - { year: 1984, title: { ja: パリ、テキサス, en: "Paris, Texas" }, representative: true, line: null }
   - { year: 1985, title: { ja: 東京画, en: Tokyo-Ga }, line: null }
-  - { year: 1987, title: { ja: ベルリン・天使の詩, en: Wings of Desire }, line: null }
+  - { year: 1987, title: { ja: ベルリン・天使の詩, en: Wings of Desire }, representative: true, line: null }
   - { year: 1989, title: { ja: 都市とモードのビデオノート, en: Notebook on Cities and Clothes }, line: null }
   - { year: 1991, title: { ja: 夢の涯てまでも, en: Until the End of the World }, line: null }
   - { year: 1993, title: { ja: 時の翼にのって/ファラウェイ・ソー・クロース!, en: "Faraway, So Close!" }, line: null }

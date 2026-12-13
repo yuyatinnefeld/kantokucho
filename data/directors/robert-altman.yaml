@@ -4,6 +4,10 @@ wikidata: Q55163    # 2026-11-28 に Wikidata と照合
 name: { ja: ロバート・アルトマン, en: "Robert Altman" }
 country: US  # 国コード（data/codes.yaml）
 region: north-america  # 地域コード（data/codes.yaml）
+genres: [drama, comedy, crime, mystery, satire]
+themes: [communication, power, relationship, corruption, social-conflict]
+settings: [urban, rural, historical]
+artistic_identities: [realism, social-critical, absurdism, formalism]
 born: 1925
 died: 2006
 line: "重なる会話と群像で、アメリカを丸ごと撮る"
@@ -11,11 +15,11 @@ partial: true   # 全作品ではない
 films:
   - { year: 1957, title: { ja: "The Delinquents", en: "The Delinquents" }, line: null }
   - { year: 1970, title: { ja: "M★A★S★H マッシュ", en: "MASH" }, line: null }
-  - { year: 1971, title: { ja: "ギャンブラー", en: "McCabe & Mrs. Miller" }, line: null }
+  - { year: 1971, title: { ja: "ギャンブラー", en: "McCabe & Mrs. Miller" }, representative: true, line: null }
   - { year: 1972, title: { ja: "イメージズ", en: "Images" }, line: null }
-  - { year: 1973, title: { ja: "ロング・グッドバイ", en: "The Long Goodbye" }, line: null }
+  - { year: 1973, title: { ja: "ロング・グッドバイ", en: "The Long Goodbye" }, representative: true, line: null }
   - { year: 1974, title: { ja: "ボウイ&キーチ", en: "Thieves Like Us" }, line: null }
-  - { year: 1975, title: { ja: "ナッシュビル", en: "Nashville" }, line: null }
+  - { year: 1975, title: { ja: "ナッシュビル", en: "Nashville" }, representative: true, line: null }
   - { year: 1977, title: { ja: "三人の女", en: "3 Women" }, line: null }
   - { year: 1978, title: { ja: "ウエディング", en: "A Wedding" }, line: null }
   - { year: 1980, title: { ja: "ポパイ", en: "Popeye" }, line: null }

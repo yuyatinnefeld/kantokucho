@@ -4,6 +4,10 @@ wikidata: Q55422    # 2026-11-28 に Wikidata と照合
 name: { ja: デヴィッド・クローネンバーグ, en: "David Cronenberg" }
 country: CA
 region: north-america
+genres: [horror, scifi, thriller, drama, crime]
+themes: [identity, desire, control, paranoia, surveillance]
+settings: [urban, dystopian, post-apocalyptic]
+artistic_identities: [surrealism, expressionism, formalism]
 born: 1943
 died: null
 line: "身体が裂けて変わるところに、欲望を見る"
@@ -12,10 +16,10 @@ films:
   - { year: 1977, title: { ja: "ラビッド", en: "Rabid" }, line: null }
   - { year: 1979, title: { ja: "ザ・ブルード 怒りのメタファー", en: "The Brood" }, line: null }
   - { year: 1981, title: { ja: "スキャナーズ", en: "Scanners" }, line: null }
-  - { year: 1983, title: { ja: "ヴィデオドローム", en: "Videodrome" }, line: null }
+  - { year: 1983, title: { ja: "ヴィデオドローム", en: "Videodrome" }, representative: true, line: null }
   - { year: 1983, title: { ja: "デッドゾーン", en: "The Dead Zone" }, line: null }
-  - { year: 1986, title: { ja: "ザ・フライ", en: "The Fly" }, line: null }
-  - { year: 1988, title: { ja: "戦慄の絆", en: "Dead Ringers" }, line: null }
+  - { year: 1986, title: { ja: "ザ・フライ", en: "The Fly" }, representative: true, line: null }
+  - { year: 1988, title: { ja: "戦慄の絆", en: "Dead Ringers" }, representative: true, line: null }
   - { year: 1991, title: { ja: "裸のランチ", en: "Naked Lunch" }, line: null }
   - { year: 1993, title: { ja: "エム・バタフライ", en: "M. Butterfly" }, line: null }
   - { year: 1996, title: { ja: "クラッシュ", en: "Crash" }, line: null }

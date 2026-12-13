@@ -6,6 +6,10 @@ wikidata: Q53834
 name: { ja: 黒沢清, en: Kiyoshi Kurosawa }
 country: JP  # 国コード（data/codes.yaml）
 region: east-asia  # 地域コード（data/codes.yaml）
+genres: [horror, thriller, drama, mystery, crime]
+themes: [identity, paranoia, memory, loneliness, death]
+settings: [urban, rural, dystopian]
+artistic_identities: [surrealism, formalism, expressionism, existentialism]
 born: 1955
 died: null
 line: "揺れるカーテンの向こうに、世界の不確かさ"
@@ -16,18 +20,18 @@ films:
   - { year: 1989, title: { ja: スウィートホーム, en: Sweet Home }, line: null }
   - { year: 1992, title: { ja: 地獄の警備員, en: The Guard from Underground }, line: null }
   - { year: 1996, title: { ja: DOOR III, en: Door III }, line: null }
-  - { year: 1997, title: { ja: CURE, en: Cure }, line: null }
+  - { year: 1997, title: { ja: CURE, en: Cure }, representative: true, line: null }
   - { year: 1998, title: { ja: 蛇の道, en: Serpent's Path }, line: null }
   - { year: 1998, title: { ja: 蜘蛛の瞳, en: Eyes of the Spider }, line: null }
   - { year: 1998, title: { ja: ニンゲン合格, en: License to Live }, line: null }
   - { year: 1999, title: { ja: カリスマ, en: Charisma }, line: null }
   - { year: 1999, title: { ja: 大いなる幻影, en: Barren Illusion }, line: null }
-  - { year: 2001, title: { ja: 回路, en: Pulse }, line: null }
+  - { year: 2001, title: { ja: 回路, en: Pulse }, representative: true, line: null }
   - { year: 2003, title: { ja: アカルイミライ, en: Bright Future }, line: null }
   - { year: 2003, title: { ja: ドッペルゲンガー, en: Doppelganger }, line: null }
   - { year: 2005, title: { ja: LOFT ロフト, en: Loft }, line: null }
   - { year: 2006, title: { ja: 叫, en: Retribution }, line: null }
-  - { year: 2008, title: { ja: トウキョウソナタ, en: Tokyo Sonata }, line: null }
+  - { year: 2008, title: { ja: トウキョウソナタ, en: Tokyo Sonata }, representative: true, line: null }
   - { year: 2013, title: { ja: リアル～完全なる首長竜の日～, en: Real }, line: null }   # Wikidata の説明は「2011年」。日本公開の2013年にしている
   - { year: 2013, title: { ja: Seventh Code, en: Seventh Code }, line: null }
   - { year: 2015, title: { ja: 岸辺の旅, en: Journey to the Shore }, line: null }

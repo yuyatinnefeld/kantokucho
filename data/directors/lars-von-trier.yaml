@@ -4,6 +4,10 @@ wikidata: Q133730    # 2026-11-28 に Wikidata と照合
 name: { ja: ラース・フォン・トリアー, en: "Lars von Trier" }
 country: DK
 region: europe
+genres: [drama, romance, comedy, crime]
+themes: [morality, guilt, power, human-nature, social-conflict]
+settings: [rural, urban, historical]
+artistic_identities: [expressionism, existentialism, social-critical, absurdism]
 born: 1956
 died: null
 line: "ルールを作っては破り、観客の善意を試す"
@@ -11,10 +15,10 @@ films:
   - { year: 1984, title: { ja: "エレメント・オブ・クライム", en: "The Element of Crime" }, line: null }
   - { year: 1987, title: { ja: "エピデミック", en: "Epidemic" }, line: null }
   - { year: 1991, title: { ja: "ヨーロッパ", en: "Europa" }, line: null }
-  - { year: 1996, title: { ja: "奇跡の海", en: "Breaking the Waves" }, line: null }
+  - { year: 1996, title: { ja: "奇跡の海", en: "Breaking the Waves" }, representative: true, line: null }
   - { year: 1998, title: { ja: "イディオッツ", en: "The Idiots" }, line: null }
-  - { year: 2000, title: { ja: "ダンサー・イン・ザ・ダーク", en: "Dancer in the Dark" }, line: null }
-  - { year: 2003, title: { ja: "ドッグヴィル", en: "Dogville" }, line: null }
+  - { year: 2000, title: { ja: "ダンサー・イン・ザ・ダーク", en: "Dancer in the Dark" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "ドッグヴィル", en: "Dogville" }, representative: true, line: null }
   - { year: 2005, title: { ja: "マンダレイ", en: "Manderlay" }, line: null }
   - { year: 2006, title: { ja: "ボス・オブ・イット・オール", en: "The Boss of It All" }, line: null }
   - { year: 2009, title: { ja: "アンチクライスト", en: "Antichrist" }, line: null }

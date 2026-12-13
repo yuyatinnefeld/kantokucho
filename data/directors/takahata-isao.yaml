@@ -4,13 +4,17 @@ wikidata: null    # 未照合
 name: { ja: 高畑勲, en: "Isao Takahata" }
 country: JP
 region: east-asia
+genres: [drama, war, history, comedy]
+themes: [death, family, memory, everyday-life, generational-change]
+settings: [urban, rural, war-torn, historical]
+artistic_identities: [realism, humanism, poetic, minimalism]
 born: 1935
 died: 2018
 line: "暮らしの手ざわりを、描く線そのものに込める"
 films:
   - { year: 1968, title: { ja: "太陽の王子 ホルスの大冒険", en: "The Little Norse Prince" }, line: null }
-  - { year: 1988, title: { ja: "火垂るの墓", en: "Grave of the Fireflies" }, line: null }
-  - { year: 1991, title: { ja: "おもひでぽろぽろ", en: "Only Yesterday" }, line: null }
+  - { year: 1988, title: { ja: "火垂るの墓", en: "Grave of the Fireflies" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "おもひでぽろぽろ", en: "Only Yesterday" }, representative: true, line: null }
   - { year: 1994, title: { ja: "平成狸合戦ぽんぽこ", en: "Pom Poko" }, line: null }
   - { year: 1999, title: { ja: "ホーホケキョ となりの山田くん", en: "My Neighbors the Yamadas" }, line: null }
-  - { year: 2013, title: { ja: "かぐや姫の物語", en: "The Tale of the Princess Kaguya" }, line: null }
+  - { year: 2013, title: { ja: "かぐや姫の物語", en: "The Tale of the Princess Kaguya" }, representative: true, line: null }

@@ -4,15 +4,19 @@ wikidata: Q461079    # 2026-11-28 に Wikidata と照合（各作品の年と題
 name: { ja: ジャ・ジャンクー, en: Jia Zhangke }
 country: CN
 region: east-asia
+genres: [drama, crime, social, history]
+themes: [social-conflict, memory, generational-change, identity, power]
+settings: [urban, rural, historical]
+artistic_identities: [realism, social-critical, formalism, humanism]
 born: 1970
 died: null
 line: "変わりゆく中国の片隅で、取り残された時間を撮る"
 films:
   - { year: 1997, title: { ja: "一瞬の夢", en: "Xiao Wu" }, line: null }
-  - { year: 2000, title: { ja: "プラットホーム", en: "Platform" }, line: null }
+  - { year: 2000, title: { ja: "プラットホーム", en: "Platform" }, representative: true, line: null }
   - { year: 2002, title: { ja: "青の稲妻", en: "Unknown Pleasures" }, line: null }
-  - { year: 2004, title: { ja: "世界", en: "The World" }, line: null }
-  - { year: 2006, title: { ja: "長江哀歌", en: "Still Life" }, line: null }
+  - { year: 2004, title: { ja: "世界", en: "The World" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "長江哀歌", en: "Still Life" }, representative: true, line: null }
   - { year: 2008, title: { ja: "四川のうた", en: "24 City" }, line: null }
   - { year: 2010, title: { ja: "海上伝奇", en: "I Wish I Knew" }, line: null }
   - { year: 2013, title: { ja: "罪の手ざわり", en: "A Touch of Sin" }, line: null }

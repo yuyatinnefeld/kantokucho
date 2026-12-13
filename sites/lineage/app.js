@@ -17,7 +17,6 @@
 
   var svg = document.getElementById('graph');
   var panel = document.getElementById('panel');
-  var search = document.getElementById('q');
   var NS = 'http://www.w3.org/2000/svg';
 
   var DEPTH = 4;       // 左右それぞれ、何世代まで広げるか
@@ -338,25 +337,20 @@
     var slot = document.getElementById('card');
     slot.textContent = '';
     slot.appendChild(card);
-    var help = h('p', 'lineage-card-help', CFG.lang === 'ja'
-      ? '左に影響を受けた監督、右に影響を与えた監督。運動の名前を押すと、仲間が色で浮かび上がります。監督の名前を押すと、その監督が真ん中に移り、さらに先をたどれます。「＋」を押すと枝が開き、左右それぞれ4世代先まで広がります。図の下には、直接の線ごとに、何が引き継がれたかを出典つきで並べています。'
-      : 'To the left are the directors who influenced them, and to the right are the directors they influenced. Tap a movement name to highlight its members. Tap a director name to move that director to the center and continue tracing. Tap “+” to open a branch, up to four generations on each side. Below the map, direct links explain what was handed down, with sources.');
-    slot.appendChild(help);
     var cols = h('div', 'panel-cols');
     [[T.influencedBy, ins, 'from', 'in'], [T.influenced, outs, 'to', 'out']].forEach(function (s) {
       var col = h('div', 'panel-col');
-      // 線がない側は、開けない見出しに 0 を出す
-      // ふだんは折りたたむ（見出しと人数だけ。押すと開く）
+      // 影響を受けた・与えた一覧は、見出しとともに常に表示する
       if (s[1].length) {
-        var det = h('details', 'panel-fold'), sum = h('summary'), h3 = h('h3', null, s[0]);
+        var list = h('div', 'panel-list'), h3 = h('h3', null, s[0]);
         h3.appendChild(h('span', 'count', String(s[1].length)));
-        sum.appendChild(h3); det.appendChild(sum);
-        s[1].forEach(function (e) { det.appendChild(edgeItem(e, e[s[2]], s[3])); });
-        col.appendChild(det);
+        list.appendChild(h3);
+        s[1].forEach(function (e) { list.appendChild(edgeItem(e, e[s[2]], s[3])); });
+        col.appendChild(list);
       } else {
         var none = h('h3', null, s[0]);
         none.appendChild(h('span', 'count', '0'));
-        var wrap = h('div', 'panel-fold panel-none');
+        var wrap = h('div', 'panel-list panel-none');
         wrap.appendChild(none); col.appendChild(wrap);
       }
       cols.appendChild(col);
@@ -448,19 +442,13 @@
     Array.prototype.forEach.call(chips.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === tryOn ? 'true' : 'false'); });
     var box = listEl.querySelector('.tries');
     box.textContent = '';
-    var words = norm(search.value).split(/[\s　]+/).filter(Boolean);
     var cnt = listEl.querySelector('.try-found');
     if (!cnt) { cnt = h('p', 'try-found', ''); box.parentNode.insertBefore(cnt, box); }
     cnt.hidden = true;
-    if (!tryOn && !words.length) return;
+    if (!tryOn) return;
     var n = 0;
     LINKED.forEach(function (o) {
       if (tryOn && tryOn !== '*' && (!o.d.region || o.d.region.code !== tryOn)) return;
-      if (words.length) {
-        // 名前と国、または1本の作品名に、打った言葉がすべて入っていれば出す
-        var has = function (k) { return words.every(function (w) { return k.indexOf(w) >= 0; }); };
-        if (!has(KEY_OF[o.d.id] || '') && !(FILM_KEYS[o.d.id] || []).some(has)) return;
-      }
       n++;
       // メインページと同じ形：名前・活動期間と国・ひとこと
       var d = o.d, li = h('li', null, null);
@@ -499,73 +487,6 @@
     document.title = pick(byId[id].name) + ' — ' + T.titleSuffix;
   }
 
-  // 名前の一部を入れると、当てはまる監督を下に並べる（日本語でも英語でも）。
-  // 表記ゆれ（デイビッド／デヴィッド、ひらがな／カタカナ、長音・中黒）は揃えてから比べる。
-  function norm(str) {
-    var t = String(str).toLowerCase().normalize('NFKC')
-      .replace(/[ぁ-ゖ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) + 0x60); })
-      .replace(/[\s・＝=ー\-‐－.,'’]/g, '')
-      .replace(/ヴァ/g, 'バ').replace(/ヴィ/g, 'ビ').replace(/ヴェ/g, 'ベ').replace(/ヴォ/g, 'ボ').replace(/ヴ/g, 'ブ')
-      .replace(/([エケセテネヘメレゲゼデベペ])イ/g, '$1')
-      .normalize('NFD').replace(/[̀-ͯ]/g, '');
-    return t;
-  }
-  var KEYS = DATA.directors.map(function (d) {
-    var c = d.country || {};
-    return { d: d, ja: norm(d.name.ja), en: norm(d.name.en), c: norm((c.ja || '') + ' ' + (c.en || '')), words: d.name.en.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[\s\-]+/) };
-  });
-  var KEY_OF = {};
-  var FILM_KEYS = {}, filmsAsked = false;
-  KEYS.forEach(function (k) { KEY_OF[k.d.id] = k.ja + ' ' + k.en + ' ' + k.c; });
-  var sugg = document.getElementById('sugg');
-  var hits = [], cur = -1;
-  // 監督（名前・国）で探す
-  function find(raw) {
-    var q = norm(raw);
-    if (!q) return [];
-    var out = [];
-    KEYS.forEach(function (k) {
-      var score = -1;
-      if (k.ja.indexOf(q) === 0 || k.en.indexOf(q) === 0) score = 0;
-      else if (k.words.some(function (w) { return w.indexOf(q) === 0; })) score = 1;
-      else if (k.ja.indexOf(q) >= 0 || k.en.indexOf(q) >= 0) score = 2;
-      else if (k.c.indexOf(q) >= 0) score = 3;
-      if (score >= 0) out.push({ d: k.d, s: score });
-    });
-    out.sort(function (a, b) { return a.s - b.s || pick(a.d.name).localeCompare(pick(b.d.name)); });
-    var res = out.slice(0, 8).map(function (o) { return { d: o.d }; });
-    return res;
-  }
-  function close() { sugg.hidden = true; sugg.textContent = ''; search.setAttribute('aria-expanded', 'false'); hits = []; cur = -1; }
-  function choose(o) { close(); search.value = ''; search.blur(); go(o.d.id); }
-  function mark() {
-    Array.prototype.forEach.call(sugg.children, function (li, i) { li.setAttribute('aria-selected', i === cur ? 'true' : 'false'); });
-  }
-  // メインページと同じ探し方：打った言葉（名前・国、日英）と地域のボタンを組み合わせて、下の一覧をしぼる。
-  // 図を見ているときに打ちはじめたら、最初の画面に戻って一覧を出す
-  function show() {
-    close();
-    if (search.value.trim() && location.hash.length > 1) { history.pushState(null, '', location.pathname + location.search); render(); return; }
-    listTries();
-  }
-  search.addEventListener('input', show);
-  // トップと同じ：地域のボタンは欄に触れたら出す。作品名のデータもそのとき読みこむ
-  function wake() {
-    listEl.querySelector('.try-chips').hidden = false;
-    if (filmsAsked) return;
-    filmsAsked = true;
-    KDATA.films('all').then(function (rows) {
-      rows.forEach(function (x) { (FILM_KEYS[x[3]] = FILM_KEYS[x[3]] || []).push(norm((x[0] || '') + ' ' + (x[1] || ''))); });
-      if (!startEl.hidden) listTries();
-    }).catch(function () { filmsAsked = false; });
-  }
-  search.addEventListener('focus', wake);
-  // Enter は一覧のいちばん上の監督へ
-  search.form.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    var first = listEl.querySelector('.tries .try');
-    if (first) { search.blur(); location.hash = first.getAttribute('href').slice(1); }
-  });
   window.addEventListener('hashchange', render);
   render();
   if (new URLSearchParams(location.search).get('graph') === '1') {
@@ -574,6 +495,5 @@
       if (graph) graph.scrollIntoView({ block: 'start' });
     });
   }
-  if (search.value || document.activeElement === search) { wake(); listTries(); }
   });
 })();

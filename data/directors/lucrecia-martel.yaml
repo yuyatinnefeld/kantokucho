@@ -4,12 +4,16 @@ wikidata: Q254152    # 2026-11-28 に Wikidata と照合
 name: { ja: ルクレシア・マルテル, en: "Lucrecia Martel" }
 country: AR
 region: latin-america
+genres: [drama, thriller, mystery, horror, social]
+themes: [family, desire, identity, class, communication]
+settings: [rural, urban, coastal]
+artistic_identities: [formalism, realism, surrealism, social-critical]
 born: 1966
 died: null
 line: "音と気配で、上流階級のよどみを映す"
 films:
-  - { year: 2001, title: { ja: "沼地という名の町", en: "La Ciénaga" }, line: null }
-  - { year: 2004, title: { ja: "La niña santa", en: "The Holy Girl" }, line: null }
+  - { year: 2001, title: { ja: "沼地という名の町", en: "La Ciénaga" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "La niña santa", en: "The Holy Girl" }, representative: true, line: null }
   - { year: 2008, title: { ja: "頭のない女", en: "The Headless Woman" }, line: null }
-  - { year: 2017, title: { ja: "サマ", en: "Zama" }, line: null }
+  - { year: 2017, title: { ja: "サマ", en: "Zama" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Nuestra tierra", en: "Our Land" }, line: null }

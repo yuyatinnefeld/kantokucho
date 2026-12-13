@@ -4,6 +4,10 @@ wikidata: Q106685    # 2026-11-28 に Wikidata と照合
 name: { ja: アンジェイ・ワイダ, en: "Andrzej Wajda" }
 country: PL  # 国コード（data/codes.yaml）
 region: europe  # 地域コード（data/codes.yaml）
+genres: [drama, history, war, social]
+themes: [power, honor, morality, death, social-conflict]
+settings: [historical, war-torn, urban]
+artistic_identities: [realism, social-critical, expressionism]
 born: 1926
 died: 2016
 line: "灰とダイヤモンドの若者から、連帯の労働者まで"
@@ -11,11 +15,11 @@ partial: true   # 全作品ではない
 films:
   - { year: 1955, title: { ja: "世代", en: "A Generation" }, line: null }
   - { year: 1957, title: { ja: "地下水道", en: "Kanał" }, line: null }
-  - { year: 1958, title: { ja: "灰とダイヤモンド", en: "Ashes and Diamonds" }, line: null }
+  - { year: 1958, title: { ja: "灰とダイヤモンド", en: "Ashes and Diamonds" }, representative: true, line: null }
   - { year: 1960, title: { ja: "夜の終りに", en: "Innocent Sorcerers" }, line: null }
   - { year: 1969, title: { ja: "すべて売り物", en: "Everything for Sale" }, line: null }
   - { year: 1975, title: { ja: "約束の土地", en: "The Promised Land" }, line: null }
-  - { year: 1977, title: { ja: "大理石の男", en: "Man of Marble" }, line: null }
+  - { year: 1977, title: { ja: "大理石の男", en: "Man of Marble" }, representative: true, line: null }
   - { year: 1981, title: { ja: "鉄の男", en: "Man of Iron" }, line: null }
   - { year: 1983, title: { ja: "ダントン", en: "Danton" }, line: null }
   - { year: 2007, title: { ja: "カティンの森", en: "Katyń" }, line: null }
