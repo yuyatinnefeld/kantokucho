@@ -48,6 +48,20 @@
   sel.addEventListener('change', function () { go(+sel.value); });
   prev.addEventListener('click', function () { go(year - 1); });
   next.addEventListener('click', function () { go(year + 1); });
+  var swipeStart = null;
+  bars.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) { swipeStart = null; return; }
+    swipeStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  }, { passive: true });
+  bars.addEventListener('touchend', function (e) {
+    if (!swipeStart || e.changedTouches.length !== 1) { swipeStart = null; return; }
+    var dx = e.changedTouches[0].clientX - swipeStart.x;
+    var dy = e.changedTouches[0].clientY - swipeStart.y;
+    swipeStart = null;
+    if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return;
+    go(year + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+  bars.addEventListener('touchcancel', function () { swipeStart = null; }, { passive: true });
   function renderYear(count) {
     sel.value = year;
     [[prev, year - 1, '‹ ' + (year - 1)], [next, year + 1, (year + 1) + ' ›']].forEach(function (x) {

@@ -10,7 +10,7 @@
 .yhead select { appearance: none; -webkit-appearance: none; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--ink); font-family: var(--l-serif, serif); font-size: clamp(52px, 14vw, 76px); line-height: 1.1; text-align: center; text-align-last: center; font-variant-numeric: tabular-nums; cursor: pointer; }
 
 /* 年を選ぶための目盛り */
-.ybars { display: flex; gap: 2px; margin-top: 4px; }
+.ybars { display: flex; gap: 2px; margin-top: 4px; touch-action: pan-y; }
 .ybars button { display: flex; flex: 1; align-items: flex-end; height: 72px; padding: 0; border: 0; background: none; }
 .ybars i { display: block; width: 100%; background: var(--line); }
 .ybars button:hover i { background: var(--accent-hair); }

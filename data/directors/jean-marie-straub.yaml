@@ -6,7 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1933
 died: 2022
 line: "言葉と風景を、一切ごまかさずに置く"
+genres: [drama, history, social]
+themes: [power, morality, social-conflict, religion, identity]
+settings: [historical, rural, urban]
+artistic_identities: [formalism, minimalism, social-critical, existentialism, realism]
 films:
-  - { year: 1968, title: { ja: "アンナ・マグダレーナ・バッハの日記", en: "Chronicle of Anna Magdalena Bach" }, line: null }
-  - { year: 1975, title: { ja: "モーゼとアロン", en: "Moses and Aaron" }, line: null }
-  - { year: 1999, title: { ja: "シチリア！", en: "Sicilia!" }, line: null }
+  - { year: 1968, title: { ja: "アンナ・マグダレーナ・バッハの日記", en: "Chronicle of Anna Magdalena Bach" }, representative: true, line: null }
+  - { year: 1975, title: { ja: "モーゼとアロン", en: "Moses and Aaron" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "シチリア！", en: "Sicilia!" }, representative: true, line: null }

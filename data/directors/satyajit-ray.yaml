@@ -8,11 +8,15 @@ born: 1921
 died: 1992
 line: "少年アプーの目で、ベンガルの雨と汽車を見る"
 partial: true   # 全作品ではない
+genres: [drama, social, comedy, crime, history]
+themes: [family, human-nature, tradition, identity, generational-change]
+settings: [rural, urban, historical]
+artistic_identities: [humanism, realism, poetic, formalism]
 films:
-  - { year: 1955, title: { ja: "大地のうた", en: "Pather Panchali" }, line: null }
-  - { year: 1956, title: { ja: "大河のうた", en: "Aparajito" }, line: null }
+  - { year: 1955, title: { ja: "大地のうた", en: "Pather Panchali" }, representative: true, line: null }
+  - { year: 1956, title: { ja: "大河のうた", en: "Aparajito" }, representative: true, line: null }
   - { year: 1958, title: { ja: "音楽サロン", en: "The Music Room" }, line: null }
-  - { year: 1959, title: { ja: "大樹のうた", en: "The World of Apu" }, line: null }
+  - { year: 1959, title: { ja: "大樹のうた", en: "The World of Apu" }, representative: true, line: null }
   - { year: 1960, title: { ja: "女神", en: "Devi" }, line: null }
   - { year: 1961, title: { ja: "三人の娘", en: "Teen Kanya" }, line: null }
   - { year: 1963, title: { ja: "大都会", en: "The Big City" }, line: null }

@@ -51,6 +51,8 @@ export function validate(data = loadData()) {
       if (!f.title?.ja) errors.push(`${fw}: title.ja は必須`);
       checkLine(f.line, `${fw} (${f.title?.ja})`);
     }
+    const representativeCount = (d.films || []).filter((f) => f.representative).length;
+    if (representativeCount > 3) errors.push(`${where}: representative は最大3本（現在 ${representativeCount} 本）`);
   }
 
   // 棚：ファイル名と id が同じ、名前と説明は日英、並べる監督は実在、理由は日本語25字以内

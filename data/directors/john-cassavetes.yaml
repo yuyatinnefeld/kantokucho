@@ -8,14 +8,18 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1929
 died: 1989
 line: "感情が爆発するまで回し続け、気まずい夜をさらす"
+genres: [drama, romance, comedy]
+themes: [relationship, family, identity, desire, communication]
+settings: [urban, coastal]
+artistic_identities: [realism, expressionism, humanism, formalism]
 films:
-  - { year: 1959, title: { ja: アメリカの影, en: Shadows }, line: null }
+  - { year: 1959, title: { ja: アメリカの影, en: Shadows }, representative: true, line: null }
   - { year: 1961, title: { ja: よみがえるブルース, en: Too Late Blues }, line: null }
   - { year: 1963, title: { ja: 愛の奇跡, en: A Child Is Waiting }, line: null }
-  - { year: 1968, title: { ja: フェイシズ, en: Faces }, line: null }
+  - { year: 1968, title: { ja: フェイシズ, en: Faces }, representative: true, line: null }
   - { year: 1970, title: { ja: ハズバンズ, en: Husbands }, line: null }
   - { year: 1971, title: { ja: ミニー&モスコウィッツ, en: Minnie and Moskowitz }, line: null }
-  - { year: 1974, title: { ja: こわれゆく女, en: A Woman Under the Influence }, line: null }
+  - { year: 1974, title: { ja: こわれゆく女, en: A Woman Under the Influence }, representative: true, line: null }
   - { year: 1976, title: { ja: チャイニーズ・ブッキーを殺した男, en: The Killing of a Chinese Bookie }, line: null }
   - { year: 1977, title: { ja: オープニング・ナイト, en: Opening Night }, line: null }
   - { year: 1980, title: { ja: グロリア, en: Gloria }, line: null }

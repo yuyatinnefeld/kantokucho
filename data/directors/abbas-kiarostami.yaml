@@ -7,13 +7,17 @@ region: middle-east
 born: 1940
 died: 2016
 line: "ジグザグの坂道を、車の窓から見つめる"
+genres: [drama, social, mystery, comedy]
+themes: [identity, memory, morality, human-nature, communication]
+settings: [rural, urban]
+artistic_identities: [realism, minimalism, poetic, formalism, humanism]
 films:
   - { year: 1974, title: { ja: "トラベラー", en: "The Traveller" }, line: null }
-  - { year: 1987, title: { ja: "友だちのうちはどこ?", en: "Where Is the Friend's House?" }, line: null }
-  - { year: 1990, title: { ja: "クローズ・アップ", en: "Close-Up" }, line: null }
+  - { year: 1987, title: { ja: "友だちのうちはどこ?", en: "Where Is the Friend's House?" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "クローズ・アップ", en: "Close-Up" }, representative: true, line: null }
   - { year: 1992, title: { ja: "そして人生はつづく", en: "Life, and Nothing More..." }, line: null }
   - { year: 1994, title: { ja: "オリーブの林をぬけて", en: "Through the Olive Trees" }, line: null }
-  - { year: 1997, title: { ja: "桜桃の味", en: "Taste of Cherry" }, line: null }
+  - { year: 1997, title: { ja: "桜桃の味", en: "Taste of Cherry" }, representative: true, line: null }
   - { year: 1999, title: { ja: "風が吹くまま", en: "The Wind Will Carry Us" }, line: null }
   - { year: 2002, title: { ja: "10話", en: "Ten" }, line: null }
   - { year: 2008, title: { ja: "シーリーン", en: "Shirin" }, line: null }

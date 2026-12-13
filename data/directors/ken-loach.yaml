@@ -8,9 +8,13 @@ born: 1936
 died: null
 line: "働く人の暮らしの側から、制度の冷たさを撮る"
 partial: true   # 全作品ではない
+genres: [social, drama, comedy, romance, crime]
+themes: [class, inequality, family, social-conflict, morality]
+settings: [urban, rural, historical]
+artistic_identities: [realism, social-critical, humanism]
 films:
   - { year: 1967, title: { ja: "夜空に星のあるように", en: "Poor Cow" }, line: null }
-  - { year: 1969, title: { ja: "ケス", en: "Kes" }, line: null }
+  - { year: 1969, title: { ja: "ケス", en: "Kes" }, representative: true, line: null }
   - { year: 1971, title: { ja: "Family Life", en: "Family Life" }, line: null }
   - { year: 1990, title: { ja: "ブラック・アジェンダ/隠された真相", en: "Hidden Agenda" }, line: null }
   - { year: 1991, title: { ja: "リフ・ラフ", en: "Riff-Raff" }, line: null }
@@ -21,9 +25,9 @@ films:
   - { year: 1998, title: { ja: "マイ・ネーム・イズ・ジョー", en: "My Name Is Joe" }, line: null }
   - { year: 2000, title: { ja: "ブレッド&ローズ", en: "Bread and Roses" }, line: null }
   - { year: 2002, title: { ja: "SWEET SIXTEEN", en: "Sweet Sixteen" }, line: null }
-  - { year: 2006, title: { ja: "麦の穂をゆらす風", en: "The Wind That Shakes the Barley" }, line: null }
+  - { year: 2006, title: { ja: "麦の穂をゆらす風", en: "The Wind That Shakes the Barley" }, representative: true, line: null }
   - { year: 2009, title: { ja: "エリックを探して", en: "Looking for Eric" }, line: null }
   - { year: 2012, title: { ja: "天使の分け前", en: "The Angels' Share" }, line: null }
-  - { year: 2016, title: { ja: "わたしは、ダニエル・ブレイク", en: "I, Daniel Blake" }, line: null }
+  - { year: 2016, title: { ja: "わたしは、ダニエル・ブレイク", en: "I, Daniel Blake" }, representative: true, line: null }
   - { year: 2019, title: { ja: "家族を想うとき", en: "Sorry We Missed You" }, line: null }
   - { year: 2023, title: { ja: "オールド・オーク", en: "The Old Oak" }, line: null }

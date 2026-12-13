@@ -7,14 +7,18 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1923
 died: 2007
 line: "アフリカの言葉で、アフリカの暮らしを撮る"
+genres: [drama, social, comedy, history]
+themes: [class, inequality, family, corruption, social-conflict]
+settings: [urban, rural, historical]
+artistic_identities: [social-critical, realism, humanism, formalism]
 films:
   - { year: 1963, title: { ja: "Borom Sarret", en: "Borom Sarret" }, line: null }
-  - { year: 1966, title: { ja: "Black Girl", en: "Black Girl" }, line: null }
+  - { year: 1966, title: { ja: "Black Girl", en: "Black Girl" }, representative: true, line: null }
   - { year: 1968, title: { ja: "Mandabi", en: "Mandabi" }, line: null }
   - { year: 1971, title: { ja: "Emitaï", en: "Emitaï" }, line: null }
-  - { year: 1975, title: { ja: "Xala", en: "Xala" }, line: null }
+  - { year: 1975, title: { ja: "Xala", en: "Xala" }, representative: true, line: null }
   - { year: 1977, title: { ja: "Ceddo", en: "Ceddo" }, line: null }
   - { year: 1987, title: { ja: "Camp de Thiaroye", en: "Camp de Thiaroye" }, line: null }
   - { year: 1992, title: { ja: "Guelwaar", en: "Guelwaar" }, line: null }
   - { year: 2000, title: { ja: "Faat Kiné", en: "Faat Kiné" }, line: null }
-  - { year: 2004, title: { ja: "母たちの村", en: "Moolaadé" }, line: null }
+  - { year: 2004, title: { ja: "母たちの村", en: "Moolaadé" }, representative: true, line: null }

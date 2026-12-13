@@ -7,11 +7,15 @@ region: europe
 born: 1921
 died: 2012
 line: "写真と声だけで、記憶の時間を旅する"
+genres: [drama, scifi, history, social]
+themes: [memory, time, identity, communication, dream]
+settings: [urban, historical, dystopian, war-torn]
+artistic_identities: [poetic, formalism, existentialism, social-critical, surrealism]
 films:
-  - { year: 1962, title: { ja: "ラ・ジュテ", en: "La Jetée" }, line: null }
-  - { year: 1963, title: { ja: "美しき五月", en: "Le Joli Mai" }, line: null }
+  - { year: 1962, title: { ja: "ラ・ジュテ", en: "La Jetée" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "美しき五月", en: "Le Joli Mai" }, representative: true, line: null }
   - { year: 1977, title: { ja: "空気の底は赤い", en: "A Grin Without a Cat" }, line: null }
-  - { year: 1983, title: { ja: "サン・ソレイユ", en: "Sans Soleil" }, line: null }
+  - { year: 1983, title: { ja: "サン・ソレイユ", en: "Sans Soleil" }, representative: true, line: null }
   - { year: 1985, title: { ja: "AK", en: "A.K." }, line: null }
   - { year: 1993, title: { ja: "アレクサンドルの墓", en: "The Last Bolshevik" }, line: null }
   - { year: 1997, title: { ja: "レベル5", en: "Level Five" }, line: null }

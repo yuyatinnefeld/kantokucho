@@ -7,14 +7,18 @@ region: europe
 born: 1933
 died: null
 line: "狭い部屋に閉じこめて、不安を膨らませる"
+genres: [thriller, horror, drama, mystery, crime]
+themes: [paranoia, guilt, obsession, power, identity]
+settings: [urban, historical]
+artistic_identities: [expressionism, surrealism, formalism, existentialism, realism]
 films:
-  - { year: 1962, title: { ja: "水の中のナイフ", en: "Knife in the Water" }, line: null }
+  - { year: 1962, title: { ja: "水の中のナイフ", en: "Knife in the Water" }, representative: true, line: null }
   - { year: 1965, title: { ja: "反撥", en: "Repulsion" }, line: null }
   - { year: 1966, title: { ja: "袋小路", en: "Cul-de-sac" }, line: null }
   - { year: 1967, title: { ja: "吸血鬼", en: "The Fearless Vampire Killers" }, line: null }
-  - { year: 1968, title: { ja: "ローズマリーの赤ちゃん", en: "Rosemary's Baby" }, line: null }
+  - { year: 1968, title: { ja: "ローズマリーの赤ちゃん", en: "Rosemary's Baby" }, representative: true, line: null }
   - { year: 1971, title: { ja: "マクベス", en: "Macbeth" }, line: null }
-  - { year: 1974, title: { ja: "チャイナタウン", en: "Chinatown" }, line: null }
+  - { year: 1974, title: { ja: "チャイナタウン", en: "Chinatown" }, representative: true, line: null }
   - { year: 1976, title: { ja: "テナント/恐怖を借りた男", en: "The Tenant" }, line: null }
   - { year: 1979, title: { ja: "テス", en: "Tess" }, line: null }
   - { year: 1986, title: { ja: "ポランスキーの パイレーツ", en: "Pirates" }, line: null }

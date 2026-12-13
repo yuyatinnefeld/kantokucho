@@ -7,10 +7,14 @@ region: europe
 born: 1932
 died: 1984
 line: "浜辺まで走った少年と、映画への恋を撮り続ける"
+genres: [drama, romance, comedy, crime, scifi]
+themes: [youth, love, identity, relationship, desire]
+settings: [urban, coastal, rural]
+artistic_identities: [humanism, poetic, realism, formalism]
 films:
-  - { year: 1959, title: { ja: "大人は判ってくれない", en: "The 400 Blows" }, line: null }
+  - { year: 1959, title: { ja: "大人は判ってくれない", en: "The 400 Blows" }, representative: true, line: null }
   - { year: 1960, title: { ja: "ピアニストを撃て", en: "Shoot the Piano Player" }, line: null }
-  - { year: 1962, title: { ja: "突然炎のごとく", en: "Jules and Jim" }, line: null }
+  - { year: 1962, title: { ja: "突然炎のごとく", en: "Jules and Jim" }, representative: true, line: null }
   - { year: 1964, title: { ja: "柔らかい肌", en: "The Soft Skin" }, line: null }
   - { year: 1966, title: { ja: "華氏451", en: "Fahrenheit 451" }, line: null }
   - { year: 1968, title: { ja: "黒衣の花嫁", en: "The Bride Wore Black" }, line: null }
@@ -19,7 +23,7 @@ films:
   - { year: 1970, title: { ja: "野性の少年", en: "The Wild Child" }, line: null }
   - { year: 1970, title: { ja: "家庭", en: "Bed and Board" }, line: null }
   - { year: 1971, title: { ja: "恋のエチュード", en: "Two English Girls" }, line: null }
-  - { year: 1973, title: { ja: "アメリカの夜", en: "Day for Night" }, line: null }
+  - { year: 1973, title: { ja: "アメリカの夜", en: "Day for Night" }, representative: true, line: null }
   - { year: 1975, title: { ja: "アデルの恋の物語", en: "The Story of Adele H." }, line: null }
   - { year: 1976, title: { ja: "トリュフォーの思春期", en: "Small Change" }, line: null }
   - { year: 1977, title: { ja: "恋愛日記", en: "The Man Who Loved Women" }, line: null }
