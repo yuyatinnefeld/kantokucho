@@ -271,7 +271,7 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 
 /* トップ：最初の画面は、一行の言葉と検索の欄だけ。続きは下へ */
-.home-first { padding: 10vh 0 56px; }
+.home-first { padding: 10vh 0 20px; }
 .home-seal { display: block; margin: 0 auto 28px; opacity: .9; }
 .home-first h1 { margin: 0 0 24px; text-align: center; }
 .home-lead { margin: 0 0 40px; text-align: center; font-family: var(--serif); font-size: 15px; line-height: 2.2; color: var(--sub); }
@@ -280,6 +280,14 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .cchips[hidden] { display: none; }
 .home-filters { max-width: 760px; margin: 0 auto; padding-top: 14px; }
 .home-filters .cchips { justify-content: flex-start; }
+.home-journey { max-width: 760px; margin: 56px auto 8px; }
+.home-journey-route { display: block; width: 100%; height: auto; overflow: visible; color: var(--accent); }
+.home-journey-route path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.home-journey-route circle { fill: currentColor; }
+.home-journey-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: -2px 0 0; padding: 0; list-style: none; }
+.home-journey-steps li { min-width: 0; text-align: center; }
+.home-journey-steps strong { display: block; font-size: 14px; font-weight: 600; color: var(--ink); }
+.home-journey-steps span { display: block; margin-top: 5px; font-size: 12px; line-height: 1.65; color: var(--sub); }
 .facet-title { margin: 0; font-size: 12px; font-weight: 600; color: var(--sub); }
 .facet-chips { padding: 5px 0 9px; }
 .advanced-facets { margin-top: 2px; border-top: 1px solid var(--hair); }
@@ -516,6 +524,10 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
   .cchips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .cchip { flex: none; white-space: nowrap; }
   .home-first .cchips { justify-content: flex-start; }
+  .home-journey { margin: 40px auto 8px; }
+  .home-journey-steps { gap: 10px; }
+  .home-journey-steps strong { font-size: 13px; }
+  .home-journey-steps span { font-size: 11px; }
 }
 
 /* 深緑：白と赤の脇役。区切りの見出し、2つめのボタン */
