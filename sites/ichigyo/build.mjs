@@ -30,6 +30,83 @@ const GENRES = {
   scifi: { ja: 'SF', en: 'Sci-Fi' },
 };
 const genreLabel = (genre, lang) => GENRES[genre]?.[lang] || genre;
+const GENRE_DESCRIPTIONS = {
+  action: {
+    definition: { ja: '対決、追跡、危機など、身体的な行動が物語を前へ進めるジャンル。', en: 'A genre driven by physical action such as confrontations, pursuits, and immediate danger.' },
+    focus: { ja: '動きの組み立て、危機の切り替わり、主人公がどう切り抜けるか。', en: 'Choreographed movement, shifting danger, and how characters find a way through.' },
+    analogy: { ja: '障害物を次々と越えながら、目的地を目指す。', en: 'A journey toward a goal, with one obstacle after another.' },
+  },
+  horror: {
+    definition: { ja: '恐怖や不安を呼び起こす存在・状況に、人物が向き合うジャンル。', en: 'A genre in which characters confront something frightening, uncanny, or threatening.' },
+    focus: { ja: '見えないものの気配、緊張の高まり、恐怖が姿を現す瞬間。', en: 'A sense of unseen presence, mounting tension, and the moment fear takes shape.' },
+    analogy: { ja: '暗い廊下を進むたび、見えない何かが近づいてくる。', en: 'With every step down a dark hallway, something unseen seems to draw nearer.' },
+  },
+  drama: {
+    definition: { ja: '人物の葛藤や関係の変化を中心に、感情や選択を描く幅広いジャンル。', en: 'A broad genre centered on human conflict, changing relationships, feelings, and choices.' },
+    focus: { ja: '人物が何を望み、何に迷い、その選択で関係がどう変わるか。', en: 'What people want, what troubles them, and how their choices change relationships.' },
+    analogy: { ja: '同じ部屋にいる人たちの、言えない一言が少しずつ積もっていく。', en: 'Unspoken words slowly accumulate among people sharing the same room.' },
+  },
+  history: {
+    definition: { ja: '過去の時代や歴史上の出来事を舞台に、その時代を生きる人々を描くジャンル。', en: 'A genre set in the past, portraying people within a historical period or event.' },
+    focus: { ja: '時代の制度や価値観と、一人ひとりの生活や選択との結びつき。', en: 'How the era’s institutions and values shape individual lives and choices.' },
+    analogy: { ja: '大きな年表の一行を、そこで暮らした人の日記から読み直す。', en: 'Reread a line in a history book through the diary of someone who lived it.' },
+  },
+  war: {
+    definition: { ja: '戦争や武力衝突と、その中で生きる兵士や市民を描くジャンル。', en: 'A genre about war and armed conflict, and the soldiers and civilians caught within them.' },
+    focus: { ja: '生存、喪失、仲間との連帯、暴力が人や社会に残すもの。', en: 'Survival, loss, solidarity, and the marks violence leaves on people and society.' },
+    analogy: { ja: '前線だけでなく、戦争が届いた家や町まで見渡す。', en: 'Look beyond the front line to the homes and towns reached by war.' },
+  },
+  epic: {
+    definition: { ja: '大きな時間や場所を舞台に、多数の人物や社会の変化を描く壮大なジャンル。', en: 'A large-scale genre spanning broad periods or places, many characters, or sweeping social change.' },
+    focus: { ja: '個人の人生を、世代や国家、歴史の大きな流れと重ねて描くこと。', en: 'Setting individual lives against the larger currents of generations, nations, or history.' },
+    analogy: { ja: '一人の旅を追いながら、川が大陸を横切るような時間の広がりを感じる。', en: 'Follow one person’s journey while feeling time widen like a river crossing a continent.' },
+  },
+  crime: {
+    definition: { ja: '犯罪、その捜査、犯人や被害者、犯罪を取り巻く社会を描くジャンル。', en: 'A genre about crime, its investigation, the people involved, and the world around it.' },
+    focus: { ja: '動機、正義、権力、信頼の揺らぎを、犯罪を通して探ること。', en: 'Using crime to probe motive, justice, power, and fragile trust.' },
+    analogy: { ja: '一つの事件の痕跡をたどり、背後にある人間関係や社会に行き着く。', en: 'Follow the traces of one crime until they lead to the relationships and society behind it.' },
+  },
+  thriller: {
+    definition: { ja: '危険や謎が迫る状況で、緊張と先の読めなさを持続させるジャンル。', en: 'A genre that sustains suspense and uncertainty as danger or a mystery closes in.' },
+    focus: { ja: '情報をいつ見せるか、危機をどう重ねるか、人物が間に合うか。', en: 'When information is revealed, how danger escalates, and whether characters will be in time.' },
+    analogy: { ja: '残り時間の見える時計を前に、次の一手を待つ。', en: 'Wait for the next move while a visible clock counts down.' },
+  },
+  mystery: {
+    definition: { ja: '事件や秘密などの「何が起きたのか」を問い、手がかりから真相へ進むジャンル。', en: 'A genre built around a question—what happened, or what is being hidden—and clues toward an answer.' },
+    focus: { ja: '手がかりの配置、視点の制限、観客が推理を組み立てる過程。', en: 'The placement of clues, limited points of view, and the audience’s process of inference.' },
+    analogy: { ja: '散らばったピースを集め、最後に一枚の絵をつくる。', en: 'Collect scattered pieces and assemble them into a picture.' },
+  },
+  comedy: {
+    definition: { ja: 'ユーモアや笑いを通して、人物や状況、社会を描くジャンル。', en: 'A genre that uses humor and laughter to portray people, situations, or society.' },
+    focus: { ja: '間、誤解、意外な反応、人物の欠点が生むおかしさ。', en: 'Timing, misunderstandings, surprising reactions, and the comedy of human flaws.' },
+    analogy: { ja: '小さな勘違いが、雪だるまのように大きくなっていく。', en: 'A small misunderstanding rolls downhill and grows like a snowball.' },
+  },
+  satire: {
+    definition: { ja: '皮肉や誇張、笑いを使って、権力や制度、人間の偽善を批評するジャンル。', en: 'A genre that uses irony, exaggeration, or humor to criticize power, institutions, and hypocrisy.' },
+    focus: { ja: '笑いの奥にある矛盾を見せ、当たり前とされる仕組みを問い直すこと。', en: 'Expose contradictions beneath the humor and question systems treated as normal.' },
+    analogy: { ja: '少し歪んだ鏡に社会を映し、普段は見過ごす癖を目立たせる。', en: 'Hold up a slightly warped mirror to make society’s overlooked habits stand out.' },
+  },
+  romance: {
+    definition: { ja: '恋愛や愛情関係の始まり、変化、成就やすれ違いを中心に描くジャンル。', en: 'A genre centered on the beginnings, changes, fulfillment, or misalignment of love and romance.' },
+    focus: { ja: '二人の距離、気持ちの変化、関係を選び取ること。', en: 'The distance between people, changing feelings, and the choices that shape a relationship.' },
+    analogy: { ja: '別々に歩いていた二つの道が、近づいたり離れたりしながら交差する。', en: 'Two separate paths draw together, drift apart, and cross again.' },
+  },
+  fantasy: {
+    definition: { ja: '魔法や神話、超自然的な存在など、現実とは異なる世界の法則を描くジャンル。', en: 'A genre shaped by magic, myth, supernatural beings, or other-worldly rules.' },
+    focus: { ja: '想像上の世界のルールと、そこに置かれた人物の選択や変化。', en: 'The rules of an imagined world and the choices or changes of those who inhabit it.' },
+    analogy: { ja: '見慣れた扉の向こうに、別の法則で動く世界が広がっている。', en: 'Beyond a familiar door lies a world governed by different rules.' },
+  },
+  social: {
+    definition: { ja: '仕事、階級、格差、制度、共同体など、社会の条件が人物の生活に与える影響を描くジャンル。', en: 'A genre focused on how work, class, inequality, institutions, or community shape people’s lives.' },
+    focus: { ja: '個人の問題を、社会の仕組みや集団の中でどう生まれたかと結びつけること。', en: 'Connect individual struggles to the social structures and groups in which they arise.' },
+    analogy: { ja: '一人の暮らしを追いながら、その人を囲む社会の地図も描く。', en: 'Follow one person’s life while also drawing the social map around them.' },
+  },
+  scifi: {
+    definition: { ja: '科学や技術、未来や別の世界の仮定を使って、人間や社会の可能性を描くジャンル。', en: 'A genre that uses science, technology, future settings, or alternate possibilities to explore people and society.' },
+    focus: { ja: '新しい発明や世界のルールが、人間関係や社会をどう変えるか。', en: 'How an invention or a changed rule reshapes relationships and society.' },
+    analogy: { ja: '「もし世界のルールが一つだけ変わったら？」を最後まで考えてみる。', en: 'Follow one question to its end: “What if one rule of the world changed?”' },
+  },
+};
 
 const THEMES = {
   love: { ja: '愛', en: 'Love' },
@@ -308,9 +385,15 @@ ${rows.map(({ o, ages }) => {
     : themes.length > 2 ? `${themes.slice(0, -1).join(', ')}, and ${themes[themes.length - 1]}`
       : themes.join(' and ');
   const themeSentence = themeList ? `<p class="director-theme-sentence" lang="${lang}">${esc(t.themeSentence(themeList))}</p>` : '';
-  const genres = (d.genres || []).map((genre) => `<span class="genre-tag">${esc(genreLabel(genre, lang))}</span>`).join('');
+  const genres = (d.genres || []).map((genre) => `<a class="genre-tag" href="${home}genres/#${genre}">${esc(genreLabel(genre, lang))}</a>`).join('');
   const settings = (d.settings || []).map((setting) => `<span class="setting-tag">${esc(settingLabel(setting, lang))}</span>`).join('');
-  const artisticIdentities = (d.artistic_identities || []).map((identity) => `<a class="artistic-identity-tag" href="${home}identity/#${identity}">${esc(artisticIdentityLabel(identity, lang))}</a>`).join('');
+  const artisticIdentities = (d.artistic_identities || []).map((identity) => {
+    const focus = ARTISTIC_IDENTITY_DESCRIPTIONS[identity].focus[lang];
+    return `<div class="profile-identity-item">
+      <a class="artistic-identity-tag" href="${home}identity/#${identity}">${esc(artisticIdentityLabel(identity, lang))}</a>
+      <p class="profile-identity-focus">${esc(focus)}</p>
+    </div>`;
+  }).join('');
   const representative = films.filter((f) => f.representative).slice(0, 3);
 
   const profileMetaHtml = `<div class="profile-detail profile-metadata">
@@ -326,8 +409,8 @@ ${rows.map(({ o, ages }) => {
   const representativeHtml = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(lang === 'ja' ? '代表作' : 'Essential films')}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</a>`).join('')}</div></div>` : '';
   const achievementsHtml = representativeHtml ? `<div class="work-highlights">${representativeHtml}</div>` : '';
   const tagsHtml = (settings || artisticIdentities) ? `<div class="deep-profile-block">
+    ${artisticIdentities ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '表現上の個性' : 'Artistic identity')}</span><div class="profile-identity-list profile-themes">${artisticIdentities}</div></div>` : ''}
     ${settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '世界観' : 'Setting')}</span><div class="profile-tags profile-themes">${settings}</div></div>` : ''}
-    ${artisticIdentities ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '表現上の個性' : 'Artistic identity')}</span><div class="profile-tags profile-themes">${artisticIdentities}</div></div>` : ''}
   </div>` : '';
   const shelvesHtml = shelves.length ? `<div class="deep-profile-block"><span class="profile-label">${esc(t.onShelves)}</span><div class="profile-shelves">${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span>${esc(sh.name[lang])}</span>${fs[0] ? `<small>${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</small>` : ''}</a>`).join('')}</div></div>` : '';
   const styleExplorationHtml = (tagsHtml || shelvesHtml) ? `<details class="cinema-card cinema-card-style">
@@ -519,47 +602,91 @@ ${meigaza(t)}
   return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
 }
 
-function artisticIdentityPage(lang, directors) {
+function tagGuidePage(lang, { path, title, lead, note, indexLabel, items }) {
   const t = T[lang];
-  const identities = Object.keys(ARTISTIC_IDENTITIES)
-    .sort((a, b) => artisticIdentityLabel(a, lang).localeCompare(artisticIdentityLabel(b, lang), lang));
-  const index = `<nav class="identity-index" aria-label="${esc(t.identityIndexLabel)}">${identities.map((identity) => `<a href="#${identity}">${esc(artisticIdentityLabel(identity, lang))}</a>`).join('')}</nav>`;
-  const entries = identities.map((identity) => {
-    const tagged = directors.filter((d) => (d.artistic_identities || []).includes(identity))
-      .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
-    const description = ARTISTIC_IDENTITY_DESCRIPTIONS[identity];
+  const sortedItems = [...items].sort((a, b) => a.label.localeCompare(b.label, lang));
+  const index = `<nav class="tag-guide-index" aria-label="${esc(indexLabel)}">${sortedItems.map((item) => `<a href="#${item.id}">${esc(item.label)}</a>`).join('')}</nav>`;
+  const entries = sortedItems.map((item) => {
+    const tagged = [...item.directors].sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
     const people = tagged.length
-      ? `<details class="identity-directors-disclosure">
-  <summary><span class="identity-toggle-show">${esc(t.identityShowDirectors)}</span><span class="identity-toggle-hide">${esc(t.identityHideDirectors)}</span></summary>
-  <ul class="identity-directors">${tagged.map((d) => `<li><a href="../d/${d.id}/">${esc(pick(d.name, lang))}</a></li>`).join('')}</ul>
+      ? `<details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">${esc(t.identityShowDirectors)}</span><span class="tag-guide-toggle-hide">${esc(t.identityHideDirectors)}</span></summary>
+  <ul class="tag-guide-directors">${tagged.map((d) => `<li><a href="../d/${d.id}/">${esc(pick(d.name, lang))}</a></li>`).join('')}</ul>
 </details>`
-      : `<p class="identity-empty">${esc(t.identityNoDirectors)}</p>`;
-    return `<section class="identity-entry" id="${identity}">
-  <div class="identity-entry-heading"><h2>${esc(artisticIdentityLabel(identity, lang))}</h2><span>${esc(t.identityDirectorCount(tagged.length))}</span></div>
-  <div class="identity-explanation">
-    <p><strong>${esc(t.identityBackground)}</strong>${esc(description.background[lang])}</p>
-    <p><strong>${esc(t.identityFocus)}</strong>${esc(description.focus[lang])}</p>
-    <p class="identity-analogy"><strong>${esc(t.identityAnalogy)}</strong>${esc(description.analogy[lang])}</p>
+      : `<p class="tag-guide-empty">${esc(t.identityNoDirectors)}</p>`;
+    return `<section class="tag-guide-entry" id="${item.id}">
+  <div class="tag-guide-entry-heading"><h2>${esc(item.label)}</h2><span>${esc(t.identityDirectorCount(tagged.length))}</span></div>
+  <div class="tag-guide-explanation">
+    ${item.fields.map((field) => `<p${field.analogy ? ' class="tag-guide-analogy"' : ''}>${field.label ? `<strong>${esc(field.label)}</strong>` : ''}${esc(field.text)}</p>`).join('')}
   </div>
   ${people}
 </section>`;
   }).join('\n');
   const body = `
-<section class="page-intro identity-intro">
-  <h1>${esc(t.identityPageTitle)}</h1>
-  <p>${esc(t.identityPageLead)}</p>
-  <p class="identity-note">${esc(t.identityPageNote)}</p>
+<section class="page-intro tag-guide-intro">
+  <h1>${esc(title)}</h1>
+  <p>${esc(lead)}</p>
+  <p class="tag-guide-note">${esc(note)}</p>
   ${index}
 </section>
-<div class="identity-list">${entries}</div>`;
+<div class="tag-guide-list">${entries}</div>`;
   return layout({
     lang,
-    title: `${t.identityPageTitle}｜${SITE}`,
+    title: `${title}｜${SITE}`,
     root: '../../',
-    path: 'identity/',
+    path,
     body,
     current: 'directors',
-    description: t.identityPageLead,
+    description: lead,
+  });
+}
+
+function artisticIdentityPage(lang, directors) {
+  const t = T[lang];
+  const items = Object.keys(ARTISTIC_IDENTITIES).map((id) => {
+    const description = ARTISTIC_IDENTITY_DESCRIPTIONS[id];
+    return {
+      id,
+      label: artisticIdentityLabel(id, lang),
+      directors: directors.filter((d) => (d.artistic_identities || []).includes(id)),
+      fields: [
+        { label: t.identityBackground, text: description.background[lang] },
+        { label: t.identityFocus, text: description.focus[lang] },
+        { label: t.identityAnalogy, text: description.analogy[lang], analogy: true },
+      ],
+    };
+  });
+  return tagGuidePage(lang, {
+    path: 'identity/',
+    title: t.identityPageTitle,
+    lead: t.identityPageLead,
+    note: t.identityPageNote,
+    indexLabel: t.identityIndexLabel,
+    items,
+  });
+}
+
+function genrePage(lang, directors) {
+  const t = T[lang];
+  const items = Object.keys(GENRES).map((id) => {
+    const description = GENRE_DESCRIPTIONS[id];
+    return {
+      id,
+      label: genreLabel(id, lang),
+      directors: directors.filter((d) => (d.genres || []).includes(id)),
+      fields: [
+        { text: description.definition[lang] },
+        { label: t.genreFocus, text: description.focus[lang] },
+      ],
+    };
+  });
+  return tagGuidePage(lang, {
+    path: 'genres/',
+    title: t.genrePageTitle,
+    lead: t.genrePageLead,
+    note: t.genrePageNote,
+    indexLabel: t.genreIndexLabel,
+    items,
   });
 }
 
@@ -777,6 +904,7 @@ export function buildIchigyo(data, out) {
     writePage(out, [lang], homePage(lang, sorted, quoteSection(data, lang)));
     writePage(out, [lang, 'kancho'], kanchoPage(lang));
     writePage(out, [lang, 'identity'], artisticIdentityPage(lang, withPages));
+    writePage(out, [lang, 'genres'], genrePage(lang, withPages));
     for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
   }
   return withPages.length;
