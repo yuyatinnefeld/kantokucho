@@ -110,7 +110,7 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .try:hover, .sample-act button:not(.primary):hover { background: var(--hover); }
 
 
-/* 共作の一覧は折りたたむ */
+/* 折りたたみ可能な一覧 */
 .panel-fold > summary { list-style: none; cursor: pointer; }
 .panel-fold > summary::-webkit-details-marker { display: none; }
 .panel-fold > summary h3 { display: flex; align-items: baseline; gap: 8px; }

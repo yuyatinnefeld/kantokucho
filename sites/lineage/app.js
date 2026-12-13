@@ -340,11 +340,12 @@
     var cols = h('div', 'panel-cols');
     [[T.influencedBy, ins, 'from', 'in'], [T.influenced, outs, 'to', 'out']].forEach(function (s) {
       var col = h('div', 'panel-col');
-      // 影響を受けた・与えた一覧は、見出しとともに常に表示する
+      // 影響を受けた・与えた一覧は初期表示で開き、必要なら折りたためる
       if (s[1].length) {
-        var list = h('div', 'panel-list'), h3 = h('h3', null, s[0]);
+        var list = h('details', 'panel-fold panel-influence'), summary = h('summary'), h3 = h('h3', null, s[0]);
+        list.open = true;
         h3.appendChild(h('span', 'count', String(s[1].length)));
-        list.appendChild(h3);
+        summary.appendChild(h3); list.appendChild(summary);
         s[1].forEach(function (e) { list.appendChild(edgeItem(e, e[s[2]], s[3])); });
         col.appendChild(list);
       } else {
