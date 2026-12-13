@@ -105,6 +105,7 @@ export function validate(data = loadData()) {
     if (!m.name?.ja || !m.name?.en) errors.push(`${where}: name に ja と en がいる`);
     if (!/^#[0-9A-Fa-f]{6}$/.test(m.color || '')) errors.push(`${where}: color は #RRGGBB`);
     if (!m.source?.url) errors.push(`${where}: source.url がない`);
+    if (!m.history?.ja || !m.history?.en) errors.push(`${where}: history に ja と en がいる`);
     if (!Array.isArray(m.members) || m.members.length < 2) errors.push(`${where}: members は2人以上`);
     for (const id of m.members || []) if (!dirIds.has(id)) errors.push(`${where}: ${id} は監督帳にいない`);
     if (m.first && (!(m.members || []).includes(m.first.director) || !Number.isInteger(m.first.year) || !m.first.ja || !m.first.en)) errors.push(`${where}: first は members の監督・年・ja・en がいる`);

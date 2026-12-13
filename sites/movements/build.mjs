@@ -136,6 +136,7 @@ ${cards}
   <h1><span class="gdot"></span>${esc(m.name[lang])}</h1>
   <p class="meta">${m.era ? `<span>${esc(m.era[lang])}</span>` : ''}<span>${t.movesMembers(ms.length)}</span><span>${t.movesSource}: <a href="${esc(m.source.url)}" rel="noopener">${esc(m.source.name)}</a></span></p>
   ${m.about ? `<p class="about">${esc(m.about[lang])}</p>` : ''}
+  <p class="history">${esc(m.history[lang])}</p>
   ${m.first ? `<p class="first"><span class="lbl">${t.movesFirst}</span>${t.movesFirstFilm(esc(m.first[lang]), name(m.first.director), m.first.year)}</p>` : ''}
 </section>
 <section><h2 class="rule">${t.movesWho}</h2><ul class="people">${people}</ul></section>

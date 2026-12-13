@@ -23,6 +23,7 @@
 .mv-hero .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 18px 0 0; font-size: 13px; color: var(--sub); }
 .mv-hero .meta a { color: var(--sub); }
 .mv-hero .about { margin: 24px 0 0; font-family: var(--serif); font-size: 17px; line-height: 1.9; }
+.mv-hero .history { margin: 14px 0 0; font-size: 14px; line-height: 1.8; }
 
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 28px; margin: 0; padding: 0; list-style: none; }
 .people li { padding: 21px 0; border-top: 1px solid var(--hair); }

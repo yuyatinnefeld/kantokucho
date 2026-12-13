@@ -727,14 +727,6 @@ function homePage(lang, directors, quote) {
       ${advancedFacets.map(facetGroup).join('')}
     </details>
   </div>
-  <section class="home-journey" aria-label="${esc(t.homeJourneyLabel)}">
-    <svg class="home-journey-route" viewBox="0 0 900 130" aria-hidden="true" focusable="false">
-      <path d="M22 52 C95 52 132 28 210 31 C250 33 255 72 300 72 C345 72 347 32 307 30 C275 28 274 52 320 51 C400 50 450 38 500 42 C530 44 546 30 560 18 C580 2 620 2 642 18 C672 40 672 82 642 104 C620 122 580 122 558 100 C536 78 542 48 566 38 C584 31 604 37 608 51 C612 64 600 72 590 64 C580 56 587 45 598 48 C614 52 623 62 638 58 C654 54 662 39 682 38 C712 20 750 24 790 24 C810 24 822 23 836 22"></path>
-      <circle cx="22" cy="52" r="5"></circle>
-      <circle cx="836" cy="22" r="5"></circle>
-    </svg>
-    <ol class="home-journey-steps">${t.homeJourney.map((step) => `<li><strong>${esc(step.title)}</strong><span>${esc(step.text)}</span></li>`).join('')}</ol>
-  </section>
   <p class="found" id="found" hidden></p>
   <ul class="names" id="list">${directors.map((d) => {
     const tags = {
@@ -746,6 +738,14 @@ function homePage(lang, directors, quote) {
   }).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
+  <section class="home-journey" aria-label="${esc(t.homeJourneyLabel)}">
+    <svg class="home-journey-route" viewBox="0 0 900 130" aria-hidden="true" focusable="false">
+      <path d="M22 52 C95 52 132 28 210 31 C250 33 255 72 300 72 C345 72 347 32 307 30 C275 28 274 52 320 51 C400 50 450 38 500 42 C530 44 546 30 560 18 C580 2 620 2 642 18 C672 40 672 82 642 104 C620 122 580 122 558 100 C536 78 542 48 566 38 C584 31 604 37 608 51 C612 64 600 72 590 64 C580 56 587 45 598 48 C614 52 623 62 638 58 C654 54 662 39 682 38 C712 20 750 24 790 24 C810 24 822 23 836 22"></path>
+      <circle cx="22" cy="52" r="5"></circle>
+      <circle cx="836" cy="22" r="5"></circle>
+    </svg>
+    <ol class="home-journey-steps">${t.homeJourney.map((step) => `<li><strong>${esc(step.title)}</strong><span>${esc(step.text)}</span></li>`).join('')}</ol>
+  </section>
 </section>
 <div class="home-rest">
 ${quote.html}

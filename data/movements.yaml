@@ -3,12 +3,14 @@
 # color は図で使う色。似た色が並ばないようにする。
 # first は「まずはこの一本」（入門の1本。監督は members の中から）。
 # span は仲間ページの年表に使う [始まりの年, 終わりの年]。終わりが null なら今も続いている。
+# history は生まれた背景と当時の新しさをまとめた説明。ja/en を書く。
 
 - id: nouvelle-vague
   name: { ja: ヌーヴェルヴァーグ, en: French New Wave }
   era: { ja: "1958–1960年代半ば", en: "1958–mid 1960s" }
   span: [1958, 1965]   # 年表の帯（null は今も続く）
   about: { ja: "批評家たちがカメラを持って街に出た、パリの若い映画", en: "Critics took cameras into the Paris streets" }
+  history: { ja: "戦後のフランスで、撮影所映画に飽き足らない批評家やシネクラブの若者たちが、自ら映画を撮り始めた。ロケ、少人数、即興にジャンプカットや視線の遊びを重ね、映画を監督個人の声で語る表現へ広げた。", en: "In postwar France, young critics and ciné-club regulars dissatisfied with studio conventions began making films themselves. Location shooting, small crews, improvisation, and jump cuts expanded film as a personal voice." }
   color: "#2E6FB7"
   first: { director: francois-truffaut, year: 1959, ja: "大人は判ってくれない", en: "The 400 Blows" }   # まずはこの一本
   members: [francois-truffaut, jean-luc-godard, eric-rohmer, agnes-varda, jacques-demy, alain-resnais, chris-marker, jacques-rivette]
@@ -19,6 +21,7 @@
   era: { ja: "1962–1982", en: "1962–1982" }
   span: [1962, 1982]   # 年表の帯（null は今も続く）
   about: { ja: "オーバーハウゼン宣言から始まった、戦後西ドイツの作家の映画", en: "West German auteur cinema, born of the Oberhausen Manifesto" }
+  history: { ja: "戦後ドイツ映画の停滞に異議を唱え、1962年のオーバーハウゼン宣言を掲げた若い作り手たちから広がった。国の新しい助成制度を足場に、監督の個性と歴史への批評を結びつけ、形式も題材も自由な映画を生み出した。", en: "Young filmmakers challenged the stagnation of postwar German cinema, rallying around the 1962 Oberhausen Manifesto. New public funding helped filmmakers join distinctive personal forms with sharp examinations of German history and society." }
   color: "#B5523B"
   first: { director: rainer-werner-fassbinder, year: 1979, ja: "マリア・ブラウンの結婚", en: "The Marriage of Maria Braun" }   # まずはこの一本
   members: [rainer-werner-fassbinder, werner-herzog, wim-wenders, volker-schlondorff, alexander-kluge]
@@ -29,6 +32,7 @@
   era: { ja: "1967–1980頃", en: "c. 1967–1980" }
   span: [1967, 1980]   # 年表の帯（null は今も続く）
   about: { ja: "撮影所の力が弱まり、若い監督が主導権を握った時代", en: "Studios weakened and young directors took control" }
+  history: { ja: "テレビの普及や大作の不振で旧来の撮影所が揺らぐなか、若い世代が新しい観客と映画文化を持ち込んだ。反英雄や曖昧な結末、ロケ撮影を取り入れ、監督主導の個性的な映画を大手スタジオの枠内で実現した。", en: "As television and costly studio failures unsettled Hollywood, a younger generation brought new audiences and film influences. Antiheroes, ambiguous endings, and location work brought director-led experimentation into major studio productions." }
   color: "#C08A1E"
   first: { director: martin-scorsese, year: 1976, ja: "タクシードライバー", en: "Taxi Driver" }   # まずはこの一本
   members: [francis-ford-coppola, martin-scorsese, george-lucas, steven-spielberg, brian-de-palma, robert-altman, terrence-malick]
@@ -39,6 +43,7 @@
   era: { ja: "1943–1952頃", en: "c. 1943–1952" }
   span: [1943, 1952]   # 年表の帯（null は今も続く）
   about: { ja: "戦後の廃墟で、素人の役者と街そのものを撮った", en: "Postwar ruins, non-actors and real streets" }
+  history: { ja: "ファシズム崩壊後の物資不足と社会の混乱のなか、スタジオを離れて人々の暮らしを撮る必要から生まれた。実際の街や素人の出演者を用い、貧困や労働を飾らず描くことで、物語映画と社会の現実を近づけた。", en: "After Fascism fell, material shortages and social upheaval pushed filmmakers out of studios and toward ordinary life. Real streets and nonprofessional performers brought narrative cinema closer to everyday hardship and work." }
   color: "#6B8E23"
   first: { director: vittorio-de-sica, year: 1948, ja: "自転車泥棒", en: "Bicycle Thieves" }   # まずはこの一本
   members: [roberto-rossellini, vittorio-de-sica, luchino-visconti, giuseppe-de-santis, pietro-germi]
@@ -49,6 +54,7 @@
   era: { ja: "1924–1930", en: "1924–1930" }
   span: [1924, 1930]   # 年表の帯（null は今も続く）
   about: { ja: "映像のつなぎ方で意味を生む、と考えたソ連の監督たち", en: "Soviet directors who made meaning out of the cut" }
+  history: { ja: "革命後の新しい社会にふさわしい大衆映画を探すなかで、編集の力に注目する監督や理論家が現れた。カットを滑らかにつなぐのでなく、異なる映像を衝突させ、観客に感情や思想を組み立てさせた。", en: "After the Revolution, filmmakers and theorists explored editing as a way to create a cinema for a new mass audience. Instead of smoothing cuts, filmmakers collided images so viewers would assemble emotion and ideas for themselves." }
   color: "#A23B72"
   first: { director: sergei-eisenstein, year: 1925, ja: "戦艦ポチョムキン", en: "Battleship Potemkin" }   # まずはこの一本
   members: [lev-kuleshov, sergei-eisenstein, dziga-vertov, vsevolod-pudovkin, alexander-dovzhenko]
@@ -59,6 +65,7 @@
   era: { ja: "1919–1927頃", en: "c. 1919–1927" }
   span: [1919, 1927]   # 年表の帯（null は今も続く）
   about: { ja: "歪んだセットと濃い影で、心の不安を形にした", en: "Distorted sets and deep shadows giving shape to unease" }
+  history: { ja: "第一次大戦後のワイマール期、絵画や舞台で広がった表現主義が、映画にも強い影響を与えた。歪んだ空間、強い影、様式化した演技で、人物の心理や不安を背景そのものに映し出した。", en: "In postwar Weimar Germany, Expressionist ideas from painting and theatre profoundly shaped filmmaking. Distorted spaces, stark shadows, and stylized acting made inner states visible in the film world itself." }
   color: "#5B5B5B"
   first: { director: robert-wiene, year: 1920, ja: "カリガリ博士", en: "The Cabinet of Dr. Caligari" }   # まずはこの一本
   members: [fritz-lang, f-w-murnau, robert-wiene, paul-leni, paul-wegener]
@@ -69,6 +76,7 @@
   era: { ja: "1959–1970年代初め", en: "1959–early 1970s" }
   span: [1959, 1972]   # 年表の帯（null は今も続く）
   about: { ja: "撮影所の若手が、政治と性を正面から撮った。口火を切ったのは松竹の大島・吉田・篠田（松竹ヌーヴェルヴァーグ）", en: "Young studio directors facing politics and sex head-on, led off by Shochiku’s Oshima, Yoshida and Shinoda" }
+  history: { ja: "戦後の撮影所で育った若手監督が、学生運動や社会の変化を背景に、会社の慣習へ異議を唱えた。若者、性、政治を正面から描き、断片的な編集や挑発的な演出で、従来の娯楽映画の語り口を揺さぶった。", en: "Young studio-trained directors challenged company conventions amid postwar protest and rapid social change. Direct treatments of youth, sexuality, and politics, paired with disruptive forms, unsettled established studio storytelling." }
   color: "#D1495B"
   first: { director: oshima-nagisa, year: 1960, ja: "青春残酷物語", en: "Cruel Story of Youth" }   # まずはこの一本
   members: [oshima-nagisa, shohei-imamura, suzuki-seijun, yoshida-kiju, shinoda-masahiro, matsumoto-toshio, masumura-yasuzo, hani-susumu, shindo-kaneto]
@@ -79,6 +87,7 @@
   era: { ja: "1982–1990頃", en: "c. 1982–1990" }
   span: [1982, 1990]   # 年表の帯（null は今も続く）
   about: { ja: "台湾の普通の暮らしと歴史を、長回しで見つめた", en: "Everyday Taiwan and its history, in long takes" }
+  history: { ja: "商業映画の定型化への危機感から、1980年代初頭の若い作り手たちが台湾の日常と歴史を撮り直した。長回しや省略の多い語りで、家族の記憶や土地の変化を描き、台湾映画に新しい歴史意識をもたらした。", en: "Concern over formulaic commercial cinema led young filmmakers in the early 1980s to re-examine Taiwan’s everyday life and history. Long takes and elliptical storytelling gave Taiwanese cinema a new way to approach family memory and historical change." }
   color: "#1F9E89"
   first: { director: hou-hsiao-hsien, year: 1989, ja: "悲情城市", en: "A City of Sadness" }   # まずはこの一本
   members: [hou-hsiao-hsien, edward-yang, chen-kunhou, wan-jen, wang-toon, wu-nien-jen]
@@ -89,6 +98,7 @@
   era: { ja: "1979–1980年代半ば", en: "1979–mid 1980s" }
   span: [1979, 1985]   # 年表の帯（null は今も続く）
   about: { ja: "テレビ局で育った監督たちが、香港映画を作り変えた", en: "TV-trained directors who remade Hong Kong cinema" }
+  history: { ja: "テレビ局で経験を積んだ若手や海外で学んだ監督が、1970年代末の香港映画界に移ってきた。犯罪やアクションの定型に都市の速度と現代的な映像技術を持ち込み、ジャンル映画の見せ方を更新した。", en: "Television-trained and overseas-educated directors entered Hong Kong cinema in the late 1970s. They brought urban energy and modern technique to crime and action films, refreshing familiar genre forms." }
   color: "#E07A2E"
   first: { director: ann-hui, year: 1982, ja: "望郷 ボートピープル", en: "Boat People" }   # まずはこの一本
   members: [john-woo, wong-kar-wai, tsui-hark, ann-hui, patrick-tam, yim-ho]
@@ -99,6 +109,7 @@
   era: { ja: "1990年代–", en: "1990s–" }
   span: [1990, null]   # 年表の帯（null は今も続く）
   about: { ja: "国の許可の外で、都市の若者や取り残された人を撮った", en: "Urban youth and the left-behind, outside state approval" }
+  history: { ja: "改革開放後の都市化と社会の急変を、国営スタジオの外から撮ろうとする若い監督たちが現れた。低予算のロケ撮影や素人の出演者を通し、公式な物語からこぼれる現代中国の生活を映した。", en: "Young directors sought to film rapid urban change and its outsiders beyond the state studio system. Low-budget location work and nonprofessional performers captured lives missing from official accounts of contemporary China." }
   color: "#8C6D46"
   first: { director: jia-zhangke, year: 2006, ja: "長江哀歌", en: "Still Life" }   # まずはこの一本
   members: [jia-zhangke, wang-bing, zhang-yuan, wang-xiaoshuai, lou-ye]
@@ -109,6 +120,7 @@
   era: { ja: "1990年代後半–", en: "late 1990s–" }
   span: [1997, null]   # 年表の帯（null は今も続く）
   about: { ja: "検閲が緩んだあと、暴力と社会を大胆に撮った", en: "After censorship eased, bold films about violence and society" }
+  history: { ja: "民主化と検閲の緩和、映画産業の再編が進むなか、1990年代以降の監督たちが新しい題材を開いた。社会批評と娯楽ジャンルを大胆に交差させ、家族、階級、暴力などの題材を独自の映像表現で描いた。", en: "Democratization, easing censorship, and industry changes opened space for new Korean filmmakers from the 1990s onward. They combined social critique with popular genres, reshaping stories about family, class, and violence through distinctive styles." }
   color: "#3D5A98"
   first: { director: bong-joon-ho, year: 2003, ja: "殺人の追憶", en: "Memories of Murder" }   # まずはこの一本
   members: [park-chan-wook, bong-joon-ho, lee-chang-dong, hong-sang-soo, kim-ki-duk, im-sang-soo]
@@ -119,6 +131,7 @@
   era: { ja: "1969–", en: "1969–" }
   span: [1969, null]   # 年表の帯（null は今も続く）
   about: { ja: "子どもや素人を使い、虚構と現実の境目を撮った", en: "Children and non-actors, blurring fiction and reality" }
+  history: { ja: "1960年代末、商業映画の型に代わる表現を求める監督たちが、詩や文学、社会の現実から映画を作り始めた。子どもや素人の視点、現実と演技の混交、寓意的な語りを用い、制約のなかで独自の映画言語を築いた。", en: "From the late 1960s, filmmakers sought alternatives to commercial formulas, drawing on poetry, literature, and social realities. Children’s viewpoints, non-actors, blurred documentary and fiction, and poetic allegory formed a distinctive cinematic language." }
   color: "#2A9D8F"
   first: { director: abbas-kiarostami, year: 1987, ja: "友だちのうちはどこ？", en: "Where Is the Friend's House?" }   # まずはこの一本
   members: [abbas-kiarostami, jafar-panahi, dariush-mehrjui, bahram-beyzai, mohsen-makhmalbaf]
@@ -129,6 +142,7 @@
   era: { ja: "2004–", en: "2004–" }
   span: [2004, null]   # 年表の帯（null は今も続く）
   about: { ja: "長回しと乾いた笑いで、体制崩壊後の国を撮る", en: "Long takes and dry humour on post-communist Romania" }
+  history: { ja: "共産党政権崩壊後の資金難と社会の混乱を背景に、2000年代の若い監督たちが現れた。長回し、抑えた演出、乾いたユーモアで、制度の不条理や日常に残る権力を観察した。", en: "A new generation emerged amid post-Communist upheaval and a lack of production funding in the 2000s. Long takes, restraint, and dry humor exposed institutional absurdity and the lingering presence of power in daily life." }
   color: "#7A4EAB"
   first: { director: cristian-mungiu, year: 2007, ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }   # まずはこの一本
   members: [cristi-puiu, cristian-mungiu, corneliu-porumboiu, radu-muntean, radu-jude]
@@ -139,6 +153,7 @@
   era: { ja: "1990年代–", en: "1990s–" }
   span: [1995, null]   # 年表の帯（null は今も続く）
   about: { ja: "説明を抑え、今のドイツの空気を静かに撮る", en: "Quiet, restrained films about present-day Germany" }
+  history: { ja: "再統一後のドイツで、ベルリンの映画学校などから出た監督たちを批評家がひとつの傾向として捉えた呼び名。大きな事件より日常の時間や沈黙を見つめ、説明を避ける映像で現代社会の輪郭を浮かべた。", en: "After reunification, critics used the label for a tendency among filmmakers linked to Berlin and other German film schools. Rather than dramatic events, these films lingered on ordinary time and silence to suggest the shape of contemporary life." }
   color: "#4F7C8A"
   first: { director: christian-petzold, year: 2012, ja: "東ベルリンから来た女", en: "Barbara" }   # まずはこの一本
   members: [christian-petzold, maren-ade, thomas-arslan, angela-schanelec, christoph-hochhausler, maria-speth]
@@ -149,6 +164,7 @@
   era: { ja: "1990年代–", en: "1990s–" }
   span: [1992, null]   # 年表の帯（null は今も続く）
   about: { ja: "友人として互いの脚本を読み合う、メキシコの3人", en: "Three Mexican friends who read each other’s scripts" }
+  history: { ja: "これは組織的な運動というより、脚本を読み合い互いを支えたデル・トロ、キュアロン、イニャリトゥの呼び名。三者三様の作家性を保ちながら国境を越えて制作し、メキシコ出身の監督が世界の映画産業で活躍する道を広げた。", en: "More a nickname than an organized movement, it describes del Toro, Cuarón, and Iñárritu, friends who supported one another’s work. Their distinct voices and cross-border careers widened the path for Mexican filmmakers in global cinema." }
   color: "#B8336A"
   first: { director: guillermo-del-toro, year: 2006, ja: "パンズ・ラビリンス", en: "Pan's Labyrinth" }   # まずはこの一本
   members: [guillermo-del-toro, alfonso-cuaron, alejandro-gonzalez-inarritu]
@@ -159,6 +175,7 @@
   era: { ja: "1958–1963", en: "1958–1963" }
   span: [1958, 1963]   # 年表の帯（null は今も続く）
   about: { ja: "労働者の町と怒れる若者を、ロケで撮った", en: "Working-class towns and angry young men, shot on location" }
+  history: { ja: "戦後の階級社会を見つめた舞台や小説、フリー・シネマの流れから、労働者階級を描く若い映画が生まれた。北部の町や実際の職場を舞台に、地域のアクセントや労働者の日常を主役にした。", en: "Young filmmakers drew on postwar theatre, fiction, and Free Cinema to examine Britain’s class-bound society. Working-class characters, regional accents, and real northern locations replaced polished studio worlds." }
   color: "#8E2C2C"
   first: { director: karel-reisz, year: 1960, ja: "土曜の夜と日曜の朝", en: "Saturday Night and Sunday Morning" }   # まずはこの一本
   members: [tony-richardson, karel-reisz, lindsay-anderson, john-schlesinger, jack-clayton]
@@ -169,6 +186,7 @@
   era: { ja: "1962–1969", en: "1962–1969" }
   span: [1962, 1969]   # 年表の帯（null は今も続く）
   about: { ja: "「プラハの春」へ向かう空気の中で、皮肉と笑いで体制を描いた若い映画", en: "Young films that met the regime with irony and humour on the road to the Prague Spring" }
+  history: { ja: "1960年代の政治的な雪解けのなか、プラハの映画学校などで学んだ若い監督たちが登場した。不条理な笑いや即興、形式の実験で官僚制や日常の抑圧を描き、検閲の境界も押し広げた。", en: "During the political thaw of the 1960s, a new generation emerged from Prague’s film school and studios. Absurd humor, improvisation, and formal play probed bureaucracy and everyday repression, testing the limits of censorship." }
   color: "#C97B2A"
   first: { director: jiri-menzel, year: 1966, ja: "厳重に監視された列車", en: "Closely Watched Trains" }   # まずはこの一本
   members: [milos-forman, jiri-menzel, vera-chytilova, evald-schorm]
@@ -179,6 +197,7 @@
   era: { ja: "1963–1990年代", en: "1963–1990s" }
   span: [1963, 1995]   # 年表の帯（null は今も続く）
   about: { ja: "独立のあと、アフリカの人が自分たちの言葉と目でアフリカを撮りはじめた", en: "After independence, Africans began filming Africa in their own languages and through their own eyes" }
+  history: { ja: "各地の独立と脱植民地化のなかで、外から描かれてきた大陸を自らの言葉で表す映画づくりが始まった。口承の物語や地域の言語を取り入れ、アフリカの人々自身の視点から歴史や暮らしを語った。", en: "As countries gained independence, filmmakers began representing a continent long portrayed from outside in their own languages. Local languages and oral traditions placed African lives and histories on screen from African perspectives." }
   color: "#9C6B1E"
   first: { director: ousmane-sembene, year: 1966, ja: "黒人女", en: "Black Girl" }   # まずはこの一本
   members: [ousmane-sembene, djibril-diop-mambety, med-hondo, souleymane-cisse, idrissa-ouedraogo, haile-gerima]
@@ -189,6 +208,7 @@
   era: { ja: "1976–1981", en: "1976–1981" }
   span: [1976, 1981]   # 年表の帯（null は今も続く）
   about: { ja: "社会主義ポーランドの、うそと妥協の中で生きる人を見つめた映画", en: "Polish films about people living amid the lies and compromises of the socialist state" }
+  history: { ja: "1970年代のポーランドで、検閲のもと社会の矛盾を直接語れない作り手が、職場や日常の倫理に目を向けた。現実に根ざした物語と曖昧な判断を通して、体制のうそや個人の責任を間接的に批評した。", en: "In 1970s Poland, censorship led filmmakers to explore social contradictions through work and everyday moral choices. Grounded stories and unresolved choices became an indirect critique of official lies and personal responsibility." }
   color: "#6D597A"
   first: { director: andrzej-wajda, year: 1977, ja: "大理石の男", en: "Man of Marble" }   # まずはこの一本
   members: [krzysztof-kieslowski, agnieszka-holland, andrzej-wajda]
@@ -199,6 +219,7 @@
   era: { ja: "1984–1990年代末", en: "1984–late 1990s" }
   span: [1984, 1999]   # 年表の帯（null は今も続く）
   about: { ja: "撮影所の外で、安く、自分の声で撮った。サンダンスの時代", en: "Cheap, personal films made outside the studios: the Sundance years" }
+  history: { ja: "1980年代、低予算の制作環境や映画祭の拡大を背景に、大手スタジオの外で映画を作る監督が増えた。個人的な題材や新しい語り口を小規模に実現し、映画祭を独立系作品が観客と配給に出会う場へ変えた。", en: "In the 1980s, low-cost production and expanding festivals helped more filmmakers work outside the major studios. Personal subjects and unconventional storytelling flourished on small budgets, while festivals connected indie films with audiences and distributors." }
   color: "#2F8F5B"
   first: { director: steven-soderbergh, year: 1989, ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" }   # まずはこの一本
   members: [jim-jarmusch, spike-lee, steven-soderbergh, richard-linklater, joel-coen, quentin-tarantino, todd-haynes, paul-thomas-anderson]
@@ -209,6 +230,7 @@
   era: { ja: "1995–", en: "1995–" }
   span: [1995, null]   # 年表の帯（null は今も続く）
   about: { ja: "経済危機のさなか、街と家の日常を少ないお金で見つめた", en: "In the middle of economic crisis, everyday streets and homes, filmed on little money" }
+  history: { ja: "1990年代の経済停滞と映画産業の変化のなかで、映画学校や新しい公的支援から若手監督が育った。低予算、自然な会話、素人の出演者や開かれた結末で、危機の時代の暮らしを説明しすぎずに描いた。", en: "Economic instability and changes to film funding in the 1990s helped a new generation of Argentine filmmakers emerge. Low budgets, natural dialogue, nonprofessional performers, and open endings captured life in crisis without over-explaining it." }
   color: "#4A90A4"
   first: { director: lucrecia-martel, year: 2001, ja: "沼地という名の町", en: "La Ciénaga" }   # まずはこの一本
   members: [lucrecia-martel, pablo-trapero, adolfo-aristarain, juan-jose-campanella, bruno-stagnaro, adrian-caetano]
@@ -219,6 +241,7 @@
   era: { ja: "1967–1989", en: "1967–1989" }
   span: [1967, 1989]   # 年表の帯（null は今も続く）
   about: { ja: "UCLAの黒人学生たちが、ハリウッドと違う黒人の映画を撮った", en: "Black UCLA film students who made an alternative to Hollywood's view of Black life" }
+  history: { ja: "公民権運動の時代、UCLAで学ぶ黒人やディアスポラの学生たちが、ハリウッドの表象に代わる映画を求めた。独立制作と多様な映画形式を通じ、黒人の生活や共同体を内側から描く映画の土台を築いた。", en: "During the civil-rights era, Black and diasporic students at UCLA sought alternatives to Hollywood’s portrayals. Independent production and varied forms created space for films about Black lives and communities from within." }
   color: "#8A5A3C"
   first: { director: charles-burnett, year: 1977, ja: "キラー・オブ・シープ", en: "Killer of Sheep" }   # まずはこの一本
   members: [charles-burnett, julie-dash, haile-gerima]
@@ -229,6 +252,7 @@
   era: { ja: "1950年代–1990年頃", en: "1950s–c. 1990" }
   span: [1952, 1992]   # 年表の帯（null は今も続く）
   about: { ja: "歌と踊りの大作に背を向け、現実のインドを撮った作家の映画", en: "Auteur cinema that turned from song-and-dance spectacle to real India" }
+  history: { ja: "独立後のインドで、商業娯楽とは別に社会の現実を描こうとする作家や制作支援の仕組みが育った。地域言語、非スター俳優、社会的な題材を生かし、リアリズムと大胆な映像形式を両立させた。", en: "After independence, filmmakers and new funding structures supported alternatives to commercial popular cinema. Regional languages, non-star performers, and social subjects joined realism with ambitious visual form." }
   color: "#D4A017"
   first: { director: satyajit-ray, year: 1955, ja: "大地のうた", en: "Pather Panchali" }   # まずはこの一本
   members: [satyajit-ray, ritwik-ghatak, mrinal-sen, shyam-benegal, adoor-gopalakrishnan, mani-kaul]
@@ -239,6 +263,7 @@
   era: { ja: "1960年代初め–1973", en: "early 1960s–1973" }
   span: [1963, 1973]   # 年表の帯（null は今も続く）
   about: { ja: "社会主義の建前の裏を、皮肉と性で暴いた。1973年に締め出された", en: "Exposed the underside of socialist ideals with irony and sex, until it was shut down in 1973" }
+  history: { ja: "1960年代のユーゴスラビアで、比較的開かれた文化環境と社会主義への内部批判から若い映画作家が現れた。皮肉、性、ドキュメンタリー的な断片を混ぜ、公式の理想と現実のずれを正面から突いた。", en: "A relatively open cultural climate in 1960s Yugoslavia enabled young filmmakers to question socialism from within. Irony, sexual candor, and documentary fragments confronted the gap between official ideals and lived reality." }
   color: "#33335C"
   first: { director: dusan-makavejev, year: 1971, ja: "WR：オルガニズムの神秘", en: "W.R.: Mysteries of the Organism" }   # まずはこの一本
   members: [dusan-makavejev, aleksandar-petrovic, zelimir-zilnik]
@@ -249,6 +274,7 @@
   era: { ja: "1976–1987頃", en: "c. 1976–1987" }
   span: [1976, 1987]   # 年表の帯（null は今も続く）
   about: { ja: "パンクのニューヨーク・ダウンタウンで、安く速く撮られた映画", en: "Cheap, fast films from punk-era downtown New York" }
+  history: { ja: "1970年代後半のニューヨークで、パンクやアートの仲間たちが安価な機材を使い、商業映画の外で撮り始めた。粗い映像、短い撮影、即興を欠点でなく美学にし、ライブ会場などで観客へ直接届けた。", en: "In late-1970s New York, punk and art scenes used cheap equipment to make films outside commercial production. Rough images, fast shoots, and improvisation became an aesthetic, shared directly with audiences in downtown venues." }
   color: "#2B2B2B"
   first: { director: lizzie-borden, year: 1983, ja: "Born in Flames", en: "Born in Flames" }   # まずはこの一本
   members: [amos-poe, lizzie-borden, bette-gordon, susan-seidelman, kathryn-bigelow]
@@ -259,6 +285,7 @@
   era: { ja: "1960–1972頃", en: "c. 1960–1972" }
   span: [1960, 1972]   # 年表の帯（null は今も続く）
   about: { ja: "「カメラを手に、頭にアイデアを」。ブラジルの飢えと暴力を撮った", en: "“A camera in hand and an idea in the head”: Brazil’s hunger and violence on screen" }
+  history: { ja: "貧困と格差が続くブラジルで、若い作り手たちが商業映画に頼らず国の現実を描こうとした。限られた予算の荒々しい映像と寓話的な形式を結びつけ、飢えや植民地主義を政治的に描いた。", en: "Amid poverty and inequality, young Brazilian filmmakers sought to portray their country beyond commercial cinema. Raw low-budget images and allegorical forms turned hunger and colonialism into urgent political cinema." }
   color: "#65A30D"
   first: { director: glauber-rocha, year: 1964, ja: "黒い神と白い悪魔", en: "Black God, White Devil" }   # まずはこの一本
   members: [glauber-rocha, nelson-pereira-dos-santos, carlos-diegues, ruy-guerra, joaquim-pedro-de-andrade, leon-hirszman]
@@ -269,6 +296,7 @@
   era: { ja: "1995–2005", en: "1995–2005" }
   span: [1995, 2005]   # 年表の帯（null は今も続く）
   about: { ja: "手持ち・自然光・ロケだけ。「純潔の誓い」で映画を素に戻そうとした", en: "Handheld, natural light, real locations: a “Vow of Chastity” to strip cinema bare" }
+  history: { ja: "1995年、デンマークのラース・フォン・トリアーとトマス・ヴィンターベアが、人工的な大作映画への反発から宣言を発表した。撮影場所や照明、音などに厳しい制約を課し、技術的な飾りを減らして演技と物語を前面に出した。", en: "In 1995, Danish directors Lars von Trier and Thomas Vinterberg issued a manifesto against artificial spectacle. Strict rules on location, lighting, and sound stripped away technical polish to foreground performance and story." }
   color: "#0E7490"
   first: { director: thomas-vinterberg, year: 1998, ja: "セレブレーション", en: "The Celebration" }   # まずはこの一本
   members: [lars-von-trier, thomas-vinterberg, soren-kragh-jacobsen, kristian-levring, harmony-korine]
@@ -279,6 +307,7 @@
   era: { ja: "1970年代〜80年代", en: "1970s–1980s" }
   span: [1970, 1989]   # 年表の帯（null は今も続く）
   about: { ja: "国の支援でよみがえった映画が、オーストラリアの大地と歴史を世界に見せた", en: "Revived by public funding, Australian film showed the world its land and history" }
+  history: { ja: "1960年代末の映画産業の衰退を受け、政府の助成や新しい教育機関が長編映画の再建を後押しした。土地の広がりや植民地の歴史を独自のジャンル映画に重ね、オーストラリア映画の国際的な存在感を高めた。", en: "After the industry’s decline in the late 1960s, public funding and new film schools helped rebuild feature production. Distinctive genre films linked landscape and colonial history, giving Australian cinema a stronger international presence." }
   color: "#C2410C"
   first: { director: peter-weir, year: 1975, ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }   # まずはこの一本
   members: [peter-weir, gillian-armstrong, bruce-beresford, fred-schepisi, phillip-noyce, george-miller]
@@ -291,6 +320,9 @@
   about:
     ja: "戒厳令下のマニラで、貧困と権力を真正面から撮った世代"
     en: "Under martial law, a generation filmed Manila's poverty and power head-on"
+  history:
+    ja: "マルコス戒厳令期の産業的な拡大と検閲のもと、社会を描く作家映画が大きな観客を得た。メロドラマやジャンル映画の力を使い、貧困や権力を批評する大胆な作品を国内外に届けた。"
+    en: "During the Marcos martial-law era, a growing film industry and censorship shaped a powerful wave of socially engaged cinema. Filmmakers used melodrama and genre to deliver bold critiques of poverty and power to local and international audiences."
   color: "#9333EA"
   first: { director: lino-brocka, year: 1975, ja: "マニラ・光る爪", en: "Manila in the Claws of Light" }
   members: [lino-brocka, ishmael-bernal, mike-de-leon, kidlat-tahimik]
@@ -305,6 +337,9 @@
   about:
     ja: "ハリウッドでも作家映画でもない、解放のための映画"
     en: "Neither Hollywood nor auteur cinema: films for liberation"
+  history:
+    ja: "1960年代の反植民地主義と解放運動のなか、アルゼンチンのフェルナンド・ソラナスとオクタビオ・ヘティーノが理論化した。映画を集団で考え行動するための道具とし、上映後の議論や非合法上映まで制作の一部と捉えた。"
+    en: "Amid 1960s anti-colonial and liberation movements, Argentine filmmakers Fernando Solanas and Octavio Getino articulated the idea. It treated film as a tool for collective action, making discussion and clandestine screenings part of the work."
   color: "#BE123C"
   first: { director: fernando-solanas, year: 1968, ja: "燃えたぎる時", en: "The Hour of the Furnaces" }
   members: [fernando-solanas, octavio-getino, fernando-birri, jorge-sanjines, santiago-alvarez, julio-garcia-espinosa]
@@ -319,6 +354,9 @@
   about:
     ja: "文革後の北京電影学院から出た、映像で語る世代"
     en: "The post-Cultural Revolution Beijing Film Academy class that told stories in images"
+  history:
+    ja: "文化大革命で閉鎖された北京電影学院が再開し、1982年に卒業した作り手たちが新しい世代として映画界に入った。鮮烈な色彩や構図、余白の多い語りで、歴史と地方の暮らしを新しい映像言語で描き、海外にも広く届いた。"
+    en: "After the Beijing Film Academy reopened following the Cultural Revolution, its 1982 graduates entered cinema as a new generation. Striking color, composition, and elliptical storytelling gave history and rural life a new visual language that reached international audiences."
   color: "#B45309"
   first: { director: chen-kaige, year: 1984, ja: "黄色い大地", en: "Yellow Earth" }
   members: [chen-kaige, zhang-yimou, tian-zhuangzhuang, huang-jianxin]

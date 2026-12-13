@@ -179,6 +179,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 
 - 各運動は5人以上を目安にする（スリー・アミーゴスのように、もともと人数が決まっているものは除く）。
 - `era`（時期）と `about`（ひとこと）は任意。運動ページでは、`era` の最初の年の2年前より後の作品を代表作として出します。
+- `history`（生まれた背景と当時の新しさをまとめた説明）は日英両方が必要です。運動の個別ページでひとことの後に表示します。
 
 - `members` は監督帳にいる監督の id だけ。2人以上。
 - 出典（`source.url`）と色（`color`、`#RRGGBB`）が必要です。ほかの運動と似た色にしないこと。
@@ -188,6 +189,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
   name: { ja: ヌーヴェルヴァーグ, en: French New Wave }
   era: { ja: "1958–1960年代半ば", en: "1958–mid 1960s" }
   about: { ja: "批評家たちがカメラを持って街に出た、パリの若い映画", en: "Critics took cameras into the Paris streets" }
+  history: { ja: "戦後フランスの若い批評家たちが、撮影所映画への反発から自ら映画を撮り始めた。ロケや即興、ジャンプカットで、監督個人の視点を前面に出した。", en: "Young postwar French critics began making films in response to studio conventions. Location shooting, improvisation, and jump cuts foregrounded the director’s personal vision." }
   color: "#2E6FB7"
   members: [francois-truffaut, jean-luc-godard]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/French_New_Wave" }
