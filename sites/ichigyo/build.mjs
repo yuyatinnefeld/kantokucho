@@ -366,9 +366,6 @@ ${rows.map(({ o, ages }) => {
   }).join('\n')}
 </div>`;
   };
-  // 生まれた年の「同じ年」ページへ。作品のない年は別の年に飛んでしまうので、出さない
-  const yearJump = d.born && [...idx.byId.values()].some((o) => (o.films || []).some((f) => f.year === d.born))
-    ? `<a class="year-jump" href="${home}year/#${d.born}">${t.peersYear(d.born)}<span aria-hidden="true"> →</span></a>` : '';
   const movesHtml = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
   // 系譜の図：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）
   const mapHtml = lineageMap(d.id, idx, lang, (id) => `${home}lineage/?graph=1#${id}`);
@@ -396,9 +393,14 @@ ${rows.map(({ o, ages }) => {
   }).join('');
   const representative = films.filter((f) => f.representative).slice(0, 3);
 
+  const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
   const profileMetaHtml = `<div class="profile-detail profile-metadata">
-    <div class="profile-meta-item"><span class="profile-label">${esc(lang === 'ja' ? '年代' : 'Years')}</span><span class="profile-meta-value">${esc(years(d))}</span></div>
-    <div class="profile-meta-item"><span class="profile-label">${esc(lang === 'ja' ? '国' : 'Country')}</span><span class="profile-meta-value">${esc(d._country[lang])}</span></div>
+    <div class="profile-meta-line">
+      <span class="profile-meta-value">${esc(d._country[lang])}</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">${esc(years(d))}</span>
+    </div>
+    ${age == null ? '' : `<div class="profile-meta-line"><span class="profile-meta-label">${lang === 'ja' ? '年齢' : 'Age'}</span><span class="profile-meta-value">${lang === 'ja' ? `約${age}歳` : `About ${age} years old`}${d.died ? '†' : ''}</span></div>`}
   </div>`;
   const awardsHtml = d._awards?.length ? `<div class="profile-awards-block${genres ? ' after-genres' : ''}"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul></div>` : '';
   const profileGenresHtml = (genres || awardsHtml) ? `<div class="profile-detail profile-genre-detail">
@@ -475,18 +477,18 @@ ${rows.map(({ o, ages }) => {
         ${!mapHtml ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
       </div>
     </details>
-    <details class="cinema-card">
+    ${movesHtml ? `<details class="cinema-card">
       <summary><span class="cinema-card-text"><strong>${esc(t.eraTitle)}</strong><span>${esc(t.eraLead)}</span></span></summary>
       <div class="cinema-card-body">
         ${movesHtml}
       </div>
-    </details>
-    <details class="cinema-card">
+    </details>` : ''}
+    ${peers.length ? `<details class="cinema-card">
       <summary><span class="cinema-card-text"><strong>${esc(t.peersTitle(d.born))}</strong><span>${esc(lang === 'ja' ? '同じ年に生まれた監督' : 'Directors born in the same year')}</span></span></summary>
       <div class="cinema-card-body">
-        ${peers.length ? peersChart() : yearJump && `<p>${yearJump}</p>`}
+        ${peersChart()}
       </div>
-    </details>
+    </details>` : ''}
   </div>
   <h3 class="deep-step">${esc(t.nextWhere)}</h3>
   <p class="next-lead">${esc(lang === 'ja' ? `『${pick(d.name, lang)}』から、次に進む道を選びます。` : `Choose where to go next from ${pick(d.name, lang)}.`)}</p>
@@ -772,8 +774,10 @@ ${quote.html}
       run();
     });
   });
-  function matchesFacet(values, active) {
-    return !active.size || Array.from(active).some(function (value) { return values.has(value); });
+  function matchesFacet(values, active, requireAll) {
+    return !active.size || (requireAll
+      ? Array.from(active).every(function (value) { return values.has(value); })
+      : Array.from(active).some(function (value) { return values.has(value); }));
   }
   function run() {
     var words = norm(input.value).split(/[\\s　]+/).filter(Boolean), n = 0;
@@ -783,7 +787,7 @@ ${quote.html}
       var hit = any
         && (!cc || cc === '*' || r._region === cc)
         && words.every(function (w) { return r._k.indexOf(w) >= 0; })
-        && matchesFacet(r._tags.genre, selected.genre)
+        && matchesFacet(r._tags.genre, selected.genre, true)
         && matchesFacet(r._tags.identity, selected.identity);
       r.hidden = !hit; if (hit) n++;
     });

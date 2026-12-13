@@ -81,8 +81,11 @@ a:hover { color: var(--accent); }
 .profile-representative-list a:hover { color: var(--accent); }
 .profile-detail { min-width: 0; padding: 20px 0 22px; }
 .profile-detail + .profile-detail { border-left: 1px solid var(--hair); padding-left: 24px; }
-.profile-meta-item + .profile-meta-item { margin-top: 14px; }
-.profile-meta-value { display: block; font-size: 14px; }
+.profile-metadata { display: grid; align-content: center; gap: 8px; }
+.profile-meta-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+.profile-meta-label { color: var(--sub); font-size: 11px; letter-spacing: .04em; }
+.profile-meta-value { font-size: 14px; }
+.profile-meta-separator { color: var(--sub); }
 .profile-label { display: block; margin-bottom: 10px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--sub); }
 .profile-tags { display: flex; flex-wrap: wrap; gap: 5px; }
 .profile-identity-list { display: grid; gap: 12px; }
