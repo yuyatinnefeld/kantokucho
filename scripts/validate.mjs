@@ -13,8 +13,8 @@ export function validate(data = loadData()) {
     else if (charCount(line) > LINE_MAX) errors.push(`${where}: ひとことが ${charCount(line)} 字（上限 ${LINE_MAX} 字）「${line}」`);
   };
   const genres = new Set(['action', 'horror', 'drama', 'history', 'war', 'epic', 'crime', 'thriller', 'mystery', 'comedy', 'satire', 'romance', 'fantasy', 'social', 'scifi']);
-  const settings = new Set(['urban', 'rural', 'coastal', 'historical', 'dystopian', 'post-apocalyptic', 'war-torn']);
-  const artisticIdentities = new Set(['humanism', 'existentialism', 'realism', 'surrealism', 'minimalism', 'expressionism', 'absurdism', 'poetic', 'social-critical', 'formalism']);
+  const settings = new Set(Object.keys(data.tags?.settings || {}));
+  const artisticIdentities = new Set(Object.keys(data.tags?.identities || {}));
   const checkTags = (tags, key, where) => {
     if (tags == null) return [];
     if (!Array.isArray(tags)) {
@@ -108,6 +108,11 @@ export function validate(data = loadData()) {
     if (!m.history?.ja || !m.history?.en) errors.push(`${where}: history に ja と en がいる`);
     if (!Array.isArray(m.members) || m.members.length < 2) errors.push(`${where}: members は2人以上`);
     for (const id of m.members || []) if (!dirIds.has(id)) errors.push(`${where}: ${id} は監督帳にいない`);
+    for (const [key, vocab] of [['artistic_identities', 'identities'], ['settings', 'settings']]) {
+      const tags = m[key];
+      if (!Array.isArray(tags) || tags.length < 1 || tags.length > 4) errors.push(`${where}: ${key} は1〜4個`);
+      for (const id of tags || []) if (!data.tags?.[vocab]?.[id]) errors.push(`${where}: ${key}「${id}」が data/tags.yaml にない`);
+    }
     if (m.first && (!(m.members || []).includes(m.first.director) || !Number.isInteger(m.first.year) || !m.first.ja || !m.first.en)) errors.push(`${where}: first は members の監督・年・ja・en がいる`);
   }
   // 最高賞の受賞

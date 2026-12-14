@@ -1,0 +1,24 @@
+# 監督と運動が共有するタグの語彙（ラベルは日英）。
+# 監督の artistic_identities / settings、運動の artistic_identities / settings は、ここの id だけを使う。
+# 運動のタグは最大4つ（少ないほどよい）。
+
+identities:
+  humanism: { ja: 人間主義, en: Humanism }
+  existentialism: { ja: 実存主義, en: Existentialism }
+  realism: { ja: 現実主義, en: Realism }
+  surrealism: { ja: 超現実主義, en: Surrealism }
+  minimalism: { ja: ミニマリズム, en: Minimalism }
+  expressionism: { ja: 表現主義, en: Expressionism }
+  absurdism: { ja: 不条理主義, en: Absurdism }
+  poetic: { ja: 詩的映画表現, en: Poetic Cinema }
+  social-critical: { ja: 社会批評, en: Social Criticism }
+  formalism: { ja: 映画形式, en: Formalism }
+
+settings:
+  urban: { ja: 都市, en: Urban }
+  rural: { ja: 農村, en: Rural }
+  coastal: { ja: 沿岸, en: Coastal }
+  historical: { ja: 歴史的, en: Historical }
+  dystopian: { ja: ディストピア, en: Dystopian }
+  post-apocalyptic: { ja: 終末後, en: Post-apocalyptic }
+  war-torn: { ja: 戦禍, en: War-torn }

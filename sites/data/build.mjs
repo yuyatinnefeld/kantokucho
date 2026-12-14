@@ -12,7 +12,7 @@
 //                    a:  監督id → 最高賞の一覧
 //                    f:  監督id → [[年, 題ja, 題en, 作品の番号], …]
 //                    s:  監督id → 棚で選ばれた作品 [題ja, 題en, 棚の名前]
-//                    e:  "from>to" → [via, what, source, line]（線の両端の監督の頭文字のファイルに、同じものを入れる）
+//                    e:  "from>to" → [via, what, source, line, rel]（rel は集合演算で決めた一文 { ja, en } か null。線の両端の監督の頭文字のファイルに、同じものを入れる）
 //   films/<年代>.json 10年ごと。[題ja, 題en, 年, 監督id, 作品の番号（棚から拾った作品は null）]
 //
 // どれも ja / en の両方を持つので、言語ごとに分けない。
@@ -20,6 +20,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mkdirSync, writeFileSync, copyFileSync, rmSync } from 'node:fs';
 import { hasPage, awardLabel } from '../../scripts/lib.mjs';
+import { relationTexts } from '../artistic.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const KIND = { mentor: 1, work: 2 }; // 線の種類を数字に（0 は影響）
@@ -88,8 +89,9 @@ export function buildData(data, out) {
     if (aw.length) ch(d.id).a[d.id] = aw;
   }
   for (const f of films) (ch(f[3]).f[f[3]] = ch(f[3]).f[f[3]] || []).push([f[2], f[0], f[1], f[4]]);
+  const rels = relationTexts(data);
   for (const e of data.influences) {
-    const v = [e.via ?? null, e.what ?? null, e.source ?? null, e.line ?? null];
+    const v = [e.via ?? null, e.what ?? null, e.source ?? null, e.line ?? null, rels.get(`${e.from}>${e.to}`) ?? null];
     ch(e.from).e[`${e.from}>${e.to}`] = v;
     ch(e.to).e[`${e.from}>${e.to}`] = v;
   }

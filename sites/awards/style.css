@@ -70,10 +70,3 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 /* カードの顔：線画を上に、名前と場所は中央に */
 .fest:not(.mini) .motif { display: block; width: 56px; height: 56px; margin: 0 auto 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .fest:not(.mini) > .alt, .fest:not(.mini) > h3, .fest:not(.mini) > .place { text-align: center; }
-/* 直近の受賞：開かなくても1本は見える */
-.latest { margin-top: 15px; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); }
-.latest .lbl { margin: 0; font-size: 12px; letter-spacing: .08em; color: var(--accent); }
-.latest .wins li { display: grid; grid-template-columns: 3em minmax(0, 1fr); column-gap: 10px; padding: 4px 0 0; border: 0; }
-.latest .wins .wtk { grid-area: 1 / 2; }
-.latest .wins .ww { grid-area: 2 / 2; }
-.latest .wins .wt { font-family: var(--serif); font-size: 16px; color: var(--ink); }

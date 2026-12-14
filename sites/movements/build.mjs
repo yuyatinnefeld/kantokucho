@@ -129,6 +129,11 @@ ${cards}
       const inside = data.influences.filter((e) => inSet.has(e.from) && inSet.has(e.to));
       const row = (e) => `<li>${name(e.from)}<span class="arr">${e.mutual ? '↔' : '→'}</span>${name(e.to)}${kind(e)}<span class="what">${esc(pick(e.what, lang))}</span></li>`;
 
+      // 表現上の個性と舞台は、data/tags.yaml の語彙から引く
+      const tagNames = (ids, vocab) => (ids || []).map((id) => esc(data.tags?.[vocab]?.[id]?.[lang] ?? id)).join(t.tagSep);
+      const core = tagNames(m.artistic_identities, 'identities');
+      const settings = tagNames(m.settings, 'settings');
+
       const body = `
 <p class="back"><a href="../">${t.movesBack}</a></p>
 <section class="mv-hero" style="--g:${m.color}">
@@ -137,9 +142,10 @@ ${cards}
   <p class="meta">${m.era ? `<span>${esc(m.era[lang])}</span>` : ''}<span>${t.movesMembers(ms.length)}</span><span>${t.movesSource}: <a href="${esc(m.source.url)}" rel="noopener">${esc(m.source.name)}</a></span></p>
   ${m.about ? `<p class="about">${esc(m.about[lang])}</p>` : ''}
   <p class="history">${esc(m.history[lang])}</p>
+  ${settings ? `<p class="settings"><span class="lbl">${t.movesSettings}</span>${settings}</p>` : ''}
   ${m.first ? `<p class="first"><span class="lbl">${t.movesFirst}</span>${t.movesFirstFilm(esc(m.first[lang]), name(m.first.director), m.first.year)}</p>` : ''}
 </section>
-<section><h2 class="rule">${t.movesWho}</h2><ul class="people">${people}</ul></section>
+<section><h2 class="rule">${t.movesWho}</h2>${core ? `<p class="guide">${t.movesCore(core)}</p>` : ''}<ul class="people">${people}</ul></section>
 <section><h2 class="rule">${t.movesInside}</h2>${inside.length ? `<ul class="edges">${inside.map(row).join('')}</ul>` : `<p class="none">${t.movesNone}</p>`}</section>
 `;
       writePage(out, [lang, 'm', m.id], layout({

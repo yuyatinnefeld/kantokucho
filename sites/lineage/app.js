@@ -256,6 +256,7 @@
     if (e.kind && T.kind) what.appendChild(h('span', 'kind kind-' + e.kind, e.mutual && T.kind.mutual ? T.kind.mutual : T.kind[e.kind]));
     what.appendChild(document.createTextNode(pick(e.what)));
     box.appendChild(what);
+    if (e.rel && e.rel[LANG]) box.appendChild(h('p', 'rel', e.rel[LANG]));
     var src = h('p', 'src');
     if (pick(e.via)) src.appendChild(document.createTextNode(pick(e.via) + ' · '));
     src.appendChild(document.createTextNode(T.source));

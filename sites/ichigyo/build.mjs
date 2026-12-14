@@ -9,26 +9,11 @@ import { T, LANGS, pick } from '../i18n.mjs';
 import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel } from '../../scripts/lib.mjs';
 import { movementGroup } from '../movements/cards.mjs';
 import { quoteSection } from '../quotes/section.mjs';
+import { fameScores } from '../year/fame.mjs';
+import { GENRES, position, positionText } from '../artistic.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
-const GENRES = {
-  action: { ja: 'アクション', en: 'Action' },
-  horror: { ja: 'ホラー', en: 'Horror' },
-  drama: { ja: 'ドラマ', en: 'Drama' },
-  history: { ja: '歴史', en: 'History' },
-  war: { ja: '戦争', en: 'War' },
-  epic: { ja: '叙事詩', en: 'Epic' },
-  crime: { ja: '犯罪', en: 'Crime' },
-  thriller: { ja: 'スリラー', en: 'Thriller' },
-  mystery: { ja: 'ミステリー', en: 'Mystery' },
-  comedy: { ja: 'コメディ', en: 'Comedy' },
-  satire: { ja: '風刺', en: 'Satire' },
-  romance: { ja: 'ロマンス', en: 'Romance' },
-  fantasy: { ja: 'ファンタジー', en: 'Fantasy' },
-  social: { ja: '社会劇', en: 'Social' },
-  scifi: { ja: 'SF', en: 'Sci-Fi' },
-};
 const genreLabel = (genre, lang) => GENRES[genre]?.[lang] || genre;
 const GENRE_DESCRIPTIONS = {
   action: {
@@ -327,6 +312,18 @@ const foldSection = (title, n, inner, open = false, side = '') => (n > FOLD_EDGE
   ? `<details class="fold"${open ? ' open' : ''}><summary><h2 class="rule">${title}<span class="count">${n}</span>${side}</h2></summary>${inner}</details>`
   : `<section><h2 class="rule">${title}${side}</h2>${inner}</section>`);
 
+// DEEPER EXPLORATION のカードのアイコン（線だけ。色は style.css の --accent）
+const CARD_ICONS = {
+  work: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/>',
+  lineage: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 7v10M6 12h10"/>',
+  era: '<path d="M3 15c3-6 6-6 9 0s6 6 9 0"/><path d="M3 9c3-6 6-6 9 0s6 6 9 0" opacity=".45"/>',
+  world: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+};
+const cardIcon = (name) => `<svg class="cinema-card-icon" viewBox="0 0 24 24" aria-hidden="true">${CARD_ICONS[name]}</svg>`;
+
+// 芸術的系譜の立ち位置の文は、まずこの5人のページだけに出して確かめる（全員に広げるときはここを外す）
+const ARTISTIC_TEST = new Set(['bong-joon-ho', 'abbas-kiarostami', 'andrei-tarkovsky', 'francis-ford-coppola', 'martin-scorsese']);
+
 function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = []) {
   const t = T[lang];
   const root = '../../../';
@@ -334,6 +331,11 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   const films = d.films;
   const written = films.filter((f) => f.line).length;
   const link = (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}lineage/#${id}`);
+  const label = {
+    identities: (ids) => ids.map((id) => artisticIdentityLabel(id, lang)).join(t.artistic.sep),
+    movement: (m) => pick(m.name, lang),
+  };
+  const artisticOn = ARTISTIC_TEST.has(d.id);
   const edgeRow = (e, otherId, arrow) => {
     const o = idx.byId.get(otherId);
     const via = pick(e.via, lang) ? t.via(esc(pick(e.via, lang))) : '';
@@ -373,7 +375,7 @@ ${rows.map(({ o, ages }) => {
   const ins = (idx.incoming.get(d.id) || []).filter((e) => !e.mutual);
   const outs = (idx.outgoing.get(d.id) || []).filter((e) => !e.mutual);
   const mates = [...(idx.incoming.get(d.id) || []), ...(idx.outgoing.get(d.id) || [])].filter((e) => e.mutual);
-  const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja;
+  const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
   const themes = (d.themes || []).map((theme) => {
     const label = themeLabel(theme, lang);
     return lang === 'en' ? label.charAt(0).toLowerCase() + label.slice(1) : label;
@@ -395,6 +397,7 @@ ${rows.map(({ o, ages }) => {
 
   const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
   const profileMetaHtml = `<div class="profile-detail profile-metadata">
+    <span class="profile-label">${esc(lang === 'ja' ? '生没' : 'Born')}</span>
     <div class="profile-meta-primary">
       <span class="profile-meta-value">${esc(d._country[lang])}</span>
       <span class="profile-meta-separator" aria-hidden="true">·</span>
@@ -410,8 +413,40 @@ ${rows.map(({ o, ages }) => {
   const metaHtml = (written || isUnverified(d)) ? `<p class="meta">${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}</p>` : '';
   const representativeHtml = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(lang === 'ja' ? '代表作' : 'Essential films')}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</a>`).join('')}</div></div>` : '';
   const achievementsHtml = representativeHtml ? `<div class="work-highlights">${representativeHtml}</div>` : '';
+  // その年の世界：最初の長編の年（なければ生まれた年）に、どの運動が進んでいたか・これから始まるか、どんな作品が撮られたか
+  const eraYear = (!d.partial && films.map((f) => f.year).filter(Number.isInteger).sort((a, b) => a - b)[0]) || d.born;
+  const eraFromFilm = eraYear && eraYear !== d.born;
+  const eraHtml = (() => {
+    if (!Number.isInteger(eraYear)) return '';
+    const spans = idx.movements.filter((m) => Array.isArray(m.span) && Number.isInteger(m.span[0]));
+    const active = spans.filter((m) => m.span[0] <= eraYear && (m.span[1] == null || eraYear <= m.span[1])).sort((a, b) => b.span[0] - a.span[0]).slice(0, 5);
+    const upcoming = spans.filter((m) => m.span[0] > eraYear && m.span[0] - eraYear <= 15).sort((a, b) => a.span[0] - b.span[0]).slice(0, 3);
+    const mv = (m, text) => `<li><a href="${home}m/${m.id}/">${esc(pick(m.name, lang))}</a><span>${esc(text)}</span></li>`;
+    const moveRows = [
+      ...active.map((m) => mv(m, t.eraActive(m.span[0], m.span[1]))),
+      ...upcoming.map((m) => mv(m, t.eraUpcoming(m.span[0] - eraYear, m.span[0]))),
+    ].join('');
+    const filmRows = (idx.yearFilms.get(eraYear) || []).sort((a, b) => b.score - a.score).slice(0, 4).map((f) => {
+      const o = idx.byId.get(f.id);
+      return `<li><a href="${link(f.id)}">${esc(lang === 'ja' ? (f.title.ja || f.title.en) : (f.title.en || f.title.ja))}</a><span>${esc(pick(o.name, lang))}</span></li>`;
+    }).join('');
+    const peersBox = peers.length ? `<details class="era-peers"><summary>${esc(t.peersTitle(d.born))}</summary>${peersChart()}</details>` : '';
+    if (!moveRows && !filmRows && !peersBox) return '';
+    return `<details class="cinema-card">
+      <summary>${cardIcon('world')}<span class="cinema-card-text"><strong>${esc(t.eraYearTitle(eraYear))}</strong><span>${esc(eraFromFilm ? t.eraYearLeadFilm : t.eraYearLeadBorn)}</span></span></summary>
+      <div class="cinema-card-body era-body">
+        ${moveRows ? `<h4 class="era-h">${esc(t.eraMoves)}</h4><ul class="era-list">${moveRows}</ul>` : ''}
+        ${filmRows ? `<h4 class="era-h">${esc(t.eraFilms)}</h4><ul class="era-list">${filmRows}</ul>` : ''}
+        <p class="era-more"><a href="${home}year/#${eraYear}">${esc(t.peersYear(eraYear))}</a></p>
+        ${peersBox}
+      </div>
+    </details>`;
+  })();
+  const posText = artisticOn ? positionText(position(d, idx.movements), t.artistic, label) : '';
+  const posHtml = posText ? `<p class="artistic-note">${esc(posText)}</p>` : '';
   const tagsHtml = (settings || artisticIdentities) ? `<div class="deep-profile-block">
     ${artisticIdentities ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '表現上の個性' : 'Artistic identity')}</span><div class="profile-identity-list profile-themes">${artisticIdentities}</div></div>` : ''}
+    ${posHtml}
     ${settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '世界観' : 'Setting')}</span><div class="profile-tags profile-themes">${settings}</div></div>` : ''}
   </div>` : '';
   const shelvesHtml = shelves.length ? `<div class="deep-profile-block"><span class="profile-label">${esc(t.onShelves)}</span><div class="profile-shelves">${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span>${esc(sh.name[lang])}</span>${fs[0] ? `<small>${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</small>` : ''}</a>`).join('')}</div></div>` : '';
@@ -461,7 +496,7 @@ ${rows.map(({ o, ages }) => {
   <h2 class="deeper-title">${esc(t.deeperTitle)}</h2>
   <div class="cinema-cards">
     <details class="cinema-card cinema-card-work">
-      <summary><span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span>${d.partial ? `<span class="partial">${esc(t.partialNote)}</span>` : ''}</span></summary>
+      <summary>${cardIcon('work')}<span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span>${d.partial ? `<span class="partial">${esc(t.partialNote)}</span>` : ''}</span></summary>
       <div class="cinema-card-body cinema-work-body">
         ${metaHtml}
         ${achievementsHtml}
@@ -470,7 +505,7 @@ ${rows.map(({ o, ages }) => {
     </details>
     ${styleExplorationHtml}
     <details class="cinema-card">
-      <summary><span class="cinema-card-text"><strong>${esc(t.lineageTitle)}</strong><span>${esc(t.lineageCardLead)}</span></span></summary>
+      <summary>${cardIcon('lineage')}<span class="cinema-card-text"><strong>${esc(t.lineageTitle)}</strong><span>${esc(t.lineageCardLead)}</span></span></summary>
       <div class="cinema-card-body">
         ${mapHtml ? `<div class="cinema-map">${mapHtml}</div>` : ''}
         ${mapHtml ? `<a class="lineage-open" href="${home}lineage/?graph=1#${d.id}">${esc(t.lineageOpen)}</a>` : ''}
@@ -478,17 +513,12 @@ ${rows.map(({ o, ages }) => {
       </div>
     </details>
     ${movesHtml ? `<details class="cinema-card">
-      <summary><span class="cinema-card-text"><strong>${esc(t.eraTitle)}</strong><span>${esc(t.eraLead)}</span></span></summary>
+      <summary>${cardIcon('era')}<span class="cinema-card-text"><strong>${esc(t.eraTitle)}</strong><span>${esc(t.eraLead)}</span></span></summary>
       <div class="cinema-card-body">
         ${movesHtml}
       </div>
     </details>` : ''}
-    ${peers.length ? `<details class="cinema-card">
-      <summary><span class="cinema-card-text"><strong>${esc(t.peersTitle(d.born))}</strong><span>${esc(lang === 'ja' ? '同じ年に生まれた監督' : 'Directors born in the same year')}</span></span></summary>
-      <div class="cinema-card-body">
-        ${peersChart()}
-      </div>
-    </details>` : ''}
+    ${eraHtml}
   </div>
   <h3 class="deep-step">${esc(t.nextWhere)}</h3>
   <p class="next-lead">${esc(lang === 'ja' ? `『${pick(d.name, lang)}』から、次に進む道を選びます。` : `Choose where to go next from ${pick(d.name, lang)}.`)}</p>
@@ -839,6 +869,16 @@ ${quote.html}
 
 export function buildIchigyo(data, out) {
   const idx = index(data);
+  idx.movements = data.movements || [];
+  // その年に撮られた、よく知られた作品（同じ年ページと同じ点数）
+  const fame = fameScores(data);
+  idx.yearFilms = new Map();
+  for (const d of data.directors) for (const f of d.films || []) {
+    const score = fame[`${d.id}|${f.title?.ja || f.title?.en}`];
+    if (!score || !Number.isInteger(f.year)) continue;
+    if (!idx.yearFilms.has(f.year)) idx.yearFilms.set(f.year, []);
+    idx.yearFilms.get(f.year).push({ score, title: f.title, id: d.id });
+  }
   const withPages = data.directors.filter(hasPage);
   // 監督ごとに、入っている運動（仲間）
   const movesOf = new Map();

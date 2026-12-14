@@ -387,6 +387,7 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .kan-import { margin: 0 0 24px; padding: 18px 16px; border-radius: 10px; background: var(--accent-soft); font-size: 14px; }
 .kan-list { list-style: none; margin: 0; padding: 0; }
 .kan-list li { display: grid; grid-template-columns: 3.4em 1fr auto; gap: 12px; align-items: baseline; padding: 21px 0; border-bottom: 1px solid var(--hair); }
+#kanDirs li { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
 .kan-list .kl-y { color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 3px; }
 .kan-list .kl-t { display: block; font-family: var(--serif); font-size: 17px; }
 .kan-list .kl-o { display: block; font-size: 13px; color: var(--sub); }
@@ -454,6 +455,7 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 
 .kan-week { max-width: 640px; margin: 48px auto 0; text-align: left; }
 .kan-week[hidden] { display: none; }
+@media (min-width: 700px) { .kan-week { max-width: 860px; } }
 .kw-h { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 400; text-align: center; color: var(--accent); }
 .kw-more { margin-top: 8px; }
 .kw-more-h { margin: 0; text-align: center; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
@@ -699,3 +701,43 @@ article.about p, .prose p { margin: 1.5em 0; }
 .top nav .lang-cur { background: transparent; }
 .top nav a.lang::before { content: none; }
 .top nav a[aria-current] { text-decoration-thickness: 1px; }
+
+/* 芸術的系譜の自動文（タグの集合演算で決める） */
+.artistic-note { margin: 10px 0 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
+.artistic-note::before { content: "系譜"; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-family: var(--sans); font-size: 11px; letter-spacing: .06em; }
+.artistic-rel { list-style: none; margin: 18px 0 0; padding: 0; }
+.artistic-rel li { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 16px; padding: 10px 0; border-bottom: 1px solid var(--hair); font-size: 14px; line-height: 1.8; }
+.artistic-rel li span { font-family: var(--serif); color: var(--sub); }
+@media (max-width: 560px) { .artistic-rel li { grid-template-columns: 1fr; } }
+
+/* PROFILE：生没・ジャンル・最高賞を、ラベルと値の同じ形の行にそろえる */
+.profile-facts > .profile-detail { display: block; padding: 0; }
+.profile-facts .profile-metadata, .profile-genre-detail > div { display: grid; grid-template-columns: 8em minmax(0, 1fr); gap: 4px 16px; align-items: baseline; padding: 14px 0; }
+.profile-facts .profile-metadata { padding: 14px 0; }
+.profile-facts .profile-label { margin: 0; }
+.profile-genre-detail { display: block; padding: 0; }
+.profile-genre-detail > div + div, .profile-facts > .profile-detail + .profile-detail { border-top: 1px solid var(--hair); }
+.profile-genre-detail .profile-awards-block { margin: 0; }
+@media (max-width: 560px) { .profile-facts .profile-metadata, .profile-genre-detail > div { grid-template-columns: 1fr; } }
+
+/* DEEPER EXPLORATION のカード：アイコンと、Next と同じホバー */
+.cinema-card summary { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 14px; align-items: start; }
+.cinema-card-style summary { display: block; }
+.cinema-card-icon { width: 28px; height: 28px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.cinema-card, .next-recommendations a { transition: border-color .2s ease; }
+.cinema-card:hover, .next-recommendations a:hover { border-color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .cinema-card, .next-recommendations a { transition: none; } }
+
+/* その年の世界 */
+.era-h { margin: 18px 0 6px; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--sub); }
+.era-list { list-style: none; margin: 0; padding: 0; }
+.era-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--hair); font-family: var(--serif); font-size: 15px; }
+.era-list li span { font-family: var(--sans); font-size: 12px; color: var(--sub); }
+.era-list a { color: var(--ink); }
+.era-list a:hover { color: var(--accent); }
+.era-more { margin: 14px 0 0; font-size: 13px; }
+.era-peers { margin-top: 18px; padding-top: 4px; border-top: 1px dotted var(--hair); }
+.era-peers > summary { padding: 10px 0; font-size: 13px; cursor: pointer; list-style: none; }
+.era-peers > summary::-webkit-details-marker { display: none; }
+.era-peers > summary::before { content: "＋"; display: inline-block; width: 1.4em; color: var(--accent); }
+.era-peers[open] > summary::before { content: "－"; }

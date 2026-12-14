@@ -153,3 +153,4 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .sample-act button.primary { border-color: var(--accent); color: var(--accent); }
 .sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }
 .sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
+#panel .edge .rel { margin: 6px 0 0; font-family: var(--serif); font-size: 13px; line-height: 1.8; color: var(--sub); }

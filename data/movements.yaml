@@ -6,15 +6,30 @@
 # history は生まれた背景と当時の新しさをまとめた説明。ja/en を書く。
 
 - id: nouvelle-vague
-  name: { ja: ヌーヴェルヴァーグ, en: French New Wave }
+  name: { ja: ヌーヴェルヴァーグ（右岸派）, en: French New Wave (Right Bank) }
   era: { ja: "1958–1960年代半ば", en: "1958–mid 1960s" }
   span: [1958, 1965]   # 年表の帯（null は今も続く）
   about: { ja: "批評家たちがカメラを持って街に出た、パリの若い映画", en: "Critics took cameras into the Paris streets" }
-  history: { ja: "戦後のフランスで、撮影所映画に飽き足らない批評家やシネクラブの若者たちが、自ら映画を撮り始めた。ロケ、少人数、即興にジャンプカットや視線の遊びを重ね、映画を監督個人の声で語る表現へ広げた。", en: "In postwar France, young critics and ciné-club regulars dissatisfied with studio conventions began making films themselves. Location shooting, small crews, improvisation, and jump cuts expanded film as a personal voice." }
+  history: { ja: "戦後のフランスで、撮影所映画に飽き足らない批評家やシネクラブの若者たちが、自ら映画を撮り始めた。雑誌『カイエ・デュ・シネマ』に集まった彼らは、ロケ、少人数、即興にジャンプカットや視線の遊びを重ね、映画を監督個人の声で語る表現へ広げた。", en: "In postwar France, young critics and ciné-club regulars dissatisfied with studio conventions began making films themselves. Gathered around Cahiers du cinéma, they used location shooting, small crews, improvisation, and jump cuts to expand film as a personal voice." }
   color: "#2E6FB7"
   first: { director: francois-truffaut, year: 1959, ja: "大人は判ってくれない", en: "The 400 Blows" }   # まずはこの一本
-  members: [francois-truffaut, jean-luc-godard, eric-rohmer, agnes-varda, jacques-demy, alain-resnais, chris-marker, jacques-rivette]
+  members: [francois-truffaut, jean-luc-godard, eric-rohmer, jacques-rivette]
+  artistic_identities: [existentialism, formalism, realism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/French_New_Wave" }
+
+- id: nouvelle-vague-rive-gauche
+  name: { ja: ヌーヴェルヴァーグ（左岸派）, en: French New Wave (Left Bank) }
+  era: { ja: "1950年代後半–1960年代", en: "late 1950s–1960s" }
+  span: [1955, 1965]   # 年表の帯（null は今も続く）
+  about: { ja: "文学と記録の目で、時間と記憶を編集した、セーヌ左岸の作り手たち", en: "Left Bank makers who edited time and memory with a literary, documentary eye" }
+  history: { ja: "カイエ誌の批評家出身の右岸派に対し、ドキュメンタリーや短編、編集の現場から映画に入った作り手たち。文学や現代美術と近く、記憶・時間・政治を、実験的な編集や時間軸の操作で語った。", en: "Unlike the Cahiers critics of the Right Bank, these filmmakers came to cinema through documentary, shorts, and editing. Close to literature and the arts, they explored memory, time, and politics through experimental editing and manipulated chronology." }
+  color: "#5B8DB8"
+  first: { director: alain-resnais, year: 1959, ja: "二十四時間の情事", en: "Hiroshima mon amour" }   # まずはこの一本
+  members: [agnes-varda, alain-resnais, chris-marker, jacques-demy]
+  artistic_identities: [formalism, poetic, social-critical]
+  settings: [urban]
+  source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Left_Bank_(French_New_Wave)" }
 
 - id: new-german-cinema
   name: { ja: ニュー・ジャーマン・シネマ, en: New German Cinema }
@@ -25,6 +40,8 @@
   color: "#B5523B"
   first: { director: rainer-werner-fassbinder, year: 1979, ja: "マリア・ブラウンの結婚", en: "The Marriage of Maria Braun" }   # まずはこの一本
   members: [rainer-werner-fassbinder, werner-herzog, wim-wenders, volker-schlondorff, alexander-kluge]
+  artistic_identities: [social-critical, formalism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/New_German_Cinema" }
 
 - id: new-hollywood
@@ -36,6 +53,8 @@
   color: "#C08A1E"
   first: { director: martin-scorsese, year: 1976, ja: "タクシードライバー", en: "Taxi Driver" }   # まずはこの一本
   members: [francis-ford-coppola, martin-scorsese, george-lucas, steven-spielberg, brian-de-palma, robert-altman, terrence-malick]
+  artistic_identities: [realism, social-critical, existentialism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/New_Hollywood" }
 
 - id: italian-neorealism
@@ -47,6 +66,8 @@
   color: "#6B8E23"
   first: { director: vittorio-de-sica, year: 1948, ja: "自転車泥棒", en: "Bicycle Thieves" }   # まずはこの一本
   members: [roberto-rossellini, vittorio-de-sica, luchino-visconti, giuseppe-de-santis, pietro-germi]
+  artistic_identities: [realism, humanism, social-critical]
+  settings: [war-torn, urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Italian_neorealism" }
 
 - id: soviet-montage
@@ -58,6 +79,8 @@
   color: "#A23B72"
   first: { director: sergei-eisenstein, year: 1925, ja: "戦艦ポチョムキン", en: "Battleship Potemkin" }   # まずはこの一本
   members: [lev-kuleshov, sergei-eisenstein, dziga-vertov, vsevolod-pudovkin, alexander-dovzhenko]
+  artistic_identities: [formalism, social-critical]
+  settings: [urban, historical]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Soviet_montage_theory" }
 
 - id: german-expressionism
@@ -69,6 +92,8 @@
   color: "#5B5B5B"
   first: { director: robert-wiene, year: 1920, ja: "カリガリ博士", en: "The Cabinet of Dr. Caligari" }   # まずはこの一本
   members: [fritz-lang, f-w-murnau, robert-wiene, paul-leni, paul-wegener]
+  artistic_identities: [expressionism, surrealism, formalism]
+  settings: [urban, dystopian]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/German_Expressionism" }
 
 - id: japanese-new-wave
@@ -80,6 +105,8 @@
   color: "#D1495B"
   first: { director: oshima-nagisa, year: 1960, ja: "青春残酷物語", en: "Cruel Story of Youth" }   # まずはこの一本
   members: [oshima-nagisa, shohei-imamura, suzuki-seijun, yoshida-kiju, shinoda-masahiro, matsumoto-toshio, masumura-yasuzo, hani-susumu, shindo-kaneto]
+  artistic_identities: [social-critical, formalism, existentialism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Japanese_New_Wave" }
 
 - id: taiwan-new-cinema
@@ -91,6 +118,8 @@
   color: "#1F9E89"
   first: { director: hou-hsiao-hsien, year: 1989, ja: "悲情城市", en: "A City of Sadness" }   # まずはこの一本
   members: [hou-hsiao-hsien, edward-yang, chen-kunhou, wan-jen, wang-toon, wu-nien-jen]
+  artistic_identities: [minimalism, realism, poetic]
+  settings: [rural, urban, historical]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Taiwanese_New_Wave" }
 
 - id: hong-kong-new-wave
@@ -102,6 +131,8 @@
   color: "#E07A2E"
   first: { director: ann-hui, year: 1982, ja: "望郷 ボートピープル", en: "Boat People" }   # まずはこの一本
   members: [john-woo, wong-kar-wai, tsui-hark, ann-hui, patrick-tam, yim-ho]
+  artistic_identities: [formalism, realism, social-critical]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Hong_Kong_New_Wave" }
 
 - id: chinese-sixth-generation
@@ -113,6 +144,8 @@
   color: "#8C6D46"
   first: { director: jia-zhangke, year: 2006, ja: "長江哀歌", en: "Still Life" }   # まずはこの一本
   members: [jia-zhangke, wang-bing, zhang-yuan, wang-xiaoshuai, lou-ye]
+  artistic_identities: [realism, social-critical, minimalism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Sixth_Generation_(film_movement)" }
 
 - id: korean-new-wave
@@ -124,6 +157,8 @@
   color: "#3D5A98"
   first: { director: bong-joon-ho, year: 2003, ja: "殺人の追憶", en: "Memories of Murder" }   # まずはこの一本
   members: [park-chan-wook, bong-joon-ho, lee-chang-dong, hong-sang-soo, kim-ki-duk, im-sang-soo]
+  artistic_identities: [social-critical, formalism, absurdism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Korean_New_Wave" }
 
 - id: iranian-new-wave
@@ -135,6 +170,8 @@
   color: "#2A9D8F"
   first: { director: abbas-kiarostami, year: 1987, ja: "友だちのうちはどこ？", en: "Where Is the Friend's House?" }   # まずはこの一本
   members: [abbas-kiarostami, jafar-panahi, dariush-mehrjui, bahram-beyzai, mohsen-makhmalbaf]
+  artistic_identities: [poetic, realism, humanism]
+  settings: [rural]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Iranian_New_Wave" }
 
 - id: romanian-new-wave
@@ -146,6 +183,8 @@
   color: "#7A4EAB"
   first: { director: cristian-mungiu, year: 2007, ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }   # まずはこの一本
   members: [cristi-puiu, cristian-mungiu, corneliu-porumboiu, radu-muntean, radu-jude]
+  artistic_identities: [minimalism, realism, social-critical]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Romanian_New_Wave" }
 
 - id: berlin-school
@@ -157,6 +196,8 @@
   color: "#4F7C8A"
   first: { director: christian-petzold, year: 2012, ja: "東ベルリンから来た女", en: "Barbara" }   # まずはこの一本
   members: [christian-petzold, maren-ade, thomas-arslan, angela-schanelec, christoph-hochhausler, maria-speth]
+  artistic_identities: [minimalism, realism, existentialism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Berlin_School_(film)" }
 
 - id: three-amigos
@@ -168,6 +209,8 @@
   color: "#B8336A"
   first: { director: guillermo-del-toro, year: 2006, ja: "パンズ・ラビリンス", en: "Pan's Labyrinth" }   # まずはこの一本
   members: [guillermo-del-toro, alfonso-cuaron, alejandro-gonzalez-inarritu]
+  artistic_identities: [formalism, surrealism, humanism]
+  settings: [urban]
   source: { name: The Hollywood Reporter, url: "https://hollywoodreporter.com/news/three-amigos-change-face-mexican-138793" }
 
 - id: british-new-wave
@@ -179,6 +222,8 @@
   color: "#8E2C2C"
   first: { director: karel-reisz, year: 1960, ja: "土曜の夜と日曜の朝", en: "Saturday Night and Sunday Morning" }   # まずはこの一本
   members: [tony-richardson, karel-reisz, lindsay-anderson, john-schlesinger, jack-clayton]
+  artistic_identities: [realism, social-critical, humanism]
+  settings: [urban]
   source: { name: Empire, url: "https://empireonline.com/movies/features/british-new-wave-movie-era" }
 
 - id: czech-new-wave
@@ -190,6 +235,8 @@
   color: "#C97B2A"
   first: { director: jiri-menzel, year: 1966, ja: "厳重に監視された列車", en: "Closely Watched Trains" }   # まずはこの一本
   members: [milos-forman, jiri-menzel, vera-chytilova, evald-schorm]
+  artistic_identities: [absurdism, surrealism, social-critical]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Czechoslovak_New_Wave" }
 
 - id: african-cinema-dawn
@@ -201,6 +248,8 @@
   color: "#9C6B1E"
   first: { director: ousmane-sembene, year: 1966, ja: "黒人女", en: "Black Girl" }   # まずはこの一本
   members: [ousmane-sembene, djibril-diop-mambety, med-hondo, souleymane-cisse, idrissa-ouedraogo, haile-gerima]
+  artistic_identities: [social-critical, humanism, poetic]
+  settings: [rural, urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Cinema_of_Africa" }
 
 - id: moral-anxiety
@@ -212,6 +261,8 @@
   color: "#6D597A"
   first: { director: andrzej-wajda, year: 1977, ja: "大理石の男", en: "Man of Marble" }   # まずはこの一本
   members: [krzysztof-kieslowski, agnieszka-holland, andrzej-wajda]
+  artistic_identities: [social-critical, realism, existentialism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Cinema_of_moral_anxiety" }
 
 - id: american-indies
@@ -223,6 +274,8 @@
   color: "#2F8F5B"
   first: { director: steven-soderbergh, year: 1989, ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" }   # まずはこの一本
   members: [jim-jarmusch, spike-lee, steven-soderbergh, richard-linklater, joel-coen, quentin-tarantino, todd-haynes, paul-thomas-anderson]
+  artistic_identities: [realism, formalism, absurdism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Independent_film" }
 
 - id: new-argentine-cinema
@@ -234,6 +287,8 @@
   color: "#4A90A4"
   first: { director: lucrecia-martel, year: 2001, ja: "沼地という名の町", en: "La Ciénaga" }   # まずはこの一本
   members: [lucrecia-martel, pablo-trapero, adolfo-aristarain, juan-jose-campanella, bruno-stagnaro, adrian-caetano]
+  artistic_identities: [realism, minimalism, social-critical]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/New_Argentine_Cinema" }
 
 - id: la-rebellion
@@ -245,6 +300,8 @@
   color: "#8A5A3C"
   first: { director: charles-burnett, year: 1977, ja: "キラー・オブ・シープ", en: "Killer of Sheep" }   # まずはこの一本
   members: [charles-burnett, julie-dash, haile-gerima]
+  artistic_identities: [social-critical, humanism, poetic]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/L.A._Rebellion" }
 
 - id: indian-parallel-cinema
@@ -256,6 +313,8 @@
   color: "#D4A017"
   first: { director: satyajit-ray, year: 1955, ja: "大地のうた", en: "Pather Panchali" }   # まずはこの一本
   members: [satyajit-ray, ritwik-ghatak, mrinal-sen, shyam-benegal, adoor-gopalakrishnan, mani-kaul]
+  artistic_identities: [realism, social-critical, humanism]
+  settings: [rural, urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Parallel_cinema" }
 
 - id: yugoslav-black-wave
@@ -267,6 +326,8 @@
   color: "#33335C"
   first: { director: dusan-makavejev, year: 1971, ja: "WR：オルガニズムの神秘", en: "W.R.: Mysteries of the Organism" }   # まずはこの一本
   members: [dusan-makavejev, aleksandar-petrovic, zelimir-zilnik]
+  artistic_identities: [absurdism, surrealism, social-critical]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Yugoslav_Black_Wave" }
 
 - id: no-wave-cinema
@@ -278,6 +339,8 @@
   color: "#2B2B2B"
   first: { director: lizzie-borden, year: 1983, ja: "Born in Flames", en: "Born in Flames" }   # まずはこの一本
   members: [amos-poe, lizzie-borden, bette-gordon, susan-seidelman, kathryn-bigelow]
+  artistic_identities: [formalism, surrealism, absurdism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/No_wave_cinema" }
 
 - id: cinema-novo
@@ -289,6 +352,8 @@
   color: "#65A30D"
   first: { director: glauber-rocha, year: 1964, ja: "黒い神と白い悪魔", en: "Black God, White Devil" }   # まずはこの一本
   members: [glauber-rocha, nelson-pereira-dos-santos, carlos-diegues, ruy-guerra, joaquim-pedro-de-andrade, leon-hirszman]
+  artistic_identities: [social-critical, poetic, realism]
+  settings: [rural, urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Cinema_Novo" }
 
 - id: dogme-95
@@ -300,6 +365,8 @@
   color: "#0E7490"
   first: { director: thomas-vinterberg, year: 1998, ja: "セレブレーション", en: "The Celebration" }   # まずはこの一本
   members: [lars-von-trier, thomas-vinterberg, soren-kragh-jacobsen, kristian-levring, harmony-korine]
+  artistic_identities: [minimalism, realism]
+  settings: [urban]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Dogme_95" }
 
 - id: australian-new-wave
@@ -311,6 +378,8 @@
   color: "#C2410C"
   first: { director: peter-weir, year: 1975, ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }   # まずはこの一本
   members: [peter-weir, gillian-armstrong, bruce-beresford, fred-schepisi, phillip-noyce, george-miller]
+  artistic_identities: [realism, existentialism, social-critical]
+  settings: [rural]
   source: { name: Wikipedia, url: "https://en.wikipedia.org/wiki/Australian_New_Wave" }
 
 - id: philippine-second-golden-age
@@ -326,6 +395,8 @@
   color: "#9333EA"
   first: { director: lino-brocka, year: 1975, ja: "マニラ・光る爪", en: "Manila in the Claws of Light" }
   members: [lino-brocka, ishmael-bernal, mike-de-leon, kidlat-tahimik]
+  artistic_identities: [social-critical, realism, humanism]
+  settings: [urban]
   source:
     name: "Wikipedia（Cinema of the Philippines）"
     url: https://en.wikipedia.org/wiki/Cinema_of_the_Philippines
@@ -343,6 +414,8 @@
   color: "#BE123C"
   first: { director: fernando-solanas, year: 1968, ja: "燃えたぎる時", en: "The Hour of the Furnaces" }
   members: [fernando-solanas, octavio-getino, fernando-birri, jorge-sanjines, santiago-alvarez, julio-garcia-espinosa]
+  artistic_identities: [social-critical, formalism, realism]
+  settings: [rural, urban]
   source:
     name: "Wikipedia（Third Cinema）"
     url: https://en.wikipedia.org/wiki/Third_Cinema
@@ -360,6 +433,8 @@
   color: "#B45309"
   first: { director: chen-kaige, year: 1984, ja: "黄色い大地", en: "Yellow Earth" }
   members: [chen-kaige, zhang-yimou, tian-zhuangzhuang, huang-jianxin]
+  artistic_identities: [poetic, social-critical, formalism]
+  settings: [rural, historical]
   source:
     name: "Britannica（Zhang Yimou）"
     url: https://www.britannica.com/biography/Zhang-Yimou

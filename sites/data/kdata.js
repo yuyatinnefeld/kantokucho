@@ -54,7 +54,7 @@
           Object.keys(j.s || {}).forEach(function (id) { if (C.byId[id]) C.byId[id].shelf = j.s[id]; });
           Object.keys(j.e || {}).forEach(function (key) {
             var e = C.edgeOf[key], v = j.e[key];
-            if (e && !e.source) { e.via = v[0]; e.what = v[1]; e.source = v[2]; e.line = v[3]; }
+            if (e && !e.source) { e.via = v[0]; e.what = v[1]; e.source = v[2]; e.line = v[3]; e.rel = v[4]; }
           });
         }).catch(function () {}); // その頭文字のファイルがない（線も賞も作品もない）ときは何もしない
       })).then(function () { return C; });
