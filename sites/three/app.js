@@ -280,6 +280,71 @@
     }
   }
 
+  // 並べて比べる：選んだ2〜5人のタグを行ごとに並べる。全員に共通のタグは塗り、一部に共通のタグは枠だけ。
+  // 同じテーマなのに表現上の個性がちがう組は、その下に1行で書く
+  var compareEl = document.querySelector('.compare');
+  var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
+  function drawCompare() {
+    if (!compareEl) return;
+    if (picks.length < 2) { compareEl.hidden = true; compareEl.textContent = ''; return; }
+    KDATA.tags().then(function (J) {
+      if (picks.length < 2) return;
+      var L = LANG === 'ja' ? 0 : 1;
+      function lab(cat, id) { var v = J.labels[cat] && J.labels[cat][id]; return v ? v[L] : id; }
+      function tagsOf(id, k) { return (J.d[id] && J.d[id][k]) || []; }
+      var ROWS = [['g', 0, T.rowGenre], ['f', 1, T.rowForm], ['t', 2, T.rowTheme], ['i', 3, T.rowIdentity], ['s', 4, T.rowSetting]];
+      compareEl.textContent = '';
+      compareEl.appendChild(h('h2', 'compare-h', T.compareHeading));
+      compareEl.appendChild(h('p', 'compare-lead', T.compareLead));
+      var table = h('table', 'compare-table');
+      var head = h('tr'); head.appendChild(h('th', 'corner'));
+      picks.forEach(function (id) {
+        var th = h('th', 'who');
+        var d = byId[id];
+        if (d.hasPage) { var a = h('a', null, name(id)); a.href = '../d/' + id + '/'; th.appendChild(a); } else th.textContent = name(id);
+        head.appendChild(th);
+      });
+      table.appendChild(head);
+      function row(label, cellFn) {
+        var tr = h('tr'); tr.appendChild(h('th', 'rowh', label));
+        picks.forEach(function (id) { var td = h('td'); cellFn(td, id); tr.appendChild(td); });
+        table.appendChild(tr);
+      }
+      row(T.rowBorn, function (td, id) { var d = byId[id]; td.textContent = [d.country ? pick(d.country) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      var mvOf = function (id) { return (DATA.movements || []).filter(function (m) { return m.members.indexOf(id) >= 0; }); };
+      if (picks.some(function (id) { return mvOf(id).length; })) row(T.rowMovement, function (td, id) { td.textContent = mvOf(id).map(function (m) { return pick(m.name); }).join(' / '); });
+      ROWS.forEach(function (r) {
+        if (!picks.some(function (id) { return tagsOf(id, r[1]).length; })) return;
+        row(r[2], function (td, id) {
+          tagsOf(id, r[1]).forEach(function (tag) {
+            var n = picks.filter(function (p) { return tagsOf(p, r[1]).indexOf(tag) >= 0; }).length;
+            td.appendChild(h('span', 'cmp-tag' + (n === picks.length ? ' all' : n >= 2 ? ' some' : ''), lab(r[0], tag)));
+          });
+        });
+      });
+      var wrap = h('div', 'compare-wrap'); wrap.appendChild(table); compareEl.appendChild(wrap);
+      // 同じテーマ × ちがう表現上の個性
+      var lines = [];
+      for (var i = 0; i < picks.length; i++) for (var j = i + 1; j < picks.length; j++) {
+        var a = picks[i], b = picks[j];
+        var themes = tagsOf(a, 2).filter(function (x) { return !BROAD[x] && tagsOf(b, 2).indexOf(x) >= 0; });
+        var ai = tagsOf(a, 3).filter(function (x) { return tagsOf(b, 3).indexOf(x) < 0; });
+        var bi = tagsOf(b, 3).filter(function (x) { return tagsOf(a, 3).indexOf(x) < 0; });
+        if (!themes.length || !ai.length || !bi.length) continue;
+        var sep = LANG === 'ja' ? '・' : ', ';
+        lines.push(T.contrastLine.replace('{themes}', themes.map(function (x) { return lab('t', x); }).join(sep)).replace('{a}', name(a)).replace('{b}', name(b))
+          .replace('{ai}', ai.map(function (x) { return lab('i', x); }).join(sep)).replace('{bi}', bi.map(function (x) { return lab('i', x); }).join(sep)));
+      }
+      if (lines.length) {
+        compareEl.appendChild(h('h3', 'compare-h2', T.contrastHeading));
+        var ul = h('ul', 'compare-contrast');
+        lines.slice(0, 4).forEach(function (l) { ul.appendChild(h('li', null, l)); });
+        compareEl.appendChild(ul);
+      }
+      compareEl.hidden = false;
+    });
+  }
+
   function render() {
     // 選んだ監督だけを並べる。押すと外れる
     pickedEl.textContent = '';
@@ -308,6 +373,7 @@
     result.hidden = picks.length < 2; // 1人だけでは共通の源流がないので、結果は2人目から
     document.title = picks.length ? T.title.replace('{names}', joinNames(picks)) : baseTitle;
     if (picks.length >= 2) { showRoot(); draw(); }
+    drawCompare();
   }
   function save() {
     var url = location.pathname + location.search + (picks.length ? '#' + picks.join(',') : '');

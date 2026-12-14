@@ -169,6 +169,169 @@
     return g;
   }
 
+  // ---- ズームと、見方（歴史／共通点／対比）の切り替え ----
+  var zoom = 1, baseW = 720, lens = 'history';
+  var ZOOM_MIN = 0.5, ZOOM_MAX = 2.5, ZOOM_STEP = 0.25;
+  function applyZoom() {
+    var box = svg.parentNode;
+    var w = Math.max(baseW, box ? box.clientWidth - 24 : 0);
+    if (zoom === 1) { svg.style.width = ''; svg.style.minWidth = baseW + 'px'; }
+    else { svg.style.width = (w * zoom) + 'px'; svg.style.minWidth = (w * zoom) + 'px'; }
+    var pct = document.getElementById('zoomPct');
+    if (pct) pct.textContent = Math.round(zoom * 100) + '%';
+  }
+  function setZoom(z) {
+    z = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, Math.round(z * 100) / 100));
+    if (z === zoom) return;
+    var box = svg.parentNode;
+    // いま見えている真ん中が動かないよう、拡大率に合わせてスクロールを補正する
+    var cx = box.scrollLeft + box.clientWidth / 2, ratio = z / zoom;
+    zoom = z; applyZoom();
+    box.scrollLeft = cx * ratio - box.clientWidth / 2;
+  }
+  (function () {
+    var box = svg.parentNode;
+    var inB = document.getElementById('zoomIn'), outB = document.getElementById('zoomOut'), resB = document.getElementById('zoomReset');
+    if (inB) inB.addEventListener('click', function () { setZoom(zoom + ZOOM_STEP); });
+    if (outB) outB.addEventListener('click', function () { setZoom(zoom - ZOOM_STEP); });
+    if (resB) resB.addEventListener('click', function () { setZoom(1); });
+    // トラックパッドのピンチ（ctrl+ホイール）でも拡大・縮小
+    if (box) box.addEventListener('wheel', function (ev) {
+      if (!ev.ctrlKey && !ev.metaKey) return;
+      ev.preventDefault();
+      setZoom(zoom * (ev.deltaY < 0 ? 1.1 : 1 / 1.1));
+    }, { passive: false });
+  })();
+
+  // 監督名の検索：道具列の虫眼鏡を押すと小さな検索欄が開く。名前（日本語・英語）の一部で探し、選ぶとその監督の系譜へ移る。「/」でも開く
+  (function () {
+    var btn = document.getElementById('dsearchBtn'), pop = document.getElementById('dsearchPop');
+    var input = document.getElementById('dsearchInput'), list = document.getElementById('dsearchList');
+    if (!btn || !pop || !input || !list) return;
+    function norm(str) { return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\s・＝=\-.'’]/g, ''); }
+    var index = DATA.directors.map(function (d) { return { id: d.id, key: norm(pick(d.name) + ' ' + (d.name.ja || '') + ' ' + (d.name.en || '')), has: d.hasPage ? 1 : 0 }; });
+    var cur = -1, items = [];
+    function setOpen(on) {
+      pop.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (on) { input.value = ''; renderList(); input.focus(); } else { cur = -1; }
+    }
+    function renderList() {
+      var q = norm(input.value);
+      list.textContent = ''; items = []; cur = -1;
+      if (!q) return;
+      items = index.filter(function (x) { return x.key.indexOf(q) >= 0; })
+        .sort(function (a, b) { return (b.key.indexOf(q) === 0) - (a.key.indexOf(q) === 0) || b.has - a.has || (a.key < b.key ? -1 : 1); })
+        .slice(0, 8);
+      if (!items.length) { list.appendChild(h('li', 'none', T.searchNone)); return; }
+      items.forEach(function (x, i) {
+        var li = h('li', null, pick(byId[x.id].name)); li.setAttribute('role', 'option'); li.setAttribute('data-i', i);
+        var sub = byId[x.id].born ? h('span', null, String(byId[x.id].born)) : null; if (sub) li.appendChild(sub);
+        li.addEventListener('mousedown', function (ev) { ev.preventDefault(); choose(i); });
+        list.appendChild(li);
+      });
+    }
+    function mark() { Array.prototype.forEach.call(list.querySelectorAll('li[data-i]'), function (li) { li.classList.toggle('on', +li.getAttribute('data-i') === cur); }); }
+    function choose(i) { var x = items[i]; if (!x) return; setOpen(false); go(x.id); }
+    btn.addEventListener('click', function () { setOpen(pop.hidden); });
+    input.addEventListener('input', renderList);
+    input.addEventListener('keydown', function (ev) {
+      if (ev.key === 'ArrowDown') { ev.preventDefault(); cur = Math.min(items.length - 1, cur + 1); mark(); }
+      else if (ev.key === 'ArrowUp') { ev.preventDefault(); cur = Math.max(0, cur - 1); mark(); }
+      else if (ev.key === 'Enter') { ev.preventDefault(); choose(cur >= 0 ? cur : 0); }
+      else if (ev.key === 'Escape') { setOpen(false); btn.focus(); }
+    });
+    document.addEventListener('click', function (ev) { if (!pop.hidden && !ev.target.closest('#dsearch')) setOpen(false); });
+    document.addEventListener('keydown', function (ev) {
+      var tag = (ev.target.tagName || '').toLowerCase();
+      if (ev.key === '/' && tag !== 'input' && tag !== 'textarea' && !ev.metaKey && !ev.ctrlKey) { ev.preventDefault(); setOpen(true); }
+    });
+  })();
+
+  var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
+  function curId() { return decodeURIComponent(location.hash.slice(1)); }
+  function drawCurrent(id, keep) { if (!keep) closeAxes(); if (lens === 'history') drawGraph(id, keep); else drawLensGraph(id, lens); }
+  (function () {
+    var tabs = document.querySelectorAll('.lens-tabs button'), note = document.getElementById('lensNote');
+    var NOTES = { history: T.lensNoteHistory, similar: T.lensNoteSimilar, contrast: T.lensNoteContrast };
+    Array.prototype.forEach.call(tabs, function (b) {
+      b.addEventListener('click', function () {
+        lens = b.getAttribute('data-lens');
+        Array.prototype.forEach.call(tabs, function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        if (note) note.textContent = NOTES[lens];
+        var legend = document.querySelector('.legend'); if (legend) legend.hidden = lens !== 'history';
+        var id = curId(); if (byId[id]) { drawCurrent(id); var box = svg.parentNode; if (box) box.scrollLeft = 0; }
+      });
+    });
+  })();
+
+  // 共通点・対比の図：真ん中の監督から、右の列へ最大6人。線の太さは重なりの大きさ。影響の線とは関係なくタグだけで選ぶ
+  function drawLensGraph(id, kind) {
+    KDATA.tags().then(function (J) {
+      if (curId() !== id || lens !== kind) return;
+      var L = LANG === 'ja' ? 0 : 1, sep = LANG === 'ja' ? '・' : ', ';
+      function lab(c, x) { var v = J.labels[c] && J.labels[c][x]; return v ? v[L] : x; }
+      function tg(x, k) { return (J.d[x] && J.d[x][k]) || []; }
+      function cut(str, n) { return str.length > n ? str.slice(0, n - 1) + '…' : str; }
+      var CAT = ['g', 'f', 't', 'i', 's'];
+      var direct = {};
+      DATA.influences.forEach(function (e) { if (e.from === id) direct[e.to] = 1; if (e.to === id) direct[e.from] = 1; });
+      var A = byId[id], list = [];
+      DATA.directors.forEach(function (o) {
+        if (o.id === id || !o.hasPage || !J.d[o.id]) return;
+        var both = CAT.map(function (c, k) { return tg(id, k).filter(function (x) { return (c !== 't' || !BROAD[x]) && tg(o.id, k).indexOf(x) >= 0; }); });
+        var ai = tg(id, 3).filter(function (x) { return tg(o.id, 3).indexOf(x) < 0; });
+        var bi = tg(o.id, 3).filter(function (x) { return tg(id, 3).indexOf(x) < 0; });
+        if (kind === 'similar') {
+          var score = both[3].length * 3 + both[2].length * 3 + both[4].length * 2 + both[1].length * 2 + both[0].length;
+          if (score >= 6) list.push({ o: o, score: score, both: both });
+        } else if (both[2].length && ai.length && bi.length) {
+          list.push({ o: o, score: both[2].length * 5 + ai.length + bi.length, themes: both[2], ai: ai, bi: bi, mode: 'theme' });
+        } else if (A.born && o.born && Math.abs(A.born - o.born) <= 10 && tg(id, 3).length && tg(o.id, 3).length && !both[3].length) {
+          list.push({ o: o, score: 3, ai: tg(id, 3), bi: tg(o.id, 3), mode: 'era' });
+        }
+      });
+      list.sort(function (a, b) { return b.score - a.score || (a.o.id < b.o.id ? -1 : 1); });
+      list = list.slice(0, 6);
+
+      while (svg.firstChild) svg.removeChild(svg.firstChild);
+      var ROWL = 84, rightX = PAD + TW + 130, capX = rightX + TW + 16, W = capX + 440 + PAD;
+      var H = TOP + Math.max(1, list.length) * ROWL + 8, cy = TOP + (Math.max(1, list.length) * ROWL) / 2 - ROWL / 2 + 6;
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+      baseW = W; applyZoom();
+      svg.setAttribute('aria-label', T.graphLabel + ' — ' + pick(byId[id].name));
+      svg.appendChild(el('text', { x: PAD, y: 20, class: 'col' }, pick(byId[id].name)));
+      svg.appendChild(el('text', { x: rightX, y: 20, class: 'col' }, kind === 'similar' ? T.lensTitleSimilar : T.lensTitleContrast));
+      if (!list.length) { svg.appendChild(el('text', { x: rightX, y: cy + 4, class: 'lens-cap' }, T.lensEmpty)); svg.appendChild(nodeEl(id, PAD, cy, ' focus')); return; }
+      var lines = el('g', { class: 'lines' }), nodes = el('g');
+      list.forEach(function (it, i) {
+        var y = TOP + i * ROWL + 20, a = PAD + TW, mid = (a + rightX) / 2;
+        var dpath = 'M' + a + ' ' + cy + ' C ' + mid + ' ' + cy + ', ' + mid + ' ' + y + ', ' + rightX + ' ' + y;
+        lines.appendChild(el('path', { d: dpath, class: 'lens-line ' + (kind === 'similar' ? 'sim' : 'con'), style: 'stroke-width:' + (1.2 + Math.min(it.score / 8, 2.6)).toFixed(1) }));
+        var lhit = el('path', { d: dpath, class: 'hit' });
+        lhit.addEventListener('click', function (ev) { ev.stopPropagation(); openPair(id, it.o.id); });
+        lines.appendChild(lhit);
+        nodes.appendChild(nodeEl(it.o.id, rightX, y, ''));
+        var l1, l2 = '';
+        if (kind === 'similar') {
+          var main = it.both[3].map(function (x) { return lab('i', x); }).concat(it.both[2].map(function (x) { return lab('t', x); }));
+          var rest = it.both[4].map(function (x) { return lab('s', x); }).concat(it.both[1].map(function (x) { return lab('f', x); }), it.both[0].map(function (x) { return lab('g', x); }));
+          l1 = T.lensShared + '：' + cut(main.slice(0, 4).join(sep), 28);
+          l2 = cut(rest.slice(0, 3).join(sep), 28) + (direct[it.o.id] ? (rest.length ? '　· ' : '') + T.lensLinked : '');
+        } else if (it.mode === 'theme') {
+          l1 = T.lensSameTheme + '：' + cut(it.themes.map(function (x) { return lab('t', x); }).join(sep), 24);
+          l2 = T.lensIdentity + '：' + cut(it.ai.map(function (x) { return lab('i', x); }).join(sep), 14) + ' ⇄ ' + cut(it.bi.map(function (x) { return lab('i', x); }).join(sep), 14);
+        } else {
+          l1 = T.lensSameEra + '：' + (Math.floor(it.o.born / 10) * 10) + (LANG === 'ja' ? '年代' : 's');
+          l2 = T.lensIdentity + '：' + cut(it.ai.map(function (x) { return lab('i', x); }).join(sep), 14) + ' ⇄ ' + cut(it.bi.map(function (x) { return lab('i', x); }).join(sep), 14);
+        }
+        nodes.appendChild(el('text', { x: capX, y: y - 4, class: 'lens-cap' }, l1));
+        if (l2) nodes.appendChild(el('text', { x: capX, y: y + 14, class: 'lens-cap sub' }, l2));
+      });
+      svg.appendChild(lines); svg.appendChild(nodes);
+      svg.appendChild(nodeEl(id, PAD, cy, ' focus'));
+    }).catch(function () {});
+  }
+
   function drawGraph(id, keep) {
     if (id !== rootId) { opened = {}; rootId = id; showAll = { up: false, down: false }; groupsOpen = false; }
     while (svg.firstChild) svg.removeChild(svg.firstChild);
@@ -184,7 +347,7 @@
     var H = Math.max(offL + up.rows * ROW, offR + down.rows * ROW, TOP + ROW) + 8;
     var cy = TOP + rootY;
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    svg.style.minWidth = W + 'px';
+    baseW = W; applyZoom();
     svg.setAttribute('aria-label', T.graphLabel + ' — ' + pick(byId[id].name));
 
     svg.appendChild(el('text', { x: PAD, y: 20, class: 'col' }, T.influencedBy + (up.maxD ? '' : ' 0')));
@@ -294,9 +457,112 @@
     hit.addEventListener('mousemove', function (ev) { if (!tip.hidden && tipKey === key) placeTip(ev); });
     hit.addEventListener('mouseleave', hideTip);
     // タッチ：押すと出て、もう一度押すか、ほかを押すと消える
-    hit.addEventListener('click', function (ev) { ev.stopPropagation(); if (tipKey === key && !tip.hidden) hideTip(); else show(ev); });
+    hit.addEventListener('click', function (ev) {
+      ev.stopPropagation(); hideTip();
+      var e = edgeBetween(from, to); if (!e) return;
+      if (e.source) openAxes(e); else KDATA.detail(from).then(function () { openAxes(e); });
+    });
   }
   document.addEventListener('click', hideTip);
+
+  // 線ごとの「3つの軸」：歴史的つながり／芸術的共通点（A ∩ B）／変容と対比（B \ A、A \ B）。押したときに、タグを読んで組み立てる
+  var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
+  function axesBlock(e) {
+    var det = h('details', 'axes'), body = h('div', 'axes-body'), done = false;
+    det.appendChild(h('summary', null, T.axisSummary));
+    det.appendChild(body);
+    det.addEventListener('toggle', function () {
+      if (!det.open || done) return;
+      done = true;
+      KDATA.tags().then(function (J) { fillAxes(body, e, J); }).catch(function () { body.textContent = ''; });
+    });
+    return det;
+  }
+  // 図の線を押したときの「3つの軸」カード。線の説明と出典を上に、3つの軸をその下に出す
+  var axesCard = document.getElementById('axesCard');
+  function closeAxes() { if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; } }
+  function openAxes(e) {
+    if (!axesCard) return;
+    axesCard.textContent = '';
+    var head = h('div', 'axes-card-head');
+    head.appendChild(h('h3', null, pick(byId[e.from].name) + ' → ' + pick(byId[e.to].name)));
+    var close = h('button', 'axes-close', T.axisClose); close.type = 'button'; close.addEventListener('click', closeAxes);
+    head.appendChild(close);
+    axesCard.appendChild(head);
+    if (!e.virtual) {
+      var w = h('p', 'axes-what');
+      if (e.kind && T.kind && T.kind[e.kind]) w.appendChild(h('span', 'kind kind-' + e.kind, T.kind[e.kind]));
+      w.appendChild(document.createTextNode(pick(e.what)));
+      axesCard.appendChild(w);
+      if (e.rel && e.rel[LANG]) axesCard.appendChild(h('p', 'axes-rel', e.rel[LANG]));
+      if (e.source) {
+        var sp = h('p', 'axes-src', T.source);
+        if (e.source.url) { var a = h('a', null, e.source.name); a.href = e.source.url; a.rel = 'noopener'; a.target = '_blank'; sp.appendChild(a); } else sp.appendChild(document.createTextNode(e.source.name));
+        axesCard.appendChild(sp);
+      }
+    }
+    var body = h('div', 'axes-body'); axesCard.appendChild(body);
+    KDATA.tags().then(function (J) { fillAxes(body, e, J); });
+    axesCard.hidden = false;
+    if (axesCard.scrollIntoView) axesCard.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  // 共通点・対比の線（影響の線がない組も含む）。ある線ならその線を、なければタグだけの組として開く
+  function openPair(a, b) {
+    var e = edgeBetween(a, b) || edgeBetween(b, a);
+    if (e && e.source) { openAxes(e); return; }
+    if (e) { KDATA.detail(e.from).then(function () { openAxes(e); }); return; }
+    openAxes({ from: a, to: b, virtual: true });
+  }
+
+  function fillAxes(body, e, J) {
+    var L = LANG === 'ja' ? 0 : 1;
+    var sep = LANG === 'ja' ? '・' : ', ';
+    function lab(cat, id) { var v = J.labels[cat] && J.labels[cat][id]; return v ? v[L] : id; }
+    function tg(id, k) { return (J.d[id] && J.d[id][k]) || []; }
+    var CATS = ['g', 'f', 't', 'i', 's'];
+    var a = e.from, b = e.to, an = pick(byId[a].name), bn = pick(byId[b].name);
+    function section(title) { var s = h('section', 'axis'); s.appendChild(h('h4', null, title)); body.appendChild(s); return s; }
+    function line(parent, label, ids, cat, cls) {
+      if (!ids.length) return;
+      var p = h('p', 'axis-line'); p.appendChild(h('strong', null, label));
+      ids.forEach(function (id) { p.appendChild(h('span', 'axis-tag' + (cls ? ' ' + cls : ''), lab(cat, id))); });
+      parent.appendChild(p);
+    }
+    // ① 歴史的つながり
+    var s1 = section(T.axisHistory), facts = 0;
+    if (e.virtual) { s1.appendChild(h('p', 'axis-line', T.axisNoLine)); facts++; } else {
+      var kindText = e.kind && T.kind && T.kind[e.kind] ? T.kind[e.kind] : T.axisInfluence;
+      s1.appendChild(h('p', 'axis-line', T.axisKind + '：' + kindText)); facts++;
+    }
+    if (pick(e.via)) { s1.appendChild(h('p', 'axis-line', (e.via && pick(e.via)))); facts++; }
+    var ma = movesOf[a] || [], mb = movesOf[b] || [];
+    var sameMove = ma.filter(function (m) { return mb.indexOf(m) >= 0; });
+    if (sameMove.length) { s1.appendChild(h('p', 'axis-line', T.axisSameMovement + '：' + sameMove.map(function (m) { return pick(m.name); }).join(sep))); facts++; }
+    // ② 芸術的共通点 = A ∩ B
+    var s2 = section(T.axisSimilar), any = false;
+    CATS.forEach(function (c, k) {
+      var common = tg(a, k).filter(function (x) { return (c !== 't' || !BROAD[x]) && tg(b, k).indexOf(x) >= 0; });
+      if (common.length) { any = true; line(s2, T.axisRows[c], common, c, 'both'); }
+    });
+    if (!any) s2.appendChild(h('p', 'axis-none', T.axisNoCommon));
+    // ③ 変容と対比：B独自（B \ A）、受け継がなかったもの（A \ B）、同じテーマ × ちがう個性
+    var s3 = section(T.axisContrast), any3 = false;
+    [['i', 3], ['t', 2]].forEach(function (c) {
+      var onlyB = tg(b, c[1]).filter(function (x) { return (c[0] !== 't' || !BROAD[x]) && tg(a, c[1]).indexOf(x) < 0; });
+      if (onlyB.length) { any3 = true; line(s3, T.axisNew.replace('{b}', bn) + '（' + T.axisRows[c[0]] + '）', onlyB, c[0], 'new'); }
+    });
+    var droppedI = tg(a, 3).filter(function (x) { return tg(b, 3).indexOf(x) < 0; });
+    if (droppedI.length) { any3 = true; line(s3, T.axisDropped.replace('{a}', an) + '（' + T.axisRows.i + '）', droppedI, 'i', 'drop'); }
+    var themes = tg(a, 2).filter(function (x) { return !BROAD[x] && tg(b, 2).indexOf(x) >= 0; });
+    var ai = tg(a, 3).filter(function (x) { return tg(b, 3).indexOf(x) < 0; });
+    var bi = tg(b, 3).filter(function (x) { return tg(a, 3).indexOf(x) < 0; });
+    if (themes.length && ai.length && bi.length) {
+      any3 = true;
+      s3.appendChild(h('p', 'axis-contrast', T.axisContrastLine.replace('{themes}', themes.map(function (x) { return lab('t', x); }).join(sep)).replace('{a}', an).replace('{b}', bn)
+        .replace('{ai}', ai.map(function (x) { return lab('i', x); }).join(sep)).replace('{bi}', bi.map(function (x) { return lab('i', x); }).join(sep))));
+    }
+    if (!any3) s3.appendChild(h('p', 'axis-none', T.axisNoCommon));
+  }
 
   function edgeItem(e, otherId, dir) {
     var o = byId[otherId];
@@ -319,6 +585,7 @@
       src.appendChild(a);
     } else src.appendChild(document.createTextNode(e.source.name));
     box.appendChild(src);
+    box.appendChild(axesBlock(e));
     return box;
   }
 
@@ -552,10 +819,38 @@
     var ins = DATA.influences.filter(function (e) { return e.to === id && !e.mutual; });
     var outs = DATA.influences.filter(function (e) { return e.from === id && !e.mutual; });
     var mates = DATA.influences.filter(function (e) { return e.mutual && (e.from === id || e.to === id); });
-    drawGraph(id);
+    drawCurrent(id);
     drawPanel(byId[id], ins, outs, mates);
     document.title = pick(byId[id].name) + ' — ' + T.titleSuffix;
   }
+
+  // グラフの拡大：画面全体に広げる。Fullscreen API が使えない環境では、画面いっぱいの重ね表示にする。Esc でも閉じる
+  (function () {
+    var wrap = document.getElementById('graphWrap'), btn = document.getElementById('graphFull');
+    if (!wrap || !btn) return;
+    var label = btn.querySelector('span');
+    var fake = false;
+    function isFull() { return !!(document.fullscreenElement === wrap || fake); }
+    function sync() {
+      var on = isFull();
+      wrap.classList.toggle('is-full', on);
+      document.documentElement.classList.toggle('graph-lock', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      label.textContent = on ? T.fullscreenExit : T.fullscreen;
+    }
+    function open() {
+      if (wrap.requestFullscreen) wrap.requestFullscreen().catch(function () { fake = true; sync(); });
+      else { fake = true; sync(); }
+    }
+    function close() {
+      fake = false;
+      if (document.fullscreenElement) document.exitFullscreen();
+      sync();
+    }
+    btn.addEventListener('click', function () { if (isFull()) close(); else open(); });
+    document.addEventListener('fullscreenchange', sync);
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && fake) close(); });
+  })();
 
   window.addEventListener('hashchange', render);
   render();

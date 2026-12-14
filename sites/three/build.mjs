@@ -40,6 +40,7 @@ export function buildThree(data, out) {
   <div class="graph-box"><svg id="three" viewBox="0 0 720 120" role="img" aria-label="${t.threeJs.graphLabel}"></svg></div>
   <p class="legend">${t.threeJs.legend}</p>
   <div class="shared"></div>
+  <section class="compare" hidden aria-live="polite"></section>
 </section>
 <section class="pick" aria-label="${t.threeJs.pickLabel}">
   <div class="picked" aria-live="polite"></div>

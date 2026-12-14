@@ -1,6 +1,7 @@
 // 全ページで分けあうデータ（/assets/data/）。ページに全監督のデータを埋めこむのをやめ、
 // 小さなファイルに分けて、要るときに要る分だけ読む。ブラウザがキャッシュするので、2ページ目からはほぼ待たない。
 //
+//   tags.json        比べるページ用。labels（g=ジャンル f=形式 t=テーマ i=表現上の個性 s=世界観 → [ja, en]）と、d（監督id → その5種類のタグの配列）
 //   core.json        すべてのページの土台。監督の名前・国・生没年などと、線の向きだけ（出典や説明は入れない）
 //                    d:  [id, 名前ja, 名前en, 国コード, 地域コード, 生年, 没年, ページあり(0/1), status, wikidata, 最高賞の数, 作品の数, ひとこと(ja), ひとこと(en)]
 //                    e:  [from, to, kind, 共作(0/1)]
@@ -20,7 +21,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mkdirSync, writeFileSync, copyFileSync, rmSync } from 'node:fs';
 import { hasPage, awardLabel } from '../../scripts/lib.mjs';
-import { relationTexts } from '../artistic.mjs';
+import { relationTexts, GENRES } from '../artistic.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const KIND = { mentor: 1, work: 2 }; // 線の種類を数字に（0 は影響）
@@ -77,6 +78,19 @@ export function buildData(data, out) {
     yc,
   };
   writeFileSync(join(dir, 'core.json'), JSON.stringify(core));
+
+  // tags.json：比べるページ用。監督ごとのタグ（ジャンル・形式・テーマ・表現上の個性・世界観）と、その日英ラベル
+  const lab = (map) => Object.fromEntries(Object.entries(map || {}).map(([k, v]) => [k, [v.ja, v.en]]));
+  const labels = {
+    g: Object.fromEntries(Object.entries(GENRES).map(([k, v]) => [k, [v.ja, v.en]])),
+    f: lab(data.tags?.forms), t: lab(data.tags?.themes), i: lab(data.tags?.identities), s: lab(data.tags?.settings),
+  };
+  const tagsOf = {};
+  for (const d of data.directors) {
+    const row = [d.genres, d.forms, d.themes, d.artistic_identities, d.settings].map((x) => x || []);
+    if (row.some((x) => x.length)) tagsOf[d.id] = row;
+  }
+  writeFileSync(join(dir, 'tags.json'), JSON.stringify({ labels, d: tagsOf }));
 
   // d/<頭文字>.json
   const chunks = {};

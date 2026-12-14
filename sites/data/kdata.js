@@ -1,5 +1,6 @@
 // 全ページで分けあうデータの読みこみ（assets/data/ のファイル。作り方は sites/data/build.mjs）。
 //   KDATA.core()      → 監督・線・仲間の土台（全ページで同じオブジェクトを使いまわす）
+//   KDATA.tags() → 監督ごとのタグとラベル（比べるページ用）
 //   KDATA.detail(ids) → その監督たちの最高賞・作品・線の説明と出典を読み、core の監督と線に書きこむ
 //   KDATA.films(decs) → 年代（1950, 1960 …）ごとの作品。'all' で全部
 // 読んだファイルは覚えておき、2回目からは読まない。
@@ -72,5 +73,6 @@
         .then(function (parts) { return [].concat.apply([], parts); });
     });
   }
-  window.KDATA = { core: loadCore, detail: detail, films: films, chunkOf: chunkOf };
+  function tags() { return get('tags.json'); }
+  window.KDATA = { core: loadCore, detail: detail, films: films, tags: tags, chunkOf: chunkOf };
 })();

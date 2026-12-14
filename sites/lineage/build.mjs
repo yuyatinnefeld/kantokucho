@@ -64,7 +64,32 @@ export function buildLineage(data, out) {
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-work"/></svg>${t.js.legendItems.work}</li>
     <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
   </ul>
-  <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
+  <div class="graph-wrap" id="graphWrap">
+    <div class="graph-bar">
+      <div class="lens-tabs" role="group" aria-label="${t.js.lensLabel}">
+        <button type="button" data-lens="history" aria-pressed="true">${t.js.lensHistory}</button>
+        <button type="button" data-lens="similar" aria-pressed="false">${t.js.lensSimilar}</button>
+        <button type="button" data-lens="contrast" aria-pressed="false">${t.js.lensContrast}</button>
+      </div>
+      <div class="graph-tools">
+        <div class="dsearch" id="dsearch">
+          <button type="button" class="graph-zoom dsearch-btn" id="dsearchBtn" aria-expanded="false" aria-label="${t.js.searchLabel}" title="${t.js.searchLabel}（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></button>
+          <div class="dsearch-pop" id="dsearchPop" hidden>
+            <input type="search" id="dsearchInput" placeholder="${t.js.searchPlaceholder}" autocomplete="off" aria-label="${t.js.searchLabel}">
+            <ul id="dsearchList" role="listbox"></ul>
+          </div>
+        </div>
+        <button type="button" class="graph-zoom" id="zoomOut" aria-label="${t.js.zoomOut}" title="${t.js.zoomOut}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        <button type="button" class="graph-zoom" id="zoomReset" aria-label="${t.js.zoomReset}" title="${t.js.zoomReset}"><span id="zoomPct">100%</span></button>
+        <button type="button" class="graph-zoom" id="zoomIn" aria-label="${t.js.zoomIn}" title="${t.js.zoomIn}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button type="button" class="graph-full" id="graphFull" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span>${t.js.fullscreen}</span></button>
+      </div>
+    </div>
+    <p class="lens-note" id="lensNote">${t.js.lensNoteHistory}</p>
+    <p class="lens-tip" id="lensTip">${t.js.lensTip}</p>
+    <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
+    <section class="axes-card" id="axesCard" aria-live="polite" hidden></section>
+  </div>
   <aside id="panel" aria-live="polite"></aside>
 </div>`;
 

@@ -719,7 +719,6 @@ article.about p, .prose p { margin: 1.5em 0; }
 
 /* DEEPER EXPLORATION のカード：アイコンと、Next と同じホバー */
 .cinema-card summary { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 14px; align-items: start; }
-.cinema-card-style summary { display: block; }
 .cinema-card-icon { width: 28px; height: 28px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .cinema-card, .next-recommendations a { transition: border-color .2s ease; }
 .cinema-card:hover, .next-recommendations a:hover { border-color: var(--accent); }
@@ -803,3 +802,7 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 
 .director-theme-sentence .theme-link { color: inherit; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 4px; }
 .director-theme-sentence .theme-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+/* カードのアイコン：やわらかい塗り。線だけの曲線には塗りをつけない */
+.cinema-card-icon circle, .cinema-card-icon .f { fill: var(--accent-soft); }
+.cinema-card-icon path:not(.f) { fill: none; }

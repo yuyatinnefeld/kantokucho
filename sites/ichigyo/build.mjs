@@ -565,10 +565,16 @@ const foldSection = (title, n, inner, open = false, side = '') => (n > FOLD_EDGE
 
 // DEEPER EXPLORATION のカードのアイコン（線だけ。色は style.css の --accent）
 const CARD_ICONS = {
-  work: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9.5h4M3 14.5h4M17 9.5h4M17 14.5h4"/>',
-  lineage: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 7v10M6 12h10"/>',
-  era: '<path d="M3 15c3-6 6-6 9 0s6 6 9 0"/><path d="M3 9c3-6 6-6 9 0s6 6 9 0" opacity=".45"/>',
-  world: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+  // 作品：重なる2つの円（リールの抽象）
+  work: '<circle cx="9.5" cy="10" r="5.5"/><circle cx="15" cy="14.5" r="4.5"/>',
+  // 作家性：ゆるやかな葉のような形と、ひとすじの流れ
+  style: '<path class="f" d="M12 3.5c4.3.9 7 4.2 6.6 8.6S14.7 20 10.6 19.3 4.2 15.5 5.2 11.2 8.4 4 12 3.5z"/><path d="M8.6 12.6c1.7-1.8 3.6-1.8 5.4-.2"/>',
+  // 系譜：枝がゆるやかに合流する3つの点
+  lineage: '<circle cx="5.5" cy="6" r="2.2"/><circle cx="5.5" cy="18" r="2.2"/><circle cx="18.5" cy="12" r="2.8"/><path d="M7.8 6.4c5 .2 6.6 3.2 8 5.1M7.8 17.6c5-.2 6.6-3.2 8-5.1"/>',
+  // 同じ仲間：重なり合う3つの円
+  era: '<circle cx="9" cy="9.5" r="4.6"/><circle cx="15" cy="9.5" r="4.6"/><circle cx="12" cy="15" r="4.6"/>',
+  // その年の世界：中心から広がる波紋
+  world: '<circle cx="12" cy="12" r="2.4"/><circle cx="12" cy="12" r="6.2" opacity=".65"/><circle cx="12" cy="12" r="9.6" opacity=".35"/>',
 };
 const cardIcon = (name) => `<svg class="cinema-card-icon" viewBox="0 0 24 24" aria-hidden="true">${CARD_ICONS[name]}</svg>`;
 
@@ -708,7 +714,7 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
   const shelfRow = shelves.length ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.onShelves)}</span><div class="style-shelves">${shelves.map(({ sh }) => `<a href="${home}shelves/#${sh.id}">${esc(sh.name[lang])}</a>`).join('')}</div></div>` : '';
   const body = [head, identities, idPanel, themeRow, settingRow, shelfRow].filter(Boolean).join('\n    ');
   return body ? `<details class="cinema-card cinema-card-style">
-    <summary><span class="cinema-card-text"><strong>${esc(t.styleTitle)}</strong><span>${esc(t.styleLead)}</span></span></summary>
+    <summary>${cardIcon('style')}<span class="cinema-card-text"><strong>${esc(t.styleTitle)}</strong><span>${esc(t.styleLead)}</span></span></summary>
     <div class="cinema-card-body style-body">
     ${body}
     </div>
@@ -773,7 +779,7 @@ function eraCard(c) {
 function nextSection({ lang, t, idx, home, next }) {
   const join = tagJoin(lang);
   const reason = (why) => {
-    if (why.kind === 'surprise') return t.nextSurprise(why.identities.map((identity) => esc(artisticIdentityLabel(identity, lang))).join(join), why.apart, why.far);
+    if (why.kind === 'surprise') return t.nextSurprise(why.identities.map((identity) => esc(artisticIdentityLabel(identity, lang))).join(join), why.themes.map((theme) => esc(themeLabel(theme, lang))).join(join));
     if (why.kind === 'style') {
       return [...why.shelves.map((shelf) => t.nextShelf(esc(shelf.name[lang]))), ...(why.genres.length ? [t.nextGenres(why.genres.map((genre) => esc(genreLabel(genre, lang))).join(join))] : [])].join(lang === 'ja' ? ' / ' : ' · ');
     }
@@ -1289,16 +1295,19 @@ export function buildIchigyo(data, out) {
     // 意外な接点：表現上の個性が共通なのに、直接の影響の線も同じ運動もない監督。国と時代が離れているほど優先
     const linked = new Set([...(idx.incoming.get(d.id) || []).map((e) => e.from), ...(idx.outgoing.get(d.id) || []).map((e) => e.to)]);
     const sameMove = new Set((movesOf.get(d.id) || []).flatMap((m) => m.members));
+    // 表現上の個性とテーマの両方が共通するときだけ。「権力」「家族」「アイデンティティ」は、ほぼ全員に付いているので、共通に数えない
+    const BROAD = new Set(['power', 'family', 'identity']);
     const surprises = withPages.map((o) => {
       const identities = (d.artistic_identities || []).filter((identity) => (o.artistic_identities || []).includes(identity));
+      const themes = (d.themes || []).filter((theme) => !BROAD.has(theme) && (o.themes || []).includes(theme));
       const apart = d.country !== o.country;
       const gap = Number.isInteger(d.born) && Number.isInteger(o.born) ? Math.abs(d.born - o.born) : 0;
-      return { id: o.id, identities, apart, far: gap >= 20, score: identities.length * 10 + (apart ? 6 : 0) + (gap >= 25 ? 4 : gap >= 12 ? 2 : 0) + (hash(d.id + o.id) % 9) };
-    }).filter((o) => o.id !== d.id && o.identities.length && !linked.has(o.id) && !sameMove.has(o.id))
+      return { id: o.id, identities, themes, apart, far: gap >= 20, score: identities.length * 10 + themes.length * 8 + (apart ? 6 : 0) + (gap >= 25 ? 4 : gap >= 12 ? 2 : 0) + (hash(d.id + o.id) % 9) };
+    }).filter((o) => o.id !== d.id && o.identities.length && o.themes.length && !linked.has(o.id) && !sameMove.has(o.id))
       .sort((a, b) => b.score - a.score);
     const takeSurprise = () => {
       const c = surprises.find((x) => !selected.has(x.id));
-      return c && add(c, { kind: 'surprise', identities: c.identities, apart: c.apart, far: c.far });
+      return c && add(c, { kind: 'surprise', identities: c.identities, themes: c.themes, apart: c.apart, far: c.far });
     };
     takeSurprise();
 

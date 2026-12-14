@@ -170,3 +170,114 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 /* パネルの一覧：最初の2件だけ見せ、残りは「ほかN人」にたたむ */
 .panel-rest > summary { padding: 14px 0; list-style: none; cursor: pointer; font-size: 13px; color: var(--accent); }
 .panel-rest > summary::-webkit-details-marker { display: none; }
+
+/* グラフの拡大 */
+.graph-wrap { position: relative; }
+.graph-full { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px 6px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.graph-full svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.graph-full:hover { border-color: var(--accent); color: var(--accent); }
+.graph-wrap.is-full { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; padding: 16px; background: var(--paper); overflow: auto; }
+.graph-wrap:fullscreen { display: flex; flex-direction: column; padding: 16px; background: var(--paper); overflow: auto; }
+.graph-wrap.is-full .graph-box, .graph-wrap:fullscreen .graph-box { flex: 1 1 auto; min-height: 0; border-radius: 12px; overflow: auto; }
+html.graph-lock { overflow: hidden; }
+
+/* 線ごとの「3つの軸」 */
+#panel .axes { margin-top: 10px; }
+#panel .axes > summary { display: inline-block; padding: 3px 12px; border: 1px solid var(--accent-hair); border-radius: 999px; font-size: 12px; color: var(--accent); cursor: pointer; list-style: none; }
+#panel .axes > summary::-webkit-details-marker { display: none; }
+#panel .axes[open] > summary { background: var(--accent-soft); }
+#panel .axes-body { margin-top: 12px; padding: 4px 14px 8px; border-left: 3px solid var(--accent-hair); }
+#panel .axis { padding: 8px 0; }
+#panel .axis + .axis { border-top: 1px dotted var(--hair); }
+#panel .axis h4 { margin: 0 0 6px; font-family: var(--serif); font-size: 15px; font-weight: 400; color: var(--ink); }
+#panel .axis-line { margin: 4px 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
+#panel .axis-line strong { margin-right: 8px; font-weight: 600; color: var(--ink); }
+#panel .axis-tag { display: inline-block; margin: 0 4px 3px 0; padding: 0 9px; border: 1px solid var(--hair); border-radius: 999px; font-size: 12px; line-height: 20px; color: var(--ink); }
+#panel .axis-tag.both { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+#panel .axis-tag.new { border-style: dashed; border-color: var(--accent); }
+#panel .axis-tag.drop { color: var(--sub); text-decoration: line-through; text-decoration-color: var(--hair); }
+#panel .axis-contrast { margin: 8px 0 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--ink); }
+#panel .axis-none { margin: 0; font-size: 12px; color: var(--sub); }
+
+/* 見方の切り替えと、ズーム */
+.graph-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.lens-tabs { display: inline-flex; gap: 6px; }
+.lens-tabs button, .graph-zoom { padding: 6px 14px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.lens-tabs button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-fill); color: #fff; }
+.lens-tabs button:hover, .graph-zoom:hover { border-color: var(--accent); }
+.graph-tools { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.graph-zoom { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 32px; padding: 0 10px; }
+.graph-zoom svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.graph-zoom span { font-size: 12px; font-variant-numeric: tabular-nums; }
+.lens-note { margin: 0 0 12px; font-size: 13px; color: var(--sub); }
+.lens-note:empty { display: none; }
+#graph .lens-line { fill: none; }
+#graph .lens-line.sim { stroke: var(--accent); stroke-opacity: .55; stroke-dasharray: 2 5; stroke-linecap: round; }
+#graph .lens-line.con { stroke: var(--accent); stroke-opacity: .75; stroke-dasharray: 7 5; }
+#graph .lens-cap { font-size: 13px; fill: var(--ink); }
+#graph .lens-cap.sub { font-size: 12px; fill: var(--sub); }
+
+/* 線を押したときの「3つの軸」カード、見つけやすいボタン */
+.lens-tip { margin: -6px 0 12px; font-size: 12px; color: var(--accent); }
+#graph .lines path.hit { cursor: pointer; }
+.axes-card { margin-top: 14px; padding: 16px 18px 10px; border: 1px solid var(--accent-hair); border-left: 4px solid var(--accent); border-radius: 12px; background: var(--card); }
+.axes-card[hidden] { display: none; }
+.axes-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.axes-card-head h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 400; }
+.axes-close { padding: 3px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
+.axes-close:hover { border-color: var(--accent); color: var(--accent); }
+.axes-what { margin: 10px 0 4px; font-size: 14px; line-height: 1.8; }
+.axes-rel { margin: 4px 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
+.axes-src { margin: 4px 0 0; font-size: 12px; color: var(--sub); }
+.axes-src a { color: var(--sub); }
+.axes-card .axes-body { margin-top: 10px; padding: 0 0 4px; border-left: 0; }
+.axes-card .axis { padding: 10px 0; }
+.axes-card .axis + .axis { border-top: 1px dotted var(--hair); }
+.axes-card .axis h4 { margin: 0 0 6px; font-family: var(--serif); font-size: 16px; font-weight: 400; }
+.axes-card .axis-line { margin: 4px 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
+.axes-card .axis-line strong { margin-right: 8px; font-weight: 600; color: var(--ink); }
+.axes-card .axis-tag { display: inline-block; margin: 0 4px 3px 0; padding: 0 9px; border: 1px solid var(--hair); border-radius: 999px; font-size: 12px; line-height: 20px; color: var(--ink); }
+.axes-card .axis-tag.both { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.axes-card .axis-tag.new { border-style: dashed; border-color: var(--accent); }
+.axes-card .axis-tag.drop { color: var(--sub); text-decoration: line-through; text-decoration-color: var(--hair); }
+.axes-card .axis-contrast { margin: 8px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.8; }
+.axes-card .axis-none { margin: 0; font-size: 12px; color: var(--sub); }
+.axes-card .kind { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; font-size: 12px; border: 1px solid var(--accent); color: var(--accent); }
+.axes-card .kind-work { border-color: var(--work); color: var(--work); background: var(--work-soft); }
+/* 線の一覧の「3つの軸で見る」ボタンを、はっきりしたボタンに */
+#panel .axes > summary { padding: 5px 14px; border-color: var(--accent); background: var(--accent-soft); font-size: 13px; font-weight: 600; }
+#panel .axes > summary::before { content: "◇ "; }
+#panel .axes[open] > summary { background: var(--accent-fill); color: #fff; }
+/* 名札（pcard）：幅はそのままで、少し細く・小さく */
+.pcard { border-radius: 12px; }
+.pcard-body { padding: 9px 22px; border-left-width: 5px; }
+.pcard h2 { margin: 2px 0 0; font-size: 25px; line-height: 1.2; }
+.pcard-other { margin: 2px 0 0; font-size: 12px; }
+.pcard-line { margin: 4px 0 0; font-size: 15px; line-height: 1.6; }
+.pcard-go { gap: 1px; min-width: 150px; padding: 12px 16px; }
+.pcard-go b { font-size: 25px; }
+.pcard-cta { margin-top: 6px; font-size: 11px; }
+@media (max-width: 640px) { .pcard-go { padding: 12px 14px; } }
+
+/* 監督名の検索：虫眼鏡のボタンだけを置き、押したときに小さな欄を開く */
+.dsearch { position: relative; }
+.dsearch-btn { padding: 0 9px; }
+.dsearch-pop { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; width: 260px; padding: 8px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); }
+.dsearch-pop[hidden] { display: none; }
+.dsearch-pop input { box-sizing: border-box; width: 100%; padding: 7px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; }
+.dsearch-pop input:focus { outline: none; border-color: var(--accent); }
+.dsearch-pop ul { margin: 6px 0 0; padding: 0; list-style: none; max-height: 280px; overflow-y: auto; }
+.dsearch-pop li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 10px; border-radius: 8px; font-size: 14px; cursor: pointer; }
+.dsearch-pop li span { font-size: 12px; color: var(--sub); }
+.dsearch-pop li.on, .dsearch-pop li:hover { background: var(--accent-soft); color: var(--accent); }
+.dsearch-pop li.none { cursor: default; color: var(--sub); }
+.dsearch-pop li.none:hover { background: transparent; color: var(--sub); }
+/* 検索ボタン：大きさとアイコンはそのままで、アクセント色の枠と淡い地で目立たせる */
+.dsearch-btn { border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent); }
+.dsearch-btn svg { stroke-width: 2.2; }
+.dsearch-btn:hover, .dsearch-btn[aria-expanded="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+/* 線の一覧の「3つの軸で見る」：赤をやめて、落ち着いたボタンに */
+#panel .axes > summary { border: 1px solid var(--hair); background: var(--paper); color: var(--ink); font-weight: 500; }
+#panel .axes > summary::before { content: "◇ "; color: var(--sub); }
+#panel .axes > summary:hover { border-color: var(--sub); }
+#panel .axes[open] > summary { background: var(--field); border-color: var(--sub); color: var(--ink); }
