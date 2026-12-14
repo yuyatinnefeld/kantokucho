@@ -178,8 +178,8 @@ export const T = {
     homeJourneyLabel: 'このサイトのたどり方',
     homeJourney: [
       { title: '監督を知る', text: '気になる監督に出会う。' },
-      { title: '深く知る', text: '作品・作風・系譜をたどる。' },
-      { title: '次の発見へ', text: 'つながりから、別の監督へ。' },
+      { title: '深く知る', text: '作品、作風、系譜をたどる。' },
+      { title: '次の発見へ', text: 'つながりを次へつなぐ。' },
     ],
     peersTitle: (y) => `同い年の監督（${y}年生まれ）`, peersYear: (y) => `${y}年には、ほかに何があった？`, peersLead: '何歳で撮ったかを並べました。点は作品で（同じ年の作品は重なります）、金色は最高賞です。年齢は公開年 − 生年です。', peersFirst: (n) => `最初の1本 ${n}歳`, peersAge: (n) => `${n}歳`, sameMoveTitle: '同じ仲間', sameMovePage: 'この運動のページへ →', mapTitle: '系譜の図', mapNote: (n) => `真ん中が${n}。左は影響を受けた監督、右は影響を与えた監督で、それぞれ2世代先までです。名前を押すと、系譜のページでその先をたどれます。`, mapIn: '← 影響を受けた', mapOut: '影響を与えた →', mapMore: (n) => `ほか${n}人`, worksLabel: '作品', worksCount: (n) => `${n}本`, deeperTitle: 'さらに深くたどる',
     profileStart: '01 — ここからはじめる', careerTitle: '作品でたどる', workLead: '作品とフィルモグラフィー', styleTitle: '作風と棚でたどる', styleLead: '世界観・表現上の個性・棚から知る', identityPageTitle: '表現上の個性', identityPageLead: '映画の形式や表現のあり方から、監督の作家性をたどります。', identityPageNote: '「主義」と呼んでいても、歴史上の運動とは限りません。背景・大切にする点・たとえを添えた監督帳独自の読み方で、複数のタグが付くこともあります。', identityIndexLabel: '表現上の個性一覧', identityBackground: '背景・源流', identityFocus: '大切にすること', identityAnalogy: 'たとえると', genrePageTitle: 'ジャンル', genrePageLead: '物語の型や観客に届く体験から、監督をたどります。', genrePageNote: 'ジャンルの境目は重なり、一人の監督に複数のタグが付くことがあります。タグは全作品ではなく、登録された作品群に見られる傾向を示します。', genreIndexLabel: 'ジャンル一覧', genreDefinition: 'どんなジャンル？', genreFocus: '見どころ', genreAnalogy: 'たとえると', identityShowDirectors: '監督を見る', identityHideDirectors: '監督を隠す', identityDirectorCount: (n) => `${n}人`, identityNoDirectors: 'このタグの監督は、まだ登録されていません。', cinemaTitle: '03 — 作家性を理解する', nextWhere: '次にどこへ', lineageTitle: '系譜', eraTitle: '同じ仲間', eraLead: '同じ運動にいる監督', lineageCardLead: '系譜ページを開く。', lineageOpen: '系譜ページを開く →', connectionsTitle: 'つながり', connectionsLead: '似た監督',

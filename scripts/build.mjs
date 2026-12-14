@@ -51,7 +51,8 @@ const meta = {
       ja: '出典（監督帳）を表示すれば、個人・研究・非営利の利用は自由です。商用（サービスへの組み込み、販売、AIの学習データなど）は事前にご相談ください。',
       en: 'Free for personal, research and non-commercial use with attribution (Kantoku-cho). Commercial use (embedding in a service, resale, AI training data, etc.) requires prior permission.',
     },
-    contact: 'yuyatinnefeld@gmail.com',
+    contact: 'Yuya Tinnefeld',
+    email: 'yuyatinnefeld@gmail.com',
   },
   generated: new Date().toISOString(),
 };
