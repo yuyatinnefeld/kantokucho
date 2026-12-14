@@ -6,5 +6,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1912
 died: 1982
 line: "リオのカーニバルに、ギリシャ神話を踊らせる"
+settings: [urban]
+artistic_identities: [poetic, humanism]
+line_en: "Making Greek myth dance in Rio's carnival"
+genres: [drama, romance]
+themes: [love, death, fate, tradition]
 films:
-  - { year: 1959, title: { ja: "黒いオルフェ", en: "Black Orpheus" }, line: null }
+  - { year: 1959, title: { ja: "黒いオルフェ", en: "Black Orpheus" }, representative: true, line: null }

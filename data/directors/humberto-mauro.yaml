@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1897
 died: 1983
 line: "ブラジル映画の祖。田舎の光を撮った"
+settings: [rural]
+artistic_identities: [poetic, formalism]
+line_en: "The father of Brazilian cinema. Filmed the light of the countryside"
+genres: [drama]
+themes: [tradition, nature, labor]
 films:
-  - { year: 1933, title: { ja: "Ganga Bruta", en: "Ganga Bruta" }, line: null }
+  - { year: 1933, title: { ja: "Ganga Bruta", en: "Ganga Bruta" }, representative: true, line: null }

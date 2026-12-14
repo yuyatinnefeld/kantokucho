@@ -7,8 +7,13 @@ region: europe
 born: 1955
 died: null
 line: "実際の事件を、揺れる手持ちで再現する"
+settings: [war-torn, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Reenacting real events with a shaking handheld camera"
+genres: [thriller, drama, war]
+themes: [power, control, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2002, title: { ja: "ブラディ・サンデー", en: "Bloody Sunday" }, line: null }
-  - { year: 2006, title: { ja: "ユナイテッド93", en: "United 93" }, line: null }
-  - { year: 2013, title: { ja: "キャプテン・フィリップス", en: "Captain Phillips" }, line: null }
+  - { year: 2002, title: { ja: "ブラディ・サンデー", en: "Bloody Sunday" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "ユナイテッド93", en: "United 93" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "キャプテン・フィリップス", en: "Captain Phillips" }, representative: true, line: null }

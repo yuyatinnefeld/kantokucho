@@ -7,10 +7,15 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "気まずい沈黙を、長く見せて笑わせる"
+settings: [interior, urban]
+artistic_identities: [absurdism, social-critical, formalism]
+line_en: "Making you laugh by holding an awkward silence"
+genres: [satire, comedy, drama]
+themes: [class, power, control, inequality, morality]
 films:
   - { year: 2004, title: { ja: "The Guitar Mongoloid", en: "The Guitar Mongoloid" }, line: null }
   - { year: 2008, title: { ja: "Involuntary", en: "Involuntary" }, line: null }
   - { year: 2011, title: { ja: "Play", en: "Play" }, line: null }
-  - { year: 2014, title: { ja: "フレンチアルプスで起きたこと", en: "Force Majeure" }, line: null }
-  - { year: 2017, title: { ja: "ザ・スクエア 思いやりの聖域", en: "The Square" }, line: null }
-  - { year: 2022, title: { ja: "逆転のトライアングル", en: "Triangle of Sadness" }, line: null }
+  - { year: 2014, title: { ja: "フレンチアルプスで起きたこと", en: "Force Majeure" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "ザ・スクエア 思いやりの聖域", en: "The Square" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "逆転のトライアングル", en: "Triangle of Sadness" }, representative: true, line: null }

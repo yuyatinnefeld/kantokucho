@@ -6,7 +6,12 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1962
 died: null
 line: "歌と色と恋を、舞台のように盛る"
+settings: [urban]
+artistic_identities: [formalism, expressionism]
+line_en: "Piling on songs, colour and romance like a stage show"
+genres: [romance, drama]
+themes: [love, dream, cinema, desire]
 films:
-  - { year: 1992, title: { ja: "ダンシング・ヒーロー", en: "Strictly Ballroom" }, line: null }
-  - { year: 2001, title: { ja: "ムーラン・ルージュ", en: "Moulin Rouge!" }, line: null }
-  - { year: 2022, title: { ja: "エルヴィス", en: "Elvis" }, line: null }
+  - { year: 1992, title: { ja: "ダンシング・ヒーロー", en: "Strictly Ballroom" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "ムーラン・ルージュ", en: "Moulin Rouge!" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "エルヴィス", en: "Elvis" }, representative: true, line: null }

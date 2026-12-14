@@ -7,9 +7,14 @@ region: east-asia
 born: 1962
 died: null
 line: "香港の恋と移民を、甘く苦く撮る"
+settings: [urban]
+artistic_identities: [realism, humanism, poetic]
+line_en: "Hong Kong love and migration, bittersweet"
+genres: [drama, romance]
+themes: [love, relationship, youth, memory, family]
 partial: true   # 全作品ではない
 films:
-  - { year: 1996, title: { ja: "ラヴソング", en: "Comrades: Almost a Love Story" }, line: null }
-  - { year: 2005, title: { ja: "ウィンター・ソング", en: "Perhaps Love" }, line: null }
-  - { year: 2007, title: { ja: "ウォーロード／男たちの誓い", en: "The Warlords" }, line: null }
+  - { year: 1996, title: { ja: "ラヴソング", en: "Comrades: Almost a Love Story" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "ウィンター・ソング", en: "Perhaps Love" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "ウォーロード／男たちの誓い", en: "The Warlords" }, representative: true, line: null }
   - { year: 2014, title: { ja: "最愛の子", en: "Dearest" }, line: null }

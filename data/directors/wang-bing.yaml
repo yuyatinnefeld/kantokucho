@@ -7,13 +7,19 @@ region: east-asia
 born: 1967
 died: null
 line: "何時間でも、そこにいる人を撮り続ける"
+settings: [urban, rural]
+artistic_identities: [realism, minimalism, social-critical]
+line_en: "Keeps filming the people who are there, for as many hours as it takes"
+forms: [documentary]
+genres: [social, history]
+themes: [labor, memory, inequality, death, time]
 films:
-  - { year: 2003, title: { ja: "鉄西区", en: "Tie Xi Qu: West of the Tracks" }, line: null }
+  - { year: 2003, title: { ja: "鉄西区", en: "Tie Xi Qu: West of the Tracks" }, representative: true, line: null }
   - { year: 2007, title: { ja: "鳳鳴 中国の記憶", en: "Fengming, a Chinese Memoir" }, line: null }
   - { year: 2010, title: { ja: "無言歌", en: "The Ditch" }, line: null }
   - { year: 2012, title: { ja: "三姉妹 雲南の子", en: "Three Sisters" }, line: null }
   - { year: 2013, title: { ja: "収容病棟", en: "'Til Madness Do Us Part" }, line: null }
   - { year: 2016, title: { ja: "苦い銭", en: "Bitter Money" }, line: null }
   - { year: 2017, title: { ja: "ファンさん", en: "Mrs. Fang" }, line: null }
-  - { year: 2018, title: { ja: "死霊魂", en: "Dead Souls" }, line: null }
-  - { year: 2023, title: { ja: "青春", en: "Youth (Spring)" }, line: null }
+  - { year: 2018, title: { ja: "死霊魂", en: "Dead Souls" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "青春", en: "Youth (Spring)" }, representative: true, line: null }

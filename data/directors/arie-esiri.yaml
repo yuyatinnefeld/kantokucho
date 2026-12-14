@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1985  # The Guardian Nigeria 2020／Rialto Film
 died: null
 line: "ラゴスで、ここではないどこかを夢見る"
+settings: [urban, interior]
+artistic_identities: [poetic, realism]
+line_en: "Dreaming of somewhere other than here, in Lagos"
+genres: [drama]
+themes: [family, migration, youth, dream]
 films:
-  - { year: 2020, title: { ja: "Eyimofe", en: "Eyimofe (This Is My Desire)" }, line: null }
+  - { year: 2020, title: { ja: "Eyimofe", en: "Eyimofe (This Is My Desire)" }, representative: true, line: null }

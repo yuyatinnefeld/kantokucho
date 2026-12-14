@@ -7,7 +7,12 @@ region: latin-america
 born: 1943
 died: null
 line: "メキシコの貧しい恋と罪を、長回しで撮る"
+settings: [urban, interior]
+artistic_identities: [existentialism, social-critical, realism]
+line_en: "Poor love and sin in Mexico, filmed in long takes"
+genres: [drama, crime]
+themes: [desire, guilt, power, loneliness]
 partial: true   # 全作品ではない
 films:
-  - { year: 1993, title: { ja: "始まりと終わり", en: "The Beginning and the End" }, line: null }
-  - { year: 1996, title: { ja: "深紅の愛", en: "Deep Crimson" }, line: null }
+  - { year: 1993, title: { ja: "始まりと終わり", en: "The Beginning and the End" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "深紅の愛", en: "Deep Crimson" }, representative: true, line: null }

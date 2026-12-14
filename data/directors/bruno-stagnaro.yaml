@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1973
 died: null
 line: "ブエノスアイレスの路上の若者を撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Young people on the streets of Buenos Aires"
+genres: [crime, drama]
+themes: [class, labor, inequality, youth]
 films:
-  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, line: null }
+  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, representative: true, line: null }

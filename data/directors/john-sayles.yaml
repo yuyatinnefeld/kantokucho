@@ -6,7 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1950
 died: null
 line: "アメリカの片隅の共同体を、群像で描く"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Communities in corners of America, as ensemble portraits"
+genres: [drama]
+themes: [class, labor, social-conflict]
 films:
-  - { year: 1979, title: { ja: "セコーカス・セブン", en: "Return of the Secaucus 7" }, line: null }
-  - { year: 1987, title: { ja: "メイトワン 1920", en: "Matewan" }, line: null }
-  - { year: 1996, title: { ja: "真実の囁き", en: "Lone Star" }, line: null }
+  - { year: 1979, title: { ja: "セコーカス・セブン", en: "Return of the Secaucus 7" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "メイトワン 1920", en: "Matewan" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "真実の囁き", en: "Lone Star" }, representative: true, line: null }

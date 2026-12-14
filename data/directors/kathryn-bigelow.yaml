@@ -7,12 +7,17 @@ region: north-america
 born: 1951
 died: null
 line: "戦場の緊張を、肌で感じさせる"
+settings: [war-torn, urban]
+artistic_identities: [realism, formalism, social-critical]
+line_en: "Making you feel the tension of the battlefield on your skin"
+genres: [action, thriller, war, drama]
+themes: [gender, morality, honor, death, control]
 partial: true   # 全作品ではない
 films:
   - { year: 1987, title: { ja: "ニア・ダーク／月夜の出来事", en: "Near Dark" }, line: null }
-  - { year: 1991, title: { ja: "ハートブルー", en: "Point Break" }, line: null }
+  - { year: 1991, title: { ja: "ハートブルー", en: "Point Break" }, representative: true, line: null }
   - { year: 1995, title: { ja: "ストレンジ・デイズ", en: "Strange Days" }, line: null }
-  - { year: 2008, title: { ja: "ハート・ロッカー", en: "The Hurt Locker" }, line: null }
-  - { year: 2012, title: { ja: "ゼロ・ダーク・サーティ", en: "Zero Dark Thirty" }, line: null }
+  - { year: 2008, title: { ja: "ハート・ロッカー", en: "The Hurt Locker" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "ゼロ・ダーク・サーティ", en: "Zero Dark Thirty" }, representative: true, line: null }
   - { year: 2017, title: { ja: "デトロイト", en: "Detroit" }, line: null }
   - { year: 2025, title: { ja: "ハウス・オブ・ダイナマイト", en: "A House of Dynamite" }, line: null }

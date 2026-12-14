@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1898
 died: 1959
 line: "早口と騒ぎの中に、アメリカの皮肉"
+settings: [urban]
+artistic_identities: [absurdism, social-critical]
+line_en: "American irony in fast talk and uproar"
+genres: [comedy]
+themes: [cinema, class, love]
 films:
-  - { year: 1941, title: { ja: "レディ・イヴ", en: "The Lady Eve" }, line: null }
-  - { year: 1941, title: { ja: "サリヴァンの旅", en: "Sullivan’s Travels" }, line: null }
+  - { year: 1941, title: { ja: "レディ・イヴ", en: "The Lady Eve" }, representative: true, line: null }
+  - { year: 1941, title: { ja: "サリヴァンの旅", en: "Sullivan’s Travels" }, representative: true, line: null }

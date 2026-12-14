@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1940
 died: 2025
 line: "ブラジルの民衆と歴史を、祭りの色で"
+settings: [rural, coastal]
+artistic_identities: [poetic, social-critical]
+line_en: "Brazil's people and history in festival colours"
+genres: [drama]
+themes: [tradition, class, colonialism, religion]
 films:
-  - { year: 1963, title: { ja: "Ganga Zumba", en: "Ganga Zumba" }, line: null }
-  - { year: 1979, title: { ja: "バイ・バイ・ブラジル", en: "Bye Bye Brazil" }, line: null }
+  - { year: 1963, title: { ja: "Ganga Zumba", en: "Ganga Zumba" }, representative: true, line: null }
+  - { year: 1979, title: { ja: "バイ・バイ・ブラジル", en: "Bye Bye Brazil" }, representative: true, line: null }

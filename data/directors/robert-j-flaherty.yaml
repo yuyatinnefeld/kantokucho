@@ -6,6 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1884
 died: 1951
 line: "極北や島の暮らしを、記録映画の始まりに"
+settings: [wilderness, coastal]
+artistic_identities: [realism, poetic, humanism]
+line_en: "Life in the Arctic and on islands, at the dawn of documentary"
+forms: [documentary, silent]
+genres: [social]
+themes: [nature, tradition, labor, colonialism]
 films:
-  - { year: 1922, title: { ja: "極北のナヌーク", en: "Nanook of the North" }, line: null }
-  - { year: 1934, title: { ja: "アラン", en: "Man of Aran" }, line: null }
+  - { year: 1922, title: { ja: "極北のナヌーク", en: "Nanook of the North" }, representative: true, line: null }
+  - { year: 1934, title: { ja: "アラン", en: "Man of Aran" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1961
 died: null
 line: "島々の伝統と体を、詩のように撮る"
+settings: [coastal, rural]
+artistic_identities: [poetic, social-critical]
+line_en: "The traditions and bodies of the islands, filmed like poetry"
+genres: [drama]
+themes: [tradition, power, body, nature, colonialism]
 films:
-  - { year: 1998, title: { ja: "枕の上の葉", en: "Leaf on a Pillow" }, line: null }
-  - { year: 2018, title: { ja: "Memories of My Body", en: "Memories of My Body" }, line: null }
+  - { year: 1998, title: { ja: "枕の上の葉", en: "Leaf on a Pillow" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "Memories of My Body", en: "Memories of My Body" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1923
 died: 2002
 line: "男たちの血と義を、武侠に刻んだ"
+settings: [historical]
+artistic_identities: [formalism, expressionism]
+line_en: "Carving men's blood and righteousness into swordplay"
+genres: [action, history]
+themes: [honor, death, youth, body]
 films:
-  - { year: 1967, title: { ja: "片腕必殺剣", en: "The One-Armed Swordsman" }, line: null }
-  - { year: 1973, title: { ja: "刺馬", en: "The Blood Brothers" }, line: null }
+  - { year: 1967, title: { ja: "片腕必殺剣", en: "The One-Armed Swordsman" }, representative: true, line: null }
+  - { year: 1973, title: { ja: "刺馬", en: "The Blood Brothers" }, representative: true, line: null }

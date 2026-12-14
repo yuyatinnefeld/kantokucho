@@ -7,7 +7,12 @@ region: middle-east
 born: 1950
 died: null
 line: "パレスチナの村の暮らしを、内側から撮る"
+settings: [rural, war-torn]
+artistic_identities: [realism, poetic, humanism]
+line_en: "Filming Palestinian village life from the inside"
+genres: [drama, social]
+themes: [migration, identity, memory, tradition]
 partial: true   # 全作品ではない
 films:
-  - { year: 1980, title: { ja: "豊饒な記憶", en: "Fertile Memory" }, line: null }
-  - { year: 1987, title: { ja: "ガリレアの婚礼", en: "Wedding in Galilee" }, line: null }
+  - { year: 1980, title: { ja: "豊饒な記憶", en: "Fertile Memory" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "ガリレアの婚礼", en: "Wedding in Galilee" }, representative: true, line: null }

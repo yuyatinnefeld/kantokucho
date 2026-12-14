@@ -7,5 +7,10 @@ region: europe
 born: 1899
 died: 1962
 line: "生涯一本、悪夢のような子どもの逃避行"
+settings: [rural]
+artistic_identities: [expressionism, poetic]
+line_en: "One film in a lifetime: a nightmarish flight of two children"
+genres: [thriller, drama]
+themes: [religion, morality, fate]
 films:
-  - { year: 1955, title: { ja: "狩人の夜", en: "The Night of the Hunter" }, line: null }
+  - { year: 1955, title: { ja: "狩人の夜", en: "The Night of the Hunter" }, representative: true, line: null }

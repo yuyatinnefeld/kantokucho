@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1898
 died: 1981
 line: "歌とおかしみで、パリの下町を軽やかに"
+settings: [urban]
+artistic_identities: [formalism, poetic, surrealism]
+line_en: "Paris's back streets, light with song and humour"
+genres: [comedy, fantasy]
+themes: [love, dream, class, tradition]
 films:
-  - { year: 1930, title: { ja: "巴里の屋根の下", en: "Under the Roofs of Paris" }, line: null }
-  - { year: 1931, title: { ja: "自由を我等に", en: "À nous la liberté" }, line: null }
+  - { year: 1930, title: { ja: "巴里の屋根の下", en: "Under the Roofs of Paris" }, representative: true, line: null }
+  - { year: 1931, title: { ja: "自由を我等に", en: "À nous la liberté" }, representative: true, line: null }

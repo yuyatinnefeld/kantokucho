@@ -2,7 +2,7 @@
 // 運動のページには、仲間どうしの線も添える。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, index, years, hasPage } from '../../scripts/lib.mjs';
+import { esc, index, years, hasPage, dirLine, lineLang } from '../../scripts/lib.mjs';
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { writePage, copyAssets, otherLang, regionChips } from '../common.mjs';
@@ -121,7 +121,7 @@ ${cards}
 
       const people = ms.map((d) => `<li>
   <p class="who">${name(d.id)}<span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span></p>
-  ${d.line ? `<p class="line" lang="ja">${esc(d.line)}</p>` : ''}
+  ${dirLine(d, lang) ? `<p class="line" lang="${lineLang(d, lang)}">${esc(dirLine(d, lang))}</p>` : ''}
   ${topFilms(d, m).length ? `<p class="films">${topFilms(d, m).map((f) => `<span class="film-t">${esc(lang === 'ja' ? f.title.ja : (f.title.en || f.title.ja))}<a class="y" href="../../year/#${f.year}">${f.year}</a></span>`).join('')}</p>` : ''}
 </li>`).join('\n');
 
@@ -131,7 +131,8 @@ ${cards}
 
       // 表現上の個性と舞台は、data/tags.yaml の語彙から引く
       const tagNames = (ids, vocab) => (ids || []).map((id) => esc(data.tags?.[vocab]?.[id]?.[lang] ?? id)).join(t.tagSep);
-      const core = tagNames(m.artistic_identities, 'identities');
+      // 表現上の個性は、その主義のページ（/<lang>/identity/#id）へのリンクにする
+      const core = (m.artistic_identities || []).map((id) => `<a href="../../identity/#${id}">${esc(data.tags?.identities?.[id]?.[lang] ?? id)}</a>`).join(t.tagSep);
       const settings = tagNames(m.settings, 'settings');
 
       const body = `

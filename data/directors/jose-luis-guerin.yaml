@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1960
 died: null
 line: "街の気配を、ただじっと見つめ続ける"
+settings: [urban]
+artistic_identities: [minimalism, poetic, realism]
+line_en: "Just keep watching the presence of a city"
+genres: [drama]
+themes: [time, memory, desire]
 films:
-  - { year: 1997, title: { ja: "影の列車", en: "Train of Shadows" }, line: null }
-  - { year: 2001, title: { ja: "工事中", en: "En construcción" }, line: null }
-  - { year: 2007, title: { ja: "シルビアのいる街で", en: "In the City of Sylvia" }, line: null }
+  - { year: 1997, title: { ja: "影の列車", en: "Train of Shadows" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "工事中", en: "En construcción" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "シルビアのいる街で", en: "In the City of Sylvia" }, representative: true, line: null }

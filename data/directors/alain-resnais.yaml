@@ -7,11 +7,16 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1922
 died: 2014
 line: "記憶と時間をばらして、もう一度編む"
+settings: [urban, war-torn, historical]
+artistic_identities: [formalism, poetic, existentialism]
+line_en: "Taking memory and time apart and editing them together again"
+genres: [drama, romance, mystery]
+themes: [memory, time, guilt, death, love]
 partial: true   # 全作品ではない
 films:
-  - { year: 1956, title: { ja: "夜と霧", en: "Night and Fog" }, line: null }
-  - { year: 1959, title: { ja: "二十四時間の情事", en: "Hiroshima mon amour" }, line: null }
-  - { year: 1961, title: { ja: "去年マリエンバートで", en: "Last Year at Marienbad" }, line: null }
+  - { year: 1956, title: { ja: "夜と霧", en: "Night and Fog" }, representative: true, line: null }
+  - { year: 1959, title: { ja: "二十四時間の情事", en: "Hiroshima mon amour" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "去年マリエンバートで", en: "Last Year at Marienbad" }, representative: true, line: null }
   - { year: 1963, title: { ja: "ミュリエル", en: "Muriel" }, line: null }
   - { year: 1966, title: { ja: "戦争は終った", en: "The War Is Over" }, line: null }
   - { year: 1968, title: { ja: "ジュ・テーム、ジュ・テーム", en: "Je t'aime, je t'aime" }, line: null }

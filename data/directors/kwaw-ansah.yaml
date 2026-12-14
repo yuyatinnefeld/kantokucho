@@ -7,7 +7,12 @@ region: africa
 born: 1941
 died: null
 line: "ガーナの植民地の記憶を、家族劇で撮る"
+settings: [rural, historical]
+artistic_identities: [social-critical, humanism]
+line_en: "Ghana's colonial memory, told as a family drama"
+genres: [drama]
+themes: [colonialism, tradition, religion]
 partial: true   # 全作品ではない
 films:
-  - { year: 1980, title: { ja: "アフリカの鍋で煮た愛", en: "Love Brewed in the African Pot" }, line: null }
-  - { year: 1988, title: { ja: "ヘリテージ・アフリカ", en: "Heritage Africa" }, line: null }
+  - { year: 1980, title: { ja: "アフリカの鍋で煮た愛", en: "Love Brewed in the African Pot" }, representative: true, line: null }
+  - { year: 1988, title: { ja: "ヘリテージ・アフリカ", en: "Heritage Africa" }, representative: true, line: null }

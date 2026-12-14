@@ -7,6 +7,11 @@ region: east-asia
 born: 1982
 died: null
 line: "社会運動の若者たちを、自分も画面に入って撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Filming young activists, with himself in the frame"
+genres: [drama]
+themes: [family, labor, cinema]
 partial: true   # 全作品ではない
 films:
-  - { year: 2018, title: { ja: "私たちの青春、台湾", en: "Our Youth in Taiwan" }, line: null }
+  - { year: 2018, title: { ja: "私たちの青春、台湾", en: "Our Youth in Taiwan" }, representative: true, line: null }

@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1967
 died: null
 line: "母になれない女と、型にはまらない先生"
+settings: [interior, urban]
+artistic_identities: [realism, humanism]
+line_en: "A woman who can't be a mother, and an unconventional teacher"
+genres: [drama]
+themes: [youth, childhood, gender, labor]
 films:
-  - { year: 2001, title: { ja: "The Days Between", en: "The Days Between" }, line: null }
-  - { year: 2007, title: { ja: "Madonnas", en: "Madonnas" }, line: null }
-  - { year: 2021, title: { ja: "Mr. Bachmann and His Class", en: "Mr. Bachmann and His Class" }, line: null }
+  - { year: 2001, title: { ja: "The Days Between", en: "The Days Between" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "Madonnas", en: "Madonnas" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "Mr. Bachmann and His Class", en: "Mr. Bachmann and His Class" }, representative: true, line: null }

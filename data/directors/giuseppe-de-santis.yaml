@@ -7,8 +7,13 @@ region: europe
 born: 1917
 died: 1997
 line: "田んぼで働く女たちを、熱く大衆的に撮る"
+settings: [rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Women working the rice fields, filmed with popular heat"
+genres: [drama, social]
+themes: [class, desire, social-conflict, family]
 partial: true   # 全作品ではない
 films:
-  - { year: 1949, title: { ja: "にがい米", en: "Bitter Rice" }, line: null }
-  - { year: 1950, title: { ja: "オリーブの下に平和はない", en: "No Peace Under the Olive Tree" }, line: null }
-  - { year: 1952, title: { ja: "ローマ11時", en: "Rome 11:00" }, line: null }
+  - { year: 1949, title: { ja: "にがい米", en: "Bitter Rice" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "オリーブの下に平和はない", en: "No Peace Under the Olive Tree" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "ローマ11時", en: "Rome 11:00" }, representative: true, line: null }

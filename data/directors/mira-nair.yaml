@@ -7,7 +7,12 @@ region: south-southeast-asia
 born: 1957
 died: null
 line: "インドと移民の家族を、色あざやかに撮る"
+settings: [urban]
+artistic_identities: [humanism, realism, social-critical]
+line_en: "India and immigrant families, in vivid colour"
+genres: [drama, romance]
+themes: [migration, family, class, identity]
 partial: true   # 全作品ではない
 films:
-  - { year: 1988, title: { ja: "サラーム・ボンベイ！", en: "Salaam Bombay!" }, line: null }
-  - { year: 2001, title: { ja: "モンスーン・ウェディング", en: "Monsoon Wedding" }, line: null }
+  - { year: 1988, title: { ja: "サラーム・ボンベイ！", en: "Salaam Bombay!" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "モンスーン・ウェディング", en: "Monsoon Wedding" }, representative: true, line: null }

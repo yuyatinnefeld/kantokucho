@@ -7,9 +7,14 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1968
 died: null
 line: "レシフェの街と音で、階級の怖さを撮る"
+settings: [urban, interior]
+artistic_identities: [social-critical, realism, formalism]
+line_en: "The fear of class, through Recife's streets and sounds"
+genres: [drama]
+themes: [memory, class, surveillance, inequality]
 films:
-  - { year: 2012, title: { ja: "Neighbouring Sounds", en: "Neighbouring Sounds" }, line: null }
-  - { year: 2016, title: { ja: "アクエリアス", en: "Aquarius" }, line: null }
-  - { year: 2019, title: { ja: "バクラウ 地図から消された村", en: "Bacurau" }, co_directors: ["Juliano Dornelles"], line: null }
+  - { year: 2012, title: { ja: "Neighbouring Sounds", en: "Neighbouring Sounds" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "アクエリアス", en: "Aquarius" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "バクラウ 地図から消された村", en: "Bacurau" }, co_directors: ["Juliano Dornelles"], representative: true, line: null }
   - { year: 2023, title: { ja: "Pictures of Ghosts", en: "Pictures of Ghosts" }, line: null }
   - { year: 2025, title: { ja: "The Secret Agent", en: "The Secret Agent" }, line: null }

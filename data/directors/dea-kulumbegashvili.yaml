@@ -7,7 +7,12 @@ region: europe
 born: 1986
 died: null
 line: "ジョージアの信仰と暴力を、長回しで撮る"
+settings: [rural, interior]
+artistic_identities: [minimalism, existentialism, poetic]
+line_en: "Filming Georgia's faith and violence in long takes"
+genres: [drama]
+themes: [religion, desire, family]
 partial: true   # 全作品ではない
 films:
-  - { year: 2020, title: { ja: "ビギニング", en: "Beginning" }, line: null }
-  - { year: 2024, title: { ja: "エイプリル", en: "April" }, line: null }
+  - { year: 2020, title: { ja: "ビギニング", en: "Beginning" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "エイプリル", en: "April" }, representative: true, line: null }

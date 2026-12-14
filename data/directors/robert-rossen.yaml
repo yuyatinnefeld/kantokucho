@@ -7,9 +7,14 @@ region: north-america
 born: 1908
 died: 1966
 line: "野心と負けを、白黒の陰で撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Ambition and defeat, in black-and-white shadows"
+genres: [drama, crime]
+themes: [power, corruption, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 1947, title: { ja: "ボディ・アンド・ソウル", en: "Body and Soul" }, line: null }
-  - { year: 1949, title: { ja: "オール・ザ・キングスメン", en: "All the King's Men" }, line: null }
-  - { year: 1961, title: { ja: "ハスラー", en: "The Hustler" }, line: null }
+  - { year: 1947, title: { ja: "ボディ・アンド・ソウル", en: "Body and Soul" }, representative: true, line: null }
+  - { year: 1949, title: { ja: "オール・ザ・キングスメン", en: "All the King's Men" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "ハスラー", en: "The Hustler" }, representative: true, line: null }
   - { year: 1964, title: { ja: "リリス", en: "Lilith" }, line: null }

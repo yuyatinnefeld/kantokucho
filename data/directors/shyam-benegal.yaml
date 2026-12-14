@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1934
 died: 2024
 line: "村と力の仕組みを、静かに見つめる"
+settings: [rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Quietly watching how villages and power work"
+genres: [drama]
+themes: [class, gender, labor]
 films:
-  - { year: 1973, title: { ja: "Ankur", en: "Ankur" }, line: null }
-  - { year: 1976, title: { ja: "Manthan", en: "Manthan" }, line: null }
+  - { year: 1973, title: { ja: "Ankur", en: "Ankur" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "Manthan", en: "Manthan" }, representative: true, line: null }

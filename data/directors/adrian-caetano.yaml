@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1969
 died: null
 line: "街の底で生きる人を、乾いた目で"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "People living at the bottom of the city, seen with a dry eye"
+genres: [drama]
+themes: [class, labor, migration]
 films:
-  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, line: null }
-  - { year: 2001, title: { ja: "Bolivia", en: "Bolivia" }, line: null }
+  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "Bolivia", en: "Bolivia" }, representative: true, line: null }

@@ -6,7 +6,13 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1875
 died: 1948
 line: "クロースアップと並行編集で、映画の文法を作った"
+settings: [historical, urban, rural]
+artistic_identities: [formalism, social-critical]
+line_en: "Created the grammar of film with close-ups and parallel editing"
+forms: [silent]
+genres: [drama, epic, history]
+themes: [power, morality, love, social-conflict]
 films:
-  - { year: 1915, title: { ja: "國民の創生", en: "The Birth of a Nation" }, line: null }
-  - { year: 1916, title: { ja: "イントレランス", en: "Intolerance" }, line: null }
-  - { year: 1919, title: { ja: "散り行く花", en: "Broken Blossoms" }, line: null }
+  - { year: 1915, title: { ja: "國民の創生", en: "The Birth of a Nation" }, representative: true, line: null }
+  - { year: 1916, title: { ja: "イントレランス", en: "Intolerance" }, representative: true, line: null }
+  - { year: 1919, title: { ja: "散り行く花", en: "Broken Blossoms" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1950
 died: null
 line: "見る女と見られる街を、夜の色で撮る"
+settings: [urban]
+artistic_identities: [formalism, existentialism]
+line_en: "A woman who looks and a city that looks back, in night colours"
+genres: [drama]
+themes: [desire, voyeurism, gender]
 films:
-  - { year: 1983, title: { ja: "Variety", en: "Variety" }, line: null }
+  - { year: 1983, title: { ja: "Variety", en: "Variety" }, representative: true, line: null }

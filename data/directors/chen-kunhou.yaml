@@ -7,7 +7,12 @@ region: east-asia
 born: 1939
 died: null
 line: "撮影から監督へ、少年の成長を撮る"
+settings: [rural, historical]
+artistic_identities: [poetic, humanism, realism]
+line_en: "From cinematographer to director, filming a boy growing up"
+genres: [drama]
+themes: [family, youth, tradition]
 partial: true   # 全作品ではない
 films:
-  - { year: 1983, title: { ja: "小畢的故事", en: "Growing Up" }, line: null }
-  - { year: 1985, title: { ja: "最想念的季節", en: "My Favorite Season" }, line: null }
+  - { year: 1983, title: { ja: "小畢的故事", en: "Growing Up" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "最想念的季節", en: "My Favorite Season" }, representative: true, line: null }

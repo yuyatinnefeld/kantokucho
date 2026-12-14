@@ -7,7 +7,12 @@ region: europe
 born: 1930
 died: 2019
 line: "ソ連の小さな人の悲しさを、笑いで撮る"
+settings: [urban, interior]
+artistic_identities: [humanism, absurdism]
+line_en: "The sadness of the little people of the USSR, told with laughter"
+genres: [comedy, drama]
+themes: [everyday-life, loneliness, dream, relationship, generational-change]
 partial: true   # 全作品ではない
 films:
-  - { year: 1979, title: { ja: "秋のマラソン", en: "Autumn Marathon" }, line: null }
-  - { year: 1986, title: { ja: "不思議惑星キン・ザ・ザ", en: "Kin-dza-dza!" }, line: null }
+  - { year: 1979, title: { ja: "秋のマラソン", en: "Autumn Marathon" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "不思議惑星キン・ザ・ザ", en: "Kin-dza-dza!" }, representative: true, line: null }

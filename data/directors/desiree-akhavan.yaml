@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1984
 died: null
 line: "失恋も居場所のなさも、笑いに変える"
+settings: [urban, interior]
+artistic_identities: [humanism, realism]
+line_en: "Turning heartbreak and not belonging into laughter"
+genres: [drama, comedy]
+themes: [identity, desire, relationship]
 films:
-  - { year: 2014, title: { ja: "Appropriate Behavior", en: "Appropriate Behavior" }, line: null }
-  - { year: 2018, title: { ja: "ミスエデュケーション", en: "The Miseducation of Cameron Post" }, line: null }
+  - { year: 2014, title: { ja: "Appropriate Behavior", en: "Appropriate Behavior" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "ミスエデュケーション", en: "The Miseducation of Cameron Post" }, representative: true, line: null }

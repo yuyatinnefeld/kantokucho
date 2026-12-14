@@ -7,6 +7,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1999
 died: null
 line: "YouTubeのコントから、叶いすぎる願いの恐怖へ"
+settings: [interior, urban]
+artistic_identities: [expressionism, absurdism]
+line_en: "From YouTube sketches to the horror of wishes coming true too well"
+genres: [horror]
+themes: [paranoia, obsession, death, desire]
 films:
-  - { year: 2024, title: { ja: "Milk & Serial", en: "Milk & Serial" }, line: null }
-  - { year: 2025, title: { ja: "Obsession", en: "Obsession" }, line: null }
+  - { year: 2024, title: { ja: "Milk & Serial", en: "Milk & Serial" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "Obsession", en: "Obsession" }, representative: true, line: null }

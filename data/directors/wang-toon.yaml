@@ -7,8 +7,13 @@ region: east-asia
 born: 1942
 died: null
 line: "戦争と貧しい村を、笑いと涙で撮る"
+settings: [rural, historical]
+artistic_identities: [humanism, realism]
+line_en: "War and poor villages, with laughter and tears"
+genres: [drama, romance, comedy]
+themes: [love, youth, family, everyday-life]
 partial: true   # 全作品ではない
 films:
-  - { year: 1987, title: { ja: "かかし", en: "Strawman" }, line: null }
-  - { year: 1989, title: { ja: "バナナ・パラダイス", en: "Banana Paradise" }, line: null }
-  - { year: 1992, title: { ja: "無言の丘", en: "Hill of No Return" }, line: null }
+  - { year: 1987, title: { ja: "かかし", en: "Strawman" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "バナナ・パラダイス", en: "Banana Paradise" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "無言の丘", en: "Hill of No Return" }, representative: true, line: null }

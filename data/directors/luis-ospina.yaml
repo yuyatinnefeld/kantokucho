@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1949
 died: 2019
 line: "貧困を売る映画を、皮肉で撃った"
+settings: [urban]
+artistic_identities: [social-critical, absurdism]
+line_en: "Striking back with irony at films that sell poverty"
+genres: [social, drama]
+themes: [memory, cinema, inequality]
 films:
-  - { year: 1978, title: { ja: "Agarrando pueblo", en: "The Vampires of Poverty" }, line: null }
-  - { year: 1982, title: { ja: "Pura sangre", en: "Pure Blood" }, line: null }
+  - { year: 1978, title: { ja: "Agarrando pueblo", en: "The Vampires of Poverty" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "Pura sangre", en: "Pure Blood" }, representative: true, line: null }

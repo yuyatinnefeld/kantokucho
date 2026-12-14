@@ -6,5 +6,10 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1935
 died: 1967
 line: "詩人の目で、病の村の美しさを撮った"
+settings: [rural]
+artistic_identities: [poetic, realism]
+line_en: "Filming the beauty of a leper village with a poet's eye"
+themes: [loneliness, death, identity]
+genres: [drama, social]
 films:
-  - { year: 1962, title: { ja: "あの家は黒い", en: "The House Is Black" }, line: null }
+  - { year: 1962, title: { ja: "あの家は黒い", en: "The House Is Black" }, representative: true, line: null }

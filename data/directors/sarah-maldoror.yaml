@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1929
 died: 2020
 line: "アンゴラ独立の闘いを、女の目で撮る"
+settings: [war-torn]
+artistic_identities: [realism, social-critical, poetic]
+line_en: "Angola's independence struggle, through a woman's eyes"
+genres: [drama]
+themes: [migration, colonialism, power, identity]
 films:
-  - { year: 1972, title: { ja: "サンビザンガ", en: "Sambizanga" }, line: null }
+  - { year: 1972, title: { ja: "サンビザンガ", en: "Sambizanga" }, representative: true, line: null }

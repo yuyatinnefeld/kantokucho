@@ -7,7 +7,12 @@ region: europe
 born: 1913
 died: 1996
 line: "戦争と犯罪の中の人を、くっきり撮る"
+settings: [war-torn, road]
+artistic_identities: [realism, humanism]
+line_en: "People in war and crime, sharply drawn"
+genres: [drama, war, crime]
+themes: [childhood, morality, guilt]
 partial: true   # 全作品ではない
 films:
-  - { year: 1952, title: { ja: "禁じられた遊び", en: "Forbidden Games" }, line: null }
-  - { year: 1960, title: { ja: "太陽がいっぱい", en: "Purple Noon" }, line: null }
+  - { year: 1952, title: { ja: "禁じられた遊び", en: "Forbidden Games" }, representative: true, line: null }
+  - { year: 1960, title: { ja: "太陽がいっぱい", en: "Purple Noon" }, representative: true, line: null }

@@ -6,7 +6,12 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "言葉の少ない男女の、乾いた可笑しみ"
+settings: [interior, urban]
+artistic_identities: [minimalism, absurdism]
+line_en: "The dry humour of men and women of few words"
+genres: [comedy, drama]
+themes: [loneliness, everyday-life, relationship, love]
 films:
-  - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, line: null }
-  - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, line: null }
-  - { year: 2009, title: { ja: "Hiroshima", en: "Hiroshima" }, line: null }
+  - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Hiroshima", en: "Hiroshima" }, representative: true, line: null }

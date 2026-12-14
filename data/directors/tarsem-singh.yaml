@@ -7,7 +7,12 @@ region: south-southeast-asia
 born: 1961
 died: null
 line: "世界中の景色を、一枚の絵のように撮る"
+settings: [historical, wilderness]
+artistic_identities: [formalism, surrealism]
+line_en: "Filming landscapes from around the world like single paintings"
+genres: [fantasy, drama]
+themes: [dream, body, cinema]
 films:
-  - { year: 2000, title: { ja: "ザ・セル", en: "The Cell" }, line: null }
-  - { year: 2006, title: { ja: "落下の王国", en: "The Fall" }, line: null }
-  - { year: 2011, title: { ja: "インモータルズ -神々の戦い-", en: "Immortals" }, line: null }
+  - { year: 2000, title: { ja: "ザ・セル", en: "The Cell" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "落下の王国", en: "The Fall" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "インモータルズ -神々の戦い-", en: "Immortals" }, representative: true, line: null }

@@ -2,7 +2,7 @@
 // 小さなファイルに分けて、要るときに要る分だけ読む。ブラウザがキャッシュするので、2ページ目からはほぼ待たない。
 //
 //   core.json        すべてのページの土台。監督の名前・国・生没年などと、線の向きだけ（出典や説明は入れない）
-//                    d:  [id, 名前ja, 名前en, 国コード, 地域コード, 生年, 没年, ページあり(0/1), status, wikidata, 最高賞の数, 作品の数]
+//                    d:  [id, 名前ja, 名前en, 国コード, 地域コード, 生年, 没年, ページあり(0/1), status, wikidata, 最高賞の数, 作品の数, ひとこと(ja), ひとこと(en)]
 //                    e:  [from, to, kind, 共作(0/1)]
 //                    c / r: 国・地域コード → [ja, en]
 //                    m:  映画運動（仲間）
@@ -68,7 +68,7 @@ export function buildData(data, out) {
       if (d._region) r[d._region.code] = [d._region.ja, d._region.en];
       return [d.id, d.name.ja || null, d.name.en || null, d._country?.code ?? null, d._region?.code ?? null,
         d.born ?? null, d.died ?? null, hasPage(d) ? 1 : 0, d.status ?? 'verified', d.wikidata ?? null,
-        (d._awards || []).length, nf[d.id] || 0, d.line || null];
+        (d._awards || []).length, nf[d.id] || 0, d.line || null, d.line_en || null];
     }),
     e: data.influences.map((e) => [e.from, e.to, KIND[e.kind] || 0, e.mutual === true ? 1 : 0]),
     c, r,

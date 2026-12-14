@@ -6,6 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1964
 died: null
 line: "権力の秘密を、記録で暴く"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Exposing the secrets of power with documentation"
+forms: [documentary]
+genres: [social]
+themes: [surveillance, power, control]
 films:
-  - { year: 2014, title: { ja: "シチズンフォー　スノーデンの暴露", en: "Citizenfour" }, line: null }
-  - { year: 2022, title: { ja: "美と殺戮のすべて", en: "All the Beauty and the Bloodshed" }, line: null }
+  - { year: 2014, title: { ja: "シチズンフォー　スノーデンの暴露", en: "Citizenfour" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "美と殺戮のすべて", en: "All the Beauty and the Bloodshed" }, representative: true, line: null }

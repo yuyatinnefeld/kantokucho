@@ -7,14 +7,19 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1967
 died: null
 line: "毎年一本、ジャンルを着替えて欲望を撮る"
+settings: [interior, coastal]
+artistic_identities: [formalism, expressionism]
+line_en: "One film a year, changing genres to film desire"
+genres: [drama, thriller, comedy]
+themes: [desire, family, death]
 partial: true   # 全作品ではない
 films:
   - { year: 1998, title: { ja: "ホームドラマ", en: "Sitcom" }, line: null }
   - { year: 1999, title: { ja: "クリミナル・ラヴァーズ", en: "Criminal Lovers" }, line: null }
   - { year: 2000, title: { ja: "焼け石に水", en: "Water Drops on Burning Rocks" }, line: null }
-  - { year: 2000, title: { ja: "まぼろし", en: "Under the Sand" }, line: null }
-  - { year: 2002, title: { ja: "8人の女たち", en: "8 Women" }, line: null }
-  - { year: 2003, title: { ja: "スイミング・プール", en: "Swimming Pool" }, line: null }
+  - { year: 2000, title: { ja: "まぼろし", en: "Under the Sand" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "8人の女たち", en: "8 Women" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "スイミング・プール", en: "Swimming Pool" }, representative: true, line: null }
   - { year: 2004, title: { ja: "ふたりの5つの分かれ路", en: "5x2" }, line: null }
   - { year: 2005, title: { ja: "ぼくを葬る", en: "Time to Leave" }, line: null }
   - { year: 2010, title: { ja: "しあわせの雨傘", en: "Potiche" }, line: null }

@@ -1,0 +1,25 @@
+# ヤン・スヴェラーク
+id: jan-sverak
+wikidata: Q504463    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "ヤン・スヴェラーク", en: "Jan Svěrák" }
+country: CZ  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1965
+died: null
+line: null
+genres: [comedy, drama]
+themes: [family, love, memory, youth]
+settings: [urban, historical, war-torn]
+artistic_identities: [humanism, realism]
+films:
+  - { year: 1991, title: { ja: "小学校", en: "The Elementary School" }, representative: true, line: null }   # Q1675338
+  - { year: 1994, title: { ja: "アキュムレーター1", en: "Accumulator 1" }, line: null }   # Q2428688
+  - { year: 1994, title: { ja: "The Ride", en: "The Ride" }, line: null }   # Q1195393
+  - { year: 1996, title: { ja: "コーリャ 愛のプラハ", en: "Kolya" }, representative: true, line: null }   # Q1141186
+  - { year: 2001, title: { ja: "ダーク・ブルー", en: "Dark Blue World" }, representative: true, line: null }   # Q538516
+  - { year: 2004, title: { ja: "Daddy", en: "Daddy" }, line: null }   # Q23473188
+  - { year: 2007, title: { ja: "Empties", en: "Empties" }, line: null }   # Q1812183
+  - { year: 2010, title: { ja: "クーキー", en: "Kooky" }, line: null }   # Q1343567
+  - { year: 2014, title: { ja: "Three Brothers", en: "Three Brothers" }, line: null }   # Q14329493
+  - { year: 2017, title: { ja: "Barefoot", en: "Barefoot" }, line: null }   # Q26492951
+  - { year: 2022, title: { ja: "Bethlehem Night", en: "Bethlehem Night" }, line: null }   # Q106206819

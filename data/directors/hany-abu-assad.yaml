@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1961
 died: null
 line: "壁に閉じこめられた、パレスチナの若者たち"
+settings: [urban, war-torn]
+artistic_identities: [realism, social-critical]
+line_en: "Young Palestinians shut in by the wall"
+genres: [drama, thriller]
+themes: [migration, identity, power, social-conflict]
 films:
-  - { year: 2005, title: { ja: "パラダイス・ナウ", en: "Paradise Now" }, line: null }
-  - { year: 2013, title: { ja: "オマールの壁", en: "Omar" }, line: null }
+  - { year: 2005, title: { ja: "パラダイス・ナウ", en: "Paradise Now" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "オマールの壁", en: "Omar" }, representative: true, line: null }

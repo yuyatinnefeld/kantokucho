@@ -7,10 +7,15 @@ region: east-asia
 born: 1933
 died: 1997
 line: "葬式もラーメンも税金も、笑って丸裸にする"
+settings: [urban]
+artistic_identities: [absurdism, social-critical]
+line_en: "Laughing and stripping bare funerals, ramen and taxes"
+genres: [comedy, satire]
+themes: [everyday-life, death, labor]
 films:
-  - { year: 1984, title: { ja: お葬式, en: The Funeral }, line: null }
-  - { year: 1985, title: { ja: タンポポ, en: Tampopo }, line: null }
-  - { year: 1987, title: { ja: マルサの女, en: A Taxing Woman }, line: null }
+  - { year: 1984, title: { ja: お葬式, en: The Funeral }, representative: true, line: null }
+  - { year: 1985, title: { ja: タンポポ, en: Tampopo }, representative: true, line: null }
+  - { year: 1987, title: { ja: マルサの女, en: A Taxing Woman }, representative: true, line: null }
   - { year: 1988, title: { ja: マルサの女2, en: "A Taxing Woman's Return" }, line: null }
   - { year: 1990, title: { ja: あげまん, en: Tales of a Golden Geisha }, line: null }
   - { year: 1992, title: { ja: ミンボーの女, en: Minbo }, line: null }

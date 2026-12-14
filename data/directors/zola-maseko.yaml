@@ -6,6 +6,11 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1967
 died: null
 line: "ソフィアタウンの記者たちの、ジャズと抵抗"
+settings: [urban, historical]
+artistic_identities: [realism, social-critical]
+line_en: "The jazz and resistance of Sophiatown's journalists"
+genres: [drama]
+themes: [power, identity, colonialism, migration]
 films:
-  - { year: 1998, title: { ja: "The Life and Times of Sara Baartman", en: "The Life and Times of Sara Baartman" }, line: null }
-  - { year: 2004, title: { ja: "Drum", en: "Drum" }, line: null }
+  - { year: 1998, title: { ja: "The Life and Times of Sara Baartman", en: "The Life and Times of Sara Baartman" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "Drum", en: "Drum" }, representative: true, line: null }

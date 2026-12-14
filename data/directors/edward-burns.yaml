@@ -7,7 +7,12 @@ region: north-america
 born: 1968
 died: null
 line: "アイルランド系の兄弟の恋を、低予算で撮る"
+settings: [urban, interior]
+artistic_identities: [realism, humanism]
+line_en: "Irish-American brothers in love, on a low budget"
+genres: [drama, comedy]
+themes: [family, relationship, love, marriage, everyday-life]
 partial: true   # 全作品ではない
 films:
-  - { year: 1995, title: { ja: "マクマレン兄弟", en: "The Brothers McMullen" }, line: null }
-  - { year: 1996, title: { ja: "彼女は最高", en: "She's the One" }, line: null }
+  - { year: 1995, title: { ja: "マクマレン兄弟", en: "The Brothers McMullen" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "彼女は最高", en: "She's the One" }, representative: true, line: null }

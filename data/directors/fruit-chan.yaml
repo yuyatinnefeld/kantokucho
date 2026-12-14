@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1959
 died: null
 line: "返還前後の香港の若者を、自主で撮った"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Independent films about Hong Kong's youth around the handover"
+genres: [drama]
+themes: [class, migration, colonialism, youth]
 films:
-  - { year: 1997, title: { ja: "メイド・イン・ホンコン", en: "Made in Hong Kong" }, line: null }
-  - { year: 2000, title: { ja: "ドリアン ドリアン", en: "Durian Durian" }, line: null }
+  - { year: 1997, title: { ja: "メイド・イン・ホンコン", en: "Made in Hong Kong" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "ドリアン ドリアン", en: "Durian Durian" }, representative: true, line: null }

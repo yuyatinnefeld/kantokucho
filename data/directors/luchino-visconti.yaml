@@ -7,10 +7,11 @@ region: europe
 born: 1906
 died: 1976
 line: "没落する貴族の館を、オペラのように飾る"
+line_en: "Decorating a declining aristocrat's mansion like an opera"
 partial: true   # 全作品ではない
 genres: [drama, history, romance, war, crime]
-themes: [class, family, desire, death, power]
-settings: [urban, rural, coastal, historical, war-torn]
+themes: [class, family, desire, death]
+settings: [urban, rural, historical, war-torn]
 artistic_identities: [realism, expressionism, formalism, social-critical]
 films:
   - { year: 1943, title: { ja: "郵便配達は二度ベルを鳴らす", en: "Ossessione" }, line: null }

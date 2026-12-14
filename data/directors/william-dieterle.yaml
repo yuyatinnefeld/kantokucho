@@ -7,9 +7,14 @@ region: europe
 born: 1893
 died: 1972
 line: "偉人の伝記を、表現主義の影で撮る"
+settings: [historical]
+artistic_identities: [expressionism, humanism]
+line_en: "Filming great men's biographies in expressionist shadow"
+genres: [drama, history]
+themes: [power, morality, honor, religion]
 partial: true   # 全作品ではない
 films:
   - { year: 1936, title: { ja: "科学者の道", en: "The Story of Louis Pasteur" }, line: null }
-  - { year: 1937, title: { ja: "ゾラの生涯", en: "The Life of Emile Zola" }, line: null }
-  - { year: 1939, title: { ja: "ノートルダムの傴僂男", en: "The Hunchback of Notre Dame" }, line: null }
-  - { year: 1948, title: { ja: "ジェニーの肖像", en: "Portrait of Jennie" }, line: null }
+  - { year: 1937, title: { ja: "ゾラの生涯", en: "The Life of Emile Zola" }, representative: true, line: null }
+  - { year: 1939, title: { ja: "ノートルダムの傴僂男", en: "The Hunchback of Notre Dame" }, representative: true, line: null }
+  - { year: 1948, title: { ja: "ジェニーの肖像", en: "Portrait of Jennie" }, representative: true, line: null }

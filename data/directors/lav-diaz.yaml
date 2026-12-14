@@ -7,7 +7,12 @@ region: south-southeast-asia
 born: 1958
 died: null
 line: "フィリピンの歴史を、何時間もの長さで撮る"
+settings: [rural, historical]
+artistic_identities: [minimalism, realism, social-critical]
+line_en: "Filming the history of the Philippines at many hours' length"
+genres: [drama, history, social]
+themes: [labor, memory, death, time, religion]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "ある家族の嘆き", en: "Evolution of a Filipino Family" }, line: null }
-  - { year: 2016, title: { ja: "立ち去った女", en: "The Woman Who Left" }, line: null }
+  - { year: 2004, title: { ja: "ある家族の嘆き", en: "Evolution of a Filipino Family" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "立ち去った女", en: "The Woman Who Left" }, representative: true, line: null }

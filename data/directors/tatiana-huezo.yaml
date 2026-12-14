@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1972
 died: null
 line: "暴力のそばで生きる人々を、静かに撮る"
+settings: [rural]
+artistic_identities: [realism, poetic, humanism]
+line_en: "Quietly filming people who live beside violence"
+genres: [drama]
+themes: [memory, childhood, gender]
 films:
-  - { year: 2011, title: { ja: "El lugar más pequeño", en: "The Tiniest Place" }, line: null }
-  - { year: 2021, title: { ja: "Noche de fuego", en: "Prayers for the Stolen" }, line: null }
+  - { year: 2011, title: { ja: "El lugar más pequeño", en: "The Tiniest Place" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "Noche de fuego", en: "Prayers for the Stolen" }, representative: true, line: null }

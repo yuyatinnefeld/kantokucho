@@ -7,6 +7,11 @@ region: europe
 born: 1913
 died: 2004
 line: "占領下のプラハを、若い恋で撮る"
+settings: [war-torn, urban]
+artistic_identities: [realism, humanism]
+line_en: "Occupied Prague, through a young love"
+genres: [drama, war]
+themes: [death, childhood, guilt]
 partial: true   # 全作品ではない
 films:
-  - { year: 1960, title: { ja: "ロミオとジュリエットと闇", en: "Romeo, Juliet and Darkness" }, line: null }
+  - { year: 1960, title: { ja: "ロミオとジュリエットと闇", en: "Romeo, Juliet and Darkness" }, representative: true, line: null }

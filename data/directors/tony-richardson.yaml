@@ -7,13 +7,18 @@ region: europe
 born: 1928
 died: 1991
 line: "怒れる若者の舞台を、街に出して撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Taking the angry young men's theatre out into the streets"
+genres: [drama, comedy, history]
+themes: [class, youth, social-conflict, power]
 partial: true   # 全作品ではない
 films:
   - { year: 1959, title: { ja: "怒りを込めて振り返れ", en: "Look Back in Anger" }, line: null }
   - { year: 1960, title: { ja: "寄席の脚光", en: "The Entertainer" }, line: null }
-  - { year: 1961, title: { ja: "蜜の味", en: "A Taste of Honey" }, line: null }
-  - { year: 1962, title: { ja: "長距離ランナーの孤独", en: "The Loneliness of the Long Distance Runner" }, line: null }
-  - { year: 1963, title: { ja: "トム・ジョーンズの華麗な冒険", en: "Tom Jones" }, line: null }
+  - { year: 1961, title: { ja: "蜜の味", en: "A Taste of Honey" }, representative: true, line: null }
+  - { year: 1962, title: { ja: "長距離ランナーの孤独", en: "The Loneliness of the Long Distance Runner" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "トム・ジョーンズの華麗な冒険", en: "Tom Jones" }, representative: true, line: null }
   - { year: 1965, title: { ja: "ラブド・ワン", en: "The Loved One" }, line: null }
   - { year: 1968, title: { ja: "遥かなる戦場", en: "The Charge of the Light Brigade" }, line: null }
   - { year: 1984, title: { ja: "ホテル・ニューハンプシャー", en: "The Hotel New Hampshire" }, line: null }

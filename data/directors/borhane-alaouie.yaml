@@ -6,5 +6,10 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1941
 died: 2021
 line: "村の虐殺の記憶を、記録のように撮る"
+settings: [rural, war-torn]
+artistic_identities: [realism, social-critical]
+line_en: "A village massacre remembered like a documentary"
+genres: [drama]
+themes: [power, colonialism, memory, death]
 films:
-  - { year: 1974, title: { ja: "Kafr Kasem", en: "Kafr Kasem" }, line: null }
+  - { year: 1974, title: { ja: "Kafr Kasem", en: "Kafr Kasem" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1973
 died: null
 line: "執着と嘘を抱えた女たちを、まっすぐ撮る"
+settings: [urban, interior]
+artistic_identities: [expressionism, realism]
+line_en: "Straightforwardly filming women who carry obsession and lies"
+genres: [drama]
+themes: [youth, gender, obsession]
 films:
-  - { year: 2008, title: { ja: "Crush and Blush", en: "Crush and Blush" }, line: null }
-  - { year: 2016, title: { ja: "The Truth Beneath", en: "The Truth Beneath" }, line: null }
+  - { year: 2008, title: { ja: "Crush and Blush", en: "Crush and Blush" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "The Truth Beneath", en: "The Truth Beneath" }, representative: true, line: null }

@@ -6,6 +6,12 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1906
 died: 1968
 line: "上海の庶民の涙を、大河に描いた"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Painting the tears of ordinary Shanghai people as a great river"
+forms: [silent]
+genres: [drama]
+themes: [class, labor, gender]
 films:
-  - { year: 1934, title: { ja: "漁光曲", en: "Song of the Fishermen" }, line: null }
-  - { year: 1947, title: { ja: "春の河、東へ流る", en: "The Spring River Flows East" }, line: null }
+  - { year: 1934, title: { ja: "漁光曲", en: "Song of the Fishermen" }, representative: true, line: null }
+  - { year: 1947, title: { ja: "春の河、東へ流る", en: "The Spring River Flows East" }, representative: true, line: null }

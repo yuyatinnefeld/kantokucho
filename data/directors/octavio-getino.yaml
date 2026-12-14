@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1935
 died: 2012
 line: "ソラナスと「第三の映画」を宣言した"
+settings: [urban]
+artistic_identities: [social-critical, formalism]
+line_en: "Declared \"Third Cinema\" with Solanas"
+genres: [social]
+themes: [power, colonialism, cinema]
 films:
-  - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, line: null }
+  - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, representative: true, line: null }

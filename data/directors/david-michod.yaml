@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1972
 died: null
 line: "家族という名の、獣の群れを撮る"
+settings: [wilderness, rural]
+artistic_identities: [realism, existentialism]
+line_en: "Filming the pack of beasts called family"
+genres: [crime, drama]
+themes: [power, human-nature, body, nature]
 films:
-  - { year: 2010, title: { ja: "アニマル・キングダム", en: "Animal Kingdom" }, line: null }
-  - { year: 2014, title: { ja: "奪還者", en: "The Rover" }, line: null }
+  - { year: 2010, title: { ja: "アニマル・キングダム", en: "Animal Kingdom" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "奪還者", en: "The Rover" }, representative: true, line: null }

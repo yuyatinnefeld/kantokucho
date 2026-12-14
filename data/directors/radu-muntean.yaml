@@ -7,9 +7,14 @@ region: europe
 born: 1971
 died: null
 line: "長回しで、夫婦と家族のほころびを撮る"
+settings: [interior, urban]
+artistic_identities: [realism, minimalism]
+line_en: "The fraying of couples and families, in long takes"
+genres: [drama]
+themes: [morality, marriage, communication]
 partial: true   # 全作品ではない
 films:
-  - { year: 2006, title: { ja: "The Paper Will Be Blue", en: "The Paper Will Be Blue" }, line: null }
-  - { year: 2010, title: { ja: "Tuesday, After Christmas", en: "Tuesday, After Christmas" }, line: null }
-  - { year: 2015, title: { ja: "One Floor Below", en: "One Floor Below" }, line: null }
+  - { year: 2006, title: { ja: "The Paper Will Be Blue", en: "The Paper Will Be Blue" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "Tuesday, After Christmas", en: "Tuesday, After Christmas" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "One Floor Below", en: "One Floor Below" }, representative: true, line: null }
   - { year: 2021, title: { ja: "Întregalde", en: "Întregalde" }, line: null }

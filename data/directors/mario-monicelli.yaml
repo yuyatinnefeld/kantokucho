@@ -7,7 +7,12 @@ region: europe
 born: 1915
 died: 2010
 line: "負けっぱなしの男たちを、イタリア式喜劇で撮る"
+settings: [urban, historical]
+artistic_identities: [humanism, social-critical]
+line_en: "Perpetual losers, in Italian-style comedy"
+genres: [comedy, satire]
+themes: [class, fate, everyday-life]
 partial: true   # 全作品ではない
 films:
-  - { year: 1958, title: { ja: "いつもの見知らぬ男たち", en: "Big Deal on Madonna Street" }, line: null }
-  - { year: 1959, title: { ja: "戦争・はだかの兵隊", en: "The Great War" }, line: null }
+  - { year: 1958, title: { ja: "いつもの見知らぬ男たち", en: "Big Deal on Madonna Street" }, representative: true, line: null }
+  - { year: 1959, title: { ja: "戦争・はだかの兵隊", en: "The Great War" }, representative: true, line: null }

@@ -7,10 +7,15 @@ region: east-asia
 born: 1931
 died: 2025
 line: "様式美と人形浄瑠璃で、男女の死を撮る"
+settings: [historical]
+artistic_identities: [formalism, poetic]
+line_en: "Filming the deaths of lovers through stylised beauty and puppet theatre"
+genres: [drama, history]
+themes: [fate, power, desire]
 partial: true   # 全作品ではない
 films:
-  - { year: 1964, title: { ja: "乾いた花", en: "Pale Flower" }, line: null }
-  - { year: 1964, title: { ja: "暗殺", en: "Assassination" }, line: null }
-  - { year: 1969, title: { ja: "心中天網島", en: "Double Suicide" }, line: null }
+  - { year: 1964, title: { ja: "乾いた花", en: "Pale Flower" }, representative: true, line: null }
+  - { year: 1964, title: { ja: "暗殺", en: "Assassination" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "心中天網島", en: "Double Suicide" }, representative: true, line: null }
   - { year: 1971, title: { ja: "沈黙 SILENCE", en: "Silence" }, line: null }
   - { year: 1990, title: { ja: "少年時代", en: "Childhood Days" }, line: null }

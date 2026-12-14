@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1985
 died: null
 line: "死刑を執行する側の、心の重さを撮る"
+settings: [interior, urban]
+artistic_identities: [realism, social-critical]
+line_en: "The weight on the heart of those who carry out executions"
+genres: [drama]
+themes: [death, morality, inequality]
 films:
-  - { year: 2019, title: { ja: "Clemency", en: "Clemency" }, line: null }
-  - { year: 2022, title: { ja: "Till", en: "Till" }, line: null }
+  - { year: 2019, title: { ja: "Clemency", en: "Clemency" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "Till", en: "Till" }, representative: true, line: null }

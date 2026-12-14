@@ -7,11 +7,16 @@ region: europe
 born: 1931
 died: 1990
 line: "パステルの港町で、すべての台詞を歌にする"
+line_en: "Turning every line into song in a pastel port town"
+genres: [romance, drama, fantasy]
+themes: [love, time, memory, communication, youth]
+settings: [coastal, urban]
+artistic_identities: [poetic, formalism]
 films:
-  - { year: 1961, title: { ja: "ローラ", en: "Lola" }, line: null }
+  - { year: 1961, title: { ja: "ローラ", en: "Lola" }, representative: true, line: null }
   - { year: 1963, title: { ja: "天使の入江", en: "Bay of Angels" }, line: null }
-  - { year: 1964, title: { ja: "シェルブールの雨傘", en: "The Umbrellas of Cherbourg" }, line: null }
-  - { year: 1967, title: { ja: "ロシュフォールの恋人たち", en: "The Young Girls of Rochefort" }, line: null }
+  - { year: 1964, title: { ja: "シェルブールの雨傘", en: "The Umbrellas of Cherbourg" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "ロシュフォールの恋人たち", en: "The Young Girls of Rochefort" }, representative: true, line: null }
   - { year: 1969, title: { ja: "モデル・ショップ", en: "Model Shop" }, line: null }
   - { year: 1970, title: { ja: "ロバと王女", en: "Donkey Skin" }, line: null }
   - { year: 1972, title: { ja: "ハメルンの笛吹き", en: "The Pied Piper" }, line: null }

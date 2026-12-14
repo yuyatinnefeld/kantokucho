@@ -6,5 +6,10 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1926
 died: 2013
 line: "タンクの中で息絶える、難民たちの沈黙"
+settings: [wilderness]
+artistic_identities: [realism, social-critical, poetic]
+line_en: "The silence of refugees dying in a tank"
+genres: [drama]
+themes: [power, migration, social-conflict]
 films:
-  - { year: 1972, title: { ja: "The Dupes", en: "The Dupes" }, line: null }
+  - { year: 1972, title: { ja: "The Dupes", en: "The Dupes" }, representative: true, line: null }

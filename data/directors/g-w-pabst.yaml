@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1885
 died: 1967
 line: "ルイーズ・ブルックスの、危うい輝き"
+settings: [urban]
+artistic_identities: [expressionism, formalism]
+line_en: "The dangerous radiance of Louise Brooks"
+genres: [drama]
+themes: [desire, cinema, body]
 films:
-  - { year: 1925, title: { ja: "喜びなき街", en: "The Joyless Street" }, line: null }
-  - { year: 1929, title: { ja: "パンドラの箱", en: "Pandora’s Box" }, line: null }
+  - { year: 1925, title: { ja: "喜びなき街", en: "The Joyless Street" }, representative: true, line: null }
+  - { year: 1929, title: { ja: "パンドラの箱", en: "Pandora’s Box" }, representative: true, line: null }

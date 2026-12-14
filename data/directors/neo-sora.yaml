@@ -7,6 +7,11 @@ region: north-america
 born: 1991
 died: null
 line: "不穏な時代の、若者たちの揺らぎをそのまま映す"
+settings: [urban]
+artistic_identities: [minimalism, poetic]
+line_en: "Reflecting young people's wavering in uneasy times, as it is"
+genres: [drama]
+themes: [youth, cinema, loneliness, death]
 films:
-  - { year: 2023, title: { ja: "Ryuichi Sakamoto | Opus", en: "Ryuichi Sakamoto | Opus" }, line: null }
-  - { year: 2024, title: { ja: "HAPPYEND", en: "Happyend" }, line: null }
+  - { year: 2023, title: { ja: "Ryuichi Sakamoto | Opus", en: "Ryuichi Sakamoto | Opus" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "HAPPYEND", en: "Happyend" }, representative: true, line: null }

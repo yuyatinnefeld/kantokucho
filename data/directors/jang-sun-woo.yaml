@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1952
 died: null
 line: "挑発で、韓国社会のタブーを撃つ"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Shooting Korean society's taboos with provocation"
+genres: [drama]
+themes: [desire, body, inequality]
 films:
-  - { year: 1993, title: { ja: "華厳経", en: "Hwa-Om-Kyung" }, line: null }
-  - { year: 1999, title: { ja: "LIES／嘘", en: "Lies" }, line: null }
+  - { year: 1993, title: { ja: "華厳経", en: "Hwa-Om-Kyung" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "LIES／嘘", en: "Lies" }, representative: true, line: null }

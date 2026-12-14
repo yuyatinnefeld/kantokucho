@@ -7,10 +7,15 @@ region: east-asia
 born: 1950
 died: null
 line: "武侠と特撮を、速さで塗り替える"
+settings: [historical]
+artistic_identities: [formalism, expressionism]
+line_en: "Repainting wuxia and special effects with speed"
+genres: [action, fantasy, history]
+themes: [honor, fate, nature]
 partial: true   # 全作品ではない
 films:
   - { year: 1979, title: { ja: "蝶変", en: "The Butterfly Murders" }, line: null }
-  - { year: 1986, title: { ja: "北京オペラブルース", en: "Peking Opera Blues" }, line: null }
-  - { year: 1991, title: { ja: "ワンス・アポン・ア・タイム・イン・チャイナ／天地黎明", en: "Once Upon a Time in China" }, line: null }
-  - { year: 1993, title: { ja: "グリーン・スネーク", en: "Green Snake" }, line: null }
+  - { year: 1986, title: { ja: "北京オペラブルース", en: "Peking Opera Blues" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "ワンス・アポン・ア・タイム・イン・チャイナ／天地黎明", en: "Once Upon a Time in China" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "グリーン・スネーク", en: "Green Snake" }, representative: true, line: null }
   - { year: 2014, title: { ja: "タイガー・マウンテン 雪原の死闘", en: "The Taking of Tiger Mountain" }, line: null }

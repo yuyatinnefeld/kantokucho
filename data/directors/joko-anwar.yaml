@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "インドネシアの恐怖を、娯楽に仕立てる"
+settings: [urban, interior]
+artistic_identities: [expressionism, social-critical]
+line_en: "Turning Indonesian fear into entertainment"
+genres: [horror, thriller]
+themes: [fate, religion, death]
 films:
-  - { year: 2017, title: { ja: "悪魔の奴隷", en: "Satan's Slaves" }, line: null }
-  - { year: 2019, title: { ja: "Impetigore", en: "Impetigore" }, line: null }
+  - { year: 2017, title: { ja: "悪魔の奴隷", en: "Satan's Slaves" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "Impetigore", en: "Impetigore" }, representative: true, line: null }

@@ -6,6 +6,12 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1944
 died: 2011
 line: "シリアの村と権力を、記録で問うた"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Questioning Syria's villages and power through documentary"
+forms: [documentary]
+genres: [social]
+themes: [power, colonialism, corruption]
 films:
-  - { year: 1974, title: { ja: "Everyday Life in a Syrian Village", en: "Everyday Life in a Syrian Village" }, line: null }
-  - { year: 2003, title: { ja: "A Flood in Baath Country", en: "A Flood in Baath Country" }, line: null }
+  - { year: 1974, title: { ja: "Everyday Life in a Syrian Village", en: "Everyday Life in a Syrian Village" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "A Flood in Baath Country", en: "A Flood in Baath Country" }, representative: true, line: null }

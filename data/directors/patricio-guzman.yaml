@@ -6,6 +6,12 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1941
 died: null
 line: "チリの記憶を、生涯かけて撮りつづけた"
+settings: [wilderness, urban]
+artistic_identities: [poetic, realism, social-critical]
+line_en: "Spent his life filming the memory of Chile"
+forms: [documentary]
+genres: [social, history]
+themes: [nature, memory, power]
 films:
-  - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, line: null }
-  - { year: 2010, title: { ja: "光のノスタルジア", en: "Nostalgia for the Light" }, line: null }
+  - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "光のノスタルジア", en: "Nostalgia for the Light" }, representative: true, line: null }

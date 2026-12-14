@@ -1,0 +1,26 @@
+# クロード・ゴレッタ
+id: claude-goretta
+wikidata: Q116236    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "クロード・ゴレッタ", en: "Claude Goretta" }
+country: CH  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1929
+died: 2019
+line: null
+genres: [drama]
+themes: [class, loneliness, desire, youth]
+settings: [rural, urban]
+artistic_identities: [realism, humanism, minimalism]
+films:
+  - { year: 1970, title: { ja: "The Madman", en: "The Madman" }, line: null }   # Q56311407
+  - { year: 1971, title: { ja: "The Wedding Day", en: "The Wedding Day" }, line: null }   # Q55688136
+  - { year: 1973, title: { ja: "The Invitation", en: "The Invitation" }, representative: true, line: null }   # Q1403510
+  - { year: 1974, title: { ja: "The Wonderful Crook", en: "The Wonderful Crook" }, line: null }   # Q3367204
+  - { year: 1977, title: { ja: "The Lacemaker", en: "The Lacemaker" }, representative: true, line: null }   # Q736508
+  - { year: 1980, title: { ja: "La provinciale", en: "La provinciale" }, line: null }   # Q3212023
+  - { year: 1983, title: { ja: "The Death of Mario Ricci", en: "The Death of Mario Ricci" }, representative: true, line: null }   # Q3823256
+  - { year: 1985, title: { ja: "Orfeo", en: "Orfeo" }, line: null }   # Q3885600
+  - { year: 1987, title: { ja: "Si le soleil ne revenait pas", en: "Si le soleil ne revenait pas" }, line: null }   # Q7506481
+  - { year: 1991, title: { ja: "Maigret and the Burglar's Wife", en: "Maigret and the Burglar's Wife" }, line: null }   # Q12352189
+  - { year: 1997, title: { ja: "Le Dernier Été", en: "Le Dernier Été" }, line: null }   # Q3222218
+  - { year: 2006, title: { ja: "Sartre, Years of Passion", en: "Sartre, Years of Passion" }, line: null }   # Q3473742

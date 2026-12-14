@@ -7,9 +7,14 @@ region: east-asia
 born: 1962
 died: null
 line: "ばかばかしさを、本気の特撮でやりきる"
+settings: [urban]
+artistic_identities: [absurdism, formalism]
+line_en: "Pulling off silliness with serious special effects"
+genres: [comedy, action, fantasy]
+themes: [dream, youth, cinema, labor, body]
 partial: true   # 全作品ではない
 films:
-  - { year: 1996, title: { ja: "食神", en: "The God of Cookery" }, line: null }
-  - { year: 2001, title: { ja: "少林サッカー", en: "Shaolin Soccer" }, line: null }
-  - { year: 2004, title: { ja: "カンフーハッスル", en: "Kung Fu Hustle" }, line: null }
+  - { year: 1996, title: { ja: "食神", en: "The God of Cookery" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "少林サッカー", en: "Shaolin Soccer" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "カンフーハッスル", en: "Kung Fu Hustle" }, representative: true, line: null }
   - { year: 2013, title: { ja: "西遊記～はじまりのはじまり～", en: "Journey to the West: Conquering the Demons" }, line: null }

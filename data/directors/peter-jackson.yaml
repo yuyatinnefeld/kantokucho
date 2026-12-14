@@ -7,15 +7,20 @@ region: oceania
 born: 1961
 died: null
 line: "血しぶきの自主映画から、中つ国まで"
+settings: [wilderness, historical]
+artistic_identities: [formalism, humanism]
+line_en: "From splatter indie to Middle-earth"
+genres: [fantasy, epic, horror]
+themes: [honor, death, fate, power, love]
 films:
   - { year: 1987, title: { ja: "バッド・テイスト", en: "Bad Taste" }, line: null }
   - { year: 1989, title: { ja: "ミート・ザ・フィーブルズ/怒りのヒポポタマス", en: "Meet the Feebles" }, line: null }
   - { year: 1992, title: { ja: "ブレインデッド", en: "Braindead" }, line: null }
-  - { year: 1994, title: { ja: "乙女の祈り", en: "Heavenly Creatures" }, line: null }
+  - { year: 1994, title: { ja: "乙女の祈り", en: "Heavenly Creatures" }, representative: true, line: null }
   - { year: 1996, title: { ja: "さまよう魂たち", en: "The Frighteners" }, line: null }
-  - { year: 2001, title: { ja: "ロード・オブ・ザ・リング", en: "The Lord of the Rings: The Fellowship of the Ring" }, line: null }
+  - { year: 2001, title: { ja: "ロード・オブ・ザ・リング", en: "The Lord of the Rings: The Fellowship of the Ring" }, representative: true, line: null }
   - { year: 2002, title: { ja: "ロード・オブ・ザ・リング/二つの塔", en: "The Lord of the Rings: The Two Towers" }, line: null }
-  - { year: 2003, title: { ja: "ロード・オブ・ザ・リング/王の帰還", en: "The Lord of the Rings: The Return of the King" }, line: null }
+  - { year: 2003, title: { ja: "ロード・オブ・ザ・リング/王の帰還", en: "The Lord of the Rings: The Return of the King" }, representative: true, line: null }
   - { year: 2005, title: { ja: "キング・コング", en: "King Kong" }, line: null }
   - { year: 2009, title: { ja: "ラブリーボーン", en: "The Lovely Bones" }, line: null }
   - { year: 2012, title: { ja: "ホビット 思いがけない冒険", en: "The Hobbit: An Unexpected Journey" }, line: null }

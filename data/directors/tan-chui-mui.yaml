@@ -6,5 +6,10 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1978
 died: null
 line: "都会に出た少女の、危うい恋"
+settings: [urban, interior]
+artistic_identities: [poetic, realism, minimalism]
+line_en: "A girl's dangerous love after moving to the city"
+genres: [drama]
+themes: [loneliness, migration, love, youth]
 films:
-  - { year: 2006, title: { ja: "Love Conquers All", en: "Love Conquers All" }, line: null }
+  - { year: 2006, title: { ja: "Love Conquers All", en: "Love Conquers All" }, representative: true, line: null }

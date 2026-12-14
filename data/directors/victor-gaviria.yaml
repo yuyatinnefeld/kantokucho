@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1955
 died: null
 line: "メデジンの若者を、本人たちで撮った"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Filmed Medellín's youth with the youths themselves"
+genres: [drama]
+themes: [class, childhood, death]
 films:
-  - { year: 1990, title: { ja: "Rodrigo D: No futuro", en: "Rodrigo D: No Future" }, line: null }
-  - { year: 1998, title: { ja: "La vendedora de rosas", en: "The Rose Seller" }, line: null }
+  - { year: 1990, title: { ja: "Rodrigo D: No futuro", en: "Rodrigo D: No Future" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "La vendedora de rosas", en: "The Rose Seller" }, representative: true, line: null }

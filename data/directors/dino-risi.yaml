@@ -7,7 +7,12 @@ region: europe
 born: 1916
 died: 2008
 line: "イタリア式喜劇で、戦後の浮かれた男を笑う"
+settings: [urban, road]
+artistic_identities: [social-critical, humanism]
+line_en: "Laughing at the giddy men of postwar Italy in the Italian comedy style"
+genres: [comedy, satire]
+themes: [class, fate, desire]
 partial: true   # 全作品ではない
 films:
-  - { year: 1962, title: { ja: "追い越し野郎", en: "Il Sorpasso" }, line: null }
-  - { year: 1974, title: { ja: "女の香り", en: "Scent of a Woman" }, line: null }
+  - { year: 1962, title: { ja: "追い越し野郎", en: "Il Sorpasso" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "女の香り", en: "Scent of a Woman" }, representative: true, line: null }

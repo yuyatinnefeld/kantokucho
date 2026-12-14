@@ -6,7 +6,12 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "独立前夜のナイジェリアで、連続殺人を追う"
+settings: [urban, historical]
+artistic_identities: [realism, social-critical]
+line_en: "Tracking a serial killer in Nigeria on the eve of independence"
+genres: [drama]
+themes: [tradition, colonialism, corruption]
 films:
-  - { year: 2009, title: { ja: "The Figurine", en: "The Figurine" }, line: null }
-  - { year: 2014, title: { ja: "October 1", en: "October 1" }, line: null }
-  - { year: 2022, title: { ja: "Anikulapo", en: "Anikulapo" }, line: null }
+  - { year: 2009, title: { ja: "The Figurine", en: "The Figurine" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "October 1", en: "October 1" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "Anikulapo", en: "Anikulapo" }, representative: true, line: null }

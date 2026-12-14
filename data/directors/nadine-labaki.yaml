@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "ベイルートの女たちと子どもに寄り添う"
+settings: [urban]
+artistic_identities: [humanism, realism, social-critical]
+line_en: "Staying close to the women and children of Beirut"
+genres: [drama]
+themes: [gender, class, family]
 films:
-  - { year: 2007, title: { ja: "キャラメル", en: "Caramel" }, line: null }
-  - { year: 2018, title: { ja: "存在のない子供たち", en: "Capernaum" }, line: null }
+  - { year: 2007, title: { ja: "キャラメル", en: "Caramel" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "存在のない子供たち", en: "Capernaum" }, representative: true, line: null }

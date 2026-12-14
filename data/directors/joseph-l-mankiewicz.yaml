@@ -7,12 +7,17 @@ region: north-america
 born: 1909
 died: 1993
 line: "辛辣なせりふで、人間の野心を描く"
+settings: [interior, urban]
+artistic_identities: [formalism, existentialism]
+line_en: "Painting human ambition in biting dialogue"
+genres: [drama, comedy]
+themes: [power, desire, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 1949, title: { ja: "三人の妻への手紙", en: "A Letter to Three Wives" }, line: null }
-  - { year: 1950, title: { ja: "イヴの総て", en: "All About Eve" }, line: null }
+  - { year: 1949, title: { ja: "三人の妻への手紙", en: "A Letter to Three Wives" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "イヴの総て", en: "All About Eve" }, representative: true, line: null }
   - { year: 1953, title: { ja: "ジュリアス・シーザー", en: "Julius Caesar" }, line: null }
   - { year: 1954, title: { ja: "裸足の伯爵夫人", en: "The Barefoot Contessa" }, line: null }
   - { year: 1959, title: { ja: "去年の夏　突然に", en: "Suddenly, Last Summer" }, line: null }
   - { year: 1963, title: { ja: "クレオパトラ", en: "Cleopatra" }, line: null }
-  - { year: 1972, title: { ja: "探偵スルース", en: "Sleuth" }, line: null }
+  - { year: 1972, title: { ja: "探偵スルース", en: "Sleuth" }, representative: true, line: null }

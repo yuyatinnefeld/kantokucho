@@ -7,8 +7,13 @@ region: europe
 born: 1905
 died: 1934
 line: "短い生涯で、寄宿舎の反抗と艀の恋を撮る"
+settings: [coastal, interior]
+artistic_identities: [poetic, surrealism, social-critical]
+line_en: "In a short life, boarding-school revolt and love on a barge"
+genres: [drama, comedy]
+themes: [childhood, youth, love, desire, social-conflict]
 films:
-  - { year: 1930, title: { ja: "ニースについて", en: "À propos de Nice" }, line: null }
+  - { year: 1930, title: { ja: "ニースについて", en: "À propos de Nice" }, representative: true, line: null }
   - { year: 1931, title: { ja: "競泳選手ジャン・タリス", en: "Taris" }, line: null }
-  - { year: 1933, title: { ja: "新学期・操行ゼロ", en: "Zero for Conduct" }, line: null }
-  - { year: 1934, title: { ja: "アタラント号", en: "L'Atalante" }, line: null }
+  - { year: 1933, title: { ja: "新学期・操行ゼロ", en: "Zero for Conduct" }, representative: true, line: null }
+  - { year: 1934, title: { ja: "アタラント号", en: "L'Atalante" }, representative: true, line: null }

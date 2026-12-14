@@ -7,14 +7,19 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1911
 died: 1979
 line: "居場所のない若者を、シネスコの赤で撮る"
+settings: [urban, wilderness]
+artistic_identities: [expressionism, existentialism, humanism]
+line_en: "Rebellious youth with nowhere to belong, in CinemaScope red"
+genres: [drama, crime]
+themes: [youth, morality, family, relationship]
 partial: true   # 全作品ではない
 films:
   - { year: 1948, title: { ja: "夜の人々", en: "They Live by Night" }, line: null }
-  - { year: 1950, title: { ja: "孤独な場所で", en: "In a Lonely Place" }, line: null }
+  - { year: 1950, title: { ja: "孤独な場所で", en: "In a Lonely Place" }, representative: true, line: null }
   - { year: 1951, title: { ja: "危険な場所で", en: "On Dangerous Ground" }, line: null }
   - { year: 1952, title: { ja: "The Lusty Men", en: "The Lusty Men" }, line: null }
-  - { year: 1954, title: { ja: "大砂塵", en: "Johnny Guitar" }, line: null }
-  - { year: 1955, title: { ja: "理由なき反抗", en: "Rebel Without a Cause" }, line: null }
+  - { year: 1954, title: { ja: "大砂塵", en: "Johnny Guitar" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "理由なき反抗", en: "Rebel Without a Cause" }, representative: true, line: null }
   - { year: 1956, title: { ja: "黒の報酬", en: "Bigger Than Life" }, line: null }
   - { year: 1957, title: { ja: "にがい勝利", en: "Bitter Victory" }, line: null }
   - { year: 1958, title: { ja: "Party Girl", en: "Party Girl" }, line: null }

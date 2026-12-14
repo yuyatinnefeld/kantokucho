@@ -7,8 +7,13 @@ region: north-america
 born: 1927
 died: 1987
 line: "踊りと舞台裏の汗を、鋭い編集で撮る"
+settings: [urban]
+artistic_identities: [formalism, expressionism, existentialism]
+line_en: "Dance and the sweat backstage, in sharp editing"
+genres: [drama]
+themes: [desire, power, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 1972, title: { ja: "キャバレー", en: "Cabaret" }, line: null }
-  - { year: 1974, title: { ja: "レニー・ブルース", en: "Lenny" }, line: null }
-  - { year: 1979, title: { ja: "オール・ザット・ジャズ", en: "All That Jazz" }, line: null }
+  - { year: 1972, title: { ja: "キャバレー", en: "Cabaret" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "レニー・ブルース", en: "Lenny" }, representative: true, line: null }
+  - { year: 1979, title: { ja: "オール・ザット・ジャズ", en: "All That Jazz" }, representative: true, line: null }

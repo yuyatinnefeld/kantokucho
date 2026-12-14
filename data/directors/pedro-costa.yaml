@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1959
 died: null
 line: "リスボンの貧しい地区の闇に、光を当てる"
+settings: [urban, interior]
+artistic_identities: [minimalism, realism, social-critical]
+line_en: "Shining light into the dark of a poor Lisbon neighbourhood"
+genres: [drama, social]
+themes: [labor, memory, inequality, time, loneliness]
 films:
-  - { year: 1997, title: { ja: "骨", en: "Ossos" }, line: null }
-  - { year: 2000, title: { ja: "ヴァンダの部屋", en: "In Vanda’s Room" }, line: null }
-  - { year: 2006, title: { ja: "コロッサル・ユース", en: "Colossal Youth" }, line: null }
+  - { year: 1997, title: { ja: "骨", en: "Ossos" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "ヴァンダの部屋", en: "In Vanda’s Room" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "コロッサル・ユース", en: "Colossal Youth" }, representative: true, line: null }

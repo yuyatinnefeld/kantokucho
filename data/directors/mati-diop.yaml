@@ -7,8 +7,13 @@ region: africa
 born: 1982
 died: null
 line: "海と亡霊で、ダカールの今を撮る"
+settings: [coastal, urban]
+artistic_identities: [poetic, surrealism, social-critical]
+line_en: "Today's Dakar, through the sea and ghosts"
+genres: [drama, fantasy]
+themes: [migration, memory, identity, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 2013, title: { ja: "Mille Soleils", en: "A Thousand Suns" }, line: null }
-  - { year: 2019, title: { ja: "アトランティックス", en: "Atlantics" }, line: null }
-  - { year: 2024, title: { ja: "ダホメ", en: "Dahomey" }, line: null }
+  - { year: 2013, title: { ja: "Mille Soleils", en: "A Thousand Suns" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "アトランティックス", en: "Atlantics" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "ダホメ", en: "Dahomey" }, representative: true, line: null }

@@ -7,11 +7,16 @@ region: north-america
 born: 1912
 died: 1996
 line: "雨の中でも、街ごと踊らせてしまう"
+settings: [urban]
+artistic_identities: [formalism, poetic]
+line_en: "Making a whole city dance, even in the rain"
+genres: [comedy, romance]
+themes: [love, dream, youth, desire]
 partial: true   # 全作品ではない
 films:
-  - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Stanley Donen"], line: null }
-  - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Stanley Donen"], line: null }
-  - { year: 1955, title: { ja: "いつも上天気", en: "It's Always Fair Weather" }, co_directors: ["Stanley Donen"], line: null }
+  - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Stanley Donen"], representative: true, line: null }
+  - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Stanley Donen"], representative: true, line: null }
+  - { year: 1955, title: { ja: "いつも上天気", en: "It's Always Fair Weather" }, co_directors: ["Stanley Donen"], representative: true, line: null }
   - { year: 1956, title: { ja: "舞踏への招待", en: "Invitation to the Dance" }, line: null }
   - { year: 1958, title: { ja: "The Tunnel of Love", en: "The Tunnel of Love" }, line: null }
   - { year: 1969, title: { ja: "ハロー・ドーリー!", en: "Hello, Dolly!" }, line: null }

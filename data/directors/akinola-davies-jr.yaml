@@ -7,5 +7,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: null
 died: null
 line: "会ったことのない父と過ごす一日を、ラゴスで撮る"
+settings: [urban, interior]
+artistic_identities: [poetic, humanism, realism]
+line_en: "One day with a father he never met, filmed in Lagos"
+genres: [drama]
+themes: [family, memory, identity]
 films:
-  - { year: 2025, title: { ja: "My Father's Shadow", en: "My Father's Shadow" }, line: null }
+  - { year: 2025, title: { ja: "My Father's Shadow", en: "My Father's Shadow" }, representative: true, line: null }

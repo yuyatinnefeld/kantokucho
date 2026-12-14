@@ -7,8 +7,13 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1965
 died: null
 line: "見せずに聞かせて、壁の向こうの恐怖を撮る"
+settings: [dystopian, wilderness]
+artistic_identities: [formalism, existentialism, surrealism]
+line_en: "Filming fear beyond the wall, through sound rather than sight"
+genres: [drama, scifi]
+themes: [identity, control, death, body]
 films:
-  - { year: 2000, title: { ja: "セクシー・ビースト", en: "Sexy Beast" }, line: null }
+  - { year: 2000, title: { ja: "セクシー・ビースト", en: "Sexy Beast" }, representative: true, line: null }
   - { year: 2004, title: { ja: "記憶の棘", en: "Birth" }, line: null }
-  - { year: 2013, title: { ja: "アンダー・ザ・スキン 種の捕食", en: "Under the Skin" }, line: null }
-  - { year: 2023, title: { ja: "関心領域", en: "The Zone of Interest" }, line: null }
+  - { year: 2013, title: { ja: "アンダー・ザ・スキン 種の捕食", en: "Under the Skin" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "関心領域", en: "The Zone of Interest" }, representative: true, line: null }

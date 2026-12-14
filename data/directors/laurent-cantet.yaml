@@ -7,7 +7,12 @@ region: europe
 born: 1961
 died: 2024
 line: "教室や職場の力関係を、素人の役者で撮る"
+settings: [interior, urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Power relations in classrooms and workplaces, with amateur actors"
+genres: [drama, social]
+themes: [class, youth, labor, childhood, communication]
 partial: true   # 全作品ではない
 films:
-  - { year: 1999, title: { ja: "ヒューマンリソース", en: "Human Resources" }, line: null }
-  - { year: 2008, title: { ja: "パリ20区、僕たちのクラス", en: "The Class" }, line: null }
+  - { year: 1999, title: { ja: "ヒューマンリソース", en: "Human Resources" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "パリ20区、僕たちのクラス", en: "The Class" }, representative: true, line: null }

@@ -7,9 +7,14 @@ region: europe
 born: 1970
 died: null
 line: "理性の皮を剥ぎ、人とAIの境界を溶かす"
+settings: [dystopian, interior]
+artistic_identities: [formalism, existentialism]
+line_en: "Peeling off reason to melt the line between human and AI"
+genres: [scifi, thriller, horror]
+themes: [identity, control, body, surveillance]
 films:
-  - { year: 2014, title: { ja: "エクス・マキナ", en: "Ex Machina" }, line: null }
-  - { year: 2018, title: { ja: "アナイアレイション -全滅領域-", en: "Annihilation" }, line: null }
+  - { year: 2014, title: { ja: "エクス・マキナ", en: "Ex Machina" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "アナイアレイション -全滅領域-", en: "Annihilation" }, representative: true, line: null }
   - { year: 2022, title: { ja: "MEN 同じ顔の男たち", en: "Men" }, line: null }
-  - { year: 2024, title: { ja: "シビル・ウォー アメリカ最後の日", en: "Civil War" }, line: null }
+  - { year: 2024, title: { ja: "シビル・ウォー アメリカ最後の日", en: "Civil War" }, representative: true, line: null }
   - { year: 2025, title: { ja: "ウォーフェア 戦地最前線", en: "Warfare" }, co_directors: ["Ray Mendoza"], line: null }

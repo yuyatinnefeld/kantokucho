@@ -5,12 +5,13 @@ name: { ja: "ダリウシュ・メールジュイ", en: "Dariush Mehrjui" }
 country: IR
 region: middle-east
 genres: [drama, comedy, social, romance]
-themes: [identity, family, desire, morality, social-conflict]
+themes: [identity, desire, morality, social-conflict]
 settings: [urban, rural]
 artistic_identities: [realism, social-critical, humanism, absurdism]
 born: 1939
 died: 2023
 line: "牛を失った男から、イランの新しい波を開く"
+line_en: "Opening Iran's new wave with a man who lost his cow"
 partial: true   # 全作品ではない
 films:
   - { year: 1969, title: { ja: "牛", en: "The Cow" }, representative: true, line: null }

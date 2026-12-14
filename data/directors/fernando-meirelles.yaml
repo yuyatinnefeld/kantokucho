@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1955
 died: null
 line: "スラムの少年たちを、疾走する映像で描いた"
+settings: [urban]
+artistic_identities: [realism, social-critical, formalism]
+line_en: "Painting slum boys in racing images"
+genres: [crime, drama]
+themes: [inequality, youth, corruption]
 films:
-  - { year: 2002, title: { ja: "シティ・オブ・ゴッド", en: "City of God" }, line: null }
-  - { year: 2005, title: { ja: "ナイロビの蜂", en: "The Constant Gardener" }, line: null }
+  - { year: 2002, title: { ja: "シティ・オブ・ゴッド", en: "City of God" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "ナイロビの蜂", en: "The Constant Gardener" }, representative: true, line: null }

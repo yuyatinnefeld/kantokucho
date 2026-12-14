@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1969
 died: null
 line: "家族と共同体の嘘を、手持ちで暴く"
+settings: [urban, rural]
+artistic_identities: [realism, social-critical, existentialism]
+line_en: "Exposing the lies of family and community, handheld"
+genres: [drama]
+themes: [family, guilt, childhood, communication]
 films:
-  - { year: 1998, title: { ja: "セレブレーション", en: "The Celebration" }, line: null }
-  - { year: 2012, title: { ja: "偽りなき者", en: "The Hunt" }, line: null }
-  - { year: 2020, title: { ja: "アナザーラウンド", en: "Another Round" }, line: null }
+  - { year: 1998, title: { ja: "セレブレーション", en: "The Celebration" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "偽りなき者", en: "The Hunt" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "アナザーラウンド", en: "Another Round" }, representative: true, line: null }

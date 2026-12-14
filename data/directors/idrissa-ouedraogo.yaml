@@ -7,10 +7,15 @@ region: africa
 born: 1954
 died: 2018
 line: "村の掟と恋を、乾いた大地で撮る"
+settings: [rural]
+artistic_identities: [realism, humanism]
+line_en: "Village law and love on dry earth"
+genres: [drama]
+themes: [colonialism, tradition, family]
 partial: true   # 全作品ではない
 films:
   - { year: 1986, title: { ja: "Yam Daabo", en: "Yam Daabo" }, line: null }
-  - { year: 1989, title: { ja: "ヤーバ", en: "Yaaba" }, line: null }
-  - { year: 1990, title: { ja: "Tilaï", en: "Tilaï" }, line: null }
-  - { year: 1992, title: { ja: "Samba Traoré", en: "Samba Traoré" }, line: null }
+  - { year: 1989, title: { ja: "ヤーバ", en: "Yaaba" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "Tilaï", en: "Tilaï" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "Samba Traoré", en: "Samba Traoré" }, representative: true, line: null }
   - { year: 1994, title: { ja: "Le Cri du cœur", en: "Le Cri du cœur" }, line: null }

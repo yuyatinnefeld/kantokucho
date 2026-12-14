@@ -7,7 +7,12 @@ region: north-america
 born: 1986
 died: null
 line: "若い女性の気まずさを、笑いに変える"
+settings: [urban, interior]
+artistic_identities: [realism, humanism]
+line_en: "Turning young women's awkwardness into laughter"
+genres: [comedy, drama]
+themes: [identity, gender, body, relationship]
 partial: true   # 全作品ではない
 films:
-  - { year: 2010, title: { ja: "タイニー・ファニチャー", en: "Tiny Furniture" }, line: null }
-  - { year: 2022, title: { ja: "キャサリン・コールド・バーディ", en: "Catherine Called Birdy" }, line: null }
+  - { year: 2010, title: { ja: "タイニー・ファニチャー", en: "Tiny Furniture" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "キャサリン・コールド・バーディ", en: "Catherine Called Birdy" }, representative: true, line: null }

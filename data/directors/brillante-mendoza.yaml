@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1960
 died: null
 line: "スラムの一日を、手持ちで追いかける"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Following a day in the slums with a handheld camera"
+genres: [drama, crime]
+themes: [class, corruption, inequality, labor]
 films:
-  - { year: 2009, title: { ja: "Kinatay", en: "Kinatay" }, line: null }
-  - { year: 2016, title: { ja: "ローサは密告された", en: "Ma' Rosa" }, line: null }
+  - { year: 2009, title: { ja: "Kinatay", en: "Kinatay" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ローサは密告された", en: "Ma' Rosa" }, representative: true, line: null }

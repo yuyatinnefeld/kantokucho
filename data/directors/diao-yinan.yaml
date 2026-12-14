@@ -7,7 +7,12 @@ region: east-asia
 born: 1969
 died: null
 line: "中国の地方都市の犯罪を、ネオンの闇で撮る"
+settings: [urban]
+artistic_identities: [formalism, existentialism, social-critical]
+line_en: "Crime in a Chinese provincial city, in the darkness of neon"
+genres: [crime, thriller]
+themes: [guilt, desire, corruption]
 partial: true   # 全作品ではない
 films:
-  - { year: 2014, title: { ja: "薄氷の殺人", en: "Black Coal, Thin Ice" }, line: null }
-  - { year: 2019, title: { ja: "鵞鳥湖の夜", en: "The Wild Goose Lake" }, line: null }
+  - { year: 2014, title: { ja: "薄氷の殺人", en: "Black Coal, Thin Ice" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "鵞鳥湖の夜", en: "The Wild Goose Lake" }, representative: true, line: null }

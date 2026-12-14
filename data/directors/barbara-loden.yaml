@@ -7,5 +7,10 @@ region: north-america
 born: 1932
 died: 1980
 line: "行き場のない女のまま、ただ流されてみる"
+settings: [road, urban]
+artistic_identities: [realism, existentialism]
+line_en: "Drifting along as a woman with nowhere to go"
+genres: [drama]
+themes: [gender, identity, loneliness]
 films:
-  - { year: 1970, title: { ja: "WANDA/ワンダ", en: "Wanda" }, line: null }
+  - { year: 1970, title: { ja: "WANDA/ワンダ", en: "Wanda" }, representative: true, line: null }

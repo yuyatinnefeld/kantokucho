@@ -6,8 +6,13 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1945
 died: null
 line: "子どもと移民のそばで、イタリアの傷を見る"
+settings: [road, urban]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "Seeing Italy's wounds beside children and migrants"
+genres: [drama]
+themes: [family, morality, childhood, migration, inequality]
 films:
-  - { year: 1992, title: { ja: "小さな旅人", en: "The Stolen Children" }, line: null }
-  - { year: 1994, title: { ja: "Lamerica", en: "Lamerica" }, line: null }
+  - { year: 1992, title: { ja: "小さな旅人", en: "The Stolen Children" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "Lamerica", en: "Lamerica" }, representative: true, line: null }
   - { year: 1998, title: { ja: "いつか来た道", en: "The Way We Laughed" }, line: null }
-  - { year: 2004, title: { ja: "家の鍵", en: "The Keys to the House" }, line: null }
+  - { year: 2004, title: { ja: "家の鍵", en: "The Keys to the House" }, representative: true, line: null }

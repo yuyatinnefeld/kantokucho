@@ -7,7 +7,12 @@ region: north-america
 born: 1968
 died: null
 line: "闘う女たちを、ジャンル映画の中で撮る"
+settings: [interior, urban]
+artistic_identities: [expressionism, social-critical]
+line_en: "Fighting women, inside genre films"
+genres: [horror, thriller]
+themes: [guilt, revenge, gender, body, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 2000, title: { ja: "ガールファイト", en: "Girlfight" }, line: null }
-  - { year: 2015, title: { ja: "インビテーション", en: "The Invitation" }, line: null }
+  - { year: 2000, title: { ja: "ガールファイト", en: "Girlfight" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "インビテーション", en: "The Invitation" }, representative: true, line: null }

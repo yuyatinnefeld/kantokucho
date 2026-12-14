@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1961
 died: null
 line: "見えない恐怖で、Jホラーを広めた"
+settings: [interior, urban]
+artistic_identities: [expressionism]
+line_en: "Spread J-horror with unseen fear"
+genres: [horror]
+themes: [death, body, surveillance]
 films:
-  - { year: 1998, title: { ja: "リング", en: "Ring" }, line: null }
-  - { year: 2002, title: { ja: "仄暗い水の底から", en: "Dark Water" }, line: null }
+  - { year: 1998, title: { ja: "リング", en: "Ring" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "仄暗い水の底から", en: "Dark Water" }, representative: true, line: null }

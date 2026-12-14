@@ -5,6 +5,9 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+// 監督のひとこと。英語のページでは line_en（なければ日本語のまま）を使う。lang 属性も合わせて返す
+export const dirLine = (d, lang) => (lang === 'en' ? d.line_en || d.line : d.line) || null;
+export const lineLang = (d, lang) => (lang === 'en' && d.line_en ? 'en' : 'ja');
 export const LINE_MAX = 25; // ひとことの上限（文字）
 
 // YAML の読み込み。readYaml は1ファイル、readYamlDir はフォルダの *.yaml をファイル名順に [ファイル名, 中身] で返す。
@@ -46,7 +49,7 @@ export function loadData() {
   // 仲間（data/movements.yaml）。同じ映画運動・グループ。線ではなく図の色で見せる。なくてもよい
   const movements = readYaml(join(DATA, 'movements.yaml'), []);
   // タグの語彙（data/tags.yaml）。運動の artistic_identities / settings がここの id を使う
-  const tags = readYaml(join(DATA, 'tags.yaml'), { identities: {}, settings: {} });
+  const tags = readYaml(join(DATA, 'tags.yaml'), { identities: {}, settings: {}, forms: {}, themes: {} });
   // 映画祭（data/festivals.yaml）。なくてもよい
   const festivals = readYaml(join(DATA, 'festivals.yaml'), []);
   // 最高賞の受賞（data/awards.yaml）。監督と、監督ページの作品に結びつける。なくてもよい

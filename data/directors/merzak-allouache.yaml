@@ -6,6 +6,11 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1944
 died: null
 line: "アルジェの若者を、笑いと皮肉で撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Algiers' young people, with laughter and irony"
+genres: [drama, social]
+themes: [colonialism, power, identity, tradition]
 films:
-  - { year: 1976, title: { ja: "Omar Gatlato", en: "Omar Gatlato" }, line: null }
-  - { year: 1996, title: { ja: "Salut cousin!", en: "Hi Cousin!" }, line: null }
+  - { year: 1976, title: { ja: "Omar Gatlato", en: "Omar Gatlato" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "Salut cousin!", en: "Hi Cousin!" }, representative: true, line: null }

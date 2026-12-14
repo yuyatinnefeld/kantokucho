@@ -7,16 +7,21 @@ region: east-asia
 born: 1963
 died: null
 line: "復讐を、いちばん美しい構図で見せる"
+settings: [urban, interior]
+artistic_identities: [formalism, expressionism]
+line_en: "Showing revenge in the most beautiful composition"
+genres: [thriller, crime, drama]
+themes: [revenge, guilt, desire, morality, obsession]
 films:
   - { year: 1992, title: { ja: "The Moon Is... the Sun's Dream", en: "The Moon Is... the Sun's Dream" }, line: null }
   - { year: 1997, title: { ja: "Trio", en: "Trio" }, line: null }
   - { year: 2000, title: { ja: "JSA", en: "Joint Security Area" }, line: null }
-  - { year: 2002, title: { ja: "復讐者に憐れみを", en: "Sympathy for Mr. Vengeance" }, line: null }
-  - { year: 2003, title: { ja: "オールド・ボーイ", en: "Oldboy" }, line: null }
+  - { year: 2002, title: { ja: "復讐者に憐れみを", en: "Sympathy for Mr. Vengeance" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "オールド・ボーイ", en: "Oldboy" }, representative: true, line: null }
   - { year: 2005, title: { ja: "親切なクムジャさん", en: "Sympathy for Lady Vengeance" }, line: null }
   - { year: 2006, title: { ja: "サイボーグでも大丈夫", en: "I'm a Cyborg, But That's OK" }, line: null }
   - { year: 2009, title: { ja: "渇き", en: "Thirst" }, line: null }
   - { year: 2013, title: { ja: "イノセント・ガーデン", en: "Stoker" }, line: null }
-  - { year: 2016, title: { ja: "お嬢さん", en: "The Handmaiden" }, line: null }
+  - { year: 2016, title: { ja: "お嬢さん", en: "The Handmaiden" }, representative: true, line: null }
   - { year: 2022, title: { ja: "別れる決心", en: "Decision to Leave" }, line: null }
   - { year: 2025, title: { ja: "No Other Choice", en: "No Other Choice" }, line: null }

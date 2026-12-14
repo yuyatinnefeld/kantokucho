@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1922
 died: 1995
 line: "女たちの反逆を、歴史劇で撮った"
+settings: [historical, interior]
+artistic_identities: [social-critical, humanism]
+line_en: "Women's rebellion, told as period drama"
+genres: [drama]
+themes: [gender, class, identity]
 films:
-  - { year: 1984, title: { ja: "カミラ", en: "Camila" }, line: null }
-  - { year: 1990, title: { ja: "Yo, la peor de todas", en: "I, the Worst of All" }, line: null }
+  - { year: 1984, title: { ja: "カミラ", en: "Camila" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "Yo, la peor de todas", en: "I, the Worst of All" }, representative: true, line: null }

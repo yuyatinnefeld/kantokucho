@@ -6,5 +6,10 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: null
 died: null
 line: "西アフリカの神話が、ベビーシッターに忍び寄る"
+settings: [interior, urban]
+artistic_identities: [expressionism, surrealism, social-critical]
+line_en: "West African myth creeping toward a nanny"
+genres: [horror, drama]
+themes: [identity, family, migration, gender, labor]
 films:
-  - { year: 2022, title: { ja: "Nanny", en: "Nanny" }, line: null }
+  - { year: 2022, title: { ja: "Nanny", en: "Nanny" }, representative: true, line: null }

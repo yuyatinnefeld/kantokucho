@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1949
 died: null
 line: "山で炭を焼く男の、静かな誇り"
+settings: [rural, wilderness]
+artistic_identities: [humanism, poetic, realism]
+line_en: "The quiet pride of a man burning charcoal in the mountains"
+genres: [drama]
+themes: [memory, family, nature, labor, tradition]
 films:
-  - { year: 1984, title: { ja: "Tasio", en: "Tasio" }, line: null }
-  - { year: 1990, title: { ja: "Las cartas de Alou", en: "Letters from Alou" }, line: null }
-  - { year: 1997, title: { ja: "Secretos del corazón", en: "Secrets of the Heart" }, line: null }
+  - { year: 1984, title: { ja: "Tasio", en: "Tasio" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "Las cartas de Alou", en: "Letters from Alou" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "Secretos del corazón", en: "Secrets of the Heart" }, representative: true, line: null }

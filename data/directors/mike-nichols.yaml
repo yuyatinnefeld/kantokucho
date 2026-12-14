@@ -1,0 +1,35 @@
+# マイク・ニコルズ
+id: mike-nichols
+wikidata: Q51537    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "マイク・ニコルズ", en: "Mike Nichols" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1931
+died: 2014
+line: null
+genres: [drama, comedy, romance]
+themes: [relationship, marriage, desire, class, love]
+settings: [urban]
+artistic_identities: [humanism, realism, social-critical]
+films:
+  - { year: 1966, title: { ja: "バージニア・ウルフなんかこわくない", en: "Who's Afraid of Virginia Woolf?" }, representative: true, line: null }   # Q325643
+  - { year: 1967, title: { ja: "卒業", en: "The Graduate" }, representative: true, line: null }   # Q217627
+  - { year: 1968, title: { ja: "Teach Me!", en: "Teach Me!" }, line: null }   # Q7691167
+  - { year: 1970, title: { ja: "キャッチ２２", en: "Catch-22" }, line: null }   # Q1050533
+  - { year: 1971, title: { ja: "愛の狩人", en: "Carnal Knowledge" }, representative: true, line: null }   # Q1703964
+  - { year: 1973, title: { ja: "イルカの日", en: "The Day of the Dolphin" }, line: null }   # Q1125888
+  - { year: 1975, title: { ja: "おかしなレディ・キラー", en: "The Fortune" }, line: null }   # Q1961880
+  - { year: 1980, title: { ja: "ギルダ・ライブ", en: "Gilda Live" }, line: null }   # Q5561522
+  - { year: 1983, title: { ja: "シルクウッド", en: "Silkwood" }, line: null }   # Q1412037
+  - { year: 1986, title: { ja: "心みだれて", en: "Heartburn" }, line: null }   # Q625429
+  - { year: 1988, title: { ja: "ブルースが聞こえる", en: "Biloxi Blues" }, line: null }   # Q863335
+  - { year: 1988, title: { ja: "ワーキング・ガール", en: "Working Girl" }, line: null }   # Q126183
+  - { year: 1990, title: { ja: "ハリウッドにくちづけ", en: "Postcards from the Edge" }, line: null }   # Q1427222
+  - { year: 1991, title: { ja: "心の旅", en: "Regarding Henry" }, line: null }   # Q603865
+  - { year: 1994, title: { ja: "ウルフ", en: "Wolf" }, line: null }   # Q930540
+  - { year: 1996, title: { ja: "バードケージ", en: "バードケージ" }, line: null }   # Q1160005
+  - { year: 1998, title: { ja: "パーフェクト・カップル", en: "Primary Colors" }, line: null }   # Q1480617
+  - { year: 2000, title: { ja: "2999年異性への旅", en: "What Planet Are You From?" }, line: null }   # Q1431684
+  - { year: 2001, title: { ja: "エマ・トンプソンのウィット/命の詩", en: "Wit" }, line: null }   # Q400205
+  - { year: 2004, title: { ja: "クローサー", en: "クローサー" }, line: null }   # Q212098
+  - { year: 2007, title: { ja: "チャーリー・ウィルソンズ・ウォー", en: "Charlie Wilson's War" }, line: null }   # Q273568

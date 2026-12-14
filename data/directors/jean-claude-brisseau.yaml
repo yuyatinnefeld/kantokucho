@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1944
 died: 2019
 line: "郊外の少年の暴力と、詩のような夢"
+settings: [urban, interior]
+artistic_identities: [expressionism, poetic]
+line_en: "A suburban boy's violence, and dreams like poetry"
+genres: [drama, thriller]
+themes: [desire, obsession, body, voyeurism, youth]
 films:
-  - { year: 1988, title: { ja: "De bruit et de fureur", en: "Sound and Fury" }, line: null }
-  - { year: 2012, title: { ja: "La fille de nulle part", en: "The Girl from Nowhere" }, line: null }
+  - { year: 1988, title: { ja: "De bruit et de fureur", en: "Sound and Fury" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "La fille de nulle part", en: "The Girl from Nowhere" }, representative: true, line: null }

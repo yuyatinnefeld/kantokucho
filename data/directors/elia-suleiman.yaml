@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1960
 died: null
 line: "無言の自分を置いて、占領の不条理を笑う"
+settings: [urban, war-torn]
+artistic_identities: [absurdism, minimalism, social-critical]
+line_en: "Placing his silent self in the absurdity of occupation, and laughing"
+genres: [comedy, drama]
+themes: [migration, identity, social-conflict]
 films:
-  - { year: 2002, title: { ja: "D.I.", en: "Divine Intervention" }, line: null }
-  - { year: 2019, title: { ja: "天国にちがいない", en: "It Must Be Heaven" }, line: null }
+  - { year: 2002, title: { ja: "D.I.", en: "Divine Intervention" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "天国にちがいない", en: "It Must Be Heaven" }, representative: true, line: null }

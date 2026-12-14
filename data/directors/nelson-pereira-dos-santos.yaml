@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1928
 died: 2018
 line: "ブラジルの貧しさを、乾いた目で撮った父"
+settings: [rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "The father who filmed Brazil's poverty with a dry eye"
+genres: [drama]
+themes: [class, nature, labor]
 films:
-  - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, line: null }
-  - { year: 1963, title: { ja: "乾いた人生", en: "Vidas Secas" }, line: null }
+  - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "乾いた人生", en: "Vidas Secas" }, representative: true, line: null }

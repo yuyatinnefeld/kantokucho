@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "物語が物語を生む、長い長い映画"
+settings: [road, wilderness]
+artistic_identities: [formalism, surrealism, poetic]
+line_en: "A very, very long film where stories give birth to stories"
+genres: [drama]
+themes: [time, cinema, dream]
 films:
-  - { year: 2008, title: { ja: "Historias extraordinarias", en: "Extraordinary Stories" }, line: null }
-  - { year: 2018, title: { ja: "La flor", en: "La flor" }, line: null }
+  - { year: 2008, title: { ja: "Historias extraordinarias", en: "Extraordinary Stories" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "La flor", en: "La flor" }, representative: true, line: null }

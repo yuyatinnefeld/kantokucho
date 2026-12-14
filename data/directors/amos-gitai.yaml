@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1950
 died: null
 line: "国境と亡命を、長回しで見つめる"
+settings: [war-torn, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Watching borders and exile in long takes"
+genres: [drama, social]
+themes: [identity, power, migration, colonialism, memory]
 films:
-  - { year: 1999, title: { ja: "カドッシュ", en: "Kadosh" }, line: null }
-  - { year: 2000, title: { ja: "キプールの記憶", en: "Kippur" }, line: null }
+  - { year: 1999, title: { ja: "カドッシュ", en: "Kadosh" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "キプールの記憶", en: "Kippur" }, representative: true, line: null }

@@ -6,7 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "愛が壊れていく時間を、出会いの時間と並べる"
+settings: [interior, urban]
+artistic_identities: [realism, humanism]
+line_en: "Setting the time of a love breaking down beside the time of its beginning"
+genres: [drama, romance]
+themes: [love, family, marriage, youth, time]
 films:
-  - { year: 2010, title: { ja: "ブルーバレンタイン", en: "Blue Valentine" }, line: null }
-  - { year: 2012, title: { ja: "プレイス・ビヨンド・ザ・パインズ／宿命", en: "The Place Beyond the Pines" }, line: null }
-  - { year: 2016, title: { ja: "光をくれた人", en: "The Light Between Oceans" }, line: null }
+  - { year: 2010, title: { ja: "ブルーバレンタイン", en: "Blue Valentine" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "プレイス・ビヨンド・ザ・パインズ／宿命", en: "The Place Beyond the Pines" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "光をくれた人", en: "The Light Between Oceans" }, representative: true, line: null }

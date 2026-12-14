@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1959
 died: null
 line: "円をえがく時間で、バルカンの暴力を語る"
+settings: [rural, war-torn]
+artistic_identities: [poetic, social-critical, formalism]
+line_en: "Telling Balkan violence through circling time"
+genres: [drama, war]
+themes: [memory, social-conflict, time, tradition]
 films:
-  - { year: 1994, title: { ja: "ビフォア・ザ・レイン", en: "Before the Rain" }, line: null }
-  - { year: 2001, title: { ja: "Dust", en: "Dust" }, line: null }
+  - { year: 1994, title: { ja: "ビフォア・ザ・レイン", en: "Before the Rain" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "Dust", en: "Dust" }, representative: true, line: null }

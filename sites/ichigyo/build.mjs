@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { layout, SITE } from '../layout.mjs';
 import { writePage, regionChips, kanBtn } from '../common.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
-import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel } from '../../scripts/lib.mjs';
+import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel, dirLine, lineLang } from '../../scripts/lib.mjs';
 import { movementGroup } from '../movements/cards.mjs';
 import { quoteSection } from '../quotes/section.mjs';
 import { fameScores } from '../year/fame.mjs';
@@ -94,53 +94,304 @@ const GENRE_DESCRIPTIONS = {
 };
 
 const THEMES = {
-  love: { ja: '愛', en: 'Love' },
-  morality: { ja: '倫理', en: 'Morality' },
-  communication: { ja: '会話', en: 'Communication' },
-  guilt: { ja: '罪責', en: 'Guilt' },
-  revenge: { ja: '復讐', en: 'Revenge' },
-  voyeurism: { ja: '覗き見', en: 'Voyeurism' },
-  obsession: { ja: '執着', en: 'Obsession' },
-  paranoia: { ja: '被害妄想', en: 'Paranoia' },
-  identity: { ja: 'アイデンティティ', en: 'Identity' },
-  relationship: { ja: '関係', en: 'Relationship' },
-  control: { ja: '支配', en: 'Control' },
-  'human-nature': { ja: '人間の業', en: 'Human nature' },
-  power: { ja: '権力', en: 'Power' },
-  honor: { ja: '名誉', en: 'Honor' },
-  fate: { ja: '運命', en: 'Fate' },
-  death: { ja: '死', en: 'Death' },
-  'social-conflict': { ja: '社会的対立', en: 'Social conflict' },
-  class: { ja: '階級', en: 'Class' },
-  inequality: { ja: '格差', en: 'Inequality' },
-  family: { ja: '家族', en: 'Family' },
-  marriage: { ja: '結婚', en: 'Marriage' },
-  corruption: { ja: '腐敗', en: 'Corruption' },
-  surveillance: { ja: '監視', en: 'Surveillance' },
-  memory: { ja: '記憶', en: 'Memory' },
-  loneliness: { ja: '孤独', en: 'Loneliness' },
-  time: { ja: '時間', en: 'Time' },
-  desire: { ja: '欲望', en: 'Desire' },
-  'missed-connection': { ja: 'すれ違い', en: 'Missed connection' },
-  dream: { ja: '夢', en: 'Dream' },
-  youth: { ja: '青春', en: 'Youth' },
-  religion: { ja: '宗教', en: 'Religion' },
-  tradition: { ja: '伝統', en: 'Tradition' },
-  'everyday-life': { ja: '日常', en: 'Everyday life' },
-  'generational-change': { ja: '世代交代', en: 'Generational change' }
+  love: { ja: "愛", en: "Love" },
+  marriage: { ja: "結婚", en: "Marriage" },
+  relationship: { ja: "人間関係", en: "Relationships" },
+  family: { ja: "家族", en: "Family" },
+  communication: { ja: "コミュニケーション", en: "Communication" },
+  desire: { ja: "欲望", en: "Desire" },
+  obsession: { ja: "執着", en: "Obsession" },
+  voyeurism: { ja: "覗き見", en: "Voyeurism" },
+  identity: { ja: "アイデンティティ", en: "Identity" },
+  memory: { ja: "記憶", en: "Memory" },
+  time: { ja: "時間", en: "Time" },
+  dream: { ja: "夢", en: "Dream" },
+  loneliness: { ja: "孤独", en: "Loneliness" },
+  death: { ja: "死", en: "Death" },
+  fate: { ja: "運命", en: "Fate" },
+  guilt: { ja: "罪責", en: "Guilt" },
+  morality: { ja: "倫理", en: "Morality" },
+  revenge: { ja: "復讐", en: "Revenge" },
+  honor: { ja: "名誉", en: "Honor" },
+  'human-nature': { ja: "人間の業", en: "Human nature" },
+  power: { ja: "権力", en: "Power" },
+  control: { ja: "支配", en: "Control" },
+  surveillance: { ja: "監視", en: "Surveillance" },
+  corruption: { ja: "腐敗", en: "Corruption" },
+  'social-conflict': { ja: "社会的対立", en: "Social conflict" },
+  class: { ja: "階級", en: "Class" },
+  inequality: { ja: "格差", en: "Inequality" },
+  labor: { ja: "労働", en: "Labor" },
+  migration: { ja: "移民・亡命", en: "Migration and exile" },
+  colonialism: { ja: "植民地", en: "Colonialism" },
+  gender: { ja: "女性・ジェンダー", en: "Women and gender" },
+  body: { ja: "身体", en: "The body" },
+  cinema: { ja: "映画そのもの", en: "Cinema itself" },
+  childhood: { ja: "子ども", en: "Childhood" },
+  youth: { ja: "青春", en: "Youth" },
+  'generational-change': { ja: "世代交代", en: "Generational change" },
+  tradition: { ja: "伝統", en: "Tradition" },
+  religion: { ja: "宗教", en: "Religion" },
+  'everyday-life': { ja: "日常", en: "Everyday life" },
+  paranoia: { ja: "被害妄想", en: "Paranoia" },
+  nature: { ja: "自然", en: "Nature" },
 };
 const themeLabel = (theme, lang) => THEMES[theme]?.[lang] || theme;
+
+// テーマの定義。definition は何を指すか、focus はどう描かれるのを見るか
+const THEME_DESCRIPTIONS = {
+  love: {
+    definition: { ja: "恋愛や情愛が、物語を動かす中心にある。", en: "Romantic or tender attachment drives the story." },
+    focus: { ja: "結ばれることよりも、愛が人をどう変えるか。", en: "What love does to people, rather than whether they unite." },
+  },
+  marriage: {
+    definition: { ja: "夫婦・結婚という関係そのものが、主題になっている。", en: "The couple or the institution of marriage is itself the subject." },
+    focus: { ja: "続けること、壊れること、制度としての結婚の重さ。", en: "Continuing, breaking, and the weight of marriage as an institution." },
+  },
+  relationship: {
+    definition: { ja: "恋愛でも家族でもない、友人・師弟・同僚などのつながりが軸。", en: "Bonds that are neither romantic nor familial: friends, mentors, colleagues." },
+    focus: { ja: "距離のとり方、近づきすぎる危うさ、関係が変わる瞬間。", en: "How distance is kept, the danger of getting too close, the moment a bond shifts." },
+  },
+  family: {
+    definition: { ja: "親子・きょうだいなど、家族の結びつきと断絶が軸。", en: "Ties and breaks within a family — parents, children, siblings — form the core." },
+    focus: { ja: "食卓・家の中・世代の間で、何が受け継がれ、何が失われるか。", en: "What is passed on and what is lost around the table, in the house, between generations." },
+  },
+  communication: {
+    definition: { ja: "言葉や気持ちが伝わらない、すれ違いが主題。", en: "Words and feelings fail to reach; missed connection is the subject." },
+    focus: { ja: "会話のぎこちなさ、沈黙、伝わらなかった一言。", en: "Awkward talk, silence, the one thing left unsaid." },
+  },
+  desire: {
+    definition: { ja: "性や所有、成功への欲が、登場人物を動かす。", en: "Sexual, possessive or ambitious wanting moves the characters." },
+    focus: { ja: "欲がどこまで人を連れていくか、満たされたあとに残るもの。", en: "How far desire carries people, and what is left once it is satisfied." },
+  },
+  obsession: {
+    definition: { ja: "ひとつの対象や考えから離れられない状態が主題。", en: "A fixation on one object or idea, impossible to let go." },
+    focus: { ja: "執着が日常を侵食し、壊していく過程。", en: "How fixation eats away at ordinary life." },
+  },
+  voyeurism: {
+    definition: { ja: "見ること、見られることが、物語の仕組みになっている。", en: "Looking and being looked at are built into how the story works." },
+    focus: { ja: "カメラと観客が、覗き見る側に置かれる居心地の悪さ。", en: "The discomfort of putting camera and audience in the position of the watcher." },
+  },
+  identity: {
+    definition: { ja: "性・民族・出自・役割など、「自分は何者か」の揺らぎが軸。", en: "Doubt about who one is — through gender, ethnicity, origin or role — is the axis." },
+    focus: { ja: "名前や役割を失ったとき、人に何が残るか。", en: "What remains when a name or a role is lost." },
+  },
+  memory: {
+    definition: { ja: "過去の記憶と、それがいまに残す影が軸。", en: "Past memory and the shadow it casts on the present." },
+    focus: { ja: "記憶のあいまいさ、思い出す行為そのものの形。", en: "The uncertainty of memory and the shape of remembering itself." },
+  },
+  time: {
+    definition: { ja: "時間の流れや、その見せ方そのものが主題。", en: "The passing of time, and how it is shown, is the subject." },
+    focus: { ja: "長回し、反復、年月がつくる変化。", en: "Long takes, repetition, the change that years make." },
+  },
+  dream: {
+    definition: { ja: "夢・幻想・無意識が、現実と並んで描かれる。", en: "Dreams, fantasy and the unconscious sit beside reality." },
+    focus: { ja: "夢と現実の境目がほどける瞬間。", en: "The moment the border between dream and reality comes undone." },
+  },
+  loneliness: {
+    definition: { ja: "ひとりであること、人から切り離されることが軸。", en: "Being alone, cut off from others, is central." },
+    focus: { ja: "都市や家のなかで、孤独がどう形をとるか。", en: "The shapes loneliness takes in cities and homes." },
+  },
+  death: {
+    definition: { ja: "死や喪失、それに向き合う時間が軸。", en: "Death, loss and the time spent facing them." },
+    focus: { ja: "看取ること、残された人の沈黙、死が日常に混ざる感じ。", en: "Attending the dying, the silence of those left, death mixed into ordinary days." },
+  },
+  fate: {
+    definition: { ja: "人の力を超えた巡り合わせが、人生を決めていく。", en: "Circumstance beyond human control shapes lives." },
+    focus: { ja: "偶然と必然、抗うか受け入れるか。", en: "Chance and necessity; resisting or accepting." },
+  },
+  guilt: {
+    definition: { ja: "自分の罪や過ちと向き合う、あるいは逃れようとする。", en: "Facing, or trying to escape, one’s own wrongdoing." },
+    focus: { ja: "罪悪感が、人の振る舞いをどう歪めるか。", en: "How guilt bends behaviour." },
+  },
+  morality: {
+    definition: { ja: "善悪の選択や、正しさとは何かが問われる。", en: "Choices of right and wrong; what justice requires." },
+    focus: { ja: "白黒がつかない場面での、一人の決断。", en: "A single decision in a situation that will not resolve into black and white." },
+  },
+  revenge: {
+    definition: { ja: "受けた傷への報復が、物語を動かす。", en: "Retaliation for a wrong drives the story." },
+    focus: { ja: "復讐が何を満たし、何を壊すか。", en: "What revenge satisfies and what it destroys." },
+  },
+  honor: {
+    definition: { ja: "面目・誇り・義理が、行動の理由になる。", en: "Face, pride and obligation govern what people do." },
+    focus: { ja: "名誉のために、何を差し出すか。", en: "What people give up for honour." },
+  },
+  'human-nature': {
+    definition: { ja: "人間の弱さ・残酷さ・矛盾そのものを見つめる。", en: "Looks directly at human weakness, cruelty and contradiction." },
+    focus: { ja: "善人にも悪人にも通じる、逃れられない性。", en: "The unavoidable part of human beings that runs through saints and villains alike." },
+  },
+  power: {
+    definition: { ja: "国家・組織・権威が、個人を動かし、押しつぶす。", en: "The state, organizations and authority move and crush individuals." },
+    focus: { ja: "権力の持ち方、使い方、それに従う側の視線。", en: "How power is held and used, and how those beneath it look back." },
+  },
+  control: {
+    definition: { ja: "個人間や制度による、管理と支配が主題。", en: "Management and domination between people or through systems." },
+    focus: { ja: "見えない力で人を従わせる仕組み。", en: "Mechanisms that make people comply through unseen force." },
+  },
+  surveillance: {
+    definition: { ja: "見張られること、記録されることが日常にある。", en: "Being watched and recorded is part of daily life." },
+    focus: { ja: "監視する側とされる側の立場の入れ替わり。", en: "The swapping of positions between watcher and watched." },
+  },
+  corruption: {
+    definition: { ja: "政治・警察・企業など、組織の腐りが描かれる。", en: "The rot inside politics, police and companies." },
+    focus: { ja: "不正が日常になったとき、人はどう振る舞うか。", en: "How people behave once wrongdoing has become routine." },
+  },
+  'social-conflict': {
+    definition: { ja: "民族・政治・世代・宗教などをめぐる、社会の亀裂が軸。", en: "Divisions in society over ethnicity, politics, generations or faith." },
+    focus: { ja: "対立の中に置かれた個人の居場所。", en: "The place of an individual caught inside a conflict." },
+  },
+  class: {
+    definition: { ja: "身分・貧富の上下が、人間関係や運命を決める。", en: "Rank and wealth decide relationships and fates." },
+    focus: { ja: "階段・屋敷・食卓などに現れる、階級の見えない線。", en: "The invisible line of class seen in stairs, mansions, tables." },
+  },
+  inequality: {
+    definition: { ja: "貧困や差別など、不平等そのものが主題。", en: "Poverty, discrimination and unfairness are themselves the subject." },
+    focus: { ja: "持つ者と持たざる者の、同じ場所の見え方の違い。", en: "How the same place looks different to those who have and those who do not." },
+  },
+  labor: {
+    definition: { ja: "働くこと、職場、失業が、暮らしの中心にある。", en: "Work, the workplace and unemployment are at the centre of life." },
+    focus: { ja: "手の動き、時間の使い方、仕事が人から奪うもの。", en: "The movement of hands, the use of time, what work takes from people." },
+  },
+  migration: {
+    definition: { ja: "国や土地を離れる・追われることが軸。", en: "Leaving or being driven from a country or home." },
+    focus: { ja: "どこにも属さない感覚、言葉と習慣のずれ。", en: "The feeling of belonging nowhere, the gap in language and custom." },
+  },
+  colonialism: {
+    definition: { ja: "植民地支配と、その後に残るもの。", en: "Colonial rule and what it leaves behind." },
+    focus: { ja: "支配する側とされる側の視線、独立のあとの傷。", en: "The gaze of ruler and ruled, the wounds that remain after independence." },
+  },
+  gender: {
+    definition: { ja: "女性の経験や、性別による役割・抑圧が主題。", en: "Women’s experience, and the roles and oppression tied to gender." },
+    focus: { ja: "女性の視線から見た世界、役割を問い直す動き。", en: "The world seen through women’s eyes, and the questioning of roles." },
+  },
+  body: {
+    definition: { ja: "身体の変化・痛み・欲が、物語の中心にある。", en: "Change, pain and appetite of the body are central." },
+    focus: { ja: "皮膚・傷・動き。言葉の代わりに身体が語る場面。", en: "Skin, wounds, movement; scenes where the body speaks in place of words." },
+  },
+  cinema: {
+    definition: { ja: "映画づくりや映画館など、映画について語る映画。", en: "Films about filmmaking, cinemas and cinema itself." },
+    focus: { ja: "撮る側と撮られる側、虚構が現実に混ざる瞬間。", en: "Those who film and those filmed, the moment fiction mixes into reality." },
+  },
+  childhood: {
+    definition: { ja: "子どもの目や、子ども時代が軸になっている。", en: "Children’s eyes and childhood are central." },
+    focus: { ja: "大人の世界を、小さな背丈から見る。", en: "Seeing the adult world from a small height." },
+  },
+  youth: {
+    definition: { ja: "若者の揺れ・反抗・出発が描かれる。", en: "The unsteadiness, rebellion and departures of young people." },
+    focus: { ja: "何者でもない時間の、まぶしさと痛み。", en: "The glare and the pain of a time when one is not yet anyone." },
+  },
+  'generational-change': {
+    definition: { ja: "世代の移り変わりと、価値観のずれが軸。", en: "The turning of generations and the gap in values." },
+    focus: { ja: "継ぐこと、継げないこと、古いものが去ること。", en: "Inheriting, failing to inherit, the old passing away." },
+  },
+  tradition: {
+    definition: { ja: "しきたり・風習・古い価値観との関わりが軸。", en: "Customs, rites and old values and how people relate to them." },
+    focus: { ja: "守る人と、離れる人。", en: "Those who keep it and those who leave." },
+  },
+  religion: {
+    definition: { ja: "信仰や宗教的な問いが、物語の底にある。", en: "Faith and religious questions lie underneath the story." },
+    focus: { ja: "神の沈黙、信じること疑うこと。", en: "The silence of God, believing and doubting." },
+  },
+  'everyday-life': {
+    definition: { ja: "何も起こらない暮らしの細部そのものを見つめる。", en: "Looks at the detail of ordinary life, in which little happens." },
+    focus: { ja: "食事、掃除、移動。出来事ではなく時間。", en: "Meals, cleaning, commuting: time rather than events." },
+  },
+  paranoia: {
+    definition: { ja: "疑いや不安が、現実の見え方を歪めていく。", en: "Suspicion and dread distort how reality looks." },
+    focus: { ja: "見張られている感覚が、真実になっていく過程。", en: "How the sense of being watched becomes true." },
+  },
+  nature: {
+    definition: { ja: "自然環境や動植物と、人間の関わりが軸。", en: "The relation between humans and the natural world, animals and plants." },
+    focus: { ja: "人の小ささ、風景の力、自然が人に返すもの。", en: "The smallness of people, the force of landscape, what nature gives back." },
+  },
+};
 
 const SETTINGS = {
   urban: { ja: '都市', en: 'Urban' },
   rural: { ja: '農村', en: 'Rural' },
   coastal: { ja: '沿岸', en: 'Coastal' },
+  interior: { ja: '室内・家庭', en: 'Interiors' },
+  road: { ja: '道・旅', en: 'Roads and journeys' },
+  wilderness: { ja: '荒野・砂漠', en: 'Wilderness' },
   historical: { ja: '歴史的', en: 'Historical' },
   dystopian: { ja: 'ディストピア', en: 'Dystopian' },
   'post-apocalyptic': { ja: '終末後', en: 'Post-apocalyptic' },
   'war-torn': { ja: '戦禍', en: 'War-torn' }
 };
 const settingLabel = (setting, lang) => SETTINGS[setting]?.[lang] || setting;
+
+// 形式：作り方の分類（ジャンルは物語の型）
+const FORMS = {
+  documentary: { ja: '記録映画', en: 'Documentary' },
+  animation: { ja: 'アニメーション', en: 'Animation' },
+  experimental: { ja: '実験映画', en: 'Experimental' },
+  silent: { ja: 'サイレント', en: 'Silent' },
+};
+const formLabel = (form, lang) => FORMS[form]?.[lang] || form;
+const FORM_DESCRIPTIONS = {
+  documentary: {
+    definition: { ja: '現実の人や出来事を記録し、そこから語る映画。', en: 'Films that record real people and events and speak through them.' },
+    focus: { ja: '撮る人と撮られる人の距離、編集や構成が真実をどう形づくるか。', en: 'The distance between filmmaker and subject, and how editing and structure shape what is true.' },
+  },
+  animation: {
+    definition: { ja: '絵や人形、CG を一コマずつ動かしてつくる映画。', en: 'Films made by moving drawings, puppets or computer images frame by frame.' },
+    focus: { ja: '実写では撮れない動きと世界、線や色がつくる感情。', en: 'Movement and worlds live action cannot capture, and the feeling carried by line and colour.' },
+  },
+  experimental: {
+    definition: { ja: '物語や映画の約束ごとから離れ、映像そのものを探る映画。', en: 'Films that depart from story and convention to explore the image itself.' },
+    focus: { ja: '見慣れた時間・空間のつなぎ方がどう壊され、組み替えられるか。', en: 'How familiar ways of joining time and space are broken and rebuilt.' },
+  },
+  silent: {
+    definition: { ja: '音声が入る前の時代に、おもに撮られた映画。', en: 'Films made mainly before recorded sound.' },
+    focus: { ja: '台詞なしで伝える表情・身ぶり・編集の力。映画の文法が生まれた時代。', en: 'The power of faces, gesture and editing without dialogue, in the era when film grammar was formed.' },
+  },
+};
+
+// 世界観（舞台）の説明。definition は何を指すか、focus は映画でどこを見るか
+// 場所（place）と、時代・状況（state）の2つの軸。ページはこの順にならぶ
+const SETTING_AXES = [['place', ['urban', 'rural', 'coastal', 'interior', 'road', 'wilderness']], ['state', ['historical', 'war-torn', 'dystopian', 'post-apocalyptic']]];
+const SETTING_DESCRIPTIONS = {
+  urban: {
+    definition: { ja: '街・集合住宅・路地・夜の繁華街など、人が密に暮らす場所が舞台。', en: 'Set in places where people live close together: streets, apartment blocks, alleys, the city at night.' },
+    focus: { ja: '人との距離、孤独と匿名性、窓やネオンなど街の光。', en: 'Distance between people, loneliness and anonymity, the light of windows and neon.' },
+  },
+  rural: {
+    definition: { ja: '田畑・山あい・小さな集落など、自然と暮らしが近い場所が舞台。', en: 'Set where life sits close to nature: fields, hills, small villages.' },
+    focus: { ja: '土地の時間の流れ、共同体のしきたり、風景そのものの力。', en: 'The pace of the land, the customs of a community, the force of the landscape itself.' },
+  },
+  coastal: {
+    definition: { ja: '海辺の町・港・島など、陸と海の境目が舞台。', en: 'Set at the edge of land and sea: seaside towns, harbours, islands.' },
+    focus: { ja: '出発と帰還、境界を越える感覚、水平線がつくる広がり。', en: 'Departures and returns, the feeling of crossing a border, the openness of the horizon.' },
+  },
+  interior: {
+    definition: { ja: '部屋・食卓・家の中など、閉じた空間が舞台。', en: 'Set in closed spaces: rooms, dining tables, the inside of a home.' },
+    focus: { ja: '壁や窓がつくる距離、家族や夫婦の小さな動き、画面の外にある世界。', en: 'The distance made by walls and windows, small movements within a family or couple, the world kept off screen.' },
+  },
+  road: {
+    definition: { ja: '車・列車・徒歩の旅など、移動そのものが舞台。', en: 'Set in movement itself: journeys by car, train or on foot.' },
+    focus: { ja: '出会いとすれ違い、窓の外を流れる風景、目的地よりも途中。', en: 'Encounters and missed chances, scenery passing the window, the way rather than the destination.' },
+  },
+  wilderness: {
+    definition: { ja: '荒野・砂漠・原生林など、人の手の届かない広い自然が舞台。', en: 'Set in vast nature beyond human reach: wilderness, deserts, forests.' },
+    focus: { ja: '人の小ささ、自然との対峙、広い画面がつくる緊張。', en: 'The smallness of people, the confrontation with nature, tension in a wide frame.' },
+  },
+  historical: {
+    definition: { ja: '過去の時代そのものが舞台。時代劇・伝記・歴史劇など。', en: 'Set in a past era itself: period dramas, biographies, historical epics.' },
+    focus: { ja: '過去を通して現在をどう照らすか、当時の暮らしと価値観の再現。', en: 'How the past lights up the present, and how an era’s life and values are recreated.' },
+  },
+  dystopian: {
+    definition: { ja: '管理や監視が行き過ぎた社会、歪んだ近未来が舞台。', en: 'Set in societies of excessive control and surveillance, or in a distorted near future.' },
+    focus: { ja: '個人と体制の関係、人間らしさが何で測られるか。', en: 'The relation between individual and system, and how humanity is measured.' },
+  },
+  'post-apocalyptic': {
+    definition: { ja: '文明が壊れたあとの世界が舞台。', en: 'Set in a world after civilization has collapsed.' },
+    focus: { ja: '残された者が何を守り、何を手放すか。', en: 'What the survivors protect, and what they give up.' },
+  },
+  'war-torn': {
+    definition: { ja: '戦争や紛争の傷あとが、舞台の中心にある場所。戦時下・戦後の廃墟など。', en: 'Set where the scars of war or conflict are central: wartime, ruins, the aftermath.' },
+    focus: { ja: '日常に残る暴力の影、生き延びた人の記憶と沈黙。「歴史的」とは、戦争の傷が主題かどうかで分けた。', en: 'The shadow of violence in daily life, and the memory and silence of survivors. Separated from “historical” by whether the scars of war are the subject.' },
+  },
+};
 
 const ARTISTIC_IDENTITIES = {
   humanism: { ja: '人間主義', en: 'Humanism' },
@@ -299,9 +550,9 @@ const ARTISTIC_IDENTITY_DESCRIPTIONS = {
 };
 
 // 監督のひとことは未記入なら「—」。作品のひとことは任意なので、ないときは何も出さない。
-// ひとことは日本語で書くので、英語版でも lang="ja" を付けて出す。
-const line = (text, cls = 'line') =>
-  text ? `<p class="${cls}" lang="ja">${esc(text)}</p>` : `<p class="${cls} empty">—</p>`;
+// ひとことは日本語（英語版には line_en）。英訳がないときは lang="ja" を付けて日本語のまま出す。
+const line = (text, cls = 'line', lang = 'ja') =>
+  text ? `<p class="${cls}" lang="${lang}">${esc(text)}</p>` : `<p class="${cls} empty">—</p>`;
 
 
 // 長いリストは折りたたむ（作品は FOLD_FILMS 本より多いとき、線は FOLD_EDGES 本より多いとき）
@@ -321,214 +572,228 @@ const CARD_ICONS = {
 };
 const cardIcon = (name) => `<svg class="cinema-card-icon" viewBox="0 0 24 24" aria-hidden="true">${CARD_ICONS[name]}</svg>`;
 
-// 芸術的系譜の立ち位置の文は、まずこの5人のページだけに出して確かめる（全員に広げるときはここを外す）
-const ARTISTIC_TEST = new Set(['bong-joon-ho', 'abbas-kiarostami', 'andrei-tarkovsky', 'francis-ford-coppola', 'martin-scorsese']);
+// ---- 監督ページ ----
+// directorPage が ctx（言語・監督・リンクの作り方など）を作り、カードごとの関数に渡して組み立てる。
 
-function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = []) {
-  const t = T[lang];
-  const root = '../../../';
-  const home = `${root}${lang}/`;
-  const films = d.films;
-  const written = films.filter((f) => f.line).length;
-  const link = (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}lineage/#${id}`);
-  const label = {
-    identities: (ids) => ids.map((id) => artisticIdentityLabel(id, lang)).join(t.artistic.sep),
-    movement: (m) => pick(m.name, lang),
+// 作品名は、その言語の題名を先に、なければもう一方
+const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja);
+// タグの並べ方（日本語は「・」、英語は「, 」）
+const tagJoin = (lang) => (lang === 'ja' ? '・' : ', ');
+
+// 「意外な接点」の印：離れた2点を、点線の弧でつなぐ
+const SURPRISE_ICON = '<svg class="next-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="7" r="2.2"/><path d="M7 15.5C10 13 9 9 12 8.5S16.5 8 17 8.7" stroke-dasharray="2.5 3"/><path d="M12 3v3M10.5 4.5h3" /></svg>';
+
+// 同い年の監督：本人を含めて、年齢の軸の上に作品を点で置く。最初の1本が早い順
+function peersChart(c) {
+  const { lang, t, d, peers, link } = c;
+  const age = (o, f) => f.year - o.born;
+  const rows = [d, ...peers].map((o) => ({ o, ages: (o.films || []).map((f) => age(o, f)) }))
+    .sort((a, b) => !!a.o.partial - !!b.o.partial || Math.min(...a.ages, 999) - Math.min(...b.ages, 999)); // 一部の作品しかない監督は、最初の1本が分からないので後ろ
+  const all = rows.flatMap((r) => r.ages);
+  if (!all.length) return `<p class="what">${peers.map((o) => `<a href="${link(o.id)}">${esc(pick(o.name, lang))}</a>`).join(t.listSep)}</p>`;
+  const lo = Math.floor(Math.min(...all) / 10) * 10, hi = Math.ceil((Math.max(...all) + 1) / 10) * 10;
+  const x = (a) => `${(((a - lo) / (hi - lo)) * 100).toFixed(2)}%`;
+  const ticks = [];
+  for (let a = lo; a <= hi; a += 10) ticks.push(a);
+  const row = ({ o, ages }) => {
+    const first = ages.length ? Math.min(...ages) : null;
+    const meta = `${esc(o._country[lang])}${first != null && !o.partial ? ` ・ ${t.peersFirst(first)}` : ''}${o.partial ? ` ・ ${t.partialNote}` : ''}`;
+    const oline = dirLine(o, lang) ? `<span class="pline" lang="${lineLang(o, lang)}">${esc(dirLine(o, lang))}</span>` : '';
+    const grid = ticks.map((a) => `<i class="pgrid" style="left:${x(a)}"></i>`).join('');
+    const span = ages.length ? `<i class="pspan" style="left:${x(first)};width:calc(${x(Math.max(...ages))} - ${x(first)})"></i>` : '';
+    const dots = (o.films || []).map((f) => `<i class="pdot${f._awards ? ' gold' : ''}" style="left:${x(age(o, f))}" title="${esc(`${t.peersAge(age(o, f))} ${filmTitle(f, lang)}`)}"></i>`).join('');
+    return `<a class="prow${o.id === d.id ? ' me' : ''}" href="${link(o.id)}"><span class="pwho"><span class="nm">${esc(pick(o.name, lang))}</span><span class="pmeta">${meta}</span>${oline}</span><span class="ptrack">${grid}${span}${dots}</span></a>`;
   };
-  const artisticOn = ARTISTIC_TEST.has(d.id);
-  const edgeRow = (e, otherId, arrow) => {
-    const o = idx.byId.get(otherId);
-    const via = pick(e.via, lang) ? t.via(esc(pick(e.via, lang))) : '';
-    const src = e.source.url
-      ? `<a href="${esc(e.source.url)}" rel="noopener">${esc(e.source.name)}</a>`
-      : esc(e.source.name);
-    return `<article class="edge">
-  <a class="who" href="${link(otherId)}">${e.mutual ? '↔ ' : arrow === 'in' ? '← ' : ''}${esc(pick(o.name, lang))}${!e.mutual && arrow === 'out' ? ' →' : ''}</a>
-  <div><p class="what">${e.kind ? `<span class="kind kind-${e.kind}">${e.mutual ? t.kind.mutual : t.kind[e.kind]}</span>` : ''}${esc(pick(e.what, lang))}</p>${e.line ? `<p class="edge-line" lang="ja">${esc(e.line)}</p>` : ''}<p class="src">${via}${t.source}: ${src}</p></div>
-</article>`;
-  };
-  const nameLink = (o) => `<a href="${link(o.id)}">${esc(pick(o.name, lang))}</a>`;
-  // 同い年の監督：本人を含めて、年齢の軸の上に作品を点で置く。最初の1本が早い順
-  const peersChart = () => {
-    const age = (o, f) => f.year - o.born;
-    const rows = [d, ...peers].map((o) => ({ o, ages: (o.films || []).map((f) => age(o, f)) }))
-      .sort((a, b) => !!a.o.partial - !!b.o.partial || Math.min(...a.ages, 999) - Math.min(...b.ages, 999)); // 一部の作品しかない監督は、最初の1本が分からないので後ろ
-    const all = rows.flatMap((r) => r.ages);
-    if (!all.length) return `<p class="what">${peers.map(nameLink).join(t.listSep)}</p>`;
-    const lo = Math.floor(Math.min(...all) / 10) * 10, hi = Math.ceil((Math.max(...all) + 1) / 10) * 10;
-    const x = (a) => `${(((a - lo) / (hi - lo)) * 100).toFixed(2)}%`;
-    const ticks = [];
-    for (let a = lo; a <= hi; a += 10) ticks.push(a);
-    return `<p class="src">${t.peersLead}</p>
+  return `<p class="src">${t.peersLead}</p>
 <div class="peers">
 <div class="prow axis" aria-hidden="true"><span></span><span class="ptrack">${ticks.map((a) => `<span class="ptick" style="left:${x(a)}">${t.peersAge(a)}</span>`).join('')}</span></div>
-${rows.map(({ o, ages }) => {
-    const first = ages.length ? Math.min(...ages) : null;
-    return `<a class="prow${o.id === d.id ? ' me' : ''}" href="${link(o.id)}"><span class="pwho"><span class="nm">${esc(pick(o.name, lang))}</span><span class="pmeta">${esc(o._country[lang])}${first != null && !o.partial ? ` ・ ${t.peersFirst(first)}` : ''}${o.partial ? ` ・ ${t.partialNote}` : ''}</span>${o.line ? `<span class="pline" lang="ja">${esc(o.line)}</span>` : ''}</span><span class="ptrack">${ticks.map((a) => `<i class="pgrid" style="left:${x(a)}"></i>`).join('')}${ages.length ? `<i class="pspan" style="left:${x(first)};width:calc(${x(Math.max(...ages))} - ${x(first)})"></i>` : ''}${(o.films || []).map((f) => `<i class="pdot${f._awards ? ' gold' : ''}" style="left:${x(age(o, f))}" title="${esc(`${t.peersAge(age(o, f))} ${(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}`)}"></i>`).join('')}</span></a>`;
-  }).join('\n')}
+${rows.map(row).join('\n')}
 </div>`;
-  };
-  const movesHtml = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
-  // 系譜の図：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）
-  const mapHtml = lineageMap(d.id, idx, lang, (id) => `${home}lineage/?graph=1#${id}`);
-  // 共作（向きのない線）は「影響を受けた／与えた」に入れず、「共作した監督」にまとめる
-  const ins = (idx.incoming.get(d.id) || []).filter((e) => !e.mutual);
-  const outs = (idx.outgoing.get(d.id) || []).filter((e) => !e.mutual);
-  const mates = [...(idx.incoming.get(d.id) || []), ...(idx.outgoing.get(d.id) || [])].filter((e) => e.mutual);
-  const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
+}
+
+// ヒーローの一文：テーマを並べる
+function themeSentence({ lang, t, d, home }) {
   const themes = (d.themes || []).map((theme) => {
     const label = themeLabel(theme, lang);
-    return lang === 'en' ? label.charAt(0).toLowerCase() + label.slice(1) : label;
+    const text = lang === 'en' ? label.charAt(0).toLowerCase() + label.slice(1) : label;
+    return `<a class="theme-link" href="${home}themes/#${theme}">${esc(text)}</a>`;
   });
-  const themeList = lang === 'ja' ? themes.join('、')
+  const list = lang === 'ja' ? themes.join('、')
     : themes.length > 2 ? `${themes.slice(0, -1).join(', ')}, and ${themes[themes.length - 1]}`
       : themes.join(' and ');
-  const themeSentence = themeList ? `<p class="director-theme-sentence" lang="${lang}">${esc(t.themeSentence(themeList))}</p>` : '';
-  const genres = (d.genres || []).map((genre) => `<a class="genre-tag" href="${home}genres/#${genre}">${esc(genreLabel(genre, lang))}</a>`).join('');
-  const settings = (d.settings || []).map((setting) => `<span class="setting-tag">${esc(settingLabel(setting, lang))}</span>`).join('');
-  const artisticIdentities = (d.artistic_identities || []).map((identity) => {
-    const focus = ARTISTIC_IDENTITY_DESCRIPTIONS[identity].focus[lang];
-    return `<div class="profile-identity-item">
-      <a class="artistic-identity-tag" href="${home}identity/#${identity}">${esc(artisticIdentityLabel(identity, lang))}</a>
-      <p class="profile-identity-focus">${esc(focus)}</p>
-    </div>`;
-  }).join('');
-  const representative = films.filter((f) => f.representative).slice(0, 3);
+  return list ? `<p class="director-theme-sentence" lang="${lang}">${t.themeSentence(list)}</p>` : '';
+}
 
+// PROFILE：生没・ジャンル・最高賞を、ラベルと値の同じ形の行にそろえる
+function profileFacts({ lang, t, d, home }) {
+  const genres = (d.genres || []).map((genre) => `<a class="genre-tag" href="${home}genres/#${genre}">${esc(genreLabel(genre, lang))}</a>`).join('');
+  const forms = (d.forms || []).map((form) => `<a class="genre-tag" href="${home}forms/#${form}">${esc(formLabel(form, lang))}</a>`).join('');
   const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
-  const profileMetaHtml = `<div class="profile-detail profile-metadata">
-    <span class="profile-label">${esc(lang === 'ja' ? '生没' : 'Born')}</span>
+  const meta = `<div class="profile-detail profile-metadata">
+    <span class="profile-label">${esc(t.lblBorn)}</span>
     <div class="profile-meta-primary">
       <span class="profile-meta-value">${esc(d._country[lang])}</span>
       <span class="profile-meta-separator" aria-hidden="true">·</span>
       <span class="profile-meta-value">${esc(years(d))}</span>
-      ${age == null ? '' : `<span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">${lang === 'ja' ? `約${age}歳` : `About ${age} years old`}${d.died ? '†' : ''}</span>`}
+      ${age == null ? '' : `<span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">${t.ageAbout(age)}${d.died ? '†' : ''}</span>`}
     </div>
   </div>`;
-  const awardsHtml = d._awards?.length ? `<div class="profile-awards-block${genres ? ' after-genres' : ''}"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map((a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`).join('')}</ul></div>` : '';
-  const profileGenresHtml = (genres || awardsHtml) ? `<div class="profile-detail profile-genre-detail">
-    ${genres ? `<div><span class="profile-label">${esc(lang === 'ja' ? 'ジャンル' : 'Genre')}</span><div class="profile-tags profile-genres">${genres}</div></div>` : ''}
-    ${awardsHtml}
+  const awardRow = (a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`;
+  const awards = d._awards?.length ? `<div class="profile-awards-block${genres ? ' after-genres' : ''}"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map(awardRow).join('')}</ul></div>` : '';
+  const genreBlock = (genres || forms || awards) ? `<div class="profile-detail profile-genre-detail">
+    ${genres ? `<div><span class="profile-label">${esc(t.lblGenre)}</span><div class="profile-tags profile-genres">${genres}</div></div>` : ''}
+    ${forms ? `<div><span class="profile-label">${esc(t.lblForm)}</span><div class="profile-tags profile-genres">${forms}</div></div>` : ''}
+    ${awards}
   </div>` : '';
-  const metaHtml = (written || isUnverified(d)) ? `<p class="meta">${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}</p>` : '';
-  const representativeHtml = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(lang === 'ja' ? '代表作' : 'Essential films')}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja)}</a>`).join('')}</div></div>` : '';
-  const achievementsHtml = representativeHtml ? `<div class="work-highlights">${representativeHtml}</div>` : '';
-  // その年の世界：最初の長編の年（なければ生まれた年）に、どの運動が進んでいたか・これから始まるか、どんな作品が撮られたか
-  const eraYear = (!d.partial && films.map((f) => f.year).filter(Number.isInteger).sort((a, b) => a - b)[0]) || d.born;
-  const eraFromFilm = eraYear && eraYear !== d.born;
-  const eraHtml = (() => {
-    if (!Number.isInteger(eraYear)) return '';
-    const spans = idx.movements.filter((m) => Array.isArray(m.span) && Number.isInteger(m.span[0]));
-    const active = spans.filter((m) => m.span[0] <= eraYear && (m.span[1] == null || eraYear <= m.span[1])).sort((a, b) => b.span[0] - a.span[0]).slice(0, 5);
-    const upcoming = spans.filter((m) => m.span[0] > eraYear && m.span[0] - eraYear <= 15).sort((a, b) => a.span[0] - b.span[0]).slice(0, 3);
-    const mv = (m, text) => `<li><a href="${home}m/${m.id}/">${esc(pick(m.name, lang))}</a><span>${esc(text)}</span></li>`;
-    const moveRows = [
-      ...active.map((m) => mv(m, t.eraActive(m.span[0], m.span[1]))),
-      ...upcoming.map((m) => mv(m, t.eraUpcoming(m.span[0] - eraYear, m.span[0]))),
-    ].join('');
-    const filmRows = (idx.yearFilms.get(eraYear) || []).sort((a, b) => b.score - a.score).slice(0, 4).map((f) => {
-      const o = idx.byId.get(f.id);
-      return `<li><a href="${link(f.id)}">${esc(lang === 'ja' ? (f.title.ja || f.title.en) : (f.title.en || f.title.ja))}</a><span>${esc(pick(o.name, lang))}</span></li>`;
-    }).join('');
-    const peersBox = peers.length ? `<details class="era-peers"><summary>${esc(t.peersTitle(d.born))}</summary>${peersChart()}</details>` : '';
-    if (!moveRows && !filmRows && !peersBox) return '';
-    return `<details class="cinema-card">
-      <summary>${cardIcon('world')}<span class="cinema-card-text"><strong>${esc(t.eraYearTitle(eraYear))}</strong><span>${esc(eraFromFilm ? t.eraYearLeadFilm : t.eraYearLeadBorn)}</span></span></summary>
-      <div class="cinema-card-body era-body">
-        ${moveRows ? `<h4 class="era-h">${esc(t.eraMoves)}</h4><ul class="era-list">${moveRows}</ul>` : ''}
-        ${filmRows ? `<h4 class="era-h">${esc(t.eraFilms)}</h4><ul class="era-list">${filmRows}</ul>` : ''}
-        <p class="era-more"><a href="${home}year/#${eraYear}">${esc(t.peersYear(eraYear))}</a></p>
-        ${peersBox}
-      </div>
-    </details>`;
-  })();
-  const posText = artisticOn ? positionText(position(d, idx.movements), t.artistic, label) : '';
-  const posHtml = posText ? `<p class="artistic-note">${esc(posText)}</p>` : '';
-  const tagsHtml = (settings || artisticIdentities) ? `<div class="deep-profile-block">
-    ${artisticIdentities ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '表現上の個性' : 'Artistic identity')}</span><div class="profile-identity-list profile-themes">${artisticIdentities}</div></div>` : ''}
-    ${posHtml}
-    ${settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(lang === 'ja' ? '世界観' : 'Setting')}</span><div class="profile-tags profile-themes">${settings}</div></div>` : ''}
-  </div>` : '';
-  const shelvesHtml = shelves.length ? `<div class="deep-profile-block"><span class="profile-label">${esc(t.onShelves)}</span><div class="profile-shelves">${shelves.map(({ sh, films: fs }) => `<a href="${home}shelves/#${sh.id}"><span>${esc(sh.name[lang])}</span>${fs[0] ? `<small>${esc(lang === 'ja' ? `『${fs[0].ja}』` : fs[0].en)}</small>` : ''}</a>`).join('')}</div></div>` : '';
-  const styleExplorationHtml = (tagsHtml || shelvesHtml) ? `<details class="cinema-card cinema-card-style">
-    <summary><span class="cinema-card-text"><strong>${esc(t.styleTitle)}</strong><span>${esc(t.styleLead)}</span></span></summary>
-    <div class="cinema-card-body">${tagsHtml}${shelvesHtml}</div>
-  </details>` : '';
+  return `<div class="profile-facts">${meta}${genreBlock}</div>`;
+}
 
-  const filmographyHtml = byDecade(films).map((g) => `
-<section class="filmography-era">
-  <h4 class="filmography-label">${g.label}</h4>
-  ${g.items.map((f) => {
+// 作品：代表作と年代ごとの作品リスト
+function workCard({ lang, t, d, home, films }) {
+  const written = films.filter((f) => f.line).length;
+  const meta = (written || isUnverified(d)) ? `<p class="meta">${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}</p>` : '';
+  const representative = films.filter((f) => f.representative).slice(0, 3);
+  const essentials = representative.length ? `<div class="work-highlights"><div class="profile-essential"><span class="profile-label">${esc(t.lblEssential)}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(filmTitle(f, lang))}</a>`).join('')}</div></div></div>` : '';
+  const filmRow = (f) => {
     const [mainT, subT, subLang] = lang === 'ja' ? [f.title.ja || f.title.en, f.title.en, 'en'] : [f.title.en || f.title.ja, f.title.ja, 'ja'];
     const sub = subT && subT !== mainT ? `<span class="orig" lang="${subLang}">${esc(subT)}</span>` : '';
     return `<article class="film" id="f${films.indexOf(f)}">
     <a class="year" href="../../year/#${f.year}" title="${t.sameYear}">${f.year}</a>
     <div><p class="title${f.line ? '' : ' solo'}">${esc(mainT)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
   </article>`;
-  }).join('\n  ')}
+  };
+  const filmography = byDecade(films).map((g) => `
+<section class="filmography-era">
+  <h4 class="filmography-label">${g.label}</h4>
+  ${g.items.map(filmRow).join('\n  ')}
 </section>`).join('');
-
-  const nextHtml = next.length ? `<ul class="next-recommendations">${next.map((c) => {
-    const o = idx.byId.get(c.id);
-    const why = c.why.kind === 'identity'
-      ? t.nextIdentity(c.why.identities.map((identity) => esc(artisticIdentityLabel(identity, lang))).join(lang === 'ja' ? '・' : ', '))
-      : c.why.kind === 'style'
-        ? [...c.why.shelves.map((shelf) => t.nextShelf(esc(shelf.name[lang]))), ...(c.why.genres.length ? [t.nextGenres(c.why.genres.map((genre) => esc(genreLabel(genre, lang))).join(lang === 'ja' ? '・' : ', '))] : [])].join(lang === 'ja' ? ' / ' : ' · ')
-        : c.why.kind === 'move'
-          ? t.nextMove(c.why.movements.map((movement) => esc(movement.name[lang])).join(lang === 'ja' ? '・' : ', '))
-          : '';
-    const category = c.why.kind === 'influence' ? t.nextInfluenceCategory
-      : c.why.kind === 'identity' ? t.nextIdentityCategory
-        : c.why.kind === 'style' ? t.nextStyleCategory
-          : t.nextMoveCategory;
-    return `<li><a href="${home}d/${o.id}/"><span class="next-category">${esc(category)}</span><strong>${esc(pick(o.name, lang))}</strong>${why ? `<span class="why-detail">${esc(why)}</span>` : ''}${o.line ? `<span class="nl" lang="ja">${esc(o.line)}</span>` : ''}</a></li>`;
-  }).join('')}</ul>` : '';
-
-  const body = `
-<section class="hero">
-  <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
-  <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
-  ${themeSentence}
-  ${line(d.line, 'director-line')}
-  <div class="profile-facts">${profileMetaHtml}${profileGenresHtml}</div>
-</section>
-<section class="deeper-exploration">
-  <h2 class="deeper-title">${esc(t.deeperTitle)}</h2>
-  <div class="cinema-cards">
-    <details class="cinema-card cinema-card-work">
+  return `<details class="cinema-card cinema-card-work">
       <summary>${cardIcon('work')}<span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span>${d.partial ? `<span class="partial">${esc(t.partialNote)}</span>` : ''}</span></summary>
       <div class="cinema-card-body cinema-work-body">
-        ${metaHtml}
-        ${achievementsHtml}
-        ${filmographyHtml}
+        ${meta}
+        ${essentials}
+        ${filmography}
       </div>
-    </details>
-    ${styleExplorationHtml}
-    <details class="cinema-card">
+    </details>`;
+}
+
+// 作風と棚：立ち位置（見出し）・運動の核との比べ方・世界観・棚。表現上の個性の説明は、チップを押したときだけ出す
+function styleCard({ lang, t, d, idx, home, shelves }) {
+  const mine = d.artistic_identities || [];
+  const label = {
+    identities: (ids) => ids.map((id) => artisticIdentityLabel(id, lang)).join(t.artistic.sep),
+    movement: (m) => pick(m.name, lang),
+  };
+  const pos = position(d, idx.movements);
+  const core = pos?.movement?.artistic_identities || [];
+  // 表現上の個性のチップ。押すと説明が開く（JS が使えないときは主義のページへ移る）
+  const idChip = (identity, cls) => `<a class="id-chip ${cls}" href="${home}identity/#${identity}" aria-expanded="false" data-name="${esc(artisticIdentityLabel(identity, lang))}" data-go="${esc(t.idLink(artisticIdentityLabel(identity, lang)))}" data-desc="${esc(ARTISTIC_IDENTITY_DESCRIPTIONS[identity].focus[lang])}">${esc(artisticIdentityLabel(identity, lang))}</a>`;
+  const fixedChip = (identity) => `<a class="id-chip fixed" href="${home}identity/#${identity}">${esc(artisticIdentityLabel(identity, lang))}</a>`;
+  let head = '', identities = '';
+  if (pos) {
+    head = `<div class="style-head"><span class="style-pos">${esc(t.artistic.posName[pos.pattern])}</span><p class="style-sentence">${esc(positionText(pos, t.artistic, label))}</p></div>`;
+  }
+  if (pos?.movement) {
+    // 運動の核と並べる：受け継いだタグは塗り、本人独自のタグは枠だけ
+    identities = `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblMovementCore)}（<a class="id-move" href="${home}m/${pos.movement.id}/">${esc(pick(pos.movement.name, lang))}</a>）</span><div class="id-chips">${core.map(fixedChip).join('')}</div></div>
+    <div class="profile-tag-group"><span class="profile-label">${esc(t.lblIdentity)}</span><div class="id-chips">${mine.map((identity) => idChip(identity, core.includes(identity) ? 'inherited' : 'own')).join('')}</div></div>`;
+  } else if (mine.length) {
+    identities = `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblIdentity)}</span><div class="id-chips">${mine.map((identity) => idChip(identity, 'own')).join('')}</div></div>`;
+  }
+  const idPanel = mine.length ? `<div class="id-desc" hidden><strong class="id-desc-t"></strong><p class="id-desc-p"></p><a href="${home}identity/"></a></div>` : '';
+  const themes = (d.themes || []).map((theme) => `<a class="setting-tag" href="${home}themes/#${theme}">${esc(themeLabel(theme, lang))}</a>`).join('');
+  const themeRow = themes ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblTheme)}</span><div class="profile-tags profile-themes">${themes}</div></div>` : '';
+  const settings = (d.settings || []).map((setting) => `<a class="setting-tag" href="${home}settings/#${setting}">${esc(settingLabel(setting, lang))}</a>`).join('');
+  const settingRow = settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblSetting)}</span><div class="profile-tags profile-themes">${settings}</div></div>` : '';
+  const shelfRow = shelves.length ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.onShelves)}</span><div class="style-shelves">${shelves.map(({ sh }) => `<a href="${home}shelves/#${sh.id}">${esc(sh.name[lang])}</a>`).join('')}</div></div>` : '';
+  const body = [head, identities, idPanel, themeRow, settingRow, shelfRow].filter(Boolean).join('\n    ');
+  return body ? `<details class="cinema-card cinema-card-style">
+    <summary><span class="cinema-card-text"><strong>${esc(t.styleTitle)}</strong><span>${esc(t.styleLead)}</span></span></summary>
+    <div class="cinema-card-body style-body">
+    ${body}
+    </div>
+  </details>` : '';
+}
+
+// 系譜：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）。一覧は系譜ページに集める
+function lineageCard({ t, d, idx, lang, home }) {
+  const map = lineageMap(d.id, idx, lang, (id) => `${home}lineage/?graph=1#${id}`);
+  return `<details class="cinema-card">
       <summary>${cardIcon('lineage')}<span class="cinema-card-text"><strong>${esc(t.lineageTitle)}</strong><span>${esc(t.lineageCardLead)}</span></span></summary>
       <div class="cinema-card-body">
-        ${mapHtml ? `<div class="cinema-map">${mapHtml}</div>` : ''}
-        ${mapHtml ? `<a class="lineage-open" href="${home}lineage/?graph=1#${d.id}">${esc(t.lineageOpen)}</a>` : ''}
-        ${!mapHtml ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
+        ${map ? `<div class="cinema-map">${map}</div>` : ''}
+        ${map ? `<a class="lineage-open" href="${home}lineage/?graph=1#${d.id}">${esc(t.lineageOpen)}</a>` : ''}
+        ${!map ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
       </div>
-    </details>
-    ${movesHtml ? `<details class="cinema-card">
+    </details>`;
+}
+
+// 同じ仲間（同じ運動の監督）
+function movementCard({ t, d, idx, lang, home, link, moves }) {
+  const groups = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
+  return groups ? `<details class="cinema-card">
       <summary>${cardIcon('era')}<span class="cinema-card-text"><strong>${esc(t.eraTitle)}</strong><span>${esc(t.eraLead)}</span></span></summary>
       <div class="cinema-card-body">
-        ${movesHtml}
+        ${groups}
       </div>
-    </details>` : ''}
-    ${eraHtml}
-  </div>
-  <h3 class="deep-step">${esc(t.nextWhere)}</h3>
-  <p class="next-lead">${esc(lang === 'ja' ? `『${pick(d.name, lang)}』から、次に進む道を選びます。` : `Choose where to go next from ${pick(d.name, lang)}.`)}</p>
-  ${nextHtml}
-</section>
-`;
-  return layout({
-    lang, title: `${pick(d.name, lang)}｜${SITE}`, root, path: `d/${d.id}/`, body, current: 'directors',
-    description: d.line || undefined,
-    tail: `<script>
+    </details>` : '';
+}
+
+// その年の世界：最初の長編の年（なければ生まれた年）に、どの運動が進んでいたか・これから始まるか、どんな作品が撮られたか
+function eraCard(c) {
+  const { lang, t, d, idx, home, link, films, peers } = c;
+  const year = (!d.partial && films.map((f) => f.year).filter(Number.isInteger).sort((a, b) => a - b)[0]) || d.born;
+  if (!Number.isInteger(year)) return '';
+  const spans = idx.movements.filter((m) => Array.isArray(m.span) && Number.isInteger(m.span[0]));
+  const active = spans.filter((m) => m.span[0] <= year && (m.span[1] == null || year <= m.span[1])).sort((a, b) => b.span[0] - a.span[0]).slice(0, 5);
+  const upcoming = spans.filter((m) => m.span[0] > year && m.span[0] - year <= 15).sort((a, b) => a.span[0] - b.span[0]).slice(0, 3);
+  const mv = (m, text) => `<li><a href="${home}m/${m.id}/">${esc(pick(m.name, lang))}</a><span>${esc(text)}</span></li>`;
+  const moveRows = [
+    ...active.map((m) => mv(m, t.eraActive(m.span[0], m.span[1]))),
+    ...upcoming.map((m) => mv(m, t.eraUpcoming(m.span[0] - year, m.span[0]))),
+  ].join('');
+  const filmRows = (idx.yearFilms.get(year) || []).sort((a, b) => b.score - a.score).slice(0, 4).map((f) => {
+    const o = idx.byId.get(f.id);
+    return `<li><a href="${link(f.id)}">${esc(filmTitle(f, lang))}</a><span>${esc(pick(o.name, lang))}</span></li>`;
+  }).join('');
+  const peersBox = peers.length ? `<details class="era-peers"><summary>${esc(t.peersTitle(d.born))}</summary>${peersChart(c)}</details>` : '';
+  if (!moveRows && !filmRows && !peersBox) return '';
+  return `<details class="cinema-card">
+      <summary>${cardIcon('world')}<span class="cinema-card-text"><strong>${esc(t.eraYearTitle(year))}</strong><span>${esc(year !== d.born ? t.eraYearLeadFilm : t.eraYearLeadBorn)}</span></span></summary>
+      <div class="cinema-card-body era-body">
+        ${moveRows ? `<h4 class="era-h">${esc(t.eraMoves)}</h4><ul class="era-list">${moveRows}</ul>` : ''}
+        ${filmRows ? `<h4 class="era-h">${esc(t.eraFilms)}</h4><ul class="era-list">${filmRows}</ul>` : ''}
+        <p class="era-more"><a href="${home}year/#${year}">${esc(t.peersYear(year))}</a></p>
+        ${peersBox}
+      </div>
+    </details>`;
+}
+
+// 次の監督へ
+function nextSection({ lang, t, idx, home, next }) {
+  const join = tagJoin(lang);
+  const reason = (why) => {
+    if (why.kind === 'surprise') return t.nextSurprise(why.identities.map((identity) => esc(artisticIdentityLabel(identity, lang))).join(join), why.apart, why.far);
+    if (why.kind === 'style') {
+      return [...why.shelves.map((shelf) => t.nextShelf(esc(shelf.name[lang]))), ...(why.genres.length ? [t.nextGenres(why.genres.map((genre) => esc(genreLabel(genre, lang))).join(join))] : [])].join(lang === 'ja' ? ' / ' : ' · ');
+    }
+    if (why.kind === 'move') return t.nextMove(why.movements.map((movement) => esc(movement.name[lang])).join(join));
+    return '';
+  };
+  const category = (why) => (why.kind === 'influence' ? t.nextInfluenceCategory
+    : why.kind === 'surprise' ? t.nextSurpriseCategory
+      : why.kind === 'style' ? t.nextStyleCategory
+        : t.nextMoveCategory);
+  const item = (cand) => {
+    const o = idx.byId.get(cand.id);
+    const why = reason(cand.why);
+    return `<li${cand.why.kind === 'surprise' ? ' class="next-surprise"' : ''}><a href="${home}d/${o.id}/"><span class="next-category">${cand.why.kind === 'surprise' ? SURPRISE_ICON : ''}${esc(category(cand.why))}</span><strong>${esc(pick(o.name, lang))}</strong>${why ? `<span class="why-detail">${esc(why)}</span>` : ''}${dirLine(o, lang) ? `<span class="nl" lang="${lineLang(o, lang)}">${esc(dirLine(o, lang))}</span>` : ''}</a></li>`;
+  };
+  return next.length ? `<ul class="next-recommendations">${next.map(item).join('')}</ul>` : '';
+}
+
+// 作品の番号つきリンク（#f3）で来たときは折りたたみを開いて作品まで進み、系譜の図は真ん中の監督へ寄せる
+const DIRECTOR_PAGE_SCRIPT = `<script>
 // URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
 (function () {
   function go() { var el = location.hash && document.getElementById(location.hash.slice(1)); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } }
@@ -536,6 +801,26 @@ ${rows.map(({ o, ages }) => {
   // 系譜の図が横にはみ出すときは、真ん中の監督が見える位置に寄せる
   var map = document.querySelector('.lmap'), me = map && map.querySelector('.me rect');
   if (me) map.scrollLeft += me.getBoundingClientRect().left + me.getBoundingClientRect().width / 2 - map.getBoundingClientRect().left - map.clientWidth / 2;
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
   var cinemaMap = document.querySelector('.cinema-map');
   var lineageOpen = document.querySelector('.lineage-open');
   if (cinemaMap && lineageOpen) cinemaMap.addEventListener('click', function (ev) {
@@ -543,7 +828,44 @@ ${rows.map(({ o, ages }) => {
     window.location.href = lineageOpen.getAttribute('href');
   });
 })();
-</script>`,
+</script>`;
+
+function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = []) {
+  const home = `../../../${lang}/`;
+  const c = {
+    lang, d, idx, moves, next, shelves, peers, home,
+    t: T[lang],
+    films: d.films,
+    link: (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}lineage/#${id}`),
+  };
+  const { t } = c;
+  const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
+  const body = `
+<section class="hero">
+  <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
+  <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
+  ${themeSentence(c)}
+  ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
+  ${profileFacts(c)}
+</section>
+<section class="deeper-exploration">
+  <h2 class="deeper-title">${esc(t.deeperTitle)}</h2>
+  <div class="cinema-cards">
+    ${workCard(c)}
+    ${styleCard(c)}
+    ${lineageCard(c)}
+    ${movementCard(c)}
+    ${eraCard(c)}
+  </div>
+  <h3 class="deep-step">${esc(t.nextWhere)}</h3>
+  <p class="next-lead">${esc(t.nextLead(pick(d.name, lang)))}</p>
+  ${nextSection(c)}
+</section>
+`;
+  return layout({
+    lang, title: `${pick(d.name, lang)}｜${SITE}`, root: '../../../', path: `d/${d.id}/`, body, current: 'directors',
+    description: dirLine(d, lang) || undefined,
+    tail: DIRECTOR_PAGE_SCRIPT,
   });
 }
 
@@ -634,11 +956,13 @@ ${meigaza(t)}
   return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
 }
 
-function tagGuidePage(lang, { path, title, lead, note, indexLabel, items }) {
+function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, grouped = false }) {
   const t = T[lang];
-  const sortedItems = [...items].sort((a, b) => a.label.localeCompare(b.label, lang));
+  // grouped のときは、渡された順（グループごと）のまま。見出しを、グループの最初の項目の前に出す
+  const sortedItems = grouped ? [...items] : [...items].sort((a, b) => a.label.localeCompare(b.label, lang));
+  const groupHead = (item, k) => (grouped && item.group && item.group !== sortedItems[k - 1]?.group ? `<h2 class="tag-guide-group">${esc(item.group)}</h2>` : '');
   const index = `<nav class="tag-guide-index" aria-label="${esc(indexLabel)}">${sortedItems.map((item) => `<a href="#${item.id}">${esc(item.label)}</a>`).join('')}</nav>`;
-  const entries = sortedItems.map((item) => {
+  const entries = sortedItems.map((item, k) => {
     const tagged = [...item.directors].sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
     const people = tagged.length
       ? `<details class="tag-guide-directors-disclosure">
@@ -646,7 +970,7 @@ function tagGuidePage(lang, { path, title, lead, note, indexLabel, items }) {
   <ul class="tag-guide-directors">${tagged.map((d) => `<li><a href="../d/${d.id}/">${esc(pick(d.name, lang))}</a></li>`).join('')}</ul>
 </details>`
       : `<p class="tag-guide-empty">${esc(t.identityNoDirectors)}</p>`;
-    return `<section class="tag-guide-entry" id="${item.id}">
+    return `${groupHead(item, k)}<section class="tag-guide-entry" id="${item.id}">
   <div class="tag-guide-entry-heading"><h2>${esc(item.label)}</h2><span>${esc(t.identityDirectorCount(tagged.length))}</span></div>
   <div class="tag-guide-explanation">
     ${item.fields.map((field) => `<p${field.analogy ? ' class="tag-guide-analogy"' : ''}>${field.label ? `<strong>${esc(field.label)}</strong>` : ''}${esc(field.text)}</p>`).join('')}
@@ -722,6 +1046,56 @@ function genrePage(lang, directors) {
   });
 }
 
+function settingPage(lang, directors) {
+  const t = T[lang];
+  const groupName = { place: t.settingGroupPlace, state: t.settingGroupState };
+  const items = SETTING_AXES.flatMap(([axis, ids]) => ids.map((id) => ({
+    id,
+    group: groupName[axis],
+    label: settingLabel(id, lang),
+    directors: directors.filter((d) => (d.settings || []).includes(id)),
+    fields: [
+      { text: SETTING_DESCRIPTIONS[id].definition[lang] },
+      { label: t.settingFocus, text: SETTING_DESCRIPTIONS[id].focus[lang] },
+    ],
+  })));
+  return tagGuidePage(lang, {
+    path: 'settings/', title: t.settingPageTitle, lead: t.settingPageLead, note: t.settingPageNote, indexLabel: t.settingIndexLabel, items, grouped: true,
+  });
+}
+
+function formPage(lang, directors) {
+  const t = T[lang];
+  const items = Object.keys(FORMS).map((id) => ({
+    id,
+    label: formLabel(id, lang),
+    directors: directors.filter((d) => (d.forms || []).includes(id)),
+    fields: [
+      { text: FORM_DESCRIPTIONS[id].definition[lang] },
+      { label: t.formFocus, text: FORM_DESCRIPTIONS[id].focus[lang] },
+    ],
+  }));
+  return tagGuidePage(lang, {
+    path: 'forms/', title: t.formPageTitle, lead: t.formPageLead, note: t.formPageNote, indexLabel: t.formIndexLabel, items,
+  });
+}
+
+function themePage(lang, directors) {
+  const t = T[lang];
+  const items = Object.keys(THEMES).map((id) => ({
+    id,
+    label: themeLabel(id, lang),
+    directors: directors.filter((d) => (d.themes || []).includes(id)),
+    fields: [
+      { text: THEME_DESCRIPTIONS[id].definition[lang] },
+      { label: t.themeFocus, text: THEME_DESCRIPTIONS[id].focus[lang] },
+    ],
+  }));
+  return tagGuidePage(lang, {
+    path: 'themes/', title: t.themePageTitle, lead: t.themePageLead, note: t.themePageNote, indexLabel: t.themeIndexLabel, items,
+  });
+}
+
 function homePage(lang, directors, quote) {
   const t = T[lang];
   const root = '../';
@@ -764,7 +1138,7 @@ function homePage(lang, directors, quote) {
       identity: d.artistic_identities || []
     };
     const find = [d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' ');
-    return `<li hidden data-region="${esc(d.region)}" data-find="${esc(find)}" data-genre="${esc(tags.genre.join(' '))}" data-identity="${esc(tags.identity.join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${d.line ? `<span class="dline" lang="ja">${esc(d.line)}</span>` : ''}</li>`;
+    return `<li hidden data-region="${esc(d.region)}" data-find="${esc(find)}" data-genre="${esc(tags.genre.join(' '))}" data-identity="${esc(tags.identity.join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${dirLine(d, lang) ? `<span class="dline" lang="${lineLang(d, lang)}">${esc(dirLine(d, lang))}</span>` : ''}</li>`;
   }).join('')}</ul>
   <p class="found" id="ffound" hidden></p>
   <ul class="names films-found" id="flist"></ul>
@@ -912,13 +1286,21 @@ export function buildIchigyo(data, out) {
       .sort((a, b) => hash(d.id + a.id) - hash(d.id + b.id))[0];
     add(influence, { kind: 'influence' });
 
-    const identityMatches = withPages.map((o) => ({
-      id: o.id,
-      identities: (d.artistic_identities || []).filter((identity) => (o.artistic_identities || []).includes(identity)),
-    })).filter((o) => o.id !== d.id && o.identities.length)
-      .sort((a, b) => b.identities.length - a.identities.length || hash(d.id + a.id) - hash(d.id + b.id));
-    const similar = identityMatches.find((candidate) => !selected.has(candidate.id));
-    if (similar) add(similar, { kind: 'identity', identities: similar.identities });
+    // 意外な接点：表現上の個性が共通なのに、直接の影響の線も同じ運動もない監督。国と時代が離れているほど優先
+    const linked = new Set([...(idx.incoming.get(d.id) || []).map((e) => e.from), ...(idx.outgoing.get(d.id) || []).map((e) => e.to)]);
+    const sameMove = new Set((movesOf.get(d.id) || []).flatMap((m) => m.members));
+    const surprises = withPages.map((o) => {
+      const identities = (d.artistic_identities || []).filter((identity) => (o.artistic_identities || []).includes(identity));
+      const apart = d.country !== o.country;
+      const gap = Number.isInteger(d.born) && Number.isInteger(o.born) ? Math.abs(d.born - o.born) : 0;
+      return { id: o.id, identities, apart, far: gap >= 20, score: identities.length * 10 + (apart ? 6 : 0) + (gap >= 25 ? 4 : gap >= 12 ? 2 : 0) + (hash(d.id + o.id) % 9) };
+    }).filter((o) => o.id !== d.id && o.identities.length && !linked.has(o.id) && !sameMove.has(o.id))
+      .sort((a, b) => b.score - a.score);
+    const takeSurprise = () => {
+      const c = surprises.find((x) => !selected.has(x.id));
+      return c && add(c, { kind: 'surprise', identities: c.identities, apart: c.apart, far: c.far });
+    };
+    takeSurprise();
 
     const shelfIds = new Set((shelvesOf.get(d.id) || []).map(({ sh }) => sh.id));
     const styleMatches = withPages.map((o) => ({
@@ -939,7 +1321,14 @@ export function buildIchigyo(data, out) {
     const movement = movementMatches.find((candidate) => !selected.has(candidate.id));
     if (movement) add(movement, { kind: 'move', movements: movement.movements });
 
-    nextOf.set(d.id, recommendations);
+    // 4件に満たなければ、意外な接点をもう1人。それでも2件に満たなければ、作風のつながり（棚・ジャンル）を足す
+    if (recommendations.length < 4) takeSurprise();
+    for (const c of styleMatches) {
+      if (recommendations.length >= 2) break;
+      if (!selected.has(c.id)) add(c, { kind: 'style', shelves: c.shelves, genres: c.genres });
+    }
+
+    nextOf.set(d.id, recommendations.slice(0, 4));
   }
   // 共通のスタイル（全ページが読む）は assets/ のいちばん上に置く
   mkdirSync(join(out, 'assets'), { recursive: true });
@@ -957,6 +1346,9 @@ export function buildIchigyo(data, out) {
     writePage(out, [lang, 'kancho'], kanchoPage(lang));
     writePage(out, [lang, 'identity'], artisticIdentityPage(lang, withPages));
     writePage(out, [lang, 'genres'], genrePage(lang, withPages));
+    writePage(out, [lang, 'settings'], settingPage(lang, withPages));
+    writePage(out, [lang, 'forms'], formPage(lang, withPages));
+    writePage(out, [lang, 'themes'], themePage(lang, withPages));
     for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
   }
   return withPages.length;

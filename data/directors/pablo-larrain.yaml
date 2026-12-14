@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "独裁の傷と、歴史の人物を撮る"
+settings: [urban, historical]
+artistic_identities: [realism, social-critical, formalism]
+line_en: "The wounds of dictatorship and the figures of history"
+genres: [drama, history]
+themes: [power, memory, colonialism]
 films:
-  - { year: 2012, title: { ja: "NO", en: "No" }, line: null }
-  - { year: 2016, title: { ja: "ジャッキー", en: "Jackie" }, line: null }
+  - { year: 2012, title: { ja: "NO", en: "No" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ジャッキー", en: "Jackie" }, representative: true, line: null }

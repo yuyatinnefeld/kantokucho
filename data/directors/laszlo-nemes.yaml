@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1977
 died: null
 line: "ひとりの背中にカメラが張りつき、地獄を歩く"
+settings: [war-torn]
+artistic_identities: [formalism, existentialism]
+line_en: "The camera glued to one man's back as he walks through hell"
+genres: [drama, war]
+themes: [death, body, memory, morality]
 films:
-  - { year: 2015, title: { ja: "サウルの息子", en: "Son of Saul" }, line: null }
-  - { year: 2018, title: { ja: "サンセット", en: "Sunset" }, line: null }
+  - { year: 2015, title: { ja: "サウルの息子", en: "Son of Saul" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "サンセット", en: "Sunset" }, representative: true, line: null }

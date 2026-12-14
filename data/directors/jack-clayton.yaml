@@ -7,10 +7,15 @@ region: europe
 born: 1921
 died: 1995
 line: "階級の上り坂と、屋敷に潜む幽霊を撮る"
+settings: [interior, urban]
+artistic_identities: [expressionism, realism]
+line_en: "The uphill climb of class, and ghosts in a manor"
+genres: [drama, horror]
+themes: [class, desire, childhood, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 1959, title: { ja: "年上の女", en: "Room at the Top" }, line: null }
-  - { year: 1961, title: { ja: "回転", en: "The Innocents" }, line: null }
+  - { year: 1959, title: { ja: "年上の女", en: "Room at the Top" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "回転", en: "The Innocents" }, representative: true, line: null }
   - { year: 1964, title: { ja: "The Pumpkin Eater", en: "The Pumpkin Eater" }, line: null }
-  - { year: 1974, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, line: null }
+  - { year: 1974, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, representative: true, line: null }
   - { year: 1983, title: { ja: "何かが道をやってくる", en: "Something Wicked This Way Comes" }, line: null }

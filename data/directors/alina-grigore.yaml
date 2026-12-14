@@ -6,5 +6,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1984
 died: null
 line: "田舎の家族から逃げたい娘の、息苦しさ"
+settings: [rural, interior]
+artistic_identities: [realism, humanism]
+line_en: "The suffocation of a daughter who wants to escape her rural family"
+genres: [drama]
+themes: [family, gender, tradition, loneliness]
 films:
-  - { year: 2021, title: { ja: "Blue Moon", en: "Blue Moon" }, line: null }
+  - { year: 2021, title: { ja: "Blue Moon", en: "Blue Moon" }, representative: true, line: null }

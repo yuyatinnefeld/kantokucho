@@ -7,10 +7,15 @@ region: north-america
 born: 1926
 died: 2024
 line: "人種と町の空気を、娯楽の形で見せる"
+settings: [urban, rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Showing race and the air of a town in entertainment form"
+genres: [drama, crime]
+themes: [class, morality, inequality, social-conflict]
 partial: true   # 全作品ではない
 films:
   - { year: 1965, title: { ja: "シンシナティ・キッド", en: "The Cincinnati Kid" }, line: null }
-  - { year: 1967, title: { ja: "夜の大捜査線", en: "In the Heat of the Night" }, line: null }
+  - { year: 1967, title: { ja: "夜の大捜査線", en: "In the Heat of the Night" }, representative: true, line: null }
   - { year: 1968, title: { ja: "華麗なる賭け", en: "The Thomas Crown Affair" }, line: null }
-  - { year: 1971, title: { ja: "屋根の上のバイオリン弾き", en: "Fiddler on the Roof" }, line: null }
-  - { year: 1987, title: { ja: "月の輝く夜に", en: "Moonstruck" }, line: null }
+  - { year: 1971, title: { ja: "屋根の上のバイオリン弾き", en: "Fiddler on the Roof" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "月の輝く夜に", en: "Moonstruck" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1990  # 本人に確認（2026-12-08、Yu経由）
 died: null
 line: "掃除機に宿った幽霊と、愛しあう"
+settings: [interior, urban]
+artistic_identities: [surrealism, poetic, absurdism]
+line_en: "Falling in love with a ghost living in a vacuum cleaner"
+genres: [drama]
+themes: [time, love, loneliness]
 films:
-  - { year: 2025, title: { ja: "A Useful Ghost", en: "A Useful Ghost" }, line: null }
+  - { year: 2025, title: { ja: "A Useful Ghost", en: "A Useful Ghost" }, representative: true, line: null }

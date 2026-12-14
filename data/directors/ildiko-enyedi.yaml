@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1955
 died: null
 line: "夢の中で鹿になって、ふたりは出会う"
+settings: [wilderness, interior]
+artistic_identities: [poetic, surrealism]
+line_en: "In a dream they become deer, and meet"
+genres: [drama, romance]
+themes: [love, dream, body, gender]
 films:
-  - { year: 1989, title: { ja: "私の20世紀", en: "My Twentieth Century" }, line: null }
-  - { year: 2017, title: { ja: "心と体と", en: "On Body and Soul" }, line: null }
-  - { year: 2021, title: { ja: "ストーリー・オブ・マイ・ワイフ", en: "The Story of My Wife" }, line: null }
+  - { year: 1989, title: { ja: "私の20世紀", en: "My Twentieth Century" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "心と体と", en: "On Body and Soul" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "ストーリー・オブ・マイ・ワイフ", en: "The Story of My Wife" }, representative: true, line: null }

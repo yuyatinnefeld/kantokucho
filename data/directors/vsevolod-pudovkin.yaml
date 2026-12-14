@@ -7,10 +7,16 @@ region: europe
 born: 1893
 died: 1953
 line: "師クレショフの編集理論を、物語の熱に変える"
+settings: [urban, historical]
+artistic_identities: [formalism, social-critical, humanism]
+line_en: "Turned Kuleshov's editing theory into the heat of narrative"
+forms: [silent]
+genres: [drama]
+themes: [power, labor, cinema]
 partial: true   # 全作品ではない
 films:
   - { year: 1925, title: { ja: "チェス狂", en: "Chess Fever" }, co_directors: ["Nikolai Shpikovsky"], line: null }
-  - { year: 1926, title: { ja: "母", en: "Mother" }, line: null }
-  - { year: 1927, title: { ja: "聖ペテルブルグの最後", en: "The End of St. Petersburg" }, line: null }
-  - { year: 1928, title: { ja: "アジアの嵐", en: "Storm Over Asia" }, line: null }
+  - { year: 1926, title: { ja: "母", en: "Mother" }, representative: true, line: null }
+  - { year: 1927, title: { ja: "聖ペテルブルグの最後", en: "The End of St. Petersburg" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "アジアの嵐", en: "Storm Over Asia" }, representative: true, line: null }
   - { year: 1933, title: { ja: "脱走者", en: "Deserter" }, line: null }

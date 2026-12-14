@@ -1,0 +1,31 @@
+# イェジー・カヴァレロヴィチ
+id: jerzy-kawalerowicz
+wikidata: Q561332    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "イェジー・カヴァレロヴィチ", en: "Jerzy Kawalerowicz" }
+country: PL  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1922
+died: 2007
+line: null
+genres: [drama, history]
+themes: [religion, power, desire, fate]
+settings: [historical, rural]
+artistic_identities: [formalism, existentialism, social-critical]
+films:
+  - { year: 1952, title: { ja: "The village mill", en: "The village mill" }, line: null }   # Q9276527
+  - { year: 1954, title: { ja: "Celuloza", en: "Celuloza" }, line: null }   # Q3814626
+  - { year: 1954, title: { ja: "Pod gwiazdą frygijską", en: "Pod gwiazdą frygijską" }, line: null }   # Q11820173
+  - { year: 1956, title: { ja: "影 (1956年の映画)", en: "Shadow" }, line: null }   # Q7460434
+  - { year: 1957, title: { ja: "戦争の真の終り", en: "The Real End of the Great War" }, line: null }   # Q7759571
+  - { year: 1959, title: { ja: "夜行列車", en: "Night Train" }, representative: true, line: null }   # Q1962637
+  - { year: 1961, title: { ja: "尼僧ヨアンナ", en: "Mother Joan of the Angels" }, representative: true, line: null }   # Q2339978
+  - { year: 1966, title: { ja: "太陽の王子ファラオ", en: "Pharaoh" }, representative: true, line: null }   # Q1310362
+  - { year: 1969, title: { ja: "Gra", en: "Gra" }, line: null }   # Q9275122
+  - { year: 1971, title: { ja: "マグダレーナ", en: "Maddalena" }, line: null }   # Q20021459
+  - { year: 1977, title: { ja: "Death of a President", en: "Death of a President" }, line: null }   # Q5247582
+  - { year: 1980, title: { ja: "Spotkanie na Atlantyku", en: "Spotkanie na Atlantyku" }, line: null }   # Q9340497
+  - { year: 1983, title: { ja: "The inn", en: "The inn" }, line: null }   # Q2872103
+  - { year: 1989, title: { ja: "The Hostage of Europe", en: "The Hostage of Europe" }, line: null }   # Q3204732
+  - { year: 1991, title: { ja: "Bronstein's Children", en: "Bronstein's Children" }, line: null }   # Q928036
+  - { year: 1995, title: { ja: "Za co?", en: "Za co?" }, line: null }   # Q401547
+  - { year: 2001, title: { ja: "クオ・ヴァディス", en: "Quo Vadis" }, line: null }   # Q2714976

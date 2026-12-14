@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1942
 died: null
 line: "教壇から、中国の監督たちを育てた"
+settings: [rural]
+artistic_identities: [humanism, realism]
+line_en: "Trained China's directors from the lectern"
+genres: [drama]
+themes: [youth, family, tradition]
 films:
-  - { year: 1990, title: { ja: "黒い雪の年", en: "Black Snow" }, line: null }
-  - { year: 1993, title: { ja: "香魂女", en: "Women from the Lake of Scented Souls" }, line: null }
+  - { year: 1990, title: { ja: "黒い雪の年", en: "Black Snow" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "香魂女", en: "Women from the Lake of Scented Souls" }, representative: true, line: null }

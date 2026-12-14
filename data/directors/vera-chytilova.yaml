@@ -6,5 +6,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1929
 died: 2014
 line: "ふたりの少女が、世界を切り刻んで遊ぶ"
+settings: [urban]
+artistic_identities: [absurdism, formalism, surrealism]
+line_en: "Two girls play at cutting up the world"
+genres: [comedy, drama]
+themes: [youth, gender, body]
 films:
-  - { year: 1966, title: { ja: "ひなぎく", en: "Daisies" }, line: null }
+  - { year: 1966, title: { ja: "ひなぎく", en: "Daisies" }, representative: true, line: null }

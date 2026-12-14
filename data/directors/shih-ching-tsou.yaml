@@ -7,7 +7,12 @@ region: east-asia
 born: null
 died: null
 line: "台北の夜市で、母と娘たちの暮らしを撮る"
+settings: [urban]
+artistic_identities: [realism, humanism]
+line_en: "The lives of a mother and daughters at a Taipei night market"
+genres: [drama]
+themes: [family, labor, gender]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "テイクアウト", en: "Take Out" }, line: null }
-  - { year: 2025, title: { ja: "左利きの少女", en: "Left-Handed Girl" }, line: null }
+  - { year: 2004, title: { ja: "テイクアウト", en: "Take Out" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "左利きの少女", en: "Left-Handed Girl" }, representative: true, line: null }

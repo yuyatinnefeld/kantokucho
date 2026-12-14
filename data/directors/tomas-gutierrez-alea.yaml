@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1928
 died: 1996
 line: "革命のキューバを、皮肉な目で見つめた"
+settings: [urban]
+artistic_identities: [absurdism, social-critical]
+line_en: "Watched revolutionary Cuba with an ironic eye"
+genres: [drama, satire]
+themes: [power, identity, corruption, inequality]
 films:
-  - { year: 1968, title: { ja: "低開発の記憶", en: "Memories of Underdevelopment" }, line: null }
-  - { year: 1993, title: { ja: "苺とチョコレート", en: "Strawberry and Chocolate" }, line: null }
+  - { year: 1968, title: { ja: "低開発の記憶", en: "Memories of Underdevelopment" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "苺とチョコレート", en: "Strawberry and Chocolate" }, representative: true, line: null }

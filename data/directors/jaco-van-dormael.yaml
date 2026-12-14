@@ -6,8 +6,13 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1957
 died: null
 line: "もしもの人生を、いくつも同時に生きる"
+settings: [interior, urban]
+artistic_identities: [surrealism, poetic, humanism]
+line_en: "Living many what-if lives at the same time"
+genres: [drama, fantasy]
+themes: [dream, childhood, death]
 films:
-  - { year: 1991, title: { ja: "トト・ザ・ヒーロー", en: "Toto the Hero" }, line: null }
-  - { year: 1996, title: { ja: "八日目", en: "The Eighth Day" }, line: null }
-  - { year: 2009, title: { ja: "ミスター・ノーバディ", en: "Mr. Nobody" }, line: null }
+  - { year: 1991, title: { ja: "トト・ザ・ヒーロー", en: "Toto the Hero" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "八日目", en: "The Eighth Day" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "ミスター・ノーバディ", en: "Mr. Nobody" }, representative: true, line: null }
   - { year: 2015, title: { ja: "神様メール", en: "The Brand New Testament" }, line: null }

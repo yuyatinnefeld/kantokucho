@@ -7,7 +7,12 @@ region: latin-america
 born: 1936
 died: null
 line: "アンデスの先住民と、ともに映画をつくる"
+settings: [rural, wilderness]
+artistic_identities: [social-critical, realism]
+line_en: "Making films together with the Indigenous peoples of the Andes"
+genres: [drama]
+themes: [colonialism, power, inequality]
 partial: true   # 全作品ではない
 films:
-  - { year: 1969, title: { ja: "コンドルの血", en: "Blood of the Condor" }, line: null }
-  - { year: 1989, title: { ja: "地下の民", en: "The Clandestine Nation" }, line: null }
+  - { year: 1969, title: { ja: "コンドルの血", en: "Blood of the Condor" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "地下の民", en: "The Clandestine Nation" }, representative: true, line: null }

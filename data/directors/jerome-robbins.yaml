@@ -7,6 +7,11 @@ region: north-america
 born: 1918
 died: 1998
 line: "街のけんかを、踊りに変える"
+settings: [urban]
+artistic_identities: [formalism, poetic]
+line_en: "Turning a street fight into dance"
+genres: [romance, drama]
+themes: [love, social-conflict, youth]
 partial: true   # 全作品ではない
 films:
-  - { year: 1961, title: { ja: "ウエスト・サイド物語", en: "West Side Story" }, line: null }
+  - { year: 1961, title: { ja: "ウエスト・サイド物語", en: "West Side Story" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1985
 died: null
 line: "車の後部座席から、家族の終わりを見る"
+settings: [road, coastal]
+artistic_identities: [poetic, minimalism]
+line_en: "Watching a family's end from the back seat of a car"
+genres: [drama]
+themes: [childhood, family, youth, time]
 films:
-  - { year: 2012, title: { ja: "Thursday Till Sunday", en: "Thursday Till Sunday" }, line: null }
-  - { year: 2018, title: { ja: "Too Late to Die Young", en: "Too Late to Die Young" }, line: null }
+  - { year: 2012, title: { ja: "Thursday Till Sunday", en: "Thursday Till Sunday" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "Too Late to Die Young", en: "Too Late to Die Young" }, representative: true, line: null }

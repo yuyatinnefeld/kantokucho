@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1967
 died: null
 line: "お金で始まる関係の、危うい近さ"
+settings: [urban, interior]
+artistic_identities: [realism, existentialism]
+line_en: "The dangerous closeness of a relationship that begins with money"
+genres: [drama]
+themes: [desire, family, body, loneliness, class]
 films:
-  - { year: 2015, title: { ja: "彼方から", en: "From Afar" }, line: null }
-  - { year: 2021, title: { ja: "The Box", en: "The Box" }, line: null }
+  - { year: 2015, title: { ja: "彼方から", en: "From Afar" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "The Box", en: "The Box" }, representative: true, line: null }

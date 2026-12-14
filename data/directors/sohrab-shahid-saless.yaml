@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1944
 died: 1998
 line: "置き去りにされた人の、静かな時間"
+settings: [interior, urban]
+artistic_identities: [minimalism, realism, existentialism]
+line_en: "The quiet time of those left behind"
+genres: [drama]
+themes: [loneliness, labor, everyday-life]
 films:
-  - { year: 1973, title: { ja: "A Simple Event", en: "A Simple Event" }, line: null }
-  - { year: 1974, title: { ja: "Still Life", en: "Still Life" }, line: null }
+  - { year: 1973, title: { ja: "A Simple Event", en: "A Simple Event" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "Still Life", en: "Still Life" }, representative: true, line: null }

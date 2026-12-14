@@ -7,9 +7,14 @@ region: east-asia
 born: 1982
 died: null
 line: "マジックアワーの荒野で、静かな尊厳を照らす"
+line_en: "Lighting quiet dignity in the wilderness at magic hour"
+genres: [drama, social]
+themes: [gender, nature, loneliness, death, tradition]
+settings: [rural]
+artistic_identities: [poetic, realism, humanism]
 films:
   - { year: 2015, title: { ja: "Songs My Brothers Taught Me", en: "Songs My Brothers Taught Me" }, line: null }
-  - { year: 2017, title: { ja: "ザ・ライダー", en: "The Rider" }, line: null }
-  - { year: 2020, title: { ja: "ノマドランド", en: "Nomadland" }, line: null }
-  - { year: 2021, title: { ja: "エターナルズ", en: "Eternals" }, line: null }
+  - { year: 2017, title: { ja: "ザ・ライダー", en: "The Rider" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "ノマドランド", en: "Nomadland" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "エターナルズ", en: "Eternals" }, representative: true, line: null }
   - { year: 2025, title: { ja: "ハムネット", en: "Hamnet" }, line: null }

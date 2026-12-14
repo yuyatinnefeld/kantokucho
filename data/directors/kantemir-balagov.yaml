@@ -7,7 +7,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1991
 died: null
 line: "戦後の女たちの傷を、緑と赤で撮る"
+settings: [war-torn, urban]
+artistic_identities: [existentialism, expressionism, formalism]
+line_en: "The wounds of postwar women, in green and red"
+genres: [drama]
+themes: [memory, power, gender, body]
 films:
-  - { year: 2017, title: { ja: "Closeness", en: "Closeness" }, line: null }
-  - { year: 2019, title: { ja: "戦争と女の顔", en: "Beanpole" }, line: null }
-  - { year: 2026, title: { ja: "Butterfly Jam", en: "Butterfly Jam" }, line: null }
+  - { year: 2017, title: { ja: "Closeness", en: "Closeness" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "戦争と女の顔", en: "Beanpole" }, representative: true, line: null }
+  - { year: 2026, title: { ja: "Butterfly Jam", en: "Butterfly Jam" }, representative: true, line: null }

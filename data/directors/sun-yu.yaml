@@ -6,5 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1900
 died: 1990
 line: "上海映画の若さと理想を撮った"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Filmed the youth and ideals of Shanghai cinema"
+forms: [silent]
+genres: [drama]
+themes: [class, gender, labor]
 films:
-  - { year: 1934, title: { ja: "大路", en: "The Big Road" }, line: null }
+  - { year: 1934, title: { ja: "大路", en: "The Big Road" }, representative: true, line: null }

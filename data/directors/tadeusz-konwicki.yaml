@@ -1,0 +1,21 @@
+# タデウシュ・コンヴィツキ
+id: tadeusz-konwicki
+wikidata: Q704516    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "タデウシュ・コンヴィツキ", en: "Tadeusz Konwicki" }
+country: PL  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1926
+died: 2015
+line: null
+genres: [drama]
+themes: [memory, time, identity]
+settings: [rural, historical]
+artistic_identities: [poetic, surrealism, existentialism]
+films:
+  - { year: 1958, title: { ja: "夏の終りの日", en: "The Last Day of Summer" }, representative: true, line: null }   # Q1199393
+  - { year: 1958, title: { ja: "The Last Day of Summer", en: "The Last Day of Summer" }, line: null }   # Q106725759
+  - { year: 1961, title: { ja: "All Souls' Day", en: "All Souls' Day" }, line: null }   # Q4729641
+  - { year: 1965, title: { ja: "サルト", en: "Salto" }, representative: true, line: null }   # Q7406160
+  - { year: 1972, title: { ja: "How Far Away, How Near", en: "How Far Away, How Near" }, line: null }   # Q11716237
+  - { year: 1982, title: { ja: "The Issa Valley", en: "The Issa Valley" }, representative: true, line: null }   # Q9208810
+  - { year: 1989, title: { ja: "溶岩流", en: "A Tale of Adam Mickiewicz's 'Forefathers' Eve'" }, line: null }   # Q5276738

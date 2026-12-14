@@ -6,5 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1962
 died: null
 line: "ハーレムの舞踏会で、なりたい誰かになる夜"
+settings: [urban]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "A night at a Harlem ball, becoming whoever you want to be"
+forms: [documentary]
+genres: [social]
+themes: [identity, gender, body]
 films:
-  - { year: 1990, title: { ja: "パリ、夜は眠らない。", en: "Paris Is Burning" }, line: null }
+  - { year: 1990, title: { ja: "パリ、夜は眠らない。", en: "Paris Is Burning" }, representative: true, line: null }

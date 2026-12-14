@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1946
 died: null
 line: "走りつづける者の、執念を撮る"
+settings: [urban, road]
+artistic_identities: [minimalism, existentialism, poetic]
+line_en: "Filming the obsession of those who keep running"
+genres: [drama]
+themes: [loneliness, childhood, time]
 films:
-  - { year: 1984, title: { ja: "駆ける少年", en: "The Runner" }, line: null }
-  - { year: 2011, title: { ja: "CUT", en: "Cut" }, line: null }
+  - { year: 1984, title: { ja: "駆ける少年", en: "The Runner" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "CUT", en: "Cut" }, representative: true, line: null }

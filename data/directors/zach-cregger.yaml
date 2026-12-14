@@ -7,8 +7,13 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1981
 died: null
 line: "コメディの間合いで油断させ、悪夢へ突き落とす"
+settings: [urban, interior]
+artistic_identities: [formalism, absurdism]
+line_en: "Lulling you with comic timing, then dropping you into nightmare"
+genres: [horror, thriller, mystery]
+themes: [paranoia, fate, guilt, control]
 films:
   - { year: 2009, title: { ja: Miss March, en: Miss March }, co_directors: [Trevor Moore], line: null }
-  - { year: 2022, title: { ja: バーバリアン, en: Barbarian }, line: null }
-  - { year: 2025, title: { ja: WEAPONS/ウェポンズ, en: Weapons }, line: null }
+  - { year: 2022, title: { ja: バーバリアン, en: Barbarian }, representative: true, line: null }
+  - { year: 2025, title: { ja: WEAPONS/ウェポンズ, en: Weapons }, representative: true, line: null }
   - { year: 2026, title: { ja: バイオハザード, en: Resident Evil }, line: null }

@@ -7,10 +7,15 @@ region: north-america
 born: 1959
 died: null
 line: "カメラが森を突っ走り、恐怖と笑いを浴びせる"
+settings: [wilderness, interior]
+artistic_identities: [expressionism, absurdism, formalism]
+line_en: "The camera races through the woods, showering fear and laughter"
+genres: [horror, fantasy, action, comedy]
+themes: [fate, death, morality, power]
 films:
-  - { year: 1981, title: { ja: "死霊のはらわた", en: "The Evil Dead" }, line: null }
+  - { year: 1981, title: { ja: "死霊のはらわた", en: "The Evil Dead" }, representative: true, line: null }
   - { year: 1985, title: { ja: "XYZマーダーズ", en: "Crimewave" }, line: null }
-  - { year: 1987, title: { ja: "死霊のはらわたII", en: "Evil Dead II" }, line: null }
+  - { year: 1987, title: { ja: "死霊のはらわたII", en: "Evil Dead II" }, representative: true, line: null }
   - { year: 1990, title: { ja: "ダークマン", en: "Darkman" }, line: null }
   - { year: 1992, title: { ja: "キャプテン・スーパーマーケット", en: "Army of Darkness" }, line: null }
   - { year: 1995, title: { ja: "クイック&デッド", en: "The Quick and the Dead" }, line: null }
@@ -18,7 +23,7 @@ films:
   - { year: 1999, title: { ja: "ラブ・オブ・ザ・ゲーム", en: "For Love of the Game" }, line: null }
   - { year: 2000, title: { ja: "ギフト", en: "The Gift" }, line: null }
   - { year: 2002, title: { ja: "スパイダーマン", en: "Spider-Man" }, line: null }
-  - { year: 2004, title: { ja: "スパイダーマン2", en: "Spider-Man 2" }, line: null }
+  - { year: 2004, title: { ja: "スパイダーマン2", en: "Spider-Man 2" }, representative: true, line: null }
   - { year: 2007, title: { ja: "スパイダーマン3", en: "Spider-Man 3" }, line: null }
   - { year: 2009, title: { ja: "スペル", en: "Drag Me to Hell" }, line: null }
   - { year: 2013, title: { ja: "オズ はじまりの戦い", en: "Oz the Great and Powerful" }, line: null }

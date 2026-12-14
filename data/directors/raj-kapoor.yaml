@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1924
 died: 1988
 line: "放浪者の歌で、インドの夢を描いた"
+settings: [urban]
+artistic_identities: [humanism, poetic, social-critical]
+line_en: "Painted India's dream with a vagabond's song"
+genres: [drama, romance]
+themes: [love, class, labor]
 films:
-  - { year: 1951, title: { ja: "放浪者", en: "Awaara" }, line: null }
-  - { year: 1955, title: { ja: "Shree 420", en: "Shree 420" }, line: null }
+  - { year: 1951, title: { ja: "放浪者", en: "Awaara" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "Shree 420", en: "Shree 420" }, representative: true, line: null }

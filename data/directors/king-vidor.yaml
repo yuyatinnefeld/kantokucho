@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1894
 died: 1982
 line: "大都会にのまれる、ふつうの男の一生"
+settings: [urban, war-torn]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "The life of an ordinary man swallowed by the big city"
+genres: [drama, war]
+themes: [class, labor, marriage]
 films:
-  - { year: 1925, title: { ja: "ビッグ・パレード", en: "The Big Parade" }, line: null }
-  - { year: 1928, title: { ja: "群衆", en: "The Crowd" }, line: null }
+  - { year: 1925, title: { ja: "ビッグ・パレード", en: "The Big Parade" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "群衆", en: "The Crowd" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1978
 died: null
 line: "アニメから、ゾンビ映画へ走った"
+settings: [urban, post-apocalyptic]
+artistic_identities: [social-critical, expressionism]
+line_en: "Ran from animation to zombie film"
+genres: [horror, action]
+themes: [death, social-conflict, inequality]
 films:
-  - { year: 2011, title: { ja: "豚の王", en: "The King of Pigs" }, line: null }
-  - { year: 2016, title: { ja: "新感染 ファイナル・エクスプレス", en: "Train to Busan" }, line: null }
+  - { year: 2011, title: { ja: "豚の王", en: "The King of Pigs" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "新感染 ファイナル・エクスプレス", en: "Train to Busan" }, representative: true, line: null }

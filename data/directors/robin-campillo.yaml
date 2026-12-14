@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1962
 died: null
 line: "エイズと闘った仲間たちの、熱い議論と恋"
+settings: [urban]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "The heated debates and loves of friends who fought AIDS"
+genres: [drama]
+themes: [love, death, body]
 films:
-  - { year: 2013, title: { ja: "Eastern Boys", en: "Eastern Boys" }, line: null }
-  - { year: 2017, title: { ja: "BPM ビート・パー・ミニット", en: "BPM (Beats per Minute)" }, line: null }
+  - { year: 2013, title: { ja: "Eastern Boys", en: "Eastern Boys" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "BPM ビート・パー・ミニット", en: "BPM (Beats per Minute)" }, representative: true, line: null }

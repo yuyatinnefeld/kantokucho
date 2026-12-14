@@ -7,9 +7,14 @@ region: europe
 born: 1919
 died: 2006
 line: "植民地の独立戦争を、記録のように再現する"
+settings: [urban, war-torn]
+artistic_identities: [realism, social-critical]
+line_en: "Recreating a colonial war of independence like a documentary"
+genres: [war, drama, history]
+themes: [colonialism, power, social-conflict, morality, honor]
 films:
   - { year: 1957, title: { ja: "The Wide Blue Road", en: "The Wide Blue Road" }, line: null }
-  - { year: 1960, title: { ja: "ゼロ地帯", en: "Kapò" }, line: null }
-  - { year: 1966, title: { ja: "アルジェの戦い", en: "The Battle of Algiers" }, line: null }
-  - { year: 1969, title: { ja: "ケマダの戦い", en: "Burn!" }, line: null }
+  - { year: 1960, title: { ja: "ゼロ地帯", en: "Kapò" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "アルジェの戦い", en: "The Battle of Algiers" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "ケマダの戦い", en: "Burn!" }, representative: true, line: null }
   - { year: 1979, title: { ja: "Ogro", en: "Ogro" }, line: null }

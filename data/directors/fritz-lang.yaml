@@ -7,15 +7,21 @@ region: europe
 born: 1890
 died: 1976
 line: "群衆と犯罪と機械を、影の構図で組み上げる"
+settings: [urban, dystopian]
+artistic_identities: [expressionism, formalism, social-critical]
+line_en: "Building crowds, crime and machines out of shadow"
+forms: [silent]
+genres: [thriller, crime, scifi, mystery, epic]
+themes: [control, paranoia, fate, power, guilt]
 partial: true   # 全作品ではない
 films:
   - { year: 1921, title: { ja: "死滅の谷", en: "Destiny" }, line: null }
-  - { year: 1922, title: { ja: "ドクトル・マブゼ", en: "Dr. Mabuse the Gambler" }, line: null }
+  - { year: 1922, title: { ja: "ドクトル・マブゼ", en: "Dr. Mabuse the Gambler" }, representative: true, line: null }
   - { year: 1924, title: { ja: "ニーベルンゲン", en: "Die Nibelungen" }, line: null }
-  - { year: 1927, title: { ja: "メトロポリス", en: "Metropolis" }, line: null }
+  - { year: 1927, title: { ja: "メトロポリス", en: "Metropolis" }, representative: true, line: null }
   - { year: 1928, title: { ja: "スピオーネ", en: "Spies" }, line: null }
   - { year: 1929, title: { ja: "月世界の女", en: "Woman in the Moon" }, line: null }
-  - { year: 1931, title: { ja: "M", en: "M" }, line: null }
+  - { year: 1931, title: { ja: "M", en: "M" }, representative: true, line: null }
   - { year: 1933, title: { ja: "怪人マブゼ博士", en: "The Testament of Dr. Mabuse" }, line: null }
   - { year: 1936, title: { ja: "激怒", en: "Fury" }, line: null }
   - { year: 1937, title: { ja: "暗黒街の弾痕", en: "You Only Live Once" }, line: null }

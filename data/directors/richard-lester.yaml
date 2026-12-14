@@ -6,7 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1932
 died: null
 line: "軽やかな編集で、スウィンギング・ロンドンを走る"
+settings: [urban]
+artistic_identities: [formalism, absurdism]
+line_en: "Running through Swinging London with light editing"
+genres: [comedy]
+themes: [youth, cinema, relationship]
 films:
-  - { year: 1964, title: { ja: "ビートルズがやって来る　ヤァ！ヤァ！ヤァ！", en: "A Hard Day’s Night" }, line: null }
-  - { year: 1965, title: { ja: "ナック", en: "The Knack ...and How to Get It" }, line: null }
-  - { year: 1976, title: { ja: "ロビンとマリアン", en: "Robin and Marian" }, line: null }
+  - { year: 1964, title: { ja: "ビートルズがやって来る　ヤァ！ヤァ！ヤァ！", en: "A Hard Day’s Night" }, representative: true, line: null }
+  - { year: 1965, title: { ja: "ナック", en: "The Knack ...and How to Get It" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "ロビンとマリアン", en: "Robin and Marian" }, representative: true, line: null }

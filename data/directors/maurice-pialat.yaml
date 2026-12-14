@@ -7,8 +7,13 @@ region: europe
 born: 1925
 died: 2003
 line: "家族と恋の衝突を、ぶっきらぼうに撮る"
+settings: [interior, urban]
+artistic_identities: [realism, existentialism, humanism]
+line_en: "The clash of family and love, filmed bluntly"
+genres: [drama]
+themes: [family, love, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 1983, title: { ja: "愛の記念に", en: "À Nos Amours" }, line: null }
-  - { year: 1987, title: { ja: "悪魔の陽の下に", en: "Under the Sun of Satan" }, line: null }
-  - { year: 1991, title: { ja: "ヴァン・ゴッホ", en: "Van Gogh" }, line: null }
+  - { year: 1983, title: { ja: "愛の記念に", en: "À Nos Amours" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "悪魔の陽の下に", en: "Under the Sun of Satan" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "ヴァン・ゴッホ", en: "Van Gogh" }, representative: true, line: null }

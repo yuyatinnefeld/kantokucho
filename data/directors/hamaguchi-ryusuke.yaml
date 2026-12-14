@@ -8,9 +8,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1978
 died: null
 line: "言葉のすれ違いを、棒読みの台本から浮かび上がらせる"   # 自分で書いた
+line_en: "Letting missed words surface from flat, rehearsed readings"
 genres: [drama, romance]
 themes: [communication, relationship, human-nature, memory, desire]
-settings: [urban, rural]
+settings: [urban, rural, interior]
 artistic_identities: [realism, formalism, poetic]
 films:
   - { year: 2008, title: { ja: PASSION, en: Passion }, line: null }

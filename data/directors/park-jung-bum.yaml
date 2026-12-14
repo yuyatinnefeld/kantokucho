@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "脱北した青年の、ソウルの冬"
+settings: [urban]
+artistic_identities: [realism, humanism]
+line_en: "A North Korean defector's winter in Seoul"
+genres: [drama]
+themes: [inequality, youth, migration, loneliness]
 films:
-  - { year: 2011, title: { ja: "ムサン日記　白い犬", en: "The Journals of Musan" }, line: null }
-  - { year: 2014, title: { ja: "Alive", en: "Alive" }, line: null }
+  - { year: 2011, title: { ja: "ムサン日記　白い犬", en: "The Journals of Musan" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "Alive", en: "Alive" }, representative: true, line: null }

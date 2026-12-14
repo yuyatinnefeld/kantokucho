@@ -7,10 +7,11 @@ region: east-asia
 born: 1905
 died: 1969
 line: "行き詰まる女の暮らしを、静かに見届ける"
+line_en: "Quietly witnessing the lives of women with nowhere to go"
 partial: true   # 全作品ではない
 genres: [drama, romance, social, comedy]
-themes: [family, marriage, loneliness, desire, generational-change]
-settings: [urban, coastal, rural]
+themes: [gender, marriage, loneliness, desire, generational-change]
+settings: [urban, coastal, rural, interior]
 artistic_identities: [realism, humanism, minimalism, poetic]
 films:
   - { year: 1933, title: { ja: "夜ごとの夢", en: "Every-Night Dreams" }, line: null }

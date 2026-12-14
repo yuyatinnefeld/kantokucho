@@ -7,6 +7,11 @@ region: north-america
 born: 1967
 died: null
 line: "巨大な沈黙と低い音で、観客を圧倒する"
+settings: [dystopian, wilderness]
+artistic_identities: [formalism, existentialism]
+line_en: "Overwhelming the audience with enormous silence and low sound"
+genres: [scifi, thriller, drama, mystery]
+themes: [identity, control, memory, communication]
 films:
   - { year: 1998, title: { ja: "Un 32 août sur terre", en: "August 32nd on Earth" }, line: null }
   - { year: 2000, title: { ja: "Maelström", en: "Maelström" }, line: null }
@@ -15,7 +20,7 @@ films:
   - { year: 2013, title: { ja: "複製された男", en: "Enemy" }, line: null }
   - { year: 2013, title: { ja: "プリズナーズ", en: "Prisoners" }, line: null }
   - { year: 2015, title: { ja: "ボーダーライン", en: "Sicario" }, line: null }
-  - { year: 2016, title: { ja: "メッセージ", en: "Arrival" }, line: null }
-  - { year: 2017, title: { ja: "ブレードランナー 2049", en: "Blade Runner 2049" }, line: null }
-  - { year: 2021, title: { ja: "DUNE/デューン 砂の惑星", en: "Dune" }, line: null }
+  - { year: 2016, title: { ja: "メッセージ", en: "Arrival" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "ブレードランナー 2049", en: "Blade Runner 2049" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "DUNE/デューン 砂の惑星", en: "Dune" }, representative: true, line: null }
   - { year: 2024, title: { ja: "デューン 砂の惑星PART2", en: "Dune: Part Two" }, line: null }

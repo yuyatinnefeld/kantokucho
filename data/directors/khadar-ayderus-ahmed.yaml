@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1981
 died: null
 line: "墓掘りの夫が、病の妻のために走る"
+settings: [urban, coastal]
+artistic_identities: [humanism, realism]
+line_en: "A gravedigger runs for his sick wife"
+genres: [drama]
+themes: [family, love, death]
 films:
-  - { year: 2021, title: { ja: "The Gravedigger’s Wife", en: "The Gravedigger’s Wife" }, line: null }
+  - { year: 2021, title: { ja: "The Gravedigger’s Wife", en: "The Gravedigger’s Wife" }, representative: true, line: null }

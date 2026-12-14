@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1928
 died: 2016
 line: "遊びのような長い時間に、謎と芝居が溶ける"
+settings: [urban, interior]
+artistic_identities: [formalism, surrealism, poetic]
+line_en: "Mystery and theatre melt into long playful hours"
+genres: [drama, mystery, fantasy]
+themes: [cinema, obsession, time, desire, dream]
 films:
-  - { year: 1961, title: { ja: "パリはわれらのもの", en: "Paris Belongs to Us" }, line: null }
-  - { year: 1974, title: { ja: "セリーヌとジュリーは舟でゆく", en: "Céline and Julie Go Boating" }, line: null }
-  - { year: 1991, title: { ja: "美しき諍い女", en: "La Belle Noiseuse" }, line: null }
+  - { year: 1961, title: { ja: "パリはわれらのもの", en: "Paris Belongs to Us" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "セリーヌとジュリーは舟でゆく", en: "Céline and Julie Go Boating" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "美しき諍い女", en: "La Belle Noiseuse" }, representative: true, line: null }

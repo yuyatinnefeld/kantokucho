@@ -7,7 +7,12 @@ region: north-america
 born: 1962
 died: null
 line: "女たちの転機を、小説のように撮る"
+settings: [interior, rural]
+artistic_identities: [humanism, poetic]
+line_en: "Women's turning points, filmed like novels"
+genres: [drama]
+themes: [family, gender, marriage]
 partial: true   # 全作品ではない
 films:
-  - { year: 2002, title: { ja: "パーソナル・ベロシティ", en: "Personal Velocity" }, line: null }
-  - { year: 2015, title: { ja: "マギーズ・プラン", en: "Maggie's Plan" }, line: null }
+  - { year: 2002, title: { ja: "パーソナル・ベロシティ", en: "Personal Velocity" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "マギーズ・プラン", en: "Maggie's Plan" }, representative: true, line: null }

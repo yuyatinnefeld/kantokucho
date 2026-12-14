@@ -7,7 +7,12 @@ region: east-asia
 born: 1971
 died: null
 line: "中国の荒野と戦争を、厳しい画で撮る"
+settings: [wilderness, war-torn]
+artistic_identities: [realism, existentialism]
+line_en: "China's wilderness and war, in severe images"
+genres: [war, drama]
+themes: [death, power, memory]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" }, line: null }
-  - { year: 2009, title: { ja: "南京！南京！", en: "City of Life and Death" }, line: null }
+  - { year: 2004, title: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "南京！南京！", en: "City of Life and Death" }, representative: true, line: null }

@@ -7,7 +7,12 @@ region: europe
 born: 1959
 died: null
 line: "スコットランドの怒れる若者を撮る"
+settings: [urban, interior]
+artistic_identities: [realism, social-critical]
+line_en: "Angry young people of Scotland"
+genres: [drama, social]
+themes: [class, family, guilt, religion, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2002, title: { ja: "マグダレンの祈り", en: "The Magdalene Sisters" }, line: null }
-  - { year: 2010, title: { ja: "NEDS ネッズ", en: "Neds" }, line: null }
+  - { year: 2002, title: { ja: "マグダレンの祈り", en: "The Magdalene Sisters" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "NEDS ネッズ", en: "Neds" }, representative: true, line: null }

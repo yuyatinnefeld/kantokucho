@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1952
 died: null
 line: "収容所でも、息子のために笑わせ続ける"
+settings: [war-torn]
+artistic_identities: [humanism, absurdism]
+line_en: "Keeps making his son laugh, even in the camp"
+genres: [comedy, drama, war]
+themes: [love, family, death]
 films:
-  - { year: 1991, title: { ja: "ジョニーの事情", en: "Johnny Stecchino" }, line: null }
-  - { year: 1997, title: { ja: "ライフ・イズ・ビューティフル", en: "Life Is Beautiful" }, line: null }
+  - { year: 1991, title: { ja: "ジョニーの事情", en: "Johnny Stecchino" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "ライフ・イズ・ビューティフル", en: "Life Is Beautiful" }, representative: true, line: null }

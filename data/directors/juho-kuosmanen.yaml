@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1979
 died: null
 line: "不器用で内気な人たちの、ささやかな勝利"
+settings: [road, interior]
+artistic_identities: [minimalism, humanism]
+line_en: "The small victories of clumsy, shy people"
+genres: [drama, romance]
+themes: [loneliness, love, relationship]
 films:
-  - { year: 2016, title: { ja: "オリ・マキの人生で最も幸せな日", en: "The Happiest Day in the Life of Olli Mäki" }, line: null }
-  - { year: 2021, title: { ja: "コンパートメント No.6", en: "Compartment No. 6" }, line: null }
+  - { year: 2016, title: { ja: "オリ・マキの人生で最も幸せな日", en: "The Happiest Day in the Life of Olli Mäki" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "コンパートメント No.6", en: "Compartment No. 6" }, representative: true, line: null }

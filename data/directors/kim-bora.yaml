@@ -7,5 +7,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1981
 died: null
 line: "1994年のソウルを、14歳の目で撮る"
+settings: [interior, urban]
+artistic_identities: [realism, humanism, minimalism]
+line_en: "Seoul in 1994, through a fourteen-year-old's eyes"
+genres: [drama]
+themes: [family, childhood, gender]
 films:
-  - { year: 2018, title: { ja: "はちどり", en: "House of Hummingbird" }, line: null }
+  - { year: 2018, title: { ja: "はちどり", en: "House of Hummingbird" }, representative: true, line: null }

@@ -6,11 +6,12 @@ country: AT
 region: europe
 genres: [drama, thriller, mystery, crime]
 themes: [morality, guilt, surveillance, family, social-conflict]
-settings: [urban, rural, historical]
+settings: [urban, rural, historical, interior]
 artistic_identities: [social-critical, formalism, realism, existentialism]
 born: 1942
 died: null
 line: "答えを渡さずに、観客の安心を奪う"
+line_en: "Taking away the audience's comfort without handing over answers"
 films:
   - { year: 1989, title: { ja: "セブンス・コンチネント", en: "The Seventh Continent" }, line: null }
   - { year: 1992, title: { ja: "ベニーズ・ビデオ", en: "Benny's Video" }, line: null }

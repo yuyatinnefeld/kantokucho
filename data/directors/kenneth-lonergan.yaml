@@ -7,7 +7,12 @@ region: north-america
 born: 1962
 died: null
 line: "喪失のあとの家族を、言葉のすき間で撮る"
+settings: [interior, urban]
+artistic_identities: [humanism, realism]
+line_en: "A family after loss, filmed in the gaps between words"
+genres: [drama]
+themes: [death, family, guilt, memory]
 partial: true   # 全作品ではない
 films:
-  - { year: 2000, title: { ja: "ユー・キャン・カウント・オン・ミー", en: "You Can Count on Me" }, line: null }
-  - { year: 2016, title: { ja: "マンチェスター・バイ・ザ・シー", en: "Manchester by the Sea" }, line: null }
+  - { year: 2000, title: { ja: "ユー・キャン・カウント・オン・ミー", en: "You Can Count on Me" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "マンチェスター・バイ・ザ・シー", en: "Manchester by the Sea" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1951
 died: null
 line: "山寺の老僧と少年が、悟りを探す"
+settings: [wilderness, rural]
+artistic_identities: [poetic, minimalism]
+line_en: "An old monk and a boy searching for enlightenment in a mountain temple"
+genres: [drama]
+themes: [religion, nature, death]
 films:
-  - { year: 1989, title: { ja: "達磨はなぜ東へ行ったのか", en: "Why Has Bodhi-Dharma Left for the East?" }, line: null }
+  - { year: 1989, title: { ja: "達磨はなぜ東へ行ったのか", en: "Why Has Bodhi-Dharma Left for the East?" }, representative: true, line: null }

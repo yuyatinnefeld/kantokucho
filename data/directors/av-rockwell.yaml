@@ -6,5 +6,10 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: null
 died: null
 line: "消えていくニューヨークで、母が息子を守る"
+settings: [urban, interior]
+artistic_identities: [humanism, realism, social-critical]
+line_en: "A mother protecting her son in a vanishing New York"
+genres: [drama]
+themes: [family, childhood, inequality, loneliness]
 films:
-  - { year: 2023, title: { ja: "A Thousand and One", en: "A Thousand and One" }, line: null }
+  - { year: 2023, title: { ja: "A Thousand and One", en: "A Thousand and One" }, representative: true, line: null }

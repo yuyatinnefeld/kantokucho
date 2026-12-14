@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1945
 died: null
 line: "大きな歴史の中の、ひとりの良心"
+settings: [wilderness, historical]
+artistic_identities: [humanism, social-critical]
+line_en: "One conscience within the sweep of history"
+genres: [drama, history, war]
+themes: [morality, power, guilt]
 films:
-  - { year: 1984, title: { ja: "キリング・フィールド", en: "The Killing Fields" }, line: null }
-  - { year: 1986, title: { ja: "ミッション", en: "The Mission" }, line: null }
+  - { year: 1984, title: { ja: "キリング・フィールド", en: "The Killing Fields" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "ミッション", en: "The Mission" }, representative: true, line: null }

@@ -7,13 +7,18 @@ region: north-america
 born: 1958
 died: null
 line: "黒と白のしましまで、はみ出し者の居場所を作る"
+settings: [urban, interior]
+artistic_identities: [expressionism, surrealism]
+line_en: "Making a place for misfits in black-and-white stripes"
+genres: [fantasy, horror, comedy]
+themes: [identity, loneliness, death, dream]
 films:
   - { year: 1985, title: { ja: "ピーウィーの大冒険", en: "Pee-wee's Big Adventure" }, line: null }
-  - { year: 1988, title: { ja: "ビートルジュース", en: "Beetlejuice" }, line: null }
+  - { year: 1988, title: { ja: "ビートルジュース", en: "Beetlejuice" }, representative: true, line: null }
   - { year: 1989, title: { ja: "バットマン", en: "Batman" }, line: null }
-  - { year: 1990, title: { ja: "シザーハンズ", en: "Edward Scissorhands" }, line: null }
+  - { year: 1990, title: { ja: "シザーハンズ", en: "Edward Scissorhands" }, representative: true, line: null }
   - { year: 1992, title: { ja: "バットマン リターンズ", en: "Batman Returns" }, line: null }
-  - { year: 1994, title: { ja: "エド・ウッド", en: "Ed Wood" }, line: null }
+  - { year: 1994, title: { ja: "エド・ウッド", en: "Ed Wood" }, representative: true, line: null }
   - { year: 1996, title: { ja: "マーズ・アタック!", en: "Mars Attacks!" }, line: null }
   - { year: 1999, title: { ja: "スリーピー・ホロウ", en: "Sleepy Hollow" }, line: null }
   - { year: 2001, title: { ja: "PLANET OF THE APES/猿の惑星", en: "Planet of the Apes" }, line: null }

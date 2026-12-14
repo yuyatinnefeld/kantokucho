@@ -7,10 +7,11 @@ region: north-america
 born: 1896
 died: 1977
 line: "どのジャンルでも、早口で働くプロを撮る"
+line_en: "Fast-talking professionals at work, in every genre"
 partial: true   # 全作品ではない
 genres: [comedy, romance, crime, drama, war]
-themes: [relationship, communication, power, honor, identity]
-settings: [urban, rural, coastal, war-torn, historical]
+themes: [relationship, communication, power, honor]
+settings: [urban, rural, war-torn, historical]
 artistic_identities: [formalism, humanism, realism]
 films:
   - { year: 1928, title: { ja: "港々に女あり", en: "A Girl in Every Port" }, line: null }

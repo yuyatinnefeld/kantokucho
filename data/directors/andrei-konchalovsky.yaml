@@ -7,8 +7,13 @@ region: europe
 born: 1937
 died: null
 line: "ソ連とハリウッドを行き来して、大地の人を撮る"
+settings: [rural, historical]
+artistic_identities: [humanism, realism, poetic]
+line_en: "Moving between the USSR and Hollywood to film people of the land"
+genres: [drama, history]
+themes: [family, tradition, honor, memory]
 partial: true   # 全作品ではない
 films:
-  - { year: 1979, title: { ja: "シベリアーダ", en: "Siberiade" }, line: null }
-  - { year: 1985, title: { ja: "暴走機関車", en: "Runaway Train" }, line: null }
-  - { year: 2020, title: { ja: "親愛なる同志たちへ", en: "Dear Comrades!" }, line: null }
+  - { year: 1979, title: { ja: "シベリアーダ", en: "Siberiade" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "暴走機関車", en: "Runaway Train" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "親愛なる同志たちへ", en: "Dear Comrades!" }, representative: true, line: null }

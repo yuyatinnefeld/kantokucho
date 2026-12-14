@@ -6,11 +6,15 @@ country: DK
 region: europe
 born: 1948
 line: null
+settings: [rural, historical]
+artistic_identities: [humanism, realism]
+genres: [drama, history]
+themes: [family, class, love, memory]
 partial: true   # 全作品ではない
 films:
   - { year: 1984, title: { ja: "ツイスト＆シャウト", en: "Twist and Shout" }, line: null }
-  - { year: 1987, title: { ja: "ペレ", en: "Pelle the Conqueror" }, line: null }
-  - { year: 1992, title: { ja: "愛の風景", en: "The Best Intentions" }, line: null }
+  - { year: 1987, title: { ja: "ペレ", en: "Pelle the Conqueror" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "愛の風景", en: "The Best Intentions" }, representative: true, line: null }
   - { year: 1993, title: { ja: "愛と精霊の家", en: "The House of the Spirits" }, line: null }
-  - { year: 1998, title: { ja: "レ・ミゼラブル", en: "Les Misérables" }, line: null }
+  - { year: 1998, title: { ja: "レ・ミゼラブル", en: "Les Misérables" }, representative: true, line: null }
   - { year: 2007, title: { ja: "マンデラの名もなき看守", en: "Goodbye Bafana" }, line: null }

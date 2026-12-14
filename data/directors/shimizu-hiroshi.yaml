@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1903
 died: 1966
 line: "子どもと旅人を、ロケの光で撮った"
+settings: [rural, road]
+artistic_identities: [humanism, poetic]
+line_en: "Filming children and travellers in location light"
+genres: [drama]
+themes: [family, childhood, nature]
 films:
-  - { year: 1937, title: { ja: "風の中の子供", en: "Children in the Wind" }, line: null }
-  - { year: 1941, title: { ja: "簪", en: "Ornamental Hairpin" }, line: null }
+  - { year: 1937, title: { ja: "風の中の子供", en: "Children in the Wind" }, representative: true, line: null }
+  - { year: 1941, title: { ja: "簪", en: "Ornamental Hairpin" }, representative: true, line: null }

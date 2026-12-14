@@ -8,11 +8,12 @@ country: DE  # 国コード（data/codes.yaml）
 region: europe  # 地域コード（data/codes.yaml）
 genres: [drama, crime, romance]
 themes: [identity, loneliness, memory, relationship, communication]
-settings: [urban, rural, coastal]
+settings: [urban, rural, coastal, road]
 artistic_identities: [poetic, existentialism, humanism]
 born: 1945
 died: null
 line: "ポラロイドを撮りながら、道の果てまで走る"
+line_en: "Running to the end of the road, taking Polaroids"
 partial: true
 films:
   - { year: 1970, title: { ja: 都市の夏, en: Summer in the City }, line: null }

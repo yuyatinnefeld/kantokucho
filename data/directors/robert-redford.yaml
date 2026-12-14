@@ -7,9 +7,14 @@ region: north-america
 born: 1936
 died: 2025
 line: "家族と良心の揺れを、静かに撮る"
+settings: [rural, historical]
+artistic_identities: [humanism, realism]
+line_en: "Quietly filming the wavering of family and conscience"
+genres: [drama]
+themes: [family, morality, guilt]
 partial: true   # 全作品ではない
 films:
-  - { year: 1980, title: { ja: "普通の人々", en: "Ordinary People" }, line: null }
-  - { year: 1992, title: { ja: "リバー・ランズ・スルー・イット", en: "A River Runs Through It" }, line: null }
-  - { year: 1994, title: { ja: "クイズ・ショウ", en: "Quiz Show" }, line: null }
+  - { year: 1980, title: { ja: "普通の人々", en: "Ordinary People" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "リバー・ランズ・スルー・イット", en: "A River Runs Through It" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "クイズ・ショウ", en: "Quiz Show" }, representative: true, line: null }
   - { year: 1998, title: { ja: "モンタナの風に抱かれて", en: "The Horse Whisperer" }, line: null }

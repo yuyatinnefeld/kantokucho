@@ -6,6 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1949
 died: 2025
 line: "パンクのニューヨークを、素手のカメラで"
+settings: [urban]
+artistic_identities: [formalism, existentialism]
+line_en: "Punk New York, filmed with a bare camera"
+forms: [experimental]
+genres: [drama]
+themes: [youth, cinema, body, loneliness]
 films:
-  - { year: 1976, title: { ja: "Unmade Beds", en: "Unmade Beds" }, line: null }
-  - { year: 1978, title: { ja: "The Foreigner", en: "The Foreigner" }, line: null }
+  - { year: 1976, title: { ja: "Unmade Beds", en: "Unmade Beds" }, representative: true, line: null }
+  - { year: 1978, title: { ja: "The Foreigner", en: "The Foreigner" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1947
 died: null
 line: "はみ出し者の家族を、軽やかに撮る"
+settings: [interior, urban]
+artistic_identities: [humanism, realism]
+line_en: "Lightly filming families of misfits"
+genres: [drama]
+themes: [family, childhood, love]
 films:
-  - { year: 1999, title: { ja: "ミフネ", en: "Mifune" }, line: null }
+  - { year: 1999, title: { ja: "ミフネ", en: "Mifune" }, representative: true, line: null }

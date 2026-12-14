@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1940
 died: null
 line: "寓話の衣で、フランコ時代を語る"
+settings: [rural, historical]
+artistic_identities: [surrealism, poetic, social-critical]
+line_en: "Telling the Franco era in the guise of fable"
+genres: [drama, fantasy]
+themes: [power, desire, dream, tradition, fate]
 films:
-  - { year: 1977, title: { ja: "Camada negra", en: "Black Litter" }, line: null }
-  - { year: 1982, title: { ja: "Demonios en el jardín", en: "Demons in the Garden" }, line: null }
-  - { year: 1986, title: { ja: "La mitad del cielo", en: "Half of Heaven" }, line: null }
+  - { year: 1977, title: { ja: "Camada negra", en: "Black Litter" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "Demonios en el jardín", en: "Demons in the Garden" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "La mitad del cielo", en: "Half of Heaven" }, representative: true, line: null }

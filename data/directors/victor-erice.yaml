@@ -7,8 +7,13 @@ region: europe
 born: 1940
 died: null
 line: "巣箱の窓の光で、少女と精霊を出会わせる"
+settings: [rural, interior]
+artistic_identities: [poetic, minimalism, humanism]
+line_en: "Bringing a girl and a spirit together in the light of a beehive window"
+genres: [drama]
+themes: [childhood, memory, time, dream, tradition]
 films:
-  - { year: 1973, title: { ja: "ミツバチのささやき", en: "The Spirit of the Beehive" }, line: null }
-  - { year: 1983, title: { ja: "エル・スール", en: "The South" }, line: null }
+  - { year: 1973, title: { ja: "ミツバチのささやき", en: "The Spirit of the Beehive" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "エル・スール", en: "The South" }, representative: true, line: null }
   - { year: 1992, title: { ja: "マルメロの陽光", en: "Dream of Light" }, line: null }
-  - { year: 2023, title: { ja: "瞳をとじて", en: "Close Your Eyes" }, line: null }
+  - { year: 2023, title: { ja: "瞳をとじて", en: "Close Your Eyes" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1943
 died: 2023
 line: "変わっていくチュニスで、自立する女"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "A woman finding independence in a changing Tunis"
+genres: [drama]
+themes: [tradition, gender, migration]
 films:
-  - { year: 1980, title: { ja: "Aziza", en: "Aziza" }, line: null }
+  - { year: 1980, title: { ja: "Aziza", en: "Aziza" }, representative: true, line: null }

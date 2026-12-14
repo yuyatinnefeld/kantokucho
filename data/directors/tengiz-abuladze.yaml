@@ -6,5 +6,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1924
 died: 1994
 line: "掘り返される独裁者の亡骸と、懺悔"
+settings: [rural, historical]
+artistic_identities: [surrealism, social-critical]
+line_en: "A dictator's corpse dug up again, and repentance"
+genres: [drama]
+themes: [power, memory, religion]
 films:
-  - { year: 1984, title: { ja: "懺悔", en: "Repentance" }, line: null }
+  - { year: 1984, title: { ja: "懺悔", en: "Repentance" }, representative: true, line: null }

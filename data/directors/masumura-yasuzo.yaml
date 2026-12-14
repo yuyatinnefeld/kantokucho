@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1924
 died: 1986
 line: "欲望をむき出しにする、強い女たち"
+settings: [interior, urban]
+artistic_identities: [expressionism, existentialism]
+line_en: "Strong women who lay their desires bare"
+genres: [drama]
+themes: [desire, power, body, gender, obsession]
 films:
-  - { year: 1957, title: { ja: "くちづけ", en: "Kisses" }, line: null }
-  - { year: 1966, title: { ja: "赤い天使", en: "Red Angel" }, line: null }
+  - { year: 1957, title: { ja: "くちづけ", en: "Kisses" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "赤い天使", en: "Red Angel" }, representative: true, line: null }

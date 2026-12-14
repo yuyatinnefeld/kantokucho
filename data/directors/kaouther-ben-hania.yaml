@@ -7,10 +7,15 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1977
 died: null
 line: "本人と俳優を並べて、事件を撮り直す"
+settings: [urban, interior]
+artistic_identities: [realism, social-critical, formalism]
+line_en: "Re-filming an incident with the real person and an actor side by side"
+genres: [drama, social]
+themes: [identity, inequality, memory]
 films:
   - { year: 2014, title: { ja: "The Blade of Tunis", en: "The Blade of Tunis" }, line: null }
   - { year: 2016, title: { ja: "Zaineb Hates the Snow", en: "Zaineb Hates the Snow" }, line: null }
-  - { year: 2017, title: { ja: "Beauty and the Dogs", en: "Beauty and the Dogs" }, line: null }
-  - { year: 2020, title: { ja: "皮膚を売った男", en: "The Man Who Sold His Skin" }, line: null }
-  - { year: 2023, title: { ja: "Four Daughters", en: "Four Daughters" }, line: null }
+  - { year: 2017, title: { ja: "Beauty and the Dogs", en: "Beauty and the Dogs" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "皮膚を売った男", en: "The Man Who Sold His Skin" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "Four Daughters", en: "Four Daughters" }, representative: true, line: null }
   - { year: 2025, title: { ja: "The Voice of Hind Rajab", en: "The Voice of Hind Rajab" }, line: null }

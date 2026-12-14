@@ -7,7 +7,12 @@ region: latin-america
 born: 1971
 died: null
 line: "ブエノスアイレスの働く男たちを、ざらついた画で撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Buenos Aires' working men, in rough images"
+genres: [drama, crime]
+themes: [power, family, labor, corruption, relationship]
 partial: true   # 全作品ではない
 films:
-  - { year: 1999, title: { ja: "クレーン・ワールド", en: "Crane World" }, line: null }
-  - { year: 2015, title: { ja: "エル・クラン", en: "The Clan" }, line: null }
+  - { year: 1999, title: { ja: "クレーン・ワールド", en: "Crane World" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "エル・クラン", en: "The Clan" }, representative: true, line: null }

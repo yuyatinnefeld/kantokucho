@@ -7,7 +7,12 @@ region: europe
 born: 1911
 died: 2011
 line: "チェコ映画の師として、歴史と文学を撮る"
+settings: [historical, war-torn]
+artistic_identities: [humanism, realism]
+line_en: "A teacher of Czech cinema, filming history and literature"
+genres: [drama, history]
+themes: [power, tradition, love, fate]
 partial: true   # 全作品ではない
 films:
-  - { year: 1965, title: { ja: "ズラター・レネタ", en: "Golden Queen" }, line: null }
-  - { year: 1970, title: { ja: "魔女に与える鉄槌", en: "Witchhammer" }, line: null }
+  - { year: 1965, title: { ja: "ズラター・レネタ", en: "Golden Queen" }, representative: true, line: null }
+  - { year: 1970, title: { ja: "魔女に与える鉄槌", en: "Witchhammer" }, representative: true, line: null }

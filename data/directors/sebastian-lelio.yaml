@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "自分を生きる女たちを、まっすぐ撮る"
+settings: [urban, interior]
+artistic_identities: [realism, humanism]
+line_en: "Straightforwardly filming women who live as themselves"
+genres: [drama]
+themes: [identity, desire, gender, body]
 films:
-  - { year: 2013, title: { ja: "グロリアの青春", en: "Gloria" }, line: null }
-  - { year: 2017, title: { ja: "ナチュラルウーマン", en: "A Fantastic Woman" }, line: null }
+  - { year: 2013, title: { ja: "グロリアの青春", en: "Gloria" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "ナチュラルウーマン", en: "A Fantastic Woman" }, representative: true, line: null }

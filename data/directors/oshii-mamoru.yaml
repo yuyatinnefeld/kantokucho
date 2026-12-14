@@ -6,6 +6,12 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1951
 died: null
 line: "都市と記憶を、アニメで思索する"
+settings: [urban, dystopian]
+artistic_identities: [existentialism, poetic, formalism]
+line_en: "Meditating on cities and memory through animation"
+forms: [animation]
+genres: [scifi, fantasy]
+themes: [identity, body, memory]
 films:
-  - { year: 1993, title: { ja: "機動警察パトレイバー2 the Movie", en: "Patlabor 2: The Movie" }, line: null }
-  - { year: 1995, title: { ja: "GHOST IN THE SHELL／攻殻機動隊", en: "Ghost in the Shell" }, line: null }
+  - { year: 1993, title: { ja: "機動警察パトレイバー2 the Movie", en: "Patlabor 2: The Movie" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "GHOST IN THE SHELL／攻殻機動隊", en: "Ghost in the Shell" }, representative: true, line: null }

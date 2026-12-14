@@ -7,7 +7,12 @@ region: north-america
 born: 1988
 died: null
 line: "ダニエルズの片割れ。混沌で家族を描く"
+settings: [interior, urban]
+artistic_identities: [absurdism, surrealism, humanism]
+line_en: "Half of the Daniels. Painting family through chaos"
+genres: [scifi, comedy, drama]
+themes: [identity, time, relationship]
 partial: true   # 全作品ではない
 films:
-  - { year: 2016, title: { ja: "スイス・アーミー・マン", en: "Swiss Army Man" }, line: null }
-  - { year: 2022, title: { ja: "エブリシング・エブリウェア・オール・アット・ワンス", en: "Everything Everywhere All at Once" }, line: null }
+  - { year: 2016, title: { ja: "スイス・アーミー・マン", en: "Swiss Army Man" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "エブリシング・エブリウェア・オール・アット・ワンス", en: "Everything Everywhere All at Once" }, representative: true, line: null }

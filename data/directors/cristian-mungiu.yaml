@@ -7,10 +7,15 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1968
 died: null
 line: "一夜の長回しで、制度に追われる人を撮る"
+settings: [urban]
+artistic_identities: [realism, minimalism, social-critical]
+line_en: "People chased by the system, in one night's long takes"
+genres: [drama, social]
+themes: [power, morality, corruption, control]
 films:
   - { year: 2002, title: { ja: "Occident", en: "Occident" }, line: null }
-  - { year: 2007, title: { ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }, line: null }
-  - { year: 2012, title: { ja: "汚れなき祈り", en: "Beyond the Hills" }, line: null }
-  - { year: 2016, title: { ja: "エリザのために", en: "Graduation" }, line: null }
+  - { year: 2007, title: { ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "汚れなき祈り", en: "Beyond the Hills" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "エリザのために", en: "Graduation" }, representative: true, line: null }
   - { year: 2022, title: { ja: "ヨーロッパの新たな夜明け", en: "R.M.N." }, line: null }
   - { year: 2026, title: { ja: "Fjord", en: "Fjord" }, line: null }

@@ -6,7 +6,12 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1971
 died: null
 line: "声だけが、戦争の記憶を運ぶ"
+settings: [rural, war-torn]
+artistic_identities: [poetic, minimalism]
+line_en: "Only voices carry the memory of war"
+genres: [drama]
+themes: [memory, colonialism, childhood, nature]
 films:
-  - { year: 2006, title: { ja: "Hamaca paraguaya", en: "Paraguayan Hammock" }, line: null }
-  - { year: 2016, title: { ja: "Ejercicios de memoria", en: "Memory Exercises" }, line: null }
-  - { year: 2022, title: { ja: "EAMI", en: "EAMI" }, line: null }
+  - { year: 2006, title: { ja: "Hamaca paraguaya", en: "Paraguayan Hammock" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "Ejercicios de memoria", en: "Memory Exercises" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "EAMI", en: "EAMI" }, representative: true, line: null }

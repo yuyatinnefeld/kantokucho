@@ -1,0 +1,30 @@
+# スサンネ・ビア
+id: susanne-bier
+wikidata: Q236148    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "スサンネ・ビア", en: "Susanne Bier" }
+country: DK  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1960
+died: null
+line: null
+genres: [drama, thriller, romance]
+themes: [family, guilt, relationship, morality]
+settings: [urban]
+artistic_identities: [realism, humanism]
+films:
+  - { year: 1991, title: { ja: "Freud Leaving Home", en: "Freud Leaving Home" }, line: null }   # Q10498919
+  - { year: 1993, title: { ja: "Family Matters", en: "Family Matters" }, line: null }   # Q12308417
+  - { year: 1995, title: { ja: "Like It Never Was Before", en: "Like It Never Was Before" }, line: null }   # Q10623223
+  - { year: 1997, title: { ja: "Sekten", en: "Sekten" }, line: null }   # Q12334869
+  - { year: 1999, title: { ja: "The One and Only", en: "The One and Only" }, line: null }   # Q4405533
+  - { year: 2000, title: { ja: "Once in a Lifetime", en: "Once in a Lifetime" }, line: null }   # Q4994539
+  - { year: 2002, title: { ja: "しあわせな孤独", en: "Open Hearts" }, representative: true, line: null }   # Q1482548
+  - { year: 2004, title: { ja: "ある愛の風景", en: "Brothers" }, line: null }   # Q990857
+  - { year: 2006, title: { ja: "アフター・ウェディング", en: "After the Wedding" }, representative: true, line: null }   # Q1327845
+  - { year: 2007, title: { ja: "悲しみが乾くまで", en: "Things We Lost in the Fire" }, line: null }   # Q1306840
+  - { year: 2010, title: { ja: "未来を生きる君たちへ", en: "In a Better World" }, representative: true, line: null }   # Q954182
+  - { year: 2012, title: { ja: "愛さえあれば", en: "Love Is All You Need" }, line: null }   # Q196103
+  - { year: 2014, title: { ja: "真夜中のゆりかご", en: "A Second Chance" }, line: null }   # Q17165571
+  - { year: 2014, title: { ja: "セリーナ 炎の女", en: "Serena" }, line: null }   # Q4417561
+  - { year: 2018, title: { ja: "バード・ボックス", en: "Bird Box" }, line: null }   # Q43370937
+  - { year: 2026, title: { ja: "プラクティカル・マジック　魔女たちの秘密", en: "Practical Magic 2" }, line: null }   # Q131901398

@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1977
 died: null
 line: "祖母を亡くした三姉妹の、夏の家"
+settings: [interior, rural]
+artistic_identities: [poetic, minimalism]
+line_en: "Three sisters in a summer house after losing their grandmother"
+genres: [drama]
+themes: [family, death, childhood, memory]
 films:
-  - { year: 2011, title: { ja: "Back to Stay", en: "Back to Stay" }, line: null }
+  - { year: 2011, title: { ja: "Back to Stay", en: "Back to Stay" }, representative: true, line: null }

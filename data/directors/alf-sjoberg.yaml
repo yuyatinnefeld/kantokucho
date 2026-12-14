@@ -7,7 +7,12 @@ region: europe
 born: 1903
 died: 1980
 line: "スウェーデンの階級と性の葛藤を撮る"
+settings: [historical, interior]
+artistic_identities: [social-critical, realism, expressionism]
+line_en: "Filming the conflicts of class and sex in Sweden"
+genres: [drama, social]
+themes: [class, youth, power, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 1944, title: { ja: "もだえ", en: "Torment" }, line: null }
-  - { year: 1951, title: { ja: "令嬢ジュリー", en: "Miss Julie" }, line: null }
+  - { year: 1944, title: { ja: "もだえ", en: "Torment" }, representative: true, line: null }
+  - { year: 1951, title: { ja: "令嬢ジュリー", en: "Miss Julie" }, representative: true, line: null }

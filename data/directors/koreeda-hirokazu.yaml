@@ -5,12 +5,13 @@ name: { ja: 是枝裕和, en: Hirokazu Kore-eda }
 country: JP
 region: east-asia
 genres: [drama, crime, social, mystery, comedy]
-themes: [family, identity, morality, memory, relationship]
-settings: [urban, rural, coastal]
+themes: [childhood, family, morality, memory, relationship]
+settings: [urban, rural, coastal, interior]
 artistic_identities: [humanism, realism, minimalism]
 born: 1962
 died: null
 line: "食卓の湯気と小さな嘘から、家族の輪郭を浮かべる"
+line_en: "Drawing the outline of a family from dining-table steam and small lies"
 # ドキュメンタリーはテレビ作品なので外した。『ルックバック』（Wikidata では 2026 年作品）は公開日が確かめられないので、まだ入れていない
 films:
   - { year: 1995, title: { ja: 幻の光, en: Maborosi }, line: null }

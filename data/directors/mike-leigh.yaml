@@ -7,12 +7,17 @@ region: europe
 born: 1943
 died: null
 line: "即興の芝居で、ふつうの家族を撮る"
+line_en: "Ordinary families, through improvised acting"
+genres: [drama, comedy, social]
+themes: [labor, class, marriage, everyday-life, loneliness]
+settings: [urban, interior]
+artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
 films:
   - { year: 1988, title: { ja: "ハイ・ホープス", en: "High Hopes" }, line: null }
   - { year: 1990, title: { ja: "ライフ・イズ・スウィート", en: "Life Is Sweet" }, line: null }
-  - { year: 1993, title: { ja: "ネイキッド", en: "Naked" }, line: null }
-  - { year: 1996, title: { ja: "秘密と嘘", en: "Secrets & Lies" }, line: null }
-  - { year: 2004, title: { ja: "ヴェラ・ドレイク", en: "Vera Drake" }, line: null }
+  - { year: 1993, title: { ja: "ネイキッド", en: "Naked" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "秘密と嘘", en: "Secrets & Lies" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "ヴェラ・ドレイク", en: "Vera Drake" }, representative: true, line: null }
   - { year: 2010, title: { ja: "家族の庭", en: "Another Year" }, line: null }
   - { year: 2014, title: { ja: "ターナー、光に愛を求めて", en: "Mr. Turner" }, line: null }

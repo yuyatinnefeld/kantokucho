@@ -7,12 +7,17 @@ region: north-america
 born: 1971
 died: null
 line: "モーテルや路上の、下品で愛おしい日々を肯定する"
+line_en: "Affirming the vulgar, lovable days of motels and streets"
+genres: [drama, comedy, social]
+themes: [labor, class, loneliness, inequality, everyday-life]
+settings: [urban]
+artistic_identities: [realism, humanism, social-critical]
 films:
   - { year: 2000, title: { ja: "Four Letter Words", en: "Four Letter Words" }, line: null }
   - { year: 2004, title: { ja: "Take Out", en: "Take Out" }, co_directors: ["Shih-Ching Tsou"], line: null }
   - { year: 2008, title: { ja: "Prince of Broadway", en: "Prince of Broadway" }, line: null }
   - { year: 2012, title: { ja: "チワワは見ていた ポルノ女優と未亡人の秘密", en: "Starlet" }, line: null }
-  - { year: 2015, title: { ja: "タンジェリン", en: "Tangerine" }, line: null }
-  - { year: 2017, title: { ja: "フロリダ・プロジェクト 真夏の魔法", en: "The Florida Project" }, line: null }
+  - { year: 2015, title: { ja: "タンジェリン", en: "Tangerine" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "フロリダ・プロジェクト 真夏の魔法", en: "The Florida Project" }, representative: true, line: null }
   - { year: 2021, title: { ja: "レッド・ロケット", en: "Red Rocket" }, line: null }
-  - { year: 2024, title: { ja: "ANORA アノーラ", en: "Anora" }, line: null }
+  - { year: 2024, title: { ja: "ANORA アノーラ", en: "Anora" }, representative: true, line: null }

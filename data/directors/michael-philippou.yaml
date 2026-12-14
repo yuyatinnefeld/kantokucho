@@ -7,6 +7,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1992
 died: null
 line: "双子で撮る、子どもが壊れていくホラー"
+settings: [interior, urban]
+artistic_identities: [expressionism, existentialism]
+line_en: "Twin directors' horror of a child coming apart"
+genres: [horror]
+themes: [death, family, childhood, body]
 films:
-  - { year: 2022, title: { ja: "TALK TO ME トーク・トゥ・ミー", en: "Talk to Me" }, co_directors: ["Danny Philippou"], line: null }
-  - { year: 2025, title: { ja: "Bring Her Back", en: "Bring Her Back" }, co_directors: ["Danny Philippou"], line: null }
+  - { year: 2022, title: { ja: "TALK TO ME トーク・トゥ・ミー", en: "Talk to Me" }, co_directors: ["Danny Philippou"], representative: true, line: null }
+  - { year: 2025, title: { ja: "Bring Her Back", en: "Bring Her Back" }, co_directors: ["Danny Philippou"], representative: true, line: null }

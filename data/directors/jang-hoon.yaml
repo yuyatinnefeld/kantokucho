@@ -6,8 +6,13 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "ふつうの人が、歴史の現場に居合わせる"
+settings: [war-torn, urban]
+artistic_identities: [realism, humanism]
+line_en: "Ordinary people who happen to be present where history is made"
+genres: [drama]
+themes: [honor, social-conflict, memory]
 films:
   - { year: 2008, title: { ja: "映画は映画だ", en: "Rough Cut" }, line: null }
-  - { year: 2010, title: { ja: "義兄弟 SECRET REUNION", en: "Secret Reunion" }, line: null }
-  - { year: 2011, title: { ja: "高地戦", en: "The Front Line" }, line: null }
-  - { year: 2017, title: { ja: "タクシー運転手　～約束は海を越えて～", en: "A Taxi Driver" }, line: null }
+  - { year: 2010, title: { ja: "義兄弟 SECRET REUNION", en: "Secret Reunion" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "高地戦", en: "The Front Line" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "タクシー運転手　～約束は海を越えて～", en: "A Taxi Driver" }, representative: true, line: null }

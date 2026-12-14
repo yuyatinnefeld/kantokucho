@@ -6,6 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1873
 died: 1925
 line: "黒い怪盗がパリの屋根を走る、連続活劇"
+settings: [urban]
+artistic_identities: [expressionism, formalism]
+line_en: "A serial adventure of a masked thief running across Paris rooftops"
+forms: [silent]
+genres: [crime, mystery]
+themes: [fate, cinema, obsession, corruption]
 films:
-  - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, line: null }
-  - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, line: null }
+  - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, representative: true, line: null }
+  - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, representative: true, line: null }

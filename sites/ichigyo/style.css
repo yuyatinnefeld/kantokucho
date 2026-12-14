@@ -702,9 +702,6 @@ article.about p, .prose p { margin: 1.5em 0; }
 .top nav a.lang::before { content: none; }
 .top nav a[aria-current] { text-decoration-thickness: 1px; }
 
-/* 芸術的系譜の自動文（タグの集合演算で決める） */
-.artistic-note { margin: 10px 0 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
-.artistic-note::before { content: "系譜"; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-family: var(--sans); font-size: 11px; letter-spacing: .06em; }
 .artistic-rel { list-style: none; margin: 18px 0 0; padding: 0; }
 .artistic-rel li { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 4px 16px; padding: 10px 0; border-bottom: 1px solid var(--hair); font-size: 14px; line-height: 1.8; }
 .artistic-rel li span { font-family: var(--serif); color: var(--sub); }
@@ -741,3 +738,68 @@ article.about p, .prose p { margin: 1.5em 0; }
 .era-peers > summary::-webkit-details-marker { display: none; }
 .era-peers > summary::before { content: "＋"; display: inline-block; width: 1.4em; color: var(--accent); }
 .era-peers[open] > summary::before { content: "－"; }
+
+/* 次に会う監督：意外な接点は、点線の枠で「直接つながっていない道」だと分かるようにする */
+.next-recommendations .next-surprise a { border: 1.5px dashed var(--accent); background: linear-gradient(180deg, var(--accent-soft), var(--card) 70%); }
+.next-recommendations .next-surprise .next-category { display: flex; align-items: center; gap: 6px; }
+.next-icon { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.next-icon circle { fill: var(--accent); stroke: none; }
+.next-recommendations .next-surprise a:hover { border-style: solid; }
+
+/* 作風と棚：立ち位置を見出しに、運動の核と並べる */
+.style-head { margin: 4px 0 18px; }
+.style-pos { display: inline-block; padding: 1px 12px; border-radius: 999px; background: var(--accent-fill); color: #fff; font-size: 12px; letter-spacing: .06em; }
+.style-sentence { margin: 10px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.75; }
+.style-body .profile-tag-group + .profile-tag-group { margin-top: 14px; }
+.id-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.id-chip { display: inline-block; padding: 2px 12px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; line-height: 20px; color: var(--ink); text-decoration: none; }
+.id-chip.fixed { background: var(--paper); color: var(--sub); }
+a.id-chip.inherited { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+a.id-chip.own { border: 1px dashed var(--accent); background: transparent; color: var(--ink); }
+a.id-chip { cursor: pointer; }
+a.id-chip:hover, a.id-chip[aria-expanded="true"] { border-style: solid; border-color: var(--accent); color: var(--accent); }
+.id-desc { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); }
+.id-desc[hidden] { display: none; }
+.id-desc-t { font-family: var(--serif); font-size: 16px; font-weight: 400; }
+.id-desc-p { margin: 4px 0 6px; font-size: 13px; line-height: 1.75; color: var(--sub); }
+.id-desc a { font-size: 12px; color: var(--accent); }
+.style-shelves { display: flex; flex-wrap: wrap; gap: 4px 14px; font-family: var(--serif); font-size: 15px; }
+.style-shelves a { color: var(--ink); }
+.style-shelves a:hover { color: var(--accent); }
+a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
+.id-move { color: inherit; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; text-transform: none; letter-spacing: 0; }
+.id-move:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+/* 凡例は主義のチップと同じ行に。棚のリンクは目立つ丸ボタンに */
+.id-chips .style-shelves { gap: 8px; }
+.style-shelves a { display: inline-block; padding: 3px 14px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-family: var(--serif); font-size: 14px; line-height: 22px; text-decoration: none; }
+.style-shelves a::after { content: " →"; font-family: var(--sans); font-size: 12px; }
+.style-shelves a:hover { background: var(--accent-fill); color: #fff; }
+/* 作風と棚：行どうし、チップと凡例の間をあける */
+.style-body .profile-tag-group + .profile-tag-group { margin-top: 26px; }
+.style-body .profile-label { margin-bottom: 12px; }
+.id-chips { gap: 8px; }
+.id-chips .style-head { margin-bottom: 26px; }
+/* 間にある閉じた説明パネルに関係なく、行の上に間隔をつける */
+.style-body > * + .profile-tag-group { margin-top: 28px; }
+.style-body > .id-desc:not([hidden]) + .profile-tag-group { margin-top: 24px; }
+/* その年の世界：見出しを中身（15px）より大きく */
+.era-h { margin: 26px 0 8px; padding-left: 10px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 18px; font-weight: 400; letter-spacing: .02em; text-transform: none; line-height: 1.4; color: var(--ink); }
+.era-body > .era-h:first-child { margin-top: 6px; }
+.era-peers > summary { font-size: 15px; }
+/* カードの中の見出しは、どれも同じ大きさ・形にそろえる（中身の15pxより大きく） */
+.era-h, .filmography-label, .cinema-card-body .profile-label {
+  display: block; margin: 26px 0 10px; padding-left: 10px; border-left: 3px solid var(--accent);
+  font-family: var(--serif); font-size: 18px; font-weight: 400; letter-spacing: .02em; text-transform: none; line-height: 1.4; color: var(--ink);
+}
+.cinema-card-body > :first-child.profile-label, .cinema-card-body > .profile-essential:first-child .profile-label, .filmography-era:first-child .filmography-label, .era-body > .era-h:first-child { margin-top: 6px; }
+.style-body .profile-label { margin-bottom: 10px; }
+/* 世界観のチップは、世界観のページへのリンク */
+.profile-themes a.setting-tag { text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; }
+.profile-themes a.setting-tag:hover { border-color: var(--accent); color: var(--accent); text-decoration-color: var(--accent); }
+
+/* 世界観のページ：場所／時代・状況 の見出し */
+.tag-guide-group { margin: 44px 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--accent); font-family: var(--serif); font-size: 26px; font-weight: 400; }
+
+.director-theme-sentence .theme-link { color: inherit; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 4px; }
+.director-theme-sentence .theme-link:hover { color: var(--accent); text-decoration-color: var(--accent); }

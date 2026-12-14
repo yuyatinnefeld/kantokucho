@@ -7,9 +7,14 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1967
 died: null
 line: "救急車の一夜を、ほぼ実時間で追う"
+settings: [urban, interior]
+artistic_identities: [realism, minimalism, social-critical]
+line_en: "Following one ambulance night in almost real time"
+genres: [drama]
+themes: [death, morality, control, everyday-life, corruption]
 films:
   - { year: 2001, title: { ja: "Stuff and Dough", en: "Stuff and Dough" }, line: null }
-  - { year: 2005, title: { ja: "ラザレスク氏の最期", en: "The Death of Mr. Lazarescu" }, line: null }
-  - { year: 2010, title: { ja: "Aurora", en: "Aurora" }, line: null }
-  - { year: 2016, title: { ja: "シエラネバダ", en: "Sieranevada" }, line: null }
+  - { year: 2005, title: { ja: "ラザレスク氏の最期", en: "The Death of Mr. Lazarescu" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "Aurora", en: "Aurora" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "シエラネバダ", en: "Sieranevada" }, representative: true, line: null }
   - { year: 2020, title: { ja: "Malmkrog", en: "Malmkrog" }, line: null }

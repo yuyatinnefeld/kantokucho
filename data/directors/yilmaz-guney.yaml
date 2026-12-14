@@ -7,7 +7,12 @@ region: middle-east
 born: 1937
 died: 1984
 line: "トルコの貧しい男たちを、獄中からも撮った"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Filmed Turkey's poor men, even from prison"
+genres: [drama, social, crime]
+themes: [power, class, social-conflict, honor]
 partial: true   # 全作品ではない
 films:
-  - { year: 1970, title: { ja: "希望", en: "Umut" }, line: null }
-  - { year: 1982, title: { ja: "路", en: "Yol" }, line: null }
+  - { year: 1970, title: { ja: "希望", en: "Umut" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "路", en: "Yol" }, representative: true, line: null }

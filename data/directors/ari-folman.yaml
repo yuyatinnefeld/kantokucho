@@ -6,6 +6,12 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1962
 died: null
 line: "失われた戦争の記憶を、絵で取り戻す"
+settings: [war-torn]
+artistic_identities: [surrealism, existentialism]
+line_en: "Recovering the memory of a lost war in drawings"
+forms: [animation]
+genres: [drama, war]
+themes: [memory, death, body, dream]
 films:
-  - { year: 2008, title: { ja: "戦場でワルツを", en: "Waltz with Bashir" }, line: null }
-  - { year: 2013, title: { ja: "コングレス未来学会議", en: "The Congress" }, line: null }
+  - { year: 2008, title: { ja: "戦場でワルツを", en: "Waltz with Bashir" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "コングレス未来学会議", en: "The Congress" }, representative: true, line: null }

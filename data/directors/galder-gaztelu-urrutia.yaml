@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "上の階から、食べ残しが落ちてくる塔"
+settings: [interior, dystopian]
+artistic_identities: [expressionism, social-critical]
+line_en: "A tower where leftovers fall from the floors above"
+genres: [scifi, horror]
+themes: [class, inequality, control, human-nature]
 films:
-  - { year: 2019, title: { ja: "プラットフォーム", en: "The Platform" }, line: null }
-  - { year: 2024, title: { ja: "プラットフォーム2", en: "The Platform 2" }, line: null }
+  - { year: 2019, title: { ja: "プラットフォーム", en: "The Platform" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "プラットフォーム2", en: "The Platform 2" }, representative: true, line: null }

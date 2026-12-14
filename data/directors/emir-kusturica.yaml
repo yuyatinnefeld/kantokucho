@@ -7,13 +7,18 @@ region: europe
 born: 1954
 died: null
 line: "ブラスを鳴らし、戦争も結婚式も踊らせる"
+line_en: "Blasting brass bands and making war and weddings dance"
+genres: [comedy, drama, war, satire]
+themes: [family, fate, tradition, dream]
+settings: [war-torn, rural, historical]
+artistic_identities: [surrealism, absurdism, social-critical]
 films:
   - { year: 1981, title: { ja: "ドリー・ベルを覚えてる?", en: "Do You Remember Dolly Bell?" }, line: null }
   - { year: 1985, title: { ja: "パパは、出張中!", en: "When Father Was Away on Business" }, line: null }
-  - { year: 1988, title: { ja: "ジプシーのとき", en: "Time of the Gypsies" }, line: null }
+  - { year: 1988, title: { ja: "ジプシーのとき", en: "Time of the Gypsies" }, representative: true, line: null }
   - { year: 1993, title: { ja: "アリゾナ・ドリーム", en: "Arizona Dream" }, line: null }
-  - { year: 1995, title: { ja: "アンダーグラウンド", en: "Underground" }, line: null }
-  - { year: 1998, title: { ja: "黒猫・白猫", en: "Black Cat, White Cat" }, line: null }
+  - { year: 1995, title: { ja: "アンダーグラウンド", en: "Underground" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "黒猫・白猫", en: "Black Cat, White Cat" }, representative: true, line: null }
   - { year: 2001, title: { ja: "SUPER 8", en: "Super 8 Stories" }, line: null }
   - { year: 2004, title: { ja: "ライフ・イズ・ミラクル", en: "Life Is a Miracle" }, line: null }
   - { year: 2007, title: { ja: "ウェディング・ベルを鳴らせ!", en: "Promise Me This" }, line: null }

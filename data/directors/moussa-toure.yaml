@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1958
 died: null
 line: "小舟でヨーロッパを目指す、命がけの旅"
+settings: [coastal, road]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "A life-risking journey toward Europe in a small boat"
+genres: [drama]
+themes: [migration, tradition, class]
 films:
-  - { year: 2012, title: { ja: "La Pirogue", en: "The Pirogue" }, line: null }
+  - { year: 2012, title: { ja: "La Pirogue", en: "The Pirogue" }, representative: true, line: null }

@@ -6,7 +6,12 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1988
 died: null
 line: "20世紀を、巨大な建物のように撮る"
+settings: [historical, urban]
+artistic_identities: [formalism, existentialism]
+line_en: "Filming the twentieth century like an enormous building"
+genres: [drama]
+themes: [power, migration, labor]
 films:
-  - { year: 2015, title: { ja: "シークレット・オブ・モンスター", en: "The Childhood of a Leader" }, line: null }
-  - { year: 2018, title: { ja: "ポップスター", en: "Vox Lux" }, line: null }
-  - { year: 2024, title: { ja: "ブルータリスト", en: "The Brutalist" }, line: null }
+  - { year: 2015, title: { ja: "シークレット・オブ・モンスター", en: "The Childhood of a Leader" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "ポップスター", en: "Vox Lux" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "ブルータリスト", en: "The Brutalist" }, representative: true, line: null }

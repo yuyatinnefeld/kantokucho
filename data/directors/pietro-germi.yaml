@@ -7,10 +7,15 @@ region: europe
 born: 1914
 died: 1974
 line: "シチリアの掟と離婚劇を、苦い笑いで撮る"
+settings: [rural, historical]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Sicilian codes and divorce comedies, with bitter laughter"
+genres: [drama, comedy, social, crime]
+themes: [tradition, honor, family, corruption, desire]
 partial: true   # 全作品ではない
 films:
   - { year: 1948, title: { ja: "法の名において", en: "In the Name of the Law" }, line: null }
   - { year: 1950, title: { ja: "越境者", en: "Path of Hope" }, line: null }
-  - { year: 1956, title: { ja: "鉄道員", en: "The Railroad Man" }, line: null }
-  - { year: 1961, title: { ja: "イタリア式離婚狂想曲", en: "Divorce Italian Style" }, line: null }
-  - { year: 1964, title: { ja: "誘惑されて棄てられて", en: "Seduced and Abandoned" }, line: null }
+  - { year: 1956, title: { ja: "鉄道員", en: "The Railroad Man" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "イタリア式離婚狂想曲", en: "Divorce Italian Style" }, representative: true, line: null }
+  - { year: 1964, title: { ja: "誘惑されて棄てられて", en: "Seduced and Abandoned" }, representative: true, line: null }

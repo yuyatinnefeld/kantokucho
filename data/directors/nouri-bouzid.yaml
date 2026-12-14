@@ -6,7 +6,12 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1945
 died: null
 line: "チュニジアの男たちの、口にできない傷"
+settings: [urban, rural]
+artistic_identities: [realism, social-critical, existentialism]
+line_en: "The unspeakable wounds of Tunisian men"
+genres: [drama, social]
+themes: [tradition, identity, desire]
 films:
-  - { year: 1986, title: { ja: "Man of Ashes", en: "Man of Ashes" }, line: null }
-  - { year: 1992, title: { ja: "Bezness", en: "Bezness" }, line: null }
-  - { year: 2006, title: { ja: "Making Of", en: "Making Of" }, line: null }
+  - { year: 1986, title: { ja: "Man of Ashes", en: "Man of Ashes" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "Bezness", en: "Bezness" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "Making Of", en: "Making Of" }, representative: true, line: null }

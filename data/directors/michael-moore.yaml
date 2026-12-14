@@ -7,7 +7,13 @@ region: north-america
 born: 1954
 died: null
 line: "アメリカの権力に、突撃取材で笑いをぶつける"
+settings: [urban]
+artistic_identities: [social-critical, absurdism]
+line_en: "Hitting American power with ambush interviews and laughter"
+forms: [documentary]
+genres: [social]
+themes: [power, inequality, corruption]
 partial: true   # 全作品ではない
 films:
-  - { year: 2002, title: { ja: "ボウリング・フォー・コロンバイン", en: "Bowling for Columbine" }, line: null }
-  - { year: 2004, title: { ja: "華氏911", en: "Fahrenheit 9/11" }, line: null }
+  - { year: 2002, title: { ja: "ボウリング・フォー・コロンバイン", en: "Bowling for Columbine" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "華氏911", en: "Fahrenheit 9/11" }, representative: true, line: null }

@@ -7,10 +7,15 @@ region: africa
 born: 1972
 died: null
 line: "ダカールの街で、最後の一日を生きる男"
+settings: [urban, coastal]
+artistic_identities: [poetic, realism, existentialism]
+line_en: "A man living his last day in the streets of Dakar"
+genres: [drama, social]
+themes: [migration, memory, identity, loneliness, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 2001, title: { ja: "L'Afrance", en: "L'Afrance" }, line: null }
+  - { year: 2001, title: { ja: "L'Afrance", en: "L'Afrance" }, representative: true, line: null }
   - { year: 2006, title: { ja: "Andalucia", en: "Andalucia" }, line: null }
-  - { year: 2012, title: { ja: "Tey", en: "Tey" }, line: null }
-  - { year: 2017, title: { ja: "Félicité", en: "Félicité" }, line: null }
+  - { year: 2012, title: { ja: "Tey", en: "Tey" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "Félicité", en: "Félicité" }, representative: true, line: null }
   - { year: 2026, title: { ja: "Dao", en: "Dao" }, line: null }

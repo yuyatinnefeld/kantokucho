@@ -6,6 +6,12 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1919
 died: 1998
 line: "ニュース映画を、怒りのモンタージュに変えた"
+settings: [war-torn, urban]
+artistic_identities: [formalism, social-critical]
+line_en: "Turned newsreels into angry montage"
+forms: [documentary]
+genres: [social]
+themes: [power, colonialism, cinema]
 films:
-  - { year: 1965, title: { ja: "NOW", en: "Now!" }, line: null }
-  - { year: 1968, title: { ja: "LBJ", en: "LBJ" }, line: null }
+  - { year: 1965, title: { ja: "NOW", en: "Now!" }, representative: true, line: null }
+  - { year: 1968, title: { ja: "LBJ", en: "LBJ" }, representative: true, line: null }

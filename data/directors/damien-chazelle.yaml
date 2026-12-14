@@ -7,10 +7,15 @@ region: north-america
 born: 1985
 died: null
 line: "音楽に取りつかれた人の、熱と代償"
+settings: [urban]
+artistic_identities: [formalism, existentialism]
+line_en: "The heat and the price of being obsessed with music"
+genres: [drama, romance]
+themes: [cinema, obsession, dream, love, time]
 partial: true   # 全作品ではない
 films:
   - { year: 2009, title: { ja: "Guy and Madeline on a Park Bench", en: "Guy and Madeline on a Park Bench" }, line: null }
-  - { year: 2014, title: { ja: "セッション", en: "Whiplash" }, line: null }
-  - { year: 2016, title: { ja: "ラ・ラ・ランド", en: "La La Land" }, line: null }
-  - { year: 2018, title: { ja: "ファースト・マン", en: "First Man" }, line: null }
+  - { year: 2014, title: { ja: "セッション", en: "Whiplash" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ラ・ラ・ランド", en: "La La Land" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "ファースト・マン", en: "First Man" }, representative: true, line: null }
   - { year: 2022, title: { ja: "バビロン", en: "Babylon" }, line: null }

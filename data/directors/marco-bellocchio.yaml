@@ -1,0 +1,45 @@
+# マルコ・ベロッキオ
+id: marco-bellocchio
+wikidata: Q53010    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "マルコ・ベロッキオ", en: "Marco Bellocchio" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1939
+died: null
+line: null
+genres: [drama, history]
+themes: [family, religion, death, guilt]
+settings: [urban, historical]
+artistic_identities: [surrealism, social-critical, existentialism]
+films:
+  - { year: 1965, title: { ja: "ポケットの中の握り拳", en: "Fists in the Pocket" }, representative: true, line: null }   # Q2704744
+  - { year: 1967, title: { ja: "中国は近い", en: "China is Near" }, line: null }   # Q3207351
+  - { year: 1969, title: { ja: "愛と怒り", en: "Love and Anger" }, line: null }   # Q365028
+  - { year: 1972, title: { ja: "In the Name of the Father", en: "In the Name of the Father" }, line: null }   # Q373149
+  - { year: 1972, title: { ja: "怪物を一面でスッパ抜け!", en: "Slap the Monster on Page One" }, line: null }   # Q3560350
+  - { year: 1975, title: { ja: "Fit to Be Untied", en: "Fit to Be Untied" }, line: null }   # Q3080142
+  - { year: 1976, title: { ja: "凱旋行進", en: "Victory March" }, line: null }   # Q3210540
+  - { year: 1977, title: { ja: "Il gabbiano", en: "Il gabbiano" }, line: null }   # Q3794058
+  - { year: 1979, title: { ja: "La Macchina Cinema", en: "La Macchina Cinema" }, line: null }   # Q3822916
+  - { year: 1980, title: { ja: "A Leap in the Dark", en: "A Leap in the Dark" }, line: null }   # Q1406119
+  - { year: 1982, title: { ja: "The Eyes, the Mouth", en: "The Eyes, the Mouth" }, line: null }   # Q3236198
+  - { year: 1984, title: { ja: "エンリコ四世", en: "Henry IV" }, line: null }   # Q3725834
+  - { year: 1986, title: { ja: "肉体の悪魔", en: "Devil in the Flesh" }, line: null }   # Q1760258
+  - { year: 1988, title: { ja: "サバス", en: "The Witches' Sabbath" }, line: null }   # Q3824924
+  - { year: 1991, title: { ja: "The Conviction", en: "The Conviction" }, line: null }   # Q1056748
+  - { year: 1994, title: { ja: "蝶の夢", en: "The Butterfly's Dream" }, line: null }   # Q775095
+  - { year: 1997, title: { ja: "The Prince of Homburg", en: "The Prince of Homburg" }, line: null }   # Q3795320
+  - { year: 1999, title: { ja: "The Nanny", en: "The Nanny" }, line: null }   # Q3821340
+  - { year: 2001, title: { ja: "Another World Is Possible", en: "Another World Is Possible" }, line: null }   # Q4003634
+  - { year: 2002, title: { ja: "母の微笑", en: "My Mother's Smile" }, line: null }   # Q2307306
+  - { year: 2003, title: { ja: "夜よ、こんにちは", en: "Good Morning, Night" }, representative: true, line: null }   # Q2260663
+  - { year: 2006, title: { ja: "Sisters", en: "Sisters" }, line: null }   # Q3965053
+  - { year: 2006, title: { ja: "結婚演出家", en: "The Wedding Director" }, line: null }   # Q3224528
+  - { year: 2009, title: { ja: "愛の勝利を ムッソリーニを愛した女", en: "Vincere" }, representative: true, line: null }   # Q1995296
+  - { year: 2010, title: { ja: "Sorelle mai", en: "Sorelle mai" }, line: null }   # Q3965057
+  - { year: 2012, title: { ja: "眠れる美女", en: "Dormant Beauty" }, line: null }   # Q2716472
+  - { year: 2015, title: { ja: "私の血に流れる血", en: "Blood of My Blood" }, line: null }   # Q20751313
+  - { year: 2016, title: { ja: "甘き人生", en: "Sweet Dreams" }, line: null }   # Q23925032
+  - { year: 2019, title: { ja: "シチリアーノ 裏切りの美学", en: "The Traitor" }, line: null }   # Q63213307
+  - { year: 2021, title: { ja: "マルクスは待ってくれる", en: "Marx Can Wait" }, line: null }   # Q107315424
+  - { year: 2023, title: { ja: "エドガルド・モルターラ　ある少年の数奇な運命", en: "Kidnapped" }, line: null }   # Q116248133

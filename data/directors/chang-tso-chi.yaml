@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1961
 died: null
 line: "台湾の底辺の家族を、温かく撮る"
+settings: [urban, rural]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "Warmly filming families at the bottom of Taiwanese society"
+genres: [drama]
+themes: [youth, family, labor, inequality]
 films:
-  - { year: 1996, title: { ja: "忠仔", en: "Ah Chung" }, line: null }
-  - { year: 2002, title: { ja: "美麗時光", en: "The Best of Times" }, line: null }
+  - { year: 1996, title: { ja: "忠仔", en: "Ah Chung" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "美麗時光", en: "The Best of Times" }, representative: true, line: null }

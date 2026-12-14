@@ -7,6 +7,11 @@ region: north-america
 born: 1978
 died: null
 line: "史上最低の映画づくりを、愛をこめて撮る"
+settings: [urban]
+artistic_identities: [humanism]
+line_en: "Lovingly filming the making of the worst movie ever"
+genres: [drama]
+themes: [cinema, identity, dream, relationship]
 partial: true   # 全作品ではない
 films:
-  - { year: 2017, title: { ja: "ディザスター・アーティスト", en: "The Disaster Artist" }, line: null }
+  - { year: 2017, title: { ja: "ディザスター・アーティスト", en: "The Disaster Artist" }, representative: true, line: null }

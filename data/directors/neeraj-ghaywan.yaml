@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1980
 died: null
 line: "ガンジスの火葬場で、生き直す若者たち"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Young people starting over at the cremation ghats of the Ganges"
+genres: [drama]
+themes: [class, death, inequality, tradition]
 films:
-  - { year: 2015, title: { ja: "Masaan", en: "Masaan" }, line: null }
-  - { year: 2025, title: { ja: "Homebound", en: "Homebound" }, line: null }
+  - { year: 2015, title: { ja: "Masaan", en: "Masaan" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "Homebound", en: "Homebound" }, representative: true, line: null }

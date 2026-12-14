@@ -1,0 +1,33 @@
+# ドゥニ・アルカン
+id: denys-arcand
+wikidata: Q363231    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "ドゥニ・アルカン", en: "Denys Arcand" }
+country: CA  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1941
+died: null
+line: null
+genres: [drama, comedy, satire]
+themes: [class, death, relationship, identity]
+settings: [urban]
+artistic_identities: [humanism, social-critical]
+films:
+  - { year: 1962, title: { ja: "Alone or with Others", en: "Alone or with Others" }, line: null }   # Q23900052
+  - { year: 1970, title: { ja: "On est au coton", en: "On est au coton" }, line: null }   # Q3352213
+  - { year: 1972, title: { ja: "Dirty Money", en: "Dirty Money" }, line: null }   # Q3210629
+  - { year: 1972, title: { ja: "Québec : Duplessis and after...", en: "Québec : Duplessis and after..." }, line: null }   # Q3414828
+  - { year: 1973, title: { ja: "Réjeanne Padovani", en: "Réjeanne Padovani" }, line: null }   # Q376108
+  - { year: 1975, title: { ja: "Gina", en: "Gina" }, line: null }   # Q3106691
+  - { year: 1981, title: { ja: "Le confort et l'indifférence", en: "Le confort et l'indifférence" }, line: null }   # Q3221713
+  - { year: 1984, title: { ja: "The Crime of Ovide Plouffe", en: "The Crime of Ovide Plouffe" }, line: null }   # Q23303580
+  - { year: 1986, title: { ja: "アメリカ帝国の滅亡", en: "The Decline of the American Empire" }, representative: true, line: null }   # Q1197742
+  - { year: 1989, title: { ja: "モントリオールのジーザス", en: "Jesus of Montreal" }, representative: true, line: null }   # Q1675125
+  - { year: 1991, title: { ja: "Montreal Stories", en: "Montreal Stories" }, line: null }   # Q3323004
+  - { year: 1993, title: { ja: "Love and Human Remains", en: "Love and Human Remains" }, line: null }   # Q1759628
+  - { year: 1996, title: { ja: "Poverty and Other Delights", en: "Poverty and Other Delights" }, line: null }   # Q3187248
+  - { year: 2000, title: { ja: "しあわせの選択　ｓｔａｒｄｏｍ", en: "Stardom" }, line: null }   # Q3497106
+  - { year: 2003, title: { ja: "みなさん、さようなら", en: "The Barbarian Invasions" }, representative: true, line: null }   # Q549012
+  - { year: 2007, title: { ja: "Days of Darkness", en: "Days of Darkness" }, line: null }   # Q2579095
+  - { year: 2014, title: { ja: "昼下がりの背徳", en: "An Eye for Beauty" }, line: null }   # Q17632824
+  - { year: 2018, title: { ja: "魅惑のマネー哲学", en: "The Fall of the American Empire" }, line: null }   # Q55080207
+  - { year: 2023, title: { ja: "Testament", en: "Testament" }, line: null }   # Q121097458

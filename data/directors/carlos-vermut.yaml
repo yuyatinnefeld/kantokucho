@@ -7,6 +7,11 @@ region: europe
 born: 1980
 died: null
 line: "魔法少女の夢から、暗い犯罪を撮る"
+settings: [urban, interior]
+artistic_identities: [surrealism, expressionism]
+line_en: "A dark crime story that begins with a magical-girl dream"
+genres: [drama, thriller]
+themes: [desire, control, obsession, gender, body]
 partial: true   # 全作品ではない
 films:
-  - { year: 2014, title: { ja: "マジカル・ガール", en: "Magical Girl" }, line: null }
+  - { year: 2014, title: { ja: "マジカル・ガール", en: "Magical Girl" }, representative: true, line: null }

@@ -7,11 +7,16 @@ region: europe
 born: 1963
 died: null
 line: "段ボールと手作りの魔法で、記憶を巻き戻す"
+settings: [interior, urban]
+artistic_identities: [surrealism, poetic, formalism]
+line_en: "Rewinding memory with cardboard and handmade magic"
+genres: [fantasy, comedy, romance]
+themes: [memory, love, dream]
 films:
   - { year: 2001, title: { ja: "ヒューマン・ネイチュア", en: "Human Nature" }, line: null }
-  - { year: 2004, title: { ja: "エターナル・サンシャイン", en: "Eternal Sunshine of the Spotless Mind" }, line: null }
-  - { year: 2006, title: { ja: "恋愛睡眠のすすめ", en: "The Science of Sleep" }, line: null }
-  - { year: 2008, title: { ja: "僕らのミライへ逆回転", en: "Be Kind Rewind" }, line: null }
+  - { year: 2004, title: { ja: "エターナル・サンシャイン", en: "Eternal Sunshine of the Spotless Mind" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "恋愛睡眠のすすめ", en: "The Science of Sleep" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "僕らのミライへ逆回転", en: "Be Kind Rewind" }, representative: true, line: null }
   - { year: 2011, title: { ja: "グリーン・ホーネット", en: "The Green Hornet" }, line: null }
   - { year: 2012, title: { ja: "The We and the I", en: "The We and the I" }, line: null }
   - { year: 2013, title: { ja: "ムード・インディゴ うたかたの日々", en: "Mood Indigo" }, line: null }

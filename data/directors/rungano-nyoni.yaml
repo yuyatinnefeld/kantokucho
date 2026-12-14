@@ -7,6 +7,11 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1982
 died: null
 line: "魔女とされた少女を、乾いた笑いで撮る"
+settings: [rural]
+artistic_identities: [absurdism, social-critical]
+line_en: "A girl branded a witch, filmed with dry laughter"
+genres: [drama]
+themes: [tradition, gender, childhood]
 films:
-  - { year: 2017, title: { ja: "I Am Not a Witch", en: "I Am Not a Witch" }, line: null }
-  - { year: 2024, title: { ja: "On Becoming a Guinea Fowl", en: "On Becoming a Guinea Fowl" }, line: null }
+  - { year: 2017, title: { ja: "I Am Not a Witch", en: "I Am Not a Witch" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "On Becoming a Guinea Fowl", en: "On Becoming a Guinea Fowl" }, representative: true, line: null }

@@ -7,8 +7,13 @@ region: south-southeast-asia
 born: 1962
 died: null
 line: "ベトナムの湿った光と、静かな官能を撮る"
+settings: [rural, urban]
+artistic_identities: [poetic, minimalism]
+line_en: "Vietnam's humid light and quiet sensuality"
+genres: [drama, romance]
+themes: [family, desire, memory]
 partial: true   # 全作品ではない
 films:
-  - { year: 1993, title: { ja: "青いパパイヤの香り", en: "The Scent of Green Papaya" }, line: null }
-  - { year: 1995, title: { ja: "シクロ", en: "Cyclo" }, line: null }
-  - { year: 2023, title: { ja: "ポトフ 美食家と料理人", en: "The Taste of Things" }, line: null }
+  - { year: 1993, title: { ja: "青いパパイヤの香り", en: "The Scent of Green Papaya" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "シクロ", en: "Cyclo" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "ポトフ 美食家と料理人", en: "The Taste of Things" }, representative: true, line: null }

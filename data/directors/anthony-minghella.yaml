@@ -7,8 +7,13 @@ region: europe
 born: 1954
 died: 2008
 line: "戦争と嘘のなかの恋を、文学のように撮る"
+settings: [war-torn, wilderness]
+artistic_identities: [humanism, poetic]
+line_en: "Love inside war and lies, filmed like literature"
+genres: [drama, romance, war]
+themes: [love, memory, death, guilt]
 partial: true   # 全作品ではない
 films:
-  - { year: 1996, title: { ja: "イングリッシュ・ペイシェント", en: "The English Patient" }, line: null }
-  - { year: 1999, title: { ja: "リプリー", en: "The Talented Mr. Ripley" }, line: null }
-  - { year: 2003, title: { ja: "コールド マウンテン", en: "Cold Mountain" }, line: null }
+  - { year: 1996, title: { ja: "イングリッシュ・ペイシェント", en: "The English Patient" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "リプリー", en: "The Talented Mr. Ripley" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "コールド マウンテン", en: "Cold Mountain" }, representative: true, line: null }

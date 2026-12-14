@@ -14,11 +14,66 @@ identities:
   social-critical: { ja: 社会批評, en: Social Criticism }
   formalism: { ja: 映画形式, en: Formalism }
 
+# 世界観（舞台）。axis：place＝場所、state＝時代・状況
 settings:
-  urban: { ja: 都市, en: Urban }
-  rural: { ja: 農村, en: Rural }
-  coastal: { ja: 沿岸, en: Coastal }
-  historical: { ja: 歴史的, en: Historical }
-  dystopian: { ja: ディストピア, en: Dystopian }
-  post-apocalyptic: { ja: 終末後, en: Post-apocalyptic }
-  war-torn: { ja: 戦禍, en: War-torn }
+  urban: { ja: 都市, en: Urban, axis: place }
+  rural: { ja: 農村, en: Rural, axis: place }
+  coastal: { ja: 沿岸, en: Coastal, axis: place }
+  interior: { ja: 室内・家庭, en: Interiors, axis: place }
+  road: { ja: 道・旅, en: Roads and journeys, axis: place }
+  wilderness: { ja: 荒野・砂漠, en: Wilderness, axis: place }
+  historical: { ja: 歴史的, en: Historical, axis: state }
+  war-torn: { ja: 戦禍, en: War-torn, axis: state }
+  dystopian: { ja: ディストピア, en: Dystopian, axis: state }
+  post-apocalyptic: { ja: 終末後, en: Post-apocalyptic, axis: state }
+
+# 形式（作り方の分類。ジャンルは物語の型、形式は作り方）。監督の forms に最大3個
+forms:
+  documentary: { ja: 記録映画, en: Documentary }
+  animation: { ja: アニメーション, en: Animation }
+  experimental: { ja: 実験映画, en: Experimental }
+  silent: { ja: サイレント, en: Silent }
+
+# テーマ（監督の themes に最大5個）。定義は sites/ichigyo/build.mjs の THEME_DESCRIPTIONS
+themes:
+  love: { ja: "愛", en: "Love" }
+  marriage: { ja: "結婚", en: "Marriage" }
+  relationship: { ja: "人間関係", en: "Relationships" }
+  family: { ja: "家族", en: "Family" }
+  communication: { ja: "コミュニケーション", en: "Communication" }
+  desire: { ja: "欲望", en: "Desire" }
+  obsession: { ja: "執着", en: "Obsession" }
+  voyeurism: { ja: "覗き見", en: "Voyeurism" }
+  identity: { ja: "アイデンティティ", en: "Identity" }
+  memory: { ja: "記憶", en: "Memory" }
+  time: { ja: "時間", en: "Time" }
+  dream: { ja: "夢", en: "Dream" }
+  loneliness: { ja: "孤独", en: "Loneliness" }
+  death: { ja: "死", en: "Death" }
+  fate: { ja: "運命", en: "Fate" }
+  guilt: { ja: "罪責", en: "Guilt" }
+  morality: { ja: "倫理", en: "Morality" }
+  revenge: { ja: "復讐", en: "Revenge" }
+  honor: { ja: "名誉", en: "Honor" }
+  human-nature: { ja: "人間の業", en: "Human nature" }
+  power: { ja: "権力", en: "Power" }
+  control: { ja: "支配", en: "Control" }
+  surveillance: { ja: "監視", en: "Surveillance" }
+  corruption: { ja: "腐敗", en: "Corruption" }
+  social-conflict: { ja: "社会的対立", en: "Social conflict" }
+  class: { ja: "階級", en: "Class" }
+  inequality: { ja: "格差", en: "Inequality" }
+  labor: { ja: "労働", en: "Labor" }
+  migration: { ja: "移民・亡命", en: "Migration and exile" }
+  colonialism: { ja: "植民地", en: "Colonialism" }
+  gender: { ja: "女性・ジェンダー", en: "Women and gender" }
+  body: { ja: "身体", en: "The body" }
+  cinema: { ja: "映画そのもの", en: "Cinema itself" }
+  childhood: { ja: "子ども", en: "Childhood" }
+  youth: { ja: "青春", en: "Youth" }
+  generational-change: { ja: "世代交代", en: "Generational change" }
+  tradition: { ja: "伝統", en: "Tradition" }
+  religion: { ja: "宗教", en: "Religion" }
+  everyday-life: { ja: "日常", en: "Everyday life" }
+  paranoia: { ja: "被害妄想", en: "Paranoia" }
+  nature: { ja: "自然", en: "Nature" }

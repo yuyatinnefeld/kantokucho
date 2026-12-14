@@ -7,7 +7,12 @@ region: north-america
 born: 1964
 died: null
 line: "長い沈黙のあと、人の崩れ方をじっと見つめる"
+settings: [interior, urban]
+artistic_identities: [realism, existentialism, formalism]
+line_en: "After long silence, staring at how a person collapses"
+genres: [drama]
+themes: [power, morality, gender, control]
 films:
-  - { year: 2001, title: { ja: "イン・ザ・ベッドルーム", en: "In the Bedroom" }, line: null }
-  - { year: 2006, title: { ja: "リトル・チルドレン", en: "Little Children" }, line: null }
-  - { year: 2022, title: { ja: "TÁR/ター", en: "Tár" }, line: null }
+  - { year: 2001, title: { ja: "イン・ザ・ベッドルーム", en: "In the Bedroom" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "リトル・チルドレン", en: "Little Children" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "TÁR/ター", en: "Tár" }, representative: true, line: null }

@@ -6,7 +6,13 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1932
 died: 2017
 line: "前衛のまなざしで、物語の形をこわす"
+settings: [urban]
+artistic_identities: [surrealism, formalism]
+line_en: "Breaking the form of story with an avant-garde gaze"
+forms: [experimental]
+genres: [drama]
+themes: [identity, desire, body, cinema]
 films:
-  - { year: 1969, title: { ja: "薔薇の葬列", en: "Funeral Parade of Roses" }, line: null }
-  - { year: 1971, title: { ja: "修羅", en: "Demons" }, line: null }
-  - { year: 1988, title: { ja: "ドグラ・マグラ", en: "Dogra Magra" }, line: null }
+  - { year: 1969, title: { ja: "薔薇の葬列", en: "Funeral Parade of Roses" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "修羅", en: "Demons" }, representative: true, line: null }
+  - { year: 1988, title: { ja: "ドグラ・マグラ", en: "Dogra Magra" }, representative: true, line: null }

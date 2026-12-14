@@ -7,8 +7,14 @@ region: europe
 born: 1885
 died: 1929
 line: "美術家の目で、影と蝋人形の怖さを撮る"
+settings: [interior]
+artistic_identities: [expressionism, formalism]
+line_en: "Filming the fear of shadows and wax figures with a set designer's eye"
+forms: [silent]
+genres: [horror, drama]
+themes: [fate, body, dream]
 partial: true   # 全作品ではない
 films:
-  - { year: 1924, title: { ja: "裏町の怪老窟", en: "Waxworks" }, line: null }
-  - { year: 1927, title: { ja: "猫とカナリヤ", en: "The Cat and the Canary" }, line: null }
-  - { year: 1928, title: { ja: "笑ふ男", en: "The Man Who Laughs" }, line: null }
+  - { year: 1924, title: { ja: "裏町の怪老窟", en: "Waxworks" }, representative: true, line: null }
+  - { year: 1927, title: { ja: "猫とカナリヤ", en: "The Cat and the Canary" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "笑ふ男", en: "The Man Who Laughs" }, representative: true, line: null }

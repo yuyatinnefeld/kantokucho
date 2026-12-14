@@ -7,7 +7,12 @@ region: europe
 born: 1953
 died: null
 line: "自分を主役に、イタリアの左派を皮肉る"
+settings: [urban]
+artistic_identities: [humanism, social-critical, absurdism]
+line_en: "Starring himself, mocking the Italian left"
+genres: [drama, comedy]
+themes: [family, death, identity]
 partial: true   # 全作品ではない
 films:
-  - { year: 1993, title: { ja: "親愛なる日記", en: "Caro diario" }, line: null }
-  - { year: 2001, title: { ja: "息子の部屋", en: "The Son's Room" }, line: null }
+  - { year: 1993, title: { ja: "親愛なる日記", en: "Caro diario" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "息子の部屋", en: "The Son's Room" }, representative: true, line: null }

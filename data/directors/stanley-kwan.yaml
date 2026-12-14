@@ -7,9 +7,14 @@ region: east-asia
 born: 1957
 died: null
 line: "女たちの記憶を、香港の時間に重ねる"
+settings: [urban, historical]
+artistic_identities: [poetic, humanism, formalism]
+line_en: "Laying women's memory over Hong Kong time"
+genres: [drama, romance]
+themes: [love, desire, identity]
 partial: true   # 全作品ではない
 films:
-  - { year: 1987, title: { ja: "ルージュ", en: "Rouge" }, line: null }
+  - { year: 1987, title: { ja: "ルージュ", en: "Rouge" }, representative: true, line: null }
   - { year: 1989, title: { ja: "フルムーン・イン・ニューヨーク", en: "Full Moon in New York" }, line: null }
-  - { year: 1991, title: { ja: "ロアン・リンユイ／阮玲玉", en: "Center Stage" }, line: null }
-  - { year: 2001, title: { ja: "藍宇", en: "Lan Yu" }, line: null }
+  - { year: 1991, title: { ja: "ロアン・リンユイ／阮玲玉", en: "Center Stage" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "藍宇", en: "Lan Yu" }, representative: true, line: null }

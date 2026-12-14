@@ -7,9 +7,14 @@ region: europe
 born: 1962
 died: null
 line: "ベルリンのトルコ系の若者と、街を撮る"
+settings: [urban]
+artistic_identities: [realism, minimalism]
+line_en: "Turkish-German youth and the streets of Berlin"
+genres: [drama]
+themes: [identity, migration, youth]
 partial: true   # 全作品ではない
 films:
   - { year: 1997, title: { ja: "Brothers and Sisters", en: "Brothers and Sisters" }, line: null }
-  - { year: 1999, title: { ja: "Dealer", en: "Dealer" }, line: null }
-  - { year: 2010, title: { ja: "In the Shadows", en: "In the Shadows" }, line: null }
-  - { year: 2013, title: { ja: "Gold", en: "Gold" }, line: null }
+  - { year: 1999, title: { ja: "Dealer", en: "Dealer" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "In the Shadows", en: "In the Shadows" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "Gold", en: "Gold" }, representative: true, line: null }

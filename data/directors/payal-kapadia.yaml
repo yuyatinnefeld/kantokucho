@@ -7,6 +7,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1986
 died: null
 line: "ムンバイの夜を、働く女たちと歩く"
+settings: [urban, rural]
+artistic_identities: [poetic, realism, social-critical]
+line_en: "Walking Mumbai at night with working women"
+genres: [drama]
+themes: [relationship, labor, gender, love]
 films:
-  - { year: 2021, title: { ja: "A Night of Knowing Nothing", en: "A Night of Knowing Nothing" }, line: null }
-  - { year: 2024, title: { ja: "私たちが光と想うすべて", en: "All We Imagine as Light" }, line: null }
+  - { year: 2021, title: { ja: "A Night of Knowing Nothing", en: "A Night of Knowing Nothing" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "私たちが光と想うすべて", en: "All We Imagine as Light" }, representative: true, line: null }

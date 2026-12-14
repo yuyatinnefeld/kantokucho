@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1909
 died: 1977
 line: "大女優が、女の生き方を自ら撮った"
+settings: [urban, interior]
+artistic_identities: [humanism, realism]
+line_en: "A great actress who filmed women's ways of living herself"
+genres: [drama]
+themes: [gender, family, love]
 films:
-  - { year: 1953, title: { ja: "恋文", en: "Love Letter" }, line: null }
-  - { year: 1955, title: { ja: "乳房よ永遠なれ", en: "Forever a Woman" }, line: null }
+  - { year: 1953, title: { ja: "恋文", en: "Love Letter" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "乳房よ永遠なれ", en: "Forever a Woman" }, representative: true, line: null }

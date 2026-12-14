@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1909
 died: 1966
 line: "貧しい人々の暮らしを、誠実に撮った"
+settings: [urban, rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Honestly filming the lives of the poor"
+genres: [drama]
+themes: [class, labor, inequality]
 films:
-  - { year: 1953, title: { ja: "Do Bigha Zamin", en: "Do Bigha Zamin" }, line: null }
-  - { year: 1958, title: { ja: "Madhumati", en: "Madhumati" }, line: null }
+  - { year: 1953, title: { ja: "Do Bigha Zamin", en: "Do Bigha Zamin" }, representative: true, line: null }
+  - { year: 1958, title: { ja: "Madhumati", en: "Madhumati" }, representative: true, line: null }

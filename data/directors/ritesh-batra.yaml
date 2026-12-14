@@ -6,7 +6,12 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1979
 died: null
 line: "まちがって届いた弁当から、手紙が始まる"
+settings: [urban]
+artistic_identities: [poetic, humanism]
+line_en: "A letter begins from a lunchbox delivered by mistake"
+genres: [drama, romance]
+themes: [love, loneliness, communication]
 films:
-  - { year: 2013, title: { ja: "めぐり逢わせのお弁当", en: "The Lunchbox" }, line: null }
-  - { year: 2017, title: { ja: "ベロニカとの記憶", en: "The Sense of an Ending" }, line: null }
-  - { year: 2019, title: { ja: "Photograph", en: "Photograph" }, line: null }
+  - { year: 2013, title: { ja: "めぐり逢わせのお弁当", en: "The Lunchbox" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "ベロニカとの記憶", en: "The Sense of an Ending" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "Photograph", en: "Photograph" }, representative: true, line: null }

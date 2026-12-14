@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1904
 died: 1986
 line: "空と雲で、メキシコの顔を撮る"
+settings: [rural, historical]
+artistic_identities: [poetic, realism, humanism]
+line_en: "Filming the face of Mexico through sky and clouds"
+genres: [drama, history]
+themes: [tradition, class, love]
 films:
-  - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, line: null }
-  - { year: 1947, title: { ja: "真珠", en: "The Pearl" }, line: null }
+  - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, representative: true, line: null }
+  - { year: 1947, title: { ja: "真珠", en: "The Pearl" }, representative: true, line: null }

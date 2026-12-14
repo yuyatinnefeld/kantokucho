@@ -7,8 +7,13 @@ region: europe
 born: 1942
 died: null
 line: "政治に巻き込まれた女たちを撮る"
+settings: [urban, historical]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Women swept up in politics"
+genres: [drama, history]
+themes: [gender, memory, power, relationship]
 partial: true   # 全作品ではない
 films:
-  - { year: 1981, title: { ja: "鉛の時代", en: "Marianne and Juliane" }, line: null }
-  - { year: 1986, title: { ja: "ローザ・ルクセンブルク", en: "Rosa Luxemburg" }, line: null }
-  - { year: 2012, title: { ja: "ハンナ・アーレント", en: "Hannah Arendt" }, line: null }
+  - { year: 1981, title: { ja: "鉛の時代", en: "Marianne and Juliane" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "ローザ・ルクセンブルク", en: "Rosa Luxemburg" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "ハンナ・アーレント", en: "Hannah Arendt" }, representative: true, line: null }

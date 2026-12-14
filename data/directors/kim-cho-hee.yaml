@@ -6,5 +6,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "映画の仕事を失っても、映画を想いつづける"
+settings: [urban, interior]
+artistic_identities: [minimalism, realism]
+line_en: "Still dreaming of film after losing her film work"
+genres: [drama]
+themes: [relationship, cinema, gender]
 films:
-  - { year: 2019, title: { ja: "チャンシルさんには福が多いね", en: "Lucky Chan-sil" }, line: null }
+  - { year: 2019, title: { ja: "チャンシルさんには福が多いね", en: "Lucky Chan-sil" }, representative: true, line: null }

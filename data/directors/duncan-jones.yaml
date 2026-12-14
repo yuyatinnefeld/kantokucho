@@ -7,8 +7,13 @@ region: europe
 born: 1971
 died: null
 line: "ひとりきりの男を、閉じた世界に置いてみる"
+settings: [dystopian, interior]
+artistic_identities: [existentialism, formalism]
+line_en: "Putting a man all alone into a closed world"
+genres: [scifi, thriller]
+themes: [identity, control, loneliness, body, time]
 films:
-  - { year: 2009, title: { ja: "月に囚われた男", en: "Moon" }, line: null }
-  - { year: 2011, title: { ja: "ミッション：8ミニッツ", en: "Source Code" }, line: null }
-  - { year: 2016, title: { ja: "ウォークラフト", en: "Warcraft" }, line: null }
+  - { year: 2009, title: { ja: "月に囚われた男", en: "Moon" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "ミッション：8ミニッツ", en: "Source Code" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ウォークラフト", en: "Warcraft" }, representative: true, line: null }
   - { year: 2018, title: { ja: "MUTE ミュート", en: "Mute" }, line: null }

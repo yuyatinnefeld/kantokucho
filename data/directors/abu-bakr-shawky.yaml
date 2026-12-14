@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1985
 died: null
 line: "はじき出された人の旅を、温かく撮る"
+settings: [road, urban]
+artistic_identities: [humanism, realism]
+line_en: "Warmly following the journey of people cast out of society"
+genres: [drama]
+themes: [family, migration, relationship]
 films:
-  - { year: 2018, title: { ja: "Yomeddine", en: "Yomeddine" }, line: null }
-  - { year: 2025, title: { ja: "The Stories", en: "The Stories" }, line: null }
+  - { year: 2018, title: { ja: "Yomeddine", en: "Yomeddine" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "The Stories", en: "The Stories" }, representative: true, line: null }

@@ -7,9 +7,14 @@ region: north-america
 born: 1966
 died: null
 line: "孤独な人と記者を、淡々と撮る"
+settings: [urban]
+artistic_identities: [humanism, realism]
+line_en: "Lonely people and journalists, filmed plainly"
+genres: [drama]
+themes: [guilt, communication, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2003, title: { ja: "ステーション・エージェント", en: "The Station Agent" }, line: null }
-  - { year: 2007, title: { ja: "扉をたたく人", en: "The Visitor" }, line: null }
-  - { year: 2015, title: { ja: "スポットライト 世紀のスクープ", en: "Spotlight" }, line: null }
+  - { year: 2003, title: { ja: "ステーション・エージェント", en: "The Station Agent" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "扉をたたく人", en: "The Visitor" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "スポットライト 世紀のスクープ", en: "Spotlight" }, representative: true, line: null }
   - { year: 2021, title: { ja: "スティルウォーター", en: "Stillwater" }, line: null }

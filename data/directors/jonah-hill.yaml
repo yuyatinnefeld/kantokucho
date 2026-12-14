@@ -7,7 +7,12 @@ region: north-america
 born: 1983
 died: null
 line: "90年代の少年たちを、16ミリで撮る"
+settings: [urban, interior]
+artistic_identities: [humanism, realism]
+line_en: "Filming 90s boys on 16mm"
+genres: [comedy, drama]
+themes: [youth, family, childhood]
 partial: true   # 全作品ではない
 films:
-  - { year: 2018, title: { ja: "mid90s ミッドナインティーズ", en: "Mid90s" }, line: null }
-  - { year: 2022, title: { ja: "スタッツ", en: "Stutz" }, line: null }
+  - { year: 2018, title: { ja: "mid90s ミッドナインティーズ", en: "Mid90s" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "スタッツ", en: "Stutz" }, representative: true, line: null }

@@ -7,6 +7,12 @@ region: europe
 born: 1969
 died: null
 line: "白と黒の線で、イランの少女時代を語る"
+settings: [urban, interior]
+artistic_identities: [humanism, social-critical, poetic]
+line_en: "Telling an Iranian girlhood in black and white lines"
+forms: [animation]
+genres: [drama]
+themes: [identity, memory, gender, migration, childhood]
 films:
-  - { year: 2007, title: { ja: "ペルセポリス", en: "Persepolis" }, co_directors: ["Vincent Paronnaud"], line: null }
-  - { year: 2011, title: { ja: "チキンとプラム あるバイオリン弾き、最後の夢", en: "Chicken with Plums" }, co_directors: ["Vincent Paronnaud"], line: null }
+  - { year: 2007, title: { ja: "ペルセポリス", en: "Persepolis" }, co_directors: ["Vincent Paronnaud"], representative: true, line: null }
+  - { year: 2011, title: { ja: "チキンとプラム あるバイオリン弾き、最後の夢", en: "Chicken with Plums" }, co_directors: ["Vincent Paronnaud"], representative: true, line: null }

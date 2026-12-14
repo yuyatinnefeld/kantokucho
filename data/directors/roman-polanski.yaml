@@ -7,9 +7,10 @@ region: europe
 born: 1933
 died: null
 line: "狭い部屋に閉じこめて、不安を膨らませる"
+line_en: "Locking people in small rooms and letting dread swell"
 genres: [thriller, horror, drama, mystery, crime]
-themes: [paranoia, guilt, obsession, power, identity]
-settings: [urban, historical]
+themes: [paranoia, guilt, obsession, power]
+settings: [urban, historical, interior]
 artistic_identities: [expressionism, surrealism, formalism, existentialism, realism]
 films:
   - { year: 1962, title: { ja: "水の中のナイフ", en: "Knife in the Water" }, representative: true, line: null }

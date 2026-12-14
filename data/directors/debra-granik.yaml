@@ -7,8 +7,13 @@ region: north-america
 born: 1963
 died: null
 line: "アメリカの片隅で、生き抜く娘を撮る"
+settings: [rural, interior]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "A girl surviving in a corner of America"
+genres: [drama, social]
+themes: [gender, class, family, loneliness, inequality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "Down to the Bone", en: "Down to the Bone" }, line: null }
-  - { year: 2010, title: { ja: "ウィンターズ・ボーン", en: "Winter's Bone" }, line: null }
-  - { year: 2018, title: { ja: "足跡はかき消して", en: "Leave No Trace" }, line: null }
+  - { year: 2004, title: { ja: "Down to the Bone", en: "Down to the Bone" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "ウィンターズ・ボーン", en: "Winter's Bone" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "足跡はかき消して", en: "Leave No Trace" }, representative: true, line: null }

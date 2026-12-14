@@ -6,6 +6,12 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1973
 died: null
 line: "光と空で、離れた二人を描く"
+settings: [urban]
+artistic_identities: [poetic, formalism]
+line_en: "Two people apart, painted with light and sky"
+forms: [animation]
+genres: [romance, fantasy]
+themes: [love, time, nature, memory]
 films:
-  - { year: 2007, title: { ja: "秒速5センチメートル", en: "5 Centimeters per Second" }, line: null }
-  - { year: 2016, title: { ja: "君の名は。", en: "Your Name" }, line: null }
+  - { year: 2007, title: { ja: "秒速5センチメートル", en: "5 Centimeters per Second" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "君の名は。", en: "Your Name" }, representative: true, line: null }

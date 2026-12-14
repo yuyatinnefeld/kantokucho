@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1946
 died: 2004
 line: "B級と引用で、ブラジルを笑い飛ばした"
+settings: [urban]
+artistic_identities: [absurdism, surrealism, social-critical]
+line_en: "Laughing off Brazil with B-movies and quotation"
+genres: [drama]
+themes: [power, cinema, corruption]
 films:
-  - { year: 1968, title: { ja: "O Bandido da Luz Vermelha", en: "The Red Light Bandit" }, line: null }
-  - { year: 1986, title: { ja: "Nem Tudo É Verdade", en: "It's Not All True" }, line: null }
+  - { year: 1968, title: { ja: "O Bandido da Luz Vermelha", en: "The Red Light Bandit" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "Nem Tudo É Verdade", en: "It's Not All True" }, representative: true, line: null }

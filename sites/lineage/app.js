@@ -380,7 +380,8 @@
     body.appendChild(h('h2', null, pick(d.name)));
     var other = d.name[LANG === 'ja' ? 'en' : 'ja'];
     if (other && other !== pick(d.name)) body.appendChild(h('p', 'pcard-other', other));
-    if (d.line) { var q = h('p', 'pcard-line', d.line); q.lang = 'ja'; body.appendChild(q); }
+    var dl0 = LANG === 'en' && d.lineEn ? d.lineEn : d.line;
+    if (dl0) { var q = h('p', 'pcard-line', dl0); q.lang = LANG === 'en' && d.lineEn ? 'en' : 'ja'; body.appendChild(q); }
     card.appendChild(body);
     if (d.hasPage) {
       var go_ = h('span', 'pcard-go');
@@ -525,7 +526,8 @@
       li.appendChild(a);
       var yrs = d.born ? (d.died ? d.born + '–' + d.died : d.born + '–') : (d.died ? '?–' + d.died : '?–');
       li.appendChild(h('span', 'sub', [yrs, d.country ? pick(d.country) : ''].filter(Boolean).join(' · ')));
-      if (d.line) { var dl = h('span', 'dline', d.line); dl.setAttribute('lang', 'ja'); li.appendChild(dl); }
+      var dlt = LANG === 'en' && d.lineEn ? d.lineEn : d.line;
+      if (dlt) { var dl = h('span', 'dline', dlt); dl.setAttribute('lang', LANG === 'en' && d.lineEn ? 'en' : 'ja'); li.appendChild(dl); }
       box.appendChild(li);
     });
     cnt.textContent = n ? n + (LANG === 'ja' ? '人' : ' directors') : (T.noMatch || (LANG === 'ja' ? '見つかりません' : 'No match'));

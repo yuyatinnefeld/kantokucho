@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1958
 died: 2009
 line: "民族を越える恋を、やさしく撮った"
+settings: [interior, urban]
+artistic_identities: [humanism, poetic]
+line_en: "Gently filmed love that crosses ethnic lines"
+genres: [drama]
+themes: [family, tradition, love]
 films:
-  - { year: 2004, title: { ja: "細い目", en: "Sepet" }, line: null }
-  - { year: 2006, title: { ja: "ムクシン", en: "Mukhsin" }, line: null }
+  - { year: 2004, title: { ja: "細い目", en: "Sepet" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "ムクシン", en: "Mukhsin" }, representative: true, line: null }

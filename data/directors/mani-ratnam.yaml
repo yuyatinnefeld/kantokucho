@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1956
 died: null
 line: "政治と恋を、歌と光で大きく描く"
+settings: [urban, coastal]
+artistic_identities: [poetic, formalism, social-critical]
+line_en: "Painting politics and love big with songs and light"
+genres: [drama, romance]
+themes: [love, social-conflict, religion, colonialism]
 films:
-  - { year: 1995, title: { ja: "ボンベイ", en: "Bombay" }, line: null }
-  - { year: 1998, title: { ja: "ディル・セ 心から", en: "Dil Se.." }, line: null }
+  - { year: 1995, title: { ja: "ボンベイ", en: "Bombay" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "ディル・セ 心から", en: "Dil Se.." }, representative: true, line: null }

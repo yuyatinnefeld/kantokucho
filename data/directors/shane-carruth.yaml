@@ -7,7 +7,12 @@ region: north-america
 born: 1972
 died: null
 line: "時間と記憶のなぞを、ほぼひとりで撮る"
+settings: [urban, interior]
+artistic_identities: [formalism, existentialism]
+line_en: "Making puzzles of time and memory almost single-handedly"
+genres: [scifi, thriller]
+themes: [time, paranoia, obsession, memory]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "プライマー", en: "Primer" }, line: null }
-  - { year: 2013, title: { ja: "アップストリーム・カラー", en: "Upstream Color" }, line: null }
+  - { year: 2004, title: { ja: "プライマー", en: "Primer" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "アップストリーム・カラー", en: "Upstream Color" }, representative: true, line: null }

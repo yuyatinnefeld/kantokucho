@@ -7,9 +7,14 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1986
 died: null
 line: "兄と撮った焦燥から、ひとりで闘う男へ"
+settings: [urban]
+artistic_identities: [realism, existentialism]
+line_en: "From the frenzy made with his brother to a man fighting alone"
+genres: [crime, thriller, drama]
+themes: [obsession, fate, family]
 films:
   - { year: 2009, title: { ja: "Daddy Longlegs", en: "Daddy Longlegs" }, co_directors: ["Josh Safdie"], line: null }
-  - { year: 2014, title: { ja: "神様なんかくそくらえ", en: "Heaven Knows What" }, co_directors: ["Josh Safdie"], line: null }
-  - { year: 2017, title: { ja: "グッド・タイム", en: "Good Time" }, co_directors: ["Josh Safdie"], line: null }
-  - { year: 2019, title: { ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }, co_directors: ["Josh Safdie"], line: null }
+  - { year: 2014, title: { ja: "神様なんかくそくらえ", en: "Heaven Knows What" }, co_directors: ["Josh Safdie"], representative: true, line: null }
+  - { year: 2017, title: { ja: "グッド・タイム", en: "Good Time" }, co_directors: ["Josh Safdie"], representative: true, line: null }
+  - { year: 2019, title: { ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }, co_directors: ["Josh Safdie"], representative: true, line: null }
   - { year: 2025, title: { ja: "The Smashing Machine", en: "The Smashing Machine" }, line: null }

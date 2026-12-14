@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1977
 died: null
 line: "アイスランドの光の下、若者と老人の時間"
+settings: [coastal, rural]
+artistic_identities: [minimalism, realism]
+line_en: "Time of youth and age under Icelandic light"
+genres: [drama]
+themes: [family, loneliness, nature, childhood, death]
 films:
-  - { year: 2011, title: { ja: "Volcano", en: "Volcano" }, line: null }
-  - { year: 2015, title: { ja: "Sparrows", en: "Sparrows" }, line: null }
-  - { year: 2024, title: { ja: "When the Light Breaks", en: "When the Light Breaks" }, line: null }
+  - { year: 2011, title: { ja: "Volcano", en: "Volcano" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "Sparrows", en: "Sparrows" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "When the Light Breaks", en: "When the Light Breaks" }, representative: true, line: null }

@@ -7,8 +7,13 @@ region: europe
 born: 1982
 died: null
 line: "砂漠と山の果てに、祈りのような映画を撮る"
+settings: [wilderness, road]
+artistic_identities: [poetic, minimalism, existentialism]
+line_en: "Making prayer-like films at the end of the desert and the mountains"
+genres: [drama]
+themes: [tradition, nature, migration]
 films:
   - { year: 2010, title: { ja: "Todos vós sodes capitáns", en: "You All Are Captains" }, line: null }
-  - { year: 2016, title: { ja: "Mimosas", en: "Mimosas" }, line: null }
-  - { year: 2019, title: { ja: "ファイアー・ウィル・カム", en: "Fire Will Come" }, line: null }
-  - { year: 2025, title: { ja: "シラート", en: "Sirāt" }, line: null }
+  - { year: 2016, title: { ja: "Mimosas", en: "Mimosas" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "ファイアー・ウィル・カム", en: "Fire Will Come" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "シラート", en: "Sirāt" }, representative: true, line: null }

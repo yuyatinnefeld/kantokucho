@@ -7,7 +7,12 @@ region: europe
 born: 1961
 died: null
 line: "難民から音楽まで、早撮りで現実に迫る"
+settings: [road, war-torn, urban]
+artistic_identities: [realism, social-critical]
+line_en: "From refugees to music, closing in on reality with fast shooting"
+genres: [drama]
+themes: [identity, power, migration, communication]
 partial: true   # 全作品ではない
 films:
-  - { year: 2002, title: { ja: "24アワー・パーティー・ピープル", en: "24 Hour Party People" }, line: null }
-  - { year: 2002, title: { ja: "イン・ディス・ワールド", en: "In This World" }, line: null }
+  - { year: 2002, title: { ja: "24アワー・パーティー・ピープル", en: "24 Hour Party People" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "イン・ディス・ワールド", en: "In This World" }, representative: true, line: null }

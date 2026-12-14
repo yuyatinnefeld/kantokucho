@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1956
 died: null
 line: "映画館とシチリアへの、甘い郷愁"
+settings: [rural, historical, coastal]
+artistic_identities: [poetic, humanism]
+line_en: "A sweet nostalgia for cinemas and Sicily"
+genres: [drama]
+themes: [memory, love, cinema, nature]
 films:
-  - { year: 1988, title: { ja: "ニュー・シネマ・パラダイス", en: "Cinema Paradiso" }, line: null }
-  - { year: 1998, title: { ja: "海の上のピアニスト", en: "The Legend of 1900" }, line: null }
+  - { year: 1988, title: { ja: "ニュー・シネマ・パラダイス", en: "Cinema Paradiso" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "海の上のピアニスト", en: "The Legend of 1900" }, representative: true, line: null }

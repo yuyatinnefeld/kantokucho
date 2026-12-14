@@ -7,8 +7,13 @@ region: europe
 born: 1907
 died: 1977
 line: "人間の不信と恐怖を、サスペンスで締め上げる"
+line_en: "Tightening human distrust and fear with suspense"
+genres: [thriller, crime, mystery]
+themes: [paranoia, guilt, desire, fate, corruption]
+settings: [rural, urban]
+artistic_identities: [realism, existentialism]
 partial: true   # 全作品ではない
 films:
-  - { year: 1943, title: { ja: "密告", en: "Le Corbeau" }, line: null }
-  - { year: 1953, title: { ja: "恐怖の報酬", en: "The Wages of Fear" }, line: null }
-  - { year: 1955, title: { ja: "悪魔のような女", en: "Les Diaboliques" }, line: null }
+  - { year: 1943, title: { ja: "密告", en: "Le Corbeau" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "恐怖の報酬", en: "The Wages of Fear" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "悪魔のような女", en: "Les Diaboliques" }, representative: true, line: null }

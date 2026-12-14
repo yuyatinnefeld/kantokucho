@@ -7,9 +7,14 @@ region: middle-east
 born: 1938
 died: 2025
 line: "神話と演劇の型で、イランの女を撮る"
+settings: [rural, historical]
+artistic_identities: [poetic, social-critical]
+line_en: "Iranian women, in the forms of myth and theatre"
+genres: [drama]
+themes: [tradition, gender, childhood, colonialism]
 partial: true   # 全作品ではない
 films:
-  - { year: 1972, title: { ja: "Downpour", en: "Downpour" }, line: null }
-  - { year: 1974, title: { ja: "Stranger and the Fog", en: "Stranger and the Fog" }, line: null }
+  - { year: 1972, title: { ja: "Downpour", en: "Downpour" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "Stranger and the Fog", en: "Stranger and the Fog" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Death of Yazdgerd", en: "Death of Yazdgerd" }, line: null }
-  - { year: 1989, title: { ja: "バシュー、小さな異邦人", en: "Bashu, the Little Stranger" }, line: null }
+  - { year: 1989, title: { ja: "バシュー、小さな異邦人", en: "Bashu, the Little Stranger" }, representative: true, line: null }

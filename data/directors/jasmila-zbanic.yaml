@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "戦争の傷を、母と娘の目で描く"
+settings: [war-torn, urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "The wounds of war, through the eyes of mothers and daughters"
+genres: [drama, war]
+themes: [memory, death, gender, migration]
 films:
-  - { year: 2006, title: { ja: "サラエボの花", en: "Grbavica" }, line: null }
-  - { year: 2020, title: { ja: "アイダよ、何処へ？", en: "Quo Vadis, Aida?" }, line: null }
+  - { year: 2006, title: { ja: "サラエボの花", en: "Grbavica" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "アイダよ、何処へ？", en: "Quo Vadis, Aida?" }, representative: true, line: null }

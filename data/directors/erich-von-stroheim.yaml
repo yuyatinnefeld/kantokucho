@@ -6,6 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1885
 died: 1957
 line: "金と欲を、妥協せずに長く長く撮った"
+settings: [urban, historical]
+artistic_identities: [realism, social-critical, expressionism]
+line_en: "Filming money and greed without compromise, at great length"
+forms: [silent]
+genres: [drama]
+themes: [desire, class, corruption]
 films:
-  - { year: 1922, title: { ja: "愚なる妻", en: "Foolish Wives" }, line: null }
-  - { year: 1924, title: { ja: "グリード", en: "Greed" }, line: null }
+  - { year: 1922, title: { ja: "愚なる妻", en: "Foolish Wives" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "グリード", en: "Greed" }, representative: true, line: null }

@@ -7,9 +7,14 @@ region: east-asia
 born: 1950
 died: null
 line: "台湾の都市と政治の傷を、皮肉に撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Ironically filming the wounds of Taiwan's cities and politics"
+genres: [drama]
+themes: [tradition, class, labor, social-conflict]
 partial: true   # 全作品ではない
 films:
-  - { year: 1983, title: { ja: "坊やの人形", en: "The Sandwich Man" }, co_directors: ["Hou Hsiao-hsien", "Tseng Chuang-hsiang"], line: null }
-  - { year: 1984, title: { ja: "油麻菜籽", en: "Ah Fei" }, line: null }
+  - { year: 1983, title: { ja: "坊やの人形", en: "The Sandwich Man" }, co_directors: ["Hou Hsiao-hsien", "Tseng Chuang-hsiang"], representative: true, line: null }
+  - { year: 1984, title: { ja: "油麻菜籽", en: "Ah Fei" }, representative: true, line: null }
   - { year: 1985, title: { ja: "Super Citizen", en: "Super Citizen" }, line: null }
-  - { year: 1995, title: { ja: "超級大國民", en: "Super Citizen Ko" }, line: null }
+  - { year: 1995, title: { ja: "超級大國民", en: "Super Citizen Ko" }, representative: true, line: null }

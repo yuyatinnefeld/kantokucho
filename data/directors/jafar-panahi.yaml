@@ -5,12 +5,13 @@ name: { ja: ジャファル・パナヒ, en: "Jafar Panahi" }
 country: IR  # 国コード（data/codes.yaml）
 region: middle-east  # 地域コード（data/codes.yaml）
 genres: [drama, social, comedy, thriller]
-themes: [morality, family, identity, social-conflict, inequality]
-settings: [urban, rural]
+themes: [childhood, morality, family, social-conflict, inequality]
+settings: [urban, rural, road]
 artistic_identities: [realism, social-critical, humanism, formalism]
 born: 1960
 died: null
 line: "撮るなと言われても、車の中から撮り続ける"
+line_en: "Told not to film, he keeps filming from inside a car"
 films:
   - { year: 1995, title: { ja: "白い風船", en: "The White Balloon" }, representative: true, line: null }
   - { year: 1997, title: { ja: "鏡", en: "The Mirror" }, line: null }

@@ -7,9 +7,14 @@ region: europe
 born: 1907
 died: 1989
 line: "名優が、シェイクスピアを映画にした"
+settings: [historical, interior]
+artistic_identities: [formalism, expressionism]
+line_en: "A great actor who turned Shakespeare into film"
+genres: [drama, history]
+themes: [power, desire, guilt, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 1944, title: { ja: "ヘンリィ五世", en: "Henry V" }, line: null }
-  - { year: 1948, title: { ja: "ハムレット", en: "Hamlet" }, line: null }
-  - { year: 1955, title: { ja: "リチャード三世", en: "Richard III" }, line: null }
+  - { year: 1944, title: { ja: "ヘンリィ五世", en: "Henry V" }, representative: true, line: null }
+  - { year: 1948, title: { ja: "ハムレット", en: "Hamlet" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "リチャード三世", en: "Richard III" }, representative: true, line: null }
   - { year: 1957, title: { ja: "王子と踊子", en: "The Prince and the Showgirl" }, line: null }

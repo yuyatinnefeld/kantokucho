@@ -7,10 +7,15 @@ region: europe
 born: 1943
 died: null
 line: "固定カメラで、人間の滑稽さを撮る"
+settings: [urban]
+artistic_identities: [absurdism, existentialism, formalism]
+line_en: "Filming human absurdity with a fixed camera"
+genres: [comedy, satire, drama]
+themes: [death, loneliness, time, human-nature]
 partial: true   # 全作品ではない
 films:
   - { year: 1970, title: { ja: "純愛日記", en: "A Swedish Love Story" }, line: null }
-  - { year: 2000, title: { ja: "散歩する惑星", en: "Songs from the Second Floor" }, line: null }
-  - { year: 2007, title: { ja: "愛おしき隣人", en: "You, the Living" }, line: null }
-  - { year: 2014, title: { ja: "さよなら、人類", en: "A Pigeon Sat on a Branch Reflecting on Existence" }, line: null }
+  - { year: 2000, title: { ja: "散歩する惑星", en: "Songs from the Second Floor" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "愛おしき隣人", en: "You, the Living" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "さよなら、人類", en: "A Pigeon Sat on a Branch Reflecting on Existence" }, representative: true, line: null }
   - { year: 2019, title: { ja: "ホモ・サピエンスの涙", en: "About Endlessness" }, line: null }

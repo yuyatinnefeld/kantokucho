@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1944
 died: null
 line: "ワッツの暮らしを、仕事と子どもの遊びで撮る"
+settings: [urban, interior]
+artistic_identities: [realism, humanism, poetic]
+line_en: "Life in Watts, through work and children's games"
+genres: [drama]
+themes: [labor, class, family]
 films:
-  - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, line: null }
-  - { year: 1990, title: { ja: "To Sleep with Anger", en: "To Sleep with Anger" }, line: null }
+  - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "To Sleep with Anger", en: "To Sleep with Anger" }, representative: true, line: null }

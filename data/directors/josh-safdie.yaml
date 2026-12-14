@@ -7,10 +7,15 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1984
 died: null
 line: "ニューヨークの汗と焦りを、至近距離で撮る"
+settings: [urban]
+artistic_identities: [realism, existentialism]
+line_en: "New York's sweat and desperation, up close"
+genres: [crime, thriller, drama]
+themes: [obsession, fate, family]
 films:
   - { year: 2008, title: { ja: "The Pleasure of Being Robbed", en: "The Pleasure of Being Robbed" }, line: null }
   - { year: 2009, title: { ja: "Daddy Longlegs", en: "Daddy Longlegs" }, co_directors: ["Benny Safdie"], line: null }
   - { year: 2014, title: { ja: "神様なんかくそくらえ", en: "Heaven Knows What" }, co_directors: ["Benny Safdie"], line: null }
-  - { year: 2017, title: { ja: "グッド・タイム", en: "Good Time" }, co_directors: ["Benny Safdie"], line: null }
-  - { year: 2019, title: { ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }, co_directors: ["Benny Safdie"], line: null }
-  - { year: 2025, title: { ja: "Marty Supreme", en: "Marty Supreme" }, line: null }
+  - { year: 2017, title: { ja: "グッド・タイム", en: "Good Time" }, co_directors: ["Benny Safdie"], representative: true, line: null }
+  - { year: 2019, title: { ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }, co_directors: ["Benny Safdie"], representative: true, line: null }
+  - { year: 2025, title: { ja: "Marty Supreme", en: "Marty Supreme" }, representative: true, line: null }

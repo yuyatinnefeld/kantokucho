@@ -7,10 +7,15 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1964
 died: null
 line: "不在の父と冷えた家族で、ロシアを撮る"
+settings: [rural, urban, interior]
+artistic_identities: [existentialism, social-critical, formalism]
+line_en: "Filming Russia through absent fathers and cold families"
+genres: [drama, thriller]
+themes: [family, guilt, corruption, morality]
 films:
-  - { year: 2003, title: { ja: "父、帰る", en: "The Return" }, line: null }
+  - { year: 2003, title: { ja: "父、帰る", en: "The Return" }, representative: true, line: null }
   - { year: 2007, title: { ja: "The Banishment", en: "The Banishment" }, line: null }
   - { year: 2011, title: { ja: "エレナの惑い", en: "Elena" }, line: null }
-  - { year: 2014, title: { ja: "裁かれるは善人のみ", en: "Leviathan" }, line: null }
-  - { year: 2017, title: { ja: "ラブレス", en: "Loveless" }, line: null }
+  - { year: 2014, title: { ja: "裁かれるは善人のみ", en: "Leviathan" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "ラブレス", en: "Loveless" }, representative: true, line: null }
   - { year: 2026, title: { ja: "Minotaur", en: "Minotaur" }, line: null }

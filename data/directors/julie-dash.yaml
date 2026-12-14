@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1952
 died: null
 line: "海の島に残る、黒人女性たちの記憶"
+settings: [coastal, historical]
+artistic_identities: [poetic, social-critical, humanism]
+line_en: "The memories of Black women left on the sea islands"
+genres: [drama]
+themes: [gender, identity, memory]
 films:
-  - { year: 1982, title: { ja: "Illusions", en: "Illusions" }, line: null }
-  - { year: 1991, title: { ja: "自由への旅立ち", en: "Daughters of the Dust" }, line: null }
+  - { year: 1982, title: { ja: "Illusions", en: "Illusions" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "自由への旅立ち", en: "Daughters of the Dust" }, representative: true, line: null }

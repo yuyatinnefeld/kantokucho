@@ -7,8 +7,13 @@ region: north-america
 born: 1979
 died: null
 line: "闇に浮かぶ肌の艶を、詩に変える"
+line_en: "Turning the sheen of skin in darkness into poetry"
+genres: [drama, romance, social]
+themes: [identity, love, loneliness, desire, memory]
+settings: [urban, coastal]
+artistic_identities: [poetic, humanism, social-critical]
 films:
-  - { year: 2008, title: { ja: "Medicine for Melancholy", en: "Medicine for Melancholy" }, line: null }
-  - { year: 2016, title: { ja: "ムーンライト", en: "Moonlight" }, line: null }
-  - { year: 2018, title: { ja: "ビール・ストリートの恋人たち", en: "If Beale Street Could Talk" }, line: null }
+  - { year: 2008, title: { ja: "Medicine for Melancholy", en: "Medicine for Melancholy" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ムーンライト", en: "Moonlight" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "ビール・ストリートの恋人たち", en: "If Beale Street Could Talk" }, representative: true, line: null }
   - { year: 2024, title: { ja: "ライオン・キング：ムファサ", en: "Mufasa: The Lion King" }, line: null }

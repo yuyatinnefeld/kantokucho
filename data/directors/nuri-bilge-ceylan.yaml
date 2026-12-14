@@ -7,12 +7,17 @@ region: middle-east
 born: 1959
 died: null
 line: "アナトリアの冬に、人の心の奥を撮る"
+settings: [rural, urban, wilderness]
+artistic_identities: [existentialism, realism, minimalism]
+line_en: "Filming the depths of the human heart in an Anatolian winter"
+genres: [drama]
+themes: [nature, loneliness, time, communication, morality]
 partial: true   # 全作品ではない
 films:
   - { year: 1997, title: { ja: "カサバ 町", en: "The Small Town" }, line: null }
   - { year: 1999, title: { ja: "五月の雲", en: "Clouds of May" }, line: null }
-  - { year: 2002, title: { ja: "冬の街", en: "Distant" }, line: null }
-  - { year: 2011, title: { ja: "昔々、アナトリアで", en: "Once Upon a Time in Anatolia" }, line: null }
-  - { year: 2014, title: { ja: "雪の轍", en: "Winter Sleep" }, line: null }
+  - { year: 2002, title: { ja: "冬の街", en: "Distant" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "昔々、アナトリアで", en: "Once Upon a Time in Anatolia" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "雪の轍", en: "Winter Sleep" }, representative: true, line: null }
   - { year: 2018, title: { ja: "読まれなかった小説", en: "The Wild Pear Tree" }, line: null }
   - { year: 2023, title: { ja: "二つの季節しかない村", en: "About Dry Grasses" }, line: null }

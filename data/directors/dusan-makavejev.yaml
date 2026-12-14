@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1932
 died: 2019
 line: "政治と性を、コラージュでぶつける"
+settings: [urban]
+artistic_identities: [absurdism, surrealism, social-critical]
+line_en: "Colliding politics and sex through collage"
+genres: [drama, satire]
+themes: [desire, power, body, gender]
 films:
-  - { year: 1971, title: { ja: "WR：オルガニズムの神秘", en: "W.R.: Mysteries of the Organism" }, line: null }
-  - { year: 1974, title: { ja: "スウィート・ムービー", en: "Sweet Movie" }, line: null }
+  - { year: 1971, title: { ja: "WR：オルガニズムの神秘", en: "W.R.: Mysteries of the Organism" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "スウィート・ムービー", en: "Sweet Movie" }, representative: true, line: null }

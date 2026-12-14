@@ -7,7 +7,12 @@ region: europe
 born: 1978
 died: null
 line: "夫婦の言い分を、法廷のように突き合わせる"
+settings: [interior, urban]
+artistic_identities: [realism, existentialism]
+line_en: "Pitting a couple's arguments against each other like a trial"
+genres: [drama]
+themes: [relationship, guilt, power]
 partial: true   # 全作品ではない
 films:
-  - { year: 2019, title: { ja: "愛欲のセラピー", en: "Sibyl" }, line: null }
-  - { year: 2023, title: { ja: "落下の解剖学", en: "Anatomy of a Fall" }, line: null }
+  - { year: 2019, title: { ja: "愛欲のセラピー", en: "Sibyl" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "落下の解剖学", en: "Anatomy of a Fall" }, representative: true, line: null }

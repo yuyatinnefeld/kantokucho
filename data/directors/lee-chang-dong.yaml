@@ -8,11 +8,16 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1954
 died: null
 line: "救いのない現実に、密かな陽を探す"
+settings: [rural, urban]
+artistic_identities: [realism, existentialism, social-critical]
+line_en: "Searching for a secret sun in a hopeless reality"
+genres: [drama, mystery, social]
+themes: [class, guilt, desire, memory, inequality]
 films:
   - { year: 1997, title: { ja: グリーンフィッシュ, en: Green Fish }, line: null }
   - { year: 1999, title: { ja: ペパーミント・キャンディー, en: Peppermint Candy }, line: null }
-  - { year: 2002, title: { ja: オアシス, en: Oasis }, line: null }
+  - { year: 2002, title: { ja: オアシス, en: Oasis }, representative: true, line: null }
   - { year: 2007, title: { ja: シークレット・サンシャイン, en: Secret Sunshine }, line: null }
-  - { year: 2010, title: { ja: ポエトリー アグネスの詩, en: Poetry }, line: null }
-  - { year: 2018, title: { ja: バーニング 劇場版, en: Burning }, line: null }
+  - { year: 2010, title: { ja: ポエトリー アグネスの詩, en: Poetry }, representative: true, line: null }
+  - { year: 2018, title: { ja: バーニング 劇場版, en: Burning }, representative: true, line: null }
   - { year: 2026, title: { ja: Possible Love, en: Possible Love }, line: null }   # 2026年ヴェネチアで初上映。邦題が決まったら直す

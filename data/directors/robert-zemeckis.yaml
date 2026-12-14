@@ -7,9 +7,14 @@ region: north-america
 born: 1952
 died: null
 line: "新しい特撮で、アメリカの昔話を語りなおす"
+settings: [urban, historical]
+artistic_identities: [formalism, humanism]
+line_en: "Retelling America's old tales with new special effects"
+genres: [comedy, fantasy, scifi, drama]
+themes: [time, memory, dream, love]
 partial: true   # 全作品ではない
 films:
-  - { year: 1985, title: { ja: "バック・トゥ・ザ・フューチャー", en: "Back to the Future" }, line: null }
-  - { year: 1988, title: { ja: "ロジャー・ラビット", en: "Who Framed Roger Rabbit" }, line: null }
-  - { year: 1994, title: { ja: "フォレスト・ガンプ／一期一会", en: "Forrest Gump" }, line: null }
+  - { year: 1985, title: { ja: "バック・トゥ・ザ・フューチャー", en: "Back to the Future" }, representative: true, line: null }
+  - { year: 1988, title: { ja: "ロジャー・ラビット", en: "Who Framed Roger Rabbit" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "フォレスト・ガンプ／一期一会", en: "Forrest Gump" }, representative: true, line: null }
   - { year: 2000, title: { ja: "キャスト・アウェイ", en: "Cast Away" }, line: null }

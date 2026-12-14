@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: null
 died: null
 line: "独立前のザンジバルで、恋と闘いが交わる"
+settings: [coastal, historical]
+artistic_identities: [humanism, social-critical, poetic]
+line_en: "Love and struggle meeting in Zanzibar before independence"
+genres: [drama]
+themes: [identity, colonialism, love]
 films:
-  - { year: 2022, title: { ja: "Tug of War", en: "Tug of War" }, line: null }
+  - { year: 2022, title: { ja: "Tug of War", en: "Tug of War" }, representative: true, line: null }

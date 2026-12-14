@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1950
 died: null
 line: "兄弟の40年に、イタリアの戦後史を重ねる"
+settings: [urban, historical]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Laying Italy's postwar history over two brothers' forty years"
+genres: [drama, history]
+themes: [family, memory, power]
 films:
-  - { year: 2000, title: { ja: "ペッピーノの百歩", en: "The Hundred Steps" }, line: null }
-  - { year: 2003, title: { ja: "輝ける青春", en: "The Best of Youth" }, line: null }
+  - { year: 2000, title: { ja: "ペッピーノの百歩", en: "The Hundred Steps" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "輝ける青春", en: "The Best of Youth" }, representative: true, line: null }

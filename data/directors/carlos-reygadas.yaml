@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1971
 died: null
 line: "肉体と信仰を、長回しで見つめる"
+settings: [rural, wilderness]
+artistic_identities: [poetic, existentialism, minimalism]
+line_en: "Watching flesh and faith in long takes"
+genres: [drama]
+themes: [religion, family, desire, time]
 films:
-  - { year: 2002, title: { ja: "ハポン", en: "Japón" }, line: null }
-  - { year: 2007, title: { ja: "静かな光", en: "Silent Light" }, line: null }
+  - { year: 2002, title: { ja: "ハポン", en: "Japón" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "静かな光", en: "Silent Light" }, representative: true, line: null }

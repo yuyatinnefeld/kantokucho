@@ -6,5 +6,10 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "映画館のない国で、少女の自由を撮った"
+settings: [urban]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "Filming a girl's freedom in a country without cinemas"
+genres: [drama]
+themes: [gender, identity, childhood, tradition]
 films:
-  - { year: 2012, title: { ja: "少女は自転車にのって", en: "Wadjda" }, line: null }
+  - { year: 2012, title: { ja: "少女は自転車にのって", en: "Wadjda" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1926
 died: 2016
 line: "「不完全な映画」を唱えた、キューバ映画の柱"
+settings: [urban]
+artistic_identities: [social-critical, formalism]
+line_en: "A pillar of Cuban cinema who called for an \"imperfect cinema\""
+genres: [drama]
+themes: [class, cinema, colonialism]
 films:
-  - { year: 1967, title: { ja: "Aventuras de Juan Quin Quin", en: "The Adventures of Juan Quin Quin" }, line: null }
+  - { year: 1967, title: { ja: "Aventuras de Juan Quin Quin", en: "The Adventures of Juan Quin Quin" }, representative: true, line: null }

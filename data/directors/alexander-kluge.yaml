@@ -7,8 +7,13 @@ region: europe
 born: 1932
 died: 2026
 line: "法律家から、断片を貼り合わせる映画へ"
+settings: [urban, historical]
+artistic_identities: [formalism, social-critical]
+line_en: "From a lawyer to films stitched together from fragments"
+genres: [drama, social, history]
+themes: [memory, power, social-conflict]
 partial: true   # 全作品ではない
 films:
-  - { year: 1966, title: { ja: "昨日からの別れ", en: "Yesterday Girl" }, line: null }
-  - { year: 1973, title: { ja: "Part-Time Work of a Domestic Slave", en: "Part-Time Work of a Domestic Slave" }, line: null }
-  - { year: 1983, title: { ja: "The Power of Emotion", en: "The Power of Emotion" }, line: null }
+  - { year: 1966, title: { ja: "昨日からの別れ", en: "Yesterday Girl" }, representative: true, line: null }
+  - { year: 1973, title: { ja: "Part-Time Work of a Domestic Slave", en: "Part-Time Work of a Domestic Slave" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "The Power of Emotion", en: "The Power of Emotion" }, representative: true, line: null }

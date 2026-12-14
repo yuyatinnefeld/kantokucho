@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1979
 died: null
 line: "静かな画面で、人の残酷さを見せる"
+settings: [urban, interior]
+artistic_identities: [realism, social-critical, existentialism]
+line_en: "Showing human cruelty in quiet images"
+genres: [drama]
+themes: [class, power, body, gender]
 films:
-  - { year: 2012, title: { ja: "父の秘密", en: "After Lucia" }, line: null }
-  - { year: 2020, title: { ja: "ニューオーダー", en: "New Order" }, line: null }
+  - { year: 2012, title: { ja: "父の秘密", en: "After Lucia" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "ニューオーダー", en: "New Order" }, representative: true, line: null }

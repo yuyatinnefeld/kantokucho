@@ -7,8 +7,13 @@ region: north-america
 born: 1979
 died: null
 line: "家族の記憶を、語り直すことで確かめる"
+settings: [interior, urban]
+artistic_identities: [humanism, realism]
+line_en: "Confirming family memory by telling it again"
+genres: [drama]
+themes: [memory, relationship, gender]
 films:
-  - { year: 2006, title: { ja: "アウェイ・フロム・ハー 君を想う", en: "Away from Her" }, line: null }
+  - { year: 2006, title: { ja: "アウェイ・フロム・ハー 君を想う", en: "Away from Her" }, representative: true, line: null }
   - { year: 2011, title: { ja: "テイク・ディス・ワルツ", en: "Take This Waltz" }, line: null }
-  - { year: 2012, title: { ja: "物語る私たち", en: "Stories We Tell" }, line: null }
-  - { year: 2022, title: { ja: "ウーマン・トーキング 私たちの選択", en: "Women Talking" }, line: null }
+  - { year: 2012, title: { ja: "物語る私たち", en: "Stories We Tell" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "ウーマン・トーキング 私たちの選択", en: "Women Talking" }, representative: true, line: null }

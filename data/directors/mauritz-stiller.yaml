@@ -1,0 +1,40 @@
+# モーリッツ・スティッレル
+id: mauritz-stiller
+wikidata: Q445917    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "マウリッツ・スティッレル", en: "Mauritz Stiller" }
+country: SE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1883
+died: 1928
+line: null
+forms: [silent]
+genres: [drama, romance]
+themes: [love, fate, class, desire]
+settings: [rural, historical]
+artistic_identities: [poetic, formalism]
+films:
+  - { year: 1912, title: { ja: "Saved in Mid-Air", en: "Saved in Mid-Air" }, line: null }   # Q10467429
+  - { year: 1913, title: { ja: "Barnet", en: "Barnet" }, line: null }   # Q10426524
+  - { year: 1913, title: { ja: "Brother Against Brother", en: "Brother Against Brother" }, line: null }   # Q10509747
+  - { year: 1913, title: { ja: "The Conflicts of Life", en: "The Conflicts of Life" }, line: null }   # Q7435149
+  - { year: 1913, title: { ja: "The Vampire", en: "The Vampire" }, line: null }   # Q10712524
+  - { year: 1915, title: { ja: "Dolken", en: "Dolken" }, line: null }   # Q10475591
+  - { year: 1915, title: { ja: "Madame de Thèbes", en: "Madame de Thèbes" }, line: null }   # Q10575066
+  - { year: 1915, title: { ja: "The Avenger", en: "The Avenger" }, line: null }   # Q10531525
+  - { year: 1916, title: { ja: "Kärlek och journalistik", en: "Kärlek och journalistik" }, line: null }   # Q10551794
+  - { year: 1916, title: { ja: "The Wings", en: "The Wings" }, line: null }   # Q2481529
+  - { year: 1917, title: { ja: "Alexander den Store", en: "Alexander den Store" }, line: null }   # Q10404998
+  - { year: 1917, title: { ja: "Thomas Graals bästa film", en: "Thomas Graals bästa film" }, line: null }   # Q10696907
+  - { year: 1918, title: { ja: "Thomas Graals bästa barn", en: "Thomas Graals bästa barn" }, line: null }   # Q10696906
+  - { year: 1919, title: { ja: "吹雪の夜", en: "Sir Arne's Treasure" }, representative: true, line: null }   # Q2156784
+  - { year: 1919, title: { ja: "The Flame of Life", en: "The Flame of Life" }, line: null }   # Q10688400
+  - { year: 1920, title: { ja: "Erotikon", en: "Erotikon" }, representative: true, line: null }   # Q1361367
+  - { year: 1921, title: { ja: "Johan", en: "Johan" }, line: null }   # Q10540335
+  - { year: 1921, title: { ja: "The Exiles", en: "The Exiles" }, line: null }   # Q10467385
+  - { year: 1923, title: { ja: "The Blizzard", en: "The Blizzard" }, line: null }   # Q7718617
+  - { year: 1924, title: { ja: "イエスタ・ベルリングの伝説", en: "The Saga of Gosta Berling" }, representative: true, line: null }   # Q1559662
+  - { year: 1926, title: { ja: "明眸罪あり", en: "The Temptress" }, line: null }   # Q1269669
+  - { year: 1927, title: { ja: "Barbed Wire", en: "Barbed Wire" }, line: null }   # Q4859546
+  - { year: 1927, title: { ja: "帝国ホテル", en: "Hotel Imperial" }, line: null }   # Q3141123
+  - { year: 1927, title: { ja: "The Woman on Trial", en: "The Woman on Trial" }, line: null }   # Q18613008
+  - { year: 1928, title: { ja: "Street of Sin", en: "Street of Sin" }, line: null }   # Q3824888

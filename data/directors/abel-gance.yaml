@@ -6,6 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1889
 died: 1981
 line: "三面スクリーンで、ナポレオンを駆け抜ける"
+settings: [historical]
+artistic_identities: [formalism, poetic]
+line_en: "Racing through Napoleon on a triple screen"
+forms: [silent]
+genres: [drama, epic, history]
+themes: [power, fate, time, cinema]
 films:
-  - { year: 1923, title: { ja: "鉄路の白薔薇", en: "La Roue" }, line: null }
-  - { year: 1927, title: { ja: "ナポレオン", en: "Napoléon" }, line: null }
+  - { year: 1923, title: { ja: "鉄路の白薔薇", en: "La Roue" }, representative: true, line: null }
+  - { year: 1927, title: { ja: "ナポレオン", en: "Napoléon" }, representative: true, line: null }

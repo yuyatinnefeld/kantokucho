@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1942
 died: null
 line: "労働者と移民の現実を、半ば記録で撮る"
+settings: [urban, road]
+artistic_identities: [absurdism, social-critical]
+line_en: "The reality of workers and migrants, half in documentary"
+genres: [drama]
+themes: [social-conflict, power, labor, migration]
 films:
-  - { year: 1969, title: { ja: "Early Works", en: "Early Works" }, line: null }
-  - { year: 1995, title: { ja: "Marble Ass", en: "Marble Ass" }, line: null }
+  - { year: 1969, title: { ja: "Early Works", en: "Early Works" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "Marble Ass", en: "Marble Ass" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1939
 died: 2014
 line: "西安で、第五世代を世に出した"
+settings: [rural]
+artistic_identities: [humanism, realism, poetic]
+line_en: "In Xi'an, launched the Fifth Generation"
+genres: [drama]
+themes: [tradition, nature, labor, youth]
 films:
-  - { year: 1987, title: { ja: "古井戸", en: "Old Well" }, line: null }
-  - { year: 1996, title: { ja: "變臉 この櫂に手をそえて", en: "The King of Masks" }, line: null }
+  - { year: 1987, title: { ja: "古井戸", en: "Old Well" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "變臉 この櫂に手をそえて", en: "The King of Masks" }, representative: true, line: null }

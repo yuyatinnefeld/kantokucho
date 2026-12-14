@@ -5,12 +5,13 @@ name: { ja: ウォルター・サレス, en: "Walter Salles" }
 country: BR  # 国コード（data/codes.yaml）
 region: latin-america  # 地域コード（data/codes.yaml）
 genres: [drama, history, social, romance]
-themes: [identity, family, memory, social-conflict, loneliness]
-settings: [urban, rural, coastal]
+themes: [identity, memory, social-conflict, loneliness]
+settings: [urban, rural, coastal, road]
 artistic_identities: [realism, humanism, social-critical, poetic]
 born: 1956
 died: null
 line: "旅する人の顔に、ブラジルの歴史を映す"
+line_en: "Brazil's history in the faces of travellers"
 partial: true   # 全作品ではない
 films:
   - { year: 1995, title: { ja: "Foreign Land", en: "Foreign Land" }, co_directors: ["Daniela Thomas"], line: null }

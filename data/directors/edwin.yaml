@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1978
 died: null
 line: "インドネシアの差別や暴力を、遊び心で撮る"
+settings: [urban, interior]
+artistic_identities: [absurdism, social-critical, surrealism]
+line_en: "Indonesia's discrimination and violence, filmed with playfulness"
+genres: [drama, social]
+themes: [power, inequality, tradition, desire]
 films:
-  - { year: 2008, title: { ja: "空を飛びたい盲目のブタ", en: "Blind Pig Who Wants to Fly" }, line: null }
-  - { year: 2021, title: { ja: "復讐は私にまかせて", en: "Vengeance Is Mine, All Others Pay Cash" }, line: null }
+  - { year: 2008, title: { ja: "空を飛びたい盲目のブタ", en: "Blind Pig Who Wants to Fly" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "復讐は私にまかせて", en: "Vengeance Is Mine, All Others Pay Cash" }, representative: true, line: null }

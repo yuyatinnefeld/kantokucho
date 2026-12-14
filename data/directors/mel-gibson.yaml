@@ -7,9 +7,14 @@ region: north-america
 born: 1956
 died: null
 line: "信仰と暴力を、容赦なく大写しにする"
+settings: [historical, war-torn, wilderness]
+artistic_identities: [expressionism, existentialism]
+line_en: "Putting faith and violence on screen without mercy"
+genres: [action, drama, history, war]
+themes: [honor, death, religion, revenge]
 partial: true   # 全作品ではない
 films:
-  - { year: 1995, title: { ja: "ブレイブハート", en: "Braveheart" }, line: null }
-  - { year: 2004, title: { ja: "パッション", en: "The Passion of the Christ" }, line: null }
-  - { year: 2006, title: { ja: "アポカリプト", en: "Apocalypto" }, line: null }
+  - { year: 1995, title: { ja: "ブレイブハート", en: "Braveheart" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "パッション", en: "The Passion of the Christ" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "アポカリプト", en: "Apocalypto" }, representative: true, line: null }
   - { year: 2016, title: { ja: "ハクソー・リッジ", en: "Hacksaw Ridge" }, line: null }

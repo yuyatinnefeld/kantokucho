@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1894
 died: 1958
 line: "メキシコ革命を、英雄なしに描いた"
+settings: [rural, historical]
+artistic_identities: [realism, social-critical]
+line_en: "Depicting the Mexican Revolution without heroes"
+genres: [drama, history]
+themes: [power, honor, social-conflict]
 films:
-  - { year: 1934, title: { ja: "El compadre Mendoza", en: "Godfather Mendoza" }, line: null }
-  - { year: 1936, title: { ja: "Vámonos con Pancho Villa", en: "Let's Go with Pancho Villa" }, line: null }
+  - { year: 1934, title: { ja: "El compadre Mendoza", en: "Godfather Mendoza" }, representative: true, line: null }
+  - { year: 1936, title: { ja: "Vámonos con Pancho Villa", en: "Let's Go with Pancho Villa" }, representative: true, line: null }

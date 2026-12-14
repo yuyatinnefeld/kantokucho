@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1928
 died: null
 line: "記録の手法で、子どもと若者を撮った"
+settings: [urban]
+artistic_identities: [realism, formalism]
+line_en: "Filming children and youth with documentary methods"
+genres: [drama]
+themes: [youth, childhood, nature]
 films:
-  - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, line: null }
-  - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, line: null }
+  - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1952
 died: null
 line: "シャヒーンのそばから、エジプトの今を撮る"
+settings: [urban]
+artistic_identities: [humanism, social-critical, realism]
+line_en: "Filming today's Egypt, from Chahine's side"
+genres: [drama]
+themes: [class, love, religion]
 films:
-  - { year: 2004, title: { ja: "Gate of the Sun", en: "Gate of the Sun" }, line: null }
-  - { year: 2012, title: { ja: "After the Battle", en: "After the Battle" }, line: null }
+  - { year: 2004, title: { ja: "Gate of the Sun", en: "Gate of the Sun" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "After the Battle", en: "After the Battle" }, representative: true, line: null }

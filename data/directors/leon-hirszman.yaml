@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1937
 died: 1987
 line: "労働者と土地の闘いを、まっすぐ撮る"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Straightforwardly filming the struggles of workers and land"
+genres: [drama]
+themes: [labor, class, power]
 films:
-  - { year: 1972, title: { ja: "São Bernardo", en: "São Bernardo" }, line: null }
-  - { year: 1981, title: { ja: "Eles Não Usam Black-Tie", en: "They Don't Wear Black Tie" }, line: null }
+  - { year: 1972, title: { ja: "São Bernardo", en: "São Bernardo" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "Eles Não Usam Black-Tie", en: "They Don't Wear Black Tie" }, representative: true, line: null }

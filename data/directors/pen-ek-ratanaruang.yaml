@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1962
 died: null
 line: "孤独な男の、とぼけた夢を撮る"
+settings: [urban]
+artistic_identities: [absurdism, existentialism]
+line_en: "Filming the deadpan dreams of a lonely man"
+genres: [drama]
+themes: [loneliness, labor, dream]
 films:
-  - { year: 2001, title: { ja: "Monrak Transistor", en: "Monrak Transistor" }, line: null }
-  - { year: 2003, title: { ja: "地球で最後のふたり", en: "Last Life in the Universe" }, line: null }
+  - { year: 2001, title: { ja: "Monrak Transistor", en: "Monrak Transistor" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "地球で最後のふたり", en: "Last Life in the Universe" }, representative: true, line: null }

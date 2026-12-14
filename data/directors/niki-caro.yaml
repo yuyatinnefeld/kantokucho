@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1966
 died: null
 line: "しきたりに立ち向かう少女と女たち"
+settings: [coastal, rural]
+artistic_identities: [humanism, poetic]
+line_en: "A girl and women who stand up to tradition"
+genres: [drama]
+themes: [identity, gender, colonialism]
 films:
-  - { year: 2002, title: { ja: "クジラの島の少女", en: "Whale Rider" }, line: null }
-  - { year: 2005, title: { ja: "スタンドアップ", en: "North Country" }, line: null }
+  - { year: 2002, title: { ja: "クジラの島の少女", en: "Whale Rider" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "スタンドアップ", en: "North Country" }, representative: true, line: null }

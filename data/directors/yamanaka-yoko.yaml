@@ -7,7 +7,12 @@ region: east-asia
 born: 1997
 died: null
 line: "何にも縛られず、毒気で退屈を吹き飛ばす"
+settings: [interior, urban]
+artistic_identities: [absurdism, realism]
+line_en: "Unbound by anything, blowing away boredom with venom"
+genres: [drama]
+themes: [youth, body, relationship]
 # 『おやすみ、また向こう岸で』（2019）は中編のため外した
 films:
-  - { year: 2017, title: { ja: あみこ, en: Amiko }, line: null }
-  - { year: 2024, title: { ja: ナミビアの砂漠, en: Desert of Namibia }, line: null }
+  - { year: 2017, title: { ja: あみこ, en: Amiko }, representative: true, line: null }
+  - { year: 2024, title: { ja: ナミビアの砂漠, en: Desert of Namibia }, representative: true, line: null }

@@ -7,9 +7,14 @@ region: north-america
 born: 1986
 died: null
 line: "歴史の痛みを、熱量の高いエンタメに変える"
+settings: [urban]
+artistic_identities: [humanism, social-critical, realism]
+line_en: "Turning history's pain into high-energy entertainment"
+genres: [drama, action]
+themes: [identity, inequality, colonialism, family, labor]
 films:
-  - { year: 2013, title: { ja: "フルートベール駅で", en: "Fruitvale Station" }, line: null }
+  - { year: 2013, title: { ja: "フルートベール駅で", en: "Fruitvale Station" }, representative: true, line: null }
   - { year: 2015, title: { ja: "クリード チャンプを継ぐ男", en: "Creed" }, line: null }
-  - { year: 2018, title: { ja: "ブラックパンサー", en: "Black Panther" }, line: null }
+  - { year: 2018, title: { ja: "ブラックパンサー", en: "Black Panther" }, representative: true, line: null }
   - { year: 2022, title: { ja: "ブラックパンサー/ワカンダ・フォーエバー", en: "Black Panther: Wakanda Forever" }, line: null }
-  - { year: 2025, title: { ja: "罪人たち", en: "Sinners" }, line: null }
+  - { year: 2025, title: { ja: "罪人たち", en: "Sinners" }, representative: true, line: null }

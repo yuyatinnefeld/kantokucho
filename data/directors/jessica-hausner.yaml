@@ -7,10 +7,15 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1972
 died: null
 line: "原色の制服と静けさで、信仰と集団を描く"
+settings: [interior, wilderness]
+artistic_identities: [minimalism, formalism, existentialism]
+line_en: "Faith and the group, in primary-colour uniforms and stillness"
+genres: [drama]
+themes: [religion, control, body, surveillance]
 films:
   - { year: 2001, title: { ja: "Lovely Rita", en: "Lovely Rita" }, line: null }
   - { year: 2004, title: { ja: "Hotel", en: "Hotel" }, line: null }
-  - { year: 2009, title: { ja: "ルルドの泉で", en: "Lourdes" }, line: null }
+  - { year: 2009, title: { ja: "ルルドの泉で", en: "Lourdes" }, representative: true, line: null }
   - { year: 2014, title: { ja: "Amour Fou", en: "Amour Fou" }, line: null }
-  - { year: 2019, title: { ja: "リトル・ジョー", en: "Little Joe" }, line: null }
-  - { year: 2023, title: { ja: "クラブ・ゼロ", en: "Club Zero" }, line: null }
+  - { year: 2019, title: { ja: "リトル・ジョー", en: "Little Joe" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "クラブ・ゼロ", en: "Club Zero" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1966
 died: null
 line: "髪をまっすぐにしたい少年と、母の不安"
+settings: [urban, interior]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "A boy who wants straight hair, and his mother's anxiety"
+genres: [drama]
+themes: [childhood, identity, family]
 films:
-  - { year: 2013, title: { ja: "Pelo malo", en: "Bad Hair" }, line: null }
+  - { year: 2013, title: { ja: "Pelo malo", en: "Bad Hair" }, representative: true, line: null }

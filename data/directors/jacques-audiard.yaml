@@ -7,8 +7,13 @@ region: europe
 born: 1952
 died: null
 line: "はみ出した男たちの再生を、荒々しく撮る"
+settings: [urban, interior]
+artistic_identities: [realism, existentialism]
+line_en: "Roughly filming the rebirth of men who don't fit in"
+genres: [crime, drama, thriller]
+themes: [power, guilt, desire]
 partial: true   # 全作品ではない
 films:
-  - { year: 2009, title: { ja: "預言者", en: "A Prophet" }, line: null }
-  - { year: 2012, title: { ja: "君と歩く世界", en: "Rust and Bone" }, line: null }
-  - { year: 2015, title: { ja: "ディーパンの闘い", en: "Dheepan" }, line: null }
+  - { year: 2009, title: { ja: "預言者", en: "A Prophet" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "君と歩く世界", en: "Rust and Bone" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "ディーパンの闘い", en: "Dheepan" }, representative: true, line: null }

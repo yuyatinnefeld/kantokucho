@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1987
 died: null
 line: "法廷と音楽を、遠くから長く見つめる"
+settings: [urban]
+artistic_identities: [realism, social-critical, minimalism]
+line_en: "Watching courtrooms and music from a distance, for a long time"
+genres: [drama]
+themes: [class, power, labor, tradition]
 films:
-  - { year: 2014, title: { ja: "裁き", en: "Court" }, line: null }
-  - { year: 2020, title: { ja: "The Disciple", en: "The Disciple" }, line: null }
+  - { year: 2014, title: { ja: "裁き", en: "Court" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "The Disciple", en: "The Disciple" }, representative: true, line: null }

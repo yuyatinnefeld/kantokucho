@@ -7,12 +7,17 @@ region: north-america
 born: 1961
 died: null
 line: "メロドラマの型で、隠された欲望を撮る"
+settings: [interior, urban, historical]
+artistic_identities: [formalism, social-critical, expressionism]
+line_en: "Filming hidden desire in the mould of melodrama"
+genres: [drama, romance, social]
+themes: [identity, desire, class, loneliness, memory]
 partial: true   # 全作品ではない
 films:
   - { year: 1991, title: { ja: "ポイズン", en: "Poison" }, line: null }
-  - { year: 1995, title: { ja: "SAFE", en: "Safe" }, line: null }
+  - { year: 1995, title: { ja: "SAFE", en: "Safe" }, representative: true, line: null }
   - { year: 1998, title: { ja: "ベルベット・ゴールドマイン", en: "Velvet Goldmine" }, line: null }
-  - { year: 2002, title: { ja: "エデンより彼方に", en: "Far from Heaven" }, line: null }
+  - { year: 2002, title: { ja: "エデンより彼方に", en: "Far from Heaven" }, representative: true, line: null }
   - { year: 2007, title: { ja: "アイム・ノット・ゼア", en: "I'm Not There" }, line: null }
-  - { year: 2015, title: { ja: "キャロル", en: "Carol" }, line: null }
+  - { year: 2015, title: { ja: "キャロル", en: "Carol" }, representative: true, line: null }
   - { year: 2023, title: { ja: "メイ・ディセンバー ゆれる真実", en: "May December" }, line: null }

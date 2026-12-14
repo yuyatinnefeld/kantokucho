@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1939
 died: null
 line: "科学と信仰のあいだで、良心を問う"
+settings: [urban]
+artistic_identities: [existentialism, humanism]
+line_en: "Questioning conscience between science and faith"
+genres: [drama]
+themes: [morality, religion, identity]
 films:
-  - { year: 1973, title: { ja: "イルミネーション", en: "Illumination" }, line: null }
-  - { year: 1977, title: { ja: "保護色", en: "Camouflage" }, line: null }
-  - { year: 1984, title: { ja: "A Year of the Quiet Sun", en: "A Year of the Quiet Sun" }, line: null }
+  - { year: 1973, title: { ja: "イルミネーション", en: "Illumination" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "保護色", en: "Camouflage" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "A Year of the Quiet Sun", en: "A Year of the Quiet Sun" }, representative: true, line: null }

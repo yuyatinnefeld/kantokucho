@@ -7,10 +7,16 @@ region: east-asia
 born: 1896
 died: 1982
 line: "狂った一頁から地獄門まで、形を試し続ける"
+settings: [historical]
+artistic_identities: [expressionism, formalism]
+line_en: "From A Page of Madness to Gate of Hell, constantly testing form"
+forms: [silent]
+genres: [drama, history]
+themes: [fate, love, honor, tradition]
 partial: true   # 全作品ではない
 films:
-  - { year: 1926, title: { ja: "狂つた一頁", en: "A Page of Madness" }, line: null }
-  - { year: 1928, title: { ja: "十字路", en: "Crossroads" }, line: null }
+  - { year: 1926, title: { ja: "狂つた一頁", en: "A Page of Madness" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "十字路", en: "Crossroads" }, representative: true, line: null }
   - { year: 1932, title: { ja: "忠臣蔵", en: "Chūshingura" }, line: null }
-  - { year: 1953, title: { ja: "地獄門", en: "Gate of Hell" }, line: null }
+  - { year: 1953, title: { ja: "地獄門", en: "Gate of Hell" }, representative: true, line: null }
   - { year: 1958, title: { ja: "大阪の女", en: "Woman of Osaka" }, line: null }

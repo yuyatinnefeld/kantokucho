@@ -6,6 +6,11 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1963
 died: null
 line: "内戦の傷を、まっすぐな人間劇で撮る"
+settings: [war-torn, urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "The wounds of civil war, in straightforward human drama"
+genres: [drama]
+themes: [power, memory, social-conflict]
 films:
-  - { year: 1998, title: { ja: "西ベイルート", en: "West Beirut" }, line: null }
-  - { year: 2017, title: { ja: "判決、ふたつの希望", en: "The Insult" }, line: null }
+  - { year: 1998, title: { ja: "西ベイルート", en: "West Beirut" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "判決、ふたつの希望", en: "The Insult" }, representative: true, line: null }

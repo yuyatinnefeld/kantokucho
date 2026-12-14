@@ -6,6 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1879
 died: 1960
 line: "大晦日の夜、死の馬車が魂を迎えに来る"
+settings: [rural, historical]
+artistic_identities: [expressionism, poetic, humanism]
+line_en: "On New Year's Eve, the death cart comes for a soul"
+forms: [silent]
+genres: [drama]
+themes: [fate, nature, death]
 films:
-  - { year: 1921, title: { ja: "霊魂の不滅", en: "The Phantom Carriage" }, line: null }
-  - { year: 1928, title: { ja: "風", en: "The Wind" }, line: null }
+  - { year: 1921, title: { ja: "霊魂の不滅", en: "The Phantom Carriage" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "風", en: "The Wind" }, representative: true, line: null }

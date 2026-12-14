@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1955
 died: null
 line: "香港ノワールを、冷たく美しく撮る"
+settings: [urban]
+artistic_identities: [formalism, existentialism]
+line_en: "Hong Kong noir, coldly beautiful"
+genres: [crime, action]
+themes: [honor, fate, relationship]
 films:
-  - { year: 1999, title: { ja: "ザ・ミッション 非情の掟", en: "The Mission" }, line: null }
-  - { year: 2005, title: { ja: "エレクション", en: "Election" }, line: null }
+  - { year: 1999, title: { ja: "ザ・ミッション 非情の掟", en: "The Mission" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "エレクション", en: "Election" }, representative: true, line: null }

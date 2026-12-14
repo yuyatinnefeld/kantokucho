@@ -6,8 +6,13 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1912
 died: 1991
 line: "弱い者の側に立ち、日本の不正を撮る"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "On the side of the weak, filming injustice in Japan"
+genres: [drama, social]
+themes: [class, power, labor, guilt]
 films:
-  - { year: 1953, title: { ja: "ひめゆりの塔", en: "Tower of Lilies" }, line: null }
-  - { year: 1953, title: { ja: "にごりえ", en: "Muddy Waters" }, line: null }
-  - { year: 1957, title: { ja: "純愛物語", en: "Story of Pure Love" }, line: null }
+  - { year: 1953, title: { ja: "ひめゆりの塔", en: "Tower of Lilies" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "にごりえ", en: "Muddy Waters" }, representative: true, line: null }
+  - { year: 1957, title: { ja: "純愛物語", en: "Story of Pure Love" }, representative: true, line: null }
   - { year: 1963, title: { ja: "武士道残酷物語", en: "Bushido, Samurai Saga" }, line: null }

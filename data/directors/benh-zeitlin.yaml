@@ -7,7 +7,12 @@ region: north-america
 born: 1982
 died: null
 line: "沈みかけた島の子どもを、手持ちで撮る"
+settings: [coastal]
+artistic_identities: [poetic, surrealism, humanism]
+line_en: "Handheld, with children on a sinking island"
+genres: [fantasy, drama]
+themes: [childhood, family, death, tradition, dream]
 partial: true   # 全作品ではない
 films:
-  - { year: 2012, title: { ja: "ハッシュパピー バスタブ島の少女", en: "Beasts of the Southern Wild" }, line: null }
-  - { year: 2020, title: { ja: "ウェンディ", en: "Wendy" }, line: null }
+  - { year: 2012, title: { ja: "ハッシュパピー バスタブ島の少女", en: "Beasts of the Southern Wild" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "ウェンディ", en: "Wendy" }, representative: true, line: null }

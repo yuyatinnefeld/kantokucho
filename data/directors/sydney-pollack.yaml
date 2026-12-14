@@ -7,11 +7,16 @@ region: north-america
 born: 1934
 died: 2008
 line: "スターの顔で、大人の恋と不信を撮る"
+settings: [wilderness, urban]
+artistic_identities: [humanism, realism]
+line_en: "Adult love and distrust, through the faces of stars"
+genres: [drama, romance]
+themes: [love, power, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 1969, title: { ja: "ひとりぼっちの青春", en: "They Shoot Horses, Don't They?" }, line: null }
+  - { year: 1969, title: { ja: "ひとりぼっちの青春", en: "They Shoot Horses, Don't They?" }, representative: true, line: null }
   - { year: 1972, title: { ja: "大いなる勇者", en: "Jeremiah Johnson" }, line: null }
   - { year: 1973, title: { ja: "追憶", en: "The Way We Were" }, line: null }
   - { year: 1975, title: { ja: "コンドル", en: "Three Days of the Condor" }, line: null }
-  - { year: 1982, title: { ja: "トッツィー", en: "Tootsie" }, line: null }
-  - { year: 1985, title: { ja: "愛と哀しみの果て", en: "Out of Africa" }, line: null }
+  - { year: 1982, title: { ja: "トッツィー", en: "Tootsie" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "愛と哀しみの果て", en: "Out of Africa" }, representative: true, line: null }

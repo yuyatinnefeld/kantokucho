@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1970
 died: null
 line: "先住民の目で、自分で撮って語る"
+settings: [wilderness, rural]
+artistic_identities: [poetic, realism, social-critical]
+line_en: "Shoots and tells it himself, through Indigenous eyes"
+genres: [drama]
+themes: [tradition, colonialism, childhood]
 films:
-  - { year: 2009, title: { ja: "サムソンとデリラ", en: "Samson and Delilah" }, line: null }
-  - { year: 2017, title: { ja: "スウィート・カントリー", en: "Sweet Country" }, line: null }
+  - { year: 2009, title: { ja: "サムソンとデリラ", en: "Samson and Delilah" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "スウィート・カントリー", en: "Sweet Country" }, representative: true, line: null }

@@ -7,9 +7,14 @@ region: north-america
 born: 1966
 died: null
 line: "自分の家族を、やさしい手紙のように撮る"
+settings: [interior, urban]
+artistic_identities: [humanism, poetic]
+line_en: "Filming his own family like a gentle letter"
+genres: [drama]
+themes: [family, relationship, memory]
 partial: true   # 全作品ではない
 films:
   - { year: 2005, title: { ja: "サムサッカー", en: "Thumbsucker" }, line: null }
-  - { year: 2010, title: { ja: "人生はビギナーズ", en: "Beginners" }, line: null }
-  - { year: 2016, title: { ja: "20センチュリー・ウーマン", en: "20th Century Women" }, line: null }
-  - { year: 2021, title: { ja: "カモン カモン", en: "C'mon C'mon" }, line: null }
+  - { year: 2010, title: { ja: "人生はビギナーズ", en: "Beginners" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "20センチュリー・ウーマン", en: "20th Century Women" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "カモン カモン", en: "C'mon C'mon" }, representative: true, line: null }

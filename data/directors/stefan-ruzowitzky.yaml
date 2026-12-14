@@ -7,7 +7,12 @@ region: europe
 born: 1961
 died: null
 line: "戦争と村の暴力を、娯楽の形で撮る"
+settings: [rural, war-torn]
+artistic_identities: [realism, social-critical]
+line_en: "War and village violence, in entertainment form"
+genres: [drama, crime]
+themes: [guilt, morality, memory, social-conflict]
 partial: true   # 全作品ではない
 films:
-  - { year: 1998, title: { ja: "相続人たち", en: "The Inheritors" }, line: null }
-  - { year: 2007, title: { ja: "ヒトラーの贋札", en: "The Counterfeiters" }, line: null }
+  - { year: 1998, title: { ja: "相続人たち", en: "The Inheritors" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "ヒトラーの贋札", en: "The Counterfeiters" }, representative: true, line: null }

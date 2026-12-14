@@ -7,6 +7,11 @@ region: east-asia
 born: 1992
 died: null
 line: "香港の小さな人たちの善と悪を、苦い笑いで撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Good and evil of Hong Kong's little people, with bitter laughter"
+genres: [drama]
+themes: [youth, inequality, labor]
 partial: true   # 全作品ではない
 films:
-  - { year: 2026, title: { ja: "善男信女", en: "We Are Born Good" }, line: null }
+  - { year: 2026, title: { ja: "善男信女", en: "We Are Born Good" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1950
 died: null
 line: "自分の道を選ぶ女性を、まっすぐ撮る"
+settings: [historical, rural]
+artistic_identities: [humanism, realism]
+line_en: "Straight portraits of women who choose their own path"
+genres: [drama]
+themes: [identity, gender, youth]
 films:
-  - { year: 1979, title: { ja: "わが青春の輝き", en: "My Brilliant Career" }, line: null }
-  - { year: 1994, title: { ja: "若草物語", en: "Little Women" }, line: null }
+  - { year: 1979, title: { ja: "わが青春の輝き", en: "My Brilliant Career" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "若草物語", en: "Little Women" }, representative: true, line: null }

@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1942
 died: 1974
 line: "キューバ初の女性監督。人種と革命を問うた"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Cuba's first woman director. Questioned race and revolution"
+genres: [drama, social]
+themes: [class, inequality, gender, colonialism]
 films:
-  - { year: 1977, title: { ja: "De cierta manera", en: "One Way or Another" }, line: null }
+  - { year: 1977, title: { ja: "De cierta manera", en: "One Way or Another" }, representative: true, line: null }

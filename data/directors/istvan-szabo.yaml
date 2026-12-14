@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1938
 died: null
 line: "権力に魂を売る芸術家の、栄光と転落"
+settings: [urban, historical]
+artistic_identities: [humanism, social-critical, existentialism]
+line_en: "The glory and fall of an artist who sells his soul to power"
+genres: [drama, history]
+themes: [power, identity, morality]
 films:
-  - { year: 1981, title: { ja: "メフィスト", en: "Mephisto" }, line: null }
-  - { year: 1999, title: { ja: "太陽の雫", en: "Sunshine" }, line: null }
+  - { year: 1981, title: { ja: "メフィスト", en: "Mephisto" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "太陽の雫", en: "Sunshine" }, representative: true, line: null }

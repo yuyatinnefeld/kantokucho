@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1944
 died: 2011
 line: "物語より、時間と形で語る"
+settings: [rural]
+artistic_identities: [poetic, minimalism, formalism]
+line_en: "Telling through time and form rather than story"
+genres: [drama]
+themes: [time, nature, everyday-life]
 films:
-  - { year: 1969, title: { ja: "Uski Roti", en: "Uski Roti" }, line: null }
-  - { year: 1973, title: { ja: "Duvidha", en: "Duvidha" }, line: null }
+  - { year: 1969, title: { ja: "Uski Roti", en: "Uski Roti" }, representative: true, line: null }
+  - { year: 1973, title: { ja: "Duvidha", en: "Duvidha" }, representative: true, line: null }

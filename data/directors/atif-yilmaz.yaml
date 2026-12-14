@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1925
 died: 2006
 line: "トルコの撮影所で、次の世代の監督を育てた"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Raising the next generation of directors in Turkey's studios"
+genres: [drama]
+themes: [class, gender, labor]
 films:
-  - { year: 1959, title: { ja: "Alageyik", en: "Fallow Deer" }, line: null }
-  - { year: 1982, title: { ja: "Mine", en: "Mine" }, line: null }
+  - { year: 1959, title: { ja: "Alageyik", en: "Fallow Deer" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "Mine", en: "Mine" }, representative: true, line: null }

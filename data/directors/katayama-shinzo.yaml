@@ -7,7 +7,12 @@ region: east-asia
 born: 1981
 died: null
 line: "笑っていいのか迷う場所まで、衝動を暴走させる"
+settings: [urban]
+artistic_identities: [absurdism, formalism]
+line_en: "Letting impulse run wild to the point where you can't tell if you may laugh"
+genres: [drama]
+themes: [family, youth, body]
 films:
-  - { year: 2019, title: { ja: 岬の兄妹, en: Siblings of the Cape }, line: null }
-  - { year: 2022, title: { ja: さがす, en: Missing }, line: null }
-  - { year: 2023, title: { ja: 探偵マリコの生涯で一番悲惨な日, en: Life of Mariko in Kabukicho }, line: null }   # 内田英治との共同監督
+  - { year: 2019, title: { ja: 岬の兄妹, en: Siblings of the Cape }, representative: true, line: null }
+  - { year: 2022, title: { ja: さがす, en: Missing }, representative: true, line: null }
+  - { year: 2023, title: { ja: 探偵マリコの生涯で一番悲惨な日, en: Life of Mariko in Kabukicho }, representative: true, line: null }   # 内田英治との共同監督

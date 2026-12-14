@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1990
 died: null
 line: "地の底の炭鉱で、ふたりの若者が寄りそう"
+settings: [rural, interior]
+artistic_identities: [poetic, minimalism]
+line_en: "Two young men huddle together in a mine underground"
+genres: [drama]
+themes: [memory, labor, body]
 films:
-  - { year: 2019, title: { ja: "The Tree House", en: "The Tree House" }, line: null }
-  - { year: 2025, title: { ja: "Viet and Nam", en: "Viet and Nam" }, line: null }
+  - { year: 2019, title: { ja: "The Tree House", en: "The Tree House" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "Viet and Nam", en: "Viet and Nam" }, representative: true, line: null }

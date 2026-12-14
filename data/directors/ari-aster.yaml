@@ -7,8 +7,13 @@ region: north-america
 born: 1986
 died: null
 line: "家族の呪いを煮詰めて、笑顔で差し出す"
+settings: [interior, wilderness]
+artistic_identities: [expressionism, surrealism, formalism]
+line_en: "Boiling down a family curse and serving it with a smile"
+genres: [horror, drama, thriller]
+themes: [family, death, guilt, paranoia, control]
 films:
-  - { year: 2018, title: { ja: "ヘレディタリー/継承", en: "Hereditary" }, line: null }
-  - { year: 2019, title: { ja: "ミッドサマー", en: "Midsommar" }, line: null }
-  - { year: 2023, title: { ja: "ボーはおそれている", en: "Beau Is Afraid" }, line: null }
+  - { year: 2018, title: { ja: "ヘレディタリー/継承", en: "Hereditary" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "ミッドサマー", en: "Midsommar" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "ボーはおそれている", en: "Beau Is Afraid" }, representative: true, line: null }
   - { year: 2025, title: { ja: "エディントンへようこそ", en: "Eddington" }, line: null }

@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1960
 died: null
 line: "映像と記憶のすき間に、喪失を探る"
+settings: [interior, urban]
+artistic_identities: [formalism, existentialism]
+line_en: "Searching for loss in the gaps between images and memory"
+genres: [drama]
+themes: [memory, guilt, voyeurism, family]
 films:
-  - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, line: null }
-  - { year: 1997, title: { ja: "スウィート ヒアアフター", en: "The Sweet Hereafter" }, line: null }
+  - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "スウィート ヒアアフター", en: "The Sweet Hereafter" }, representative: true, line: null }

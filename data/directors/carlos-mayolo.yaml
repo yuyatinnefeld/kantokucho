@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1945
 died: 2007
 line: "カリの熱気で、熱帯ゴシックを撮った"
+settings: [urban, rural]
+artistic_identities: [expressionism, social-critical]
+line_en: "Filming tropical gothic in the heat of Cali"
+genres: [drama]
+themes: [power, colonialism, death]
 films:
-  - { year: 1983, title: { ja: "Carne de tu carne", en: "Flesh of Your Flesh" }, line: null }
-  - { year: 1986, title: { ja: "La mansión de Araucaima", en: "The Mansion of Araucaima" }, line: null }
+  - { year: 1983, title: { ja: "Carne de tu carne", en: "Flesh of Your Flesh" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "La mansión de Araucaima", en: "The Mansion of Araucaima" }, representative: true, line: null }

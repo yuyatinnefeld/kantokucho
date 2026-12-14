@@ -6,5 +6,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1926
 died: 2006
 line: "韓国映画の黄金期を、撮って作った"
+settings: [urban, rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Made Korean cinema's golden age by filming it"
+genres: [drama]
+themes: [class, gender, inequality]
 films:
-  - { year: 1961, title: { ja: "成春香", en: "Seong Chunhyang" }, line: null }
+  - { year: 1961, title: { ja: "成春香", en: "Seong Chunhyang" }, representative: true, line: null }

@@ -7,10 +7,11 @@ region: europe
 born: 1942
 died: null
 line: "船に山を越えさせ、自然の狂気に挑む"
+line_en: "Hauling a ship over a mountain to challenge nature's madness"
 partial: true   # 全作品ではない
 genres: [drama, history, scifi, war, horror]
-themes: [obsession, human-nature, fate, identity, power]
-settings: [rural, urban, historical, war-torn, post-apocalyptic]
+themes: [nature, obsession, human-nature, fate, identity]
+settings: [wilderness, road, historical, war-torn]
 artistic_identities: [existentialism, expressionism, surrealism, poetic, realism]
 films:
   - { year: 1968, title: { ja: "生の証明", en: "Signs of Life" }, line: null }

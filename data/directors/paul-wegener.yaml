@@ -7,7 +7,13 @@ region: europe
 born: 1874
 died: 1948
 line: "土くれの巨人ゴーレムを、自ら演じて撮る"
+settings: [historical]
+artistic_identities: [expressionism, poetic]
+line_en: "Playing and filming the clay giant, the Golem"
+forms: [silent]
+genres: [fantasy, horror]
+themes: [fate, cinema, religion]
 partial: true   # 全作品ではない
 films:
-  - { year: 1915, title: { ja: "ゴーレム", en: "The Golem" }, co_directors: ["Henrik Galeen"], line: null }
-  - { year: 1920, title: { ja: "巨人ゴーレム", en: "The Golem: How He Came into the World" }, co_directors: ["Carl Boese"], line: null }
+  - { year: 1915, title: { ja: "ゴーレム", en: "The Golem" }, co_directors: ["Henrik Galeen"], representative: true, line: null }
+  - { year: 1920, title: { ja: "巨人ゴーレム", en: "The Golem: How He Came into the World" }, co_directors: ["Carl Boese"], representative: true, line: null }

@@ -7,7 +7,12 @@ region: north-america
 born: 1979
 died: null
 line: "笑わせながら、日常に潜む差別を悪夢にする"
+line_en: "Making the discrimination hidden in daily life a nightmare, while making you laugh"
+genres: [horror, thriller, social, satire]
+themes: [identity, class, paranoia, control, inequality]
+settings: [urban, rural]
+artistic_identities: [social-critical, surrealism]
 films:
-  - { year: 2017, title: { ja: "ゲット・アウト", en: "Get Out" }, line: null }
-  - { year: 2019, title: { ja: "アス", en: "Us" }, line: null }
-  - { year: 2022, title: { ja: "NOPE/ノープ", en: "Nope" }, line: null }
+  - { year: 2017, title: { ja: "ゲット・アウト", en: "Get Out" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "アス", en: "Us" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "NOPE/ノープ", en: "Nope" }, representative: true, line: null }

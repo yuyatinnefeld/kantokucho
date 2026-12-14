@@ -7,10 +7,15 @@ region: europe
 born: 1907
 died: 1982
 line: "ユロ氏を迷わせ、近代建築の滑稽さを笑う"
+settings: [urban]
+artistic_identities: [formalism, absurdism, social-critical]
+line_en: "Losing Monsieur Hulot and laughing at modern architecture"
+genres: [comedy, satire]
+themes: [everyday-life, communication, tradition]
 films:
   - { year: 1949, title: { ja: "のんき大将脱線の巻", en: "Jour de fête" }, line: null }
-  - { year: 1953, title: { ja: "ぼくの伯父さんの休暇", en: "Monsieur Hulot's Holiday" }, line: null }
-  - { year: 1958, title: { ja: "ぼくの伯父さん", en: "Mon Oncle" }, line: null }
-  - { year: 1967, title: { ja: "プレイタイム", en: "Playtime" }, line: null }
+  - { year: 1953, title: { ja: "ぼくの伯父さんの休暇", en: "Monsieur Hulot's Holiday" }, representative: true, line: null }
+  - { year: 1958, title: { ja: "ぼくの伯父さん", en: "Mon Oncle" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "プレイタイム", en: "Playtime" }, representative: true, line: null }
   - { year: 1971, title: { ja: "トラフィック", en: "Trafic" }, line: null }
   - { year: 1974, title: { ja: "パラード", en: "Parade" }, line: null }

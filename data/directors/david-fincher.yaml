@@ -7,13 +7,18 @@ region: north-america
 born: 1962
 died: null
 line: "冷たく薄暗い都会の空気を、精密なカメラと編集で切る"   # 自分で書いた
+settings: [urban, interior]
+artistic_identities: [formalism, existentialism]
+line_en: "Cutting through the cold, dim air of the city with precise camera and editing"
+genres: [thriller, crime, mystery]
+themes: [obsession, control, identity, paranoia, corruption]
 films:
   - { year: 1992, title: { ja: "エイリアン3", en: "Alien 3" }, line: null }
-  - { year: 1995, title: { ja: "セブン", en: "Se7en" }, line: null }
+  - { year: 1995, title: { ja: "セブン", en: "Se7en" }, representative: true, line: null }
   - { year: 1997, title: { ja: "ゲーム", en: "The Game" }, line: null }
-  - { year: 1999, title: { ja: "ファイト・クラブ", en: "Fight Club" }, line: null }
+  - { year: 1999, title: { ja: "ファイト・クラブ", en: "Fight Club" }, representative: true, line: null }
   - { year: 2002, title: { ja: "パニック・ルーム", en: "Panic Room" }, line: null }
-  - { year: 2007, title: { ja: "ゾディアック", en: "Zodiac" }, line: null }
+  - { year: 2007, title: { ja: "ゾディアック", en: "Zodiac" }, representative: true, line: null }
   - { year: 2008, title: { ja: "ベンジャミン・バトン 数奇な人生", en: "The Curious Case of Benjamin Button" }, line: null }
   - { year: 2010, title: { ja: "ソーシャル・ネットワーク", en: "The Social Network" }, line: null }
   - { year: 2011, title: { ja: "ドラゴン・タトゥーの女", en: "The Girl with the Dragon Tattoo" }, line: null }

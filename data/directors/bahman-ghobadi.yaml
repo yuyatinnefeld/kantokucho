@@ -7,8 +7,13 @@ region: middle-east
 born: 1969
 died: null
 line: "クルドの子どもたちを、国境の雪の中で撮る"
+settings: [wilderness, road]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "Filming Kurdish children in the snow at the border"
+genres: [drama, social]
+themes: [migration, childhood, identity, tradition, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 2000, title: { ja: "酔っぱらった馬の時間", en: "A Time for Drunken Horses" }, line: null }
-  - { year: 2004, title: { ja: "亀も空を飛ぶ", en: "Turtles Can Fly" }, line: null }
-  - { year: 2009, title: { ja: "ペルシャ猫を誰も知らない", en: "No One Knows About Persian Cats" }, line: null }
+  - { year: 2000, title: { ja: "酔っぱらった馬の時間", en: "A Time for Drunken Horses" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "亀も空を飛ぶ", en: "Turtles Can Fly" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "ペルシャ猫を誰も知らない", en: "No One Knows About Persian Cats" }, representative: true, line: null }

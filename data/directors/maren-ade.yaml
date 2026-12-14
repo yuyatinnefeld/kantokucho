@@ -7,7 +7,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "父と娘の気まずさを、笑えるほど長く撮る"
+settings: [interior, urban]
+artistic_identities: [absurdism, realism]
+line_en: "The awkwardness of father and daughter, filmed long enough to be funny"
+genres: [comedy, drama]
+themes: [family, labor, gender]
 films:
-  - { year: 2003, title: { ja: "The Forest for the Trees", en: "The Forest for the Trees" }, line: null }
-  - { year: 2009, title: { ja: "Everyone Else", en: "Everyone Else" }, line: null }
-  - { year: 2016, title: { ja: "ありがとう、トニ・エルドマン", en: "Toni Erdmann" }, line: null }
+  - { year: 2003, title: { ja: "The Forest for the Trees", en: "The Forest for the Trees" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Everyone Else", en: "Everyone Else" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ありがとう、トニ・エルドマン", en: "Toni Erdmann" }, representative: true, line: null }

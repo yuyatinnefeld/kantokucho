@@ -6,7 +6,12 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "タイの歴史の傷を、時間をずらして語る"
+settings: [urban, historical]
+artistic_identities: [poetic, formalism, minimalism]
+line_en: "Telling the wounds of Thai history by shifting time"
+genres: [drama]
+themes: [memory, time, power]
 films:
-  - { year: 2009, title: { ja: "Mundane History", en: "Mundane History" }, line: null }
-  - { year: 2016, title: { ja: "暗くなるまでには", en: "By the Time It Gets Dark" }, line: null }
-  - { year: 2021, title: { ja: "Come Here", en: "Come Here" }, line: null }
+  - { year: 2009, title: { ja: "Mundane History", en: "Mundane History" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "暗くなるまでには", en: "By the Time It Gets Dark" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "Come Here", en: "Come Here" }, representative: true, line: null }

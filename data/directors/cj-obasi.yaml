@@ -7,5 +7,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1985  # Wikidata Q16745438／Filmbooster
 died: null
 line: "白黒の海で、水の女神への信仰が揺らぐ"
+settings: [coastal]
+artistic_identities: [surrealism, poetic]
+line_en: "Faith in the water goddess wavers in a black-and-white sea"
+genres: [horror, fantasy]
+themes: [tradition, fate, religion, death, nature]
 films:
-  - { year: 2023, title: { ja: "Mami Wata", en: "Mami Wata" }, line: null }
+  - { year: 2023, title: { ja: "Mami Wata", en: "Mami Wata" }, representative: true, line: null }

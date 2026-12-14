@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1926
 died: 1982
 line: "失われていく若さを、静かに見送る"
+settings: [urban, coastal]
+artistic_identities: [poetic, humanism]
+line_en: "Quietly seeing off youth as it slips away"
+genres: [drama]
+themes: [love, youth, death, time]
 films:
-  - { year: 1961, title: { ja: "鞄を持った女", en: "Girl with a Suitcase" }, line: null }
-  - { year: 1962, title: { ja: "家族日誌", en: "Family Diary" }, line: null }
-  - { year: 1976, title: { ja: "タタール人の砂漠", en: "The Desert of the Tartars" }, line: null }
+  - { year: 1961, title: { ja: "鞄を持った女", en: "Girl with a Suitcase" }, representative: true, line: null }
+  - { year: 1962, title: { ja: "家族日誌", en: "Family Diary" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "タタール人の砂漠", en: "The Desert of the Tartars" }, representative: true, line: null }

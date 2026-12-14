@@ -6,7 +6,12 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1961
 died: null
 line: "グリオの語りを、映画に受けつぐ"
+settings: [rural, historical]
+artistic_identities: [poetic, humanism]
+line_en: "Passing the griot's storytelling on to film"
+genres: [drama]
+themes: [tradition, identity, colonialism, memory, generational-change]
 films:
-  - { year: 1995, title: { ja: "Keïta! l’héritage du griot", en: "Keïta! The Heritage of the Griot" }, line: null }
-  - { year: 2001, title: { ja: "Sia, le rêve du python", en: "Sia, the Dream of the Python" }, line: null }
-  - { year: 2024, title: { ja: "Katanga, la danse des scorpions", en: "Katanga: The Dance of the Scorpions" }, line: null }
+  - { year: 1995, title: { ja: "Keïta! l’héritage du griot", en: "Keïta! The Heritage of the Griot" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "Sia, le rêve du python", en: "Sia, the Dream of the Python" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "Katanga, la danse des scorpions", en: "Katanga: The Dance of the Scorpions" }, representative: true, line: null }

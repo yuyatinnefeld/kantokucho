@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1952
 died: null
 line: "辺境と時代の傷を、静かに撮った"
+settings: [wilderness, rural]
+artistic_identities: [poetic, minimalism]
+line_en: "Quietly filming the frontier and the wounds of an era"
+genres: [drama]
+themes: [tradition, power, nature, memory]
 films:
-  - { year: 1986, title: { ja: "盗馬賊", en: "The Horse Thief" }, line: null }
-  - { year: 1993, title: { ja: "青い凧", en: "The Blue Kite" }, line: null }
+  - { year: 1986, title: { ja: "盗馬賊", en: "The Horse Thief" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "青い凧", en: "The Blue Kite" }, representative: true, line: null }

@@ -7,10 +7,11 @@ region: europe
 born: 1894
 died: 1979
 line: "誰もが言い分をもつ世界を、深い画面で撮る"
+line_en: "A world where everyone has their reasons, in deep-focus images"
 partial: true   # 全作品ではない
 genres: [drama, comedy, romance, crime, war]
 themes: [class, social-conflict, morality, relationship, power]
-settings: [urban, rural, coastal, historical, war-torn]
+settings: [urban, rural, historical, war-torn]
 artistic_identities: [humanism, realism, poetic, social-critical, formalism]
 films:
   - { year: 1926, title: { ja: "女優ナナ", en: "Nana" }, line: null }

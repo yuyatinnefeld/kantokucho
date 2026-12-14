@@ -1,0 +1,46 @@
+# ジョージ・スティーヴンス
+id: george-stevens
+wikidata: Q51490    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "ジョージ・スティーヴンス", en: "George Stevens" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1904
+died: 1975
+line: null
+genres: [drama, romance, comedy, epic]
+themes: [class, love, family]
+settings: [rural, urban, historical]
+artistic_identities: [humanism, realism]
+films:
+  - { year: 1930, title: { ja: "Ladies Last", en: "Ladies Last" }, line: null }   # Q140157371
+  - { year: 1933, title: { ja: "海上御難の巻", en: "The Cohens and Kellys in Trouble" }, line: null }   # Q7726620
+  - { year: 1934, title: { ja: "Bachelor Bait", en: "Bachelor Bait" }, line: null }   # Q3632520
+  - { year: 1934, title: { ja: "ハリウッド・パーティー", en: "Hollywood Party" }, line: null }   # Q745884
+  - { year: 1934, title: { ja: "Kentucky Kernels", en: "Kentucky Kernels" }, line: null }   # Q18151320
+  - { year: 1935, title: { ja: "乙女よ嘆くな", en: "Alice Adams" }, line: null }   # Q1619523
+  - { year: 1935, title: { ja: "愛の弾丸", en: "Annie Oakley" }, line: null }   # Q1972788
+  - { year: 1935, title: { ja: "Laddie", en: "Laddie" }, line: null }   # Q18085732
+  - { year: 1935, title: { ja: "The Nitwits", en: "The Nitwits" }, line: null }   # Q18085709
+  - { year: 1936, title: { ja: "有頂天時代", en: "Swing Time" }, line: null }   # Q1191081
+  - { year: 1937, title: { ja: "踊る騎士", en: "A Damsel in Distress" }, line: null }   # Q1304532
+  - { year: 1937, title: { ja: "偽装の女", en: "Quality Street" }, line: null }   # Q2395028
+  - { year: 1938, title: { ja: "モーガン先生のロマンス", en: "Vivacious Lady" }, line: null }   # Q1306800
+  - { year: 1939, title: { ja: "ガンガ・ディン", en: "Gunga Din" }, line: null }   # Q760012
+  - { year: 1940, title: { ja: "病院の一夜", en: "Vigil in the Night" }, line: null }   # Q3109119
+  - { year: 1941, title: { ja: "愛のアルバム", en: "Penny Serenade" }, line: null }   # Q419838
+  - { year: 1942, title: { ja: "希望の降る街", en: "The Talk of the Town" }, line: null }   # Q196933
+  - { year: 1942, title: { ja: "女性No.1", en: "Woman of the Year" }, line: null }   # Q1212587
+  - { year: 1943, title: { ja: "陽気なルームメイト", en: "The More the Merrier" }, line: null }   # Q1620549
+  - { year: 1945, title: { ja: "ナチスの強制収容所", en: "Nazi Concentration Camps" }, line: null }   # Q1561119
+  - { year: 1945, title: { ja: "The Nazi Plan", en: "The Nazi Plan" }, line: null }   # Q1195999
+  - { year: 1945, title: { ja: "The Nazi Plan FOX short version", en: "The Nazi Plan FOX short version" }, line: null }   # Q142125271
+  - { year: 1946, title: { ja: "Footage of World War II by George Stevens", en: "Footage of World War II by George Stevens" }, line: null }   # Q2249268
+  - { year: 1946, title: { ja: "That Justice Be Done", en: "That Justice Be Done" }, line: null }   # Q7711215
+  - { year: 1948, title: { ja: "ママの想い出", en: "I Remember Mama" }, line: null }   # Q1498445
+  - { year: 1951, title: { ja: "陽のあたる場所", en: "A Place in the Sun" }, representative: true, line: null }   # Q733627
+  - { year: 1952, title: { ja: "生きるためのもの", en: "Something to Live For" }, line: null }   # Q1276046
+  - { year: 1953, title: { ja: "シェーン", en: "Shane" }, representative: true, line: null }   # Q1045165
+  - { year: 1956, title: { ja: "ジャイアンツ", en: "Giant" }, representative: true, line: null }   # Q669592
+  - { year: 1959, title: { ja: "アンネの日記", en: "The Diary of Anne Frank" }, line: null }   # Q707986
+  - { year: 1965, title: { ja: "偉大な生涯の物語", en: "The Greatest Story Ever Told" }, line: null }   # Q1218601
+  - { year: 1970, title: { ja: "この愛にすべてを", en: "The Only Game in Town" }, line: null }   # Q1171090

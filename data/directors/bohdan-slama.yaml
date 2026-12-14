@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1967
 died: null
 line: "チェコの田舎で、不器用な人たちを見守る"
+settings: [rural, interior]
+artistic_identities: [realism, humanism]
+line_en: "Watching over clumsy people in the Czech countryside"
+genres: [drama]
+themes: [family, love, youth, loneliness]
 films:
-  - { year: 2001, title: { ja: "Wild Bees", en: "Wild Bees" }, line: null }
-  - { year: 2005, title: { ja: "Something Like Happiness", en: "Something Like Happiness" }, line: null }
-  - { year: 2008, title: { ja: "The Country Teacher", en: "The Country Teacher" }, line: null }
+  - { year: 2001, title: { ja: "Wild Bees", en: "Wild Bees" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "Something Like Happiness", en: "Something Like Happiness" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "The Country Teacher", en: "The Country Teacher" }, representative: true, line: null }

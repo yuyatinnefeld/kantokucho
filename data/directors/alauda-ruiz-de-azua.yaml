@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1978
 died: null
 line: "母と娘の、手に余るやさしさ"
+settings: [interior, urban]
+artistic_identities: [humanism, realism]
+line_en: "The overwhelming tenderness between a mother and daughter"
+genres: [drama]
+themes: [family, gender, death]
 films:
-  - { year: 2022, title: { ja: "Cinco lobitos", en: "Lullaby" }, line: null }
-  - { year: 2025, title: { ja: "Los domingos", en: "Sundays" }, line: null }
+  - { year: 2022, title: { ja: "Cinco lobitos", en: "Lullaby" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "Los domingos", en: "Sundays" }, representative: true, line: null }

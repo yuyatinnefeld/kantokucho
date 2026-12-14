@@ -6,7 +6,12 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1969
 died: null
 line: "奈良の森と光に、生と死の循環を見る"
+settings: [rural]
+artistic_identities: [poetic, minimalism, realism]
+line_en: "Seeing the cycle of life and death in Nara's forests and light"
+genres: [drama]
+themes: [nature, memory, death, family]
 films:
-  - { year: 1997, title: { ja: "萌の朱雀", en: "Suzaku" }, line: null }
-  - { year: 2007, title: { ja: "殯の森", en: "The Mourning Forest" }, line: null }
-  - { year: 2015, title: { ja: "あん", en: "Sweet Bean" }, line: null }
+  - { year: 1997, title: { ja: "萌の朱雀", en: "Suzaku" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "殯の森", en: "The Mourning Forest" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "あん", en: "Sweet Bean" }, representative: true, line: null }

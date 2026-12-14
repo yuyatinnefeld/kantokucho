@@ -6,5 +6,10 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1930
 died: 1986
 line: "古代エジプトの記憶を、一本に刻んだ"
+settings: [historical]
+artistic_identities: [formalism, poetic]
+line_en: "Carved the memory of ancient Egypt into one film"
+genres: [drama, history]
+themes: [death, religion, colonialism]
 films:
-  - { year: 1969, title: { ja: "ミイラ", en: "The Night of Counting the Years" }, line: null }
+  - { year: 1969, title: { ja: "ミイラ", en: "The Night of Counting the Years" }, representative: true, line: null }

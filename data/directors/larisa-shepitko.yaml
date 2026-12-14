@@ -7,7 +7,12 @@ region: europe
 born: 1938
 died: 1979
 line: "雪原の行軍で、裏切りと殉教を問う"
+settings: [war-torn, rural]
+artistic_identities: [humanism, existentialism, realism]
+line_en: "Questioning betrayal and martyrdom on a march through the snow"
+genres: [drama, war]
+themes: [gender, morality, death, honor, guilt]
 films:
-  - { year: 1963, title: { ja: "Heat", en: "Heat" }, line: null }
-  - { year: 1966, title: { ja: "翼", en: "Wings" }, line: null }
-  - { year: 1977, title: { ja: "処刑の丘", en: "The Ascent" }, line: null }
+  - { year: 1963, title: { ja: "Heat", en: "Heat" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "翼", en: "Wings" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "処刑の丘", en: "The Ascent" }, representative: true, line: null }

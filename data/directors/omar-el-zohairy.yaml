@@ -6,5 +6,10 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1988
 died: null
 line: "夫がニワトリになり、妻が家を背負う"
+settings: [interior, urban]
+artistic_identities: [absurdism, social-critical]
+line_en: "A husband turns into a chicken, and his wife carries the house"
+genres: [comedy, drama]
+themes: [family, class, marriage, tradition, everyday-life]
 films:
-  - { year: 2021, title: { ja: "Feathers", en: "Feathers" }, line: null }
+  - { year: 2021, title: { ja: "Feathers", en: "Feathers" }, representative: true, line: null }

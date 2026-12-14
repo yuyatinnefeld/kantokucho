@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1906
 died: 1996
 line: "霧の港で、宿命の恋が終わる"
+settings: [urban, coastal]
+artistic_identities: [poetic, realism, humanism]
+line_en: "A fated love ends in a foggy harbour"
+genres: [drama, romance]
+themes: [love, fate, death, class]
 films:
-  - { year: 1938, title: { ja: "霧の波止場", en: "Port of Shadows" }, line: null }
-  - { year: 1939, title: { ja: "陽は昇る", en: "Le jour se lève" }, line: null }
-  - { year: 1945, title: { ja: "天井桟敷の人々", en: "Children of Paradise" }, line: null }
+  - { year: 1938, title: { ja: "霧の波止場", en: "Port of Shadows" }, representative: true, line: null }
+  - { year: 1939, title: { ja: "陽は昇る", en: "Le jour se lève" }, representative: true, line: null }
+  - { year: 1945, title: { ja: "天井桟敷の人々", en: "Children of Paradise" }, representative: true, line: null }

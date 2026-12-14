@@ -7,9 +7,14 @@ region: east-asia
 born: 1966
 died: null
 line: "取り残された家族と、時代の傷を撮る"
+settings: [urban, interior]
+artistic_identities: [realism, humanism, social-critical]
+line_en: "Families left behind and the wounds of an era"
+genres: [drama]
+themes: [labor, family, memory]
 partial: true   # 全作品ではない
 films:
   - { year: 1993, title: { ja: "The Days", en: "The Days" }, line: null }
-  - { year: 2001, title: { ja: "北京の自転車", en: "Beijing Bicycle" }, line: null }
-  - { year: 2005, title: { ja: "シャンハイ・ドリームズ", en: "Shanghai Dreams" }, line: null }
-  - { year: 2019, title: { ja: "在りし日の歌", en: "So Long, My Son" }, line: null }
+  - { year: 2001, title: { ja: "北京の自転車", en: "Beijing Bicycle" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "シャンハイ・ドリームズ", en: "Shanghai Dreams" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "在りし日の歌", en: "So Long, My Son" }, representative: true, line: null }

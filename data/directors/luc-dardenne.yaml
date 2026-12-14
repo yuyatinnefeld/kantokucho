@@ -7,12 +7,17 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1954
 died: null
 line: "兄と脚本を書き、リエージュの若者を撮り続ける"
+line_en: "Writing with his brother, he keeps filming the youth of Liège"
+genres: [drama, social]
+themes: [labor, morality, class, guilt, youth]
+settings: [urban]
+artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
 films:
   - { year: 1996, title: { ja: "イゴールの約束", en: "La Promesse" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
-  - { year: 1999, title: { ja: "ロゼッタ", en: "Rosetta" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
-  - { year: 2002, title: { ja: "息子のまなざし", en: "The Son" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
-  - { year: 2005, title: { ja: "ある子供", en: "L'Enfant" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
+  - { year: 1999, title: { ja: "ロゼッタ", en: "Rosetta" }, co_directors: ["Jean-Pierre Dardenne"], representative: true, line: null }
+  - { year: 2002, title: { ja: "息子のまなざし", en: "The Son" }, co_directors: ["Jean-Pierre Dardenne"], representative: true, line: null }
+  - { year: 2005, title: { ja: "ある子供", en: "L'Enfant" }, co_directors: ["Jean-Pierre Dardenne"], representative: true, line: null }
   - { year: 2008, title: { ja: "ロルナの祈り", en: "Lorna's Silence" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
   - { year: 2011, title: { ja: "少年と自転車", en: "The Kid with a Bike" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
   - { year: 2014, title: { ja: "サンドラの週末", en: "Two Days, One Night" }, co_directors: ["Jean-Pierre Dardenne"], line: null }

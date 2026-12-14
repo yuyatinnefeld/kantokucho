@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1923
 died: 2018
 line: "カルカッタの怒りと貧しさを、政治の目で"
+settings: [urban]
+artistic_identities: [social-critical, realism, humanism]
+line_en: "Calcutta's anger and poverty, through a political eye"
+genres: [drama]
+themes: [labor, class, inequality]
 films:
-  - { year: 1969, title: { ja: "Bhuvan Shome", en: "Bhuvan Shome" }, line: null }
-  - { year: 1972, title: { ja: "Calcutta 71", en: "Calcutta 71" }, line: null }
+  - { year: 1969, title: { ja: "Bhuvan Shome", en: "Bhuvan Shome" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "Calcutta 71", en: "Calcutta 71" }, representative: true, line: null }

@@ -7,12 +7,17 @@ region: east-asia
 born: 1919
 died: 1998
 line: "階段のある家で、欲望と女中の狂気を撮る"
+settings: [interior, urban]
+artistic_identities: [expressionism, surrealism, social-critical]
+line_en: "Desire and a maid's madness in a house with a staircase"
+genres: [horror, drama, thriller]
+themes: [desire, class, family, control, death]
 partial: true   # 全作品ではない
 films:
-  - { year: 1960, title: { ja: "下女", en: "The Housemaid" }, line: null }
+  - { year: 1960, title: { ja: "下女", en: "The Housemaid" }, representative: true, line: null }
   - { year: 1963, title: { ja: "Goryeojang", en: "Goryeojang" }, line: null }
-  - { year: 1972, title: { ja: "Insect Woman", en: "Insect Woman" }, line: null }
-  - { year: 1977, title: { ja: "Iodo", en: "Iodo" }, line: null }
+  - { year: 1972, title: { ja: "Insect Woman", en: "Insect Woman" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "Iodo", en: "Iodo" }, representative: true, line: null }
   - { year: 1978, title: { ja: "Killer Butterfly", en: "Killer Butterfly" }, line: null }
   - { year: 1980, title: { ja: "Neumi", en: "Neumi" }, line: null }
   - { year: 1982, title: { ja: "Woman of Fire '82", en: "Woman of Fire '82" }, line: null }

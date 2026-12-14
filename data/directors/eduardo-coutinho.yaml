@@ -6,6 +6,12 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1933
 died: 2014
 line: "人の語りに耳を澄ます、記録映画の名手"
+settings: [urban, rural]
+artistic_identities: [realism, humanism, minimalism]
+line_en: "A master documentarian who listens to people's stories"
+forms: [documentary]
+genres: [social]
+themes: [everyday-life, memory, inequality, communication]
 films:
-  - { year: 1984, title: { ja: "Cabra Marcado para Morrer", en: "Twenty Years Later" }, line: null }
-  - { year: 2002, title: { ja: "Edifício Master", en: "Edifício Master" }, line: null }
+  - { year: 1984, title: { ja: "Cabra Marcado para Morrer", en: "Twenty Years Later" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "Edifício Master", en: "Edifício Master" }, representative: true, line: null }

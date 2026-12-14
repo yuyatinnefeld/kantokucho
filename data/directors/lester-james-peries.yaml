@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1919
 died: 2018
 line: "シンハラ映画を、村の真実から始めた"
+settings: [rural]
+artistic_identities: [realism, humanism, poetic]
+line_en: "Began Sinhala cinema with the truth of the village"
+genres: [drama]
+themes: [tradition, class, colonialism, religion]
 films:
-  - { year: 1956, title: { ja: "Rekava", en: "Rekava" }, line: null }
-  - { year: 1963, title: { ja: "Gamperaliya", en: "Gamperaliya" }, line: null }
+  - { year: 1956, title: { ja: "Rekava", en: "Rekava" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "Gamperaliya", en: "Gamperaliya" }, representative: true, line: null }

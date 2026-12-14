@@ -6,7 +6,12 @@ region: middle-east  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "国を捨てたい怒りを、からだごと撮る"
+settings: [urban]
+artistic_identities: [expressionism, social-critical, existentialism]
+line_en: "The anger of wanting to leave one's country, filmed with the whole body"
+genres: [drama]
+themes: [power, identity, control]
 films:
-  - { year: 2014, title: { ja: "The Kindergarten Teacher", en: "The Kindergarten Teacher" }, line: null }
-  - { year: 2019, title: { ja: "シノニムズ", en: "Synonyms" }, line: null }
-  - { year: 2021, title: { ja: "アヘドの膝", en: "Ahed’s Knee" }, line: null }
+  - { year: 2014, title: { ja: "The Kindergarten Teacher", en: "The Kindergarten Teacher" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "シノニムズ", en: "Synonyms" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "アヘドの膝", en: "Ahed’s Knee" }, representative: true, line: null }

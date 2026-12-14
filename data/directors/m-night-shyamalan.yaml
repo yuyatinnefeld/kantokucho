@@ -7,12 +7,17 @@ region: north-america
 born: 1970
 died: null
 line: "溜めて溜めて、最後に全部ひっくり返す"
+settings: [interior, urban]
+artistic_identities: [formalism, humanism]
+line_en: "Build and build, then flip everything at the end"
+genres: [thriller, horror, mystery]
+themes: [family, death, fate]
 films:
   - { year: 1992, title: { ja: "Praying with Anger", en: "Praying with Anger" }, line: null }
   - { year: 1998, title: { ja: "翼のない天使", en: "Wide Awake" }, line: null }
-  - { year: 1999, title: { ja: "シックス・センス", en: "The Sixth Sense" }, line: null }
-  - { year: 2000, title: { ja: "アンブレイカブル", en: "Unbreakable" }, line: null }
-  - { year: 2002, title: { ja: "サイン", en: "Signs" }, line: null }
+  - { year: 1999, title: { ja: "シックス・センス", en: "The Sixth Sense" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "アンブレイカブル", en: "Unbreakable" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "サイン", en: "Signs" }, representative: true, line: null }
   - { year: 2004, title: { ja: "ヴィレッジ", en: "The Village" }, line: null }
   - { year: 2006, title: { ja: "レディ・イン・ザ・ウォーター", en: "Lady in the Water" }, line: null }
   - { year: 2008, title: { ja: "ハプニング", en: "The Happening" }, line: null }

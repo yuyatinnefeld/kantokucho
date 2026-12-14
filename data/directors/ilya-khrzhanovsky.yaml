@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "映画のために、ソ連の街をまるごと作った"
+settings: [dystopian, historical]
+artistic_identities: [formalism, social-critical]
+line_en: "Built an entire Soviet town for a film"
+genres: [drama, history]
+themes: [power, control, surveillance]
 films:
-  - { year: 2004, title: { ja: "4", en: "4" }, line: null }
-  - { year: 2020, title: { ja: "DAU. Natasha", en: "DAU. Natasha" }, line: null }
+  - { year: 2004, title: { ja: "4", en: "4" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "DAU. Natasha", en: "DAU. Natasha" }, representative: true, line: null }

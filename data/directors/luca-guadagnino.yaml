@@ -7,13 +7,18 @@ region: europe
 born: 1971
 died: null
 line: "陽光と汗と肌で、官能をスクリーンに滲ませる"
+settings: [interior, coastal]
+artistic_identities: [poetic, formalism, humanism]
+line_en: "Letting sensuality seep through the screen with sunlight, sweat and skin"
+genres: [drama, romance, thriller]
+themes: [desire, love, identity]
 films:
   - { year: 1999, title: { ja: "The Protagonists", en: "The Protagonists" }, line: null }
   - { year: 2005, title: { ja: "メリッサ・P ～青い蕾～", en: "Melissa P." }, line: null }
-  - { year: 2009, title: { ja: "ミラノ、愛に生きる", en: "I Am Love" }, line: null }
+  - { year: 2009, title: { ja: "ミラノ、愛に生きる", en: "I Am Love" }, representative: true, line: null }
   - { year: 2015, title: { ja: "胸騒ぎのシチリア", en: "A Bigger Splash" }, line: null }
-  - { year: 2017, title: { ja: "君の名前で僕を呼んで", en: "Call Me by Your Name" }, line: null }
-  - { year: 2018, title: { ja: "サスペリア", en: "Suspiria" }, line: null }
+  - { year: 2017, title: { ja: "君の名前で僕を呼んで", en: "Call Me by Your Name" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "サスペリア", en: "Suspiria" }, representative: true, line: null }
   - { year: 2022, title: { ja: "ボーンズ アンド オール", en: "Bones and All" }, line: null }
   - { year: 2024, title: { ja: "チャレンジャーズ", en: "Challengers" }, line: null }
   - { year: 2024, title: { ja: "クィア/QUEER", en: "Queer" }, line: null }

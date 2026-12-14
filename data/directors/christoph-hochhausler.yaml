@@ -7,8 +7,13 @@ region: europe
 born: 1972
 died: null
 line: "郊外の不安と金融の街を、冷えた目で撮る"
+settings: [urban]
+artistic_identities: [formalism, social-critical]
+line_en: "Suburban anxiety and a city of finance, seen with a cold eye"
+genres: [drama, thriller]
+themes: [power, corruption, labor]
 partial: true   # 全作品ではない
 films:
-  - { year: 2005, title: { ja: "I Am Guilty", en: "I Am Guilty" }, line: null }
-  - { year: 2010, title: { ja: "The City Below", en: "The City Below" }, line: null }
-  - { year: 2023, title: { ja: "Till the End of the Night", en: "Till the End of the Night" }, line: null }
+  - { year: 2005, title: { ja: "I Am Guilty", en: "I Am Guilty" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "The City Below", en: "The City Below" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "Till the End of the Night", en: "Till the End of the Night" }, representative: true, line: null }

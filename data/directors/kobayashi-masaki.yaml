@@ -7,15 +7,20 @@ region: east-asia
 born: 1916
 died: 1996
 line: "組織に抗う一人を、長大な画面で追う"
+settings: [historical, war-torn]
+artistic_identities: [humanism, social-critical, formalism]
+line_en: "Following one person who stands against an organization, on a vast screen"
+genres: [drama, war, history]
+themes: [morality, power, honor]
 partial: true   # 全作品ではない
 films:
   - { year: 1956, title: { ja: "あなた買います", en: "I Will Buy You" }, line: null }
   - { year: 1957, title: { ja: "黒い河", en: "Black River" }, line: null }
-  - { year: 1959, title: { ja: "人間の條件 第1部・第2部", en: "The Human Condition I: No Greater Love" }, line: null }
+  - { year: 1959, title: { ja: "人間の條件 第1部・第2部", en: "The Human Condition I: No Greater Love" }, representative: true, line: null }
   - { year: 1959, title: { ja: "人間の條件 第3部・第4部", en: "The Human Condition II: Road to Eternity" }, line: null }
   - { year: 1961, title: { ja: "人間の條件 完結篇", en: "The Human Condition III: A Soldier's Prayer" }, line: null }
-  - { year: 1962, title: { ja: "切腹", en: "Harakiri" }, line: null }
-  - { year: 1964, title: { ja: "怪談", en: "Kwaidan" }, line: null }
+  - { year: 1962, title: { ja: "切腹", en: "Harakiri" }, representative: true, line: null }
+  - { year: 1964, title: { ja: "怪談", en: "Kwaidan" }, representative: true, line: null }
   - { year: 1967, title: { ja: "上意討ち 拝領妻始末", en: "Samurai Rebellion" }, line: null }
   - { year: 1971, title: { ja: "いのちぼうにふろう", en: "Inn of Evil" }, line: null }
   - { year: 1983, title: { ja: "東京裁判", en: "Tokyo Trial" }, line: null }

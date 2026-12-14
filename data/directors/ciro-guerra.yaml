@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1981
 died: null
 line: "アマゾンの記憶を、白黒で撮った"
+settings: [wilderness, historical]
+artistic_identities: [poetic, surrealism, social-critical]
+line_en: "The memory of the Amazon, filmed in black and white"
+genres: [drama]
+themes: [colonialism, tradition, memory]
 films:
-  - { year: 2015, title: { ja: "彷徨える河", en: "Embrace of the Serpent" }, line: null }
-  - { year: 2018, title: { ja: "夏の鳥", en: "Birds of Passage" }, line: null }
+  - { year: 2015, title: { ja: "彷徨える河", en: "Embrace of the Serpent" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "夏の鳥", en: "Birds of Passage" }, representative: true, line: null }

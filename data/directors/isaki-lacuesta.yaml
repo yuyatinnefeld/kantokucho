@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "記録と作り話のあいだを、行ったり来たりする"
+settings: [coastal, road]
+artistic_identities: [poetic, realism, formalism]
+line_en: "Moving back and forth between documentary and fiction"
+genres: [drama, social]
+themes: [memory, family, time, loneliness]
 films:
-  - { year: 2006, title: { ja: "La leyenda del tiempo", en: "The Legend of Time" }, line: null }
-  - { year: 2011, title: { ja: "Los pasos dobles", en: "The Double Steps" }, line: null }
-  - { year: 2018, title: { ja: "Entre dos aguas", en: "Between Two Waters" }, line: null }
+  - { year: 2006, title: { ja: "La leyenda del tiempo", en: "The Legend of Time" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "Los pasos dobles", en: "The Double Steps" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "Entre dos aguas", en: "Between Two Waters" }, representative: true, line: null }

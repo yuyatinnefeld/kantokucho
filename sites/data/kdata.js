@@ -25,7 +25,7 @@
           country: c ? { code: x[3], ja: c[0], en: c[1] } : null,
           region: r ? { code: x[4], ja: r[0], en: r[1] } : null,
           born: x[5], died: x[6], hasPage: x[7] === 1, status: x[8], wikidata: x[9],
-          nAwards: x[10], nFilms: x[11], line: x[12] || null, // ひとこと
+          nAwards: x[10], nFilms: x[11], line: x[12] || null, lineEn: x[13] || null, // ひとこと（日本語・英語）
           awards: [], films: null, shelf: [], // detail() で埋まる
         };
         C.directors.push(d); C.byId[d.id] = d;

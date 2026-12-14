@@ -6,5 +6,10 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1950
 died: 2025
 line: "マオリの家族の暴力と誇りを撮る"
+settings: [urban, interior]
+artistic_identities: [realism, social-critical]
+line_en: "The violence and pride of a Māori family"
+genres: [drama]
+themes: [family, colonialism, body]
 films:
-  - { year: 1994, title: { ja: "ワンス・ウォリアーズ", en: "Once Were Warriors" }, line: null }
+  - { year: 1994, title: { ja: "ワンス・ウォリアーズ", en: "Once Were Warriors" }, representative: true, line: null }

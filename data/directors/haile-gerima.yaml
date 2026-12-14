@@ -7,10 +7,15 @@ region: africa
 born: 1946
 died: null
 line: "奴隷の記憶を、いまの黒人の目で撮る"
+settings: [historical, rural, urban]
+artistic_identities: [social-critical, poetic, surrealism]
+line_en: "Filming the memory of slavery through Black eyes of today"
+genres: [drama, history, social]
+themes: [migration, colonialism, memory, inequality, tradition]
 partial: true   # 全作品ではない
 films:
-  - { year: 1976, title: { ja: "Harvest: 3,000 Years", en: "Harvest: 3,000 Years" }, line: null }
-  - { year: 1979, title: { ja: "Bush Mama", en: "Bush Mama" }, line: null }
+  - { year: 1976, title: { ja: "Harvest: 3,000 Years", en: "Harvest: 3,000 Years" }, representative: true, line: null }
+  - { year: 1979, title: { ja: "Bush Mama", en: "Bush Mama" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Ashes and Embers", en: "Ashes and Embers" }, line: null }
-  - { year: 1993, title: { ja: "Sankofa", en: "Sankofa" }, line: null }
+  - { year: 1993, title: { ja: "Sankofa", en: "Sankofa" }, representative: true, line: null }
   - { year: 2008, title: { ja: "Teza", en: "Teza" }, line: null }

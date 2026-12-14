@@ -7,12 +7,17 @@ region: europe
 born: 1953
 died: null
 line: "セピアと緑の箱庭で、変わり者の恋を回す"
+settings: [urban, interior]
+artistic_identities: [formalism, surrealism, poetic]
+line_en: "Spinning oddballs' love in a sepia-and-green miniature world"
+genres: [comedy, fantasy, romance]
+themes: [love, loneliness, dream, desire, everyday-life]
 films:
-  - { year: 1991, title: { ja: "デリカテッセン", en: "Delicatessen" }, co_directors: ["Marc Caro"], line: null }
+  - { year: 1991, title: { ja: "デリカテッセン", en: "Delicatessen" }, co_directors: ["Marc Caro"], representative: true, line: null }
   - { year: 1995, title: { ja: "ロスト・チルドレン", en: "The City of Lost Children" }, co_directors: ["Marc Caro"], line: null }
   - { year: 1997, title: { ja: "エイリアン4", en: "Alien Resurrection" }, line: null }
-  - { year: 2001, title: { ja: "アメリ", en: "Amélie" }, line: null }
-  - { year: 2004, title: { ja: "ロング・エンゲージメント", en: "A Very Long Engagement" }, line: null }
+  - { year: 2001, title: { ja: "アメリ", en: "Amélie" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "ロング・エンゲージメント", en: "A Very Long Engagement" }, representative: true, line: null }
   - { year: 2009, title: { ja: "ミックマック", en: "Micmacs" }, line: null }
   - { year: 2013, title: { ja: "天才スピヴェット", en: "The Young and Prodigious T.S. Spivet" }, line: null }
   - { year: 2022, title: { ja: "Big Bug", en: "Big Bug" }, line: null }

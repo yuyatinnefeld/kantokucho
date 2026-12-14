@@ -5,12 +5,13 @@ name: { ja: アンジェイ・ワイダ, en: "Andrzej Wajda" }
 country: PL  # 国コード（data/codes.yaml）
 region: europe  # 地域コード（data/codes.yaml）
 genres: [drama, history, war, social]
-themes: [power, honor, morality, death, social-conflict]
+themes: [labor, honor, morality, death, social-conflict]
 settings: [historical, war-torn, urban]
 artistic_identities: [realism, social-critical, expressionism]
 born: 1926
 died: 2016
 line: "灰とダイヤモンドの若者から、連帯の労働者まで"
+line_en: "From the young man of Ashes and Diamonds to the workers of Solidarity"
 partial: true   # 全作品ではない
 films:
   - { year: 1955, title: { ja: "世代", en: "A Generation" }, line: null }

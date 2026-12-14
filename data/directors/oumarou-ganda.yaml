@@ -6,7 +6,12 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1935
 died: 1981
 line: "ルーシュの映画の主役から、自ら撮る側へ"
+settings: [rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "From the lead in Rouch's film to filming for himself"
+genres: [drama]
+themes: [tradition, class, colonialism, migration]
 films:
-  - { year: 1969, title: { ja: "Cabascabo", en: "Cabascabo" }, line: null }
-  - { year: 1970, title: { ja: "Le Wazzou polygame", en: "The Polygamist’s Morale" }, line: null }
-  - { year: 1980, title: { ja: "L’Exilé", en: "The Exile" }, line: null }
+  - { year: 1969, title: { ja: "Cabascabo", en: "Cabascabo" }, representative: true, line: null }
+  - { year: 1970, title: { ja: "Le Wazzou polygame", en: "The Polygamist’s Morale" }, representative: true, line: null }
+  - { year: 1980, title: { ja: "L’Exilé", en: "The Exile" }, representative: true, line: null }

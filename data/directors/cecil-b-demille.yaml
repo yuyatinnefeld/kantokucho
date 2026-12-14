@@ -7,10 +7,15 @@ region: north-america
 born: 1881
 died: 1959
 line: "聖書とサーカスを、いちばん大きく見せる"
+settings: [historical, wilderness]
+artistic_identities: [formalism, humanism]
+line_en: "Making the Bible and the circus as big as possible"
+genres: [epic, drama, history]
+themes: [power, religion, honor, fate, love]
 partial: true   # 全作品ではない
 films:
   - { year: 1914, title: { ja: "スコウ・マン", en: "The Squaw Man" }, line: null }
-  - { year: 1915, title: { ja: "チート", en: "The Cheat" }, line: null }
-  - { year: 1923, title: { ja: "十誡", en: "The Ten Commandments" }, line: null }
-  - { year: 1952, title: { ja: "地上最大のショウ", en: "The Greatest Show on Earth" }, line: null }
+  - { year: 1915, title: { ja: "チート", en: "The Cheat" }, representative: true, line: null }
+  - { year: 1923, title: { ja: "十誡", en: "The Ten Commandments" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "地上最大のショウ", en: "The Greatest Show on Earth" }, representative: true, line: null }
   - { year: 1956, title: { ja: "十戒", en: "The Ten Commandments" }, line: null }

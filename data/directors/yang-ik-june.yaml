@@ -6,5 +6,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1975
 died: null
 line: "殴ることしか知らない男の、不器用な家族"
+settings: [urban, interior]
+artistic_identities: [realism, expressionism]
+line_en: "A clumsy family around a man who only knows how to hit"
+genres: [drama]
+themes: [family, body, relationship]
 films:
-  - { year: 2008, title: { ja: "息もできない", en: "Breathless" }, line: null }
+  - { year: 2008, title: { ja: "息もできない", en: "Breathless" }, representative: true, line: null }

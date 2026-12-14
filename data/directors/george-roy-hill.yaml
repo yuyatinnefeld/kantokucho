@@ -7,9 +7,14 @@ region: north-america
 born: 1921
 died: 2002
 line: "二人組の軽さで、アメリカの昔を撮る"
+settings: [wilderness, historical]
+artistic_identities: [humanism, formalism]
+line_en: "Old America through the lightness of a duo"
+genres: [comedy, drama, crime]
+themes: [fate, honor, relationship, morality, dream]
 partial: true   # 全作品ではない
 films:
-  - { year: 1969, title: { ja: "明日に向って撃て！", en: "Butch Cassidy and the Sundance Kid" }, line: null }
-  - { year: 1972, title: { ja: "スローターハウス5", en: "Slaughterhouse-Five" }, line: null }
-  - { year: 1973, title: { ja: "スティング", en: "The Sting" }, line: null }
+  - { year: 1969, title: { ja: "明日に向って撃て！", en: "Butch Cassidy and the Sundance Kid" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "スローターハウス5", en: "Slaughterhouse-Five" }, representative: true, line: null }
+  - { year: 1973, title: { ja: "スティング", en: "The Sting" }, representative: true, line: null }
   - { year: 1977, title: { ja: "スラップ・ショット", en: "Slap Shot" }, line: null }

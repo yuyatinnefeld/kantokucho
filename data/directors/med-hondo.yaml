@@ -7,7 +7,12 @@ region: africa
 born: 1936
 died: 2019
 line: "植民地に抗う人たちを、怒りの映画で撮る"
+settings: [urban, historical]
+artistic_identities: [social-critical, formalism]
+line_en: "Angry films about those who resist colonialism"
+genres: [drama, social, satire]
+themes: [colonialism, power, inequality, social-conflict]
 partial: true   # 全作品ではない
 films:
-  - { year: 1970, title: { ja: "ソレイユ・オー", en: "Soleil Ô" }, line: null }
-  - { year: 1986, title: { ja: "サラウニア", en: "Sarraounia" }, line: null }
+  - { year: 1970, title: { ja: "ソレイユ・オー", en: "Soleil Ô" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "サラウニア", en: "Sarraounia" }, representative: true, line: null }

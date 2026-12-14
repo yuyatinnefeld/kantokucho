@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1965
 died: null
 line: "自ら撮る光で、家族の傷を描く"
+settings: [interior, rural]
+artistic_identities: [poetic, realism]
+line_en: "Painting a family's wounds in light he shoots himself"
+genres: [drama]
+themes: [family, death, loneliness]
 films:
-  - { year: 2010, title: { ja: "第四張畫", en: "The Fourth Portrait" }, line: null }
-  - { year: 2019, title: { ja: "陽光普照", en: "A Sun" }, line: null }
+  - { year: 2010, title: { ja: "第四張畫", en: "The Fourth Portrait" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "陽光普照", en: "A Sun" }, representative: true, line: null }

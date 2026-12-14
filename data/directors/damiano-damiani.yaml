@@ -7,7 +7,12 @@ region: europe
 born: 1922
 died: 2013
 line: "マフィアと政治の闇を、娯楽にして撮る"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Making entertainment out of the dark side of mafia and politics"
+genres: [crime, drama]
+themes: [corruption, power, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 1962, title: { ja: "禁じられた恋の島", en: "Arturo's Island" }, line: null }
-  - { year: 1966, title: { ja: "群盗荒野を裂く", en: "A Bullet for the General" }, line: null }
+  - { year: 1962, title: { ja: "禁じられた恋の島", en: "Arturo's Island" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "群盗荒野を裂く", en: "A Bullet for the General" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1921
 died: 2014
 line: "長回しの群像で、権力の振る舞いを描く"
+settings: [rural, historical]
+artistic_identities: [formalism, social-critical]
+line_en: "Showing the conduct of power in long-take ensembles"
+genres: [drama, history]
+themes: [power, social-conflict, body]
 films:
-  - { year: 1965, title: { ja: "密告の砦", en: "The Round-Up" }, line: null }
-  - { year: 1972, title: { ja: "赤い賛美歌", en: "Red Psalm" }, line: null }
+  - { year: 1965, title: { ja: "密告の砦", en: "The Round-Up" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "赤い賛美歌", en: "Red Psalm" }, representative: true, line: null }

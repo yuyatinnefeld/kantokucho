@@ -8,9 +8,10 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1929
 died: 1989
 line: "感情が爆発するまで回し続け、気まずい夜をさらす"
+line_en: "Rolling until emotion explodes, exposing awkward nights"
 genres: [drama, romance, comedy]
-themes: [relationship, family, identity, desire, communication]
-settings: [urban, coastal]
+themes: [relationship, family, desire, communication]
+settings: [urban, coastal, interior]
 artistic_identities: [realism, expressionism, humanism, formalism]
 films:
   - { year: 1959, title: { ja: アメリカの影, en: Shadows }, representative: true, line: null }

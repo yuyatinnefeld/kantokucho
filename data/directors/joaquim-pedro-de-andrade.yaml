@@ -6,5 +6,10 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1932
 died: 1988
 line: "ブラジルの神話を、毒のある笑いで"
+settings: [rural, historical]
+artistic_identities: [absurdism, surrealism, social-critical]
+line_en: "Brazilian myth, with poisonous laughter"
+genres: [drama]
+themes: [tradition, colonialism, body]
 films:
-  - { year: 1969, title: { ja: "マクナイーマ", en: "Macunaíma" }, line: null }
+  - { year: 1969, title: { ja: "マクナイーマ", en: "Macunaíma" }, representative: true, line: null }

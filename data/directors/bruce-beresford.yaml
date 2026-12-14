@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1940
 died: null
 line: "人物をよく見て、物語を手堅く語る"
+settings: [wilderness, historical]
+artistic_identities: [humanism, realism]
+line_en: "Looking closely at people and telling stories with a steady hand"
+genres: [drama]
+themes: [class, tradition, colonialism, relationship, honor]
 films:
-  - { year: 1980, title: { ja: "英雄モラント", en: "Breaker Morant" }, line: null }
-  - { year: 1989, title: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" }, line: null }
+  - { year: 1980, title: { ja: "英雄モラント", en: "Breaker Morant" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" }, representative: true, line: null }

@@ -7,8 +7,13 @@ region: east-asia
 born: 1962
 died: null
 line: "居場所のない人たちを、やさしく見つめる"
+settings: [interior, urban]
+artistic_identities: [realism, humanism, minimalism]
+line_en: "Gently watching people with nowhere to belong"
+genres: [drama]
+themes: [love, desire, identity]
 partial: true   # 全作品ではない
 films:
-  - { year: 1995, title: { ja: "渚のシンドバッド", en: "Like Grains of Sand" }, line: null }
-  - { year: 2001, title: { ja: "ハッシュ！", en: "Hush!" }, line: null }
-  - { year: 2008, title: { ja: "ぐるりのこと。", en: "All Around Us" }, line: null }
+  - { year: 1995, title: { ja: "渚のシンドバッド", en: "Like Grains of Sand" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "ハッシュ！", en: "Hush!" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "ぐるりのこと。", en: "All Around Us" }, representative: true, line: null }

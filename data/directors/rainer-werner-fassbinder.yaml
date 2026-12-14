@@ -5,12 +5,13 @@ name: { ja: ライナー・ヴェルナー・ファスビンダー, en: Rainer W
 country: DE
 region: europe
 genres: [drama, romance, crime, comedy, social]
-themes: [class, power, relationship, desire, social-conflict]
+themes: [gender, class, relationship, desire, social-conflict]
 settings: [urban, historical]
 artistic_identities: [social-critical, expressionism, realism]
 born: 1945
 died: 1982
 line: "一年に何本も撮り、愛と搾取の関係を暴く"
+line_en: "Making several films a year to expose love and exploitation"
 partial: true   # 全作品ではない
 films:
   - { year: 1969, title: { ja: "愛は死より冷酷", en: "Love Is Colder Than Death" }, line: null }

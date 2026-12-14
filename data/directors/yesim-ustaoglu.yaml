@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1960
 died: null
 line: "トルコの土地に埋もれた、忘れられた人々"
+settings: [rural]
+artistic_identities: [poetic, social-critical, realism]
+line_en: "Forgotten people buried in the land of Turkey"
+genres: [drama]
+themes: [family, tradition, gender, memory, nature]
 films:
-  - { year: 1999, title: { ja: "Journey to the Sun", en: "Journey to the Sun" }, line: null }
-  - { year: 2008, title: { ja: "Pandora's Box", en: "Pandora's Box" }, line: null }
-  - { year: 2012, title: { ja: "Araf", en: "Araf: Somewhere in Between" }, line: null }
+  - { year: 1999, title: { ja: "Journey to the Sun", en: "Journey to the Sun" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "Pandora's Box", en: "Pandora's Box" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "Araf", en: "Araf: Somewhere in Between" }, representative: true, line: null }

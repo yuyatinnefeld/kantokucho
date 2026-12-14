@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1986
 died: null
 line: "少女の目で、生と死のあわいを撮る"
+settings: [coastal, rural]
+artistic_identities: [poetic, minimalism]
+line_en: "Filming the space between life and death through a girl's eyes"
+genres: [drama]
+themes: [family, tradition, death, gender]
 films:
-  - { year: 2017, title: { ja: "見えるもの、見えざるもの", en: "The Seen and Unseen" }, line: null }
-  - { year: 2021, title: { ja: "ユニ", en: "Yuni" }, line: null }
+  - { year: 2017, title: { ja: "見えるもの、見えざるもの", en: "The Seen and Unseen" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "ユニ", en: "Yuni" }, representative: true, line: null }

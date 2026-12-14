@@ -7,7 +7,12 @@ region: north-america
 born: 1959
 died: null
 line: "イタリア系の町の結婚を、にぎやかに撮る"
+settings: [urban, interior]
+artistic_identities: [realism, humanism]
+line_en: "A wedding in an Italian-American town, lively"
+genres: [drama, comedy]
+themes: [family, marriage, love, gender]
 partial: true   # 全作品ではない
 films:
-  - { year: 1989, title: { ja: "トゥルー・ラブ", en: "True Love" }, line: null }
-  - { year: 1991, title: { ja: "恋のドッグファイト", en: "Dogfight" }, line: null }
+  - { year: 1989, title: { ja: "トゥルー・ラブ", en: "True Love" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "恋のドッグファイト", en: "Dogfight" }, representative: true, line: null }

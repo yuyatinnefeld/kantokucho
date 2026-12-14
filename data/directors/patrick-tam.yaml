@@ -7,9 +7,14 @@ region: east-asia
 born: 1948
 died: null
 line: "色と編集で、香港の若者の焦りを撮る"
+settings: [urban]
+artistic_identities: [formalism, poetic]
+line_en: "Filming Hong Kong youth's restlessness with colour and editing"
+genres: [drama]
+themes: [memory, youth, love]
 partial: true   # 全作品ではない
 films:
-  - { year: 1981, title: { ja: "Love Massacre", en: "Love Massacre" }, line: null }
-  - { year: 1982, title: { ja: "烈火青春", en: "Nomad" }, line: null }
+  - { year: 1981, title: { ja: "Love Massacre", en: "Love Massacre" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "烈火青春", en: "Nomad" }, representative: true, line: null }
   - { year: 1987, title: { ja: "Final Victory", en: "Final Victory" }, line: null }
-  - { year: 2006, title: { ja: "父子", en: "After This Our Exile" }, line: null }
+  - { year: 2006, title: { ja: "父子", en: "After This Our Exile" }, representative: true, line: null }

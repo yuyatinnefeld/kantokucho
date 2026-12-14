@@ -7,7 +7,12 @@ region: africa
 born: 1969
 died: null
 line: "モロッコの路上の若者を、まっすぐ撮る"
+settings: [urban]
+artistic_identities: [realism, humanism]
+line_en: "Straightforwardly filming young people on Morocco's streets"
+genres: [drama]
+themes: [youth, gender, tradition, inequality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2000, title: { ja: "アリ・ザウア", en: "Ali Zaoua" }, line: null }
-  - { year: 2021, title: { ja: "カサブランカ・ビーツ", en: "Casablanca Beats" }, line: null }
+  - { year: 2000, title: { ja: "アリ・ザウア", en: "Ali Zaoua" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "カサブランカ・ビーツ", en: "Casablanca Beats" }, representative: true, line: null }

@@ -7,11 +7,16 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1960
 died: null
 line: "疾走する恋人たちを、夜のパリで撮る"
+settings: [urban]
+artistic_identities: [expressionism, poetic, surrealism]
+line_en: "Lovers racing through Paris at night"
+genres: [drama, romance, fantasy]
+themes: [love, desire, identity]
 films:
   - { year: 1984, title: { ja: "ボーイ・ミーツ・ガール", en: "Boy Meets Girl" }, line: null }
   - { year: 1986, title: { ja: "汚れた血", en: "Mauvais Sang" }, line: null }
-  - { year: 1991, title: { ja: "ポンヌフの恋人", en: "Les Amants du Pont-Neuf" }, line: null }
-  - { year: 1999, title: { ja: "ポーラX", en: "Pola X" }, line: null }
-  - { year: 2012, title: { ja: "ホーリー・モーターズ", en: "Holy Motors" }, line: null }
+  - { year: 1991, title: { ja: "ポンヌフの恋人", en: "Les Amants du Pont-Neuf" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "ポーラX", en: "Pola X" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "ホーリー・モーターズ", en: "Holy Motors" }, representative: true, line: null }
   - { year: 2021, title: { ja: "アネット", en: "Annette" }, line: null }
   - { year: 2024, title: { ja: "It's Not Me", en: "It's Not Me" }, line: null }

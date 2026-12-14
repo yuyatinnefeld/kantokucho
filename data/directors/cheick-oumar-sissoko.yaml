@@ -7,6 +7,11 @@ region: africa
 born: 1945
 died: null
 line: "マリの王と民を、寓話のように撮る"
+settings: [rural, historical]
+artistic_identities: [social-critical, humanism]
+line_en: "Mali's kings and people, told as fable"
+genres: [drama]
+themes: [colonialism, power, tradition, corruption]
 partial: true   # 全作品ではない
 films:
-  - { year: 1995, title: { ja: "ギンバ", en: "Guimba the Tyrant" }, line: null }
+  - { year: 1995, title: { ja: "ギンバ", en: "Guimba the Tyrant" }, representative: true, line: null }

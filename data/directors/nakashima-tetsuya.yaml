@@ -6,8 +6,13 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1959
 died: null
 line: "極彩色のポップで、人の暗さを描く"
+settings: [urban]
+artistic_identities: [expressionism, formalism]
+line_en: "Painting human darkness in garish pop colours"
+genres: [drama, crime]
+themes: [desire, guilt, youth, gender]
 films:
-  - { year: 2004, title: { ja: "下妻物語", en: "Kamikaze Girls" }, line: null }
-  - { year: 2006, title: { ja: "嫌われ松子の一生", en: "Memories of Matsuko" }, line: null }
-  - { year: 2010, title: { ja: "告白", en: "Confessions" }, line: null }
+  - { year: 2004, title: { ja: "下妻物語", en: "Kamikaze Girls" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "嫌われ松子の一生", en: "Memories of Matsuko" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "告白", en: "Confessions" }, representative: true, line: null }
   - { year: 2014, title: { ja: "渇き。", en: "The World of Kanako" }, line: null }

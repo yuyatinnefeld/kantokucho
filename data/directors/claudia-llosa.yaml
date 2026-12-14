@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "母の恐怖を受けついだ娘の、からだと歌"
+settings: [rural]
+artistic_identities: [poetic, expressionism, humanism]
+line_en: "A daughter who inherited her mother's fear, in body and song"
+genres: [drama]
+themes: [memory, gender, body, childhood]
 films:
-  - { year: 2009, title: { ja: "悲しみのミルク", en: "The Milk of Sorrow" }, line: null }
-  - { year: 2014, title: { ja: "Aloft", en: "Aloft" }, line: null }
+  - { year: 2009, title: { ja: "悲しみのミルク", en: "The Milk of Sorrow" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "Aloft", en: "Aloft" }, representative: true, line: null }

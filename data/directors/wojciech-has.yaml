@@ -1,0 +1,28 @@
+# ヴォイチェフ・ハス
+id: wojciech-has
+wikidata: Q1095790    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "ヴォイチェフ・イエジー・ハス", en: "Wojciech Has" }
+country: PL  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1925
+died: 2000
+line: null
+genres: [drama, fantasy]
+themes: [memory, dream, time, identity, desire]
+settings: [historical, urban]
+artistic_identities: [surrealism, poetic, formalism]
+films:
+  - { year: 1957, title: { ja: "縛り首の縄", en: "Noose" }, line: null }   # Q3225097
+  - { year: 1958, title: { ja: "Farewells", en: "Farewells" }, line: null }   # Q3230386
+  - { year: 1960, title: { ja: "共同の部屋", en: "Roomers" }, line: null }   # Q1171201
+  - { year: 1961, title: { ja: "Rozstanie", en: "Rozstanie" }, line: null }   # Q7375412
+  - { year: 1961, title: { ja: "Zloto", en: "Zloto" }, line: null }   # Q3204601
+  - { year: 1963, title: { ja: "愛される方法", en: "How to Be Loved" }, representative: true, line: null }   # Q1962773
+  - { year: 1965, title: { ja: "サラゴサの写本", en: "The Saragossa Manuscript" }, representative: true, line: null }   # Q2342429
+  - { year: 1966, title: { ja: "The Codes", en: "The Codes" }, line: null }   # Q2792170
+  - { year: 1968, title: { ja: "人形", en: "The Doll" }, line: null }   # Q2069873
+  - { year: 1973, title: { ja: "砂時計", en: "The Hour-Glass Sanatorium" }, representative: true, line: null }   # Q2297889
+  - { year: 1982, title: { ja: "An Uneventful Story", en: "An Uneventful Story" }, line: null }   # Q11791325
+  - { year: 1985, title: { ja: "Write and Fight", en: "Write and Fight" }, line: null }   # Q11818503
+  - { year: 1986, title: { ja: "Memoirs of a Sinner", en: "Memoirs of a Sinner" }, line: null }   # Q11800516
+  - { year: 1988, title: { ja: "バルタザール・コベルの驚くべき旅", en: "The Tribulations of Balthazar Kober" }, line: null }   # Q11791941

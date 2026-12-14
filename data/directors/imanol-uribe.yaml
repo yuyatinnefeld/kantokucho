@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1950
 died: null
 line: "バスクの暴力を、ひとりの男の恋から見る"
+settings: [rural, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Basque violence, seen through one man's love"
+genres: [drama, social, history]
+themes: [power, social-conflict, morality, memory]
 films:
-  - { year: 1994, title: { ja: "Días contados", en: "Running Out of Time" }, line: null }
-  - { year: 1996, title: { ja: "Bwana", en: "Bwana" }, line: null }
+  - { year: 1994, title: { ja: "Días contados", en: "Running Out of Time" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "Bwana", en: "Bwana" }, representative: true, line: null }

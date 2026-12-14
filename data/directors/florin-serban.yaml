@@ -7,7 +7,12 @@ region: europe
 born: 1975
 died: null
 line: "追いつめられた若者と家族を、硬い光で撮る"
+settings: [urban, interior]
+artistic_identities: [realism, social-critical]
+line_en: "Cornered young people and their families, in hard light"
+genres: [drama]
+themes: [youth, family, gender, corruption]
 partial: true   # 全作品ではない
 films:
-  - { year: 2010, title: { ja: "俺の笛を聞け", en: "If I Want to Whistle, I Whistle" }, line: null }
-  - { year: 2026, title: { ja: "You Don't Belong Here", en: "You Don't Belong Here" }, line: null }
+  - { year: 2010, title: { ja: "俺の笛を聞け", en: "If I Want to Whistle, I Whistle" }, representative: true, line: null }
+  - { year: 2026, title: { ja: "You Don't Belong Here", en: "You Don't Belong Here" }, representative: true, line: null }

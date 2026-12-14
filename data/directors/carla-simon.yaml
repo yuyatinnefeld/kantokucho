@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1986
 died: null
 line: "家族の夏を、子どもの目で撮る"
+settings: [rural, interior]
+artistic_identities: [poetic, realism, humanism]
+line_en: "A family's summer, seen through a child's eyes"
+genres: [drama]
+themes: [gender, childhood, death, memory, youth]
 films:
-  - { year: 2017, title: { ja: "悲しみに、こんにちは", en: "Summer 1993" }, line: null }
-  - { year: 2022, title: { ja: "太陽と桃の歌", en: "Alcarràs" }, line: null }
-  - { year: 2025, title: { ja: "Romería", en: "Romería" }, line: null }
+  - { year: 2017, title: { ja: "悲しみに、こんにちは", en: "Summer 1993" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "太陽と桃の歌", en: "Alcarràs" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "Romería", en: "Romería" }, representative: true, line: null }

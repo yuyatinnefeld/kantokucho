@@ -7,7 +7,13 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1974
 died: null
 line: "虐殺した本人たちに、その場面を演じさせる"
+settings: [rural]
+artistic_identities: [realism, social-critical, surrealism]
+line_en: "Making the perpetrators of a massacre act out the scenes themselves"
+forms: [documentary]
+genres: [social]
+themes: [power, memory, guilt]
 films:
-  - { year: 2012, title: { ja: "アクト・オブ・キリング", en: "The Act of Killing" }, co_directors: ["Christine Cynn", "Anonymous"], line: null }
-  - { year: 2014, title: { ja: "ルック・オブ・サイレンス", en: "The Look of Silence" }, line: null }
-  - { year: 2024, title: { ja: "The End", en: "The End" }, line: null }
+  - { year: 2012, title: { ja: "アクト・オブ・キリング", en: "The Act of Killing" }, co_directors: ["Christine Cynn", "Anonymous"], representative: true, line: null }
+  - { year: 2014, title: { ja: "ルック・オブ・サイレンス", en: "The Look of Silence" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "The End", en: "The End" }, representative: true, line: null }

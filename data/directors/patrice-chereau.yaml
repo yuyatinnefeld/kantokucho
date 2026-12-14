@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1944
 died: 2013
 line: "舞台の熱を、肉体の映画に持ちこむ"
+settings: [urban, historical]
+artistic_identities: [expressionism, existentialism]
+line_en: "Bringing the heat of the stage into a cinema of flesh"
+genres: [drama, history]
+themes: [desire, power, body, death, love]
 films:
-  - { year: 1994, title: { ja: "王妃マルゴ", en: "Queen Margot" }, line: null }
-  - { year: 1998, title: { ja: "愛する者よ、列車に乗れ", en: "Those Who Love Me Can Take the Train" }, line: null }
-  - { year: 2001, title: { ja: "インティマシー／親密", en: "Intimacy" }, line: null }
+  - { year: 1994, title: { ja: "王妃マルゴ", en: "Queen Margot" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "愛する者よ、列車に乗れ", en: "Those Who Love Me Can Take the Train" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "インティマシー／親密", en: "Intimacy" }, representative: true, line: null }

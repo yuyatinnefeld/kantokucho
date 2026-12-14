@@ -6,7 +6,12 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1966
 died: null
 line: "少年兵の記憶を、裁きの場で問う"
+settings: [war-torn, urban]
+artistic_identities: [realism, social-critical]
+line_en: "Questioning a child soldier's memory in a place of judgement"
+genres: [drama, war]
+themes: [death, childhood, colonialism, memory]
 films:
-  - { year: 2001, title: { ja: "Rage", en: "Rage" }, line: null }
-  - { year: 2007, title: { ja: "Ezra", en: "Ezra" }, line: null }
-  - { year: 2011, title: { ja: "One Man’s Show", en: "One Man’s Show" }, line: null }
+  - { year: 2001, title: { ja: "Rage", en: "Rage" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "Ezra", en: "Ezra" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "One Man’s Show", en: "One Man’s Show" }, representative: true, line: null }

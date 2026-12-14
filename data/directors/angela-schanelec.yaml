@@ -7,9 +7,14 @@ region: europe
 born: 1962
 died: null
 line: "説明を削り、身ぶりと間だけで撮る"
+settings: [interior, urban]
+artistic_identities: [minimalism, existentialism, formalism]
+line_en: "Cutting out explanation, filming only gestures and pauses"
+genres: [drama]
+themes: [time, relationship, loneliness]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "Marseille", en: "Marseille" }, line: null }
-  - { year: 2007, title: { ja: "Afternoon", en: "Afternoon" }, line: null }
-  - { year: 2019, title: { ja: "I Was at Home, But", en: "I Was at Home, But" }, line: null }
+  - { year: 2004, title: { ja: "Marseille", en: "Marseille" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "Afternoon", en: "Afternoon" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "I Was at Home, But", en: "I Was at Home, But" }, representative: true, line: null }
   - { year: 2023, title: { ja: "Music", en: "Music" }, line: null }

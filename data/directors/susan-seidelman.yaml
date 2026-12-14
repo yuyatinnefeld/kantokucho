@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1952
 died: null
 line: "ダウンタウンの女の子の、野心と迷い"
+settings: [urban]
+artistic_identities: [humanism, realism]
+line_en: "The ambition and doubt of a downtown girl"
+genres: [comedy]
+themes: [identity, gender, labor]
 films:
-  - { year: 1982, title: { ja: "Smithereens", en: "Smithereens" }, line: null }
-  - { year: 1985, title: { ja: "マドンナのスーザンを探して", en: "Desperately Seeking Susan" }, line: null }
+  - { year: 1982, title: { ja: "Smithereens", en: "Smithereens" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "マドンナのスーザンを探して", en: "Desperately Seeking Susan" }, representative: true, line: null }

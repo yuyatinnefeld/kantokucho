@@ -7,9 +7,14 @@ region: north-america
 born: 1946
 died: null
 line: "戦争と陰謀のアメリカを、怒りの編集で撃つ"
+settings: [war-torn, urban, historical]
+artistic_identities: [social-critical, realism, formalism]
+line_en: "Shooting at an America of war and conspiracy with furious editing"
+genres: [drama, war, history, thriller]
+themes: [power, corruption, morality, guilt, control]
 partial: true   # 全作品ではない
 films:
-  - { year: 1986, title: { ja: "プラトーン", en: "Platoon" }, line: null }
-  - { year: 1989, title: { ja: "7月4日に生まれて", en: "Born on the Fourth of July" }, line: null }
-  - { year: 1991, title: { ja: "JFK", en: "JFK" }, line: null }
+  - { year: 1986, title: { ja: "プラトーン", en: "Platoon" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "7月4日に生まれて", en: "Born on the Fourth of July" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "JFK", en: "JFK" }, representative: true, line: null }
   - { year: 1994, title: { ja: "ナチュラル・ボーン・キラーズ", en: "Natural Born Killers" }, line: null }

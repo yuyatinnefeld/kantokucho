@@ -6,5 +6,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1925
 died: 2009
 line: "戦後ソウルの絶望を、真っすぐ撮った"
+settings: [urban, war-torn]
+artistic_identities: [realism, existentialism, social-critical]
+line_en: "Straightforwardly filmed the despair of postwar Seoul"
+genres: [drama]
+themes: [class, labor, death]
 films:
-  - { year: 1961, title: { ja: "誤発弾", en: "Aimless Bullet" }, line: null }
+  - { year: 1961, title: { ja: "誤発弾", en: "Aimless Bullet" }, representative: true, line: null }

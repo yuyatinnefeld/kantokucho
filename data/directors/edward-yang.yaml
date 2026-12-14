@@ -8,9 +8,10 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1947
 died: 2007
 line: "ガラス越しの台北で、すれ違う孤独を設計する"
+line_en: "Designing passing loneliness in Taipei behind glass"
 genres: [drama, romance, crime, comedy]
-themes: [family, identity, relationship, loneliness, time]
-settings: [urban]
+themes: [childhood, family, relationship, loneliness, time]
+settings: [urban, interior]
 artistic_identities: [realism, formalism, social-critical, existentialism]
 films:
   - { year: 1983, title: { ja: 海辺の一日, en: "That Day, on the Beach" }, line: null }

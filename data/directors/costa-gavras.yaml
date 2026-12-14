@@ -7,8 +7,13 @@ region: europe
 born: 1933
 died: null
 line: "政治の暴力を、サスペンス映画で告発する"
+settings: [urban]
+artistic_identities: [social-critical, realism]
+line_en: "Denouncing political violence through suspense films"
+genres: [thriller, social, history]
+themes: [corruption, power, morality, control, surveillance]
 partial: true   # 全作品ではない
 films:
-  - { year: 1969, title: { ja: "Z", en: "Z" }, line: null }
-  - { year: 1982, title: { ja: "ミッシング", en: "Missing" }, line: null }
-  - { year: 1989, title: { ja: "ミュージック・ボックス", en: "Music Box" }, line: null }
+  - { year: 1969, title: { ja: "Z", en: "Z" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "ミッシング", en: "Missing" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "ミュージック・ボックス", en: "Music Box" }, representative: true, line: null }

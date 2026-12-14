@@ -6,6 +6,11 @@ region: north-america  # 地域コード（data/codes.yaml）
 born: 1905
 died: 1986
 line: "冷たい目で、法と欲と禁じられた題材に挑む"
+settings: [urban, interior]
+artistic_identities: [social-critical, realism, formalism]
+line_en: "With a cold eye, taking on law, desire and forbidden subjects"
+genres: [drama, thriller, crime]
+themes: [morality, guilt, corruption, power, desire]
 films:
-  - { year: 1944, title: { ja: "ローラ殺人事件", en: "Laura" }, line: null }
-  - { year: 1959, title: { ja: "或る殺人", en: "Anatomy of a Murder" }, line: null }
+  - { year: 1944, title: { ja: "ローラ殺人事件", en: "Laura" }, representative: true, line: null }
+  - { year: 1959, title: { ja: "或る殺人", en: "Anatomy of a Murder" }, representative: true, line: null }

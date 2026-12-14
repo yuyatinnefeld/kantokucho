@@ -7,7 +7,12 @@ region: europe
 born: 1929
 died: 1982
 line: "権力と労働の狂気を、皮肉な寓話にする"
+settings: [urban, interior]
+artistic_identities: [absurdism, social-critical, expressionism]
+line_en: "Turning the madness of power and labour into ironic fable"
+genres: [crime, drama, satire]
+themes: [power, corruption, control]
 partial: true   # 全作品ではない
 films:
-  - { year: 1970, title: { ja: "殺人捜査", en: "Investigation of a Citizen Above Suspicion" }, line: null }
-  - { year: 1971, title: { ja: "労働者階級は天国に入る", en: "The Working Class Goes to Heaven" }, line: null }
+  - { year: 1970, title: { ja: "殺人捜査", en: "Investigation of a Citizen Above Suspicion" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "労働者階級は天国に入る", en: "The Working Class Goes to Heaven" }, representative: true, line: null }

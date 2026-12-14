@@ -7,7 +7,12 @@ region: north-america
 born: 1959
 died: null
 line: "郊外の家族の気まずさを、意地悪く撮る"
+settings: [interior, urban]
+artistic_identities: [absurdism, social-critical]
+line_en: "Meanly filming the awkwardness of suburban families"
+genres: [comedy, drama, satire]
+themes: [desire, family, loneliness, youth, body]
 partial: true   # 全作品ではない
 films:
-  - { year: 1995, title: { ja: "ウェルカム・ドールハウス", en: "Welcome to the Dollhouse" }, line: null }
-  - { year: 1998, title: { ja: "ハピネス", en: "Happiness" }, line: null }
+  - { year: 1995, title: { ja: "ウェルカム・ドールハウス", en: "Welcome to the Dollhouse" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "ハピネス", en: "Happiness" }, representative: true, line: null }

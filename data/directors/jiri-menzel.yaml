@@ -7,7 +7,12 @@ region: europe
 born: 1938
 died: 2020
 line: "小さな町の小さな人を、とぼけた笑いで撮る"
+settings: [urban, war-torn]
+artistic_identities: [absurdism, humanism]
+line_en: "Small people in small towns, with deadpan laughter"
+genres: [comedy, drama, war]
+themes: [youth, love, power]
 partial: true   # 全作品ではない
 films:
-  - { year: 1966, title: { ja: "厳重に監視された列車", en: "Closely Watched Trains" }, line: null }
-  - { year: 1969, title: { ja: "つながれたヒバリ", en: "Larks on a String" }, line: null }
+  - { year: 1966, title: { ja: "厳重に監視された列車", en: "Closely Watched Trains" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "つながれたヒバリ", en: "Larks on a String" }, representative: true, line: null }

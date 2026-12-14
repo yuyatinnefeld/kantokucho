@@ -7,8 +7,13 @@ region: north-america
 born: 1959
 died: null
 line: "キング代弁者"   # 自分で書いた
+settings: [interior, urban]
+artistic_identities: [humanism, realism]
+line_en: "Stephen King's most faithful adapter"
+genres: [drama]
+themes: [morality, death, nature]
 films:
-  - { year: 1994, title: { ja: "ショーシャンクの空に", en: "The Shawshank Redemption" }, line: null }
-  - { year: 1999, title: { ja: "グリーンマイル", en: "The Green Mile" }, line: null }
+  - { year: 1994, title: { ja: "ショーシャンクの空に", en: "The Shawshank Redemption" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "グリーンマイル", en: "The Green Mile" }, representative: true, line: null }
   - { year: 2001, title: { ja: "マジェスティック", en: "The Majestic" }, line: null }
-  - { year: 2007, title: { ja: "ミスト", en: "The Mist" }, line: null }
+  - { year: 2007, title: { ja: "ミスト", en: "The Mist" }, representative: true, line: null }

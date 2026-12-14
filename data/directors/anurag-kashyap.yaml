@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1972
 died: null
 line: "インドの暴力と若さを、荒々しく撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical, expressionism]
+line_en: "Roughly filming the violence and youth of India"
+genres: [crime, drama]
+themes: [corruption, power, youth, desire]
 films:
-  - { year: 2004, title: { ja: "Black Friday", en: "Black Friday" }, line: null }
-  - { year: 2012, title: { ja: "ギャング・オブ・ワッセイプル", en: "Gangs of Wasseypur" }, line: null }
+  - { year: 2004, title: { ja: "Black Friday", en: "Black Friday" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "ギャング・オブ・ワッセイプル", en: "Gangs of Wasseypur" }, representative: true, line: null }

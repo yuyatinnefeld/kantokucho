@@ -6,6 +6,12 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1925
 died: 2017
 line: "新しいラテンアメリカ映画の父"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Father of the new Latin American cinema"
+forms: [documentary]
+genres: [social]
+themes: [inequality, colonialism, labor]
 films:
-  - { year: 1960, title: { ja: "Tire dié", en: "Tire dié" }, line: null }
-  - { year: 1962, title: { ja: "Los inundados", en: "Flooded Out" }, line: null }
+  - { year: 1960, title: { ja: "Tire dié", en: "Tire dié" }, representative: true, line: null }
+  - { year: 1962, title: { ja: "Los inundados", en: "Flooded Out" }, representative: true, line: null }

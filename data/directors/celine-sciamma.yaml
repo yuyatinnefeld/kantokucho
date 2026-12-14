@@ -7,9 +7,14 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1978
 died: null
 line: "少女たちの顔と視線を、ひと夏の光で撮る"
+settings: [coastal, interior]
+artistic_identities: [poetic, humanism, minimalism]
+line_en: "Girls' faces and gazes in the light of one summer"
+genres: [drama, romance]
+themes: [gender, desire, identity, youth]
 films:
   - { year: 2007, title: { ja: "水の中のつぼみ", en: "Water Lilies" }, line: null }
-  - { year: 2011, title: { ja: "トムボーイ", en: "Tomboy" }, line: null }
-  - { year: 2014, title: { ja: "ガールフッド", en: "Girlhood" }, line: null }
-  - { year: 2019, title: { ja: "燃ゆる女の肖像", en: "Portrait of a Lady on Fire" }, line: null }
+  - { year: 2011, title: { ja: "トムボーイ", en: "Tomboy" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "ガールフッド", en: "Girlhood" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "燃ゆる女の肖像", en: "Portrait of a Lady on Fire" }, representative: true, line: null }
   - { year: 2021, title: { ja: "秘密の森の、その向こう", en: "Petite Maman" }, line: null }

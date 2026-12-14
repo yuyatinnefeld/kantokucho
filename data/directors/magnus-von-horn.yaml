@@ -6,7 +6,12 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1983
 died: null
 line: "白黒の悪夢で、戦後の罪を見つめる"
+settings: [war-torn, rural]
+artistic_identities: [expressionism, existentialism]
+line_en: "Looking at postwar guilt in a black-and-white nightmare"
+genres: [drama]
+themes: [guilt, memory, death, childhood]
 films:
-  - { year: 2015, title: { ja: "The Here After", en: "The Here After" }, line: null }
-  - { year: 2020, title: { ja: "Sweat", en: "Sweat" }, line: null }
-  - { year: 2024, title: { ja: "ガール・ウィズ・ニードル", en: "The Girl with the Needle" }, line: null }
+  - { year: 2015, title: { ja: "The Here After", en: "The Here After" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "Sweat", en: "Sweat" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "ガール・ウィズ・ニードル", en: "The Girl with the Needle" }, representative: true, line: null }

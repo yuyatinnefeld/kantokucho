@@ -1,0 +1,48 @@
+# エットーレ・スコラ
+id: ettore-scola
+wikidata: Q53037    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "エットーレ・スコラ", en: "Ettore Scola" }
+country: IT  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1931
+died: 2016
+line: null
+genres: [drama, comedy, satire]
+themes: [class, family, memory]
+settings: [urban, historical]
+artistic_identities: [humanism, social-critical, realism]
+films:
+  - { year: 1964, title: { ja: "もしお許し願えれば女について話しましょう", en: "Let's Talk About Women" }, line: null }   # Q1469311
+  - { year: 1965, title: { ja: "Hard Time for Princes", en: "Hard Time for Princes" }, line: null }   # Q3821881
+  - { year: 1965, title: { ja: "Thrilling", en: "Thrilling" }, line: null }   # Q3990888
+  - { year: 1966, title: { ja: "The Devil in Love", en: "The Devil in Love" }, line: null }   # Q2894316
+  - { year: 1968, title: { ja: "Will Our Heroes Be Able to Find Their Friend Who Has Mysteriously Disappeared in Africa?", en: "Will Our Heroes Be Able to Find Their Friend Who Has Mysteriously Disappeared in Africa?" }, line: null }   # Q1583832
+  - { year: 1969, title: { ja: "Il Commissario Pepe", en: "Il Commissario Pepe" }, line: null }   # Q3221644
+  - { year: 1970, title: { ja: "ジェラシー (1970年の映画)", en: "The Pizza Triangle" }, line: null }   # Q679571
+  - { year: 1971, title: { ja: "My Name Is Rocco Papaleo", en: "My Name Is Rocco Papaleo" }, line: null }   # Q3284344
+  - { year: 1972, title: { ja: "The Most Wonderful Evening of My Life", en: "The Most Wonderful Evening of My Life" }, line: null }   # Q1158717
+  - { year: 1973, title: { ja: "Trevico-Turin: Voyage in Fiatnam", en: "Trevico-Turin: Voyage in Fiatnam" }, line: null }   # Q3998452
+  - { year: 1974, title: { ja: "あんなに愛しあったのに", en: "We All Loved Each Other So Much" }, representative: true, line: null }   # Q991511
+  - { year: 1976, title: { ja: "Down and Dirty", en: "Down and Dirty" }, representative: true, line: null }   # Q535295
+  - { year: 1976, title: { ja: "Goodnight, Ladies and Gentlemen", en: "Goodnight, Ladies and Gentlemen" }, line: null }   # Q3960397
+  - { year: 1977, title: { ja: "特別な一日", en: "A Special Day" }, representative: true, line: null }   # Q249782
+  - { year: 1977, title: { ja: "新怪物たち", en: "I nuovi mostri" }, line: null }   # Q1635122
+  - { year: 1980, title: { ja: "La terrazza", en: "La terrazza" }, line: null }   # Q647282
+  - { year: 1981, title: { ja: "パッション・ダモーレ", en: "Passion of Love" }, line: null }   # Q2666822
+  - { year: 1982, title: { ja: "That Night in Varennes", en: "That Night in Varennes" }, line: null }   # Q598994
+  - { year: 1983, title: { ja: "ル・バル", en: "Le Bal" }, line: null }   # Q1637024
+  - { year: 1984, title: { ja: "Farewell to Enrico Berlinguer", en: "Farewell to Enrico Berlinguer" }, line: null }   # Q19303
+  - { year: 1985, title: { ja: "マカロニ", en: "Macaroni" }, line: null }   # Q2617110
+  - { year: 1987, title: { ja: "Imago urbis", en: "Imago urbis" }, line: null }   # Q3796569
+  - { year: 1987, title: { ja: "ラ・ファミリア", en: "The Family" }, line: null }   # Q1212325
+  - { year: 1989, title: { ja: "スプレンドール", en: "Splendor" }, line: null }   # Q1608991
+  - { year: 1989, title: { ja: "BARに灯ともる頃", en: "What Time Is It?" }, line: null }   # Q2667340
+  - { year: 1990, title: { ja: "Captain Fracassa's Journey", en: "Captain Fracassa's Journey" }, line: null }   # Q1055185
+  - { year: 1993, title: { ja: "Mario, Maria and Mario", en: "Mario, Maria and Mario" }, line: null }   # Q3848241
+  - { year: 1995, title: { ja: "The Story of a Poor Young Man", en: "The Story of a Poor Young Man" }, line: null }   # Q733016
+  - { year: 1998, title: { ja: "星降る夜のリストランテ", en: "The Dinner" }, line: null }   # Q1573534
+  - { year: 2001, title: { ja: "Another World Is Possible", en: "Another World Is Possible" }, line: null }   # Q4003634
+  - { year: 2001, title: { ja: "不公平な競争", en: "Unfair Competition" }, line: null }   # Q643827
+  - { year: 2002, title: { ja: "Letters from Palestine", en: "Letters from Palestine" }, line: null }   # Q3831150
+  - { year: 2003, title: { ja: "Gente di Roma", en: "Gente di Roma" }, line: null }   # Q1058019
+  - { year: 2013, title: { ja: "フェデリコという不思議な存在", en: "How Strange to Be Named Federico" }, line: null }   # Q16539444

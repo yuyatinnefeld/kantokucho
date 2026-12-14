@@ -7,9 +7,14 @@ region: europe
 born: 1975
 died: null
 line: "言葉の定義のずれで、警察も革命も笑う"
+settings: [urban]
+artistic_identities: [absurdism, minimalism]
+line_en: "Laughing at police and revolution through shifts in the meaning of words"
+genres: [drama, comedy]
+themes: [morality, communication, corruption, cinema]
 partial: true   # 全作品ではない
 films:
-  - { year: 2006, title: { ja: "12:08 East of Bucharest", en: "12:08 East of Bucharest" }, line: null }
-  - { year: 2009, title: { ja: "Police, Adjective", en: "Police, Adjective" }, line: null }
-  - { year: 2015, title: { ja: "The Treasure", en: "The Treasure" }, line: null }
+  - { year: 2006, title: { ja: "12:08 East of Bucharest", en: "12:08 East of Bucharest" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Police, Adjective", en: "Police, Adjective" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "The Treasure", en: "The Treasure" }, representative: true, line: null }
   - { year: 2019, title: { ja: "ホイッスラーズ 誓いの口笛", en: "The Whistlers" }, line: null }

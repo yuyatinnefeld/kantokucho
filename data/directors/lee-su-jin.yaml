@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1977
 died: null
 line: "傷ついた少女の、静かな再出発"
+settings: [interior, urban]
+artistic_identities: [minimalism, humanism]
+line_en: "A wounded girl's quiet new start"
+genres: [drama]
+themes: [loneliness, childhood, body]
 films:
-  - { year: 2013, title: { ja: "ハン・ゴンジュ　17歳の涙", en: "Han Gong-ju" }, line: null }
-  - { year: 2019, title: { ja: "Idol", en: "Idol" }, line: null }
+  - { year: 2013, title: { ja: "ハン・ゴンジュ　17歳の涙", en: "Han Gong-ju" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "Idol", en: "Idol" }, representative: true, line: null }

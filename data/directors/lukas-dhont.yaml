@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1991
 died: null
 line: "男らしさに押しつぶされる、少年たちの体"
+settings: [rural, interior]
+artistic_identities: [poetic, humanism, realism]
+line_en: "Boys' bodies crushed by masculinity"
+genres: [drama]
+themes: [body, youth, identity]
 films:
-  - { year: 2018, title: { ja: "Girl／ガール", en: "Girl" }, line: null }
-  - { year: 2022, title: { ja: "CLOSE／クロース", en: "Close" }, line: null }
+  - { year: 2018, title: { ja: "Girl／ガール", en: "Girl" }, representative: true, line: null }
+  - { year: 2022, title: { ja: "CLOSE／クロース", en: "Close" }, representative: true, line: null }

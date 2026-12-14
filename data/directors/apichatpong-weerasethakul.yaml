@@ -7,12 +7,17 @@ region: south-southeast-asia
 born: 1970
 died: null
 line: "ジャングルの闇と精霊のそばで、観客を眠らせる"
+line_en: "Putting the audience to sleep beside the jungle dark and the spirits"
+genres: [drama, fantasy, mystery]
+themes: [nature, memory, time, death, dream]
+settings: [rural, urban, wilderness]
+artistic_identities: [poetic, surrealism, minimalism]
 films:
   - { year: 2000, title: { ja: "真昼の不思議な物体", en: "Mysterious Object at Noon" }, line: null }
   - { year: 2002, title: { ja: "ブリスフリー・ユアーズ", en: "Blissfully Yours" }, line: null }
   - { year: 2003, title: { ja: "アイアン・プッシーの大冒険", en: "The Adventure of Iron Pussy" }, co_directors: ["Michael Shaowanasai"], line: null }
-  - { year: 2004, title: { ja: "トロピカル・マラディ", en: "Tropical Malady" }, line: null }
+  - { year: 2004, title: { ja: "トロピカル・マラディ", en: "Tropical Malady" }, representative: true, line: null }
   - { year: 2006, title: { ja: "世紀の光", en: "Syndromes and a Century" }, line: null }
-  - { year: 2010, title: { ja: "ブンミおじさんの森", en: "Uncle Boonmee Who Can Recall His Past Lives" }, line: null }
+  - { year: 2010, title: { ja: "ブンミおじさんの森", en: "Uncle Boonmee Who Can Recall His Past Lives" }, representative: true, line: null }
   - { year: 2015, title: { ja: "光りの墓", en: "Cemetery of Splendour" }, line: null }
-  - { year: 2021, title: { ja: "MEMORIA メモリア", en: "Memoria" }, line: null }
+  - { year: 2021, title: { ja: "MEMORIA メモリア", en: "Memoria" }, representative: true, line: null }

@@ -7,8 +7,13 @@ region: north-america
 born: 1932
 died: 2025
 line: "壊れかけた家族と小さな町を、やさしく撮る"
+settings: [interior, rural]
+artistic_identities: [humanism, realism]
+line_en: "Gently filming broken families and small towns"
+genres: [drama]
+themes: [family, marriage, childhood, relationship, love]
 partial: true   # 全作品ではない
 films:
-  - { year: 1979, title: { ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" }, line: null }
-  - { year: 1984, title: { ja: "プレイス・イン・ザ・ハート", en: "Places in the Heart" }, line: null }
-  - { year: 1994, title: { ja: "ノーバディーズ・フール", en: "Nobody's Fool" }, line: null }
+  - { year: 1979, title: { ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "プレイス・イン・ザ・ハート", en: "Places in the Heart" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "ノーバディーズ・フール", en: "Nobody's Fool" }, representative: true, line: null }

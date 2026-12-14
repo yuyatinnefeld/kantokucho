@@ -7,10 +7,15 @@ region: east-asia
 born: 1965
 died: null
 line: "検閲に逆らい、手持ちで恋と街の熱を撮る"
+line_en: "Defying the censors, filming love and the heat of the city handheld"
+genres: [drama, romance, thriller]
+themes: [desire, love, identity, memory]
+settings: [urban]
+artistic_identities: [realism, existentialism, poetic]
 partial: true   # 全作品ではない
 films:
-  - { year: 2000, title: { ja: "ふたりの人魚", en: "Suzhou River" }, line: null }
-  - { year: 2006, title: { ja: "天安門、恋人たち", en: "Summer Palace" }, line: null }
-  - { year: 2009, title: { ja: "スプリング・フィーバー", en: "Spring Fever" }, line: null }
+  - { year: 2000, title: { ja: "ふたりの人魚", en: "Suzhou River" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "天安門、恋人たち", en: "Summer Palace" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "スプリング・フィーバー", en: "Spring Fever" }, representative: true, line: null }
   - { year: 2014, title: { ja: "ブラインド・マッサージ", en: "Blind Massage" }, line: null }
   - { year: 2024, title: { ja: "未完成の映画", en: "An Unfinished Film" }, line: null }

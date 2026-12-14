@@ -7,15 +7,20 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1940
 died: null
 line: "原色の照明と殺人で、悪夢を美しく撮る"
+settings: [urban, interior]
+artistic_identities: [expressionism, surrealism, formalism]
+line_en: "Making nightmares beautiful with primary-colour lighting and murder"
+genres: [horror, thriller, mystery]
+themes: [death, obsession, paranoia]
 partial: true   # 全作品ではない
 films:
   - { year: 1970, title: { ja: "歓びの毒牙", en: "The Bird with the Crystal Plumage" }, line: null }
   - { year: 1971, title: { ja: "わたしは目撃者", en: "The Cat o' Nine Tails" }, line: null }
   - { year: 1971, title: { ja: "4匹の蝿", en: "Four Flies on Grey Velvet" }, line: null }
-  - { year: 1975, title: { ja: "サスペリア PART2", en: "Deep Red" }, line: null }
-  - { year: 1977, title: { ja: "サスペリア", en: "Suspiria" }, line: null }
+  - { year: 1975, title: { ja: "サスペリア PART2", en: "Deep Red" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "サスペリア", en: "Suspiria" }, representative: true, line: null }
   - { year: 1980, title: { ja: "インフェルノ", en: "Inferno" }, line: null }
-  - { year: 1982, title: { ja: "シャドー", en: "Tenebrae" }, line: null }
+  - { year: 1982, title: { ja: "シャドー", en: "Tenebrae" }, representative: true, line: null }
   - { year: 1985, title: { ja: "フェノミナ", en: "Phenomena" }, line: null }
   - { year: 1987, title: { ja: "オペラ座 血の喝采", en: "Opera" }, line: null }
   - { year: 1998, title: { ja: "オペラ座の怪人", en: "The Phantom of the Opera" }, line: null }

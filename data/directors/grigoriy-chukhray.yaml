@@ -1,0 +1,20 @@
+# グリゴリー・チュフライ
+id: grigoriy-chukhray
+wikidata: Q466155    # 2026-12-14 に Wikidata から取り込み（npm run import）
+name: { ja: "グリゴーリ・チュフライ", en: "Grigoriy Chukhray" }
+country: SU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1921
+died: 2001
+line: null
+genres: [war, drama, romance]
+themes: [love, death, honor, family]
+settings: [war-torn, rural]
+artistic_identities: [humanism, realism, poetic]
+films:
+  - { year: 1956, title: { ja: "女狙撃兵マリュートカ", en: "The Forty-First" }, representative: true, line: null }   # Q2445353
+  - { year: 1959, title: { ja: "誓いの休暇", en: "Ballad of a Soldier" }, representative: true, line: null }   # Q1305092
+  - { year: 1961, title: { ja: "Clear Skies", en: "Clear Skies" }, representative: true, line: null }   # Q2394071
+  - { year: 1965, title: { ja: "There Was an Old Couple", en: "There Was an Old Couple" }, line: null }   # Q3148599
+  - { year: 1978, title: { ja: "君たちのことは忘れない", en: "Untypical Story" }, line: null }   # Q4464690
+  - { year: 1979, title: { ja: "人生は素晴しい", en: "Life Is Beautiful" }, line: null }   # Q2250632

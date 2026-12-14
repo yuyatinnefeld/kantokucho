@@ -7,8 +7,13 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: null
 died: null
 line: "小津を研究した人が、建物と沈黙で撮る"
+settings: [interior, urban]
+artistic_identities: [minimalism, poetic, formalism]
+line_en: "A student of Ozu, filming with buildings and silence"
+genres: [drama]
+themes: [loneliness, communication, nature, time, memory]
 films:
-  - { year: 2017, title: { ja: "コロンバス", en: "Columbus" }, line: null }
-  - { year: 2021, title: { ja: "アフター・ヤン", en: "After Yang" }, line: null }
-  - { year: 2025, title: { ja: "A Big Bold Beautiful Journey", en: "A Big Bold Beautiful Journey" }, line: null }
+  - { year: 2017, title: { ja: "コロンバス", en: "Columbus" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "アフター・ヤン", en: "After Yang" }, representative: true, line: null }
+  - { year: 2025, title: { ja: "A Big Bold Beautiful Journey", en: "A Big Bold Beautiful Journey" }, representative: true, line: null }
   - { year: 2026, title: { ja: "zi", en: "zi" }, line: null }

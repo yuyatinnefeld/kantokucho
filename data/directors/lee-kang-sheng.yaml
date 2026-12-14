@@ -7,7 +7,12 @@ region: east-asia
 born: 1968
 died: null
 line: "ツァイ作品の顔が、自分の孤独を撮る"
+settings: [interior, urban]
+artistic_identities: [minimalism, poetic, existentialism]
+line_en: "The face of Tsai's films films his own loneliness"
+genres: [drama]
+themes: [loneliness, family, body, relationship]
 partial: true   # 全作品ではない
 films:
-  - { year: 2003, title: { ja: "不見", en: "The Missing" }, line: null }
-  - { year: 2007, title: { ja: "ヘルプ・ミー・エロス", en: "Help Me Eros" }, line: null }
+  - { year: 2003, title: { ja: "不見", en: "The Missing" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "ヘルプ・ミー・エロス", en: "Help Me Eros" }, representative: true, line: null }

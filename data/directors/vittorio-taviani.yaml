@@ -7,8 +7,13 @@ region: europe
 born: 1929
 died: 2018
 line: "兄と二人で、土地と民話の力を撮る"
+settings: [rural, historical]
+artistic_identities: [poetic, humanism, social-critical]
+line_en: "With his brother, filming the power of land and folktales"
+genres: [drama, history]
+themes: [family, tradition, memory, fate]
 partial: true   # 全作品ではない
 films:
-  - { year: 1977, title: { ja: "父／パードレ・パドローネ", en: "Padre Padrone" }, line: null }
-  - { year: 1982, title: { ja: "サン★ロレンツォの夜", en: "The Night of the Shooting Stars" }, line: null }
-  - { year: 2012, title: { ja: "塀の中のジュリアス・シーザー", en: "Caesar Must Die" }, line: null }
+  - { year: 1977, title: { ja: "父／パードレ・パドローネ", en: "Padre Padrone" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "サン★ロレンツォの夜", en: "The Night of the Shooting Stars" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "塀の中のジュリアス・シーザー", en: "Caesar Must Die" }, representative: true, line: null }

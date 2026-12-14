@@ -7,11 +7,16 @@ region: north-america
 born: 1967
 died: null
 line: "姉と二人で、この世界は作り物かと問う"
+settings: [dystopian, urban]
+artistic_identities: [formalism, existentialism]
+line_en: "With her sister, asking whether this world is fake"
+genres: [scifi, action]
+themes: [identity, control, dream]
 films:
-  - { year: 1996, title: { ja: "バウンド", en: "Bound" }, co_directors: ["Lana Wachowski"], line: null }
-  - { year: 1999, title: { ja: "マトリックス", en: "The Matrix" }, co_directors: ["Lana Wachowski"], line: null }
+  - { year: 1996, title: { ja: "バウンド", en: "Bound" }, co_directors: ["Lana Wachowski"], representative: true, line: null }
+  - { year: 1999, title: { ja: "マトリックス", en: "The Matrix" }, co_directors: ["Lana Wachowski"], representative: true, line: null }
   - { year: 2003, title: { ja: "マトリックス リローデッド", en: "The Matrix Reloaded" }, co_directors: ["Lana Wachowski"], line: null }
   - { year: 2003, title: { ja: "マトリックス レボリューションズ", en: "The Matrix Revolutions" }, co_directors: ["Lana Wachowski"], line: null }
   - { year: 2008, title: { ja: "スピード・レーサー", en: "Speed Racer" }, co_directors: ["Lana Wachowski"], line: null }
-  - { year: 2012, title: { ja: "クラウド アトラス", en: "Cloud Atlas" }, co_directors: ["Lana Wachowski", "Tom Tykwer"], line: null }
+  - { year: 2012, title: { ja: "クラウド アトラス", en: "Cloud Atlas" }, co_directors: ["Lana Wachowski", "Tom Tykwer"], representative: true, line: null }
   - { year: 2015, title: { ja: "ジュピター", en: "Jupiter Ascending" }, co_directors: ["Lana Wachowski"], line: null }

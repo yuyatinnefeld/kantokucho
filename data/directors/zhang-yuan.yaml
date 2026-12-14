@@ -7,9 +7,14 @@ region: east-asia
 born: 1963
 died: null
 line: "北京のロックと周縁の人を、地下で撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Beijing rock and people on the margins, filmed underground"
+genres: [drama]
+themes: [identity, youth, migration, gender]
 partial: true   # 全作品ではない
 films:
-  - { year: 1990, title: { ja: "Mama", en: "Mama" }, line: null }
-  - { year: 1993, title: { ja: "北京バスターズ", en: "Beijing Bastards" }, line: null }
-  - { year: 1996, title: { ja: "インペリアル・パレス", en: "East Palace, West Palace" }, line: null }
+  - { year: 1990, title: { ja: "Mama", en: "Mama" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "北京バスターズ", en: "Beijing Bastards" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "インペリアル・パレス", en: "East Palace, West Palace" }, representative: true, line: null }
   - { year: 2006, title: { ja: "小さな赤い花", en: "Little Red Flowers" }, line: null }

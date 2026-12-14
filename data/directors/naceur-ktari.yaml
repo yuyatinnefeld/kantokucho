@@ -6,5 +6,10 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1943
 died: null
 line: "パリで働く移民たちの、差別と連帯"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Immigrants working in Paris: discrimination and solidarity"
+genres: [drama]
+themes: [migration, tradition, labor, colonialism]
 films:
-  - { year: 1976, title: { ja: "Les Ambassadeurs", en: "The Ambassadors" }, line: null }
+  - { year: 1976, title: { ja: "Les Ambassadeurs", en: "The Ambassadors" }, representative: true, line: null }

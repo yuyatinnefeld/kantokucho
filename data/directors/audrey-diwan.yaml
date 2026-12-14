@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1980
 died: null
 line: "選べなかった時代の女性のからだを、すぐそばで追う"
+settings: [interior, historical]
+artistic_identities: [realism, social-critical]
+line_en: "Following, up close, a woman's body in an age that gave her no choice"
+genres: [drama]
+themes: [gender, desire, control, family, youth]
 films:
-  - { year: 2021, title: { ja: "あのこと", en: "Happening" }, line: null }
-  - { year: 2024, title: { ja: "Emmanuelle", en: "Emmanuelle" }, line: null }
+  - { year: 2021, title: { ja: "あのこと", en: "Happening" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "Emmanuelle", en: "Emmanuelle" }, representative: true, line: null }

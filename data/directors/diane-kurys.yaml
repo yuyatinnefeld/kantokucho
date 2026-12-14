@@ -7,7 +7,12 @@ region: europe
 born: 1948
 died: null
 line: "母と娘たちの戦後を、自分の記憶から撮る"
+settings: [urban, historical]
+artistic_identities: [humanism, realism]
+line_en: "Postwar mothers and daughters, from her own memories"
+genres: [drama]
+themes: [youth, family, memory]
 partial: true   # 全作品ではない
 films:
-  - { year: 1977, title: { ja: "ペパーミント・ソーダ", en: "Peppermint Soda" }, line: null }
-  - { year: 1983, title: { ja: "女ともだち", en: "Entre Nous" }, line: null }
+  - { year: 1977, title: { ja: "ペパーミント・ソーダ", en: "Peppermint Soda" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "女ともだち", en: "Entre Nous" }, representative: true, line: null }

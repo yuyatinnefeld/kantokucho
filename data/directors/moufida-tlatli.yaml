@@ -7,7 +7,12 @@ region: africa  # 地域コード（data/codes.yaml）
 born: 1947
 died: 2021
 line: "宮殿の台所から、女たちの沈黙を撮る"
+settings: [interior, historical]
+artistic_identities: [poetic, realism, humanism]
+line_en: "Women's silence, from the kitchen of a palace"
+genres: [drama]
+themes: [desire, class, tradition, memory]
 films:
-  - { year: 1994, title: { ja: "The Silences of the Palace", en: "The Silences of the Palace" }, line: null }
-  - { year: 2000, title: { ja: "The Season of Men", en: "The Season of Men" }, line: null }
-  - { year: 2004, title: { ja: "Nadia and Sarra", en: "Nadia and Sarra" }, line: null }
+  - { year: 1994, title: { ja: "The Silences of the Palace", en: "The Silences of the Palace" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "The Season of Men", en: "The Season of Men" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "Nadia and Sarra", en: "Nadia and Sarra" }, representative: true, line: null }

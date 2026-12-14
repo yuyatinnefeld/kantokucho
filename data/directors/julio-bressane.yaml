@@ -6,5 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1946
 died: null
 line: "物語を壊す、シネマ・マージナルの旗手"
+settings: [urban]
+artistic_identities: [surrealism, formalism]
+line_en: "Standard-bearer of Cinema Marginal, breaking stories apart"
+forms: [experimental]
+genres: [drama]
+themes: [dream, cinema, body]
 films:
-  - { year: 1969, title: { ja: "Matou a Família e Foi ao Cinema", en: "Killed the Family and Went to the Movies" }, line: null }
+  - { year: 1969, title: { ja: "Matou a Família e Foi ao Cinema", en: "Killed the Family and Went to the Movies" }, representative: true, line: null }

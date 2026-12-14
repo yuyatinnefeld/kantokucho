@@ -7,10 +7,15 @@ region: east-asia
 born: 1933
 died: 2022
 line: "女と国家と時間を、冷たく美しい画で撮る"
+settings: [historical, interior]
+artistic_identities: [formalism, existentialism]
+line_en: "Women, nation and time, in cold and beautiful images"
+genres: [drama]
+themes: [desire, gender, memory]
 partial: true   # 全作品ではない
 films:
   - { year: 1960, title: { ja: "ろくでなし", en: "Good-for-Nothing" }, line: null }
-  - { year: 1962, title: { ja: "秋津温泉", en: "Akitsu Springs" }, line: null }
-  - { year: 1969, title: { ja: "エロス+虐殺", en: "Eros + Massacre" }, line: null }
+  - { year: 1962, title: { ja: "秋津温泉", en: "Akitsu Springs" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "エロス+虐殺", en: "Eros + Massacre" }, representative: true, line: null }
   - { year: 1973, title: { ja: "戒厳令", en: "Coup d'État" }, line: null }
   - { year: 1986, title: { ja: "人間の約束", en: "A Promise" }, line: null }

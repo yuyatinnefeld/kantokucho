@@ -7,6 +7,11 @@ region: europe
 born: 1967
 died: null
 line: "プラハの夜の偶然を、ばらばらにつなぐ"
+settings: [urban]
+artistic_identities: [absurdism, formalism]
+line_en: "Linking the chance events of a Prague night in pieces"
+genres: [comedy]
+themes: [everyday-life, communication, relationship, dream]
 partial: true   # 全作品ではない
 films:
-  - { year: 1997, title: { ja: "ボタン屋", en: "Buttoners" }, line: null }
+  - { year: 1997, title: { ja: "ボタン屋", en: "Buttoners" }, representative: true, line: null }

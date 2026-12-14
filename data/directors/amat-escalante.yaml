@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1979
 died: null
 line: "メキシコの暴力を、冷たく突きつける"
+settings: [rural, urban]
+artistic_identities: [realism, expressionism, social-critical]
+line_en: "Coldly confronting us with violence in Mexico"
+genres: [drama, crime]
+themes: [power, desire, body, corruption]
 films:
-  - { year: 2013, title: { ja: "エリ", en: "Heli" }, line: null }
-  - { year: 2016, title: { ja: "触手", en: "The Untamed" }, line: null }
+  - { year: 2013, title: { ja: "エリ", en: "Heli" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "触手", en: "The Untamed" }, representative: true, line: null }

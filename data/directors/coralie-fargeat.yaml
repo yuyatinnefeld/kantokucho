@@ -7,6 +7,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1976
 died: null
 line: "若さを求める体を、血と過剰で切り裂く"
+settings: [interior, wilderness]
+artistic_identities: [expressionism, social-critical]
+line_en: "Slashing the body that craves youth with blood and excess"
+genres: [horror, thriller]
+themes: [gender, body, desire, control]
 films:
-  - { year: 2017, title: { ja: "REVENGE リベンジ", en: "Revenge" }, line: null }
-  - { year: 2024, title: { ja: "サブスタンス", en: "The Substance" }, line: null }
+  - { year: 2017, title: { ja: "REVENGE リベンジ", en: "Revenge" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "サブスタンス", en: "The Substance" }, representative: true, line: null }

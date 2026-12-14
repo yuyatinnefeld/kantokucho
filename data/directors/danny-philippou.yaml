@@ -7,6 +7,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1992
 died: null
 line: "YouTubeの双子が、降霊ホラーで長編デビュー"
+settings: [interior, urban]
+artistic_identities: [expressionism]
+line_en: "YouTube twins make their feature debut with a séance horror"
+genres: [horror]
+themes: [death, family, body, obsession]
 films:
-  - { year: 2022, title: { ja: "TALK TO ME トーク・トゥ・ミー", en: "Talk to Me" }, co_directors: ["Michael Philippou"], line: null }
-  - { year: 2025, title: { ja: "Bring Her Back", en: "Bring Her Back" }, co_directors: ["Michael Philippou"], line: null }
+  - { year: 2022, title: { ja: "TALK TO ME トーク・トゥ・ミー", en: "Talk to Me" }, co_directors: ["Michael Philippou"], representative: true, line: null }
+  - { year: 2025, title: { ja: "Bring Her Back", en: "Bring Her Back" }, co_directors: ["Michael Philippou"], representative: true, line: null }

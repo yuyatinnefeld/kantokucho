@@ -7,9 +7,14 @@ region: north-america
 born: 1925
 died: 1984
 line: "滅びゆく男たちを、スローモーションの血で送る"
+settings: [rural, historical, wilderness]
+artistic_identities: [existentialism, expressionism, social-critical]
+line_en: "Sending off dying men with slow-motion blood"
+genres: [action, crime, drama, history]
+themes: [honor, death, revenge, power]
 films:
-  - { year: 1962, title: { ja: "昼下りの決斗", en: "Ride the High Country" }, line: null }
-  - { year: 1969, title: { ja: "ワイルドバンチ", en: "The Wild Bunch" }, line: null }
-  - { year: 1971, title: { ja: "わらの犬", en: "Straw Dogs" }, line: null }
+  - { year: 1962, title: { ja: "昼下りの決斗", en: "Ride the High Country" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "ワイルドバンチ", en: "The Wild Bunch" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "わらの犬", en: "Straw Dogs" }, representative: true, line: null }
   - { year: 1973, title: { ja: "ビリー・ザ・キッド／21才の生涯", en: "Pat Garrett and Billy the Kid" }, line: null }
   - { year: 1974, title: { ja: "ガルシアの首", en: "Bring Me the Head of Alfredo Garcia" }, line: null }

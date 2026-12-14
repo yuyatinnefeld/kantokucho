@@ -7,7 +7,12 @@ region: europe
 born: 1968
 died: null
 line: "失業した男たちを、苦い笑いで撮る"
+settings: [urban]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Filming unemployed men with bitter laughter"
+genres: [drama, comedy]
+themes: [class, inequality, labor, everyday-life, corruption]
 partial: true   # 全作品ではない
 films:
-  - { year: 2002, title: { ja: "月曜日にひなたぼっこ", en: "Mondays in the Sun" }, line: null }
-  - { year: 2021, title: { ja: "ベスト・ボス", en: "The Good Boss" }, line: null }
+  - { year: 2002, title: { ja: "月曜日にひなたぼっこ", en: "Mondays in the Sun" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "ベスト・ボス", en: "The Good Boss" }, representative: true, line: null }

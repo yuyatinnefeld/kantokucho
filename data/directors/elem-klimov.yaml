@@ -7,10 +7,15 @@ region: europe
 born: 1933
 died: 2003
 line: "少年の顔が老いるまで、戦争を見せ続ける"
+settings: [war-torn, rural]
+artistic_identities: [expressionism, realism, existentialism]
+line_en: "Showing the war until a boy's face grows old"
+genres: [war, drama]
+themes: [death, memory, power]
 films:
   - { year: 1964, title: { ja: "Welcome, or No Trespassing", en: "Welcome, or No Trespassing" }, line: null }
   - { year: 1965, title: { ja: "Adventures of a Dentist", en: "Adventures of a Dentist" }, line: null }
   - { year: 1970, title: { ja: "Sport, Sport, Sport", en: "Sport, Sport, Sport" }, line: null }
-  - { year: 1975, title: { ja: "ロマノフ王朝の最期", en: "Agony" }, line: null }
-  - { year: 1983, title: { ja: "Farewell", en: "Farewell" }, line: null }
-  - { year: 1985, title: { ja: "炎628", en: "Come and See" }, line: null }
+  - { year: 1975, title: { ja: "ロマノフ王朝の最期", en: "Agony" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "Farewell", en: "Farewell" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "炎628", en: "Come and See" }, representative: true, line: null }

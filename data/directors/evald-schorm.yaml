@@ -6,5 +6,10 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1931
 died: 1988
 line: "理想に疲れた若者の、毎日の勇気"
+settings: [urban]
+artistic_identities: [existentialism, humanism, social-critical]
+line_en: "The daily courage of young people tired of ideals"
+genres: [drama]
+themes: [identity, morality, loneliness]
 films:
-  - { year: 1964, title: { ja: "Everyday Courage", en: "Everyday Courage" }, line: null }
+  - { year: 1964, title: { ja: "Everyday Courage", en: "Everyday Courage" }, representative: true, line: null }

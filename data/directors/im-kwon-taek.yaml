@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1934
 died: null
 line: "韓国の伝統と痛みを、百本以上撮った"
+settings: [rural, historical]
+artistic_identities: [poetic, realism, humanism]
+line_en: "Over a hundred films of Korea's traditions and pain"
+genres: [drama]
+themes: [tradition, colonialism, body]
 films:
-  - { year: 1993, title: { ja: "風の丘を越えて／西便制", en: "Sopyonje" }, line: null }
-  - { year: 2002, title: { ja: "酔画仙", en: "Chihwaseon" }, line: null }
+  - { year: 1993, title: { ja: "風の丘を越えて／西便制", en: "Sopyonje" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "酔画仙", en: "Chihwaseon" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1941
 died: 2011
 line: "迷宮のような物語を、亡命先のパリで撮る"
+settings: [interior]
+artistic_identities: [surrealism, poetic, formalism]
+line_en: "Labyrinthine stories, made in exile in Paris"
+genres: [drama, fantasy]
+themes: [dream, memory, cinema]
 films:
-  - { year: 1978, title: { ja: "盗まれた絵の仮説", en: "The Hypothesis of the Stolen Painting" }, line: null }
-  - { year: 1999, title: { ja: "見出された時", en: "Time Regained" }, line: null }
+  - { year: 1978, title: { ja: "盗まれた絵の仮説", en: "The Hypothesis of the Stolen Painting" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "見出された時", en: "Time Regained" }, representative: true, line: null }

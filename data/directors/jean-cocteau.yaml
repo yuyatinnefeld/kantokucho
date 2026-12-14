@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1889
 died: 1963
 line: "詩人が鏡をくぐって、死の国へ行く"
+settings: [interior]
+artistic_identities: [surrealism, poetic, formalism]
+line_en: "A poet steps through the mirror into the land of the dead"
+genres: [fantasy, romance]
+themes: [dream, love, death]
 films:
-  - { year: 1946, title: { ja: "美女と野獣", en: "Beauty and the Beast" }, line: null }
-  - { year: 1950, title: { ja: "オルフェ", en: "Orpheus" }, line: null }
+  - { year: 1946, title: { ja: "美女と野獣", en: "Beauty and the Beast" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "オルフェ", en: "Orpheus" }, representative: true, line: null }

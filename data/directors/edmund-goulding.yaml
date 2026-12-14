@@ -7,9 +7,14 @@ region: europe
 born: 1891
 died: 1959
 line: "大スターを、ひとつのホテルに集める"
+settings: [interior, urban]
+artistic_identities: [humanism, formalism]
+line_en: "Gathering great stars in a single hotel"
+genres: [drama, romance]
+themes: [love, class, relationship, desire]
 partial: true   # 全作品ではない
 films:
-  - { year: 1932, title: { ja: "グランド・ホテル", en: "Grand Hotel" }, line: null }
-  - { year: 1939, title: { ja: "愛の勝利", en: "Dark Victory" }, line: null }
+  - { year: 1932, title: { ja: "グランド・ホテル", en: "Grand Hotel" }, representative: true, line: null }
+  - { year: 1939, title: { ja: "愛の勝利", en: "Dark Victory" }, representative: true, line: null }
   - { year: 1946, title: { ja: "剃刀の刃", en: "The Razor's Edge" }, line: null }
-  - { year: 1947, title: { ja: "悪魔の往く町", en: "Nightmare Alley" }, line: null }
+  - { year: 1947, title: { ja: "悪魔の往く町", en: "Nightmare Alley" }, representative: true, line: null }

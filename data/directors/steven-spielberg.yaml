@@ -7,10 +7,11 @@ region: north-america
 born: 1946
 died: null
 line: "空を見上げる子どもの顔で、驚きを撮る"
+line_en: "Filming wonder in the face of a child looking up at the sky"
 partial: true   # 全作品ではない
 genres: [drama, scifi, war, horror, comedy]
-themes: [family, human-nature, fate, memory, identity]
-settings: [urban, rural, coastal, war-torn, historical]
+themes: [cinema, family, human-nature, fate, memory]
+settings: [urban, rural, war-torn, historical]
 artistic_identities: [humanism, formalism, poetic]
 films:
   - { year: 1971, title: { ja: "激突!", en: "Duel" }, line: null }

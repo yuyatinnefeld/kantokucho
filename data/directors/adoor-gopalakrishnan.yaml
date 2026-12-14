@@ -6,6 +6,11 @@ region: south-southeast-asia  # 地域コード（data/codes.yaml）
 born: 1941
 died: null
 line: "ケーララの家に澱む停滞を見つめる"
+settings: [rural, interior]
+artistic_identities: [realism, social-critical, minimalism]
+line_en: "Watching the stagnation that settles in a Kerala house"
+genres: [drama]
+themes: [tradition, class, time, inequality]
 films:
-  - { year: 1972, title: { ja: "Swayamvaram", en: "Swayamvaram" }, line: null }
-  - { year: 1981, title: { ja: "Elippathayam", en: "Rat-Trap" }, line: null }
+  - { year: 1972, title: { ja: "Swayamvaram", en: "Swayamvaram" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "Elippathayam", en: "Rat-Trap" }, representative: true, line: null }

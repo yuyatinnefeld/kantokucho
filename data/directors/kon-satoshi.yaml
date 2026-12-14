@@ -7,8 +7,14 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1963
 died: 2010
 line: "夢と現実の境目を、編集でつなぎ替える"
+settings: [urban]
+artistic_identities: [surrealism, formalism, poetic]
+line_en: "Re-splicing the border between dream and reality through editing"
+forms: [animation]
+genres: [fantasy, thriller, scifi]
+themes: [identity, dream, memory, obsession]
 films:
-  - { year: 1997, title: { ja: "PERFECT BLUE", en: "Perfect Blue" }, line: null }
-  - { year: 2001, title: { ja: "千年女優", en: "Millennium Actress" }, line: null }
+  - { year: 1997, title: { ja: "PERFECT BLUE", en: "Perfect Blue" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "千年女優", en: "Millennium Actress" }, representative: true, line: null }
   - { year: 2003, title: { ja: "東京ゴッドファーザーズ", en: "Tokyo Godfathers" }, line: null }
-  - { year: 2006, title: { ja: "パプリカ", en: "Paprika" }, line: null }
+  - { year: 2006, title: { ja: "パプリカ", en: "Paprika" }, representative: true, line: null }

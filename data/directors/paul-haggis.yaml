@@ -7,8 +7,13 @@ region: north-america
 born: 1953
 died: null
 line: "街ですれ違う人たちの偏見を、交差させて撮る"
+settings: [urban]
+artistic_identities: [social-critical, humanism]
+line_en: "Crossing the prejudices of people who pass in the city"
+genres: [drama]
+themes: [class, identity, inequality, communication, morality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2004, title: { ja: "クラッシュ", en: "Crash" }, line: null }
-  - { year: 2007, title: { ja: "告発のとき", en: "In the Valley of Elah" }, line: null }
-  - { year: 2010, title: { ja: "スリーデイズ", en: "The Next Three Days" }, line: null }
+  - { year: 2004, title: { ja: "クラッシュ", en: "Crash" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "告発のとき", en: "In the Valley of Elah" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "スリーデイズ", en: "The Next Three Days" }, representative: true, line: null }

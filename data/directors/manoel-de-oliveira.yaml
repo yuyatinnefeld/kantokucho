@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1908
 died: 2015
 line: "百歳を越えても、言葉と美の映画を撮る"
+settings: [urban, historical]
+artistic_identities: [poetic, formalism]
+line_en: "Still making films of words and beauty past a hundred"
+genres: [drama]
+themes: [time, memory, religion, cinema]
 films:
-  - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, line: null }
-  - { year: 1993, title: { ja: "アブラハム渓谷", en: "Abraham’s Valley" }, line: null }
+  - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "アブラハム渓谷", en: "Abraham’s Valley" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: east-asia  # 地域コード（data/codes.yaml）
 born: 1955
 died: null
 line: "民主化の時代を、労働者の目で撮った"
+settings: [urban]
+artistic_identities: [realism, social-critical]
+line_en: "Filming the democratization era through workers' eyes"
+genres: [drama]
+themes: [class, labor, social-conflict]
 films:
-  - { year: 1988, title: { ja: "チルスとマンス", en: "Chilsu and Mansu" }, line: null }
-  - { year: 1995, title: { ja: "美しき青年 チョン・テイル", en: "A Single Spark" }, line: null }
+  - { year: 1988, title: { ja: "チルスとマンス", en: "Chilsu and Mansu" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "美しき青年 チョン・テイル", en: "A Single Spark" }, representative: true, line: null }

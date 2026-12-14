@@ -7,7 +7,12 @@ region: europe
 born: 1950
 died: null
 line: "アイルランドの政治と欲望を、夢のように撮る"
+settings: [rural, urban]
+artistic_identities: [surrealism, expressionism, poetic]
+line_en: "Irish politics and desire, filmed like a dream"
+genres: [drama, thriller, fantasy]
+themes: [identity, desire, fate]
 partial: true   # 全作品ではない
 films:
-  - { year: 1992, title: { ja: "クライング・ゲーム", en: "The Crying Game" }, line: null }
-  - { year: 1996, title: { ja: "マイケル・コリンズ", en: "Michael Collins" }, line: null }
+  - { year: 1992, title: { ja: "クライング・ゲーム", en: "The Crying Game" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "マイケル・コリンズ", en: "Michael Collins" }, representative: true, line: null }

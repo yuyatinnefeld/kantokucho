@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1969
 died: null
 line: "悲しみと怒りを、恐怖の形にする"
+settings: [interior, wilderness]
+artistic_identities: [expressionism, existentialism]
+line_en: "Giving grief and anger the shape of fear"
+genres: [horror]
+themes: [family, death, gender, body]
 films:
-  - { year: 2014, title: { ja: "ババドック 暗闇の魔物", en: "The Babadook" }, line: null }
-  - { year: 2018, title: { ja: "ナイチンゲール", en: "The Nightingale" }, line: null }
+  - { year: 2014, title: { ja: "ババドック 暗闇の魔物", en: "The Babadook" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "ナイチンゲール", en: "The Nightingale" }, representative: true, line: null }

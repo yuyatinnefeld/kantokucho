@@ -6,6 +6,11 @@ region: oceania  # 地域コード（data/codes.yaml）
 born: 1956
 died: null
 line: "霧の中の孤独を、絵のように撮る"
+settings: [wilderness, historical]
+artistic_identities: [poetic, surrealism]
+line_en: "Loneliness in the mist, filmed like paintings"
+genres: [drama, fantasy]
+themes: [fate, nature, religion]
 films:
-  - { year: 1984, title: { ja: "Vigil", en: "Vigil" }, line: null }
-  - { year: 1988, title: { ja: "ナビゲーター", en: "The Navigator: A Medieval Odyssey" }, line: null }
+  - { year: 1984, title: { ja: "Vigil", en: "Vigil" }, representative: true, line: null }
+  - { year: 1988, title: { ja: "ナビゲーター", en: "The Navigator: A Medieval Odyssey" }, representative: true, line: null }

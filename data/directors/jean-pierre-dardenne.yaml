@@ -7,12 +7,17 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1951
 died: null
 line: "弟と二人、手持ちカメラで働く人の背中を追う"
+line_en: "With his brother, following the backs of working people handheld"
+genres: [drama, social]
+themes: [labor, childhood, morality, class, guilt]
+settings: [urban]
+artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
 films:
   - { year: 1996, title: { ja: "イゴールの約束", en: "La Promesse" }, co_directors: ["Luc Dardenne"], line: null }
-  - { year: 1999, title: { ja: "ロゼッタ", en: "Rosetta" }, co_directors: ["Luc Dardenne"], line: null }
-  - { year: 2002, title: { ja: "息子のまなざし", en: "The Son" }, co_directors: ["Luc Dardenne"], line: null }
-  - { year: 2005, title: { ja: "ある子供", en: "L'Enfant" }, co_directors: ["Luc Dardenne"], line: null }
+  - { year: 1999, title: { ja: "ロゼッタ", en: "Rosetta" }, co_directors: ["Luc Dardenne"], representative: true, line: null }
+  - { year: 2002, title: { ja: "息子のまなざし", en: "The Son" }, co_directors: ["Luc Dardenne"], representative: true, line: null }
+  - { year: 2005, title: { ja: "ある子供", en: "L'Enfant" }, co_directors: ["Luc Dardenne"], representative: true, line: null }
   - { year: 2008, title: { ja: "ロルナの祈り", en: "Lorna's Silence" }, co_directors: ["Luc Dardenne"], line: null }
   - { year: 2011, title: { ja: "少年と自転車", en: "The Kid with a Bike" }, co_directors: ["Luc Dardenne"], line: null }
   - { year: 2014, title: { ja: "サンドラの週末", en: "Two Days, One Night" }, co_directors: ["Luc Dardenne"], line: null }

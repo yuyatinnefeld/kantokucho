@@ -7,7 +7,12 @@ region: north-america
 born: 1959
 died: null
 line: "黒人の家族の痛みを、大きなメロドラマにする"
+settings: [urban, interior]
+artistic_identities: [social-critical, humanism]
+line_en: "Making Black families' pain into big melodrama"
+genres: [drama]
+themes: [class, family, inequality]
 partial: true   # 全作品ではない
 films:
-  - { year: 2009, title: { ja: "プレシャス", en: "Precious" }, line: null }
-  - { year: 2013, title: { ja: "大統領の執事の涙", en: "The Butler" }, line: null }
+  - { year: 2009, title: { ja: "プレシャス", en: "Precious" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "大統領の執事の涙", en: "The Butler" }, representative: true, line: null }

@@ -6,6 +6,11 @@ region: europe  # 地域コード（data/codes.yaml）
 born: 1930
 died: 1997
 line: "ベルイマンに逆らい、外の光と労働者を撮る"
+settings: [urban, rural]
+artistic_identities: [realism, social-critical, humanism]
+line_en: "Defying Bergman, filming outdoor light and working people"
+genres: [drama]
+themes: [love, class, labor, relationship]
 films:
-  - { year: 1967, title: { ja: "みじかくも美しく燃え", en: "Elvira Madigan" }, line: null }
-  - { year: 1969, title: { ja: "Ådalen 31", en: "Ådalen 31" }, line: null }
+  - { year: 1967, title: { ja: "みじかくも美しく燃え", en: "Elvira Madigan" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "Ådalen 31", en: "Ådalen 31" }, representative: true, line: null }

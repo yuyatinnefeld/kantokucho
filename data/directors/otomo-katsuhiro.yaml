@@ -7,8 +7,14 @@ region: east-asia
 born: 1954
 died: null
 line: "壊れゆく都市を、緻密な線で描きこむ"
+settings: [urban, dystopian, post-apocalyptic]
+artistic_identities: [expressionism, formalism]
+line_en: "Drawing a crumbling city in meticulous lines"
+forms: [animation]
+genres: [scifi, action]
+themes: [power, control, body, youth]
 films:
-  - { year: 1988, title: { ja: "AKIRA", en: "Akira" }, line: null }
+  - { year: 1988, title: { ja: "AKIRA", en: "Akira" }, representative: true, line: null }
   - { year: 1991, title: { ja: "ワールド・アパートメント・ホラー", en: "World Apartment Horror" }, line: null }
-  - { year: 2004, title: { ja: "スチームボーイ", en: "Steamboy" }, line: null }
+  - { year: 2004, title: { ja: "スチームボーイ", en: "Steamboy" }, representative: true, line: null }
   - { year: 2007, title: { ja: "蟲師", en: "Mushi-Shi" }, line: null }

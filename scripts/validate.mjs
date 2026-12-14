@@ -41,10 +41,12 @@ export function validate(data = loadData()) {
     if (d.status != null && d.status !== 'unverified') errors.push(`${where}: status は unverified か、書かない（照合済み）`);
     if (d.status == null && d.role !== 'critic' && !(d.films || []).length) errors.push(`${where}: 照合済みの監督には films が必要（照合前なら status: unverified）`);
     for (const genre of checkTags(d.genres, 'genres', where)) if (!genres.has(genre)) errors.push(`${where}: 未対応のgenre「${genre}」（GENRESの定義にある値を使う）`);
-    for (const theme of checkTags(d.themes, 'themes', where)) if (['city', 'spectacle'].includes(theme)) errors.push(`${where}: theme「${theme}」は廃止。setting または artistic_identities に移す`);
+    for (const theme of checkTags(d.themes, 'themes', where)) if (!data.tags?.themes?.[theme]) errors.push(`${where}: 未対応のtheme「${theme}」（data/tags.yaml の themes）`);
+    for (const form of checkTags(d.forms, 'forms', where)) if (!data.tags?.forms?.[form]) errors.push(`${where}: 未対応のform「${form}」（data/tags.yaml の forms）`);
     for (const setting of checkTags(d.settings, 'settings', where)) if (!settings.has(setting)) errors.push(`${where}: 未対応のsetting「${setting}」`);
     for (const identity of checkTags(d.artistic_identities, 'artistic_identities', where)) if (!artisticIdentities.has(identity)) errors.push(`${where}: 未対応のartistic_identity「${identity}」`);
     checkLine(d.line, where);
+    if (d.line_en != null && (typeof d.line_en !== 'string' || !d.line_en.trim())) errors.push(`${where}: line_en は文字列か省略`);
     for (const [i, f] of (d.films || []).entries()) {
       const fw = `${where} / films[${i}]`;
       if (!Number.isInteger(f.year)) errors.push(`${fw}: year は整数`);

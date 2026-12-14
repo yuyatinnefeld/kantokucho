@@ -6,6 +6,11 @@ region: latin-america  # 地域コード（data/codes.yaml）
 born: 1959
 died: null
 line: "記憶と愛の行方を、古典の語りで"
+settings: [urban]
+artistic_identities: [humanism, realism]
+line_en: "The fate of memory and love, in classical storytelling"
+genres: [drama, crime]
+themes: [memory, corruption, love]
 films:
-  - { year: 2001, title: { ja: "Son of the Bride", en: "Son of the Bride" }, line: null }
-  - { year: 2009, title: { ja: "瞳の奥の秘密", en: "The Secret in Their Eyes" }, line: null }
+  - { year: 2001, title: { ja: "Son of the Bride", en: "Son of the Bride" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "瞳の奥の秘密", en: "The Secret in Their Eyes" }, representative: true, line: null }
