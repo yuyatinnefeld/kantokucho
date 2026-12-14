@@ -154,3 +154,19 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }
 .sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
 #panel .edge .rel { margin: 6px 0 0; font-family: var(--serif); font-size: 13px; line-height: 1.8; color: var(--sub); }
+
+/* 線にマウスを乗せたときの説明 */
+#graph .lines path.hit { stroke: transparent; stroke-width: 14; pointer-events: stroke; cursor: help; }
+#graph .lines path.hot { stroke: var(--accent); stroke-width: 2.2; }
+.edge-tip { position: fixed; z-index: 30; max-width: 320px; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--card); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 14%, transparent); pointer-events: none; }
+.edge-tip[hidden] { display: none; }
+.edge-tip p { margin: 0; }
+.edge-tip .tip-who { font-size: 12px; color: var(--sub); }
+.edge-tip .tip-what, .edge-tip .tip-rel { margin-top: 6px; font-family: var(--serif); font-size: 14px; line-height: 1.75; color: var(--ink); }
+.edge-tip .tip-rel { margin-top: 8px; padding-top: 8px; border-top: 1px dotted var(--hair); font-size: 13px; color: var(--sub); }
+.edge-tip .kind { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; font-family: var(--sans); font-size: 12px; border: 1px solid var(--accent); color: var(--accent); }
+.edge-tip .kind-work { border-color: var(--work); color: var(--work); background: var(--work-soft); }
+
+/* パネルの一覧：最初の2件だけ見せ、残りは「ほかN人」にたたむ */
+.panel-rest > summary { padding: 14px 0; list-style: none; cursor: pointer; font-size: 13px; color: var(--accent); }
+.panel-rest > summary::-webkit-details-marker { display: none; }

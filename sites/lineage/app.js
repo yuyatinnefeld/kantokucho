@@ -59,8 +59,8 @@
   // 本物の家系図と同じく道ごとに枝分かれさせ、同じ枝の中で輪になる線はたどらない。
   // 押して開いた（true）・閉じた（false）監督。図の真ん中を替えたら空に戻す
   var opened = {}, rootId = null;
-  // 真ん中の監督の隣は、左右それぞれ FIRST_MAX 人まで。残りは「ほかN人」にまとめる（押すと全員）
-  var FIRST_MAX = 6, showAll = { up: false, down: false }, groupsOpen = false;
+  // 真ん中の監督の隣は、左右それぞれ FIRST_MAX 人（影響の強い順）まで。残りは「ほかN人」にたたむ（押すと全員）
+  var FIRST_MAX = 2, showAll = { up: false, down: false }, groupsOpen = false;
   var deg = {};
   DATA.influences.forEach(function (e) { deg[e.from] = (deg[e.from] || 0) + 1; deg[e.to] = (deg[e.to] || 0) + 1; });
   var KRANK = { mentor: 0, work: 2 };
@@ -92,7 +92,7 @@
           var ia = up ? a.from : a.to, ib = up ? b.from : b.to;
           return ka - kb || (deg[ib] || 0) - (deg[ia] || 0);
         });
-        if (!showAll[up ? 'up' : 'down'] && cand.length > FIRST_MAX + 1) { hidden = cand.length - FIRST_MAX; cand = cand.slice(0, FIRST_MAX); }
+        if (!showAll[up ? 'up' : 'down'] && cand.length > FIRST_MAX) { hidden = cand.length - FIRST_MAX; cand = cand.slice(0, FIRST_MAX); }
       }
       cand.forEach(function (e) {
         var next = up ? e.from : e.to;
@@ -102,7 +102,7 @@
         n.kids.push(kid);
       });
       // 「ほかN人」（または全員を出しているときの「たたむ」）を、最後の1行に置く
-      if (depth === 0 && (hidden || (showAll[up ? 'up' : 'down'] && cand.length > FIRST_MAX + 1)))
+      if (depth === 0 && (hidden || (showAll[up ? 'up' : 'down'] && cand.length > FIRST_MAX)))
         n.kids.push({ id: null, pseudo: true, hidden: hidden, depth: 1, kids: [], up: up });
       return n;
     }
@@ -207,7 +207,12 @@
           var mid = (a.x + b.x) / 2;
           var attrs = { d: 'M' + a.x + ' ' + a.y + ' C ' + mid + ' ' + a.y + ', ' + mid + ' ' + b.y + ', ' + b.x + ' ' + b.y };
           if (k.kind) attrs['class'] = 'k-' + k.kind;
-          lines.appendChild(el('path', attrs));
+          var vis = el('path', attrs);
+          lines.appendChild(vis);
+          // 線の上に来たら説明を出す。細い線でも当てやすいよう、透明の太い線を重ねる
+          var hit = el('path', { d: attrs.d, class: 'hit' });
+          bindEdgeTip(hit, vis, dir < 0 ? k.id : n.id, dir < 0 ? n.id : k.id);
+          lines.appendChild(hit);
         });
         if (n.depth === 0) return; // 真ん中は最後に1回だけ描く
         if (n.pseudo) { nodes.appendChild(moreEl(n, xOf(n), n.y + off)); return; }
@@ -244,6 +249,54 @@
       box.scrollLeft = Math.max(0, (x0 + TW / 2) / W * box.scrollWidth - box.clientWidth / 2);
     }
   }
+
+  // 線にマウスを乗せる（タッチでは押す）と、その線の説明を出す。「何を受け継いだか」と、関係の文の両方
+  var tip = h('div', 'edge-tip'); tip.hidden = true; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip);
+  var tipKey = '', tipLine = null;
+  function edgeBetween(from, to) {
+    for (var i = 0; i < DATA.influences.length; i++) if (DATA.influences[i].from === from && DATA.influences[i].to === to) return DATA.influences[i];
+    return null;
+  }
+  function placeTip(ev) {
+    var w = tip.offsetWidth, hgt = tip.offsetHeight;
+    var x = Math.min(ev.clientX + 14, window.innerWidth - w - 8), y = ev.clientY + 18;
+    if (y + hgt > window.innerHeight - 8) y = ev.clientY - hgt - 14;
+    tip.style.left = Math.max(8, x) + 'px'; tip.style.top = Math.max(8, y) + 'px';
+  }
+  function hideTip() {
+    tipKey = ''; tip.hidden = true;
+    if (tipLine) { tipLine.classList.remove('hot'); tipLine = null; }
+  }
+  function bindEdgeTip(hit, vis, from, to) {
+    var key = from + '>' + to;
+    function show(ev) {
+      var e = edgeBetween(from, to); if (!e) return;
+      if (tipLine && tipLine !== vis) tipLine.classList.remove('hot');
+      tipLine = vis; vis.classList.add('hot'); tipKey = key;
+      var fill = function () {
+        if (tipKey !== key) return;
+        tip.textContent = '';
+        tip.appendChild(h('p', 'tip-who', pick(byId[from].name) + ' → ' + pick(byId[to].name)));
+        // 出典の説明（種類つき）と、タグから決めた関係の文。ある方を両方出す
+        var what = pick(e.what);
+        if (what) {
+          var wp = h('p', 'tip-what');
+          if (e.kind && T.kind && T.kind[e.kind]) wp.appendChild(h('span', 'kind kind-' + e.kind, T.kind[e.kind]));
+          wp.appendChild(document.createTextNode(what));
+          tip.appendChild(wp);
+        }
+        if (e.rel && e.rel[LANG]) tip.appendChild(h('p', 'tip-rel', e.rel[LANG]));
+        tip.hidden = false; placeTip(ev);
+      };
+      if (e.source) fill(); else KDATA.detail(from).then(fill);
+    }
+    hit.addEventListener('mouseenter', show);
+    hit.addEventListener('mousemove', function (ev) { if (!tip.hidden && tipKey === key) placeTip(ev); });
+    hit.addEventListener('mouseleave', hideTip);
+    // タッチ：押すと出て、もう一度押すか、ほかを押すと消える
+    hit.addEventListener('click', function (ev) { ev.stopPropagation(); if (tipKey === key && !tip.hidden) hideTip(); else show(ev); });
+  }
+  document.addEventListener('click', hideTip);
 
   function edgeItem(e, otherId, dir) {
     var o = byId[otherId];
@@ -347,7 +400,20 @@
         list.open = true;
         h3.appendChild(h('span', 'count', String(s[1].length)));
         summary.appendChild(h3); list.appendChild(summary);
-        s[1].forEach(function (e) { list.appendChild(edgeItem(e, e[s[2]], s[3])); });
+        // 図と同じ順（師弟 → 影響 → 参加、同じなら線の多い監督から）で、最初の FIRST_MAX 件だけ見せ、残りは「ほかN人」にたたむ
+        var sorted = s[1].slice().sort(function (a, b) {
+          var ka = KRANK[a.kind] === undefined ? 1 : KRANK[a.kind], kb = KRANK[b.kind] === undefined ? 1 : KRANK[b.kind];
+          return ka - kb || (deg[b[s[2]]] || 0) - (deg[a[s[2]]] || 0);
+        });
+        sorted.slice(0, FIRST_MAX).forEach(function (e) { list.appendChild(edgeItem(e, e[s[2]], s[3])); });
+        if (sorted.length > FIRST_MAX) {
+          var rest = h('details', 'panel-rest'), rsum = h('summary', null, T.moreN.replace('{n}', sorted.length - FIRST_MAX));
+          rest.appendChild(rsum);
+          var moreLabel = rsum.textContent;
+          rest.addEventListener('toggle', function () { rsum.textContent = rest.open ? T.fewer : moreLabel; });
+          sorted.slice(FIRST_MAX).forEach(function (e) { rest.appendChild(edgeItem(e, e[s[2]], s[3])); });
+          list.appendChild(rest);
+        }
         col.appendChild(list);
       } else {
         var none = h('h3', null, s[0]);
