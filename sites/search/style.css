@@ -1,0 +1,32 @@
+/* さがす。書体・色は ../lineage/style.css を引き継ぐ */
+.search-page { padding: 28px 0 56px; font-family: var(--l-sans); }
+.sbar { display: flex; gap: 8px; align-items: center; }
+.sbar input { box-sizing: border-box; flex: 1; max-width: 420px; padding: 8px 14px; border: 1px solid var(--hair); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; }
+.sbar input:focus { outline: none; border-color: var(--accent); }
+.sbar button { padding: 6px 14px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--sub); font: inherit; font-size: 13px; cursor: pointer; }
+.sbar button:hover { border-color: var(--accent); color: var(--accent); }
+.schips { display: flex; flex-wrap: wrap; gap: 6px; min-height: 8px; margin: 12px 0 0; }
+.slayout { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; margin-top: 16px; align-items: start; }
+.tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.tag:hover { border-color: var(--work); }
+.tag .n { font-size: 11px; color: var(--sub); }
+.tag.on { border-color: var(--work); background: var(--work-soft); color: var(--work); }
+.tag.on .n, .tag .x { color: var(--work); }
+.tag.must { border-width: 2px; padding: 4px 11px; font-weight: 600; }
+.scat { margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--hair); }
+.scat summary { margin-bottom: 8px; font-family: var(--l-serif); font-size: 15px; letter-spacing: .08em; color: var(--ink); cursor: pointer; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.smore-tags, #smore { margin-top: 8px; padding: 4px 10px; border: 0; background: none; color: var(--accent); font: inherit; font-size: 13px; cursor: pointer; }
+#smore { display: block; margin: 16px auto 0; padding: 8px 18px; border: 1px solid var(--hair); border-radius: 999px; }
+#smore[hidden] { display: none; }
+.shead { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; font-size: 13px; color: var(--sub); }
+.shead p { margin: 0; }
+.shead select { padding: 3px 8px; border: 1px solid var(--hair); border-radius: 8px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; }
+.slist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.slist li a { display: block; height: 100%; box-sizing: border-box; padding: 10px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--card); color: var(--ink); text-decoration: none; }
+.slist li a:hover { border-color: var(--accent); }
+.slist .nm { display: block; font-family: var(--l-serif); font-size: 16px; }
+.slist .meta { display: block; margin-top: 2px; font-size: 12px; color: var(--sub); }
+.slist .hit { display: block; margin-top: 6px; font-size: 12px; color: var(--work); }
+.slist li.none, .spanel .none { grid-column: 1 / -1; color: var(--sub); font-size: 14px; }
+@media (max-width: 800px) { .slayout { grid-template-columns: minmax(0, 1fr); gap: 20px; } .slist { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } }

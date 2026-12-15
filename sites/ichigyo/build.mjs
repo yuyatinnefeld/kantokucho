@@ -712,7 +712,9 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
   const settings = (d.settings || []).map((setting) => `<a class="setting-tag" href="${home}settings/#${setting}">${esc(settingLabel(setting, lang))}</a>`).join('');
   const settingRow = settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblSetting)}</span><div class="profile-tags profile-themes">${settings}</div></div>` : '';
   const shelfRow = shelves.length ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.onShelves)}</span><div class="style-shelves">${shelves.map(({ sh }) => `<a href="${home}shelves/#${sh.id}">${esc(sh.name[lang])}</a>`).join('')}</div></div>` : '';
-  const body = [head, identities, idPanel, themeRow, settingRow, shelfRow].filter(Boolean).join('\n    ');
+  const q = [['g', d.genres], ['f', d.forms], ['t', d.themes], ['i', d.artistic_identities], ['s', d.settings]].filter(([, v]) => (v || []).length).map(([k, v]) => `${k}=${encodeURIComponent(v.join(','))}`).join('&');
+  const searchRow = q && (themes || settings || mine.length) ? `<p class="profile-search"><a href="${home}search/#${q}">${esc(t.searchSame)}</a></p>` : '';
+  const body = [head, identities, idPanel, themeRow, settingRow, shelfRow, searchRow].filter(Boolean).join('\n    ');
   return body ? `<details class="cinema-card cinema-card-style">
     <summary>${cardIcon('style')}<span class="cinema-card-text"><strong>${esc(t.styleTitle)}</strong><span>${esc(t.styleLead)}</span></span></summary>
     <div class="cinema-card-body style-body">
@@ -827,6 +829,47 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       panel.hidden = false;
     });
   });
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var input = el('input', 'cmp-find'); input.type = 'search'; input.placeholder = T.find; input.autocomplete = 'off'; input.setAttribute('aria-label', T.find);
+    var list = el('ul', 'cmp-list'), out = el('div', 'cmp-out');
+    box.appendChild(input); box.appendChild(list); box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var show = function (other) {
+      list.textContent = ''; out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; input.value = ''; input.hidden = false; });
+      out.appendChild(wrap); out.appendChild(clear); input.hidden = true;
+    };
+    input.addEventListener('input', function () {
+      var q = norm(input.value).trim(); list.textContent = '';
+      if (!q) return;
+      load().then(function () {
+        var hits = C.directors.filter(function (d) { return d.id !== me && norm([d.name.ja, d.name.en].join(' ')).indexOf(q) >= 0; }).slice(0, 8);
+        if (!hits.length) { list.appendChild(el('li', 'cmp-none', T.none)); return; }
+        hits.forEach(function (d) { var li2 = el('li'), b = el('button', null, nm(d.id)); b.type = 'button'; b.addEventListener('click', function () { show(d.id); }); li2.appendChild(b); list.appendChild(li2); });
+      });
+    });
+  }
   var cinemaMap = document.querySelector('.cinema-map');
   var lineageOpen = document.querySelector('.lineage-open');
   if (cinemaMap && lineageOpen) cinemaMap.addEventListener('click', function (ev) {
@@ -863,6 +906,10 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
     ${movementCard(c)}
     ${eraCard(c)}
   </div>
+  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting] }))}">
+    <h3 class="deep-step">${esc(t.cmpTitle)}</h3>
+    <p class="next-lead">${esc(t.cmpLead(pick(d.name, lang)))}</p>
+  </section>
   <h3 class="deep-step">${esc(t.nextWhere)}</h3>
   <p class="next-lead">${esc(t.nextLead(pick(d.name, lang)))}</p>
   ${nextSection(c)}
@@ -940,7 +987,7 @@ function lineageMap(id, idx, lang, link) {
 // 名画座の枠（観帳に置く。中身は assets/kancho.js が描く）
 const meigaza = (t) => `<section class="kan-pick" id="kanPickSec">
 <div class="ticket">
-  <div class="tk-main"><h2 class="kp-h">${t.kanPick}</h2><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><p class="kp-lead">${t.kanPickShort}</p><p class="kp-empty">${t.kanPickEmpty}</p><details class="kp-how"><summary>${t.kanPickHow}</summary><p>${t.kanPickAbout}</p></details></div>
+  <div class="tk-main"><h2 class="kp-h">${t.kanPick}</h2><button type="button" id="kanPick" class="kan-btn kan-pick-btn" data-again="${esc(t.kanPickAgain)}">${t.kanPickBtn}</button><p class="kp-empty">${t.kanPickEmpty}</p><details class="kp-how"><summary>${t.kanPickHow}</summary><p>${t.kanPickAbout}</p></details></div>
   <div class="tk-stub"><span class="tk-admit">${t.kanAdmit}</span></div>
 </div>
 <div class="kan-week" id="kanWeek" aria-live="polite" hidden></div></section>`;
@@ -1113,9 +1160,9 @@ function homePage(lang, directors, quote) {
     const values = [...new Set(directors.flatMap((d) => d[facet.field] || []))]
       .sort((a, b) => facet.label(a, lang).localeCompare(facet.label(b, lang), lang));
     const chips = values.map((value) => `<button type="button" class="cchip tag-filter" data-facet="${facet.id}" data-value="${esc(value)}" aria-pressed="false">${esc(facet.label(value, lang))}</button>`).join('');
-    return `<section class="facet-group" aria-labelledby="facet-${facet.id}-title"><h2 class="facet-title" id="facet-${facet.id}-title">${facet.title}</h2><div class="cchips facet-chips" role="group" aria-labelledby="facet-${facet.id}-title">${chips}</div></section>`;
+    return `<section class="facet-group" aria-labelledby="facet-${facet.id}-title"><h2 class="facet-title sr" id="facet-${facet.id}-title">${facet.title}</h2><div class="cchips facet-chips" role="group" aria-labelledby="facet-${facet.id}-title">${chips}</div></section>`;
   };
-  const [genreFacet, ...advancedFacets] = facets;
+  const [genreFacet] = facets;
   // 監督は名前順の1リスト。検索欄に触れるとGenre・地域・詳細タグの絞り込みを表示する
   const body = `
 <section class="home-first">
@@ -1126,16 +1173,9 @@ function homePage(lang, directors, quote) {
     <label for="find" class="sr">${t.homeFindLabel}</label>
     <input id="find" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off">
   </div>
+  <p class="home-search-link"><a href="search/">${t.homeSearchLink}</a></p>
   <div class="home-filters" id="homeFilters" hidden>
     ${facetGroup(genreFacet)}
-    <details class="advanced-facets">
-      <summary>${lang === 'ja' ? 'その他のタグで絞り込む' : 'More tag filters'} <span id="extraTagCount" class="filter-count" hidden></span></summary>
-      <section class="facet-group" aria-labelledby="facet-region-title">
-        <h2 class="facet-title" id="facet-region-title">${t.byRegion}</h2>
-        <div class="cchips facet-chips" id="regions" role="group" aria-labelledby="facet-region-title">${regionChips(directors, (d) => d._region, lang, t.allDirectors, false)}</div>
-      </section>
-      ${advancedFacets.map(facetGroup).join('')}
-    </details>
   </div>
   <p class="found" id="found" hidden></p>
   <ul class="names" id="list">${directors.map((d) => {
@@ -1164,7 +1204,7 @@ ${quote.html}
   const tail = `<script>
 (function () {
   var input = document.getElementById('find'), found = document.getElementById('found');
-  var filtersBox = document.getElementById('homeFilters'), extraTagCount = document.getElementById('extraTagCount');
+  var filtersBox = document.getElementById('homeFilters');
   var rows = [].slice.call(document.querySelectorAll('#list li'));
   function norm(s) { return s.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/澤/g, '沢').replace(/[邊邉]/g, '辺').replace(/[﨑嵜]/g, '崎').replace(/髙/g, '高'); } // 旧字体も同じ字として探す
   rows.forEach(function (r) {
@@ -1210,9 +1250,6 @@ ${quote.html}
       r.hidden = !hit; if (hit) n++;
     });
     found.textContent = any ? n + ${JSON.stringify(t.peopleUnit)} : ''; found.hidden = !any;
-    var advancedSelected = (cc ? 1 : 0) + selected.identity.size;
-    extraTagCount.textContent = advancedSelected ? ${JSON.stringify(lang === 'ja' ? '選択中 ' : 'selected ')} + advancedSelected : '';
-    extraTagCount.hidden = !advancedSelected;
     lastN = n; films(words);
   }
   // 映画は名前で探す。データは最初に文字を打ったときに読みこむ（assets/data/films/ の年代ごとのファイル）

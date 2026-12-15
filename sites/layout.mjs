@@ -31,6 +31,7 @@ const SITEMAP = [
   ['forms', 'forms/'],
   ['themes', 'themes/'],
   ...NAV.slice(4),
+  ['search', 'search/'],
   ['quiz', 'quiz/'],
   ['about', 'about/'],
 ];
@@ -144,7 +145,7 @@ ${head}
 </head>
 <body class="p-${current || 'none'}">
 <header class="top">
-  <nav aria-label="${t.navLabel}">${nav}${langs}<span class="tools">${themeBtn(t.themeLabel)}<a class="help-btn" href="${home}about/" aria-label="${t.nav.about}" title="${t.nav.about}"${current === 'about' ? ' aria-current="page"' : ''}>?</a></span></nav>
+  <nav aria-label="${t.navLabel}">${nav}${langs}<span class="tools"><a class="search-btn" href="${home}search/" aria-label="${t.nav.search}" title="${t.nav.search}"${current === 'search' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a>${themeBtn(t.themeLabel)}<a class="help-btn" href="${home}about/" aria-label="${t.nav.about}" title="${t.nav.about}"${current === 'about' ? ' aria-current="page"' : ''}>?</a></span></nav>
 </header>
 <div class="wrap">
 ${body}

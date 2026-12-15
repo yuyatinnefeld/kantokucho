@@ -14,6 +14,7 @@
   --field-line: #CFC8BB;
   --hover: #E6E1D3;
   --work: #2F7A66;
+  --lens: #3F5F8F;
   --work-soft: #EAF3EF;
   --gold-soft: #FBF5E6;
   --gold-ink: #8A6A1F;
@@ -433,25 +434,27 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .kan-dir[aria-pressed="true"] { background: var(--ok); border-color: var(--ok); color: #fff; }
 .kan-dir[hidden] { display: none; }
 /* 名画座：外わくは付けない。映画の半券が一枚 */
-.kan-pick { max-width: 860px; margin: 56px auto; text-align: center; }
-.ticket { --stub: 88px; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--stub); background: var(--field); border-radius: 10px; box-shadow: 0 10px 30px color-mix(in srgb, var(--ink) 9%, transparent); }
-/* 切り取り線の上下の、半円の切り欠き */
-.ticket::before, .ticket::after { content: ""; position: absolute; right: calc(var(--stub) - 11px); width: 22px; height: 22px; border-radius: 50%; background: var(--paper); }
-.ticket::before { top: -11px; }
-.ticket::after { bottom: -11px; }
-.tk-main { padding: 36px 20px 28px; min-width: 0; }
-.tk-stub { display: flex; align-items: center; justify-content: center; border-left: 2px dashed var(--line); }
-.tk-admit { writing-mode: vertical-rl; font-family: var(--serif); font-size: 13px; letter-spacing: .3em; color: var(--accent); }
-.kp-h { margin: 0; font-family: var(--serif); font-size: 28px; font-weight: 400; letter-spacing: .4em; text-indent: .4em; }
-.kp-h::after { content: ""; display: block; width: 24px; height: 1px; margin: 16px auto 24px; background: var(--ink); }
-.kp-lead { margin: 20px 0 0; font-family: var(--serif); font-size: 13px; color: var(--sub); }
-@media (min-width: 700px) { .ticket { --stub: 168px; min-height: 340px; } .tk-main { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 40px; } .kp-h { font-size: 36px; } .kp-lead { font-size: 15px; } .ticket .kan-pick-btn { padding: 16px 56px; font-size: 18px; } .tk-admit { font-size: 16px; } }
-@media (max-width: 480px) { .ticket { --stub: 56px; } .tk-main { padding: 28px 12px 20px; } }
-.kan-pick-btn { padding: 12px 40px; border: 1px solid var(--accent); border-radius: 6px; background: transparent; color: var(--accent); font-family: var(--serif); font-size: 16px; letter-spacing: .16em; transition: background .4s, color .4s; }
+/* 名画座：中央に見出しとボタンを置いた券。右端に「一名様」の半券 */
+.kan-pick { max-width: 820px; margin: 44px auto; text-align: center; }
+.ticket { --stub: 96px; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--stub); background: var(--field); border: 1px solid var(--line); border-radius: 8px; outline: 1px dashed color-mix(in srgb, var(--accent) 35%, transparent); outline-offset: -7px; box-shadow: 0 8px 22px color-mix(in srgb, var(--ink) 8%, transparent); }
+.tk-main { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 28px 20px; text-align: center; }
+.tk-stub { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border-left: 2px dashed var(--line); }
+.tk-admit { writing-mode: vertical-rl; font-family: var(--serif); font-size: 13px; letter-spacing: .35em; color: var(--accent); }
+.kp-h { margin: 0 0 16px; font-family: var(--serif); font-size: 24px; font-weight: 400; letter-spacing: .4em; text-indent: .4em; }
+.tk-main .kan-pick-btn { padding: 12px 36px; border: 1px solid var(--accent); border-radius: 6px; background: var(--paper); color: var(--accent); font-family: var(--serif); font-size: 15px; letter-spacing: .2em; text-indent: .2em; white-space: nowrap; transition: background .4s, color .4s; }
 .kan-btn.kan-pick-btn:hover:not(:disabled) { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
 .kan-pick-btn:disabled { opacity: .4; cursor: default; }
-.kp-empty { display: none; margin: 16px 0 0; font-size: 13px; color: var(--sub); }
+.kp-empty { display: none; margin: 14px 0 0; font-size: 13px; color: var(--sub); }
 .kan-pick-btn:disabled ~ .kp-empty { display: block; }
+@media (max-width: 640px) {
+  .kan-pick { margin: 32px auto; }
+  .ticket { --stub: 44px; outline-offset: -5px; }
+  .kp-h { font-size: 16px; }
+  .tk-main .kan-pick-btn { padding: 10px 18px; font-size: 14px; letter-spacing: .24em; text-indent: .24em; }
+  .tk-stub { gap: 4px; }
+  .tk-admit { font-size: 10px; letter-spacing: .2em; }
+  .kp-empty { font-size: 11px; }
+}
 
 .kan-week { max-width: 640px; margin: 48px auto 0; text-align: left; }
 .kan-week[hidden] { display: none; }
@@ -475,10 +478,11 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .kan-week > :nth-child(n+7) { animation-delay: .9s; }
 @media (prefers-reduced-motion: reduce) { .kan-week > * { animation: none; } }
 
-.kp-how { margin-top: 20px; font-size: 13px; color: var(--sub); }
+.kp-how { margin-top: 14px; font-size: 13px; color: var(--sub); }
 .kp-how summary { cursor: pointer; list-style: none; text-decoration: underline dotted; text-underline-offset: 4px; }
 .kp-how summary::-webkit-details-marker { display: none; }
 .kp-how p { margin: 12px 0 0; text-align: left; line-height: 2; }
+@media (max-width: 640px) { .kp-how { font-size: 11px; } }
 .kan-fold { margin-bottom: 8px; }
 
 /* 指で操作する画面：押す場所の高さを44px以上にする */
@@ -541,6 +545,10 @@ body:not(.p-movements) .rule { color: var(--deep); }
 /* ナビの明るい・暗いの切り替え */
 .theme-btn { display: inline-flex; align-items: center; justify-content: center; align-self: center; width: 28px; height: 28px; padding: 0; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--sub); cursor: pointer; }
 .theme-btn:hover { color: var(--accent); border-color: var(--accent); }
+.top nav a.search-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; min-width: 0; min-height: 0; padding: 0; border: 1px solid var(--line); border-radius: 999px; color: var(--sub); }
+.top nav a.search-btn svg { width: 15px; height: 15px; }
+.top nav a.search-btn:hover, .top nav a.search-btn[aria-current] { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 640px) { .top nav a.search-btn { width: 26px; height: 26px; } .top nav a.search-btn::after { content: ""; position: absolute; inset: -9px -2px; } }
 .theme-btn svg { width: 15px; height: 15px; }
 .theme-btn .i-sun, :root[data-theme="dark"] .theme-btn .i-moon { display: none; }
 :root[data-theme="dark"] .theme-btn .i-sun { display: block; }
@@ -555,7 +563,7 @@ body:not(.p-movements) .rule { color: var(--deep); }
   --ok: #9DBBA4; --ok-soft: #1F2B22;
   --deep: #A9C7B2; --deep-soft: #1A211C;
   --field: #2A2824; --field-line: #4A453D; --hover: #33302A; --foot-bg: #23221E;
-  --work: #6FC0A8; --work-soft: #1B2D28;
+  --work: #6FC0A8; --work-soft: #1B2D28; --lens: #8FA9D6;
   --gold-soft: #2E2716; --gold-ink: #DDBB6A; --gold-hover: #3D341C;
   --lang-cur: #3B372F; --lang-hover: #302D27; --select: #5C2E26; --mark: #332C1A;
   --edge: #5E584E;
@@ -806,3 +814,41 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 /* カードのアイコン：やわらかい塗り。線だけの曲線には塗りをつけない */
 .cinema-card-icon circle, .cinema-card-icon .f { fill: var(--accent-soft); }
 .cinema-card-icon path:not(.f) { fill: none; }
+
+}
+
+/* トップ：絞り込みの欄は、検索欄と同じく中央に寄せる */
+.home-filters { text-align: center; }
+.home-filters .cchips { justify-content: center; }
+.home-filters .facet-title { margin-bottom: 4px; }
+.home-filters .advanced-facets > summary { list-style-position: inside; }
+
+/* さがすページへの入口（トップの検索欄の下、監督ページの個性カードの末尾） */
+.home-search-link { margin: 6px 0 0; text-align: center; font-size: 13px; }
+.home-search-link a, .profile-search a { color: var(--accent); text-decoration: none; }
+.home-search-link a:hover, .profile-search a:hover { text-decoration: underline; }
+.profile-search { margin: 10px 0 0; font-size: 13px; }
+
+
+/* 場所／時代・状況などのグループ見出しは、2列の外に出して全幅の一番上に置く */
+.tag-guide-list > .tag-guide-group { grid-column: 1 / -1; margin: 28px 0 6px; }
+.tag-guide-list > .tag-guide-group:first-child { margin-top: 0; }
+
+/* 監督ページの「並べて比べる」 */
+.dir-compare { margin-top: 28px; }
+.cmp-find { width: 100%; max-width: 360px; padding: 8px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; }
+.cmp-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 0; padding: 0; list-style: none; }
+.cmp-list button, .cmp-clear { padding: 4px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.cmp-list button:hover, .cmp-clear:hover { border-color: var(--accent); color: var(--accent); }
+.cmp-none { font-size: 13px; color: var(--sub); }
+.cmp-out { margin-top: 12px; }
+.cmp-clear { margin-top: 12px; }
+.cmp-wrap { overflow-x: auto; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
+.cmp-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.cmp-table th, .cmp-table td { padding: 12px 14px; vertical-align: top; text-align: left; border-bottom: 1px solid var(--hair); }
+.cmp-table tr:last-child th, .cmp-table tr:last-child td { border-bottom: 0; }
+.cmp-table th.who { min-width: 160px; font-family: var(--serif); font-size: 18px; font-weight: 400; }
+.cmp-table th.who a { color: var(--ink); text-decoration: none; }
+.cmp-table th.rowh { width: 7em; min-width: 7em; font-size: 11px; font-weight: 700; letter-spacing: .1em; color: var(--sub); }
+.cmp-tag { display: inline-block; margin: 0 4px 5px 0; padding: 1px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; line-height: 20px; }
+.cmp-tag.all { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }

@@ -8,6 +8,7 @@ import { buildLineage, lineageData } from '../sites/lineage/build.mjs';
 import { buildThree } from '../sites/three/build.mjs';
 import { buildShelves } from '../sites/shelves/build.mjs';
 import { buildYear } from '../sites/year/build.mjs';
+import { buildSearch } from '../sites/search/build.mjs';
 import { buildMovements } from '../sites/movements/build.mjs';
 import { buildAwards } from '../sites/awards/build.mjs';
 import { buildAbout } from '../sites/about/build.mjs';
@@ -32,6 +33,7 @@ const three = buildThree(data, out);     // /<lang>/three/    好きな5人（�
 const moves = buildMovements(data, out); // /<lang>/m/       仲間（映画運動）
 const shelves = buildShelves(data, out); // /<lang>/shelves/  棚
 const yearsN = buildYear(data, out);      // /<lang>/year/     同じ年（作品のある年の数を返す）
+buildSearch(data, out);                  // /<lang>/search/  さがす（タグの掛け合わせ）
 const fests = buildAwards(data, out);    // /<lang>/awards/   映画祭
 buildAbout(out);                         // /<lang>/about/    このサイトについて
 

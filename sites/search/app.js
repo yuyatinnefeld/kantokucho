@@ -1,0 +1,167 @@
+// さがす：タグを掛け合わせて監督を絞り込む。カテゴリの中は「どれか」、カテゴリどうしは「かつ」。
+// 選んだタグをもう一度押すと「必須」（そのタグを必ず持つ）になり、3回目で外れる。選択は URL の # に入る。
+(function () {
+  var CFG = JSON.parse(document.getElementById('data').textContent);
+  var LANG = CFG.lang, T = CFG.t, L = LANG === 'ja' ? 0 : 1;
+  var CATS = ['g', 'f', 't', 'i', 's', 'r'];
+  var REGIONS = ['europe', 'middle-east', 'africa', 'south-southeast-asia', 'east-asia', 'oceania', 'north-america', 'latin-america'];
+  var SHOW_TAGS = 12, PAGE = 60;
+  function h(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function $(id) { return document.getElementById(id); }
+  function pick(o) { return (o && (o[LANG] || o.ja || o.en)) || ''; }
+  function norm(s) { return String(s || '').normalize('NFKC').toLowerCase().replace(/\s+/g, ''); }
+
+  Promise.all([KDATA.core(), KDATA.tags()]).then(function (res) {
+    var C = res[0], J = res[1];
+    var renown = {};
+    C.influences.forEach(function (e) { renown[e.from] = (renown[e.from] || 0) + 1; });
+
+    // 監督ごとのタグの集まり { カテゴリ: [タグid] }
+    var dirs = [];
+    Object.keys(J.d).forEach(function (id) {
+      var d = C.byId[id]; if (!d || !d.hasPage) return;
+      var row = J.d[id];
+      dirs.push({ d: d, tags: { g: row[0], f: row[1], t: row[2], i: row[3], s: row[4], r: d.region ? [d.region.code] : [] } });
+    });
+
+    // タグの一覧（カテゴリごと）：id・ラベル・該当人数
+    var labelOf = { g: {}, f: {}, t: {}, i: {}, s: {}, r: {} };
+    ['g', 'f', 't', 'i', 's'].forEach(function (c) { Object.keys(J.labels[c] || {}).forEach(function (k) { labelOf[c][k] = J.labels[c][k][L]; }); });
+    C.directors.forEach(function (d) { if (d.region) labelOf.r[d.region.code] = pick(d.region); });
+    var count = {};
+    CATS.forEach(function (c) { count[c] = {}; });
+    dirs.forEach(function (x) {
+      CATS.forEach(function (c) {
+        x.tags[c].forEach(function (k) {
+          count[c][k] = (count[c][k] || 0) + 1;
+        });
+      });
+    });
+    var tagList = {};
+    CATS.forEach(function (c) {
+      var ks = Object.keys(count[c]).filter(function (k) { return labelOf[c][k]; });
+      if (c === 'r') ks.sort(function (a, b) { return REGIONS.indexOf(a) - REGIONS.indexOf(b); });
+      else ks.sort(function (a, b) { return count[c][b] - count[c][a] || (labelOf[c][a] < labelOf[c][b] ? -1 : 1); });
+      tagList[c] = ks;
+    });
+
+    // 選択：sel[c][tag] = 'any' | 'must'
+    var sel = {}, sortBy = 'match', shown = PAGE, filterQ = '', expanded = {};
+    CATS.forEach(function (c) { sel[c] = {}; });
+    function readHash() {
+      CATS.forEach(function (c) { sel[c] = {}; });
+      location.hash.slice(1).split('&').forEach(function (kv) {
+        var p = kv.split('='); if (CATS.indexOf(p[0]) < 0 || !p[1]) return;
+        decodeURIComponent(p[1]).split(',').forEach(function (v) {
+          var must = v.slice(-1) === '!', k = must ? v.slice(0, -1) : v;
+          if (labelOf[p[0]][k]) sel[p[0]][k] = must ? 'must' : 'any';
+        });
+      });
+    }
+    function writeHash() {
+      var parts = [];
+      CATS.forEach(function (c) {
+        var ks = Object.keys(sel[c]); if (!ks.length) return;
+        parts.push(c + '=' + encodeURIComponent(ks.map(function (k) { return k + (sel[c][k] === 'must' ? '!' : ''); }).join(',')));
+      });
+      history.replaceState(null, '', location.pathname + (parts.length ? '#' + parts.join('&') : ''));
+    }
+    function nSel() { return CATS.reduce(function (n, c) { return n + Object.keys(sel[c]).length; }, 0); }
+
+    // カテゴリごとに：必須は全部持っていること。「どれか」は必須がなければ、そのうち1つを持っていること
+    function matches(x) {
+      for (var i = 0; i < CATS.length; i++) {
+        var c = CATS[i], ks = Object.keys(sel[c]); if (!ks.length) continue;
+        var anyKeys = [], hasMust = false;
+        for (var j = 0; j < ks.length; j++) {
+          var has = x.tags[c].indexOf(ks[j]) >= 0;
+          if (sel[c][ks[j]] === 'must') { hasMust = true; if (!has) return false; } else anyKeys.push(has);
+        }
+        if (!hasMust && anyKeys.length && anyKeys.indexOf(true) < 0) return false;
+      }
+      return true;
+    }
+    function hits(x) { return CATS.reduce(function (n, c) { return n + Object.keys(sel[c]).filter(function (k) { return x.tags[c].indexOf(k) >= 0; }).length; }, 0); }
+
+    function chip(c, k, on) {
+      var b = h('button', 'tag' + (on ? ' on' : '') + (on === 'must' ? ' must' : ''), labelOf[c][k]);
+      b.type = 'button'; b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on === 'must') b.title = T.mustTip;
+      var n = h('span', 'n', on ? (on === 'must' ? T.must : '') : String(count[c][k])); if (n.textContent) b.appendChild(n);
+      b.addEventListener('click', function () {
+        var cur = sel[c][k];
+        if (!cur) sel[c][k] = 'any'; else if (cur === 'any') sel[c][k] = 'must'; else delete sel[c][k];
+        update();
+      });
+      return b;
+    }
+
+    function drawPanel() {
+      var panel = $('spanel'); panel.textContent = '';
+      var q = norm(filterQ);
+      CATS.forEach(function (c) {
+        var ks = tagList[c].filter(function (k) { return !q || norm(labelOf[c][k]).indexOf(q) >= 0; });
+        if (!ks.length) return;
+        var det = h('details', 'scat'); det.open = true;
+        det.appendChild(h('summary', null, T.cats[c]));
+        var box = h('div', 'tags');
+        var lim = (q || expanded[c] || c === 'r') ? ks.length : SHOW_TAGS;
+        // 選んだタグは、折りたたみの外にいても必ず見せる
+        var vis = ks.slice(0, lim);
+        ks.slice(lim).forEach(function (k) { if (sel[c][k]) vis.push(k); });
+        vis.forEach(function (k) { box.appendChild(chip(c, k, sel[c][k])); });
+        det.appendChild(box);
+        if (ks.length > vis.length) {
+          var more = h('button', 'smore-tags', T.moreTags.replace('{n}', ks.length - vis.length)); more.type = 'button';
+          more.addEventListener('click', function () { expanded[c] = true; drawPanel(); });
+          det.appendChild(more);
+        }
+        panel.appendChild(det);
+      });
+      if (!panel.firstChild) panel.appendChild(h('p', 'none', T.noTag));
+    }
+
+    function drawChips() {
+      var box = $('schips'); box.textContent = '';
+      CATS.forEach(function (c) {
+        Object.keys(sel[c]).forEach(function (k) {
+          var b = h('button', 'tag on' + (sel[c][k] === 'must' ? ' must' : ''), T.cats[c] + '：' + labelOf[c][k] + (sel[c][k] === 'must' ? '（' + T.must + '）' : ''));
+          b.type = 'button'; b.setAttribute('aria-label', T.remove + ' ' + labelOf[c][k]);
+          b.appendChild(h('span', 'x', '×'));
+          b.addEventListener('click', function () { delete sel[c][k]; update(); });
+          box.appendChild(b);
+        });
+      });
+      $('sclear').hidden = !nSel();
+    }
+
+    function drawList() {
+      var list = dirs.filter(matches);
+      list.forEach(function (x) { x.hit = hits(x); });
+      if (sortBy === 'born') list.sort(function (a, b) { return (a.d.born || 9999) - (b.d.born || 9999); });
+      else list.sort(function (a, b) { return b.hit - a.hit || (renown[b.d.id] || 0) - (renown[a.d.id] || 0) || (a.d.id < b.d.id ? -1 : 1); });
+      $('scount').textContent = T.count.replace('{n}', list.length);
+      var ul = $('slist'); ul.textContent = '';
+      list.slice(0, shown).forEach(function (x) {
+        var d = x.d, li = h('li'), a = h('a'); a.href = '../d/' + d.id + '/';
+        a.appendChild(h('span', 'nm', pick(d.name)));
+        a.appendChild(h('span', 'meta', [d.country ? pick(d.country) : '', d.born ? d.born + (d.died ? '–' + d.died : '–') : ''].filter(Boolean).join(' · ')));
+        var ts = [];
+        ['g', 't', 'i', 'f', 's'].forEach(function (c) { x.tags[c].forEach(function (k) { if (sel[c][k] && labelOf[c][k]) ts.push(labelOf[c][k]); }); });
+        if (ts.length) a.appendChild(h('span', 'hit', ts.join(' · ')));
+        li.appendChild(a); ul.appendChild(li);
+      });
+      if (!list.length) ul.appendChild(h('li', 'none', T.empty));
+      var more = $('smore'); more.hidden = list.length <= shown;
+      more.textContent = T.more.replace('{n}', list.length - shown);
+    }
+
+    function update() { shown = PAGE; writeHash(); drawChips(); drawPanel(); drawList(); }
+    $('sfilter').addEventListener('input', function (ev) { filterQ = ev.target.value; drawPanel(); });
+    $('sclear').addEventListener('click', function () { CATS.forEach(function (c) { sel[c] = {}; }); update(); });
+    $('ssort').addEventListener('change', function (ev) { sortBy = ev.target.value; drawList(); });
+    $('smore').addEventListener('click', function () { shown += PAGE; drawList(); });
+    window.addEventListener('hashchange', function () { readHash(); drawChips(); drawPanel(); drawList(); });
+    readHash(); drawChips(); drawPanel(); drawList();
+  }).catch(function () { var p = document.getElementById('scount'); if (p) p.textContent = T.error; });
+})();
