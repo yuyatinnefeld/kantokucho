@@ -96,13 +96,18 @@
       return b;
     }
 
+    var opened = {}, SMALL = window.matchMedia('(max-width: 800px)');
     function drawPanel() {
       var panel = $('spanel'); panel.textContent = '';
       var q = norm(filterQ);
       CATS.forEach(function (c) {
         var ks = tagList[c].filter(function (k) { return !q || norm(labelOf[c][k]).indexOf(q) >= 0; });
         if (!ks.length) return;
-        var det = h('details', 'scat'); det.open = true;
+        var det = h('details', 'scat');
+        // スマホでは、ジャンルと形式だけ開いておく。開け閉めは覚えておき、描き直しても戻さない。絞り込み中は全部開く
+        if (!(c in opened)) opened[c] = !SMALL.matches || c === 'g' || c === 'f';
+        det.open = !!q || opened[c];
+        det.addEventListener('toggle', function () { if (!q) opened[c] = det.open; });
         det.appendChild(h('summary', null, T.cats[c]));
         var box = h('div', 'tags');
         var lim = (q || expanded[c] || c === 'r') ? ks.length : SHOW_TAGS;
