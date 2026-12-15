@@ -46,7 +46,26 @@
     });
 
     // 選択：sel[c][tag] = 'any' | 'must'
-    var sel = {}, sortBy = 'match', shown = PAGE, filterQ = '', expanded = {};
+    var sel = {}, sortBy = 'match', shown = PAGE, expanded = {};
+    // 監督名・映画名での絞り込み。映画の題名は初めて入力されたときに読む
+    var nameQ = '', filmRows = null, filmsOf = null;
+    function loadFilms() {
+      if (filmRows) return filmRows;
+      filmRows = KDATA.films('all').then(function (rows) {
+        filmsOf = {};
+        rows.forEach(function (x) { (filmsOf[x[3]] = filmsOf[x[3]] || []).push({ t: x[L] || x[1 - L] || '', k: norm((x[0] || '') + ' ' + (x[1] || '')) }); });
+      }).catch(function () { filmsOf = {}; });
+      return filmRows;
+    }
+    function nameMatch(x) {
+      x.film = '';
+      if (!nameQ) return true;
+      var d = x.d;
+      if (norm(pick(d.name) + ' ' + (d.name && d.name.ja || '') + ' ' + (d.name && d.name.en || '')).indexOf(nameQ) >= 0) return true;
+      var fs = (filmsOf && filmsOf[d.id]) || [];
+      for (var i = 0; i < fs.length; i++) if (fs[i].k.indexOf(nameQ) >= 0) { x.film = fs[i].t; return true; }
+      return false;
+    }
     CATS.forEach(function (c) { sel[c] = {}; });
     function readHash() {
       CATS.forEach(function (c) { sel[c] = {}; });
@@ -99,7 +118,7 @@
     var opened = {}, SMALL = window.matchMedia('(max-width: 800px)');
     function drawPanel() {
       var panel = $('spanel'); panel.textContent = '';
-      var q = norm(filterQ);
+      var q = '';
       CATS.forEach(function (c) {
         var ks = tagList[c].filter(function (k) { return !q || norm(labelOf[c][k]).indexOf(q) >= 0; });
         if (!ks.length) return;
@@ -141,7 +160,7 @@
     }
 
     function drawList() {
-      var list = dirs.filter(matches);
+      var list = dirs.filter(function (x) { return matches(x) && nameMatch(x); });
       list.forEach(function (x) { x.hit = hits(x); });
       if (sortBy === 'born') list.sort(function (a, b) { return (a.d.born || 9999) - (b.d.born || 9999); });
       else list.sort(function (a, b) { return b.hit - a.hit || (renown[b.d.id] || 0) - (renown[a.d.id] || 0) || (a.d.id < b.d.id ? -1 : 1); });
@@ -153,6 +172,7 @@
         a.appendChild(h('span', 'meta', [d.country ? pick(d.country) : '', d.born ? d.born + (d.died ? '–' + d.died : '–') : ''].filter(Boolean).join(' · ')));
         var ts = [];
         ['g', 't', 'i', 'f', 's'].forEach(function (c) { x.tags[c].forEach(function (k) { if (sel[c][k] && labelOf[c][k]) ts.push(labelOf[c][k]); }); });
+        if (x.film) ts.unshift('『' + x.film + '』');
         if (ts.length) a.appendChild(h('span', 'hit', ts.join(' · ')));
         li.appendChild(a); ul.appendChild(li);
       });
@@ -162,7 +182,10 @@
     }
 
     function update() { shown = PAGE; writeHash(); drawChips(); drawPanel(); drawList(); }
-    $('sfilter').addEventListener('input', function (ev) { filterQ = ev.target.value; drawPanel(); });
+    $('sname').addEventListener('input', function (ev) {
+      nameQ = norm(ev.target.value); shown = PAGE; drawList();
+      if (nameQ && !filmsOf) loadFilms().then(function () { drawList(); });
+    });
     $('sclear').addEventListener('click', function () { CATS.forEach(function (c) { sel[c] = {}; }); update(); });
     $('ssort').addEventListener('change', function (ev) { sortBy = ev.target.value; drawList(); });
     $('smore').addEventListener('click', function () { shown += PAGE; drawList(); });
