@@ -130,10 +130,10 @@ ${cards}
       const row = (e) => `<li>${name(e.from)}<span class="arr">${e.mutual ? '↔' : '→'}</span>${name(e.to)}${kind(e)}<span class="what">${esc(pick(e.what, lang))}</span></li>`;
 
       // 表現上の個性と舞台は、data/tags.yaml の語彙から引く
-      const tagNames = (ids, vocab) => (ids || []).map((id) => esc(data.tags?.[vocab]?.[id]?.[lang] ?? id)).join(t.tagSep);
       // 表現上の個性は、その主義のページ（/<lang>/identity/#id）へのリンクにする
       const core = (m.artistic_identities || []).map((id) => `<a href="../../identity/#${id}">${esc(data.tags?.identities?.[id]?.[lang] ?? id)}</a>`).join(t.tagSep);
-      const settings = tagNames(m.settings, 'settings');
+      // 舞台は、その舞台のページ（/<lang>/settings/#id）へのリンクにする
+      const settings = (m.settings || []).map((id) => `<a class="setting-tag" href="../../settings/#${id}">${esc(data.tags?.settings?.[id]?.[lang] ?? id)}</a>`).join('');
 
       const body = `
 <p class="back"><a href="../">${t.movesBack}</a></p>

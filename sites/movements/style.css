@@ -79,7 +79,10 @@
 /* まずはこの一本 */
 .mv-first, .mv-hero .first { display: block; margin-top: 8px; font-size: 14px; }
 .mv-hero .settings { margin: 12px 0 0; font-size: 13px; color: var(--sub); }
-.mv-hero .settings .lbl { margin-right: 8px; color: var(--ink); }
+.mv-hero .settings { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.mv-hero .settings .lbl { margin-right: 4px; color: var(--ink); }
+.mv-hero .settings a.setting-tag { color: var(--ink); border-color: var(--hair); text-decoration: none; }
+.mv-hero .settings a.setting-tag:hover { border-color: var(--accent); color: var(--accent); }
 .guide { margin: 0 0 18px; font-family: var(--serif); font-size: 15px; line-height: 1.9; }
 .mv-hero .first { margin-top: 21px; font-size: 16px; }
 .mv-first .lbl, .mv-hero .first .lbl { display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 999px; background: var(--g); color: #fff; font-size: 12px; vertical-align: 2px; }
