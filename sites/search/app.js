@@ -5,7 +5,7 @@
   var LANG = CFG.lang, T = CFG.t, L = LANG === 'ja' ? 0 : 1;
   var CATS = ['g', 'f', 't', 'i', 's', 'r', 'c'];
   var REGIONS = ['europe', 'middle-east', 'africa', 'south-southeast-asia', 'east-asia', 'oceania', 'north-america', 'latin-america'];
-  var SHOW_TAGS = 12, PAGE = 60;
+  var SHOW_TAGS = 12, PAGE = 60, COUNTRY_STEP = 10; // 国は数が多いので、10か国ずつ開く
   function h(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
   function $(id) { return document.getElementById(id); }
   function pick(o) { return (o && (o[LANG] || o.ja || o.en)) || ''; }
@@ -129,15 +129,15 @@
         det.addEventListener('toggle', function () { if (!q) opened[c] = det.open; });
         det.appendChild(h('summary', null, T.cats[c]));
         var box = h('div', 'tags');
-        var lim = (q || expanded[c] || c === 'r') ? ks.length : SHOW_TAGS;
+        var lim = (q || c === 'r') ? ks.length : c === 'c' ? COUNTRY_STEP * (1 + (expanded[c] || 0)) : expanded[c] ? ks.length : SHOW_TAGS;
         // 選んだタグは、折りたたみの外にいても必ず見せる
         var vis = ks.slice(0, lim);
         ks.slice(lim).forEach(function (k) { if (sel[c][k]) vis.push(k); });
         vis.forEach(function (k) { box.appendChild(chip(c, k, sel[c][k])); });
         det.appendChild(box);
         if (ks.length > vis.length) {
-          var more = h('button', 'smore-tags', T.moreTags.replace('{n}', ks.length - vis.length)); more.type = 'button';
-          more.addEventListener('click', function () { expanded[c] = true; drawPanel(); });
+          var more = h('button', 'smore-tags', T.moreTags.replace('{n}', c === 'c' ? Math.min(COUNTRY_STEP, ks.length - vis.length) : ks.length - vis.length)); more.type = 'button';
+          more.addEventListener('click', function () { expanded[c] = c === 'c' ? (expanded[c] || 0) + 1 : true; drawPanel(); });
           det.appendChild(more);
         }
         panel.appendChild(det);
