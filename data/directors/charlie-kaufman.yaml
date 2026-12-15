@@ -1,0 +1,18 @@
+# チャーリー・カウフマン
+id: charlie-kaufman
+wikidata: null
+name: { ja: チャーリー・カウフマン, en: Charlie Kaufman }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+genres: [drama, comedy]
+themes: [identity, death, time, loneliness, memory]
+settings: [interior, urban]
+artistic_identities: [surrealism, existentialism, absurdism]
+born: 1958
+died: null
+line: "自分という迷路を、劇中劇の奥へ奥へ歩く"
+line_en: "Walks deeper into the maze of the self, play within play"
+films:
+  - { year: 2008, title: { ja: 脳内ニューヨーク, en: Synecdoche, New York }, representative: true, line: null }
+  - { year: 2015, title: { ja: アノマリサ, en: Anomalisa }, representative: true, line: null }
+  - { year: 2020, title: { ja: もう終わりにしよう。, en: I'm Thinking of Ending Things }, line: null }

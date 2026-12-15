@@ -1,0 +1,17 @@
+# セリーヌ・ソン
+id: celine-song
+wikidata: null
+name: { ja: セリーヌ・ソン, en: Celine Song }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+genres: [drama, romance]
+themes: [love, relationship, identity, migration, time]
+settings: [urban, interior]
+artistic_identities: [humanism, minimalism, poetic]
+born: 1988
+died: null
+line: "すれ違った縁を、ニューヨークの夜に並べる"
+line_en: "Lines up missed connections on a New York night"
+films:
+  - { year: 2023, title: { ja: パスト ライブス/再会, en: Past Lives }, representative: true, line: null }
+  - { year: 2025, title: { ja: マテリアリスト 結婚の条件, en: Materialists }, line: null }

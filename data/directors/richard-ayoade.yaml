@@ -1,0 +1,17 @@
+# リチャード・アヨアデ
+id: richard-ayoade
+wikidata: null
+name: { ja: リチャード・アヨアデ, en: Richard Ayoade }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+genres: [comedy, drama]
+themes: [identity, love, youth, loneliness]
+settings: [coastal, urban]
+artistic_identities: [absurdism, formalism]
+born: 1977
+died: null
+line: "ぎこちない孤独を、洒落た画面で笑いにする"
+line_en: "Turns awkward loneliness into wit with a stylish frame"
+films:
+  - { year: 2010, title: { ja: サブマリン, en: Submarine }, representative: true, line: null }
+  - { year: 2013, title: { ja: ザ・ダブル, en: The Double }, line: null }

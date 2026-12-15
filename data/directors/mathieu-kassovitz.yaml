@@ -1,0 +1,21 @@
+# マチュー・カソヴィッツ
+id: mathieu-kassovitz
+wikidata: null
+name: { ja: マチュー・カソヴィッツ, en: Mathieu Kassovitz }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+genres: [drama, crime, thriller]
+themes: [class, social-conflict, inequality, youth]
+settings: [urban]
+artistic_identities: [realism, social-critical]
+born: 1967
+died: null
+line: "団地の若者の怒りを、白黒の一日に閉じ込める"
+line_en: "Locks the rage of the estates into one black-and-white day"
+partial: true   # 全作品ではない
+films:
+  - { year: 1993, title: { ja: カフェ・オ・レ, en: Métisse }, line: null }
+  - { year: 1995, title: { ja: 憎しみ, en: La Haine }, representative: true, line: null }
+  - { year: 1997, title: { ja: アサシン, en: Assassin(s) }, line: null }
+  - { year: 2000, title: { ja: クリムゾン・リバー, en: The Crimson Rivers }, line: null }
+  - { year: 2011, title: { ja: "L'ordre et la morale", en: "Rebellion" }, line: null }

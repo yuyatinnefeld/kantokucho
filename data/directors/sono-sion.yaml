@@ -1,0 +1,24 @@
+# 園子温
+id: sono-sion
+wikidata: null
+name: { ja: 園子温, en: Sion Sono }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+genres: [drama, crime, horror, comedy]
+themes: [desire, family, religion, body, social-conflict]
+settings: [urban, interior]
+artistic_identities: [expressionism, surrealism, social-critical]
+born: 1961
+died: null
+line: "血と愛と信仰を、叫びながら一気に撮る"
+line_en: "Blood, love and faith, shot in one screaming rush"
+partial: true   # 全作品ではない
+films:
+  - { year: 2001, title: { ja: 自殺サークル, en: Suicide Club }, line: null }
+  - { year: 2005, title: { ja: 奇妙なサーカス, en: Strange Circus }, line: null }
+  - { year: 2008, title: { ja: 愛のむきだし, en: Love Exposure }, representative: true, line: null }
+  - { year: 2010, title: { ja: 冷たい熱帯魚, en: Cold Fish }, representative: true, line: null }
+  - { year: 2011, title: { ja: ヒミズ, en: Himizu }, line: null }
+  - { year: 2011, title: { ja: 恋の罪, en: Guilty of Romance }, line: null }
+  - { year: 2012, title: { ja: 希望の国, en: The Land of Hope }, line: null }
+  - { year: 2013, title: { ja: 地獄でなぜ悪い, en: Why Don't You Play in Hell? }, representative: true, line: null }

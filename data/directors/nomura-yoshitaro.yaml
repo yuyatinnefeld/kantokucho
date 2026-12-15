@@ -1,0 +1,22 @@
+# 野村芳太郎
+id: nomura-yoshitaro
+wikidata: null
+name: { ja: 野村芳太郎, en: Yoshitaro Nomura }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+genres: [mystery, crime, drama]
+themes: [fate, guilt, class, family, social-conflict]
+settings: [rural, historical, road]
+artistic_identities: [realism, social-critical, humanism]
+born: 1919
+died: 2005
+line: "罪の底に、人が背負う宿命を見る"
+line_en: "Sees in the depths of crime the fate people carry"
+partial: true   # 全作品ではない
+films:
+  - { year: 1958, title: { ja: 張込み, en: Stakeout }, line: null }
+  - { year: 1961, title: { ja: ゼロの焦点, en: Zero Focus }, line: null }
+  - { year: 1974, title: { ja: 砂の器, en: The Castle of Sand }, representative: true, line: null }
+  - { year: 1977, title: { ja: 八つ墓村, en: Village of Eight Gravestones }, line: null }
+  - { year: 1978, title: { ja: 事件, en: The Incident }, line: null }
+  - { year: 1982, title: { ja: 疑惑, en: Suspicion }, line: null }

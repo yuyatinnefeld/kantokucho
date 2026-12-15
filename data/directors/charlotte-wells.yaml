@@ -1,0 +1,16 @@
+# シャーロット・ウェルズ
+id: charlotte-wells
+wikidata: null
+name: { ja: シャーロット・ウェルズ, en: Charlotte Wells }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+genres: [drama]
+themes: [family, memory, childhood, loneliness]
+settings: [coastal, interior]
+artistic_identities: [poetic, humanism, minimalism]
+born: 1987
+died: null
+line: "ビデオの粗い画面に、父の記憶を探す"
+line_en: "Searching a father's memory in grainy video"
+films:
+  - { year: 2022, title: { ja: アフターサン, en: Aftersun }, representative: true, line: null }
