@@ -1,0 +1,22 @@
+# ジャン・エプスタン
+id: jean-epstein
+wikidata: Q456968    # 2026-12-15 に Wikidata で確認
+name: { ja: ジャン・エプスタン, en: "Jean Epstein" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1897
+died: 1953
+line: null
+genres: [drama, horror]
+themes: [time, nature, dream, cinema]
+settings: [coastal, rural]
+artistic_identities: [poetic, formalism, surrealism]
+forms: [silent]
+partial: true   # 全作品ではない
+films:
+  - { year: 1923, title: { ja: "Cœur fidèle", en: "Faithful Heart" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "La Belle Nivernaise", en: "La Belle Nivernaise" }, line: null }
+  - { year: 1926, title: { ja: "Mauprat", en: "Mauprat" }, line: null }
+  - { year: 1928, title: { ja: "La Chute de la maison Usher", en: "The Fall of the House of Usher" }, representative: true, line: null }
+  - { year: 1929, title: { ja: "Finis terrae", en: "Finis Terrae" }, representative: true, line: null }
+  - { year: 1947, title: { ja: "Le Tempestaire", en: "The Storm Warden" }, line: null }

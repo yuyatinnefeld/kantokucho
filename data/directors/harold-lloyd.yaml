@@ -1,0 +1,22 @@
+# ハロルド・ロイド
+id: harold-lloyd
+wikidata: Q104340    # 2026-12-15 に Wikidata で確認
+name: { ja: ハロルド・ロイド, en: "Harold Lloyd" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1893
+died: 1971
+line: null
+genres: [comedy]
+themes: [youth, class, everyday-life]
+settings: [urban]
+artistic_identities: [humanism]
+forms: [silent]
+partial: true   # 全作品ではない
+films:
+  - { year: 1922, title: { ja: "Grandma's Boy", en: "Grandma's Boy" }, line: null }
+  - { year: 1923, title: { ja: "要心無用", en: "Safety Last!" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "Girl Shy", en: "Girl Shy" }, line: null }
+  - { year: 1925, title: { ja: "The Freshman", en: "The Freshman" }, line: null }
+  - { year: 1927, title: { ja: "田吾作ロイド一番槍", en: "The Kid Brother" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "Speedy", en: "Speedy" }, representative: true, line: null }

@@ -1,0 +1,22 @@
+# 寺山修司
+id: terayama-shuji
+wikidata: Q739129    # 2026-12-15 に Wikidata で確認
+name: { ja: 寺山修司, en: "Shūji Terayama" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1935
+died: 1983
+line: null
+genres: [drama, fantasy]
+themes: [family, memory, death, youth, identity]
+settings: [rural, urban]
+artistic_identities: [surrealism, expressionism, poetic]
+forms: [experimental]
+partial: true   # 全作品ではない
+films:
+  - { year: 1971, title: { ja: "書を捨てよ町へ出よう", en: "Throw Away Your Books, Rally in the Streets" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "トマトケチャップ皇帝", en: "Emperor Tomato Ketchup" }, line: null }
+  - { year: 1974, title: { ja: "田園に死す", en: "Pastoral: To Die in the Country" }, representative: true, line: null }
+  - { year: 1979, title: { ja: "草迷宮", en: "Grass Labyrinth" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "上海異人娼館 チャイナ・ドール", en: "Fruits of Passion" }, line: null }
+  - { year: 1984, title: { ja: "さらば箱舟", en: "Farewell to the Ark" }, line: null }

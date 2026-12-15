@@ -1,0 +1,22 @@
+# ジョナス・メカス
+id: jonas-mekas
+wikidata: Q699702    # 2026-12-15 に Wikidata で確認
+name: { ja: ジョナス・メカス, en: "Jonas Mekas" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1922
+died: 2019
+line: null
+themes: [memory, migration, everyday-life, time, cinema]
+settings: [urban]
+artistic_identities: [poetic, realism]
+forms: [experimental, documentary]
+partial: true   # 全作品ではない
+films:
+  - { year: 1961, title: { ja: "Guns of the Trees", en: "Guns of the Trees" }, line: null }
+  - { year: 1964, title: { ja: "The Brig", en: "The Brig" }, line: null }
+  - { year: 1969, title: { ja: "Walden", en: "Walden" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "Reminiscences of a Journey to Lithuania", en: "Reminiscences of a Journey to Lithuania" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "Lost, Lost, Lost", en: "Lost, Lost, Lost" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "He Stands in a Desert Counting the Seconds of His Life", en: "He Stands in a Desert Counting the Seconds of His Life" }, line: null }
+  - { year: 2000, title: { ja: "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty", en: "As I Was Moving Ahead Occasionally I Saw Brief Glimpses of Beauty" }, line: null }

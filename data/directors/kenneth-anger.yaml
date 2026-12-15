@@ -1,0 +1,21 @@
+# ケネス・アンガー
+id: kenneth-anger
+wikidata: Q505580    # 2026-12-15 に Wikidata で確認
+name: { ja: ケネス・アンガー, en: "Kenneth Anger" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1927
+died: 2023
+line: null
+genres: [fantasy]
+themes: [desire, religion, body, identity, power]
+artistic_identities: [surrealism, expressionism, poetic]
+forms: [experimental]
+partial: true   # 全作品ではない
+films:
+  - { year: 1947, title: { ja: "Fireworks", en: "Fireworks" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "Eaux d'artifice", en: "Eaux d'artifice" }, line: null }
+  - { year: 1954, title: { ja: "Inauguration of the Pleasure Dome", en: "Inauguration of the Pleasure Dome" }, line: null }
+  - { year: 1963, title: { ja: "スコーピオ・ライジング", en: "Scorpio Rising" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "Invocation of My Demon Brother", en: "Invocation of My Demon Brother" }, line: null }
+  - { year: 1972, title: { ja: "Lucifer Rising", en: "Lucifer Rising" }, representative: true, line: null }

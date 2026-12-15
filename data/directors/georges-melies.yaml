@@ -1,0 +1,22 @@
+# ジョルジュ・メリエス
+id: georges-melies
+wikidata: Q152272    # 2026-12-15 に Wikidata で確認
+name: { ja: ジョルジュ・メリエス, en: "Georges Méliès" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1861
+died: 1938
+line: null
+genres: [fantasy, scifi, comedy]
+themes: [dream, cinema]
+artistic_identities: [surrealism, formalism]
+forms: [silent]
+partial: true   # 全作品ではない
+films:
+  - { year: 1896, title: { ja: "ロベール＝ウーダン劇場における婦人の雲隠れ", en: "The Vanishing Lady" }, line: null }
+  - { year: 1899, title: { ja: "シンデレラ", en: "Cinderella" }, line: null }
+  - { year: 1901, title: { ja: "青ひげ", en: "Bluebeard" }, line: null }
+  - { year: 1902, title: { ja: "月世界旅行", en: "A Trip to the Moon" }, representative: true, line: null }
+  - { year: 1903, title: { ja: "Le Royaume des fées", en: "The Kingdom of the Fairies" }, representative: true, line: null }
+  - { year: 1904, title: { ja: "Le Voyage à travers l'impossible", en: "The Impossible Voyage" }, representative: true, line: null }
+  - { year: 1912, title: { ja: "À la conquête du pôle", en: "The Conquest of the Pole" }, line: null }

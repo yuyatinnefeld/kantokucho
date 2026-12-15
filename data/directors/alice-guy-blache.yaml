@@ -1,0 +1,21 @@
+# アリス・ギイ＝ブラシェ
+id: alice-guy-blache
+wikidata: Q263367    # 2026-12-15 に Wikidata で確認
+name: { ja: アリス・ギイ＝ブラシェ, en: "Alice Guy-Blaché" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1873
+died: 1968
+line: null
+genres: [comedy, drama]
+themes: [gender, relationship, cinema]
+settings: [interior]
+artistic_identities: [realism]
+forms: [silent]
+partial: true   # 全作品ではない
+films:
+  - { year: 1896, title: { ja: "La Fée aux choux", en: "The Cabbage Fairy" }, representative: true, line: null }
+  - { year: 1906, title: { ja: "La Vie du Christ", en: "The Life of Christ" }, representative: true, line: null }
+  - { year: 1912, title: { ja: "Falling Leaves", en: "Falling Leaves" }, representative: true, line: null }
+  - { year: 1912, title: { ja: "Algie the Miner", en: "Algie, the Miner" }, line: null }
+  - { year: 1913, title: { ja: "Matrimony's Speed Limit", en: "Matrimony's Speed Limit" }, line: null }

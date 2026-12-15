@@ -1,0 +1,22 @@
+# スタン・ブラケージ
+id: stan-brakhage
+wikidata: Q698676    # 2026-12-15 に Wikidata で確認
+name: { ja: スタン・ブラケージ, en: "Stan Brakhage" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1933
+died: 2003
+line: null
+themes: [body, childhood, nature, death, dream]
+artistic_identities: [poetic, formalism]
+forms: [experimental]
+partial: true   # 全作品ではない
+films:
+  - { year: 1958, title: { ja: "Anticipation of the Night", en: "Anticipation of the Night" }, line: null }
+  - { year: 1959, title: { ja: "Window Water Baby Moving", en: "Window Water Baby Moving" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "Mothlight", en: "Mothlight" }, representative: true, line: null }
+  - { year: 1964, title: { ja: "Dog Star Man", en: "Dog Star Man" }, representative: true, line: null }
+  - { year: 1965, title: { ja: "The Art of Vision", en: "The Art of Vision" }, line: null }
+  - { year: 1970, title: { ja: "Scenes from Under Childhood", en: "Scenes from Under Childhood" }, line: null }
+  - { year: 1971, title: { ja: "The Act of Seeing with One's Own Eyes", en: "The Act of Seeing with One's Own Eyes" }, line: null }
+  - { year: 1974, title: { ja: "The Text of Light", en: "The Text of Light" }, line: null }

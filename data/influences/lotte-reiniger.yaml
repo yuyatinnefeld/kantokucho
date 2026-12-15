@@ -1,0 +1,38 @@
+# lotte-reiniger が影響を受けた線（from → lotte-reiniger）。
+# このファイルには to が lotte-reiniger の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: georges-melies
+  to: lotte-reiniger
+  what:
+    ja: "最初に夢中になったのがメリエスの特殊効果の映画"
+    en: "Her first love of cinema was Méliès's special-effects films"
+  source:
+    name: "Wikipedia"
+    url: https://en.wikipedia.org/wiki/Lotte_Reiniger
+  line: null
+
+- from: paul-wegener
+  to: lotte-reiniger
+  what:
+    ja: "メリエスのあとに夢中になったのがヴェーゲナーの映画"
+    en: "Then came her love of Paul Wegener's films"
+  source:
+    name: "Wikipedia"
+    url: https://en.wikipedia.org/wiki/Lotte_Reiniger
+  note: "事典の記述。本人の発言の原典は未確認"
+  line: null
+
+- from: walter-ruttmann
+  to: lotte-reiniger
+  kind: work
+  via:
+    ja: "アクメッド王子の冒険"
+    en: "The Adventures of Prince Achmed"
+  what:
+    ja: "背景や効果の制作に加わった"
+    en: "Worked on the animation of the film"
+  source:
+    name: "Wikipedia"
+    url: https://en.wikipedia.org/wiki/The_Adventures_of_Prince_Achmed
+  note: "協働の線（影響の言葉ではない）"
+  line: null

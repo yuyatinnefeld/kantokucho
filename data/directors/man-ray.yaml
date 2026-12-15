@@ -1,0 +1,17 @@
+# マン・レイ
+id: man-ray
+wikidata: Q46139    # 2026-12-15 に Wikidata で確認
+name: { ja: マン・レイ, en: "Man Ray" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1890
+died: 1976
+line: null
+themes: [dream, desire, body, cinema]
+artistic_identities: [surrealism, formalism]
+forms: [experimental, silent]
+films:
+  - { year: 1923, title: { ja: "理性への回帰", en: "Le Retour à la raison" }, representative: true, line: null }
+  - { year: 1926, title: { ja: "エマク・バキア", en: "Emak-Bakia" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "ひとで", en: "L'Étoile de mer" }, representative: true, line: null }
+  - { year: 1929, title: { ja: "Les Mystères du château de Dé", en: "Les Mystères du château de Dé" }, line: null }

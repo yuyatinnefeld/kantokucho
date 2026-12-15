@@ -1,0 +1,24 @@
+# デレク・ジャーマン
+id: derek-jarman
+wikidata: Q282787    # 2026-12-15 に Wikidata で確認
+name: { ja: デレク・ジャーマン, en: "Derek Jarman" }
+country: GB  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1942
+died: 1994
+line: null
+genres: [drama, history]
+themes: [identity, desire, death, religion, memory]
+settings: [historical, urban]
+artistic_identities: [poetic, expressionism, social-critical]
+forms: [experimental]
+partial: true   # 全作品ではない
+films:
+  - { year: 1976, title: { ja: "Sebastiane", en: "Sebastiane" }, line: null }
+  - { year: 1978, title: { ja: "Jubilee", en: "Jubilee" }, line: null }
+  - { year: 1986, title: { ja: "カラヴァッジオ", en: "Caravaggio" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "The Last of England", en: "The Last of England" }, line: null }
+  - { year: 1990, title: { ja: "The Garden", en: "The Garden" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "エドワードII", en: "Edward II" }, line: null }
+  - { year: 1993, title: { ja: "ウィトゲンシュタイン", en: "Wittgenstein" }, line: null }
+  - { year: 1993, title: { ja: "ブルー", en: "Blue" }, representative: true, line: null }

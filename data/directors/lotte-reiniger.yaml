@@ -1,0 +1,18 @@
+# ロッテ・ライニガー
+id: lotte-reiniger
+wikidata: Q444011    # 2026-12-15 に Wikidata で確認
+name: { ja: ロッテ・ライニガー, en: "Lotte Reiniger" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1899
+died: 1981
+line: null
+genres: [fantasy]
+themes: [dream, love, tradition]
+artistic_identities: [poetic, formalism]
+forms: [silent, animation]
+films:
+  - { year: 1926, title: { ja: "Die Abenteuer des Prinzen Achmed", en: "The Adventures of Prince Achmed" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "Doktor Dolittle und seine Tiere", en: "Doctor Dolittle and His Animals" }, line: null }
+  - { year: 1933, title: { ja: "Carmen", en: "Carmen" }, line: null }
+  - { year: 1935, title: { ja: "Papageno", en: "Papageno" }, line: null }

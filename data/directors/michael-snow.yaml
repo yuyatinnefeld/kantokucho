@@ -1,0 +1,21 @@
+# マイケル・スノウ
+id: michael-snow
+wikidata: Q558332    # 2026-12-15 に Wikidata で確認
+name: { ja: マイケル・スノウ, en: "Michael Snow" }
+country: CA  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1928
+died: 2023
+line: null
+themes: [time, cinema, body]
+artistic_identities: [formalism, minimalism]
+forms: [experimental]
+partial: true   # 全作品ではない
+films:
+  - { year: 1967, title: { ja: "波長", en: "Wavelength" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "Back and Forth", en: "<—> (Back and Forth)" }, line: null }
+  - { year: 1971, title: { ja: "La Région centrale", en: "La Région Centrale" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "Rameau's Nephew by Diderot (Thanx to Dennis Young) by Wilma Schoen", en: "Rameau's Nephew by Diderot (Thanx to Dennis Young) by Wilma Schoen" }, line: null }
+  - { year: 1980, title: { ja: "Presents", en: "Presents" }, line: null }
+  - { year: 1982, title: { ja: "So Is This", en: "So Is This" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "Corpus Callosum", en: "Corpus Callosum" }, line: null }

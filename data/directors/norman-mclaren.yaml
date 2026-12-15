@@ -1,0 +1,21 @@
+# ノーマン・マクラーレン
+id: norman-mclaren
+wikidata: Q716552    # 2026-12-15 に Wikidata で確認
+name: { ja: ノーマン・マクラーレン, en: "Norman McLaren" }
+country: CA  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1914
+died: 1987
+line: null
+themes: [communication, body, cinema]
+artistic_identities: [formalism, poetic]
+forms: [experimental, animation]
+partial: true   # 全作品ではない
+films:
+  - { year: 1940, title: { ja: "Dots", en: "Dots" }, line: null }
+  - { year: 1942, title: { ja: "Hen Hop", en: "Hen Hop" }, line: null }
+  - { year: 1949, title: { ja: "Begone Dull Care", en: "Begone Dull Care" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "Neighbours", en: "Neighbours" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "Blinkity Blank", en: "Blinkity Blank" }, line: null }
+  - { year: 1957, title: { ja: "A Chairy Tale", en: "A Chairy Tale" }, line: null }
+  - { year: 1968, title: { ja: "Pas de deux", en: "Pas de deux" }, representative: true, line: null }
