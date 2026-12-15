@@ -501,7 +501,6 @@
     head.appendChild(close);
     axesCard.appendChild(head);
     if (!e.virtual) {
-      if (e.rel && e.rel[LANG]) axesCard.appendChild(h('p', 'axes-rel', e.rel[LANG]));
       if (e.source) {
         var sp = h('p', 'axes-src', T.source);
         if (e.source.url) { var a = h('a', null, e.source.name); a.href = e.source.url; a.rel = 'noopener'; a.target = '_blank'; sp.appendChild(a); } else sp.appendChild(document.createTextNode(e.source.name));
@@ -541,10 +540,11 @@
       var kindText = e.kind && T.kind && T.kind[e.kind] ? T.kind[e.kind] : T.axisInfluence;
       s1.appendChild(h('p', 'axis-line', T.axisKind + '：' + kindText)); facts++;
     }
-    if (pick(e.via)) { s1.appendChild(h('p', 'axis-line', (e.via && pick(e.via)))); facts++; }
+    if (pick(e.via)) { s1.appendChild(h('p', 'axis-line', T.axisFilm + '：' + pick(e.via))); facts++; }
     var ma = movesOf[a] || [], mb = movesOf[b] || [];
     var sameMove = ma.filter(function (m) { return mb.indexOf(m) >= 0; });
     if (sameMove.length) { s1.appendChild(h('p', 'axis-line', T.axisSameMovement + '：' + sameMove.map(function (m) { return pick(m.name); }).join(sep))); facts++; }
+    if (!e.virtual && e.rel && e.rel[LANG]) body.appendChild(h('p', 'axes-rel', e.rel[LANG]));
     // ② 芸術的共通点 = A ∩ B
     var s2 = section(T.axisSimilar), any = false;
     CATS.forEach(function (c, k) {

@@ -234,7 +234,7 @@ html.graph-lock { overflow: hidden; }
 .axes-names .nm { padding: 3px 10px; border: 1px solid var(--line); border-radius: 2px; background: var(--paper); }
 .axes-names .arrow { color: var(--accent); }
 .axes-names .kind { margin-left: 4px; font-weight: 400; }
-.axes-rel { margin: 4px 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
+.axes-rel { margin: 6px 0 4px; padding: 0 0 10px; border-bottom: 1px dotted var(--hair); font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
 .axes-src { margin: 4px 0 0; font-size: 12px; color: var(--sub); }
 .axes-src a { color: var(--sub); }
 .axes-card .axes-body { margin-top: 10px; padding: 0 0 4px; border-left: 0; }
