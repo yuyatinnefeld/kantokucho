@@ -3,7 +3,7 @@
 (function () {
   var CFG = JSON.parse(document.getElementById('data').textContent);
   var LANG = CFG.lang, T = CFG.t, L = LANG === 'ja' ? 0 : 1;
-  var CATS = ['g', 'f', 't', 'i', 's', 'r'];
+  var CATS = ['g', 'f', 't', 'i', 's', 'r', 'c'];
   var REGIONS = ['europe', 'middle-east', 'africa', 'south-southeast-asia', 'east-asia', 'oceania', 'north-america', 'latin-america'];
   var SHOW_TAGS = 12, PAGE = 60;
   function h(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
@@ -21,13 +21,13 @@
     Object.keys(J.d).forEach(function (id) {
       var d = C.byId[id]; if (!d || !d.hasPage) return;
       var row = J.d[id];
-      dirs.push({ d: d, tags: { g: row[0], f: row[1], t: row[2], i: row[3], s: row[4], r: d.region ? [d.region.code] : [] } });
+      dirs.push({ d: d, tags: { g: row[0], f: row[1], t: row[2], i: row[3], s: row[4], r: d.region ? [d.region.code] : [], c: d.country ? [d.country.code] : [] } });
     });
 
     // タグの一覧（カテゴリごと）：id・ラベル・該当人数
-    var labelOf = { g: {}, f: {}, t: {}, i: {}, s: {}, r: {} };
+    var labelOf = { g: {}, f: {}, t: {}, i: {}, s: {}, r: {}, c: {} };
     ['g', 'f', 't', 'i', 's'].forEach(function (c) { Object.keys(J.labels[c] || {}).forEach(function (k) { labelOf[c][k] = J.labels[c][k][L]; }); });
-    C.directors.forEach(function (d) { if (d.region) labelOf.r[d.region.code] = pick(d.region); });
+    C.directors.forEach(function (d) { if (d.region) labelOf.r[d.region.code] = pick(d.region); if (d.country) labelOf.c[d.country.code] = pick(d.country); });
     var count = {};
     CATS.forEach(function (c) { count[c] = {}; });
     dirs.forEach(function (x) {
