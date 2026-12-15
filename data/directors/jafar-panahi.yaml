@@ -13,7 +13,7 @@ died: null
 line: "撮るなと言われても、車の中から撮り続ける"
 line_en: "Told not to film, he keeps filming from inside a car"
 films:
-  - { year: 1995, title: { ja: "白い風船", en: "The White Balloon" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "白い風船", en: "The White Balloon" }, line: null }
   - { year: 1997, title: { ja: "鏡", en: "The Mirror" }, line: null }
   - { year: 2000, title: { ja: "チャドルと生きる", en: "The Circle" }, representative: true, line: null }
   - { year: 2003, title: { ja: "クリムゾン・ゴールド", en: "Crimson Gold" }, line: null }
@@ -23,4 +23,4 @@ films:
   - { year: 2015, title: { ja: "人生タクシー", en: "Taxi" }, representative: true, line: null }
   - { year: 2018, title: { ja: "ある女優の不在", en: "3 Faces" }, line: null }
   - { year: 2022, title: { ja: "熊は、いない", en: "No Bears" }, line: null }
-  - { year: 2025, title: { ja: "It Was Just an Accident", en: "It Was Just an Accident" }, line: null }
+  - { year: 2025, title: { ja: "It Was Just an Accident", en: "It Was Just an Accident" }, representative: true, line: null }
