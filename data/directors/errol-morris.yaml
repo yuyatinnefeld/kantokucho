@@ -1,0 +1,24 @@
+# エロール・モリス
+id: errol-morris
+wikidata: Q977546    # 2026-12-15 に Wikidata で確認
+name: { ja: エロール・モリス, en: "Errol Morris" }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1948
+line: null
+genres: [crime, history, social]
+themes: [morality, power, obsession, human-nature, memory]
+settings: [interior]
+artistic_identities: [formalism, social-critical]
+forms: [documentary]
+partial: true   # 全作品ではない
+films:
+  - { year: 1978, title: { ja: "Gates of Heaven", en: "Gates of Heaven" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "Vernon, Florida", en: "Vernon, Florida" }, line: null }
+  - { year: 1988, title: { ja: "The Thin Blue Line", en: "The Thin Blue Line" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "ホーキング、宇宙を語る", en: "A Brief History of Time" }, line: null }
+  - { year: 1999, title: { ja: "死神博士の栄光と没落", en: "Mr. Death: The Rise and Fall of Fred A. Leuchter, Jr." }, line: null }
+  - { year: 2003, title: { ja: "フォッグ・オブ・ウォー マクナマラ元米国防長官の告白", en: "The Fog of War" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "スタンダード・オペレーティング・プロシージャー", en: "Standard Operating Procedure" }, line: null }
+  - { year: 2010, title: { ja: "Tabloid", en: "Tabloid" }, line: null }
+  - { year: 2013, title: { ja: "ザ・アンノウン・ノウン", en: "The Unknown Known" }, line: null }

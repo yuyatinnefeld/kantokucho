@@ -1,0 +1,22 @@
+# ハルーン・ファロッキ
+id: harun-farocki
+wikidata: Q67547    # 2026-12-15 に Wikidata で確認
+name: { ja: ハルーン・ファロッキ, en: "Harun Farocki" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1944
+died: 2014
+line: null
+genres: [social, history]
+themes: [power, control, surveillance, labor, cinema]
+settings: [urban]
+artistic_identities: [formalism, social-critical]
+forms: [documentary, experimental]
+partial: true   # 全作品ではない。映像エッセイ・短編が中心の作家（約90本）
+films:
+  - { year: 1969, title: { ja: "Inextinguishable Fire", en: "Inextinguishable Fire" }, line: null }
+  - { year: 1982, title: { ja: "Before Your Eyes: Vietnam", en: "Before Your Eyes: Vietnam" }, line: null }
+  - { year: 1988, title: { ja: "Images of the World and the Inscription of War", en: "Images of the World and the Inscription of War" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "Videograms of a Revolution", en: "Videograms of a Revolution" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "工場を出る労働者たち", en: "Workers Leaving the Factory" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "Respite", en: "Respite" }, line: null }

@@ -1,0 +1,21 @@
+# ヴィクトル・コサコフスキー
+id: victor-kossakovsky
+wikidata: Q4234747    # 2026-12-15 に Wikidata で確認
+name: { ja: ヴィクトル・コサコフスキー, en: "Victor Kossakovsky" }
+country: RU  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1961
+line: null
+genres: [social]
+themes: [nature, time, everyday-life]
+settings: [wilderness, coastal]
+artistic_identities: [poetic, minimalism, formalism]
+forms: [documentary]
+partial: true   # 全作品ではない
+films:
+  - { year: 1997, title: { ja: "Wednesday 19.7.1961", en: "Wednesday 19.7.1961" }, line: null }
+  - { year: 2003, title: { ja: "Hush!", en: "Hush!" }, line: null }
+  - { year: 2011, title: { ja: "¡Vivan las Antipodas!", en: "¡Vivan las Antipodas!" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "アクアレラ", en: "Aquarela" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "GUNDA／グンダ", en: "Gunda" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "Architecton", en: "Architecton" }, line: null }

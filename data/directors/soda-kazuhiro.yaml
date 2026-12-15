@@ -1,0 +1,22 @@
+# 想田和弘
+id: soda-kazuhiro
+wikidata: Q6381467    # 2026-12-15 に Wikidata で確認
+name: { ja: 想田和弘, en: "Kazuhiro Soda" }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1970
+line: null
+genres: [social]
+themes: [power, everyday-life, labor, communication]
+settings: [urban, coastal]
+artistic_identities: [realism, minimalism]
+forms: [documentary]
+partial: true   # 全作品ではない
+films:
+  - { year: 2007, title: { ja: "選挙", en: "Campaign" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "精神", en: "Mental" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "Peace", en: "Peace" }, line: null }
+  - { year: 2013, title: { ja: "選挙2", en: "Campaign 2" }, line: null }
+  - { year: 2015, title: { ja: "牡蠣工場", en: "Oyster Factory" }, line: null }
+  - { year: 2018, title: { ja: "港町", en: "Inland Sea" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "精神0", en: "Zero" }, line: null }
