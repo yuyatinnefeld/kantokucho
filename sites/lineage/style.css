@@ -253,6 +253,7 @@ html.graph-lock { overflow: hidden; }
 .pcard { border-radius: 12px; }
 .pcard-body { padding: 9px 22px; border-left-width: 5px; }
 .pcard h2 { margin: 2px 0 0; font-size: 25px; line-height: 1.2; }
+@media (max-width: 640px) { .pcard-body { padding: 9px 16px; } .pcard h2 { font-size: 19px; } }
 .pcard-other { margin: 2px 0 0; font-size: 12px; }
 .pcard-line { margin: 4px 0 0; font-size: 15px; line-height: 1.6; }
 .pcard-go { gap: 1px; min-width: 150px; padding: 12px 16px; }

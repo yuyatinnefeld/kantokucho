@@ -21,7 +21,7 @@
 
   var DEPTH = 4;       // 左右それぞれ、何世代まで広げるか
   var SIDE_MAX = 80;   // 片側に並べる監督の上限（枝が増えすぎたら止める）
-  var TW = 172, TH = 36, GAP = 44, ROW = 46, TOP = 44, PAD = 14; // PAD は端の＋印が切れない幅
+  var TW = 172, TH = 30, GAP = 44, ROW = 40, TOP = 44, PAD = 14; // PAD は端の＋印が切れない幅
   // 仲間（同じ運動）。監督ごとに、入っている運動を引けるようにしておく
   var MOVES = DATA.movements || [];
   var moveById = {}, movesOf = {};
@@ -48,7 +48,7 @@
   function fitSize(str, width, base) {
     var w = 0;
     for (var i = 0; i < str.length; i++) w += str.charCodeAt(i) > 0x2000 ? 1 : 0.55;
-    return Math.max(9, Math.min(base, Math.floor((width - 20) / w)));
+    return Math.max(8, Math.min(base, Math.floor((width - 20) / w)));
   }
   function years(d) { return (d.born || '?') + '–' + (d.died || ''); }
   function go(id) { if (byId[id]) location.hash = id; }
@@ -131,7 +131,7 @@
     if (ms) g.appendChild(el('circle', { class: 'mdot', cx: x + 11, cy: y, r: 3.5, fill: ms[0].color }));
     // 点がある枠は、名前を少し右へ寄せ、点とかぶらない幅で文字の大きさを決める
     var tw = ms ? TW - 16 : TW, tx = ms ? x + 16 + tw / 2 : x + TW / 2;
-    g.appendChild(el('text', { x: tx, y: y, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(pick(d.name), tw, 13) + 'px' }, pick(d.name)));
+    g.appendChild(el('text', { x: tx, y: y, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(pick(d.name), tw, 11) + 'px' }, pick(d.name)));
     // 名前を押すと、その監督の系譜へ移る（先の層を開くのは＋の印）
     function act() { if (cls.indexOf('focus') < 0) go(id); }
     g.addEventListener('click', act);
