@@ -485,15 +485,22 @@
     if (!axesCard) return;
     axesCard.textContent = '';
     var head = h('div', 'axes-card-head');
-    head.appendChild(h('h3', null, pick(byId[e.from].name) + ' → ' + pick(byId[e.to].name)));
-    var close = h('button', 'axes-close', T.axisClose); close.type = 'button'; close.addEventListener('click', closeAxes);
+    var names = pick(byId[e.from].name) + ' → ' + pick(byId[e.to].name), ttl = h('div', 'axes-title');
+    if (!e.virtual && e.what) {
+      // 見出しは線の一言。名前の組と種類は、その下に小さく添える
+      ttl.appendChild(h('h3', null, pick(e.what)));
+      var sub = h('p', 'axes-names');
+      sub.appendChild(h('span', 'nm', pick(byId[e.from].name)));
+      sub.appendChild(h('span', 'arrow', '→'));
+      sub.appendChild(h('span', 'nm', pick(byId[e.to].name)));
+      if (e.kind && T.kind && T.kind[e.kind]) sub.appendChild(h('span', 'kind kind-' + e.kind, T.kind[e.kind]));
+      ttl.appendChild(sub);
+    } else ttl.appendChild(h('h3', null, names));
+    head.appendChild(ttl);
+    var close = h('button', 'axes-close'); close.type = 'button'; close.setAttribute('aria-label', T.axisClose); close.addEventListener('click', closeAxes);
     head.appendChild(close);
     axesCard.appendChild(head);
     if (!e.virtual) {
-      var w = h('p', 'axes-what');
-      if (e.kind && T.kind && T.kind[e.kind]) w.appendChild(h('span', 'kind kind-' + e.kind, T.kind[e.kind]));
-      w.appendChild(document.createTextNode(pick(e.what)));
-      axesCard.appendChild(w);
       if (e.rel && e.rel[LANG]) axesCard.appendChild(h('p', 'axes-rel', e.rel[LANG]));
       if (e.source) {
         var sp = h('p', 'axes-src', T.source);
@@ -659,48 +666,6 @@
     var slot = document.getElementById('card');
     slot.textContent = '';
     slot.appendChild(card);
-    var cols = h('div', 'panel-cols');
-    [[T.influencedBy, ins, 'from', 'in'], [T.influenced, outs, 'to', 'out']].forEach(function (s) {
-      var col = h('div', 'panel-col');
-      // 影響を受けた・与えた一覧は初期表示で開き、必要なら折りたためる
-      if (s[1].length) {
-        var list = h('details', 'panel-fold panel-influence'), summary = h('summary'), h3 = h('h3', null, s[0]);
-        list.open = true;
-        h3.appendChild(h('span', 'count', String(s[1].length)));
-        summary.appendChild(h3); list.appendChild(summary);
-        // 図と同じ順（師弟 → 影響 → 参加、同じなら線の多い監督から）で、最初の FIRST_MAX 件だけ見せ、残りは「ほかN人」にたたむ
-        var sorted = s[1].slice().sort(function (a, b) {
-          var ka = KRANK[a.kind] === undefined ? 1 : KRANK[a.kind], kb = KRANK[b.kind] === undefined ? 1 : KRANK[b.kind];
-          return ka - kb || (deg[b[s[2]]] || 0) - (deg[a[s[2]]] || 0);
-        });
-        sorted.slice(0, FIRST_MAX).forEach(function (e) { list.appendChild(edgeItem(e, e[s[2]], s[3])); });
-        if (sorted.length > FIRST_MAX) {
-          var rest = h('details', 'panel-rest'), rsum = h('summary', null, T.moreN.replace('{n}', sorted.length - FIRST_MAX));
-          rest.appendChild(rsum);
-          var moreLabel = rsum.textContent;
-          rest.addEventListener('toggle', function () { rsum.textContent = rest.open ? T.fewer : moreLabel; });
-          sorted.slice(FIRST_MAX).forEach(function (e) { rest.appendChild(edgeItem(e, e[s[2]], s[3])); });
-          list.appendChild(rest);
-        }
-        col.appendChild(list);
-      } else {
-        var none = h('h3', null, s[0]);
-        none.appendChild(h('span', 'count', '0'));
-        var wrap = h('div', 'panel-list panel-none');
-        wrap.appendChild(none); col.appendChild(wrap);
-      }
-      cols.appendChild(col);
-    });
-    panel.appendChild(cols);
-    if (mates && mates.length) {
-      var mc = h('div', 'panel-col panel-made');
-      var md = h('details', 'panel-fold'), msum = h('summary'), mh = h('h3', null, T.madeWith);
-      mh.appendChild(h('span', 'count', String(mates.length)));
-      msum.appendChild(mh); md.appendChild(msum);
-      mates.forEach(function (e) { md.appendChild(edgeItem(e, e.from === d.id ? e.to : e.from, 'in')); });
-      mc.appendChild(md);
-      panel.appendChild(mc);
-    }
     // 「くらべる」への誘いは、影響を受けた・与えた・共作の欄の一番下に置く
     var invite = document.querySelector('.lineage-intro .to-compare').cloneNode(true);
     invite.hidden = false;

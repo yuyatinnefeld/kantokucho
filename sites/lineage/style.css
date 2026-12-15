@@ -221,13 +221,19 @@ html.graph-lock { overflow: hidden; }
 /* 線を押したときの「3つの軸」カード、見つけやすいボタン */
 .lens-tip { margin: -6px 0 12px; font-size: 12px; color: var(--accent); }
 #graph .lines path.hit { cursor: pointer; }
-.axes-card { margin-top: 14px; padding: 16px 18px 10px; border: 1px solid var(--accent-hair); border-left: 4px solid var(--accent); border-radius: 12px; background: var(--card); }
+.axes-card { margin-top: 14px; padding: 16px 18px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
 .axes-card[hidden] { display: none; }
-.axes-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-.axes-card-head h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 400; }
-.axes-close { padding: 3px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
+.axes-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.axes-card-head h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 600; line-height: 1.5; text-wrap: balance; }
+.axes-close { position: relative; flex: none; align-self: flex-start; width: 30px; height: 30px; padding: 0; border: 1px solid var(--hair); border-radius: 50%; background: var(--paper); color: var(--ink); cursor: pointer; }
+.axes-close::before, .axes-close::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; border-radius: 1px; background: currentColor; transform: translate(-50%, -50%) rotate(45deg); }
+.axes-close::after { transform: translate(-50%, -50%) rotate(-45deg); }
 .axes-close:hover { border-color: var(--accent); color: var(--accent); }
-.axes-what { margin: 10px 0 4px; font-size: 14px; line-height: 1.8; }
+.axes-title { min-width: 0; }
+.axes-names { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 8px 0 0; font-size: 15px; font-weight: 500; color: var(--ink); }
+.axes-names .nm { padding: 3px 10px; border: 1px solid var(--line); border-radius: 2px; background: var(--paper); }
+.axes-names .arrow { color: var(--accent); }
+.axes-names .kind { margin-left: 4px; font-weight: 400; }
 .axes-rel { margin: 4px 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
 .axes-src { margin: 4px 0 0; font-size: 12px; color: var(--sub); }
 .axes-src a { color: var(--sub); }
