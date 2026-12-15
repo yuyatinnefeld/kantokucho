@@ -842,6 +842,7 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
     var norm = function (x) { return x.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(); };
     var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
     var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
     var show = function (other) {
       list.textContent = ''; out.textContent = '';
       var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
@@ -852,6 +853,9 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       tbl.appendChild(head);
       var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
       row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      row(T.rows[6], function (td, id) {
+        td.textContent = (C.byId[id].films || []).filter(function (f) { return f[4]; }).slice(0, 3).map(function (f) { return (L === 'ja' ? f[1] : f[2]) || f[1] || f[2]; }).join(' / ');
+      });
       K.forEach(function (k, i) {
         if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
         row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
@@ -866,7 +870,7 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       load().then(function () {
         var hits = C.directors.filter(function (d) { return d.id !== me && norm([d.name.ja, d.name.en].join(' ')).indexOf(q) >= 0; }).slice(0, 8);
         if (!hits.length) { list.appendChild(el('li', 'cmp-none', T.none)); return; }
-        hits.forEach(function (d) { var li2 = el('li'), b = el('button', null, nm(d.id)); b.type = 'button'; b.addEventListener('click', function () { show(d.id); }); li2.appendChild(b); list.appendChild(li2); });
+        hits.forEach(function (d) { var li2 = el('li'), b = el('button', null, nm(d.id)); b.type = 'button'; b.addEventListener('click', function () { loadFilms([me, d.id]).then(function () { show(d.id); }); }); li2.appendChild(b); list.appendChild(li2); });
       });
     });
   }
@@ -906,7 +910,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
     ${movementCard(c)}
     ${eraCard(c)}
   </div>
-  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting] }))}">
+  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting, t.threeJs.rowWorks] }))}">
     <h3 class="deep-step">${esc(t.cmpTitle)}</h3>
     <p class="next-lead">${esc(t.cmpLead(pick(d.name, lang)))}</p>
   </section>

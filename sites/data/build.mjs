@@ -11,7 +11,7 @@
 //                    yc: 年 → 作品の数（同じ年ページの年の選択用）
 //   d/<頭文字>.json   監督idの頭文字ごと。その頭文字の監督の、最高賞と作品と、その監督が端にいる線の説明・出典
 //                    a:  監督id → 最高賞の一覧
-//                    f:  監督id → [[年, 題ja, 題en, 作品の番号], …]
+//                    f:  監督id → [[年, 題ja, 題en, 作品の番号, 代表作なら1], …]
 //                    s:  監督id → 棚で選ばれた作品 [題ja, 題en, 棚の名前]
 //                    e:  "from>to" → [via, what, source, line, rel]（rel は集合演算で決めた一文 { ja, en } か null。線の両端の監督の頭文字のファイルに、同じものを入れる）
 //   films/<年代>.json 10年ごと。[題ja, 題en, 年, 監督id, 作品の番号（棚から拾った作品は null）]
@@ -102,7 +102,8 @@ export function buildData(data, out) {
     const aw = (d._awards || []).map((a) => ({ festival: a.festival, year: a.year, film: a.film, label: { ja: awardLabel(a, 'ja'), en: awardLabel(a, 'en') } }));
     if (aw.length) ch(d.id).a[d.id] = aw;
   }
-  for (const f of films) (ch(f[3]).f[f[3]] = ch(f[3]).f[f[3]] || []).push([f[2], f[0], f[1], f[4]]);
+  const dById = new Map(data.directors.map((d) => [d.id, d]));
+  for (const f of films) (ch(f[3]).f[f[3]] = ch(f[3]).f[f[3]] || []).push([f[2], f[0], f[1], f[4], f[4] != null && dById.get(f[3]).films[f[4]].representative ? 1 : 0]);
   const rels = relationTexts(data);
   for (const e of data.influences) {
     const v = [e.via ?? null, e.what ?? null, e.source ?? null, e.line ?? null, rels.get(`${e.from}>${e.to}`) ?? null];

@@ -287,7 +287,8 @@
   function drawCompare() {
     if (!compareEl) return;
     if (picks.length < 2) { compareEl.hidden = true; compareEl.textContent = ''; return; }
-    KDATA.tags().then(function (J) {
+    Promise.all([KDATA.tags(), KDATA.detail(picks)]).then(function (r) {
+      var J = r[0];
       if (picks.length < 2) return;
       var L = LANG === 'ja' ? 0 : 1;
       function lab(cat, id) { var v = J.labels[cat] && J.labels[cat][id]; return v ? v[L] : id; }
@@ -311,6 +312,10 @@
         table.appendChild(tr);
       }
       row(T.rowBorn, function (td, id) { var d = byId[id]; td.textContent = [d.country ? pick(d.country) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      row(T.rowWorks, function (td, id) {
+        var fs = (byId[id].films || []).filter(function (f) { return f[4]; }).slice(0, 3);
+        td.textContent = fs.map(function (f) { return (LANG === 'ja' ? f[1] : f[2]) || f[1] || f[2]; }).join(' / ');
+      });
       var mvOf = function (id) { return (DATA.movements || []).filter(function (m) { return m.members.indexOf(id) >= 0; }); };
       if (picks.some(function (id) { return mvOf(id).length; })) row(T.rowMovement, function (td, id) { td.textContent = mvOf(id).map(function (m) { return pick(m.name); }).join(' / '); });
       ROWS.forEach(function (r) {
