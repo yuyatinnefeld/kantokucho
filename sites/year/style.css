@@ -48,3 +48,10 @@
 /* いちばん下の、クイズへの静かな一行 */
 .yquiz { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 8px 20px; margin: 72px 0 0; padding-top: 32px; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 15px; color: var(--sub); }
 .yquiz a { color: var(--accent); text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+
+/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
+#yregions .chip { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--field); --hl: var(--line); }
+#yregions .chip::before, #yregions .chip::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+#yregions .chip::before { z-index: -2; background: var(--hf); }
+#yregions .chip::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+#yregions .chip[aria-pressed="true"] { background: transparent; --hf: var(--ink); --hl: var(--ink); }

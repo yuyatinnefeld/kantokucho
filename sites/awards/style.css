@@ -70,3 +70,12 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 /* カードの顔：線画を上に、名前と場所は中央に */
 .fest:not(.mini) .motif { display: block; width: 56px; height: 56px; margin: 0 auto 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .fest:not(.mini) > .alt, .fest:not(.mini) > h3, .fest:not(.mini) > .place { text-align: center; }
+
+/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
+body .jumps a { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--field); --hl: color-mix(in srgb, var(--muted) 55%, transparent); }
+body .jumps a::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+body .jumps a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+body .jumps a:hover, body .jumps a:focus-visible { --hl: var(--accent); }
+
+/* ジャンプのボタン：線はほぼまっすぐ（ほんのわずかな揺れだけ） */
+body .jumps a::after { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 34' preserveAspectRatio='none'%3E%3Cpath d='M17 2.2C35 1.8 65 2.6 83 2.1C91.4 2 98 8.6 98 17C98 25.4 91.4 32 83 31.9C65 32.3 35 31.7 17 32C8.6 32 2 25.4 2 17C2 8.6 8.6 2.3 17 2.2Z' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 34' preserveAspectRatio='none'%3E%3Cpath d='M17 2.2C35 1.8 65 2.6 83 2.1C91.4 2 98 8.6 98 17C98 25.4 91.4 32 83 31.9C65 32.3 35 31.7 17 32C8.6 32 2 25.4 2 17C2 8.6 8.6 2.3 17 2.2Z' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); }

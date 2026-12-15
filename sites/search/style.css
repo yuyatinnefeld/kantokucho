@@ -30,3 +30,16 @@
 .slist .hit { display: block; margin-top: 6px; font-size: 12px; color: var(--work); }
 .slist li.none, .spanel .none { grid-column: 1 / -1; color: var(--sub); font-size: 14px; }
 @media (max-width: 800px) { .slayout { grid-template-columns: minmax(0, 1fr); gap: 20px; } .slist { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } }
+
+/* 検索欄と「消す」ボタンの縁は、手で引いたような線（トップの検索欄と同じ形） */
+.sfield { position: relative; flex: 1; min-width: 0; max-width: 420px; }
+.sfield::before, .sfield::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 44' preserveAspectRatio='none'%3E%3Cpath d='M23 3C90 1.2 190 4.2 277 2.4C291 2.4 298.5 10.5 298 22.5C297.6 34 290.5 41.6 277 41.4C200 43.2 100 40.4 24 42C9.5 42.2 2 34.4 2.4 22C2.8 10.5 9.5 3.4 23 3Z' fill='black'/%3E%3C/svg%3E") center/100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 44' preserveAspectRatio='none'%3E%3Cpath d='M23 3C90 1.2 190 4.2 277 2.4C291 2.4 298.5 10.5 298 22.5C297.6 34 290.5 41.6 277 41.4C200 43.2 100 40.4 24 42C9.5 42.2 2 34.4 2.4 22C2.8 10.5 9.5 3.4 23 3Z' fill='black'/%3E%3C/svg%3E") center/100% 100% no-repeat; }
+.sfield::before { z-index: 0; background: var(--card); }
+.sfield::after { z-index: 1; background: color-mix(in srgb, var(--line), var(--edge-ink) 40%); -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 44' preserveAspectRatio='none'%3E%3Cpath d='M23 3C90 1.2 190 4.2 277 2.4C291 2.4 298.5 10.5 298 22.5C297.6 34 290.5 41.6 277 41.4C200 43.2 100 40.4 24 42C9.5 42.2 2 34.4 2.4 22C2.8 10.5 9.5 3.4 23 3Z' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 44' preserveAspectRatio='none'%3E%3Cpath d='M23 3C90 1.2 190 4.2 277 2.4C291 2.4 298.5 10.5 298 22.5C297.6 34 290.5 41.6 277 41.4C200 43.2 100 40.4 24 42C9.5 42.2 2 34.4 2.4 22C2.8 10.5 9.5 3.4 23 3Z' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); }
+.sfield:focus-within::after { background: var(--accent); }
+.sbar .sfield input { position: relative; z-index: 2; display: block; width: 100%; max-width: none; padding: 10px 20px; border: 0; background: transparent; outline: none; }
+.sbar button { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--paper); --hl: var(--hair); }
+.sbar button::before, .sbar button::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+.sbar button::before { z-index: -2; background: var(--hf); }
+.sbar button::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+.sbar button:hover { --hl: var(--accent); }

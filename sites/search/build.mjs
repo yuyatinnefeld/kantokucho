@@ -21,7 +21,9 @@ export function buildSearch(data, out) {
 </section>
 <section class="search-page">
   <div class="sbar">
-    <input type="search" id="sname" placeholder="${t.searchJs.name}" autocomplete="off" aria-label="${t.searchJs.name}">
+    <div class="sfield">
+      <input type="search" id="sname" placeholder="${t.searchJs.name}" autocomplete="off" aria-label="${t.searchJs.name}">
+    </div>
     <button type="button" id="sclear" hidden>${t.searchJs.clear}</button>
   </div>
   <div class="schips" id="schips" aria-live="polite"></div>

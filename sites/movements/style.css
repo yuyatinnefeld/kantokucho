@@ -108,3 +108,13 @@
 .mv { padding: 27px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .guide a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
 .guide a:hover { text-decoration-color: currentColor; }
+
+/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
+.mv-filter .cchip { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--field); --hl: var(--line); }
+.mv-filter .cchip::before, .mv-filter .cchip::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+.mv-filter .cchip::before { z-index: -2; background: var(--hf); }
+.mv-filter .cchip::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+.mv-filter .cchip:hover { --hl: var(--ink); }
+.mv-filter .cchip[aria-pressed="true"] { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
+.mv-more > summary { position: relative; border: 0; }
+.mv-more > summary::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--g); -webkit-mask: var(--hand-circle-line) center/100% 100% no-repeat; mask: var(--hand-circle-line) center/100% 100% no-repeat; }

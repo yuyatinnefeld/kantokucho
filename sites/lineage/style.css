@@ -324,3 +324,20 @@ html.graph-lock { overflow: hidden; }
 .dsearch-pop ul { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; width: 260px; padding: 4px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); }
 .dsearch-pop ul:empty { display: none; }
 @media (max-width: 640px) { .dsearch { position: relative; } .dsearch-pop { flex: 1; width: auto; } .dsearch-pop ul { left: 0; right: 0; width: auto; } }
+
+/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
+.lens-tabs button { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--paper); --hl: var(--hair); }
+.lens-tabs button::before, .lens-tabs button::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+.lens-tabs button::before { z-index: -2; background: var(--hf); }
+.lens-tabs button::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+.lens-tabs button:hover { --hl: var(--accent); }
+.lens-tabs button[aria-pressed="true"] { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
+
+/* 手で引いたような線のボタン */
+.sample-act button, .sample-act button.primary { position: relative; isolation: isolate; border: 0; background: transparent; --hf: transparent; --hl: color-mix(in srgb, var(--muted) 55%, transparent); }
+.sample-act button::before, .sample-act button.primary::before, .sample-act button::after, .sample-act button.primary::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+.sample-act button::before, .sample-act button.primary::before { z-index: -2; background: var(--hf); }
+.sample-act button::after, .sample-act button.primary::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+.sample-act button.primary { --hl: var(--accent); }
+.sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; --hl: var(--accent); }
+.sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: transparent; --hf: var(--accent-fill); --hl: var(--accent-fill); }
