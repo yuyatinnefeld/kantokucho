@@ -719,15 +719,16 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 /* ナビの折りたたみ：監督帳と観帳のほかは「＋」で開く。今いるページは閉じていても出す */
 .top nav .nav-more { display: contents; }
 :root[data-nav="closed"] .top nav .nav-more a:not([aria-current]) { display: none; }
-.nav-btn { display: none; align-self: center; justify-content: center; align-items: center; position: relative; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: var(--accent-soft); color: var(--accent); cursor: pointer; --hl: var(--accent); }
+.nav-btn { display: none; align-self: center; justify-content: center; align-items: center; position: relative; width: 28px; height: 28px; padding: 0; border: 0; background: transparent; isolation: isolate; color: var(--accent); cursor: pointer; --hf: var(--accent-soft); --hl: var(--accent); }
 .nav-btn svg { width: 18px; height: 18px; stroke-width: 2; }
 .nav-btn .i-x, .nav-btn[aria-expanded="true"] .i-plus { display: none; }
 .nav-btn[aria-expanded="true"] .i-x { display: inline; }
 :root[data-nav] .nav-btn { display: inline-flex; }
-.nav-btn:hover { background: var(--accent-fill); --hl: var(--accent-fill); color: var(--paper); }
+.nav-btn:hover { --hf: var(--accent-fill); --hl: var(--accent-fill); color: var(--paper); }
 /* 開く・閉じるボタンの縁は、手で引いたような線（円をほんの少しゆがめる） */
-.nav-btn::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--hl); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M52 3.5C77 2 97.5 23 96.5 50C97.5 76 75 98 48 96.5C22 97.5 2.5 76 3.5 49C2.5 23 25 5 52 3.5Z' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M52 3.5C77 2 97.5 23 96.5 50C97.5 76 75 98 48 96.5C22 97.5 2.5 76 3.5 49C2.5 23 25 5 52 3.5Z' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat; }
-.nav-btn::after { content: ""; position: absolute; inset: -8px -4px; }
+.nav-btn::before, .nav-btn::after { content: ""; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-circle-fill) center/100% 100% no-repeat; mask: var(--hand-circle-fill) center/100% 100% no-repeat; }
+.nav-btn::before { z-index: -2; background: var(--hf); }
+.nav-btn::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-circle-line); mask-image: var(--hand-circle-line); }
 
 /* 段落の間はゆったりと */
 article.about p, .prose p { margin: 1.5em 0; }
