@@ -493,7 +493,6 @@
       sub.appendChild(h('span', 'nm', pick(byId[e.from].name)));
       sub.appendChild(h('span', 'arrow', '→'));
       sub.appendChild(h('span', 'nm', pick(byId[e.to].name)));
-      if (e.kind && T.kind && T.kind[e.kind]) sub.appendChild(h('span', 'kind kind-' + e.kind, T.kind[e.kind]));
       ttl.appendChild(sub);
     } else ttl.appendChild(h('h3', null, names));
     head.appendChild(ttl);
@@ -538,7 +537,9 @@
     var s1 = section(T.axisHistory), facts = 0;
     if (e.virtual) { s1.appendChild(h('p', 'axis-line', T.axisNoLine)); facts++; } else {
       var kindText = e.kind && T.kind && T.kind[e.kind] ? T.kind[e.kind] : T.axisInfluence;
-      s1.appendChild(h('p', 'axis-line', T.axisKind + '：' + kindText)); facts++;
+      var kp = h('p', 'axis-line', T.axisKind + '：');
+      kp.appendChild(e.kind && T.kind && T.kind[e.kind] ? h('span', 'kind kind-' + e.kind, kindText) : document.createTextNode(kindText));
+      s1.appendChild(kp); facts++;
     }
     if (pick(e.via)) { s1.appendChild(h('p', 'axis-line', T.axisFilm + '：' + pick(e.via))); facts++; }
     var ma = movesOf[a] || [], mb = movesOf[b] || [];
