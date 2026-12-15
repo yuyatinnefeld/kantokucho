@@ -281,3 +281,30 @@ html.graph-lock { overflow: hidden; }
 #panel .axes > summary::before { content: "◇ "; color: var(--sub); }
 #panel .axes > summary:hover { border-color: var(--sub); }
 #panel .axes[open] > summary { background: var(--field); border-color: var(--sub); color: var(--ink); }
+
+/* ごちゃつきを減らす：道具をひとつの小さなまとまりに、線の一覧のボタンは文字リンクに */
+.graph-bar { position: relative; gap: 8px; }
+.graph-tools { gap: 8px; }
+.graph-tools .graph-zoom, .graph-tools .graph-full { height: 32px; padding: 0 10px; border-color: var(--hair); background: transparent; font-size: 12px; }
+.graph-tools .graph-zoom:hover, .graph-tools .graph-full:hover { background: var(--field); }
+.graph-tools .dsearch-btn { padding: 0 9px; background: var(--accent-soft); border-color: var(--accent); }
+.graph-tools .dsearch-btn:hover, .graph-tools .dsearch-btn[aria-expanded="true"] { background: var(--accent-fill); }
+.graph-full { padding-left: 10px; }
+.lens-note { margin: 0 0 8px; font-size: 12px; }
+.lens-tabs button { padding: 5px 12px; font-size: 12px; }
+#panel .axes-link { margin-top: 8px; padding: 0; border: 0; background: none; color: var(--sub); font: inherit; font-size: 12px; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; cursor: pointer; }
+#panel .axes-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+@media (max-width: 640px) {
+  /* スマホ：文字は省いてアイコンだけに。検索欄は、道具列ぜんたいの幅に広げる */
+  .graph-full span { display: none; }
+  .graph-tools .graph-full { padding: 0 9px; }
+  .dsearch { position: static; }
+  .dsearch-pop { left: 0; right: 0; width: auto; top: calc(100% + 6px); }
+  .lens-tabs { flex: 1 1 100%; }
+  .lens-tabs button { flex: 1 1 0; padding: 7px 8px; }
+  .graph-tools { width: 100%; justify-content: flex-end; }
+}
+.graph-zoom[hidden], .graph-full[hidden] { display: none; }
+
+/* 線の種類の凡例：図の枠の中、グラフの下に置く（横にスクロールしても左端に残る） */
+.graph-box .legend { position: sticky; left: 0; width: max-content; max-width: 100%; margin: 12px 0 0; padding: 8px 4px 0; border-top: 1px dotted var(--hair); font-size: 12px; }

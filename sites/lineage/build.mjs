@@ -58,12 +58,6 @@ export function buildLineage(data, out) {
     <div class="cchips try-chips" role="group" aria-label="${t.byRegion}"></div>
     <ul class="names tries"></ul>
   </div>
-  <ul class="legend" aria-label="${t.js.legend}">
-    <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-inf"/></svg>${t.js.legendItems.influence}</li>
-    <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-mentor"/></svg>${t.js.legendItems.mentor}</li>
-    <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-work"/></svg>${t.js.legendItems.work}</li>
-    <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
-  </ul>
   <div class="graph-wrap" id="graphWrap">
     <div class="graph-bar">
       <div class="lens-tabs" role="group" aria-label="${t.js.lensLabel}">
@@ -80,14 +74,20 @@ export function buildLineage(data, out) {
           </div>
         </div>
         <button type="button" class="graph-zoom" id="zoomOut" aria-label="${t.js.zoomOut}" title="${t.js.zoomOut}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
-        <button type="button" class="graph-zoom" id="zoomReset" aria-label="${t.js.zoomReset}" title="${t.js.zoomReset}"><span id="zoomPct">100%</span></button>
+        <button type="button" class="graph-zoom" id="zoomReset" hidden aria-label="${t.js.zoomReset}" title="${t.js.zoomReset}"><span id="zoomPct">100%</span></button>
         <button type="button" class="graph-zoom" id="zoomIn" aria-label="${t.js.zoomIn}" title="${t.js.zoomIn}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
         <button type="button" class="graph-full" id="graphFull" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg><span>${t.js.fullscreen}</span></button>
       </div>
     </div>
-    <p class="lens-note" id="lensNote">${t.js.lensNoteHistory}</p>
-    <p class="lens-tip" id="lensTip">${t.js.lensTip}</p>
-    <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg></div>
+    <p class="lens-note" id="lensNote"></p>
+    <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg>
+    <ul class="legend" aria-label="${t.js.legend}">
+      <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-inf"/></svg>${t.js.legendItems.influence}</li>
+      <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-mentor"/></svg>${t.js.legendItems.mentor}</li>
+      <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-work"/></svg>${t.js.legendItems.work}</li>
+      <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
+    </ul>
+    </div>
     <section class="axes-card" id="axesCard" aria-live="polite" hidden></section>
   </div>
   <aside id="panel" aria-live="polite"></aside>

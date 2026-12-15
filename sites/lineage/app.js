@@ -179,6 +179,7 @@
     else { svg.style.width = (w * zoom) + 'px'; svg.style.minWidth = (w * zoom) + 'px'; }
     var pct = document.getElementById('zoomPct');
     if (pct) pct.textContent = Math.round(zoom * 100) + '%';
+    var rs = document.getElementById('zoomReset'); if (rs) rs.hidden = zoom === 1;
   }
   function setZoom(z) {
     z = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, Math.round(z * 100) / 100));
@@ -252,7 +253,7 @@
   function drawCurrent(id, keep) { if (!keep) closeAxes(); if (lens === 'history') drawGraph(id, keep); else drawLensGraph(id, lens); }
   (function () {
     var tabs = document.querySelectorAll('.lens-tabs button'), note = document.getElementById('lensNote');
-    var NOTES = { history: T.lensNoteHistory, similar: T.lensNoteSimilar, contrast: T.lensNoteContrast };
+    var NOTES = { history: '', similar: T.lensNoteSimilar + ' ' + T.lensTip, contrast: T.lensNoteContrast + ' ' + T.lensTip };
     Array.prototype.forEach.call(tabs, function (b) {
       b.addEventListener('click', function () {
         lens = b.getAttribute('data-lens');
@@ -468,15 +469,12 @@
   // 線ごとの「3つの軸」：歴史的つながり／芸術的共通点（A ∩ B）／変容と対比（B \ A、A \ B）。押したときに、タグを読んで組み立てる
   var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
   function axesBlock(e) {
-    var det = h('details', 'axes'), body = h('div', 'axes-body'), done = false;
-    det.appendChild(h('summary', null, T.axisSummary));
-    det.appendChild(body);
-    det.addEventListener('toggle', function () {
-      if (!det.open || done) return;
-      done = true;
-      KDATA.tags().then(function (J) { fillAxes(body, e, J); }).catch(function () { body.textContent = ''; });
+    var a = h('button', 'axes-link', T.axisSummary);
+    a.type = 'button';
+    a.addEventListener('click', function () {
+      if (e.source) openAxes(e); else KDATA.detail(e.from).then(function () { openAxes(e); });
     });
-    return det;
+    return a;
   }
   // 図の線を押したときの「3つの軸」カード。線の説明と出典を上に、3つの軸をその下に出す
   var axesCard = document.getElementById('axesCard');
