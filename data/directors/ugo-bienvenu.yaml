@@ -1,0 +1,15 @@
+# ウーゴ・ビアンヴニュ
+id: ugo-bienvenu
+wikidata: Q21008031    # 2026-12-15 に Wikidata で確認
+name: { ja: ウーゴ・ビアンヴニュ, en: "Ugo Bienvenu" }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1987
+line: null
+genres: [scifi, fantasy, drama]
+themes: [childhood, nature, time, loneliness]
+settings: [dystopian]
+artistic_identities: [humanism, poetic]
+forms: [animation]
+films:
+  - { year: 2025, title: { ja: "ARCO アルコ", en: "Arco" }, representative: true, line: null }

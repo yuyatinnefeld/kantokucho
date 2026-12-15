@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ \"$(jq -r '.stop_hook_active // false')\" = true ] && exit 0; cd \"$CLAUDE_PROJECT_DIR\" && [ -n \"$(git status --porcelain data scripts)\" ] && { npm run -s validate 1>&2 || exit 2; }; exit 0"
+          }
+        ]
+      }
+    ]
+  }
+}

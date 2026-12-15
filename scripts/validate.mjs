@@ -97,6 +97,19 @@ export function validate(data = loadData()) {
     checkLine(e.line, where);
   }
 
+  // 影響の線を探して見つからなかった記録：監督は実在、日付あり、すでに線がある監督は消す
+  const hasLine = new Set(data.influences.map((e) => e.to));
+  const seenSearched = new Set();
+  for (const [i, s] of (data.searched || []).entries()) {
+    const where = `data/influence-searched.yaml[${i}] ${s.to}`;
+    if (!ids.has(s.to)) errors.push(`${where}: 監督が data/directors にいない`);
+    if (seenSearched.has(s.to)) errors.push(`${where}: 同じ監督が重複`);
+    seenSearched.add(s.to);
+    if (hasLine.has(s.to)) errors.push(`${where}: すでに影響の線がある。記録から消す`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(s.date ?? ''))) errors.push(`${where}: date は YYYY-MM-DD`);
+    if (!Array.isArray(s.tried) || !s.tried.length) errors.push(`${where}: tried（試した検索の観点）が空`);
+  }
+
   // 仲間：id は重ならない、members は監督帳にいる監督だけ、色と出典がある
   const dirIds = new Set(data.directors.map((d) => d.id));
   const seenMov = new Set();

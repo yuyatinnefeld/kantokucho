@@ -34,6 +34,8 @@ export function loadData() {
   }
   // 載せない監督の名簿（data/excluded.yaml）。決まりはそのファイルの頭に書いてある
   const excluded = (readYaml(join(DATA, 'excluded.yaml'), {}).people) || [];
+  // 影響の線を探して見つからなかった監督の記録（data/influence-searched.yaml）。サイトには出さない
+  const searched = readYaml(join(DATA, 'influence-searched.yaml'), []);
   // 国と地域の表。監督データにはコードだけ書き、表示名はここから引く。
   const codes = readYaml(join(DATA, 'codes.yaml'), {});
   codes.countries ||= {};
@@ -75,7 +77,7 @@ export function loadData() {
   for (const d of directors) if (d._awards) d._awards.sort((x, y) => x.year - y.year);
   // 名台詞（data/quotes.yaml）。なくてもよい
   const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
-  return { directors, influences, codes, shelves, movements, tags, festivals, awards, excluded, quotes };
+  return { directors, influences, codes, shelves, movements, tags, festivals, awards, excluded, quotes, searched };
 }
 
 // 監督IDで引ける形にして、影響関係を両方向から引けるようにする
