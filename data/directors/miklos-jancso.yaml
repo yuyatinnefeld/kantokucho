@@ -11,6 +11,9 @@ artistic_identities: [formalism, social-critical]
 line_en: "Showing the conduct of power in long-take ensembles"
 genres: [drama, history]
 themes: [power, social-conflict, body]
+partial: true   # 全作品ではない
 films:
   - { year: 1965, title: { ja: "密告の砦", en: "The Round-Up" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "赤と白", en: "The Red and the White" }, line: null }
   - { year: 1972, title: { ja: "赤い賛美歌", en: "Red Psalm" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "エレクトラ", en: "Electra, My Love" }, line: null }

@@ -11,7 +11,9 @@ artistic_identities: [poetic, humanism]
 line_en: "Quietly seeing off youth as it slips away"
 genres: [drama]
 themes: [love, youth, death, time]
+partial: true   # 全作品ではない
 films:
+  - { year: 1959, title: { ja: "Estate violenta", en: "Violent Summer" }, line: null }
   - { year: 1961, title: { ja: "鞄を持った女", en: "Girl with a Suitcase" }, representative: true, line: null }
   - { year: 1962, title: { ja: "家族日誌", en: "Family Diary" }, representative: true, line: null }
   - { year: 1976, title: { ja: "タタール人の砂漠", en: "The Desert of the Tartars" }, representative: true, line: null }

@@ -11,6 +11,8 @@ artistic_identities: [realism, social-critical]
 line_en: "Depicting the Mexican Revolution without heroes"
 genres: [drama, history]
 themes: [power, honor, social-conflict]
+partial: true   # 全作品ではない
 films:
   - { year: 1934, title: { ja: "El compadre Mendoza", en: "Godfather Mendoza" }, representative: true, line: null }
   - { year: 1936, title: { ja: "Vámonos con Pancho Villa", en: "Let's Go with Pancho Villa" }, representative: true, line: null }
+  - { year: 1937, title: { ja: "Allá en el Rancho Grande", en: "Allá en el Rancho Grande" }, line: null }

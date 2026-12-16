@@ -11,6 +11,9 @@ artistic_identities: [poetic, surrealism]
 line_en: "Loneliness in the mist, filmed like paintings"
 genres: [drama, fantasy]
 themes: [fate, nature, religion]
+partial: true   # 全作品ではない
 films:
   - { year: 1984, title: { ja: "Vigil", en: "Vigil" }, representative: true, line: null }
   - { year: 1988, title: { ja: "ナビゲーター", en: "The Navigator: A Medieval Odyssey" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "Map of the Human Heart", en: "Map of the Human Heart" }, line: null }
+  - { year: 1998, title: { ja: "奇蹟の輝き", en: "What Dreams May Come" }, line: null }

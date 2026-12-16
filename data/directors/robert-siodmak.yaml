@@ -11,9 +11,12 @@ artistic_identities: [expressionism, existentialism, formalism]
 line_en: "Making film noir nights out of shadow and rain"
 genres: [crime, thriller]
 themes: [fate, guilt, desire, corruption]
+partial: true   # 全作品ではない
 films:
   - { year: 1930, title: { ja: "日曜日の人々", en: "People on Sunday" }, line: null }
   - { year: 1944, title: { ja: "幻の女", en: "Phantom Lady" }, representative: true, line: null }
+  - { year: 1945, title: { ja: "らせん階段", en: "The Spiral Staircase" }, line: null }
   - { year: 1946, title: { ja: "殺人者", en: "The Killers" }, representative: true, line: null }
   - { year: 1949, title: { ja: "裏切りの街角", en: "Criss Cross" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "The Crimson Pirate", en: "The Crimson Pirate" }, line: null }
   - { year: 1955, title: { ja: "Die Ratten", en: "Die Ratten" }, line: null }

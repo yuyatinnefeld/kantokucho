@@ -11,7 +11,10 @@ artistic_identities: [expressionism, realism]
 line_en: "The strangeness of corners of America, grainy"
 genres: [drama]
 themes: [youth, body, desire]
+partial: true   # 全作品ではない
 films:
   - { year: 1997, title: { ja: "ガンモ", en: "Gummo" }, representative: true, line: null }
   - { year: 1999, title: { ja: "ジュリアン", en: "Julien Donkey-Boy" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Trash Humpers", en: "Trash Humpers" }, line: null }
   - { year: 2012, title: { ja: "スプリング・ブレイカーズ", en: "Spring Breakers" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "ビーチ・バム", en: "The Beach Bum" }, line: null }

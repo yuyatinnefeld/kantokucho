@@ -11,6 +11,11 @@ artistic_identities: [realism, social-critical, formalism]
 line_en: "The wounds of dictatorship and the figures of history"
 genres: [drama, history]
 themes: [power, memory, colonialism]
+partial: true   # 全作品ではない
 films:
+  - { year: 2008, title: { ja: "トニー・マネロ", en: "Tony Manero" }, line: null }
   - { year: 2012, title: { ja: "NO", en: "No" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "ザ・クラブ", en: "The Club" }, line: null }
   - { year: 2016, title: { ja: "ジャッキー", en: "Jackie" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ネルーダ", en: "Neruda" }, line: null }
+  - { year: 2021, title: { ja: "スペンサー", en: "Spencer" }, line: null }

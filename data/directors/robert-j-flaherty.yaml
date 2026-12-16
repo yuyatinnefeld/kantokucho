@@ -12,6 +12,9 @@ line_en: "Life in the Arctic and on islands, at the dawn of documentary"
 forms: [documentary, silent]
 genres: [social]
 themes: [nature, tradition, labor, colonialism]
+partial: true   # 全作品ではない
 films:
   - { year: 1922, title: { ja: "極北のナヌーク", en: "Nanook of the North" }, representative: true, line: null }
+  - { year: 1926, title: { ja: "モアナ", en: "Moana" }, line: null }
   - { year: 1934, title: { ja: "アラン", en: "Man of Aran" }, representative: true, line: null }
+  - { year: 1948, title: { ja: "ルイジアナ物語", en: "Louisiana Story" }, line: null }

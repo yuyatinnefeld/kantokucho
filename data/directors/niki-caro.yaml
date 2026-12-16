@@ -11,6 +11,9 @@ artistic_identities: [humanism, poetic]
 line_en: "A girl and women who stand up to tradition"
 genres: [drama]
 themes: [identity, gender, colonialism]
+partial: true   # 全作品ではない
 films:
   - { year: 2002, title: { ja: "クジラの島の少女", en: "Whale Rider" }, representative: true, line: null }
   - { year: 2005, title: { ja: "スタンドアップ", en: "North Country" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "マクファーランド, USA", en: "McFarland, USA" }, line: null }
+  - { year: 2020, title: { ja: "ムーラン", en: "Mulan" }, line: null }

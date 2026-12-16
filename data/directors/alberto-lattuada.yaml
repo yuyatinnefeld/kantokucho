@@ -14,5 +14,7 @@ genres: [drama, social, romance]
 themes: [desire, class, family, youth, morality]
 partial: true   # 全作品ではない
 films:
+  - { year: 1946, title: { ja: "Il bandito", en: "The Bandit" }, line: null }
   - { year: 1950, title: { ja: "寄席の脚光", en: "Variety Lights" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "Il cappotto", en: "The Overcoat" }, line: null }
   - { year: 1962, title: { ja: "マフィア", en: "Mafioso" }, representative: true, line: null }

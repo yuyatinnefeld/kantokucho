@@ -11,6 +11,10 @@ artistic_identities: [absurdism, social-critical]
 line_en: "Watched revolutionary Cuba with an ironic eye"
 genres: [drama, satire]
 themes: [power, identity, corruption, inequality]
+partial: true   # 全作品ではない
 films:
+  - { year: 1960, title: { ja: "Stories of the Revolution", en: "Stories of the Revolution" }, line: null }
   - { year: 1968, title: { ja: "低開発の記憶", en: "Memories of Underdevelopment" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "The Last Supper", en: "The Last Supper" }, line: null }
+  - { year: 1983, title: { ja: "Up to a Certain Point", en: "Up to a Certain Point" }, line: null }
   - { year: 1993, title: { ja: "苺とチョコレート", en: "Strawberry and Chocolate" }, representative: true, line: null }

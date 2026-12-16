@@ -14,6 +14,7 @@ genres: [drama]
 themes: [desire, power, death]
 partial: true   # 全作品ではない
 films:
+  - { year: 1969, title: { ja: "スウィート・チャリティ", en: "Sweet Charity" }, line: null }
   - { year: 1972, title: { ja: "キャバレー", en: "Cabaret" }, representative: true, line: null }
   - { year: 1974, title: { ja: "レニー・ブルース", en: "Lenny" }, representative: true, line: null }
   - { year: 1979, title: { ja: "オール・ザット・ジャズ", en: "All That Jazz" }, representative: true, line: null }

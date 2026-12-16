@@ -12,6 +12,9 @@ line_en: "Using film as a weapon to cry out for the liberation of the Third Worl
 forms: [documentary]
 genres: [social, drama]
 themes: [colonialism, power, inequality]
+partial: true   # 全作品ではない
 films:
   - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "Tangos: el exilio de Gardel", en: "Tangos: el exilio de Gardel" }, line: null }
   - { year: 1988, title: { ja: "スール その先は…愛", en: "South" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "El viaje", en: "El viaje" }, line: null }

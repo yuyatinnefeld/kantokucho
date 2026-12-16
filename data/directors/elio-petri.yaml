@@ -14,5 +14,8 @@ genres: [crime, drama, satire]
 themes: [power, corruption, control]
 partial: true   # 全作品ではない
 films:
+  - { year: 1965, title: { ja: "第十の犠牲者", en: "The 10th Victim" }, line: null }
+  - { year: 1967, title: { ja: "A ciascuno il suo", en: "We Still Kill the Old Way" }, line: null }
   - { year: 1970, title: { ja: "殺人捜査", en: "Investigation of a Citizen Above Suspicion" }, representative: true, line: null }
   - { year: 1971, title: { ja: "労働者階級は天国に入る", en: "The Working Class Goes to Heaven" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "Todo modo", en: "Todo modo" }, line: null }

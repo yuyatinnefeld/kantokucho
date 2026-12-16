@@ -15,5 +15,8 @@ themes: [corruption, power, morality, control, surveillance]
 partial: true   # 全作品ではない
 films:
   - { year: 1969, title: { ja: "Z", en: "Z" }, representative: true, line: null }
+  - { year: 1970, title: { ja: "告白", en: "The Confession" }, line: null }
+  - { year: 1973, title: { ja: "戒厳令", en: "State of Siege" }, line: null }
   - { year: 1982, title: { ja: "ミッシング", en: "Missing" }, representative: true, line: null }
   - { year: 1989, title: { ja: "ミュージック・ボックス", en: "Music Box" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "Amen.", en: "Amen." }, line: null }

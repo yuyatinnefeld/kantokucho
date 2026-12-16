@@ -12,7 +12,11 @@ line_en: "Placing words and landscape with no cheating at all"
 forms: [experimental]
 genres: [drama, history]
 themes: [power, memory, nature]
+partial: true   # 全作品ではない
 films:
+  - { year: 1965, title: { ja: "Not Reconciled", en: "Not Reconciled" }, line: null }
   - { year: 1968, title: { ja: "アンナ・マグダレーナ・バッハの日記", en: "Chronicle of Anna Magdalena Bach" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "History Lessons", en: "History Lessons" }, line: null }
   - { year: 1975, title: { ja: "モーゼとアロン", en: "Moses and Aaron" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "Class Relations", en: "Class Relations" }, line: null }
   - { year: 1999, title: { ja: "シチリア！", en: "Sicilia!" }, representative: true, line: null }

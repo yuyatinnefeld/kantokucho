@@ -12,7 +12,10 @@ line_en: "Letting young Africans act out their own stories"
 forms: [documentary]
 genres: [social]
 themes: [identity, tradition, colonialism, cinema]
+partial: true   # 全作品ではない
 films:
   - { year: 1955, title: { ja: "狂気の主人たち", en: "Les Maîtres fous" }, representative: true, line: null }
   - { year: 1958, title: { ja: "私は黒人", en: "Moi, un noir" }, representative: true, line: null }
   - { year: 1961, title: { ja: "ある夏の記録", en: "Chronicle of a Summer" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "ジャガー", en: "Jaguar" }, line: null }
+  - { year: 1971, title: { ja: "Petit à petit", en: "Little by Little" }, line: null }

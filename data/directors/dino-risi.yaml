@@ -14,5 +14,7 @@ genres: [comedy, satire]
 themes: [class, fate, desire]
 partial: true   # 全作品ではない
 films:
+  - { year: 1961, title: { ja: "Una vita difficile", en: "A Difficult Life" }, line: null }
   - { year: 1962, title: { ja: "追い越し野郎", en: "Il Sorpasso" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "I mostri", en: "The Monsters" }, line: null }
   - { year: 1974, title: { ja: "女の香り", en: "Scent of a Woman" }, representative: true, line: null }

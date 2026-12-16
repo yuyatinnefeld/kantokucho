@@ -11,6 +11,9 @@ artistic_identities: [realism, formalism]
 line_en: "Filming children and youth with documentary methods"
 genres: [drama]
 themes: [youth, childhood, nature]
+partial: true   # 全作品ではない
 films:
   - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, representative: true, line: null }
   - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, representative: true, line: null }
+  - { year: 1965, title: { ja: "ブワナ・トシの歌", en: "Bwana Toshi" }, line: null }
+  - { year: 1968, title: { ja: "初恋・地獄篇", en: "Nanami: Inferno of First Love" }, line: null }

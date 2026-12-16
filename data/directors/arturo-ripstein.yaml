@@ -14,5 +14,6 @@ genres: [drama, crime]
 themes: [desire, guilt, power, loneliness]
 partial: true   # 全作品ではない
 films:
+  - { year: 1978, title: { ja: "El lugar sin límites", en: "Hell Without Limits" }, line: null }
   - { year: 1993, title: { ja: "始まりと終わり", en: "The Beginning and the End" }, representative: true, line: null }
   - { year: 1996, title: { ja: "深紅の愛", en: "Deep Crimson" }, representative: true, line: null }

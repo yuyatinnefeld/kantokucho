@@ -11,6 +11,11 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "The life of an ordinary man swallowed by the big city"
 genres: [drama, war]
 themes: [class, labor, marriage]
+partial: true   # 全作品ではない
 films:
   - { year: 1925, title: { ja: "ビッグ・パレード", en: "The Big Parade" }, representative: true, line: null }
   - { year: 1928, title: { ja: "群衆", en: "The Crowd" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "ショウ・ピープル", en: "Show People" }, line: null }
+  - { year: 1946, title: { ja: "白昼の決闘", en: "Duel in the Sun" }, line: null }
+  - { year: 1949, title: { ja: "摩天楼", en: "The Fountainhead" }, line: null }
+  - { year: 1956, title: { ja: "戦争と平和", en: "War and Peace" }, line: null }

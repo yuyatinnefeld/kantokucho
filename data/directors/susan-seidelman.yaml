@@ -11,6 +11,9 @@ artistic_identities: [humanism, realism]
 line_en: "The ambition and doubt of a downtown girl"
 genres: [comedy]
 themes: [identity, gender, labor]
+partial: true   # 全作品ではない
 films:
   - { year: 1982, title: { ja: "Smithereens", en: "Smithereens" }, representative: true, line: null }
   - { year: 1985, title: { ja: "マドンナのスーザンを探して", en: "Desperately Seeking Susan" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "Making Mr. Right", en: "Making Mr. Right" }, line: null }
+  - { year: 1989, title: { ja: "シー・デビル", en: "She-Devil" }, line: null }

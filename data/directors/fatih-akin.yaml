@@ -14,8 +14,10 @@ genres: [drama, crime]
 themes: [migration, identity, love, death]
 partial: true   # 全作品ではない
 films:
+  - { year: 1998, title: { ja: "Short Sharp Shock", en: "Short Sharp Shock" }, line: null }
   - { year: 2000, title: { ja: "太陽に恋して", en: "In July" }, line: null }
   - { year: 2004, title: { ja: "愛より強く", en: "Head-On" }, representative: true, line: null }
   - { year: 2007, title: { ja: "そして、私たちは愛に帰る", en: "The Edge of Heaven" }, representative: true, line: null }
   - { year: 2009, title: { ja: "ソウル・キッチン", en: "Soul Kitchen" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "消えた声が、その名を呼ぶ", en: "The Cut" }, line: null }
   - { year: 2017, title: { ja: "女は二度決断する", en: "In the Fade" }, line: null }

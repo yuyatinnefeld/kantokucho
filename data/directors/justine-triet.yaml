@@ -14,5 +14,6 @@ genres: [drama]
 themes: [relationship, guilt, power]
 partial: true   # 全作品ではない
 films:
+  - { year: 2016, title: { ja: "Victoria", en: "In Bed with Victoria" }, line: null }
   - { year: 2019, title: { ja: "愛欲のセラピー", en: "Sibyl" }, representative: true, line: null }
   - { year: 2023, title: { ja: "落下の解剖学", en: "Anatomy of a Fall" }, representative: true, line: null }

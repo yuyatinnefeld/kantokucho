@@ -11,6 +11,10 @@ born: 1925
 died: 1964
 line: "報われない芸術家の、歌と影"
 line_en: "Songs and shadows of an unrewarded artist"
+partial: true   # 全作品ではない
 films:
+  - { year: 1951, title: { ja: "Baazi", en: "Baazi" }, line: null }
+  - { year: 1954, title: { ja: "Aar Paar", en: "Aar Paar" }, line: null }
+  - { year: 1955, title: { ja: "Mr. & Mrs. '55", en: "Mr. & Mrs. '55" }, line: null }
   - { year: 1957, title: { ja: "渇き", en: "Pyaasa" }, representative: true, line: null }
   - { year: 1959, title: { ja: "紙の花", en: "Kaagaz Ke Phool" }, representative: true, line: null }

@@ -11,6 +11,12 @@ artistic_identities: [humanism, realism]
 line_en: "Kept filming the Japanese family through Tora-san"
 genres: [drama, comedy]
 themes: [family, everyday-life, labor]
+partial: true   # 全作品ではない
 films:
   - { year: 1969, title: { ja: "男はつらいよ", en: "It's Tough Being a Man" }, representative: true, line: null }
   - { year: 1977, title: { ja: "幸福の黄色いハンカチ", en: "The Yellow Handkerchief" }, representative: true, line: null }
+  - { year: 1980, title: { ja: "遙かなる山の呼び声", en: "Far Road to the Mountains" }, line: null }
+  - { year: 2002, title: { ja: "たそがれ清兵衛", en: "The Twilight Samurai" }, line: null }
+  - { year: 2004, title: { ja: "隠し剣 鬼の爪", en: "The Hidden Blade" }, line: null }
+  - { year: 2006, title: { ja: "武士の一分", en: "Love and Honor" }, line: null }
+  - { year: 2013, title: { ja: "小さいおうち", en: "The Little House" }, line: null }

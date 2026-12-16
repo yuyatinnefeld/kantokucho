@@ -11,6 +11,11 @@ artistic_identities: [poetic, humanism]
 line_en: "A sweet nostalgia for cinemas and Sicily"
 genres: [drama]
 themes: [memory, love, cinema, nature]
+partial: true   # 全作品ではない
 films:
   - { year: 1988, title: { ja: "ニュー・シネマ・パラダイス", en: "Cinema Paradiso" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "みんな元気", en: "Everybody's Fine" }, line: null }
   - { year: 1998, title: { ja: "海の上のピアニスト", en: "The Legend of 1900" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "マレーナ", en: "Malèna" }, line: null }
+  - { year: 2006, title: { ja: "題名のない子守唄", en: "The Unknown Woman" }, line: null }
+  - { year: 2013, title: { ja: "鑑定士と顔のない依頼人", en: "The Best Offer" }, line: null }

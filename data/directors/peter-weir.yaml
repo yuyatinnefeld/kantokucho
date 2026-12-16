@@ -11,8 +11,13 @@ artistic_identities: [surrealism, existentialism, poetic]
 line_en: "An unexplainable presence between land and people"
 genres: [drama, mystery]
 themes: [identity, control, nature]
+partial: true   # 全作品ではない
 films:
   - { year: 1975, title: { ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "ザ・ラスト・ウェーブ", en: "The Last Wave" }, line: null }
   - { year: 1981, title: { ja: "誓い", en: "Gallipoli" }, line: null }
+  - { year: 1982, title: { ja: "危険な年", en: "The Year of Living Dangerously" }, line: null }
   - { year: 1985, title: { ja: "刑事ジョン・ブック 目撃者", en: "Witness" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "いまを生きる", en: "Dead Poets Society" }, line: null }
   - { year: 1998, title: { ja: "トゥルーマン・ショー", en: "The Truman Show" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "マスター・アンド・コマンダー", en: "Master and Commander: The Far Side of the World" }, line: null }

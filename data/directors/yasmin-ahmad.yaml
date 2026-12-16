@@ -11,6 +11,10 @@ artistic_identities: [humanism, poetic]
 line_en: "Gently filmed love that crosses ethnic lines"
 genres: [drama]
 themes: [family, tradition, love]
+partial: true   # 全作品ではない
 films:
   - { year: 2004, title: { ja: "細い目", en: "Sepet" }, representative: true, line: null }
   - { year: 2006, title: { ja: "ムクシン", en: "Mukhsin" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "Gubra", en: "Gubra" }, line: null }
+  - { year: 2008, title: { ja: "ムアラフ 改宗", en: "Muallaf" }, line: null }
+  - { year: 2009, title: { ja: "タレンタイム 優しい歌", en: "Talentime" }, line: null }

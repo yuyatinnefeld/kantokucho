@@ -11,6 +11,8 @@ artistic_identities: [realism, social-critical]
 line_en: "Following, up close, a woman's body in an age that gave her no choice"
 genres: [drama]
 themes: [gender, desire, control, family, youth]
+partial: true   # 全作品ではない
 films:
+  - { year: 2019, title: { ja: "Mais vous êtes fous", en: "Losing It" }, line: null }
   - { year: 2021, title: { ja: "あのこと", en: "Happening" }, representative: true, line: null }
   - { year: 2024, title: { ja: "Emmanuelle", en: "Emmanuelle" }, representative: true, line: null }

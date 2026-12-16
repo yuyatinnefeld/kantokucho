@@ -11,6 +11,13 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Strong women who lay their desires bare"
 genres: [drama]
 themes: [desire, power, body, gender, obsession]
+partial: true   # 全作品ではない
 films:
   - { year: 1957, title: { ja: "くちづけ", en: "Kisses" }, representative: true, line: null }
+  - { year: 1958, title: { ja: "巨人と玩具", en: "Giants and Toys" }, line: null }
+  - { year: 1961, title: { ja: "妻は告白する", en: "A Wife Confesses" }, line: null }
+  - { year: 1964, title: { ja: "卍", en: "Manji" }, line: null }
+  - { year: 1965, title: { ja: "兵隊やくざ", en: "Hoodlum Soldier" }, line: null }
   - { year: 1966, title: { ja: "赤い天使", en: "Red Angel" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "刺青", en: "Tattoo" }, line: null }
+  - { year: 1969, title: { ja: "盲獣", en: "Blind Beast" }, line: null }

@@ -11,6 +11,10 @@ artistic_identities: [formalism, existentialism]
 line_en: "Fast, hot action of hunted men"
 genres: [action, crime]
 themes: [fate, honor, death]
+partial: true   # 全作品ではない
 films:
+  - { year: 1924, title: { ja: "バグダッドの盗賊", en: "The Thief of Bagdad" }, line: null }
   - { year: 1939, title: { ja: "彼奴は顔役だ！", en: "The Roaring Twenties" }, representative: true, line: null }
+  - { year: 1941, title: { ja: "ハイ・シェラ", en: "High Sierra" }, line: null }
+  - { year: 1941, title: { ja: "壮烈第七騎兵隊", en: "They Died with Their Boots On" }, line: null }
   - { year: 1949, title: { ja: "白熱", en: "White Heat" }, representative: true, line: null }

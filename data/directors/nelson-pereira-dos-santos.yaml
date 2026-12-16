@@ -11,6 +11,8 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "The father who filmed Brazil's poverty with a dry eye"
 genres: [drama]
 themes: [class, nature, labor]
+partial: true   # 全作品ではない
 films:
   - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, representative: true, line: null }
   - { year: 1963, title: { ja: "乾いた人生", en: "Vidas Secas" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "How Tasty Was My Little Frenchman", en: "How Tasty Was My Little Frenchman" }, line: null }

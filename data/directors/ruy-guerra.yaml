@@ -11,5 +11,9 @@ artistic_identities: [social-critical, expressionism]
 line_en: "Coldly filming a land of hunger and violence"
 genres: [drama]
 themes: [power, class, colonialism, inequality]
+partial: true   # 全作品ではない
 films:
+  - { year: 1962, title: { ja: "Os Cafajestes", en: "Os Cafajestes" }, line: null }
   - { year: 1964, title: { ja: "Os Fuzis", en: "The Guns" }, representative: true, line: null }
+  - { year: 1970, title: { ja: "Os Deuses e os Mortos", en: "Os Deuses e os Mortos" }, line: null }
+  - { year: 1978, title: { ja: "A Queda", en: "The Fall" }, line: null }

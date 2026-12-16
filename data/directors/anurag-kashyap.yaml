@@ -11,6 +11,10 @@ artistic_identities: [realism, social-critical, expressionism]
 line_en: "Roughly filming the violence and youth of India"
 genres: [crime, drama]
 themes: [corruption, power, youth, desire]
+partial: true   # 全作品ではない
 films:
   - { year: 2004, title: { ja: "Black Friday", en: "Black Friday" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Dev.D", en: "Dev.D" }, line: null }
   - { year: 2012, title: { ja: "ギャング・オブ・ワッセイプル", en: "Gangs of Wasseypur" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "Raman Raghav 2.0", en: "Raman Raghav 2.0" }, line: null }
+  - { year: 2017, title: { ja: "Mukkabaaz", en: "Mukkabaaz" }, line: null }

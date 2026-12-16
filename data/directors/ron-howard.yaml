@@ -16,6 +16,10 @@ partial: true   # 全作品ではない
 films:
   - { year: 1977, title: { ja: "バニシングIN TURBO", en: "Grand Theft Auto" }, line: null }
   - { year: 1984, title: { ja: "スプラッシュ", en: "Splash" }, line: null }
+  - { year: 1991, title: { ja: "バックドラフト", en: "Backdraft" }, line: null }
   - { year: 1995, title: { ja: "アポロ13", en: "Apollo 13" }, representative: true, line: null }
   - { year: 2001, title: { ja: "ビューティフル・マインド", en: "A Beautiful Mind" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "シンデレラマン", en: "Cinderella Man" }, line: null }
+  - { year: 2006, title: { ja: "ダ・ヴィンチ・コード", en: "The Da Vinci Code" }, line: null }
+  - { year: 2008, title: { ja: "フロスト×ニクソン", en: "Frost/Nixon" }, line: null }
   - { year: 2013, title: { ja: "ラッシュ／プライドと友情", en: "Rush" }, representative: true, line: null }

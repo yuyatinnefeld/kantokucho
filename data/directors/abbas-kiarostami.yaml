@@ -12,15 +12,18 @@ genres: [drama, social, mystery, comedy]
 themes: [cinema, childhood, memory, morality, human-nature]
 settings: [rural, urban, road]
 artistic_identities: [realism, minimalism, poetic, formalism, humanism]
+partial: true   # 全作品ではない
 films:
   - { year: 1974, title: { ja: "トラベラー", en: "The Traveller" }, line: null }
   - { year: 1987, title: { ja: "友だちのうちはどこ?", en: "Where Is the Friend's House?" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "宿題", en: "Homework" }, line: null }
   - { year: 1990, title: { ja: "クローズ・アップ", en: "Close-Up" }, representative: true, line: null }
   - { year: 1992, title: { ja: "そして人生はつづく", en: "Life, and Nothing More..." }, line: null }
   - { year: 1994, title: { ja: "オリーブの林をぬけて", en: "Through the Olive Trees" }, line: null }
   - { year: 1997, title: { ja: "桜桃の味", en: "Taste of Cherry" }, representative: true, line: null }
   - { year: 1999, title: { ja: "風が吹くまま", en: "The Wind Will Carry Us" }, line: null }
   - { year: 2002, title: { ja: "10話", en: "Ten" }, line: null }
+  - { year: 2003, title: { ja: "5 five 〜小津安二郎に捧げる〜", en: "Five" }, line: null }
   - { year: 2008, title: { ja: "シーリーン", en: "Shirin" }, line: null }
   - { year: 2010, title: { ja: "トスカーナの贋作", en: "Certified Copy" }, line: null }
   - { year: 2012, title: { ja: "ライク・サムワン・イン・ラブ", en: "Like Someone in Love" }, line: null }

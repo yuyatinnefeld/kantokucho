@@ -12,11 +12,14 @@ artistic_identities: [poetic, formalism]
 line_en: "Scooping up girls' pain in light-blurred images"
 genres: [drama, romance]
 themes: [love, youth, memory]
+partial: true   # 全作品ではない
 films:
   - { year: 1995, title: { ja: "Love Letter", en: "Love Letter" }, representative: true, line: null }
   - { year: 1996, title: { ja: "スワロウテイル", en: "Swallowtail Butterfly" }, representative: true, line: null }
   - { year: 1998, title: { ja: "四月物語", en: "April Story" }, line: null }
   - { year: 2001, title: { ja: "リリイ・シュシュのすべて", en: "All About Lily Chou-Chou" }, representative: true, line: null }
   - { year: 2004, title: { ja: "花とアリス", en: "Hana and Alice" }, line: null }
+  - { year: 2011, title: { ja: "ヴァンパイア", en: "Vampire" }, line: null }
   - { year: 2016, title: { ja: "リップヴァンウィンクルの花嫁", en: "A Bride for Rip Van Winkle" }, line: null }
+  - { year: 2020, title: { ja: "ラストレター", en: "Last Letter" }, line: null }
   - { year: 2023, title: { ja: "キリエのうた", en: "Kyrie" }, line: null }

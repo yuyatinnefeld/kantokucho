@@ -11,6 +11,11 @@ artistic_identities: [expressionism, formalism]
 line_en: "The dangerous radiance of Louise Brooks"
 genres: [drama]
 themes: [desire, cinema, body]
+partial: true   # 全作品ではない
 films:
   - { year: 1925, title: { ja: "喜びなき街", en: "The Joyless Street" }, representative: true, line: null }
+  - { year: 1926, title: { ja: "Geheimnisse einer Seele", en: "Secrets of a Soul" }, line: null }
   - { year: 1929, title: { ja: "パンドラの箱", en: "Pandora’s Box" }, representative: true, line: null }
+  - { year: 1930, title: { ja: "西部戦線一九一八年", en: "Westfront 1918" }, line: null }
+  - { year: 1931, title: { ja: "三文オペラ", en: "The Threepenny Opera" }, line: null }
+  - { year: 1931, title: { ja: "炭鉱", en: "Kameradschaft" }, line: null }

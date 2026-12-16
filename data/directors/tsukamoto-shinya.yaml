@@ -11,6 +11,12 @@ artistic_identities: [expressionism, surrealism, existentialism]
 line_en: "City and flesh melt together like iron"
 genres: [horror, scifi]
 themes: [body, identity, death]
+partial: true   # 全作品ではない
 films:
   - { year: 1989, title: { ja: "鉄男", en: "Tetsuo: The Iron Man" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "鉄男II BODY HAMMER", en: "Tetsuo II: Body Hammer" }, line: null }
+  - { year: 1995, title: { ja: "東京フィスト", en: "Tokyo Fist" }, line: null }
+  - { year: 1998, title: { ja: "バレット・バレエ", en: "Bullet Ballet" }, line: null }
+  - { year: 2002, title: { ja: "六月の蛇", en: "A Snake of June" }, line: null }
+  - { year: 2011, title: { ja: "KOTOKO", en: "Kotoko" }, line: null }
   - { year: 2014, title: { ja: "野火", en: "Fires on the Plain" }, representative: true, line: null }

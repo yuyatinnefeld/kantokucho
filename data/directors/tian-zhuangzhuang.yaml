@@ -11,6 +11,9 @@ artistic_identities: [poetic, minimalism]
 line_en: "Quietly filming the frontier and the wounds of an era"
 genres: [drama]
 themes: [tradition, power, nature, memory]
+partial: true   # 全作品ではない
 films:
+  - { year: 1984, title: { ja: "On the Hunting Ground", en: "On the Hunting Ground" }, line: null }
   - { year: 1986, title: { ja: "盗馬賊", en: "The Horse Thief" }, representative: true, line: null }
   - { year: 1993, title: { ja: "青い凧", en: "The Blue Kite" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "春の惑い", en: "Springtime in a Small Town" }, line: null }

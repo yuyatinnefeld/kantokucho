@@ -16,8 +16,10 @@ partial: true   # 全作品ではない
 films:
   - { year: 1933, title: { ja: "若草物語", en: "Little Women" }, line: null }
   - { year: 1933, title: { ja: "晩餐八時", en: "Dinner at Eight" }, line: null }
+  - { year: 1939, title: { ja: "女たち", en: "The Women" }, line: null }
   - { year: 1940, title: { ja: "フィラデルフィア物語", en: "The Philadelphia Story" }, representative: true, line: null }
   - { year: 1944, title: { ja: "ガス燈", en: "Gaslight" }, representative: true, line: null }
   - { year: 1949, title: { ja: "アダム氏とマダム", en: "Adam's Rib" }, line: null }
+  - { year: 1950, title: { ja: "ボーン・イエスタデイ", en: "Born Yesterday" }, line: null }
   - { year: 1954, title: { ja: "スタア誕生", en: "A Star Is Born" }, line: null }
   - { year: 1964, title: { ja: "マイ・フェア・レディ", en: "My Fair Lady" }, representative: true, line: null }

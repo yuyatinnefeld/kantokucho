@@ -11,6 +11,9 @@ artistic_identities: [absurdism, minimalism, social-critical]
 line_en: "Placing his silent self in the absurdity of occupation, and laughing"
 genres: [comedy, drama]
 themes: [migration, identity, social-conflict]
+partial: true   # 全作品ではない
 films:
+  - { year: 1996, title: { ja: "Chronicle of a Disappearance", en: "Chronicle of a Disappearance" }, line: null }
   - { year: 2002, title: { ja: "D.I.", en: "Divine Intervention" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "時の彼方へ", en: "The Time That Remains" }, line: null }
   - { year: 2019, title: { ja: "天国にちがいない", en: "It Must Be Heaven" }, representative: true, line: null }

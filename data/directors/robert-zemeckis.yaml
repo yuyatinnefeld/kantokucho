@@ -14,7 +14,12 @@ genres: [comedy, fantasy, scifi, drama]
 themes: [time, memory, dream, love]
 partial: true   # 全作品ではない
 films:
+  - { year: 1984, title: { ja: "ロマンシング・ストーン 秘宝の谷", en: "Romancing the Stone" }, line: null }
   - { year: 1985, title: { ja: "バック・トゥ・ザ・フューチャー", en: "Back to the Future" }, representative: true, line: null }
   - { year: 1988, title: { ja: "ロジャー・ラビット", en: "Who Framed Roger Rabbit" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "バック・トゥ・ザ・フューチャー PART2", en: "Back to the Future Part II" }, line: null }
+  - { year: 1992, title: { ja: "永遠に美しく…", en: "Death Becomes Her" }, line: null }
   - { year: 1994, title: { ja: "フォレスト・ガンプ／一期一会", en: "Forrest Gump" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "コンタクト", en: "Contact" }, line: null }
   - { year: 2000, title: { ja: "キャスト・アウェイ", en: "Cast Away" }, line: null }
+  - { year: 2012, title: { ja: "フライト", en: "Flight" }, line: null }

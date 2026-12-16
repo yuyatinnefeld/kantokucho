@@ -11,6 +11,11 @@ artistic_identities: [formalism, poetic, surrealism]
 line_en: "Paris's back streets, light with song and humour"
 genres: [comedy, fantasy]
 themes: [love, dream, class, tradition]
+partial: true   # 全作品ではない
 films:
+  - { year: 1924, title: { ja: "幕間", en: "Entr'acte" }, line: null }
+  - { year: 1928, title: { ja: "イタリア麦の帽子", en: "An Italian Straw Hat" }, line: null }
   - { year: 1930, title: { ja: "巴里の屋根の下", en: "Under the Roofs of Paris" }, representative: true, line: null }
   - { year: 1931, title: { ja: "自由を我等に", en: "À nous la liberté" }, representative: true, line: null }
+  - { year: 1947, title: { ja: "沈黙は金", en: "Man About Town" }, line: null }
+  - { year: 1955, title: { ja: "夜の騎士道", en: "The Grand Maneuver" }, line: null }

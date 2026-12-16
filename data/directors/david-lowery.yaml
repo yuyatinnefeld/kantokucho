@@ -11,8 +11,11 @@ artistic_identities: [poetic, minimalism, formalism]
 line_en: "A ghost in a bedsheet waits across time"
 genres: [drama, fantasy]
 themes: [time, death, memory]
+partial: true   # 全作品ではない
 films:
   - { year: 2013, title: { ja: "セインツ －約束の果て－", en: "Ain’t Them Bodies Saints" }, line: null }
+  - { year: 2016, title: { ja: "ピートと秘密の友達", en: "Pete's Dragon" }, line: null }
   - { year: 2017, title: { ja: "A GHOST STORY／ア・ゴースト・ストーリー", en: "A Ghost Story" }, representative: true, line: null }
   - { year: 2018, title: { ja: "さらば愛しきアウトロー", en: "The Old Man & the Gun" }, representative: true, line: null }
   - { year: 2021, title: { ja: "グリーン・ナイト", en: "The Green Knight" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "ピーター・パン&ウェンディ", en: "Peter Pan & Wendy" }, line: null }

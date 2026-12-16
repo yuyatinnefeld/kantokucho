@@ -11,5 +11,8 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Made Korean cinema's golden age by filming it"
 genres: [drama]
 themes: [class, gender, inequality]
+partial: true   # 全作品ではない
 films:
   - { year: 1961, title: { ja: "成春香", en: "Seong Chunhyang" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "Prince Yeonsan", en: "Prince Yeonsan" }, line: null }
+  - { year: 1985, title: { ja: "プルガサリ", en: "Pulgasari" }, line: null }

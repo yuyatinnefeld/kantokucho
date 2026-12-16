@@ -16,5 +16,8 @@ partial: true   # 全作品ではない
 films:
   - { year: 1927, title: { ja: "つばさ", en: "Wings" }, representative: true, line: null }
   - { year: 1931, title: { ja: "民衆の敵", en: "The Public Enemy" }, representative: true, line: null }
+  - { year: 1933, title: { ja: "Wild Boys of the Road", en: "Wild Boys of the Road" }, line: null }
   - { year: 1937, title: { ja: "スタア誕生", en: "A Star Is Born" }, line: null }
   - { year: 1943, title: { ja: "牛泥棒", en: "The Ox-Bow Incident" }, representative: true, line: null }
+  - { year: 1949, title: { ja: "戦場", en: "Battleground" }, line: null }
+  - { year: 1954, title: { ja: "紅の翼", en: "The High and the Mighty" }, line: null }

@@ -11,6 +11,10 @@ artistic_identities: [humanism, realism]
 line_en: "Straight portraits of women who choose their own path"
 genres: [drama]
 themes: [identity, gender, youth]
+partial: true   # 全作品ではない
 films:
   - { year: 1979, title: { ja: "わが青春の輝き", en: "My Brilliant Career" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "Mrs. Soffel", en: "Mrs. Soffel" }, line: null }
   - { year: 1994, title: { ja: "若草物語", en: "Little Women" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "オスカーとルシンダ", en: "Oscar and Lucinda" }, line: null }
+  - { year: 2001, title: { ja: "シャーロット・グレイ", en: "Charlotte Gray" }, line: null }

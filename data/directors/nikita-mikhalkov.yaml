@@ -14,6 +14,11 @@ genres: [drama, history, war]
 themes: [family, honor, memory, tradition]
 partial: true   # 全作品ではない
 films:
+  - { year: 1976, title: { ja: "愛の奴隷", en: "A Slave of Love" }, line: null }
   - { year: 1977, title: { ja: "機械じかけのピアノのための未完成の戯曲", en: "An Unfinished Piece for Mechanical Piano" }, representative: true, line: null }
+  - { year: 1979, title: { ja: "オブローモフの生涯より", en: "Oblomov" }, line: null }
   - { year: 1987, title: { ja: "黒い瞳", en: "Dark Eyes" }, representative: true, line: null }
+  - { year: 1990, title: { ja: "ウルガ", en: "Urga" }, line: null }
   - { year: 1994, title: { ja: "太陽に灼かれて", en: "Burnt by the Sun" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "シベリアの理髪師", en: "The Barber of Siberia" }, line: null }
+  - { year: 2007, title: { ja: "12", en: "12" }, line: null }

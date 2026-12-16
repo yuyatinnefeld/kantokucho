@@ -12,6 +12,8 @@ line_en: "A serial adventure of a masked thief running across Paris rooftops"
 forms: [silent]
 genres: [crime, mystery]
 themes: [fate, cinema, obsession, corruption]
+partial: true   # 全作品ではない
 films:
   - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, representative: true, line: null }
   - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, representative: true, line: null }
+  - { year: 1916, title: { ja: "ジュデックス", en: "Judex" }, line: null }

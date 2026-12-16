@@ -14,5 +14,7 @@ genres: [drama, history]
 themes: [power, tradition, love, fate]
 partial: true   # 全作品ではない
 films:
+  - { year: 1948, title: { ja: "Krakatit", en: "Krakatit" }, line: null }
+  - { year: 1954, title: { ja: "Jan Hus", en: "Jan Hus" }, line: null }
   - { year: 1965, title: { ja: "ズラター・レネタ", en: "Golden Queen" }, representative: true, line: null }
   - { year: 1970, title: { ja: "魔女に与える鉄槌", en: "Witchhammer" }, representative: true, line: null }

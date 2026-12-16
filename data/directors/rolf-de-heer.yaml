@@ -11,6 +11,9 @@ artistic_identities: [humanism, realism]
 line_en: "Misfits, in a different form each time"
 genres: [drama]
 themes: [identity, body, nature]
+partial: true   # 全作品ではない
 films:
   - { year: 1993, title: { ja: "Bad Boy Bubby", en: "Bad Boy Bubby" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "The Tracker", en: "The Tracker" }, line: null }
   - { year: 2006, title: { ja: "10カヌー", en: "Ten Canoes" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "Charlie's Country", en: "Charlie's Country" }, line: null }

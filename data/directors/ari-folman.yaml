@@ -12,6 +12,8 @@ line_en: "Recovering the memory of a lost war in drawings"
 forms: [animation]
 genres: [drama, war]
 themes: [memory, death, body, dream]
+partial: true   # 全作品ではない
 films:
   - { year: 2008, title: { ja: "戦場でワルツを", en: "Waltz with Bashir" }, representative: true, line: null }
   - { year: 2013, title: { ja: "コングレス未来学会議", en: "The Congress" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "アンネ・フランクと旅する日記", en: "Where Is Anne Frank" }, line: null }

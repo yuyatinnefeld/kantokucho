@@ -14,7 +14,10 @@ genres: [comedy, drama, crime]
 themes: [fate, honor, relationship, morality, dream]
 partial: true   # 全作品ではない
 films:
+  - { year: 1967, title: { ja: "モダン・ミリー", en: "Thoroughly Modern Millie" }, line: null }
   - { year: 1969, title: { ja: "明日に向って撃て！", en: "Butch Cassidy and the Sundance Kid" }, representative: true, line: null }
   - { year: 1972, title: { ja: "スローターハウス5", en: "Slaughterhouse-Five" }, representative: true, line: null }
   - { year: 1973, title: { ja: "スティング", en: "The Sting" }, representative: true, line: null }
   - { year: 1977, title: { ja: "スラップ・ショット", en: "Slap Shot" }, line: null }
+  - { year: 1979, title: { ja: "リトル・ロマンス", en: "A Little Romance" }, line: null }
+  - { year: 1982, title: { ja: "ガープの世界", en: "The World According to Garp" }, line: null }

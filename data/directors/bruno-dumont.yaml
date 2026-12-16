@@ -11,7 +11,12 @@ artistic_identities: [existentialism, absurdism, formalism]
 line_en: "Seeing the sacred and the beastly in northern France's fields and amateur faces"
 genres: [drama]
 themes: [religion, everyday-life, nature, body]
+partial: true   # 全作品ではない
 films:
   - { year: 1997, title: { ja: "ジーザスの日々", en: "The Life of Jesus" }, representative: true, line: null }
   - { year: 1999, title: { ja: "ユマニテ", en: "Humanité" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "Twentynine Palms", en: "Twentynine Palms" }, line: null }
   - { year: 2006, title: { ja: "フランドル", en: "Flanders" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Hadewijch", en: "Hadewijch" }, line: null }
+  - { year: 2011, title: { ja: "Hors Satan", en: "Outside Satan" }, line: null }
+  - { year: 2019, title: { ja: "Jeanne", en: "Joan of Arc" }, line: null }

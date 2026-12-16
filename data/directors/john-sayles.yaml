@@ -11,7 +11,11 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Communities in corners of America, as ensemble portraits"
 genres: [drama]
 themes: [class, labor, social-conflict]
+partial: true   # 全作品ではない
 films:
   - { year: 1979, title: { ja: "セコーカス・セブン", en: "Return of the Secaucus 7" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "ブラザー・フロム・アナザー・プラネット", en: "The Brother from Another Planet" }, line: null }
   - { year: 1987, title: { ja: "メイトワン 1920", en: "Matewan" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "City of Hope", en: "City of Hope" }, line: null }
   - { year: 1996, title: { ja: "真実の囁き", en: "Lone Star" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "Limbo", en: "Limbo" }, line: null }

@@ -11,7 +11,11 @@ artistic_identities: [formalism, absurdism]
 line_en: "Running through Swinging London with light editing"
 genres: [comedy]
 themes: [youth, cinema, relationship]
+partial: true   # 全作品ではない
 films:
   - { year: 1964, title: { ja: "ビートルズがやって来る　ヤァ！ヤァ！ヤァ！", en: "A Hard Day’s Night" }, representative: true, line: null }
   - { year: 1965, title: { ja: "ナック", en: "The Knack ...and How to Get It" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "ジョン・レノンの僕の戦争", en: "How I Won the War" }, line: null }
+  - { year: 1973, title: { ja: "三銃士", en: "The Three Musketeers" }, line: null }
+  - { year: 1974, title: { ja: "ジャガーノート", en: "Juggernaut" }, line: null }
   - { year: 1976, title: { ja: "ロビンとマリアン", en: "Robin and Marian" }, representative: true, line: null }

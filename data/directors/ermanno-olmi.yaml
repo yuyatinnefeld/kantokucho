@@ -14,6 +14,9 @@ genres: [drama, social, history]
 themes: [labor, tradition, class, everyday-life, religion]
 partial: true   # 全作品ではない
 films:
+  - { year: 1959, title: { ja: "Il tempo si è fermato", en: "Time Stood Still" }, line: null }
   - { year: 1961, title: { ja: "就職", en: "Il Posto" }, representative: true, line: null }
   - { year: 1978, title: { ja: "木靴の樹", en: "The Tree of Wooden Clogs" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "Camminacammina", en: "Walking, Walking" }, line: null }
   - { year: 1988, title: { ja: "聖なる酔っぱらいの伝説", en: "The Legend of the Holy Drinker" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "Il mestiere delle armi", en: "The Profession of Arms" }, line: null }

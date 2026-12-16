@@ -16,6 +16,7 @@ partial: true   # 全作品ではない
 films:
   - { year: 1934, title: { ja: "或る夜の出来事", en: "It Happened One Night" }, representative: true, line: null }
   - { year: 1936, title: { ja: "オペラハット", en: "Mr. Deeds Goes to Town" }, line: null }
+  - { year: 1937, title: { ja: "失われた地平線", en: "Lost Horizon" }, line: null }
   - { year: 1938, title: { ja: "我が家の楽園", en: "You Can't Take It with You" }, line: null }
   - { year: 1939, title: { ja: "スミス都へ行く", en: "Mr. Smith Goes to Washington" }, representative: true, line: null }
   - { year: 1941, title: { ja: "群衆", en: "Meet John Doe" }, line: null }

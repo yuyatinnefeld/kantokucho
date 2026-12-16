@@ -14,6 +14,9 @@ genres: [crime, drama, comedy]
 themes: [honor, love, relationship, morality, everyday-life]
 partial: true   # 全作品ではない
 films:
+  - { year: 1945, title: { ja: "偽れる装い", en: "Paris Frills" }, line: null }
+  - { year: 1947, title: { ja: "Antoine et Antoinette", en: "Antoine and Antoinette" }, line: null }
   - { year: 1952, title: { ja: "肉体の冠", en: "Casque d'Or" }, representative: true, line: null }
   - { year: 1954, title: { ja: "現金に手を出すな", en: "Touchez pas au grisbi" }, representative: true, line: null }
+  - { year: 1958, title: { ja: "モンパルナスの灯", en: "Montparnasse 19" }, line: null }
   - { year: 1960, title: { ja: "穴", en: "Le Trou" }, representative: true, line: null }

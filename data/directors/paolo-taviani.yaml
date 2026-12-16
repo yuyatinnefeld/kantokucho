@@ -14,6 +14,9 @@ genres: [drama, history]
 themes: [family, tradition, memory, fate]
 partial: true   # 全作品ではない
 films:
+  - { year: 1974, title: { ja: "Allonsanfàn", en: "Allonsanfàn" }, line: null }
   - { year: 1977, title: { ja: "父／パードレ・パドローネ", en: "Padre Padrone" }, representative: true, line: null }
   - { year: 1982, title: { ja: "サン★ロレンツォの夜", en: "The Night of the Shooting Stars" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "カオス・シチリア物語", en: "Kaos" }, line: null }
+  - { year: 1987, title: { ja: "グッドモーニング・バビロン！", en: "Good Morning, Babylon" }, line: null }
   - { year: 2012, title: { ja: "塀の中のジュリアス・シーザー", en: "Caesar Must Die" }, representative: true, line: null }

@@ -11,6 +11,9 @@ artistic_identities: [realism, humanism, poetic]
 line_en: "Life in Watts, through work and children's games"
 genres: [drama]
 themes: [labor, class, family]
+partial: true   # 全作品ではない
 films:
   - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "My Brother's Wedding", en: "My Brother's Wedding" }, line: null }
   - { year: 1990, title: { ja: "To Sleep with Anger", en: "To Sleep with Anger" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "The Glass Shield", en: "The Glass Shield" }, line: null }

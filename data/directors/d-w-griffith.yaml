@@ -12,7 +12,10 @@ line_en: "Created the grammar of film with close-ups and parallel editing"
 forms: [silent]
 genres: [drama, epic, history]
 themes: [power, morality, love, social-conflict]
+partial: true   # 全作品ではない
 films:
   - { year: 1915, title: { ja: "國民の創生", en: "The Birth of a Nation" }, representative: true, line: null }
   - { year: 1916, title: { ja: "イントレランス", en: "Intolerance" }, representative: true, line: null }
   - { year: 1919, title: { ja: "散り行く花", en: "Broken Blossoms" }, representative: true, line: null }
+  - { year: 1920, title: { ja: "東への道", en: "Way Down East" }, line: null }
+  - { year: 1921, title: { ja: "嵐の孤児", en: "Orphans of the Storm" }, line: null }

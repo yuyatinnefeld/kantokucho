@@ -11,6 +11,10 @@ artistic_identities: [formalism, expressionism]
 line_en: "Carving men's blood and righteousness into swordplay"
 genres: [action, history]
 themes: [honor, death, youth, body]
+partial: true   # 全作品ではない
 films:
   - { year: 1967, title: { ja: "片腕必殺剣", en: "The One-Armed Swordsman" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "新・片腕必殺剣", en: "The New One-Armed Swordsman" }, line: null }
+  - { year: 1972, title: { ja: "馬永貞", en: "The Boxer from Shantung" }, line: null }
   - { year: 1973, title: { ja: "刺馬", en: "The Blood Brothers" }, representative: true, line: null }
+  - { year: 1978, title: { ja: "五毒拳", en: "Five Deadly Venoms" }, line: null }

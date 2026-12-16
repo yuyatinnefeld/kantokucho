@@ -11,7 +11,11 @@ artistic_identities: [formalism, expressionism]
 line_en: "Piling on songs, colour and romance like a stage show"
 genres: [romance, drama]
 themes: [love, dream, cinema, desire]
+partial: true   # 全作品ではない
 films:
   - { year: 1992, title: { ja: "ダンシング・ヒーロー", en: "Strictly Ballroom" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "ロミオ＋ジュリエット", en: "Romeo + Juliet" }, line: null }
   - { year: 2001, title: { ja: "ムーラン・ルージュ", en: "Moulin Rouge!" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "オーストラリア", en: "Australia" }, line: null }
+  - { year: 2013, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, line: null }
   - { year: 2022, title: { ja: "エルヴィス", en: "Elvis" }, representative: true, line: null }

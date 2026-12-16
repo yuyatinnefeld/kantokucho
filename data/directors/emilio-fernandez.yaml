@@ -11,6 +11,10 @@ artistic_identities: [poetic, realism, humanism]
 line_en: "Filming the face of Mexico through sky and clouds"
 genres: [drama, history]
 themes: [tradition, class, love]
+partial: true   # 全作品ではない
 films:
   - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, representative: true, line: null }
+  - { year: 1946, title: { ja: "Enamorada", en: "Enamorada" }, line: null }
   - { year: 1947, title: { ja: "真珠", en: "The Pearl" }, representative: true, line: null }
+  - { year: 1949, title: { ja: "Pueblerina", en: "Pueblerina" }, line: null }
+  - { year: 1951, title: { ja: "Víctimas del pecado", en: "Victims of Sin" }, line: null }

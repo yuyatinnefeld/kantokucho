@@ -11,7 +11,13 @@ artistic_identities: [formalism, surrealism, poetic]
 line_en: "Mystery and theatre melt into long playful hours"
 genres: [drama, mystery, fantasy]
 themes: [cinema, obsession, time, desire, dream]
+partial: true   # 全作品ではない
 films:
   - { year: 1961, title: { ja: "パリはわれらのもの", en: "Paris Belongs to Us" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "修道女", en: "The Nun" }, line: null }
+  - { year: 1969, title: { ja: "狂気の愛", en: "L'Amour fou" }, line: null }
+  - { year: 1971, title: { ja: "Out 1", en: "Out 1" }, line: null }
   - { year: 1974, title: { ja: "セリーヌとジュリーは舟でゆく", en: "Céline and Julie Go Boating" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "北の橋", en: "Le Pont du Nord" }, line: null }
   - { year: 1991, title: { ja: "美しき諍い女", en: "La Belle Noiseuse" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "恋ごころ", en: "Va savoir" }, line: null }

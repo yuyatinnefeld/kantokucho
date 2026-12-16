@@ -14,6 +14,10 @@ genres: [drama, history]
 themes: [family, tradition, honor, memory]
 partial: true   # 全作品ではない
 films:
+  - { year: 1969, title: { ja: "貴族の巣", en: "A Nest of Gentry" }, line: null }
+  - { year: 1971, title: { ja: "ワーニャ伯父さん", en: "Uncle Vanya" }, line: null }
   - { year: 1979, title: { ja: "シベリアーダ", en: "Siberiade" }, representative: true, line: null }
+  - { year: 1984, title: { ja: "マリアの恋人", en: "Maria's Lovers" }, line: null }
   - { year: 1985, title: { ja: "暴走機関車", en: "Runaway Train" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "デッドフォール", en: "Tango & Cash" }, line: null }
   - { year: 2020, title: { ja: "親愛なる同志たちへ", en: "Dear Comrades!" }, representative: true, line: null }

@@ -11,7 +11,9 @@ artistic_identities: [poetic, surrealism, social-critical]
 line_en: "Magic and myth slipping into country life"
 genres: [drama, fantasy]
 themes: [gender, tradition, family, class, dream]
+partial: true   # 全作品ではない
 films:
+  - { year: 2011, title: { ja: "天空のからだ", en: "Heavenly Body" }, line: null }
   - { year: 2014, title: { ja: "夏をゆく人々", en: "The Wonders" }, representative: true, line: null }
   - { year: 2018, title: { ja: "幸福なラザロ", en: "Happy as Lazzaro" }, representative: true, line: null }
   - { year: 2023, title: { ja: "墓泥棒と失われた女神", en: "La Chimera" }, representative: true, line: null }

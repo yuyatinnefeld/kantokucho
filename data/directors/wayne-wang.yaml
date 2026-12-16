@@ -14,6 +14,8 @@ genres: [drama]
 themes: [migration, family, identity]
 partial: true   # 全作品ではない
 films:
+  - { year: 1982, title: { ja: "チャン・イズ・ミッシング", en: "Chan Is Missing" }, line: null }
+  - { year: 1985, title: { ja: "Dim Sum", en: "Dim Sum: A Little Bit of Heart" }, line: null }
   - { year: 1993, title: { ja: "ジョイ・ラック・クラブ", en: "The Joy Luck Club" }, representative: true, line: null }
   - { year: 1995, title: { ja: "スモーク", en: "Smoke" }, representative: true, line: null }
   - { year: 2007, title: { ja: "千年の祈り", en: "A Thousand Years of Good Prayers" }, representative: true, line: null }

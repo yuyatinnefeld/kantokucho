@@ -11,6 +11,9 @@ artistic_identities: [humanism, realism]
 line_en: "Looking closely at people and telling stories with a steady hand"
 genres: [drama]
 themes: [class, tradition, colonialism, relationship, honor]
+partial: true   # 全作品ではない
 films:
   - { year: 1980, title: { ja: "英雄モラント", en: "Breaker Morant" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "テンダー・マーシー", en: "Tender Mercies" }, line: null }
   - { year: 1989, title: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "ブラック・ローブ", en: "Black Robe" }, line: null }

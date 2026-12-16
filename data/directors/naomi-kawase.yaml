@@ -11,7 +11,12 @@ artistic_identities: [poetic, minimalism, realism]
 line_en: "Seeing the cycle of life and death in Nara's forests and light"
 genres: [drama]
 themes: [nature, memory, death, family]
+partial: true   # 全作品ではない
 films:
   - { year: 1997, title: { ja: "萌の朱雀", en: "Suzaku" }, representative: true, line: null }
   - { year: 2007, title: { ja: "殯の森", en: "The Mourning Forest" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "朱花の月", en: "Hanezu" }, line: null }
+  - { year: 2014, title: { ja: "2つ目の窓", en: "Still the Water" }, line: null }
   - { year: 2015, title: { ja: "あん", en: "Sweet Bean" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "光", en: "Radiance" }, line: null }
+  - { year: 2020, title: { ja: "朝が来る", en: "True Mothers" }, line: null }

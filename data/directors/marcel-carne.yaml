@@ -11,7 +11,11 @@ artistic_identities: [poetic, realism, humanism]
 line_en: "A fated love ends in a foggy harbour"
 genres: [drama, romance]
 themes: [love, fate, death, class]
+partial: true   # 全作品ではない
 films:
   - { year: 1938, title: { ja: "霧の波止場", en: "Port of Shadows" }, representative: true, line: null }
   - { year: 1939, title: { ja: "陽は昇る", en: "Le jour se lève" }, representative: true, line: null }
+  - { year: 1942, title: { ja: "悪魔が夜来る", en: "Les Visiteurs du soir" }, line: null }
   - { year: 1945, title: { ja: "天井桟敷の人々", en: "Children of Paradise" }, representative: true, line: null }
+  - { year: 1946, title: { ja: "夜の門", en: "Les Portes de la nuit" }, line: null }
+  - { year: 1953, title: { ja: "嘆きのテレーズ", en: "Thérèse Raquin" }, line: null }

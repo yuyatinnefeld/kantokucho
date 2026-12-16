@@ -11,6 +11,10 @@ artistic_identities: [absurdism, surrealism, social-critical]
 line_en: "Colliding politics and sex through collage"
 genres: [drama, satire]
 themes: [desire, power, body, gender]
+partial: true   # 全作品ではない
 films:
+  - { year: 1967, title: { ja: "Love Affair", en: "Love Affair, or the Case of the Missing Switchboard Operator" }, line: null }
+  - { year: 1968, title: { ja: "Innocence Unprotected", en: "Innocence Unprotected" }, line: null }
   - { year: 1971, title: { ja: "WR：オルガニズムの神秘", en: "W.R.: Mysteries of the Organism" }, representative: true, line: null }
   - { year: 1974, title: { ja: "スウィート・ムービー", en: "Sweet Movie" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "Montenegro", en: "Montenegro" }, line: null }

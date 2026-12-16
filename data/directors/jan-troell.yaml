@@ -11,8 +11,10 @@ artistic_identities: [humanism, realism, poetic]
 line_en: "A long migrant journey, with his own camera"
 genres: [drama, history]
 themes: [migration, class, family, fate]
+partial: true   # 全作品ではない
 films:
   - { year: 1966, title: { ja: "Here Is Your Life", en: "Here Is Your Life" }, representative: true, line: null }
   - { year: 1968, title: { ja: "Who Saw Him Die?", en: "Who Saw Him Die?" }, line: null }
   - { year: 1971, title: { ja: "移民者たち", en: "The Emigrants" }, representative: true, line: null }
   - { year: 1972, title: { ja: "新しい土地", en: "The New Land" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "Hamsun", en: "Hamsun" }, line: null }

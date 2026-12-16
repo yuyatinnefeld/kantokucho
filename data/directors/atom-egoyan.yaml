@@ -11,6 +11,10 @@ artistic_identities: [formalism, existentialism]
 line_en: "Searching for loss in the gaps between images and memory"
 genres: [drama]
 themes: [memory, guilt, voyeurism, family]
+partial: true   # 全作品ではない
 films:
+  - { year: 1987, title: { ja: "Family Viewing", en: "Family Viewing" }, line: null }
   - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, representative: true, line: null }
   - { year: 1997, title: { ja: "スウィート ヒアアフター", en: "The Sweet Hereafter" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "フェリシアの旅", en: "Felicia's Journey" }, line: null }
+  - { year: 2002, title: { ja: "アララト", en: "Ararat" }, line: null }

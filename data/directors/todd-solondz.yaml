@@ -16,3 +16,6 @@ partial: true   # 全作品ではない
 films:
   - { year: 1995, title: { ja: "ウェルカム・ドールハウス", en: "Welcome to the Dollhouse" }, representative: true, line: null }
   - { year: 1998, title: { ja: "ハピネス", en: "Happiness" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "Palindromes", en: "Palindromes" }, line: null }
+  - { year: 2009, title: { ja: "Life During Wartime", en: "Life During Wartime" }, line: null }
+  - { year: 2016, title: { ja: "Wiener-Dog", en: "Wiener-Dog" }, line: null }

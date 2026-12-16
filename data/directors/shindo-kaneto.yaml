@@ -11,6 +11,11 @@ artistic_identities: [realism, poetic, humanism]
 line_en: "Filmed the karma of the living until he was one hundred"
 genres: [drama]
 themes: [death, labor, nature]
+partial: true   # 全作品ではない
 films:
+  - { year: 1952, title: { ja: "原爆の子", en: "Children of Hiroshima" }, line: null }
   - { year: 1960, title: { ja: "裸の島", en: "The Naked Island" }, representative: true, line: null }
   - { year: 1964, title: { ja: "鬼婆", en: "Onibaba" }, representative: true, line: null }
+  - { year: 1968, title: { ja: "藪の中の黒猫", en: "Kuroneko" }, line: null }
+  - { year: 1995, title: { ja: "午後の遺言状", en: "Will to Live" }, line: null }
+  - { year: 2010, title: { ja: "一枚のハガキ", en: "Postcard" }, line: null }

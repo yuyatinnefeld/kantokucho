@@ -14,5 +14,9 @@ genres: [drama, comedy]
 themes: [family, death, identity]
 partial: true   # 全作品ではない
 films:
+  - { year: 1985, title: { ja: "ミサは終わった", en: "La messa è finita" }, line: null }
+  - { year: 1989, title: { ja: "赤いシュート", en: "Palombella rossa" }, line: null }
   - { year: 1993, title: { ja: "親愛なる日記", en: "Caro diario" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "Aprile", en: "Aprile" }, line: null }
   - { year: 2001, title: { ja: "息子の部屋", en: "The Son's Room" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "ローマ法王の休日", en: "Habemus Papam" }, line: null }

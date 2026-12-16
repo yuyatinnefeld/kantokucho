@@ -12,6 +12,9 @@ line_en: "Spent his life filming the memory of Chile"
 forms: [documentary]
 genres: [social, history]
 themes: [nature, memory, power]
+partial: true   # 全作品ではない
 films:
   - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, representative: true, line: null }
   - { year: 2010, title: { ja: "光のノスタルジア", en: "Nostalgia for the Light" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "真珠のボタン", en: "The Pearl Button" }, line: null }
+  - { year: 2019, title: { ja: "夢のコーディレラ", en: "The Cordillera of Dreams" }, line: null }

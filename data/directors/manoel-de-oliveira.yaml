@@ -11,6 +11,11 @@ artistic_identities: [poetic, formalism]
 line_en: "Still making films of words and beauty past a hundred"
 genres: [drama]
 themes: [time, memory, religion, cinema]
+partial: true   # 全作品ではない
 films:
   - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, representative: true, line: null }
+  - { year: 1942, title: { ja: "アニキ・ボボ", en: "Aniki-Bóbó" }, line: null }
+  - { year: 1981, title: { ja: "フランシスカ", en: "Francisca" }, line: null }
+  - { year: 1985, title: { ja: "繻子の靴", en: "Le Soulier de satin" }, line: null }
   - { year: 1993, title: { ja: "アブラハム渓谷", en: "Abraham’s Valley" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "永遠の語らい", en: "A Talking Picture" }, line: null }

@@ -11,6 +11,10 @@ artistic_identities: [expressionism]
 line_en: "Spread J-horror with unseen fear"
 genres: [horror]
 themes: [death, body, surveillance]
+partial: true   # 全作品ではない
 films:
+  - { year: 1996, title: { ja: "女優霊", en: "Ghost Actress" }, line: null }
   - { year: 1998, title: { ja: "リング", en: "Ring" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "リング2", en: "Ring 2" }, line: null }
   - { year: 2002, title: { ja: "仄暗い水の底から", en: "Dark Water" }, representative: true, line: null }
+  - { year: 2005, title: { ja: "ザ・リング2", en: "The Ring Two" }, line: null }

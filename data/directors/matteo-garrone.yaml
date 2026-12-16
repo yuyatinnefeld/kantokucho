@@ -11,7 +11,10 @@ artistic_identities: [surrealism, realism, social-critical]
 line_en: "Italy's back streets, filmed like fable"
 genres: [drama, crime]
 themes: [power, desire, body, inequality, corruption]
+partial: true   # 全作品ではない
 films:
   - { year: 2008, title: { ja: "ゴモラ", en: "Gomorrah" }, representative: true, line: null }
   - { year: 2012, title: { ja: "リアリティー", en: "Reality" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "五日物語", en: "Tale of Tales" }, line: null }
   - { year: 2018, title: { ja: "ドッグマン", en: "Dogman" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "イオ・カピターノ", en: "Io capitano" }, line: null }

@@ -11,7 +11,11 @@ artistic_identities: [minimalism, realism, social-critical]
 line_en: "Shining light into the dark of a poor Lisbon neighbourhood"
 genres: [drama, social]
 themes: [labor, memory, inequality, time, loneliness]
+partial: true   # 全作品ではない
 films:
+  - { year: 1989, title: { ja: "O Sangue", en: "O Sangue" }, line: null }
   - { year: 1997, title: { ja: "骨", en: "Ossos" }, representative: true, line: null }
   - { year: 2000, title: { ja: "ヴァンダの部屋", en: "In Vanda’s Room" }, representative: true, line: null }
   - { year: 2006, title: { ja: "コロッサル・ユース", en: "Colossal Youth" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "ホース・マネー", en: "Horse Money" }, line: null }
+  - { year: 2019, title: { ja: "ヴィタリナ", en: "Vitalina Varela" }, line: null }

@@ -14,6 +14,8 @@ genres: [drama, romance, war]
 themes: [love, memory, death, guilt]
 partial: true   # 全作品ではない
 films:
+  - { year: 1990, title: { ja: "Truly, Madly, Deeply", en: "Truly, Madly, Deeply" }, line: null }
   - { year: 1996, title: { ja: "イングリッシュ・ペイシェント", en: "The English Patient" }, representative: true, line: null }
   - { year: 1999, title: { ja: "リプリー", en: "The Talented Mr. Ripley" }, representative: true, line: null }
   - { year: 2003, title: { ja: "コールド マウンテン", en: "Cold Mountain" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "こわれゆく世界の中で", en: "Breaking and Entering" }, line: null }
