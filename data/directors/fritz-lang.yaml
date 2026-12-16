@@ -14,6 +14,7 @@ forms: [silent]
 genres: [thriller, crime, scifi, mystery, epic]
 themes: [control, paranoia, fate, power, guilt]
 partial: true   # 全作品ではない
+studios: [ufa, columbia, mgm]
 films:
   - { year: 1921, title: { ja: "死滅の谷", en: "Destiny" }, line: null }
   - { year: 1922, title: { ja: "ドクトル・マブゼ", en: "Dr. Mabuse the Gambler" }, representative: true, line: null }

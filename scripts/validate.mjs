@@ -26,6 +26,18 @@ export function validate(data = loadData()) {
     return tags;
   };
 
+  // 作曲家と制作会社のタグ：配列で、重複なく、上限まで
+  const checkMax = (tags, key, max, where) => {
+    if (tags == null) return [];
+    if (!Array.isArray(tags)) {
+      errors.push(`${where}: ${key} は配列にする`);
+      return [];
+    }
+    if (tags.length > max) errors.push(`${where}: ${key} は最大${max}個（現在 ${tags.length} 個）`);
+    if (new Set(tags).size !== tags.length) errors.push(`${where}: ${key} に同じタグが重複`);
+    return tags;
+  };
+
   for (const d of data.directors) {
     const where = `${d._file} / ${d.id ?? '(id なし)'}`;
     if (!d.id || !ID.test(d.id)) errors.push(`${where}: id は小文字英数字とハイフン（例: ozu-yasujiro）`);
@@ -45,6 +57,8 @@ export function validate(data = loadData()) {
     for (const form of checkTags(d.forms, 'forms', where)) if (!data.tags?.forms?.[form]) errors.push(`${where}: 未対応のform「${form}」（data/tags.yaml の forms）`);
     for (const setting of checkTags(d.settings, 'settings', where)) if (!settings.has(setting)) errors.push(`${where}: 未対応のsetting「${setting}」`);
     for (const identity of checkTags(d.artistic_identities, 'artistic_identities', where)) if (!artisticIdentities.has(identity)) errors.push(`${where}: 未対応のartistic_identity「${identity}」`);
+    for (const c of checkMax(d.composers, 'composers', 2, where)) if (!data.tags?.composers?.[c]) errors.push(`${where}: 未対応のcomposer「${c}」（data/tags.yaml の composers）`);
+    for (const st of checkMax(d.studios, 'studios', 3, where)) if (!data.studios?.[st]) errors.push(`${where}: 未対応のstudio「${st}」（data/studios.yaml）`);
     checkLine(d.line, where);
     if (d.line_en != null && (typeof d.line_en !== 'string' || !d.line_en.trim())) errors.push(`${where}: line_en は文字列か省略`);
     for (const [i, f] of (d.films || []).entries()) {
@@ -139,6 +153,36 @@ export function validate(data = loadData()) {
     if (!(a.directors || []).length) errors.push(`${where}: directors は必須`);
     for (const id of a.directors || []) if (!ids.has(id)) errors.push(`${where}: 監督「${id}」がいない`);
     if (!a.film?.ja || !a.film?.en) errors.push(`${where}: film.ja と film.en は必須`);
+  }
+  // 作曲家の語彙（data/tags.yaml の composers）：id の形と日英のラベル
+  for (const [cid, c] of Object.entries(data.tags?.composers || {})) {
+    const where = `data/tags.yaml / composers / ${cid}`;
+    if (!ID.test(cid)) errors.push(`${where}: id は小文字英数字とハイフン（例: john-williams）`);
+    if (!c?.ja || !c?.en) errors.push(`${where}: ja と en は必須`);
+  }
+  // 制作会社（data/studios.yaml）：名前は日英、設立年、国、分類、特徴、出典、代表作（サイトにいる監督の作品）
+  const STUDIO_KINDS = ['major', 'indie', 'mid', 'streamer', 'animation'];
+  const directorById = new Map(data.directors.map((d) => [d.id, d]));
+  for (const [sid, s] of Object.entries(data.studios || {})) {
+    const where = `data/studios.yaml / ${sid}`;
+    if (!ID.test(sid)) errors.push(`${where}: id は小文字英数字とハイフン（例: plan-b）`);
+    if (!s?.name?.ja || !s?.name?.en) errors.push(`${where}: name.ja と name.en は必須`);
+    if (!Number.isInteger(s?.founded)) errors.push(`${where}: founded（設立年）は整数`);
+    if (!data.codes?.countries?.[s?.country]) errors.push(`${where}: country「${s?.country ?? ''}」が data/codes.yaml の countries にない`);
+    if (!STUDIO_KINDS.includes(s?.kind)) errors.push(`${where}: kind は ${STUDIO_KINDS.join(' / ')}`);
+    if (!s?.character?.ja || !s?.character?.en) errors.push(`${where}: character（特徴）は ja と en の両方を書く`);
+    if (!s?.source?.name) errors.push(`${where}: 出典（source.name）が必要`);
+    if (!/^https:\/\//.test(s?.source?.url || '')) errors.push(`${where}: source.url は https:// で始める`);
+    const works = s?.works ?? [];
+    if (!Array.isArray(works)) errors.push(`${where}: works は配列`);
+    else {
+      if (works.length > 5) errors.push(`${where}: works は最大5本（現在 ${works.length} 本）`);
+      for (const [i, w] of works.entries()) {
+        const dir = directorById.get(w?.director);
+        if (!dir) errors.push(`${where} / works[${i}]: 監督「${w?.director ?? ''}」がいない`);
+        else if (!(dir.films || []).some((f) => f.year === w.year)) errors.push(`${where} / works[${i}]: ${dir.id} に ${w.year} 年の作品がない`);
+      }
+    }
   }
   // 歴代の最高賞（data/winners/<映画祭の id>.yaml）：年・題名・監督の3つがそろっている
   for (const f of data.festivals || []) {

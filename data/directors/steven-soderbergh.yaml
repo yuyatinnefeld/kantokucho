@@ -13,6 +13,7 @@ line_en: "Shoots and edits himself, moving across genres"
 genres: [crime, thriller, drama, comedy]
 themes: [corruption, morality, control, desire, identity]
 partial: true   # 全作品ではない
+studios: [miramax]
 films:
   - { year: 1989, title: { ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" }, representative: true, line: null }
   - { year: 1998, title: { ja: "アウト・オブ・サイト", en: "Out of Sight" }, line: null }

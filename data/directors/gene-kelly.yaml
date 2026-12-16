@@ -13,6 +13,7 @@ line_en: "Making a whole city dance, even in the rain"
 genres: [comedy, romance]
 themes: [love, dream, youth, desire]
 partial: true   # 全作品ではない
+studios: [mgm]
 films:
   - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Stanley Donen"], representative: true, line: null }
   - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Stanley Donen"], representative: true, line: null }

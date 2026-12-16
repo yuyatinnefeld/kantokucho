@@ -13,6 +13,7 @@ line_en: "A craftsman from the editing room who made every genre"
 genres: [scifi, drama, thriller, horror]
 themes: [fate, control, human-nature, death, morality]
 partial: true   # 全作品ではない
+studios: [fox]
 films:
   - { year: 1945, title: { ja: "死体を売る男", en: "The Body Snatcher" }, line: null }
   - { year: 1949, title: { ja: "罠", en: "The Set-Up" }, line: null }

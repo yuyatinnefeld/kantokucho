@@ -13,6 +13,7 @@ settings: [interior]
 artistic_identities: [realism]
 forms: [silent]
 partial: true   # 全作品ではない
+studios: [gaumont]
 films:
   - { year: 1896, title: { ja: "La Fée aux choux", en: "The Cabbage Fairy" }, representative: true, line: null }
   - { year: 1906, title: { ja: "La Vie du Christ", en: "The Life of Christ" }, representative: true, line: null }

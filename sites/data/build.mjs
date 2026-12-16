@@ -84,10 +84,11 @@ export function buildData(data, out) {
   const labels = {
     g: Object.fromEntries(Object.entries(GENRES).map(([k, v]) => [k, [v.ja, v.en]])),
     f: lab(data.tags?.forms), t: lab(data.tags?.themes), i: lab(data.tags?.identities), s: lab(data.tags?.settings),
+    m: lab(data.tags?.composers), p: Object.fromEntries(Object.entries(data.studios || {}).map(([k, v]) => [k, [v.name.ja, v.name.en]])),
   };
   const tagsOf = {};
   for (const d of data.directors) {
-    const row = [d.genres, d.forms, d.themes, d.artistic_identities, d.settings].map((x) => x || []);
+    const row = [d.genres, d.forms, d.themes, d.artistic_identities, d.settings, d.composers, d.studios].map((x) => x || []);
     if (row.some((x) => x.length)) tagsOf[d.id] = row;
   }
   writeFileSync(join(dir, 'tags.json'), JSON.stringify({ labels, d: tagsOf }));

@@ -13,6 +13,7 @@ forms: [silent]
 genres: [drama, epic, history]
 themes: [power, morality, love, social-conflict]
 partial: true   # 全作品ではない
+studios: [united-artists]
 films:
   - { year: 1915, title: { ja: "國民の創生", en: "The Birth of a Nation" }, representative: true, line: null }
   - { year: 1916, title: { ja: "イントレランス", en: "Intolerance" }, representative: true, line: null }

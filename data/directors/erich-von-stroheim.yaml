@@ -13,6 +13,7 @@ forms: [silent]
 genres: [drama]
 themes: [desire, class, corruption]
 partial: true   # 全作品ではない
+studios: [mgm]
 films:
   - { year: 1922, title: { ja: "愚なる妻", en: "Foolish Wives" }, representative: true, line: null }
   - { year: 1924, title: { ja: "グリード", en: "Greed" }, representative: true, line: null }

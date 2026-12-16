@@ -13,6 +13,8 @@ themes: [honor, love, fate, power, communication]
 settings: [historical, rural, war-torn]
 artistic_identities: [humanism, formalism]
 partial: true   # 全作品ではない
+composers: [maurice-jarre]
+studios: [columbia, mgm]
 films:
   - { year: 1942, title: { ja: "軍旗の下に", en: "In Which We Serve" }, co_directors: ["Noël Coward"], line: null }
   - { year: 1944, title: { ja: "幸福なる種族", en: "This Happy Breed" }, line: null }

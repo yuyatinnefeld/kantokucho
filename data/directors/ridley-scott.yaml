@@ -13,6 +13,8 @@ themes: [power, control, human-nature, body]
 settings: [dystopian, historical]
 artistic_identities: [formalism, existentialism]
 partial: true   # 全作品ではない
+composers: [hans-zimmer, vangelis]
+studios: [fox, dreamworks]
 films:
   - { year: 1977, title: { ja: "デュエリスト/決闘者", en: "The Duellists" }, line: null }
   - { year: 1979, title: { ja: "エイリアン", en: "Alien" }, representative: true, line: null }

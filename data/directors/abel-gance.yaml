@@ -13,6 +13,7 @@ forms: [silent]
 genres: [drama, epic, history]
 themes: [power, fate, time, cinema]
 partial: true   # 全作品ではない
+studios: [pathe]
 films:
   - { year: 1919, title: { ja: "我は弾劾す", en: "J'accuse" }, line: null }
   - { year: 1923, title: { ja: "鉄路の白薔薇", en: "La Roue" }, representative: true, line: null }

@@ -77,3 +77,66 @@ themes:
   everyday-life: { ja: "日常", en: "Everyday life" }
   paranoia: { ja: "被害妄想", en: "Paranoia" }
   nature: { ja: "自然", en: "Nature" }
+
+# 作曲家（監督のタグ。ページは作らない）。監督の composers に最大2人
+composers:
+  john-williams: { ja: "ジョン・ウィリアムズ", en: "John Williams" }
+  hisaishi-joe: { ja: "久石譲", en: "Joe Hisaishi" }
+  hans-zimmer: { ja: "ハンス・ジマー", en: "Hans Zimmer" }
+  ennio-morricone: { ja: "エンニオ・モリコーネ", en: "Ennio Morricone" }
+  bernard-herrmann: { ja: "バーナード・ハーマン", en: "Bernard Herrmann" }
+  nino-rota: { ja: "ニーノ・ロータ", en: "Nino Rota" }
+  angelo-badalamenti: { ja: "アンジェロ・バダラメンティ", en: "Angelo Badalamenti" }
+  danny-elfman: { ja: "ダニー・エルフマン", en: "Danny Elfman" }
+  carter-burwell: { ja: "カーター・バーウェル", en: "Carter Burwell" }
+  umebayashi-shigeru: { ja: "梅林茂", en: "Shigeru Umebayashi" }
+  alexandre-desplat: { ja: "アレクサンドル・デスプラ", en: "Alexandre Desplat" }
+  eduard-artemyev: { ja: "エドゥアルド・アルテミエフ", en: "Eduard Artemyev" }
+  zhao-jiping: { ja: "趙季平", en: "Zhao Jiping" }
+  alberto-iglesias: { ja: "アルベルト・イグレシアス", en: "Alberto Iglesias" }
+  jonny-greenwood: { ja: "ジョニー・グリーンウッド", en: "Jonny Greenwood" }
+  johann-johannsson: { ja: "ヨハン・ヨハンソン", en: "Jóhann Jóhannsson" }
+  cho-young-wuk: { ja: "チョ・ヨンウク", en: "Cho Young-wuk" }
+  jung-jae-il: { ja: "チョン・ジェイル", en: "Jung Jae-il" }
+  ishibashi-eiko: { ja: "石橋英子", en: "Eiko Ishibashi" }
+  sakamoto-ryuichi: { ja: "坂本龍一", en: "Ryuichi Sakamoto" }
+  alan-silvestri: { ja: "アラン・シルヴェストリ", en: "Alan Silvestri" }
+  james-horner: { ja: "ジェームズ・ホーナー", en: "James Horner" }
+  vangelis: { ja: "ヴァンゲリス", en: "Vangelis" }
+  gustavo-santaolalla: { ja: "グスターボ・サンタオラヤ", en: "Gustavo Santaolalla" }
+  trent-reznor: { ja: "トレント・レズナー", en: "Trent Reznor" }
+  atticus-ross: { ja: "アッティカス・ロス", en: "Atticus Ross" }
+  nicholas-britell: { ja: "ニコラス・ブリテル", en: "Nicholas Britell" }
+  justin-hurwitz: { ja: "ジャスティン・ハーウィッツ", en: "Justin Hurwitz" }
+  michael-abels: { ja: "マイケル・アベルス", en: "Michael Abels" }
+  michel-legrand: { ja: "ミシェル・ルグラン", en: "Michel Legrand" }
+  georges-delerue: { ja: "ジョルジュ・ドルリュー", en: "Georges Delerue" }
+  maurice-jarre: { ja: "モーリス・ジャール", en: "Maurice Jarre" }
+  hayasaka-fumio: { ja: "早坂文雄", en: "Fumio Hayasaka" }
+  takagi-masakatsu: { ja: "高木正勝", en: "Masakatsu Takagi" }
+  radwimps: { ja: "RADWIMPS", en: "Radwimps" }
+  hirasawa-susumu: { ja: "平沢進", en: "Susumu Hirasawa" }
+  kawai-kenji: { ja: "川井憲次", en: "Kenji Kawai" }
+  sagisu-shiro: { ja: "鷺巣詩郎", en: "Shiro Sagisu" }
+  kobayashi-takeshi: { ja: "小林武史", en: "Takeshi Kobayashi" }
+  mychael-danna: { ja: "マイケル・ダナ", en: "Mychael Danna" }
+  lim-giong: { ja: "リム・ジョンホン", en: "Lim Giong" }
+  eleni-karaindrou: { ja: "エレニ・カライドルー", en: "Eleni Karaindrou" }
+  zbigniew-preisner: { ja: "ズビグニェフ・プレイスネル", en: "Zbigniew Preisner" }
+  clint-mansell: { ja: "クリント・マンセル", en: "Clint Mansell" }
+  howard-shore: { ja: "ハワード・ショア", en: "Howard Shore" }
+  pino-donaggio: { ja: "ピーノ・ドナッジオ", en: "Pino Donaggio" }
+  popol-vuh: { ja: "ポポル・ヴフ", en: "Popol Vuh" }
+  juergen-knieper: { ja: "ユルゲン・クニーパー", en: "Jürgen Knieper" }
+  peer-raben: { ja: "ピーア・ラーベン", en: "Peer Raben" }
+  mihaly-vig: { ja: "ミヒャエル・ヴィーグ", en: "Mihály Víg" }
+  sergei-prokofiev: { ja: "セルゲイ・プロコフィエフ", en: "Sergei Prokofiev" }
+  georges-auric: { ja: "ジョルジュ・オーリック", en: "Georges Auric" }
+  alessandro-cicognini: { ja: "アレッサンドロ・チコニーニ", en: "Alessandro Cicognini" }
+  renzo-rossellini: { ja: "レンツォ・ロッセリーニ", en: "Renzo Rossellini" }
+  george-fenton: { ja: "ジョージ・フェントン", en: "George Fenton" }
+  tindersticks: { ja: "ティンダースティックス", en: "Tindersticks" }
+  terence-blanchard: { ja: "テレンス・ブランチャード", en: "Terence Blanchard" }
+  goran-bregovic: { ja: "ゴラン・ブレゴヴィッチ", en: "Goran Bregović" }
+  michael-nyman: { ja: "マイケル・ナイマン", en: "Michael Nyman" }
+  tom-holkenborg: { ja: "ジャンキーXL", en: "Junkie XL" }

@@ -13,6 +13,7 @@ line_en: "A master craftsman who carried Hollywood's golden age"
 genres: [drama, war, romance]
 themes: [love, honor, migration, cinema]
 partial: true   # 全作品ではない
+studios: [warner]
 films:
   - { year: 1938, title: { ja: "ロビン・フッドの冒険", en: "The Adventures of Robin Hood" }, representative: true, line: null }
   - { year: 1938, title: { ja: "汚れた顔の天使", en: "Angels with Dirty Faces" }, line: null }

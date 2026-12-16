@@ -1,0 +1,485 @@
+# 制作会社・スタジオ（総合ページ /studios/）。決まりは README「作曲家と制作会社」
+# 付ける基準：その監督がキャリアで2本以上組んだ、または代表作を作った主要スタジオ（1人最大3社）。works はこのサイトの監督の代表作（最大5本）。
+
+studios:
+  a24:
+    name: { ja: "A24", en: "A24" }
+    founded: 2012
+    country: US
+    kind: indie
+    character: { ja: "低〜中予算の作家映画を、監督の個性ごと売り出す。ホラーやアート系で新しい観客をつかんだ。", en: "Backs low- to mid-budget auteur films and sells the filmmaker’s voice; found a new audience through horror and art-house work." }
+    works:
+      - { director: ari-aster, year: 2018 }
+      - { director: robert-eggers, year: 2019 }
+      - { director: daniel-kwan, year: 2022 }
+      - { director: josh-safdie, year: 2019 }
+      - { director: sean-baker, year: 2017 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/A24 }
+  neon:
+    name: { ja: "NEON", en: "Neon" }
+    founded: 2017
+    country: US
+    kind: indie
+    character: { ja: "海外の話題作を買い付けて育てる会社。『パラサイト』がアカデミー賞の作品賞を取った。", en: "Acquires and champions bold international films; its release of Parasite won the Oscar for Best Picture." }
+    works:
+      - { director: bong-joon-ho, year: 2019 }
+      - { director: celine-sciamma, year: 2019 }
+      - { director: julia-ducournau, year: 2021 }
+      - { director: sean-baker, year: 2024 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Neon_(company) }
+  searchlight:
+    name: { ja: "Searchlight Pictures", en: "Searchlight Pictures" }
+    founded: 1994
+    country: US
+    kind: mid
+    character: { ja: "20世紀フォックスの専門部門として生まれた。アカデミー賞に強い、作家性のある映画を手がける。", en: "Born as a specialty division of 20th Century Fox; known for award-winning, director-driven films." }
+    works:
+      - { director: wes-anderson, year: 2014 }
+      - { director: guillermo-del-toro, year: 2017 }
+      - { director: steve-mcqueen, year: 2013 }
+      - { director: alejandro-gonzalez-inarritu, year: 2014 }
+      - { director: yorgos-lanthimos, year: 2018 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Searchlight_Pictures }
+  focus-features:
+    name: { ja: "Focus Features", en: "Focus Features" }
+    founded: 2002
+    country: US
+    kind: mid
+    character: { ja: "ユニバーサル傘下の専門部門。インディー系の作家映画と文芸作品に強い。", en: "A specialty division of Universal; strong in independent auteur cinema and literary adaptations." }
+    works:
+      - { director: ang-lee, year: 2005 }
+      - { director: michel-gondry, year: 2004 }
+      - { director: wes-anderson, year: 2012 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Focus_Features }
+  annapurna:
+    name: { ja: "Annapurna Pictures", en: "Annapurna Pictures" }
+    founded: 2011
+    country: US
+    kind: indie
+    character: { ja: "監督の企画を後押しする独立系の製作会社。作家性の強い作品に出資する。", en: "An independent producer that backs filmmakers’ own projects, with a taste for strongly authored work." }
+    works:
+      - { director: spike-jonze, year: 2013 }
+      - { director: kathryn-bigelow, year: 2017 }
+      - { director: barry-jenkins, year: 2018 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Annapurna_Pictures }
+  plan-b:
+    name: { ja: "Plan B Entertainment", en: "Plan B Entertainment" }
+    founded: 2001
+    country: US
+    kind: indie
+    character: { ja: "ブラッド・ピットらが作った製作会社。社会性のある作品や多様な作り手を支える。", en: "Co-founded by Brad Pitt; supports socially engaged films and a diverse range of filmmakers." }
+    works:
+      - { director: steve-mcqueen, year: 2013 }
+      - { director: barry-jenkins, year: 2016 }
+      - { director: bong-joon-ho, year: 2017 }
+      - { director: lee-isaac-chung, year: 2020 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Plan_B_Entertainment }
+  film4:
+    name: { ja: "Film4", en: "Film4" }
+    founded: 1982
+    country: GB
+    kind: mid
+    character: { ja: "英国の放送局チャンネル4の映画部門。英国の作家性のある映画を長く支えてきた。", en: "The film arm of Britain’s Channel 4; a long-time backer of distinctive British filmmaking." }
+    works:
+      - { director: danny-boyle, year: 2008 }
+      - { director: alex-garland, year: 2014 }
+      - { director: yorgos-lanthimos, year: 2018 }
+      - { director: steve-mcqueen, year: 2008 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Film4_Productions }
+  blumhouse:
+    name: { ja: "Blumhouse", en: "Blumhouse Productions" }
+    founded: 2000
+    country: US
+    kind: indie
+    character: { ja: "低予算ホラーを当てる製作会社。若い監督に自由を与える。", en: "Known for profitable low-budget horror and for giving emerging directors creative freedom." }
+    works:
+      - { director: jordan-peele, year: 2017 }
+      - { director: m-night-shyamalan, year: 2016 }
+      - { director: damien-chazelle, year: 2014 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Blumhouse_Productions }
+  legendary:
+    name: { ja: "Legendary", en: "Legendary Entertainment" }
+    founded: 2000
+    country: US
+    kind: mid
+    character: { ja: "大作に共同出資する製作会社。ノーランやヴィルヌーヴの大作を支えた。", en: "A producer that co-finances large-scale films, behind the blockbusters of Nolan and Villeneuve." }
+    works:
+      - { director: christopher-nolan, year: 2008 }
+      - { director: denis-villeneuve, year: 2021 }
+      - { director: guillermo-del-toro, year: 2013 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Legendary_Entertainment }
+  lionsgate:
+    name: { ja: "Lionsgate", en: "Lionsgate Films" }
+    founded: 1997
+    country: CA
+    kind: mid
+    character: { ja: "カナダ発の独立系の配給・製作会社。『クラッシュ』がアカデミー賞の作品賞を取った。", en: "A Canadian-born independent distributor and producer; Crash won the Oscar for Best Picture." }
+    works:
+      - { director: paul-haggis, year: 2004 }
+      - { director: lee-daniels, year: 2009 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Lionsgate_Films }
+  working-title:
+    name: { ja: "Working Title", en: "Working Title Films" }
+    founded: 1983
+    country: GB
+    kind: mid
+    character: { ja: "英国の製作会社。コメディと文芸映画に強く、コーエン兄弟の作品にも長く関わる。", en: "A British producer strong in comedy and literary film, and a long-time partner of the Coen brothers." }
+    works:
+      - { director: joel-coen, year: 1996 }
+      - { director: joel-coen, year: 2008 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Working_Title_Films }
+  syncopy:
+    name: { ja: "Syncopy", en: "Syncopy Inc." }
+    founded: 2001
+    country: US
+    kind: indie
+    character: { ja: "ノーランと妻エマ・トーマスの製作会社。ノーランの作品を企画から支える。", en: "Founded by Christopher Nolan and Emma Thomas; develops and produces Nolan’s films from the start." }
+    works:
+      - { director: christopher-nolan, year: 2010 }
+      - { director: christopher-nolan, year: 2014 }
+      - { director: christopher-nolan, year: 2017 }
+      - { director: christopher-nolan, year: 2023 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Syncopy_Inc. }
+  amblin:
+    name: { ja: "Amblin", en: "Amblin Entertainment" }
+    founded: 1981
+    country: US
+    kind: mid
+    character: { ja: "スピルバーグらが作った製作会社。娯楽大作を送り出す。", en: "Founded by Steven Spielberg and partners; a source of big, popular entertainment." }
+    works:
+      - { director: steven-spielberg, year: 1982 }
+      - { director: steven-spielberg, year: 1993 }
+      - { director: robert-zemeckis, year: 1985 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Amblin_Entertainment }
+  ghibli:
+    name: { ja: "スタジオジブリ", en: "Studio Ghibli" }
+    founded: 1985
+    country: JP
+    kind: animation
+    character: { ja: "宮崎駿と高畑勲らが作ったアニメーション制作会社。手描きを大切にする作風で知られる。", en: "An animation studio founded by Hayao Miyazaki and Isao Takahata; known for its hand-drawn look." }
+    works:
+      - { director: miyazaki-hayao, year: 1986 }
+      - { director: miyazaki-hayao, year: 1988 }
+      - { director: miyazaki-hayao, year: 2001 }
+      - { director: takahata-isao, year: 1988 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Studio_Ghibli }
+  warner:
+    name: { ja: "ワーナー", en: "Warner Bros." }
+    founded: 1923
+    country: US
+    kind: major
+    character: { ja: "大手の映画会社。キューブリックやノーランら、大作と作家の映画の両方を作ってきた。", en: "A major studio that has made both blockbusters and auteur films, from Kubrick to Nolan." }
+    works:
+      - { director: stanley-kubrick, year: 1971 }
+      - { director: stanley-kubrick, year: 1980 }
+      - { director: stanley-kubrick, year: 1987 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Warner_Bros. }
+  universal:
+    name: { ja: "ユニバーサル", en: "Universal Pictures" }
+    founded: 1912
+    country: US
+    kind: major
+    character: { ja: "大手の映画会社。ジャンル映画と娯楽大作で知られる。", en: "A major studio known for genre films and popular blockbusters." }
+    works:
+      - { director: steven-spielberg, year: 1975 }
+      - { director: steven-spielberg, year: 1982 }
+      - { director: robert-zemeckis, year: 1985 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Universal_Pictures }
+  paramount:
+    name: { ja: "パラマウント", en: "Paramount Pictures" }
+    founded: 1912
+    country: US
+    kind: major
+    character: { ja: "大手の映画会社。ハリウッドの黄金期から、ヒッチコックやコッポラらの代表作を送り出した。", en: "A major studio behind landmark works by Hitchcock and Coppola, from classic Hollywood onward." }
+    works:
+      - { director: alfred-hitchcock, year: 1958 }
+      - { director: billy-wilder, year: 1950 }
+      - { director: francis-ford-coppola, year: 1972 }
+      - { director: roman-polanski, year: 1974 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Paramount_Pictures }
+  disney:
+    name: { ja: "ディズニー", en: "Walt Disney Studios" }
+    founded: 1923
+    country: US
+    kind: major
+    character: { ja: "大手の映画会社。アニメーションで始まり、マーベルなども傘下に持つ。", en: "A major studio that began in animation and now includes Marvel and others." }
+    works:
+      - { director: ryan-coogler, year: 2018 }
+      - { director: taika-waititi, year: 2017 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Walt_Disney_Studios_(division) }
+  columbia:
+    name: { ja: "コロンビア", en: "Columbia Pictures" }
+    founded: 1918
+    country: US
+    kind: major
+    character: { ja: "大手の映画会社（現在はソニー傘下）。カプラやリーンの名作を作った。", en: "A major studio, now part of Sony; made classics by Capra and Lean." }
+    works:
+      - { director: frank-capra, year: 1934 }
+      - { director: david-lean, year: 1957 }
+      - { director: martin-scorsese, year: 1976 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Columbia_Pictures }
+  netflix:
+    name: { ja: "Netflix Studios", en: "Netflix Studios" }
+    founded: 1997
+    country: US
+    kind: streamer
+    character: { ja: "配信大手の映画制作部門。映画館に出ない形で、巨匠の企画を引き受ける。", en: "The film arm of the streaming giant; takes on projects by major directors outside the traditional release model." }
+    works:
+      - { director: alfonso-cuaron, year: 2018 }
+      - { director: david-fincher, year: 2020 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Netflix }
+  apple:
+    name: { ja: "Apple Original Films", en: "Apple Original Films" }
+    founded: 2019
+    country: US
+    kind: streamer
+    character: { ja: "アップルの映画部門。大型の作家映画に出資する。", en: "Apple’s film arm; finances large-scale auteur projects." }
+    works:
+      - { director: martin-scorsese, year: 2023 }
+      - { director: sian-heder, year: 2021 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Apple_Original_Films }
+  amazon-mgm:
+    name: { ja: "Amazon MGM Studios", en: "Amazon MGM Studios" }
+    founded: 2010
+    country: US
+    kind: streamer
+    character: { ja: "アマゾンの映画部門。2010年に Amazon Studios として始まり、MGM と合わさって今の名前になった。", en: "Amazon’s film arm; started as Amazon Studios in 2010 and took its current name after joining MGM." }
+    works:
+      - { director: kenneth-lonergan, year: 2016 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Amazon_MGM_Studios }
+  mubi:
+    name: { ja: "MUBI", en: "MUBI" }
+    founded: 2007
+    country: GB
+    kind: indie
+    character: { ja: "作家映画の配信サービスとして始まり、近年は自ら製作・配給も手がける。", en: "Began as a streaming service for auteur cinema and has recently moved into producing and distributing films itself." }
+    works:
+      - { director: charlotte-wells, year: 2022 }
+      - { director: carla-simon, year: 2022 }
+      - { director: jim-jarmusch, year: 2025 }
+      - { director: kelly-reichardt, year: 2025 }
+      - { director: jafar-panahi, year: 2025 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Mubi }
+  toho:
+    name: { ja: "東宝", en: "Toho" }
+    founded: 1932
+    country: JP
+    kind: major
+    character: { ja: "黒澤明や成瀬巳喜男らの名作と、特撮・怪獣映画を送り出した日本の大手。", en: "A major Japanese studio behind classics by Kurosawa and Naruse as well as the tokusatsu and monster films." }
+    works:
+      - { director: kurosawa-akira, year: 1954 }
+      - { director: naruse-mikio, year: 1955 }
+      - { director: inagaki-hiroshi, year: 1954 }
+      - { director: okamoto-kihachi, year: 1967 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Toho }
+  shochiku:
+    name: { ja: "松竹", en: "Shochiku" }
+    founded: 1920
+    country: JP
+    kind: major
+    character: { ja: "小津安二郎の「大船調」で知られる日本の大手。家族と日常を描く作品が多く、のちに新しい波の監督も出た。", en: "A major Japanese studio known for Ozu and its Ofuna style of family and everyday drama; later the home of the Japanese New Wave." }
+    works:
+      - { director: ozu-yasujiro, year: 1953 }
+      - { director: kinoshita-keisuke, year: 1957 }
+      - { director: oshima-nagisa, year: 1960 }
+      - { director: yoshida-kiju, year: 1962 }
+      - { director: yamada-yoji, year: 1969 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Shochiku }
+  nikkatsu:
+    name: { ja: "日活", en: "Nikkatsu" }
+    founded: 1912
+    country: JP
+    kind: major
+    character: { ja: "日本で最も古い映画会社の一つ。1950〜60年代のアクションと、鈴木清順や今村昌平らの個性的な作品で知られる。", en: "One of Japan’s oldest film companies; known for 1950s–60s action cinema and distinctive work by Seijun Suzuki and Shohei Imamura." }
+    works:
+      - { director: suzuki-seijun, year: 1967 }
+      - { director: shohei-imamura, year: 1961 }
+      - { director: kawashima-yuzo, year: 1957 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Nikkatsu }
+  toei:
+    name: { ja: "東映", en: "Toei" }
+    founded: 1951
+    country: JP
+    kind: major
+    character: { ja: "時代劇とやくざ映画で知られる日本の大手。深作欣二の実録路線を生んだ。", en: "A major Japanese studio known for period dramas and yakuza films; home of Kinji Fukasaku’s jitsuroku style." }
+    works:
+      - { director: fukasaku-kinji, year: 1973 }
+      - { director: fukasaku-kinji, year: 1975 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Toei_Company }
+  daiei:
+    name: { ja: "大映", en: "Daiei" }
+    founded: 1942
+    country: JP
+    kind: major
+    character: { ja: "溝口健二『雨月物語』や市川崑らの作品を作った日本の大手。1971年に倒産した。", en: "A major Japanese studio that produced Mizoguchi’s Ugetsu and works by Kon Ichikawa; went bankrupt in 1971." }
+    works:
+      - { director: mizoguchi-kenji, year: 1953 }
+      - { director: ichikawa-kon, year: 1959 }
+      - { director: masumura-yasuzo, year: 1966 }
+      - { director: kinugasa-teinosuke, year: 1953 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Daiei_Film }
+  united-artists:
+    name: { ja: "ユナイテッド・アーティスツ", en: "United Artists" }
+    founded: 1919
+    country: US
+    kind: major
+    character: { ja: "チャップリンやグリフィスら、作り手が自分で作った会社。のちにウディ・アレンやコッポラらの作品を出した。", en: "Founded in 1919 by Chaplin, Griffith and others so that artists could control their own work; later released Woody Allen and Coppola." }
+    works:
+      - { director: charlie-chaplin, year: 1931 }
+      - { director: billy-wilder, year: 1960 }
+      - { director: woody-allen, year: 1977 }
+      - { director: michael-cimino, year: 1980 }
+      - { director: d-w-griffith, year: 1920 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/United_Artists }
+  mgm:
+    name: { ja: "MGM", en: "Metro-Goldwyn-Mayer" }
+    founded: 1924
+    country: US
+    kind: major
+    character: { ja: "ハリウッド黄金期の大手。ミュージカルと大作で知られ、のちにキューブリック『2001年宇宙の旅』も出した。", en: "A major studio of classic Hollywood known for musicals and epics; later released Kubrick’s 2001." }
+    works:
+      - { director: stanley-donen, year: 1952 }
+      - { director: william-wyler, year: 1959 }
+      - { director: david-lean, year: 1965 }
+      - { director: stanley-kubrick, year: 1968 }
+      - { director: king-vidor, year: 1925 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Metro-Goldwyn-Mayer }
+  fox:
+    name: { ja: "20世紀フォックス", en: "20th Century Studios" }
+    founded: 1935
+    country: US
+    kind: major
+    character: { ja: "大手の映画会社。ジョン・フォードの西部劇から『エイリアン』『タイタニック』まで、大作を作ってきた。", en: "A major studio, from John Ford’s Westerns to Alien and Titanic. Now part of Disney as 20th Century Studios." }
+    works:
+      - { director: john-ford, year: 1940 }
+      - { director: ridley-scott, year: 1979 }
+      - { director: james-cameron, year: 1997 }
+      - { director: robert-wise, year: 1965 }
+      - { director: george-lucas, year: 1977 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/20th_Century_Studios }
+  shaw-brothers:
+    name: { ja: "ショウ・ブラザース", en: "Shaw Brothers Studio" }
+    founded: 1925
+    country: HK
+    kind: major
+    character: { ja: "香港の武侠映画とカンフー映画を世界に広めた大手。", en: "The Hong Kong studio that brought wuxia and kung fu cinema to the world." }
+    works:
+      - { director: chang-cheh, year: 1967 }
+      - { director: lau-kar-leung, year: 1978 }
+      - { director: king-hu, year: 1966 }
+      - { director: li-han-hsiang, year: 1963 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Shaw_Brothers_Studio }
+  cj-enm:
+    name: { ja: "CJ ENM", en: "CJ ENM" }
+    founded: 1995
+    country: KR
+    kind: major
+    character: { ja: "韓国の大手。ポン・ジュノやパク・チャヌクらの作品に出資し、韓国映画の世界進出を支えた。", en: "A major South Korean studio that financed Bong Joon-ho and Park Chan-wook and helped Korean cinema reach the world." }
+    works:
+      - { director: bong-joon-ho, year: 2019 }
+      - { director: park-chan-wook, year: 2022 }
+      - { director: kim-jee-woon, year: 2008 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/CJ_ENM }
+  gaumont:
+    name: { ja: "ゴーモン", en: "Gaumont" }
+    founded: 1895
+    country: FR
+    kind: major
+    character: { ja: "世界で最も古い映画会社の一つ。フイヤードやヴィゴら、フランス映画の初期を支えた。", en: "One of the world’s oldest film companies; backed early French cinema, from Feuillade to Vigo." }
+    works:
+      - { director: louis-feuillade, year: 1913 }
+      - { director: jean-vigo, year: 1934 }
+      - { director: alice-guy-blache, year: 1906 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Gaumont_(company) }
+  pathe:
+    name: { ja: "パテ", en: "Pathé" }
+    founded: 1896
+    country: FR
+    kind: major
+    character: { ja: "ゴーモンと並ぶフランスの老舗。サイレント期に世界の映画市場を広げた。", en: "Gaumont’s great French rival; expanded the world film market in the silent era." }
+    works:
+      - { director: abel-gance, year: 1919 }
+      - { director: jean-epstein, year: 1923 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Path%C3%A9 }
+  ufa:
+    name: { ja: "ウーファ", en: "UFA" }
+    founded: 1917
+    country: DE
+    kind: major
+    character: { ja: "ドイツ映画の黄金期を支えた大手。『メトロポリス』『最後の人』など、表現主義の名作を作った。", en: "The giant of Weimar-era German cinema; produced expressionist classics such as Metropolis and The Last Laugh." }
+    works:
+      - { director: f-w-murnau, year: 1924 }
+      - { director: fritz-lang, year: 1927 }
+      - { director: josef-von-sternberg, year: 1930 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/UFA_GmbH }
+  mosfilm:
+    name: { ja: "モスフィルム", en: "Mosfilm" }
+    founded: 1923
+    country: RU
+    kind: major
+    character: { ja: "ソ連・ロシアを代表する映画会社。タルコフスキーやカラトゾフらの作品を作った。", en: "The leading Soviet and Russian studio; produced work by Tarkovsky and Kalatozov." }
+    works:
+      - { director: andrei-tarkovsky, year: 1972 }
+      - { director: mikhail-kalatozov, year: 1957 }
+      - { director: grigoriy-chukhray, year: 1959 }
+      - { director: andrei-konchalovsky, year: 1979 }
+      - { director: nikita-mikhalkov, year: 1977 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Mosfilm }
+  miramax:
+    name: { ja: "ミラマックス", en: "Miramax" }
+    founded: 1979
+    country: US
+    kind: mid
+    character: { ja: "1990年代のインディー映画の流行をつくり、タランティーノらを世に出した。", en: "Drove the 1990s indie boom and launched filmmakers such as Tarantino." }
+    works:
+      - { director: quentin-tarantino, year: 1994 }
+      - { director: peter-jackson, year: 1994 }
+      - { director: gus-van-sant, year: 1997 }
+      - { director: jane-campion, year: 1993 }
+      - { director: anthony-minghella, year: 1996 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Miramax }
+  new-line:
+    name: { ja: "ニュー・ライン", en: "New Line Cinema" }
+    founded: 1967
+    country: US
+    kind: mid
+    character: { ja: "ホラーと大作の両方を手がける製作会社。『ロード・オブ・ザ・リング』やP・T・アンダーソンの作品で知られる。", en: "A producer of both horror and blockbusters; known for The Lord of the Rings and Paul Thomas Anderson’s early films." }
+    works:
+      - { director: peter-jackson, year: 2001 }
+      - { director: paul-thomas-anderson, year: 1999 }
+      - { director: david-cronenberg, year: 2005 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/New_Line_Cinema }
+  dreamworks:
+    name: { ja: "ドリームワークス", en: "DreamWorks Pictures" }
+    founded: 1994
+    country: US
+    kind: mid
+    character: { ja: "スピルバーグらが作った製作会社。『グラディエーター』『プライベート・ライアン』などを作った。", en: "Founded by Steven Spielberg and partners; made Gladiator and Saving Private Ryan." }
+    works:
+      - { director: steven-spielberg, year: 1998 }
+      - { director: ridley-scott, year: 2000 }
+      - { director: robert-zemeckis, year: 2000 }
+      - { director: clint-eastwood, year: 2006 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/DreamWorks_Pictures }
+  lucasfilm:
+    name: { ja: "ルーカスフィルム", en: "Lucasfilm" }
+    founded: 1971
+    country: US
+    kind: mid
+    character: { ja: "ジョージ・ルーカスの会社。『スター・ウォーズ』シリーズを作った。", en: "George Lucas’s company; the home of the Star Wars films." }
+    works:
+      - { director: george-lucas, year: 1977 }
+      - { director: george-lucas, year: 1999 }
+      - { director: george-lucas, year: 2005 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Lucasfilm }
+  american-zoetrope:
+    name: { ja: "アメリカン・ゾートロープ", en: "American Zoetrope" }
+    founded: 1969
+    country: US
+    kind: indie
+    character: { ja: "コッポラが作った製作会社。ハリウッドの外で、作り手が自分の映画を撮る場を目指した。", en: "Founded by Francis Ford Coppola as a filmmaker-run alternative to the Hollywood system." }
+    works:
+      - { director: francis-ford-coppola, year: 1979 }
+      - { director: sofia-coppola, year: 1999 }
+      - { director: george-lucas, year: 1971 }
+    source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/American_Zoetrope }

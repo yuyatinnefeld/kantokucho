@@ -52,6 +52,8 @@ export function loadData() {
   const movements = readYaml(join(DATA, 'movements.yaml'), []);
   // タグの語彙（data/tags.yaml）。運動の artistic_identities / settings がここの id を使う
   const tags = readYaml(join(DATA, 'tags.yaml'), { identities: {}, settings: {}, forms: {}, themes: {} });
+  // 制作会社・スタジオ（data/studios.yaml）。監督の studios が使う。なくてもよい
+  const studios = readYaml(join(DATA, 'studios.yaml'), {}).studios || {};
   // 映画祭（data/festivals.yaml）。なくてもよい
   const festivals = readYaml(join(DATA, 'festivals.yaml'), []);
   // 最高賞の受賞（data/awards.yaml）。監督と、監督ページの作品に結びつける。なくてもよい
@@ -77,7 +79,7 @@ export function loadData() {
   for (const d of directors) if (d._awards) d._awards.sort((x, y) => x.year - y.year);
   // 名台詞（data/quotes.yaml）。なくてもよい
   const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
-  return { directors, influences, codes, shelves, movements, tags, festivals, awards, excluded, quotes, searched };
+  return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched };
 }
 
 // 監督IDで引ける形にして、影響関係を両方向から引けるようにする

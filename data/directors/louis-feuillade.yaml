@@ -13,6 +13,7 @@ forms: [silent]
 genres: [crime, mystery]
 themes: [fate, cinema, obsession, corruption]
 partial: true   # 全作品ではない
+studios: [gaumont]
 films:
   - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, representative: true, line: null }
   - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, representative: true, line: null }

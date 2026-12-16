@@ -328,6 +328,10 @@ const FORMS = {
   silent: { ja: 'サイレント', en: 'Silent' },
 };
 const formLabel = (form, lang) => FORMS[form]?.[lang] || form;
+// 作曲家（data/tags.yaml の composers）と制作会社（data/studios.yaml）。buildIchigyo の頭で data から入れる
+let TAGDATA = { composers: {}, studios: {} };
+const composerLabel = (id, lang) => TAGDATA.composers[id]?.[lang] || id;
+const studioLabel = (id, lang) => TAGDATA.studios[id]?.name?.[lang] || id;
 const FORM_DESCRIPTIONS = {
   documentary: {
     definition: { ja: '現実の人や出来事を記録し、そこから語る映画。', en: 'Films that record real people and events and speak through them.' },
@@ -622,7 +626,7 @@ function themeSentence({ lang, t, d, home }) {
   const themes = (d.themes || []).map((theme) => {
     const label = themeLabel(theme, lang);
     const text = lang === 'en' ? label.charAt(0).toLowerCase() + label.slice(1) : label;
-    return `<a class="theme-link" href="${home}themes/#${theme}">${esc(text)}</a>`;
+    return esc(text);
   });
   const list = lang === 'ja' ? themes.join('、')
     : themes.length > 2 ? `${themes.slice(0, -1).join(', ')}, and ${themes[themes.length - 1]}`
@@ -635,6 +639,9 @@ function profileFacts({ lang, t, d, home, films }) {
   const representative = films.filter((f) => f.representative).slice(0, 3);
   const genres = (d.genres || []).map((genre) => `<a class="genre-tag" href="${home}genres/#${genre}">${esc(genreLabel(genre, lang))}</a>`).join('');
   const forms = (d.forms || []).map((form) => `<a class="genre-tag" href="${home}forms/#${form}">${esc(formLabel(form, lang))}</a>`).join('');
+  const composers = (d.composers || []).map((id) => `<a class="genre-tag" href="${home}search/#m=${id}">${esc(composerLabel(id, lang))}</a>`).join('');
+  // studios は、いちばん多く組んだ会社を先頭に書く。2社以上のときは、先頭に「主」を添える
+  const studios = (d.studios || []).map((id, k) => `<a class="genre-tag" href="${home}studios/#${id}">${esc(studioLabel(id, lang))}${k === 0 && d.studios.length > 1 ? `<span class="tag-main">${esc(t.studioMain)}</span>` : ''}</a>`).join('');
   const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
   const meta = `<div class="profile-detail profile-metadata">
     <span class="profile-label">${esc(t.lblBorn)}</span>
@@ -646,13 +653,18 @@ function profileFacts({ lang, t, d, home, films }) {
     </div>
   </div>`;
   const awardRow = (a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`;
-  const awards = d._awards?.length ? `<div class="profile-awards-block${genres ? ' after-genres' : ''}"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map(awardRow).join('')}</ul></div>` : '';
+  const awards = d._awards?.length ? `<div class="profile-awards-block"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map(awardRow).join('')}</ul></div>` : '';
   const essentials = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(t.lblEssential)}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(filmTitle(f, lang))}</a>`).join('')}</div></div>` : '';
-  const genreBlock = (genres || forms || awards || essentials) ? `<div class="profile-detail profile-genre-detail">
+  // 見えるのは、生没・ジャンル・代表作。形式・作曲家・制作会社・最高賞は「もっと見る」に折りたたむ
+  const moreRows = [
+    [forms, t.lblForm, 'forms'], [composers, t.lblComposer, ''], [studios, t.lblStudio, ''],
+  ].filter(([v]) => v).map(([v, label]) => `<div><span class="profile-label">${esc(label)}</span><div class="profile-tags profile-genres">${v}</div></div>`).join('') + awards;
+  const moreHint = [[forms, t.lblForm], [composers, t.lblComposer], [studios, t.lblStudio], [awards, t.topPrizes]].filter(([v]) => v).map(([, label]) => label).join(' · ');
+  const more = moreRows ? `<details class="profile-more"><summary>${esc(t.profileMore)}<span class="profile-more-hint">${esc(moreHint)}</span></summary>${moreRows}</details>` : '';
+  const genreBlock = (genres || essentials || more) ? `<div class="profile-detail profile-genre-detail">
     ${genres ? `<div><span class="profile-label">${esc(t.lblGenre)}</span><div class="profile-tags profile-genres">${genres}</div></div>` : ''}
-    ${forms ? `<div><span class="profile-label">${esc(t.lblForm)}</span><div class="profile-tags profile-genres">${forms}</div></div>` : ''}
-    ${awards}
     ${essentials}
+    ${more}
   </div>` : '';
   return `<div class="profile-facts">${meta}${genreBlock}</div>`;
 }
@@ -1013,7 +1025,7 @@ ${meigaza(t)}
   return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
 }
 
-function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, grouped = false }) {
+function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, grouped = false, foldFields = null }) {
   const t = T[lang];
   // grouped のときは、渡された順（グループごと）のまま。見出しを、グループの最初の項目の前に出す
   const sortedItems = grouped ? [...items] : [...items].sort((a, b) => a.label.localeCompare(b.label, lang));
@@ -1029,9 +1041,16 @@ function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, groupe
       : `<p class="tag-guide-empty">${esc(t.identityNoDirectors)}</p>`;
     return `${groupHead(item, k)}<section class="tag-guide-entry" id="${item.id}">
   <div class="tag-guide-entry-heading"><h2>${esc(item.label)}</h2><span>${esc(t.identityDirectorCount(tagged.length))}</span></div>
-  <div class="tag-guide-explanation">
+  ${(() => {
+    const explanation = `<div class="tag-guide-explanation">
     ${item.fields.map((field) => `<p${field.analogy ? ' class="tag-guide-analogy"' : ''}>${field.label ? `<strong>${esc(field.label)}</strong>` : ''}${esc(field.text)}</p>`).join('')}
-  </div>
+  </div>`;
+    // foldFields があるときは、説明を折りたたむ（制作会社のページ）
+    return foldFields ? `<details class="tag-guide-directors-disclosure tag-guide-fold">
+  <summary><span class="tag-guide-toggle-show">${esc(foldFields.show)}</span><span class="tag-guide-toggle-hide">${esc(foldFields.hide)}</span></summary>
+  ${explanation}
+</details>` : explanation;
+  })()}
   ${people}
 </section>`;
   }).join('\n');
@@ -1134,6 +1153,34 @@ function formPage(lang, directors) {
   }));
   return tagGuidePage(lang, {
     path: 'forms/', title: t.formPageTitle, lead: t.formPageLead, note: t.formPageNote, indexLabel: t.formIndexLabel, items,
+  });
+}
+
+// 制作会社の総合ページ。個別ページは作らない。大手とインディー・中堅などを見出しで分ける
+function studioPage(lang, directors, data) {
+  const t = T[lang];
+  const kindOrder = Object.keys(t.studioKinds);
+  const byId = new Map(directors.map((d) => [d.id, d]));
+  const worksText = (works) => (works || []).map((w) => {
+    const d = byId.get(w.director);
+    const f = d && (d.films || []).find((x) => x.year === w.year);
+    if (!d || !f) return '';
+    return lang === 'ja' ? `『${filmTitle(f, lang)}』（${w.year}・${pick(d.name, lang)}）` : `${filmTitle(f, lang)} (${w.year}, ${pick(d.name, lang)})`;
+  }).filter(Boolean).join(lang === 'ja' ? '、' : ' / ');
+  const items = Object.entries(data.studios || {}).map(([id, s]) => ({
+    id,
+    group: t.studioKinds[s.kind],
+    kindIndex: kindOrder.indexOf(s.kind),
+    label: pick(s.name, lang),
+    directors: directors.filter((d) => (d.studios || []).includes(id)),
+    fields: [
+      { label: t.studioFounded, text: `${s.founded}・${pick(data.codes.countries[s.country], lang)}` },
+      { text: pick(s.character, lang) },
+      ...(worksText(s.works) ? [{ label: t.studioWorks, text: worksText(s.works) }] : []),
+    ],
+  })).sort((a, b) => a.kindIndex - b.kindIndex || a.label.localeCompare(b.label, lang));
+  return tagGuidePage(lang, {
+    path: 'studios/', title: t.studioPageTitle, lead: t.studioPageLead, note: t.studioPageNote, indexLabel: t.studioIndexLabel, items, grouped: true, foldFields: { show: t.studioShowInfo, hide: t.studioHideInfo },
   });
 }
 
@@ -1289,6 +1336,7 @@ ${quote.html}
 }
 
 export function buildIchigyo(data, out) {
+  TAGDATA = { composers: data.tags?.composers || {}, studios: data.studios || {} };
   const idx = index(data);
   idx.movements = data.movements || [];
   // その年に撮られた、よく知られた作品（同じ年ページと同じ点数）
@@ -1398,6 +1446,7 @@ export function buildIchigyo(data, out) {
     writePage(out, [lang, 'genres'], genrePage(lang, withPages));
     writePage(out, [lang, 'settings'], settingPage(lang, withPages));
     writePage(out, [lang, 'forms'], formPage(lang, withPages));
+    writePage(out, [lang, 'studios'], studioPage(lang, withPages, data));
     writePage(out, [lang, 'themes'], themePage(lang, withPages));
     for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
   }

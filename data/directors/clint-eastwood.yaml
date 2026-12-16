@@ -13,6 +13,7 @@ themes: [morality, guilt, honor, death, revenge]
 settings: [rural, urban, historical]
 artistic_identities: [humanism, realism, existentialism]
 partial: true   # 全作品ではない
+studios: [warner, dreamworks]
 films:
   - { year: 1971, title: { ja: "恐怖のメロディ", en: "Play Misty for Me" }, line: null }
   - { year: 1973, title: { ja: "荒野のストレンジャー", en: "High Plains Drifter" }, line: null }

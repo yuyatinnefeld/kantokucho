@@ -12,6 +12,7 @@ line_en: "The life of an ordinary man swallowed by the big city"
 genres: [drama, war]
 themes: [class, labor, marriage]
 partial: true   # 全作品ではない
+studios: [mgm]
 films:
   - { year: 1925, title: { ja: "ビッグ・パレード", en: "The Big Parade" }, representative: true, line: null }
   - { year: 1928, title: { ja: "群衆", en: "The Crowd" }, representative: true, line: null }

@@ -14,6 +14,7 @@ forms: [silent]
 genres: [drama, history]
 themes: [fate, love, honor, tradition]
 partial: true   # 全作品ではない
+studios: [daiei]
 films:
   - { year: 1926, title: { ja: "狂つた一頁", en: "A Page of Madness" }, representative: true, line: null }
   - { year: 1928, title: { ja: "十字路", en: "Crossroads" }, representative: true, line: null }

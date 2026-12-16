@@ -29,6 +29,7 @@ const SITEMAP = [
   ['genres', 'genres/'],
   ['settings', 'settings/'],
   ['forms', 'forms/'],
+  ['studios', 'studios/'],
   ['themes', 'themes/'],
   ...NAV.slice(4),
   ['search', 'search/'],
@@ -151,7 +152,7 @@ ${head}
 ${body}
 </div>
 <footer class="foot">
-  <nav class="sitemap" aria-label="${t.mapLabel}"><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : key === 'identity' ? t.identityPageTitle : key === 'genres' ? t.genrePageTitle : key === 'settings' ? t.settingPageTitle : key === 'forms' ? t.formPageTitle : key === 'themes' ? t.themePageTitle : t.nav[key]}</a></li>`).join('')}</ul></nav>
+  <nav class="sitemap" aria-label="${t.mapLabel}"><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : key === 'identity' ? t.identityPageTitle : key === 'genres' ? t.genrePageTitle : key === 'settings' ? t.settingPageTitle : key === 'forms' ? t.formPageTitle : key === 'studios' ? t.studioPageTitle : key === 'themes' ? t.themePageTitle : t.nav[key]}</a></li>`).join('')}</ul></nav>
   ${footNote ? `<p>${footNote}</p>` : ''}
   <p>${t.foot(`${root}api/v1/directors.json`, CONTACT)}</p>
 </footer>
