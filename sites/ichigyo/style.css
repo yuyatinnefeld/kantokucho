@@ -12,7 +12,7 @@
   --lang-green: #DAE3D6; /* 言語ボタン：切り替え先の地 */
   --lang-bg: #E4DED2;   /* 言語ボタンの地：灰がかった薄い茶 */
   --nav-edge: #8C857A;  /* ヘッダーの丸ボタンの縁 */
-  --link: #B07A12;         /* リンクの色：マスタードを少し深く（暗い画面では茶） */
+  --link: #7A5236;         /* リンクの色：茶（暗い画面では明るい茶） */
   --terra: #C85A32;     /* 差し色：ホバー・印 */
   --mustard: #D49B2A;   /* 差し色：面（上の字は茶） */
   --accent-fill: var(--accent); /* 白い字をのせる面 */
@@ -35,7 +35,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.8; }
-a { color: inherit; text-decoration: none; text-decoration-color: var(--mustard); }
+a { color: inherit; text-decoration: none; text-decoration-color: var(--link); }
 a:hover { color: var(--link); }
 /* 本文の幅は全ページ共通。ページ別の CSS では変えない */
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
@@ -101,10 +101,10 @@ a:hover { color: var(--link); }
 .profile-tag-group + .profile-tag-group { margin-top: 14px; }
 .profile-genres .genre-tag { border-color: var(--accent-hair); color: var(--accent); }
 .profile-themes .theme-tag, .profile-themes .setting-tag, .profile-themes .artistic-identity-tag { border-color: var(--hair); color: var(--ink); }
-.profile-themes a.artistic-identity-tag { text-decoration: underline; text-decoration-color: var(--mustard); text-underline-offset: 3px; }
-.profile-themes a.artistic-identity-tag:hover { border-color: var(--accent); color: var(--link); text-decoration-color: var(--mustard); }
-.profile-genres a.genre-tag { text-decoration: underline; text-decoration-color: var(--mustard); text-underline-offset: 3px; }
-.profile-genres a.genre-tag:hover { border-color: var(--accent); color: var(--link); text-decoration-color: var(--mustard); }
+.profile-themes a.artistic-identity-tag { text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 3px; }
+.profile-themes a.artistic-identity-tag:hover { border-color: var(--accent); color: var(--link); text-decoration-color: var(--link); }
+.profile-genres a.genre-tag { text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 3px; }
+.profile-genres a.genre-tag:hover { border-color: var(--accent); color: var(--link); text-decoration-color: var(--link); }
 .work-highlights { margin: 18px 0 28px; }
 .profile-awards-block.after-genres { margin: 0; padding: 0; border: 0; }
 .deep-profile-block { padding: 14px 0; }
@@ -191,13 +191,13 @@ a.year:hover { color: var(--accent); }
 .kind-work { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
 .edge-line { margin: 4px 0 0; font-family: var(--serif); font-size: 17px; }
 .src { margin: 2px 0 0; font-size: 13px; color: var(--sub); }
-.src a { text-decoration: underline; text-decoration-color: var(--mustard); color: var(--link); }
+.src a { text-decoration: underline; text-decoration-color: var(--link); color: var(--link); }
 .prose { font-size: 15px; line-height: 2.3; }
 
 /* フッターは .wrap の外に置き、画面の幅いっぱいに広げる */
 .foot { padding: 96px 24px 112px; font-size: 13px; line-height: 2.3; color: var(--sub); }
 .foot p { margin: 0; }
-.foot a { text-decoration: underline; text-decoration-color: var(--mustard); color: var(--sub); }
+.foot a { text-decoration: underline; text-decoration-color: var(--link); color: var(--sub); }
 
 @media (max-width: 560px) {
   .edge { grid-template-columns: 1fr; }
@@ -388,7 +388,7 @@ button.kan:hover { border-color: var(--accent); background: var(--accent-soft); 
 /* 観帳ボタン：押すたびに 入れていない（＋）→ 観たい（★緑）→ 観た（✓朱）→ 外す */
 button.kan .kan-want, button.kan .kan-seen { display: none; }
 button.kan[data-s="want"] { background: var(--ok); border-color: var(--ok); color: #fff; }
-button.kan[data-s="seen"] { background: var(--mustard); border-color: var(--mustard); color: var(--ink); }
+button.kan[data-s="seen"] { background: var(--mustard); border-color: var(--mustard); color: #fff; }
 button.kan[data-s="want"] .kan-off, button.kan[data-s="seen"] .kan-off { display: none; }
 button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { display: inline; }
 .top nav .kan-n { display: inline-block; min-width: 14px; margin-left: 2px; padding: 0 3px; border-radius: 999px; background: var(--terra); color: #fff; font-size: 10px; line-height: 16px; text-align: center; vertical-align: 2px; }
@@ -819,8 +819,8 @@ a.id-chip:hover, a.id-chip[aria-expanded="true"] { border-style: solid; border-c
 .style-shelves a { color: var(--ink); }
 .style-shelves a:hover { color: var(--accent); }
 a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
-.id-move { color: inherit; text-decoration: underline; text-decoration-color: var(--mustard); text-underline-offset: 3px; text-transform: none; letter-spacing: 0; }
-.id-move:hover { color: var(--link); text-decoration-color: var(--mustard); }
+.id-move { color: inherit; text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 3px; text-transform: none; letter-spacing: 0; }
+.id-move:hover { color: var(--link); text-decoration-color: var(--link); }
 
 /* 凡例は主義のチップと同じ行に。棚のリンクは目立つ丸ボタンに */
 .id-chips .style-shelves { gap: 8px; }
@@ -847,14 +847,14 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 .cinema-card-body > :first-child.profile-label, .cinema-card-body > .profile-essential:first-child .profile-label, .filmography-era:first-child .filmography-label, .era-body > .era-h:first-child { margin-top: 6px; }
 .style-body .profile-label { margin-bottom: 10px; }
 /* 世界観のチップは、世界観のページへのリンク */
-.profile-themes a.setting-tag { text-decoration: underline; text-decoration-color: var(--mustard); text-underline-offset: 3px; }
-.profile-themes a.setting-tag:hover { border-color: var(--accent); color: var(--link); text-decoration-color: var(--mustard); }
+.profile-themes a.setting-tag { text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 3px; }
+.profile-themes a.setting-tag:hover { border-color: var(--accent); color: var(--link); text-decoration-color: var(--link); }
 
 /* 世界観のページ：場所／時代・状況 の見出し */
 .tag-guide-group { margin: 44px 0 0; padding-bottom: 8px; border-bottom: 2px solid var(--accent); font-family: var(--serif); font-size: 26px; font-weight: 400; }
 
-.director-theme-sentence .theme-link { color: inherit; text-decoration: underline; text-decoration-color: var(--mustard); text-underline-offset: 4px; }
-.director-theme-sentence .theme-link:hover { color: var(--link); text-decoration-color: var(--mustard); }
+.director-theme-sentence .theme-link { color: inherit; text-decoration: underline; text-decoration-color: var(--link); text-underline-offset: 4px; }
+.director-theme-sentence .theme-link:hover { color: var(--link); text-decoration-color: var(--link); }
 
 /* カードのアイコン：やわらかい塗り。線だけの曲線には塗りをつけない */
 .cinema-card-icon circle, .cinema-card-icon .f { fill: var(--accent-soft); }
@@ -945,7 +945,7 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 .filmography-era button.kan:hover { background: transparent; --hf: var(--accent-soft); --hl: var(--accent); }
 button.kan-dir:hover { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
 .filmography-era button.kan[data-s="want"] { background: transparent; --hf: var(--ok); --hl: var(--ok); }
-.filmography-era button.kan[data-s="seen"] { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
+.filmography-era button.kan[data-s="seen"] { background: transparent; --hf: var(--mustard); --hl: var(--mustard); color: #fff; }
 button.kan-dir[aria-pressed="true"] { background: transparent; --hf: var(--ok); --hl: var(--ok); }
 
 /* 監督ページの「見たい」丸：ふだんはマスタード */
@@ -1008,3 +1008,17 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .about-start a::before { z-index: -2; background: var(--hf); transition: background .2s ease; }
 .about-start a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--st-line); mask-image: var(--st-line); }
 .about-start a:hover, body:not(.p-movements) .about-start a:hover { --hf: var(--accent-fill); --hl: var(--accent-fill); color: #fff; transform: rotate(0deg) translateY(-2px); }
+
+/* 映画祭のジャンプ・棚の切り口：丸く、手で引いたような縁。ホバーの面も同じ形で塗る */
+:root { --hand-round-line: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%2034'%20preserveAspectRatio='none'%3E%3Cpath%20d='M17%202.8C40%202.2%2070%203.2%2083%202.6C93%202.6%2098%209%2098%2017C98%2025%2093%2031.4%2083%2031.4C70%2032%2040%2031%2017%2031.6C7%2031.6%202%2025%202%2017C2%209%207%202.9%2017%202.8Z'%20fill='none'%20stroke='black'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%20vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); --hand-round-fill: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%2034'%20preserveAspectRatio='none'%3E%3Cpath%20d='M17%202.8C40%202.2%2070%203.2%2083%202.6C93%202.6%2098%209%2098%2017C98%2025%2093%2031.4%2083%2031.4C70%2032%2040%2031%2017%2031.6C7%2031.6%202%2025%202%2017C2%209%207%202.9%2017%202.8Z'%20fill='black'/%3E%3C/svg%3E"); }
+:root body .jumps a { background: transparent; padding: 7px 18px; --hf: var(--field); transition: color .2s ease; }
+:root body .jumps a::before { content: ''; position: absolute; inset: 0; z-index: -2; pointer-events: none; background: var(--hf); -webkit-mask: var(--hand-round-fill) center/100% 100% no-repeat; mask: var(--hand-round-fill) center/100% 100% no-repeat; transition: background .2s ease; }
+:root body .jumps a::after { -webkit-mask: var(--hand-round-line) center/100% 100% no-repeat; mask: var(--hand-round-line) center/100% 100% no-repeat; }
+:root:root body .jumps a:hover, :root:root body .jumps a:focus-visible { background: transparent; --hf: var(--accent-fill); --hl: var(--accent-fill); color: #fff; }
+
+/* ナビ：ホバーしたら茶色 */
+:root { --nav-hover: #7A5236; }
+:root[data-theme="dark"] { --nav-hover: #C9A27C; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --nav-hover: #C9A27C; } }
+:root:root body .top nav a:not([aria-current], .search-btn, .help-btn, .lang):hover { color: var(--nav-hover); text-decoration-color: var(--nav-hover); }
+

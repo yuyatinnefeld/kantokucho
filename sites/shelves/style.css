@@ -60,9 +60,10 @@
 body.p-shelves .chips a { background: transparent; border-color: color-mix(in srgb, var(--muted) 55%, transparent); color: var(--ink); }
 body.p-shelves .chips a:hover, body.p-shelves .chips a:focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }
 
-/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
-body .chips.cuts a { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--field); --hl: color-mix(in srgb, var(--muted) 55%, transparent); }
-body .chips.cuts a::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+/* 手で引いたような線のボタン：仲間ページの絞り込み（.mv-filter .cchip）と同じ作り */
+body .chips.cuts { gap: 6px; padding: 20px 0 8px; }
+body .chips.cuts a { position: relative; isolation: isolate; padding: 4px 11px; border: 0; background: transparent; font-size: 13px; --hf: var(--field); --hl: var(--line); }
+body .chips.cuts a::before, body .chips.cuts a::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+body .chips.cuts a::before { z-index: -2; background: var(--hf); }
 body .chips.cuts a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
-body .chips.cuts a:hover, body .chips.cuts a:focus-visible { --hl: var(--accent); background: var(--accent); color: var(--card); }
-body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible { color: var(--card); }
+body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible { background: transparent; --hl: var(--ink); color: var(--ink); }
