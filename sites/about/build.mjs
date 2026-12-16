@@ -20,6 +20,7 @@ export function buildAbout(out) {
     const body = `
 <article class="about">
   <h1>${a.h1}</h1>
+  ${t.aboutName ? `<p class="about-name" lang="en"><span class="k" lang="ja">監督</span><span class="pl" aria-hidden="true">+</span><span class="k" lang="ja">帳</span><span class="eq" aria-hidden="true">=</span><span class="nm"><b>Kantoku</b>chō</span><span class="gl"><i>director</i> + <i>notebook</i></span></p>` : ''}
   ${aboutText(lang)}
   <p class="about-start"><a href="${ROOT}${lang}/">${a.start}</a></p>
   <h2>${a.privacy.h}</h2>

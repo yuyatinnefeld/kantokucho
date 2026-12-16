@@ -646,7 +646,7 @@ body:not(.p-movements) .rule { color: var(--deep); }
 :root[data-theme="dark"] .mv-more[open] > summary { color: #fff; }
 
 /* このサイトについて */
-article.about { max-width: 640px; padding: var(--title-top) 0 24px; font-size: 15px; line-height: 2.3; }
+article.about { max-width: 880px; padding: var(--title-top) 0 24px; font-size: 15px; line-height: 2.3; }
 article.about h1 { margin: 0 0 36px; }
 article.about h2, article.about h3 { margin: 36px 0 0; }
 article.about h3 { font-size: 14px; }
@@ -992,3 +992,19 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 
 /* 答えをひらく：ふだんは茶の面に明るい字。ホバーで緑の面に白い字（白・ダークとも） */
 :root:root:root body .home-rest .meet-btn.main:not(:hover) { --hf: var(--ink); --hl: var(--ink); color: var(--card); }
+
+/* About（英語だけ）：一番上に名前の由来。監督 + 帳 = Kantokuchō */
+.about-name { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 32px; }
+.about-name .k { font-family: var(--serif); font-size: 26px; color: var(--ink); }
+.about-name .pl, .about-name .eq { color: var(--edge-ink); }
+.about-name .nm { font-family: Georgia, var(--serif); font-style: italic; font-size: 22px; color: var(--ink); }
+.about-name .nm b { font-weight: 400; color: var(--accent); }
+.about-name .gl { width: 100%; margin-top: 4px; text-align: center; font-size: 12px; letter-spacing: .12em; color: var(--muted); }
+.about-name .gl i { font-style: normal; color: var(--terra); }
+
+/* About の「はじめる」ボタン：手書きの縁、少しだけ傾ける。ホバーで緑の面に白い字 */
+.about-start a, .about-start a:hover, body:not(.p-movements) .about-start a:hover { position: relative; isolation: isolate; min-height: 52px; padding: 0 32px; border: 0; background: transparent; --hf: var(--field); --hl: var(--accent); --st-line: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%2034'%20preserveAspectRatio='none'%3E%3Cpath%20d='M17%202.8C40%202.2%2070%203.2%2083%202.6C93%202.6%2098%209%2098%2017C98%2025%2093%2031.4%2083%2031.4C70%2032%2040%2031%2017%2031.6C7%2031.6%202%2025%202%2017C2%209%207%202.9%2017%202.8Z'%20fill='none'%20stroke='black'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%20vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); --st-fill: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%2034'%20preserveAspectRatio='none'%3E%3Cpath%20d='M17%202.8C40%202.2%2070%203.2%2083%202.6C93%202.6%2098%209%2098%2017C98%2025%2093%2031.4%2083%2031.4C70%2032%2040%2031%2017%2031.6C7%2031.6%202%2025%202%2017C2%209%207%202.9%2017%202.8Z'%20fill='black'/%3E%3C/svg%3E"); transform: rotate(-1deg); transition: transform .2s ease, color .2s ease; }
+.about-start a::before, .about-start a::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--st-fill) center/100% 100% no-repeat; mask: var(--st-fill) center/100% 100% no-repeat; }
+.about-start a::before { z-index: -2; background: var(--hf); transition: background .2s ease; }
+.about-start a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--st-line); mask-image: var(--st-line); }
+.about-start a:hover, body:not(.p-movements) .about-start a:hover { --hf: var(--accent-fill); --hl: var(--accent-fill); color: #fff; transform: rotate(0deg) translateY(-2px); }
