@@ -233,7 +233,7 @@ html.graph-lock { overflow: hidden; }
 .axes-close::after { transform: translate(-50%, -50%) rotate(-45deg); }
 .axes-close:hover { border-color: var(--accent); color: var(--accent); }
 .axes-title { min-width: 0; }
-.axes-names { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 8px 0 0; font-size: 15px; font-weight: 500; color: var(--ink); }
+.axes-names { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 8px 0 14px; font-size: 15px; font-weight: 500; color: var(--ink); }
 .axes-names .nm { padding: 3px 10px; border: 1px solid var(--line); border-radius: 2px; background: var(--paper); }
 .axes-names .arrow { color: var(--accent); }
 .axes-names .kind { margin-left: 4px; font-weight: 400; }

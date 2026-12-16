@@ -631,7 +631,8 @@ function themeSentence({ lang, t, d, home }) {
 }
 
 // PROFILE：生没・ジャンル・最高賞を、ラベルと値の同じ形の行にそろえる
-function profileFacts({ lang, t, d, home }) {
+function profileFacts({ lang, t, d, home, films }) {
+  const representative = films.filter((f) => f.representative).slice(0, 3);
   const genres = (d.genres || []).map((genre) => `<a class="genre-tag" href="${home}genres/#${genre}">${esc(genreLabel(genre, lang))}</a>`).join('');
   const forms = (d.forms || []).map((form) => `<a class="genre-tag" href="${home}forms/#${form}">${esc(formLabel(form, lang))}</a>`).join('');
   const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
@@ -646,10 +647,12 @@ function profileFacts({ lang, t, d, home }) {
   </div>`;
   const awardRow = (a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`;
   const awards = d._awards?.length ? `<div class="profile-awards-block${genres ? ' after-genres' : ''}"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map(awardRow).join('')}</ul></div>` : '';
-  const genreBlock = (genres || forms || awards) ? `<div class="profile-detail profile-genre-detail">
+  const essentials = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(t.lblEssential)}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(filmTitle(f, lang))}</a>`).join('')}</div></div>` : '';
+  const genreBlock = (genres || forms || awards || essentials) ? `<div class="profile-detail profile-genre-detail">
     ${genres ? `<div><span class="profile-label">${esc(t.lblGenre)}</span><div class="profile-tags profile-genres">${genres}</div></div>` : ''}
     ${forms ? `<div><span class="profile-label">${esc(t.lblForm)}</span><div class="profile-tags profile-genres">${forms}</div></div>` : ''}
     ${awards}
+    ${essentials}
   </div>` : '';
   return `<div class="profile-facts">${meta}${genreBlock}</div>`;
 }
@@ -658,8 +661,6 @@ function profileFacts({ lang, t, d, home }) {
 function workCard({ lang, t, d, home, films }) {
   const written = films.filter((f) => f.line).length;
   const meta = (written || isUnverified(d)) ? `<p class="meta">${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}</p>` : '';
-  const representative = films.filter((f) => f.representative).slice(0, 3);
-  const essentials = representative.length ? `<div class="work-highlights"><div class="profile-essential"><span class="profile-label">${esc(t.lblEssential)}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(filmTitle(f, lang))}</a>`).join('')}</div></div></div>` : '';
   const filmRow = (f) => {
     const [mainT, subT, subLang] = lang === 'ja' ? [f.title.ja || f.title.en, f.title.en, 'en'] : [f.title.en || f.title.ja, f.title.ja, 'ja'];
     const sub = subT && subT !== mainT ? `<span class="orig" lang="${subLang}">${esc(subT)}</span>` : '';
@@ -677,7 +678,6 @@ function workCard({ lang, t, d, home, films }) {
       <summary>${cardIcon('work')}<span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span>${d.partial ? `<span class="partial">${esc(t.partialNote)}</span>` : ''}</span></summary>
       <div class="cinema-card-body cinema-work-body">
         ${meta}
-        ${essentials}
         ${filmography}
       </div>
     </details>`;
@@ -837,7 +837,7 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
     var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
     var input = el('input', 'cmp-find'); input.type = 'search'; input.placeholder = T.find; input.autocomplete = 'off'; input.setAttribute('aria-label', T.find);
     var list = el('ul', 'cmp-list'), out = el('div', 'cmp-out');
-    box.appendChild(input); box.appendChild(list); box.appendChild(out);
+    var wrap = el('span', 'cmp-find-wrap'); wrap.appendChild(input); box.appendChild(wrap); box.appendChild(list); box.appendChild(out);
     var C = null, J = null;
     var norm = function (x) { return x.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(); };
     var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };

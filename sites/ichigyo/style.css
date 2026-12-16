@@ -152,7 +152,8 @@ a:hover { color: var(--link); }
 .next-recommendations .nl { margin-top: auto; padding-top: 14px; font-family: var(--serif); font-size: 13px; line-height: 1.8; color: var(--sub); }
 @media (max-width: 700px) {
   .profile-genre-detail { grid-template-columns: 1fr; }
-  .profile-representative-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .profile-representative-list { grid-template-columns: 1fr; gap: 0; }
+  .profile-representative-list a { padding: 6px 0 8px; }
   .tag-guide-list { grid-template-columns: 1fr; }
   .next-recommendations { grid-template-columns: 1fr; }
   .cinema-cards { grid-template-columns: 1fr; }
@@ -961,3 +962,33 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .top nav .langs { background: transparent; }
 .top nav .lang-cur { background: var(--lang-bg); }
 .top nav a.lang, .top nav a.lang:hover, body:not(.p-movements) .top nav a.lang:hover { background: var(--lang-green); color: var(--ink); }
+
+/* 言語ボタン：縁は手書き、地は背景色（白もダークも --paper）。今の言語は字の濃さで見分ける */
+.top nav .langs { position: relative; isolation: isolate; overflow: visible; border: 0; border-radius: 0; background: transparent; --hl: var(--nav-edge); --lang-line: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%2034'%20preserveAspectRatio='none'%3E%3Cpath%20d='M30%202.6C44%200.9%2058%203.6%2072%201.8C89%200.4%2099.4%208%2098.6%2017.4C98.2%2027.4%2088%2033%2072%2032.2C58%2033.6%2044%2030.8%2030%2032.6C13%2033.8%201.4%2026.6%202%2016.4C2.4%206.8%2014%201.8%2030%202.6Z'%20fill='none'%20stroke='black'%20stroke-width='1.8'%20stroke-linecap='round'%20stroke-linejoin='round'%20vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); --lang-fill: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%2034'%20preserveAspectRatio='none'%3E%3Cpath%20d='M30%202.6C44%200.9%2058%203.6%2072%201.8C89%200.4%2099.4%208%2098.6%2017.4C98.2%2027.4%2088%2033%2072%2032.2C58%2033.6%2044%2030.8%2030%2032.6C13%2033.8%201.4%2026.6%202%2016.4C2.4%206.8%2014%201.8%2030%202.6Z'%20fill='black'/%3E%3C/svg%3E"); }
+.top nav .langs::before, .top nav .langs::after { content: ""; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--lang-fill) center/100% 100% no-repeat; mask: var(--lang-fill) center/100% 100% no-repeat; }
+.top nav .langs::before { z-index: -2; background: var(--paper); }
+.top nav .langs::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--lang-line); mask-image: var(--lang-line); }
+.top nav .lang-cur, .top nav a.lang, .top nav a.lang:hover, body:not(.p-movements) .top nav a.lang:hover { background: transparent; }
+.top nav a.lang:hover { color: var(--ink); }
+@media (max-width: 640px) {
+  .top nav .langs { --lang-line: var(--hand-circle-line); --lang-fill: var(--hand-circle-fill); }
+  .top nav .langs::before, .top nav .langs::after { inset: 6px -2px; }
+}
+
+/* 「セリフで当てる」のボタン：答えをひらく→ホバーで縁と字が緑・地なし。もう一度・次→ホバーで緑の面に白い字 */
+:root:root:root body .home-rest .meet-btn.main:hover { --hf: var(--accent-fill); --hl: var(--accent-fill); color: #fff; border-color: var(--accent-fill); }
+#quoteMore:hover, #quoteNext:hover { --hf: var(--accent-fill); --hl: var(--accent-fill); background: transparent; color: #fff; }
+
+/* セリフで当てる：ふだんの3つのボタンは灰色の縁と字 */
+:root:root:root body .home-rest .meet.quote .meet-btn:not(.main):not(:hover) { --hf: transparent; --hl: var(--edge-ink); color: var(--muted); }
+
+/* 監督ページの比べる検索欄：手書きの縁。書くときは緑 */
+.cmp-find-wrap { --cmp-line: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%2044'%20preserveAspectRatio='none'%3E%3Cpath%20d='M22%203.2C90%202.4%20190%203.6%20278%202.8C292%202.8%20297.4%2011%20297.4%2022C297.4%2033%20291%2041%20278%2041C190%2041.8%2090%2040.6%2022%2041.2C9%2041.2%202.6%2033%202.6%2022C2.6%2011%209%203.4%2022%203.2Z'%20fill='none'%20stroke='black'%20stroke-width='1.6'%20stroke-linecap='round'%20stroke-linejoin='round'%20vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); --cmp-fill: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%2044'%20preserveAspectRatio='none'%3E%3Cpath%20d='M22%203.2C90%202.4%20190%203.6%20278%202.8C292%202.8%20297.4%2011%20297.4%2022C297.4%2033%20291%2041%20278%2041C190%2041.8%2090%2040.6%2022%2041.2C9%2041.2%202.6%2033%202.6%2022C2.6%2011%209%203.4%2022%203.2Z'%20fill='black'/%3E%3C/svg%3E"); position: relative; display: block; width: 100%; max-width: 360px; }
+.cmp-find-wrap::before, .cmp-find-wrap::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--cmp-fill) center/100% 100% no-repeat; mask: var(--cmp-fill) center/100% 100% no-repeat; }
+.cmp-find-wrap::before { z-index: 0; background: var(--card); }
+.cmp-find-wrap::after { z-index: 1; background: var(--edge-ink); -webkit-mask-image: var(--cmp-line); mask-image: var(--cmp-line); }
+.cmp-find-wrap:focus-within::after { background: var(--accent); }
+.cmp-find-wrap .cmp-find { position: relative; z-index: 2; max-width: none; padding: 10px 18px; border: 0; background: transparent; outline: none; }
+
+/* 答えをひらく：ふだんは茶の面に明るい字。ホバーで緑の面に白い字（白・ダークとも） */
+:root:root:root body .home-rest .meet-btn.main:not(:hover) { --hf: var(--ink); --hl: var(--ink); color: var(--card); }

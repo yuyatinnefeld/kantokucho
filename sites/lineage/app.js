@@ -485,16 +485,16 @@
     if (!axesCard) return;
     axesCard.textContent = '';
     var head = h('div', 'axes-card-head');
-    var names = pick(byId[e.from].name) + ' → ' + pick(byId[e.to].name), ttl = h('div', 'axes-title');
-    if (!e.virtual && e.what) {
-      // 見出しは線の一言。名前の組と種類は、その下に小さく添える
-      ttl.appendChild(h('h3', null, pick(e.what)));
+    var ttl = h('div', 'axes-title');
+    {
+      // 名前の組は角ばった枠に入れる。線の一言があれば、その下に見出しとして添える（共通点・対比の線は名前の組だけ）
       var sub = h('p', 'axes-names');
       sub.appendChild(h('span', 'nm', pick(byId[e.from].name)));
       sub.appendChild(h('span', 'arrow', '→'));
       sub.appendChild(h('span', 'nm', pick(byId[e.to].name)));
       ttl.appendChild(sub);
-    } else ttl.appendChild(h('h3', null, names));
+      if (!e.virtual && e.what) ttl.appendChild(h('h3', null, pick(e.what)));
+    }
     head.appendChild(ttl);
     var close = h('button', 'axes-close'); close.type = 'button'; close.setAttribute('aria-label', T.axisClose); close.addEventListener('click', closeAxes);
     head.appendChild(close);
