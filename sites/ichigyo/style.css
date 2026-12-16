@@ -972,7 +972,7 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .top nav a.lang:hover { color: var(--ink); }
 @media (max-width: 640px) {
   .top nav .langs { --lang-line: var(--hand-circle-line); --lang-fill: var(--hand-circle-fill); }
-  .top nav .langs::before, .top nav .langs::after { inset: 6px -2px; }
+  .top nav .langs::before, .top nav .langs::after { inset: auto; left: 50%; top: 50%; width: 34px; height: 34px; transform: translate(-50%, -50%); }
 }
 
 /* 「セリフで当てる」のボタン：答えをひらく→ホバーで縁と字が緑・地なし。もう一度・次→ホバーで緑の面に白い字 */
