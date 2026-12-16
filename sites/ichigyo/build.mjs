@@ -1025,7 +1025,7 @@ ${meigaza(t)}
   return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
 }
 
-function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, grouped = false, foldFields = null }) {
+function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, grouped = false }) {
   const t = T[lang];
   // grouped のときは、渡された順（グループごと）のまま。見出しを、グループの最初の項目の前に出す
   const sortedItems = grouped ? [...items] : [...items].sort((a, b) => a.label.localeCompare(b.label, lang));
@@ -1041,16 +1041,9 @@ function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, groupe
       : `<p class="tag-guide-empty">${esc(t.identityNoDirectors)}</p>`;
     return `${groupHead(item, k)}<section class="tag-guide-entry" id="${item.id}">
   <div class="tag-guide-entry-heading"><h2>${esc(item.label)}</h2><span>${esc(t.identityDirectorCount(tagged.length))}</span></div>
-  ${(() => {
-    const explanation = `<div class="tag-guide-explanation">
+  <div class="tag-guide-explanation">
     ${item.fields.map((field) => `<p${field.analogy ? ' class="tag-guide-analogy"' : ''}>${field.label ? `<strong>${esc(field.label)}</strong>` : ''}${esc(field.text)}</p>`).join('')}
-  </div>`;
-    // foldFields があるときは、説明を折りたたむ（制作会社のページ）
-    return foldFields ? `<details class="tag-guide-directors-disclosure tag-guide-fold">
-  <summary><span class="tag-guide-toggle-show">${esc(foldFields.show)}</span><span class="tag-guide-toggle-hide">${esc(foldFields.hide)}</span></summary>
-  ${explanation}
-</details>` : explanation;
-  })()}
+  </div>
   ${people}
 </section>`;
   }).join('\n');
@@ -1153,34 +1146,6 @@ function formPage(lang, directors) {
   }));
   return tagGuidePage(lang, {
     path: 'forms/', title: t.formPageTitle, lead: t.formPageLead, note: t.formPageNote, indexLabel: t.formIndexLabel, items,
-  });
-}
-
-// 制作会社の総合ページ。個別ページは作らない。大手とインディー・中堅などを見出しで分ける
-function studioPage(lang, directors, data) {
-  const t = T[lang];
-  const kindOrder = Object.keys(t.studioKinds);
-  const byId = new Map(directors.map((d) => [d.id, d]));
-  const worksText = (works) => (works || []).map((w) => {
-    const d = byId.get(w.director);
-    const f = d && (d.films || []).find((x) => x.year === w.year);
-    if (!d || !f) return '';
-    return lang === 'ja' ? `『${filmTitle(f, lang)}』（${w.year}・${pick(d.name, lang)}）` : `${filmTitle(f, lang)} (${w.year}, ${pick(d.name, lang)})`;
-  }).filter(Boolean).join(lang === 'ja' ? '、' : ' / ');
-  const items = Object.entries(data.studios || {}).map(([id, s]) => ({
-    id,
-    group: t.studioKinds[s.kind],
-    kindIndex: kindOrder.indexOf(s.kind),
-    label: pick(s.name, lang),
-    directors: directors.filter((d) => (d.studios || []).includes(id)),
-    fields: [
-      { label: t.studioFounded, text: `${s.founded}・${pick(data.codes.countries[s.country], lang)}` },
-      { text: pick(s.character, lang) },
-      ...(worksText(s.works) ? [{ label: t.studioWorks, text: worksText(s.works) }] : []),
-    ],
-  })).sort((a, b) => a.kindIndex - b.kindIndex || a.label.localeCompare(b.label, lang));
-  return tagGuidePage(lang, {
-    path: 'studios/', title: t.studioPageTitle, lead: t.studioPageLead, note: t.studioPageNote, indexLabel: t.studioIndexLabel, items, grouped: true, foldFields: { show: t.studioShowInfo, hide: t.studioHideInfo },
   });
 }
 
@@ -1446,7 +1411,6 @@ export function buildIchigyo(data, out) {
     writePage(out, [lang, 'genres'], genrePage(lang, withPages));
     writePage(out, [lang, 'settings'], settingPage(lang, withPages));
     writePage(out, [lang, 'forms'], formPage(lang, withPages));
-    writePage(out, [lang, 'studios'], studioPage(lang, withPages, data));
     writePage(out, [lang, 'themes'], themePage(lang, withPages));
     for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
   }

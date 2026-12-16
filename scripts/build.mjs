@@ -11,6 +11,7 @@ import { buildYear } from '../sites/year/build.mjs';
 import { buildSearch } from '../sites/search/build.mjs';
 import { buildMovements } from '../sites/movements/build.mjs';
 import { buildAwards } from '../sites/awards/build.mjs';
+import { buildStudios } from '../sites/studios/build.mjs';
 import { buildAbout } from '../sites/about/build.mjs';
 import { langGate } from '../sites/layout.mjs';
 import { LANGS } from '../sites/i18n.mjs';
@@ -35,6 +36,7 @@ const shelves = buildShelves(data, out); // /<lang>/shelves/  棚
 const yearsN = buildYear(data, out);      // /<lang>/year/     同じ年（作品のある年の数を返す）
 buildSearch(data, out);                  // /<lang>/search/  さがす（タグの掛け合わせ）
 const fests = buildAwards(data, out);    // /<lang>/awards/   映画祭
+buildStudios(data, out);                 // /<lang>/studios/  制作会社（総合ページ）
 buildAbout(out);                         // /<lang>/about/    このサイトについて
 
 // /api/v1/ — 外部向けの JSON。形を変えるときは v2 を作る。
