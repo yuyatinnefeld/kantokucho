@@ -183,16 +183,6 @@ export function validate(data = loadData()) {
     if (s?.color != null && !/^#[0-9a-fA-F]{6}$/.test(s.color)) errors.push(`${where}: color は #rrggbb の形（薄く敷く色。純白・真っ黒は避ける）`);
     if (!s?.source?.name) errors.push(`${where}: 出典（source.name）が必要`);
     if (!/^https:\/\//.test(s?.source?.url || '')) errors.push(`${where}: source.url は https:// で始める`);
-    const works = s?.works ?? [];
-    if (!Array.isArray(works)) errors.push(`${where}: works は配列`);
-    else {
-      if (works.length > 5) errors.push(`${where}: works は最大5本（現在 ${works.length} 本）`);
-      for (const [i, w] of works.entries()) {
-        const dir = directorById.get(w?.director);
-        if (!dir) errors.push(`${where} / works[${i}]: 監督「${w?.director ?? ''}」がいない`);
-        else if (!(dir.films || []).some((f) => f.year === w.year)) errors.push(`${where} / works[${i}]: ${dir.id} に ${w.year} 年の作品がない`);
-      }
-    }
   }
   // 歴代の最高賞（data/winners/<映画祭の id>.yaml）：年・題名・監督の3つがそろっている
   for (const f of data.festivals || []) {

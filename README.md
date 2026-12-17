@@ -166,9 +166,7 @@ studios:
     country: US                  # data/codes.yaml の countries
     kind: indie                  # major / indie / mid / streamer / animation
     color: "#8a8f98"             # 総合ページのカードに薄く敷く色（#rrggbb、任意。純白・真っ黒は避ける）
-    character: { ja: 作家性の強い低〜中予算作品を、監督の個性ごと売る, en: ... }   # 作風・個性（日英とも1〜2文）
-    works:                       # このサイトにいる監督の代表作（最大5本）。ページで監督ページに飛べる
-      - { director: bong-joon-ho, year: 2019 }
+    character: { ja: 作家性の強い低〜中予算作品を、監督の個性ごと売る, en: ... }   # 会社の概要（日英とも。設立の経緯・立ち位置・作風・主な動き。3〜5文）
     source: { name: ..., url: https://... }   # 設立年・特徴の出典。必須
 ```
 - 監督の `studios: [a24, plan-b]` に付けます。**1人の監督に最大3社。**
@@ -183,7 +181,6 @@ studios:
 - 監督の `composers` は `tags.yaml` の `composers:` にある id、最大2個。
 - 監督の `studios` は `studios.yaml` にある id、最大3個。
 - スタジオの `name` が日英、`founded` が整数、`country` が国コード、`kind` が決まった値、`source`（`name` と `https://` の `url`）がある。
-- `works` の `director` が実在する監督で、その `year` の作品が `films` にある。最大5本。
 
 **さがすページ：** URL の `#` の記号は `g`（ジャンル）・`f`（形式）・`t`（テーマ）・`i`（個性）・`s`（世界観）・`r`（地域）・`c`（国）。作曲家を `m`、制作会社を `p` として足しました（`c` は国で使用済み）。
 

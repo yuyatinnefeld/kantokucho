@@ -1,5 +1,5 @@
 # 制作会社・スタジオ（総合ページ /studios/）。決まりは README「作曲家と制作会社」
-# 付ける基準：その監督がキャリアで2本以上組んだ、または代表作を作った主要スタジオ（1人最大3社）。works はこのサイトの監督の代表作（最大5本）。
+# 付ける基準：その監督がキャリアで2本以上組んだ、または代表作を作った主要スタジオ（1人最大3社）。
 
 studios:
   a24:
@@ -8,13 +8,7 @@ studios:
     country: US
     kind: indie
     color: "#8a8f98"
-    character: { ja: "低〜中予算の作家映画を、監督の個性ごと売り出す。ホラーやアート系で新しい観客をつかんだ。", en: "Backs low- to mid-budget auteur films and sells the filmmaker’s voice; found a new audience through horror and art-house work." }
-    works:
-      - { director: ari-aster, year: 2018 }
-      - { director: robert-eggers, year: 2019 }
-      - { director: daniel-kwan, year: 2022 }
-      - { director: josh-safdie, year: 2019 }
-      - { director: sean-baker, year: 2017 }
+    character: { ja: "2012年にニューヨークで、映画業界で働いてきた3人が立ち上げた。低〜中予算の作家映画を、作品だけでなく監督の個性ごと前に出して売り出すのが特徴。ホラーやアートハウス系の作品で若い観客をつかみ、近年は『ムーンライト』と『エブリシング・エブリウェア・オール・アット・ワンス』でアカデミー賞の作品賞も取った。", en: "Founded in New York in 2012 by three film-industry veterans. It backs low- to mid-budget auteur films and sells the filmmaker’s voice as much as the film, winning a young audience through horror and art-house work. In recent years its titles Moonlight and Everything Everywhere All at Once won the Academy Award for Best Picture." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/A24 }
   neon:
     name: { ja: "NEON", en: "Neon" }
@@ -22,12 +16,7 @@ studios:
     country: US
     kind: indie
     color: "#e0457b"
-    character: { ja: "海外の話題作を買い付けて育てる会社。『パラサイト』がアカデミー賞の作品賞を取った。", en: "Acquires and champions bold international films; its release of Parasite won the Oscar for Best Picture." }
-    works:
-      - { director: bong-joon-ho, year: 2019 }
-      - { director: celine-sciamma, year: 2019 }
-      - { director: julia-ducournau, year: 2021 }
-      - { director: sean-baker, year: 2024 }
+    character: { ja: "2017年にトム・クインらが立ち上げた配給・製作会社。海外の話題作を買い付け、北米で丁寧に公開して育てるやり方で知られる。『パラサイト 半地下の家族』の北米配給で、外国語映画として初めてアカデミー賞の作品賞を取った。近年は製作にも力を入れ、作家性の強い作品に出資している。", en: "A distribution and production company launched in 2017 by Tom Quinn and colleagues. It buys acclaimed films from abroad and nurtures them through careful releases in North America. Its release of Parasite made it the first non-English-language film to win the Academy Award for Best Picture, and it now also finances author-driven films." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Neon_(company) }
   searchlight:
     name: { ja: "Searchlight Pictures", en: "Searchlight Pictures" }
@@ -35,13 +24,7 @@ studios:
     country: US
     kind: mid
     color: "#d9a441"
-    character: { ja: "20世紀フォックスの専門部門として生まれた。アカデミー賞に強い、作家性のある映画を手がける。", en: "Born as a specialty division of 20th Century Fox; known for award-winning, director-driven films." }
-    works:
-      - { director: wes-anderson, year: 2014 }
-      - { director: guillermo-del-toro, year: 2017 }
-      - { director: steve-mcqueen, year: 2013 }
-      - { director: alejandro-gonzalez-inarritu, year: 2014 }
-      - { director: yorgos-lanthimos, year: 2018 }
+    character: { ja: "1994年に20世紀フォックスの専門部門『フォックス・サーチライト』として生まれた。2019年にディズニーが20世紀フォックスを買収したあと、2020年に現在の名前になった。アカデミー賞に強い、作家性のある中規模の映画を手がける。", en: "Created in 1994 as Fox Searchlight Pictures, the specialty division of 20th Century Fox. After Disney bought Fox in 2019 it was renamed Searchlight Pictures in 2020. It makes mid-sized, director-driven films that do well at the Academy Awards." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Searchlight_Pictures }
   focus-features:
     name: { ja: "Focus Features", en: "Focus Features" }
@@ -49,11 +32,7 @@ studios:
     country: US
     kind: mid
     color: "#5b9bd5"
-    character: { ja: "ユニバーサル傘下の専門部門。インディー系の作家映画と文芸作品に強い。", en: "A specialty division of Universal; strong in independent auteur cinema and literary adaptations." }
-    works:
-      - { director: ang-lee, year: 2005 }
-      - { director: michel-gondry, year: 2004 }
-      - { director: wes-anderson, year: 2012 }
+    character: { ja: "2002年に、ユニバーサルの傘下でインディー系の会社を合わせて作られた専門部門。作家性のある映画と文芸作品に強く、『ブロークバック・マウンテン』などで知られる。大手の資金と配給網を使いながら、独立系の感覚で作品を選ぶ。", en: "A specialty division formed in 2002 under Universal by combining several independent labels. Strong in auteur films and literary adaptations, it is known for titles such as Brokeback Mountain. It uses a major’s money and distribution but picks projects with an independent’s eye." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Focus_Features }
   annapurna:
     name: { ja: "Annapurna Pictures", en: "Annapurna Pictures" }
@@ -61,11 +40,7 @@ studios:
     country: US
     kind: indie
     color: "#c46a3b"
-    character: { ja: "監督の企画を後押しする独立系の製作会社。作家性の強い作品に出資する。", en: "An independent producer that backs filmmakers’ own projects, with a taste for strongly authored work." }
-    works:
-      - { director: spike-jonze, year: 2013 }
-      - { director: kathryn-bigelow, year: 2017 }
-      - { director: barry-jenkins, year: 2018 }
+    character: { ja: "2011年にミーガン・エリソンが作った独立系の製作会社。ポール・トーマス・アンダーソンやキャスリン・ビグローら、作家性の強い監督の企画に出資してきた。のちに配給やゲームなど、ほかの分野にも広げた。", en: "An independent production company founded in 2011 by Megan Ellison. It has financed projects by strongly authorial directors such as Paul Thomas Anderson and Kathryn Bigelow, and later expanded into distribution and games." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Annapurna_Pictures }
   plan-b:
     name: { ja: "Plan B Entertainment", en: "Plan B Entertainment" }
@@ -73,12 +48,7 @@ studios:
     country: US
     kind: indie
     color: "#6fa56b"
-    character: { ja: "ブラッド・ピットらが作った製作会社。社会性のある作品や多様な作り手を支える。", en: "Co-founded by Brad Pitt; supports socially engaged films and a diverse range of filmmakers." }
-    works:
-      - { director: steve-mcqueen, year: 2013 }
-      - { director: barry-jenkins, year: 2016 }
-      - { director: bong-joon-ho, year: 2017 }
-      - { director: lee-isaac-chung, year: 2020 }
+    character: { ja: "2001年にブラッド・ピットらが作った製作会社。のちにディーディー・ガードナーとジェレミー・クライナーが率い、社会性のある物語や、多様な背景を持つ作り手の作品を支えてきた。『それでも夜は明ける』や『ムーンライト』などで、アカデミー賞の作品賞を取っている。", en: "A production company founded in 2001 by Brad Pitt and partners, later run by Dede Gardner and Jeremy Kleiner. It supports socially engaged stories and filmmakers from varied backgrounds, and its films 12 Years a Slave and Moonlight won the Academy Award for Best Picture." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Plan_B_Entertainment }
   film4:
     name: { ja: "Film4", en: "Film4" }
@@ -86,12 +56,7 @@ studios:
     country: GB
     kind: mid
     color: "#5a6fd6"
-    character: { ja: "英国の放送局チャンネル4の映画部門。英国の作家性のある映画を長く支えてきた。", en: "The film arm of Britain’s Channel 4; a long-time backer of distinctive British filmmaking." }
-    works:
-      - { director: danny-boyle, year: 2008 }
-      - { director: alex-garland, year: 2014 }
-      - { director: yorgos-lanthimos, year: 2018 }
-      - { director: steve-mcqueen, year: 2008 }
+    character: { ja: "英国の放送局チャンネル4が、1982年に始めた映画部門。放送局の出資で、英国の作家性のある映画を長く支えてきた。新人の発掘にも熱心で、のちに大きな賞を取る作り手の初期作を多く出している。", en: "The film arm of the British broadcaster Channel 4, started in 1982. Funded by the broadcaster, it has long backed distinctive British cinema. It is also known for spotting new talent, with early works by many filmmakers who later won major prizes." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Film4_Productions }
   blumhouse:
     name: { ja: "Blumhouse", en: "Blumhouse Productions" }
@@ -99,11 +64,7 @@ studios:
     country: US
     kind: indie
     color: "#8c3b3b"
-    character: { ja: "低予算ホラーを当てる製作会社。若い監督に自由を与える。", en: "Known for profitable low-budget horror and for giving emerging directors creative freedom." }
-    works:
-      - { director: jordan-peele, year: 2017 }
-      - { director: m-night-shyamalan, year: 2016 }
-      - { director: damien-chazelle, year: 2014 }
+    character: { ja: "2000年にジェイソン・ブラムが設立。制作費を抑える代わりに監督に大きな自由を与える方式で、『パラノーマル・アクティビティ』や『ゲット・アウト』など、低予算ホラーのヒットを重ねた。若い監督が初めて撮る場としても知られる。", en: "Founded in 2000 by Jason Blum. Its model keeps budgets low and gives directors wide creative freedom, producing a string of low-budget horror hits such as Paranormal Activity and Get Out. It is also known as a place where young directors get their first chance." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Blumhouse_Productions }
   legendary:
     name: { ja: "Legendary", en: "Legendary Entertainment" }
@@ -111,11 +72,7 @@ studios:
     country: US
     kind: mid
     color: "#3f7fb5"
-    character: { ja: "大作に共同出資する製作会社。ノーランやヴィルヌーヴの大作を支えた。", en: "A producer that co-finances large-scale films, behind the blockbusters of Nolan and Villeneuve." }
-    works:
-      - { director: christopher-nolan, year: 2008 }
-      - { director: denis-villeneuve, year: 2021 }
-      - { director: guillermo-del-toro, year: 2013 }
+    character: { ja: "2000年にトーマス・タルが設立。大作に共同出資する会社として、ワーナーなどと組み、ノーランの『ダークナイト』三部作や『インセプション』、ヴィルヌーヴの『DUNE』などを支えた。2016年に中国の万達グループの傘下に入った。", en: "Founded in 2000 by Thomas Tull. As a co-financier of big-budget films it has teamed with studios such as Warner Bros. on Nolan’s Dark Knight trilogy and Inception and Villeneuve’s Dune. It was acquired by China’s Wanda Group in 2016." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Legendary_Entertainment }
   lionsgate:
     name: { ja: "Lionsgate", en: "Lionsgate Films" }
@@ -123,10 +80,7 @@ studios:
     country: CA
     kind: mid
     color: "#c9503c"
-    character: { ja: "カナダ発の独立系の配給・製作会社。『クラッシュ』がアカデミー賞の作品賞を取った。", en: "A Canadian-born independent distributor and producer; Crash won the Oscar for Best Picture." }
-    works:
-      - { director: paul-haggis, year: 2004 }
-      - { director: lee-daniels, year: 2009 }
+    character: { ja: "1997年にカナダのバンクーバーで設立された、独立系の配給・製作会社。ホラーやアクションの人気シリーズを持つ。『クラッシュ』（2004）がアカデミー賞の作品賞を取った。のちに活動の中心をアメリカに移した。", en: "An independent distributor and producer founded in Vancouver, Canada, in 1997. It owns popular horror and action franchises, and Crash (2004) won the Academy Award for Best Picture. Its base later shifted to the United States." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Lionsgate_Films }
   working-title:
     name: { ja: "Working Title", en: "Working Title Films" }
@@ -134,10 +88,7 @@ studios:
     country: GB
     kind: mid
     color: "#6a8f8f"
-    character: { ja: "英国の製作会社。コメディと文芸映画に強く、コーエン兄弟の作品にも長く関わる。", en: "A British producer strong in comedy and literary film, and a long-time partner of the Coen brothers." }
-    works:
-      - { director: joel-coen, year: 1996 }
-      - { director: joel-coen, year: 2008 }
+    character: { ja: "1983年にティム・ビーヴァンらが設立した英国の製作会社。のちにエリック・フェルナーと共同で率いた。『フォー・ウェディング』などのコメディと文芸映画で知られ、コーエン兄弟の作品にも長く関わる。現在はユニバーサル傘下にある。", en: "A British production company founded in 1983 by Tim Bevan and others, later co-led with Eric Fellner. Known for comedies such as Four Weddings and a Funeral and for literary adaptations, it has also long worked with the Coen brothers. It is now part of Universal." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Working_Title_Films }
   syncopy:
     name: { ja: "Syncopy", en: "Syncopy Inc." }
@@ -145,12 +96,7 @@ studios:
     country: US
     kind: indie
     color: "#4b5f75"
-    character: { ja: "ノーランと妻エマ・トーマスの製作会社。ノーランの作品を企画から支える。", en: "Founded by Christopher Nolan and Emma Thomas; develops and produces Nolan’s films from the start." }
-    works:
-      - { director: christopher-nolan, year: 2010 }
-      - { director: christopher-nolan, year: 2014 }
-      - { director: christopher-nolan, year: 2017 }
-      - { director: christopher-nolan, year: 2023 }
+    character: { ja: "ノーランと妻のエマ・トーマスが2001年に設立。ノーランの作品を企画の段階から製作する。作品ごとにワーナーやユニバーサルなどの大手と組み、監督が大規模な作品でも主導権を保つ形をとっている。", en: "Founded in 2001 by Christopher Nolan and his wife Emma Thomas. It produces Nolan’s films from the development stage, teaming with majors such as Warner Bros. and Universal project by project so the director keeps control even on large-scale work." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Syncopy_Inc. }
   amblin:
     name: { ja: "Amblin", en: "Amblin Entertainment" }
@@ -158,11 +104,7 @@ studios:
     country: US
     kind: mid
     color: "#e08a3c"
-    character: { ja: "スピルバーグらが作った製作会社。娯楽大作を送り出す。", en: "Founded by Steven Spielberg and partners; a source of big, popular entertainment." }
-    works:
-      - { director: steven-spielberg, year: 1982 }
-      - { director: steven-spielberg, year: 1993 }
-      - { director: robert-zemeckis, year: 1985 }
+    character: { ja: "1981年にスピルバーグとキャスリーン・ケネディ、フランク・マーシャルが作った製作会社。自分たちが監督しない作品も多く手がけ、若手の娯楽大作を送り出した。のちにスピルバーグは、ドリームワークスも共同で設立している。", en: "A production company formed in 1981 by Steven Spielberg, Kathleen Kennedy and Frank Marshall. It produced many films it did not direct, launching entertainment blockbusters by younger filmmakers. Spielberg later co-founded DreamWorks as well." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Amblin_Entertainment }
   ghibli:
     name: { ja: "スタジオジブリ", en: "Studio Ghibli" }
@@ -170,12 +112,7 @@ studios:
     country: JP
     kind: animation
     color: "#5aa27a"
-    character: { ja: "宮崎駿と高畑勲らが作ったアニメーション制作会社。手描きを大切にする作風で知られる。", en: "An animation studio founded by Hayao Miyazaki and Isao Takahata; known for its hand-drawn look." }
-    works:
-      - { director: miyazaki-hayao, year: 1986 }
-      - { director: miyazaki-hayao, year: 1988 }
-      - { director: miyazaki-hayao, year: 2001 }
-      - { director: takahata-isao, year: 1988 }
+    character: { ja: "1985年に宮崎駿、高畑勲、鈴木敏夫らが、徳間書店のもとで設立した。手描きを大切にする作り方と、子どもだけでなく大人にも向く物語で知られる。『千と千尋の神隠し』はアカデミー賞の長編アニメーション賞を取った。2014年に制作を休んだあと、再開している。", en: "Founded in 1985 by Hayao Miyazaki, Isao Takahata, Toshio Suzuki and others under Tokuma Shoten. Known for its commitment to hand-drawn animation and stories that work for adults as well as children; Spirited Away won the Academy Award for Best Animated Feature. It paused production in 2014 and has since resumed." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Studio_Ghibli }
   warner:
     name: { ja: "ワーナー", en: "Warner Bros." }
@@ -183,11 +120,7 @@ studios:
     country: US
     kind: major
     color: "#3e5c8a"
-    character: { ja: "大手の映画会社。キューブリックやノーランら、大作と作家の映画の両方を作ってきた。", en: "A major studio that has made both blockbusters and auteur films, from Kubrick to Nolan." }
-    works:
-      - { director: stanley-kubrick, year: 1971 }
-      - { director: stanley-kubrick, year: 1980 }
-      - { director: stanley-kubrick, year: 1987 }
+    character: { ja: "1923年にワーナー兄弟が設立。1927年の『ジャズ・シンガー』で、音の入る映画を広めた会社として知られる。ギャング映画やミュージカルから、のちにキューブリックやイーストウッド、ノーランまで、大作と作家の映画の両方を支えてきた。", en: "Founded in 1923 by the Warner brothers. Known for popularizing sound film with The Jazz Singer in 1927. From gangster films and musicals to the later work of Kubrick, Eastwood and Nolan, it has backed both blockbusters and auteur cinema." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Warner_Bros. }
   universal:
     name: { ja: "ユニバーサル", en: "Universal Pictures" }
@@ -195,11 +128,7 @@ studios:
     country: US
     kind: major
     color: "#4a90a4"
-    character: { ja: "大手の映画会社。ジャンル映画と娯楽大作で知られる。", en: "A major studio known for genre films and popular blockbusters." }
-    works:
-      - { director: steven-spielberg, year: 1975 }
-      - { director: steven-spielberg, year: 1982 }
-      - { director: robert-zemeckis, year: 1985 }
+    character: { ja: "1912年にカール・レムリらが設立した、いまも続く最も古い大手の一つ。1930年代の『フランケンシュタイン』『魔人ドラキュラ』などのモンスター映画で、ホラーの型を作った。のちにヒッチコックやスピルバーグらの代表作を出し、いまはコムキャスト傘下にある。", en: "Founded in 1912 by Carl Laemmle and others, one of the oldest major studios still operating. Its 1930s monster films such as Frankenstein and Dracula set the template for the horror genre. It later released key works by Hitchcock and Spielberg and is now owned by Comcast." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Universal_Pictures }
   paramount:
     name: { ja: "パラマウント", en: "Paramount Pictures" }
@@ -207,12 +136,7 @@ studios:
     country: US
     kind: major
     color: "#7a6bb3"
-    character: { ja: "大手の映画会社。ハリウッドの黄金期から、ヒッチコックやコッポラらの代表作を送り出した。", en: "A major studio behind landmark works by Hitchcock and Coppola, from classic Hollywood onward." }
-    works:
-      - { director: alfred-hitchcock, year: 1958 }
-      - { director: billy-wilder, year: 1950 }
-      - { director: francis-ford-coppola, year: 1972 }
-      - { director: roman-polanski, year: 1974 }
+    character: { ja: "1912年に創業した、ハリウッドで最も古い大手の一つ。黄金期にはルビッチやヒッチコック（『サイコ』などの配給）、のちに『ゴッドファーザー』のコッポラらの代表作を送り出した。2025年にスカイダンスと合併し、現在はパラマウント・スカイダンスとなっている。", en: "Founded in 1912, one of Hollywood’s oldest major studios. It released key works by Lubitsch and Hitchcock (distributing Psycho, among others) in the golden age and by Coppola with The Godfather later. It merged with Skydance in 2025 and now operates as Paramount Skydance." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Paramount_Pictures }
   disney:
     name: { ja: "ディズニー", en: "Walt Disney Studios" }
@@ -220,10 +144,7 @@ studios:
     country: US
     kind: major
     color: "#5b8fd9"
-    character: { ja: "大手の映画会社。アニメーションで始まり、マーベルなども傘下に持つ。", en: "A major studio that began in animation and now includes Marvel and others." }
-    works:
-      - { director: ryan-coogler, year: 2018 }
-      - { director: taika-waititi, year: 2017 }
+    character: { ja: "1923年にウォルトとロイのディズニー兄弟が設立。アニメーションから出発し、長編アニメ『白雪姫』（1937）で映画の主流に入った。のちにピクサー、マーベル、ルーカスフィルム、20世紀フォックスを傘下に収め、世界最大級の映画会社になった。", en: "Founded in 1923 by brothers Walt and Roy Disney. Starting from animation, it entered the cinema mainstream with the feature-length Snow White in 1937. It later absorbed Pixar, Marvel, Lucasfilm and 20th Century Fox, becoming one of the world’s largest film companies." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Walt_Disney_Studios_(division) }
   columbia:
     name: { ja: "コロンビア", en: "Columbia Pictures" }
@@ -231,11 +152,7 @@ studios:
     country: US
     kind: major
     color: "#9b6b4a"
-    character: { ja: "大手の映画会社（現在はソニー傘下）。カプラやリーンの名作を作った。", en: "A major studio, now part of Sony; made classics by Capra and Lean." }
-    works:
-      - { director: frank-capra, year: 1934 }
-      - { director: david-lean, year: 1957 }
-      - { director: martin-scorsese, year: 1976 }
+    character: { ja: "1918年に創業した大手。ハリー・コーンが率い、フランク・キャプラの『或る夜の事件』などで台頭した。デヴィッド・リーンの『戦場にかける橋』や『アラビアのロレンス』も作った。1989年からソニー傘下にある。", en: "A major studio founded in 1918. Led by Harry Cohn, it rose to prominence with Frank Capra’s It Happened One Night and later made David Lean’s The Bridge on the River Kwai and Lawrence of Arabia. It has been owned by Sony since 1989." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Columbia_Pictures }
   netflix:
     name: { ja: "Netflix Studios", en: "Netflix Studios" }
@@ -243,10 +160,7 @@ studios:
     country: US
     kind: streamer
     color: "#c0392b"
-    character: { ja: "配信大手の映画制作部門。映画館に出ない形で、巨匠の企画を引き受ける。", en: "The film arm of the streaming giant; takes on projects by major directors outside the traditional release model." }
-    works:
-      - { director: alfonso-cuaron, year: 2018 }
-      - { director: david-fincher, year: 2020 }
+    character: { ja: "配信サービスのネットフリックスが、2010年代から力を入れてきた映画制作部門。劇場公開にこだわらず、スコセッシの『アイリッシュマン』やキュアロンの『ROMA／ローマ』など、巨匠の企画を引き受けてきた。限定的な劇場公開をしてから配信に出す形も取る。", en: "The film-production arm that streaming service Netflix has built up since the 2010s. Unbound by theatrical windows, it has taken on projects by established masters such as Scorsese’s The Irishman and Cuarón’s Roma, often giving them a limited theatrical run before streaming." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Netflix }
   apple:
     name: { ja: "Apple Original Films", en: "Apple Original Films" }
@@ -254,10 +168,7 @@ studios:
     country: US
     kind: streamer
     color: "#8e8e93"
-    character: { ja: "アップルの映画部門。大型の作家映画に出資する。", en: "Apple’s film arm; finances large-scale auteur projects." }
-    works:
-      - { director: martin-scorsese, year: 2023 }
-      - { director: sian-heder, year: 2021 }
+    character: { ja: "アップルが2019年に始めた映画部門。大きな予算で作家映画に出資し、スコセッシの『キラーズ・オブ・ザ・フラワームーン』などを作った。『コーダ あいのうた』は、配信作品として初めてアカデミー賞の作品賞を取った。", en: "Apple’s film division, started in 2019. It puts large budgets behind auteur films, including Scorsese’s Killers of the Flower Moon, and its CODA became the first streaming release to win the Academy Award for Best Picture." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Apple_Original_Films }
   amazon-mgm:
     name: { ja: "Amazon MGM Studios", en: "Amazon MGM Studios" }
@@ -265,9 +176,7 @@ studios:
     country: US
     kind: streamer
     color: "#2f8fc0"
-    character: { ja: "アマゾンの映画部門。2010年に Amazon Studios として始まり、MGM と合わさって今の名前になった。", en: "Amazon’s film arm; started as Amazon Studios in 2010 and took its current name after joining MGM." }
-    works:
-      - { director: kenneth-lonergan, year: 2016 }
+    character: { ja: "アマゾンが2010年に始めた映画・ドラマ制作部門。2022年にMGMを買収し、現在の名前になった。『マンチェスター・バイ・ザ・シー』のように、劇場公開を経て賞レースに出る作家映画も手がける。ジェームズ・ボンドの映画も、この会社が持つ。", en: "Amazon’s film and TV production arm, which began in 2010 and took its current name after acquiring MGM in 2022. It also makes auteur films that go through theatrical release into awards season, such as Manchester by the Sea, and now holds the James Bond franchise." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Amazon_MGM_Studios }
   mubi:
     name: { ja: "MUBI", en: "MUBI" }
@@ -275,13 +184,7 @@ studios:
     country: GB
     kind: indie
     color: "#7d5ba6"
-    character: { ja: "作家映画の配信サービスとして始まり、近年は自ら製作・配給も手がける。", en: "Began as a streaming service for auteur cinema and has recently moved into producing and distributing films itself." }
-    works:
-      - { director: charlotte-wells, year: 2022 }
-      - { director: carla-simon, year: 2022 }
-      - { director: jim-jarmusch, year: 2025 }
-      - { director: kelly-reichardt, year: 2025 }
-      - { director: jafar-panahi, year: 2025 }
+    character: { ja: "2007年にエフェ・チャカレルが『ジ・オトゥール』として始めた、作家映画の配信サービス。のちにMUBIと名前を変え、選び抜いた作品を日替わりで公開する形で知られた。近年は自ら配給や製作にも乗り出している。", en: "A streaming service for auteur cinema that Efe Çakarel started in 2007 as The Auteurs. Renamed MUBI, it became known for a hand-picked, rotating selection of films. In recent years it has moved into distribution and production itself." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Mubi }
   toho:
     name: { ja: "東宝", en: "Toho" }
@@ -289,12 +192,7 @@ studios:
     country: JP
     kind: major
     color: "#4a6fa5"
-    character: { ja: "黒澤明や成瀬巳喜男らの名作と、特撮・怪獣映画を送り出した日本の大手。", en: "A major Japanese studio behind classics by Kurosawa and Naruse as well as the tokusatsu and monster films." }
-    works:
-      - { director: kurosawa-akira, year: 1954 }
-      - { director: naruse-mikio, year: 1955 }
-      - { director: inagaki-hiroshi, year: 1954 }
-      - { director: okamoto-kihachi, year: 1967 }
+    character: { ja: "1932年に創業し、1937年に現在の体制になった日本の大手。黒澤明や成瀬巳喜男らの名作を出した。1954年の『ゴジラ』から、特撮・怪獣映画のシリーズを築いた。映画館の経営やアニメの配給も持ち、現在も日本の興行の中心にいる。", en: "A major Japanese studio founded in 1932 and organized in its present form in 1937. It released classics by Akira Kurosawa and Mikio Naruse, and built its tokusatsu and monster-film tradition from Godzilla in 1954. It also runs theaters and distributes anime, and remains central to the Japanese box office." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Toho }
   shochiku:
     name: { ja: "松竹", en: "Shochiku" }
@@ -302,13 +200,7 @@ studios:
     country: JP
     kind: major
     color: "#b5483a"
-    character: { ja: "小津安二郎の「大船調」で知られる日本の大手。家族と日常を描く作品が多く、のちに新しい波の監督も出た。", en: "A major Japanese studio known for Ozu and its Ofuna style of family and everyday drama; later the home of the Japanese New Wave." }
-    works:
-      - { director: ozu-yasujiro, year: 1953 }
-      - { director: kinoshita-keisuke, year: 1957 }
-      - { director: oshima-nagisa, year: 1960 }
-      - { director: yoshida-kiju, year: 1962 }
-      - { director: yamada-yoji, year: 1969 }
+    character: { ja: "歌舞伎の興行会社として始まり、1920年に映画を作り始めた日本の大手。東京近郊の大船撮影所で、小津安二郎らの家族や日常を描く『大船調』を育てた。1960年前後には、大島渚らの『松竹ヌーヴェルヴァーグ』も生んだ。", en: "A major Japanese company that began as a kabuki producer and started making films in 1920. At its Ofuna studio near Tokyo it nurtured the “Ofuna style” of family and everyday life exemplified by Yasujiro Ozu, and around 1960 it also gave rise to the Shochiku Nouvelle Vague of Nagisa Oshima and others." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Shochiku }
   nikkatsu:
     name: { ja: "日活", en: "Nikkatsu" }
@@ -316,11 +208,7 @@ studios:
     country: JP
     kind: major
     color: "#c58a3a"
-    character: { ja: "日本で最も古い映画会社の一つ。1950〜60年代のアクションと、鈴木清順や今村昌平らの個性的な作品で知られる。", en: "One of Japan’s oldest film companies; known for 1950s–60s action cinema and distinctive work by Seijun Suzuki and Shohei Imamura." }
-    works:
-      - { director: suzuki-seijun, year: 1967 }
-      - { director: shohei-imamura, year: 1961 }
-      - { director: kawashima-yuzo, year: 1957 }
+    character: { ja: "1912年に複数の会社が合併してできた、日本で最も古い映画会社の一つ。1950年代後半からの『日活アクション』で若い観客をつかんだ。鈴木清順や今村昌平らの個性的な作品を出し、1970年代にはロマンポルノの路線に転じた。", en: "One of Japan’s oldest film companies, formed in 1912 by merging several firms. From the late 1950s its “Nikkatsu Action” films won over young audiences, and it released the idiosyncratic work of Seijun Suzuki and Shohei Imamura before turning to its Roman Porno line in the 1970s." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Nikkatsu }
   toei:
     name: { ja: "東映", en: "Toei" }
@@ -328,10 +216,7 @@ studios:
     country: JP
     kind: major
     color: "#3f7f5f"
-    character: { ja: "時代劇とやくざ映画で知られる日本の大手。深作欣二の実録路線を生んだ。", en: "A major Japanese studio known for period dramas and yakuza films; home of Kinji Fukasaku’s jitsuroku style." }
-    works:
-      - { director: fukasaku-kinji, year: 1973 }
-      - { director: fukasaku-kinji, year: 1975 }
+    character: { ja: "1951年に創業した日本の大手。時代劇やチャンバラで人気を得たあと、1960年代からやくざ映画（任侠映画）を量産した。深作欣二の『仁義なき戦い』（1973）など、実録路線の作品も出した。アニメーションも長く手がけている。", en: "A major Japanese studio founded in 1951. After winning audiences with period dramas and swordplay films, it mass-produced yakuza films from the 1960s and released the documentary-style line exemplified by Kinji Fukasaku’s Battles Without Honor and Humanity (1973). It has also long made animation." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Toei_Company }
   daiei:
     name: { ja: "大映", en: "Daiei" }
@@ -339,12 +224,7 @@ studios:
     country: JP
     kind: major
     color: "#8a5a8c"
-    character: { ja: "溝口健二『雨月物語』や市川崑らの作品を作った日本の大手。1971年に倒産した。", en: "A major Japanese studio that produced Mizoguchi’s Ugetsu and works by Kon Ichikawa; went bankrupt in 1971." }
-    works:
-      - { director: mizoguchi-kenji, year: 1953 }
-      - { director: ichikawa-kon, year: 1959 }
-      - { director: masumura-yasuzo, year: 1966 }
-      - { director: kinugasa-teinosuke, year: 1953 }
+    character: { ja: "1942年に戦時の統合で生まれた日本の大手。永田雅一が率い、黒澤明の『羅生門』や溝口健二の『雨月物語』を出した。市川崑らの作品も作った。経営の悪化で1971年に倒産し、のちに徳間書店、さらに角川が引き継いだ。", en: "A major Japanese studio formed in 1942 through wartime consolidation. Led by Masaichi Nagata, it released Kurosawa’s Rashomon and Mizoguchi’s Ugetsu, and works by Kon Ichikawa. It went bankrupt in 1971; the company was later taken over by Tokuma and then Kadokawa." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Daiei_Film }
   united-artists:
     name: { ja: "ユナイテッド・アーティスツ", en: "United Artists" }
@@ -352,13 +232,7 @@ studios:
     country: US
     kind: major
     color: "#4f8f8a"
-    character: { ja: "チャップリンやグリフィスら、作り手が自分で作った会社。のちにウディ・アレンやコッポラらの作品を出した。", en: "Founded in 1919 by Chaplin, Griffith and others so that artists could control their own work; later released Woody Allen and Coppola." }
-    works:
-      - { director: charlie-chaplin, year: 1931 }
-      - { director: billy-wilder, year: 1960 }
-      - { director: woody-allen, year: 1977 }
-      - { director: michael-cimino, year: 1980 }
-      - { director: d-w-griffith, year: 1920 }
+    character: { ja: "1919年にチャップリン、メアリー・ピックフォード、ダグラス・フェアバンクス、グリフィスが、スタジオに縛られず自分たちの映画を配給するために作った。のちにウディ・アレンやコッポラらの作品を出した。1980年の『天国の門』の失敗で経営が傾き、MGMに吸収された。", en: "Founded in 1919 by Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith so that filmmakers could distribute their own work free of the studios. It later released films by Woody Allen and Coppola. The failure of Heaven’s Gate (1980) crippled it, and MGM absorbed it." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/United_Artists }
   mgm:
     name: { ja: "MGM", en: "Metro-Goldwyn-Mayer" }
@@ -366,13 +240,7 @@ studios:
     country: US
     kind: major
     color: "#c0a030"
-    character: { ja: "ハリウッド黄金期の大手。ミュージカルと大作で知られ、のちにキューブリック『2001年宇宙の旅』も出した。", en: "A major studio of classic Hollywood known for musicals and epics; later released Kubrick’s 2001." }
-    works:
-      - { director: stanley-donen, year: 1952 }
-      - { director: william-wyler, year: 1959 }
-      - { director: david-lean, year: 1965 }
-      - { director: stanley-kubrick, year: 1968 }
-      - { director: king-vidor, year: 1925 }
+    character: { ja: "1924年に3社が合併してできた、ハリウッド黄金期を代表する大手。『天の星よりも多くのスター』を売り文句にし、ミュージカルと大作で知られた。のちにキューブリックの『2001年宇宙の旅』も出した。", en: "A major studio formed in 1924 by merging three companies, emblematic of Hollywood’s golden age. It advertised “more stars than there are in heaven” and was known for musicals and big productions. It later released Kubrick’s 2001: A Space Odyssey." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Metro-Goldwyn-Mayer }
   fox:
     name: { ja: "20世紀フォックス", en: "20th Century Studios" }
@@ -380,13 +248,7 @@ studios:
     country: US
     kind: major
     color: "#d4693f"
-    character: { ja: "大手の映画会社。ジョン・フォードの西部劇から『エイリアン』『タイタニック』まで、大作を作ってきた。", en: "A major studio, from John Ford’s Westerns to Alien and Titanic. Now part of Disney as 20th Century Studios." }
-    works:
-      - { director: john-ford, year: 1940 }
-      - { director: ridley-scott, year: 1979 }
-      - { director: james-cameron, year: 1997 }
-      - { director: robert-wise, year: 1965 }
-      - { director: george-lucas, year: 1977 }
+    character: { ja: "1935年にフォックス・フィルムと20世紀ピクチャーズが合併して生まれた大手。ジョン・フォードの『怒りの葡萄』などの名作から、『スター・ウォーズ』『エイリアン』『タイタニック』まで、大作を作ってきた。2019年にディズニーが買収し、いまは『20世紀スタジオ』の名で続いている。", en: "A major studio formed in 1935 by the merger of Fox Film and Twentieth Century Pictures. From John Ford’s The Grapes of Wrath to Star Wars, Alien and Titanic, it has made landmark productions. Disney acquired it in 2019, and it now continues as 20th Century Studios." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/20th_Century_Studios }
   shaw-brothers:
     name: { ja: "ショウ・ブラザース", en: "Shaw Brothers Studio" }
@@ -394,12 +256,7 @@ studios:
     country: HK
     kind: major
     color: "#b03a48"
-    character: { ja: "香港の武侠映画とカンフー映画を世界に広めた大手。", en: "The Hong Kong studio that brought wuxia and kung fu cinema to the world." }
-    works:
-      - { director: chang-cheh, year: 1967 }
-      - { director: lau-kar-leung, year: 1978 }
-      - { director: king-hu, year: 1966 }
-      - { director: li-han-hsiang, year: 1963 }
+    character: { ja: "1925年に上海で始まり、のちに香港を拠点にした大手。1960〜70年代に、チャン・チェやキン・フーらの武侠映画とカンフー映画を量産し、アジアから世界へ広めた。自前の撮影所と専属の俳優・スタッフを抱える、スタジオ方式で知られた。", en: "A major company that began in Shanghai in 1925 and later based itself in Hong Kong. In the 1960s and 70s it mass-produced wuxia and kung fu films by Chang Cheh, King Hu and others, spreading them from Asia to the world. It was known for the studio system, with its own lot and contract performers and crew." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Shaw_Brothers_Studio }
   cj-enm:
     name: { ja: "CJ ENM", en: "CJ ENM" }
@@ -407,11 +264,7 @@ studios:
     country: KR
     kind: major
     color: "#3a8f9f"
-    character: { ja: "韓国の大手。ポン・ジュノやパク・チャヌクらの作品に出資し、韓国映画の世界進出を支えた。", en: "A major South Korean studio that financed Bong Joon-ho and Park Chan-wook and helped Korean cinema reach the world." }
-    works:
-      - { director: bong-joon-ho, year: 2019 }
-      - { director: park-chan-wook, year: 2022 }
-      - { director: kim-jee-woon, year: 2008 }
+    character: { ja: "韓国の財閥CJグループの映像部門。1995年に映画への出資・配給を始め、のちにメディア部門と合併した。ポン・ジュノやパク・チャヌクらの作品を支え、『パラサイト 半地下の家族』への投資でも知られる。韓国映画の世界進出を後押しした。", en: "The media arm of South Korea’s CJ Group. It began investing in and distributing films in 1995 and later merged with its media divisions. It has backed works by Bong Joon-ho and Park Chan-wook, is known for its investment in Parasite, and has helped Korean cinema reach a global audience." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/CJ_ENM }
   gaumont:
     name: { ja: "ゴーモン", en: "Gaumont" }
@@ -419,11 +272,7 @@ studios:
     country: FR
     kind: major
     color: "#6b8cae"
-    character: { ja: "世界で最も古い映画会社の一つ。フイヤードやヴィゴら、フランス映画の初期を支えた。", en: "One of the world’s oldest film companies; backed early French cinema, from Feuillade to Vigo." }
-    works:
-      - { director: louis-feuillade, year: 1913 }
-      - { director: jean-vigo, year: 1934 }
-      - { director: alice-guy-blache, year: 1906 }
+    character: { ja: "1895年にレオン・ゴーモンが創業した、世界で最も古い映画会社の一つ。初期にはアリス・ギイやルイ・フイヤードらを擁し、のちにヴィゴの『アタラント号』なども出した。いまも映画やテレビを作っている。", en: "Founded in 1895 by Léon Gaumont, one of the world’s oldest film companies. In its early years it employed Alice Guy and Louis Feuillade, and it later released works such as Vigo’s L’Atalante. It still produces film and television." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Gaumont_(company) }
   pathe:
     name: { ja: "パテ", en: "Pathé" }
@@ -431,10 +280,7 @@ studios:
     country: FR
     kind: major
     color: "#c05a5a"
-    character: { ja: "ゴーモンと並ぶフランスの老舗。サイレント期に世界の映画市場を広げた。", en: "Gaumont’s great French rival; expanded the world film market in the silent era." }
-    works:
-      - { director: abel-gance, year: 1919 }
-      - { director: jean-epstein, year: 1923 }
+    character: { ja: "1896年にシャルルとエミールのパテ兄弟が創業。サイレント期には世界最大級の映画会社で、ニュース映画やフィルムの製造・配給で市場を広げた。いまも映画の製作・配給を続けている。", en: "Founded in 1896 by brothers Charles and Émile Pathé. In the silent era it was among the world’s largest film companies, expanding the market through newsreels and film manufacturing and distribution. It still produces and distributes films." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Path%C3%A9 }
   ufa:
     name: { ja: "ウーファ", en: "UFA" }
@@ -442,11 +288,7 @@ studios:
     country: DE
     kind: major
     color: "#7c7c5c"
-    character: { ja: "ドイツ映画の黄金期を支えた大手。『メトロポリス』『最後の人』など、表現主義の名作を作った。", en: "The giant of Weimar-era German cinema; produced expressionist classics such as Metropolis and The Last Laugh." }
-    works:
-      - { director: f-w-murnau, year: 1924 }
-      - { director: fritz-lang, year: 1927 }
-      - { director: josef-von-sternberg, year: 1930 }
+    character: { ja: "1917年に第一次世界大戦中のドイツで、国の後押しのもとに作られた。1920年代にムルナウの『最後の人』、ラングの『メトロポリス』など表現主義の傑作を出し、ドイツ映画の黄金期を支えた。ナチ時代には国家の管理下に入った。", en: "Created in 1917 in wartime Germany with state backing. In the 1920s it released Expressionist masterpieces such as Murnau’s The Last Laugh and Lang’s Metropolis, underpinning Germany’s golden age of cinema. Under the Nazis it came under state control." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/UFA_GmbH }
   mosfilm:
     name: { ja: "モスフィルム", en: "Mosfilm" }
@@ -454,13 +296,7 @@ studios:
     country: RU
     kind: major
     color: "#a04a4a"
-    character: { ja: "ソ連・ロシアを代表する映画会社。タルコフスキーやカラトゾフらの作品を作った。", en: "The leading Soviet and Russian studio; produced work by Tarkovsky and Kalatozov." }
-    works:
-      - { director: andrei-tarkovsky, year: 1972 }
-      - { director: mikhail-kalatozov, year: 1957 }
-      - { director: grigoriy-chukhray, year: 1959 }
-      - { director: andrei-konchalovsky, year: 1979 }
-      - { director: nikita-mikhalkov, year: 1977 }
+    character: { ja: "ソ連・ロシア最大級の映画会社で、モスクワに撮影所を持つ。エイゼンシュテインの『アレクサンドル・ネフスキー』のほか、タルコフスキーやカラトーゾフらの作品を作った。ソ連崩壊後も、国営の撮影所として続いている。", en: "One of the largest film companies of the Soviet Union and Russia, with its studio lot in Moscow. It made Eisenstein’s Alexander Nevsky as well as works by Tarkovsky and Kalatozov, and it continues as a state-owned studio after the fall of the USSR." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Mosfilm }
   miramax:
     name: { ja: "ミラマックス", en: "Miramax" }
@@ -468,13 +304,7 @@ studios:
     country: US
     kind: mid
     color: "#c07a3a"
-    character: { ja: "1990年代のインディー映画の流行をつくり、タランティーノらを世に出した。", en: "Drove the 1990s indie boom and launched filmmakers such as Tarantino." }
-    works:
-      - { director: quentin-tarantino, year: 1994 }
-      - { director: peter-jackson, year: 1994 }
-      - { director: gus-van-sant, year: 1997 }
-      - { director: jane-campion, year: 1993 }
-      - { director: anthony-minghella, year: 1996 }
+    character: { ja: "1979年にワインスタイン兄弟が作った。1990年代にインディー映画の流行を作り、『セックスと嘘とビデオテープ』やタランティーノの『パルプ・フィクション』などを世に出した。1993年にディズニーに買われ、2005年に兄弟が去った。", en: "Founded in 1979 by the Weinstein brothers. In the 1990s it drove the independent-film boom, bringing out Sex, Lies, and Videotape and Tarantino’s Pulp Fiction among others. Disney bought it in 1993, and the brothers left in 2005." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Miramax }
   new-line:
     name: { ja: "ニュー・ライン", en: "New Line Cinema" }
@@ -482,11 +312,7 @@ studios:
     country: US
     kind: mid
     color: "#4a8f6a"
-    character: { ja: "ホラーと大作の両方を手がける製作会社。『ロード・オブ・ザ・リング』やP・T・アンダーソンの作品で知られる。", en: "A producer of both horror and blockbusters; known for The Lord of the Rings and Paul Thomas Anderson’s early films." }
-    works:
-      - { director: peter-jackson, year: 2001 }
-      - { director: paul-thomas-anderson, year: 1999 }
-      - { director: david-cronenberg, year: 2005 }
+    character: { ja: "1967年にロバート・シェイが作った。『エルム街の悪夢』などのホラーで成長し、のちに『ロード・オブ・ザ・リング』三部作に賭けて大手並みの規模になった。ポール・トーマス・アンダーソンの『ブギーナイツ』も出した。2008年にワーナーに統合された。", en: "Founded in 1967 by Robert Shaye. It grew on horror such as A Nightmare on Elm Street, then bet on The Lord of the Rings trilogy to reach near-major scale, and also released Paul Thomas Anderson’s Boogie Nights. It was folded into Warner Bros. in 2008." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/New_Line_Cinema }
   dreamworks:
     name: { ja: "ドリームワークス", en: "DreamWorks Pictures" }
@@ -494,12 +320,7 @@ studios:
     country: US
     kind: mid
     color: "#5a8fc9"
-    character: { ja: "スピルバーグらが作った製作会社。『グラディエーター』『プライベート・ライアン』などを作った。", en: "Founded by Steven Spielberg and partners; made Gladiator and Saving Private Ryan." }
-    works:
-      - { director: steven-spielberg, year: 1998 }
-      - { director: ridley-scott, year: 2000 }
-      - { director: robert-zemeckis, year: 2000 }
-      - { director: clint-eastwood, year: 2006 }
+    character: { ja: "1994年にスピルバーグ、ジェフリー・カッツェンバーグ、デヴィッド・ゲフィンの3人が作った。『アメリカン・ビューティー』と『グラディエーター』が続けてアカデミー賞の作品賞を取った。アニメーション部門は『シュレック』で成功し、のちに実写部門と分かれた。", en: "Founded in 1994 by Steven Spielberg, Jeffrey Katzenberg and David Geffen. American Beauty and Gladiator won the Academy Award for Best Picture in consecutive years. Its animation arm succeeded with Shrek and later split from the live-action side." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/DreamWorks_Pictures }
   lucasfilm:
     name: { ja: "ルーカスフィルム", en: "Lucasfilm" }
@@ -507,11 +328,7 @@ studios:
     country: US
     kind: mid
     color: "#8a6aa8"
-    character: { ja: "ジョージ・ルーカスの会社。『スター・ウォーズ』シリーズを作った。", en: "George Lucas’s company; the home of the Star Wars films." }
-    works:
-      - { director: george-lucas, year: 1977 }
-      - { director: george-lucas, year: 1999 }
-      - { director: george-lucas, year: 2005 }
+    character: { ja: "1971年にジョージ・ルーカスが作った。『スター・ウォーズ』『インディ・ジョーンズ』を送り出し、特殊効果のILMと音響のスカイウォーカー・サウンドも抱えた。2012年にディズニーが買収した。", en: "Founded in 1971 by George Lucas. It produced Star Wars and Indiana Jones and housed the effects house ILM and Skywalker Sound. Disney acquired it in 2012." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/Lucasfilm }
   american-zoetrope:
     name: { ja: "アメリカン・ゾートロープ", en: "American Zoetrope" }
@@ -519,9 +336,5 @@ studios:
     country: US
     kind: indie
     color: "#a08a60"
-    character: { ja: "コッポラが作った製作会社。ハリウッドの外で、作り手が自分の映画を撮る場を目指した。", en: "Founded by Francis Ford Coppola as a filmmaker-run alternative to the Hollywood system." }
-    works:
-      - { director: francis-ford-coppola, year: 1979 }
-      - { director: sofia-coppola, year: 1999 }
-      - { director: george-lucas, year: 1971 }
+    character: { ja: "1969年にコッポラとルーカスが、ハリウッドの外のサンフランシスコに作った。監督が自分の映画を撮れる場を目指した。ルーカスの『THX 1138』や、コッポラの『カンバセーション…盗聴…』『地獄の黙示録』などにつながった。", en: "Founded in 1969 by Francis Ford Coppola and George Lucas in San Francisco, outside Hollywood, with the aim of giving directors a place to make their own films. It led to Lucas’s THX 1138 and Coppola’s The Conversation and Apocalypse Now, among others." }
     source: { name: Wikipedia, url: https://en.wikipedia.org/wiki/American_Zoetrope }

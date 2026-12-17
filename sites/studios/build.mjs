@@ -21,20 +21,12 @@ export function buildStudios(data, out) {
     const t = T[lang];
     const other = lang === 'ja' ? 'en' : 'ja';
     const kinds = Object.keys(t.studioKinds);
-    const worksText = (works) => (works || []).map((w) => {
-      const d = byId.get(w.director);
-      const f = d && (d.films || []).find((x) => x.year === w.year);
-      if (!d || !f) return '';
-      return lang === 'ja' ? `『${filmTitle(f, lang)}』（${w.year}・${pick(d.name, lang)}）` : `${filmTitle(f, lang)} (${w.year}, ${pick(d.name, lang)})`;
-    }).filter(Boolean).join(lang === 'ja' ? '、' : ' / ');
     const card = ([id, s]) => {
       const people = directors.filter((d) => (d.studios || []).includes(id))
         .sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
-      const works = worksText(s.works);
       const alt = s.name[other] && s.name[other] !== s.name[lang] ? `<p class="alt" lang="${other}">${esc(s.name[other])}</p>` : '';
       const about = `<details class="entry-fold about-fold"><summary>${esc(t.studioAbout)}</summary>
   <p class="about">${esc(pick(s.character, lang))}</p>
-  ${works ? `<p class="about"><strong>${esc(t.studioWorks)}</strong>　${esc(works)}</p>` : ''}
   <p class="src"><a href="${esc(s.source.url)}" rel="noopener">${esc(s.source.name)}</a></p>
 </details>`;
       const list = people.length
