@@ -204,6 +204,13 @@ a.year:hover { color: var(--accent); }
 }
 .partial { color: var(--accent); }
 .cinema-card-text > .partial { color: var(--accent); }
+.work-scope { margin: 0 0 14px; font-size: 13px; color: var(--sub); }
+.cinema-card .work-scope > summary::after { content: none; }
+.cinema-card .work-scope > summary { position: static; min-height: 0; padding: 0; cursor: pointer; list-style: none; display: inline-flex; grid-template-columns: none; align-items: center; gap: 8px; }
+.work-scope > summary::-webkit-details-marker { display: none; }
+.work-scope-q { width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-style: normal; font-size: 12px; font-weight: 600; background: var(--accent); color: var(--card); }
+.work-scope > summary:hover .work-scope-q, .work-scope[open] .work-scope-q { background: var(--terra); }
+.work-scope > p { margin: 8px 0 0; line-height: 1.7; }
 /* 照合前の印。絞り込みはデータの status: unverified で */
 .unverified { display: inline-block; margin-left: 8px; padding: 0 8px; border: 1px dashed var(--muted); border-radius: 999px; font-size: 12px; line-height: 1.7; color: var(--sub); vertical-align: 2px; cursor: help; }
 

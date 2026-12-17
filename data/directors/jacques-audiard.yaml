@@ -14,10 +14,13 @@ genres: [crime, drama, thriller]
 themes: [power, guilt, desire]
 partial: true   # 全作品ではない
 films:
+  - { year: 1994, title: { ja: "天使が隣で眠る夜", en: "See How They Fall" }, line: null }
+  - { year: 1996, title: { ja: "つつましき詐欺師", en: "A Self Made Hero" }, line: null }
   - { year: 2001, title: { ja: "リード・マイ・リップス", en: "Read My Lips" }, line: null }
   - { year: 2005, title: { ja: "真夜中のピアニスト", en: "The Beat That My Heart Skipped" }, line: null }
   - { year: 2009, title: { ja: "預言者", en: "A Prophet" }, representative: true, line: null }
   - { year: 2012, title: { ja: "君と歩く世界", en: "Rust and Bone" }, representative: true, line: null }
   - { year: 2015, title: { ja: "ディーパンの闘い", en: "Dheepan" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "ザ・シスターズ・ブラザーズ", en: "The Sisters Brothers" }, line: null }
   - { year: 2021, title: { ja: "パリ13区", en: "Paris, 13th District" }, line: null }
   - { year: 2024, title: { ja: "エミリア・ペレス", en: "Emilia Pérez" }, line: null }

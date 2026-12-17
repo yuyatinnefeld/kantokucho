@@ -15,10 +15,44 @@ themes: [corruption, morality, power, guilt, class]
 partial: true   # 全作品ではない
 films:
   - { year: 1957, title: { ja: "十二人の怒れる男", en: "12 Angry Men" }, representative: true, line: null }
+  - { year: 1958, title: { ja: "女優志願", en: "Stage Struck" }, line: null }
+  - { year: 1959, title: { ja: "蛇皮の服を着た男", en: "The Fugitive Kind" }, line: null }
+  - { year: 1959, title: { ja: "私はそんな女", en: "That Kind of Woman" }, line: null }
+  - { year: 1962, title: { ja: "夜への長い旅路", en: "Long Day's Journey into Night" }, line: null }
+  - { year: 1962, title: { ja: "橋からの眺め", en: "A View from the Bridge" }, line: null }
   - { year: 1964, title: { ja: "質屋", en: "The Pawnbroker" }, line: null }
   - { year: 1964, title: { ja: "未知への飛行", en: "Fail Safe" }, line: null }
+  - { year: 1965, title: { ja: "丘", en: "The Hill" }, line: null }
+  - { year: 1966, title: { ja: "恐怖との遭遇", en: "The Deadly Affair" }, line: null }
+  - { year: 1966, title: { ja: "グループ", en: "The Group" }, line: null }
+  - { year: 1968, title: { ja: "グッバイ・ヒーロー", en: "Bye Bye Braverman" }, line: null }
+  - { year: 1968, title: { ja: "The Sea Gull", en: "The Sea Gull" }, line: null }
+  - { year: 1969, title: { ja: "約束", en: "The Appointment" }, line: null }
+  - { year: 1971, title: { ja: "ショーン・コネリー/盗聴作戦", en: "The Anderson Tapes" }, line: null }
+  - { year: 1972, title: { ja: "Child's Play", en: "Child's Play" }, line: null }
   - { year: 1973, title: { ja: "セルピコ", en: "Serpico" }, line: null }
+  - { year: 1973, title: { ja: "怒りの刑事", en: "The Offence" }, line: null }
   - { year: 1974, title: { ja: "オリエント急行殺人事件", en: "Murder on the Orient Express" }, line: null }
+  - { year: 1974, title: { ja: "Lovin' Molly", en: "Lovin' Molly" }, line: null }
   - { year: 1975, title: { ja: "狼たちの午後", en: "Dog Day Afternoon" }, representative: true, line: null }
   - { year: 1976, title: { ja: "ネットワーク", en: "Network" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "エクウス", en: "Equus" }, line: null }
+  - { year: 1978, title: { ja: "ウィズ", en: "The Wiz" }, line: null }
+  - { year: 1980, title: { ja: "Just Tell Me What You Want", en: "Just Tell Me What You Want" }, line: null }
+  - { year: 1981, title: { ja: "プリンス・オブ・シティ", en: "Prince of the City" }, line: null }
   - { year: 1982, title: { ja: "評決", en: "The Verdict" }, line: null }
+  - { year: 1982, title: { ja: "デストラップ・死の罠", en: "Deathtrap" }, line: null }
+  - { year: 1983, title: { ja: "Daniel", en: "Daniel" }, line: null }
+  - { year: 1984, title: { ja: "ガルボトーク 夢のつづきは夢…", en: "Garbo Talks" }, line: null }
+  - { year: 1986, title: { ja: "モーニングアフター", en: "The Morning After" }, line: null }
+  - { year: 1986, title: { ja: "キングの報酬", en: "Power" }, line: null }
+  - { year: 1988, title: { ja: "旅立ちの時", en: "Running on Empty" }, line: null }
+  - { year: 1989, title: { ja: "ファミリービジネス", en: "Family Business" }, line: null }
+  - { year: 1990, title: { ja: "Q&A", en: "Q & A" }, line: null }
+  - { year: 1992, title: { ja: "刑事エデン/追跡者", en: "A Stranger Among Us" }, line: null }
+  - { year: 1993, title: { ja: "ギルティ/罪深き罪", en: "Guilty as Sin" }, line: null }
+  - { year: 1996, title: { ja: "NY検事局", en: "Night Falls on Manhattan" }, line: null }
+  - { year: 1997, title: { ja: "クリティカル・ケア", en: "Critical Care" }, line: null }
+  - { year: 1999, title: { ja: "グロリア", en: "Gloria" }, line: null }
+  - { year: 2006, title: { ja: "コネクション マフィアたちの法廷", en: "Find Me Guilty" }, line: null }
+  - { year: 2007, title: { ja: "その土曜日、7時58分", en: "Before the Devil Knows You're Dead" }, line: null }

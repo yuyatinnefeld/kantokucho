@@ -15,10 +15,23 @@ themes: [family, tradition, honor, memory]
 partial: true   # 全作品ではない
 studios: [mosfilm]
 films:
+  - { year: 1965, title: { ja: "The First Teacher", en: "The First Teacher" }, line: null }
+  - { year: 1966, title: { ja: "愛していたが結婚しなかったアーシャ", en: "The story of Asya Klyachina" }, line: null }
   - { year: 1969, title: { ja: "貴族の巣", en: "A Nest of Gentry" }, line: null }
   - { year: 1971, title: { ja: "ワーニャ伯父さん", en: "Uncle Vanya" }, line: null }
+  - { year: 1974, title: { ja: "A Lover's Romance", en: "A Lover's Romance" }, line: null }
   - { year: 1979, title: { ja: "シベリアーダ", en: "Siberiade" }, representative: true, line: null }
   - { year: 1984, title: { ja: "マリアの恋人", en: "Maria's Lovers" }, line: null }
   - { year: 1985, title: { ja: "暴走機関車", en: "Runaway Train" }, representative: true, line: null }
+  - { year: 1986, title: { ja: "デュエット・フォー・ワン", en: "Duet for One" }, line: null }
+  - { year: 1987, title: { ja: "或る人々", en: "Shy People" }, line: null }
   - { year: 1989, title: { ja: "デッドフォール", en: "Tango & Cash" }, line: null }
+  - { year: 1989, title: { ja: "Homer and Eddie", en: "Homer and Eddie" }, line: null }
+  - { year: 1991, title: { ja: "映写技師は見ていた", en: "The Inner Circle" }, line: null }
+  - { year: 1994, title: { ja: "Assia and the Hen with the Golden Eggs", en: "Assia and the Hen with the Golden Eggs" }, line: null }
+  - { year: 2002, title: { ja: "House of Fools", en: "House of Fools" }, line: null }
+  - { year: 2007, title: { ja: "Gloss", en: "Gloss" }, line: null }
+  - { year: 2014, title: { ja: "白夜と配達人", en: "The Postman's White Nights" }, line: null }
+  - { year: 2016, title: { ja: "パラダイス", en: "Paradise" }, line: null }
+  - { year: 2019, title: { ja: "Sin", en: "Sin" }, line: null }
   - { year: 2020, title: { ja: "親愛なる同志たちへ", en: "Dear Comrades!" }, representative: true, line: null }

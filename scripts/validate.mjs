@@ -38,6 +38,7 @@ export function validate(data = loadData()) {
     return tags;
   };
 
+  const allIds = new Set(data.directors.map((x) => x.id));
   for (const d of data.directors) {
     const where = `${d._file} / ${d.id ?? '(id なし)'}`;
     if (!d.id || !ID.test(d.id)) errors.push(`${where}: id は小文字英数字とハイフン（例: ozu-yasujiro）`);
@@ -66,6 +67,14 @@ export function validate(data = loadData()) {
       if (!Number.isInteger(f.year)) errors.push(`${fw}: year は整数`);
       if (!f.title?.ja) errors.push(`${fw}: title.ja は必須`);
       checkLine(f.line, `${fw} (${f.title?.ja})`);
+      if (f.exec != null) {
+        if (!Array.isArray(f.exec) || !f.exec.length) errors.push(`${fw}: exec は監督 id の配列`);
+        for (const id of Array.isArray(f.exec) ? f.exec : []) {
+          if (!allIds.has(id)) errors.push(`${fw}: exec の ${id} は data/directors/ にいない`);
+          else if (id === d.id) errors.push(`${fw}: exec に自分自身は書かない`);
+        }
+        if (!/^https:\/\//.test(f.exec_source || '')) errors.push(`${fw}: exec には出典 exec_source（https の URL）が必須`);
+      } else if (f.exec_source != null) errors.push(`${fw}: exec_source だけがある（exec が必要）`);
     }
     const representativeCount = (d.films || []).filter((f) => f.representative).length;
     if (representativeCount > 3) errors.push(`${where}: representative は最大3本（現在 ${representativeCount} 本）`);
@@ -171,6 +180,7 @@ export function validate(data = loadData()) {
     if (!data.codes?.countries?.[s?.country]) errors.push(`${where}: country「${s?.country ?? ''}」が data/codes.yaml の countries にない`);
     if (!STUDIO_KINDS.includes(s?.kind)) errors.push(`${where}: kind は ${STUDIO_KINDS.join(' / ')}`);
     if (!s?.character?.ja || !s?.character?.en) errors.push(`${where}: character（特徴）は ja と en の両方を書く`);
+    if (s?.color != null && !/^#[0-9a-fA-F]{6}$/.test(s.color)) errors.push(`${where}: color は #rrggbb の形（薄く敷く色。純白・真っ黒は避ける）`);
     if (!s?.source?.name) errors.push(`${where}: 出典（source.name）が必要`);
     if (!/^https:\/\//.test(s?.source?.url || '')) errors.push(`${where}: source.url は https:// で始める`);
     const works = s?.works ?? [];

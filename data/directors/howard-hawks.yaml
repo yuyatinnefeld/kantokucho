@@ -15,21 +15,38 @@ settings: [urban, rural, war-torn, historical]
 artistic_identities: [formalism, humanism, realism]
 studios: [warner, united-artists]
 films:
+  - { year: 1926, title: { ja: "Fig Leaves", en: "Fig Leaves" }, line: null }
+  - { year: 1927, title: { ja: "Paid to Love", en: "Paid to Love" }, line: null }
   - { year: 1928, title: { ja: "港々に女あり", en: "A Girl in Every Port" }, line: null }
   - { year: 1930, title: { ja: "暁の偵察", en: "The Dawn Patrol" }, line: null }
+  - { year: 1930, title: { ja: "光に叛く者", en: "The Criminal Code" }, line: null }
   - { year: 1932, title: { ja: "暗黒街の顔役", en: "Scarface" }, representative: true, line: null }
+  - { year: 1932, title: { ja: "群衆の歓呼", en: "The Crowd Roars" }, line: null }
+  - { year: 1932, title: { ja: "虎鮫", en: "Tiger Shark" }, line: null }
+  - { year: 1933, title: { ja: "今日限りの命", en: "Today We Live" }, line: null }
   - { year: 1934, title: { ja: "特急二十世紀", en: "Twentieth Century" }, line: null }
+  - { year: 1935, title: { ja: "バーバリー・コースト", en: "Barbary Coast" }, line: null }
+  - { year: 1936, title: { ja: "Ceiling Zero", en: "Ceiling Zero" }, line: null }
+  - { year: 1936, title: { ja: "大自然の凱歌", en: "Come and Get It" }, line: null }
+  - { year: 1936, title: { ja: "永遠の戦場", en: "The Road to Glory" }, line: null }
   - { year: 1938, title: { ja: "赤ちゃん教育", en: "Bringing Up Baby" }, representative: true, line: null }
   - { year: 1939, title: { ja: "コンドル", en: "Only Angels Have Wings" }, line: null }
   - { year: 1940, title: { ja: "ヒズ・ガール・フライデー", en: "His Girl Friday" }, line: null }
   - { year: 1941, title: { ja: "ヨーク軍曹", en: "Sergeant York" }, line: null }
+  - { year: 1941, title: { ja: "教授と美女", en: "Ball of Fire" }, line: null }
+  - { year: 1943, title: { ja: "空軍/エア・フォース", en: "Air Force" }, line: null }
   - { year: 1944, title: { ja: "脱出", en: "To Have and Have Not" }, line: null }
   - { year: 1946, title: { ja: "三つ数えろ", en: "The Big Sleep" }, line: null }
   - { year: 1948, title: { ja: "赤い河", en: "Red River" }, line: null }
+  - { year: 1948, title: { ja: "ヒットパレード", en: "A Song Is Born" }, line: null }
+  - { year: 1949, title: { ja: "僕は戦争花嫁", en: "I Was a Male War Bride" }, line: null }
   - { year: 1952, title: { ja: "モンキー・ビジネス", en: "Monkey Business" }, line: null }
+  - { year: 1952, title: { ja: "果てしなき蒼空", en: "The Big Sky" }, line: null }
   - { year: 1953, title: { ja: "紳士は金髪がお好き", en: "Gentlemen Prefer Blondes" }, line: null }
   - { year: 1955, title: { ja: "ピラミッド", en: "Land of the Pharaohs" }, line: null }
   - { year: 1959, title: { ja: "リオ・ブラボー", en: "Rio Bravo" }, representative: true, line: null }
   - { year: 1962, title: { ja: "ハタリ!", en: "Hatari!" }, line: null }
+  - { year: 1964, title: { ja: "男性の好きなスポーツ", en: "Man's Favorite Sport" }, line: null }
+  - { year: 1965, title: { ja: "レッドライン7000", en: "Red Line 7000" }, line: null }
   - { year: 1966, title: { ja: "エル・ドラド", en: "El Dorado" }, line: null }
   - { year: 1970, title: { ja: "リオ・ロボ", en: "Rio Lobo" }, line: null }

@@ -14,7 +14,15 @@ genres: [drama, history]
 themes: [power, tradition, love, fate]
 partial: true   # 全作品ではない
 films:
+  - { year: 1937, title: { ja: "Virginity", en: "Virginity" }, line: null }
+  - { year: 1939, title: { ja: "Humoreska", en: "Humoreska" }, line: null }
+  - { year: 1940, title: { ja: "The Masked Lover", en: "The Masked Lover" }, line: null }
+  - { year: 1941, title: { ja: "Turbina", en: "Turbina" }, line: null }
   - { year: 1948, title: { ja: "Krakatit", en: "Krakatit" }, line: null }
+  - { year: 1949, title: { ja: "Silent Barricade", en: "Silent Barricade" }, line: null }
   - { year: 1954, title: { ja: "Jan Hus", en: "Jan Hus" }, line: null }
+  - { year: 1955, title: { ja: "Jan Žižka", en: "Jan Žižka" }, line: null }
+  - { year: 1956, title: { ja: "Against All", en: "Against All" }, line: null }
+  - { year: 1958, title: { ja: "Občan Brych", en: "Občan Brych" }, line: null }
   - { year: 1965, title: { ja: "ズラター・レネタ", en: "Golden Queen" }, representative: true, line: null }
   - { year: 1970, title: { ja: "魔女に与える鉄槌", en: "Witchhammer" }, representative: true, line: null }

@@ -8,7 +8,6 @@ born: 1910
 died: 1998
 line: "荒ぶる自然と人間の業を圧倒的なエネルギーで描く"   # 自分で書いた
 line_en: "Raging nature and human karma, with overwhelming energy"
-partial: true   # 全作品ではない
 genres: [action, drama, history, epic, crime]
 themes: [human-nature, power, honor, death, social-conflict]
 settings: [historical]
@@ -17,15 +16,21 @@ composers: [hayasaka-fumio]
 studios: [toho]
 films:
   - { year: 1943, title: { ja: "姿三四郎", en: "Sanshiro Sugata" }, line: null }
+  - { year: 1944, title: { ja: "一番美しく", en: "The Most Beautiful" }, line: null }
+  - { year: 1945, title: { ja: "續姿三四郎", en: "Sanshiro Sugata Part II" }, line: null }
+  - { year: 1946, title: { ja: "わが青春に悔なし", en: "No Regrets for Our Youth" }, line: null }
+  - { year: 1947, title: { ja: "素晴らしき日曜日", en: "One Wonderful Sunday" }, line: null }
   - { year: 1948, title: { ja: "酔いどれ天使", en: "Drunken Angel" }, line: null }
   - { year: 1949, title: { ja: "野良犬", en: "Stray Dog" }, line: null }
   - { year: 1949, title: { ja: "静かなる決闘", en: "The Quiet Duel" }, line: null }
   - { year: 1950, title: { ja: "羅生門", en: "Rashomon" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "醜聞", en: "Scandal" }, line: null }
   - { year: 1951, title: { ja: "白痴", en: "The Idiot" }, line: null }
   - { year: 1952, title: { ja: "生きる", en: "Ikiru" }, line: null }
   - { year: 1954, title: { ja: "七人の侍", en: "Seven Samurai" }, representative: true, line: null }
   - { year: 1955, title: { ja: "生きものの記録", en: "I Live in Fear" }, line: null }
   - { year: 1957, title: { ja: "蜘蛛巣城", en: "Throne of Blood" }, line: null }
+  - { year: 1957, title: { ja: "どん底", en: "The Lower Depths" }, line: null }
   - { year: 1958, title: { ja: "隠し砦の三悪人", en: "The Hidden Fortress" }, line: null }
   - { year: 1960, title: { ja: "悪い奴ほどよく眠る", en: "The Bad Sleep Well" }, line: null }
   - { year: 1961, title: { ja: "用心棒", en: "Yojimbo" }, line: null }
@@ -37,4 +42,5 @@ films:
   - { year: 1980, title: { ja: "影武者", en: "Kagemusha" }, line: null }
   - { year: 1985, title: { ja: "乱", en: "Ran" }, line: null }
   - { year: 1990, title: { ja: "夢", en: "Dreams" }, line: null }
+  - { year: 1991, title: { ja: "八月の狂詩曲", en: "Rhapsody in August" }, line: null }
   - { year: 1993, title: { ja: "まあだだよ", en: "Madadayo" }, line: null }

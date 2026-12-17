@@ -14,10 +14,18 @@ genres: [horror, drama, thriller]
 themes: [desire, class, family, control, death]
 partial: true   # 全作品ではない
 films:
+  - { year: 1955, title: { ja: "陽山道", en: "Yangsan Province" }, line: null }
   - { year: 1960, title: { ja: "下女", en: "The Housemaid" }, representative: true, line: null }
   - { year: 1963, title: { ja: "Goryeojang", en: "Goryeojang" }, line: null }
+  - { year: 1969, title: { ja: "レンの哀歌", en: "Elegy of Ren" }, line: null }
+  - { year: 1971, title: { ja: "火女", en: "Woman of Fire" }, line: null }
   - { year: 1972, title: { ja: "Insect Woman", en: "Insect Woman" }, representative: true, line: null }
+  - { year: 1974, title: { ja: "破戒", en: "Transgression" }, line: null }
+  - { year: 1975, title: { ja: "肉体の約束", en: "Promise of the Flesh" }, line: null }
   - { year: 1977, title: { ja: "Iodo", en: "Iodo" }, representative: true, line: null }
   - { year: 1978, title: { ja: "Killer Butterfly", en: "Killer Butterfly" }, line: null }
+  - { year: 1979, title: { ja: "水女", en: "Water Lady" }, line: null }
   - { year: 1980, title: { ja: "Neumi", en: "Neumi" }, line: null }
   - { year: 1982, title: { ja: "Woman of Fire '82", en: "Woman of Fire '82" }, line: null }
+  - { year: 1985, title: { ja: "肉食動物", en: "Beasts of Prey" }, line: null }
+  - { year: 1995, title: { ja: "死んでもいい経験", en: "Be a Wicked Woman" }, line: null }

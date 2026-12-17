@@ -15,10 +15,12 @@ themes: [gender, morality, honor, death, control]
 partial: true   # 全作品ではない
 studios: [annapurna]
 films:
+  - { year: 1982, title: { ja: "ラブレス", en: "The Loveless" }, line: null }
   - { year: 1987, title: { ja: "ニア・ダーク／月夜の出来事", en: "Near Dark" }, line: null }
   - { year: 1990, title: { ja: "ブルースチール", en: "Blue Steel" }, line: null }
   - { year: 1991, title: { ja: "ハートブルー", en: "Point Break" }, representative: true, line: null }
   - { year: 1995, title: { ja: "ストレンジ・デイズ", en: "Strange Days" }, line: null }
+  - { year: 2000, title: { ja: "悪魔の呼ぶ海へ", en: "The Weight of Water" }, line: null }
   - { year: 2002, title: { ja: "K-19", en: "K-19: The Widowmaker" }, line: null }
   - { year: 2008, title: { ja: "ハート・ロッカー", en: "The Hurt Locker" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ゼロ・ダーク・サーティ", en: "Zero Dark Thirty" }, representative: true, line: null }

@@ -15,7 +15,13 @@ themes: [honor, tradition, fate, love]
 partial: true   # 全作品ではない
 studios: [toho]
 films:
+  - { year: 1943, title: { ja: "無法松の一生", en: "The Rickshaw Man" }, line: null }
+  - { year: 1944, title: { ja: "狼煙は上海に揚る", en: "Noroshi wa Shanghai ni agaru" }, line: null }
+  - { year: 1951, title: { ja: "海賊船", en: "Pirates" }, line: null }
+  - { year: 1952, title: { ja: "戦国無頼", en: "Sword for Hire" }, line: null }
   - { year: 1954, title: { ja: "宮本武蔵", en: "Samurai I: Musashi Miyamoto" }, representative: true, line: null }
   - { year: 1955, title: { ja: "宮本武蔵 完結編", en: "Samurai II: Duel at Ichijoji Temple" }, line: null }
+  - { year: 1956, title: { ja: "宮本武蔵完結編 決闘巌流島", en: "Samurai III: Duel at Ganryu Island" }, line: null }
+  - { year: 1957, title: { ja: "柳生武芸帳", en: "Yagyu Secret Scrolls" }, line: null }
   - { year: 1958, title: { ja: "無法松の一生", en: "Rickshaw Man" }, representative: true, line: null }
   - { year: 1962, title: { ja: "忠臣蔵 花の巻 雪の巻", en: "Chushingura" }, line: null }

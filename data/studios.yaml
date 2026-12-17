@@ -7,6 +7,7 @@ studios:
     founded: 2012
     country: US
     kind: indie
+    color: "#8a8f98"
     character: { ja: "低〜中予算の作家映画を、監督の個性ごと売り出す。ホラーやアート系で新しい観客をつかんだ。", en: "Backs low- to mid-budget auteur films and sells the filmmaker’s voice; found a new audience through horror and art-house work." }
     works:
       - { director: ari-aster, year: 2018 }
@@ -20,6 +21,7 @@ studios:
     founded: 2017
     country: US
     kind: indie
+    color: "#e0457b"
     character: { ja: "海外の話題作を買い付けて育てる会社。『パラサイト』がアカデミー賞の作品賞を取った。", en: "Acquires and champions bold international films; its release of Parasite won the Oscar for Best Picture." }
     works:
       - { director: bong-joon-ho, year: 2019 }
@@ -32,6 +34,7 @@ studios:
     founded: 1994
     country: US
     kind: mid
+    color: "#d9a441"
     character: { ja: "20世紀フォックスの専門部門として生まれた。アカデミー賞に強い、作家性のある映画を手がける。", en: "Born as a specialty division of 20th Century Fox; known for award-winning, director-driven films." }
     works:
       - { director: wes-anderson, year: 2014 }
@@ -45,6 +48,7 @@ studios:
     founded: 2002
     country: US
     kind: mid
+    color: "#5b9bd5"
     character: { ja: "ユニバーサル傘下の専門部門。インディー系の作家映画と文芸作品に強い。", en: "A specialty division of Universal; strong in independent auteur cinema and literary adaptations." }
     works:
       - { director: ang-lee, year: 2005 }
@@ -56,6 +60,7 @@ studios:
     founded: 2011
     country: US
     kind: indie
+    color: "#c46a3b"
     character: { ja: "監督の企画を後押しする独立系の製作会社。作家性の強い作品に出資する。", en: "An independent producer that backs filmmakers’ own projects, with a taste for strongly authored work." }
     works:
       - { director: spike-jonze, year: 2013 }
@@ -67,6 +72,7 @@ studios:
     founded: 2001
     country: US
     kind: indie
+    color: "#6fa56b"
     character: { ja: "ブラッド・ピットらが作った製作会社。社会性のある作品や多様な作り手を支える。", en: "Co-founded by Brad Pitt; supports socially engaged films and a diverse range of filmmakers." }
     works:
       - { director: steve-mcqueen, year: 2013 }
@@ -79,6 +85,7 @@ studios:
     founded: 1982
     country: GB
     kind: mid
+    color: "#5a6fd6"
     character: { ja: "英国の放送局チャンネル4の映画部門。英国の作家性のある映画を長く支えてきた。", en: "The film arm of Britain’s Channel 4; a long-time backer of distinctive British filmmaking." }
     works:
       - { director: danny-boyle, year: 2008 }
@@ -91,6 +98,7 @@ studios:
     founded: 2000
     country: US
     kind: indie
+    color: "#8c3b3b"
     character: { ja: "低予算ホラーを当てる製作会社。若い監督に自由を与える。", en: "Known for profitable low-budget horror and for giving emerging directors creative freedom." }
     works:
       - { director: jordan-peele, year: 2017 }
@@ -102,6 +110,7 @@ studios:
     founded: 2000
     country: US
     kind: mid
+    color: "#3f7fb5"
     character: { ja: "大作に共同出資する製作会社。ノーランやヴィルヌーヴの大作を支えた。", en: "A producer that co-finances large-scale films, behind the blockbusters of Nolan and Villeneuve." }
     works:
       - { director: christopher-nolan, year: 2008 }
@@ -113,6 +122,7 @@ studios:
     founded: 1997
     country: CA
     kind: mid
+    color: "#c9503c"
     character: { ja: "カナダ発の独立系の配給・製作会社。『クラッシュ』がアカデミー賞の作品賞を取った。", en: "A Canadian-born independent distributor and producer; Crash won the Oscar for Best Picture." }
     works:
       - { director: paul-haggis, year: 2004 }
@@ -123,6 +133,7 @@ studios:
     founded: 1983
     country: GB
     kind: mid
+    color: "#6a8f8f"
     character: { ja: "英国の製作会社。コメディと文芸映画に強く、コーエン兄弟の作品にも長く関わる。", en: "A British producer strong in comedy and literary film, and a long-time partner of the Coen brothers." }
     works:
       - { director: joel-coen, year: 1996 }
@@ -133,6 +144,7 @@ studios:
     founded: 2001
     country: US
     kind: indie
+    color: "#4b5f75"
     character: { ja: "ノーランと妻エマ・トーマスの製作会社。ノーランの作品を企画から支える。", en: "Founded by Christopher Nolan and Emma Thomas; develops and produces Nolan’s films from the start." }
     works:
       - { director: christopher-nolan, year: 2010 }
@@ -145,6 +157,7 @@ studios:
     founded: 1981
     country: US
     kind: mid
+    color: "#e08a3c"
     character: { ja: "スピルバーグらが作った製作会社。娯楽大作を送り出す。", en: "Founded by Steven Spielberg and partners; a source of big, popular entertainment." }
     works:
       - { director: steven-spielberg, year: 1982 }
@@ -156,6 +169,7 @@ studios:
     founded: 1985
     country: JP
     kind: animation
+    color: "#5aa27a"
     character: { ja: "宮崎駿と高畑勲らが作ったアニメーション制作会社。手描きを大切にする作風で知られる。", en: "An animation studio founded by Hayao Miyazaki and Isao Takahata; known for its hand-drawn look." }
     works:
       - { director: miyazaki-hayao, year: 1986 }
@@ -168,6 +182,7 @@ studios:
     founded: 1923
     country: US
     kind: major
+    color: "#3e5c8a"
     character: { ja: "大手の映画会社。キューブリックやノーランら、大作と作家の映画の両方を作ってきた。", en: "A major studio that has made both blockbusters and auteur films, from Kubrick to Nolan." }
     works:
       - { director: stanley-kubrick, year: 1971 }
@@ -179,6 +194,7 @@ studios:
     founded: 1912
     country: US
     kind: major
+    color: "#4a90a4"
     character: { ja: "大手の映画会社。ジャンル映画と娯楽大作で知られる。", en: "A major studio known for genre films and popular blockbusters." }
     works:
       - { director: steven-spielberg, year: 1975 }
@@ -190,6 +206,7 @@ studios:
     founded: 1912
     country: US
     kind: major
+    color: "#7a6bb3"
     character: { ja: "大手の映画会社。ハリウッドの黄金期から、ヒッチコックやコッポラらの代表作を送り出した。", en: "A major studio behind landmark works by Hitchcock and Coppola, from classic Hollywood onward." }
     works:
       - { director: alfred-hitchcock, year: 1958 }
@@ -202,6 +219,7 @@ studios:
     founded: 1923
     country: US
     kind: major
+    color: "#5b8fd9"
     character: { ja: "大手の映画会社。アニメーションで始まり、マーベルなども傘下に持つ。", en: "A major studio that began in animation and now includes Marvel and others." }
     works:
       - { director: ryan-coogler, year: 2018 }
@@ -212,6 +230,7 @@ studios:
     founded: 1918
     country: US
     kind: major
+    color: "#9b6b4a"
     character: { ja: "大手の映画会社（現在はソニー傘下）。カプラやリーンの名作を作った。", en: "A major studio, now part of Sony; made classics by Capra and Lean." }
     works:
       - { director: frank-capra, year: 1934 }
@@ -223,6 +242,7 @@ studios:
     founded: 1997
     country: US
     kind: streamer
+    color: "#c0392b"
     character: { ja: "配信大手の映画制作部門。映画館に出ない形で、巨匠の企画を引き受ける。", en: "The film arm of the streaming giant; takes on projects by major directors outside the traditional release model." }
     works:
       - { director: alfonso-cuaron, year: 2018 }
@@ -233,6 +253,7 @@ studios:
     founded: 2019
     country: US
     kind: streamer
+    color: "#8e8e93"
     character: { ja: "アップルの映画部門。大型の作家映画に出資する。", en: "Apple’s film arm; finances large-scale auteur projects." }
     works:
       - { director: martin-scorsese, year: 2023 }
@@ -243,6 +264,7 @@ studios:
     founded: 2010
     country: US
     kind: streamer
+    color: "#2f8fc0"
     character: { ja: "アマゾンの映画部門。2010年に Amazon Studios として始まり、MGM と合わさって今の名前になった。", en: "Amazon’s film arm; started as Amazon Studios in 2010 and took its current name after joining MGM." }
     works:
       - { director: kenneth-lonergan, year: 2016 }
@@ -252,6 +274,7 @@ studios:
     founded: 2007
     country: GB
     kind: indie
+    color: "#7d5ba6"
     character: { ja: "作家映画の配信サービスとして始まり、近年は自ら製作・配給も手がける。", en: "Began as a streaming service for auteur cinema and has recently moved into producing and distributing films itself." }
     works:
       - { director: charlotte-wells, year: 2022 }
@@ -265,6 +288,7 @@ studios:
     founded: 1932
     country: JP
     kind: major
+    color: "#4a6fa5"
     character: { ja: "黒澤明や成瀬巳喜男らの名作と、特撮・怪獣映画を送り出した日本の大手。", en: "A major Japanese studio behind classics by Kurosawa and Naruse as well as the tokusatsu and monster films." }
     works:
       - { director: kurosawa-akira, year: 1954 }
@@ -277,6 +301,7 @@ studios:
     founded: 1920
     country: JP
     kind: major
+    color: "#b5483a"
     character: { ja: "小津安二郎の「大船調」で知られる日本の大手。家族と日常を描く作品が多く、のちに新しい波の監督も出た。", en: "A major Japanese studio known for Ozu and its Ofuna style of family and everyday drama; later the home of the Japanese New Wave." }
     works:
       - { director: ozu-yasujiro, year: 1953 }
@@ -290,6 +315,7 @@ studios:
     founded: 1912
     country: JP
     kind: major
+    color: "#c58a3a"
     character: { ja: "日本で最も古い映画会社の一つ。1950〜60年代のアクションと、鈴木清順や今村昌平らの個性的な作品で知られる。", en: "One of Japan’s oldest film companies; known for 1950s–60s action cinema and distinctive work by Seijun Suzuki and Shohei Imamura." }
     works:
       - { director: suzuki-seijun, year: 1967 }
@@ -301,6 +327,7 @@ studios:
     founded: 1951
     country: JP
     kind: major
+    color: "#3f7f5f"
     character: { ja: "時代劇とやくざ映画で知られる日本の大手。深作欣二の実録路線を生んだ。", en: "A major Japanese studio known for period dramas and yakuza films; home of Kinji Fukasaku’s jitsuroku style." }
     works:
       - { director: fukasaku-kinji, year: 1973 }
@@ -311,6 +338,7 @@ studios:
     founded: 1942
     country: JP
     kind: major
+    color: "#8a5a8c"
     character: { ja: "溝口健二『雨月物語』や市川崑らの作品を作った日本の大手。1971年に倒産した。", en: "A major Japanese studio that produced Mizoguchi’s Ugetsu and works by Kon Ichikawa; went bankrupt in 1971." }
     works:
       - { director: mizoguchi-kenji, year: 1953 }
@@ -323,6 +351,7 @@ studios:
     founded: 1919
     country: US
     kind: major
+    color: "#4f8f8a"
     character: { ja: "チャップリンやグリフィスら、作り手が自分で作った会社。のちにウディ・アレンやコッポラらの作品を出した。", en: "Founded in 1919 by Chaplin, Griffith and others so that artists could control their own work; later released Woody Allen and Coppola." }
     works:
       - { director: charlie-chaplin, year: 1931 }
@@ -336,6 +365,7 @@ studios:
     founded: 1924
     country: US
     kind: major
+    color: "#c0a030"
     character: { ja: "ハリウッド黄金期の大手。ミュージカルと大作で知られ、のちにキューブリック『2001年宇宙の旅』も出した。", en: "A major studio of classic Hollywood known for musicals and epics; later released Kubrick’s 2001." }
     works:
       - { director: stanley-donen, year: 1952 }
@@ -349,6 +379,7 @@ studios:
     founded: 1935
     country: US
     kind: major
+    color: "#d4693f"
     character: { ja: "大手の映画会社。ジョン・フォードの西部劇から『エイリアン』『タイタニック』まで、大作を作ってきた。", en: "A major studio, from John Ford’s Westerns to Alien and Titanic. Now part of Disney as 20th Century Studios." }
     works:
       - { director: john-ford, year: 1940 }
@@ -362,6 +393,7 @@ studios:
     founded: 1925
     country: HK
     kind: major
+    color: "#b03a48"
     character: { ja: "香港の武侠映画とカンフー映画を世界に広めた大手。", en: "The Hong Kong studio that brought wuxia and kung fu cinema to the world." }
     works:
       - { director: chang-cheh, year: 1967 }
@@ -374,6 +406,7 @@ studios:
     founded: 1995
     country: KR
     kind: major
+    color: "#3a8f9f"
     character: { ja: "韓国の大手。ポン・ジュノやパク・チャヌクらの作品に出資し、韓国映画の世界進出を支えた。", en: "A major South Korean studio that financed Bong Joon-ho and Park Chan-wook and helped Korean cinema reach the world." }
     works:
       - { director: bong-joon-ho, year: 2019 }
@@ -385,6 +418,7 @@ studios:
     founded: 1895
     country: FR
     kind: major
+    color: "#6b8cae"
     character: { ja: "世界で最も古い映画会社の一つ。フイヤードやヴィゴら、フランス映画の初期を支えた。", en: "One of the world’s oldest film companies; backed early French cinema, from Feuillade to Vigo." }
     works:
       - { director: louis-feuillade, year: 1913 }
@@ -396,6 +430,7 @@ studios:
     founded: 1896
     country: FR
     kind: major
+    color: "#c05a5a"
     character: { ja: "ゴーモンと並ぶフランスの老舗。サイレント期に世界の映画市場を広げた。", en: "Gaumont’s great French rival; expanded the world film market in the silent era." }
     works:
       - { director: abel-gance, year: 1919 }
@@ -406,6 +441,7 @@ studios:
     founded: 1917
     country: DE
     kind: major
+    color: "#7c7c5c"
     character: { ja: "ドイツ映画の黄金期を支えた大手。『メトロポリス』『最後の人』など、表現主義の名作を作った。", en: "The giant of Weimar-era German cinema; produced expressionist classics such as Metropolis and The Last Laugh." }
     works:
       - { director: f-w-murnau, year: 1924 }
@@ -417,6 +453,7 @@ studios:
     founded: 1923
     country: RU
     kind: major
+    color: "#a04a4a"
     character: { ja: "ソ連・ロシアを代表する映画会社。タルコフスキーやカラトゾフらの作品を作った。", en: "The leading Soviet and Russian studio; produced work by Tarkovsky and Kalatozov." }
     works:
       - { director: andrei-tarkovsky, year: 1972 }
@@ -430,6 +467,7 @@ studios:
     founded: 1979
     country: US
     kind: mid
+    color: "#c07a3a"
     character: { ja: "1990年代のインディー映画の流行をつくり、タランティーノらを世に出した。", en: "Drove the 1990s indie boom and launched filmmakers such as Tarantino." }
     works:
       - { director: quentin-tarantino, year: 1994 }
@@ -443,6 +481,7 @@ studios:
     founded: 1967
     country: US
     kind: mid
+    color: "#4a8f6a"
     character: { ja: "ホラーと大作の両方を手がける製作会社。『ロード・オブ・ザ・リング』やP・T・アンダーソンの作品で知られる。", en: "A producer of both horror and blockbusters; known for The Lord of the Rings and Paul Thomas Anderson’s early films." }
     works:
       - { director: peter-jackson, year: 2001 }
@@ -454,6 +493,7 @@ studios:
     founded: 1994
     country: US
     kind: mid
+    color: "#5a8fc9"
     character: { ja: "スピルバーグらが作った製作会社。『グラディエーター』『プライベート・ライアン』などを作った。", en: "Founded by Steven Spielberg and partners; made Gladiator and Saving Private Ryan." }
     works:
       - { director: steven-spielberg, year: 1998 }
@@ -466,6 +506,7 @@ studios:
     founded: 1971
     country: US
     kind: mid
+    color: "#8a6aa8"
     character: { ja: "ジョージ・ルーカスの会社。『スター・ウォーズ』シリーズを作った。", en: "George Lucas’s company; the home of the Star Wars films." }
     works:
       - { director: george-lucas, year: 1977 }
@@ -477,6 +518,7 @@ studios:
     founded: 1969
     country: US
     kind: indie
+    color: "#a08a60"
     character: { ja: "コッポラが作った製作会社。ハリウッドの外で、作り手が自分の映画を撮る場を目指した。", en: "Founded by Francis Ford Coppola as a filmmaker-run alternative to the Hollywood system." }
     works:
       - { director: francis-ford-coppola, year: 1979 }

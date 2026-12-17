@@ -670,7 +670,8 @@ function profileFacts({ lang, t, d, home, films }) {
 }
 
 // 作品：代表作と年代ごとの作品リスト
-function workCard({ lang, t, d, home, films }) {
+function workCard({ lang, t, d, home, films, idx, link }) {
+  const nameOf = (id) => pick(idx.byId.get(id).name, lang);
   const written = films.filter((f) => f.line).length;
   const meta = (written || isUnverified(d)) ? `<p class="meta">${written ? `<span>${t.linesCount(written)}</span>` : ''}${isUnverified(d) ? `<span class="unverified" title="${esc(t.unverifiedNote)}">${t.unverified}</span>` : ''}</p>` : '';
   const filmRow = (f) => {
@@ -678,7 +679,7 @@ function workCard({ lang, t, d, home, films }) {
     const sub = subT && subT !== mainT ? `<span class="orig" lang="${subLang}">${esc(subT)}</span>` : '';
     return `<article class="film" id="f${films.indexOf(f)}">
     <a class="year" href="../../year/#${f.year}" title="${t.sameYear}">${f.year}</a>
-    <div><p class="title${f.line ? '' : ' solo'}">${esc(mainT)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
+    <div><p class="title${f.line ? '' : ' solo'}">${esc(mainT)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${f.exec ? `<span class="co">${t.execBy}${f.exec.map((id) => `<a href="${link(id)}">${esc(nameOf(id))}</a>`).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
   </article>`;
   };
   const filmography = byDecade(films).map((g) => `
@@ -686,11 +687,21 @@ function workCard({ lang, t, d, home, films }) {
   <h4 class="filmography-label">${g.label}</h4>
   ${g.items.map(filmRow).join('\n  ')}
 </section>`).join('');
+  const execs = (d._execs || []).map(({ director, film }) => {
+    const [mainT] = lang === 'ja' ? [film.title.ja || film.title.en] : [film.title.en || film.title.ja];
+    return `<article class="film"><a class="year" href="../../year/#${film.year}" title="${t.sameYear}">${film.year}</a><div><p class="title solo">${esc(mainT)}<span class="co">${t.execDirector}<a href="${link(director.id)}">${esc(pick(director.name, lang))}</a></span></p></div></article>`;
+  }).join('');
+  const execSection = execs ? `
+<section class="filmography-era">
+  <h4 class="filmography-label">${esc(t.execTitle)}</h4>
+  ${execs}
+</section>` : '';
   return `<details class="cinema-card cinema-card-work">
       <summary>${cardIcon('work')}<span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span>${d.partial ? `<span class="partial">${esc(t.partialNote)}</span>` : ''}</span></summary>
       <div class="cinema-card-body cinema-work-body">
         ${meta}
-        ${filmography}
+        <details class="work-scope"><summary><span>${esc(t.workScopeShort)}</span><i class="work-scope-q" role="img" aria-label="${esc(t.workScopeAbout)}">?</i></summary><p>${esc(t.workScope)}</p></details>
+        ${filmography}${execSection}
       </div>
     </details>`;
 }

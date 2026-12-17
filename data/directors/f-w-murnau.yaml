@@ -16,12 +16,18 @@ settings: [urban, rural, historical]
 artistic_identities: [expressionism, surrealism, formalism, poetic]
 studios: [ufa]
 films:
+  - { year: 1919, title: { ja: "The Boy in Blue", en: "The Boy in Blue" }, line: null }
+  - { year: 1920, title: { ja: "Satan", en: "Satan" }, line: null }
   - { year: 1921, title: { ja: "The Haunted Castle", en: "The Haunted Castle" }, line: null }
+  - { year: 1921, title: { ja: "Journey into the Night", en: "Journey into the Night" }, line: null }
   - { year: 1922, title: { ja: "吸血鬼ノスフェラトゥ", en: "Nosferatu" }, representative: true, line: null }
   - { year: 1922, title: { ja: "ファントム", en: "Phantom" }, line: null }
+  - { year: 1922, title: { ja: "燃ゆる大地", en: "The Burning Soil" }, line: null }
   - { year: 1924, title: { ja: "最後の人", en: "The Last Laugh" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "The Grand Duke's Finances", en: "The Grand Duke's Finances" }, line: null }
   - { year: 1925, title: { ja: "タルチュフ", en: "Tartuffe" }, line: null }
   - { year: 1926, title: { ja: "ファウスト", en: "Faust" }, line: null }
   - { year: 1927, title: { ja: "サンライズ", en: "Sunrise: A Song of Two Humans" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "4 Devils", en: "4 Devils" }, line: null }
   - { year: 1930, title: { ja: "都会の女", en: "City Girl" }, line: null }
   - { year: 1931, title: { ja: "タブウ", en: "Tabu" }, line: null }

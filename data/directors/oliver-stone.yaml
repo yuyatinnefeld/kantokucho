@@ -14,11 +14,24 @@ genres: [drama, war, history, thriller]
 themes: [power, corruption, morality, guilt, control]
 partial: true   # 全作品ではない
 films:
+  - { year: 1974, title: { ja: "邪悪の女王", en: "Seizure" }, line: null }
+  - { year: 1981, title: { ja: "キラーハンド", en: "The Hand" }, line: null }
   - { year: 1986, title: { ja: "プラトーン", en: "Platoon" }, representative: true, line: null }
   - { year: 1986, title: { ja: "サルバドル", en: "Salvador" }, line: null }
   - { year: 1987, title: { ja: "ウォール街", en: "Wall Street" }, line: null }
+  - { year: 1988, title: { ja: "トーク・レディオ", en: "Talk Radio" }, line: null }
   - { year: 1989, title: { ja: "7月4日に生まれて", en: "Born on the Fourth of July" }, representative: true, line: null }
   - { year: 1991, title: { ja: "JFK", en: "JFK" }, representative: true, line: null }
   - { year: 1991, title: { ja: "ドアーズ", en: "The Doors" }, line: null }
+  - { year: 1993, title: { ja: "天と地", en: "Heaven & Earth" }, line: null }
   - { year: 1994, title: { ja: "ナチュラル・ボーン・キラーズ", en: "Natural Born Killers" }, line: null }
   - { year: 1995, title: { ja: "ニクソン", en: "Nixon" }, line: null }
+  - { year: 1997, title: { ja: "Uターン", en: "U Turn" }, line: null }
+  - { year: 1999, title: { ja: "エニイ・ギブン・サンデー", en: "Any Given Sunday" }, line: null }
+  - { year: 2003, title: { ja: "コマンダンテ", en: "Comandante" }, line: null }
+  - { year: 2004, title: { ja: "アレキサンダー", en: "Alexander" }, line: null }
+  - { year: 2006, title: { ja: "ワールド・トレード・センター", en: "World Trade Center" }, line: null }
+  - { year: 2008, title: { ja: "ブッシュ", en: "W." }, line: null }
+  - { year: 2010, title: { ja: "ウォール・ストリート", en: "Wall Street: Money Never Sleeps" }, line: null }
+  - { year: 2012, title: { ja: "野蛮なやつら/SAVAGES", en: "Savages" }, line: null }
+  - { year: 2016, title: { ja: "スノーデン", en: "Snowden" }, line: null }

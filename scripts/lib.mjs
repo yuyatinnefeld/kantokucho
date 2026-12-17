@@ -77,6 +77,16 @@ export function loadData() {
     }
   }
   for (const d of directors) if (d._awards) d._awards.sort((x, y) => x.year - y.year);
+  // 制作総指揮（作品の exec）を、した側の監督に逆引きで持たせる
+  for (const d of directors) {
+    for (const f of d.films || []) {
+      for (const id of f.exec || []) {
+        const e = dirById.get(id);
+        if (e) (e._execs ||= []).push({ director: d, film: f });
+      }
+    }
+  }
+  for (const d of directors) if (d._execs) d._execs.sort((x, y) => x.film.year - y.film.year);
   // 名台詞（data/quotes.yaml）。なくてもよい
   const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
   return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched };

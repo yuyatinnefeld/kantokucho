@@ -14,9 +14,16 @@ genres: [crime, drama, comedy]
 themes: [honor, love, relationship, morality, everyday-life]
 partial: true   # 全作品ではない
 films:
+  - { year: 1942, title: { ja: "最後の切り札", en: "The Trump Card" }, line: null }
+  - { year: 1943, title: { ja: "赤い手のグッピー", en: "It Happened at the Inn" }, line: null }
   - { year: 1945, title: { ja: "偽れる装い", en: "Paris Frills" }, line: null }
   - { year: 1947, title: { ja: "Antoine et Antoinette", en: "Antoine and Antoinette" }, line: null }
+  - { year: 1949, title: { ja: "七月のランデヴー", en: "Rendezvous in July" }, line: null }
+  - { year: 1951, title: { ja: "エドワールとキャロリーヌ", en: "Edward and Caroline" }, line: null }
   - { year: 1952, title: { ja: "肉体の冠", en: "Casque d'Or" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "Rue de l'Estrapade", en: "Rue de l'Estrapade" }, line: null }
   - { year: 1954, title: { ja: "現金に手を出すな", en: "Touchez pas au grisbi" }, representative: true, line: null }
+  - { year: 1954, title: { ja: "アラブの盗賊", en: "Ali Baba and the Forty Thieves" }, line: null }
+  - { year: 1957, title: { ja: "怪盗ルパン", en: "The Adventures of Arsène Lupin" }, line: null }
   - { year: 1958, title: { ja: "モンパルナスの灯", en: "Montparnasse 19" }, line: null }
   - { year: 1960, title: { ja: "穴", en: "Le Trou" }, representative: true, line: null }

@@ -14,6 +14,8 @@ settings: [urban]
 artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
 films:
+  - { year: 1987, title: { ja: "Falsch", en: "Falsch" }, line: null }
+  - { year: 1992, title: { ja: "I'm Thinking of You", en: "I'm Thinking of You" }, line: null }
   - { year: 1996, title: { ja: "イゴールの約束", en: "La Promesse" }, co_directors: ["Jean-Pierre Dardenne"], line: null }
   - { year: 1999, title: { ja: "ロゼッタ", en: "Rosetta" }, co_directors: ["Jean-Pierre Dardenne"], representative: true, line: null }
   - { year: 2002, title: { ja: "息子のまなざし", en: "The Son" }, co_directors: ["Jean-Pierre Dardenne"], representative: true, line: null }

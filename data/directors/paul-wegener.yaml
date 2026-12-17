@@ -16,4 +16,7 @@ themes: [fate, cinema, religion]
 partial: true   # 全作品ではない
 films:
   - { year: 1915, title: { ja: "ゴーレム", en: "The Golem" }, co_directors: ["Henrik Galeen"], representative: true, line: null }
+  - { year: 1916, title: { ja: "Rübezahl's Wedding", en: "Rübezahl's Wedding" }, line: null }
+  - { year: 1918, title: { ja: "The Pied Piper of Hamelin", en: "The Pied Piper of Hamelin" }, line: null }
   - { year: 1920, title: { ja: "巨人ゴーレム", en: "The Golem: How He Came into the World" }, co_directors: ["Carl Boese"], representative: true, line: null }
+  - { year: 1922, title: { ja: "Duke Ferrante's End", en: "Duke Ferrante's End" }, line: null }

@@ -13,7 +13,15 @@ genres: [comedy]
 themes: [cinema, class, love]
 partial: true   # 全作品ではない
 films:
+  - { year: 1940, title: { ja: "偉大なるマッギンティ", en: "The Great McGinty" }, line: null }
+  - { year: 1940, title: { ja: "七月のクリスマス", en: "Christmas in July" }, line: null }
   - { year: 1941, title: { ja: "レディ・イヴ", en: "The Lady Eve" }, representative: true, line: null }
   - { year: 1941, title: { ja: "サリヴァンの旅", en: "Sullivan’s Travels" }, representative: true, line: null }
   - { year: 1942, title: { ja: "パームビーチ・ストーリー", en: "The Palm Beach Story" }, line: null }
   - { year: 1944, title: { ja: "モーガンズ・クリークの奇跡", en: "The Miracle of Morgan's Creek" }, line: null }
+  - { year: 1944, title: { ja: "凱旋の英雄万歳", en: "Hail the Conquering Hero" }, line: null }
+  - { year: 1944, title: { ja: "偉大なる瞬間", en: "The Great Moment" }, line: null }
+  - { year: 1947, title: { ja: "ハロルド・ディドルボックの罪", en: "The Sin of Harold Diddlebock" }, line: null }
+  - { year: 1948, title: { ja: "殺人幻想曲", en: "Unfaithfully Yours" }, line: null }
+  - { year: 1950, title: { ja: "バシュフル盆地のブロンド美人", en: "The Beautiful Blonde from Bashful Bend" }, line: null }
+  - { year: 1955, title: { ja: "The French, They Are a Funny Race", en: "The French, They Are a Funny Race" }, line: null }

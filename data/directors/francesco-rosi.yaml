@@ -14,10 +14,20 @@ genres: [crime, social, history]
 themes: [corruption, power, morality, social-conflict, death]
 partial: true   # 全作品ではない
 films:
+  - { year: 1952, title: { ja: "Red Shirts", en: "Red Shirts" }, line: null }
+  - { year: 1958, title: { ja: "挑戦", en: "La sfida" }, line: null }
+  - { year: 1959, title: { ja: "メリヤス売り", en: "The Magliari" }, line: null }
   - { year: 1962, title: { ja: "シシリーの黒い霧", en: "Salvatore Giuliano" }, representative: true, line: null }
   - { year: 1963, title: { ja: "都会を動かす手", en: "Hands over the City" }, representative: true, line: null }
   - { year: 1965, title: { ja: "真実の瞬間", en: "The Moment of Truth" }, line: null }
+  - { year: 1967, title: { ja: "イタリヤ式奇跡", en: "More Than a Miracle" }, line: null }
+  - { year: 1970, title: { ja: "総進撃", en: "Many Wars Ago" }, line: null }
   - { year: 1972, title: { ja: "黒い砂漠", en: "The Mattei Affair" }, representative: true, line: null }
+  - { year: 1973, title: { ja: "コーザ・ノストラ", en: "Lucky Luciano" }, line: null }
+  - { year: 1976, title: { ja: "ローマに散る", en: "Illustrious Corpses" }, line: null }
   - { year: 1979, title: { ja: "キリストはエボリで止まりぬ", en: "Christ Stopped at Eboli" }, line: null }
   - { year: 1981, title: { ja: "三人の兄弟", en: "Three Brothers" }, line: null }
+  - { year: 1984, title: { ja: "カルメン", en: "Carmen" }, line: null }
   - { year: 1987, title: { ja: "予告された殺人の記録", en: "Chronicle of a Death Foretold" }, line: null }
+  - { year: 1990, title: { ja: "パレルモ", en: "The Palermo Connection" }, line: null }
+  - { year: 1997, title: { ja: "遙かなる帰郷", en: "The Truce" }, line: null }

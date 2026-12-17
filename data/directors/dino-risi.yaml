@@ -14,7 +14,13 @@ genres: [comedy, satire]
 themes: [class, fate, desire]
 partial: true   # 全作品ではない
 films:
+  - { year: 1951, title: { ja: "ギャングと過ごすヴァカンス", en: "Vacanze col gangster" }, line: null }
+  - { year: 1955, title: { ja: "ヴィーナスのサイン", en: "The Sign of Venus" }, line: null }
+  - { year: 1957, title: { ja: "貧しいが美しい男たち", en: "Poor, But Handsome" }, line: null }
+  - { year: 1957, title: { ja: "美しいが貧しい娘たち", en: "Pretty But Poor" }, line: null }
+  - { year: 1959, title: { ja: "貧しい富豪たち", en: "Poor Millionaires" }, line: null }
   - { year: 1961, title: { ja: "Una vita difficile", en: "A Difficult Life" }, line: null }
   - { year: 1962, title: { ja: "追い越し野郎", en: "Il Sorpasso" }, representative: true, line: null }
   - { year: 1963, title: { ja: "I mostri", en: "The Monsters" }, line: null }
+  - { year: 1963, title: { ja: "怪物たち", en: "I mostri" }, line: null }
   - { year: 1974, title: { ja: "女の香り", en: "Scent of a Woman" }, representative: true, line: null }

@@ -14,10 +14,21 @@ genres: [drama, thriller]
 themes: [loneliness, power, identity]
 partial: true   # 全作品ではない
 films:
+  - { year: 1964, title: { ja: "身分証明書", en: "Identification Marks: None" }, line: null }
   - { year: 1965, title: { ja: "Walkover", en: "Walkover" }, line: null }
   - { year: 1966, title: { ja: "バリエラ", en: "Barrier" }, line: null }
   - { year: 1967, title: { ja: "出発", en: "Le Départ" }, representative: true, line: null }
   - { year: 1970, title: { ja: "早春", en: "Deep End" }, representative: true, line: null }
+  - { year: 1970, title: { ja: "勇将ジェラールの冒険", en: "The Adventures of Gerard" }, line: null }
+  - { year: 1972, title: { ja: "King, Queen, Knave", en: "King, Queen, Knave" }, line: null }
   - { year: 1978, title: { ja: "ザ・シャウト", en: "The Shout" }, line: null }
+  - { year: 1981, title: { ja: "手を挙げろ！", en: "Hands Up!" }, line: null }
   - { year: 1982, title: { ja: "ムーンライティング", en: "Moonlighting" }, line: null }
+  - { year: 1984, title: { ja: "Success Is the Best Revenge", en: "Success Is the Best Revenge" }, line: null }
+  - { year: 1985, title: { ja: "ライトシップ", en: "The Lightship" }, line: null }
+  - { year: 1989, title: { ja: "Torrents of Spring", en: "Torrents of Spring" }, line: null }
+  - { year: 1991, title: { ja: "Ferdydurke", en: "Ferdydurke" }, line: null }
+  - { year: 2008, title: { ja: "アンナと過ごした4日間", en: "Four Nights with Anna" }, line: null }
+  - { year: 2010, title: { ja: "エッセンシャル・キリング", en: "Essential Killing" }, line: null }
+  - { year: 2015, title: { ja: "イレブン・ミニッツ", en: "11 Minutes" }, line: null }
   - { year: 2022, title: { ja: "EO イーオー", en: "EO" }, representative: true, line: null }

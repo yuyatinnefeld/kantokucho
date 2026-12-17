@@ -14,11 +14,24 @@ genres: [drama, history]
 themes: [fate, power, desire]
 partial: true   # 全作品ではない
 films:
+  - { year: 1961, title: { ja: "夕陽に赤い俺の顔", en: "Killers on Parade" }, line: null }
   - { year: 1964, title: { ja: "乾いた花", en: "Pale Flower" }, representative: true, line: null }
   - { year: 1964, title: { ja: "暗殺", en: "Assassination" }, representative: true, line: null }
   - { year: 1965, title: { ja: "美しさと哀しみと", en: "With Beauty and Sorrow" }, line: null }
+  - { year: 1965, title: { ja: "異聞猿飛佐助", en: "Samurai Spy" }, line: null }
   - { year: 1966, title: { ja: "処刑の島", en: "Captive's Island" }, line: null }
   - { year: 1969, title: { ja: "心中天網島", en: "Double Suicide" }, representative: true, line: null }
+  - { year: 1970, title: { ja: "無頼漢", en: "The Scandalous Adventures of Buraikan" }, line: null }
   - { year: 1971, title: { ja: "沈黙 SILENCE", en: "Silence" }, line: null }
+  - { year: 1973, title: { ja: "化石の森", en: "The Petrified Forest" }, line: null }
+  - { year: 1974, title: { ja: "卑弥呼", en: "Himiko" }, line: null }
   - { year: 1975, title: { ja: "桜の森の満開の下", en: "Under the Cherry Blossoms" }, line: null }
+  - { year: 1977, title: { ja: "はなれ瞽女おりん", en: "Ballad of Orin" }, line: null }
+  - { year: 1979, title: { ja: "夜叉ケ池", en: "Demon Pond" }, line: null }
+  - { year: 1984, title: { ja: "瀬戸内少年野球団", en: "MacArthur's Children" }, line: null }
+  - { year: 1986, title: { ja: "近松門左衛門　鑓の権三", en: "Gonza the Spearman" }, line: null }
   - { year: 1990, title: { ja: "少年時代", en: "Childhood Days" }, line: null }
+  - { year: 1995, title: { ja: "写楽", en: "Sharaku" }, line: null }
+  - { year: 1997, title: { ja: "瀬戸内ムーンライト・セレナーデ", en: "Moonlight Serenade" }, line: null }
+  - { year: 1999, title: { ja: "梟の城", en: "Owls' Castle" }, line: null }
+  - { year: 2003, title: { ja: "スパイ・ゾルゲ", en: "Spy Sorge" }, line: null }

@@ -14,10 +14,22 @@ settings: [rural, historical, war-torn]
 artistic_identities: [humanism, realism]
 partial: true   # 全作品ではない
 films:
+  - { year: 1936, title: { ja: "Redes", en: "Redes" }, line: null }
+  - { year: 1942, title: { ja: "闇に浮かぶ犯罪", en: "Eyes in the Night" }, line: null }
+  - { year: 1944, title: { ja: "映画化", en: "The Seventh Cross" }, line: null }
+  - { year: 1945, title: { ja: "二日間の出会い", en: "The Clock" }, line: null }
   - { year: 1948, title: { ja: "山河遥かなり", en: "The Search" }, line: null }
+  - { year: 1948, title: { ja: "暴力行為", en: "Act of Violence" }, line: null }
+  - { year: 1950, title: { ja: "男たち", en: "The Men" }, line: null }
+  - { year: 1951, title: { ja: "テレサ", en: "Teresa" }, line: null }
   - { year: 1952, title: { ja: "真昼の決闘", en: "High Noon" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "The Member of the Wedding", en: "The Member of the Wedding" }, line: null }
   - { year: 1953, title: { ja: "地上より永遠に", en: "From Here to Eternity" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "オクラホマ!", en: "Oklahoma!" }, line: null }
+  - { year: 1957, title: { ja: "夜を逃れて", en: "A Hatful of Rain" }, line: null }
   - { year: 1959, title: { ja: "尼僧物語", en: "The Nun's Story" }, line: null }
+  - { year: 1960, title: { ja: "サンダウナーズ", en: "The Sundowners" }, line: null }
+  - { year: 1964, title: { ja: "日曜日には鼠を殺せ", en: "Behold a Pale Horse" }, line: null }
   - { year: 1966, title: { ja: "わが命つきるとも", en: "A Man for All Seasons" }, representative: true, line: null }
   - { year: 1973, title: { ja: "ジャッカルの日", en: "The Day of the Jackal" }, line: null }
   - { year: 1977, title: { ja: "ジュリア", en: "Julia" }, line: null }

@@ -14,7 +14,9 @@ genres: [satire, drama, fantasy]
 themes: [control, power, desire]
 studios: [searchlight, film4]
 films:
+  - { year: 2001, title: { ja: "My Best Friend", en: "My Best Friend" }, line: null }
   - { year: 2005, title: { ja: "Kinetta", en: "Kinetta" }, line: null }
+  - { year: 2005, title: { ja: "キネッタ", en: "Kineta" }, line: null }
   - { year: 2009, title: { ja: "籠の中の乙女", en: "Dogtooth" }, representative: true, line: null }
   - { year: 2011, title: { ja: "アルプス", en: "Alps" }, line: null }
   - { year: 2015, title: { ja: "ロブスター", en: "The Lobster" }, representative: true, line: null }

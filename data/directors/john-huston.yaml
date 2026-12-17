@@ -14,12 +14,26 @@ themes: [fate, morality, obsession, nature]
 partial: true   # 全作品ではない
 films:
   - { year: 1941, title: { ja: "マルタの鷹", en: "The Maltese Falcon" }, representative: true, line: null }
+  - { year: 1942, title: { ja: "パナマの死角", en: "Across the Pacific" }, line: null }
+  - { year: 1942, title: { ja: "追憶の女", en: "In This Our Life" }, line: null }
   - { year: 1948, title: { ja: "黄金", en: "The Treasure of the Sierra Madre" }, representative: true, line: null }
+  - { year: 1948, title: { ja: "キー・ラーゴ", en: "Key Largo" }, line: null }
+  - { year: 1949, title: { ja: "ストレンジャーズ6", en: "We Were Strangers" }, line: null }
   - { year: 1950, title: { ja: "アスファルト・ジャングル", en: "The Asphalt Jungle" }, line: null }
   - { year: 1951, title: { ja: "アフリカの女王", en: "The African Queen" }, representative: true, line: null }
+  - { year: 1951, title: { ja: "勇者の赤いバッヂ", en: "The Red Badge of Courage" }, line: null }
+  - { year: 1952, title: { ja: "赤い風車", en: "Moulin Rouge" }, line: null }
   - { year: 1953, title: { ja: "悪魔をやっつけろ", en: "Beat the Devil" }, line: null }
   - { year: 1956, title: { ja: "白鯨", en: "Moby Dick" }, line: null }
+  - { year: 1957, title: { ja: "白い砂", en: "Heaven Knows, Mr. Allison" }, line: null }
+  - { year: 1957, title: { ja: "武器よさらば", en: "A Farewell to Arms" }, line: null }
+  - { year: 1958, title: { ja: "自由の大地", en: "The Roots of Heaven" }, line: null }
+  - { year: 1958, title: { ja: "黒船", en: "The Barbarian and the Geisha" }, line: null }
+  - { year: 1960, title: { ja: "許されざる者", en: "The Unforgiven" }, line: null }
   - { year: 1961, title: { ja: "荒馬と女", en: "The Misfits" }, line: null }
+  - { year: 1962, title: { ja: "フロイド/隠された欲望", en: "Freud: The Secret Passion" }, line: null }
+  - { year: 1963, title: { ja: "秘密殺人計画書", en: "The List of Adrian Messenger" }, line: null }
+  - { year: 1964, title: { ja: "イグアナの夜", en: "The Night of the Iguana" }, line: null }
   - { year: 1975, title: { ja: "王になろうとした男", en: "The Man Who Would Be King" }, line: null }
   - { year: 1985, title: { ja: "プリツィ家の名誉", en: "Prizzi's Honor" }, line: null }
   - { year: 1987, title: { ja: "ザ・デッド／「ダブリン市民」より", en: "The Dead" }, line: null }

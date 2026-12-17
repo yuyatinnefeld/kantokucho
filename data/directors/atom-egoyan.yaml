@@ -13,8 +13,19 @@ genres: [drama]
 themes: [memory, guilt, voyeurism, family]
 partial: true   # 全作品ではない
 films:
+  - { year: 1984, title: { ja: "Next of Kin", en: "Next of Kin" }, line: null }
   - { year: 1987, title: { ja: "Family Viewing", en: "Family Viewing" }, line: null }
+  - { year: 1989, title: { ja: "Speaking Parts", en: "Speaking Parts" }, line: null }
+  - { year: 1991, title: { ja: "損害賠償調停員", en: "The Adjuster" }, line: null }
+  - { year: 1993, title: { ja: "Calendar", en: "Calendar" }, line: null }
   - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, representative: true, line: null }
   - { year: 1997, title: { ja: "スウィート ヒアアフター", en: "The Sweet Hereafter" }, representative: true, line: null }
   - { year: 1999, title: { ja: "フェリシアの旅", en: "Felicia's Journey" }, line: null }
   - { year: 2002, title: { ja: "アララト", en: "Ararat" }, line: null }
+  - { year: 2005, title: { ja: "秘密のかけら", en: "Where the Truth Lies" }, line: null }
+  - { year: 2006, title: { ja: "Citadel", en: "Citadel" }, line: null }
+  - { year: 2008, title: { ja: "Adoration", en: "Adoration" }, line: null }
+  - { year: 2013, title: { ja: "デビルズ・ノット", en: "Devil's Knot" }, line: null }
+  - { year: 2014, title: { ja: "白い沈黙", en: "The Captive" }, line: null }
+  - { year: 2015, title: { ja: "手紙は憶えている", en: "Remember" }, line: null }
+  - { year: 2023, title: { ja: "Seven Veils", en: "Seven Veils" }, line: null }
