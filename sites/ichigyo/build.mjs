@@ -1205,7 +1205,9 @@ function homePage(lang, directors, quote) {
     ${facetGroup(genreFacet)}
   </div>
   <p class="found" id="found" hidden></p>
-  <ul class="names" id="list">${directors.map((d) => {
+  <ul class="slist home-results" id="results"></ul>
+  <button type="button" class="home-more" id="rmore" hidden></button>
+  <ul id="list" hidden>${directors.map((d) => {
     const tags = {
       genre: d.genres || [],
       identity: d.artistic_identities || []
@@ -1213,8 +1215,6 @@ function homePage(lang, directors, quote) {
     const find = [d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' ');
     return `<li hidden data-region="${esc(d.region)}" data-find="${esc(find)}" data-genre="${esc(tags.genre.join(' '))}" data-identity="${esc(tags.identity.join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${dirLine(d, lang) ? `<span class="dline" lang="${lineLang(d, lang)}">${esc(dirLine(d, lang))}</span>` : ''}</li>`;
   }).join('')}</ul>
-  <p class="found" id="ffound" hidden></p>
-  <ul class="names films-found" id="flist"></ul>
   <section class="home-journey" aria-label="${esc(t.homeJourneyLabel)}">
     <svg class="home-journey-route" viewBox="0 0 900 130" aria-hidden="true" focusable="false">
       <path d="M22 52 C95 52 132 28 210 31 C250 33 255 72 300 72 C345 72 347 32 307 30 C275 28 274 52 320 51 C400 50 450 38 500 42 C530 44 546 30 560 18 C580 2 620 2 642 18 C672 40 672 82 642 104 C620 122 580 122 558 100 C536 78 542 48 566 38 C584 31 604 37 608 51 C612 64 600 72 590 64 C580 56 587 45 598 48 C614 52 623 62 638 58 C654 54 662 39 682 38 C712 20 750 24 790 24 C810 24 822 23 836 22"></path>
@@ -1276,29 +1276,47 @@ ${quote.html}
         && matchesFacet(r._tags.identity, selected.identity);
       r.hidden = !hit; if (hit) n++;
     });
-    found.textContent = any ? n + ${JSON.stringify(t.peopleUnit)} : ''; found.hidden = !any;
-    lastN = n; films(words);
+    anyNow = any; shown = MAX; syncFilters(words, hasTags);
+    films(words);
   }
-  // 映画は名前で探す。データは最初に文字を打ったときに読みこむ（assets/data/films/ の年代ごとのファイル）
-  var fdata = null, loading = false, flist = document.getElementById('flist'), ffound = document.getElementById('ffound');
-  var LANG = ${JSON.stringify(lang)}, MAX = 60, lastN = 0;
+  // 監督と映画は1つのリストにまとめて出す。映画のデータは最初に文字を打ったときに読みこむ（assets/data/films/ の年代ごとのファイル）
+  var fdata = null, loading = false, results = document.getElementById('results'), rmore = document.getElementById('rmore');
+  var LANG = ${JSON.stringify(lang)}, MAX = 60, shown = MAX, anyNow = false, touched = false;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function films(words) {
-    if (!words.length) { flist.innerHTML = ''; ffound.hidden = true; return; }
-    if (!fdata) {
-      if (!loading) { loading = true; Promise.all([KDATA.core(), KDATA.films('all')]).then(function (r) { var C = r[0], d = {}; C.directors.forEach(function (x) { if (x.hasPage) d[x.id] = [x.name.ja || x.name.en, x.name.en || x.name.ja, x.region ? x.region.code : '']; }); var ord = {}; C.directors.forEach(function (x, i) { ord[x.id] = i; }); fdata = { d: d, f: r[1].filter(function (x) { return x[4] !== null && d[x[3]]; }).sort(function (a, b) { return ord[a[3]] - ord[b[3]] || a[4] - b[4]; }) }; fdata.f.forEach(function (x) { x._k = norm((x[0] || '') + ' ' + (x[1] || '')); }); run(); }).catch(function () {}); }
-      return;
+    if (words.length && !fdata && !loading) {
+      loading = true; Promise.all([KDATA.core(), KDATA.films('all')]).then(function (r) { var C = r[0], d = {}; C.directors.forEach(function (x) { if (x.hasPage) d[x.id] = [x.name.ja || x.name.en, x.name.en || x.name.ja, x.region ? x.region.code : '']; }); var ord = {}; C.directors.forEach(function (x, i) { ord[x.id] = i; }); fdata = { d: d, f: r[1].filter(function (x) { return x[4] !== null && d[x[3]]; }).sort(function (a, b) { return ord[a[3]] - ord[b[3]] || a[4] - b[4]; }) }; fdata.f.forEach(function (x) { x._k = norm((x[0] || '') + ' ' + (x[1] || '')); }); run(); }).catch(function () {});
     }
-    var hits = fdata.f.filter(function (x) { var d = fdata.d[x[3]]; return (!cc || cc === '*' || d[2] === cc) && words.every(function (w) { return x._k.indexOf(w) >= 0; }); });
-    ffound.textContent = hits.length ? ${JSON.stringify(t.filmsHead)} + ' ' + hits.length + ${JSON.stringify(t.filmsUnit)} : ''; ffound.hidden = !hits.length;
-    if (hits.length && !lastN) found.hidden = true; // 監督が0人で映画が見つかったときは「0人」を出さない
-    flist.innerHTML = hits.slice(0, MAX).map(function (x) {
-      var dn = fdata.d[x[3]], title = LANG === 'ja' ? (x[0] || x[1]) : (x[1] || x[0]);
-      return '<li><a href="d/' + x[3] + '/#f' + x[4] + '">' + esc(title) + '</a><span class="sub">' + x[2] + ' · ' + esc(LANG === 'ja' ? dn[0] : dn[1]) + '</span></li>';
-    }).join('') + (hits.length > MAX ? '<li class="more">' + ${JSON.stringify(t.filmsMore)} + '</li>' : '');
+    render(words);
   }
-  // 絞り込みは、検索の欄に触れたら出す（出したあとは隠さない）
-  function showFilters() { filtersBox.hidden = false; }
+  function render(words) {
+    var items = [];
+    rows.forEach(function (r) {
+      if (r.hidden) return;
+      var a = r.querySelector('a'), s = r.querySelector('.sub');
+      items.push({ k: 0, name: a.textContent, href: a.getAttribute('href'), meta: s ? s.textContent : '' });
+    });
+    if (words.length && fdata) fdata.f.forEach(function (x) {
+      var d = fdata.d[x[3]];
+      if ((cc && cc !== '*' && d[2] !== cc) || !words.every(function (w) { return x._k.indexOf(w) >= 0; })) return;
+      items.push({ k: 1, name: LANG === 'ja' ? (x[0] || x[1]) : (x[1] || x[0]), href: 'd/' + x[3] + '/#f' + x[4], meta: x[2] + ' · ' + (LANG === 'ja' ? d[0] : d[1]) });
+    });
+    // 名前が入力の最初の語で始まるものを先に。同じなら監督を映画より先に
+    var w0 = words[0] || '';
+    items.forEach(function (it) { it.s = w0 && norm(it.name).indexOf(w0) === 0 ? 0 : 1; });
+    items.sort(function (a, b) { return a.s - b.s || a.k - b.k; });
+    found.textContent = anyNow ? items.length + ${JSON.stringify(t.homeResultsUnit)} : ''; found.hidden = !anyNow;
+    results.innerHTML = items.slice(0, shown).map(function (it) {
+      return '<li><a href="' + it.href + '"><span class="nm">' + esc(it.name) + '</span><span class="meta">' + esc(it.meta) + '</span></a></li>';
+    }).join('');
+    rmore.hidden = items.length <= shown;
+    rmore.textContent = (${t.homeMore.toString()})(items.length - shown);
+  }
+  rmore.addEventListener('click', function () { shown += MAX; films(curWords()); });
+  function curWords() { return norm(input.value).split(/[\\s　]+/).filter(Boolean); }
+  // 絞り込みは、検索の欄に触れたら出す。文字を打っているあいだは、結果がすぐ見えるよう隠す（タグを選んでいるときは残す）
+  function syncFilters(words, hasTags) { filtersBox.hidden = !touched || (words.length > 0 && !hasTags); }
+  function showFilters() { touched = true; syncFilters(curWords(), Object.keys(selected).some(function (key) { return selected[key].size > 0; })); }
   var tagQuery = new URLSearchParams(location.search).get('q');
   if (tagQuery) input.value = tagQuery;
   input.addEventListener('focus', showFilters);
@@ -1308,7 +1326,7 @@ ${quote.html}
 
 })();
 </script>`;
-  return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', description: t.homeLead.replace('<br>', ''), tail: tail + quote.tail });
+  return layout({ lang, title: `${SITE} — Kantokuchō`, root, path: '', body, current: 'directors', description: t.homeLead.replace('<br>', ''), head: `<link rel="stylesheet" href="${root}assets/search/style.css">`, tail: tail + quote.tail });
 }
 
 export function buildIchigyo(data, out) {

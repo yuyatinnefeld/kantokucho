@@ -71,7 +71,9 @@ export const T = {
     directorsHeading: 'Directors',
     verifiedHeading: 'With filmography', bornDecade: (d) => (d == null ? 'Birth year unknown' : `Born in the ${d}s`),
     bornSpan: (y) => (y == null ? 'Birth year unknown' : `Born ${y}–${y + 29}`),
-    findLabel: 'Search by director or country', byCountry: 'By country', byRegion: 'By region', homeFindLabel: 'Search by director, country or film', homeFindPlaceholder: 'Name, country or film', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.', allDirectors: 'All', homeHint: 'Tap All or a region to see directors.', peopleUnit: ' directors', findPlaceholder: 'Director or country — e.g. Japan, Ozu',
+    findLabel: 'Search by director or country', byCountry: 'By country', byRegion: 'By region', homeFindLabel: 'Search by director, country or film', homeFindPlaceholder: 'Name, country or film', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.',
+    homeResultsUnit: ' results',
+    homeMore: (n) => `Show ${n} more`, allDirectors: 'All', homeHint: 'Tap All or a region to see directors.', peopleUnit: ' directors', findPlaceholder: 'Director or country — e.g. Japan, Ozu',
     aboutHeading: 'About',
     about: (max) => `One-liners in Japanese, ${max} characters max — only for films worth a line. No ratings. No images. Occasional spoilers.`,
 
@@ -253,7 +255,9 @@ export const T = {
     directorsHeading: '監督',
     verifiedHeading: '作品リストあり', bornDecade: (d) => (d == null ? '生年不明' : `${d}年代生まれ`),
     bornSpan: (y) => (y == null ? '生年不明' : `${y}〜${y + 29}年生まれ`),
-    findLabel: '監督・国で探す', byCountry: '国で選ぶ', byRegion: '地域で選ぶ', homeFindLabel: '監督・国・映画で探す', homeFindPlaceholder: '名前・国・作品で探す', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。', allDirectors: '監督', homeHint: '「監督」か地域を押すと、監督が並びます。', peopleUnit: '人', findPlaceholder: '監督・国（例：日本、小津）',
+    findLabel: '監督・国で探す', byCountry: '国で選ぶ', byRegion: '地域で選ぶ', homeFindLabel: '監督・国・映画で探す', homeFindPlaceholder: '名前・国・作品で探す', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。',
+    homeResultsUnit: '件',
+    homeMore: (n) => `さらに${n}件を表示`, allDirectors: '監督', homeHint: '「監督」か地域を押すと、監督が並びます。', peopleUnit: '人', findPlaceholder: '監督・国（例：日本、小津）',
     aboutHeading: 'このサイトについて',
     about: (max) => `ひとことは${max}字まで。書きたい作品にだけ書く。点数無し。画像無し。ネタバレを含むこと、たまに有り。`,
 

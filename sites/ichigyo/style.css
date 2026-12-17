@@ -920,6 +920,9 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 .top nav a.search-btn { border: 0; --hl: var(--nav-edge); }
 .top nav a.search-btn::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--hl); -webkit-mask: var(--hand-circle-line) center/100% 100% no-repeat; mask: var(--hand-circle-line) center/100% 100% no-repeat; }
 .top nav a.search-btn:hover, .top nav a.search-btn[aria-current] { --hl: var(--accent); }
+.theme-btn, .top nav a.help-btn { position: relative; --hl: var(--nav-edge); }
+.theme-btn::before, .top nav a.help-btn::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--hl); -webkit-mask: var(--hand-circle-line) center/100% 100% no-repeat; mask: var(--hand-circle-line) center/100% 100% no-repeat; }
+.theme-btn:hover, .top nav a.help-btn:hover, .top nav a.help-btn[aria-current] { --hl: var(--accent); }
 
 /* 検索欄の手書きの縁（トップと検索ページで共通。入力欄を包む要素の ::before/::after に使う） */
 :root { --hand-field-line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 44' preserveAspectRatio='none'%3E%3Cpath d='M24 7C70 2 130 9 190 5C230 3 262 8 281 4C295 4 299 15 296 24C295 34 288 41 266 39C220 44 160 37 110 42C75 44 45 38 28 41C11 42 2 35 4 23C5 13 12 8 24 7Z' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E"); --hand-field-fill: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 44' preserveAspectRatio='none'%3E%3Cpath d='M24 7C70 2 130 9 190 5C230 3 262 8 281 4C295 4 299 15 296 24C295 34 288 41 266 39C220 44 160 37 110 42C75 44 45 38 28 41C11 42 2 35 4 23C5 13 12 8 24 7Z' fill='black'/%3E%3C/svg%3E"); }
@@ -1039,3 +1042,10 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --nav-hover: #C9A27C; } }
 :root:root body .top nav a:not([aria-current], .search-btn, .help-btn, .lang):hover { color: var(--nav-hover); text-decoration-color: var(--nav-hover); }
 
+/* メインページの検索結果：さがすページの `.slist`（assets/search/style.css）と同じカード。監督と映画は1つのリスト */
+.home-first .home-results { margin-top: 24px; }
+.home-results .nm { font-family: var(--serif); }
+.home-results .meta { font-variant-numeric: tabular-nums; }
+.home-more { display: block; margin: 14px auto 24px; padding: 8px 18px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--sub); font: inherit; font-size: 13px; cursor: pointer; }
+.home-more:hover { border-color: var(--accent); color: var(--accent); }
+.home-more[hidden] { display: none; }

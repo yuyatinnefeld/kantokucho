@@ -184,6 +184,7 @@
     function update() { shown = PAGE; writeHash(); drawChips(); drawPanel(); drawList(); }
     $('sname').addEventListener('input', function (ev) {
       nameQ = norm(ev.target.value); shown = PAGE; drawList();
+      document.querySelector('.search-page').classList.toggle('naming', !!nameQ); // 狭い画面では、名前で探しているあいだ結果をタグの上に出す
       if (nameQ && !filmsOf) loadFilms().then(function () { drawList(); });
     });
     $('sclear').addEventListener('click', function () { CATS.forEach(function (c) { sel[c] = {}; }); update(); });
