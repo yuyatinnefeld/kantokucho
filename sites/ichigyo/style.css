@@ -1049,3 +1049,4 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .home-more { display: block; margin: 14px auto 24px; padding: 8px 18px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--sub); font: inherit; font-size: 13px; cursor: pointer; }
 .home-more:hover { border-color: var(--accent); color: var(--accent); }
 .home-more[hidden] { display: none; }
+.home-searching .home-journey, .home-searching .home-rest { display: none; }

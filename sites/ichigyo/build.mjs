@@ -1277,6 +1277,7 @@ ${quote.html}
       r.hidden = !hit; if (hit) n++;
     });
     anyNow = any; shown = MAX; syncFilters(words, hasTags);
+    document.body.classList.toggle('home-searching', any); // 探しているあいだは、旅の道すじと台詞を隠す
     films(words);
     // スマホでは、文字を打ち始めたとき一度だけ、検索欄が画面の上に来るまで少し下へ送る（結果をすぐ見せる）
     if (words.length && !hadWords && SMALL.matches) requestAnimationFrame(function () { var r = findBox.getBoundingClientRect(); if (r.top > 24) window.scrollTo({ top: window.pageYOffset + r.top - 12, behavior: 'smooth' }); });
