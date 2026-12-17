@@ -48,7 +48,7 @@
     // 選択：sel[c][tag] = 'any' | 'must'
     var sel = {}, sortBy = 'match', shown = PAGE, expanded = {};
     // 監督名・映画名での絞り込み。映画の題名は初めて入力されたときに読む
-    var nameQ = '', filmRows = null, filmsOf = null;
+    var nameQ = '', hadName = false, filmRows = null, filmsOf = null;
     function loadFilms() {
       if (filmRows) return filmRows;
       filmRows = KDATA.films('all').then(function (rows) {
@@ -185,6 +185,9 @@
     $('sname').addEventListener('input', function (ev) {
       nameQ = norm(ev.target.value); shown = PAGE; drawList();
       document.querySelector('.search-page').classList.toggle('naming', !!nameQ); // 狭い画面では、名前で探しているあいだ結果をタグの上に出す
+      // スマホでは、文字を打ち始めたとき一度だけ、検索欄が画面の上に来るまで少し下へ送る
+      if (nameQ && !hadName && SMALL.matches) requestAnimationFrame(function () { var r = document.querySelector('.sbar').getBoundingClientRect(); if (r.top > 24) window.scrollTo({ top: window.pageYOffset + r.top - 12, behavior: 'smooth' }); });
+      hadName = !!nameQ;
       if (nameQ && !filmsOf) loadFilms().then(function () { drawList(); });
     });
     $('sclear').addEventListener('click', function () { CATS.forEach(function (c) { sel[c] = {}; }); update(); });

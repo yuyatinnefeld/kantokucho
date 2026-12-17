@@ -1278,10 +1278,14 @@ ${quote.html}
     });
     anyNow = any; shown = MAX; syncFilters(words, hasTags);
     films(words);
+    // スマホでは、文字を打ち始めたとき一度だけ、検索欄が画面の上に来るまで少し下へ送る（結果をすぐ見せる）
+    if (words.length && !hadWords && SMALL.matches) requestAnimationFrame(function () { var r = findBox.getBoundingClientRect(); if (r.top > 24) window.scrollTo({ top: window.pageYOffset + r.top - 12, behavior: 'smooth' }); });
+    hadWords = words.length > 0;
   }
   // 監督と映画は1つのリストにまとめて出す。映画のデータは最初に文字を打ったときに読みこむ（assets/data/films/ の年代ごとのファイル）
   var fdata = null, loading = false, results = document.getElementById('results'), rmore = document.getElementById('rmore');
   var LANG = ${JSON.stringify(lang)}, MAX = 60, shown = MAX, anyNow = false, touched = false;
+  var SMALL = window.matchMedia('(max-width: 800px)'), hadWords = false, findBox = document.querySelector('.home-first .find');
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function films(words) {
     if (words.length && !fdata && !loading) {
