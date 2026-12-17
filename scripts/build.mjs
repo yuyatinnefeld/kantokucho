@@ -1,7 +1,7 @@
 // 検証 → dist/ にサイト「監督帳」を英語（/en/）と日本語（/ja/）の両方で書き出す。JSON API は共通。
 import { rmSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, loadData } from './lib.mjs';
+import { ROOT, loadData, limitPages, hasPage } from './lib.mjs';
 import { validate } from './validate.mjs';
 import { buildIchigyo } from '../sites/ichigyo/build.mjs';
 import { buildLineage, lineageData } from '../sites/lineage/build.mjs';
@@ -23,7 +23,15 @@ if (errors.length) {
   process.exit(1);
 }
 
-const out = join(ROOT, 'dist');
+// PREVIEW=170 で、影響の線が多い順に上位170人の監督ページだけを dist-preview/ に書き出す（Artifact のプレビューは1つの版が511ファイルまで）
+const previewN = Number(process.env.PREVIEW) || 0;
+if (previewN) {
+  const deg = new Map();
+  for (const e of data.influences) for (const id of [e.from, e.to]) deg.set(id, (deg.get(id) || 0) + 1);
+  const top = data.directors.filter(hasPage).sort((a, b) => (deg.get(b.id) || 0) - (deg.get(a.id) || 0) || (a.id < b.id ? -1 : 1)).slice(0, previewN);
+  limitPages(new Set(top.map((d) => d.id)));
+}
+const out = join(ROOT, previewN ? 'dist-preview' : 'dist');
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 

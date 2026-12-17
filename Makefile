@@ -2,7 +2,7 @@ PORT ?= 4173
 PID_FILE := .kantokucho.pid
 LOG_FILE := .kantokucho.log
 
-.PHONY: run stop restart status validate build missing unverified import
+.PHONY: run stop restart status validate build preview missing unverified import
 
 node_modules: package.json package-lock.json
 	npm ci
@@ -60,6 +60,11 @@ validate: node_modules
 
 build: node_modules
 	node scripts/build.mjs
+
+# Artifact のプレビュー用。監督ページを上位170人に絞って dist-preview/ に出す（511ファイルまで）。人数は ARGS で変える
+preview: node_modules
+	PREVIEW=$(or $(ARGS),170) node scripts/build.mjs
+	@echo "files: $$(find dist-preview -type f | wc -l)"
 
 missing: node_modules
 	@node scripts/missing.mjs $(ARGS)

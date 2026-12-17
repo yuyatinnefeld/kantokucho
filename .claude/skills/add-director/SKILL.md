@@ -40,6 +40,7 @@ description: 監督帳に監督を1人ずつ追加する（data/directors/）。
   - `representative: true` は**最大3本**。
   - `year` は初公開年、`title.ja` は日本公開の邦題（なければ英題のまま）、`title.en` は英語題。年順に並べる。
 - タグ（`genres`、`themes` 最大5、`settings`、`artistic_identities`、`forms`）は語彙から選ぶ。語彙は `data/tags.yaml` と、`genres` は `scripts/validate.mjs` の一覧。アニメは `forms: [animation]`。**タグは知識から付けた簡易のもので、出典は確認しない**（TODO.md の方針と同じ）。
+- `composers`・`studios`：決まった作曲家や、2本以上組んだ制作会社が確かな場合だけ。確かめられなければ付けない。付けるときは `add-composer` / `add-studio` の基準（作曲家は最大2、制作会社は最大3で先頭が主）に従う。
 - `wikidata`：Q番号は `curl -sL -A "kantokucho/1.0" "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=<英語名>&language=en&type=item&format=json&limit=4"` で引き、説明（film director など）が合う候補だけ使う。候補が割れる・見つからないときは `wikidata: null`（推測しない）。**`npm run import -- --apply` は使わない**（作品リストを Wikidata の全作に置き換え、選別が消える）。
 
 ## 3. 影響の線

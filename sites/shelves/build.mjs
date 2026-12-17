@@ -4,7 +4,7 @@
 // 監督ごとに、その棚のテーマに合う作品を添える（同じ監督でも、棚によって合う作品は違うので）。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, index, years, normKey } from '../../scripts/lib.mjs';
+import { esc, index, years, normKey, hasPage } from '../../scripts/lib.mjs';
 import { layout, SITE } from '../layout.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { writePage, copyAssets, otherLang, kanBtn } from '../common.mjs';
@@ -26,7 +26,7 @@ export function buildShelves(data, out) {
       const items = s.directors.map((x) => {
         const d = x.id && idx.byId.get(x.id);
         // サイトにいない人（今年の受賞の棚）は、名前だけを出す
-        const head = d ? `<a href="../d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>` : `<span class="nolink">${esc(x.name)}</span>`;
+        const head = d ? `${hasPage(d) ? `<a href="../d/${d.id}/">${esc(pick(d.name, lang))}</a>` : `<span class="nolink">${esc(pick(d.name, lang))}</span>`}<span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>` : `<span class="nolink">${esc(x.name)}</span>`;
         return `<li>${head}<span class="films">${(x.films || []).map((f) => `<span class="film-t">${esc(f[lang] || f.ja)}<a class="y" href="../year/#${f.year}">${f.year}</a>${lang === 'en' && f.ja !== f.en ? `<span class="orig" lang="ja">${esc(f.ja)}</span>` : ''}${kanBtn(d, f.year, f.ja, f.en)}</span>`).join('')}</span>${x.why ? `<span class="why">${esc(x.why[lang])}</span>` : ''}</li>`;
       }).join('');
       return `<details class="shelf" id="${s.id}">

@@ -118,7 +118,10 @@ export function excludedMatcher(list) {
 
 export const isUnverified = (d) => d?.status === 'unverified';
 // 監督ページを作るのは、作品があるか、照合前として登録した監督
-export const hasPage = (d) => (Array.isArray(d.films) && d.films.length > 0) || isUnverified(d) || d.role === 'critic';
+// プレビュー用に、監督ページを作る監督を絞るとき（PREVIEW=N）だけ、id の集合が入る。ほかの監督へのリンクは、系譜のページへ向く
+let previewIds = null;
+export const limitPages = (ids) => { previewIds = ids; };
+export const hasPage = (d) => ((Array.isArray(d.films) && d.films.length > 0) || isUnverified(d) || d.role === 'critic') && (!previewIds || previewIds.has(d.id));
 
 export const charCount = (s) => [...String(s)].length;
 
