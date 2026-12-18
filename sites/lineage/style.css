@@ -159,6 +159,11 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 
 /* 線にマウスを乗せたときの説明 */
 #graph .lines path.hit { stroke: transparent; stroke-width: 14; pointer-events: stroke; cursor: help; }
+#graph .lines circle.edot { fill: var(--edge); stroke: none; pointer-events: none; }
+#graph .lines circle.edot.k-mentor { fill: var(--terra); }
+#graph .lines circle.edot.k-work { fill: var(--mustard); }
+#graph .lines circle.dhit { fill: transparent; stroke: none; pointer-events: all; cursor: help; }
+@media (pointer: coarse) { #graph .lines path.hit { stroke-width: 30; } }
 #graph .lines path.hot { stroke: var(--accent); stroke-width: 2.2; }
 .edge-tip { position: fixed; z-index: 30; max-width: 320px; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--card); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 14%, transparent); pointer-events: none; }
 .edge-tip[hidden] { display: none; }

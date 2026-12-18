@@ -379,6 +379,14 @@
           var hit = el('path', { d: attrs.d, class: 'hit' });
           bindEdgeTip(hit, vis, dir < 0 ? k.id : n.id, dir < 0 ? n.id : k.id);
           lines.appendChild(hit);
+          // 指で押しやすいよう、子の側の端に近い線の上に「押す点」を置く（線が重なる親の近くを避け、縦の間隔でも隣と重ならない）
+          var tt = dir < 0 ? 0.3 : 0.7, uu = 1 - tt;
+          var dx = (uu * uu * uu * a.x + 3 * uu * uu * tt * mid + 3 * uu * tt * tt * mid + tt * tt * tt * b.x).toFixed(1);
+          var dy = (uu * uu * uu * a.y + 3 * uu * uu * tt * a.y + 3 * uu * tt * tt * b.y + tt * tt * tt * b.y).toFixed(1);
+          lines.appendChild(el('circle', { cx: dx, cy: dy, r: 3.5, class: 'edot' + (k.kind ? ' k-' + k.kind : '') }));
+          var dhit = el('circle', { cx: dx, cy: dy, r: 15, class: 'dhit' });
+          bindEdgeTip(dhit, vis, dir < 0 ? k.id : n.id, dir < 0 ? n.id : k.id);
+          lines.appendChild(dhit);
         });
         if (n.depth === 0) return; // 真ん中は最後に1回だけ描く
         if (n.pseudo) { nodes.appendChild(moreEl(n, xOf(n), n.y + off)); return; }
@@ -507,13 +515,13 @@
       }
     }
     var body = h('div', 'axes-body'); axesCard.appendChild(body);
-    KDATA.tags().then(function (J) { fillAxes(body, e, J); });
     axesCard.hidden = false;
-    // 線を開いたら、カードが見える位置より、もう少し下まで送る（PCは180px、スマホは360px）。ただしカードの上端が画面の上を越えない範囲で
-    var r = axesCard.getBoundingClientRect(), need = Math.max(r.bottom - window.innerHeight, 0);
-    var extra = window.matchMedia('(max-width: 800px)').matches ? 360 : 180;
-    var delta = Math.min(need + extra, r.top - 12);
-    if (delta > 0) window.scrollBy({ top: delta, behavior: 'smooth' });
+    // 組み立てたあと、「芸術的共通点」の節（.axis-common）が画面の真ん中に来るよう送る。なければカード全体を真ん中に
+    KDATA.tags().then(function (J) {
+      fillAxes(body, e, J);
+      var target = axesCard.querySelector('.axis-common') || axesCard;
+      if (target.scrollIntoView) target.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    });
   }
   // 共通点・対比の線（影響の線がない組も含む）。ある線ならその線を、なければタグだけの組として開く
   function openPair(a, b) {
@@ -530,7 +538,7 @@
     function tg(id, k) { return (J.d[id] && J.d[id][k]) || []; }
     var CATS = ['g', 'f', 't', 'i', 's'];
     var a = e.from, b = e.to, an = pick(byId[a].name), bn = pick(byId[b].name);
-    function section(title) { var s = h('section', 'axis'); s.appendChild(h('h4', null, title)); body.appendChild(s); return s; }
+    function section(title, cls) { var s = h('section', 'axis' + (cls ? ' ' + cls : '')); s.appendChild(h('h4', null, title)); body.appendChild(s); return s; }
     function line(parent, label, ids, cat, cls) {
       if (!ids.length) return;
       var p = h('p', 'axis-line'); p.appendChild(h('strong', null, label));
@@ -538,7 +546,7 @@
       parent.appendChild(p);
     }
     // ① 歴史的つながり
-    var s1 = section(T.axisHistory), facts = 0;
+    var s1 = section(T.axisHistory, 'axis-history'), facts = 0;
     if (e.virtual) { s1.appendChild(h('p', 'axis-line', T.axisNoLine)); facts++; } else {
       var kindText = e.kind && T.kind && T.kind[e.kind] ? T.kind[e.kind] : T.axisInfluence;
       var kp = h('p', 'axis-line', T.axisKind + '：');
@@ -551,14 +559,14 @@
     if (sameMove.length) { s1.appendChild(h('p', 'axis-line', T.axisSameMovement + '：' + sameMove.map(function (m) { return pick(m.name); }).join(sep))); facts++; }
     if (!e.virtual && e.rel && e.rel[LANG]) body.appendChild(h('p', 'axes-rel', e.rel[LANG]));
     // ② 芸術的共通点 = A ∩ B
-    var s2 = section(T.axisSimilar), any = false;
+    var s2 = section(T.axisSimilar, 'axis-common'), any = false;
     CATS.forEach(function (c, k) {
       var common = tg(a, k).filter(function (x) { return (c !== 't' || !BROAD[x]) && tg(b, k).indexOf(x) >= 0; });
       if (common.length) { any = true; line(s2, T.axisRows[c], common, c, 'both'); }
     });
     if (!any) s2.appendChild(h('p', 'axis-none', T.axisNoCommon));
     // ③ 変容と対比：B独自（B \ A）、受け継がなかったもの（A \ B）、同じテーマ × ちがう個性
-    var s3 = section(T.axisContrast), any3 = false;
+    var s3 = section(T.axisContrast, 'axis-contrast'), any3 = false;
     [['i', 3], ['t', 2]].forEach(function (c) {
       var onlyB = tg(b, c[1]).filter(function (x) { return (c[0] !== 't' || !BROAD[x]) && tg(a, c[1]).indexOf(x) < 0; });
       if (onlyB.length) { any3 = true; line(s3, T.axisNew.replace('{b}', bn) + '（' + T.axisRows[c[0]] + '）', onlyB, c[0], 'new'); }
