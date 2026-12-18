@@ -509,7 +509,11 @@
     var body = h('div', 'axes-body'); axesCard.appendChild(body);
     KDATA.tags().then(function (J) { fillAxes(body, e, J); });
     axesCard.hidden = false;
-    if (axesCard.scrollIntoView) axesCard.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    // 線を開いたら、カードが見える位置より、もう少し下まで送る（PCは180px、スマホは360px）。ただしカードの上端が画面の上を越えない範囲で
+    var r = axesCard.getBoundingClientRect(), need = Math.max(r.bottom - window.innerHeight, 0);
+    var extra = window.matchMedia('(max-width: 800px)').matches ? 360 : 180;
+    var delta = Math.min(need + extra, r.top - 12);
+    if (delta > 0) window.scrollBy({ top: delta, behavior: 'smooth' });
   }
   // 共通点・対比の線（影響の線がない組も含む）。ある線ならその線を、なければタグだけの組として開く
   function openPair(a, b) {
