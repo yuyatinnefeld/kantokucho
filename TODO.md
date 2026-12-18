@@ -64,6 +64,12 @@
 - [ ] まだ自分で見ていないもの：783人（Claude の下書きのまま）。そのままでよければ印だけつける。直したら印をつける
   - 一覧の出し方：`grep -L '# 自分で書いた' data/directors/*.yaml`
 
+## 公開・検索エンジン
+- [x] `sitemap.xml`・canonical・`x-default`・`robots.txt` の `Sitemap:` を入れた（2026-12-18。公開URL `SITE_URL` があるときだけ）
+- [ ] 独自ドメイン kantokucho.com の設定（DNS → Settings → Pages の Custom domain → HTTPS）。README「独自ドメイン」の順番で。ドメインの設定を先にしてからデプロイする
+- [ ] 公開後：Google Search Console と Bing Webmaster Tools に登録して sitemap を送信する
+- [ ] 構造化データ（JSON-LD、監督ページに人物）：入れるか決める。画面の文章は変わらない
+
 ## プレビュー
 - [x] プレビューのファイル数（上限511）：`make preview` で、監督ページを影響の線の多い上位170人に絞った `dist-preview/`（506ファイル）を作る（2026-12-17）。ページやアセットを足したら、`files:` の数を見て人数を調整する。Artifact への公開は、まだやっていない
 

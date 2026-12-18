@@ -1,5 +1,5 @@
 // 検証 → dist/ にサイト「監督帳」を英語（/en/）と日本語（/ja/）の両方で書き出す。JSON API は共通。
-import { rmSync, mkdirSync, writeFileSync } from 'node:fs';
+import { rmSync, mkdirSync, writeFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, loadData, limitPages, hasPage } from './lib.mjs';
 import { validate } from './validate.mjs';
@@ -13,7 +13,7 @@ import { buildMovements } from '../sites/movements/build.mjs';
 import { buildAwards } from '../sites/awards/build.mjs';
 import { buildStudios } from '../sites/studios/build.mjs';
 import { buildAbout } from '../sites/about/build.mjs';
-import { langGate } from '../sites/layout.mjs';
+import { langGate, SITE_URL } from '../sites/layout.mjs';
 import { LANGS } from '../sites/i18n.mjs';
 
 const data = loadData();
@@ -76,6 +76,26 @@ writeFileSync(join(out, '.nojekyll'), ''); // GitHub Pages に Jekyll 処理を�
 // 検索や利用者の質問のためにページを読みに来るもの（ChatGPT-User, OAI-SearchBot, PerplexityBot, Claude-User など）は通す。
 // Google-Extended は Gemini の学習用で、Google 検索の掲載や順位には影響しない
 const AI_BOTS = ['GPTBot', 'ClaudeBot', 'anthropic-ai', 'CCBot', 'Google-Extended', 'Applebot-Extended', 'Bytespider', 'meta-externalagent', 'cohere-ai', 'Amazonbot'];
-writeFileSync(join(out, 'robots.txt'), AI_BOTS.map((b) => `User-agent: ${b}\nDisallow: /\n`).join('\n') + '\nUser-agent: *\nAllow: /\n');
+writeFileSync(join(out, 'robots.txt'), AI_BOTS.map((b) => `User-agent: ${b}\nDisallow: /\n`).join('\n') + '\nUser-agent: *\nAllow: /\n' + (SITE_URL ? `\nSitemap: ${SITE_URL}sitemap.xml\n` : ''));
+
+// sitemap.xml：公開URL（SITE_URL）があるときだけ。日英の対応つきで、全ページを並べる
+if (SITE_URL) {
+  const found = (lang) => {
+    const list = [];
+    const walk = (dir, rel) => {
+      for (const e of readdirSync(dir, { withFileTypes: true })) {
+        if (e.isDirectory()) walk(join(dir, e.name), `${rel}${e.name}/`);
+        else if (e.name === 'index.html') list.push(rel);
+      }
+    };
+    walk(join(out, lang), '');
+    return list;
+  };
+  const en = new Set(found('en'));
+  const paths = found('ja').filter((p) => en.has(p)).sort();
+  const alt = (p) => `<xhtml:link rel="alternate" hreflang="ja" href="${SITE_URL}ja/${p}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE_URL}en/${p}"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}"/>`;
+  const urls = [`<url><loc>${SITE_URL}</loc>${alt('')}</url>`, ...paths.flatMap((p) => ['ja', 'en'].map((l) => `<url><loc>${SITE_URL}${l}/${p}</loc>${alt(p)}</url>`))];
+  writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
+}
 
 console.log(`✓ dist/ を書き出しました — ${LANGS.join(' / ')} それぞれに監督ページ ${pages} 枚、系譜、好きな5人（選べる監督 ${three} 人）、仲間 ${moves} 組、棚 ${shelves} 段、同じ年（${yearsN} 年分）、映画祭 ${fests} 件。API（線 ${influences.length} 本）`);

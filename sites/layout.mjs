@@ -38,7 +38,7 @@ const SITEMAP = [
 ];
 
 // 公開URL（例: https://example.com/）。ビルド時に SITE_URL を渡すと、検索エンジン向けの hreflang を出す。
-const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
+export const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
 
 // 共有したときの画像。リンクを出すアプリは URL ごとに画像を覚えているので、描き直したら番号を上げる
 const OG_IMAGE = 'assets/og.png?v=2';
@@ -123,8 +123,9 @@ export function layout({ lang, title, root, path, body, current, description, he
   const toOther = `<a class="lang" href="${alt}" hreflang="${t.other}" lang="${t.other}" data-lang="${t.other}">${t.otherLabel}</a>`;
   const here = `<span class="lang-cur" aria-current="true">${T[t.other].otherLabel}</span>`;
   const langs = `<span class="langs">${lang === 'ja' ? here + toOther : toOther + here}</span>`;
+  // 検索エンジン向け：正規URL（canonical）、日英の対応（hreflang）、言語を選ぶ入口（x-default）
   const hreflang = SITE_URL
-    ? ['en', 'ja'].map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${l}/${path}">`).join('\n')
+    ? `<link rel="canonical" href="${SITE_URL}${lang}/${path}">\n` + ['en', 'ja'].map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL}${l}/${path}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}">`
     : '';
   return `<!doctype html>
 <html lang="${t.htmlLang}">
@@ -185,6 +186,7 @@ export function langGate() {
 <title>${SITE} — Kantokuchō</title>
 ${THEME_HEAD}
 <meta name="description" content="${esc(T.en.homeLead)}">
+${SITE_URL ? `<link rel="canonical" href="${SITE_URL}">\n<link rel="alternate" hreflang="en" href="${SITE_URL}en/">\n<link rel="alternate" hreflang="ja" href="${SITE_URL}ja/">\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}">` : ''}
 ${ogTags({ title: `${SITE} — Kantokuchō`, description: `${T.en.tagline} ${T.en.homeLead}`, path: '' })}
 <script>
 (function () {
