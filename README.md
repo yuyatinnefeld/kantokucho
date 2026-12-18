@@ -119,7 +119,7 @@ Artifact のプレビューは、1つの版が511ファイルまでです。全�
 2. リポジトリの **Settings → Pages → Custom domain** に `kantokucho.com` を入れて保存し、DNS が通ったら **Enforce HTTPS** を入れます。
 3. 次のデプロイから、ワークフローが渡す `SITE_URL` は独自ドメインの `https://kantokucho.com/` になります（`configure-pages` がドメインを読む）。**ドメインの設定を先に済ませてから**デプロイしてください。先にやると、canonical などが `github.io` を指します。
 4. 公開URLがあるビルドでは、次を出します：各ページの `canonical`・`hreflang`（日英と `x-default`）・OG タグ、`sitemap.xml`（日英の対応つきで全ページ）、`robots.txt` の `Sitemap:` の1行。ドメインの直下なので、`robots.txt` も読まれます。
-5. 公開後、Google Search Console と Bing Webmaster Tools に登録して、`https://kantokucho.com/sitemap.xml` を送信します（インデックスの状況もここで見られます）。`www` と無印のどちらを正にするかは、GitHub Pages が片方からもう片方へ転送します。
+5. 公開後、Google Search Console に登録して、`https://kantokucho.com/sitemap.xml` を送信します（インデックスの状況もここで見られます）。`www` と無印のどちらを正にするかは、GitHub Pages が片方からもう片方へ転送します。
 
 ## アクセス解析とプライバシー
 - 解析は [GoatCounter](https://kantokucho.goatcounter.com/)（非商用の無料プラン。このサイトに広告は載せない）。タグは `sites/layout.mjs` の `ANALYTICS` で、全ページに入る。

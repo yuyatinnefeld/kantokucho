@@ -67,10 +67,6 @@
 ## 公開・検索エンジン
 - [x] `sitemap.xml`・canonical・`x-default`・`robots.txt` の `Sitemap:` を入れた（2026-12-18。公開URL `SITE_URL` があるときだけ）
 - [x] 独自ドメイン kantokucho.com を設定した（DNS・HTTPS・www→無印の転送まで確認、2026-12-18）
-- [x] Google Search Console に登録した（2026-12-18。ドメイン、DNS の TXT で認証）
-- [ ] sitemap.xml を Search Console に送信する：先に push してデプロイし、https://kantokucho.com/sitemap.xml が開けるのを確かめてから
-- [ ] Bing Webmaster Tools にも登録する（Search Console から取り込める）
-- [ ] 構造化データ（JSON-LD、監督ページに人物）：入れるか決める。画面の文章は変わらない
 
 ## プレビュー
 - [x] プレビューのファイル数（上限511）：`make preview` で、監督ページを影響の線の多い上位170人に絞った `dist-preview/`（506ファイル）を作る（2026-12-17）。ページやアセットを足したら、`files:` の数を見て人数を調整する。Artifact への公開は、まだやっていない
