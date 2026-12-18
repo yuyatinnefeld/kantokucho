@@ -66,8 +66,10 @@
 
 ## 公開・検索エンジン
 - [x] `sitemap.xml`・canonical・`x-default`・`robots.txt` の `Sitemap:` を入れた（2026-12-18。公開URL `SITE_URL` があるときだけ）
-- [ ] 独自ドメイン kantokucho.com の設定（DNS → Settings → Pages の Custom domain → HTTPS）。README「独自ドメイン」の順番で。ドメインの設定を先にしてからデプロイする
-- [ ] 公開後：Google Search Console と Bing Webmaster Tools に登録して sitemap を送信する
+- [x] 独自ドメイン kantokucho.com を設定した（DNS・HTTPS・www→無印の転送まで確認、2026-12-18）
+- [x] Google Search Console に登録した（2026-12-18。ドメイン、DNS の TXT で認証）
+- [ ] sitemap.xml を Search Console に送信する：先に push してデプロイし、https://kantokucho.com/sitemap.xml が開けるのを確かめてから
+- [ ] Bing Webmaster Tools にも登録する（Search Console から取り込める）
 - [ ] 構造化データ（JSON-LD、監督ページに人物）：入れるか決める。画面の文章は変わらない
 
 ## プレビュー
