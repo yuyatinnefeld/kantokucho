@@ -107,15 +107,37 @@
     // 線を減らした分、列を詰め直す（どの線も左から右へ流れるように）
     Object.keys(kept).forEach(function (id) { kept[id] = 0; });
     var kk = Object.keys(kept);
+    // 残した監督のあいだの線。輪（互いに影響し合う2人など）に入っている線かどうかを調べる
+    var keptEdges = DATA.influences.filter(function (e) {
+      return kept[e.from] !== undefined && kept[e.to] !== undefined && (leads[e.from] || picks.indexOf(e.from) >= 0) && (leads[e.to] || picks.indexOf(e.to) >= 0);
+    });
+    var cycleMemo = {};
+    function inCycle(e) {
+      var key = e.from + '>' + e.to;
+      if (cycleMemo[key] !== undefined) return cycleMemo[key];
+      var seen = {}, q = [e.to], found = false;
+      seen[e.to] = true;
+      while (q.length && !found) {
+        var c = q.shift();
+        for (var i = 0; i < keptEdges.length; i++) {
+          if (keptEdges[i].from !== c || seen[keptEdges[i].to]) continue;
+          if (keptEdges[i].to === e.from) { found = true; break; }
+          seen[keptEdges[i].to] = true; q.push(keptEdges[i].to);
+        }
+      }
+      return (cycleMemo[key] = found);
+    }
     for (var r3 = 0; r3 < kk.length; r3++) {
       var ch = false;
       DATA.influences.forEach(function (e) {
         if (kept[e.from] === undefined || kept[e.to] === undefined) return;
         if (!((leads[e.from] || picks.indexOf(e.from) >= 0) && (leads[e.to] || picks.indexOf(e.to) >= 0))) return;
-        // 輪になる線（互いに影響し合う2人など）で列がずれ続けないよう、推しから遠い側へ向かう線だけで詰める
+        // 輪になる線で列がずれ続けないよう、輪に入っている線は、推しから遠い側へ向かうものだけで詰める。
+        // 輪に入っていない線は、世代が同じでも必ず左から右へ流す（小津→田中絹代→溝口のように、同じ世代の2人をつなぐ線が消えないように）
         var gf = picks.indexOf(e.from) >= 0 ? 0 : gen[e.from], gt = picks.indexOf(e.to) >= 0 ? 0 : gen[e.to];
         var bothPicks = picks.indexOf(e.from) >= 0 && picks.indexOf(e.to) >= 0; // 推しが別の推しの源流なら、その左に並べる
-        if (!(gf > gt) && !bothPicks) return;
+        if (!(gf > gt) && !bothPicks && inCycle(e)) return;
+        if (picks.indexOf(e.from) >= 0 && !bothPicks) return; // 推しは、ほかの源流へ向かう線のために右端から動かさない（図が横に伸びすぎないように）
         if (kept[e.to] + 1 > kept[e.from] && kept[e.to] + 1 <= kk.length) { kept[e.from] = kept[e.to] + 1; ch = true; }
       });
       if (!ch) break;
@@ -227,20 +249,44 @@
     svg.style.minWidth = W + 'px';
     svg.setAttribute('aria-label', T.graphLabel + ' — ' + joinNames(picks));
 
+    // いちばん多くの推しにつながる源流（共通が最多）。その枠と、そこから推しへ向かう線は、ほかと色を変える
+    var maxN = 0;
+    Object.keys(reach).forEach(function (id) { maxN = Math.max(maxN, Object.keys(reach[id]).length); });
+    var topIds = {};
+    if (maxN >= 2) Object.keys(reach).forEach(function (id) { if (Object.keys(reach[id]).length === maxN) topIds[id] = true; });
+    var fromTop = {};
+    Object.keys(topIds).forEach(function (id) { fromTop[id] = true; });
+    for (var rr = 0; rr < Object.keys(gen).length; rr++) {
+      var more = false;
+      L.edges.forEach(function (e) { if (fromTop[e.from] && !fromTop[e.to]) { fromTop[e.to] = true; more = true; } });
+      if (!more) break;
+    }
+    // 2番目に多い源流（最多より少なく、2人以上につながる）も、別の色にする。最多の道すじと重なる線は、最多の色のまま
+    var secN = 0;
+    Object.keys(reach).forEach(function (id) { var k = Object.keys(reach[id]).length; if (k < maxN && k >= 2) secN = Math.max(secN, k); });
+    var secIds = {};
+    if (secN >= 2) Object.keys(reach).forEach(function (id) { if (Object.keys(reach[id]).length === secN) secIds[id] = true; });
+    var fromSec = {};
+    Object.keys(secIds).forEach(function (id) { fromSec[id] = true; });
+    for (var r4 = 0; r4 < Object.keys(gen).length; r4++) {
+      var more2 = false;
+      L.edges.forEach(function (e) { if (fromSec[e.from] && !fromSec[e.to]) { fromSec[e.to] = true; more2 = true; } });
+      if (!more2) break;
+    }
     var lines = el('g', { class: 'lines' });
     L.edges.forEach(function (e) {
       if (gen[e.from] <= gen[e.to]) return; // 列の決め方から、ここには来ないはず
       var a = { x: x(e.from) + TW, y: y[e.from] }, b = { x: x(e.to), y: y[e.to] };
       var mid = (a.x + b.x) / 2;
       var d = 'M' + a.x + ' ' + a.y + ' C ' + mid + ' ' + a.y + ', ' + mid + ' ' + b.y + ', ' + b.x + ' ' + b.y;
-      lines.appendChild(el('path', { d: d }));
+      lines.appendChild(el('path', fromTop[e.from] ? { d: d, class: 'top' } : fromSec[e.from] ? { d: d, class: 'second' } : { d: d }));
     });
     svg.appendChild(lines);
 
     var nodes = el('g');
     Object.keys(gen).forEach(function (id) {
       var n = reach[id] ? Object.keys(reach[id]).length : 0;
-      var cls = 'node' + (picks.indexOf(id) >= 0 ? ' pick' : '') + (n >= 2 ? ' shared' : '');
+      var cls = 'node' + (picks.indexOf(id) >= 0 ? ' pick' : '') + (n >= 2 ? ' shared' : '') + (topIds[id] ? ' top' : secIds[id] ? ' second' : '');
       var g = el('a', { class: cls, href: lineageHref(id), 'aria-label': name(id) });
       g.appendChild(el('rect', { x: x(id), y: y[id] - TH / 2, width: TW, height: TH, rx: TH / 2 }));
       g.appendChild(el('text', { x: x(id) + TW / 2, y: y[id], 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(name(id), TW, 13) + 'px' }, name(id)));

@@ -22,6 +22,12 @@
 #three .node.pick rect { fill: var(--accent-fill); stroke: var(--accent); }
 #three .node.pick text { fill: #fff; }
 #three .node.shared rect { stroke: var(--accent); stroke-width: 2; }
+#three .node.top rect { stroke: var(--terra); stroke-width: 3; }
+#three .lines path.top { stroke: var(--terra); stroke-width: 2; }
+#three .node.top .badge circle { fill: var(--terra); }
+#three .node.second rect { stroke: var(--mustard); stroke-width: 3; }
+#three .lines path.second { stroke: var(--mustard); stroke-width: 2; }
+#three .node.second .badge circle { fill: var(--mustard); }
 #three .badge circle { fill: var(--accent-fill); }
 #three .badge text { font: 700 11px var(--l-sans); fill: #fff; }
 .legend { margin: 15px 0 0; font-size: 13px; color: var(--sub); }

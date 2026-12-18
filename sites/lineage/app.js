@@ -516,11 +516,14 @@
     }
     var body = h('div', 'axes-body'); axesCard.appendChild(body);
     axesCard.hidden = false;
-    // 組み立てたあと、「芸術的共通点」の節（.axis-common）が画面の真ん中に来るよう送る。なければカード全体を真ん中に
+    // 組み立てたあと、「芸術的共通点」の節（.axis-common）が画面の真ん中より少し上に来るよう送る。なければカード全体を基準に
     KDATA.tags().then(function (J) {
       fillAxes(body, e, J);
       var target = axesCard.querySelector('.axis-common') || axesCard;
-      if (target.scrollIntoView) target.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      // 真ん中より60px上に（送りすぎない）。節が画面より高いときは、上端が80pxの位置に来るまで
+      var r = target.getBoundingClientRect();
+      var delta = Math.min(r.top + r.height / 2 - window.innerHeight / 2 - 60, r.top - 80);
+      window.scrollBy({ top: delta, behavior: 'smooth' });
     });
   }
   // 共通点・対比の線（影響の線がない組も含む）。ある線ならその線を、なければタグだけの組として開く
