@@ -1,0 +1,20 @@
+# ロドリゴ・ソロゴイェン
+id: rodrigo-sorogoyen
+wikidata: Q22926984   # 2026-12-19 に Wikidata の説明で確認
+name: { ja: "ロドリゴ・ソロゴイェン", en: "Rodrigo Sorogoyen" }
+country: ES  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1981
+died: null
+line: null
+genres: [thriller, drama, crime]
+themes: [corruption, power, guilt, loneliness, human-nature]
+settings: [urban, rural, coastal]
+artistic_identities: [realism, social-critical]
+films:
+  - { year: 2013, title: { ja: "Stockholm", en: "Stockholm" }, line: null }
+  - { year: 2016, title: { ja: "May God Save Us", en: "May God Save Us" }, line: null }
+  - { year: 2018, title: { ja: "The Realm", en: "The Realm" }, representative: true, line: null }
+  - { year: 2019, title: { ja: "Madre", en: "Madre" }, line: null }
+  - { year: 2022, title: { ja: "理想郷", en: "The Beasts" }, representative: true, line: null }
+  - { year: 2026, title: { ja: "The Beloved", en: "The Beloved" }, fresh: 2026-12-19, line: null }   # カンヌ2026コンペ（原題 El ser querido）。邦題未定

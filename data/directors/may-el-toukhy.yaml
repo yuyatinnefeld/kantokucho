@@ -1,0 +1,17 @@
+# メイ・エル＝トゥーキー
+id: may-el-toukhy
+wikidata: Q28108868   # 2026-12-19 に Wikidata の説明で確認
+name: { ja: "メイ・エル＝トゥーキー", en: "May el-Toukhy" }
+country: DK  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1977
+died: null
+line: null
+genres: [drama]
+themes: [desire, power, gender, family]
+settings: [interior, historical]
+artistic_identities: [realism, humanism]
+films:
+  - { year: 2015, title: { ja: "Long Story Short", en: "Long Story Short" }, line: null }
+  - { year: 2019, title: { ja: "Queen of Hearts", en: "Queen of Hearts" }, representative: true, line: null }
+  - { year: 2026, title: { ja: "Woman Unknown", en: "Woman Unknown" }, representative: true, fresh: 2026-12-19, line: null }   # ヴェネチア2026 金獅子賞。邦題未定

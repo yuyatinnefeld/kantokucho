@@ -1,0 +1,18 @@
+# ヴァレスカ・グリゼバッハ
+id: valeska-grisebach
+wikidata: Q101712   # 2026-12-19 に Wikidata の説明で確認
+name: { ja: "ヴァレスカ・グリゼバッハ", en: "Valeska Grisebach" }
+country: DE  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1968
+died: null
+line: null
+genres: [drama]
+themes: [desire, relationship, everyday-life, communication]
+settings: [rural, interior]
+artistic_identities: [realism, minimalism, poetic]
+films:
+  - { year: 2001, title: { ja: "Be My Star", en: "Be My Star" }, line: null }
+  - { year: 2006, title: { ja: "Longing", en: "Longing" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "Western", en: "Western" }, representative: true, line: null }
+  - { year: 2026, title: { ja: "The Dreamed Adventure", en: "The Dreamed Adventure" }, fresh: 2026-12-19, line: null }   # カンヌ2026 審査員賞。邦題未定

@@ -11,7 +11,6 @@ import { writePage, copyAssets, otherLang, kanBtn } from '../common.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = '../../';
-const NOW_YEARS = 1; // 「撮りたて」：今年を含めて何年さかのぼるか（1＝今年だけ）
 const YOUNG_AGE = 40; // 「若手の作品」：今年この年齢以下の、存命の監督
 
 export function buildShelves(data, out) {
@@ -34,17 +33,16 @@ export function buildShelves(data, out) {
   <ul>${items}</ul>
 </details>`;
     };
-    // 自動の棚：いま撮っている人（今年を含めて直近 NOW_YEARS 年に作品のある監督。新しい順）
-    const since = new Date().getFullYear() - (NOW_YEARS - 1);
+    // 自動の棚：撮りたて（週次更新で入れた作品＝作品に fresh: 日付 がある監督。新しい順。古い印は週次更新で外す）
     const now = data.directors
-      .map((d) => ({ d, f: [...(d.films || [])].filter((f) => f.year >= since).sort((a, b) => b.year - a.year)[0] }))
-      .filter((x) => x.f)
-      .sort((a, b) => b.f.year - a.f.year || pick(a.d.name, lang).localeCompare(pick(b.d.name, lang)));
+      .map((d) => ({ d, fs: (d.films || []).filter((f) => f.fresh).sort((x, y) => String(y.fresh).localeCompare(String(x.fresh)) || y.year - x.year) }))
+      .filter((x) => x.fs.length)
+      .sort((a, b) => String(b.fs[0].fresh).localeCompare(String(a.fs[0].fresh)) || b.fs[0].year - a.fs[0].year || pick(a.d.name, lang).localeCompare(pick(b.d.name, lang)));
     const nowShelf = {
       id: 'now-filming',
       name: { ja: '撮りたて', en: 'Fresh off the camera' },
-      about: { ja: `${since}年に新しい作品がある監督。`, en: `Directors with a new film in ${since}.` },
-      directors: now.map(({ d, f }) => ({ id: d.id, films: [{ year: f.year, ja: f.title.ja, en: f.title.en }] })),
+      about: { ja: 'このところ新しく入れた作品がある監督。', en: 'Directors with a film added lately.' },
+      directors: now.map(({ d, fs }) => ({ id: d.id, films: fs.map((f) => ({ year: f.year, ja: f.title.ja, en: f.title.en })) })),
     };
     // 自動の棚：若手の作品（今年 YOUNG_AGE 歳以下の、存命の監督。いちばん新しい作品を添える。若い順）
     const born = new Date().getFullYear() - YOUNG_AGE;
@@ -68,8 +66,9 @@ export function buildShelves(data, out) {
       const last = Math.max(...mine.map((x) => x.year), ...hist.map((x) => x.year));
       if (!Number.isFinite(last)) continue;
       const a = mine.find((x) => x.year === last);
-      if (a) { for (const id of a.directors) winners.push({ id, why, films: [{ year: last, ja: a.film.ja, en: a.film.en }] }); continue; }
+      if (a) { if (!a.fresh) continue; for (const id of a.directors) winners.push({ id, why, films: [{ year: last, ja: a.film.ja, en: a.film.en }] }); continue; }
       const h = hist.find((x) => x.year === last);
+      if (!h.fresh) continue; // 週次更新で fresh を付けた受賞だけ出す
       for (const n of h.by.split(/\s*;\s*/)) {
         const id = byName.get(normKey(n));
         winners.push(id ? { id, why, films: [{ year: last, ja: h.film, en: h.film }] } : { name: n, why, films: [{ year: last, ja: h.film, en: h.film }] });
@@ -79,7 +78,7 @@ export function buildShelves(data, out) {
     const winShelf = {
       id: 'recent-awards',
       name: { ja: '最近の受賞', en: 'Recent winners' },
-      about: { ja: '各映画祭の、いちばん新しい最高賞。新しい順。', en: 'The latest top prize at each festival, newest first.' },
+      about: { ja: 'このところ新しく入れた、各映画祭の最高賞。新しい順。', en: 'Top prizes added lately, newest first.' },
       directors: winners,
     };
     const cuts = [

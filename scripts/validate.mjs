@@ -76,6 +76,7 @@ export function validate(data = loadData()) {
         if (!/^https:\/\//.test(f.exec_source || '')) errors.push(`${fw}: exec には出典 exec_source（https の URL）が必須`);
       } else if (f.exec_source != null) errors.push(`${fw}: exec_source だけがある（exec が必要）`);
     }
+    for (const f of d.films || []) if (f.fresh != null && !/^\d{4}-\d{2}-\d{2}$/.test(String(f.fresh))) errors.push(`${where}: fresh は YYYY-MM-DD（${f.fresh}）`);
     const representativeCount = (d.films || []).filter((f) => f.representative).length;
     if (representativeCount > 3) errors.push(`${where}: representative は最大3本（現在 ${representativeCount} 本）`);
   }
