@@ -91,19 +91,35 @@ export function buildShelves(data, out) {
       { id: 'sound', shelves: shelves.filter((s) => s.cut === 'sound') }, // 音：耳で楽しむ
       { id: 'now', shelves: [now.length ? nowShelf : null, winners.length ? winShelf : null, young.length ? youngShelf : null].filter(Boolean) }, // 今の人：撮りたて・最近の受賞・若手の作品
     ].filter((c) => c.shelves.length);
-    const chips = `<nav class="chips cuts" aria-label="${t.shelvesCutsLabel}">${cuts.map((c) => `<a href="#cut-${c.id}">${t.shelvesCuts[c.id].name}</a>`).join('')}</nav>`;
     // 切り口は畳んでおき、＋で開く（上のチップから飛んだときは app.js が開く）
     const list = cuts.map((c) => `<details class="cut" id="cut-${c.id}">
   <summary><h2>${t.shelvesCuts[c.id].name}</h2><small>${c.shelves.length}</small><span class="cut-lead">${t.shelvesCuts[c.id].lead}</span></summary>
 ${c.shelves.map(shelfHtml).join('\n')}
 </details>`).join('\n');
 
+    // 今夜の一本：すべての切り口と棚から、選んだものの作品を1本ひく（見本）
+    const pickOf = (x) => {
+      const d = x.id && idx.byId.get(x.id);
+      return (x.films || []).map((f) => ({ d: d ? pick(d.name, lang) : x.name, href: d && hasPage(d) ? `../d/${d.id}/` : '', t: f[lang] || f.ja, y: f.year, why: x.why ? x.why[lang] : '' }));
+    };
+    const ASK = ['travel', 'mood', 'question', 'style', 'sound', 'film', 'now']; // 問いの選択肢にする切り口（この順に並べる）
+    const pool = ASK.map((id) => cuts.find((c) => c.id === id)).filter(Boolean).map((c) => ({
+      id: c.id, by: t.tonight.by[c.id], q: t.tonight.q2[c.id], lead: t.shelvesCuts[c.id].lead,
+      shelves: c.shelves.map((s) => ({ id: s.id, name: s.name[lang], about: s.about[lang], picks: s.directors.flatMap(pickOf) })).filter((s) => s.picks.length),
+    })).filter((c) => c.shelves.length);
+    const tn = t.tonight;
+    const tonight = pool.length ? `<section class="tonight" data-pool="${esc(JSON.stringify(pool))}" data-t="${esc(JSON.stringify({ q1: tn.q1, again: tn.again, restart: tn.restart, from: tn.from('{n}') }))}">
+  <div class="tonight-q"></div>
+  <div class="tonight-out" aria-live="polite"></div>
+  <div class="tonight-ctl" hidden></div>
+  <p class="tonight-all"><button type="button">${tn.all}<i class="chev"></i></button></p>
+</section>` : '';
     const body = `
 <section class="page-intro shelves-intro">
   <h1>${t.shelvesH1}</h1>
   <p>${t.shelvesLead}</p>
-  ${chips}
 </section>
+${tonight}
 <section class="shelves">
 ${list}
 </section>`;

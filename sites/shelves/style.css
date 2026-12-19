@@ -67,3 +67,52 @@ body .chips.cuts a::before, body .chips.cuts a::after { content: ''; position: a
 body .chips.cuts a::before { z-index: -2; background: var(--hf); }
 body .chips.cuts a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
 body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible { background: transparent; --hl: var(--ink); color: var(--ink); }
+
+/* 棚から一本：上半分は問いだけ。結果を主役にする */
+.tonight { margin: 40px 0 56px; }
+.tonight-step { display: flex; gap: 8px; margin: 0 0 14px; }
+.tonight-step i { width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--sub); }
+.tonight-step i.on { background: var(--sub); }
+.tonight-ask { margin: 0 0 32px; font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.5; letter-spacing: .04em; }
+.tonight-out p { margin: 0; }
+.tonight-from { font-size: 13px; letter-spacing: .08em; color: var(--sub); }
+.tonight-ctl { display: flex; }
+.tonight-ctl[hidden], .tonight-all[hidden] { display: none; }
+.tonight-link { font: inherit; font-size: 15px; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--line); padding: 0 0 2px; cursor: pointer; }
+.tonight-link:hover { color: var(--accent); border-bottom-color: currentColor; }
+.tonight-restart { color: var(--sub); }
+.tq-item { display: block; width: 100%; font: inherit; color: var(--ink); background: none; border: 0; cursor: pointer; text-align: left; }
+.tq-name { display: block; font-family: var(--serif); font-size: 24px; line-height: 1.4; }
+.tq-sub { display: block; margin-top: 4px; font-size: 13px; line-height: 1.7; color: var(--sub); }
+.tq-item:hover .tq-name, .tq-item:focus-visible .tq-name { color: var(--accent); }
+/* 問いの答え：番号つきの目次。罫線で区切るだけで、枠は付けない */
+.tq-index { border-top: 1px solid var(--ink); }
+.tq-index .tq-item { display: grid; grid-template-columns: 48px 1fr auto; align-items: baseline; gap: 4px 12px; padding: 18px 4px; border-bottom: 1px solid var(--hair); }
+.tq-no { font-family: var(--serif); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tq-index .tq-name { font-size: 28px; }
+.tq-index .tq-sub { grid-column: 2; margin-top: 0; }
+.tq-ar { grid-row: 1; grid-column: 3; justify-self: end; width: 9px; height: 9px; margin-right: 6px; border-top: 1.5px solid var(--muted); border-right: 1.5px solid var(--muted); transform: rotate(45deg); transition: transform .2s, border-color .2s; }
+.tq-index .tq-item:hover { background: var(--hover); }
+.tq-index .tq-item:hover .tq-ar { transform: translateX(5px) rotate(45deg); border-color: var(--terra); }
+@media (min-width: 900px) { .tq-index .tq-item { grid-template-columns: calc(4% + 48px) 1fr auto; padding-left: 1%; padding-right: 6%; } }
+/* 結果：上から、ひとこと（大）→ 作品名（大）→ 年 → 監督 → 棚の名前 */
+.tonight-why { max-width: 760px; margin: 0 0 28px !important; padding: 2px 0 2px 20px; border-left: 3px solid var(--mustard); text-align: left; font-family: var(--serif); font-size: 30px; line-height: 1.6; color: var(--ink); }
+.tonight-film { margin: 0 0 14px !important; font-family: var(--serif); font-size: 52px; line-height: 1.25; }
+.tonight-year { font-size: 16px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.tonight-dir { margin-top: 2px !important; font-size: 17px; }
+.tonight-dir a { color: var(--link); border-bottom: 1px solid var(--line); text-decoration: none; }
+.tonight-dir a:hover { color: var(--accent); border-bottom-color: currentColor; }
+.tonight-from { margin-top: 22px !important; font-size: 13px; letter-spacing: .1em; color: var(--sub); }
+.tonight-out:not(:empty) { margin-top: 8px; padding: 28px 24px 26px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hair); background: var(--card); }
+/* 操作：「もう一本」は塗りの大きなボタン、「はじめから」は控えめな文字リンク */
+.tonight-ctl { justify-content: flex-start; align-items: center; gap: 24px; margin-top: 26px; }
+.tonight-again { font: inherit; font-size: 17px; padding: 12px 30px; border: 0; border-radius: 999px; background: var(--accent-fill); color: var(--paper); cursor: pointer; }
+.tonight-again:hover { background: var(--terra); }
+/* 「棚をぜんぶ見る」：枠も下線もなく、小さなシェブロンだけ */
+.tonight-all { margin: 40px 0 0; }
+.tonight-all button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 14px; letter-spacing: .08em; color: var(--sub); background: none; border: 0; padding: 4px 0; cursor: pointer; }
+.tonight-all .chev { width: 7px; height: 7px; margin-top: -3px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .2s; }
+.tonight-all button:hover { color: var(--accent); }
+.tonight-all button:hover .chev { transform: translateY(3px) rotate(45deg); }
+details.cut[hidden] { display: none; }
+@media (max-width: 640px) { .tonight-ask { font-size: 20px; margin-bottom: 24px; } .tonight-why { font-size: 20px; } .tonight-film { font-size: 34px; } .tq-index .tq-name { font-size: 24px; } }

@@ -176,10 +176,11 @@ export const T = {
     movesOf: 'Movement',
 
     // 棚
-    shelvesTitle: 'Shelves',
-    shelvesH1: 'Film shelves, sorted many ways.',
-    shelvesLead: 'Like a journey, by feel, by question. The same film looks different depending on the shelf it sits on.',
-    shelvesDescription: 'Films and directors from many angles: by feel, by question, and who is still shooting.',
+    shelvesTitle: 'One from the Shelf',
+    shelvesH1: 'Which film today?',
+    tonight: { all: 'See all shelves', again: 'Another one', restart: 'Start over', from: (n) => `From the shelf “${n}”`, q1: 'What shall we choose by?', by: { mood: 'By mood', travel: 'By journey', question: 'By question', style: 'By the look', sound: 'By sound', film: 'By encounter', now: 'By what’s new' }, q2: { mood: 'What mood are you in?', travel: 'Where do you want to go?', question: 'What is on your mind?', style: 'What kind of picture?', sound: 'What do you want to hear?', film: 'What kind of one film?', now: 'Which one?' } },
+    shelvesLead: 'Answer two questions, and one film comes off the shelf.',
+    shelvesDescription: 'Answer two questions and get one film from the shelves: by mood, by journey, by question.',
     shelvesCutsLabel: 'Angles',
     shelvesCuts: {
       mood: { name: 'By feel', lead: 'Find films by mood and texture.' },
@@ -362,10 +363,11 @@ export const T = {
     movesOf: '仲間',
 
     // 棚
-    shelvesTitle: '棚',
-    shelvesH1: 'いろんな切り口で並べた、映画の棚。',
-    shelvesLead: '旅するように、肌ざわりで、問いで。同じ映画も、どの棚に置くかで違って見えます。',
-    shelvesDescription: '肌ざわり、問い、いま撮っている人。いろんな切り口で映画と監督を知る棚。',
+    shelvesTitle: '棚から一本',
+    shelvesH1: '今日はどの一本？',
+    tonight: { all: '棚をぜんぶ見る', again: 'もう一本', restart: 'はじめから', from: (n) => `「${n}」の棚から`, q1: '何で選びますか？', by: { mood: '気分で', travel: '旅で', question: '問いで', style: '画面で', sound: '音で', film: '出会いで', now: '新しさで' }, q2: { mood: 'どんな気分ですか？', travel: 'どこへ行きたいですか？', question: '今、何が気になっていますか？', style: 'どんな画面が観たいですか？', sound: 'どんな音を聴きたいですか？', film: 'どんな一本が観たいですか？', now: 'どれにしますか？' } },
+    shelvesLead: '2つ答えると、棚から一本が出ます。',
+    shelvesDescription: '2つの問いに答えると、棚から映画が一本出ます。気分で、旅で、問いで。',
     shelvesCutsLabel: '切り口',
     shelvesCuts: {
       mood: { name: '肌ざわり', lead: '映画を気分や手ざわりで探す。' },
