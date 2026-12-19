@@ -448,7 +448,7 @@
       table.appendChild(head);
       function row(label, cellFn) {
         var tr = h('tr'); tr.appendChild(h('th', 'rowh', label));
-        picks.forEach(function (id) { var td = h('td'); cellFn(td, id); tr.appendChild(td); });
+        picks.forEach(function (id) { var td = h('td'); td.setAttribute('data-label', name(id)); cellFn(td, id); tr.appendChild(td); });
         table.appendChild(tr);
       }
       row(T.rowBorn, function (td, id) { var d = byId[id]; td.textContent = [d.country ? pick(d.country) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
