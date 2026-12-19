@@ -244,10 +244,15 @@
     var c = forRoot(rootSel, Object.keys(base.reach[rootSel]).map(Number)), gen = c.gen;
     LEADS = c.leads;
     var L = layout(gen), y = L.y;
-    var W = PAD * 2 + (L.maxG + 1) * TW + L.maxG * GAP;
-    function x(id) { return PAD + (L.maxG - gen[id]) * (TW + GAP); }
+    // 狭い画面では、列のあいだを詰める（文字の大きさは、できるだけ変えない）
+    var narrow = window.matchMedia('(max-width: 700px)').matches, gapW = narrow ? 28 : GAP;
+    var W = PAD * 2 + (L.maxG + 1) * TW + L.maxG * gapW;
+    function x(id) { return PAD + (L.maxG - gen[id]) * (TW + gapW); }
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + L.H);
-    svg.style.minWidth = W + 'px';
+    // 狭い画面では、図を少し縮める（画面の幅に合わせる。ただし文字が小さくなりすぎないよう、8割までに止める。入りきらない分は横に動かす）
+    var avail = (svg.parentNode && svg.parentNode.clientWidth) || (window.innerWidth - 32);
+    var shrink = narrow ? Math.max(0.8, Math.min(1, (avail - 16) / W)) : 1;
+    svg.style.minWidth = Math.round(W * shrink) + 'px';
     svg.setAttribute('aria-label', T.graphLabel + ' — ' + name(rootSel));
 
     // 源流ナビ：前へ・次へ、いまの源流の名前と誰の源流か、源流の一覧（横にスクロール）
