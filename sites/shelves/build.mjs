@@ -11,8 +11,7 @@ import { writePage, copyAssets, otherLang, kanBtn } from '../common.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = '../../';
-const YOUNG_AGE = 40; // 「若手の作品」：今年この年齢以下の、存命の監督
-const YOUNG_MAX = 20; // 「若手の作品」：多すぎるので、新しい作品の順に絞る人数
+const YOUNG_BORN = 1990; // 「若手の作品」：この年以降に生まれた、存命の監督
 
 export function buildShelves(data, out) {
   const shelves = data.shelves || [];
@@ -45,18 +44,16 @@ export function buildShelves(data, out) {
       about: { ja: 'このところ新しく入れた作品がある監督。', en: 'Directors with a film added lately.' },
       directors: now.map(({ d, fs }) => ({ id: d.id, films: fs.map((f) => ({ year: f.year, ja: f.title.ja, en: f.title.en })) })),
     };
-    // 自動の棚：若手の作品（今年 YOUNG_AGE 歳以下の、存命の監督。いちばん新しい作品を添える。若い順）
-    const born = new Date().getFullYear() - YOUNG_AGE;
+    // 自動の棚：若手の作品（YOUNG_BORN 年以降に生まれた、存命の監督。いちばん新しい作品を添える。新しい作品の順）
+    const born = YOUNG_BORN;
     const young = data.directors
       .filter((d) => d.born >= born && !d.died && (d.films || []).length)
       .map((d) => ({ d, f: [...d.films].sort((a, b) => b.year - a.year)[0] }))
-      .sort((a, b) => b.f.year - a.f.year || b.d.born - a.d.born)
-      .slice(0, YOUNG_MAX)
-      .sort((a, b) => b.d.born - a.d.born || pick(a.d.name, lang).localeCompare(pick(b.d.name, lang)));
+      .sort((a, b) => b.f.year - a.f.year || b.d.born - a.d.born);
     const youngShelf = {
       id: 'young',
       name: { ja: '若手の作品', en: 'Young directors' },
-      about: { ja: `${born}年以降に生まれた監督の、いちばん新しい作品（新しい作品の多い順に${YOUNG_MAX}人まで）。若い順。`, en: `The latest film by directors born in ${born} or later (up to ${YOUNG_MAX}, most recent first), youngest first.` },
+      about: { ja: `${born}年以降に生まれた監督の、いちばん新しい作品。新しい作品の順。`, en: `The latest film by directors born in ${born} or later, newest film first.` },
       directors: young.map(({ d, f }) => ({ id: d.id, films: [{ year: f.year, ja: f.title.ja, en: f.title.en }] })),
     };
     // 自動の棚：最近の受賞（各映画祭の、いちばん新しい年の最高賞。サイトの監督はリンク、いない人は名前だけ。映画祭の並び順）
