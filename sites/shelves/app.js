@@ -66,12 +66,13 @@
     do { r = all[Math.floor(Math.random() * all.length)]; } while (all.length > 1 && r === last);
     last = r;
     qBox.textContent = ''; out.textContent = '';
-    if (r.why) out.appendChild(el('p', 'tonight-why', r.why));
+    if (shelf.about) out.appendChild(el('p', 'tonight-about', shelf.about));
     out.appendChild(el('p', 'tonight-film', r.t));
     out.appendChild(el('p', 'tonight-year', r.y));
     var who;
     if (r.href) { who = el('a', null, r.d); who.href = r.href; } else who = el('span', null, r.d);
     var line = el('p', 'tonight-dir'); line.appendChild(who); out.appendChild(line);
+    if (r.why) out.appendChild(el('p', 'tonight-why', r.why));
     out.appendChild(el('p', 'tonight-from', T.from.replace('{n}', shelf.name)));
     ctl.textContent = '';
     ctl.appendChild(btn('↻ ' + T.again, 'tonight-again', draw));

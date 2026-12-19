@@ -96,7 +96,8 @@ body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible {
 .tq-index .tq-item:hover .tq-ar { transform: translateX(5px) rotate(45deg); border-color: var(--terra); }
 @media (min-width: 900px) { .tq-index .tq-item { grid-template-columns: calc(4% + 48px) 1fr auto; padding-left: 1%; padding-right: 6%; } }
 /* 結果：上から、ひとこと（大）→ 作品名（大）→ 年 → 監督 → 棚の名前 */
-.tonight-why { max-width: 760px; margin: 0 0 28px !important; padding: 2px 0 2px 20px; border-left: 3px solid var(--mustard); text-align: left; font-family: var(--serif); font-size: 30px; line-height: 1.6; color: var(--ink); }
+.tonight-about { margin: 0 0 22px !important; font-family: var(--serif); font-size: 28px; line-height: 1.5; color: var(--ink); }
+.tonight-why { max-width: 760px; margin: 18px 0 0 !important; padding: 2px 0 2px 20px; border-left: 3px solid var(--mustard); text-align: left; font-family: var(--serif); font-size: 16px; line-height: 1.7; color: var(--ink); }
 .tonight-film { margin: 0 0 14px !important; font-family: var(--serif); font-size: 52px; line-height: 1.25; }
 .tonight-year { font-size: 16px; color: var(--sub); font-variant-numeric: tabular-nums; }
 .tonight-dir { margin-top: 2px !important; font-size: 17px; }
@@ -115,4 +116,4 @@ body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible {
 .tonight-all button:hover { color: var(--accent); }
 .tonight-all button:hover .chev { transform: translateY(3px) rotate(45deg); }
 details.cut[hidden] { display: none; }
-@media (max-width: 640px) { .tonight-ask { font-size: 20px; margin-bottom: 24px; } .tonight-why { font-size: 20px; } .tonight-film { font-size: 34px; } .tq-index .tq-name { font-size: 24px; } }
+@media (max-width: 640px) { .tonight-ask { font-size: 20px; margin-bottom: 24px; } .tonight-about { font-size: 21px; } .tonight-why { font-size: 15px; } .tonight-film { font-size: 34px; } .tq-index .tq-name { font-size: 24px; } }
