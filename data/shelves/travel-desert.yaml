@@ -1,0 +1,13 @@
+# 棚：砂漠と中東。※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-desert
+order: 47
+cut: travel   # 切り口：映画で旅する
+name: { ja: "砂漠と中東", en: "Desert and Middle East" }
+about: { ja: "乾いた土地を、国境をこえて。", en: "Dry land, borders crossed." }
+directors:
+  - { id: david-lean, why: { ja: "砂漠の果てに、ひとりの男が立つ。", en: "At the desert edge, one man stands." }, films: [{ year: 1962, ja: "アラビアのロレンス", en: "Lawrence of Arabia" }] }
+  - { id: denis-villeneuve, why: { ja: "中東の砂の記憶へ、双子が母の過去をたどる。", en: "Twins trace their mother's past across Middle Eastern sands." }, films: [{ year: 2010, ja: "灼熱の魂", en: "Incendies" }] }
+  - { id: hany-abu-assad, why: { ja: "ナブルスから、二人の青年が出発する。", en: "Two young men set out from Nablus." }, films: [{ year: 2005, ja: "パラダイス・ナウ", en: "Paradise Now" }] }
+  - { id: elia-suleiman, why: { ja: "ナザレの検問所で、恋が止まる。", en: "At a checkpoint, a love story halts." }, films: [{ year: 2002, ja: "D.I.", en: "Divine Intervention" }] }
+  - { id: nuri-bilge-ceylan, why: { ja: "アナトリアの夜の草原を、車列が行く。", en: "A convoy crosses the Anatolian night steppe." }, films: [{ year: 2011, ja: "昔々、アナトリアで", en: "Once Upon a Time in Anatolia" }] }
+  - { id: haifaa-al-mansour, why: { ja: "リヤドの路地で、少女が自転車を欲しがる。", en: "In a Riyadh alley, a girl wants a bike." }, films: [{ year: 2012, ja: "少女は自転車にのって", en: "Wadjda" }] }

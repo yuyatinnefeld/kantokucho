@@ -1,0 +1,12 @@
+# 棚：毒がある。※Claude の下書き。自分の感覚で入れ替えてよい
+id: poison
+order: 48
+name: { ja: "毒がある", en: "Venomous" }
+about: { ja: "笑っているうちに、居心地が悪くなる。", en: "You laugh, then start to squirm." }
+directors:
+  - { id: ruben-ostlund, why: { ja: "美術館の展示が、人の本性をあぶり出す。", en: "A museum piece exposes what people really are." }, films: [{ year: 2017, ja: "ザ・スクエア 思いやりの聖域", en: "The Square" }] }
+  - { id: yorgos-lanthimos, why: { ja: "女王の寵愛を、二人が奪い合う。", en: "Two women fight for the queen's favour." }, films: [{ year: 2018, ja: "女王陛下のお気に入り", en: "The Favourite" }] }
+  - { id: todd-solondz, why: { ja: "郊外の家々の闇を、笑って見せる。", en: "He laughs at the dark in suburban homes." }, films: [{ year: 1998, ja: "ハピネス", en: "Happiness" }] }
+  - { id: michael-haneke, why: { ja: "別荘で、二人組が家族をもてあそぶ。", en: "Two young men toy with a family at a villa." }, films: [{ year: 1997, ja: "ファニーゲーム", en: "Funny Games" }] }
+  - { id: billy-wilder, why: { ja: "炭鉱の事故を、記者が見世物にする。", en: "A reporter turns a mine accident into a show." }, films: [{ year: 1951, ja: "地獄の英雄", en: "Ace in the Hole" }] }
+  - { id: bong-joon-ho, why: { ja: "半地下の家族が、金持ちの家に入り込む。", en: "A basement family slips into a rich home." }, films: [{ year: 2019, ja: "パラサイト 半地下の家族", en: "Parasite" }] }

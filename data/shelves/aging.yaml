@@ -1,0 +1,13 @@
+# 棚：老いとは。※Claude の下書き。自分の感覚で入れ替えてよい
+id: aging
+order: 49
+cut: question   # 切り口：問い
+name: { ja: "老いとは", en: "What is old age" }
+about: { ja: "時間が、体と心を変えていく。", en: "Time reshapes body and mind." }
+directors:
+  - { id: ozu-yasujiro, why: { ja: "上京した老夫婦に、子どもたちは冷たい。", en: "Grown children are cold to their visiting parents." }, films: [{ year: 1953, ja: "東京物語", en: "Tokyo Story" }] }
+  - { id: ingmar-bergman, why: { ja: "老いた教授が、旅で自分の過去に出会う。", en: "An old professor meets his past on a trip." }, films: [{ year: 1957, ja: "野いちご", en: "Wild Strawberries" }] }
+  - { id: clint-eastwood, why: { ja: "頑固な老人が、隣家の若者と向き合う。", en: "A stubborn old man faces the youths next door." }, films: [{ year: 2008, ja: "グラン・トリノ", en: "Gran Torino" }] }
+  - { id: sarah-polley, why: { ja: "妻が忘れていくのを、夫が見守る。", en: "A husband watches his wife forget." }, films: [{ year: 2006, ja: "アウェイ・フロム・ハー 君を想う", en: "Away from Her" }] }
+  - { id: naomi-kawase, why: { ja: "老女の作るあんが、人をつなぐ。", en: "An old woman's bean paste ties people together." }, films: [{ year: 2015, ja: "あん", en: "Sweet Bean" }] }
+  - { id: pedro-almodovar, why: { ja: "老いた映画監督が、過去を思い返す。", en: "An aging director looks back on his past." }, films: [{ year: 2019, ja: "ペイン・アンド・グローリー", en: "Pain and Glory" }] }

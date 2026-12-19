@@ -90,7 +90,7 @@ export function validate(data = loadData()) {
     shelfIds.add(s.id);
     if (!s.name?.ja || !s.name?.en) errors.push(`${where}: name.ja と name.en は必須`);
     if (!s.about?.ja || !s.about?.en) errors.push(`${where}: about.ja と about.en は必須`);
-    if (s.cut != null && !['mood', 'question', 'debut', 'breakout', 'one', 'next', 'last', 'travel', 'style', 'sound'].includes(s.cut)) errors.push(`${where}: cut（切り口）は mood・question・debut・breakout・one・next・last・travel・style・sound のどれか（書かなければ mood）`);
+    if (s.cut != null && !['mood', 'question', 'debut', 'breakout', 'one', 'next', 'last', 'adapt', 'travel', 'style', 'sound'].includes(s.cut)) errors.push(`${where}: cut（切り口）は mood・question・debut・breakout・one・next・last・adapt・travel・style・sound のどれか（書かなければ mood）`);
     if (!Array.isArray(s.directors) || !s.directors.length) errors.push(`${where}: directors が空`);
     const seenHere = new Set();
     for (const [i, x] of (s.directors || []).entries()) {

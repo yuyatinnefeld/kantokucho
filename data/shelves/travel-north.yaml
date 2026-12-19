@@ -1,0 +1,12 @@
+# 棚：北の国。※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-north
+order: 43
+cut: travel   # 切り口：映画で旅する
+name: { ja: "北の国", en: "The North" }
+about: { ja: "雪と白夜と、長い沈黙。", en: "Snow, white nights and long silences." }
+directors:
+  - { id: ingmar-bergman, why: { ja: "孤島の夏の家で、二人の女が溶け合う。", en: "On a lonely island, two women blur into one." }, films: [{ year: 1966, ja: "仮面/ペルソナ", en: "Persona" }] }
+  - { id: aki-kaurismaki, why: { ja: "ヘルシンキの夜に、不器用な二人が出会う。", en: "Two awkward souls meet in a Helsinki night." }, films: [{ year: 2023, ja: "枯れ葉", en: "Fallen Leaves" }] }
+  - { id: andrey-zvyagintsev, why: { ja: "北の海辺で、一軒の家をめぐる争い。", en: "A fight over one house on a northern shore." }, films: [{ year: 2014, ja: "裁かれるは善人のみ", en: "Leviathan" }] }
+  - { id: joachim-trier, why: { ja: "オスロの一日を、青年がさまよい歩く。", en: "A young man wanders Oslo for a day." }, films: [{ year: 2011, ja: "オスロ、8月31日", en: "Oslo, August 31st" }] }
+  - { id: roy-andersson, why: { ja: "冷たい街の渋滞で、人々が立ち尽くす。", en: "People stand stuck in a cold city jam." }, films: [{ year: 2000, ja: "散歩する惑星", en: "Songs from the Second Floor" }] }

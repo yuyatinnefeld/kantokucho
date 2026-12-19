@@ -1,0 +1,12 @@
+# 棚：原作を超えた一本。※Claude の下書き。自分の感覚で入れ替えてよい
+id: adaptation
+order: 50
+cut: adapt   # 切り口：一本
+name: { ja: "原作を超えた一本", en: "Better than the book" }
+about: { ja: "小説を離れて、映画のほうが遠くへ行った。", en: "The film went further than the novel." }
+directors:
+  - { id: stanley-kubrick, why: { ja: "原作者が嫌っても、映画は傑作になった。", en: "The author hated it; the film endured." }, films: [{ year: 1980, ja: "シャイニング", en: "The Shining" }] }
+  - { id: francis-ford-coppola, why: { ja: "大衆小説を、一族の悲劇に作り替えた。", en: "A pulp novel became a family tragedy." }, films: [{ year: 1972, ja: "ゴッドファーザー", en: "The Godfather" }] }
+  - { id: andrei-tarkovsky, why: { ja: "SF小説を、記憶と罪の映画にした。", en: "A sci-fi novel became a film of memory and guilt." }, films: [{ year: 1972, ja: "惑星ソラリス", en: "Solaris" }] }
+  - { id: ridley-scott, why: { ja: "SF小説の問いを、雨の都市に広げた。", en: "A novel's question, spread over a rainy city." }, films: [{ year: 1982, ja: "ブレードランナー", en: "Blade Runner" }] }
+  - { id: paul-thomas-anderson, why: { ja: "石油小説の一部から、巨大な男を作った。", en: "From part of an oil novel, a towering man." }, films: [{ year: 2007, ja: "ゼア・ウィル・ビー・ブラッド", en: "There Will Be Blood" }] }

@@ -12,6 +12,7 @@ import { writePage, copyAssets, otherLang, kanBtn } from '../common.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = '../../';
 const YOUNG_AGE = 40; // 「若手の作品」：今年この年齢以下の、存命の監督
+const YOUNG_MAX = 20; // 「若手の作品」：多すぎるので、新しい作品の順に絞る人数
 
 export function buildShelves(data, out) {
   const shelves = data.shelves || [];
@@ -49,11 +50,13 @@ export function buildShelves(data, out) {
     const young = data.directors
       .filter((d) => d.born >= born && !d.died && (d.films || []).length)
       .map((d) => ({ d, f: [...d.films].sort((a, b) => b.year - a.year)[0] }))
+      .sort((a, b) => b.f.year - a.f.year || b.d.born - a.d.born)
+      .slice(0, YOUNG_MAX)
       .sort((a, b) => b.d.born - a.d.born || pick(a.d.name, lang).localeCompare(pick(b.d.name, lang)));
     const youngShelf = {
       id: 'young',
       name: { ja: '若手の作品', en: 'Young directors' },
-      about: { ja: `${born}年以降に生まれた監督の、いちばん新しい作品。若い順。`, en: `The latest film by directors born in ${born} or later, youngest first.` },
+      about: { ja: `${born}年以降に生まれた監督の、いちばん新しい作品（新しい作品の多い順に${YOUNG_MAX}人まで）。若い順。`, en: `The latest film by directors born in ${born} or later (up to ${YOUNG_MAX}, most recent first), youngest first.` },
       directors: young.map(({ d, f }) => ({ id: d.id, films: [{ year: f.year, ja: f.title.ja, en: f.title.en }] })),
     };
     // 自動の棚：最近の受賞（各映画祭の、いちばん新しい年の最高賞。サイトの監督はリンク、いない人は名前だけ。映画祭の並び順）
@@ -86,7 +89,7 @@ export function buildShelves(data, out) {
       { id: 'mood', shelves: shelves.filter((s) => (s.cut || 'mood') === 'mood') },
       { id: 'question', shelves: shelves.filter((s) => s.cut === 'question') },
       { id: 'style', shelves: shelves.filter((s) => s.cut === 'style') }, // 撮り方：カメラや編集の工夫
-      { id: 'film', shelves: shelves.filter((s) => ['debut', 'breakout', 'last', 'one', 'next'].includes(s.cut)) }, // 一本：最初の長編・出世作・最後の一本・幻の一本・次の一本
+      { id: 'film', shelves: shelves.filter((s) => ['debut', 'breakout', 'last', 'one', 'next', 'adapt'].includes(s.cut)) }, // 一本：最初の長編・出世作・最後の一本・幻の一本・次の一本・原作を超えた一本
       { id: 'sound', shelves: shelves.filter((s) => s.cut === 'sound') }, // 音：耳で楽しむ
       { id: 'now', shelves: [now.length ? nowShelf : null, winners.length ? winShelf : null, young.length ? youngShelf : null].filter(Boolean) }, // 今の人：撮りたて・最近の受賞・若手の作品
     ].filter((c) => c.shelves.length);

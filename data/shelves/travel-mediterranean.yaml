@@ -1,0 +1,13 @@
+# 棚：地中海。※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-mediterranean
+order: 44
+cut: travel   # 切り口：映画で旅する
+name: { ja: "地中海", en: "The Mediterranean" }
+about: { ja: "光と海と、午後の昼寝。", en: "Light, sea and an afternoon nap." }
+directors:
+  - { id: michael-cacoyannis, why: { ja: "クレタの浜辺で、男がダンスを踊る。", en: "On a Cretan beach, a man dances." }, films: [{ year: 1964, ja: "その男ゾルバ", en: "Zorba the Greek" }] }
+  - { id: michelangelo-antonioni, why: { ja: "島の岩場で、ひとりの女が消える。", en: "On a rocky island, a woman vanishes." }, films: [{ year: 1960, ja: "情事", en: "L'Avventura" }] }
+  - { id: roberto-rossellini, why: { ja: "火山の島で、異国の女が逃げ場を失う。", en: "On a volcanic island, a foreign woman has nowhere to run." }, films: [{ year: 1950, ja: "ストロンボリ", en: "Stromboli" }] }
+  - { id: abdellatif-kechiche, why: { ja: "南仏の港町で、一家がクスクスを囲む。", en: "A family gathers over couscous in a port town." }, films: [{ year: 2007, ja: "クスクス粒の秘密", en: "The Secret of the Grain" }] }
+  - { id: luca-guadagnino, why: { ja: "シチリアの島で、休暇が壊れていく。", en: "A holiday on a Sicilian island falls apart." }, films: [{ year: 2015, ja: "胸騒ぎのシチリア", en: "A Bigger Splash" }] }
+  - { id: paolo-sorrentino, why: { ja: "ナポリの海辺で、ひとりの女が育つ。", en: "A woman comes of age by the Naples sea." }, films: [{ year: 2024, ja: "パルテノペ ナポリの宝石", en: "Parthenope" }] }

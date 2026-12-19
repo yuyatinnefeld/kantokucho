@@ -1,0 +1,13 @@
+# 棚：香港と台北。※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-hk-taipei
+order: 46
+cut: travel   # 切り口：映画で旅する
+name: { ja: "香港と台北", en: "Hong Kong and Taipei" }
+about: { ja: "雨に濡れた、ふたつの路地。", en: "Two cities, two rain-wet alleys." }
+directors:
+  - { id: wong-kar-wai, why: { ja: "香港のアパートで、隣り合う二人が惹かれ合う。", en: "In a Hong Kong block, two neighbours drift together." }, films: [{ year: 2000, ja: "花様年華", en: "In the Mood for Love" }] }
+  - { id: fruit-chan, why: { ja: "香港の団地で、少年たちが走る。", en: "Boys run through a Hong Kong housing estate." }, films: [{ year: 1997, ja: "メイド・イン・ホンコン", en: "Made in Hong Kong" }] }
+  - { id: ann-hui, why: { ja: "香港の下町で、老いた家政婦を看る。", en: "In old Hong Kong, a man looks after his maid." }, films: [{ year: 2011, ja: "桃さんのしあわせ", en: "A Simple Life" }] }
+  - { id: edward-yang, why: { ja: "台北の家族を、三世代が見つめる。", en: "Three generations of a Taipei family look on." }, films: [{ year: 2000, ja: "ヤンヤン 夏の想い出", en: "Yi Yi" }] }
+  - { id: tsai-ming-liang, why: { ja: "台北のアパートで、三人がすれ違う。", en: "Three people miss each other in a Taipei flat." }, films: [{ year: 1994, ja: "愛情萬歳", en: "Vive L'Amour" }] }
+  - { id: hou-hsiao-hsien, why: { ja: "台北の夜を、女が浮遊していく。", en: "A woman drifts through the Taipei night." }, films: [{ year: 2001, ja: "ミレニアム・マンボ", en: "Millennium Mambo" }] }

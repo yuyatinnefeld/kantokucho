@@ -1,0 +1,13 @@
+# 棚：東南アジアの熱気。※Claude の下書き。自分の感覚で入れ替えてよい
+id: travel-southeast-asia
+order: 45
+cut: travel   # 切り口：映画で旅する
+name: { ja: "東南アジアの熱気", en: "Southeast Asian heat" }
+about: { ja: "湿った空気と、ネオンの路地。", en: "Damp air and neon alleys." }
+directors:
+  - { id: tran-anh-hung, why: { ja: "サイゴンの家の庭で、少女が育つ。", en: "A girl grows up in a Saigon house garden." }, films: [{ year: 1993, ja: "青いパパイヤの香り", en: "The Scent of Green Papaya" }] }
+  - { id: apichatpong-weerasethakul, why: { ja: "ジャングルの夜に、獣と人がまざる。", en: "In the jungle night, beast and man blur." }, films: [{ year: 2004, ja: "トロピカル・マラディ", en: "Tropical Malady" }] }
+  - { id: pen-ek-ratanaruang, why: { ja: "バンコクで、言葉の通じない二人が出会う。", en: "In Bangkok, two without a shared tongue meet." }, films: [{ year: 2003, ja: "地球で最後のふたり", en: "Last Life in the Universe" }] }
+  - { id: yeo-siew-hua, why: { ja: "シンガポールの埋立地で、失踪者を追う。", en: "On Singapore reclaimed land, a hunt for a missing man." }, films: [{ year: 2018, ja: "幻土", en: "A Land Imagined" }] }
+  - { id: brillante-mendoza, why: { ja: "マニラの夜に、ひとつの犯罪が運ばれる。", en: "A crime is carried through the Manila night." }, films: [{ year: 2009, ja: "Kinatay", en: "Kinatay" }] }
+  - { id: truong-minh-quy, why: { ja: "ベトナムの坑道で、二人の男が愛し合う。", en: "Two men love each other in a Vietnamese mine." }, films: [{ year: 2025, ja: "Viet and Nam", en: "Viet and Nam" }] }
