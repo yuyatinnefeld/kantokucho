@@ -18,8 +18,8 @@
 .back a { color: var(--sub); }
 .mv-hero { padding: 36px 0 8px; }
 .mv-hero .en { margin: 0; font-size: 13px; letter-spacing: .08em; color: var(--sub); }
-.mv-hero h1 { display: flex; align-items: center; gap: 12px; margin: 6px 0 0; }
-.mv-hero h1 .gdot { width: 14px; height: 14px; }
+.mv-hero h1, .mv-hero h2 { display: flex; align-items: center; gap: 12px; margin: 6px 0 0; font-size: clamp(22px, 4vw, 30px); font-family: var(--serif); font-weight: 400; line-height: 1.2; }
+.mv-hero h1 .gdot, .mv-hero h2 .gdot { width: 14px; height: 14px; }
 .mv-hero .meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 18px 0 0; font-size: 13px; color: var(--sub); }
 .mv-hero .meta a { color: var(--sub); }
 .mv-hero .about { margin: 24px 0 0; font-family: var(--serif); font-size: 17px; line-height: 1.9; }
@@ -118,3 +118,19 @@
 .mv-filter .cchip[aria-pressed="true"] { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
 .mv-more > summary { position: relative; border: 0; }
 .mv-more > summary::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: var(--g); -webkit-mask: var(--hand-circle-line) center/100% 100% no-repeat; mask: var(--hand-circle-line) center/100% 100% no-repeat; }
+
+/* 時代の帯で選んだ運動だけを濃く残す */
+.timeline.has-sel .tl-row:not(.sel) { opacity: .3; }
+.tl-row { transition: opacity .2s; }
+.tl-row.sel .nm { color: var(--accent); font-weight: 600; }
+.tl-row.sel .tl-bar { height: 12px; top: 1px; }
+.moves[hidden], .mv-detail[hidden] { display: none; }
+.mv-detail { margin-top: 24px; }
+
+/* 前・次の年代 */
+.mv-era-nav { display: flex; justify-content: space-between; gap: 16px; margin: 28px 0 8px; }
+.mv-era-nav[hidden], .moves[hidden] + .mv-era-nav { display: none; }
+.mv-era-nav button { font: inherit; font-size: 15px; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--line); padding: 0 0 2px; cursor: pointer; }
+.mv-era-nav button[hidden] { display: none; }
+.mv-era-nav button:last-child { margin-left: auto; }
+.mv-era-nav button:hover { color: var(--accent); border-bottom-color: currentColor; }

@@ -142,7 +142,7 @@ export const T = {
     movesH1: 'Directors who moved together.',
     movesLead: 'Film movements and groups, with the directors here who belonged to them. Tap a band or a name to open the movement. Membership is our pick, with one overview source per movement.',
     movesDescription: 'Film movements and the directors who belonged to them.',
-    movesTimeline: 'Timeline', movesAll: 'All', movesByRegion: 'Filter by region', movesTimelineNote: 'Years are approximate. A fading bar means the movement is still going.',
+    movesTimeline: 'Timeline', movesAll: 'All', movesByEra: 'Filter by when it began', movesPrevEra: (l) => `← Earlier: ${l}`, movesNextEra: (l) => `Next era: ${l} →`, movesEras: { pre1950: 'Before 1950', 1950: '1950s', 1960: '1960s', 1970: '1970s', 1980: '1980s', 1990: '1990s on' }, movesTimelineNote: 'Years are approximate. A fading bar means the movement is still going.',
     movesMembers: (n) => `${n} directors`,
     movesFirst: 'Start with', movesFirstFilm: (film, who, y) => `<i>${film}</i> (${who}, ${y})`,
     artistic: {
@@ -329,7 +329,7 @@ export const T = {
     movesH1: '同じ時代を、一緒に動いた監督たち。',
     movesLead: '映画の運動やグループと、そこにいた監督。帯や名前を押すと、その運動のページが開きます。誰を入れるかはこのサイトで決めていて、運動ごとに概要の出典を1つ付けています。',
     movesDescription: '映画運動と、そこにいた監督たち。',
-    movesTimeline: '時代の帯', movesAll: 'すべて', movesByRegion: '地域で絞りこむ', movesTimelineNote: '年はおおよそです。右へ薄れていく帯は、今も続いている運動です。',
+    movesTimeline: '時代の帯', movesAll: 'すべて', movesByEra: '始まった時代で絞りこむ', movesPrevEra: (l) => `← 前の年代：${l}`, movesNextEra: (l) => `次の年代：${l} →`, movesEras: { pre1950: '〜1949年', 1950: '1950年代', 1960: '1960年代', 1970: '1970年代', 1980: '1980年代', 1990: '1990年代〜' }, movesTimelineNote: '年はおおよそです。右へ薄れていく帯は、今も続いている運動です。',
     movesMembers: (n) => `${n}人`,
     movesFirst: 'まずはこの一本', movesFirstFilm: (film, who, y) => `『${film}』（${who}、${y}）`,
     artistic: {
