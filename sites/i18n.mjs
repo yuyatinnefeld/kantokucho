@@ -111,19 +111,22 @@ export const T = {
     yearJs: { pick: 'Choose a year', title: '{year} — Same year — Kantokuchō', bar: '{year}: {n} films', line1: 'The year {d1} made “{f1}”.', line2: 'The year {d1} made “{f1}”, {d2} made “{f2}”.', line3: 'The year {d1} made “{f1}”, {d2} made “{f2}” and {d3} made “{f3}”.', noFilms: 'No films from this year on the site yet.', count: 'Films: {n} · Directors born: {m}', region: 'Region', all: 'All regions', age: 'age {n}', more: '{n} more ›', less: 'Show less', bornHead: 'Born this year', bornMore: 'and {n} more', sep: ', ' },
 
     // 好きな5人
-    threeTitle: 'Compare lineages',
-    threeH1: 'What do your favourites have in common?',
-    threeLead: 'Pick up to five. We follow the directors your favourites looked up to, four generations back, into one family tree. Roots they share are circled in red.',
-    threeDescription: 'Pick up to five favorite directors and see where they came from.',
+    threeTitle: 'Shared ground and roots',
+    threeH1: 'What your favourite directors share, and where it comes from.',
+    threeSteps: ['Pick three favourites (up to five)', 'See what they share and where it comes from', 'Meet directors you might like'],
+    threeDescription: 'Pick up to five favorite directors to see what they share, the lineage behind them, and other directors you might like.',
     threeJs: {
-      pickLabel: 'Directors', peopleUnit: ' directors', clear: 'Clear', hint0: 'Pick a director you love.', hint1: 'Pick one more to find the roots they share.', hintMore: 'Up to five. Tap a name above to remove it.', hintFull: 'Five picked. Tap a name to remove it.', tryLabel: 'Or start from', allLabel: 'Choose from everyone', remove: 'Remove',
+      pickLabel: 'Directors', peopleUnit: ' directors', clear: 'Clear', hint0: 'Pick a director you love. Three is a good number.', hint1: 'Pick one more and you will see what they share.', hintMore: 'Up to five. Tap a name above to remove it.', hintFull: 'Five picked. Tap a name to remove it.', tryLabel: 'Or start from', allLabel: 'Choose from everyone', remove: 'Remove',
       rootAll: 'All {n} of your picks lead back to {name}.', rootSome: '{k} of your {n} picks ({names}) lead back to {name}.', rootGen: 'Up to {g} generations back.', rootGen1: 'One generation back.', rootNone: 'Your picks don’t share a root yet.',
       sharedHeading: 'Shared roots', noShared: 'No shared roots found yet.', sharedBy: 'behind {names}', all: 'All of them',
       graphLabel: 'Merged lineage of your picks',
-      compareHeading: 'Side by side', compareLead: 'Filled tags are shared by every pick; outlined tags by some of them.',
+      suggestHeading: '03 — You might also like', suggestLeadAll: 'Directors who have everything your {n} picks share: {tags}.', suggestLeadSome: 'Your {n} picks share {tags}. No one has all of them, so these directors have {k} or more.', suggestLead: 'Directors who share genre, themes and artistic identity with your {n} picks.', suggestWith: 'Overlaps with {names}', suggestClosest: 'Closest to {names}', suggestMore: 'Show {n} more', suggestSearch: 'Search with these shared tags →',
+      exLabel: 'Try an example', exNames: ['3 American masters', '3 Japanese masters', '3 European masters'], slotN: '+ Pick #{n}', slotMore: '+ One more (up to five)',
+      treeHeading: '02 — Family tree', navPrev: 'Previous root', navNext: 'Next root', navCount: 'Root {i} of {n}', jumpLabel: 'On this page', jumpCompare: 'Side by side', jumpTree: 'Family tree', jumpSuggest: 'You might also like',
+      compareHeading: '01 — Side by side', compareLead: 'Filled tags are shared by every pick; outlined tags by some of them.',
       rowBorn: 'Country · born', rowWorks: 'Key films', rowGenre: 'Genre', rowForm: 'Form', rowTheme: 'Themes', rowIdentity: 'Artistic identity', rowSetting: 'Setting', rowMovement: 'Movement',
       contrastHeading: 'Same theme, different approach', contrastLine: '{themes} are shared. {a} comes to it through {ai}; {b} through {bi}.',
-      title: '{names} — Picks — Kantokuchō', legend: 'Red outline: shared by two or more of your picks. Only the lines that lead to them are shown.',
+      title: '{names} — Picks — Kantokuchō', legend: 'The terracotta outline is the root you are viewing. The lines show how it leads to your picks.',
     },
 
 
@@ -294,19 +297,22 @@ export const T = {
     yearJs: { pick: '年を選ぶ', title: '{year}年｜同じ年｜監督帳', bar: '{year}年 {n}本', line1: '{d1}が『{f1}』を撮っていた年。', line2: '{d1}が『{f1}』を撮っていた年、{d2}は『{f2}』を撮っていた。', line3: '{d1}が『{f1}』を撮っていた年、{d2}は『{f2}』を、{d3}は『{f3}』を撮っていた。', noFilms: 'この年の作品は、まだこのサイトにありません。', count: '{n}本 ・ 生まれた監督 {m}人', region: '地域', all: 'すべての地域', age: '{n}歳', more: 'ほか {n}本 ›', less: '閉じる', bornHead: 'この年に生まれた', bornMore: 'ほか{n}人', sep: '、' },
 
     // 好きな5人
-    threeTitle: '系譜をくらべる',
-    threeH1: '好きな監督たちの、共通のルーツ。',
-    threeLead: '最大5人まで選べます。推しが推していた監督を4世代たどって、一枚の系譜にします。推し同士に共通するルーツは赤丸です。',
-    threeDescription: '推しの監督を5人まで選ぶと、推しの推しをたどった系譜が1枚になる。',
+    threeTitle: '共通点と源流',
+    threeH1: '好きな監督たちの、共通点と源流。',
+    threeSteps: ['好きな監督を3人選ぶ（最大5人）', '共通点と源流が見える', 'こんな監督もいます'],
+    threeDescription: '好きな監督を5人まで選ぶと、タグの共通点と、ルーツをたどった系譜が分かり、共通点を持つほかの監督も出てくる。',
     threeJs: {
-      pickLabel: '監督', peopleUnit: '人', clear: '選び直す', hint0: '好きな監督を1人選んでください。', hint1: 'もう1人選ぶと、共通の源流が分かります。', hintMore: '5人まで選べます。名前を押すと外せます。', hintFull: '5人選びました。名前を押すと外せます。', tryLabel: 'ここから始める', allLabel: '全員から選ぶ', remove: '外す',
+      pickLabel: '監督', peopleUnit: '人', clear: '選び直す', hint0: '好きな監督を選んでください。3人がおすすめです。', hint1: 'もう1人選ぶと、共通点が見えます。', hintMore: '5人まで選べます。名前を押すと外せます。', hintFull: '5人選びました。名前を押すと外せます。', tryLabel: 'ここから始める', allLabel: '全員から選ぶ', remove: '外す',
       rootAll: 'あなたの{n}人は、みんな{name}につながる。', rootSome: '{n}人のうち{k}人（{names}）は、{name}につながる。', rootGen: 'いちばん遠い推しから{g}世代さかのぼったところ。', rootGen1: 'どの推しからも、ひとつ前の世代。', rootNone: 'あなたの推しには、まだ共通の源流がありません。',
       sharedHeading: '共通の源流', noShared: '共通の源流はまだ見つかりません。', sharedBy: '{names}の源流', all: '全員',
       graphLabel: '選んだ監督の系譜',
-      compareHeading: '並べて比べる', compareLead: '塗りのタグは、選んだ全員に共通。枠だけのタグは、一部の人に共通です。',
+      suggestHeading: '03 — こんな監督もいます', suggestLeadAll: '選んだ{n}人に共通する「{tags}」を、すべて持つ監督です。', suggestLeadSome: '選んだ{n}人に共通する「{tags}」を、すべて持つ監督はいないので、{k}つ以上を持つ監督です。', suggestLead: '選んだ{n}人と、ジャンル・テーマ・表現上の個性が重なる監督です。', suggestWith: '{names}と重なります', suggestClosest: 'いちばん近い：{names}', suggestMore: 'さらに{n}人を表示', suggestSearch: '共通するタグでさがす →',
+      exLabel: '例で試す', exNames: ['アメリカの巨匠3人', '日本の巨匠3人', 'ヨーロッパの巨匠3人'], slotN: '＋ {n}人目', slotMore: '＋ もう1人（最大5人）',
+      treeHeading: '02 — 系譜', navPrev: '前の源流', navNext: '次の源流', navCount: '源流 {i} / {n}', jumpLabel: 'このページの内容', jumpCompare: '並べて比べる', jumpTree: '系譜', jumpSuggest: 'こんな監督もいます',
+      compareHeading: '01 — 並べて比べる', compareLead: '塗りのタグは、選んだ全員に共通。枠だけのタグは、一部の人に共通です。',
       rowBorn: '国・生年', rowWorks: '代表作品', rowGenre: 'ジャンル', rowForm: '形式', rowTheme: 'テーマ', rowIdentity: '表現上の個性', rowSetting: '世界観', rowMovement: '運動',
       contrastHeading: '同じテーマ、ちがうアプローチ', contrastLine: '「{themes}」は共通。{a}は{ai}、{b}は{bi}から向き合う。',
-      title: '{names}｜推し｜監督帳', legend: '赤丸：推し同士に共通するルーツ。図には、そこへつながる線だけを出しています。',
+      title: '{names}｜推し｜監督帳', legend: 'テラコッタの枠が、いま見ている源流です。線は、その源流から推しへのつながりです。',
     },
 
 

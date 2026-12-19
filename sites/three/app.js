@@ -21,10 +21,9 @@
   var svg = document.getElementById('three');
   var result = document.querySelector('.result');
   var sharedEl = document.querySelector('.shared'), sharedOpen = false;
-  var rootEl = document.querySelector('.root');
   var pickedEl = document.querySelector('.picked');
   var hintEl = document.querySelector('.hint');
-  var buttons = document.querySelectorAll('.choices button, .tries button');
+  var buttons = document.querySelectorAll('.choices button[data-id]');
   var picks = [];
   var LEADS = {};
   var baseTitle = document.title;
@@ -190,149 +189,244 @@
 
   // みんなの源流：世代の数を限らずにさかのぼり、いちばん多くの推しにつながる監督を1人選ぶ。
   // 同じ人数なら、いちばん遠い推しからの世代が少ない人、それも同じなら合計の世代が少ない人。
-  function commonRoot() {
-    var dist = {};
-    picks.forEach(function (p, i) {
-      var seen = {}, queue = [[p, 0]];
-      seen[p] = true;
-      while (queue.length) {
-        var cur = queue.shift();
-        DATA.influences.forEach(function (e) {
-          if (e.to !== cur[0] || seen[e.from]) return;
-          seen[e.from] = true;
-          if (picks.indexOf(e.from) < 0) (dist[e.from] = dist[e.from] || {})[i] = cur[1] + 1;
-          queue.push([e.from, cur[1] + 1]);
-        });
-      }
+  // 源流（rootId）から、つながる推しへの「いちばん短い道すじ」だけを取り出す（源流ごとに、小さな図を1つ作るため）
+  function forRoot(rootId, reachIdx) {
+    var targets = reachIdx.map(function (i) { return picks[i]; });
+    var par = {}, q = [[rootId, 0]];
+    par[rootId] = null;
+    while (q.length) {
+      var cur = q.shift();
+      if (cur[1] >= DEPTH) continue;
+      DATA.influences.forEach(function (e) { if (e.from === cur[0] && par[e.to] === undefined) { par[e.to] = cur[0]; q.push([e.to, cur[1] + 1]); } });
+    }
+    var S = {};
+    S[rootId] = true;
+    targets.forEach(function (p) {
+      if (par[p] === undefined) return;
+      for (var n = p; n !== null && n !== undefined; n = par[n]) S[n] = true;
     });
-    var best = null;
-    Object.keys(dist).forEach(function (id) {
-      var ds = Object.keys(dist[id]).map(function (i) { return dist[id][i]; });
-      var c = { id: id, who: Object.keys(dist[id]).map(Number), k: ds.length, far: Math.max.apply(null, ds), sum: ds.reduce(function (a, b) { return a + b; }, 0) };
-      if (c.k < 2) return;
-      if (!best || c.k > best.k || (c.k === best.k && (c.far < best.far || (c.far === best.far && c.sum < best.sum)))) best = c;
-    });
-    return best;
+    var ids = Object.keys(S), col = {};
+    ids.forEach(function (id) { col[id] = 0; });
+    for (var round = 0; round < ids.length; round++) {
+      var changed = false;
+      DATA.influences.forEach(function (e) {
+        if (S[e.from] === undefined || S[e.to] === undefined) return;
+        if (col[e.to] + 1 > col[e.from] && col[e.to] + 1 <= ids.length) { col[e.from] = col[e.to] + 1; changed = true; }
+      });
+      if (!changed) break;
+    }
+    return { gen: col, leads: S };
   }
-  function showRoot() {
-    rootEl.textContent = '';
-    var r = commonRoot();
-    if (!r) { rootEl.appendChild(document.createTextNode(T.rootNone)); rootEl.hidden = false; return; }
-    var text = r.k === picks.length ? T.rootAll : T.rootSome;
-    text = text.replace('{n}', picks.length).replace('{k}', r.k).replace('{names}', joinNames(r.who.sort().map(function (i) { return picks[i]; })));
-    var parts = text.split('{name}');
-    rootEl.appendChild(document.createTextNode(parts[0]));
-    var a = h('a', null, name(r.id)); a.href = lineageHref(r.id);
-    rootEl.appendChild(a);
-    rootEl.appendChild(document.createTextNode(parts[1] || ''));
-    rootEl.appendChild(h('small', null, r.far === 1 ? T.rootGen1 : T.rootGen.replace('{g}', r.far)));
-    rootEl.hidden = false;
-  }
+
+  var treeNavEl = document.querySelector('.tree-nav');
+  var rootSel = null; // いま図に出している源流
+  function selectRoot(id) { rootSel = id; draw(); }
 
   function draw() {
     while (svg.firstChild) svg.removeChild(svg.firstChild);
-    var c = collect(), gen = c.gen, reach = c.reach;
-    LEADS = c.leads;
+    var base = collect();
+    // 共通の源流（いちばん多くの推しにつながるもの）を、近い順に。図は、このうち1つずつ見せる
+    var topCount = 0;
+    Object.keys(base.reach).forEach(function (id) { topCount = Math.max(topCount, Object.keys(base.reach[id]).length); });
+    var shared = Object.keys(base.reach).filter(function (id) { return topCount >= 2 && Object.keys(base.reach[id]).length === topCount; });
+    shared.sort(function (a, b) { return base.gen[a] - base.gen[b] || (a < b ? -1 : 1); });
+    while (sharedEl.firstChild) sharedEl.removeChild(sharedEl.firstChild);
     // 共通の源流が1つもないときは、図に推しの名前は出さず、その旨だけを書く
-    var anyShared = Object.keys(reach).some(function (id) { return Object.keys(reach[id]).length >= 2; });
-    if (!anyShared) {
+    if (!shared.length) {
       svg.setAttribute('viewBox', '0 0 320 80'); // 携帯でも読める大きさになる幅
       svg.style.minWidth = '';
       svg.appendChild(el('text', { x: 160, y: 40, 'text-anchor': 'middle', 'dominant-baseline': 'central', class: 'none' }, T.noShared));
-      while (sharedEl.firstChild) sharedEl.removeChild(sharedEl.firstChild);
+      if (treeNavEl) { treeNavEl.hidden = true; treeNavEl.textContent = ''; }
       return;
     }
+    if (!rootSel || shared.indexOf(rootSel) < 0) rootSel = shared[0];
+    var idx = shared.indexOf(rootSel);
+    var c = forRoot(rootSel, Object.keys(base.reach[rootSel]).map(Number)), gen = c.gen;
+    LEADS = c.leads;
     var L = layout(gen), y = L.y;
     var W = PAD * 2 + (L.maxG + 1) * TW + L.maxG * GAP;
     function x(id) { return PAD + (L.maxG - gen[id]) * (TW + GAP); }
     svg.setAttribute('viewBox', '0 0 ' + W + ' ' + L.H);
     svg.style.minWidth = W + 'px';
-    svg.setAttribute('aria-label', T.graphLabel + ' — ' + joinNames(picks));
+    svg.setAttribute('aria-label', T.graphLabel + ' — ' + name(rootSel));
 
-    // いちばん多くの推しにつながる源流（共通が最多）。その枠と、そこから推しへ向かう線は、ほかと色を変える
-    var maxN = 0;
-    Object.keys(reach).forEach(function (id) { maxN = Math.max(maxN, Object.keys(reach[id]).length); });
-    var topIds = {};
-    if (maxN >= 2) Object.keys(reach).forEach(function (id) { if (Object.keys(reach[id]).length === maxN) topIds[id] = true; });
-    var fromTop = {};
-    Object.keys(topIds).forEach(function (id) { fromTop[id] = true; });
-    for (var rr = 0; rr < Object.keys(gen).length; rr++) {
-      var more = false;
-      L.edges.forEach(function (e) { if (fromTop[e.from] && !fromTop[e.to]) { fromTop[e.to] = true; more = true; } });
-      if (!more) break;
+    // 源流ナビ：前へ・次へ、いまの源流の名前と誰の源流か、源流の一覧（横にスクロール）
+    if (treeNavEl) {
+      treeNavEl.textContent = '';
+      var who = Object.keys(base.reach[rootSel]).map(function (i) { return picks[i]; });
+      var row = h('div', 'tree-nav-row');
+      var prev = h('button', 'tree-nav-btn', '← ' + T.navPrev); prev.type = 'button'; prev.disabled = shared.length < 2;
+      var next = h('button', 'tree-nav-btn', T.navNext + ' →'); next.type = 'button'; next.disabled = shared.length < 2;
+      prev.addEventListener('click', function () { selectRoot(shared[(idx - 1 + shared.length) % shared.length]); });
+      next.addEventListener('click', function () { selectRoot(shared[(idx + 1) % shared.length]); });
+      // 「3人のうち2人（濱口竜介・三宅唱）は、小津安二郎につながる。」の形。源流の名前は系譜ページへのリンク
+      var cur2 = h('p', 'tree-nav-cur');
+      var sentence = (who.length === picks.length ? T.rootAll : T.rootSome).replace('{n}', picks.length).replace('{k}', who.length).replace('{names}', joinNames(who));
+      var parts = sentence.split('{name}');
+      cur2.appendChild(document.createTextNode(parts[0]));
+      var ra = h('a', 'tree-nav-name', name(rootSel)); ra.href = lineageHref(rootSel); cur2.appendChild(ra);
+      cur2.appendChild(document.createTextNode(parts[1] || ''));
+      row.appendChild(prev); row.appendChild(cur2); row.appendChild(next);
+      treeNavEl.appendChild(row);
+      if (shared.length > 1) {
+        var strip = h('div', 'tree-nav-strip'); strip.setAttribute('role', 'group');
+        shared.forEach(function (id) {
+          var b = h('button', 'tree-nav-chip', name(id)); b.type = 'button';
+          b.setAttribute('aria-pressed', id === rootSel ? 'true' : 'false');
+          b.addEventListener('click', function () { selectRoot(id); });
+          strip.appendChild(b);
+        });
+        treeNavEl.appendChild(strip);
+        var on = strip.querySelector('[aria-pressed="true"]');
+        if (on && on.scrollIntoView) { strip.scrollLeft = Math.max(0, on.offsetLeft - strip.clientWidth / 2 + on.offsetWidth / 2); }
+      }
+      treeNavEl.hidden = false;
     }
-    // 2番目に多い源流（最多より少なく、2人以上につながる）も、別の色にする。最多の道すじと重なる線は、最多の色のまま
-    var secN = 0;
-    Object.keys(reach).forEach(function (id) { var k = Object.keys(reach[id]).length; if (k < maxN && k >= 2) secN = Math.max(secN, k); });
-    var secIds = {};
-    if (secN >= 2) Object.keys(reach).forEach(function (id) { if (Object.keys(reach[id]).length === secN) secIds[id] = true; });
-    var fromSec = {};
-    Object.keys(secIds).forEach(function (id) { fromSec[id] = true; });
-    for (var r4 = 0; r4 < Object.keys(gen).length; r4++) {
-      var more2 = false;
-      L.edges.forEach(function (e) { if (fromSec[e.from] && !fromSec[e.to]) { fromSec[e.to] = true; more2 = true; } });
-      if (!more2) break;
-    }
+
+    // 見ている源流から、推しへ向かう線は、色を変える
     var lines = el('g', { class: 'lines' });
     L.edges.forEach(function (e) {
       if (gen[e.from] <= gen[e.to]) return; // 列の決め方から、ここには来ないはず
       var a = { x: x(e.from) + TW, y: y[e.from] }, b = { x: x(e.to), y: y[e.to] };
       var mid = (a.x + b.x) / 2;
       var d = 'M' + a.x + ' ' + a.y + ' C ' + mid + ' ' + a.y + ', ' + mid + ' ' + b.y + ', ' + b.x + ' ' + b.y;
-      lines.appendChild(el('path', fromTop[e.from] ? { d: d, class: 'top' } : fromSec[e.from] ? { d: d, class: 'second' } : { d: d }));
+      lines.appendChild(el('path', { d: d, class: 'top' }));
     });
     svg.appendChild(lines);
 
     var nodes = el('g');
     Object.keys(gen).forEach(function (id) {
-      var n = reach[id] ? Object.keys(reach[id]).length : 0;
-      var cls = 'node' + (picks.indexOf(id) >= 0 ? ' pick' : '') + (n >= 2 ? ' shared' : '') + (topIds[id] ? ' top' : secIds[id] ? ' second' : '');
+      var cls = 'node' + (picks.indexOf(id) >= 0 ? ' pick' : '') + (id === rootSel ? ' top' : '');
       var g = el('a', { class: cls, href: lineageHref(id), 'aria-label': name(id) });
       g.appendChild(el('rect', { x: x(id), y: y[id] - TH / 2, width: TW, height: TH, rx: TH / 2 }));
       g.appendChild(el('text', { x: x(id) + TW / 2, y: y[id], 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(name(id), TW, 13) + 'px' }, name(id)));
-      if (n >= 2) {
-        var b = el('g', { class: 'badge' });
-        b.appendChild(el('circle', { cx: x(id) + TW - 6, cy: y[id] - TH / 2 + 2, r: 9 }));
-        b.appendChild(el('text', { x: x(id) + TW - 6, y: y[id] - TH / 2 + 2, 'text-anchor': 'middle', 'dominant-baseline': 'central' }, String(n)));
-        g.appendChild(b);
-      }
       nodes.appendChild(g);
     });
     svg.appendChild(nodes);
     var box = svg.parentNode;
-    if (box) box.scrollLeft = box.scrollWidth; // 選んだ監督（右端）が見えるように
-
-    // 共通の源流（2人以上）を、多い順・近い順に
-    while (sharedEl.firstChild) sharedEl.removeChild(sharedEl.firstChild);
-    var shared = Object.keys(reach).filter(function (id) { return Object.keys(reach[id]).length >= 2; });
-    shared.sort(function (a, b) { return Object.keys(reach[b]).length - Object.keys(reach[a]).length || gen[a] - gen[b]; });
-    if (shared.length) {
-      // 長くなるので、ふだんは折りたたむ（開いたかどうかは選び直しても覚えておく）
-      var det = h('details', 'shared-fold'); det.open = sharedOpen;
-      det.addEventListener('toggle', function () { sharedOpen = det.open; });
-      var sum = h('summary'), h2 = h('h2', null, T.sharedHeading);
-      h2.appendChild(h('span', 'count', String(shared.length)));
-      sum.appendChild(h2); det.appendChild(sum); sharedEl.appendChild(det);
-      var ul = h('ul');
-      shared.forEach(function (id) {
-        var who = Object.keys(reach[id]).map(function (i) { return picks[i]; });
-        var li = h('li');
-        var a = h('a', null, name(id)); a.href = lineageHref(id);
-        li.appendChild(a);
-        li.appendChild(h('span', null, who.length === picks.length && picks.length > 2 ? T.all : T.sharedBy.replace('{names}', joinNames(who))));
-        ul.appendChild(li);
-      });
-      det.appendChild(ul);
-    }
+    if (box) box.scrollLeft = 0; // 図が画面より広いときは、いま見ている源流（左端）から見せる
   }
 
   // 並べて比べる：選んだ2〜5人のタグを行ごとに並べる。全員に共通のタグは塗り、一部に共通のタグは枠だけ。
   // 同じテーマなのに表現上の個性がちがう組は、その下に1行で書く
   var compareEl = document.querySelector('.compare');
   var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
+  // 「こんな監督もいます」：選んだ人と、ジャンル・形式・テーマ・個性・世界観が重なる監督。新しいデータは使わず、タグの重なりだけで選ぶ
+  var suggestEl = document.querySelector('.suggest');
+  var SUG_FIRST = 6, SUG_MAX = 18, sugShown = SUG_FIRST;
+  var CATW = { 0: 1, 1: 2, 2: 3, 3: 3, 4: 2 }; // 0=ジャンル 1=形式 2=テーマ 3=個性 4=世界観
+  var CATKEY = ['g', 'f', 't', 'i', 's'];
+  function drawSuggest(J) {
+    if (!suggestEl) return;
+    if (picks.length < 2) { suggestEl.hidden = true; suggestEl.textContent = ''; return; }
+    var L = LANG === 'ja' ? 0 : 1;
+    function lab(cat, id) { var v = J.labels[cat] && J.labels[cat][id]; return v ? v[L] : id; }
+    function tagsOf(id, k) { return (J.d[id] && J.d[id][k]) || []; }
+    // 珍しいタグほど重く数える（「ドラマ」より「不条理主義」のほうが、似ていることを示す）
+    var ids = Object.keys(J.d), N = ids.length, df = {};
+    ids.forEach(function (id) { for (var k = 0; k < 5; k++) tagsOf(id, k).forEach(function (t) { df[k + ':' + t] = (df[k + ':' + t] || 0) + 1; }); });
+    function w(k, t) { return CATW[k] * Math.log(1 + N / (df[k + ':' + t] || 1)); }
+    // 選んだ全員に共通するタグ。2つ以上あれば、それを2つ以上持つ監督だけを出す（人ごとにバラバラに重なる監督は出さない）。
+    // 共通するタグが2つに満たないときだけ、2人以上と重なる監督で代える
+    var common = [];
+    for (var kc = 0; kc < 5; kc++) tagsOf(picks[0], kc).forEach(function (tg) {
+      if (kc === 2 && BROAD[tg]) return;
+      if (picks.every(function (p) { return tagsOf(p, kc).indexOf(tg) >= 0; })) common.push({ k: kc, t: tg, n: picks.length, w: w(kc, tg) });
+    });
+    var strict = common.length >= 2, commonKinds = {};
+    common.forEach(function (c) { commonKinds[c.k] = true; });
+    var list = [], strictAll = [], need = common.length;
+    ids.forEach(function (id) {
+      var d = byId[id];
+      if (!d || !d.hasPage || picks.indexOf(id) >= 0) return;
+      if (strict) {
+        var held = common.filter(function (c) { return tagsOf(id, c.k).indexOf(c.t) >= 0; });
+        var heldKinds = {}; held.forEach(function (c) { heldKinds[c.k] = true; });
+        if (held.length < 2) return;
+        // 「いちばん近い人」と●は、タグ全体の重なりで決める（共通のタグは全員同じなので、これでは差が出ない）
+        var perS = picks.map(function (p) {
+          var s = 0;
+          for (var k2 = 0; k2 < 5; k2++) tagsOf(id, k2).forEach(function (tg2) { if (!(k2 === 2 && BROAD[tg2]) && tagsOf(p, k2).indexOf(tg2) >= 0) s += w(k2, tg2); });
+          return s;
+        });
+        strictAll.push({ d: d, per: perS, total: perS.reduce(function (x, y) { return x + y; }, 0), matched: held.length, reasons: held.slice().sort(function (x, y) { return y.w - x.w; }) });
+        return;
+      }
+      var per = [], total = 0, matched = 0, shared = {};
+      picks.forEach(function (p) {
+        var s = 0;
+        for (var k = 0; k < 5; k++) tagsOf(id, k).forEach(function (t) {
+          if (k === 2 && BROAD[t]) return; // ほぼ全員に付いているテーマは数えない
+          if (tagsOf(p, k).indexOf(t) < 0) return;
+          s += w(k, t);
+          (shared[k + ':' + t] = shared[k + ':' + t] || { k: k, t: t, n: 0, w: w(k, t) }).n++;
+        });
+        per.push(s); total += s; if (s >= 6) matched++;
+      });
+      if (matched < Math.min(2, picks.length)) return;
+      var reasons = Object.keys(shared).map(function (key) { return shared[key]; }).filter(function (r) { return r.n >= 2; })
+        .sort(function (a, b) { return b.n * b.w - a.n * a.w; });
+      // 2つ以上の項目（たとえばテーマと個性）で重なる人だけ。1種類のタグだけで重なる人は出さない
+      var kinds = {}; reasons.forEach(function (r) { kinds[r.k] = true; });
+      if (reasons.length < 2 || Object.keys(kinds).length < 2) return;
+      // 理由のチップは、項目ごとに1つずつ先に選び、残りを重みの順に足す
+      var seenK = {}, ordered = [];
+      reasons.forEach(function (r) { if (!seenK[r.k]) { seenK[r.k] = true; ordered.push(r); } });
+      reasons.forEach(function (r) { if (ordered.indexOf(r) < 0) ordered.push(r); });
+      list.push({ d: d, per: per, total: total, matched: matched, reasons: ordered });
+    });
+    // 共通するタグを「すべて」持つ監督だけ。1人もいなければ、1つずつ条件を下げる（ただし2つまで）
+    if (strict) {
+      while (need > 2 && !strictAll.some(function (c) { return c.matched >= need; })) need--;
+      list = strictAll.filter(function (c) { return c.matched >= need; });
+    }
+    list.sort(function (a, b) { return b.matched - a.matched || b.total - a.total || (a.d.id < b.d.id ? -1 : 1); });
+    list = list.slice(0, SUG_MAX);
+    suggestEl.textContent = '';
+    if (!list.length) { suggestEl.hidden = true; return; }
+    suggestEl.appendChild(h('h2', 'suggest-h', T.suggestHeading));
+    var tagText = common.map(function (c) { return lab(CATKEY[c.k], c.t); }).join(LANG === 'ja' ? '・' : ', ');
+    suggestEl.appendChild(h('p', 'suggest-lead', strict
+      ? (need >= common.length ? T.suggestLeadAll : T.suggestLeadSome).replace('{n}', picks.length).replace('{tags}', tagText).replace('{k}', need)
+      : T.suggestLead.replace('{n}', picks.length)));
+    var ul = h('ul', 'suggest-list');
+    list.slice(0, sugShown).forEach(function (it) {
+      var d = it.d, li = h('li', 'suggest-card');
+      var a = h('a', 'suggest-name', pick(d.name)); a.href = '../d/' + d.id + '/'; li.appendChild(a);
+      li.appendChild(h('span', 'suggest-meta', [d.country ? pick(d.country) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · ')));
+      var line = LANG === 'ja' ? d.line : d.lineEn;
+      if (line) li.appendChild(h('span', 'suggest-line', line));
+      // 選んだ人のうち、いちばん重なりが大きい人（同点なら全員）
+      var best = Math.max.apply(null, it.per), near = picks.filter(function (p, i) { return it.per[i] >= best - 0.01; });
+      li.appendChild(h('span', 'suggest-near', T.suggestClosest.replace('{names}', joinNames(near))));
+      var chips2 = h('span', 'suggest-chips');
+      it.reasons.slice(0, strict ? 8 : 4).forEach(function (r) { chips2.appendChild(h('span', 'cmp-tag' + (r.n === picks.length ? ' all' : ' some'), lab(CATKEY[r.k], r.t))); });
+      li.appendChild(chips2);
+      var dots = h('span', 'suggest-dots'); dots.setAttribute('role', 'img');
+      var who = [];
+      picks.forEach(function (p, i) { var on = it.per[i] >= 6; dots.appendChild(h('i', on ? 'on' : '')); if (on) who.push(p); });
+      dots.setAttribute('aria-label', T.suggestWith.replace('{names}', joinNames(who))); dots.title = dots.getAttribute('aria-label');
+      li.appendChild(dots);
+      ul.appendChild(li);
+    });
+    suggestEl.appendChild(ul);
+    if (list.length > sugShown) {
+      var more = h('button', 'suggest-more', T.suggestMore.replace('{n}', Math.min(SUG_FIRST, list.length - sugShown))); more.type = 'button';
+      more.addEventListener('click', function () { sugShown = Math.min(sugShown + SUG_FIRST, SUG_MAX); drawSuggest(J); });
+      suggestEl.appendChild(more);
+    }
+    // 選んだ全員に共通するタグで、さがすページを開く
+    var hash = [];
+    for (var k = 0; k < 5; k++) {
+      var common = tagsOf(picks[0], k).filter(function (t) { return !(k === 2 && BROAD[t]) && picks.every(function (p) { return tagsOf(p, k).indexOf(t) >= 0; }); });
+      if (common.length) hash.push(CATKEY[k] + '=' + encodeURIComponent(common.join(',')));
+    }
+    if (hash.length) { var s = h('a', 'suggest-search', T.suggestSearch); s.href = '../search/#' + hash.join('&'); suggestEl.appendChild(s); }
+    suggestEl.hidden = false;
+  }
   function drawCompare() {
     if (!compareEl) return;
-    if (picks.length < 2) { compareEl.hidden = true; compareEl.textContent = ''; return; }
+    if (picks.length < 2) { compareEl.hidden = true; compareEl.textContent = ''; if (suggestEl) { suggestEl.hidden = true; suggestEl.textContent = ''; } return; }
     Promise.all([KDATA.tags(), KDATA.detail(picks)]).then(function (r) {
       var J = r[0];
       if (picks.length < 2) return;
@@ -393,27 +487,42 @@
         compareEl.appendChild(ul);
       }
       compareEl.hidden = false;
+      sugShown = SUG_FIRST; drawSuggest(J);
     });
   }
 
   function render() {
-    // 選んだ監督だけを並べる。押すと外れる
+    // 選ぶ枠：選んだ人は塗りのボタン（押すと外れる）。空いている枠は「＋ N人目」（押すと検索欄へ）。3人まで空きを見せ、3人そろったら、もう1人ぶんだけ出す
     pickedEl.textContent = '';
-    picks.forEach(function (id) {
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'on';
-      b.textContent = name(id);
-      b.setAttribute('aria-label', name(id) + ' — ' + T.remove);
-      b.addEventListener('click', function () { picks.splice(picks.indexOf(id), 1); save(); render(); });
-      pickedEl.appendChild(b);
-    });
+    var slotsN = picks.length < 3 ? 3 : Math.min(MAX, picks.length + 1);
+    for (var si = 0; si < slotsN; si++) {
+      if (si < picks.length) {
+        (function (id) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'on';
+          b.textContent = name(id);
+          b.setAttribute('aria-label', name(id) + ' — ' + T.remove);
+          b.addEventListener('click', function () { picks.splice(picks.indexOf(id), 1); save(); render(); });
+          pickedEl.appendChild(b);
+        })(picks[si]);
+      } else {
+        var s = document.createElement('button');
+        s.type = 'button'; s.className = 'slot';
+        s.textContent = si < 3 ? T.slotN.replace('{n}', si + 1) : T.slotMore;
+        s.addEventListener('click', function () { var f = document.getElementById('find'); if (f) { f.focus(); if (f.scrollIntoView) f.scrollIntoView({ block: 'center', behavior: 'smooth' }); } });
+        pickedEl.appendChild(s);
+      }
+    }
     if (picks.length) {
       var c = document.createElement('button');
       c.type = 'button'; c.className = 'clear'; c.textContent = T.clear;
       c.addEventListener('click', function () { picks = []; save(); render(); });
       pickedEl.appendChild(c);
     }
-    pickedEl.hidden = !picks.length;
+    pickedEl.hidden = false;
+    // 「例で試す」は、2人以上選んだら隠す（もう自分で選んでいる）
+    var tryBox = document.querySelector('.try-box');
+    if (tryBox) tryBox.hidden = picks.length >= 2;
     hintEl.textContent = [T.hint0, T.hint1][picks.length] || (picks.length >= MAX ? T.hintFull : T.hintMore);
     hintEl.classList.toggle('next', picks.length === 1);
     buttons.forEach(function (b) {
@@ -423,7 +532,7 @@
     });
     result.hidden = picks.length < 2; // 1人だけでは共通の源流がないので、結果は2人目から
     document.title = picks.length ? T.title.replace('{names}', joinNames(picks)) : baseTitle;
-    if (picks.length >= 2) { showRoot(); draw(); }
+    if (picks.length >= 2) draw();
     drawCompare();
   }
   function save() {
@@ -441,6 +550,15 @@
     render();
   }
 
+  // 例：押すと3人が選ばれて、結果がすぐ出る
+  [].slice.call(document.querySelectorAll('.try-set')).forEach(function (b) {
+    b.addEventListener('click', function () {
+      picks = b.getAttribute('data-ids').split(',').filter(function (id) { return byId[id]; }).slice(0, MAX);
+      save(); render();
+      if (result && !result.hidden && result.scrollIntoView) result.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
+  });
+
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
       var id = b.getAttribute('data-id'), i = picks.indexOf(id);
@@ -449,26 +567,17 @@
     });
   });
 
-  // 名前・国で候補を絞り込む（トップの監督一覧と同じ探し方）
+  // 名前・国で候補を絞り込む（名前か国を打つと、監督が並ぶ。何も打たなければ誰も出さない）
   var find = document.getElementById('find');
-  // 地域のボタンか名前で探すと、監督が並ぶ（監督帳ページと同じ）。どちらもなければ誰も出さない
   var found = document.getElementById('found');
   function norm(s) { return s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/澤/g, '沢').replace(/[邊邉]/g, '辺').replace(/[﨑嵜]/g, '崎').replace(/髙/g, '高'); }
   var all = [].slice.call(document.querySelectorAll('.choices button'));
-  all.forEach(function (b) { b._k = norm(b.getAttribute('data-find') || b.textContent); b._c = b.getAttribute('data-c'); b.hidden = true; });
-  var cc = null, chips = [].slice.call(document.querySelectorAll('.cchip'));
-  chips.forEach(function (c) {
-    c.addEventListener('click', function () {
-      cc = cc === c.getAttribute('data-c') ? null : c.getAttribute('data-c');
-      chips.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-c') === cc ? 'true' : 'false'); });
-      run();
-    });
-  });
+  all.forEach(function (b) { b._k = norm(b.getAttribute('data-find') || b.textContent); b.hidden = true; });
   function run() {
     var words = norm(find.value).split(/[\s　]+/).filter(Boolean), n = 0;
-    var any = cc || words.length;
+    var any = words.length;
     all.forEach(function (b) {
-      var hit = !!any && (!cc || cc === '*' || b._c === cc) && words.every(function (w) { return b._k.indexOf(w) >= 0; });
+      var hit = !!any && words.every(function (w) { return b._k.indexOf(w) >= 0; });
       b.hidden = !hit; if (hit) n++;
     });
     found.textContent = any ? n + T.peopleUnit : ''; found.hidden = !any;
