@@ -80,23 +80,23 @@ const THEME_HEAD = `<script>
 </script>`;
 
 // ナビの開け閉め。標準は閉じる。描画の前に <html data-nav> を決めて、ちらつかないようにする。
+// 開いたままにはしない：ほかの場所を押す、ページをスクロールする、ページを移るのどれかで、また閉じる。
 const NAV_HEAD = `<script>
 (function () {
-  var root = document.documentElement, open = false;
-  try { open = localStorage.getItem('nav') === 'open'; } catch (e) {}
+  var root = document.documentElement, open = false, y0 = 0;
   function apply() {
     root.setAttribute('data-nav', open ? 'open' : 'closed');
     var b = document.querySelector('.nav-btn');
     if (b) b.setAttribute('aria-expanded', String(open));
   }
+  function close() { if (!open) return; open = false; apply(); }
   apply();
   document.addEventListener('DOMContentLoaded', apply);
   document.addEventListener('click', function (e) {
-    if (!e.target.closest('.nav-btn')) return;
-    open = !open;
-    try { localStorage.setItem('nav', open ? 'open' : 'closed'); } catch (x) {}
-    apply();
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
   });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
 })();
 </script>`;
 
