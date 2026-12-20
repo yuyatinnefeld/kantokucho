@@ -215,6 +215,23 @@
       ev.preventDefault();
       setZoom(zoom * (ev.deltaY < 0 ? 1.1 : 1 / 1.1));
     }, { passive: false });
+    // スマホ：2本指のピンチで拡大・縮小（指の真ん中が動かないようスクロールを合わせる）
+    if (box) {
+      var d0 = 0, z0 = 1;
+      var dist = function (t) { return Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY); };
+      box.addEventListener('touchstart', function (ev) { if (ev.touches.length === 2) { d0 = dist(ev.touches); z0 = zoom; } }, { passive: true });
+      box.addEventListener('touchmove', function (ev) {
+        if (ev.touches.length !== 2 || !d0) return;
+        ev.preventDefault();
+        var r = box.getBoundingClientRect(), mx = (ev.touches[0].clientX + ev.touches[1].clientX) / 2 - r.left;
+        var z = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, Math.round(z0 * dist(ev.touches) / d0 * 100) / 100));
+        if (z === zoom) return;
+        var ax = box.scrollLeft + mx, ratio = z / zoom;
+        zoom = z; applyZoom();
+        box.scrollLeft = ax * ratio - mx;
+      }, { passive: false });
+      box.addEventListener('touchend', function (ev) { if (ev.touches.length < 2) d0 = 0; }, { passive: true });
+    }
   })();
 
   // 初回の合図：図の使い方を1行だけ出す。「×」を押すか、監督を選んで図が移ったら消えて、次からは出さない
@@ -396,6 +413,7 @@
     svg.appendChild(el('text', { x: x0 + TW + GAP, y: 20, class: 'col' }, T.influenced + (down.maxD ? '' : ' 0')));
 
     var lines = el('g', { class: 'lines' });
+    var dots = el('g', { class: 'lines' }); // 押す点は、どの線の判定よりも上に重ねる（隣の線を押したことにならない）
     var nodes = el('g');
     [[up, offL, -1], [down, offR, 1]].forEach(function (side) {
       var s = side[0], off = side[1], dir = side[2];
@@ -425,7 +443,7 @@
           lines.appendChild(el('circle', { cx: dx, cy: dy, r: 3.5, class: 'edot' + (k.kind ? ' k-' + k.kind : '') }));
           var dhit = el('circle', { cx: dx, cy: dy, r: 15, class: 'dhit' });
           bindEdgeTip(dhit, vis, dir < 0 ? k.id : n.id, dir < 0 ? n.id : k.id);
-          lines.appendChild(dhit);
+          dots.appendChild(dhit);
         });
         if (n.depth === 0) return; // 真ん中は最後に1回だけ描く
         if (n.pseudo) { nodes.appendChild(moreEl(n, xOf(n), n.y + off)); return; }
@@ -453,6 +471,7 @@
       });
     });
     svg.appendChild(lines);
+    svg.appendChild(dots);
     svg.appendChild(nodes);
     svg.appendChild(nodeEl(id, x0, cy, ' focus'));
     drawGroups();
