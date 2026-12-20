@@ -219,6 +219,65 @@
   }
 
   var treeNavEl = document.querySelector('.tree-nav');
+  var hasShared = false;
+  // 共通の源流がないとき：選んだ人どうしを、影響の線でつなぐいちばん短い道すじを出す（線の向きは問わない）
+  var bridgeEl = document.querySelector('.bridge');
+  var ALL = C.influences, adj = {};
+  ALL.forEach(function (e) {
+    (adj[e.from] = adj[e.from] || []).push({ to: e.to, dir: e.mutual ? '↔' : '→' });
+    (adj[e.to] = adj[e.to] || []).push({ to: e.from, dir: e.mutual ? '↔' : '←' });
+  });
+  var BRIDGE_MAX = 6; // 最大何本の線を経由してよいか
+  function shortestPath(a, b) { // a から b へ、いちばん少ない線で行く道すじ（監督と、線の向きの列）。なければ null
+    var prev = {}, q = [a], depth = { }; prev[a] = null; depth[a] = 0;
+    while (q.length) {
+      var c = q.shift();
+      if (c === b) break;
+      if (depth[c] >= BRIDGE_MAX) continue;
+      (adj[c] || []).forEach(function (n) { if (prev[n.to] === undefined) { prev[n.to] = { from: c, dir: n.dir }; depth[n.to] = depth[c] + 1; q.push(n.to); } });
+    }
+    if (prev[b] === undefined) return null;
+    var nodes = [b], dirs = [];
+    for (var cur = b; prev[cur]; cur = prev[cur].from) { nodes.unshift(prev[cur].from); dirs.unshift(prev[cur].dir); }
+    return { nodes: nodes, dirs: dirs };
+  }
+  // 選んだ全員が1つにつながるよう、短い道すじから順に採る（つながった人どうしの道すじは省く）
+  function bridgePaths() {
+    var pairs = [];
+    for (var i = 0; i < picks.length; i++) for (var j = i + 1; j < picks.length; j++) {
+      var p = shortestPath(picks[i], picks[j]);
+      if (p) pairs.push({ a: picks[i], b: picks[j], p: p });
+    }
+    pairs.sort(function (x, y) { return x.p.dirs.length - y.p.dirs.length; });
+    var grp = {};
+    picks.forEach(function (id) { grp[id] = id; });
+    function find(id) { while (grp[id] !== id) id = grp[id]; return id; }
+    var out = [];
+    pairs.forEach(function (x) { var ra = find(x.a), rb = find(x.b); if (ra !== rb) { grp[ra] = rb; out.push(x); } });
+    return { paths: out, linked: out.length === picks.length - 1 };
+  }
+  function drawBridge() {
+    if (!bridgeEl) return;
+    bridgeEl.textContent = '';
+    if (picks.length < 2 || hasShared) { bridgeEl.hidden = true; return; }
+    var r = bridgePaths();
+    bridgeEl.appendChild(h('h3', 'bridge-h', T.bridgeHead));
+    if (!r.paths.length) bridgeEl.appendChild(h('p', 'bridge-none', T.bridgeNone));
+    r.paths.forEach(function (x) {
+      var row = h('div', 'bridge-path');
+      x.p.nodes.forEach(function (id, i) {
+        if (i > 0) row.appendChild(h('span', 'bridge-arrow', x.p.dirs[i - 1]));
+        var isPick = picks.indexOf(id) >= 0, n = h(isPick ? 'span' : 'a', 'bridge-node' + (isPick ? ' pick' : ''), name(id));
+        if (!isPick) n.href = lineageHref(id);
+        row.appendChild(n);
+      });
+      row.appendChild(h('span', 'bridge-hops', T.bridgeHops.replace('{n}', x.p.dirs.length)));
+      bridgeEl.appendChild(row);
+    });
+    if (r.paths.length && !r.linked) bridgeEl.appendChild(h('p', 'bridge-none', T.bridgeSome));
+    bridgeEl.hidden = false;
+  }
+
   var rootSel = null; // いま図に出している源流
   function selectRoot(id) { rootSel = id; draw(); }
 
@@ -231,6 +290,7 @@
     var shared = Object.keys(base.reach).filter(function (id) { return topCount >= 2 && Object.keys(base.reach[id]).length === topCount; });
     shared.sort(function (a, b) { return base.gen[a] - base.gen[b] || (a < b ? -1 : 1); });
     while (sharedEl.firstChild) sharedEl.removeChild(sharedEl.firstChild);
+    hasShared = shared.length > 0;
     // 共通の源流が1つもないときは、図に推しの名前は出さず、その旨だけを書く
     if (!shared.length) {
       svg.setAttribute('viewBox', '0 0 320 80'); // 携帯でも読める大きさになる幅
@@ -522,8 +582,6 @@
     }
     pickedEl.hidden = false;
     if (exLine) exLine.hidden = picks.length >= 2;
-    setStep(picks.length >= 2 ? 2 : 1);
-    var emptyEl = document.getElementById('resultEmpty'); if (emptyEl) emptyEl.hidden = picks.length >= 2;
     hintEl.textContent = [T.hint0, T.hint1][picks.length] || (picks.length >= MAX ? T.hintFull : T.hintMore);
     hintEl.classList.toggle('next', picks.length === 1);
     buttons.forEach(function (b) {
@@ -531,10 +589,11 @@
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       b.disabled = !on && picks.length >= MAX;
     });
-    result.hidden = picks.length < 2; // 1人だけでは共通の源流がないので、結果は2人目から
     document.title = picks.length ? T.title.replace('{names}', joinNames(picks)) : baseTitle;
     if (picks.length >= 2) draw();
+    drawBridge();
     drawCompare();
+    syncPanels();
   }
   function save() {
     var url = location.pathname + location.search + (picks.length ? '#' + picks.join(',') : '');
@@ -559,26 +618,43 @@
     exBtn.addEventListener('click', function () {
       picks = exIds.slice(0, MAX);
       save(); render();
-      scrollBelowBar(result);
+      showPanel('cmp', true);
     });
   }
 
-  // 旅の4つの歩み：いまどこにいるかを光らせ、押すとその場所へ送る（2人選ぶまでは、選ぶ場所へ）
+  // 旅の4つの歩み：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）。監督ページと同じ
   // 画面の上に固定している「選んだ監督」の欄の高さぶん（スマホでは折り返して高くなる）あけて、見出しが隠れないように送る
-  function scrollBelowBar(el, noBar) {
+  function scrollBelowBar(el) {
     if (!el || el.hidden || !el.scrollIntoView) return;
     var bar = document.querySelector('.pick-bar');
-    el.style.scrollMarginTop = ((noBar || !bar ? 0 : bar.offsetHeight) + 16) + 'px';
+    el.style.scrollMarginTop = ((bar ? bar.offsetHeight : 0) + 16) + 'px';
     el.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
   var stepBtns = [].slice.call(document.querySelectorAll('.three-nav .dir-step'));
-  function setStep(n) { stepBtns.forEach(function (b, i) { if (i + 1 === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); }); }
-  stepBtns.forEach(function (b, i) {
+  var treeSec = document.getElementById('tree'), PN = ['cmp', 'tree', 'sug'];
+  var openName = 'pick';
+  // 2人選ぶまでは、結果の中身は出さず、仮の見出しを出す
+  function syncPanels() {
+    var few = picks.length < 2;
+    PN.forEach(function (k) {
+      var e = document.getElementById({ cmp: 'cmpE', tree: 'treeE', sug: 'sugE' }[k]); if (e) e.hidden = !few;
+    });
+    if (few) { compareEl.hidden = true; suggestEl.hidden = true; }
+    if (treeSec) treeSec.hidden = few;
+  }
+  function showPanel(name, scroll) {
+    openName = name;
+    // 「選んだ監督」の欄は、「好きな監督を選ぶ」を開いているときだけ出す
+    var pb = document.querySelector('.pick-bar'); if (pb) pb.hidden = name !== 'pick';
+    stepBtns.forEach(function (b) { b.setAttribute('aria-expanded', b.getAttribute('data-panel') === name ? 'true' : 'false'); });
+    ['pick'].concat(PN).forEach(function (k) { var p = document.getElementById('p-' + k); if (p) p.hidden = k !== name; });
+    if (name === 'tree' && picks.length >= 2) draw(); // 開いてから描く（隠れているあいだは幅が測れない）
+    if (scroll && name) scrollBelowBar(document.getElementById('p-' + name));
+  }
+  stepBtns.forEach(function (b) {
     b.addEventListener('click', function () {
-      var ids = picks.length >= 2 ? ['pickTop', 'cmp', 'tree', 'sug'] : ['pickTop', 'cmpE', 'treeE', 'sugE'];
-      var target = document.getElementById(ids[i]);
-      setStep(i + 1);
-      scrollBelowBar(target, i === 0);
+      var name = b.getAttribute('data-panel');
+      showPanel(openName === name ? '' : name, openName !== name);
     });
   });
 
@@ -609,6 +685,7 @@
   find.addEventListener('input', run);
   window.addEventListener('hashchange', load);
   load(true);
+  showPanel(picks.length >= 2 ? 'cmp' : 'pick');
   if (picks.length) save(); // 戻した推しをリンクにも反映して、そのまま共有できるようにする
   });
 })();

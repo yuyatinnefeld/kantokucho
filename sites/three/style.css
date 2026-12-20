@@ -12,7 +12,7 @@
 .choices button:disabled { opacity: .35; cursor: default; }
 .choices button:focus-visible, .slots button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-.result { padding: 48px 0 84px; }
+.result { padding: 0 0 84px; }
 .result[hidden] { display: none; }
 #three { width: 100%; height: auto; display: block; }
 #three .lines path { fill: none; stroke: var(--edge); stroke-width: 1.2; }
@@ -79,7 +79,7 @@
 .choices button { border-color: var(--line); }
 
 /* 並べて比べる */
-.compare { margin-top: 40px; }
+.compare { margin-top: 0; }
 .compare-h2 { margin: 28px 0 8px; font-family: var(--serif); font-size: 18px; font-weight: 400; padding-left: 10px; border-left: 3px solid var(--accent); }
 .compare-lead { margin: 0 0 14px; font-size: 13px; color: var(--sub); }
 .compare-wrap { overflow-x: auto; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
@@ -158,11 +158,21 @@
 
 /* 旅の4つの歩み（監督ページの dir-steps を、4つに） */
 .three-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 18px 0 8px; }
-.three-nav .dir-step[aria-current="step"] { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
-.three-nav .dir-step[aria-current="step"] .dir-step-n { background: #fff; color: var(--accent-fill); }
 #pickTop { scroll-margin-top: 16px; margin-top: 36px; }
 @media (max-width: 640px) { .three-nav { grid-template-columns: 1fr; } }
-.result-empty[hidden] { display: none; }
-.result-empty { margin: 28px 0 0; }
 .empty-sec { margin: 0 0 24px; }
 .empty-sec .rt-h { color: var(--sub); }
+.three-panel { padding-top: 8px; }
+.three-panel[hidden] { display: none; }
+.pick-bar[hidden] { display: none; }
+/* 共通の源流がないとき：選んだ人どうしをつなぐ、影響の線の道すじ */
+.bridge { margin: 20px 0 0; font-family: var(--l-sans); }
+.bridge[hidden] { display: none; }
+.bridge-h { margin: 0 0 10px; font-family: var(--l-serif); font-size: 16px; font-weight: 700; }
+.bridge-path { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 12px; }
+.bridge-node { padding: 6px 12px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; text-decoration: none; }
+a.bridge-node:hover { border-color: var(--accent); color: var(--accent); }
+.bridge-node.pick { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.bridge-arrow { color: var(--terra); font-size: 16px; }
+.bridge-hops { margin-left: 6px; font-size: 12px; color: var(--sub); }
+.bridge-none { margin: 0 0 8px; font-size: 13px; color: var(--sub); }

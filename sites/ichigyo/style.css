@@ -264,10 +264,11 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 /* ナビ。サイト名「監督帳」もほかの項目と同じ並びの1つ（監督の一覧へのリンク） */
 .top nav { flex: 1; justify-content: space-between; } /* 左から、同じ間隔で並べる */
 /* ヘッダーは .wrap の外。左右の余白はフッターと同じにする */
-.top { padding-left: 24px; padding-right: 24px; }
 /* PC：ヘッダーとフッターは左右を広めに空け、言語だけ右端に離す */
 @media (min-width: 641px) {
-  .top, .foot { padding-left: 8vw; padding-right: 8vw; }
+  .foot { padding-left: 8vw; padding-right: 8vw; }
+  /* ヘッダーの左右は、ページの幅（.wrap の 1040px と左右24px）と同じ位置にそろえる */
+  .top { padding-left: max(24px, calc((100% - 1040px) / 2 + 24px)); padding-right: max(24px, calc((100% - 1040px) / 2 + 24px)); }
   .top nav { justify-content: flex-start; column-gap: clamp(20px, 3vw, 40px); }
   .top nav .langs { margin-left: auto; overflow: hidden; border: 1px solid var(--line); border-radius: 999px; }
   .top nav .lang-cur { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; padding: 4px 8px; background: var(--lang-cur); color: var(--ink); font-size: 12px; font-weight: 500; }
