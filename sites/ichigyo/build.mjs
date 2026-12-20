@@ -880,9 +880,6 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       tbl.appendChild(head);
       var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
       row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
-      row(T.rows[6], function (td, id) {
-        td.textContent = (C.byId[id].films || []).filter(function (f) { return f[4]; }).slice(0, 3).map(function (f) { return (L === 'ja' ? f[1] : f[2]) || f[1] || f[2]; }).join(' / ');
-      });
       K.forEach(function (k, i) {
         if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
         row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
@@ -945,7 +942,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   ${themeSentence(c)}
   ${profileFacts(c)}
 </section>
-<h2 class="dir-journey">${esc(t.dirJourney)}</h2>
+<h2 class="dir-journey"><svg class="dir-journey-logo" viewBox="20 130 480 360" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 466 C110 452 190 448 238 428 C290 406 300 360 280 322 C262 290 222 282 196 290 C164 300 152 330 162 356 C176 392 226 390 266 362 C328 324 404 262 474 160"/><path d="M350 192 C390 180 430 168 478 154 C478 196 476 240 478 280"/></svg><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
   ${['deeper', 'lineage', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
 </ol>

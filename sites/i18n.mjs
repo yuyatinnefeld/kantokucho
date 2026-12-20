@@ -80,7 +80,7 @@ export const T = {
     // 系譜
     lineageTitle: 'Lineage',
     crewTitle: 'Composers · Studios', crewLead: 'Who scored and who produced',
-    dirJourney: 'Take a journey from this director.',
+    dirJourney: 'Start your journey.',
     dirSteps: ['Go deeper', 'See the lineage', 'Compare two', 'Where to next'],
     lineageH1: 'Your favorite director’s favorite director.',
     lineageCompare: { desc: 'Pick two or more, and you may find the one director they all lead back to.', go: 'Compare your favourites', fav: 'favourite', root: 'shared root' },
