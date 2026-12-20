@@ -12,6 +12,9 @@ import { writePage, copyAssets, embedJson, GRAPH_FONTS } from '../common.mjs';
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = '../../';
 
+// 見出しの下に1つだけ置く例（押すと3人が選ばれて、共通の源流が出る）
+const EXAMPLE = ['michelangelo-antonioni', 'edward-yang', 'hamaguchi-ryusuke'];
+
 export function buildThree(data, out) {
   copyAssets(out, 'three', HERE, ['app.js', 'style.css']);
   const payload = lineageData(data);
@@ -29,22 +32,28 @@ export function buildThree(data, out) {
     const body = `
 <section class="page-intro lineage-intro">
   <h1>${t.threeH1}</h1>
-  <ol class="three-steps">${t.threeSteps.map((s) => `<li>${s}</li>`).join('')}</ol>
+  <p>${t.threeLead}</p>
 </section>
+<p class="dir-journey rt-journey">${t.threeJourney}</p>
+<ol class="dir-steps three-nav">${t.threeSteps.map((x, i) => `<li><button type="button" class="dir-step" data-step="${i + 1}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${x}</span></button></li>`).join('')}</ol>
+<h2 class="rt-h" id="pickTop">${t.threeStepH}</h2>
 <div class="pick-bar">
   <div class="picked" aria-live="polite"></div>
   <p class="hint" aria-live="polite"></p>
 </div>
 <section class="pick" aria-label="${t.threeJs.pickLabel}">
   <div class="find"><label for="find" class="sr">${t.findLabel}</label><input id="find" type="search" placeholder="${t.findPlaceholder}" autocomplete="off"></div>
+  <p class="try-line"><span class="try-label">${t.threeJs.exLabel}</span><button type="button" class="try-set" data-ids="${EXAMPLE.join(',')}"></button></p>
   <p class="found" id="found" hidden></p>
   <div class="choices">${choices.map(btn).join('')}</div>
 </section>
+<section class="result-empty" id="resultEmpty">
+  ${[['cmpE', t.threeJs.compareHeading], ['treeE', t.threeJs.treeHeading], ['sugE', t.threeJs.suggestHeading]].map(([id, hd]) => `<div class="empty-sec" id="${id}"><h2 class="rt-h">${hd}</h2><p class="rt-tip">${t.threeEmpty}</p></div>`).join('\n  ')}
+</section>
 <section class="result" hidden>
-  <nav class="three-jumps" aria-label="${t.threeJs.jumpLabel}"><a href="#cmp">${t.threeJs.jumpCompare}</a><a href="#tree">${t.threeJs.jumpTree}</a><a href="#sug">${t.threeJs.jumpSuggest}</a></nav>
   <section class="compare" id="cmp" hidden aria-live="polite"></section>
   <section class="tree" id="tree">
-    <h2 class="three-h">${t.threeJs.treeHeading}</h2>
+    <h2 class="rt-h">${t.threeJs.treeHeading}</h2>
     <div class="tree-nav" hidden></div>
     <div class="graph-box"><svg id="three" viewBox="0 0 720 120" role="img" aria-label="${t.threeJs.graphLabel}"></svg></div>
     <div class="shared"></div>

@@ -40,6 +40,13 @@ export function buildLineage(data, out) {
 <section class="page-intro lineage-intro">
   <h1>${t.lineageH1}</h1>
   <p>${t.lineageWhy}</p>
+</section>
+<p class="dir-journey rt-journey">${t.lineageJourney}</p>
+<ol class="dir-steps rt-steps">
+  ${t.lineageSteps.map((x, i) => `<li><button type="button" class="dir-step" data-step="${i + 1}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${x}</span></button></li>`).join('\n  ')}
+</ol>
+<section class="rt-pick" id="rtPick">
+  <h2 class="rt-h">${t.lineageStepH[0]}</h2>
   <div class="lineage-search">
     <div class="dsearch" id="dsearch">
       <button type="button" class="graph-zoom dsearch-btn" id="dsearchBtn" aria-expanded="false" aria-label="${t.js.searchLabel}" title="${t.js.searchLabel}（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></button>
@@ -49,14 +56,14 @@ export function buildLineage(data, out) {
       </div>
     </div>
   </div>
-</section>
-<section class="rank">
-  <h2 class="rank-h">${t.js.rankHeading}</h2>
-  <p class="rank-lead">${t.js.rankLead}</p>
+  <button type="button" class="rank-open" id="rankOpen" aria-expanded="false" aria-controls="rankBox">${t.js.rankOpen}</button>
+  <section class="rank" id="rankBox" hidden>
   <div class="rank-tabs"></div>
   <div class="rank-gens"></div>
+  </section>
 </section>
 <div class="lineage" hidden>
+  <h2 class="rt-h" id="rtMap">${t.lineageStepH[1]}</h2>
   <div id="card"></div>
   <div class="graph-wrap" id="graphWrap">
     <div class="graph-bar">
@@ -86,6 +93,8 @@ export function buildLineage(data, out) {
       <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
     </ul>
     </div>
+    <h2 class="rt-h rt-h3" id="rtTip">${t.lineageStepH[2]}</h2>
+    <p class="rt-tip">${t.lineageTip}</p>
     <section class="axes-card" id="axesCard" aria-live="polite" hidden></section>
   </div>
   <aside id="panel" aria-live="polite"></aside>

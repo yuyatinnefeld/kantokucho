@@ -52,6 +52,12 @@
   }
   function years(d) { return (d.born || '?') + '–' + (d.died || ''); }
   function go(id) { if (byId[id]) location.hash = id; }
+  // 検索やランキングで選んだときは、図の位置までスクロールする（図は監督を選ぶまで隠れている）
+  function goShow(id) {
+    if (!byId[id]) return;
+    if (decodeURIComponent(location.hash.slice(1)) === id) { var gb = document.getElementById('rtMap'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+    wantScroll = true; go(id);
+  }
 
   // a が b に影響を与えた線があるか
 
@@ -265,7 +271,7 @@
       });
     }
     function mark() { Array.prototype.forEach.call(list.querySelectorAll('li[data-i]'), function (li) { li.classList.toggle('on', +li.getAttribute('data-i') === cur); }); }
-    function choose(i) { var x = items[i]; if (!x) return; setOpen(false); go(x.id); }
+    function choose(i) { var x = items[i]; if (!x) return; setOpen(false); goShow(x.id); }
     btn.addEventListener('click', function () { input.focus(); });
     input.addEventListener('input', renderList);
     input.addEventListener('keydown', function (ev) {
@@ -522,7 +528,7 @@
   }
   // 図の線を押したときの「3つの軸」カード。線の説明と出典を上に、3つの軸をその下に出す
   var axesCard = document.getElementById('axesCard');
-  function closeAxes() { if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; } }
+  function closeAxes() { if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; } setStep(byId[curId()] ? 2 : 1); }
   function openAxes(e) {
     if (!axesCard) return;
     axesCard.textContent = '';
@@ -550,6 +556,7 @@
     }
     var body = h('div', 'axes-body'); axesCard.appendChild(body);
     axesCard.hidden = false;
+    setStep(3);
     // 組み立てたあと、「芸術的共通点」の節（.axis-common）が画面の真ん中より少し上に来るよう送る。なければカード全体を基準に
     KDATA.tags().then(function (J) {
       fillAxes(body, e, J);
@@ -717,14 +724,39 @@
   var lineageEl = document.querySelector('.lineage');
 
   var detailed = {}, wantScroll = false;
+  // 源流ランキングは「源流の多い人を見てみる」を押したときだけ出す。監督を選んだとき、最初に戻したときは閉じる
+  var rankBox = document.getElementById('rankBox'), rankBtn = document.getElementById('rankOpen');
+  function setRank(open) { if (!rankBox || !rankBtn) return; rankBox.hidden = !open; rankBtn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  if (rankBtn) rankBtn.addEventListener('click', function () { setRank(rankBox.hidden); });
+  // 旅の3つの歩み：いまどこにいるかを光らせる。押すと、その場所へ送る
+  var stepBtns = [].slice.call(document.querySelectorAll('.rt-steps .dir-step'));
+  function setStep(n) { stepBtns.forEach(function (b, i) { if (i + 1 === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); }); }
+  stepBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      // 1「源流を選ぶ」は、選んだ監督を外して最初に戻す（図と説明を閉じる）
+      if (i === 0) {
+        closeAxes();
+        try { history.pushState(null, '', location.pathname + location.search); } catch (e) { location.hash = ''; }
+        render();
+        var pk = document.getElementById('rtPick');
+        if (pk && pk.scrollIntoView) pk.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        return;
+      }
+      var sel = byId[curId()];
+      var target = i === 0 || !sel ? document.getElementById('rtPick') : i === 1 ? document.getElementById('rtMap') : (!axesCard.hidden ? axesCard : document.getElementById('rtTip'));
+      if (target && target.scrollIntoView) target.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    });
+  });
   function render() {
     var raw = decodeURIComponent(location.hash.slice(1));
     var id = raw;
     // 監督が選ばれていないあいだは、図を出さず、源流ランキングだけを見せる
-    if (!byId[id]) { lineageEl.hidden = true; document.title = T.titleSuffix; return; }
+    if (!byId[id]) { setRank(false); setStep(1); lineageEl.hidden = true; document.title = T.titleSuffix; return; }
     // 線の説明・出典は、その監督の頭文字のファイルにある。読んでから描く
     if (!detailed[id]) { KDATA.detail(id).then(function () { detailed[id] = true; if (decodeURIComponent(location.hash.slice(1)) === raw) render(); }); return; }
     lineageEl.hidden = false;
+    setRank(false);
+    setStep(axesCard && !axesCard.hidden ? 3 : 2);
     // 共作（向きのない線）は影響の左右に入れず、別の欄に並べる
     var ins = DATA.influences.filter(function (e) { return e.to === id && !e.mutual; });
     var outs = DATA.influences.filter(function (e) { return e.from === id && !e.mutual; });
@@ -732,7 +764,7 @@
     drawCurrent(id);
     drawPanel(byId[id], ins, outs, mates);
     document.title = pick(byId[id].name) + ' — ' + T.titleSuffix;
-    if (wantScroll) { wantScroll = false; var gb = document.querySelector('.graph-box'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+    if (wantScroll) { wantScroll = false; var gb = document.getElementById('rtMap'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   }
 
   // グラフの拡大：画面全体に広げる。Fullscreen API が使えない環境では、画面いっぱいの重ね表示にする。Esc でも閉じる
@@ -784,8 +816,7 @@
         b.appendChild(h('span', 'rank-name', pick(byId[r.id].name)));
         b.appendChild(h('span', 'rank-n', T.rankCount.replace('{n}', r.n)));
         b.addEventListener('click', function () {
-          if (decodeURIComponent(location.hash.slice(1)) === r.id) { var gb = document.querySelector('.graph-box'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
-          wantScroll = true; go(r.id);
+          goShow(r.id);
         });
         gensEl.appendChild(b);
       });
@@ -802,7 +833,7 @@
   render();
   if (new URLSearchParams(location.search).get('graph') === '1') {
     requestAnimationFrame(function () {
-      var graph = document.querySelector('.graph-box');
+      var graph = document.getElementById('rtMap');
       if (graph) graph.scrollIntoView({ block: 'start' });
     });
   }

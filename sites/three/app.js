@@ -389,7 +389,7 @@
     list = list.slice(0, SUG_MAX);
     suggestEl.textContent = '';
     if (!list.length) { suggestEl.hidden = true; return; }
-    suggestEl.appendChild(h('h2', 'suggest-h', T.suggestHeading));
+    suggestEl.appendChild(h('h2', 'rt-h', T.suggestHeading));
     var tagText = common.map(function (c) { return lab(CATKEY[c.k], c.t); }).join(LANG === 'ja' ? '・' : ', ');
     suggestEl.appendChild(h('p', 'suggest-lead', strict
       ? (need >= common.length ? T.suggestLeadAll : T.suggestLeadSome).replace('{n}', picks.length).replace('{tags}', tagText).replace('{k}', need)
@@ -440,7 +440,7 @@
       function tagsOf(id, k) { return (J.d[id] && J.d[id][k]) || []; }
       var ROWS = [['g', 0, T.rowGenre], ['f', 1, T.rowForm], ['t', 2, T.rowTheme], ['i', 3, T.rowIdentity], ['s', 4, T.rowSetting]];
       compareEl.textContent = '';
-      compareEl.appendChild(h('h2', 'compare-h', T.compareHeading));
+      compareEl.appendChild(h('h2', 'rt-h', T.compareHeading));
       compareEl.appendChild(h('p', 'compare-lead', T.compareLead));
       var table = h('table', 'compare-table');
       var head = h('tr'); head.appendChild(h('th', 'corner'));
@@ -457,10 +457,6 @@
         table.appendChild(tr);
       }
       row(T.rowBorn, function (td, id) { var d = byId[id]; td.textContent = [d.country ? pick(d.country) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
-      row(T.rowWorks, function (td, id) {
-        var fs = (byId[id].films || []).filter(function (f) { return f[4]; }).slice(0, 3);
-        td.textContent = fs.map(function (f) { return (LANG === 'ja' ? f[1] : f[2]) || f[1] || f[2]; }).join(' / ');
-      });
       var mvOf = function (id) { return (DATA.movements || []).filter(function (m) { return m.members.indexOf(id) >= 0; }); };
       if (picks.some(function (id) { return mvOf(id).length; })) row(T.rowMovement, function (td, id) { td.textContent = mvOf(id).map(function (m) { return pick(m.name); }).join(' / '); });
       ROWS.forEach(function (r) {
@@ -525,6 +521,9 @@
       pickedEl.appendChild(c);
     }
     pickedEl.hidden = false;
+    if (exLine) exLine.hidden = picks.length >= 2;
+    setStep(picks.length >= 2 ? 2 : 1);
+    var emptyEl = document.getElementById('resultEmpty'); if (emptyEl) emptyEl.hidden = picks.length >= 2;
     hintEl.textContent = [T.hint0, T.hint1][picks.length] || (picks.length >= MAX ? T.hintFull : T.hintMore);
     hintEl.classList.toggle('next', picks.length === 1);
     buttons.forEach(function (b) {
@@ -551,6 +550,37 @@
     picks = raw.split(',').filter(function (id, i, a) { return byId[id] && a.indexOf(id) === i; }).slice(0, MAX);
     render();
   }
+
+  // 例：押すと3人が選ばれて、結果がすぐ出る。2人以上選んだら隠す
+  var exLine = document.querySelector('.try-line'), exBtn = document.querySelector('.try-set');
+  if (exBtn) {
+    var exIds = exBtn.getAttribute('data-ids').split(',').filter(function (id) { return byId[id]; });
+    exBtn.textContent = joinNames(exIds);
+    exBtn.addEventListener('click', function () {
+      picks = exIds.slice(0, MAX);
+      save(); render();
+      scrollBelowBar(result);
+    });
+  }
+
+  // 旅の4つの歩み：いまどこにいるかを光らせ、押すとその場所へ送る（2人選ぶまでは、選ぶ場所へ）
+  // 画面の上に固定している「選んだ監督」の欄の高さぶん（スマホでは折り返して高くなる）あけて、見出しが隠れないように送る
+  function scrollBelowBar(el, noBar) {
+    if (!el || el.hidden || !el.scrollIntoView) return;
+    var bar = document.querySelector('.pick-bar');
+    el.style.scrollMarginTop = ((noBar || !bar ? 0 : bar.offsetHeight) + 16) + 'px';
+    el.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+  var stepBtns = [].slice.call(document.querySelectorAll('.three-nav .dir-step'));
+  function setStep(n) { stepBtns.forEach(function (b, i) { if (i + 1 === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); }); }
+  stepBtns.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      var ids = picks.length >= 2 ? ['pickTop', 'cmp', 'tree', 'sug'] : ['pickTop', 'cmpE', 'treeE', 'sugE'];
+      var target = document.getElementById(ids[i]);
+      setStep(i + 1);
+      scrollBelowBar(target, i === 0);
+    });
+  });
 
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {

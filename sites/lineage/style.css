@@ -368,8 +368,6 @@ html.graph-lock { overflow: hidden; }
 
 /* 源流ランキング */
 .rank { margin: 0 0 24px; font-family: var(--l-sans); }
-.rank-h { margin: 0 0 6px; font-family: var(--l-serif); font-size: 18px; }
-.rank-lead { margin: 0 0 14px; font-size: 14px; line-height: 1.8; color: var(--sub); }
 .rank-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
 .rank-tabs button { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; }
 .rank-tabs button[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
@@ -379,3 +377,20 @@ html.graph-lock { overflow: hidden; }
 .rank-no { font-family: var(--l-serif); font-size: 34px; line-height: 1; color: var(--mustard); }
 .rank-name { font-family: var(--l-serif); font-size: 15px; }
 .rank-n { font-size: 12px; color: var(--sub); }
+
+/* 旅の見出しと3つの歩み（監督ページの dir-steps を、3つに） */
+.rt-journey { margin: 28px 0 14px; }
+.rt-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 28px; }
+.rt-steps .dir-step[aria-current="step"] { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
+.rt-steps .dir-step[aria-current="step"] .dir-step-n { background: #fff; color: var(--accent-fill); }
+.rt-h { margin: 0 0 10px; font-family: var(--l-serif); font-size: 20px; font-weight: 700; color: var(--ink); }
+.rt-pick { margin: 0 0 28px; font-family: var(--l-sans); }
+.rt-h3 { margin-top: 28px; }
+.rt-tip { margin: 0 0 12px; font-size: 13px; line-height: 1.7; color: var(--sub); }
+.rt-pick .rank { margin-top: 22px; }
+@media (max-width: 640px) { .rt-steps { grid-template-columns: 1fr; } }
+.rank-open { display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 0; padding: 9px 16px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+.rank-open::after { content: "▾"; font-size: 12px; color: var(--sub); }
+.rank-open[aria-expanded="true"]::after { content: "▴"; }
+.rank-open:hover { border-color: var(--accent); color: var(--accent); }
+.rank[hidden] { display: none; }

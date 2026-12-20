@@ -80,7 +80,6 @@
 
 /* 並べて比べる */
 .compare { margin-top: 40px; }
-.compare-h { margin: 0 0 6px; font-family: var(--serif); font-size: 24px; font-weight: 400; }
 .compare-h2 { margin: 28px 0 8px; font-family: var(--serif); font-size: 18px; font-weight: 400; padding-left: 10px; border-left: 3px solid var(--accent); }
 .compare-lead { margin: 0 0 14px; font-size: 13px; color: var(--sub); }
 .compare-wrap { overflow-x: auto; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
@@ -100,7 +99,6 @@
 
 /* こんな監督もいます（選んだ人と、タグが重なる監督） */
 .suggest { margin-top: 48px; }
-.suggest-h { margin: 0 0 6px; font-family: var(--serif); font-size: 24px; font-weight: 400; }
 .suggest-lead { margin: 0 0 14px; font-size: 13px; color: var(--sub); }
 .suggest-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
 .suggest-card { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 36px; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
@@ -119,19 +117,9 @@
 .suggest-near { font-size: 12px; color: var(--accent); }
 
 /* 節の見出し（01 並べて比べる／02 系譜／03 こんな監督もいます）は同じ大きさ。上にジャンプリンク */
-.three-h { margin: 0 0 6px; font-family: var(--serif); font-size: 24px; font-weight: 400; }
 .tree { margin-top: 48px; }
-.three-jumps { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 8px; font-size: 13px; }
-.three-jumps a { color: var(--sub); text-decoration: none; padding: 4px 0; border-bottom: 1px solid var(--hair); }
-.three-jumps a:hover { color: var(--accent); border-color: var(--accent); }
-#cmp, #tree, #sug { scroll-margin-top: 16px; }
 
 /* 冒頭の3つの手順 */
-.three-steps { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 10px; font-size: 15px; color: var(--ink); counter-reset: st; }
-.three-steps li { counter-increment: st; }
-.three-steps li::before { content: counter(st); display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; }
-.three-steps li + li::after { content: ""; }
-.three-steps li:not(:last-child)::after { content: "→"; margin-left: 10px; color: var(--sub); }
 
 /* 02 系譜：源流を1つずつ見せる（前へ・次へ、源流の一覧は横にスクロール） */
 .tree-nav { margin: 0 0 12px; }
@@ -160,3 +148,21 @@
   .compare-table td:last-child { border-bottom: 0; }
   .compare-table td::before { content: attr(data-label); display: block; margin-bottom: 4px; font-family: var(--serif); font-size: 13px; color: var(--sub); }
 }
+
+/* 見出しの下の例 */
+.try-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 14px 0 0; font-family: var(--l-sans); }
+.try-line[hidden] { display: none; }
+.try-label { font-size: 13px; letter-spacing: .12em; color: var(--sub); }
+.try-set { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; text-align: left; cursor: pointer; }
+.try-set:hover { border-color: var(--accent); color: var(--accent); }
+
+/* 旅の4つの歩み（監督ページの dir-steps を、4つに） */
+.three-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 18px 0 8px; }
+.three-nav .dir-step[aria-current="step"] { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
+.three-nav .dir-step[aria-current="step"] .dir-step-n { background: #fff; color: var(--accent-fill); }
+#pickTop { scroll-margin-top: 16px; margin-top: 36px; }
+@media (max-width: 640px) { .three-nav { grid-template-columns: 1fr; } }
+.result-empty[hidden] { display: none; }
+.result-empty { margin: 28px 0 0; }
+.empty-sec { margin: 0 0 24px; }
+.empty-sec .rt-h { color: var(--sub); }
