@@ -134,7 +134,7 @@
     box.innerHTML = top.map(function (x) {
       var nm = graph.names[x.a][LANG === 'ja' ? 0 : 1];
       var who = Object.keys(reach[x.a]).filter(function (id) { return id !== x.a; }).map(function (id) { return graph.names[id] ? graph.names[id][LANG === 'ja' ? 0 : 1] : id; });
-      return '<li><a class="kr-name" href="' + HOME + 'lineage/#' + esc(x.a) + '">' + esc(nm) + '</a><span class="kr-line">' + esc(tpl.replace('{name}', nm).replace('{n}', x.n).replace('{all}', list.length)) + '</span><span class="kr-who">' + esc(who.join(LANG === 'ja' ? '、' : ', ')) + '</span></li>';
+      return '<li><a class="kr-name" href="' + HOME + 'roots/#' + esc(x.a) + '">' + esc(nm) + '</a><span class="kr-line">' + esc(tpl.replace('{name}', nm).replace('{n}', x.n).replace('{all}', list.length)) + '</span><span class="kr-who">' + esc(who.join(LANG === 'ja' ? '、' : ', ')) + '</span></li>';
     }).join('');
   }
 

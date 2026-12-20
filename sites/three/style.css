@@ -50,14 +50,11 @@
 .picked button.on::after { content: " ×"; opacity: .8; }
 .picked button.slot { padding: 8px 18px; border: 1.5px dashed var(--field-line); border-radius: 999px; background: transparent; color: var(--sub); font-size: 15px; cursor: pointer; }
 .picked button.slot:hover { border-color: var(--accent); color: var(--accent); }
+.pick-bar { position: sticky; top: 0; z-index: 5; margin: 0 0 20px; padding: 6px 0 10px; background: var(--paper); border-bottom: 1px solid var(--hair); }
+.pick-bar .hint { margin: 8px 0 0; }
 .hint { margin: 15px 0 24px; font-size: 14px; color: var(--sub); }
 .hint.next { color: var(--accent); font-weight: 500; }
 /* ここから始める */
-.pick .try-label { margin: 4px 0 8px; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
-.tries { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 30px; }
-.tries button { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; }
-.tries button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 500; }
-.tries button:disabled { opacity: .35; cursor: default; }
 /* 地域のボタンと、押すと並ぶ監督（監督帳ページと同じ） */
 .pick .chip-hint { margin: 4px 0 8px; font-size: 13px; color: var(--sub); }
 .pick .cchips { padding-top: 0; }
@@ -79,7 +76,7 @@
 
 /* 枠：細い線と紙の色でそろえる */
 .shared h2 { border-bottom-color: var(--line); }
-.choices button, .tries button { border-color: var(--line); }
+.choices button { border-color: var(--line); }
 
 /* 並べて比べる */
 .compare { margin-top: 40px; }
@@ -135,9 +132,6 @@
 .three-steps li::before { content: counter(st); display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; }
 .three-steps li + li::after { content: ""; }
 .three-steps li:not(:last-child)::after { content: "→"; margin-left: 10px; color: var(--sub); }
-.tries.examples { padding-bottom: 22px; }
-.tries.examples button { text-align: left; }
-.try-box[hidden] { display: none; }
 
 /* 02 系譜：源流を1つずつ見せる（前へ・次へ、源流の一覧は横にスクロール） */
 .tree-nav { margin: 0 0 12px; }

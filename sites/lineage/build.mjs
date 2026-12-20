@@ -1,4 +1,4 @@
-// 系譜（/<lang>/lineage/）。監督帳の中の1ページで、英語と日本語の両方を書き出す。
+// 源流（/<lang>/roots/）。監督帳の中の1ページで、英語と日本語の両方を書き出す。
 // データはページに埋め込むので、file:// で開いても動く。app.js と style.css は両言語で共通（/assets/lineage/）。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -49,16 +49,14 @@ export function buildLineage(data, out) {
       </div>
     </div>
   </div>
-  <a class="to-compare" href="../three/" hidden>
-    <svg viewBox="0 0 240 132" aria-hidden="true">
-      <path d="M40 94C40 62 120 70 120 42M120 94V42M200 94C200 62 120 70 120 42"/>
-      <circle class="root" cx="120" cy="26" r="16"/><text class="rt" x="156" y="30">${t.lineageCompare.root}</text>
-      ${[40, 120, 200].map((x) => `<circle cx="${x}" cy="102" r="8"/><text x="${x}" y="128" text-anchor="middle">${t.lineageCompare.fav}</text>`).join('')}
-    </svg>
-    <span class="tc-body"><span class="tc-t">${t.threeH1}</span><span class="tc-d">${t.lineageCompare.desc}</span><span class="tc-go">${t.lineageCompare.go} <span aria-hidden="true">→</span></span></span>
-  </a>
 </section>
-<div class="lineage">
+<section class="rank">
+  <h2 class="rank-h">${t.js.rankHeading}</h2>
+  <p class="rank-lead">${t.js.rankLead}</p>
+  <div class="rank-tabs"></div>
+  <div class="rank-gens"></div>
+</section>
+<div class="lineage" hidden>
   <div id="card"></div>
   <div class="graph-wrap" id="graphWrap">
     <div class="graph-bar">
@@ -93,11 +91,13 @@ export function buildLineage(data, out) {
   <aside id="panel" aria-live="polite"></aside>
 </div>`;
 
-    writePage(out, [lang, 'lineage'], layout({
-      lang, title: `${t.lineageTitle}｜${SITE}`, root: ROOT, path: 'lineage/', body, current: 'lineage',
+    writePage(out, [lang, 'roots'], layout({
+      lang, title: `${t.lineageTitle}｜${SITE}`, root: ROOT, path: 'roots/', body, current: 'lineage',
       description: t.lineageDescription,
       head: `${GRAPH_FONTS}\n<link rel="preload" href="${ROOT}assets/data/core.json" as="fetch" crossorigin>\n<link rel="stylesheet" href="${ROOT}assets/lineage/style.css">`,
       tail: `<script id="data" type="application/json">${json}</script>\n<script src="${ROOT}assets/lineage/app.js"></script>`,
     }));
+    // 前のURL（lineage/）は、送られたリンクが切れないように、roots/ へ転送する（? と # も引き継ぐ）
+    writePage(out, [lang, 'lineage'], `<!doctype html><meta charset="utf-8"><title>${SITE}</title><link rel="canonical" href="../roots/"><meta http-equiv="refresh" content="0;url=../roots/"><script>location.replace('../roots/' + location.search + location.hash)</script><a href="../roots/">roots</a>`);
   }
 }

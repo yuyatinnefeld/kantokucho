@@ -422,6 +422,7 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .kan-roots .kr-who { display: block; margin-top: 2px; font-size: 13px; color: var(--sub); }
 /* 系譜ページから「くらべる」へ */
 .to-compare { display: flex; align-items: center; gap: 32px; max-width: 640px; margin-top: 56px; padding: 28px 32px; border: 1px solid var(--accent); border-radius: 14px; color: var(--ink); }
+.home-rest .to-compare { margin-left: auto; margin-right: auto; } /* ホームでは真ん中に置く */
 .to-compare:hover, body:not(.p-movements) a.to-compare:hover { color: var(--ink); background: var(--card); }
 .to-compare svg { flex: none; width: 200px; height: auto; }
 .to-compare path { fill: none; stroke: var(--accent); stroke-width: 1.2; opacity: .55; }

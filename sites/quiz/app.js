@@ -36,7 +36,7 @@
     return shuffle(pool).slice(0, 3);
   }
   // 答えの監督のリンク先。ページも線もない監督はリンクにしない
-  function hrefOf(id) { return D.dirs[id][4] ? '../d/' + id + '/' : (par[id] || kid[id]) ? '../lineage/#' + id : null; }
+  function hrefOf(id) { return D.dirs[id][4] ? '../d/' + id + '/' : (par[id] || kid[id]) ? '../roots/#' + id : null; }
   function setOf(ids) { var o = {}; ids.forEach(function (id) { o[id] = true; }); return o; }
   // 正解が何人もいる問題：ids の一人を正解にし、not の監督は外れの選択肢に出さない
   function oneOf(type, ids, not, used, extra) {
@@ -148,7 +148,7 @@
   function qText(q) {
     if (q.type === 'edge') {
       // 問題に出た監督は、その場で調べられるボタンに（クイズは途中のまま残るよう、別タブで開く）
-      var href = D.dirs[q.q][4] ? '../d/' + q.q + '/' : '../lineage/#' + q.q;
+      var href = D.dirs[q.q][4] ? '../d/' + q.q + '/' : '../roots/#' + q.q;
       var who = '<a class="qz-who" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(nm(q.q)) + '</a>';
       return esc(q.up ? t.qUp : t.qDown).replace('{x}', who);
     }
@@ -189,7 +189,7 @@
     if (q.type === 'edge') {
       var from = q.up ? q.a : q.q, to = q.up ? q.q : q.a, w = q.edge.what && tl(q.edge.what);
       info = '<p class="qz-line">' + esc(nm(from)) + ' → ' + esc(nm(to)) + (w ? '<span>' + esc(w) + '</span>' : '') + '</p>' +
-        '<p class="qz-links"><a href="../lineage/#' + esc(to) + '">' + t.seeLineage + '</a></p>';
+        '<p class="qz-links"><a href="../roots/#' + esc(to) + '">' + t.seeLineage + '</a></p>';
     } else if (q.type === 'award' || q.type === 'born' || q.type === 'move') {
       var h = hrefOf(q.a);
       info = '<p class="qz-line">' + esc(nm(q.a)) + (q.type === 'award' ? '　' + esc(awardFilm(q.w)) : '') + '</p>' +

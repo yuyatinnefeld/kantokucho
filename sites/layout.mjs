@@ -11,7 +11,8 @@ const CONTACT = process.env.CONTACT_EMAIL || 'contact@kantokucho.com';
 
 const NAV = [
   ['directors', ''],
-  ['lineage', 'lineage/'],
+  ['lineage', 'roots/'],
+  ['three', 'faves/'],
   ['movements', 'm/'],
   ['shelves', 'shelves/'],
   ['awards', 'awards/'],
@@ -19,19 +20,19 @@ const NAV = [
   ['kancho', 'kancho/'],
 ];
 const ALWAYS = ['directors'];
-// いちばん下のページ一覧は、上のメニューにないページ（くらべる・クイズなど）も入れる
+// いちばん下のページ一覧は、上のメニューにないページ（クイズなど）も入れる
 const SITEMAP = [
   NAV[0],
   NAV[1],
-  ['three', 'three/'],
-  ...NAV.slice(2, 4),
+  NAV[2],
+  ...NAV.slice(3, 5),
   ['identity', 'identity/'],
   ['genres', 'genres/'],
   ['settings', 'settings/'],
   ['forms', 'forms/'],
   ['studios', 'studios/'],
   ['themes', 'themes/'],
-  ...NAV.slice(4),
+  ...NAV.slice(5),
   ['search', 'search/'],
   ['quiz', 'quiz/'],
   ['about', 'about/'],

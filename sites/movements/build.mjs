@@ -77,7 +77,7 @@ ${bars}
         const inSet = new Set(m.members);
         const name = (id) => {
           const d = idx.byId.get(id);
-          const href = hasPage(d) ? `${up}d/${id}/` : `${up}lineage/#${id}`;
+          const href = hasPage(d) ? `${up}d/${id}/` : `${up}roots/#${id}`;
           return `<a href="${href}">${esc(pick(d.name, lang))}</a>`;
         };
         const kind = (e) => (e.kind ? `<span class="kind kind-${e.kind}">${e.mutual ? t.kind.mutual : t.kind[e.kind]}</span>` : '');

@@ -1,4 +1,4 @@
-// 好きな5人（/<lang>/three/）。結果の図はページの上、選ぶリストはその下。好きな監督を5人まで選ぶと、それぞれの影響元を4世代までさかのぼって
+// 推し（/<lang>/faves/）。上から、選んだ監督・選ぶリスト・結果の図。好きな監督を5人まで選ぶと、それぞれの影響元を4世代までさかのぼって
 // 1枚の系譜にまとめる。記録もログインも要らない。選んだ監督は URL の # に入るので、リンクを送れば同じ図が見られる。
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,10 +11,6 @@ import { writePage, copyAssets, embedJson, GRAPH_FONTS } from '../common.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = '../../';
-
-// 「ここから始める」に並べる監督。どの2人を選んでも共通の源流が1〜6人ほどに収まり、図が見やすい組み合わせ
-// ワンタップで3人を選ぶ例（アメリカ・日本・ヨーロッパの巨匠。系譜で共通の源流がちゃんとつながる3人を選んである）。ラベルは i18n の threeJs.exNames
-const EXAMPLES = [['martin-scorsese', 'francis-ford-coppola', 'steven-spielberg'], ['mizoguchi-kenji', 'shohei-imamura', 'koreeda-hirokazu'], ['jean-luc-godard', 'rainer-werner-fassbinder', 'bernardo-bertolucci']];
 
 export function buildThree(data, out) {
   copyAssets(out, 'three', HERE, ['app.js', 'style.css']);
@@ -35,6 +31,15 @@ export function buildThree(data, out) {
   <h1>${t.threeH1}</h1>
   <ol class="three-steps">${t.threeSteps.map((s) => `<li>${s}</li>`).join('')}</ol>
 </section>
+<div class="pick-bar">
+  <div class="picked" aria-live="polite"></div>
+  <p class="hint" aria-live="polite"></p>
+</div>
+<section class="pick" aria-label="${t.threeJs.pickLabel}">
+  <div class="find"><label for="find" class="sr">${t.findLabel}</label><input id="find" type="search" placeholder="${t.findPlaceholder}" autocomplete="off"></div>
+  <p class="found" id="found" hidden></p>
+  <div class="choices">${choices.map(btn).join('')}</div>
+</section>
 <section class="result" hidden>
   <nav class="three-jumps" aria-label="${t.threeJs.jumpLabel}"><a href="#cmp">${t.threeJs.jumpCompare}</a><a href="#tree">${t.threeJs.jumpTree}</a><a href="#sug">${t.threeJs.jumpSuggest}</a></nav>
   <section class="compare" id="cmp" hidden aria-live="polite"></section>
@@ -46,27 +51,18 @@ export function buildThree(data, out) {
   </section>
   <section class="suggest" id="sug" hidden aria-live="polite"></section>
 </section>
-<section class="pick" aria-label="${t.threeJs.pickLabel}">
-  <div class="picked" aria-live="polite"></div>
-  <p class="hint" aria-live="polite"></p>
-  <div class="find"><label for="find" class="sr">${t.findLabel}</label><input id="find" type="search" placeholder="${t.findPlaceholder}" autocomplete="off"></div>
-  <p class="found" id="found" hidden></p>
-  <div class="choices">${choices.map(btn).join('')}</div>
-  <div class="try-box">
-  <p class="try-label">${t.threeJs.exLabel}</p>
-  <div class="tries examples">${EXAMPLES.map((ids, i) => `<button type="button" class="try-set" data-ids="${ids.join(',')}">${t.threeJs.exNames[i]}</button>`).join('')}</div>
-  </div>
-</section>
 
 `;
 
-    writePage(out, [lang, 'three'], layout({
-      lang, title: `${t.threeTitle}｜${SITE}`, root: ROOT, path: 'three/', body, current: 'lineage',
+    writePage(out, [lang, 'faves'], layout({
+      lang, title: `${t.threeTitle}｜${SITE}`, root: ROOT, path: 'faves/', body, current: 'three',
       description: t.threeDescription,
       head: `${GRAPH_FONTS}\n<link rel="stylesheet" href="${ROOT}assets/lineage/style.css">\n<link rel="stylesheet" href="${ROOT}assets/three/style.css">`,
       tail: `<script id="data" type="application/json">${json}</script>\n<script src="${ROOT}assets/three/app.js"></script>`,
     }));
   }
+  // 前のURL（three/）は、送られたリンクが切れないように、faves/ へ転送する
+  for (const lang of LANGS) writePage(out, [lang, 'three'], `<!doctype html><meta charset="utf-8"><title>${SITE}</title><link rel="canonical" href="../faves/"><meta http-equiv="refresh" content="0;url=../faves/"><script>location.replace('../faves/' + location.hash)</script><a href="../faves/">faves</a>`);
   buildQuiz(data, out); // クイズのページもここで書き出す
   return choices.length;
 }

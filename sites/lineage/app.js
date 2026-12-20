@@ -6,9 +6,6 @@
   'use strict';
   // ページに埋めこむのは文言と最初の監督だけ。監督と線は assets/data/ から読む（sites/data/kdata.js）
   var CFG = JSON.parse(document.getElementById('data').textContent);
-  // 最初に図を出す監督：いつも同じ（マーティン・スコセッシ）。データは、ほかの処理より先に読み始める
-  var DEFAULT_ID = 'martin-scorsese';
-  KDATA.prefetch(DEFAULT_ID);
   KDATA.core().then(function (C) {
   var DATA = { directors: C.directors, influences: C.influences, movements: C.movements, start: CFG.start, regionOrder: CFG.regionOrder || [], lang: CFG.lang, t: CFG.t };
   var LANG = DATA.lang || 'en'; // ページの言語（en / ja）
@@ -285,7 +282,7 @@
   })();
 
   var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
-  function curId() { var hs = decodeURIComponent(location.hash.slice(1)); return byId[hs] ? hs : DEFAULT_ID; }
+  function curId() { var hs = decodeURIComponent(location.hash.slice(1)); return byId[hs] ? hs : ''; }
   function drawCurrent(id, keep) { if (!keep) closeAxes(); if (lens === 'history') drawGraph(id, keep); else drawLensGraph(id, lens); }
   (function () {
     var tabs = document.querySelectorAll('.lens-tabs button'), note = document.getElementById('lensNote');
@@ -715,31 +712,27 @@
     var slot = document.getElementById('card');
     slot.textContent = '';
     slot.appendChild(card);
-    // 「くらべる」への誘いは、影響を受けた・与えた・共作の欄の一番下に置く
-    var invite = document.querySelector('.lineage-intro .to-compare').cloneNode(true);
-    invite.hidden = false;
-    panel.appendChild(invite);
   }
 
   var lineageEl = document.querySelector('.lineage');
 
-  var detailed = {};
+  var detailed = {}, wantScroll = false;
   function render() {
     var raw = decodeURIComponent(location.hash.slice(1));
-    var isDefault = !byId[raw];
-    var id = isDefault ? DEFAULT_ID : raw;
-    if (!byId[id]) return;
+    var id = raw;
+    // 監督が選ばれていないあいだは、図を出さず、源流ランキングだけを見せる
+    if (!byId[id]) { lineageEl.hidden = true; document.title = T.titleSuffix; return; }
     // 線の説明・出典は、その監督の頭文字のファイルにある。読んでから描く
     if (!detailed[id]) { KDATA.detail(id).then(function () { detailed[id] = true; if (decodeURIComponent(location.hash.slice(1)) === raw) render(); }); return; }
     lineageEl.hidden = false;
-    document.querySelector('.lineage-intro .to-compare').hidden = true;
     // 共作（向きのない線）は影響の左右に入れず、別の欄に並べる
     var ins = DATA.influences.filter(function (e) { return e.to === id && !e.mutual; });
     var outs = DATA.influences.filter(function (e) { return e.from === id && !e.mutual; });
     var mates = DATA.influences.filter(function (e) { return e.mutual && (e.from === id || e.to === id); });
     drawCurrent(id);
     drawPanel(byId[id], ins, outs, mates);
-    document.title = isDefault ? T.titleSuffix : pick(byId[id].name) + ' — ' + T.titleSuffix;
+    document.title = pick(byId[id].name) + ' — ' + T.titleSuffix;
+    if (wantScroll) { wantScroll = false; var gb = document.querySelector('.graph-box'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   }
 
   // グラフの拡大：画面全体に広げる。Fullscreen API が使えない環境では、画面いっぱいの重ね表示にする。Esc でも閉じる
@@ -768,6 +761,41 @@
     btn.addEventListener('click', function () { if (isFull()) close(); else open(); });
     document.addEventListener('fullscreenchange', sync);
     document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && fake) close(); });
+  })();
+
+  // 源流ランキング：影響を与えた人数の多い順の札。世代で切り替える。押すと、その人を中心にした系譜が開く
+  (function () {
+    var gensEl = document.querySelector('.rank-gens'), tabsEl = document.querySelector('.rank-tabs');
+    if (!gensEl || !tabsEl) return;
+    var cnt = {};
+    DATA.influences.forEach(function (e) { if (!e.mutual) (cnt[e.from] = cnt[e.from] || {})[e.to] = 1; });
+    var list = Object.keys(cnt).filter(function (id) { return byId[id] && byId[id].born; }).map(function (id) {
+      return { id: id, n: Object.keys(cnt[id]).filter(function (k) { return byId[k]; }).length, y: byId[id].born };
+    }).sort(function (a, b) { return b.n - a.n || a.id.localeCompare(b.id); });
+    var groups = [function () { return true; }, function (y) { return y < 1912; }, function (y) { return y >= 1912 && y < 1931; }, function (y) { return y >= 1931; }];
+    var tabs = [];
+    function show(gi) {
+      tabs.forEach(function (t, i) { t.setAttribute('aria-pressed', i === gi ? 'true' : 'false'); });
+      gensEl.textContent = '';
+      list.filter(function (r) { return groups[gi](r.y); }).slice(0, 12).forEach(function (r, i) {
+        var b = h('button', 'rank-card');
+        b.type = 'button';
+        b.appendChild(h('span', 'rank-no', String(i + 1)));
+        b.appendChild(h('span', 'rank-name', pick(byId[r.id].name)));
+        b.appendChild(h('span', 'rank-n', T.rankCount.replace('{n}', r.n)));
+        b.addEventListener('click', function () {
+          if (decodeURIComponent(location.hash.slice(1)) === r.id) { var gb = document.querySelector('.graph-box'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+          wantScroll = true; go(r.id);
+        });
+        gensEl.appendChild(b);
+      });
+    }
+    [T.rankAll].concat(T.rankGens).forEach(function (label, gi) {
+      var t = h('button', null, label);
+      t.type = 'button'; t.addEventListener('click', function () { show(gi); });
+      tabs.push(t); tabsEl.appendChild(t);
+    });
+    show(0);
   })();
 
   window.addEventListener('hashchange', render);

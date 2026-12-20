@@ -50,7 +50,7 @@
     if (LANG === 'ja') return n.join('・');
     return n.length < 3 ? n.join(' & ') : n.slice(0, -1).join(', ') + ' & ' + n[n.length - 1];
   }
-  function lineageHref(id) { return '../lineage/#' + id; }
+  function lineageHref(id) { return '../roots/#' + id; }
 
   // 影響元を幅優先でさかのぼる。gen = 選んだ誰かから何世代前か（いちばん近いもの）、reach = どの選んだ監督の源流か
   function collect() {
@@ -525,9 +525,6 @@
       pickedEl.appendChild(c);
     }
     pickedEl.hidden = false;
-    // 「例で試す」は、2人以上選んだら隠す（もう自分で選んでいる）
-    var tryBox = document.querySelector('.try-box');
-    if (tryBox) tryBox.hidden = picks.length >= 2;
     hintEl.textContent = [T.hint0, T.hint1][picks.length] || (picks.length >= MAX ? T.hintFull : T.hintMore);
     hintEl.classList.toggle('next', picks.length === 1);
     buttons.forEach(function (b) {
@@ -555,15 +552,6 @@
     render();
   }
 
-  // 例：押すと3人が選ばれて、結果がすぐ出る
-  [].slice.call(document.querySelectorAll('.try-set')).forEach(function (b) {
-    b.addEventListener('click', function () {
-      picks = b.getAttribute('data-ids').split(',').filter(function (id) { return byId[id]; }).slice(0, MAX);
-      save(); render();
-      if (result && !result.hidden && result.scrollIntoView) result.scrollIntoView({ block: 'start', behavior: 'smooth' });
-    });
-  });
-
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
       var id = b.getAttribute('data-id'), i = picks.indexOf(id);
@@ -571,6 +559,7 @@
       save(); render();
     });
   });
+
 
   // 名前・国で候補を絞り込む（名前か国を打つと、監督が並ぶ。何も打たなければ誰も出さない）
   var find = document.getElementById('find');

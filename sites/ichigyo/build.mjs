@@ -757,9 +757,9 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
 
 // 系譜：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）。一覧は系譜ページに集める
 function lineagePanel({ t, d, idx, lang, home }) {
-  const map = lineageMap(d.id, idx, lang, (id) => `${home}lineage/?graph=1#${id}`);
+  const map = lineageMap(d.id, idx, lang, (id) => `${home}roots/?graph=1#${id}`);
   return `<section class="dir-panel" id="lineage" hidden>
-    ${map ? `<div class="cinema-map" data-href="${home}lineage/?graph=1#${d.id}">${map}</div>` : `<p class="no-lineage">${t.noLineage}</p>`}
+    ${map ? `<div class="cinema-map" data-href="${home}roots/?graph=1#${d.id}">${map}</div>` : `<p class="no-lineage">${t.noLineage}</p>`}
   </section>`;
 }
 
@@ -937,7 +937,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
     lang, d, idx, moves, next, shelves, peers, home,
     t: T[lang],
     films: d.films,
-    link: (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}lineage/#${id}`),
+    link: (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}roots/#${id}`),
   };
   const { t } = c;
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
@@ -1263,6 +1263,14 @@ function homePage(lang, directors, quote) {
 </section>
 <div class="home-rest">
 ${quote.html}
+<a class="to-compare" href="faves/">
+  <svg viewBox="0 0 240 132" aria-hidden="true">
+    <path d="M40 94C40 62 120 70 120 42M120 94V42M200 94C200 62 120 70 120 42"/>
+    <circle class="root" cx="120" cy="26" r="16"/><text class="rt" x="156" y="30">${t.lineageCompare.root}</text>
+    ${[40, 120, 200].map((x) => `<circle cx="${x}" cy="102" r="8"/><text x="${x}" y="128" text-anchor="middle">${t.lineageCompare.fav}</text>`).join('')}
+  </svg>
+  <span class="tc-body"><span class="tc-t">${t.threeH1}</span><span class="tc-d">${t.lineageCompare.desc}</span><span class="tc-go">${t.lineageCompare.go} <span aria-hidden="true">→</span></span></span>
+</a>
 </div>`;
   // 監督名・国名で検索し、地域とタグの絞り込みを組み合わせる
   const tail = `<script>

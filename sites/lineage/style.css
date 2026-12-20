@@ -93,7 +93,7 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 #graph .more.open circle { stroke: var(--field-line); }
 
 /* 最初の画面：線の見本と「ここから始める」 */
-.start-box[hidden], .lineage[hidden], .lineage-intro .to-compare[hidden] { display: none; }
+.start-box[hidden], .lineage[hidden] { display: none; }
 #start { margin-top: 42px; }
 
 
@@ -365,3 +365,17 @@ html.graph-lock { overflow: hidden; }
   /* スマホ：作品数と「監督ページへ」の帯を、名前の上に出す */
   .pcard-go { order: -1; }
 }
+
+/* 源流ランキング */
+.rank { margin: 0 0 24px; font-family: var(--l-sans); }
+.rank-h { margin: 0 0 6px; font-family: var(--l-serif); font-size: 18px; }
+.rank-lead { margin: 0 0 14px; font-size: 14px; line-height: 1.8; color: var(--sub); }
+.rank-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.rank-tabs button { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; }
+.rank-tabs button[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.rank-gens { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.rank-card { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; min-height: 92px; padding: 12px 14px; border: 2px solid var(--hair); border-radius: 10px; background: var(--card); color: var(--ink); text-align: left; }
+.rank-card:hover { background: var(--hover); }
+.rank-no { font-family: var(--l-serif); font-size: 34px; line-height: 1; color: var(--mustard); }
+.rank-name { font-family: var(--l-serif); font-size: 15px; }
+.rank-n { font-size: 12px; color: var(--sub); }

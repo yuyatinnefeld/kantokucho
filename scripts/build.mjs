@@ -37,8 +37,8 @@ mkdirSync(out, { recursive: true });
 
 writeFileSync(join(out, 'index.html'), langGate()); // /  どちらの言語かを選ぶ入口（前に選んだ言語があればそちらへ）
 const pages = buildIchigyo(data, out);   // /<lang>/          監督（トップと監督ページ）
-buildLineage(data, out);                 // /<lang>/lineage/  系譜
-const three = buildThree(data, out);     // /<lang>/three/    好きな5人（選べる監督の数を返す）
+buildLineage(data, out);                 // /<lang>/roots/    源流（系譜）
+const three = buildThree(data, out);     // /<lang>/faves/    推し（好きな5人（選べる監督の数を返す）
 const moves = buildMovements(data, out); // /<lang>/m/       仲間（映画運動）
 const shelves = buildShelves(data, out); // /<lang>/shelves/  棚
 const yearsN = buildYear(data, out);      // /<lang>/year/     同じ年（作品のある年の数を返す）

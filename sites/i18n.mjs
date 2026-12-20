@@ -9,7 +9,7 @@ export const T = {
     other: 'ja', otherLabel: 'JP',
     navLabel: 'Main', navMore: 'Menu',
     themeLabel: 'Dark mode',
-    nav: { directors: '監督帳', lineage: 'Tree', three: 'Compare', movements: 'Waves', shelves: 'Shelf', year: 'Year', search: 'Search', awards: 'Fests', kancho: 'List', quiz: 'Quiz', about: 'About' }, // 携帯でも一行に収まる短さに。監督一覧はサイト名で出す
+    nav: { directors: '監督帳', lineage: 'Roots', three: 'Faves', movements: 'Waves', shelves: 'Shelf', year: 'Year', search: 'Search', awards: 'Fests', kancho: 'List', quiz: 'Quiz', about: 'About' }, // 携帯でも一行に収まる短さに。監督一覧はサイト名で出す
     aboutPage: {
       h1: 'The directors you love had directors they loved.',
       lead: [
@@ -95,6 +95,7 @@ export const T = {
     searchPlaceholder: 'Director or country',
     lineageDescription: 'A map of influence between film directors. Every line has a source.',
     js: {
+      rankHeading: 'Roots ranking', rankLead: 'Directors who influenced the most others, by generation. Tap a card to open their lineage.', rankAll: 'All', rankGens: ['Born before 1912', 'Born 1912–1930', 'Born 1931 or later'], rankCount: '{n} influenced',
       path: 'Path:', influencedBy: 'INFLUENCED BY', influenced: 'INFLUENCED', madeWith: 'MADE FILMS WITH',
       source: 'Source: ', toPage: 'Director page →', filmsUnit: 'films', titleSuffix: 'Lineage — Kantokuchō',
       moreN: '+ {n} more', fewer: '− Show fewer', groupsMore: '+{n} more', groupsLess: 'Fewer',
@@ -128,7 +129,7 @@ export const T = {
       sharedHeading: 'Shared roots', noShared: 'No shared roots found yet.', sharedBy: 'behind {names}', all: 'All of them',
       graphLabel: 'Merged lineage of your picks',
       suggestHeading: '03 — You might also like', suggestLeadAll: 'Directors who have everything your {n} picks share: {tags}.', suggestLeadSome: 'Your {n} picks share {tags}. No one has all of them, so these directors have {k} or more.', suggestLead: 'Directors who share genre, themes and artistic identity with your {n} picks.', suggestWith: 'Overlaps with {names}', suggestClosest: 'Closest to {names}', suggestMore: 'Show {n} more', suggestSearch: 'Search with these shared tags →',
-      exLabel: 'Try an example', exNames: ['3 American masters', '3 Japanese masters', '3 European masters'], slotN: '+ Pick #{n}', slotMore: '+ One more (up to five)',
+      slotN: '+ Pick #{n}', slotMore: '+ One more (up to five)',
       treeHeading: '02 — Family tree', navPrev: 'Previous root', navNext: 'Next root', navCount: 'Root {i} of {n}', jumpLabel: 'On this page', jumpCompare: 'Side by side', jumpTree: 'Family tree', jumpSuggest: 'You might also like',
       compareHeading: '01 — Side by side', compareLead: 'Filled tags are shared by every pick; outlined tags by some of them.',
       rowBorn: 'Country · born', rowWorks: 'Key films', rowGenre: 'Genre', rowForm: 'Form', rowTheme: 'Themes', rowIdentity: 'Artistic identity', rowSetting: 'Setting', rowMovement: 'Movement',
@@ -207,7 +208,7 @@ export const T = {
     other: 'en', otherLabel: 'EN',
     navLabel: 'メイン', navMore: 'メニュー',
     themeLabel: 'ダークモード',
-    nav: { directors: '監督帳', lineage: '系譜', three: 'くらべる', movements: '仲間', shelves: '棚', year: '同年', search: 'さがす', awards: '映画祭', kancho: '観帳', quiz: 'クイズ', about: 'このサイトについて' }, // 監督一覧はサイト名で出す
+    nav: { directors: '監督帳', lineage: '源流', three: '推し', movements: '仲間', shelves: '棚', year: '同年', search: 'さがす', awards: '映画祭', kancho: '観帳', quiz: 'クイズ', about: 'このサイトについて' }, // 監督一覧はサイト名で出す
     aboutPage: {
       h1: '好きな監督にも、好きな監督がいた。',
       lead: [
@@ -289,6 +290,7 @@ export const T = {
     searchPlaceholder: '監督・国',
     lineageDescription: '映画監督どうしの影響関係を、出典つきでたどる。',
     js: {
+      rankHeading: '源流ランキング', rankLead: '影響を与えた数が多い監督を、世代別に。札を押すと、その人の系譜が開きます。', rankAll: 'すべて', rankGens: ['〜1911年生まれ', '1912〜1930年生まれ', '1931年〜生まれ'], rankCount: '{n}人に影響',
       path: '道筋：', influencedBy: '影響を受けた', influenced: '影響を与えた', madeWith: '共作した',
       source: '出典：', toPage: '監督ページへ →', filmsUnit: '作品', titleSuffix: '系譜｜監督帳',
       moreN: 'ほか{n}人 ＋', fewer: 'たたむ －', groupsMore: 'ほか{n} ＋', groupsLess: 'たたむ',
@@ -322,7 +324,7 @@ export const T = {
       sharedHeading: '共通の源流', noShared: '共通の源流はまだ見つかりません。', sharedBy: '{names}の源流', all: '全員',
       graphLabel: '選んだ監督の系譜',
       suggestHeading: '03 — こんな監督もいます', suggestLeadAll: '選んだ{n}人に共通する「{tags}」を、すべて持つ監督です。', suggestLeadSome: '選んだ{n}人に共通する「{tags}」を、すべて持つ監督はいないので、{k}つ以上を持つ監督です。', suggestLead: '選んだ{n}人と、ジャンル・テーマ・表現上の個性が重なる監督です。', suggestWith: '{names}と重なります', suggestClosest: 'いちばん近い：{names}', suggestMore: 'さらに{n}人を表示', suggestSearch: '共通するタグでさがす →',
-      exLabel: '例で試す', exNames: ['アメリカの巨匠3人', '日本の巨匠3人', 'ヨーロッパの巨匠3人'], slotN: '＋ {n}人目', slotMore: '＋ もう1人（最大5人）',
+      slotN: '＋ {n}人目', slotMore: '＋ もう1人（最大5人）',
       treeHeading: '02 — 系譜', navPrev: '前の源流', navNext: '次の源流', navCount: '源流 {i} / {n}', jumpLabel: 'このページの内容', jumpCompare: '並べて比べる', jumpTree: '系譜', jumpSuggest: 'こんな監督もいます',
       compareHeading: '01 — 並べて比べる', compareLead: '塗りのタグは、選んだ全員に共通。枠だけのタグは、一部の人に共通です。',
       rowBorn: '国・生年', rowWorks: '代表作品', rowGenre: 'ジャンル', rowForm: '形式', rowTheme: 'テーマ', rowIdentity: '表現上の個性', rowSetting: '世界観', rowMovement: '運動',
