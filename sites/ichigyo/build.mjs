@@ -573,6 +573,8 @@ const CARD_ICONS = {
   work: '<path class="f" d="M9.8 4.2C13.4 3.6 15.6 7.2 14.7 10.6C14 14 10.8 16.2 7.6 15.3C4.4 14.4 3 11 4.2 7.8C5.2 5.6 7.4 4.6 10.4 4.9"/><path class="f" d="M15.6 9.6C18.8 9.8 20.4 12.6 19.7 15.4C19 18.2 16.2 19.6 13.6 18.9C10.8 18.2 9.8 15.6 10.4 13.2C11 11 12.6 9.6 14.6 9.2"/>',
   // 作家性：ゆるやかな葉のような形と、ひとすじの流れ
   style: '<path class="f" d="M12 3.5c4.3.9 7 4.2 6.6 8.6S14.7 20 10.6 19.3 4.2 15.5 5.2 11.2 8.4 4 12 3.5z"/><path d="M8.6 12.6c1.7-1.8 3.6-1.8 5.4-.2"/>',
+  // 作曲家・制作会社：2つの音符
+  crew: '<path d="M9.5 17.5V6.2l8.5-2v11.3"/><path class="f" d="M7.2 20c-1.6 0-2.6-.9-2.6-2s1-2 2.6-2 2.3.8 2.3 2-.9 2-2.3 2z"/><path class="f" d="M15.7 17.6c-1.6 0-2.6-.9-2.6-2s1-2 2.6-2 2.3.8 2.3 2-.9 2-2.3 2z"/>',
   // 系譜：枝がゆるやかに合流する3つの点
   lineage: '<path class="f" d="M5.7 3.7C7.1 3.6 8 4.8 7.8 6.2C7.6 7.5 6.5 8.3 5.2 8C4 7.7 3.2 6.6 3.5 5.5C3.8 4.4 4.7 3.8 5.9 3.9"/><path class="f" d="M5.7 15.7C7.1 15.6 8 16.8 7.8 18.2C7.6 19.5 6.5 20.3 5.2 20C4 19.7 3.2 18.6 3.5 17.5C3.8 16.4 4.7 15.8 5.9 15.9"/><path class="f" d="M18.8 9.1C20.4 9 21.5 10.4 21.3 12C21.1 13.5 19.9 15 18.3 14.8C16.7 14.6 15.6 13.3 15.8 11.8C16 10.3 17.3 9.2 19 9.4"/><path d="M7.8 6.4c5 .2 6.6 3.2 8 5.1M7.8 17.6c5-.2 6.6-3.2 8-5.1"/>',
   // 同じ仲間：重なり合う3つの円
@@ -639,9 +641,6 @@ function profileFacts({ lang, t, d, home, films }) {
   const representative = films.filter((f) => f.representative).slice(0, 3);
   const genres = (d.genres || []).map((genre) => `<a class="genre-tag" href="${home}genres/#${genre}">${esc(genreLabel(genre, lang))}</a>`).join('');
   const forms = (d.forms || []).map((form) => `<a class="genre-tag" href="${home}forms/#${form}">${esc(formLabel(form, lang))}</a>`).join('');
-  const composers = (d.composers || []).map((id) => `<a class="genre-tag" href="${home}search/#m=${id}">${esc(composerLabel(id, lang))}</a>`).join('');
-  // studios は、いちばん多く組んだ会社を先頭に書く。2社以上のときは、先頭に「主」を添える
-  const studios = (d.studios || []).map((id, k) => `<a class="genre-tag" href="${home}studios/#${id}">${esc(studioLabel(id, lang))}${k === 0 && d.studios.length > 1 ? `<span class="tag-main">${esc(t.studioMain)}</span>` : ''}</a>`).join('');
   const age = Number.isInteger(d.born) ? (d.died || new Date().getFullYear()) - d.born : null;
   const meta = `<div class="profile-detail profile-metadata">
     <span class="profile-label">${esc(t.lblBorn)}</span>
@@ -655,18 +654,30 @@ function profileFacts({ lang, t, d, home, films }) {
   const awardRow = (a) => `<li><a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a><span>${a.year}</span><span>${esc(lang === 'ja' ? a.film.ja : a.film.en)}</span></li>`;
   const awards = d._awards?.length ? `<div class="profile-awards-block"><span class="profile-label">${esc(t.topPrizes)}</span><ul class="profile-awards">${d._awards.map(awardRow).join('')}</ul></div>` : '';
   const essentials = representative.length ? `<div class="profile-essential"><span class="profile-label">${esc(t.lblEssential)}</span><div class="profile-representative-list">${representative.map((f) => `<a href="#f${films.indexOf(f)}">${esc(filmTitle(f, lang))}</a>`).join('')}</div></div>` : '';
-  // 見えるのは、生没・ジャンル・代表作。形式・作曲家・制作会社・最高賞は「もっと見る」に折りたたむ
-  const moreRows = [
-    [forms, t.lblForm, 'forms'], [composers, t.lblComposer, ''], [studios, t.lblStudio, ''],
-  ].filter(([v]) => v).map(([v, label]) => `<div><span class="profile-label">${esc(label)}</span><div class="profile-tags profile-genres">${v}</div></div>`).join('') + awards;
-  const moreHint = [[forms, t.lblForm], [composers, t.lblComposer], [studios, t.lblStudio], [awards, t.topPrizes]].filter(([v]) => v).map(([, label]) => label).join(' · ');
-  const more = moreRows ? `<details class="profile-more"><summary>${esc(t.profileMore)}<span class="profile-more-hint">${esc(moreHint)}</span></summary>${moreRows}</details>` : '';
-  const genreBlock = (genres || essentials || more) ? `<div class="profile-detail profile-genre-detail">
+  // 見えるのは、生没・ジャンル・形式・代表作・最高賞（作曲家・制作会社は「さらに深くたどる」の中のカード）
+  const formRow = forms ? `<div><span class="profile-label">${esc(t.lblForm)}</span><div class="profile-tags profile-genres">${forms}</div></div>` : '';
+  const genreBlock = (genres || formRow || essentials || awards) ? `<div class="profile-detail profile-genre-detail">
     ${genres ? `<div><span class="profile-label">${esc(t.lblGenre)}</span><div class="profile-tags profile-genres">${genres}</div></div>` : ''}
+    ${formRow}
     ${essentials}
-    ${more}
+    ${awards}
   </div>` : '';
   return `<div class="profile-facts">${meta}${genreBlock}</div>`;
+}
+
+// 作曲家・制作会社：「さらに深くたどる」の中のカード（なければ出さない）
+function crewCard({ lang, t, d, home }) {
+  const composers = (d.composers || []).map((id) => `<a class="genre-tag" href="${home}search/#m=${id}">${esc(composerLabel(id, lang))}</a>`).join('');
+  // studios は、いちばん多く組んだ会社を先頭に書く。2社以上のときは、先頭に「主」を添える
+  const studios = (d.studios || []).map((id, k) => `<a class="genre-tag" href="${home}studios/#${id}">${esc(studioLabel(id, lang))}${k === 0 && d.studios.length > 1 ? `<span class="tag-main">${esc(t.studioMain)}</span>` : ''}</a>`).join('');
+  if (!composers && !studios) return '';
+  const row = (label, v) => v ? `<div class="profile-tag-group"><span class="profile-label">${esc(label)}</span><div class="profile-tags profile-genres">${v}</div></div>` : '';
+  return `<details class="cinema-card cinema-card-crew">
+      <summary>${cardIcon('crew')}<span class="cinema-card-text"><strong>${esc(t.crewTitle)}</strong><span>${esc(t.crewLead)}</span></span></summary>
+      <div class="cinema-card-body crew-body">
+        ${row(t.lblComposer, composers)}${row(t.lblStudio, studios)}
+      </div>
+    </details>`;
 }
 
 // 作品：代表作と年代ごとの作品リスト
@@ -747,16 +758,11 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
 }
 
 // 系譜：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）。一覧は系譜ページに集める
-function lineageCard({ t, d, idx, lang, home }) {
+function lineagePanel({ t, d, idx, lang, home }) {
   const map = lineageMap(d.id, idx, lang, (id) => `${home}lineage/?graph=1#${id}`);
-  return `<details class="cinema-card">
-      <summary>${cardIcon('lineage')}<span class="cinema-card-text"><strong>${esc(t.lineageTitle)}</strong><span>${esc(t.lineageCardLead)}</span></span></summary>
-      <div class="cinema-card-body">
-        ${map ? `<div class="cinema-map">${map}</div>` : ''}
-        ${map ? `<a class="lineage-open" href="${home}lineage/?graph=1#${d.id}">${esc(t.lineageOpen)}</a>` : ''}
-        ${!map ? `<p class="no-lineage">${t.noLineage}</p>` : ''}
-      </div>
-    </details>`;
+  return `<section class="dir-panel" id="lineage" hidden>
+    ${map ? `<div class="cinema-map" data-href="${home}lineage/?graph=1#${d.id}">${map}</div>` : `<p class="no-lineage">${t.noLineage}</p>`}
+  </section>`;
 }
 
 // 同じ仲間（同じ運動の監督）
@@ -898,11 +904,27 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
     });
   }
   var cinemaMap = document.querySelector('.cinema-map');
-  var lineageOpen = document.querySelector('.lineage-open');
-  if (cinemaMap && lineageOpen) cinemaMap.addEventListener('click', function (ev) {
+  if (cinemaMap && cinemaMap.getAttribute('data-href')) cinemaMap.addEventListener('click', function (ev) {
     if (ev.target.closest && ev.target.closest('a')) return;
-    window.location.href = lineageOpen.getAttribute('href');
+    window.location.href = cinemaMap.getAttribute('data-href');
   });
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      showPanel(b.getAttribute('aria-expanded') === 'true' ? '' : id);
+    });
+  });
+  if (stepBtns.some(function (b) { return '#' + b.getAttribute('data-panel') === location.hash; })) showPanel(location.hash.slice(1));
 })();
 </script>`;
 
@@ -917,30 +939,39 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   const { t } = c;
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
   const body = `
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="hand-wobble" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <section class="hero">
   <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
-  ${themeSentence(c)}
   ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
+  ${themeSentence(c)}
   ${profileFacts(c)}
 </section>
-<section class="deeper-exploration">
-  <h2 class="deeper-title">${esc(t.deeperTitle)}</h2>
-  <div class="cinema-cards">
-    ${workCard(c)}
-    ${styleCard(c)}
-    ${lineageCard(c)}
-    ${movementCard(c)}
-    ${eraCard(c)}
-  </div>
-  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting, t.threeJs.rowWorks] }))}">
-    <h3 class="deep-step">${esc(t.cmpTitle)}</h3>
-    <p class="next-lead">${esc(t.cmpLead(pick(d.name, lang)))}</p>
+<h2 class="dir-journey">${esc(t.dirJourney)}</h2>
+<ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
+  ${['deeper', 'lineage', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="cinema-cards">
+      ${workCard(c)}
+      ${styleCard(c)}
+      ${crewCard(c)}
+      ${movementCard(c)}
+      ${eraCard(c)}
+    </div>
   </section>
-  <h3 class="deep-step">${esc(t.nextWhere)}</h3>
-  <p class="next-lead">${esc(t.nextLead(pick(d.name, lang)))}</p>
-  ${nextSection(c)}
-</section>
+  ${lineagePanel(c)}
+  <section class="dir-panel" id="compare" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting, t.threeJs.rowWorks] }))}">
+      <p class="next-lead">${esc(t.cmpLead(pick(d.name, lang)))}</p>
+    </section>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+    <p class="next-lead">${esc(t.nextLead(pick(d.name, lang)))}</p>
+    ${nextSection(c)}
+  </section>
+</div>
 `;
   return layout({
     lang, title: `${pick(d.name, lang)}｜${SITE}`, root: '../../../', path: `d/${d.id}/`, body, current: 'directors',
@@ -951,6 +982,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
 
 // 監督ページの小さい系譜図（ビルド時に SVG にする）。列は -2, -1, 0（本人）, +1, +2
 const MAP_MAX = 3; // 1列に並べる人数。4人目からは「ほかN人」
+const MAP_SCALE = 0.8; // 監督ページの系譜の図を、元の大きさの何割で出すか（中身が小さくなる）
 function lineageMap(id, idx, lang, link) {
   const t = T[lang];
   const born = (x) => idx.byId.get(x).born || 9999;
@@ -1008,7 +1040,7 @@ function lineageMap(id, idx, lang, link) {
     const c = cols.find((x) => x[0] === g);
     return c ? `<text class="head" x="${c[1].x + W / 2}" y="10">${label}</text>` : '';
   }).join('');
-  return `<div class="lmap"><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${t.mapTitle}">${heads}<g class="links">${lines}</g>${nodes}</svg></div>`;
+  return `<div class="lmap"><svg width="${Math.round(width * MAP_SCALE)}" height="${Math.round(height * MAP_SCALE)}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${t.mapTitle}">${heads}<g class="links">${lines}</g>${nodes}</svg></div>`;
 }
 
 // 名画座の枠（観帳に置く。中身は assets/kancho.js が描く）
