@@ -916,9 +916,17 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
   stepBtns.forEach(function (b) {
     b.addEventListener('click', function () {
       var id = b.getAttribute('data-panel');
-      showPanel(b.getAttribute('aria-expanded') === 'true' ? '' : id);
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
     });
   });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目を開く
   if (stepBtns.some(function (b) { return '#' + b.getAttribute('data-panel') === location.hash; })) showPanel(location.hash.slice(1));
 })();
 </script>`;
@@ -940,13 +948,15 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
   ${themeSentence(c)}
-  ${profileFacts(c)}
 </section>
 <h2 class="dir-journey"><svg class="dir-journey-logo" viewBox="20 130 480 360" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 466 C110 452 190 448 238 428 C290 406 300 360 280 322 C262 290 222 282 196 290 C164 300 152 330 162 356 C176 392 226 390 266 362 C328 324 404 262 474 160"/><path d="M350 192 C390 180 430 168 478 154 C478 196 476 240 478 280"/></svg><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
-  ${['deeper', 'lineage', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
+  ${['know', 'deeper', 'lineage', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
 </ol>
 <div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    ${profileFacts(c)}
+  </section>
   <section class="dir-panel" id="deeper" hidden>
     <div class="cinema-cards">
       ${workCard(c)}
