@@ -54,8 +54,6 @@ button { font: inherit; cursor: pointer; }
 .pcard-body { flex: 1; min-width: 0; padding: 14px 26px; }
 .pcard .kicker { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
 .pcard h2 { margin: 8px 0 0; font-family: var(--l-serif); font-weight: 600; font-size: 32px; line-height: 1.2; }
-.pcard-other { margin: 4px 0 0; font-size: 13px; letter-spacing: .06em; color: var(--sub); }
-.pcard-line { margin: 8px 0 0; font-family: var(--serif); font-size: 18px; line-height: 1.75; }
 .pcard-go { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 190px; padding: 27px 18px; background: var(--accent-fill); color: #fff; }
 .pcard-go b { font-family: var(--l-serif); font-size: 32px; font-weight: 600; line-height: 1; }
 .pcard-unit { font-size: 11px; opacity: .85; }
@@ -97,19 +95,6 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 /* 最初の画面：線の見本と「ここから始める」 */
 .start-box[hidden], .lineage[hidden], .lineage-intro .to-compare[hidden] { display: none; }
 #start { margin-top: 42px; }
-.sample { background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 27px 20px; max-width: 560px; }
-.sample p { margin: 0; }
-.start-box .sample-label { font-size: 13px; letter-spacing: .12em; color: var(--sub); }
-.start-box .sample-names { margin-top: 8px !important; font-family: var(--l-serif); font-size: 22px; line-height: 1.53; color: var(--ink); }
-.start-box .sample-names .arrow { color: var(--accent); }
-.start-box .sample-what { margin-top: 8px !important; font-size: 15px; color: var(--ink); }
-.start-box .sample-src { margin-top: 6px !important; font-size: 13px; color: var(--sub); }
-.sample-act { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 21px; }
-.sample-act button, .try { border: 1px solid var(--field-line); background: var(--field); color: var(--ink); border-radius: 999px; padding: 8px 14px; font-size: 14px; }
-.sample-act button.primary { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
-.tries:not(.names) { display: flex; flex-wrap: wrap; gap: 8px; }
-.start-box .names.tries { display: grid; }
-.try:hover, .sample-act button:not(.primary):hover { background: var(--hover); }
 
 
 /* 折りたたみ可能な一覧 */
@@ -128,19 +113,13 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .gmore { padding: 4px 10px; border: 1px dashed var(--field-line); border-radius: 999px; background: transparent; color: var(--sub); font-size: 13px; cursor: pointer; }
 .gmore:hover { border-color: var(--ink); color: var(--ink); }
 /* 最初の画面：「監督」と地域のボタン */
-.try-chips { padding-top: 16px; }
 /* 一覧はメインページの .names と同じ形。ボタン風の見た目は外す */
-.start-box .tries a.try { border: 0; background: none; padding: 0; border-radius: 0; font-size: 15px; color: var(--ink); }
-.start-box .tries a.try:hover { background: none; }
-.start-box .try-found { margin: 0 0 8px !important; font-size: 13px !important; color: var(--sub); }
 /* 最初の画面：検索欄の幅は、上の見本の線とそろえる */
 .lineage-intro .sbox { width: min(560px, 100%); }
 
 /* 枠：細い線と紙の色でそろえる */
 .graph-box, .sample { border-color: var(--line); border-radius: 14px; }
-.sample { background: var(--card); }
 #panel h3 { border-bottom-color: var(--line); }
-.sample-act button.primary { background: var(--accent-fill); border-color: var(--accent); }
 #graph .node.focus rect { fill: var(--accent-fill); stroke: var(--accent); }
 .trail button.cur { color: var(--accent); }
 
@@ -151,10 +130,6 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 .panel-none h3 { display: flex; align-items: baseline; gap: 8px; }
 
 /* 線の見本のボタン：透明な地に細い縁。マウスを乗せると色が変わる */
-.sample-act button, .sample-act button.primary { background: transparent; border-color: color-mix(in srgb, var(--muted) 55%, transparent); color: var(--ink); transition: background .4s, color .4s, border-color .4s; }
-.sample-act button.primary { border-color: var(--accent); color: var(--accent); }
-.sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }
-.sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: var(--accent-fill); border-color: var(--accent-fill); color: var(--paper); }
 #panel .edge .rel { margin: 6px 0 0; font-family: var(--serif); font-size: 10px; line-height: 1.8; color: var(--sub); }
 
 /* 線にマウスを乗せたときの説明 */
@@ -269,8 +244,6 @@ html.graph-lock { overflow: hidden; }
 .pcard-body { padding: 5px 14px; }
 .pcard h2 { margin: 2px 0 0; font-size: 25px; line-height: 1.2; }
 @media (max-width: 640px) { .pcard-body { padding: 5px 14px; } .pcard h2 { font-size: 19px; } }
-.pcard-other { margin: 2px 0 0; font-size: 12px; }
-.pcard-line { margin: 4px 0 0; font-size: 15px; line-height: 1.6; }
 .pcard-go { gap: 1px; min-width: 150px; padding: 12px 16px; }
 .pcard-go b { font-size: 20px; }
 .pcard-cta { margin-top: 6px; font-size: 11px; }
@@ -343,14 +316,6 @@ html.graph-lock { overflow: hidden; }
 .lens-tabs button[aria-pressed="true"] { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
 
 /* 手で引いたような線のボタン */
-.sample-act button, .sample-act button.primary { position: relative; isolation: isolate; border: 0; background: transparent; --hf: transparent; --hl: color-mix(in srgb, var(--muted) 55%, transparent); }
-.sample-act button::before, .sample-act button.primary::before, .sample-act button::after, .sample-act button.primary::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
-.sample-act button::before, .sample-act button.primary::before { z-index: -2; background: var(--hf); }
-.sample-act button::after, .sample-act button.primary::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
-.sample-act button.primary { --hl: var(--accent); }
-.sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; --hl: var(--accent); }
-.sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: transparent; --hf: var(--accent-fill); --hl: var(--accent-fill); }
-:root[data-theme="dark"] .sample-act button.primary:hover, :root[data-theme="dark"] .sample-act button.primary:focus-visible { color: #fff; }
 
 /* 線について：道具列の「?」。押すと説明の小さな札が開く（検索の札と同じ見た目） */
 .linenote { position: relative; }
