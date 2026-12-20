@@ -2,6 +2,7 @@
 //   KDATA.core()      → 監督・線・仲間の土台（全ページで同じオブジェクトを使いまわす）
 //   KDATA.tags() → 監督ごとのタグとラベル（比べるページ用）
 //   KDATA.detail(ids) → その監督たちの最高賞・作品・線の説明と出典を読み、core の監督と線に書きこむ
+//   KDATA.prefetch(id) → core とその監督のファイルを、先に並べて読み始める（結果は待たない）
 //   KDATA.films(decs) → 年代（1950, 1960 …）ごとの作品。'all' で全部
 // 読んだファイルは覚えておき、2回目からは読まない。
 (function () {
@@ -61,6 +62,11 @@
       })).then(function () { return C; });
     });
   }
+  // 先に読み始めておく（ページを開いた直後に、core と、その監督のファイルを並べて読む）
+  function prefetch(id) {
+    loadCore();
+    if (id) get('d/' + chunkOf(id) + '.json').catch(function () {});
+  }
   function films(decs) {
     return loadCore().then(function (C) {
       if (decs === 'all') {
@@ -74,5 +80,5 @@
     });
   }
   function tags() { return get('tags.json'); }
-  window.KDATA = { core: loadCore, detail: detail, films: films, tags: tags, chunkOf: chunkOf };
+  window.KDATA = { core: loadCore, prefetch: prefetch, detail: detail, films: films, tags: tags, chunkOf: chunkOf };
 })();

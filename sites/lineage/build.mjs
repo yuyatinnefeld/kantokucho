@@ -31,19 +31,30 @@ export function buildLineage(data, out) {
   copyAssets(out, 'lineage', HERE, ['app.js', 'style.css']);
   const start = data.directors.find((d) => d.id === 'alfred-hitchcock')?.id ?? data.directors.find(hasPage)?.id ?? data.directors[0].id;
 
+  // 最初に図を出す監督の候補：影響の線が多い順に40人（週ごとに1人ずつ回す）。app.js が週で選ぶ
+  const lineCount = new Map();
+  for (const e of data.influences) for (const id of [e.from, e.to]) lineCount.set(id, (lineCount.get(id) || 0) + 1);
+  const featured = data.directors.filter(hasPage).sort((a, b) => (lineCount.get(b.id) || 0) - (lineCount.get(a.id) || 0)).slice(0, 40).map((d) => d.id);
+
   const idx = index(data);
   for (const lang of LANGS) {
     const t = T[lang];
     // 監督と線は assets/data/ から読む。ここに埋めるのは文言と最初の監督だけ
-    const json = embedJson({ start, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
+    const json = embedJson({ start, featured, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
     const body = `
 <section class="page-intro lineage-intro">
   <h1>${t.lineageH1}</h1>
   <p>${t.lineageWhy}</p>
-  <div id="start" class="start-box" hidden>
-    <div class="sample"></div>
+  <div class="lineage-search">
+    <div class="dsearch" id="dsearch">
+      <button type="button" class="graph-zoom dsearch-btn" id="dsearchBtn" aria-expanded="false" aria-label="${t.js.searchLabel}" title="${t.js.searchLabel}（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></button>
+      <div class="dsearch-pop" id="dsearchPop" hidden>
+        <input type="search" id="dsearchInput" placeholder="${t.js.searchPlaceholder}" autocomplete="off" aria-label="${t.js.searchLabel}">
+        <ul id="dsearchList" role="listbox"></ul>
+      </div>
+    </div>
   </div>
-  <a class="to-compare" href="../three/">
+  <a class="to-compare" href="../three/" hidden>
     <svg viewBox="0 0 240 132" aria-hidden="true">
       <path d="M40 94C40 62 120 70 120 42M120 94V42M200 94C200 62 120 70 120 42"/>
       <circle class="root" cx="120" cy="26" r="16"/><text class="rt" x="156" y="30">${t.lineageCompare.root}</text>
@@ -54,10 +65,6 @@ export function buildLineage(data, out) {
 </section>
 <div class="lineage">
   <div id="card"></div>
-  <div id="start-list" class="start-box" hidden>
-    <div class="cchips try-chips" role="group" aria-label="${t.byRegion}"></div>
-    <ul class="names tries"></ul>
-  </div>
   <div class="graph-wrap" id="graphWrap">
     <div class="graph-bar">
       <div class="lens-tabs" role="group" aria-label="${t.js.lensLabel}">
@@ -70,13 +77,6 @@ export function buildLineage(data, out) {
           <button type="button" class="graph-zoom linenote-btn" id="linenoteBtn" aria-expanded="false" aria-controls="linenotePop" aria-label="${t.lineageScopeAbout}" title="${t.lineageScopeShort}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 8.6a4.3 4.3 0 1 1 6.2 3.8c-1.3.7-2 1.5-2 3"/><path d="M12 20.2v.1"/></svg></button>
           <div class="linenote-pop" id="linenotePop" role="note" hidden><strong>${t.lineageScopeShort}</strong><p>${t.lineageScope}</p></div>
         </div>
-        <div class="dsearch" id="dsearch">
-          <button type="button" class="graph-zoom dsearch-btn" id="dsearchBtn" aria-expanded="false" aria-label="${t.js.searchLabel}" title="${t.js.searchLabel}（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></button>
-          <div class="dsearch-pop" id="dsearchPop" hidden>
-            <input type="search" id="dsearchInput" placeholder="${t.js.searchPlaceholder}" autocomplete="off" aria-label="${t.js.searchLabel}">
-            <ul id="dsearchList" role="listbox"></ul>
-          </div>
-        </div>
         <button type="button" class="graph-zoom" id="zoomOut" aria-label="${t.js.zoomOut}" title="${t.js.zoomOut}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
         <button type="button" class="graph-zoom" id="zoomReset" hidden aria-label="${t.js.zoomReset}" title="${t.js.zoomReset}"><span id="zoomPct">100%</span></button>
         <button type="button" class="graph-zoom" id="zoomIn" aria-label="${t.js.zoomIn}" title="${t.js.zoomIn}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
@@ -84,6 +84,7 @@ export function buildLineage(data, out) {
       </div>
     </div>
     <p class="lens-note" id="lensNote"></p>
+    <p class="graph-hint" id="graphHint" hidden><span>${t.lineageHint}</span><button type="button" id="graphHintClose" aria-label="${t.lineageHintClose}">×</button></p>
     <div class="graph-box"><svg id="graph" viewBox="0 0 720 120" role="img" aria-label="${t.js.graphLabel}"></svg>
     <ul class="legend" aria-label="${t.js.legend}">
       <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-inf"/></svg>${t.js.legendItems.influence}</li>
@@ -100,7 +101,7 @@ export function buildLineage(data, out) {
     writePage(out, [lang, 'lineage'], layout({
       lang, title: `${t.lineageTitle}｜${SITE}`, root: ROOT, path: 'lineage/', body, current: 'lineage',
       description: t.lineageDescription,
-      head: `${GRAPH_FONTS}\n<link rel="stylesheet" href="${ROOT}assets/lineage/style.css">`,
+      head: `${GRAPH_FONTS}\n<link rel="preload" href="${ROOT}assets/data/core.json" as="fetch" crossorigin>\n<link rel="stylesheet" href="${ROOT}assets/lineage/style.css">`,
       tail: `<script id="data" type="application/json">${json}</script>\n<script src="${ROOT}assets/lineage/app.js"></script>`,
     }));
   }

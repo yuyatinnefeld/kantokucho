@@ -6,6 +6,10 @@
   'use strict';
   // ページに埋めこむのは文言と最初の監督だけ。監督と線は assets/data/ から読む（sites/data/kdata.js）
   var CFG = JSON.parse(document.getElementById('data').textContent);
+  // 最初に図を出す監督：影響の線が多い40人を、週ごとに1人ずつ回す。データは、ほかの処理より先に読み始める
+  var FEATURED = CFG.featured || [];
+  var DEFAULT_ID = FEATURED.length ? FEATURED[Math.floor(Date.now() / 6048e5) % FEATURED.length] : CFG.start;
+  KDATA.prefetch(DEFAULT_ID);
   KDATA.core().then(function (C) {
   var DATA = { directors: C.directors, influences: C.influences, movements: C.movements, start: CFG.start, regionOrder: CFG.regionOrder || [], lang: CFG.lang, t: CFG.t };
   var LANG = DATA.lang || 'en'; // ページの言語（en / ja）
@@ -170,8 +174,10 @@
   }
 
   // ---- ズームと、見方（歴史／共通点／対比）の切り替え ----
-  var zoom = 1, baseW = 720, lens = 'history';
   var ZOOM_MIN = 0.5, ZOOM_MAX = 2.5, ZOOM_STEP = 0.25;
+  // 最初の拡大率：PC は100%、スマホ（幅640px以下）は50%（全体が見渡せる）
+  var ZOOM_DEFAULT = window.matchMedia && window.matchMedia('(max-width: 640px)').matches ? 0.5 : 1;
+  var zoom = ZOOM_DEFAULT, baseW = 720, lens = 'history';
   function applyZoom() {
     var box = svg.parentNode;
     var w = Math.max(baseW, box ? box.clientWidth - 24 : 0);
@@ -179,7 +185,7 @@
     else { svg.style.width = (w * zoom) + 'px'; svg.style.minWidth = (w * zoom) + 'px'; }
     var pct = document.getElementById('zoomPct');
     if (pct) pct.textContent = Math.round(zoom * 100) + '%';
-    var rs = document.getElementById('zoomReset'); if (rs) rs.hidden = zoom === 1;
+    var rs = document.getElementById('zoomReset'); if (rs) rs.hidden = zoom === ZOOM_DEFAULT;
   }
   function setZoom(z) {
     z = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, Math.round(z * 100) / 100));
@@ -195,13 +201,29 @@
     var inB = document.getElementById('zoomIn'), outB = document.getElementById('zoomOut'), resB = document.getElementById('zoomReset');
     if (inB) inB.addEventListener('click', function () { setZoom(zoom + ZOOM_STEP); });
     if (outB) outB.addEventListener('click', function () { setZoom(zoom - ZOOM_STEP); });
-    if (resB) resB.addEventListener('click', function () { setZoom(1); });
+    if (resB) resB.addEventListener('click', function () { setZoom(ZOOM_DEFAULT); });
     // トラックパッドのピンチ（ctrl+ホイール）でも拡大・縮小
     if (box) box.addEventListener('wheel', function (ev) {
       if (!ev.ctrlKey && !ev.metaKey) return;
       ev.preventDefault();
       setZoom(zoom * (ev.deltaY < 0 ? 1.1 : 1 / 1.1));
     }, { passive: false });
+  })();
+
+  // 初回の合図：図の使い方を1行だけ出す。「×」を押すか、監督を選んで図が移ったら消えて、次からは出さない
+  (function () {
+    var hint = document.getElementById('graphHint'), x = document.getElementById('graphHintClose');
+    if (!hint || !x) return;
+    var KEY = 'kantoku-lineage-hint-v1';
+    try { if (localStorage.getItem(KEY)) return; } catch (e) { /* 保存できないときは、毎回出す */ }
+    hint.hidden = false;
+    function done() {
+      hint.hidden = true;
+      try { localStorage.setItem(KEY, '1'); } catch (e) { /* 保存できなくても、この画面では消す */ }
+      window.removeEventListener('hashchange', done);
+    }
+    x.addEventListener('click', done);
+    window.addEventListener('hashchange', done);
   })();
 
   // 線について：道具列の「?」を押すと、どんな線を載せているかの説明が開く（外を押す・Esc で閉じる）
@@ -259,7 +281,7 @@
   })();
 
   var BROAD = { power: 1, family: 1, identity: 1 }; // ほぼ全員に付いているテーマは、共通に数えない
-  function curId() { return decodeURIComponent(location.hash.slice(1)); }
+  function curId() { var hs = decodeURIComponent(location.hash.slice(1)); return byId[hs] ? hs : DEFAULT_ID; }
   function drawCurrent(id, keep) { if (!keep) closeAxes(); if (lens === 'history') drawGraph(id, keep); else drawLensGraph(id, lens); }
   (function () {
     var tabs = document.querySelectorAll('.lens-tabs button'), note = document.getElementById('lensNote');
@@ -698,113 +720,17 @@
     panel.appendChild(invite);
   }
 
-  // 最初の画面：図は出さず、線の見本を1本と「ここから始める」監督を見せる
-  var startEl = document.getElementById('start'), listEl = document.getElementById('start-list');
   var lineageEl = document.querySelector('.lineage');
-  var SAMPLES = DATA.influences.filter(function (e) {
-    return byId[e.from] && byId[e.to] && byId[e.from].hasPage && byId[e.to].hasPage;
-  });
-  // 見本の線は、説明を読んでから出す（説明のない線なら、別の線を選び直す）
-  function drawSample(tries) {
-    var box = startEl.querySelector('.sample');
-    if (!SAMPLES.length) return;
-    var e = SAMPLES[Math.floor(Math.random() * SAMPLES.length)];
-    if (!e.source) { KDATA.detail(e.to).then(function () { if (e.source && e.what) drawOne(e); else if ((tries || 0) < 5) drawSample((tries || 0) + 1); }); return; }
-    if (!e.what) { if ((tries || 0) < 5) drawSample((tries || 0) + 1); return; }
-    drawOne(e);
-  }
-  function drawOne(e) {
-    var box = startEl.querySelector('.sample');
-    box.textContent = '';
-    box.appendChild(h('p', 'sample-label', T.sample));
-    var names = h('p', 'sample-names', null);
-    names.appendChild(h('span', null, pick(byId[e.from].name)));
-    names.appendChild(h('span', 'arrow', ' → '));
-    names.appendChild(h('span', null, pick(byId[e.to].name)));
-    box.appendChild(names);
-    var what = pick(e.what);
-    if (e.via && what.indexOf(pick(e.via)) < 0) what += LANG === 'ja' ? '（『' + pick(e.via) + '』）' : ' (' + pick(e.via) + ')';
-    box.appendChild(h('p', 'sample-what', what));
-    var src = h('p', 'sample-src', T.source + e.source.name);
-    box.appendChild(src);
-    var act = h('div', 'sample-act', null);
-    var open = h('button', 'primary', T.sampleOpen);
-    open.type = 'button';
-    open.addEventListener('click', function () { go(e.to); });
-    var next = h('button', null, T.sampleNext);
-    next.type = 'button';
-    next.addEventListener('click', function () { drawSample(0); });
-    act.appendChild(open); act.appendChild(next);
-    box.appendChild(act);
-  }
-  // 「監督」か地域のボタンを押すと、その監督を線の多い順に並べる（もう一度押すと閉じる）
-  var tryOn = null;
-  var LINKED = (function () {
-    var n = {};
-    DATA.influences.forEach(function (e) { n[e.from] = (n[e.from] || 0) + 1; n[e.to] = (n[e.to] || 0) + 1; });
-    return DATA.directors.filter(function (d) { return d.hasPage && n[d.id]; })
-      .map(function (d) { return { d: d, n: n[d.id] }; })
-      .sort(function (a, b) { return b.n - a.n || pick(a.d.name).localeCompare(pick(b.d.name)); });
-  })();
-  function drawTries() {
-    var chips = listEl.querySelector('.try-chips');
-    if (!chips.children.length) {
-      var rm = {};
-      LINKED.forEach(function (o) { var r = o.d.region; if (!r) return; (rm[r.code] = rm[r.code] || { r: r, n: 0 }).n++; });
-      var order = DATA.regionOrder;
-      var regs = Object.keys(rm).sort(function (a, b) { return (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99); });
-      var mk = function (code, label, n) {
-        var b = h('button', 'cchip' + (code === '*' ? ' all' : ''), label);
-        b.type = 'button'; b.setAttribute('data-c', code); b.setAttribute('aria-pressed', 'false');
-        b.addEventListener('click', function () { tryOn = tryOn === code ? null : code; listTries(); });
-        chips.appendChild(b);
-      };
-      mk('*', T.tryAll, LINKED.length);
-      regs.forEach(function (c) { mk(c, pick(rm[c].r), rm[c].n); });
-    }
-    listTries();
-  }
-  function listTries() {
-    var chips = listEl.querySelector('.try-chips');
-    Array.prototype.forEach.call(chips.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === tryOn ? 'true' : 'false'); });
-    var box = listEl.querySelector('.tries');
-    box.textContent = '';
-    var cnt = listEl.querySelector('.try-found');
-    if (!cnt) { cnt = h('p', 'try-found', ''); box.parentNode.insertBefore(cnt, box); }
-    cnt.hidden = true;
-    if (!tryOn) return;
-    var n = 0;
-    LINKED.forEach(function (o) {
-      if (tryOn && tryOn !== '*' && (!o.d.region || o.d.region.code !== tryOn)) return;
-      n++;
-      // メインページと同じ形：名前・活動期間と国・ひとこと
-      var d = o.d, li = h('li', null, null);
-      var a = h('a', 'try', pick(d.name));
-      a.href = '#' + d.id;
-      li.appendChild(a);
-      var yrs = d.born ? (d.died ? d.born + '–' + d.died : d.born + '–') : (d.died ? '?–' + d.died : '?–');
-      li.appendChild(h('span', 'sub', [yrs, d.country ? pick(d.country) : ''].filter(Boolean).join(' · ')));
-      var dlt = LANG === 'en' && d.lineEn ? d.lineEn : d.line;
-      if (dlt) { var dl = h('span', 'dline', dlt); dl.setAttribute('lang', LANG === 'en' && d.lineEn ? 'en' : 'ja'); li.appendChild(dl); }
-      box.appendChild(li);
-    });
-    cnt.textContent = n ? n + (LANG === 'ja' ? '人' : ' directors') : (T.noMatch || (LANG === 'ja' ? '見つかりません' : 'No match'));
-    cnt.hidden = false;
-  }
-  function showStart() {
-    startEl.hidden = listEl.hidden = false; lineageEl.hidden = true;
-    document.querySelector('.lineage-intro .to-compare').hidden = false;
-    drawSample(); drawTries();
-    document.title = T.titleSuffix;
-  }
 
   var detailed = {};
   function render() {
-    var id = decodeURIComponent(location.hash.slice(1));
-    if (!byId[id]) { showStart(); return; }
+    var raw = decodeURIComponent(location.hash.slice(1));
+    var isDefault = !byId[raw];
+    var id = isDefault ? DEFAULT_ID : raw;
+    if (!byId[id]) return;
     // 線の説明・出典は、その監督の頭文字のファイルにある。読んでから描く
-    if (!detailed[id]) { KDATA.detail(id).then(function () { detailed[id] = true; if (decodeURIComponent(location.hash.slice(1)) === id) render(); }); return; }
-    startEl.hidden = listEl.hidden = true; lineageEl.hidden = false;
+    if (!detailed[id]) { KDATA.detail(id).then(function () { detailed[id] = true; if (decodeURIComponent(location.hash.slice(1)) === raw) render(); }); return; }
+    lineageEl.hidden = false;
     document.querySelector('.lineage-intro .to-compare').hidden = true;
     // 共作（向きのない線）は影響の左右に入れず、別の欄に並べる
     var ins = DATA.influences.filter(function (e) { return e.to === id && !e.mutual; });
@@ -812,7 +738,7 @@
     var mates = DATA.influences.filter(function (e) { return e.mutual && (e.from === id || e.to === id); });
     drawCurrent(id);
     drawPanel(byId[id], ins, outs, mates);
-    document.title = pick(byId[id].name) + ' — ' + T.titleSuffix;
+    document.title = isDefault ? T.titleSuffix : pick(byId[id].name) + ' — ' + T.titleSuffix;
   }
 
   // グラフの拡大：画面全体に広げる。Fullscreen API が使えない環境では、画面いっぱいの重ね表示にする。Esc でも閉じる

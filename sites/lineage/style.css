@@ -95,7 +95,7 @@ a.pcard:hover { border-color: var(--accent); color: var(--ink); box-shadow: 0 8p
 #graph .more.open circle { stroke: var(--field-line); }
 
 /* 最初の画面：線の見本と「ここから始める」 */
-.start-box[hidden], .lineage[hidden] { display: none; }
+.start-box[hidden], .lineage[hidden], .lineage-intro .to-compare[hidden] { display: none; }
 #start { margin-top: 42px; }
 .sample { background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 27px 20px; max-width: 560px; }
 .sample p { margin: 0; }
@@ -355,7 +355,7 @@ html.graph-lock { overflow: hidden; }
 /* 線について：道具列の「?」。押すと説明の小さな札が開く（検索の札と同じ見た目） */
 .linenote { position: relative; }
 .linenote-btn { padding: 0 9px; }
-.linenote-btn svg { width: 22px; height: 22px; stroke-width: 2.6; }
+.linenote-btn svg { width: 19px; height: 19px; stroke-width: 2.6; }
 .linenote-btn:hover, .linenote-btn[aria-expanded="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
 .linenote-pop { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; box-sizing: border-box; width: min(320px, calc(100vw - 32px)); padding: 12px 14px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); font-size: 13px; line-height: 1.7; color: var(--sub); }
 .linenote-pop[hidden] { display: none; }
@@ -366,3 +366,17 @@ html.graph-lock { overflow: hidden; }
   .linenote { position: static; }
   .linenote-pop { left: 0; right: 0; width: auto; top: calc(100% + 6px); }
 }
+
+/* 監督を探す：見出しの下に、大きな検索欄を置く（図の道具列から移した） */
+.lineage-search { margin: 18px 0 4px; max-width: 560px; }
+.lineage-search .dsearch { width: 100%; }
+.lineage-search .dsearch-btn { height: 44px; min-width: 44px; }
+.lineage-search .dsearch-pop { flex: 1; width: auto; }
+.lineage-search .dsearch-pop input { padding: 11px 16px; font-size: 16px; }
+.lineage-search .dsearch-pop ul { left: 0; right: 0; width: auto; }
+
+/* 初回の合図：図の上に1行。「×」で消す */
+.graph-hint { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 10px; padding: 8px 8px 8px 14px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; line-height: 1.5; }
+.graph-hint[hidden] { display: none; }
+.graph-hint button { flex: none; width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: inherit; font-size: 16px; line-height: 1; cursor: pointer; }
+.graph-hint button:hover { background: var(--accent-fill); color: #fff; }
