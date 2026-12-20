@@ -351,3 +351,18 @@ html.graph-lock { overflow: hidden; }
 .sample-act button:not(.primary):hover, .sample-act button:not(.primary):focus-visible { background: transparent; --hl: var(--accent); }
 .sample-act button.primary:hover, .sample-act button.primary:focus-visible { background: transparent; --hf: var(--accent-fill); --hl: var(--accent-fill); }
 :root[data-theme="dark"] .sample-act button.primary:hover, :root[data-theme="dark"] .sample-act button.primary:focus-visible { color: #fff; }
+
+/* 線について：道具列の「?」。押すと説明の小さな札が開く（検索の札と同じ見た目） */
+.linenote { position: relative; }
+.linenote-btn { padding: 0 9px; }
+.linenote-btn svg { width: 22px; height: 22px; stroke-width: 2.6; }
+.linenote-btn:hover, .linenote-btn[aria-expanded="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.linenote-pop { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; box-sizing: border-box; width: min(320px, calc(100vw - 32px)); padding: 12px 14px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); font-size: 13px; line-height: 1.7; color: var(--sub); }
+.linenote-pop[hidden] { display: none; }
+.linenote-pop strong { display: block; margin-bottom: 4px; color: var(--ink); font-size: 14px; }
+.linenote-pop p { margin: 0; }
+@media (max-width: 640px) {
+  /* スマホ：説明の札は、道具列の左右いっぱいに開く（ボタンの位置で左に切れない） */
+  .linenote { position: static; }
+  .linenote-pop { left: 0; right: 0; width: auto; top: calc(100% + 6px); }
+}

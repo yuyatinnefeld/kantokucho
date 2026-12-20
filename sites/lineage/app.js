@@ -204,6 +204,16 @@
     }, { passive: false });
   })();
 
+  // 線について：道具列の「?」を押すと、どんな線を載せているかの説明が開く（外を押す・Esc で閉じる）
+  (function () {
+    var btn = document.getElementById('linenoteBtn'), pop = document.getElementById('linenotePop');
+    if (!btn || !pop) return;
+    function setOpen(on) { pop.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+    btn.addEventListener('click', function () { setOpen(pop.hidden); });
+    document.addEventListener('click', function (ev) { if (!pop.hidden && !ev.target.closest('#linenote')) setOpen(false); });
+    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !pop.hidden) { setOpen(false); btn.focus(); } });
+  })();
+
   // 監督名の検索：道具列の虫眼鏡を押すと小さな検索欄が開く。名前（日本語・英語）の一部で探し、選ぶとその監督の系譜へ移る。「/」でも開く
   (function () {
     var btn = document.getElementById('dsearchBtn'), pop = document.getElementById('dsearchPop');

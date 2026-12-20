@@ -14,7 +14,8 @@
     "start": "npm run build && npm run serve",
     "unverified": "node scripts/import-wikidata.mjs --list",
     "import": "node scripts/import-wikidata.mjs",
-    "missing": "node scripts/missing.mjs"
+    "missing": "node scripts/missing.mjs",
+    "links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "yaml": "^2.8.0"

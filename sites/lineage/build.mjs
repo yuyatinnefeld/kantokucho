@@ -66,6 +66,10 @@ export function buildLineage(data, out) {
         <button type="button" data-lens="contrast" aria-pressed="false">${t.js.lensContrast}</button>
       </div>
       <div class="graph-tools">
+        <div class="linenote" id="linenote">
+          <button type="button" class="graph-zoom linenote-btn" id="linenoteBtn" aria-expanded="false" aria-controls="linenotePop" aria-label="${t.lineageScopeAbout}" title="${t.lineageScopeShort}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 8.6a4.3 4.3 0 1 1 6.2 3.8c-1.3.7-2 1.5-2 3"/><path d="M12 20.2v.1"/></svg></button>
+          <div class="linenote-pop" id="linenotePop" role="note" hidden><strong>${t.lineageScopeShort}</strong><p>${t.lineageScope}</p></div>
+        </div>
         <div class="dsearch" id="dsearch">
           <button type="button" class="graph-zoom dsearch-btn" id="dsearchBtn" aria-expanded="false" aria-label="${t.js.searchLabel}" title="${t.js.searchLabel}（/）"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></button>
           <div class="dsearch-pop" id="dsearchPop" hidden>

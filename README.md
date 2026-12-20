@@ -81,6 +81,7 @@ make stop          # 配信を止める
 make restart       # 止めて、ビルドし直して、また始める
 make validate      # データの検証だけ
 make build         # dist/ に書き出すだけ
+npm run links      # 出典リンク（data/ の URL）が開けるか調べる。証明書の誤り・404 を「直す」に出す。数分かかる（--only=<ドメイン> で絞る）
 make missing       # サイトにいない受賞監督を、受賞の多い順に出す（data/winners/ の一覧と比べる。映画祭でしぼるなら ARGS=sundance）
 ```
 

@@ -36,7 +36,7 @@
   when: { ja: "2月", en: "February" }
   prize: { ja: "金熊賞", en: "Golden Bear" }
   about: { ja: "東西に分かれた戦後のベルリンで、1951年に始まった映画祭。最高賞の金熊は、街の紋章の熊にちなむ。", en: "Founded in 1951 in a divided, postwar Berlin. Its top prize, the Golden Bear, comes from the bear on the city's coat of arms." }
-  source: { name: "Berlinale", url: "https://www.berlinale.de/en/" }
+  source: { name: "Berlinale", url: "https://www.berlinale.de/en/home.html" }
   winners: { name: "Wikipedia（Golden Bear）", url: "https://en.wikipedia.org/wiki/Golden_Bear" }
 - id: locarno
   group: discover
@@ -132,7 +132,7 @@
   when: { ja: "12月ごろ（2014年から毎年）", en: "Around December (yearly since 2014)" }
   prize: { ja: "金のタニト賞", en: "Tanit d'Or" }
   about: { ja: "アフリカとアラブ世界で最も古い映画祭のひとつ。批評家タハール・シェリアが1966年にチュニスで始めた。最高賞の名前は、古代カルタゴの女神タニトにちなむ。", en: "One of the oldest film festivals in Africa and the Arab world, founded in Tunis in 1966 by the critic Tahar Cheriaa. Its top prize is named after Tanit, the goddess of ancient Carthage." }
-  source: { name: "Journées Cinématographiques de Carthage", url: "https://www.jcctunisie.org/" }
+  source: { name: "Journées Cinématographiques de Carthage", url: "https://web.archive.org/web/20250212043031/https://www.jcctunisie.org/" }
   winners: { name: "Wikipedia（Carthage Film Festival）", url: "https://en.wikipedia.org/wiki/Carthage_Film_Festival" }
 - id: oscars
   group: oscars
