@@ -38,7 +38,7 @@ export function buildThree(data, out) {
   <h1>${t.threeH1}</h1>
   <p>${t.threeLead}</p>
 </section>
-<p class="dir-journey rt-journey"><svg class="dir-journey-logo" viewBox="20 130 480 360" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 466 C110 452 190 448 238 428 C290 406 300 360 280 322 C262 290 222 282 196 290 C164 300 152 330 162 356 C176 392 226 390 266 362 C328 324 404 262 474 160"/><path d="M350 192 C390 180 430 168 478 154 C478 196 476 240 478 280"/></svg><span>${t.threeJourney}</span></p>
+<p class="dir-journey rt-journey"><span>${t.threeJourney}</span></p>
 <ol class="dir-steps three-nav" aria-label="${esc(t.threeSteps.join(' → '))}">${t.threeSteps.map((x, i) => `<li><button type="button" class="dir-step" data-panel="${PANELS[i]}" aria-expanded="${i === 0}" aria-controls="p-${PANELS[i]}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${x}</span></button></li>`).join('')}</ol>
 <div class="pick-bar">
   <div class="picked" aria-live="polite"></div>
