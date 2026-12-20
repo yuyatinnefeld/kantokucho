@@ -547,6 +547,9 @@
         lines.slice(0, 4).forEach(function (l) { ul.appendChild(h('li', null, l)); });
         compareEl.appendChild(ul);
       }
+      var help = h('p', 'compare-lead', T.identityHelp + ' ');
+      var ha = h('a', null, T.identityHelpLink); ha.href = '../identity/'; help.appendChild(ha);
+      compareEl.appendChild(help);
       compareEl.hidden = false;
       sugShown = SUG_FIRST; drawSuggest(J);
     });
