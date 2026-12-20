@@ -631,6 +631,7 @@ body:not(.p-movements) .rule { color: var(--deep); }
 .top nav a.help-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; min-width: 0; min-height: 0; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; font-weight: 700; color: var(--sub); text-decoration: none; }
 .top nav a.help-btn:hover, .top nav a.help-btn[aria-current] { color: var(--accent); border-color: var(--accent); }
 @media (min-width: 641px) { .top nav .tools { margin-left: calc(10px - clamp(20px, 3vw, 40px)); } } /* 言語の切り替えに寄せる */
+@media (max-width: 640px) { .top { padding-left: 16px; padding-right: 16px; } }
 @media (max-width: 420px) {
   .top { padding-left: 16px; padding-right: 16px; }
   .top nav .tools { gap: 4px; }
