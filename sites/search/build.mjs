@@ -37,6 +37,7 @@ export function buildSearch(data, out) {
       <button type="button" id="smore" hidden></button>
     </div>
   </div>
+  <button type="button" id="sjump" class="sjump" hidden></button>
 </section>`;
     writePage(out, [lang, 'search'], layout({
       lang, title: `${t.searchTitle}｜${SITE}`, root: ROOT, path: 'search/', body, current: 'search',

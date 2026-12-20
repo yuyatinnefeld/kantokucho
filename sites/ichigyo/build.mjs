@@ -1284,7 +1284,7 @@ ${quote.html}
     b.addEventListener('click', function () {
       cc = cc === b.getAttribute('data-c') ? null : b.getAttribute('data-c');
       regionChips.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-c') === cc ? 'true' : 'false'); });
-      run();
+      run(); scrollToResults();
     });
   });
   var selected = { genre: new Set(), identity: new Set() };
@@ -1293,9 +1293,19 @@ ${quote.html}
       var group = selected[b.getAttribute('data-facet')], value = b.getAttribute('data-value');
       if (group.has(value)) group.delete(value); else group.add(value);
       b.setAttribute('aria-pressed', group.has(value) ? 'true' : 'false');
-      run();
+      run(); scrollToResults();
     });
   });
+  // タグ・地域を押して監督のリストが出たら、リストの先頭（「N人」の行）までスクロールする。PC もスマホも、いつも動かす
+  function scrollToResults() {
+    if (!anyNow) return;
+    var target = !found.hidden ? found : results;
+    // 探しているあいだは上の紹介が隠れて高さが変わるので、並び直しが済んでから位置を測る
+    requestAnimationFrame(function () {
+      var y = target.getBoundingClientRect().top + window.pageYOffset - 12;
+      window.scrollTo({ top: Math.max(0, y), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
+  }
   function matchesFacet(values, active, requireAll) {
     return !active.size || (requireAll
       ? Array.from(active).every(function (value) { return values.has(value); })

@@ -44,3 +44,9 @@
 .sbar button::before { z-index: -2; background: var(--hf); }
 .sbar button::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
 .sbar button:hover { --hl: var(--accent); }
+
+/* スマホ：絞り込み中は「N人を見る ↓」を画面の下に出す（結果が一番下にあるため） */
+.sjump { display: none; }
+@media (max-width: 800px) {
+  .sjump:not([hidden]) { display: block; position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 30; padding: 12px 24px; border: 0; border-radius: 999px; background: var(--accent-fill); color: #fff; font: inherit; font-size: 15px; font-weight: 600; box-shadow: 0 8px 22px color-mix(in srgb, var(--ink) 28%, transparent); cursor: pointer; white-space: nowrap; }
+}

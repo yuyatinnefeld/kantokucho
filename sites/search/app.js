@@ -179,6 +179,25 @@
       if (!list.length) ul.appendChild(h('li', 'none', T.empty));
       var more = $('smore'); more.hidden = list.length <= shown;
       more.textContent = T.more.replace('{n}', list.length - shown);
+      jumpCount = list.length; syncJump();
+    }
+
+    // スマホ：結果は画面の下のほうに出るので、絞り込み中は「N人を見る ↓」を画面の下に出す。押すと結果の先頭まで動く。結果が見えているあいだは隠す
+    var jumpCount = 0, headVisible = false, jump = $('sjump');
+    function syncJump() {
+      if (!jump) return;
+      var active = nSel() > 0 || !!nameQ;
+      jump.hidden = !(SMALL.matches && active && jumpCount > 0 && !headVisible);
+      jump.textContent = T.jump.replace('{n}', jumpCount);
+    }
+    if (jump) {
+      jump.addEventListener('click', function () {
+        var y = document.querySelector('.shead').getBoundingClientRect().top + window.pageYOffset - 12;
+        window.scrollTo({ top: Math.max(0, y), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { headVisible = es[0].isIntersecting; syncJump(); }).observe(document.querySelector('.shead'));
+      }
     }
 
     function update() { shown = PAGE; writeHash(); drawChips(); drawPanel(); drawList(); }
