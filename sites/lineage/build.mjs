@@ -95,6 +95,7 @@ export function buildLineage(data, out) {
     </div>
     <h2 class="rt-h rt-h3" id="rtTip">${t.lineageStepH[2]}</h2>
     <p class="rt-tip">${t.lineageTip}</p>
+    <div class="line-list" id="lineList"></div>
     <section class="axes-card" id="axesCard" aria-live="polite" hidden></section>
   </div>
   <aside id="panel" aria-live="polite"></aside>

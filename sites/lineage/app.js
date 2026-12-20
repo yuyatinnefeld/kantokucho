@@ -431,6 +431,7 @@
           var attrs = { d: 'M' + a.x + ' ' + a.y + ' C ' + mid + ' ' + a.y + ', ' + mid + ' ' + b.y + ', ' + b.x + ' ' + b.y };
           if (k.kind) attrs['class'] = 'k-' + k.kind;
           var vis = el('path', attrs);
+          vis.setAttribute('data-e', (dir < 0 ? k.id : n.id) + '>' + (dir < 0 ? n.id : k.id));
           lines.appendChild(vis);
           // 線の上に来たら説明を出す。細い線でも当てやすいよう、透明の太い線を重ねる
           var hit = el('path', { d: attrs.d, class: 'hit' });
@@ -440,7 +441,7 @@
           var tt = dir < 0 ? 0.3 : 0.7, uu = 1 - tt;
           var dx = (uu * uu * uu * a.x + 3 * uu * uu * tt * mid + 3 * uu * tt * tt * mid + tt * tt * tt * b.x).toFixed(1);
           var dy = (uu * uu * uu * a.y + 3 * uu * uu * tt * a.y + 3 * uu * tt * tt * b.y + tt * tt * tt * b.y).toFixed(1);
-          lines.appendChild(el('circle', { cx: dx, cy: dy, r: 3.5, class: 'edot' + (k.kind ? ' k-' + k.kind : '') }));
+          lines.appendChild(el('circle', { cx: dx, cy: dy, r: 3.5, class: 'edot' + (k.kind ? ' k-' + k.kind : ''), 'data-e': (dir < 0 ? k.id : n.id) + '>' + (dir < 0 ? n.id : k.id) }));
           var dhit = el('circle', { cx: dx, cy: dy, r: 15, class: 'dhit' });
           bindEdgeTip(dhit, vis, dir < 0 ? k.id : n.id, dir < 0 ? n.id : k.id);
           dots.appendChild(dhit);
@@ -475,6 +476,7 @@
     svg.appendChild(nodes);
     svg.appendChild(nodeEl(id, x0, cy, ' focus'));
     drawGroups();
+    markGraph();
     // 真ん中が見えるように、横スクロールを中央寄せにする（開いた・閉じたときは toggle が合わせる）
     var box = svg.parentNode;
     if (!keep && box && box.scrollWidth > box.clientWidth) {
@@ -547,10 +549,18 @@
   }
   // 図の線を押したときの「3つの軸」カード。線の説明と出典を上に、3つの軸をその下に出す
   var axesCard = document.getElementById('axesCard');
-  function closeAxes() { if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; } setStep(byId[curId()] ? 2 : 1); }
-  function openAxes(e) {
+  var axesHome = axesCard && axesCard.parentNode; // 詳細は、読んでいる線のカードの中へ移して出す。閉じたら元の場所へ戻す
+  function closeAxes() {
+    var was = pg.open; pg.open = false;
+    if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; }
+    setStep(byId[curId()] ? 2 : 1);
+    if (was && pg.groups.length) renderPager();
+  }
+  function openAxes(e, quiet) {
     if (!axesCard) return;
+    var inPager = !e.virtual && findPager(e); pg.open = inPager;
     axesCard.textContent = '';
+    if (!inPager) {
     var head = h('div', 'axes-card-head');
     var ttl = h('div', 'axes-title');
     {
@@ -566,6 +576,7 @@
     var close = h('button', 'axes-close'); close.type = 'button'; close.setAttribute('aria-label', T.axisClose); close.addEventListener('click', closeAxes);
     head.appendChild(close);
     axesCard.appendChild(head);
+    }
     if (!e.virtual) {
       if (e.source) {
         var sp = h('p', 'axes-src', T.source);
@@ -576,9 +587,11 @@
     var body = h('div', 'axes-body'); axesCard.appendChild(body);
     axesCard.hidden = false;
     setStep(3);
+    if (inPager) renderPager(true); else if (pg.groups.length) renderPager();
     // 組み立てたあと、「芸術的共通点」の節（.axis-common）が画面の真ん中より少し上に来るよう送る。なければカード全体を基準に
     KDATA.tags().then(function (J) {
       fillAxes(body, e, J);
+      if (quiet) return;
       var target = axesCard.querySelector('.axis-common') || axesCard;
       // 真ん中より60px上に（送りすぎない）。節が画面より高いときは、上端が80pxの位置に来るまで
       var r = target.getBoundingClientRect();
@@ -740,6 +753,102 @@
     slot.appendChild(card);
   }
 
+  // 03：選んだ監督の線を、受けた・与えたの組ごとに1本ずつ見せる。「次へ」で次の線へ。図の同じ線も光る
+  var pg = { groups: [], g: 0, i: 0, open: false };
+  function pgEdge() { var G = pg.groups[pg.g]; return G ? G.list[pg.i] : null; }
+  var lineOnly = false;
+  function setCls(x, name, on) {
+    var c = (x.getAttribute('class') || '').split(/\s+/).filter(function (v) { return v && v !== name; });
+    if (on) c.push(name);
+    x.setAttribute('class', c.join(' '));
+  }
+  function markGraph() {
+    var e = pgEdge(), key = e ? e.from + '>' + e.to : '';
+    var found = false;
+    [].forEach.call(document.querySelectorAll('#graph [data-e]'), function (x) { var on = !!key && x.getAttribute('data-e') === key; if (on) found = true; setCls(x, 'sel', on); });
+    // 「ほかN人」にたたまれている線を選んだら、その側を自動で開く
+    if (e && !found && !e.mutual && lens === 'history') {
+      var side = e.to === rootId ? 'up' : e.from === rootId ? 'down' : '';
+      if (side && !showAll[side]) { showAll[side] = true; drawGraph(rootId, true); return; }
+    }
+    [].forEach.call(document.querySelectorAll('#graph .node'), function (x) { var i = x.getAttribute('data-id'); setCls(x, 'pick', !!e && (i === e.from || i === e.to)); });
+    setCls(svg, 'only', lineOnly && !!e);
+  }
+  function findPager(e) {
+    for (var g = 0; g < pg.groups.length; g++) { var i = pg.groups[g].list.indexOf(e); if (i >= 0) { pg.g = g; pg.i = i; return true; } }
+    return false;
+  }
+  function stepPager(d) {
+    var G = pg.groups[pg.g], i = pg.i + d;
+    if (i >= G.list.length) { pg.g = (pg.g + 1) % pg.groups.length; i = 0; }
+    else if (i < 0) { pg.g = (pg.g + pg.groups.length - 1) % pg.groups.length; i = pg.groups[pg.g].list.length - 1; }
+    pg.i = i; renderPager(true);
+    if (!axesCard.hidden) openAxes(pgEdge(), true);
+  }
+  function renderPager(user) {
+    if (user) lineOnly = true; // 線を選んだら、ほかの線は自動で薄くする
+    var box = document.getElementById('lineList'); if (!box) return;
+    if (axesCard && axesHome && axesCard.parentNode !== axesHome) axesHome.appendChild(axesCard);
+    box.textContent = '';
+    if (!pg.groups.length) { markGraph(); return; }
+    var tabs = h('div', 'line-tabs'); tabs.setAttribute('role', 'group');
+    if (pg.groups.length > 1) {
+    pg.groups.forEach(function (G, gi) {
+      var t = h('button', 'line-tab', G.label); t.type = 'button'; t.setAttribute('aria-pressed', gi === pg.g ? 'true' : 'false');
+      t.appendChild(h('span', 'n', String(G.list.length)));
+      t.addEventListener('click', function () { pg.g = gi; pg.i = 0; renderPager(true); if (!axesCard.hidden) openAxes(pgEdge(), true); });
+      tabs.appendChild(t);
+    });
+    box.appendChild(tabs);
+    }
+    var G = pg.groups[pg.g], e = G.list[pg.i];
+    var card = h('div', 'line-card' + (e.kind ? ' k-' + e.kind : ''));
+    var nm = h('p', 'line-names');
+    // 選んだ監督は見出しにいるので、相手の名前だけを、向きがわかる一文で出す（共作は「◯◯との関係」）
+    var other = e.from === curId() ? e.to : e.from;
+    var sent = e.mutual ? T.lineWith : e.to === curId() ? T.lineFrom : T.lineTo;
+    nm.appendChild(h('span', 'nm', sent.replace('{n}', pick(byId[other].name))));
+    card.appendChild(nm);
+    var w = pick(e.what); if (pg.open && w) card.appendChild(h('p', 'line-what', w));
+    if (pg.open && axesCard && !axesCard.hidden) card.appendChild(axesCard);
+    var more = h('button', 'line-more', pg.open ? T.axisClose : T.lineMore); more.type = 'button';
+    more.addEventListener('click', function () { if (pg.open) closeAxes(); else openAxes(e); });
+    card.appendChild(more);
+    box.appendChild(card);
+    var nav = h('div', 'line-nav');
+    var pv = h('button', 'line-step', '‹'), nx = h('button', 'line-step line-next', '›');
+    pv.type = nx.type = 'button';
+    pv.setAttribute('aria-label', T.linePrev); nx.setAttribute('aria-label', T.lineNext);
+    pv.addEventListener('click', function () { stepPager(-1); });
+    nx.addEventListener('click', function () { stepPager(1); });
+    nav.appendChild(pv);
+    if (G.list.length <= 7) {
+      var dots = h('span', 'line-dots');
+      G.list.forEach(function (x, di) {
+        var d = h('button', 'line-dot' + (di === pg.i ? ' on' : '')); d.type = 'button';
+        d.setAttribute('aria-label', (di + 1) + ' / ' + G.list.length);
+        d.addEventListener('click', function () { pg.i = di; renderPager(true); if (!axesCard.hidden) openAxes(pgEdge(), true); });
+        dots.appendChild(d);
+      });
+      nav.appendChild(dots);
+    } else nav.appendChild(h('span', 'line-count', (pg.i + 1) + ' / ' + G.list.length));
+    nav.appendChild(nx);
+    if (pg.groups.length === 1 && G.list.length === 1) nav.hidden = true;
+    box.appendChild(nav);
+    if (lineOnly) {
+      var only = h('button', 'line-only', T.lineOnly); only.type = 'button';
+      only.addEventListener('click', function () { lineOnly = false; renderPager(); });
+      box.appendChild(only);
+    }
+    markGraph();
+  }
+  function drawLineList(id, ins, outs, mates) {
+    var all = ins.concat(outs, mates);
+    pg.groups = all.length ? [{ label: '', list: all }] : [];
+    pg.g = 0; pg.i = 0; lineOnly = false;
+    renderPager();
+  }
+
   var lineageEl = document.querySelector('.lineage');
 
   var detailed = {}, wantScroll = false;
@@ -749,7 +858,9 @@
   if (rankBtn) rankBtn.addEventListener('click', function () { setRank(rankBox.hidden); });
   // 旅の3つの歩み：いまどこにいるかを光らせる。押すと、その場所へ送る
   var stepBtns = [].slice.call(document.querySelectorAll('.rt-steps .dir-step'));
-  function setStep(n) { stepBtns.forEach(function (b, i) { if (i + 1 === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); }); }
+  var stepsEl = document.querySelector('.rt-steps');
+  var pickEl = document.getElementById('rtPick');
+  function setStep(n) { if (stepsEl) stepsEl.classList.toggle('is-picked', n > 1); if (pickEl) pickEl.hidden = n > 1; stepBtns.forEach(function (b, i) { if (i + 1 === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); }); }
   stepBtns.forEach(function (b, i) {
     b.addEventListener('click', function () {
       // 1「源流を選ぶ」は、選んだ監督を外して最初に戻す（図と説明を閉じる）
@@ -782,6 +893,11 @@
     var mates = DATA.influences.filter(function (e) { return e.mutual && (e.from === id || e.to === id); });
     drawCurrent(id);
     drawPanel(byId[id], ins, outs, mates);
+    // 一言（what）は線の「from」側のファイルにある。読んでから一覧を描く
+    var froms = {}; ins.concat(outs, mates).forEach(function (e) { froms[e.from] = 1; });
+    Promise.all(Object.keys(froms).map(function (f) { return KDATA.detail(f); })).then(function () {
+      if (decodeURIComponent(location.hash.slice(1)) === raw) drawLineList(id, ins, outs, mates);
+    });
     document.title = pick(byId[id].name) + ' — ' + T.titleSuffix;
     if (wantScroll) { wantScroll = false; var gb = document.getElementById('rtMap'); if (gb && gb.scrollIntoView) gb.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
   }

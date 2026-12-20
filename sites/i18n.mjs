@@ -87,8 +87,8 @@ export const T = {
     lineageWhy: 'What has been handed down, from one filmmaker to the next. Directors have family trees too, bound not by blood but by the films they watched and learned from. Follow one back and the roots fork in several directions; follow it forward and new branches grow. Sometimes you meet the same face again on another branch.',
     lineageJourney: 'Start from one director.',
     lineageSteps: ['Pick a root', 'Who shaped whom', 'Tap a line to see why'],
-    lineageStepH: ['01 — Pick a root', '02 — Who shaped whom', '03 — Tap a line'],
-    lineageTip: 'Tap a line to see what was passed on, from whom, with its source.',
+    lineageStepH: ['01 — Pick a root', '02 — Who shaped whom', '03 — Read the lines'],
+    lineageTip: 'Read the lines one at a time — the same line lights up in the map above. Tap Next to move on.',
     lineageHint: 'Tap a name to move that director to the center. Tap + to open more branches.',
     lineageHintClose: 'Close',
     lineageScopeShort: 'Only lines with a source are shown',
@@ -106,7 +106,7 @@ export const T = {
       kind: { mentor: 'Mentor', work: 'Worked on →', mutual: 'Co-made ↔' }, legend: 'Lines: grey solid = influence · terracotta dashed = mentor · mustard dotted = worked on their film (→) or co-made (↔) · coloured dot = belongs to a movement', topPrizes: 'Top prizes', groups: 'Movements:', groupsAll: 'None', expand: 'Open', collapse: 'Close', legendItems: { influence: 'Influence', mentor: 'Mentor (taught, assistant director)', work: 'Worked on their film → (acted, wrote, produced) / Co-made ↔ (co-wrote, co-directed)', move: 'In a movement (colour per movement)' },
       graphLabel: 'Influence graph', fullscreen: 'Expand', fullscreenExit: 'Close', zoomIn: 'Zoom in', zoomOut: 'Zoom out', zoomReset: 'Reset zoom', lensLabel: 'View', lensHistory: 'History', lensSimilar: 'Shared ground', lensContrast: 'Contrast',
         lensNoteHistory: 'Who influenced whom: lines of influence, mentors and work together.', lensNoteSimilar: 'Directors who share identity, themes, setting, form or genre.', lensNoteContrast: 'Shared theme, different style.',
-        lensTitleSimilar: 'Closest in spirit', lensTitleContrast: 'Shared theme, different style', lensShared: 'Shared', lensSameTheme: 'Same theme', lensSameEra: 'Same era', lensIdentity: 'Identity', lensLinked: 'also linked by influence', lensEmpty: 'Not enough tags yet to compare this director.', lensTip: 'Tap a line for details.', searchLabel: 'Find a director', searchPlaceholder: 'Director', searchNone: 'No match.', axisClose: 'Close', axisNoLine: 'No line of influence between them.', axisWhat: 'Why they are linked', axisSummary: 'Three axes', axisHistory: 'Historical connection', axisSimilar: 'Shared ground', axisContrast: 'Change and contrast', axisNoCommon: 'No shared tags yet.', axisNoHistory: 'Only the line above, with its source.', axisSameMovement: 'Same movement', axisKind: 'Kind of link', axisFilm: 'Film', axisInfluence: 'Influence', axisCarried: 'Carried over', axisNew: 'New in {b}', axisDropped: 'Not carried on from {a}', axisContrastLine: '{themes} are shared. {a} comes to it through {ai}; {b} through {bi}.', axisRows: { g: 'Genre', f: 'Form', t: 'Themes', i: 'Artistic identity', s: 'Setting' },
+        lensTitleSimilar: 'Closest in spirit', lensTitleContrast: 'Shared theme, different style', lensShared: 'Shared', lensSameTheme: 'Same theme', lensSameEra: 'Same era', lensIdentity: 'Identity', lensLinked: 'also linked by influence', lensEmpty: 'Not enough tags yet to compare this director.', lensTip: 'Tap a line for details.', searchLabel: 'Find a director', searchPlaceholder: 'Director', searchNone: 'No match.', axisClose: 'Close', lineMore: 'Read in detail', linePrev: 'Back', lineNext: 'Next', lineWith: 'With {n}', lineFrom: 'Influenced by {n}', lineTo: 'Influenced {n}', lineOnly: 'Show the whole map', axisNoLine: 'No line of influence between them.', axisWhat: 'Why they are linked', axisSummary: 'Three axes', axisHistory: 'Historical connection', axisSimilar: 'Shared ground', axisContrast: 'Change and contrast', axisNoCommon: 'No shared tags yet.', axisNoHistory: 'Only the line above, with its source.', axisSameMovement: 'Same movement', axisKind: 'Kind of link', axisFilm: 'Film', axisInfluence: 'Influence', axisCarried: 'Carried over', axisNew: 'New in {b}', axisDropped: 'Not carried on from {a}', axisContrastLine: '{themes} are shared. {a} comes to it through {ai}; {b} through {bi}.', axisRows: { g: 'Genre', f: 'Form', t: 'Themes', i: 'Artistic identity', s: 'Setting' },
       },
 
     // 同じ年
@@ -290,8 +290,8 @@ export const T = {
     lineageWhy: '監督から監督へ、引き継がれてきたもの。監督にも、家系図があります。結んでいるのは血ではなく、観て学んだ映画です。さかのぼれば根はいくつにも分かれ、下れば新しい枝が伸びていきます。ときには、別の枝で同じ顔にまた出会います。',
     lineageJourney: 'この監督から、旅に出よう。',
     lineageSteps: ['源流を選ぶ', '影響を受けた人、与えた人を知る', '線を押して、くわしく知る'],
-    lineageStepH: ['01 — 源流を選ぶ', '02 — 影響を受けた人、与えた人', '03 — 線を押す'],
-    lineageTip: '線を押すと、どこから何の影響を受けたのかが、出典つきで出ます。',
+    lineageStepH: ['01 — 源流を選ぶ', '02 — 影響を受けた人、与えた人', '03 — 線を読む'],
+    lineageTip: '線を1本ずつ読みます。上の図で同じ線が光ります。「次へ」で次の線へ。',
     lineageHint: '名前を押すと、その人が真ん中に移ります。「＋」を押すと、枝が開きます。',
     lineageHintClose: '閉じる',
     lineageScopeShort: '出典のある線だけを載せています',
@@ -309,7 +309,7 @@ export const T = {
       kind: { mentor: '師弟', work: '参加 →', mutual: '共作 ↔' }, legend: '線：灰色の実線＝影響　テラコッタの破線＝師弟（教わった・助監督）　マスタードの点線＝参加（→ 相手の映画に出演・脚本・製作で加わった）と共作（↔ 一緒に書いた・撮った）　色の点＝同じ運動の仲間がいる', topPrizes: '最高賞', groups: '仲間：', groupsAll: 'なし', expand: '開く', collapse: '閉じる', legendItems: { influence: '影響', mentor: '師弟（教わった・助監督）', work: '参加 →（相手の映画に出演・脚本・製作）／共作 ↔（共同脚本・共同監督）', move: '運動の仲間（色は運動ごと）' },
       graphLabel: '影響の系譜図', fullscreen: '拡大', fullscreenExit: '閉じる', zoomIn: '拡大', zoomOut: '縮小', zoomReset: '元の大きさ', lensLabel: '見方', lensHistory: '歴史', lensSimilar: '共通点', lensContrast: '対比',
         lensNoteHistory: '誰が誰に影響したか。影響の線、師弟、参加でたどります。', lensNoteSimilar: '個性・テーマ・世界観・形式・ジャンルが重なる監督。', lensNoteContrast: '同じテーマを扱いながら、個性が分かれる監督。',
-        lensTitleSimilar: '近い監督', lensTitleContrast: '共通のテーマ、異なる個性', lensShared: '共通', lensSameTheme: '同じテーマ', lensSameEra: '同じ時代', lensIdentity: '個性', lensLinked: '影響の線もある', lensEmpty: 'この監督は、比べられるタグがまだ足りません。', lensTip: '線を押すと詳しく見られます。', searchLabel: '監督を探す', searchPlaceholder: '監督', searchNone: '見つかりません。', axisClose: '閉じる', axisNoLine: '影響の線はありません。', axisWhat: 'つながりの理由', axisSummary: '3つの軸', axisHistory: '歴史的つながり', axisSimilar: '芸術的共通点', axisContrast: '変容と対比', axisNoCommon: '共通するタグは、まだありません。', axisNoHistory: '上の線と出典のみです。', axisSameMovement: '同じ運動', axisKind: '線の種類', axisFilm: '映画', axisInfluence: '影響', axisCarried: '受け継いだ', axisNew: '{b}ならでは', axisDropped: '{a}から受け継がなかった', axisContrastLine: '「{themes}」は共通。{a}は{ai}、{b}は{bi}から向き合う。', axisRows: { g: 'ジャンル', f: '形式', t: 'テーマ', i: '表現上の個性', s: '世界観' },
+        lensTitleSimilar: '近い監督', lensTitleContrast: '共通のテーマ、異なる個性', lensShared: '共通', lensSameTheme: '同じテーマ', lensSameEra: '同じ時代', lensIdentity: '個性', lensLinked: '影響の線もある', lensEmpty: 'この監督は、比べられるタグがまだ足りません。', lensTip: '線を押すと詳しく見られます。', searchLabel: '監督を探す', searchPlaceholder: '監督', searchNone: '見つかりません。', axisClose: '閉じる', lineMore: 'くわしく読む', linePrev: '前へ', lineNext: '次へ', lineWith: '{n}との関係', lineFrom: '{n}から影響を受けた', lineTo: '{n}に影響を与えた', lineOnly: '図全体を見る', axisNoLine: '影響の線はありません。', axisWhat: 'つながりの理由', axisSummary: '3つの軸', axisHistory: '歴史的つながり', axisSimilar: '芸術的共通点', axisContrast: '変容と対比', axisNoCommon: '共通するタグは、まだありません。', axisNoHistory: '上の線と出典のみです。', axisSameMovement: '同じ運動', axisKind: '線の種類', axisFilm: '映画', axisInfluence: '影響', axisCarried: '受け継いだ', axisNew: '{b}ならでは', axisDropped: '{a}から受け継がなかった', axisContrastLine: '「{themes}」は共通。{a}は{ai}、{b}は{bi}から向き合う。', axisRows: { g: 'ジャンル', f: '形式', t: 'テーマ', i: '表現上の個性', s: '世界観' },
       },
 
     // 同じ年
