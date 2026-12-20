@@ -31,16 +31,11 @@ export function buildLineage(data, out) {
   copyAssets(out, 'lineage', HERE, ['app.js', 'style.css']);
   const start = data.directors.find((d) => d.id === 'alfred-hitchcock')?.id ?? data.directors.find(hasPage)?.id ?? data.directors[0].id;
 
-  // 最初に図を出す監督の候補：影響の線が多い順に40人（週ごとに1人ずつ回す）。app.js が週で選ぶ
-  const lineCount = new Map();
-  for (const e of data.influences) for (const id of [e.from, e.to]) lineCount.set(id, (lineCount.get(id) || 0) + 1);
-  const featured = data.directors.filter(hasPage).sort((a, b) => (lineCount.get(b.id) || 0) - (lineCount.get(a.id) || 0)).slice(0, 40).map((d) => d.id);
-
   const idx = index(data);
   for (const lang of LANGS) {
     const t = T[lang];
     // 監督と線は assets/data/ から読む。ここに埋めるのは文言と最初の監督だけ
-    const json = embedJson({ start, featured, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
+    const json = embedJson({ start, regionOrder: REGION_ORDER, lang, t: t.js, sameMove: t.sameMoveTitle });
     const body = `
 <section class="page-intro lineage-intro">
   <h1>${t.lineageH1}</h1>

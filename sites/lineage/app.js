@@ -6,9 +6,8 @@
   'use strict';
   // ページに埋めこむのは文言と最初の監督だけ。監督と線は assets/data/ から読む（sites/data/kdata.js）
   var CFG = JSON.parse(document.getElementById('data').textContent);
-  // 最初に図を出す監督：影響の線が多い40人を、週ごとに1人ずつ回す。データは、ほかの処理より先に読み始める
-  var FEATURED = CFG.featured || [];
-  var DEFAULT_ID = FEATURED.length ? FEATURED[Math.floor(Date.now() / 6048e5) % FEATURED.length] : CFG.start;
+  // 最初に図を出す監督：いつも同じ（マーティン・スコセッシ）。データは、ほかの処理より先に読み始める
+  var DEFAULT_ID = 'martin-scorsese';
   KDATA.prefetch(DEFAULT_ID);
   KDATA.core().then(function (C) {
   var DATA = { directors: C.directors, influences: C.influences, movements: C.movements, start: CFG.start, regionOrder: CFG.regionOrder || [], lang: CFG.lang, t: CFG.t };
@@ -25,7 +24,7 @@
 
   var DEPTH = 4;       // 左右それぞれ、何世代まで広げるか
   var SIDE_MAX = 80;   // 片側に並べる監督の上限（枝が増えすぎたら止める）
-  var TW = 172, TH = 30, GAP = 44, ROW = 40, TOP = 44, PAD = 14; // PAD は端の＋印が切れない幅
+  var TW = 150, TH = 26, GAP = 36, ROW = 34, TOP = 44, PAD = 14; // PAD は端の＋印が切れない幅
   // 仲間（同じ運動）。監督ごとに、入っている運動を引けるようにしておく
   var MOVES = DATA.movements || [];
   var moveById = {}, movesOf = {};
@@ -135,7 +134,7 @@
     if (ms) g.appendChild(el('circle', { class: 'mdot', cx: x + 11, cy: y, r: 3.5, fill: ms[0].color }));
     // 点がある枠は、名前を少し右へ寄せ、点とかぶらない幅で文字の大きさを決める
     var tw = ms ? TW - 16 : TW, tx = ms ? x + 16 + tw / 2 : x + TW / 2;
-    g.appendChild(el('text', { x: tx, y: y, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(pick(d.name), tw, 11) + 'px' }, pick(d.name)));
+    g.appendChild(el('text', { x: tx, y: y, 'text-anchor': 'middle', 'dominant-baseline': 'central', style: 'font-size:' + fitSize(pick(d.name), tw, 13) + 'px' }, pick(d.name)));
     // 名前を押すと、その監督の系譜へ移る（先の層を開くのは＋の印）
     function act() { if (cls.indexOf('focus') < 0) go(id); }
     g.addEventListener('click', act);
@@ -180,9 +179,14 @@
   var zoom = ZOOM_DEFAULT, baseW = 720, lens = 'history';
   function applyZoom() {
     var box = svg.parentNode;
-    var w = Math.max(baseW, box ? box.clientWidth - 24 : 0);
-    if (zoom === 1) { svg.style.width = ''; svg.style.minWidth = baseW + 'px'; }
-    else { svg.style.width = (w * zoom) + 'px'; svg.style.minWidth = (w * zoom) + 'px'; }
+    // 枠の中の幅（左右の余白を除く）
+    var cs = box && window.getComputedStyle(box);
+    var avail = box ? box.clientWidth - (cs ? parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight) : 24) : 0;
+    // 図は枠の幅いっぱいに広げて出す（枠より広い図は、そのままの幅で横にスクロール）。拡大率はそこに掛ける
+    var wpx = Math.max(baseW, avail) * zoom;
+    // スマホの最初の50%は、図が枠より狭くなるときだけ枠いっぱいにする（左右に余白を作らない）
+    if (zoom === ZOOM_DEFAULT && zoom < 1) wpx = Math.max(wpx, avail);
+    svg.style.width = wpx + 'px'; svg.style.minWidth = wpx + 'px';
     var pct = document.getElementById('zoomPct');
     if (pct) pct.textContent = Math.round(zoom * 100) + '%';
     var rs = document.getElementById('zoomReset'); if (rs) rs.hidden = zoom === ZOOM_DEFAULT;
@@ -386,7 +390,7 @@
     svg.setAttribute('aria-label', T.graphLabel + ' — ' + pick(byId[id].name));
 
     svg.appendChild(el('text', { x: PAD, y: 20, class: 'col' }, T.influencedBy + (up.maxD ? '' : ' 0')));
-    svg.appendChild(el('text', { x: W - PAD, y: 20, class: 'col', 'text-anchor': 'end' }, T.influenced + (down.maxD ? '' : ' 0')));
+    svg.appendChild(el('text', { x: x0 + TW + GAP, y: 20, class: 'col' }, T.influenced + (down.maxD ? '' : ' 0')));
 
     var lines = el('g', { class: 'lines' });
     var nodes = el('g');
@@ -452,7 +456,8 @@
     // 真ん中が見えるように、横スクロールを中央寄せにする（開いた・閉じたときは toggle が合わせる）
     var box = svg.parentNode;
     if (!keep && box && box.scrollWidth > box.clientWidth) {
-      box.scrollLeft = Math.max(0, (x0 + TW / 2) / W * box.scrollWidth - box.clientWidth / 2);
+      var fn = svg.querySelector('.node.focus');
+      if (fn) { var fr = fn.getBoundingClientRect(), br = box.getBoundingClientRect(); box.scrollLeft += (fr.left + fr.width / 2) - (br.left + br.width / 2); }
     }
   }
 
@@ -700,10 +705,6 @@
     var card = h(d.hasPage ? 'a' : 'div', 'pcard'), body = h('div', 'pcard-body');
     if (d.hasPage) card.href = '../d/' + d.id + '/';
     body.appendChild(h('h2', null, pick(d.name)));
-    var other = d.name[LANG === 'ja' ? 'en' : 'ja'];
-    if (other && other !== pick(d.name)) body.appendChild(h('p', 'pcard-other', other));
-    var dl0 = LANG === 'en' && d.lineEn ? d.lineEn : d.line;
-    if (dl0) { var q = h('p', 'pcard-line', dl0); q.lang = LANG === 'en' && d.lineEn ? 'en' : 'ja'; body.appendChild(q); }
     card.appendChild(body);
     if (d.hasPage) {
       var go_ = h('span', 'pcard-go');
