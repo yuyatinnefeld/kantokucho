@@ -295,18 +295,19 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 /* トップ：最初の画面は、一行の言葉と検索の欄だけ。続きは下へ */
 .home-first { padding: 0 0 20px; }
-.home-art { width: min(100%, 640px); aspect-ratio: 1103 / 1001; margin: -72px auto -96px; position: relative; pointer-events: none; transform: translateX(-3%); background: var(--ink); opacity: .9; -webkit-mask: url("../assets/home-art.svg") center / contain no-repeat; mask: url("../assets/home-art.svg") center / contain no-repeat; }
+.home-art { width: min(100%, 640px); aspect-ratio: 1103 / 1001; margin: -72px auto -172px; position: relative; pointer-events: none; transform: translateX(-3%); background: var(--edge-ink); opacity: .8; -webkit-mask: url("../assets/home-art.svg") center / contain no-repeat; mask: url("../assets/home-art.svg") center / contain no-repeat; }
 body > .top, header.top { position: relative; z-index: 5; }
 :root[data-nav="open"] .home-art { opacity: .16; }
-@media (max-width: 700px) { .home-art { width: min(96vw, 420px); margin-top: -56px; margin-bottom: -64px; } }
+@media (max-width: 700px) { .home-art { width: min(96vw, 420px); margin-top: -56px; margin-bottom: -128px; } }
 .home-first h1 { position: relative; z-index: 1; margin: 0 0 24px; text-align: center; }
+@media (max-width: 700px) { html[lang="en"] .home-first h1 { font-size: clamp(20px, 6.6vw, 30px); white-space: nowrap; } } /* スマホでも英語のタイトルを1行に */
 .home-lead { margin: 0 0 40px; text-align: center; font-family: var(--serif); font-size: 15px; line-height: 2.2; color: var(--sub); }
 .home-first .find { max-width: 480px; margin: 0 auto; }
 .home-first .cchips { justify-content: center; padding-top: 16px; }
 .cchips[hidden] { display: none; }
 .home-filters { max-width: 760px; margin: 0 auto; padding-top: 14px; }
 .home-filters .cchips { justify-content: flex-start; }
-.home-journey { max-width: 760px; margin: 56px auto 8px; }
+.home-journey { display: none; /* 一旦隠す。戻すときはこの行を消す */ max-width: 760px; margin: 56px auto 8px; }
 .home-journey-route { display: block; width: 100%; height: auto; overflow: visible; color: var(--accent); }
 .home-journey-route path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .home-journey-route circle { fill: currentColor; }

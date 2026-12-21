@@ -1203,7 +1203,6 @@ function homePage(lang, directors, quote) {
     <label for="find" class="sr">${t.homeFindLabel}</label>
     <input id="find" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off">
   </div>
-  <p class="home-search-link"><a href="search/">${t.homeSearchLink}</a></p>
   <div class="home-filters" id="homeFilters" hidden>
     ${facetGroup(genreFacet)}
   </div>

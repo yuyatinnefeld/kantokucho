@@ -235,7 +235,7 @@ export const T = {
     },
     subtitle: 'Kantokuchō — a notebook of directors',
     tagline: '監督から、監督へ。',
-    homeLead: '好きな監督にも、好きな監督がいた。<br>系譜を知ると、作風が見えてくる。',
+    homeLead: '好きな監督にも、好きな監督がいた。系譜を知ると、作風が見えてくる。',
     homeJourneyLabel: 'このサイトのたどり方',
     homeJourney: [
       { title: '監督を知る', text: '気になる監督に出会う。' },
