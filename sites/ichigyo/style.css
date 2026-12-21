@@ -1124,3 +1124,11 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .lg-go strong::after { content: " →"; color: var(--terra); }
 .lg-go span { font-size: 13px; color: var(--sub); }
 .lg-go:hover { border-color: var(--terra); }
+
+/* スマホ：「台詞で当てる」の文字を小さく、検索欄を少し上へ */
+@media (max-width: 640px) {
+  .quote .meet-label { font-size: 11px; }
+  .quote .meet-line { font-size: 16px; }
+  .quote .meet-line::before, .quote .meet-line::after { font-size: 20px; margin: 0 6px; }
+  .home-first .home-lead { margin-bottom: 22px; }
+}
