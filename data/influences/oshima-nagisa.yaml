@@ -32,3 +32,20 @@
     name: "BFI"
     url: https://www.bfi.org.uk/sight-and-sound/features/tokyo-rising-japanese-new-wave-filmmakers
   line: null
+
+- from: luis-bunuel
+  to: oshima-nagisa
+  via:
+    - { year: 1950, ja: "忘れられた人々", en: "Los Olvidados", side: from }
+    - { year: 1960, ja: "太陽の墓場", en: "The Sun's Burial", side: to }
+  carried:
+    ja: "大島はブニュエルを深く敬愛する監督として挙げている。『太陽の墓場』は『忘れられた人々』に着想を得た可能性が指摘される。"
+    en: "Oshima has named Buñuel as a director he profoundly admires. The Sun's Burial (1960) is noted as possibly inspired by Buñuel's Los Olvidados; the reference is an encyclopedic suggestion, not Oshima's own statement."
+  what:
+    ja: "敬愛するブニュエル"
+    en: "An admired Buñuel"
+  source:
+    name: "Wikipedia: Nagisa Ōshima"
+    url: https://en.wikipedia.org/wiki/Nagisa_Oshima
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

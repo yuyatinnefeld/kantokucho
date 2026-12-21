@@ -89,3 +89,20 @@
     year: 2015
     url: https://www.dazeddigital.com/artsandculture/article/26988/1/the-creepy-films-that-inspired-guillermo-del-toros-horror-films
   line: null
+
+- from: walt-disney
+  to: guillermo-del-toro
+  via:
+    - { year: 1940, ja: "ピノキオ", en: "Pinocchio", side: from }
+    - { year: 2022, ja: "ギレルモ・デル・トロのピノッキオ", en: "Guillermo del Toro's Pinocchio", side: to }
+  carried:
+    ja: "幼いころ母に連れられてピノキオの再上映を見て、子どもの怖さをとらえた映画だと感じた。従順でなければ愛されないという教えには疑問を持ち、2022年に自分のピノッキオを撮った。"
+    en: "As a small child his mother took him to a re-release of Pinocchio, which captured how scary childhood was; he questioned its lesson that Pinocchio must be obedient to be loved, and made his own Pinocchio in 2022."
+  what:
+    ja: "子どもの怖さをとらえたピノキオ"
+    en: "Pinocchio's childhood fear"
+  source:
+    name: "Looper"
+    url: https://looper.com/1131660/guillermo-del-toro-was-enchanted-by-the-original-pinocchio-for-an-odd-reason
+  note: "出典は二次記事・Wikipedia の記述。本人の発言の原典は未確認"
+  line: null

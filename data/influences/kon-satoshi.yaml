@@ -14,3 +14,20 @@
     name: "Wikipedia（Satoshi Kon）"
     url: https://en.wikipedia.org/wiki/Satoshi_Kon
   line: null
+
+- from: terry-gilliam
+  to: kon-satoshi
+  via:
+    - { year: 1981, ja: "バンデットQ", en: "Time Bandits", side: from }
+    - { year: 1985, ja: "未来世紀ブラジル", en: "Brazil", side: from }
+    - { year: 1988, ja: "バロン", en: "The Adventures of Baron Munchausen", side: from }
+  carried:
+    ja: "今敏は、夢の場面などでテリー・ギリアムに刺激を受けたと語り、『バンデットQ』『未来世紀ブラジル』『バロン』を好きな映画に挙げた。『ブラジル』については、夢と現実が入れ替わる点を高く評価している。"
+    en: "Kon said Terry Gilliam stimulated him for dream sequences and the like, and named Time Bandits, Brazil and Baron Munchausen as favourites. He singled out Brazil for its alternation between dream and reality."
+  what:
+    ja: "夢と現実の往き来"
+    en: "Dream and reality, intercut"
+  source:
+    name: "Far Out Magazine (Kon's Madman and Screen Anarchy interviews)"
+    url: https://faroutmagazine.co.uk/satoshi-kon-favourite-movies/
+  line: null

@@ -1,0 +1,23 @@
+# 伊藤大輔
+# 現存しない作品が多い。邦題と年は Wikipedia・allcinema で確認（斬人斬馬剣は 1928/1929 で資料が割れる。allcinema に従い 1929）。
+id: ito-daisuke
+wikidata: Q171601   # 2026-12-21 に Wikidata と照合（日本の映画監督 1898–1981）
+name: { ja: 伊藤大輔, en: Daisuke Itō }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1898
+died: 1981
+line: null
+line_en: null
+genres: [action, drama, history]
+themes: [honor, fate, power, social-conflict]
+settings: [historical]
+artistic_identities: [realism]
+forms: [silent]
+films:
+  - { year: 1927, title: { ja: 忠次旅日記, en: A Diary of Chuji's Travels }, representative: true, line: null }
+  - { year: 1929, title: { ja: 斬人斬馬剣, en: null }, line: null }
+  - { year: 1942, title: { ja: 鞍馬天狗, en: null }, line: null }
+  - { year: 1962, title: { ja: 王将, en: null }, line: null }
+  - { year: 1965, title: { ja: 徳川家康, en: null }, line: null }
+  - { year: 1970, title: { ja: 幕末, en: null }, line: null }

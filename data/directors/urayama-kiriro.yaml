@@ -1,0 +1,27 @@
+# 浦山桐郎
+# 長編のみ。ドキュメンタリー『78ザ・ベースボール』（1978）、ビデオ作品『ふれんず・らぶ』（1985）、テレビは入れていない。
+# 作品一覧は Wikipedia 日本語版から。
+id: urayama-kiriro
+wikidata: Q3197370
+name: { ja: 浦山桐郎, en: Kirio Urayama }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1930
+died: 1985
+line: null
+line_en: null
+genres: [drama, social]
+themes: [youth, class, labor, family, everyday-life]
+settings: [urban]
+artistic_identities: [realism, social-critical]
+studios: [nikkatsu]
+films:
+  - { year: 1962, title: { ja: キューポラのある街, en: Foundry Town }, representative: true, line: null }
+  - { year: 1963, title: { ja: 非行少女, en: Delinquent Girl }, line: null }
+  - { year: 1969, title: { ja: 私が棄てた女, en: The Woman I Abandoned }, representative: true, line: null }
+  - { year: 1975, title: { ja: 青春の門, en: Gate of Youth }, representative: true, line: null }
+  - { year: 1977, title: { ja: 青春の門 自立篇, en: "Gate of Youth: Independence" }, line: null }
+  - { year: 1979, title: { ja: 龍の子太郎, en: Taro the Dragon Boy }, line: null }
+  - { year: 1980, title: { ja: 太陽の子 てだのふあ, en: null }, line: null }
+  - { year: 1983, title: { ja: 暗室, en: null }, line: null }
+  - { year: 1985, title: { ja: 夢千代日記, en: null }, line: null }

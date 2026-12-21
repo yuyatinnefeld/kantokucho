@@ -1,0 +1,30 @@
+# imai-tadashi が影響を受けた線（from → imai-tadashi）。
+# このファイルには to が imai-tadashi の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: vittorio-de-sica
+  to: imai-tadashi
+  carried:
+    ja: "今井はイタリアのネオレアリズモ、とりわけデ・シーカとロッセリーニに深く影響されたと繰り返し語り、デ・シーカのほうを好んだとされる。出会いは1950年ごろ。"
+    en: "Imai repeatedly said he was deeply influenced by the Italian neorealists, especially De Sica and Rossellini, preferring De Sica; he met neorealism around 1950."
+  what:
+    ja: "ネオレアリズモ、特にデ・シーカ"
+    en: "Italian neorealism, De Sica above all"
+  source:
+    name: "Wikipedia（日本語）経由の資料"
+    url: https://japanese-wiki-corpus.github.io/person/Tadashi%20IMAI.html
+  note: "Wikipedia 由来の資料のみ。本人の発言の原典は未確認"
+  line: null
+
+- from: roberto-rossellini
+  to: imai-tadashi
+  carried:
+    ja: "今井はイタリアのネオレアリズモ、とりわけデ・シーカとロッセリーニに深く影響されたと繰り返し語ったとされる。出会いは1950年ごろ。"
+    en: "Imai repeatedly said he was deeply influenced by the Italian neorealists, especially De Sica and Rossellini; he met neorealism around 1950."
+  what:
+    ja: "ネオレアリズモの監督たち"
+    en: "The Italian neorealists"
+  source:
+    name: "Wikipedia（日本語）経由の資料"
+    url: https://japanese-wiki-corpus.github.io/person/Tadashi%20IMAI.html
+  note: "Wikipedia 由来の資料のみ。本人の発言の原典は未確認"
+  line: null

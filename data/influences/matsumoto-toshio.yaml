@@ -1,0 +1,36 @@
+# matsumoto-toshio が影響を受けた線（from → matsumoto-toshio）。
+# このファイルには to が matsumoto-toshio の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: alain-resnais
+  to: matsumoto-toshio
+  via:
+    - { year: 1959, ja: "二十四時間の情事", en: "Hiroshima mon amour", side: from }
+    - { year: 1969, ja: "薔薇の葬列", en: "Funeral Parade of Roses", side: to }
+  carried:
+    ja: "『薔薇の葬列』は『二十四時間の情事』の視覚的要素を取り入れ、レネの映画からの直接の引用も含む。"
+    en: "Funeral Parade of Roses takes visual elements from Hiroshima mon amour and includes direct quotations from Resnais's films."
+  what:
+    ja: "『薔薇の葬列』が『二十四時間の情事』の映像要素を取り入れた"
+    en: "Funeral Parade of Roses takes visual elements from Hiroshima mon amour"
+  source:
+    name: "Wikipedia（Funeral Parade of Roses）"
+    url: https://en.wikipedia.org/wiki/Funeral_Parade_of_Roses
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+
+- from: kenneth-anger
+  to: matsumoto-toshio
+  via:
+    - { year: 1963, ja: "スコーピオ・ライジング", en: "Scorpio Rising", side: from }
+    - { year: 1969, ja: "薔薇の葬列", en: "Funeral Parade of Roses", side: to }
+  carried:
+    ja: "松本はフランスのヌーヴェルヴァーグとアメリカのアンダーグラウンド映画に刺激を受けた。着想源として『スコーピオ・ライジング』が挙げられている。"
+    en: "Matsumoto was inspired by the French New Wave and American underground cinema; Anger's Scorpio Rising is listed among the works that inspired him."
+  what:
+    ja: "アンダーグラウンド映画の着想源の一つ"
+    en: "One of the underground works that inspired the film"
+  source:
+    name: "Wikipedia（Funeral Parade of Roses）"
+    url: https://en.wikipedia.org/wiki/Funeral_Parade_of_Roses
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

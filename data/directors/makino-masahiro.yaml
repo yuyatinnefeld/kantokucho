@@ -1,0 +1,22 @@
+# マキノ雅弘
+# 主要作のみ（全260本超）。邦題と年は Wikipedia・allcinema で確認。
+id: makino-masahiro
+wikidata: Q3297122   # 2026-12-21 に Wikidata と照合（日本の映画監督・俳優 1908–1993）
+name: { ja: マキノ雅弘, en: Masahiro Makino }
+country: JP  # 国コード（data/codes.yaml）
+region: east-asia  # 地域コード（data/codes.yaml）
+born: 1908
+died: 1993
+line: null
+line_en: null
+genres: [action, drama, comedy, history]
+themes: [honor, tradition, fate, human-nature]
+settings: [historical]
+artistic_identities: [humanism]
+studios: [toei]
+films:
+  - { year: 1928, title: { ja: 浪人街, en: Roningai }, line: null }
+  - { year: 1937, title: { ja: 血煙高田の馬場, en: null }, line: null }
+  - { year: 1939, title: { ja: 鴛鴦歌合戦, en: Singing Lovebirds }, representative: true, line: null }
+  - { year: 1952, title: { ja: 次郎長三国志 第一部 次郎長売出す, en: null }, representative: true, line: null }
+  - { year: 1964, title: { ja: 日本侠客伝, en: null }, representative: true, line: null }

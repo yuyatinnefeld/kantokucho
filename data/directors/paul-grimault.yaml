@@ -1,0 +1,23 @@
+# ポール・グリモー
+# 短編が中心の作家なので主な短編も入れる。邦題が確認できないものは原題・英題のまま。
+id: paul-grimault
+wikidata: Q1351064
+name: { ja: ポール・グリモー, en: Paul Grimault }
+country: FR  # 国コード（data/codes.yaml）
+region: europe  # 地域コード（data/codes.yaml）
+born: 1905
+died: 1994
+line: null
+line_en: null
+genres: [fantasy, drama]
+themes: [power, control, dream, class, nature]
+settings: [historical]
+artistic_identities: [poetic]
+forms: [animation]
+films:
+  - { year: 1942, title: { ja: Le Marchand de notes, en: The Music Seller }, line: null }
+  - { year: 1943, title: { ja: L'Épouvantail, en: The Scarecrow }, line: null }
+  - { year: 1945, title: { ja: Le Voleur de paratonnerres, en: The Lightning Rod Thief }, line: null }
+  - { year: 1947, title: { ja: Le Petit Soldat, en: The Little Soldier }, line: null }
+  - { year: 1952, title: { ja: 羊飼いの娘と煙突掃除人, en: La Bergère et le Ramoneur }, line: null }
+  - { year: 1980, title: { ja: 王と鳥, en: The King and the Mockingbird }, representative: true, line: null }

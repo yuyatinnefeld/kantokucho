@@ -1,0 +1,33 @@
+# laszlo-nemes が影響を受けた線（from → laszlo-nemes）。
+# このファイルには to が laszlo-nemes の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: bela-tarr
+  to: laszlo-nemes
+  carried:
+    ja: "ネメシュはタル・ベーラの助手を務めた。本人は「タルは私の学校だった。映画作家になるための本質を教わった」と語っている。『サウルの息子』の作風との関係を本人が直接述べたものではない。"
+    en: "Nemes worked as Béla Tarr's assistant and says: \"Bela Tarr for me was my school. He taught me the essential things to become a filmmaker.\" He does not himself tie this directly to the style of Son of Saul."
+  what:
+    ja: "師と弟子"
+    en: "Teacher and assistant"
+  source:
+    name: "MUBI Notebook: An Interview with László Nemes (Amir Ganjavie)"
+    year: 2015
+    url: https://mubi.com/en/notebook/posts/an-interview-with-laszlo-nemes
+  line: null
+
+- from: claude-lanzmann
+  to: laszlo-nemes
+  via:
+    - { year: 1985, ja: "ショア", en: "Shoah", side: from }
+    - { year: 2015, ja: "サウルの息子", en: "Son of Saul", side: to }
+  carried:
+    ja: "ネメシュは『サウルの息子』の準備で、ランズマンの『ショア』、とりわけゾンダーコマンドの場面を資料として参照したと語っている。"
+    en: "Nemes says that in preparing Son of Saul he drew on Claude Lanzmann's Shoah, especially its Sonderkommando sequences, as research."
+  what:
+    ja: "『ショア』を資料に"
+    en: "Shoah as research"
+  source:
+    name: "MUBI Notebook: An Interview with László Nemes (Amir Ganjavie)"
+    year: 2015
+    url: https://mubi.com/en/notebook/posts/an-interview-with-laszlo-nemes
+  line: null

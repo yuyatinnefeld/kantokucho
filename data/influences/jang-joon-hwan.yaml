@@ -1,0 +1,36 @@
+# jang-joon-hwan が影響を受けた線（from → jang-joon-hwan）。
+# このファイルには to が jang-joon-hwan の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: stanley-kubrick
+  to: jang-joon-hwan
+  via:
+    - { year: 1968, ja: "2001年宇宙の旅", en: "2001: A Space Odyssey", side: from }
+    - { year: 2003, ja: "地球を守れ!", en: "Save the Green Planet!", side: to }
+  carried:
+    ja: "チャンは『2001年宇宙の旅』を最も分かりやすい参照元のひとつとして挙げている。"
+    en: "Jang names 2001: A Space Odyssey as one of the most obvious references in Save the Green Planet!."
+  what:
+    ja: "SF映画の引用"
+    en: "Sci-fi reference"
+  source:
+    name: "Little White Lies: Jang Joon-hwan interview"
+    year: 2024
+    url: https://lwlies.com/interviews/save-the-green-planet-jang-joon-hwan/
+  line: null
+
+- from: alfred-hitchcock
+  to: jang-joon-hwan
+  via:
+    - { year: 1963, ja: "鳥", en: "The Birds", side: from }
+    - { year: 2003, ja: "地球を守れ!", en: "Save the Green Planet!", side: to }
+  carried:
+    ja: "チャンは『地球を守れ!』に隠れた参照として、ヒッチコックの『鳥』などがあると語っている。"
+    en: "Jang says Save the Green Planet! contains hidden references, including Hitchcock's The Birds."
+  what:
+    ja: "隠れた引用"
+    en: "Hidden reference"
+  source:
+    name: "Little White Lies: Jang Joon-hwan interview"
+    year: 2024
+    url: https://lwlies.com/interviews/save-the-green-planet-jang-joon-hwan/
+  line: null

@@ -1,0 +1,32 @@
+# nomura-yoshitaro が影響を受けた線（from → nomura-yoshitaro）。
+# このファイルには to が nomura-yoshitaro の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: kurosawa-akira
+  to: nomura-yoshitaro
+  via:
+    - { year: 1951, ja: "白痴", en: "The Idiot", side: from }
+  carried:
+    ja: "野村芳太郎は松竹の助監督時代に黒澤明につき、1951年の『白痴』（ドストエフスキー原作）に参加した。"
+    en: "Nomura worked as an assistant director under Akira Kurosawa, including on The Idiot (1951), after Dostoevsky's novel."
+  what:
+    ja: "助監督として師事"
+    en: "Assisted him on set"
+  source:
+    name: "Wikipedia: Yoshitaro Nomura"
+    url: https://en.wikipedia.org/wiki/Yoshitar%C5%8D_Nomura
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+
+- from: kawashima-yuzo
+  to: nomura-yoshitaro
+  carried:
+    ja: "野村芳太郎は松竹大船で助監督として川島雄三につき、その後1952年に監督デビューした。"
+    en: "At Shochiku Ofuna, Nomura served as an assistant director under Yuzo Kawashima before debuting as a director in 1952."
+  what:
+    ja: "助監督として師事"
+    en: "Assisted him on set"
+  source:
+    name: "Wikipedia: Yoshitaro Nomura"
+    url: https://en.wikipedia.org/wiki/Yoshitar%C5%8D_Nomura
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

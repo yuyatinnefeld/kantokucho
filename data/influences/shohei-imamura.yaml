@@ -37,3 +37,36 @@
     name: "Wikipedia（Shōhei Imamura）"
     url: https://en.wikipedia.org/wiki/Sh%C5%8Dhei_Imamura
   line: null
+
+- from: kurosawa-akira
+  to: shohei-imamura
+  via:
+    - { year: 1950, ja: "羅生門", en: "Rashomon", side: from }
+  carried:
+    ja: "今村は黒澤明『羅生門』を観たことを初期の刺激として挙げており、戦後の日本で可能になった新しい表現の自由を示すものと受け止めた。"
+    en: "Imamura cited seeing Kurosawa's Rashomon as an early inspiration, taking it as a sign of the new freedom of expression made possible in postwar Japan."
+  what:
+    ja: "『羅生門』に戦後の表現の自由を見た"
+    en: "Saw postwar freedom of expression in Rashomon"
+  source:
+    name: "Wikipedia"
+    url: https://en.wikipedia.org/wiki/Sh%C5%8Dhei_Imamura
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+
+- from: kinoshita-keisuke
+  to: shohei-imamura
+  via:
+    - { year: 1958, ja: "楢山節考", en: "The Ballad of Narayama", side: from }
+    - { year: 1983, ja: "楢山節考", en: "The Ballad of Narayama", side: to }
+  carried:
+    ja: "今村『楢山節考』(1983)は、木下惠介が1958年に映画化した同名作品を改めて語り直したものとされる。"
+    en: "Imamura's The Ballad of Narayama (1983) re-told Kinoshita's 1958 film of the same name."
+  what:
+    ja: "木下版を同じ題材で撮り直した"
+    en: "Re-told Kinoshita's Narayama"
+  source:
+    name: "Wikipedia"
+    url: https://en.wikipedia.org/wiki/Sh%C5%8Dhei_Imamura
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

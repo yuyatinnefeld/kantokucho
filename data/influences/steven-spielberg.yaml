@@ -140,3 +140,20 @@
     name: "Wikipedia（Saving Private Ryan）"
     url: https://en.wikipedia.org/wiki/Saving_Private_Ryan
   line: null
+
+- from: walt-disney
+  to: steven-spielberg
+  via:
+    - { year: 1940, ja: "ピノキオ", en: "Pinocchio", side: from }
+    - { year: 2001, ja: "A.I.", en: "A.I. Artificial Intelligence", side: to }
+  carried:
+    ja: "スピルバーグは、子どものころに受けた影響は誰よりもウォルト・ディズニーからだろうと語る。ピノキオは、人間とは何かを問うA.I.の源の一つとされる。"
+    en: "Spielberg says he was probably more influenced by Walt Disney than by anybody else; Pinocchio is described as a major source for A.I., since both ask what it means to be human."
+  what:
+    ja: "誰よりもディズニーに影響された"
+    en: "Influenced by Disney more than anyone"
+  source:
+    name: "Far Out"
+    url: https://faroutmagazine.co.uk/filmmaker-influenced-steven-spielberg-more-than-anybody-else/
+  note: "出典は二次記事・Wikipedia の記述。本人の発言の原典は未確認"
+  line: null

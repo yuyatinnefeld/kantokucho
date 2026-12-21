@@ -11,3 +11,21 @@
     name: "Wikipedia（Kihachi Okamoto）"
     url: https://en.wikipedia.org/wiki/Kihachi_Okamoto
   line: null
+
+- from: john-ford
+  to: okamoto-kihachi
+  via:
+    - { year: 1939, ja: "駅馬車", en: "Stagecoach", side: from }
+    - { year: 1959, ja: "独立愚連隊", en: "Desperado Outpost", side: to }
+  carried:
+    ja: "岡本喜八は『駅馬車』を観て映画監督を志した。その西部劇の要素を『独立愚連隊』『独立愚連隊西へ』など戦争映画に持ち込んだ。"
+    en: "Okamoto was inspired to become a filmmaker by Stagecoach, and carried Western elements into war films such as Desperado Outpost and Westward Desperado."
+  what:
+    ja: "映画を志したきっかけ"
+    en: "Made him want to direct"
+  source:
+    name: "Wikipedia（Kihachi Okamoto）"
+    url: https://en.wikipedia.org/wiki/Kihachi_Okamoto
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+

@@ -12,3 +12,20 @@
     name: "Wikipedia（鳴滝組）"
     url: https://ja.wikipedia.org/wiki/%E9%B3%B4%E6%BB%9D%E7%B5%84
   line: null
+
+- from: ozu-yasujiro
+  to: yamanaka-sadao
+  via:
+    - { year: 1933, ja: "出来ごころ", en: "Passing Fancy", side: from }
+    - { year: 1934, ja: "風流活人剣", en: "Fūryū katsujinken", side: to }
+  carried:
+    ja: "山中は1933年以降、小津安二郎と親友になり、その作品に強く傾倒した。時代劇でありながら庶民の暮らしを描く「髷をつけた現代劇」は小津の題材と作法を取り入れたもので、『風流活人剣』は『出来ごころ』の影響を受けたとされる。"
+    en: "From 1933 Yamanaka became a lifelong friend of Ozu and was strongly drawn to his films. His 'contemporary dramas in topknots' about ordinary townspeople took up Ozu's subjects and manner, and Fūryū katsujinken is said to show the influence of Passing Fancy."
+  what:
+    ja: "生涯の親友として小津作品に傾倒"
+    en: "Close friend who drew on Ozu's films"
+  source:
+    name: "Wikipedia 山中貞雄"
+    url: https://ja.wikipedia.org/wiki/山中貞雄
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

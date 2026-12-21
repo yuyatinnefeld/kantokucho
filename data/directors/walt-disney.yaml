@@ -1,0 +1,26 @@
+# ウォルト・ディズニー
+# 長編アニメーションの製作者（スタジオの総指揮）。監督クレジットは各作品の監督にあり、ここでは製作・総指揮を務めた主要作を並べる。
+id: walt-disney
+wikidata: Q8704   # 2026-12-21 に Wikidata と照合（アニメーター・製作者・起業家 1901–1966）
+name: { ja: ウォルト・ディズニー, en: Walt Disney }
+country: US  # 国コード（data/codes.yaml）
+region: north-america  # 地域コード（data/codes.yaml）
+born: 1901
+died: 1966
+line: null
+line_en: null
+genres: [fantasy, comedy, drama]
+themes: [childhood, dream, morality, love]
+settings: [rural, historical]
+artistic_identities: [poetic]
+forms: [animation]
+studios: [disney]
+films:
+  - { year: 1937, title: { ja: 白雪姫, en: Snow White and the Seven Dwarfs }, representative: true, line: null }
+  - { year: 1940, title: { ja: ピノキオ, en: Pinocchio }, representative: true, line: null }
+  - { year: 1940, title: { ja: ファンタジア, en: Fantasia }, representative: true, line: null }
+  - { year: 1941, title: { ja: ダンボ, en: Dumbo }, line: null }
+  - { year: 1942, title: { ja: バンビ, en: Bambi }, line: null }
+  - { year: 1950, title: { ja: シンデレラ, en: Cinderella }, line: null }
+  - { year: 1953, title: { ja: ピーター・パン, en: Peter Pan }, line: null }
+  - { year: 1959, title: { ja: 眠れる森の美女, en: Sleeping Beauty }, line: null }

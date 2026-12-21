@@ -1,0 +1,36 @@
+# ichikawa-kon が影響を受けた線（from → ichikawa-kon）。
+# このファイルには to が ichikawa-kon の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: charlie-chaplin
+  to: ichikawa-kon
+  via:
+    - { year: 1925, ja: "黄金狂時代", en: "The Gold Rush", side: from }
+  carried:
+    ja: "市川崑はドナルド・リチーに、自作への最大の影響はチャップリン（特に『黄金狂時代』）とディズニーだろうと語った。"
+    en: "Ichikawa told Donald Richie that the greatest influence on his films, besides Chaplin and particularly The Gold Rush, was probably Disney."
+  what:
+    ja: "自作への最大級の影響としてチャップリンを挙げた"
+    en: "Named Chaplin among the greatest influences on his films"
+  source:
+    name: "Wikipedia（Kon Ichikawa）、リチーの聞き取りを引用"
+    year: 2001
+    url: https://en.wikipedia.org/wiki/Kon_Ichikawa
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+
+- from: walt-disney
+  to: ichikawa-kon
+  via:
+    - { year: 1929, ja: "シリー・シンフォニー", en: "Silly Symphonies", side: from }
+  carried:
+    ja: "市川はリチーに、自作への最大の影響はチャップリンとおそらくディズニーだと語った。10代でシリー・シンフォニーに魅了され、アニメーターを志した。"
+    en: "Ichikawa told Richie that Disney was probably the greatest influence on his films besides Chaplin. As a teen he was fascinated by Silly Symphonies and decided to become an animator."
+  what:
+    ja: "ディズニーに憧れアニメーターを志した"
+    en: "Aspired to be an animator after Silly Symphonies"
+  source:
+    name: "Wikipedia（Kon Ichikawa）"
+    year: 2001
+    url: https://en.wikipedia.org/wiki/Kon_Ichikawa
+  note: "出典は二次記事・Wikipedia の記述。本人の発言の原典は未確認"
+  line: null

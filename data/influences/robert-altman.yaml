@@ -1,0 +1,18 @@
+# robert-altman が影響を受けた線（from → robert-altman）。
+# このファイルには to が robert-altman の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: jean-renoir
+  to: robert-altman
+  via:
+    - { year: 1939, ja: "ゲームの規則", en: "The Rules of the Game", side: from }
+    - { year: 2001, ja: "ゴスフォード・パーク", en: "Gosford Park", side: to }
+  carried:
+    ja: "オルトマンはレノワールを「脚本の設計図に従わなかった偉大な作家」と語り、『ゴスフォード・パーク』を「『ゲームの規則』と『そして誰もいなくなった』の合体」と説明している。館の上下階の人間模様という構図が受け継がれた。"
+    en: "Altman has said Renoir was a great artist because he did not follow the blueprint, and described Gosford Park as 'Ten Little Indians meets Rules of the Game'. The upstairs-downstairs ensemble of a country-house party carries Renoir's film forward."
+  what:
+    ja: "『ゲームの規則』を型にした群像劇"
+    en: "Rules of the Game as template"
+  source:
+    name: "BFI, Robert Altman interview"
+    url: https://www.bfi.org.uk/interviews/robert-altman-interview
+  line: null

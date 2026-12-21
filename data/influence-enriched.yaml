@@ -31,12 +31,12 @@
   open: []
 - to: guillermo-del-toro
   date: 2026-12-21
-  done: [victor-erice]
+  done: [victor-erice, walt-disney]
   open:
     - { from: jack-clayton, note: 『回転』と『クリムゾン・ピーク』の結びつきの記述が見つからない }
 - to: steven-spielberg
   date: 2026-12-21
-  done: [john-ford, stanley-kubrick, cecil-b-demille, david-lean]
+  done: [john-ford, stanley-kubrick, cecil-b-demille, david-lean, walt-disney]
   open:
     - { from: frank-capra, note: 出典が見つからない }
     - { from: george-lucas, note: レイダースの記述が見つからない }
@@ -460,7 +460,7 @@
   open: []
 - to: shohei-imamura
   date: 2026-12-21
-  done: [ozu-yasujiro, kawashima-yuzo]
+  done: [ozu-yasujiro, kawashima-yuzo, kurosawa-akira, kinoshita-keisuke]
   open: []
 - to: edward-yang
   date: 2026-12-21
@@ -537,7 +537,7 @@
   open: []
 - to: oshima-nagisa
   date: 2026-12-21
-  done: [jean-luc-godard]
+  done: [jean-luc-godard, luis-bunuel]
   open:
     - { from: masumura-yasuzo, note: 助監督を務めた記述が検索で確認できなかった }
 - to: lars-von-trier
@@ -707,9 +707,9 @@
   open: []
 - to: aoyama-shinji
   date: 2026-12-21
-  done: []
+  done: [jean-luc-godard, john-ford, alain-resnais]
   open:
-    - { from: hasumi-shigehiko, note: "検索では蓮實側が「在学中の授業での関わりはほとんど覚えていない、本格的な交流は卒業後（ダニエル・シュミットの助監督の頃）」と語る文春オンライン記事が出た（bunshun.jp/articles/-/79068 系、未精読）。作品単位の継承は未確認。次は『ユリイカ』青山真治特集号、青山自身の著書『ホテル・クロニクルズ』『宮崎から東京への電車の中で』。" }
+    - { from: hasumi-shigehiko, note: 立教大の蓮實の授業を受けた記述のみで、青山本人が影響を語る資料が見つからない }
 - to: ari-aster
   date: 2026-12-21
   done: []
@@ -998,7 +998,7 @@
     - { from: danny-boyle, note: "検索の要約のみで原典を開けず出典を確定できなかった。ダラボンは『28日後...』を見て感嘆し、ボイルに刺激を受けたと語っている。『ミスト』では監督としての従来のやり方を捨て…を手掛かりに原典へ" }
 - to: fukada-koji
   date: 2026-12-21
-  done: [eric-rohmer]
+  done: [eric-rohmer, kurosawa-kiyoshi]
   open:
     - { from: naruse-mikio, note: "Cannes 2016 interview only has the 'what would Naruse do' line, no film named. Next: Fukada interviews on Naruse (e.g. Kinema Junpo, Tokyo FILMeX, Cahiers du Cinema), his Naruse retrospective comments." }
 - to: gaspar-noe
@@ -1116,3 +1116,155 @@
   open:
     - { from: youssef-chahine, note: "助監督・共同脚本として『アデュー・ボナパルト』に関わった事実止まり。影響の中身を語る一次資料は未確認。次に当たる: 24 images 2008年 'Hommage à Youssef Chahine par Yousry Nasrallah'。" }
     - { from: omar-amiralay, note: "検索で新しい資料は見つからなかった。次に当たる: ナスララーのインタビュー（Quinzaine、Africultures）、アミラレイ関連の評伝。" }
+- to: sarah-polley
+  date: 2026-12-21
+  done: [atom-egoyan]
+  open: []
+- to: kelly-reichardt
+  date: 2026-12-21
+  done: [mizoguchi-kenji]
+  open: []
+- to: laszlo-nemes
+  date: 2026-12-21
+  done: [bela-tarr, claude-lanzmann]
+  open: []
+- to: danny-philippou
+  date: 2026-12-21
+  done: [jennifer-kent, bong-joon-ho]
+  open: []
+- to: robert-altman
+  date: 2026-12-21
+  done: [jean-renoir]
+  open: []
+- to: charles-burnett
+  date: 2026-12-21
+  done: [roberto-rossellini, vittorio-de-sica]
+  open: []
+- to: jang-joon-hwan
+  date: 2026-12-21
+  done: [stanley-kubrick, alfred-hitchcock]
+  open: []
+- to: nanni-moretti
+  date: 2026-12-21
+  done: [pier-paolo-pasolini, marco-bellocchio]
+  open: []
+- to: tsuchimoto-noriaki
+  date: 2026-12-21
+  done: [hani-susumu]
+  open: []
+- to: okamoto-kihachi
+  date: 2026-12-21
+  done: [john-ford]
+  open: []
+- to: masumura-yasuzo
+  date: 2026-12-21
+  done: [ichikawa-kon, luchino-visconti, federico-fellini]
+  open: []
+- to: kawashima-yuzo
+  date: 2026-12-21
+  done: [shimizu-hiroshi, shimazu-yasujiro]
+  open: []
+- to: yamada-yoji
+  date: 2026-12-21
+  done: [nomura-yoshitaro]
+  open: []
+- to: kinoshita-keisuke
+  date: 2026-12-21
+  done: [rene-clair, shimazu-yasujiro]
+  open: []
+- to: katabuchi-sunao
+  date: 2026-12-21
+  done: [takahata-isao]
+  open: []
+- to: yamanaka-sadao
+  date: 2026-12-21
+  done: [ozu-yasujiro]
+  open: []
+- to: tsukamoto-shinya
+  date: 2026-12-21
+  done: [kurosawa-akira, david-cronenberg, ichikawa-kon]
+  open: []
+- to: ichikawa-kon
+  date: 2026-12-21
+  done: [charlie-chaplin, walt-disney]
+  open: []
+- to: anno-hideaki
+  date: 2026-12-21
+  done: [miyazaki-hayao]
+  open: []
+- to: matsumoto-toshio
+  date: 2026-12-21
+  done: [alain-resnais, kenneth-anger]
+  open: []
+- to: kinugasa-teinosuke
+  date: 2026-12-21
+  done: [abel-gance]
+  open: []
+- to: shindo-kaneto
+  date: 2026-12-21
+  done: [yamanaka-sadao]
+  open: []
+- to: yamanaka-yoko
+  date: 2026-12-21
+  done: [sono-sion]
+  open: []
+- to: nakata-hideo
+  date: 2026-12-21
+  done: [robert-wise, nakagawa-nobuo]
+  open: []
+- to: shinkai-makoto
+  date: 2026-12-21
+  done: [iwai-shunji]
+  open: []
+- to: yoshida-kiju
+  date: 2026-12-21
+  done: [michelangelo-antonioni]
+  open: []
+- to: naomi-kawase
+  date: 2026-12-21
+  done: [jean-luc-godard, andrei-tarkovsky, victor-erice]
+  open: []
+- to: kobayashi-masaki
+  date: 2026-12-21
+  done: [shimizu-hiroshi]
+  open: []
+- to: hara-kazuo
+  date: 2026-12-21
+  done: [shohei-imamura]
+  open: []
+- to: kon-satoshi
+  date: 2026-12-21
+  done: [terry-gilliam]
+  open: []
+- to: nomura-yoshitaro
+  date: 2026-12-21
+  done: [kurosawa-akira, kawashima-yuzo]
+  open: []
+- to: kitano-takeshi
+  date: 2026-12-21
+  done: [fukasaku-kinji, oshima-nagisa, kurosawa-akira]
+  open: []
+- to: imai-tadashi
+  date: 2026-12-21
+  done: [vittorio-de-sica, roberto-rossellini]
+  open: []
+- to: fukasaku-kinji
+  date: 2026-12-21
+  done: [makino-masahiro]
+  open: []
+- to: kohei-oguri
+  date: 2026-12-21
+  done: [urayama-kiriro]
+  open: []
+- to: inagaki-hiroshi
+  date: 2026-12-21
+  done: [ito-daisuke]
+  open: []
+- to: takahata-isao
+  date: 2026-12-21
+  done: [paul-grimault]
+  open: []
+- to: george-lucas
+  date: 2026-12-21
+  done: [walt-disney]
+  open: []

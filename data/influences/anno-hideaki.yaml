@@ -14,3 +14,20 @@
     name: "Wikipedia（Hideaki Anno）"
     url: https://en.wikipedia.org/wiki/Hideaki_Anno
   line: null
+
+- from: miyazaki-hayao
+  to: anno-hideaki
+  via:
+    - { year: 1984, ja: "風の谷のナウシカ", en: "Nausicaä of the Valley of the Wind", side: from }
+    - { year: 1995, ja: "新世紀エヴァンゲリオン", en: "Neon Genesis Evangelion", side: to }
+  carried:
+    ja: "庵野は『風の谷のナウシカ』で宮崎駿に難しいシーンの作画を任された。『エヴァンゲリオン』を「ナウシカの自分なりの続き」と考えている、との鈴木敏夫の言葉が伝えられている（伝聞）。"
+    en: "Miyazaki hired Anno to draw some of the most complicated scenes on Nausicaä. Toshio Suzuki's remark that Anno considers Evangelion a continuation of Nausicaä in his own way is reported (secondhand)."
+  what:
+    ja: "ナウシカの現場で宮崎駿に原画を任された"
+    en: "Hired by Miyazaki to animate complex scenes on Nausicaä"
+  source:
+    name: "Wikipedia（Hideaki Anno）"
+    url: https://en.wikipedia.org/wiki/Hideaki_Anno
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

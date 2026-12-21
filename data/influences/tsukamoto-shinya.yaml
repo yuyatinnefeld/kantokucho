@@ -1,0 +1,50 @@
+# tsukamoto-shinya が影響を受けた線（from → tsukamoto-shinya）。
+# このファイルには to が tsukamoto-shinya の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: kurosawa-akira
+  to: tsukamoto-shinya
+  carried:
+    ja: "塚本は高校時代に友人の助言で黒澤明の映画をほとんど観て、映画への考え方や脚本の書き方を学んだと語り、影響を受けた監督の筆頭に挙げている。"
+    en: "On a friend's advice Tsukamoto watched nearly all of Kurosawa's films in high school, and says he learned how to think about film and how to write scripts from them; he names Kurosawa among the directors who influenced him."
+  what:
+    ja: "高校時代に黒澤作品を観て映画を学ぶ"
+    en: "Studied filmmaking by watching Kurosawa in high school"
+  source:
+    name: "京都新聞 2015年11月12日（Wikipedia 塚本晋也 の出典注記より）"
+    year: 2015
+    url: https://ja.wikipedia.org/wiki/塚本晋也
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+
+- from: david-cronenberg
+  to: tsukamoto-shinya
+  carried:
+    ja: "塚本は影響を受けた監督として黒澤明、市川崑、今村昌平、スコセッシらとともにクローネンバーグを挙げている。肉体と機械・暴力をめぐる変容の主題で語られることが多い。"
+    en: "Tsukamoto lists Cronenberg among the directors who influenced him, alongside Kurosawa, Ichikawa, Imamura and Scorsese."
+  what:
+    ja: "影響を受けた監督として本人が挙げる"
+    en: "Named by Tsukamoto as an influence"
+  source:
+    name: "VICE JAPAN / 京都新聞（Wikipedia 塚本晋也 の出典注記より）"
+    year: 2017
+    url: https://ja.wikipedia.org/wiki/塚本晋也
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null
+
+- from: ichikawa-kon
+  to: tsukamoto-shinya
+  via:
+    - { year: 1959, ja: "野火", en: "Fires on the Plain", side: from }
+    - { year: 2014, ja: "野火", en: "Fires on the Plain", side: to }
+  carried:
+    ja: "塚本は影響を受けた監督の一人に市川崑を挙げている。大岡昇平原作『野火』は市川が1959年に映画化しており、塚本は2014年に自身の『野火』を撮った。"
+    en: "Tsukamoto names Ichikawa among his influences. Ichikawa filmed Ooka Shohei's Fires on the Plain in 1959, and Tsukamoto made his own version in 2014."
+  what:
+    ja: "影響を受けた監督。『野火』を自ら再映画化"
+    en: "Named influence; Tsukamoto remade Fires on the Plain"
+  source:
+    name: "VICE JAPAN / 京都新聞（Wikipedia 塚本晋也 の出典注記より）"
+    year: 2017
+    url: https://ja.wikipedia.org/wiki/塚本晋也
+  note: "出典は Wikipedia の記述のみ。本人の発言や原典は未確認"
+  line: null

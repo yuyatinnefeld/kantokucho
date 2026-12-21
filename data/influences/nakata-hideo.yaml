@@ -13,3 +13,35 @@
     name: "Wikipedia（Hideo Nakata）"
     url: https://en.wikipedia.org/wiki/Hideo_Nakata
   line: null
+
+- from: robert-wise
+  to: nakata-hideo
+  via:
+    - { year: 1963, ja: "たたり", en: "The Haunting", side: from }
+    - { year: 1998, ja: "リング", en: "Ring", side: to }
+  carried:
+    ja: "中田は『たたり』を『リング』の前に繰り返し観たと語り、幽霊を一度も映さずに登場人物の怯えだけで恐怖を成立させた点を評価している。"
+    en: "Nakata said he watched The Haunting repeatedly before making Ring, praising how it achieves fear through the characters' reactions without ever showing a ghost."
+  what:
+    ja: "幽霊を見せずに恐怖を生む"
+    en: "Fear without showing the ghost"
+  source:
+    name: "Ain't It Cool News: Hideo Nakata interview"
+    url: https://legacy.aintitcool.com/node/19252
+  line: null
+
+- from: nakagawa-nobuo
+  to: nakata-hideo
+  via:
+    - { year: 1959, ja: "東海道四谷怪談", en: "Tokaido Yotsuya Kaidan", side: from }
+    - { year: 1998, ja: "リング", en: "Ring", side: to }
+  carried:
+    ja: "中田は中川信夫の『東海道四谷怪談』を日本怪談の傑作と呼び、低予算でも強い感情を生む点で大きな影響を受けたと語っている。"
+    en: "Nakata called Nakagawa's Tokaido Yotsuya Kaidan a masterpiece of Japanese ghost stories and a major influence, noting its strong emotional impact on a low budget."
+  what:
+    ja: "日本の怪談の系譜"
+    en: "Japanese ghost-story lineage"
+  source:
+    name: "Ain't It Cool News: Hideo Nakata interview"
+    url: https://legacy.aintitcool.com/node/19252
+  line: null
