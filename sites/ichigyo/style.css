@@ -294,9 +294,12 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 
 /* トップ：最初の画面は、一行の言葉と検索の欄だけ。続きは下へ */
-.home-first { padding: 10vh 0 20px; }
-.home-seal { display: block; margin: 0 auto 28px; opacity: .9; }
-.home-first h1 { margin: 0 0 24px; text-align: center; }
+.home-first { padding: 0 0 20px; }
+.home-art { width: min(100%, 640px); aspect-ratio: 1103 / 1001; margin: -72px auto -96px; position: relative; pointer-events: none; transform: translateX(-3%); background: var(--ink); opacity: .9; -webkit-mask: url("../assets/home-art.svg") center / contain no-repeat; mask: url("../assets/home-art.svg") center / contain no-repeat; }
+body > .top, header.top { position: relative; z-index: 5; }
+:root[data-nav="open"] .home-art { opacity: .16; }
+@media (max-width: 700px) { .home-art { width: min(96vw, 420px); margin-top: -56px; margin-bottom: -64px; } }
+.home-first h1 { position: relative; z-index: 1; margin: 0 0 24px; text-align: center; }
 .home-lead { margin: 0 0 40px; text-align: center; font-family: var(--serif); font-size: 15px; line-height: 2.2; color: var(--sub); }
 .home-first .find { max-width: 480px; margin: 0 auto; }
 .home-first .cchips { justify-content: center; padding-top: 16px; }

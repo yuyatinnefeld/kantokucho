@@ -1196,7 +1196,7 @@ function homePage(lang, directors, quote) {
   // 監督は名前順の1リスト。検索欄に触れるとGenre・地域・詳細タグの絞り込みを表示する
   const body = `
 <section class="home-first">
-  <img class="home-seal" src="${root}assets/icon.svg" alt="" width="56" height="56">
+  <div class="home-art" role="presentation" aria-hidden="true"></div>
   <h1>${t.tagline}</h1>
   <p class="home-lead">${t.homeLead}</p>
   <div class="find">
@@ -1229,14 +1229,6 @@ function homePage(lang, directors, quote) {
 </section>
 <div class="home-rest">
 ${quote.html}
-<a class="to-compare" href="faves/">
-  <svg viewBox="0 0 240 132" aria-hidden="true">
-    <path d="M40 94C40 62 120 70 120 42M120 94V42M200 94C200 62 120 70 120 42"/>
-    <circle class="root" cx="120" cy="26" r="16"/><text class="rt" x="156" y="30">${t.lineageCompare.root}</text>
-    ${[40, 120, 200].map((x) => `<circle cx="${x}" cy="102" r="8"/><text x="${x}" y="128" text-anchor="middle">${t.lineageCompare.fav}</text>`).join('')}
-  </svg>
-  <span class="tc-body"><span class="tc-t">${t.threeH1}</span><span class="tc-d">${t.lineageCompare.desc}</span><span class="tc-go">${t.lineageCompare.go} <span aria-hidden="true">→</span></span></span>
-</a>
 </div>`;
   // 監督名・国名で検索し、地域とタグの絞り込みを組み合わせる
   const tail = `<script>
@@ -1455,6 +1447,7 @@ export function buildIchigyo(data, out) {
   copyFileSync(join(HERE, 'icon.svg'), join(out, 'assets', 'icon.svg'));
   copyFileSync(join(HERE, 'apple-touch-icon.png'), join(out, 'assets', 'apple-touch-icon.png'));
   copyFileSync(join(HERE, 'og.png'), join(out, 'assets', 'og.png'));
+  copyFileSync(join(HERE, 'home-art.svg'), join(out, 'assets', 'home-art.svg')); // トップの絵
   copyFileSync(join(HERE, 'director-photo.svg'), join(out, 'assets', 'director-photo.svg')); // 監督ページの写真（仮の1枚）
   copyFileSync(join(HERE, 'kancho.js'), join(out, 'assets', 'kancho.js')); // 観帳（全ページが読む） // 共有したときの画像（全ページ共通）
   // 全ページで分けあうデータ（assets/data/。検索・観帳・系譜・同じ年などが読む）
