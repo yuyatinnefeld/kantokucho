@@ -978,7 +978,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   ${themeSentence(c)}
   <figure class="director-photo"><img src="../../../assets/director-photo.svg" alt="" width="1512" height="2010" loading="lazy" decoding="async"></figure>
 </section>
-<h2 class="dir-journey"><svg class="dir-journey-logo" viewBox="20 130 480 360" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 466 C110 452 190 448 238 428 C290 406 300 360 280 322 C262 290 222 282 196 290 C164 300 152 330 162 356 C176 392 226 390 266 362 C328 324 404 262 474 160"/><path d="M350 192 C390 180 430 168 478 154 C478 196 476 240 478 280"/></svg><span>${esc(t.dirJourney)}</span></h2>
+<h2 class="dir-journey"><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
   ${['know', 'lineage', 'deeper', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
 </ol>
