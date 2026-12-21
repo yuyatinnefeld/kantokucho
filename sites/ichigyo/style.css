@@ -53,6 +53,15 @@ a:hover { color: var(--link); }
 .page-intro p { margin: 12px 0 0; font-family: var(--sans); font-size: 15px; color: var(--sub); }
 
 .hero { padding: var(--title-top) 0 20px; }
+.hero.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) clamp(200px, 24vw, 280px); column-gap: clamp(24px, 5vw, 56px); align-items: start; }
+.hero.has-photo > :not(.director-photo) { grid-column: 1; }
+.director-photo { grid-column: 2; grid-row: 1 / span 4; margin: 0; }
+.director-photo img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+:root[data-theme="dark"] .director-photo img { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 700px) {
+  .hero.has-photo { display: block; }
+  .director-photo { width: min(54vw, 200px); margin: 28px auto 0; }
+}
 .director-theme-sentence { max-width: 760px; margin: 14px 0 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
 .deep-substep { margin: 28px 0 10px; font: 600 13px var(--sans); color: var(--accent); }
 .cinema-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }

@@ -971,11 +971,12 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
   const body = `
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="hand-wobble" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
-<section class="hero">
+<section class="hero has-photo">
   <p class="en"${lang === 'en' ? ' lang="ja"' : ''}>${esc(otherName)}</p>
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
   ${themeSentence(c)}
+  <figure class="director-photo"><img src="../../../assets/director-photo.svg" alt="" width="1512" height="2010" loading="lazy" decoding="async"></figure>
 </section>
 <h2 class="dir-journey"><svg class="dir-journey-logo" viewBox="20 130 480 360" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 466 C110 452 190 448 238 428 C290 406 300 360 280 322 C262 290 222 282 196 290 C164 300 152 330 162 356 C176 392 226 390 266 362 C328 324 404 262 474 160"/><path d="M350 192 C390 180 430 168 478 154 C478 196 476 240 478 280"/></svg><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
@@ -1454,6 +1455,7 @@ export function buildIchigyo(data, out) {
   copyFileSync(join(HERE, 'icon.svg'), join(out, 'assets', 'icon.svg'));
   copyFileSync(join(HERE, 'apple-touch-icon.png'), join(out, 'assets', 'apple-touch-icon.png'));
   copyFileSync(join(HERE, 'og.png'), join(out, 'assets', 'og.png'));
+  copyFileSync(join(HERE, 'director-photo.svg'), join(out, 'assets', 'director-photo.svg')); // 監督ページの写真（仮の1枚）
   copyFileSync(join(HERE, 'kancho.js'), join(out, 'assets', 'kancho.js')); // 観帳（全ページが読む） // 共有したときの画像（全ページ共通）
   // 全ページで分けあうデータ（assets/data/。検索・観帳・系譜・同じ年などが読む）
   buildData(data, out);
