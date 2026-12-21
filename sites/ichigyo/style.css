@@ -673,7 +673,7 @@ article.about h3 { font-size: 14px; }
 .about-start { margin-top: 32px; }
 /* 台詞で当てる：原語の台詞とヒント */
 .quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
-.quote-hint:not(:empty) { margin-bottom: 24px; }
+.quote-hint:not(:empty) { margin-bottom: 16px; }
 
 /* 系譜の図と同い年の監督で使う色。--gen-0 が本人 */
 :root { --gen-0: var(--accent-fill); --gen-1: #C4621A; --gen-2: #94700F; --gen-3: #2F7A66; --gen-4: #2E6FB7; --gen-5: #6A4C93; --gen-6: #8C4A6B; }
@@ -727,9 +727,9 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 }
 
 /* 台詞で当てる：枠をなくして上下の細い線だけ。台詞の両わきに小さな灰色の引用符 */
-.meet.quote { padding: 36px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
+.meet.quote { padding: 24px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
 .quote .meet-label { letter-spacing: .2em; }
-.quote .meet-line { margin: 21px 0 27px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
+.quote .meet-line { margin: 12px 0 16px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
 .quote .meet-line::before, .quote .meet-line::after { flex: none; margin: 0 8px; transform: translateY(6px); font-family: Georgia, serif; font-size: 24px; line-height: 0; color: var(--muted); opacity: .35; }
 .quote .meet-line::before { content: "\201C"; }
 .quote .meet-line::after { content: "\201D"; }
