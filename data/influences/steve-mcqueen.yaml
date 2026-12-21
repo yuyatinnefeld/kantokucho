@@ -36,7 +36,12 @@
 
 - from: buster-keaton
   to: steve-mcqueen
-  via: null
+  via:
+    - { year: 1928, ja: "キートンの蒸気船", en: "Steamboat Bill, Jr.", side: from }
+    - { year: 1997, ja: "Deadpan", en: "Deadpan", side: to }
+  carried:
+    ja: "初期の作品デッドパン（1997）は、キートンのキートンの蒸気船へのオマージュ。"
+    en: "His early work Deadpan (1997) is a homage to Keaton's Steamboat Bill, Jr. (1928)."
   what:
     ja: "芸術上の影響としてキートンを挙げる"
     en: "Lists Keaton among his artistic influences"

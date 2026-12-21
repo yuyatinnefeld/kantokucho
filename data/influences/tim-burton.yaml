@@ -29,8 +29,11 @@
 - from: robert-wiene
   to: tim-burton
   via:
-    ja: "カリガリ博士"
-    en: "The Cabinet of Dr. Caligari"
+    - { year: 1920, ja: "カリガリ博士", en: "The Cabinet of Dr. Caligari", side: from }
+    - { year: 1990, ja: "シザーハンズ", en: "Edward Scissorhands", side: to }
+  carried:
+    ja: "眠り男チェザーレの、黒髪・青白い肌・黒い服の姿が、シザーハンズのエドワードの造形に残ると評されている。"
+    en: "Cesare's black hair, pale skin and dark clothes are said to survive in the look of Edward Scissorhands."
   what:
     ja: "眠り男チェザーレの姿がシザーハンズに残る"
     en: "Cesare's look lives on in Edward Scissorhands"

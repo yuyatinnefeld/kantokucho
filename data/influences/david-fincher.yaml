@@ -44,8 +44,14 @@
 - from: alan-j-pakula
   to: david-fincher
   via:
-    ja: "大統領の陰謀"
-    en: "All the President's Men"
+    - { year: 1976, ja: "大統領の陰謀", en: "All the President's Men", side: from }
+    - { year: 2007, ja: "ゾディアック", en: "Zodiac", side: to }
+  carried:
+    ja: "フィンチャーは『大統領の陰謀』を『ゾディアック』のいちばんの手本に挙げたと、A.V. Club は書く。新聞社の場面や、証言者が増えていく運びが重なる。"
+    en: "The A.V. Club writes that Fincher named All the President's Men as the main model for Zodiac, noting parallels such as the newsroom scenes and the growing line of witnesses."
+    source:
+      name: "The A.V. Club"
+      url: https://www.avclub.com/zodiac-1798226729
   what:
     ja: "『大統領の陰謀』がなければ新聞の話を撮る自信はなかったと語る"
     en: "Says All the President's Men gave him the confidence to make a newspaper story"

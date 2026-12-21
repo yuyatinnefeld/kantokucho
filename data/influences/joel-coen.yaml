@@ -43,8 +43,11 @@
 - from: preston-sturges
   to: joel-coen
   via:
-    ja: "サリヴァンの旅"
-    en: "Sullivan’s Travels"
+    - { year: 1941, ja: "サリヴァンの旅", en: "Sullivan's Travels", side: from }
+    - { year: 2000, ja: "オー・ブラザー！", en: "O Brother, Where Art Thou?", side: to }
+  carried:
+    ja: "オー・ブラザー！の題名は、サリヴァンの旅から借りたもの。サリヴァンの旅では、喜劇監督の主人公が同じ題名の真面目な映画を撮ろうとする。"
+    en: "The title O Brother, Where Art Thou? comes from Sullivan's Travels, where a comedy director means to make a serious film under that name."
   what:
     ja: "『オー・ブラザー！』の題名を借りた"
     en: "Took the title of O Brother from it"

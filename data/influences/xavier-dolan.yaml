@@ -4,8 +4,14 @@
 - from: wong-kar-wai
   to: xavier-dolan
   via:
-    ja: "花様年華"
-    en: "In the Mood for Love"
+    - { year: 2000, ja: "花様年華", en: "In the Mood for Love", side: from }
+    - { year: 2010, ja: "胸騒ぎの恋人", en: "Heartbeats", side: to }
+  carried:
+    ja: "胸騒ぎの恋人のスローモーションの撮り方は、ウォンへのオマージュと見られてきた。ドランは、着飾った女性のスローモーションをウォンが独占する理由はないと語っている。"
+    en: "The slow-motion style of Heartbeats has been read as a homage to Wong; Dolan says he sees no reason Wong should have a monopoly on slow shots of well-dressed women."
+    source:
+      name: "Maclean's"
+      url: https://macleans.ca/culture/quebecs-boy-wonder-lives-the-dream/
   what:
     ja: "ウォン・カーウァイに半ば盗むようなオマージュを捧げたと語った"
     en: "Said he honoured Wong Kar-wai in an almost plagiarist way"

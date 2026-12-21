@@ -3,6 +3,9 @@
 
 - from: billy-wilder
   to: mike-nichols
+  carried:
+    ja: "ハリウッドに来たニコルズに、ワイルダーもワイラーも親身に接した。ニコルズは、二人を見て多くを学んだと語っている。"
+    en: "Wilder and Wyler were generous to Nichols when he came to Hollywood, and he says he picked up a great deal by watching them."
   what:
     ja: "ハリウッドに来たとき、親身に助けてくれた。「見ていて多くを学んだ」"
     en: "Wilder was “extremely helpful and generous” when he came to Hollywood: “I learned so much from watching them”"
@@ -14,6 +17,9 @@
 
 - from: william-wyler
   to: mike-nichols
+  carried:
+    ja: "ハリウッドに来たニコルズに、ワイルダーもワイラーも親身に接した。ニコルズは、二人を見て多くを学んだと語っている。"
+    en: "Wilder and Wyler were generous to Nichols when he came to Hollywood, and he says he picked up a great deal by watching them."
   what:
     ja: "ハリウッドに来たとき、親身に助けてくれた。「見ていて多くを学んだ」"
     en: "Wyler was “extremely helpful and generous” when he came to Hollywood: “I learned so much from watching them”"
@@ -25,6 +31,14 @@
 
 - from: george-stevens
   to: mike-nichols
+  via:
+    - { year: 1951, ja: "陽のあたる場所", en: "A Place in the Sun", side: from }
+  carried:
+    ja: "技術面でいちばん学んだのはスティーヴンスで、その作品のなかでも陽のあたる場所から最も多く学んだと、ニコルズ本人が語っている。"
+    en: "Nichols says he learned the most technically from Stevens, and of Stevens's films the most from A Place in the Sun."
+    source:
+      name: "DGA Quarterly"
+      url: https://www.dga.org/craft/dgaq/issues/0603-fall-2006/dga-interview-mike-nichols
   what:
     ja: "ワイルダーやスタージェスらハリウッドの巨匠から、自由に借りてきたと認めている"
     en: "Admits to borrowing liberally from Hollywood's “Himalayan legends”: Wilder, Stevens, Sturges"

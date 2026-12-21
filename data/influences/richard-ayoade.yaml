@@ -2,6 +2,15 @@
 
 - from: francois-truffaut
   to: richard-ayoade
+  via:
+    - { year: 1959, ja: "大人は判ってくれない", en: "The 400 Blows", side: from }
+    - { year: 2010, ja: "サブマリン", en: "Submarine", side: to }
+  carried:
+    ja: "サブマリンへのヌーヴェルヴァーグの影響を「かなりあからさま」と認め、トリュフォー、ゴダール、ロメールの名を挙げた。大人は判ってくれないが最も強い影響とする記事もある。"
+    en: "He calls the New Wave influence on Submarine fairly overt, naming Truffaut, Godard and Rohmer; one article calls The 400 Blows the strongest."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/five-movies-inspired-richard-ayoade-submarine/
   what:
     ja: 『サブマリン』のヌーヴェルヴァーグの手本
     en: "A New Wave touchstone for Submarine"
@@ -13,6 +22,9 @@
 
 - from: jean-luc-godard
   to: richard-ayoade
+  carried:
+    ja: "サブマリンへのヌーヴェルヴァーグの影響を「かなりあからさま」と認め、トリュフォー、ゴダール、ロメールの名を挙げた。"
+    en: "He calls the New Wave influence on Submarine fairly overt, naming Truffaut, Godard and Rohmer."
   what:
     ja: 『サブマリン』のヌーヴェルヴァーグの手本
     en: "A New Wave touchstone for Submarine"
@@ -24,6 +36,9 @@
 
 - from: eric-rohmer
   to: richard-ayoade
+  carried:
+    ja: "サブマリンへのヌーヴェルヴァーグの影響を「かなりあからさま」と認め、トリュフォー、ゴダール、ロメールの名を挙げた。"
+    en: "He calls the New Wave influence on Submarine fairly overt, naming Truffaut, Godard and Rohmer."
   what:
     ja: 『サブマリン』のヌーヴェルヴァーグの手本
     en: "A New Wave touchstone for Submarine"

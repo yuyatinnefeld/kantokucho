@@ -4,8 +4,14 @@
 - from: sam-raimi
   to: peter-jackson
   via:
-    ja: "死霊のはらわた"
-    en: "The Evil Dead"
+    - { year: 1981, ja: "死霊のはらわた", en: "The Evil Dead", side: from }
+    - { year: 1987, ja: "バッド・テイスト", en: "Bad Taste", side: to }
+  carried:
+    ja: "公開されたばかりの死霊のはらわたに触発され、10分の構想だったバッド・テイストを長編に広げた。"
+    en: "Inspired by the newly released The Evil Dead, Jackson expanded what was meant to be a 10-minute concept into the feature Bad Taste."
+    source:
+      name: "Wikipedia: Bad Taste"
+      url: https://en.wikipedia.org/wiki/Bad_Taste
   what:
     ja: "初期のスプラッター作品はライミの影響を受けている"
     en: "His early splatter films were shaped by Raimi"
@@ -51,6 +57,9 @@
   via:
     ja: "ホビット"
     en: "The Hobbit"
+  carried:
+    ja: "デル・トロは製作の遅れを理由に2010年6月にホビットの監督を降りたが、脚本はジャクソン、ウォルシュ、ボイエンズと共同で書き続けた。"
+    en: "Del Toro left the director's chair of The Hobbit in June 2010 over production delays, but kept co-writing the screenplay with Jackson, Fran Walsh and Philippa Boyens."
   what:
     ja: "監督を降りたあとも『ホビット』の脚本を共同で書いた"
     en: "Kept co-writing The Hobbit after stepping down as director"

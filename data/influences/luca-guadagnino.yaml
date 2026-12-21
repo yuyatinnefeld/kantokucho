@@ -29,9 +29,12 @@
 
 - from: dario-argento
   to: luca-guadagnino
-  via: 
-    ja: サスペリア
-    en: "Suspiria"
+  via:
+    - { year: 1977, ja: "サスペリア", en: "Suspiria", side: from }
+    - { year: 2018, ja: "サスペリア", en: "Suspiria", side: to }
+  carried:
+    ja: "14歳ごろ（資料により13〜15歳）にサスペリアを見て夢中になり、のちに自らリメイクした。"
+    en: "He saw Suspiria around 14 (sources say 13 to 15), became obsessed, and later remade it himself."
   what:
     ja: 14歳で観て、のちに自らリメイク
     en: "Saw it at 14 and later remade it"

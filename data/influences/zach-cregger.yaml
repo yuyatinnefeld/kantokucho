@@ -4,8 +4,14 @@
 - from: paul-thomas-anderson
   to: zach-cregger
   via:
-    ja: マグノリア
-    en: Magnolia
+    - { year: 1999, ja: "マグノリア", en: "Magnolia", side: from }
+    - { year: 2025, ja: "WEAPONS/ウェポンズ", en: "Weapons", side: to }
+  carried:
+    ja: "章ごとに別の人物を追う群像劇の構成を、『マグノリア』を手本に作ったと語る。"
+    en: "He has said he modelled the multi-stranded structure of Weapons, with each chapter following a different person, on Magnolia."
+    source:
+      name: "Slashfilm"
+      url: https://slashfilm.com/1934759/paul-thomas-anderson-movie-magnolia-weapons-inspiration
   what:
     ja: WEAPONSの群像劇の構成
     en: The ensemble structure of Weapons
@@ -32,8 +38,8 @@
 - from: denis-villeneuve
   to: zach-cregger
   via:
-    ja: プリズナーズ
-    en: Prisoners
+    - { year: 2013, ja: "プリズナーズ", en: "Prisoners", side: from }
+    - { year: 2025, ja: "WEAPONS/ウェポンズ", en: "Weapons", side: to }
   what:
     ja: WEAPONSの映像
     en: The look of Weapons

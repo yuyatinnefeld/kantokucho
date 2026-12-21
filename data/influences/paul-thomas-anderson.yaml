@@ -18,9 +18,12 @@
 
 - from: mikhail-kalatozov
   to: paul-thomas-anderson
-  via: 
-    ja: 怒りのキューバ
-    en: "I Am Cuba"
+  via:
+    - { year: 1964, ja: 怒りのキューバ, en: I Am Cuba, side: from }
+    - { year: 1997, ja: ブギーナイツ, en: Boogie Nights, side: to }
+  carried:
+    ja: 怒りのキューバ冒頭の、カメラがホテルのプールへ潜っていく長回し。ブギーナイツのプールの場面は、これを借りたものと受け止められている。
+    en: The opening of I Am Cuba, where the camera dives into a hotel pool. Boogie Nights' pool-party scene is widely traced to it.
   what:
     ja: ブギーナイツのプールの長回し
     en: "The pool long take in Boogie Nights"

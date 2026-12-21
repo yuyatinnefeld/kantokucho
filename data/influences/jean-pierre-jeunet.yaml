@@ -4,8 +4,14 @@
 - from: sergio-leone
   to: jean-pierre-jeunet
   via:
-    ja: "ウエスタン"
-    en: "Once Upon a Time in the West"
+    - { year: 1968, ja: "ウエスタン", en: "Once Upon a Time in the West", side: from }
+    - { year: 2001, ja: "アメリ", en: "Amélie", side: to }
+  carried:
+    ja: "『アメリ』について、「レオーネは何にでも遊びを持ち込む。この映画の本当の主題は映画そのものだ」と、レオーネの映画との向き合い方が大きな影響だったと語っている。"
+    en: "On Amélie he said that Leone plays with everything, and that the real subject of the film is cinema itself, naming Leone's approach as a major influence."
+    source:
+      name: "Oscars A.frame"
+      url: https://newsletter.oscars.org/news/post/jean-pierre-jeunet-amelie-interview
   what:
     ja: "人生で最も重要な映画は『ウエスタン』で、大きな影響を受けたと語った"
     en: "Said Once Upon a Time in the West was the most important film of his life"

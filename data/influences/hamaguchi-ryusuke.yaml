@@ -4,8 +4,11 @@
 - from: john-cassavetes
   to: hamaguchi-ryusuke
   via:
-    ja: ハズバンズ
-    en: Husbands
+    - { year: 1970, ja: ハズバンズ, en: Husbands, side: from }
+    - { year: 2015, ja: ハッピーアワー, en: Happy Hour, side: to }
+  carried:
+    ja: 濱口が監督を志したきっかけの一本で、今も一番好きな映画。実生活のにおいがする人物を、演じる人の呼吸ごと撮る姿勢を受け継ぎ、ハッピーアワーでは4人の女性を中心に据えた。
+    en: Husbands is the film that made him want to direct, and it is still his favourite. He took from it a way of filming people who feel real, and built Happy Hour around four women.
   what:
     ja: 監督を志したきっかけ。今も一番好きな映画
     en: Why he wanted to direct; still his favourite film
@@ -18,8 +21,11 @@
 - from: eric-rohmer
   to: hamaguchi-ryusuke
   via:
-    ja: 満月の夜
-    en: Full Moon in Paris
+    - { year: 1984, ja: 満月の夜, en: Full Moon in Paris, side: from }
+    - { year: 2008, ja: PASSION, en: Passion, side: to }
+  carried:
+    ja: 満月の夜の終盤、男女が交わす会話の場面。濱口はその「会話そのものがドラマになる」書き方を、卒業制作のPASSION終盤の会話に取り入れた。
+    en: The closing conversation between the man and the woman in Full Moon in Paris. Hamaguchi carried that way of letting talk itself become the drama into the final conversation of Passion, his graduation film.
   what:
     ja: PASSION終盤の会話劇
     en: The closing conversation in Passion
@@ -32,8 +38,12 @@
   to: hamaguchi-ryusuke
   kind: mentor
   via:
-    ja: 蛇の道（1998）
-    en: Serpent's Path (1998)
+    - { year: 1998, ja: 蛇の道, en: Serpent's Path, side: from }
+    - { year: 1998, ja: 蜘蛛の瞳, en: Eyes of the Spider, side: from }
+    - { year: 2023, ja: 悪は存在しない, en: Evil Does Not Exist, side: to }
+  carried:
+    ja: 悪は存在しないの空気は、蛇の道の雰囲気に強く影響された。蜘蛛の瞳からは、カメラの置き方と結末のつけ方を挙げている。ただし「真似るつもりはなく、やり方は大きく違う」とも語る。
+    en: The mood of Evil Does Not Exist owes much to Serpent's Path; he also names Eyes of the Spider for its camera placement and its ending. He adds that he never tried to copy Kurosawa and that their approaches differ.
   what:
     ja: 大学院での師。悪は存在しないに影響
     en: His teacher at film school; shaped Evil Does Not Exist
@@ -91,8 +101,13 @@
 - from: edward-yang
   to: hamaguchi-ryusuke
   via:
-    ja: 牯嶺街少年殺人事件
-    en: "A Brighter Summer Day"
+    - { year: 1991, ja: 牯嶺街少年殺人事件, en: "A Brighter Summer Day", side: from }
+  carried:
+    ja: 街を撮るカメラの置き方は、エドワード・ヤンから最も学んだと語る。東京で撮るときにそれを取り入れようとした。
+    en: He says he learned the most about camera positions that capture a city from Edward Yang, and tried to bring that to shooting in Tokyo.
+    source:
+      name: Extra Extra Magazine
+      url: https://extraextramagazine.com/talk/ryusuke-hamaguchi-on-how-cars-stroke-the-city/
   what:
     ja: 人生を変えた映画と呼ぶ
     en: "He calls it a life-changing film"
@@ -107,6 +122,9 @@
   via:
     ja: ジャン・ルノワールの演技指導
     en: "La direction d'acteur par Jean Renoir"
+  carried:
+    ja: 感情を抜いて淡々と読む本読み。ルノワールの演技指導に学んだ方法として語っている。
+    en: Reading the script flatly, with all emotion removed — a method he describes learning from Jean Renoir's direction of actors.
   what:
     ja: 感情を抜いて読む本読み
     en: Reading the script with all emotion removed

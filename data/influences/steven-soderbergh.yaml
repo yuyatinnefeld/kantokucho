@@ -14,8 +14,13 @@
 - from: steven-spielberg
   to: steven-soderbergh
   via:
-    ja: "ジョーズ"
-    en: "Jaws"
+    - { year: 1975, ja: "ジョーズ", en: "Jaws", side: from }
+  carried:
+    ja: "13歳でジョーズを見て、「監督するとは何か」「スピルバーグとは誰か」と思ったと語る。以来この映画を何度も見直し、約15年かけて撮影の本を書いている。"
+    en: "At 13 he saw Jaws and asked what directing meant and who Spielberg was; he has rewatched it constantly and has worked on a book about its making for about 15 years."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/movie-that-inspired-steven-soderbergh-to-become-filmmaker/
   what:
     ja: "『ジョーズ』への生涯の執着を語り、本まで書いている"
     en: "Has a lifelong obsession with Jaws and is writing a book on it"

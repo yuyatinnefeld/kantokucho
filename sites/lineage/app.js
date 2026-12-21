@@ -551,7 +551,7 @@
   var axesCard = document.getElementById('axesCard');
   var axesHome = axesCard && axesCard.parentNode; // 詳細は、読んでいる線のカードの中へ移して出す。閉じたら元の場所へ戻す
   function closeAxes() {
-    var was = pg.open; pg.open = false;
+    var was = pg.open; pg.open = false; if (was) lineOnly = false;
     if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; }
     setStep(byId[curId()] ? 2 : 1);
     if (was && pg.groups.length) renderPager();
@@ -629,11 +629,14 @@
       kp.appendChild(e.kind && T.kind && T.kind[e.kind] ? h('span', 'kind kind-' + e.kind, kindText) : document.createTextNode(kindText));
       s1.appendChild(kp); facts++;
     }
-    if (pick(e.via)) { s1.appendChild(h('p', 'axis-line', T.axisFilm + '：' + pick(e.via))); facts++; }
+    var inRow = pg.open; // 表の行の中では、作品・受け継いだもの・つながりの文は行の上側に出ているので、ここでは繰り返さない
+    if (!inRow && e.vias && e.vias.length) { s1.appendChild(h('p', 'axis-line', T.axisFilm + '：' + e.vias.map(viaText).join(' → '))); facts++; }
+    else if (!inRow && pick(e.via)) { s1.appendChild(h('p', 'axis-line', T.axisFilm + '：' + pick(e.via))); facts++; }
+    if (!inRow && e.carried) { s1.appendChild(carriedP(e.carried)); facts++; }
     var ma = movesOf[a] || [], mb = movesOf[b] || [];
     var sameMove = ma.filter(function (m) { return mb.indexOf(m) >= 0; });
     if (sameMove.length) { s1.appendChild(h('p', 'axis-line', T.axisSameMovement + '：' + sameMove.map(function (m) { return pick(m.name); }).join(sep))); facts++; }
-    if (!e.virtual && e.rel && e.rel[LANG]) body.appendChild(h('p', 'axes-rel', e.rel[LANG]));
+    if (!inRow && !e.virtual && e.rel && e.rel[LANG]) body.appendChild(h('p', 'axes-rel', e.rel[LANG]));
     // ② 芸術的共通点 = A ∩ B
     var s2 = section(T.axisSimilar, 'axis-common'), any = false;
     CATS.forEach(function (c, k) {
@@ -660,6 +663,15 @@
     if (!any3) s3.appendChild(h('p', 'axis-none', T.axisNoCommon));
   }
 
+  // 「この線をたどる」の作品。年があれば添える（from 側の作品 → to 側の作品の順に並べて書く）
+  // carried に専用の出典（carried.source）があれば、文のあとにリンクで添える
+  function carriedP(c) {
+    var p = h('p', 'carried', pick(c));
+    if (c.source) { var a = h('a', null, '［' + c.source.name + '］'); a.href = c.source.url; a.rel = 'noopener'; a.target = '_blank'; p.appendChild(document.createTextNode(' ')); p.appendChild(a); }
+    return p;
+  }
+  function viaText(v) { return pick(v) + (v.year ? '（' + v.year + '）' : ''); }
+
   function edgeItem(e, otherId, dir) {
     var o = byId[otherId];
     var box = h('div', 'edge');
@@ -668,12 +680,15 @@
     b.addEventListener('click', function () { go(otherId); });
     box.appendChild(b);
     var what = h('p', 'what', null);
-    if (e.kind && T.kind) what.appendChild(h('span', 'kind kind-' + e.kind, e.mutual && T.kind.mutual ? T.kind.mutual : T.kind[e.kind]));
+    if (e.kind && T.kind) what.appendChild(h('span', 'kind kind-' + e.kind, e.mutual && e.kind === 'work' && T.kind.mutual ? T.kind.mutual : T.kind[e.kind]));
     what.appendChild(document.createTextNode(pick(e.what)));
     box.appendChild(what);
+    if (e.carried) box.appendChild(carriedP(e.carried));
+    if (e.through) box.appendChild(h('p', 'through', T.through + '：' + pick(e.through)));
+    if (e.vias && e.vias.length > 1) box.appendChild(h('p', 'vias', T.axisFilm + '：' + e.vias.map(viaText).join(' → ')));
     if (e.rel && e.rel[LANG]) box.appendChild(h('p', 'rel', e.rel[LANG]));
     var src = h('p', 'src');
-    if (pick(e.via)) src.appendChild(document.createTextNode(pick(e.via) + ' · '));
+    if (pick(e.via) && !(e.vias && e.vias.length > 1)) src.appendChild(document.createTextNode(pick(e.via) + ' · '));
     src.appendChild(document.createTextNode(T.source));
     if (e.source.url) {
       var a = h('a', null, e.source.name);
@@ -778,74 +793,18 @@
     for (var g = 0; g < pg.groups.length; g++) { var i = pg.groups[g].list.indexOf(e); if (i >= 0) { pg.g = g; pg.i = i; return true; } }
     return false;
   }
-  function stepPager(d) {
-    var G = pg.groups[pg.g], i = pg.i + d;
-    if (i >= G.list.length) { pg.g = (pg.g + 1) % pg.groups.length; i = 0; }
-    else if (i < 0) { pg.g = (pg.g + pg.groups.length - 1) % pg.groups.length; i = pg.groups[pg.g].list.length - 1; }
-    pg.i = i; renderPager(true);
-    if (!axesCard.hidden) openAxes(pgEdge(), true);
-  }
   function renderPager(user) {
-    if (user) lineOnly = true; // 線を選んだら、ほかの線は自動で薄くする
-    var box = document.getElementById('lineList'); if (!box) return;
-    if (axesCard && axesHome && axesCard.parentNode !== axesHome) axesHome.appendChild(axesCard);
-    box.textContent = '';
-    if (!pg.groups.length) { markGraph(); return; }
-    var tabs = h('div', 'line-tabs'); tabs.setAttribute('role', 'group');
-    if (pg.groups.length > 1) {
-    pg.groups.forEach(function (G, gi) {
-      var t = h('button', 'line-tab', G.label); t.type = 'button'; t.setAttribute('aria-pressed', gi === pg.g ? 'true' : 'false');
-      t.appendChild(h('span', 'n', String(G.list.length)));
-      t.addEventListener('click', function () { pg.g = gi; pg.i = 0; renderPager(true); if (!axesCard.hidden) openAxes(pgEdge(), true); });
-      tabs.appendChild(t);
-    });
-    box.appendChild(tabs);
-    }
-    var G = pg.groups[pg.g], e = G.list[pg.i];
-    var card = h('div', 'line-card' + (e.kind ? ' k-' + e.kind : ''));
-    var nm = h('p', 'line-names');
-    // 選んだ監督は見出しにいるので、相手の名前だけを、向きがわかる一文で出す（共作は「◯◯との関係」）
-    var other = e.from === curId() ? e.to : e.from;
-    var sent = e.mutual ? T.lineWith : e.to === curId() ? T.lineFrom : T.lineTo;
-    nm.appendChild(h('span', 'nm', sent.replace('{n}', pick(byId[other].name))));
-    card.appendChild(nm);
-    var w = pick(e.what); if (pg.open && w) card.appendChild(h('p', 'line-what', w));
-    if (pg.open && axesCard && !axesCard.hidden) card.appendChild(axesCard);
-    var more = h('button', 'line-more', pg.open ? T.axisClose : T.lineMore); more.type = 'button';
-    more.addEventListener('click', function () { if (pg.open) closeAxes(); else openAxes(e); });
-    card.appendChild(more);
-    box.appendChild(card);
-    var nav = h('div', 'line-nav');
-    var pv = h('button', 'line-step', '‹'), nx = h('button', 'line-step line-next', '›');
-    pv.type = nx.type = 'button';
-    pv.setAttribute('aria-label', T.linePrev); nx.setAttribute('aria-label', T.lineNext);
-    pv.addEventListener('click', function () { stepPager(-1); });
-    nx.addEventListener('click', function () { stepPager(1); });
-    nav.appendChild(pv);
-    if (G.list.length <= 7) {
-      var dots = h('span', 'line-dots');
-      G.list.forEach(function (x, di) {
-        var d = h('button', 'line-dot' + (di === pg.i ? ' on' : '')); d.type = 'button';
-        d.setAttribute('aria-label', (di + 1) + ' / ' + G.list.length);
-        d.addEventListener('click', function () { pg.i = di; renderPager(true); if (!axesCard.hidden) openAxes(pgEdge(), true); });
-        dots.appendChild(d);
-      });
-      nav.appendChild(dots);
-    } else nav.appendChild(h('span', 'line-count', (pg.i + 1) + ' / ' + G.list.length));
-    nav.appendChild(nx);
-    if (pg.groups.length === 1 && G.list.length === 1) nav.hidden = true;
-    box.appendChild(nav);
-    if (lineOnly) {
-      var only = h('button', 'line-only', T.lineOnly); only.type = 'button';
-      only.addEventListener('click', function () { lineOnly = false; renderPager(); });
-      box.appendChild(only);
-    }
+    if (user) lineOnly = true; // 線を選んだら、図のほかの線は自動で薄くする
+    if (axesCard && axesHome && axesCard.parentNode !== axesHome) axesHome.appendChild(axesCard); // 作り直す前に、詳細カードを元の場所へ避ける
+    drawTable();
     markGraph();
   }
   function drawLineList(id, ins, outs, mates) {
     var all = ins.concat(outs, mates);
     pg.groups = all.length ? [{ label: '', list: all }] : [];
-    pg.g = 0; pg.i = 0; lineOnly = false;
+    pg.g = 0; pg.i = 0; lineOnly = false; pg.open = false;
+    if (axesCard) { axesCard.hidden = true; axesCard.textContent = ''; }
+    cur.id = id;
     renderPager();
   }
 
@@ -877,6 +836,71 @@
       if (target && target.scrollIntoView) target.scrollIntoView({ block: 'start', behavior: 'smooth' });
     });
   });
+  // 03：線の一覧（表）。行を押すと、その行の下に詳細（受け継いだもの・作品・出典・3つの軸）が開く。図の同じ線も光る。開く線は1本だけ
+  var cur = { id: '' };
+  function kindOf(e) { return e.kind || 'influence'; }
+  function kindLabel(k) { return k === 'influence' ? T.tblInfluence : (T.kind && T.kind[k]) || k; }
+  function dirOf(e) { return e.mutual ? 'mate' : e.to === cur.id ? 'in' : 'out'; }
+  function otherOf(e) { return e.from === cur.id ? e.to : e.from; }
+  function toggleRow(e) {
+    if (pg.open && pgEdge() === e) { closeAxes(); return; }
+    if (!findPager(e)) return;
+    openAxes(e, true);
+    var r = document.querySelector('#tblBody tr.is-open');
+    if (r && r.scrollIntoView) r.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  function drawTable() {
+    var sec = document.getElementById('lineTable'), all = pg.groups.length ? pg.groups[0].list : [];
+    if (!sec) return;
+    sec.hidden = !all.length;
+    var open = pg.open ? pgEdge() : null;
+    var head = document.getElementById('tblHead'); head.textContent = '';
+    var tr = h('tr'); T.tblCols.forEach(function (c) { tr.appendChild(h('th', null, c)); }); head.appendChild(tr);
+    var body = document.getElementById('tblBody'); body.textContent = '';
+    var ORDER = { 'in': 0, out: 1, mate: 2 };
+    var rows = all.slice().sort(function (a, b) {
+      return ORDER[dirOf(a)] - ORDER[dirOf(b)] || (byId[otherOf(a)].born || 9999) - (byId[otherOf(b)].born || 9999);
+    });
+    if (!rows.length) { var z = h('tr'); var zc = h('td', null, T.tblNone); zc.colSpan = T.tblCols.length; z.appendChild(zc); body.appendChild(z); }
+    var DIRT = { 'in': T.tblDirIn, out: T.tblDirOut, mate: T.tblDirMate };
+    rows.forEach(function (e, n) {
+      var o = byId[otherOf(e)], isOpen = open === e, r = h('tr', 'lt-row' + (isOpen ? ' is-open' : ''));
+      var did = 'lt-d' + n;
+      var who = h('td', 'n'), b = h('button', 'lt-btn', pick(o.name));
+      b.type = 'button'; b.setAttribute('aria-expanded', isOpen ? 'true' : 'false'); if (isOpen) b.setAttribute('aria-controls', did);
+      who.appendChild(b); r.appendChild(who);
+      var dt_ = h('td'); dt_.appendChild(h('span', 'lt-dir lt-dir-' + dirOf(e), DIRT[dirOf(e)])); r.appendChild(dt_);
+      r.appendChild(h('td', null, o.country ? pick(o.country) : '—'));
+      r.appendChild(h('td', null, o.born ? String(o.born) : '—'));
+      var kt = h('td'); kt.appendChild(h('span', 'kind' + (e.kind ? ' kind-' + e.kind : ''), kindLabel(kindOf(e)))); r.appendChild(kt);
+      var vs = (e.vias && e.vias.length) ? e.vias : (e.via ? [e.via] : []);
+      r.appendChild(h('td', null, vs.length ? vs.map(viaText).join(' → ') : '—'));
+      var wt = h('td'); wt.appendChild(document.createTextNode(pick(e.what)));
+      if (e.carried) wt.appendChild(h('span', 'kind lt-more', T.tblMore));
+      r.appendChild(wt);
+      [].forEach.call(r.children, function (c, k) { c.setAttribute('data-label', T.tblCols[k]); });
+      r.addEventListener('click', function () { toggleRow(e); });
+      body.appendChild(r);
+      if (isOpen) {
+        var dr = h('tr', 'lt-detail'), dc = h('td'); dc.colSpan = T.tblCols.length; dc.id = did;
+        var box = h('div', 'lt-detail-body');
+        // 受け継いだ内容があればその文を、なければ線の一言（what）を、詳細の冒頭に置く
+        if (e.carried) box.appendChild(carriedP(e.carried));
+        else if (pick(e.what)) box.appendChild(h('p', 'carried', pick(e.what)));
+        if (e.through) box.appendChild(h('p', 'through', T.through + '：' + pick(e.through)));
+        if (e.vias && e.vias.length) box.appendChild(h('p', 'vias', T.axisFilm + '：' + e.vias.map(viaText).join(' → ')));
+        if (e.rel && e.rel[LANG]) box.appendChild(h('p', 'rel', e.rel[LANG]));
+        if (axesCard) box.appendChild(axesCard);
+        var foot = h('p', 'lt-foot');
+        var go_ = h('a', null, T.tblCenter.replace('{n}', pick(o.name))); go_.href = '#' + o.id; foot.appendChild(go_);
+        var cl = h('button', 'lt-close', T.axisClose); cl.type = 'button'; cl.addEventListener('click', function (ev) { ev.stopPropagation(); closeAxes(); });
+        foot.appendChild(cl);
+        box.appendChild(foot);
+        dc.appendChild(box); dr.appendChild(dc); body.appendChild(dr);
+      }
+    });
+  }
+
   function render() {
     var raw = decodeURIComponent(location.hash.slice(1));
     var id = raw;

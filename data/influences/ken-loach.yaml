@@ -32,8 +32,13 @@
   to: ken-loach
   kind: work
   via:
-    ja: "ケス"
-    en: "Kes"
+    - { year: 1969, ja: "ケス", en: "Kes", side: to }
+  carried:
+    ja: "ケスの出資者が土壇場で降りたあと、リチャードソンの働きかけでユナイテッド・アーティスツが資金を出し、製作が実現した。"
+    en: "After the original financiers pulled out of Kes, United Artists put up the money at Richardson's urging, and the film went ahead."
+    source:
+      name: "TCM: Kes"
+      url: https://www.tcm.com/articles/183453/kes
   what:
     ja: "リチャードソンが『ケス』の製作を実現させた"
     en: "Richardson got Kes made"

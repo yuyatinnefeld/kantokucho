@@ -17,8 +17,11 @@
 - from: jean-luc-godard
   to: hou-hsiao-hsien
   via:
-    ja: "勝手にしやがれ"
-    en: "Breathless"
+    - { year: 1960, ja: 勝手にしやがれ, en: Breathless, side: from }
+    - { year: 1983, ja: 風櫃の少年, en: The Boys from Fengkuei, side: to }
+  carried:
+    ja: 風櫃の少年の編集で、勝手にしやがれが大きく効いた。本人が語っている。ほかにも作り手仲間と、トリュフォーの大人は判ってくれないや新しいドイツ映画を見て話し合ったという。
+    en: Hou says Breathless had a large effect on how he assembled The Boys from Fengkuei. He also names Truffaut's The 400 Blows and the New German Cinema as films he and his peers watched and discussed.
   what:
     ja: "『勝手にしやがれ』が『風櫃（フンクイ）の少年』の組み立てに大きく効いたと語った"
     en: "Says Breathless had a huge influence on how he put together The Boys from Fengkuei"

@@ -3,6 +3,12 @@
 
 - from: john-ford
   to: steven-spielberg
+  carried:
+    ja: "15歳のとき、フォードの事務所で、壁の絵の地平線がどこにあるかを繰り返し問われた。スピルバーグはこの場面を実話だと語る。地平線を下や上に置く理由が分かれば、いい映画が撮れる、という趣旨で、構図の大切さを教わった。"
+    en: "At 15 he met Ford in his office, where Ford kept asking where the horizon was in the paintings on the wall. Spielberg says the scene happened as told; the lesson, in essence, was that composition matters."
+    source:
+      name: "Austin Film Society"
+      url: https://www.austinfilm.org/2014/12/wheres-the-horizon-when-15-year-old-steven-spielberg-met-john-ford/
   what:
     ja: "15歳で会ったフォードに「地平線はどこだ」と問われ、構図を教わった"
     en: "Met Ford at 15 and was asked “Where’s the horizon?” — a lesson in framing"
@@ -15,8 +21,13 @@
   to: steven-spielberg
   kind: work
   via:
-    ja: "A.I."
-    en: "A.I. Artificial Intelligence"
+    - { year: 2001, ja: "A.I.", en: "A.I. Artificial Intelligence", side: to }
+  carried:
+    ja: "キューブリックが長く温めていた企画を、没後に引き継いで監督した。映画はキューブリックの思い出に捧げられている。"
+    en: "He took over a project Kubrick had developed for years and directed it after Kubrick's death. The film is dedicated to Kubrick's memory."
+    source:
+      name: "Wikipedia（A.I. Artificial Intelligence）"
+      url: https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence
   what:
     ja: "「君の感性のほうが近い」と『A.I.』を託され、死後に完成させた"
     en: "Was handed A.I. as closer to his sensibilities, and finished it after Kubrick died"
@@ -29,8 +40,13 @@
 - from: david-lean
   to: steven-spielberg
   via:
-    ja: "アラビアのロレンス"
-    en: "Lawrence of Arabia"
+    - { year: 1962, ja: "アラビアのロレンス", en: "Lawrence of Arabia", side: from }
+  carried:
+    ja: "『アラビアのロレンス』を、自分を旅に出した映画だと繰り返し語る。のちに修復を手がけ、リーン本人が並んで観ながら解説してくれたという。"
+    en: "He has repeatedly called Lawrence of Arabia the film that set him on his journey. He later oversaw its restoration, and Lean gave him a live commentary while they watched it together."
+    source:
+      name: "BFI"
+      url: https://www.bfi.org.uk/lists/10-great-films-inspired-steven-spielberg
   what:
     ja: "『アラビアのロレンス』を映画監督を志させた最初の作品と語った"
     en: "Called Lawrence of Arabia the first film that made him want to make movies"
@@ -67,8 +83,14 @@
 - from: cecil-b-demille
   to: steven-spielberg
   via:
-    ja: "地上最大のショウ"
-    en: "The Greatest Show on Earth"
+    - { year: 1952, ja: "地上最大のショウ", en: "The Greatest Show on Earth", side: from }
+    - { year: 2022, ja: "フェイブルマンズ", en: "The Fabelmans", side: to }
+  carried:
+    ja: "『地上最大のショウ』の列車衝突を「人生でいちばん怖かった体験」と語る。初期の8ミリ作品で、おもちゃの列車を使ってそれを再現しようとした。『フェイブルマンズ』にもその場面が描かれる。"
+    en: "He calls the train crash in The Greatest Show on Earth the scariest thing he had ever experienced, and tried to recreate it in his first films with a toy train set. The Fabelmans shows this too."
+    source:
+      name: "Far Out Magazine"
+      url: https://faroutmagazine.co.uk/movie-scene-steven-spielberg-scariest-thing/
   what:
     ja: "生まれて初めて見た映画"
     en: "The first film he ever saw"

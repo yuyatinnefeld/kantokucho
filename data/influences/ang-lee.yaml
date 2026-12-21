@@ -4,8 +4,13 @@
 - from: ingmar-bergman
   to: ang-lee
   via:
-    ja: "処女の泉"
-    en: "The Virgin Spring"
+    - { year: 1960, ja: "処女の泉", en: "The Virgin Spring", side: from }
+  carried:
+    ja: "台湾で育った18歳のときに処女の泉を見て、人生が変わったと語っている。ベルイマンでいちばん好きな作品は仮面／ペルソナだという。"
+    en: "Lee says The Virgin Spring, the first R-rated film he saw, at 18 in Taiwan, changed his life; his favourite Bergman is Persona."
+    source:
+      name: "Rotten Tomatoes"
+      url: https://editorial.rottentomatoes.com/article/five-favourite-films-with-ang-lee
   what:
     ja: "18歳で『処女の泉』を見て人生が変わったと書いた"
     en: "Wrote that seeing The Virgin Spring at 18 changed his life"

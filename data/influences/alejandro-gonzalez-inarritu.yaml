@@ -4,8 +4,14 @@
 - from: andrei-tarkovsky
   to: alejandro-gonzalez-inarritu
   via:
-    ja: "アンドレイ・ルブリョフ"
-    en: "Andrei Rublev"
+    - { year: 1966, ja: "アンドレイ・ルブリョフ", en: "Andrei Rublev", side: from }
+    - { year: 2015, ja: "レヴェナント：蘇えりし者", en: "The Revenant", side: to }
+  carried:
+    ja: "アンドレイ・ルブリョフを「おそらく生涯でいちばん好きな映画」と呼び、レヴェナントの参照先に、黒澤のデルス・ウザーラ、ヘルツォークのアギーレ、フィツカラルド、地獄の黙示録と並べて挙げた。"
+    en: "He calls Andrei Rublev perhaps his favourite film ever and names it as a reference for The Revenant, alongside Dersu Uzala, Aguirre, Fitzcarraldo and Apocalypse Now."
+    source:
+      name: "Film Comment"
+      url: https://www.filmcomment.com/article/alejandro-g-inarritu-interview-the-revenant?print
   what:
     ja: "『レヴェナント』の着想に、生涯一の映画『アンドレイ・ルブリョフ』を挙げた"
     en: "Named Andrei Rublev, perhaps his favourite film, as an inspiration for The Revenant"
@@ -17,8 +23,11 @@
 - from: kurosawa-akira
   to: alejandro-gonzalez-inarritu
   via:
-    ja: "生きる"
-    en: "Ikiru"
+    - { year: 1952, ja: "生きる", en: "Ikiru", side: from }
+    - { year: 2010, ja: "ビューティフル", en: "Biutiful", side: to }
+  carried:
+    ja: "10代から生きるに引き込まれ、見直したことがBiutifulに影響したと語っている。個人の実存の悲劇を、政治批判の文脈に置く黒澤のやり方を評価した。"
+    en: "He has been absorbed by Ikiru since his teens, and rewatching it shaped Biutiful; he praises how Kurosawa sets a personal, existential tragedy in the context of political criticism."
   what:
     ja: "10代から『生きる』に魅了され、『BIUTIFUL』に影響したと語った"
     en: "Under Ikiru's spell since his teens; it shaped Biutiful"
@@ -31,8 +40,14 @@
 - from: werner-herzog
   to: alejandro-gonzalez-inarritu
   via:
-    ja: "アギーレ／神の怒り"
-    en: "Aguirre, the Wrath of God"
+    - { year: 1972, ja: "アギーレ／神の怒り", en: "Aguirre, the Wrath of God", side: from }
+    - { year: 2015, ja: "レヴェナント：蘇えりし者", en: "The Revenant", side: to }
+  carried:
+    ja: "レヴェナントの参照先として、ヘルツォークのアギーレとフィツカラルドを挙げた。"
+    en: "He named Herzog's Aguirre and Fitzcarraldo as references for The Revenant."
+    source:
+      name: "Film Comment"
+      url: https://www.filmcomment.com/article/alejandro-g-inarritu-interview-the-revenant?print
   what:
     ja: "『レヴェナント』の参照先にヘルツォーク作品を挙げた"
     en: "Cited Herzog's films among the references for The Revenant"

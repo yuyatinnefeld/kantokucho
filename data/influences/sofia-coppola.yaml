@@ -17,8 +17,14 @@
 - from: wong-kar-wai
   to: sofia-coppola
   via:
-    ja: "花様年華"
-    en: "In the Mood for Love"
+    - { year: 2000, ja: "花様年華", en: "In the Mood for Love", side: from }
+    - { year: 2003, ja: "ロスト・イン・トランスレーション", en: "Lost in Translation", side: to }
+  carried:
+    ja: "花様年華は、ロスト・イン・トランスレーションにもっとも影響した一本と言われる。ソフィアは同作の脚本賞のスピーチでウォンに謝意を述べた。"
+    en: "In the Mood for Love is described as the film that shaped Lost in Translation most, and Coppola thanked Wong in her screenplay-award speech for it."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/wong-kar-wai-movie-that-inspired-sofia-coppola/
   what:
     ja: "アントニオーニとウォン・カーウァイを影響源に挙げた"
     en: "Cited Antonioni and Wong Kar-wai as influences"

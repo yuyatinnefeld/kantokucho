@@ -31,9 +31,12 @@
 
 - from: douglas-sirk
   to: rainer-werner-fassbinder
-  via: 
-    ja: 天はすべて許し給う
-    en: "All That Heaven Allows"
+  via:
+    - { year: 1955, ja: 天はすべて許し給う, en: All That Heaven Allows, side: from }
+    - { year: 1974, ja: 不安は魂を食いつくす, en: "Ali: Fear Eats the Soul", side: to }
+  carried:
+    ja: 不安は魂を食いつくすは、天はすべて許し給うへのオマージュ。歳の差（シルク作より大きく広げた）と、よそ者への周囲の敵意を借り、舞台と階級を変えて社会批判にした。リメイクとは言えない。
+    en: "Ali: Fear Eats the Soul is a homage to All That Heaven Allows. It takes the age gap (widened) and the hostility toward an outsider, but changes setting and class to criticise society. It is not a remake."
   what:
     ja: 不安と魂のもとになった
     en: "The basis of Ali: Fear Eats the Soul"

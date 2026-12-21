@@ -28,8 +28,11 @@
 - from: kim-ki-young
   to: bong-joon-ho
   via:
-    ja: 下女
-    en: "The Housemaid"
+    - { year: 1960, ja: "下女", en: "The Housemaid", side: from }
+    - { year: 2019, ja: "パラサイト 半地下の家族", en: "Parasite", side: to }
+  carried:
+    ja: "メイドが家に入り込む物語『下女』は、ボンが師と仰ぐキム・ギヨンの作品で、『パラサイト』の参照元として挙げられている。"
+    en: "The Housemaid, about a maid who infiltrates a household, is by Kim Ki-young, whom Bong calls his mentor, and is cited as a reference for Parasite."
   what:
     ja: 師と仰ぐ。パラサイトにも影響
     en: "He calls him his mentor; an influence on Parasite"

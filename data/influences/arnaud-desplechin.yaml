@@ -4,6 +4,12 @@
 - from: francois-truffaut
   to: arnaud-desplechin
   via: null
+  carried:
+    ja: "トリュフォーの「1分に4つのアイデア」という言葉を、王と王妃の現場で使った。"
+    en: "On the set of Kings and Queen he used Truffaut's maxim of four ideas every minute."
+    source:
+      name: "Senses of Cinema"
+      url: https://www.sensesofcinema.com/2010/feature-articles/%E2%80%9Cfilms-are-vulgar-and-this-vulgarity-i-love-it%E2%80%9D-an-interview-with-arnaud-desplechin/
   what:
     ja: "いつも立ち返る監督として挙げた"
     en: "Names him as the one he always returns to"
@@ -16,8 +22,14 @@
 - from: ingmar-bergman
   to: arnaud-desplechin
   via:
-    ja: "ファニーとアレクサンデル"
-    en: "Fanny and Alexander"
+    - { year: 1982, ja: "ファニーとアレクサンデル", en: "Fanny and Alexander", side: from }
+    - { year: 2008, ja: "クリスマス・ストーリー", en: "A Christmas Tale", side: to }
+  carried:
+    ja: "ファニーとアレクサンデルを「暗記しているほど知っている」映画に挙げた。クリスマス・ストーリー（2008）は、この家族劇と並べて語られる。"
+    en: "He calls Fanny and Alexander a film he knows by heart, and A Christmas Tale (2008) is discussed alongside it as a family drama."
+    source:
+      name: "Criterion"
+      url: https://www.criterion.com/current/posts/859
   what:
     ja: "家族劇の手本として暗記するほど見た"
     en: "Knows it by heart as a model for family drama"

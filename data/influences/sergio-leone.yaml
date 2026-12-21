@@ -4,8 +4,11 @@
 - from: kurosawa-akira
   to: sergio-leone
   via:
-    ja: "用心棒"
-    en: "Yojimbo"
+    - { year: 1961, ja: 用心棒, en: Yojimbo, side: from }
+    - { year: 1964, ja: 荒野の用心棒, en: A Fistful of Dollars, side: to }
+  carried:
+    ja: 用心棒の筋を西部劇に移して撮ったのが荒野の用心棒。許諾を取らなかったため、東宝（と黒澤）に訴えられた。
+    en: Leone moved the story of Yojimbo to the West as A Fistful of Dollars, without securing the rights, and Toho sued.
   what:
     ja: "『用心棒』を西部劇に移して『荒野の用心棒』を撮り、東宝に訴えられた"
     en: "Turned Yojimbo into A Fistful of Dollars — and was sued by Toho"

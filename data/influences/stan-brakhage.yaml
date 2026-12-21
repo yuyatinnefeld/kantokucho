@@ -4,8 +4,10 @@
 - from: jean-cocteau
   to: stan-brakhage
   via:
-    ja: "オルフェ"
-    en: "Orpheus"
+    - { year: 1950, ja: "オルフェ", en: "Orpheus", side: from }
+  carried:
+    ja: "映画が芸術だと意識した大人のころ、いちばん影響を受けたのは何よりもオルフェで、今もそうだと語った。"
+    en: "Asked which film most influenced him once he saw film as an art, he named Orpheus above all else, and says it still does."
   what:
     ja: "大人になって一番影響を受けた映画に『オルフェ』を挙げ、「芸術家のバイブル」と語った"
     en: "Named Orpheus as the film that most influenced him as an adult, a kind of bible"

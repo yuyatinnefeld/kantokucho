@@ -3,9 +3,16 @@
 
 - from: f-w-murnau
   to: werner-herzog
+  kind: homage
   via:
-    ja: "ノスフェラトゥ"
-    en: "Nosferatu"
+    - { year: 1922, ja: "吸血鬼ノスフェラトゥ", en: "Nosferatu", side: from }
+    - { year: 1979, ja: "ノスフェラトゥ", en: "Nosferatu the Vampyre", side: to }
+  carried:
+    ja: "ムルナウの無声映画『吸血鬼ノスフェラトゥ』を、オマージュを込めてリメイクした作品と説明される。"
+    en: "Nosferatu the Vampyre is described as an homage remake of Murnau's silent Nosferatu."
+    source:
+      name: "Wikipedia（Nosferatu the Vampyre）"
+      url: https://en.wikipedia.org/wiki/Nosferatu_the_Vampyre
   what:
     ja: "ムルナウの『ノスフェラトゥ』をリメイクし、ドイツ映画の正統な系譜につながろうとした"
     en: "Remade Murnau's Nosferatu to reconnect with the legitimate line of German cinema"

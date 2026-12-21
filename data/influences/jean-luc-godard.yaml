@@ -55,8 +55,14 @@
 - from: dziga-vertov
   to: jean-luc-godard
   via:
-    ja: "カメラを持った男"
-    en: "Man with a Movie Camera"
+    - { year: 1929, ja: "カメラを持った男", en: "Man with a Movie Camera", side: from }
+    - { year: 1970, ja: "東風", en: "Wind from the East", side: to }
+  carried:
+    ja: "1969年ごろ、ゴダールがジャン＝ピエール・ゴランらと作った集団は、ソ連のジガ・ヴェルトフの名を掲げた。この名義で作った作品の代表が『東風』（1970）。"
+    en: "Around 1969 Godard and Jean-Pierre Gorin formed a collective named after the Soviet filmmaker Dziga Vertov. Wind from the East (1970) is its best-known film."
+    source:
+      name: "Wikipedia（Dziga Vertov Group）"
+      url: https://en.wikipedia.org/wiki/Dziga_Vertov_Group
   what:
     ja: "ジガ・ヴェルトフ集団を結成し、その名を掲げた"
     en: "Formed the Dziga Vertov Group, named after him"

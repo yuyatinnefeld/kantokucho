@@ -4,8 +4,13 @@
 - from: ozu-yasujiro
   to: wim-wenders
   via:
-    ja: 東京画
-    en: Tokyo-Ga
+    - { year: 1985, ja: "東京画", en: "Tokyo-Ga", side: to }
+  carried:
+    ja: "1973年にニューヨークで初めて小津作品を観て、すべてを観たくなったという。何度も東京へ通い、1985年に『東京画』を撮った。小津の撮影監督・厚田雄春や俳優の笠智衆に会い、小津のロケ地をたどる。"
+    en: "He first saw an Ozu film in New York in 1973 and wanted to see everything. After several trips to Tokyo he made Tokyo-Ga in 1985, retracing Ozu's locations and meeting his cinematographer Yuharu Atsuta and the actor Chishu Ryu."
+    source:
+      name: "deutschland.de"
+      url: https://www.deutschland.de/en/topic/culture/wim-wenders-japanese-oscar-submission-perfect-days
   what:
     ja: 敬愛する小津の東京を探したドキュメンタリーを撮った
     en: Made Tokyo-Ga in search of Ozu's Tokyo

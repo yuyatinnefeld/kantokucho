@@ -31,8 +31,14 @@
 - from: charles-laughton
   to: spike-lee
   via:
-    ja: "狩人の夜"
-    en: "The Night of the Hunter"
+    - { year: 1955, ja: "狩人の夜", en: "The Night of the Hunter", side: from }
+    - { year: 1989, ja: "ドゥ・ザ・ライト・シング", en: "Do the Right Thing", side: to }
+  carried:
+    ja: "ラジオ・ラヒームのLOVEとHATEの指輪の語りは、狩人の夜へのオマージュとされる。リー本人の言葉は確認できず、批評側の読み。"
+    en: "Radio Raheem's love/hate speech and rings are read as an ode to The Night of the Hunter; this is the critics' reading, and no statement from Lee was found."
+    source:
+      name: "Wikipedia: Do the Right Thing"
+      url: https://en.wikipedia.org/wiki/Do_the_Right_Thing
   what:
     ja: "LOVEとHATEの指輪を引用した"
     en: "Quoted its LOVE and HATE knuckles"

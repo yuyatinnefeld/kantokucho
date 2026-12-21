@@ -1,0 +1,306 @@
+# 影響の線を「読みもの」にした（carried と via を足した）監督の記録。enrich-influence が使う。サイトには出さない。
+# 着手前にここを見て、載っている監督は飛ばす。やり直してよいのは、ユーザーが指示したときか、date から半年以上たったとき。
+# 載っていない監督は、まだ調べていない。
+# 形式（to は影響を受けた側の監督 id。data/directors にいること）：
+#   - to: jean-pierre-jeunet
+#     date: 2026-12-21
+#     done: [sergio-leone]            # carried か via を足した線の from（その線が実在し、足した内容があること）
+#     open:                           # 調べたが書けなかった線。from と note（見つからなかった理由・次に当たる資料）
+#       - { from: ..., note: ... }
+# 書けなかった線も記録する。「影響がない」とは書かない。
+
+- to: hamaguchi-ryusuke
+  date: 2026-12-21
+  done: [john-cassavetes, eric-rohmer, kurosawa-kiyoshi, edward-yang, jean-renoir]
+  open:
+    - { from: robert-bresson, note: 「シネマトグラフ覚書」と感情を抜いた本読みを結ぶ記述が見つからない }
+    - { from: ozu-yasujiro, note: BFI の記事（bfi.org.uk/node/8108）を直接読めば足せるかもしれない }
+    - { from: naruse-mikio, note: 同上 }
+    - { from: shinji-somai, note: 長回しとPASSIONの発言は見つけたが、出典の URL を確定できなかった }
+- to: quentin-tarantino
+  date: 2026-12-21
+  done: [sergio-corbucci, fukasaku-kinji, ringo-lam]
+  open:
+    - { from: suzuki-seijun, note: 影響は様式面で、本人の言葉の一次資料が見つからない }
+    - { from: ringo-lam, note: 「ラスト10分を下敷き」の個別記事の URL を確定できず、via だけ足した }
+- to: martin-scorsese
+  date: 2026-12-21
+  done: [john-cassavetes]
+  open: []
+- to: jim-jarmusch
+  date: 2026-12-21
+  done: [suzuki-seijun, jean-pierre-melville]
+  open: []
+- to: guillermo-del-toro
+  date: 2026-12-21
+  done: [victor-erice]
+  open:
+    - { from: jack-clayton, note: 『回転』と『クリムゾン・ピーク』の結びつきの記述が見つからない }
+- to: steven-spielberg
+  date: 2026-12-21
+  done: [john-ford, stanley-kubrick, cecil-b-demille, david-lean]
+  open:
+    - { from: frank-capra, note: 出典が見つからない }
+    - { from: george-lucas, note: レイダースの記述が見つからない }
+- to: jia-zhangke
+  date: 2026-12-21
+  done: [robert-bresson, hou-hsiao-hsien]
+  open:
+    - { from: fei-mu, note: 2010年のドキュメンタリーで取り上げた程度しか確認できない }
+    - { from: xie-jin, note: 同上 }
+    - { from: vittorio-de-sica, note: 本人の発言らしい記述はあるが、出典の URL を確定できなかった }
+    - { from: sergei-eisenstein, note: Criterion のインタビューの中身まで読めていない }
+    - { from: michelangelo-antonioni, note: 同上 }
+- to: jordan-peele
+  date: 2026-12-21
+  done: [roman-polanski]
+  open: []
+- to: bong-joon-ho
+  date: 2026-12-21
+  done: [kim-ki-young]
+  open: []
+- to: darren-aronofsky
+  date: 2026-12-21
+  done: [kon-satoshi]
+  open: []
+- to: david-fincher
+  date: 2026-12-21
+  done: [alan-j-pakula]
+  open:
+    - { from: clint-eastwood, note: ダーティハリーとゾディアックの結びつきの記述が見つからない }
+- to: zach-cregger
+  date: 2026-12-21
+  done: [paul-thomas-anderson, denis-villeneuve]
+  open:
+    - { from: miike-takashi, note: バーバリアンとの結びつきの記述が見つからない }
+- to: werner-herzog
+  date: 2026-12-21
+  done: [f-w-murnau]
+  open: []
+- to: wim-wenders
+  date: 2026-12-21
+  done: [ozu-yasujiro]
+  open:
+    - { from: john-ford, note: 捜索者との結びつきの記述が見つからない }
+- to: jean-pierre-jeunet
+  date: 2026-12-21
+  done: [sergio-leone]
+  open: []
+- to: michael-haneke
+  date: 2026-12-21
+  done: [robert-bresson]
+  open: []
+- to: yorgos-lanthimos
+  date: 2026-12-21
+  done: [john-cassavetes, robert-bresson]
+  open: []
+- to: federico-fellini
+  date: 2026-12-21
+  done: [roberto-rossellini]
+  open:
+    - { from: charlie-chaplin, note: カビリアの夜との結びつきの記述が見つからない }
+- to: jean-luc-godard
+  date: 2026-12-21
+  done: [dziga-vertov]
+  open:
+    - { from: roberto-rossellini, note: イタリア旅行についての記述が見つからない }
+    - { from: jacques-demy, note: 同上 }
+- to: kurosawa-kiyoshi
+  date: 2026-12-21
+  done: [alfred-hitchcock, ozu-yasujiro]
+  open: []
+- to: barry-jenkins
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hou-hsiao-hsien, note: ムーンライトの構成との結びつきの記述が見つからない }
+    - { from: claire-denis, note: 美しき仕事との結びつきの記述が見つからない }
+- to: sergio-leone
+  date: 2026-12-21
+  done: [kurosawa-akira]
+  open: []
+- to: francis-ford-coppola
+  date: 2026-12-21
+  done: [sergei-eisenstein]
+  open:
+    - { from: kurosawa-akira, note: 影武者の資金集めは検索で確認できたが、via の作品年・出典（Wikipedia の該当節）を確定していない }
+- to: hou-hsiao-hsien
+  date: 2026-12-21
+  done: [jean-luc-godard]
+  open: []
+- to: charlotte-wells
+  date: 2026-12-21
+  done: [chantal-akerman]
+  open: []
+- to: rainer-werner-fassbinder
+  date: 2026-12-21
+  done: [douglas-sirk]
+  open: []
+- to: paul-thomas-anderson
+  date: 2026-12-21
+  done: [mikhail-kalatozov]
+  open: []
+- to: krzysztof-kieslowski
+  date: 2026-12-21
+  done: [ken-loach]
+  open: []
+- to: peter-jackson
+  date: 2026-12-21
+  done: [sam-raimi, guillermo-del-toro]
+  open:
+    - { from: buster-keaton, note: 影響を受けた映画の列挙記事だけで、具体的な場面や本人の発言が見つからない }
+    - { from: steven-spielberg, note: 同上（ジョーズの記事は列挙のみ） }
+- to: mike-nichols
+  date: 2026-12-21
+  done: [billy-wilder, william-wyler, george-stevens]
+  open: []
+- to: ken-loach
+  date: 2026-12-21
+  done: [tony-richardson]
+  open: []
+- to: joel-coen
+  date: 2026-12-21
+  done: [preston-sturges]
+  open:
+    - { from: charles-laughton, note: 狩人の夜とコーエン作品の結びつきを確認できる資料が見つからなかった }
+- to: david-lynch
+  date: 2026-12-21
+  done: [billy-wilder]
+  open: []
+- to: sofia-coppola
+  date: 2026-12-21
+  done: [wong-kar-wai]
+  open:
+    - { from: jean-luc-godard, note: 勝手にしやがれの発言は検索で確認できなかった。Cannes の記事を直接読む必要がある }
+- to: steve-mcqueen
+  date: 2026-12-21
+  done: [buster-keaton]
+  open:
+    - { from: jean-vigo, note: 好きな映画に挙げた記事はあるが、受け継いだものを述べた発言が見つからない }
+    - { from: carl-theodor-dreyer, note: 影響の列挙のみで詳細な発言が見つからない }
+    - { from: robert-bresson, note: 同上 }
+- to: raoul-peck
+  date: 2026-12-21
+  done: [chris-marker]
+  open:
+    - { from: alexander-kluge, note: 「影響的な人物」との発言のみで、具体的な作品・受け継いだものが見つからない }
+- to: arnaud-desplechin
+  date: 2026-12-21
+  done: [ingmar-bergman, francois-truffaut]
+  open: []
+- to: ulrich-seidl
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-eustache, note: Watershed の発言は監督名の列挙のみ。作品に結びつく資料が見つからない }
+    - { from: luis-bunuel, note: 同上 }
+    - { from: pier-paolo-pasolini, note: 同上。ジーゲン大の修士論文にアッカトーネ等との比較あり }
+    - { from: werner-herzog, note: 同上。批評側の指摘はあるが本人の言葉ではない }
+    - { from: john-cassavetes, note: 同上 }
+    - { from: erich-von-stroheim, note: 同上 }
+- to: sergei-loznitsa
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: luis-bunuel, note: Seville の記事は名前の列挙のみ。Film Comment・Sabzian の長いインタビューを読めば足せるかもしれない }
+    - { from: robert-bresson, note: 同上 }
+- to: jacques-rivette
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: roberto-rossellini, note: 検索で関連の記述が見つからなかった }
+    - { from: jean-cocteau, note: 同上 }
+    - { from: louis-feuillade, note: 批評側の指摘のみで、出典として使える記述が薄い }
+- to: debra-granik
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ken-loach, note: 影響元の列挙のみ。Irish Times のインタビューを読めば足せるかもしれない }
+    - { from: abbas-kiarostami, note: 同上 }
+    - { from: jean-pierre-dardenne, note: 同上 }
+- to: ang-lee
+  date: 2026-12-21
+  done: [ingmar-bergman]
+  open:
+    - { from: ozu-yasujiro, note: BFI の6本に晩春が入っているか確認できず（検索では東京物語を好きな映画と述べた記事のみ）。BFI の記事を直接読む }
+- to: alfonso-cuaron
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ozu-yasujiro, note: ROMAに小津を見る発言は確認できたが出典の URL を確定できず。次は nofilmschool や BFI のインタビュー }
+    - { from: robert-bresson, note: 映画に触れずにシネマトグラフ覚書を読み返した発言あり。出典の URL を確定できず }
+    - { from: federico-fellini, note: 題名への言及は批評側の読みのみで、本人の発言が見つからない }
+- to: alejandro-gonzalez-inarritu
+  date: 2026-12-21
+  done: [andrei-tarkovsky, werner-herzog, kurosawa-akira]
+  open: []
+- to: xavier-dolan
+  date: 2026-12-21
+  done: [wong-kar-wai]
+  open: []
+- to: wong-kar-wai
+  date: 2026-12-21
+  done: [michelangelo-antonioni]
+  open: []
+- to: tsai-ming-liang
+  date: 2026-12-21
+  done: [king-hu]
+  open: []
+- to: tim-burton
+  date: 2026-12-21
+  done: [robert-wiene]
+  open:
+    - { from: fritz-lang, note: バットマンのゴッサムとメトロポリスの結びつきを確認できる資料が見つからなかった }
+- to: spike-lee
+  date: 2026-12-21
+  done: [charles-laughton]
+  open: []
+- to: miyake-sho
+  date: 2026-12-21
+  done: [buster-keaton]
+  open: []
+- to: luca-guadagnino
+  date: 2026-12-21
+  done: [dario-argento]
+  open: []
+- to: steven-soderbergh
+  date: 2026-12-21
+  done: [steven-spielberg]
+  open: []
+- to: richard-ayoade
+  date: 2026-12-21
+  done: [francois-truffaut, jean-luc-godard, eric-rohmer]
+  open: []
+- to: stan-brakhage
+  date: 2026-12-21
+  done: [jean-cocteau]
+  open: []
+- to: abbas-kiarostami
+  date: 2026-12-21
+  done: [forough-farrokhzad]
+  open:
+    - { from: sohrab-shahid-saless, note: A Simple Event との結びつきを述べた資料が見つからない。Harper's の記事を直接読む }
+- to: lynne-ramsay
+  date: 2026-12-21
+  done: [john-cassavetes, robert-bresson]
+  open: []
+- to: theo-angelopoulos
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: orson-welles, note: Wikipedia 経由の孫引きのみ。本人のインタビュー原典が見つからない }
+    - { from: mizoguchi-kenji, note: 同上 }
+    - { from: andrei-tarkovsky, note: 同上 }
+- to: akinola-davies-jr
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: spike-lee, note: 4本とも Rough Draft Atlanta 以外で名指しの発言が見つからなかった。BFI Sight and Sound、Afrocritik のインタビュー全文を読む }
+    - { from: ousmane-sembene, note: 同上 }
+    - { from: djibril-diop-mambety, note: 同上 }
+    - { from: christopher-nolan, note: 同上 }
+- to: shinoda-masahiro
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ozu-yasujiro, note: 助監督を務めた事実を検索で確認できなかった。都留文科大学の聞き書き PDF 全文か日本語の評伝に当たる }

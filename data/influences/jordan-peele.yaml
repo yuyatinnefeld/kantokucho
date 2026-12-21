@@ -4,8 +4,8 @@
 - from: roman-polanski
   to: jordan-peele
   via:
-    ja: "ローズマリーの赤ちゃん"
-    en: "Rosemary’s Baby"
+    - { year: 1968, ja: "ローズマリーの赤ちゃん", en: "Rosemary's Baby", side: from }
+    - { year: 2017, ja: "ゲット・アウト", en: "Get Out", side: to }
   what:
     ja: "『ローズマリーの赤ちゃん』を一番好きな映画と呼び、『ゲット・アウト』に多くを取り入れた"
     en: "Calls Rosemary’s Baby probably his favorite film, and drew much from it for Get Out"

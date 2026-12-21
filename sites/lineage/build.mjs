@@ -20,7 +20,7 @@ export function lineageData(data) {
       awards: (d._awards || []).map((a) => ({ festival: a.festival, year: a.year, film: a.film, label: { ja: awardLabel(a, 'ja'), en: awardLabel(a, 'en') } })),
     })),
     influences: data.influences.map((e) => ({
-      from: e.from, to: e.to, kind: e.kind ?? null, mutual: e.mutual === true, via: e.via ?? null, what: e.what, source: e.source, line: e.line ?? null,
+      from: e.from, to: e.to, kind: e.kind ?? null, mutual: e.mutual === true, via: e.via ?? null, vias: e.vias, carried: e.carried ?? null, through: e.through ?? null, what: e.what, source: e.source, line: e.line ?? null,
     })),
     movements: (data.movements || []).map((m) => ({ id: m.id, name: m.name, color: m.color, members: m.members, source: m.source })),
   };
@@ -90,15 +90,19 @@ export function buildLineage(data, out) {
       <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-inf"/></svg>${t.js.legendItems.influence}</li>
       <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-mentor"/></svg>${t.js.legendItems.mentor}</li>
       <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-work"/></svg>${t.js.legendItems.work}</li>
+      <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-homage"/></svg>${t.js.legendItems.homage}</li>
+      <li><svg viewBox="0 0 36 12" aria-hidden="true"><path d="M2 6H34" class="lg-crew"/></svg>${t.js.legendItems.crew}</li>
       <li><svg viewBox="0 0 36 12" aria-hidden="true"><rect x="1" y="1" width="34" height="10" rx="5" class="lg-box"/><circle cx="8" cy="6" r="2.6" class="lg-move"/></svg>${t.js.legendItems.move}</li>
     </ul>
     </div>
-    <h2 class="rt-h rt-h3" id="rtTip">${t.lineageStepH[2]}</h2>
-    <p class="rt-tip">${t.lineageTip}</p>
-    <div class="line-list" id="lineList"></div>
     <section class="axes-card" id="axesCard" aria-live="polite" hidden></section>
   </div>
   <aside id="panel" aria-live="polite"></aside>
+  <section class="rt-table" id="lineTable" aria-labelledby="rtTip" hidden>
+    <h2 class="rt-h rt-h3" id="rtTip">${t.lineageStepH[2]}</h2>
+    <p class="rt-tip">${t.js.tblLead}</p>
+    <div class="tbl-wrap"><table class="line-table"><thead id="tblHead"></thead><tbody id="tblBody"></tbody></table></div>
+  </section>
 </div>`;
 
     writePage(out, [lang, 'roots'], layout({

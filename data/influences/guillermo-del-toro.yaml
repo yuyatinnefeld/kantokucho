@@ -45,8 +45,15 @@
 - from: victor-erice
   to: guillermo-del-toro
   via:
-    ja: "ミツバチのささやき"
-    en: "The Spirit of the Beehive"
+    - { year: 1973, ja: "ミツバチのささやき", en: "The Spirit of the Beehive", side: from }
+    - { year: 2001, ja: "デビルズ・バックボーン", en: "The Devil's Backbone", side: to }
+    - { year: 2006, ja: "パンズ・ラビリンス", en: "Pan's Labyrinth", side: to }
+  carried:
+    ja: "『ミツバチのささやき』を、自分に落ちる二つの影の一つだと語る。Criterionのエッセイは、『デビルズ・バックボーン』にこの映画の影が長く落ちていると書く。"
+    en: "He calls The Spirit of the Beehive one of the two shadows that fall on him. A Criterion essay says the film casts a long shadow over The Devil's Backbone."
+    source:
+      name: "Criterion"
+      url: https://www.criterion.com/current/posts/2850-the-devils-backbone-the-past-is-never-dead
   what:
     ja: "自分に落ちる二つの影の一つが『ミツバチのささやき』だと語った"
     en: "Says one of the two shadows cast on his work is The Spirit of the Beehive"

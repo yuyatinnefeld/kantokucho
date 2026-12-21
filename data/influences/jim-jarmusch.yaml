@@ -3,9 +3,13 @@
 
 - from: suzuki-seijun
   to: jim-jarmusch
+  kind: homage
   via:
-    ja: "殺しの烙印"
-    en: "Branded to Kill"
+    - { year: 1967, ja: "殺しの烙印", en: "Branded to Kill", side: from }
+    - { year: 1999, ja: "ゴースト・ドッグ", en: "Ghost Dog: The Way of the Samurai", side: to }
+  carried:
+    ja: "殺しの烙印への愛をゴースト・ドッグに込め、排水管越しの暗殺場面を引用した。"
+    en: "He put his love of Branded to Kill into Ghost Dog and quoted its assassination through a drainpipe."
   what:
     ja: "『殺しの烙印』への愛を『ゴースト・ドッグ』に込め、排水管越しの暗殺場面を引用した"
     en: "Poured his love of Branded to Kill into Ghost Dog, down to the shot up the drainpipe"
@@ -51,9 +55,16 @@
 
 - from: jean-pierre-melville
   to: jim-jarmusch
-  via: 
-    ja: サムライ
-    en: "Le Samouraï"
+  kind: homage
+  via:
+    - { year: 1967, ja: "サムライ", en: "Le Samouraï", side: from }
+    - { year: 1999, ja: "ゴースト・ドッグ", en: "Ghost Dog: The Way of the Samurai", side: to }
+  carried:
+    ja: "ゴースト・ドッグは、殺しの烙印への、そしてそれ以上にはっきりとサムライへの敬意の作品だと論じられている。"
+    en: "Ghost Dog has been described as a tribute to Branded to Kill and, even more clearly, to Le Samouraï."
+    source:
+      name: "Kinema（Jim Jarmusch's Aesthetics of Sampling）"
+      url: https://openjournals.uwaterloo.ca/index.php/kinema/article/download/1102/1294?inline=1
   what:
     ja: ゴースト・ドッグで直接引用
     en: "Quoted directly in Ghost Dog"

@@ -71,8 +71,6 @@ a:hover { color: var(--link); }
 .cinema-card-text > span { font-size: 13px; color: var(--sub); }
 .cinema-card-body { padding: 0 20px 20px; border-top: 1px solid var(--hair); }
 .cinema-card-body > :first-child { margin-top: 16px; }
-.cinema-card-body .lmap { margin-top: 16px; }
-.cinema-map { overflow-x: auto; }
 .connections-body { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; padding-top: 16px; }
 .connections-lead, .next-lead { margin: 8px 0 12px; font-size: 13px; color: var(--sub); }
 .tag-search { display: inline-block; margin: 0 6px 6px 0; padding: 2px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; color: var(--accent); font-size: 12px; text-decoration: none; }
@@ -183,6 +181,9 @@ a.year:hover { color: var(--accent); }
 .kind { display: inline-block; margin-right: 8px; padding: 1px 8px; border-radius: 999px; font-size: 12px; vertical-align: 2px; border: 1px solid var(--accent); color: var(--accent); }
 .kind-mentor { border-color: var(--terra); color: var(--terra); }
 .kind-work { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+.kind-homage, .kind-crew { border-color: var(--mustard); color: var(--gold-ink); }
+.carried { line-height: 1.8; }
+.through, .vias { font-size: .9em; opacity: .85; }
 .edge-line { margin: 4px 0 0; font-family: var(--serif); font-size: 17px; }
 .src { margin: 2px 0 0; font-size: 13px; color: var(--sub); }
 .src a { text-decoration: underline; text-decoration-color: var(--link); color: var(--link); }
@@ -706,22 +707,11 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 .mmore { margin: 18px 0 0; font-size: 13px; text-align: right; }
 
 /* 監督ページの小さい系譜図 */
-.lmap { overflow-x: auto; padding: 16px 0 8px; }
-.lmap svg { display: block; margin: 0 auto; }
-.lmap .links path { fill: none; stroke: color-mix(in srgb, var(--g) 55%, transparent); stroke-width: 1.5; }
-.lmap rect { fill: color-mix(in srgb, var(--g) 10%, var(--card)); stroke: color-mix(in srgb, var(--g) 60%, transparent); stroke-width: 1.5; }
-.lmap a:hover rect { stroke: var(--g); stroke-width: 2.5; }
-.lmap text { fill: var(--ink); text-anchor: middle; dominant-baseline: central; font-family: var(--serif); }
-.lmap .me rect { fill: var(--accent-fill); stroke: var(--accent-fill); }
-.lmap .me text { fill: #fff; font-weight: 600; }
-.lmap text.head, .lmap text.more { fill: var(--muted); font-size: 11px; font-family: var(--sans); }
 /* スマホの「台詞で当てる」：答えのボタンを上の1行に、ヒントと次の台詞を下の行に並べる */
 @media (max-width: 640px) {
   .quote .meet-btn { flex: 1; justify-content: center; padding: 0 12px; }
   .quote .meet-btn.main { flex-basis: 100%; }
 }
-.lmap a .more { text-decoration: underline; cursor: pointer; }
-.lmap a:hover .more { fill: var(--accent); }
 
 /* 台詞で当てる：枠をなくして上下の細い線だけ。台詞の両わきに小さな灰色の引用符 */
 .meet.quote { padding: 36px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
@@ -1072,7 +1062,6 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .dir-panel .profile-facts { margin-top: 0; }
 @keyframes dirPanelIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .dir-panel { animation: none; } }
-.dir-panel .cinema-map { padding: 12px; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 12px; } /* 系譜の図の縁 */
 
 /* スマホのヘッダー：1行目＝監督帳（今いるページ）・JP/EN・検索・ダーク・About・「＋」（右端）。「＋」を開くと2行目に残りの項目が出る。
    JP/EN は、検索・ダーク・About のアイコンと同じ大きさ（26px） */
@@ -1090,3 +1079,37 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
   .top nav a.lang { width: 26px; height: 26px; min-width: 26px; padding: 0; font-size: 11px; }
   .top nav .langs::before, .top nav .langs::after { width: 26px; height: 26px; }
 }
+
+/* 系譜パネル：受け継いだものカード */
+.lg-cards { margin: 0; display: grid; gap: 12px; }
+.lg-cards h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 18px; }
+.lg-lead { margin: 0; font-size: 13px; color: var(--sub); }
+.lg-card { min-width: 0; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); padding: 16px 18px; display: grid; gap: 10px; }
+.lg-card header { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.lg-who { font-family: var(--serif); font-size: 16px; color: var(--ink); text-decoration: none; }
+.lg-who:hover { color: var(--terra); }
+.lg-card .chip { font-size: 11px; line-height: 1.6; padding: 0 8px; border: 1px solid var(--hair); border-radius: 999px; color: var(--sub); white-space: nowrap; }
+.lg-card .chip.kind-mentor { border-color: var(--terra); color: var(--terra); }
+.lg-card .chip.kind-work, .lg-card .chip.kind-homage, .lg-card .chip.kind-crew { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+.lg-carried, .lg-plain { margin: 0; line-height: 1.9; font-size: 14px; }
+.lg-plain { color: var(--sub); }
+.lg-trail { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px; }
+.lg-trail .lg-film { border-bottom: 2px solid var(--hair); }
+.lg-trail .lg-film.to { border-color: var(--accent); }
+.lg-trail small { color: var(--muted); }
+.lg-trail .arr { color: var(--muted); }
+.lg-src { margin: 0; font-size: 12px; color: var(--muted); }
+.lg-bar { display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.lg-count { font-variant-numeric: tabular-nums; }
+.lg-nav { display: flex; gap: 6px; }
+.lg-nav button { width: 32px; height: 28px; border: 1px solid var(--hair); border-radius: 999px; background: var(--card); color: var(--sub); font-size: 14px; cursor: pointer; }
+.lg-nav button:disabled { opacity: .35; cursor: default; }
+.lg-nav button:focus-visible, .lg-track:focus-visible { outline: 2px solid var(--terra); outline-offset: 2px; }
+.lg-track { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 2px; }
+.lg-track::-webkit-scrollbar { display: none; }
+.lg-track .lg-card { flex: 0 0 min(88%, 460px); scroll-snap-align: start; align-content: start; }
+.lg-go { margin-top: 20px; display: grid; gap: 2px; padding: 14px 18px; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); color: var(--ink); text-decoration: none; }
+.lg-go strong { font-family: var(--serif); font-weight: 400; font-size: 16px; }
+.lg-go strong::after { content: " →"; color: var(--terra); }
+.lg-go span { font-size: 13px; color: var(--sub); }
+.lg-go:hover { border-color: var(--terra); }

@@ -17,8 +17,10 @@
 - from: billy-wilder
   to: david-lynch
   via:
-    ja: "サンセット大通り"
-    en: "Sunset Boulevard"
+    - { year: 1950, ja: "サンセット大通り", en: "Sunset Boulevard", side: from }
+  carried:
+    ja: "リンチは、サンセット大通りを何度も見返し、ワイルダーが作った世界が好きだと語っている。ムードを「夢のなかにいるよう」とも。マルホランド・ドライブはそのオマージュと評されることがあるが、これは書き手の解釈。"
+    en: "Lynch says he has watched Sunset Boulevard over and over and loves the world Wilder created, and compares its mood to being immersed in a dream. Mulholland Drive is sometimes read as a homage to it, but that is critics' interpretation."
   what:
     ja: "『サンセット大通り』を何度も見返し、ワイルダーが作った世界を愛した"
     en: "Watched Sunset Boulevard over and over and loved the world Wilder created"

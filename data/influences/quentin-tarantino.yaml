@@ -18,8 +18,11 @@
 - from: fukasaku-kinji
   to: quentin-tarantino
   via:
-    ja: "バトル・ロワイアル"
-    en: "Battle Royale"
+    - { year: 2000, ja: "バトル・ロワイアル", en: "Battle Royale", side: from }
+    - { year: 2003, ja: "キル・ビル Vol.1", en: "Kill Bill: Volume 1", side: to }
+  carried:
+    ja: "深作の『バトル・ロワイアル』に惚れ込み、その出演者の栗山千明を『キル・ビル』のゴーゴー夕張役に起用した。"
+    en: "Taken with Fukasaku's Battle Royale, he cast its actress Chiaki Kuriyama as Gogo Yubari in Kill Bill."
   what:
     ja: "『バトル・ロワイアル』に惚れ込み、深作との会食を語り、栗山千明を『キル・ビル』に起用した"
     en: "Fell for Battle Royale, dined with Fukasaku, and cast Chiaki Kuriyama in Kill Bill"
@@ -68,9 +71,16 @@
 
 - from: sergio-corbucci
   to: quentin-tarantino
-  via: 
-    ja: 続・荒野の用心棒
-    en: "Django"
+  kind: homage
+  via:
+    - { year: 1966, ja: "続・荒野の用心棒", en: "Django", side: from }
+    - { year: 2012, ja: "ジャンゴ 繋がれざる者", en: "Django Unchained", side: to }
+  carried:
+    ja: "ドキュメンタリー『Django & Django』で、タランティーノはこの映画を、コルブッチの一本だけでなく仕事全体への賛歌と位置づけたと伝えられる。"
+    en: "In the documentary Django & Django, Tarantino is reported to frame Django Unchained as a celebration of Corbucci's work as a whole, not of a single film."
+    source:
+      name: "Slashfilm"
+      url: https://www.slashfilm.com/856568/the-controversial-spaghetti-western-that-inspired-tarantinos-django-unchained
   what:
     ja: ジャンゴ 繋がれざる者のいちばんの手本
     en: "The main influence on Django Unchained"
@@ -135,8 +145,8 @@
 - from: ringo-lam
   to: quentin-tarantino
   via:
-    ja: "友は風の彼方に"
-    en: "City on Fire"
+    - { year: 1987, ja: "友は風の彼方に", en: "City on Fire", side: from }
+    - { year: 1992, ja: "レザボア・ドッグス", en: "Reservoir Dogs", side: to }
   what:
     ja: "『レザボア・ドッグス』の下敷きになった"
     en: "Its climax was a model for Reservoir Dogs"

@@ -4,8 +4,12 @@
 - from: chantal-akerman
   to: charlotte-wells
   via:
-    ja: ラ・シャンブル／ホテル・モンテレー
-    en: "La Chambre / Hotel Monterey"
+    - { year: 1972, ja: ラ・シャンブル, en: La Chambre, side: from }
+    - { year: 1972, ja: ホテル・モンテレー, en: Hotel Monterey, side: from }
+    - { year: 2022, ja: アフターサン, en: Aftersun, side: to }
+  carried:
+    ja: ラ・シャンブルの360度のパンが、アフターサンのラストショットの着想になった。ホテルの廊下の移動撮影は、ホテル・モンテレーから。本人が語っている。
+    en: Wells says La Chambre, with its 360-degree pan, inspired the last shot of Aftersun, and that the hotel-corridor tracking shot came from Hotel Monterey.
   what:
     ja: 終幕と、ホテル廊下の移動撮影の元になった
     en: "Inspired the final scene and the hotel-corridor tracking shot"

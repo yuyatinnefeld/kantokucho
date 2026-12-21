@@ -17,8 +17,14 @@
 - from: king-hu
   to: tsai-ming-liang
   via:
-    ja: "楽日"
-    en: "Goodbye, Dragon Inn"
+    - { year: 1967, ja: "血斗竜門の宿", en: "Dragon Inn", side: from }
+    - { year: 2003, ja: "楽日", en: "Goodbye, Dragon Inn", side: to }
+  carried:
+    ja: "楽日は、閉館する台北の映画館の最終日に血斗竜門の宿を上映する。批評は、映画館とフーへの哀歌と評している。"
+    en: "Goodbye, Dragon Inn is set on the last night of a Taipei cinema screening King Hu's Dragon Inn; critics read it as an elegy to cinema and to Hu."
+    source:
+      name: "Tate Modern"
+      url: https://www.tate.org.uk/whats-on/tate-modern/tsai-ming-liang-deserted/tsai-ming-liang-goodbye-dragon-inn
   what:
     ja: "『血斗竜門の宿』最後の上映を舞台に、フーへの敬意を撮った"
     en: "A tribute set at the last screening of Hu's Dragon Inn"

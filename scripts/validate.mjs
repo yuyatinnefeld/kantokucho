@@ -116,14 +116,46 @@ export function validate(data = loadData()) {
     if (!e.source?.name) errors.push(`${where}: source.name は必須（出典のない線は載せない）`);
     if (e.source?.url && !/^https:\/\//.test(e.source.url)) errors.push(`${where}: source.url は https://`);
     if (!e.what?.ja || !e.what?.en) errors.push(`${where}: what.ja と what.en は必須`);
-    if (e.kind != null && !['mentor', 'work'].includes(e.kind)) errors.push(`${where}: kind は mentor（師弟：教わった・助監督についた）か work（協働：製作・脚本・出演・機材）。影響だけの線は書かない`);
-    if (e.mutual != null && (e.mutual !== true || e.kind !== 'work')) errors.push(`${where}: mutual は kind: work の線にだけ true で付ける（脚本・原案・共同監督など、向きのない協働）`);
+    if (e.kind != null && !['mentor', 'work', 'homage', 'crew'].includes(e.kind)) errors.push(`${where}: kind は mentor（師弟：教わった・助監督についた）／work（協働：製作・脚本・出演・機材）／homage（リメイク・引用）／crew（同じ撮影監督・脚本家などでつながる）。影響だけの線は書かない`);
+    if (e.mutual != null && (e.mutual !== true || !['work', 'crew'].includes(e.kind))) errors.push(`${where}: mutual は kind: work か crew の線にだけ true で付ける（脚本・原案・共同監督、同じスタッフなど、向きのない線）`);
+    if (e.kind === 'crew' && (!e.through?.ja || !e.through?.en)) errors.push(`${where}: kind: crew は through（つないでいる人。ja と en）が必須`);
+    if (e.kind !== 'crew' && e.through != null) errors.push(`${where}: through は kind: crew の線だけ`);
+    if (e.carried != null && (!e.carried.ja || !e.carried.en)) errors.push(`${where}: carried（何が受け継がれたか）は ja と en の両方を書く。出典は source が支える`);
+    if (e.carried?.source && (!e.carried.source.name || !/^https:\/\//.test(e.carried.source.url || ''))) errors.push(`${where}: carried.source は name と https の url（線の source と別の資料に基づくときだけ）`);
+    if (e.carried && (e.carried.ja.length > 200 || e.carried.en.length > 400)) errors.push(`${where}: carried は読みもの（日本語200字・英語400字まで）`);
+    for (const v of e.vias) {
+      if (!v?.ja || !v?.en) errors.push(`${where}: via は { ja, en }（配列なら各要素に。year と side: from|to は任意）`);
+      else if ((v.year != null && !Number.isInteger(v.year)) || (v.side != null && !['from', 'to'].includes(v.side))) errors.push(`${where}: via の year は整数、side は from か to`);
+    }
+    if (e.vias.length > 4) errors.push(`${where}: via は4本まで（「この線をたどる」は1晩分）`);
     checkLine(e.line, where);
   }
 
   // 影響の線を探して見つからなかった記録：監督は実在、日付あり、すでに線がある監督は消す
   const hasLine = new Set(data.influences.map((e) => e.to));
   const seenSearched = new Set();
+  // 線を読みものにした記録：to は実在、重複なし、date あり。done の線は実在して carried か via を持ち、open の線は実在して carried がない
+  const seenEnriched = new Set();
+  for (const [i, r] of (data.enriched || []).entries()) {
+    const where = `data/influence-enriched.yaml[${i}] ${r.to}`;
+    if (!ids.has(r.to)) errors.push(`${where}: 監督が data/directors にいない`);
+    if (seenEnriched.has(r.to)) errors.push(`${where}: 同じ監督が重複（1人1件にまとめる）`);
+    seenEnriched.add(r.to);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(r.date ?? ''))) errors.push(`${where}: date は YYYY-MM-DD`);
+    const lineOf = (from) => data.influences.find((e) => e.to === r.to && e.from === from);
+    for (const f of r.done || []) {
+      const e = lineOf(f);
+      if (!e) errors.push(`${where}: done の ${f} → ${r.to} の線がない`);
+      else if (!e.carried && !e.vias.length) errors.push(`${where}: done の ${f} に carried も via もない`);
+    }
+    for (const o of r.open || []) {
+      const e = lineOf(o?.from);
+      if (!e) errors.push(`${where}: open の ${o?.from} → ${r.to} の線がない`);
+      else if (e.carried) errors.push(`${where}: open の ${o.from} はすでに carried がある。open から外す`);
+      if (!o?.note) errors.push(`${where}: open の ${o?.from} に note（理由）が必要`);
+    }
+  }
+
   for (const [i, s] of (data.searched || []).entries()) {
     const where = `data/influence-searched.yaml[${i}] ${s.to}`;
     if (!ids.has(s.to)) errors.push(`${where}: 監督が data/directors にいない`);

@@ -30,12 +30,19 @@ export function loadData() {
   // 影響の線は data/influences/<影響を受けた監督の id>.yaml に分けて置く
   const influences = [];
   for (const [file, list] of readYamlDir(join(DATA, 'influences'))) {
-    (list || []).forEach((e, i) => influences.push({ ...e, _file: file, _i: i }));
+    (list || []).forEach((e, i) => {
+      // via は作品名1つでも配列でもよい。vias は常に配列、via は from 側の代表作（従来どおり1つ）
+      const vias = Array.isArray(e.via) ? e.via : e.via ? [e.via] : [];
+      const main = vias.find((v) => v.side !== 'to');
+      influences.push({ ...e, vias, via: main ? { ja: main.ja, en: main.en } : null, _file: file, _i: i });
+    });
   }
   // 載せない監督の名簿（data/excluded.yaml）。決まりはそのファイルの頭に書いてある
   const excluded = (readYaml(join(DATA, 'excluded.yaml'), {}).people) || [];
   // 影響の線を探して見つからなかった監督の記録（data/influence-searched.yaml）。サイトには出さない
   const searched = readYaml(join(DATA, 'influence-searched.yaml'), []);
+  // 線を読みものにした（carried・via を足した）監督の記録（data/influence-enriched.yaml）。サイトには出さない
+  const enriched = readYaml(join(DATA, 'influence-enriched.yaml'), []);
   // 国と地域の表。監督データにはコードだけ書き、表示名はここから引く。
   const codes = readYaml(join(DATA, 'codes.yaml'), {});
   codes.countries ||= {};
@@ -89,7 +96,7 @@ export function loadData() {
   for (const d of directors) if (d._execs) d._execs.sort((x, y) => x.film.year - y.film.year);
   // 名台詞（data/quotes.yaml）。なくてもよい
   const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
-  return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched };
+  return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched, enriched };
 }
 
 // 監督IDで引ける形にして、影響関係を両方向から引けるようにする

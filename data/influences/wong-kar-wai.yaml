@@ -14,8 +14,10 @@
 - from: michelangelo-antonioni
   to: wong-kar-wai
   via:
-    ja: "花様年華"
-    en: "In the Mood for Love"
+    - { year: 2000, ja: "花様年華", en: "In the Mood for Love", side: to }
+  carried:
+    ja: "俳優を背中から撮るアントニオーニの撮り方を、花様年華に取り入れたと報じられている。"
+    en: "Wong is reported to have taken from Antonioni the habit of shooting actors from behind for In the Mood for Love."
   what:
     ja: "俳優を背中から撮る撮り方をアントニオーニから得た"
     en: "Drew on Antonioni for filming actors from behind"

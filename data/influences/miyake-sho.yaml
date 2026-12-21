@@ -27,8 +27,11 @@
 - from: buster-keaton
   to: miyake-sho
   via:
-    ja: "キートンの探偵学入門"
-    en: "Sherlock Jr."
+    - { year: 1924, ja: "探偵学入門", en: "Sherlock Jr.", side: from }
+    - { year: 2025, ja: "旅と日々", en: "Two Seasons, Two Strangers", side: to }
+  carried:
+    ja: "旅と日々の着想源に、キートンの探偵学入門を挙げ、トニー・スコットのデジャヴと並べて語った。"
+    en: "He cites Keaton's Sherlock Jr., alongside Tony Scott's Deja Vu, as inspirations for Two Seasons, Two Strangers."
   what:
     ja: "『旅と日々』の着想源に『探偵学入門』を挙げた"
     en: "Named Sherlock Jr. as an inspiration for Two Seasons, Two Strangers"

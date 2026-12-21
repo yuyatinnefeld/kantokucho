@@ -50,9 +50,16 @@
 
 - from: kon-satoshi
   to: darren-aronofsky
-  via: 
-    ja: PERFECT BLUE
-    en: "Perfect Blue"
+  kind: homage
+  via:
+    - { year: 1997, ja: "PERFECT BLUE", en: "Perfect Blue", side: from }
+    - { year: 2000, ja: "レクイエム・フォー・ドリーム", en: "Requiem for a Dream", side: to }
+  carried:
+    ja: "『レクイエム・フォー・ドリーム』の浴槽の場面は、『PERFECT BLUE』の浴槽の場面をほぼそのまま撮り直したものと指摘される。アロノフスキーは今敏の了承を得たオマージュだと語るが、今敏の語りはこれと食い違う。"
+    en: "The bathtub scene in Requiem for a Dream is widely described as a near shot-for-shot recreation of the one in Perfect Blue. Aronofsky says it was an homage Kon agreed to; Kon's own account differs."
+    source:
+      name: "Far Out Magazine"
+      url: https://faroutmagazine.co.uk/satoshi-kon-criticised-darren-aronofsky-copying-perfect-blue/
   what:
     ja: レクイエム・フォー・ドリームの浴槽の場面
     en: "The bathtub scene in Requiem for a Dream"

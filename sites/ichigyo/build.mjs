@@ -756,11 +756,34 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
 }
 
 // 系譜：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）。一覧は系譜ページに集める
-function lineagePanel({ t, d, idx, lang, home }) {
-  const map = lineageMap(d.id, idx, lang, (id) => `${home}roots/?graph=1#${id}`);
+function lineagePanel({ t, d, idx, lang, home, link }) {
+  const cards = lineageCards({ t, d, idx, lang, home, link });
   return `<section class="dir-panel" id="lineage" hidden>
-    ${map ? `<div class="cinema-map" data-href="${home}roots/?graph=1#${d.id}">${map}</div>` : `<p class="no-lineage">${t.noLineage}</p>`}
+    ${cards || `<p class="no-lineage">${t.noLineage}</p>`}
+    ${idx.incoming.has(d.id) || idx.outgoing.has(d.id) ? `<a class="lg-go" href="${home}roots/?graph=1#${d.id}"><strong>${t.lgGo}</strong><span>${t.lgGoLead}</span></a>` : ''}
   </section>`;
+}
+
+// 影響を受けた線ごとのカード：受け継いだもの（carried）、たどる作品（via）、出典。carried がない線は一言（what）と「調査中」
+function lineageCards({ t, d, idx, lang, home, link }) {
+  const born = (e) => idx.byId.get(e.from).born || 9999;
+  const list = (idx.incoming.get(d.id) || []).filter((e) => !e.mutual && idx.byId.get(e.from))
+    .sort((a, b) => (b.carried ? 1 : 0) - (a.carried ? 1 : 0) || b.vias.length - a.vias.length || born(a) - born(b));
+  if (!list.length) return '';
+  const film = (v) => `<span class="lg-film ${v.side === 'to' ? 'to' : ''}">${esc(pick(v, lang))}${v.year ? ` <small>${v.year}</small>` : ''}</span>`;
+  const src = (x) => (x.url ? `<a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.name)}</a>` : esc(x.name));
+  const card = (e) => {
+    const o = idx.byId.get(e.from);
+    const kind = e.kind ? `<span class="chip kind-${e.kind}">${esc(t.kind[e.kind])}</span>` : `<span class="chip">${t.lgInfluence}</span>`;
+    const country = o._country ? `<span class="chip">${esc(pick(o._country, lang))}</span>` : '';
+    const body = e.carried
+      ? `<p class="lg-carried">${esc(pick(e.carried, lang))}</p>`
+      : `<p class="lg-plain">${esc(pick(e.what, lang))}</p>`;
+    const trail = e.vias.length ? `<p class="lg-trail">${e.vias.map(film).join('<span class="arr">→</span>')}</p>` : '';
+    const sources = `<p class="lg-src">${t.source}：${e.carried?.source ? `${src(e.carried.source)}（${t.lgLineSrc}：${src(e.source)}）` : src(e.source)}</p>`;
+    return `<article class="lg-card"><header><a class="lg-who" href="${link(e.from)}">${esc(pick(o.name, lang))}</a>${kind}${country}</header>${body}${trail}${sources}</article>`;
+  };
+  return `<section class="lg-cards" aria-labelledby="lgTitle"><h3 id="lgTitle">${t.lgTitle}</h3><p class="lg-lead">${t.lgLead}</p><div class="lg-bar"><span class="lg-count" aria-live="polite">1 / ${list.length}</span><span class="lg-nav"><button type="button" class="lg-prev" aria-label="${t.lgPrev}">←</button><button type="button" class="lg-next" aria-label="${t.lgNext}">→</button></span></div><div class="lg-track" tabindex="0" role="group" aria-label="${t.lgTitle}">${list.map(card).join('')}</div></section>`;
 }
 
 // 同じ仲間（同じ運動の監督）
@@ -833,9 +856,6 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
 (function () {
   function go() { var el = location.hash && document.getElementById(location.hash.slice(1)); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } }
   go(); window.addEventListener('hashchange', go);
-  // 系譜の図が横にはみ出すときは、真ん中の監督が見える位置に寄せる
-  var map = document.querySelector('.lmap'), me = map && map.querySelector('.me rect');
-  if (me) map.scrollLeft += me.getBoundingClientRect().left + me.getBoundingClientRect().width / 2 - map.getBoundingClientRect().left - map.clientWidth / 2;
   // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
   document.querySelectorAll('.style-body').forEach(function (body) {
     var panel = body.querySelector('.id-desc');
@@ -898,11 +918,19 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       });
     });
   }
-  var cinemaMap = document.querySelector('.cinema-map');
-  if (cinemaMap && cinemaMap.getAttribute('data-href')) cinemaMap.addEventListener('click', function (ev) {
-    if (ev.target.closest && ev.target.closest('a')) return;
-    window.location.href = cinemaMap.getAttribute('data-href');
-  });
+  // 系譜のカード：横にスワイプ（または矢印）で次の線へ。何枚目かを出す
+  (function () {
+    var box = document.querySelector('.lg-cards'), track = box && box.querySelector('.lg-track');
+    if (!track) return;
+    var cards = track.children, count = box.querySelector('.lg-count'), prev = box.querySelector('.lg-prev'), next = box.querySelector('.lg-next');
+    function cur() { var x = track.scrollLeft, best = 0; for (var i = 0; i < cards.length; i++) if (Math.abs(cards[i].offsetLeft - track.offsetLeft - x) < Math.abs(cards[best].offsetLeft - track.offsetLeft - x)) best = i; return best; }
+    function sync() { var i = cur(); count.textContent = (i + 1) + ' / ' + cards.length; prev.disabled = i === 0; next.disabled = i === cards.length - 1; }
+    function go(d) { var i = Math.max(0, Math.min(cards.length - 1, cur() + d)); track.scrollTo({ left: cards[i].offsetLeft - track.offsetLeft, behavior: 'smooth' }); }
+    prev.addEventListener('click', function () { go(-1); }); next.addEventListener('click', function () { go(1); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(sync); }, { passive: true });
+    track.addEventListener('keydown', function (ev) { if (ev.key === 'ArrowRight') { ev.preventDefault(); go(1); } else if (ev.key === 'ArrowLeft') { ev.preventDefault(); go(-1); } });
+    sync();
+  })();
   // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
   var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
   function showPanel(id) {
@@ -951,7 +979,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
 </section>
 <h2 class="dir-journey"><svg class="dir-journey-logo" viewBox="20 130 480 360" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 466 C110 452 190 448 238 428 C290 406 300 360 280 322 C262 290 222 282 196 290 C164 300 152 330 162 356 C176 392 226 390 266 362 C328 324 404 262 474 160"/><path d="M350 192 C390 180 430 168 478 154 C478 196 476 240 478 280"/></svg><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
-  ${['know', 'deeper', 'lineage', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
+  ${['know', 'lineage', 'deeper', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
 </ol>
 <div class="dir-panels">
   <section class="dir-panel" id="know" hidden>
@@ -983,69 +1011,6 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
     description: dirLine(d, lang) || undefined,
     tail: DIRECTOR_PAGE_SCRIPT,
   });
-}
-
-// 監督ページの小さい系譜図（ビルド時に SVG にする）。列は -2, -1, 0（本人）, +1, +2
-const MAP_MAX = 3; // 1列に並べる人数。4人目からは「ほかN人」
-const MAP_SCALE = 0.8; // 監督ページの系譜の図を、元の大きさの何割で出すか（中身が小さくなる）
-function lineageMap(id, idx, lang, link) {
-  const t = T[lang];
-  const born = (x) => idx.byId.get(x).born || 9999;
-  const side = (map, key) => {
-    const seen = new Set([id]);
-    const take = (from) => {
-      const groups = from.map((p) => {
-        const next = (map.get(p) || []).filter((e) => !e.mutual).map((e) => e[key]).sort((a, b) => born(a) - born(b));
-        return next.filter((c) => !seen.has(c) && seen.add(c)).map((c) => ({ id: c, parent: p }));
-      });
-      // 1人の監督の線だけで埋まらないように、親ごとに順番に1人ずつ選ぶ。並びは親の順（線が交わらないように）
-      const picked = new Set();
-      for (let i = 0; picked.size < MAP_MAX && groups.some((g) => g[i]); i++) {
-        for (const g of groups) if (g[i] && picked.size < MAP_MAX) picked.add(g[i]);
-      }
-      const all = groups.flat();
-      return { shown: all.filter((n) => picked.has(n)), more: all.length - picked.size };
-    };
-    const g1 = take([id]);
-    return [g1, take(g1.shown.map((n) => n.id))];
-  };
-  const left = side(idx.incoming, 'from'), right = side(idx.outgoing, 'to');
-  const cols = [[-2, left[1]], [-1, left[0]], [0, { shown: [{ id }], more: 0 }], [1, right[0]], [2, right[1]]]
-    .filter(([, c]) => c.shown.length);
-  if (cols.length < 2) return '';
-  const W = 162, H = 32, GX = 36, GY = 10, TOP = 28;
-  const rows = Math.max(...cols.map(([, c]) => c.shown.length + (c.more ? 1 : 0)));
-  const height = TOP + rows * (H + GY);
-  const first = cols[0][0], width = (cols[cols.length - 1][0] - first) * (W + GX) + W;
-  const pos = new Map(); // 「列:id」→ 左上の座標
-  for (const [g, c] of cols) {
-    const x = (g - first) * (W + GX), y0 = TOP + ((rows - c.shown.length - (c.more ? 1 : 0)) * (H + GY)) / 2;
-    c.shown.forEach((n, i) => pos.set(`${g}:${n.id}`, { x, y: y0 + i * (H + GY) }));
-    c.x = x; c.moreY = y0 + c.shown.length * (H + GY) + H / 2;
-  }
-  let lines = '', nodes = '';
-  for (const [g, c] of cols) {
-    const color = `style="--g:var(--gen-${Math.abs(g)})"`;
-    for (const n of c.shown) {
-      const p = pos.get(`${g}:${n.id}`), o = idx.byId.get(n.id);
-      if (g !== 0) {
-        const q = pos.get(`${g - Math.sign(g)}:${n.parent}`);
-        const [a, b] = g < 0 ? [p, q] : [q, p]; // 左（影響を与えた側）から右へ
-        const x1 = a.x + W, y1 = a.y + H / 2, x2 = b.x, y2 = b.y + H / 2, m = (x1 + x2) / 2;
-        lines += `<path ${color} d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}"/>`;
-      }
-      const name = pick(o.name, lang);
-      const size = Math.min(13, Math.floor(((W - 16) / ([...name].length * (/[^\x00-\u024f]/.test(name) ? 1 : 0.56))) * 10) / 10);
-      nodes += `<a href="${link(n.id)}" class="${g === 0 ? 'me' : ''}" ${color}><rect x="${p.x}" y="${p.y}" width="${W}" height="${H}" rx="16"/><text x="${p.x + W / 2}" y="${p.y + H / 2}" font-size="${size}">${esc(name)}</text></a>`;
-    }
-    // 「ほかN人」は、このページの監督の系譜ページへ（全員をたどれる）
-    if (c.more) nodes += `<a href="${link(id)}"><text class="more" x="${c.x + W / 2}" y="${c.moreY}">${t.mapMore(c.more)}</text></a>`;
-  }
-  const heads = [[-1, t.mapIn], [1, t.mapOut]].map(([g, label]) => {
-    const c = cols.find((x) => x[0] === g);
-    return c ? `<text class="head" x="${c[1].x + W / 2}" y="10">${label}</text>` : '';
-  }).join('');
-  return `<div class="lmap"><svg width="${Math.round(width * MAP_SCALE)}" height="${Math.round(height * MAP_SCALE)}" viewBox="0 0 ${width} ${height}" role="group" aria-label="${t.mapTitle}">${heads}<g class="links">${lines}</g>${nodes}</svg></div>`;
 }
 
 // 名画座の枠（観帳に置く。中身は assets/kancho.js が描く）

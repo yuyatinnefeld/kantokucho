@@ -24,7 +24,7 @@ import { hasPage, awardLabel } from '../../scripts/lib.mjs';
 import { relationTexts, GENRES } from '../artistic.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-export const KIND = { mentor: 1, work: 2 }; // 線の種類を数字に（0 は影響）
+export const KIND = { mentor: 1, work: 2, homage: 3, crew: 4 }; // 線の種類を数字に（0 は影響）
 
 // 監督id の頭文字（a〜z。それ以外は "_"）
 export const chunkOf = (id) => (/^[a-z]/.test(id) ? id[0] : '_');
@@ -107,7 +107,7 @@ export function buildData(data, out) {
   for (const f of films) (ch(f[3]).f[f[3]] = ch(f[3]).f[f[3]] || []).push([f[2], f[0], f[1], f[4], f[4] != null && dById.get(f[3]).films[f[4]].representative ? 1 : 0]);
   const rels = relationTexts(data);
   for (const e of data.influences) {
-    const v = [e.via ?? null, e.what ?? null, e.source ?? null, e.line ?? null, rels.get(`${e.from}>${e.to}`) ?? null];
+    const v = [e.via ?? null, e.what ?? null, e.source ?? null, e.line ?? null, rels.get(`${e.from}>${e.to}`) ?? null, e.vias.length ? e.vias : null, e.carried ?? null, e.through ?? null];
     ch(e.from).e[`${e.from}>${e.to}`] = v;
     ch(e.to).e[`${e.from}>${e.to}`] = v;
   }

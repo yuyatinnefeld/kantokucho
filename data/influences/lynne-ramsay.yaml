@@ -6,6 +6,9 @@
   via:
     ja: "少女ムシェット"
     en: "Mouchette"
+  carried:
+    ja: "少女ムシェットを「とても心を動かされる」と評し、抵抗（死刑囚の手記より）の音を称えたと伝えられる（要約記事による）。"
+    en: "She is reported to have called Mouchette very moving and praised the sound in A Man Escaped (per a summary article)."
   what:
     ja: "ブレッソンの音の使い方に刺激を受けたと語った"
     en: "Spoke of being inspired by Bresson's use of sound"
@@ -17,8 +20,10 @@
 - from: john-cassavetes
   to: lynne-ramsay
   via:
-    ja: "こわれゆく女"
-    en: "A Woman Under the Influence"
+    - { year: 1974, ja: "こわれゆく女", en: "A Woman Under the Influence", side: from }
+  carried:
+    ja: "こわれゆく女をいちばん好きな映画に挙げ、ミニマルな作りと自然光に頼る姿勢に美しさがあると語った。"
+    en: "She named A Woman Under the Influence her favourite film and praised the beauty of his minimalism and reliance on available light."
   what:
     ja: "いちばん好きな映画に『こわれゆく女』を挙げた"
     en: "Named A Woman Under the Influence her favourite film"

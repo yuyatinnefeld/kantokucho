@@ -3,6 +3,16 @@
 
 - from: hou-hsiao-hsien
   to: jia-zhangke
+  kind: homage
+  via:
+    - { year: 1983, ja: "風櫃の少年", en: "The Boys from Fengkuei", side: from }
+    - { year: 2006, ja: "長江哀歌", en: "Still Life", side: to }
+  carried:
+    ja: "『長江哀歌』には、『風櫃の少年』への目配せがある。壁が開け放たれた先に、奉節の町が見える場面だと、Brooklyn Rail は指摘する。"
+    en: "Still Life nods to The Boys from Fengkuei with a shot of an open wall facing the town of Fengjie, as the Brooklyn Rail notes."
+    source:
+      name: "Brooklyn Rail"
+      url: https://brooklynrail.org/2014/09/film/the-best-of-times-the-films-of-hou-hsiao-hsien/
   what:
     ja: "ホウ・シャオシェンを大きな影響として挙げ、引いた長回しを受け継いだ"
     en: "Cites Hou as a major influence, down to the distant long take"
@@ -25,8 +35,14 @@
 - from: robert-bresson
   to: jia-zhangke
   via:
-    ja: "スリ"
-    en: "Pickpocket"
+    - { year: 1959, ja: "スリ", en: "Pickpocket", side: from }
+    - { year: 1997, ja: "一瞬の夢", en: "Xiao Wu", side: to }
+  carried:
+    ja: "『一瞬の夢』の英題がブレッソンの『スリ』と同じ Pickpocket であることは偶然で、主人公は幼なじみがモデルだと語る。それでも『スリ』には強く印象づけられたという。"
+    en: "He says the English title Pickpocket for Xiao Wu was a coincidence, and that the hero was based on a childhood friend. Even so, Bresson's Pickpocket left a strong mark on him."
+    source:
+      name: "La Libre（2005）"
+      url: https://www.lalibre.be/culture/cinema/2005/07/19/jia-zhang-ke-ou-lautre-revolution-culturelle-FIHSHFL5FNEIVEDALKRQTD3TDE/
   what:
     ja: "ネオレアリズモに加えてブレッソンを敬愛していると語った"
     en: "Said he also admires Bresson"

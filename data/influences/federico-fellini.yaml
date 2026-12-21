@@ -18,8 +18,14 @@
   to: federico-fellini
   kind: mentor
   via:
-    ja: "無防備都市"
-    en: "Rome, Open City"
+    - { year: 1945, ja: "無防備都市", en: "Rome, Open City", side: from }
+    - { year: 1946, ja: "戦火のかなた", en: "Paisan", side: from }
+  carried:
+    ja: "『無防備都市』で脚本に、『戦火のかなた』で脚本と助監督（クレジットなし）に加わった。ここで映画づくりを覚えた。"
+    en: "He worked as a writer on Rome, Open City and as a writer and uncredited assistant director on Paisan, learning filmmaking there."
+    source:
+      name: "IMDb（Paisan）"
+      url: https://www.imdb.com/title/tt0038823/reference
   what:
     ja: "『無防備都市』で脚本、『戦火のかなた』で助監督を務めた"
     en: "Co-wrote Rome, Open City and assisted on Paisan"
