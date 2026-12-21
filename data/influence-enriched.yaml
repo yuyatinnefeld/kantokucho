@@ -11,11 +11,9 @@
 
 - to: hamaguchi-ryusuke
   date: 2026-12-21
-  done: [john-cassavetes, eric-rohmer, kurosawa-kiyoshi, edward-yang, jean-renoir]
+  done: [john-cassavetes, eric-rohmer, kurosawa-kiyoshi, edward-yang, jean-renoir, ozu-yasujiro, naruse-mikio]
   open:
     - { from: robert-bresson, note: 「シネマトグラフ覚書」と感情を抜いた本読みを結ぶ記述が見つからない }
-    - { from: ozu-yasujiro, note: BFI の記事（bfi.org.uk/node/8108）を直接読めば足せるかもしれない }
-    - { from: naruse-mikio, note: 同上 }
     - { from: shinji-somai, note: 長回しとPASSIONの発言は見つけたが、出典の URL を確定できなかった }
 - to: quentin-tarantino
   date: 2026-12-21
@@ -202,8 +200,8 @@
   date: 2026-12-21
   done: []
   open:
-    - { from: luis-bunuel, note: Seville の記事は名前の列挙のみ。Film Comment・Sabzian の長いインタビューを読めば足せるかもしれない }
-    - { from: robert-bresson, note: 同上 }
+    - { from: luis-bunuel, note: Seville の記事（2018）は名前の列挙のみで作品名なし。Film Comment 2014 には言及なし。Sabzian の記事を読めば足せるかもしれない }
+    - { from: robert-bresson, note: 同上。Sabzian に「静かな映画作家」の評あり }
 - to: jacques-rivette
   date: 2026-12-21
   done: []
@@ -215,21 +213,17 @@
   date: 2026-12-21
   done: []
   open:
-    - { from: ken-loach, note: 影響元の列挙のみ。Irish Times のインタビューを読めば足せるかもしれない }
-    - { from: abbas-kiarostami, note: 同上 }
+    - { from: ken-loach, note: Irish Times（2018）はローチとリーを影響に挙げたという書き手の要約のみで、本人の引用・作品名なし。他の長いインタビューに当たる }
+    - { from: abbas-kiarostami, note: Irish Times に言及なし。出典は Wikipedia のみ }
     - { from: jean-pierre-dardenne, note: 同上 }
 - to: ang-lee
   date: 2026-12-21
-  done: [ingmar-bergman]
-  open:
-    - { from: ozu-yasujiro, note: BFI の6本に晩春が入っているか確認できず（検索では東京物語を好きな映画と述べた記事のみ）。BFI の記事を直接読む }
+  done: [ingmar-bergman, ozu-yasujiro, stanley-kubrick]
+  open: []
 - to: alfonso-cuaron
   date: 2026-12-21
-  done: []
-  open:
-    - { from: ozu-yasujiro, note: ROMAに小津を見る発言は確認できたが出典の URL を確定できず。次は nofilmschool や BFI のインタビュー }
-    - { from: robert-bresson, note: 映画に触れずにシネマトグラフ覚書を読み返した発言あり。出典の URL を確定できず }
-    - { from: federico-fellini, note: 題名への言及は批評側の読みのみで、本人の発言が見つからない }
+  done: [ozu-yasujiro, robert-bresson, federico-fellini]
+  open: []
 - to: alejandro-gonzalez-inarritu
   date: 2026-12-21
   done: [andrei-tarkovsky, werner-herzog, kurosawa-akira]
@@ -293,14 +287,832 @@
     - { from: andrei-tarkovsky, note: 同上 }
 - to: akinola-davies-jr
   date: 2026-12-21
-  done: []
-  open:
-    - { from: spike-lee, note: 4本とも Rough Draft Atlanta 以外で名指しの発言が見つからなかった。BFI Sight and Sound、Afrocritik のインタビュー全文を読む }
-    - { from: ousmane-sembene, note: 同上 }
-    - { from: djibril-diop-mambety, note: 同上 }
-    - { from: christopher-nolan, note: 同上 }
+  done: [spike-lee, ousmane-sembene, djibril-diop-mambety, christopher-nolan]
+  open: []
 - to: shinoda-masahiro
   date: 2026-12-21
   done: []
   open:
     - { from: ozu-yasujiro, note: 助監督を務めた事実を検索で確認できなかった。都留文科大学の聞き書き PDF 全文か日本語の評伝に当たる }
+- to: christopher-nolan
+  date: 2026-12-21
+  done: [nicolas-roeg]
+  open:
+    - { from: stanley-kubrick, note: インターステラーと2001年の記事は列挙・解説が中心で、本人の言葉を確定できなかった }
+    - { from: ridley-scott, note: 既存の Complex の記事以上の資料が見つからなかった }
+- to: denis-villeneuve
+  date: 2026-12-21
+  done: [alfred-hitchcock]
+  open:
+    - { from: ridley-scott, note: ブレードランナー2049の経緯は検索で出てこなかった }
+- to: koreeda-hirokazu
+  date: 2026-12-21
+  done: [naruse-mikio, ken-loach]
+  open:
+    - { from: hou-hsiao-hsien, note: The Skinny の記事の続き（侯孝賢が挙がるか）を確認できなかった。記事を直接読む }
+- to: francois-truffaut
+  date: 2026-12-21
+  done: [alfred-hitchcock]
+  open:
+    - { from: jean-renoir, note: 検索で黄金の馬車と製作会社名の資料が出なかった }
+- to: kurosawa-akira
+  date: 2026-12-21
+  done: [john-ford]
+  open: []
+- to: john-woo
+  date: 2026-12-21
+  done: [chang-cheh, sam-peckinpah]
+  open: []
+- to: james-cameron
+  date: 2026-12-21
+  done: [stanley-kubrick]
+  open:
+    - { from: ridley-scott, note: エイリアン2と結びつく発言が検索で出なかった }
+- to: claire-denis
+  date: 2026-12-21
+  done: [wim-wenders, jim-jarmusch]
+  open: []
+- to: lilly-wachowski
+  date: 2026-12-21
+  done: [oshii-mamoru]
+  open:
+    - { from: stanley-kubrick, note: 2001年との結びつきは弱い記事が1本のみ。本人の発言なし }
+- to: lindsay-anderson
+  date: 2026-12-21
+  done: [jean-vigo]
+  open:
+    - { from: john-ford, note: アバウト・ジョン・フォードの資料が検索で出なかった }
+- to: ethan-coen
+  date: 2026-12-21
+  done: [preston-sturges]
+  open: []
+- to: miyazaki-hayao
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: kurosawa-akira, note: Far Out の2本のリストが食い違い、七人の侍が一番という記述も原典で確認できなかった }
+- to: pier-paolo-pasolini
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: carl-theodor-dreyer, note: 検索でスタックのインタビューが出なかった。scrapsfromtheloft の原文を読む }
+    - { from: mizoguchi-kenji, note: 同上 }
+    - { from: charlie-chaplin, note: 同上 }
+- to: jonas-poher-rasmussen
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ari-folman, note: A.V. Club の記事が検索で出なかった。直接読む }
+    - { from: joshua-oppenheimer, note: 同上 }
+    - { from: joachim-trier, note: 同上 }
+- to: alfred-hitchcock
+  date: 2026-12-21
+  done: [henri-georges-clouzot]
+  open:
+    - { from: f-w-murnau, note: 最後の人とUFA時代の資料が検索で出なかった。BFI の記事を直接読む }
+    - { from: fritz-lang, note: 同上 }
+- to: brian-de-palma
+  date: 2026-12-21
+  done: [alfred-hitchcock]
+  open:
+    - { from: orson-welles, note: 市民ケーンを見て夢中になったという Wikipedia の一文のみ }
+- to: woody-allen
+  date: 2026-12-21
+  done: [ingmar-bergman, federico-fellini]
+  open: []
+- to: wes-anderson
+  date: 2026-12-21
+  done: [satyajit-ray]
+  open:
+    - { from: jacques-tati, note: プレイタイムなど作品との結びつきが検索で出なかった。The Independent の記事を直接読む }
+- to: aki-kaurismaki
+  date: 2026-12-21
+  done: [ozu-yasujiro, charlie-chaplin]
+  open:
+    - { from: robert-bresson, note: 枯れ葉の批評に名が出るのみで、本人の発言・作品が確認できなかった }
+- to: chloe-zhao
+  date: 2026-12-21
+  done: [wong-kar-wai]
+  open:
+    - { from: terrence-malick, note: 「最初に人生を変えた」の発言は既存の出典どおりで、作品名・受け継いだ中身が見つからない }
+    - { from: werner-herzog, note: 同上 }
+- to: cameron-crowe
+  date: 2026-12-21
+  done: [billy-wilder]
+  open:
+    - { from: howard-hawks, note: Paste の記事に当たる検索結果が出なかった }
+    - { from: francois-truffaut, note: 同上 }
+- to: alice-rohrwacher
+  date: 2026-12-21
+  done: [roberto-rossellini, ermanno-olmi]
+  open:
+    - { from: pier-paolo-pasolini, note: アラビアンナイトについての発言が検索で確認できなかった }
+- to: carla-simon
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: carlos-saura, note: 既存の出典（11 Polaroids）以上の資料なし。BFI Sight and Sound のインタビュー全文に当たる }
+    - { from: victor-erice, note: 同上 }
+    - { from: maurice-pialat, note: Film Comment の一文のみ。本人の発言が見つからない }
+- to: josh-safdie
+  date: 2026-12-21
+  done: [martin-scorsese]
+  open:
+    - { from: john-cassavetes, note: 「神でヒーロー」は二次記事のみ。原典のインタビューに当たる }
+    - { from: sidney-lumet, note: 狼たちの午後がアンカット・ダイヤモンドに繋がる発言が見つからない }
+- to: benny-safdie
+  date: 2026-12-21
+  done: [martin-scorsese]
+  open:
+    - { from: john-cassavetes, note: 同上 }
+    - { from: sidney-lumet, note: 同上 }
+- to: bela-tarr
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: rainer-werner-fassbinder, note: Art Press の本人発言は既存どおり。作品に結びつく資料が見つからない }
+    - { from: john-cassavetes, note: 第一作の前に見ていないと否定した記述があるが、作品名が資料間で食い違い、出典も未確認 }
+- to: apichatpong-weerasethakul
+  date: 2026-12-21
+  done: [abbas-kiarostami, oshima-nagisa, chantal-akerman]
+  open: []
+- to: todd-haynes
+  date: 2026-12-21
+  done: [douglas-sirk]
+  open: []
+- to: tian-zhuangzhuang
+  date: 2026-12-21
+  done: [fei-mu]
+  open:
+    - { from: wu-tianming, note: 検索していない }
+- to: wang-bing
+  date: 2026-12-21
+  done: [andrei-tarkovsky]
+  open:
+    - { from: pier-paolo-pasolini, note: Brooklyn Rail 原文を確認できず、既存の出典以上の内容がない }
+- to: terence-davies
+  date: 2026-12-21
+  done: [gene-kelly, stanley-donen]
+  open: []
+- to: taika-waititi
+  date: 2026-12-21
+  done: [andrei-tarkovsky]
+  open: []
+- to: shohei-imamura
+  date: 2026-12-21
+  done: [ozu-yasujiro, kawashima-yuzo]
+  open: []
+- to: edward-yang
+  date: 2026-12-21
+  done: [michelangelo-antonioni]
+  open: []
+- to: lotte-reiniger
+  date: 2026-12-21
+  done: [paul-wegener]
+  open:
+    - { from: georges-melies, note: 特殊効果の映画に夢中になったという記述のみで、作品名・受け継いだものが見つからない }
+- to: cj-obasi
+  date: 2026-12-21
+  done: [souleymane-cisse, kurosawa-akira, david-lynch]
+  open: []
+- to: victor-kossakovsky
+  date: 2026-12-21
+  done: [andrei-tarkovsky, alexander-sokurov]
+  open: []
+- to: sono-sion
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: fukasaku-kinji, note: Four Three Film のインタビューは短く、作品名・受け継いだものの記述がない }
+    - { from: rainer-werner-fassbinder, note: 一番好きで多作を真似するという既存の出典以上の資料が出なかった }
+- to: satyajit-ray
+  date: 2026-12-21
+  done: [jean-renoir, vittorio-de-sica]
+  open: []
+- to: park-chan-wook
+  date: 2026-12-21
+  done: [alfred-hitchcock, kim-ki-young]
+  open: []
+- to: pedro-almodovar
+  date: 2026-12-21
+  done: [luis-bunuel, roberto-rossellini]
+  open: []
+- to: paolo-sorrentino
+  date: 2026-12-21
+  done: [federico-fellini]
+  open:
+    - { from: martin-scorsese, note: 検索結果にスコセッシへの言及がなかった }
+- to: pawel-pawlikowski
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: robert-bresson, note: ブレッソンとの比較を予想する発言のみで、作品名・受け継いだものが見つからない }
+    - { from: carl-theodor-dreyer, note: 批評側の指摘のみで、本人の発言が見つからない }
+- to: robert-eggers
+  date: 2026-12-21
+  done: [ingmar-bergman]
+  open:
+    - { from: stanley-kubrick, note: ザ・ウィッチ等と結びつく本人の発言が見つからない。Filmmaker Magazine の対談を直接読む }
+- to: ozu-yasujiro
+  date: 2026-12-21
+  done: [leo-mccarey]
+  open:
+    - { from: ernst-lubitsch, note: 小津自身の発言が見つからない。結びつける資料が検索で出なかった }
+- to: sean-baker
+  date: 2026-12-21
+  done: [ken-loach, francois-truffaut]
+  open: []
+- to: ryan-coogler
+  date: 2026-12-21
+  done: [spike-lee, kurosawa-akira]
+  open: []
+- to: sergei-eisenstein
+  date: 2026-12-21
+  done: [lev-kuleshov]
+  open:
+    - { from: d-w-griffith, note: イントレランスを失敗した試みと見た論はあるが、出典の URL を確定できなかった }
+- to: payal-kapadia
+  date: 2026-12-21
+  done: [chantal-akerman, agnes-varda]
+  open: []
+- to: oshima-nagisa
+  date: 2026-12-21
+  done: [jean-luc-godard]
+  open:
+    - { from: masumura-yasuzo, note: 助監督を務めた記述が検索で確認できなかった }
+- to: lars-von-trier
+  date: 2026-12-21
+  done: [andrei-tarkovsky, carl-theodor-dreyer]
+  open: []
+- to: lee-chang-dong
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: john-cassavetes, note: 検索で本人の発言が出なかった。MUBI Notebook・Film Comment のインタビュー全文に当たる }
+    - { from: robert-bresson, note: 同上 }
+- to: kim-jee-woon
+  date: 2026-12-21
+  done: [jean-pierre-melville]
+  open:
+    - { from: john-cassavetes, note: 検索で言及が出なかった }
+- to: m-night-shyamalan
+  date: 2026-12-21
+  done: [spike-lee, alfred-hitchcock]
+  open: []
+- to: mike-leigh
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-renoir, note: レイ・ルノワールを影響とするのは批評家（Carney）の記述のみ。Criterion の A Sit-Down with Mike Leigh を読む }
+    - { from: satyajit-ray, note: 同上 }
+- to: marco-bellocchio
+  date: 2026-12-21
+  done: [luis-bunuel]
+  open:
+    - { from: jean-vigo, note: 操行ゼロとの比較は当時のフランスの批評のみ。本人の発言が見つからない。Cahiers 1965 のインタビューに当たる }
+- to: matteo-garrone
+  date: 2026-12-21
+  done: [roberto-rossellini]
+  open:
+    - { from: nanni-moretti, note: 賞（サッケル・ドーロ）の縁のみで、影響の発言が見つからない }
+- to: mike-mills
+  date: 2026-12-21
+  done: [federico-fellini, istvan-szabo]
+  open: []
+- to: susanne-bier
+  date: 2026-12-21
+  done: [lars-von-trier, thomas-vinterberg]
+  open: []
+- to: curry-barker
+  date: 2026-12-21
+  done: [ari-aster, jordan-peele, zach-cregger]
+  open: []
+- to: neo-sora
+  date: 2026-12-21
+  done: [edward-yang, hamaguchi-ryusuke]
+  open: []
+- to: ritesh-batra
+  date: 2026-12-21
+  done: [satyajit-ray]
+  open:
+    - { from: abbas-kiarostami, note: 名前を挙げる発言のみで、作品・受け継いだものが見つからない }
+- to: abdellatif-kechiche
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-renoir, note: "Slate の記事が403で開けず、具体的な作品・内容を確認できなかった。次に当たる: Frodon の同記事（アーカイブ版）、ケシシュ本人のインタビュー、Cahiers du cinéma。" }
+- to: abderrahmane-sissako
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrei-tarkovsky, note: "検索の要約のみで原典を開けず出典を確定できなかった。シサコの短編『オクトーバー』には『アンドレイ・ルブリョフ』を直接参照する場面があると評されている。バラが指を刺し、白黒画…を手掛かりに原典へ" }
+- to: aditya-assarat
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: apichatpong-weerasethakul, note: "検索の要約のみで原典を開けず出典を確定できなかった。MUBI Notebook の評者は『ワンダフル・タウン』を「ツァイ・ミンリャン、とりわけアピチャッポンの明らかな影響下…を手掛かりに原典へ" }
+- to: adoor-gopalakrishnan
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ritwik-ghatak, note: "Onmanorama の再読でも既存の内容（プネーでの教え子）以上は無し。ガタックの作品名や受け継いだ中身が出る資料が未確認。次に当たる資料: アドゥールの評伝/FTII時代の回想、Cinema of Adoor Gopalakrishnan 関連書籍。" }
+    - { from: satyajit-ray, note: "Onmanorama では『大地のうた』が教科書だったという以上の具体（どの技法か、自作のどれに出るか）は出ない。次に当たる資料: アドゥール本人の長尺インタビュー、Ray 影響を論じた批評。" }
+- to: agnes-varda
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jacques-demy, note: "検索の要約のみで原典を開けず出典を確定できなかった。ヴァルダが選んだ好きな50本には、ドゥミの『ロシュフォールの恋人たち』『ロバと王女』『都会の一室』の3本が入っている。記…を手掛かりに原典へ" }
+- to: agnieszka-holland
+  date: 2026-12-21
+  done: [andrzej-wajda]
+  open: []
+- to: alain-gomis
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ozu-yasujiro, note: "UAL の章のPDFは本文抽出できず内容未確認。検索要約では『生れてはみたけれど』『おはよう』との比較とあるが、開いて確認できていないため書かない。次に当たる資料: Sendra & Green の章を直接読む、Centre Pompidou の Gomis 記事。" }
+    - { from: sergei-eisenstein, note: "Blavity の記事は取得しても本文が出ず、検索でも Gomis が Eisenstein に触れる箇所を確認できなかった。次に当たる資料: Blavity 2013 インタビュー全文、Cineuropa の Gomis インタビュー。" }
+- to: alain-tanner
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: lindsay-anderson, note: "関係の記述が影響の中身として弱い。アンダーソンは『オー・ドリームランド』が最初の上映プログラムに入ったフリー・シネマの共同創設者で、宣言文の大半を書いた。…を手掛かりに原典へ" }
+- to: albert-serra
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: luis-bunuel, note: "検索の要約のみで原典を開けず出典を確定できなかった。セラはブニュエルを、他の監督の直接の痕跡が見つからない独創性と、その姿勢ゆえに称え、「ブニュエルほど独創的でありたい」と…を手掛かりに原典へ" }
+- to: alex-garland
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrei-tarkovsky, note: "検索の要約のみで原典を開けず出典を確定できなかった。批評家ヴィシネヴェツキーは、『アナイアレイション』のシマーを『ストーカー』のゾーンに重ね、廃墟と水没した家、水草の繁茂す…を手掛かりに原典へ" }
+    - { from: stanley-kubrick, note: "/Film の出典を今回読んでおらず、既存以上の中身（作品・受け継いだもの）を確認できていない。次に当たる資料: Garland の SF 4本に触れたインタビュー原典。" }
+- to: alexander-kluge
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: fritz-lang, note: "検索の要約のみで原典を開けず出典を確定できなかった。1958年にアドルノの紹介でラングと出会い、クルーゲは『大いなる神秘 王城の掟』(1959)で助手を務めたとされる。…を手掛かりに原典へ" }
+- to: alexander-payne
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: kurosawa-akira, note: "検索の要約のみで原典を開けず出典を確定できなかった。ペインは、歴史と文学を学んでいたときに『七人の侍』を観て映画学校へ進む一因になったと語り、劇場を出るとき自分はこの水準に…を手掛かりに原典へ" }
+- to: alexander-sokurov
+  date: 2026-12-21
+  done: [andrei-tarkovsky]
+  open: []
+- to: amat-escalante
+  date: 2026-12-21
+  done: [carlos-reygadas]
+  open: []
+- to: amos-poe
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-luc-godard, note: "検索の要約のみで原典を開けず出典を確定できなかった。ポーの『Unmade Beds』(1976)は、ヌーヴェルヴァーグ、とりわけ『勝手にしやがれ』に強く影響されたと記されて…を手掛かりに原典へ" }
+- to: andrei-tarkovsky
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: mikhail-romm, note: "Wikipedia(Romm)は教え子としてタルコフスキーを挙げるだけで、作品や受け継いだ中身は出ない。次はタルコフスキー本人のロンム回想（Sculpting in Time）や評伝(Johnson & Petrie)、卒業作『ローラーとバイオリン』(1961)の資料。" }
+- to: andrey-zvyagintsev
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrei-tarkovsky, note: "az-film.comは503で開けず、検索でも本人がどの作品を挙げたか確認できなかった。次は同インタビューの再取得、Cannes 2018の審査員インタビュー、BFI『The Tarkovsky legacy』。" }
+- to: angela-schanelec
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: thomas-arslan, note: "検索の要約のみで原典を開けず出典を確定できなかった。シャネレクは1992年にアルスランの中編『Im Sommer』で助監督を務め、同年の自作の短編はアルスラン作品の要素を取…を手掛かりに原典へ" }
+- to: ann-hui
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: patrick-tam, note: "SCMPは403で開けず、作品名・中身を確認できなかった。次はSCMP記事の再取得、ホイ本人のTVB時代のインタビュー、Hong Kong New Wave関連の書籍。" }
+- to: anocha-suwichakornpong
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: apichatpong-weerasethakul, note: "検索の要約のみで原典を開けず出典を確定できなかった。インタビューでアノーチャは、アピチャッポンと比べられるのは光栄で、『トロピカル・マラディ』が一番好きだと語る一方、作品を…を手掛かりに原典へ" }
+- to: anthony-minghella
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: federico-fellini, note: "HuffPost の原文は「『青春群像』を発見したことを覚えている」だけで、何が受け継がれたかの記述がない。次は Minghella on Minghella や BFI/Criterion 等の長い本人インタビュー。" }
+- to: anurag-kashyap
+  date: 2026-12-21
+  done: [guru-dutt]
+  open: []
+- to: aoyama-shinji
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hasumi-shigehiko, note: "検索では蓮實側が「在学中の授業での関わりはほとんど覚えていない、本格的な交流は卒業後（ダニエル・シュミットの助監督の頃）」と語る文春オンライン記事が出た（bunshun.jp/articles/-/79068 系、未精読）。作品単位の継承は未確認。次は『ユリイカ』青山真治特集号、青山自身の著書『ホテル・クロニクルズ』『宮崎から東京への電車の中で』。" }
+- to: ari-aster
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ingmar-bergman, note: "Criterion のリストは403で直接開けず。検索要約では『叫びとささやき』を撮影隊に見せ苦痛についての映画と語るとあるが、原文未確認。次に当たる資料: Criterion の Aster Top 10 原文（ブラウザ）、『ヘレディタリー』制作インタビュー。" }
+    - { from: mizoguchi-kenji, note: "Criterion のリストは403で直接開けず、既存以上の内容を確認できない。次に当たる資料: Criterion 原文、『ミッドサマー』『ボーはおそれている』の制作インタビューで溝口に触れる箇所。" }
+- to: ari-folman
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: stanley-kubrick, note: "検索の要約のみで原典を開けず出典を確定できなかった。フォルマンはキューブリックを「史上最高の監督」と呼ぶ。『コングレス未来学会議』は『博士の異常な愛情』へのオマージュを含み…を手掛かりに原典へ" }
+- to: arie-esiri
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hou-hsiao-hsien, note: "Guardian Nigeria は403で開けず、既存以上の内容を確認できない。次に当たる資料: Esiri兄弟の『Eyimofe』公開時インタビュー（Film Comment、Variety 等）。" }
+    - { from: abderrahmane-sissako, note: "Guardian Nigeria は403で開けず、既存以上の内容を確認できない。次に当たる資料: 『Eyimofe』公開時のインタビュー（Sight and Sound、Variety 等）でシサコの作品名に触れる箇所。" }
+- to: arturo-ripstein
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: luis-bunuel, note: "『皆殺しの天使』の撮影に18歳で通ったとのFilm Quarterlyインタビューが検索で出たが原文は未確認。既存の「助監督」は異説が多い（本人は助手ではなかったと主張、との報告あり）ので既存 what の見直しを推奨。『純潔の城』と『皆殺しの天使』を比べるFIPRESCIの記述も未確認。次は Film Quarterly 1999 のインタビュー、Academy Oral History、Criterion Channel の本人解説。" }
+- to: asghar-farhadi
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ingmar-bergman, note: "Screen Daily ではベルイマンを学生時代に見たとあるだけで作品名は出ない。次に当たる資料: ファルハーディーの長尺インタビュー（『ある過去のてがかり』『別離』期）で『ある結婚の風景』等に触れる箇所。" }
+    - { from: vittorio-de-sica, note: "Screen Daily ではデ・シーカとフェリーニに刺激を受けたとあるだけで作品名・中身は出ない。次に当たる資料: ファルハーディーが『自転車泥棒』等に言及するインタビュー。" }
+- to: atom-egoyan
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: david-cronenberg, note: "Playback と Take One（Egoyan–Cronenberg 対談）にメンターという言及があるが、403/未取得で作品単位の中身は確認できず。次は Take One 対談の PDF（takeone.athabascau.ca）と Canadian Encyclopedia『スウィート ヒアアフター』項。" }
+- to: audrey-diwan
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-pierre-dardenne, note: "検索の要約のみで原典を開けず出典を確定できなかった。ディワンは『あのこと』の主演アナマリア・ヴァルトロメイに参考作として『ロゼッタ』を見せたと語り、身体が重いか軽いか、地面…を手掛かりに原典へ" }
+    - { from: luc-dardenne, note: "検索の要約のみで原典を開けず出典を確定できなかった。ディワンは『あのこと』の主演アナマリア・ヴァルトロメイに参考作として『ロゼッタ』を見せたと語り、身体が重いか軽いか、地面…を手掛かりに原典へ" }
+- to: av-rockwell
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: spike-lee, note: "検索の要約のみで原典を開けず出典を確定できなかった。ロックウェルを紹介するウィキペディアは、彼女に影響を与えた作品として『クルックリン』『ドゥ・ザ・ライト・シング』を挙げて…を手掛かりに原典へ" }
+    - { from: martin-scorsese, note: "検索の要約のみで原典を開けず出典を確定できなかった。ロックウェルを紹介するウィキペディアは、彼女に影響を与えた作品の一つに『グッドフェローズ』を挙げている。どの要素が受け継…を手掛かりに原典へ" }
+- to: bahram-beyzai
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: kurosawa-akira, note: "検索の要約のみで原典を開けず出典を確定できなかった。Reverse Shot は、黒澤をベイザイにとって最も重要な影響と評し、『Gharibeh va Meh』のぬかるんだ…を手掛かりに原典へ" }
+- to: barry-levinson
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: federico-fellini, note: "メル・ブルックスに『青春群像』みたいだと言われ『ダイナー』を書いたが、観たのは書いた後、との報告が検索で出た（TCM の The Big Idea: Diner、Television Academy インタビュー。未精読）。Far Out 側は『アマルコルド』を作り出された現実と評すのみ。次は TCM 記事と Television Academy インタビュー全文。" }
+- to: baz-luhrmann
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: federico-fellini, note: "THR の列挙が本人の言葉か確認できず。dinnerpartydownload の Chattering Class で Luhrmann がフェリーニのサウンドトラック（ニーノ・ロータ）に触れるが作品名なし（未精読）。次は同インタビュー全文と『ムーラン・ルージュ』制作時の発言。" }
+- to: benh-zeitlin
+  date: 2026-12-21
+  done: [emir-kusturica]
+  open: []
+- to: bernardo-bertolucci
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: pier-paolo-pasolini, note: "検索の要約のみで原典を開けず出典を確定できなかった。BFIの論考は、ベルトルッチがパゾリーニから、様式化された静止的な人物像、パン、反復と変奏のパターンを受け継ぎ、パゾリー…を手掛かりに原典へ" }
+    - { from: jean-luc-godard, note: "検索の要約のみで原典を開けず出典を確定できなかった。BFIの論考は、『革命前夜』が『女は女である』の上映場面を含むなどゴダールを公然と借りており、顔のクローズアップにはゴダ…を手掛かりに原典へ" }
+- to: bertrand-tavernier
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-pierre-melville, note: "検索の要約のみで原典を開けず出典を確定できなかった。タヴェルニエは『モラン神父』で助監督に就いた。過酷な現場だったが、そこで粘り強さ、厳格さ、手段の節約を学んだとCNCは記…を手掛かりに原典へ" }
+- to: bette-gordon
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: alfred-hitchcock, note: "検索の要約のみで原典を開けず出典を確定できなかった。ゴードンは、ヒッチコックの「執着的な」性質に惹かれたと語り、『めまい』『裏窓』『見知らぬ乗客』を挙げている。…を手掛かりに原典へ" }
+- to: bi-gan
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrei-tarkovsky, note: "検索の要約のみで原典を開けず出典を確定できなかった。畢贛は大学1年で『ストーカー』を見た。最初は退屈で1日数分しか見られなかったが、見終えたとき、自分が撮りたい映画がわかっ…を手掛かりに原典へ" }
+- to: billy-wilder
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ernst-lubitsch, note: "BFIの記事は「ルビッチならどうする？」の札と、師であり友人だったことまでしか書かない。作品名と受け継いだ中身は未確認。次は Wilder 本人のインタビュー集（Conversations with Wilder, Crowe）や Wilder の Lubitsch 追悼記事を当たる。" }
+- to: bohdan-slama
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jiri-menzel, note: "検索の要約のみで原典を開けず出典を確定できなかった。シュラーマはメンツェルの学生で、のち同僚になった。『厳重に監視された列車』を天才的な映画と呼び、『わが小さな村』にも苦味…を手掛かりに原典へ" }
+- to: brillante-mendoza
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: lino-brocka, note: "Preen は取得できず（403）、既存の出典以上は確認できなかった。次は Mendoza が Brocka の美術・現場で働いた時期のインタビュー、Inquirer / Rappler の記事、Cinema Rehearsal 関連資料。" }
+- to: bruce-beresford
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: alf-sjoberg, note: "Criterion のリストは取得できず（403）、既存の出典以上は確認できなかった。次は Criterion のページをブラウザで直接確認、Beresford の自伝 Josh Hartnett Definitely Wants to Do This や Sjöberg 作品への言及を探す。" }
+- to: bruno-dumont
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: robert-bresson, note: "New Left Review は Bresson を中心的な影響と書き、非職業俳優の共通点に触れるが、作品名は挙げない。次は Dumont の Cahiers du Cinéma / Criterion 等のインタビュー、Hadewijch と Au hasard Balthazar / Mouchette の比較批評。" }
+- to: carlos-reygadas
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrei-tarkovsky, note: "Cannes 2025 インタビューは作品名を挙げず、既存の出典以上の中身を確認できない。次に当たる資料: Bright Lights 2007（403で未確認）、Senses of Cinema『Carnal Spirituality』（Tiago de Luca）。" }
+    - { from: robert-bresson, note: "Cannes 2025 は特別な思いがあると語るのみで作品名は無い。次に当たる資料: Bright Lights 2007 の Reygadas インタビュー（403で未確認）、Senses of Cinema の Reygadas 論、『静かな光』評（Film Comment）。" }
+- to: carlos-saura
+  date: 2026-12-21
+  done: [luis-bunuel]
+  open: []
+- to: carlos-vermut
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: pedro-almodovar, note: "Cineuropa は取得できず（403）、既存の出典以上は確認できなかった。次は Vermut の Diamond Flash / Magical Girl 公開時のインタビュー（Sight & Sound, El País など）。" }
+- to: celine-sciamma
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: chantal-akerman, note: "『ジャンヌ・ディエルマン』は繰り返し見返して物語を進める助けにするとの発言がCapricciの資料に出るとの検索要約のみで、原典未確認。次はBFI Sight and Sound の Sciamma 寄稿と Capricci DP_DIELMAN_DEF.pdf を直接読む。" }
+    - { from: david-lynch, note: "既存のEmpire記事以上の作品ごとの受け継ぎは見つからず（記事はfetch不可・402）。次はBFI Dream Palaces（Cinema Utopia）、Film Comment 2019 Taubin インタビュー。" }
+- to: chaitanya-tamhane
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: alfonso-cuaron, note: "検索の要約のみで原典を開けず出典を確定できなかった。タムハネは、『ROMA／ローマ』の撮影のほか、グレーディングと音のミックスにも立ち会った。そこで学んだこととして、企画の…を手掛かりに原典へ" }
+- to: chang-tso-chi
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hou-hsiao-hsien, note: "検索の要約のみで原典を開けず出典を確定できなかった。『悲情城市』で侯孝賢の助監督を務めた経験は、その後の俳優との向き合い方に深く影響したとされ、俳優とスタッフへの敬意を学ん…を手掛かりに原典へ" }
+    - { from: yim-ho, note: "検索せず未調査。次は張作驥の台北時報2008インタビュー、金馬影展の人物資料、嚴浩作品での助監督作品名。" }
+- to: chantal-akerman
+  date: 2026-12-21
+  done: [jean-luc-godard]
+  open:
+    - { from: robert-bresson, note: "アケルマン自身がブレッソンの具体作品から何を受け継いだかを述べた原典は見つからず（Far Outは『ムシェット』を好んだとのみ）。次はBrenez「pajama interview」(LOLA 2012)全文。" }
+- to: chen-kaige
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: xie-fei, note: "TIFF の座談会が師弟関係を述べるのみで、受け継いだ中身は未確認。次は Ni Zhen『Memoirs from the Beijing Film Academy』（Duke UP）、陳凱歌の自伝『私の紅衛兵時代』、謝飛のインタビュー。" }
+- to: chloe-domont
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrey-zvyagintsev, note: "Letterboxd Journal は403で読めず、検索でもドモントが『ラブレス』に触れた発言を確認できなかった。次は Letterboxd 記事の本文、DGA Q&A、Filmmaker Magazine『Risk On』。" }
+- to: christian-petzold
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: alfred-hitchcock, note: "検索の要約のみで原典を開けず出典を確定できなかった。ペッツォルトは、『めまい』があるから当初『あの日のように抱きしめて』を撮る気がなかったと語り、ファロッキの提案で、キム・…を手掛かりに原典へ" }
+- to: chung-mong-hong
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: edward-yang, note: "鐘孟宏本人がヤンに触れたインタビューが英語圏の検索で見つからなかった。次は中国語圏の取材（金馬映画祭、聯合報など）、Festival des 3 Continents の作品解説。" }
+- to: ciro-guerra
+  date: 2026-12-21
+  done: [glauber-rocha]
+  open: []
+- to: clara-law
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ozu-yasujiro, note: "検索の要約のみで原典を開けず出典を確定できなかった。ローは、香港で落ち込んでいた時期に『東京物語』を繰り返し観たと語り、「詩のように美しく作られた映画」と呼んでいる。ただし…を手掛かりに原典へ" }
+- to: claude-chabrol
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: alfred-hitchcock, note: "ロメールとの共著『Hitchcock』(1957) は確認できたが、『美しきセルジュ』と『疑惑の影』の結びつきを示す出典は未確認（Wikipedia記述のみ）。次は『Hitchcock: The First Forty-Four Films』の序文、シャブロルの自伝『Et pourtant je tourne』、Cahiers のインタビュー。" }
+- to: clint-eastwood
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: sergio-leone, note: "検索の要約のみで原典を開けず出典を確定できなかった。イーストウッドは『許されざる者』の最後に「セルジオとドンへ」と捧げ、師と仰ぐレオーネ（1989年没）とドン・シーゲル（1…を手掛かりに原典へ" }
+- to: coralie-fargeat
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: darren-aronofsky, note: "ファルジャが『レクイエム・フォー・ドリーム』やアロノフスキーを挙げたインタビューは未確認。批評家の比較のみ。次は BFI『The Substance influences』、Inverse・Screen Daily・Dread Central のインタビュー本文。" }
+- to: corneliu-porumboiu
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hong-sang-soo, note: "ScreenAnarchy 2013 は『大きな影響』と語るだけで、作品名・受け継いだ中身はない。次は Porumboiu の Cahiers/Film Comment 等のインタビューでホン・サンスに触れた箇所。" }
+- to: costa-gavras
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: rene-clement, note: "DGAのプロフィールは助監督歴のみ確認。『最大の技術的教え』との発言は検索要約にあるが、DGA訪談ページでは確認できず。次はDGA Visual History訪談の全文、AV Club訪談。" }
+    - { from: jacques-demy, note: "ヌーヴェルヴァーグのカメラの使い方を学んだとの発言は検索要約のみで原典未確認。次はDGA Visual History訪談全文とCostaGavrasの仏語訪談。" }
+- to: cristian-mungiu
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: krzysztof-kieslowski, note: "Variety 2008 は名を挙げるが、『デカローグ』は各話で何かを証明しなければならない点が問題と批判的に語り、受け継いだ中身は確認できず。Phoenix 2008 インタビュー Part 2 に質問があるが回答は未確認。次はその全文。" }
+- to: damien-chazelle
+  date: 2026-12-21
+  done: [jacques-demy]
+  open: []
+- to: dani-kouyate
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: gaston-kabore, note: "師弟関係以外に作品レベルの記述が見つからず。次は Kouyaté のインタビュー（Africultures、FESPACO 資料）。" }
+- to: danny-boyle
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: nicolas-roeg, note: "検索の要約のみで原典を開けず出典を確定できなかった。ボイルはローグの『パフォーマンス』から『ベッド・タイミング』にかけての時期を挙げ、『美しき冒険旅行』『赤い影』などを驚く…を手掛かりに原典へ" }
+    - { from: martin-scorsese, note: "検索せず未調査。次はTIME掲載のBoyle発言（Goodfellas）と『トレインスポッティング』評伝。" }
+- to: dariush-mehrjui
+  date: 2026-12-21
+  done: [robert-bresson]
+  open: []
+- to: david-cronenberg
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ingmar-bergman, note: "検索の要約のみで原典を開けず出典を確定できなかった。クローネンバーグは『狼の時刻』を「悪夢のような美しい映画」と評し、『ザ・フライ』との関連を語っているとされる（詳細は要原…を手掛かりに原典へ" }
+    - { from: federico-fellini, note: "既存の『道』以上の中身は見つからず。次はCronenberg on Cronenberg（Rodley）、Far Out記事の原典。" }
+- to: david-lowery
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: terrence-malick, note: "検索の要約のみで原典を開けず出典を確定できなかった。ローリーは『セインツ』が1970年代アメリカ映画を意識したものだと認め、『地獄の逃避行』との比較も影響の事実として受け止…を手掛かりに原典へ" }
+    - { from: claire-denis, note: "既存のThe List記事（光の温かさ）以上は見つからず。次はList記事の全文、Lowery『Ain't Them Bodies Saints』撮影のBradford Young訪談。" }
+- to: david-michod
+  date: 2026-12-21
+  done: [francis-ford-coppola]
+  open: []
+- to: dea-kulumbegashvili
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: andrei-tarkovsky, note: "BFI S&S は幼少期にタルコフスキー作品を偶然観て魅了された回想のみで、作品名なし。次は Beginning 公開時のインタビュー（Film Comment、Sight and Sound）。" }
+- to: derek-cianfrance
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: john-cassavetes, note: "検索の要約のみで原典を開けず出典を確定できなかった。シアンフランスは『こわれゆく女』を再見して、狂った女の話に見えた主人公が実は唯一まともな人物だったと気づいたと語る。『ブ…を手掛かりに原典へ" }
+- to: desiree-akhavan
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: woody-allen, note: "検索の要約のみで原典を開けず出典を確定できなかった。アクバンは『アプロプリエイト・ビヘイビア』を「ゲイ版『アニー・ホール』」と語り、二人が別れると最初から分かる構成が気に入…を手掛かりに原典へ" }
+    - { from: agnes-varda, note: "検索でヴァルダとの関連を述べた出典は見つからず。次はThe National記事の全文と、Akhavanのフェイバリット映画リスト。" }
+- to: diao-yinan
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hou-hsiao-hsien, note: "検索ではディアオ本人がホウに言及するインタビューは見つからず（Filmmaker誌ではボーティカー、ホークス、フォードを挙げる）。次は NYRB 原文と Film Comment 2019 インタビュー全文。" }
+- to: dominga-sotomayor
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jafar-panahi, note: "IONCINEMA 2019 は映画学校時代にバルディビアで『鏡』に強い印象を受けたと語るのみで、自作への受け継ぎは書かれていない。次は BFI S&S・Film Comment・The Film Stage のインタビュー。" }
+- to: elia-suleiman
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ozu-yasujiro, note: "『東京物語』に関する直接の発言は検索では確認できず（Doha Film Institute のカメラ位置の引用は話者不明）。次はDoha Film Institute press、Gulf Times、Cineaste 2003訪談。" }
+    - { from: hou-hsiao-hsien, note: "ホウの具体作品名は確認できず。次はFilmmaker Magazine記事(p=18141)全文、Doha Film Instituteの対談書き起こし。" }
+- to: emir-kusturica
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: federico-fellini, note: "検索の要約のみで原典を開けず出典を確定できなかった。クストリッツァは1993年の発言で、『道』を観て衝撃を受けたと語っている。…を手掛かりに原典へ" }
+    - { from: stanley-kubrick, note: "検索要約では、キューブリックの映画が偉大な芸術は可能と確信させたとの発言のみで、作品名は未確認。次はJane Cornwell訪談PDFの全文とCineuropa訪談。" }
+- to: frank-darabont
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: stanley-kubrick, note: "検索の要約のみで原典を開けず出典を確定できなかった。ダラボンは『ミスト』が自作と作風が違う理由を問われ、以前の自分は「キューブリック気取り」で、時間をかけて一枚一枚の画を完…を手掛かりに原典へ" }
+    - { from: danny-boyle, note: "検索の要約のみで原典を開けず出典を確定できなかった。ダラボンは『28日後...』を見て感嘆し、ボイルに刺激を受けたと語っている。『ミスト』では監督としての従来のやり方を捨て…を手掛かりに原典へ" }
+- to: fukada-koji
+  date: 2026-12-21
+  done: [eric-rohmer]
+  open:
+    - { from: naruse-mikio, note: "Cannes 2016 interview only has the 'what would Naruse do' line, no film named. Next: Fukada interviews on Naruse (e.g. Kinema Junpo, Tokyo FILMeX, Cahiers du Cinema), his Naruse retrospective comments." }
+- to: gaspar-noe
+  date: 2026-12-21
+  done: [stanley-kubrick]
+  open:
+    - { from: jean-eustache, note: "Not searched beyond existing BFI poll entry. Next: Noé interviews on Eustache (Cahiers, Criterion), Love (2015) coverage." }
+- to: greta-gerwig
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: eric-rohmer, note: "検索の要約のみで原典を開けず出典を確定できなかった。ガーウィグは、若い男が女性に自信たっぷりに持論を語る人物が出てくるからと、俳優のシャラメに『モード家の一夜』を見せたと語…を手掛かりに原典へ" }
+    - { from: agnes-varda, note: "DGA Quarterly does not mention Varda; only Far Out. Next: Gerwig-Varda conversations (Varda's Cannes/Oscars appearances, Interview magazine, Criterion)." }
+- to: hosoda-mamoru
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: miyazaki-hayao, note: "Search suggests Hosoda said seeing Cagliostro storyboards sparked his wish to direct (Dazed profile), but I did not open the page to confirm. Next: Dazed Digital Mirai/Ghibli article, Anime News Network 2018 interview, Film Stage interview." }
+    - { from: takahata-isao, note: "No source found describing Takahata's influence. Next: Hosoda's own writing/interviews on Takahata (Anne of Green Gables), Anime News Network, Film Stage." }
+- to: isaki-lacuesta
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jose-luis-guerin, note: "Not searched. Next: Lacuesta interviews on Guerin (Filmin, Caiman), Cobo-Duran paper text, Los pasos dobles (2011) coverage." }
+    - { from: chris-marker, note: "Not searched beyond Pompidou. Next: Centre Pompidou page for The Marker Variations details, Lacuesta interviews." }
+- to: jacques-audiard
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: john-huston, note: "Search did not confirm Huston as favourite; a translated Romanian interview lists him among influences only. Next: Audiard A-Z (Leeds) PDF text, Sisters Brothers interviews." }
+    - { from: fritz-lang, note: "SCMP says Audiard names silent films (citing Lang) as main influence; no film titles confirmed. Next: SCMP full text, Cahiers/Positif interviews." }
+- to: jan-ole-gerster
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jim-jarmusch, note: "Not searched. Next: Oh Boy press interviews (Film Comment, Variety), THR 2013 page." }
+    - { from: francois-truffaut, note: "Not searched. Next: Electric Sheep 2014 page, Oh Boy interviews." }
+- to: jessica-hausner
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: michael-haneke, note: "Hausner in Filmmaker Magazine answered 'No' when asked about Haneke/Seidl/Kubrick influence; links come from critics. Next: Senses of Cinema 2023 interview, Der Standard article, Eye for Film Hotel/Lovely Rita interview." }
+    - { from: david-lynch, note: "Critics call Hotel (2004) Lynch-inspired; Hausner's own statement not found. Next: Eye for Film 2024 interview, Senses of Cinema 2023." }
+- to: jose-luis-guerin
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: john-ford, note: "Not searched. Next: Guerin interviews on Innisfree (1990) and The Quiet Man (1952), Filmin/Cahiers." }
+    - { from: ozu-yasujiro, note: "Not searched; Wikipedia claim only. Next: Guerin interviews mentioning Ozu, Spanish criticism (Caiman, Fotogramas)." }
+- to: julia-ducournau
+  date: 2026-12-21
+  done: [david-cronenberg, david-lynch]
+  open: []
+- to: kaouther-ben-hania
+  date: 2026-12-21
+  done: [abbas-kiarostami, orson-welles]
+  open: []
+- to: lana-wachowski
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: stanley-kubrick, note: "本人の言葉で『マトリックス』と2001年を結ぶ一次資料は見つからず、2次的な言及（Far Out, SYFY）のみ。ブルーレイ特典・2012年New Yorkerのプロフィール、ジョン・ゲイタ（VFX）の発言を次に当たる。" }
+    - { from: roy-andersson, note: "この線は未調査（検索予算を他の線に回した）。既存のComingSoon.net（2015）の原文と、『さよなら、人類』公開時のウォシャウスキー側の発言を次に当たる。" }
+- to: licinio-azevedo
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: ruy-guerra, note: "2次資料（Wikipedia Cinema of Mozambique、論文）が研究所での同僚関係に触れるだけで、作品名・具体的に何を学んだかを示す出典なし。Azevedo本人のインタビュー（DN.pt等）、Ruy Guerraの伝記資料を次に当たる。" }
+    - { from: jean-luc-godard, note: "ゴダールの1978年モザンビーク映像プロジェクトとAzevedoの関わりを具体的に示す出典が見つからなかった。Cineuropaの原文、Godardのモザンビーク計画（Naissance (de l'image) d'une nation）の研究論文を次に当たる。" }
+- to: lucrecia-martel
+  date: 2026-12-21
+  done: [pedro-almodovar]
+  open:
+    - { from: maria-luisa-bemberg, note: "17歳の時に『カミラ』の上映を観たという言及は2次的な検索要約のみで、原典を開けなかった。Martel本人のインタビューまたはLita Stanticの発言の原文を次に当たる。" }
+- to: magnus-von-horn
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: david-lynch, note: "Range・Screen Dailyの既存出典以上の内容（『エレファント・マン』のどこを白黒の手本にしたか）は確認できず。LAタイムズ（AOL配信）と撮影監督ミハウ・ディメクのMUBIインタビューを次に当たる。" }
+    - { from: steven-spielberg, note: "既存のRange以上の内容は確認できず。MUBIの撮影監督インタビュー（白黒映画を1週間以上観て研究した）の原文を次に当たる。" }
+- to: marco-tullio-giordana
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: damiano-damiani, note: "検索ではジョルダーナ本人がロージ・ダミアーニに触れた新しい資料が出なかった。Lombardia Spettacolo原文のほか、イタリア語のインタビュー（『ペッペ・インパスタート』『Pasolini, un delitto italiano』関連）を次に当たる。" }
+    - { from: francesco-rosi, note: "検索ではジョルダーナ本人がロージに触れた新しい資料が出なかった。ロージ『Salvatore Giuliano』との比較を扱うイタリア語の批評・本人インタビューを次に当たる。" }
+- to: mauritz-stiller
+  date: 2026-12-21
+  done: [victor-sjostrom]
+  open:
+    - { from: d-w-griffith, note: "Universalisは『グリフィスの叙事詩的様式が影響した』と一般論で述べるだけで、作品名は出ない。Encyclopedia.comの原文とスウェーデン初期映画史（Forsyth Hardyなど）、スウェーデン映画協会の資料を次に当たる。" }
+- to: neeraj-ghaywan
+  date: 2026-12-21
+  done: [satyajit-ray, anurag-kashyap]
+  open: []
+- to: omar-el-zohairy
+  date: 2026-12-21
+  done: [yousry-nasrallah, youssef-chahine]
+  open: []
+- to: pedro-costa
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: jean-marie-straub, note: "検索では『Sicilia!』(1999) の再編集を撮った2001年作との関連と、借りを返す意図とする評（Fandor）まで。原文を開いて確認できず。次に当たる: Sabzian と MUBI Notebook のコスタのインタビュー、Senses of Cinema 'Costa Straub Huillet'、Criterion の記事。" }
+    - { from: daniele-huillet, note: "ストローブと同じ。Sicilia! の編集中のふたりを撮った作品以上の中身は未確認。次に当たる: Senses of Cinema の記事、Sabzian のインタビュー。" }
+- to: ratchapoom-boonbunchachoke
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: hou-hsiao-hsien, note: "検索の要約のみで原典を開けず出典を確定できなかった。ラッチャプーンは『好男好女』を「幽霊や亡霊性をどう考えるかに、おそらく最も影響した」作品と語っている。幽霊映画ではないが…を手掛かりに原典へ" }
+    - { from: oshima-nagisa, note: "Filmmaker Magazine が403で開けず、作品名・内容を確認できなかった。次に当たる: 同記事（アーカイブ版）、MUBI のラッチャプーン関連インタビュー。" }
+- to: yousry-nasrallah
+  date: 2026-12-21
+  done: []
+  open:
+    - { from: youssef-chahine, note: "助監督・共同脚本として『アデュー・ボナパルト』に関わった事実止まり。影響の中身を語る一次資料は未確認。次に当たる: 24 images 2008年 'Hommage à Youssef Chahine par Yousry Nasrallah'。" }
+    - { from: omar-amiralay, note: "検索で新しい資料は見つからなかった。次に当たる: ナスララーのインタビュー（Quinzaine、Africultures）、アミラレイ関連の評伝。" }

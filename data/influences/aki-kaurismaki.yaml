@@ -3,6 +3,15 @@
 
 - from: ozu-yasujiro
   to: aki-kaurismaki
+  via:
+    - { year: 1953, ja: "東京物語", en: "Tokyo Story", side: from }
+    - { year: 2023, ja: "枯れ葉", en: "Fallen Leaves", side: to }
+  carried:
+    ja: "小津を手本と自ら認める。枯れ葉のヘルシンキの景が、東京物語の街の静かなカットに響くと評する論者もいる。"
+    en: "He is a self-confessed Ozu devotee; one essay hears the Helsinki shots of Fallen Leaves echoing the contemplative city shots of Tokyo Story."
+    source:
+      name: "Engelsberg Ideas"
+      url: https://engelsbergideas.com/notebook/cinematic-journeys-in-old-time-finland/
   what:
     ja: "小津を自ら手本と公言している"
     en: "Openly names Ozu as his role model"
@@ -25,8 +34,14 @@
 - from: charlie-chaplin
   to: aki-kaurismaki
   via:
-    ja: "モダン・タイムス"
-    en: "Modern Times"
+    - { year: 1936, ja: "モダン・タイムス", en: "Modern Times", side: from }
+    - { year: 2023, ja: "枯れ葉", en: "Fallen Leaves", side: to }
+  carried:
+    ja: "枯れ葉の結末は、モダン・タイムスの終わりへのオマージュと評される。犬の名もチャップリンだ。"
+    en: "The ending of Fallen Leaves is read as a homage to the end of Modern Times, and a dog in the film is named Chaplin."
+    source:
+      name: "BFI Sight and Sound"
+      url: https://www.bfi.org.uk/sight-and-sound/reviews/fallen-leaves-second-look-review-return-small-ordinary-beauty-kaurismakiland
   what:
     ja: "いま一番考えている監督はチャップリンだと語った"
     en: "Said the director he thinks about more and more is Chaplin"

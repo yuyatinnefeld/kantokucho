@@ -4,8 +4,14 @@
 - from: alfred-hitchcock
   to: park-chan-wook
   via:
-    ja: "めまい"
-    en: "Vertigo"
+    - { year: 1958, ja: "めまい", en: "Vertigo", side: from }
+    - { year: 2022, ja: "別れる決心", en: "Decision to Leave", side: to }
+  carried:
+    ja: "別れる決心にめまいの無意識の影響があったと認めている。批評は、めまいの二部構成の探偵ものを組み替えた作品と読み、単なる焼き直しではないと評する。"
+    en: "Park acknowledged a subconscious influence of Vertigo on Decision to Leave; critics read it as a reworking of Vertigo's two-part detective structure rather than a copy."
+    source:
+      name: "Original-Cin"
+      url: https://www.original-cin.ca/posts/2022/10/25/o-c-interview-decision-to-leaves-park-chan-wook-on-noir-hitchcock-and-femme-fatales
   what:
     ja: "「監督になりたいと思わせたのは『めまい』だ」と語った"
     en: "“Vertigo is the film that made me want to be a director”"
@@ -17,8 +23,13 @@
 - from: kim-ki-young
   to: park-chan-wook
   via:
-    ja: "下女"
-    en: "The Housemaid"
+    - { year: 1960, ja: "下女", en: "The Housemaid", side: from }
+  carried:
+    ja: "海外の観客にまず勧める映画として下女を挙げ、監督を目指す道に導いた映画でもあると語った。"
+    en: "He recommends The Housemaid first to overseas viewers and says it also led him onto the path of becoming a director."
+    source:
+      name: "Hypebeast"
+      url: https://hypebeast.com/2026/1/beyond-no-other-choice-park-chan-wooks-private-film-canon
   what:
     ja: "自分を形づくった映画に『下女』を挙げた"
     en: "Named The Housemaid among the films that shaped him"

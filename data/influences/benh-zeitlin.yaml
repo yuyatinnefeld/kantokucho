@@ -4,8 +4,14 @@
 - from: emir-kusturica
   to: benh-zeitlin
   via:
-    ja: "作風"
-    en: "Style"
+    - { year: 1995, ja: "アンダーグラウンド", en: "Underground", side: from }
+    - { year: 2012, ja: "ビースト・オブ・サザン・ワイルド", en: "Beasts of the Southern Wild", side: to }
+  carried:
+    ja: "ゼイトリンは『アンダーグラウンド』を観て監督を志したと報じられている。また空想と現実の境目がない作品に惹かれ、同作がその性質を持つと語っている。"
+    en: "HuffPost reports that Zeitlin decided to become a director after seeing Underground. He has said he responds most to work with no line between fantasy and reality, and named Underground as having that quality."
+    source:
+      name: "HuffPost"
+      url: https://www.huffpost.com/entry/benh-zeitlin-interview_us_2710410
   what:
     ja: "映画監督を目指すきっかけだと語る"
     en: "Credits his films with inspiring him to make films"

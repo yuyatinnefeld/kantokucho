@@ -4,8 +4,14 @@
 - from: spike-lee
   to: ryan-coogler
   via:
-    ja: "マルコムX"
-    en: "Malcolm X"
+    - { year: 1989, ja: "ドゥ・ザ・ライト・シング", en: "Do the Right Thing", side: from }
+    - { year: 2018, ja: "ブラックパンサー", en: "Black Panther", side: to }
+  carried:
+    ja: "ブラックパンサーの上映で、故郷のように本物に感じる映画を作りたかった、ドゥ・ザ・ライト・シングのようにと語った。マルコムXを米国で最も重要な映画と呼んでいる。"
+    en: "At a Black Panther screening he said he wanted a film that felt as real as Do the Right Thing, and he calls Malcolm X the most important American film."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/director-inspired-ryan-cooglers-sinners/
   what:
     ja: "スパイク・リーを最大の刺激の一つと呼び、『マルコムX』を最重要の米国映画とした"
     en: "Calls Spike Lee a major inspiration and Malcolm X the most important American film"
@@ -20,6 +26,12 @@
   via:
     ja: "七人の侍"
     en: "Seven Samurai"
+  carried:
+    ja: "クライテリオンのクローゼット・ピックで、黒澤明と小津の反骨の精神を称えた。"
+    en: "In his Criterion closet picks he praises the rebellious spirit of Kurosawa and Ozu."
+    source:
+      name: "Criterion"
+      url: https://www.criterion.com/shop/collection/834-ryan-coogler-s-closet-picks
   what:
     ja: "クライテリオンの棚から『七人の侍』を選んだ"
     en: "Picked Seven Samurai in his Criterion Closet visit"

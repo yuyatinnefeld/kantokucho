@@ -3,7 +3,15 @@
 
 - from: michelangelo-antonioni
   to: edward-yang
-  via: null
+  via:
+    - { year: 1966, ja: "欲望", en: "Blow-Up", side: from }
+    - { year: 1986, ja: "恐怖分子", en: "The Terrorizers", side: to }
+  carried:
+    ja: "恐怖分子の都市の疎外感は、アントニオーニの映画を思わせると評される。欲望と結びつける論者もいる。本人はこの比較を快く思っていないと紹介される。"
+    en: "The urban alienation of The Terrorizers is likened to Antonioni, with Blow-Up cited by one writer; Yang is said to resent the comparison."
+    source:
+      name: "Screen Slate"
+      url: https://www.screenslate.com/articles/terrorizers
   what:
     ja: 特に強く影響を受け、後期作品に表れている
     en: "Particularly inspired by him; it shows in his later work"

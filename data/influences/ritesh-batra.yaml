@@ -4,8 +4,14 @@
 - from: satyajit-ray
   to: ritesh-batra
   via:
-    ja: "ビッグ・シティ"
-    en: "The Big City"
+    - { year: 1963, ja: "大都会", en: "The Big City", side: from }
+    - { year: 2013, ja: "めぐり逢わせのお弁当", en: "The Lunchbox", side: to }
+  carried:
+    ja: "10代後半に見た最初のレイ作品が大都会で、今もいちばん好きと語る。レイの長回しと辛抱強い構えは、ミニマリズムを超えていて、そこから忍耐を学んだという。"
+    en: "The first Ray film he saw, in his late teens, was The Big City, still his favourite; he says Ray's long takes and patient setups go beyond minimalism and taught him patience."
+    source:
+      name: "Talkhouse"
+      url: https://talkhouse.com/ritesh-batra-the-lunchbox-talks-satyajit-rays-the-apu-trilogy
   what:
     ja: "レイの映画から、待つことを学んだ"
     en: "Ray’s films taught him patience"

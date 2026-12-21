@@ -4,8 +4,10 @@
 - from: andrei-tarkovsky
   to: victor-kossakovsky
   via:
-    ja: "アンドレイ・ルブリョフ"
-    en: "Andrei Rublev"
+    - { year: 1966, ja: "アンドレイ・ルブリョフ", en: "Andrei Rublev", side: from }
+  carried:
+    ja: "好きな映画を1本に絞れず、アンドレイ・ルブリョフ、イントレランス、ファウストの3本を挙げた。サンクトペテルブルクのネフスキー大通りの映画館で見たという。"
+    en: "Unable to pick one favourite, he named Andrei Rublev, Intolerance and Faust, many seen at a cinema on Nevsky Prospect."
   what:
     ja: "子どもの頃から通った映画館で見た、好きな映画に挙げた"
     en: "Named it among his favourite films, seen at his childhood cinema"
@@ -17,8 +19,14 @@
 - from: alexander-sokurov
   to: victor-kossakovsky
   via:
-    ja: "ファウスト"
-    en: "Faust"
+    - { year: 2011, ja: "ファウスト", en: "Faust", side: from }
+    - { year: 2018, ja: "アクアレラ", en: "Aquarela", side: to }
+  carried:
+    ja: "ファウストを好きな3本に挙げ、ソクーロフを「映画の科学者」と呼んで、アクアレラを彼に捧げた。"
+    en: "He lists Faust among his three favourites, calls Sokurov a scientist of cinema, and dedicated Aquarela to him."
+    source:
+      name: "Talkhouse"
+      url: https://talkhouse.com/four-stories-about-alexander-sokurov/
   what:
     ja: "好きな映画に挙げた"
     en: "Named it among his favourite films"

@@ -3,6 +3,9 @@
 
 - from: abbas-kiarostami
   to: apichatpong-weerasethakul
+  carried:
+    ja: "キアロスタミやツァイ・ミンリャンの後を追っていると語る。ただし、誰かのように撮るのが健全かは分からないとも述べている。"
+    en: "He says he is following Kiarostami and Tsai Ming-liang, while doubting whether it is healthy to make films like someone else."
   what:
     ja: "自分もキアロスタミやツァイ・ミンリャンの後を追っていると語った"
     en: "Said he too follows Kiarostami and Tsai Ming-liang"
@@ -14,6 +17,14 @@
 
 - from: oshima-nagisa
   to: apichatpong-weerasethakul
+  via:
+    - { year: 1969, ja: "少年", en: "Boy", side: from }
+  carried:
+    ja: "自ら選んだ特集に、大島渚の少年を入れた。"
+    en: "Boy is in the program he selected himself."
+    source:
+      name: "Criterion"
+      url: https://www.criterion.com/current/posts/8137-apichatpong-weerasethakul-selects
   what:
     ja: "影響を受けた作品の特集に大島渚の作品が選ばれた"
     en: "Oshima's work was programmed among the films that influenced him"
@@ -25,6 +36,14 @@
 
 - from: chantal-akerman
   to: apichatpong-weerasethakul
+  via:
+    - { year: 2000, ja: "囚われの女", en: "La Captive", side: from }
+  carried:
+    ja: "自ら選んだ特集に、アケルマンの囚われの女を入れた。"
+    en: "La Captive is in the program he selected himself."
+    source:
+      name: "Criterion"
+      url: https://www.criterion.com/current/posts/8137-apichatpong-weerasethakul-selects
   what:
     ja: "影響を受けた作品の特集にアケルマンの作品が選ばれた"
     en: "Akerman's work was programmed among the films that influenced him"

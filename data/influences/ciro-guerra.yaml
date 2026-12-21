@@ -4,8 +4,14 @@
 - from: glauber-rocha
   to: ciro-guerra
   via:
-    ja: "黒い神と白い悪魔"
-    en: "Black God, White Devil"
+    - { year: 1964, ja: "黒い神と白い悪魔", en: "Black God, White Devil", side: from }
+    - { year: 2015, ja: "彷徨える河", en: "Embrace of the Serpent", side: to }
+  carried:
+    ja: "ゲラは、ロシャの映画、とくに『黒い神と白い悪魔』は自分の全作品に重要な影響を与え、『彷徨える河』にも及んでいると語っている。模倣はせず、それらが生む全体の感覚を目指すという。"
+    en: "Guerra says Rocha's films, especially Black God, White Devil, have been an important influence throughout his work, including Embrace of the Serpent. He says he does not want to imitate them but aspires to the general feeling they create."
+    source:
+      name: "BFI"
+      url: https://www.bfi.org.uk/interviews/books-films-trance-rhythms-inspired-embrace-serpent
   what:
     ja: "影響を受けた一本に挙げた"
     en: "Named it among his influences"

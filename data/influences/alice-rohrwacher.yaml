@@ -4,8 +4,10 @@
 - from: roberto-rossellini
   to: alice-rohrwacher
   via:
-    ja: "ストロンボリ"
-    en: "Stromboli"
+    - { year: 1950, ja: "ストロンボリ", en: "Stromboli", side: from }
+  carried:
+    ja: "好きな10本の2位にストロンボリを選び、ロッセリーニを「大きな師」と呼ぶ。人と自然の関わりを見る映画で、ネオレアリズモの箱には収まらないと語った。"
+    en: "She puts Stromboli second in her top ten, calls Rossellini a great master, and says the film studies people's relation to nature and cannot be kept in the neorealism box."
   what:
     ja: "「大きな師」と呼ぶ"
     en: "Calls him a big master"
@@ -32,8 +34,10 @@
 - from: ermanno-olmi
   to: alice-rohrwacher
   via:
-    ja: "木靴の樹"
-    en: "The Tree of Wooden Clogs"
+    - { year: 1978, ja: "木靴の樹", en: "The Tree of Wooden Clogs", side: from }
+  carried:
+    ja: "好きな10本の9位に木靴の樹を選び、映画が歴史をとらえうることを示した作品として挙げた。"
+    en: "She lists The Tree of Wooden Clogs ninth in her top ten, praising how it shows cinema can capture history."
   what:
     ja: "好きな10本に選んでいる"
     en: "Picks it in her top 10"

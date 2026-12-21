@@ -17,9 +17,14 @@
 
 - from: ingmar-bergman
   to: robert-eggers
-  via: 
-    ja: 叫びとささやき
-    en: "Cries and Whispers"
+  via:
+    - { year: 1982, ja: "ファニーとアレクサンデル", en: "Fanny and Alexander", side: from }
+  carried:
+    ja: "ファニーとアレクサンデルを生涯のお気に入り5本に挙げ、ムルナウとベルイマンが好きな監督の首位を争うと語った。"
+    en: "He lists Fanny and Alexander among his five favourite films and says Murnau is neck and neck with Bergman as his favourite director."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/robert-eggers-names-his-favourite-director-of-all-time/
   what:
     ja: ウィッチの大きな影響元
     en: "A big influence on The Witch"

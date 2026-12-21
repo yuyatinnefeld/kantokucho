@@ -4,8 +4,14 @@
 - from: jean-luc-godard
   to: chantal-akerman
   via:
-    ja: "気狂いピエロ"
-    en: "Pierrot le fou"
+    - { year: 1965, ja: "気狂いピエロ", en: "Pierrot le fou", side: from }
+    - { year: 1968, ja: "私のハチミツ（ソート・マ・ヴィル）", en: "Saute ma ville", side: to }
+  carried:
+    ja: "アケルマンは15歳で『気狂いピエロ』を観たその日に映画監督になると決めたと語っている。初短編『ソート・マ・ヴィル』はこの作品に明らかに負うところがあるとされる。"
+    en: "Akerman has said she decided to become a filmmaker the day she saw Pierrot le fou at 15, realising a film can be as full of experience as a book or painting. Her first short, Saute ma ville (1968), is described as clearly indebted to it."
+    source:
+      name: "Far Out Magazine"
+      url: https://faroutmagazine.co.uk/jean-luc-godard-movie-inspired-chantal-akerman/
   what:
     ja: "15歳で『気狂いピエロ』を見て映画を撮ろうと決めた"
     en: "Decided to make films after seeing Pierrot le fou at 15"

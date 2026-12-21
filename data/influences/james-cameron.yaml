@@ -4,8 +4,13 @@
 - from: stanley-kubrick
   to: james-cameron
   via:
-    ja: "2001年宇宙の旅"
-    en: "2001: A Space Odyssey"
+    - { year: 1968, ja: "2001年宇宙の旅", en: "2001: A Space Odyssey", side: from }
+  carried:
+    ja: "13歳のころに2001年を何度も見て、宇宙船の模型を作り、メイキング本を10回ほど読んだ。どう撮ったか見当もつかず、それを知りたくなったと語っている。"
+    en: "He saw 2001 several times as a boy, built model spacecraft and read the making-of book about ten times; unable to grasp how it was made, he wanted to find out."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/the-movie-that-inspired-james-cameron-to-become-a-filmmaker/
   what:
     ja: "『2001年』を見て映画を作りたいと思った"
     en: "Seeing 2001 made him want to make films"

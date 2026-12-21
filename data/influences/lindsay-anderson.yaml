@@ -32,8 +32,11 @@
 - from: jean-vigo
   to: lindsay-anderson
   via:
-    ja: "if もしも…."
-    en: "If...."
+    - { year: 1933, ja: "操行ゼロ", en: "Zero for Conduct", side: from }
+    - { year: 1968, ja: "if もしも....", en: "if....", side: to }
+  carried:
+    ja: "企画の早い段階で、脚本家のシャーウィンとハウレットと操行ゼロを一緒に見た。脚本の出版版でもヴィゴの名を挙げている。ただし、if を同作の英国版と見ることに異論を唱える批評もある。"
+    en: "Early in planning he arranged a screening of Zero for Conduct for his screenwriters Sherwin and Howlett and credits Vigo in the published screenplay; some critics dispute reading if.... as a British version of it."
   what:
     ja: "『新学期・操行ゼロ』から着想を得たと本人が認めた"
     en: "Anderson acknowledged Zero for Conduct inspired it"

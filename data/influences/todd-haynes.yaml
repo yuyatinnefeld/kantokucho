@@ -4,8 +4,15 @@
 - from: douglas-sirk
   to: todd-haynes
   via:
-    ja: "エデンより彼方に"
-    en: "Far from Heaven"
+    - { year: 1955, ja: "天はすべて許し給う", en: "All That Heaven Allows", side: from }
+    - { year: 1956, ja: "風と共に散る", en: "Written on the Wind", side: from }
+    - { year: 2002, ja: "エデンより彼方に", en: "Far From Heaven", side: to }
+  carried:
+    ja: "エデンより彼方には、天はすべて許し給うを下敷きにした再構成。皮肉や洒落にせず、サークと同じく真剣に作ったと語る。風と共に散るなども、撮影のラクマンと共有した手本だった。"
+    en: "Far From Heaven reworks All That Heaven Allows; Haynes says he played it as earnestly as Sirk rather than with ironic hipness, and Written on the Wind and others were touchstones shared with cinematographer Lachman."
+    source:
+      name: "MUBI Notebook"
+      url: https://mubi.com/notebook/posts/look-twice-at-the-present-discussing-douglas-sirk-with-todd-haynes
   what:
     ja: "サークのメロドラマに正面から捧げた"
     en: "A sincere tribute to Sirk's melodramas"

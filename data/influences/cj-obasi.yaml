@@ -4,8 +4,14 @@
 - from: souleymane-cisse
   to: cj-obasi
   via:
-    ja: "ひかり"
-    en: "Yeelen"
+    - { year: 1987, ja: "ひかり", en: "Yeelen", side: from }
+    - { year: 2023, ja: "マミ・ワタ", en: "Mami Wata", side: to }
+  carried:
+    ja: "ひかりを生涯いちばん好きな映画とし、マミ・ワタの唯一の着想源を挙げるならこれだと語る。アフリカの民話を詩のように映像にしたことを評価している。"
+    en: "He calls Yeelen his favourite film ever and the one singular inspiration for Mami Wata, praising how Cisse put folklore poetry into cinema."
+    source:
+      name: "Grungecake"
+      url: https://grungecake.com/cj-obasi-interview/films-and-movies/129554
   what:
     ja: "生涯いちばん好きな映画"
     en: "His favourite film of all time"
@@ -17,6 +23,12 @@
 
 - from: kurosawa-akira
   to: cj-obasi
+  carried:
+    ja: "マミ・ワタを「高度に様式化した映画」にしたかったと語り、好きな作り手として黒澤明とリンチの名を挙げた。"
+    en: "He wanted Mami Wata to be a hyper-stylised film and names Kurosawa and Lynch among his favourite filmmakers."
+    source:
+      name: "CNN Style"
+      url: https://amp.cnn.com/cnn/style/article/mami-wata-film-cj-fiery-obasi-sundance-spc-intl/index.html
   what:
     ja: "マミ・ワタの様式の手本に挙げる"
     en: "Cited as a model for Mami Wata’s stylised look"
@@ -27,6 +39,12 @@
 
 - from: david-lynch
   to: cj-obasi
+  carried:
+    ja: "マミ・ワタを「高度に様式化した映画」にしたかったと語り、好きな作り手として黒澤明とリンチの名を挙げた。"
+    en: "He wanted Mami Wata to be a hyper-stylised film and names Kurosawa and Lynch among his favourite filmmakers."
+    source:
+      name: "CNN Style"
+      url: https://amp.cnn.com/cnn/style/article/mami-wata-film-cj-fiery-obasi-sundance-spc-intl/index.html
   what:
     ja: "マミ・ワタの様式の手本に挙げる"
     en: "Cited as a model for Mami Wata’s stylised look"

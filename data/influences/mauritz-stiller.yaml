@@ -15,7 +15,14 @@
 
 - from: victor-sjostrom
   to: mauritz-stiller
-  via: null
+  via:
+    - { year: 1919, ja: "アルネ様の財宝", en: "Herr Arnes pengar", side: to }
+  carried:
+    ja: "友人シェストレムの影響で、スティッレルは洗練された喜劇から陰影の濃いスウェーデン文学の伝統へ移り、最初のラーゲルレーヴ原作『アルネ様の財宝』を撮ったとされる。"
+    en: "Under the influence of his friend Sj\u00f6str\u00f6m, Stiller moved from sophisticated comedies toward the more sombre Swedish literary tradition, with his first Selma Lagerl\u00f6f adaptation, Herr Arnes pengar."
+    source:
+      name: "Filmfestival.be"
+      url: https://www.filmfestival.be/en/film/herr-arnes-pengar-sir-arnes-treasure-2
   what:
     ja: "神秘と写実の混ぜ方など、シェストレムの核を引き継いだ"
     en: "Took up Sjöström's mix of mysticism and realism"

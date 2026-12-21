@@ -5,8 +5,14 @@
   to: amat-escalante
   kind: mentor
   via:
-    ja: "バトル・イン・ヘブン"
-    en: "Battle in Heaven"
+    - { year: 2005, ja: "バトル・イン・ヘブン", en: "Battle in Heaven", side: from }
+    - { year: 2005, ja: "サングレ", en: "Sangre", side: to }
+  carried:
+    ja: "エスカランテはレイガダスの『バトル・イン・ヘブン』で助手を務め、レイガダスは彼の初期作『サングレ』などを共同製作したとされる。"
+    en: "Escalante assisted Reygadas on Battle in Heaven, and Reygadas is said to have co-produced some of his first films, including Sangre."
+    source:
+      name: "Wikipedia\uff08Amat Escalante\uff09"
+      url: https://en.wikipedia.org/wiki/Amat_Escalante
   what:
     ja: "助監督を務め、初作の製作も助けられた"
     en: "Was his assistant director; Reygadas produced his debut"

@@ -4,8 +4,14 @@
 - from: alfred-hitchcock
   to: brian-de-palma
   via:
-    ja: "めまい"
-    en: "Vertigo"
+    - { year: 1958, ja: "めまい", en: "Vertigo", side: from }
+    - { year: 1976, ja: "愛のメモリー", en: "Obsession", side: to }
+  carried:
+    ja: "愛のメモリーはめまいを下敷きにしており、デ・パルマも脚本のシュレイダーも当初からそれを認めていた。オマージュではなく変奏だと見る批評もある。"
+    en: "Obsession is openly modelled on Vertigo, as De Palma and screenwriter Paul Schrader acknowledged from the start; some critics call his Hitchcock films variations rather than homages."
+    source:
+      name: "Cinephilia & Beyond"
+      url: https://cinephiliabeyond.org/obsession-de-palma-stepped-hitchcocks-shadow/
   what:
     ja: "『めまい』から映画の道が始まり、『愛のメモリー』でそれを変奏した"
     en: "It all started with Vertigo — later reworked as Obsession"

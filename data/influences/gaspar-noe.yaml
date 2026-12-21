@@ -4,8 +4,14 @@
 - from: stanley-kubrick
   to: gaspar-noe
   via:
-    ja: "2001年宇宙の旅"
-    en: "2001: A Space Odyssey"
+    - { year: 1968, ja: "2001年宇宙の旅", en: "2001: A Space Odyssey", side: from }
+    - { year: 2009, ja: "エンター・ザ・ボイド", en: "Enter the Void", side: to }
+  carried:
+    ja: "ノエは7歳で見た『2001年宇宙の旅』を40回以上見たと語っている。『エンター・ザ・ボイド』は、色彩や超越的な旅の描写が『2001年』に影響を受けていると、取材者や批評に評されている。"
+    en: "No\u00e9 says he has seen 2001 more than 40 times since discovering it at about seven. Enter the Void, with its colour patterns and ultimate-trip sequences, is described by interviewers and critics as strongly influenced by 2001."
+    source:
+      name: "Senses of Cinema (2018)"
+      url: https://www.sensesofcinema.com/2018/feature-articles/the-absolute-and-ultimate-manifestation-of-the-power-of-the-mind-over-technology-gaspar-noe-talks-2001-a-space-odyssey/
   what:
     ja: "7歳で見た『2001年』が人生を変え、40回以上見たと語った"
     en: "Said seeing 2001 at seven changed his life; has seen it 40+ times"

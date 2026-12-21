@@ -18,8 +18,14 @@
 - from: leo-mccarey
   to: ozu-yasujiro
   via:
-    ja: "明日は来らず"
-    en: "Make Way for Tomorrow"
+    - { year: 1937, ja: "明日は来らず", en: "Make Way for Tomorrow", side: from }
+    - { year: 1953, ja: "東京物語", en: "Tokyo Story", side: to }
+  carried:
+    ja: "東京物語は、脚本の野田高梧が思い出した明日は来らずを下敷きにしている。小津は見ていなかったが、のちにマッケリーが自作の着想になったと認めたとMoMAは記す。"
+    en: "Tokyo Story is loosely based on Make Way for Tomorrow, which scenarist Kogo Noda recalled; Ozu had not seen it, and MoMA notes he credited McCarey with inspiring his best film."
+    source:
+      name: "MoMA"
+      url: https://www.moma.org/explore/inside_out/2010/12/28/leo-mccareys-make-way-for-tomorrow/
   what:
     ja: "小津は『東京物語』の着想をマッケリーに負った"
     en: "Ozu credited McCarey for inspiring Tokyo Story"

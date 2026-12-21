@@ -3,6 +3,15 @@
 
 - from: ingmar-bergman
   to: woody-allen
+  via:
+    - { year: 1972, ja: "叫びとささやき", en: "Cries and Whispers", side: from }
+    - { year: 1978, ja: "インテリア", en: "Interiors", side: to }
+  carried:
+    ja: "インテリア（1978）は、ベルイマン流の重い家庭劇として撮られ、叫びとささやきの米国版と評された。一方で、ベルイマンの焼き直しだと批判する声もあった。"
+    en: "Interiors (1978) is a Bergman-style family drama read as an American take on Cries and Whispers, though some critics derided it as a ponderous Bergman rip-off."
+    source:
+      name: "Wikipedia: Interiors"
+      url: https://www.wikipedia.com/wiki/Interiors
   what:
     ja: "ベルイマンを敬愛し、喜劇を離れて『インテリア』で彼の作風に挑んだ"
     en: "Revered Bergman and left comedy to make Interiors in his style"
@@ -15,8 +24,14 @@
 - from: federico-fellini
   to: woody-allen
   via:
-    ja: "8½"
-    en: "8½"
+    - { year: 1963, ja: "8½", en: "8\u00bd", side: from }
+    - { year: 1980, ja: "スターダスト・メモリーズ", en: "Stardust Memories", side: to }
+  carried:
+    ja: "スターダスト・メモリーズは白黒で、8½を思わせ、パロディとして参照する。エバートは「アレン版の8½」と読んだ。本人は自伝的であることを否定している。"
+    en: "Stardust Memories is shot in black and white and parodies 8\u00bd; Roger Ebert read it as Allen's 8\u00bd, though Allen denies it is autobiographical."
+    source:
+      name: "Wikipedia: Stardust Memories"
+      url: https://www.wikipedia.org/wiki/Stardust_Memories
   what:
     ja: "『8½』と『アマルコルド』を好きな10本に入れ、『スターダスト・メモリー』でオマージュした"
     en: "Counts 8½ and Amarcord among his ten favourites; Stardust Memories is an homage"

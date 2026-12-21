@@ -5,8 +5,10 @@
   to: claire-denis
   kind: mentor
   via:
-    ja: "パリ、テキサス"
-    en: "Paris, Texas"
+    - { year: 1984, ja: "パリ、テキサス", en: "Paris, Texas", side: from }
+  carried:
+    ja: "パリ、テキサスで第一助監督を務め、ベルリン・天使の詩（1987）にも参加した。"
+    en: "She was first assistant director on Paris, Texas and also worked on Wings of Desire (1987)."
   what:
     ja: "『パリ、テキサス』『ベルリン・天使の詩』で助監督を務めた"
     en: "Was assistant director on Paris, Texas and Wings of Desire"
@@ -20,8 +22,14 @@
   to: claire-denis
   kind: work
   via:
-    ja: "ダウン・バイ・ロー"
-    en: "Down by Law"
+    - { year: 1986, ja: "ダウン・バイ・ロー", en: "Down by Law", side: from }
+    - { year: 1999, ja: "美しき仕事", en: "Beau Travail", side: to }
+  carried:
+    ja: "ダウン・バイ・ローで助監督を務めた。美しき仕事の長いシーケンスショットは、同作に通じるとReverse Shotの論者は読む。"
+    en: "She assisted on Down by Law; a Reverse Shot essay compares the long sequence shots of Beau Travail to it."
+    source:
+      name: "Reverse Shot"
+      url: https://www.reverseshot.org/archive/entry/367/claire_deniss_early_career
   what:
     ja: "『ダウン・バイ・ロー』で助監督を務めた"
     en: "Was assistant director on Down by Law"

@@ -4,8 +4,13 @@
 - from: david-cronenberg
   to: julia-ducournau
   via:
-    ja: "TITANE/チタン"
-    en: "Titane"
+    - { year: 2021, ja: "TITANE/チタン", en: "Titane", side: to }
+  carried:
+    ja: "デュクルノーはクローネンバーグ、アルジェント、リンチを「人生の三位一体」にあたる主な映画作家に挙げ、『TITANE/チタン』では彼らを直接参照しないようにしたと語っている。"
+    en: "Ducournau names Cronenberg, Argento and Lynch as her main filmmakers, \"a trinity in my life\", and says she tried not to make direct references to them while making Titane."
+    source:
+      name: "Far Out Magazine"
+      url: https://faroutmagazine.co.uk/three-directors-julia-ducournau-calls-my-main-filmmakers/
   what:
     ja: "怪物性を描く作り手として、クローネンバーグに着想を得ている"
     en: "Draws inspiration from filmmakers of the monstrous, such as Cronenberg"
@@ -16,7 +21,14 @@
 
 - from: david-lynch
   to: julia-ducournau
-  via: null
+  via:
+    - { year: 2021, ja: "TITANE/チタン", en: "Titane", side: to }
+  carried:
+    ja: "デュクルノーはクローネンバーグ、アルジェント、リンチを「人生の三位一体」にあたる主な映画作家に挙げ、『TITANE/チタン』では彼らを直接参照しないようにしたと語っている。"
+    en: "Ducournau names Cronenberg, Argento and Lynch as her main filmmakers, \"a trinity in my life\", and says she tried not to make direct references to them while making Titane."
+    source:
+      name: "Far Out Magazine"
+      url: https://faroutmagazine.co.uk/three-directors-julia-ducournau-calls-my-main-filmmakers/
   what:
     ja: "怪物性を描く作り手として、リンチに着想を得ている"
     en: "Draws inspiration from filmmakers of the monstrous, such as Lynch"

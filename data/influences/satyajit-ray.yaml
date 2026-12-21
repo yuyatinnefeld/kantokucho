@@ -4,8 +4,14 @@
 - from: jean-renoir
   to: satyajit-ray
   via:
-    ja: "河"
-    en: "The River"
+    - { year: 1951, ja: "河", en: "The River", side: from }
+    - { year: 1955, ja: "大地のうた", en: "Pather Panchali", side: to }
+  carried:
+    ja: "ルノワールがカルカッタで河（1951）を撮ったとき、レイは助監督についた。ルノワールは大地のうたの企画も励ましたとされる。"
+    en: "Ray was assistant director on Renoir's The River in Calcutta, and Renoir is said to have encouraged his plan to film Pather Panchali."
+    source:
+      name: "Wikipedia: Satyajit Ray"
+      url: https://www.wikipedia.org/wiki/Satyajit_Ray
   what:
     ja: "『河』のロケハンに同行し、『大地のうた』の構想をルノワールに励まされた"
     en: "Scouted locations for The River and was encouraged by Renoir to make Pather Panchali"
@@ -17,8 +23,14 @@
 - from: vittorio-de-sica
   to: satyajit-ray
   via:
-    ja: "自転車泥棒"
-    en: "Bicycle Thieves"
+    - { year: 1948, ja: "自転車泥棒", en: "Bicycle Thieves", side: from }
+    - { year: 1955, ja: "大地のうた", en: "Pather Panchali", side: to }
+  carried:
+    ja: "ロンドンで自転車泥棒を見て、映画を撮ろうと決めたとレイは語る。低予算の野外劇という大地のうたの作り方に、ネオレアリズモの影響が見られると評され、MoMAは「ネオレアリズモ最後の傑作」と呼ぶ。"
+    en: "Ray says he left the cinema in London determined to make films after Bicycle Thieves; Pather Panchali's low-budget open-air style is read as neorealist, and MoMA calls it the last masterpiece of Italian neorealism."
+    source:
+      name: "MoMA"
+      url: https://www.moma.org/explore/inside_out/2012/11/13/satyajit-rays-pather-panchali/
   what:
     ja: "ロンドンで『自転車泥棒』を観て、その教えを胸に『大地のうた』へ向かった"
     en: "Saw Bicycle Thieves in London; its lessons stayed with him into Pather Panchali"

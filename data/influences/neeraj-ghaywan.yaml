@@ -3,6 +3,12 @@
 
 - from: satyajit-ray
   to: neeraj-ghaywan
+  carried:
+    ja: "ゲイワンは、レイ、グル・ダット、シャーム・ベネガルの映画を見て育ち、当時は十分に理解できなかったが、形成期に大きな影響を受けたと語っている。"
+    en: "Ghaywan says he grew up watching the films of Satyajit Ray, Guru Dutt and Shyam Benegal; he could not appreciate them much then, but they had a great impact in his formative years."
+    source:
+      name: "The Daily Star (Cannes Diary)"
+      url: https://www.thedailystar.net/arts-entertainment/interview/cannes-diary-84712
   what:
     ja: "子どもの頃に観て、深く残った"
     en: "Watched growing up; it left a deep mark"
@@ -16,8 +22,15 @@
   to: neeraj-ghaywan
   kind: mentor
   via:
-    ja: "ギャング・オブ・ワッセイプル"
-    en: "Gangs of Wasseypur"
+    - { year: 2012, ja: "ギャング・オブ・ワッセイプル", en: "Gangs of Wasseypur", side: from }
+    - { year: 2013, ja: "アグリー", en: "Ugly", side: from }
+    - { year: 2015, ja: "マサーン", en: "Masaan", side: to }
+  carried:
+    ja: "ゲイワンは『ギャング・オブ・ワッセイプル』で、情熱ある人を選ぶチーム作りと上下のない現場をカシヤップから学び、その方針を初長編『マサーン』の人選と現場に持ち込んだと語っている。"
+    en: "Ghaywan says he learned from Kashyap on Gangs of Wasseypur to staff with passionate people and keep the set free of hierarchy, and applied both to Masaan; he was second unit director on Ugly."
+    source:
+      name: "The Quint"
+      url: https://www.thequint.com/entertainment/exclusive-i-cherish-anurags-team-spirit-the-most-neeraj-ghaywan
   what:
     ja: "助監督として学んだ"
     en: "Learned as his assistant director"

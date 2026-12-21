@@ -4,6 +4,15 @@
 - from: luis-bunuel
   to: carlos-saura
   kind: mentor
+  via:
+    - { year: 1933, ja: "糧なき土地", en: "Land Without Bread", side: from }
+    - { year: 1977, ja: "エリサ、わが命", en: "Elisa, My Life", side: to }
+  carried:
+    ja: "BFIは、サウラのデビュー作『クエンカ』がブニュエルの『糧なき土地』に形づくられたと評している。ブニュエルは『エリサ、わが命』を自分で撮りたかったと言ったとされる。"
+    en: "The BFI describes Saura's debut Cuenca as shaped by Bu\u00f1uel's Land Without Bread. Bu\u00f1uel reportedly said he wished he had made Saura's Elisa, My Life."
+    source:
+      name: "BFI"
+      url: https://www.bfi.org.uk/news/carlos-saura-obituary-leading-spanish-auteur-cria-cuervos
   what:
     ja: "師と仰ぎ、生涯の友になった"
     en: "Saura’s mentor and lifelong friend"

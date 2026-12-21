@@ -30,8 +30,14 @@
 - from: oshii-mamoru
   to: lilly-wachowski
   via:
-    ja: "マトリックス"
-    en: "The Matrix"
+    - { year: 1995, ja: "攻殻機動隊", en: "Ghost in the Shell", side: from }
+    - { year: 1999, ja: "マトリックス", en: "The Matrix", side: to }
+  carried:
+    ja: "プロデューサーのジョエル・シルバーに企画を説明する際、攻殻機動隊を見せて「これを実写でやりたい」と伝えたという。"
+    en: "To pitch the film to Joel Silver they reportedly showed Ghost in the Shell and said they wanted to do that in live action."
+    source:
+      name: "SlashFilm"
+      url: https://www.slashfilm.com/778619/the-classic-anime-that-inspired-the-matrix
   what:
     ja: "『攻殻機動隊』を手本の一つにした"
     en: "Took Ghost in the Shell as a model"

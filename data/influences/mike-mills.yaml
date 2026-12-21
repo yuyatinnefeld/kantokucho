@@ -4,8 +4,14 @@
 - from: federico-fellini
   to: mike-mills
   via:
-    ja: "フェリーニのアマルコルド"
-    en: "Amarcord"
+    - { year: 1973, ja: "フェリーニのアマルコルド", en: "Amarcord", side: from }
+    - { year: 2016, ja: "20センチュリー・ウーマン", en: "20th Century Women", side: to }
+  carried:
+    ja: "20センチュリー・ウーマンをアマルコルドへの敬意と語り、8½とともに、自分の整理しきれない記憶を映画にする手本に挙げた。"
+    en: "He calls 20th Century Women his tribute to Amarcord, and cites it with 8\u00bd as models for filming unresolved personal material."
+    source:
+      name: "Rolling Stone"
+      url: https://www.rollingstone.com/tv-movies/tv-movie-features/mike-mills-interview-criterion-1235596482/
   what:
     ja: "『20センチュリー・ウーマン』は、この映画への愛だと語る"
     en: "Says 20th Century Women is his love of Amarcord"
@@ -17,8 +23,14 @@
 - from: istvan-szabo
   to: mike-mills
   via:
-    ja: "Lovefilm"
-    en: "Lovefilm"
+    - { year: 1970, ja: "ラヴフィルム", en: "Lovefilm", side: from }
+    - { year: 2010, ja: "人生はビギナーズ", en: "Beginners", side: to }
+  carried:
+    ja: "ラヴフィルムが自分の全作品に影響したと語り、人生はビギナーズと結びつけている。"
+    en: "He says Lovefilm shaped all of his movies and ties Beginners to it."
+    source:
+      name: "Rolling Stone"
+      url: https://www.rollingstone.com/tv-movies/tv-movie-features/mike-mills-interview-criterion-1235596482/
   what:
     ja: "『人生はビギナーズ』は、この映画への愛だと語る"
     en: "Says Beginners is his love of Lovefilm"

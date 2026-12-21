@@ -4,8 +4,14 @@
 - from: wong-kar-wai
   to: chloe-zhao
   via:
-    ja: "ブエノスアイレス"
-    en: "Happy Together"
+    - { year: 1997, ja: "ブエノスアイレス", en: "Happy Together", side: from }
+    - { year: 2020, ja: "ノマドランド", en: "Nomadland", side: to }
+  carried:
+    ja: "ブエノスアイレスを「映画を作りたいと思わせた映画」と呼んだ。ノマドランドの着想源にも挙げたとされる。"
+    en: "She calls Happy Together the film that made her want to make films, and is also said to cite it as an inspiration for Nomadland."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/influential-movie-chloe-zhao-inspired-by/
   what:
     ja: "『ブエノスアイレス』を「映画を作りたいと思わせた映画」と呼んだ"
     en: "Called Happy Together the film that made her want to make films"

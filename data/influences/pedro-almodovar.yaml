@@ -4,8 +4,14 @@
 - from: luis-bunuel
   to: pedro-almodovar
   via:
-    ja: "ビリディアナ"
-    en: "Viridiana"
+    - { year: 1955, ja: "アルチバルド・デ・ラ・クルスの犯罪的人生", en: "The Criminal Life of Archibaldo de la Cruz", side: from }
+    - { year: 1997, ja: "ライブ・フレッシュ", en: "Live Flesh", side: to }
+  carried:
+    ja: "ライブ・フレッシュ（1997）は、ブニュエルの1955年作品を引用している。リンカーン・センターの講演でもこの作品を語った。"
+    en: "Live Flesh (1997) directly quotes Bunuel's 1955 film, which Almodovar also discussed in a Lincoln Center talk."
+    source:
+      name: "Senses of Cinema"
+      url: https://sensesofcinema.com/2006/great-directors/almodovar/
   what:
     ja: "ブニュエルを自分の人生の影響源と呼んだ"
     en: "Called Buñuel a source of influence in his life"
@@ -17,8 +23,15 @@
 - from: roberto-rossellini
   to: pedro-almodovar
   via:
-    ja: "ボルベール"
-    en: "Volver"
+    - { year: 1954, ja: "イタリア旅行", en: "Journey to Italy", side: from }
+    - { year: 2006, ja: "ボルベール", en: "Volver", side: to }
+    - { year: 2009, ja: "抱擁のかけら", en: "Broken Embraces", side: to }
+  carried:
+    ja: "ボルベールへのロッセリーニの影響を本人が明言している。抱擁のかけらは、イタリア旅行を参照している。"
+    en: "Almodovar has been explicit about Rossellini's influence on Volver, and Broken Embraces references Journey to Italy."
+    source:
+      name: "PopMatters"
+      url: https://www.popmatters.com/feature/116248-referencing-recycling/
   what:
     ja: "『ボルベール』へのロッセリーニの影響をはっきり語った"
     en: "Spoke explicitly about Rossellini's influence on Volver"

@@ -4,8 +4,14 @@
 - from: francis-ford-coppola
   to: david-michod
   via:
-    ja: "地獄の黙示録"
-    en: "Apocalypse Now"
+    - { year: 1979, ja: "地獄の黙示録", en: "Apocalypse Now", side: from }
+    - { year: 2010, ja: "アニマル・キングダム", en: "Animal Kingdom", side: to }
+  carried:
+    ja: "ミショッドは『地獄の黙示録』を自分の一番好きな映画と語り、壮大な物語を細部まで撮りつつ詩的な領域へ踏み出す点が『アニマル・キングダム』のお手本に最も近かったと、後から気づいたと述べている。"
+    en: "Mich\u00f4d calls Apocalypse Now his favourite film and says that, only in retrospect, he saw it as the closest thing to a template for Animal Kingdom: a grand narrative filmed in detail that steps out into a heightened, poetic space."
+    source:
+      name: "Flicks"
+      url: https://www.flicks.com.au/features/animal-kingdom-interview-with-director-david-michod/
   what:
     ja: "いちばん影響を受けた映画に挙げた"
     en: "Called it the most influential film for him"

@@ -5,8 +5,15 @@
   to: agnieszka-holland
   kind: mentor
   via:
-    ja: "ダントン"
-    en: "Danton"
+    - { year: 1976, ja: "大理石の男", en: "Man of Marble", side: from }
+    - { year: 1983, ja: "ダントン", en: "Danton", side: from }
+    - { year: 1983, ja: "ドイツの恋", en: "A Love in Germany", side: from }
+  carried:
+    ja: "ホランドは『大理石の男』で第一助監督を務め、『ダントン』『ドイツの恋』などでワイダ作品の脚本を手がけた。検閲された最初の脚本がワイダの目に留まり、師として庇護されたとされる。"
+    en: "Holland was first assistant director on Wajda's Man of Marble and co-wrote his Danton and A Love in Germany. Wajda is described as her mentor after her censored first screenplay caught his attention."
+    source:
+      name: "Wikipedia\uff08Agnieszka Holland\uff09"
+      url: https://en.wikipedia.org/wiki/Agnieszka_Holland
   what:
     ja: "ワイダの下で助監督と脚本を務めた"
     en: "Worked under Wajda as assistant and writer"

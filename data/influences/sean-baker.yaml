@@ -4,8 +4,14 @@
 - from: ken-loach
   to: sean-baker
   via:
-    ja: "ケス"
-    en: "Kes"
+    - { year: 1969, ja: "ケス", en: "Kes", side: from }
+    - { year: 2017, ja: "フロリダ・プロジェクト", en: "The Florida Project", side: to }
+  carried:
+    ja: "フロリダ・プロジェクトの影響源に、ケス、大人は判ってくれない、プチ・カンカンを挙げたとされる。"
+    en: "He is reported to name Kes, The 400 Blows and P'tit Quinquin among the influences on The Florida Project."
+    source:
+      name: "The List"
+      url: https://archive.list.co.uk/the-list/2017-11-01/48/
   what:
     ja: "ローチは自分の全作品の大きな刺激だと語った"
     en: "Said Loach has been a huge inspiration for all his work"
@@ -17,8 +23,14 @@
 - from: francois-truffaut
   to: sean-baker
   via:
-    ja: "大人は判ってくれない"
-    en: "The 400 Blows"
+    - { year: 1959, ja: "大人は判ってくれない", en: "The 400 Blows", side: from }
+    - { year: 2017, ja: "フロリダ・プロジェクト", en: "The Florida Project", side: to }
+  carried:
+    ja: "フロリダ・プロジェクトの影響源に、ケス、大人は判ってくれない、プチ・カンカンを挙げたとされる。"
+    en: "He is reported to name Kes, The 400 Blows and P'tit Quinquin among the influences on The Florida Project."
+    source:
+      name: "The List"
+      url: https://archive.list.co.uk/the-list/2017-11-01/48/
   what:
     ja: "子どもの演出の手本に『大人は判ってくれない』を挙げた"
     en: "Looked to The 400 Blows for how to direct children"

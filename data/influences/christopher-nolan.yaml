@@ -32,8 +32,14 @@
 - from: nicolas-roeg
   to: christopher-nolan
   via:
-    ja: "パフォーマンス"
-    en: "Performance"
+    - { year: 1970, ja: "パフォーマンス", en: "Performance", side: from }
+    - { year: 2000, ja: "メメント", en: "Memento", side: to }
+  carried:
+    ja: "ローグを「主流のなかで実験をする作り手」と呼び、メメントの影響に挙げた。パフォーマンスでの、人物の同一性が溶け合う描き方に触れている。"
+    en: "He calls Roeg an experimental filmmaker working within a mainstream context and names him as an influence on Memento, singling out the identity-blurring of Performance."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/christopher-nolan-remembers-the-movies-that-inspired-memento/
   what:
     ja: "『メメント』はローグなしには考えられなかったと語った"
     en: "Said Memento would be pretty unthinkable without Roeg"

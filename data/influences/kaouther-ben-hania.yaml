@@ -4,8 +4,13 @@
 - from: abbas-kiarostami
   to: kaouther-ben-hania
   via:
-    ja: "クローズ・アップ"
-    en: "Close-Up"
+    - { year: 1990, ja: "クローズ・アップ", en: "Close-Up", side: from }
+  carried:
+    ja: "ベン・ハニアは『クローズ・アップ』と『フェイク』を「映画との関係を変えた2本」に挙げ、これらのおかげで映画には幅広い実験の余地があると気づいたと語っている。"
+    en: "Ben Hania says two films changed her relationship to cinema, Close-Up and F for Fake, and that thanks to them she realized films allowed a wide scope of experimentation."
+    source:
+      name: "Artdocfest"
+      url: https://artdocfest.com/en/news/201/
   what:
     ja: "映画との関係を変えた一本に挙げた"
     en: "Says it changed her relationship to cinema"
@@ -18,8 +23,13 @@
 - from: orson-welles
   to: kaouther-ben-hania
   via:
-    ja: "フェイク"
-    en: "F for Fake"
+    - { year: 1973, ja: "フェイク", en: "F for Fake", side: from }
+  carried:
+    ja: "ベン・ハニアは『クローズ・アップ』と『フェイク』を「映画との関係を変えた2本」に挙げ、これらのおかげで映画には幅広い実験の余地があると気づいたと語っている。"
+    en: "Ben Hania says two films changed her relationship to cinema, Close-Up and F for Fake, and that thanks to them she realized films allowed a wide scope of experimentation."
+    source:
+      name: "Artdocfest"
+      url: https://artdocfest.com/en/news/201/
   what:
     ja: "映画との関係を変えた一本に挙げた"
     en: "Says it changed her relationship to cinema"

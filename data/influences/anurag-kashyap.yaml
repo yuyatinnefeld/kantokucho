@@ -4,8 +4,14 @@
 - from: guru-dutt
   to: anurag-kashyap
   via:
-    ja: "渇き"
-    en: "Pyaasa"
+    - { year: 1957, ja: "渇き", en: "Pyaasa", side: from }
+    - { year: 2009, ja: "グラール", en: "Gulaal", side: to }
+  carried:
+    ja: "カシヤップはグル・ダットの光の使い方が好きだったと語り、『渇き』の歌に着想を得て『グラール』を撮ったと述べている。"
+    en: "Kashyap says he loved how Guru Dutt played with light to heighten mood and emotion, and that he took a cue from a song in Pyaasa to make his own film, Gulaal."
+    source:
+      name: "Free Press Journal"
+      url: https://www.freepressjournal.in/entertainment/learning-about-failure-from-the-genius-guru-dutt
   what:
     ja: "子どものころ、グル・ダットに影響を受けた"
     en: "Was influenced by Guru Dutt as a child"

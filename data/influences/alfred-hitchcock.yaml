@@ -27,8 +27,14 @@
 - from: henri-georges-clouzot
   to: alfred-hitchcock
   via:
-    ja: "悪魔のような女"
-    en: "Les Diaboliques"
+    - { year: 1955, ja: "悪魔のような女", en: "Les Diaboliques", side: from }
+    - { year: 1960, ja: "サイコ", en: "Psycho", side: to }
+  carried:
+    ja: "クルーゾーが原作の権利を先に押さえたという逸話は伝説の域で、真偽は定かでない。ヒッチコックは1959年、サイコを「悪魔のような女の系統」と語り、結末を明かさないよう観客に求める宣伝も借りた。"
+    en: "That Clouzot beat him to the rights is a possibly apocryphal story; Hitchcock described Psycho in 1959 as in the Diabolique genre and borrowed the film's plea to audiences not to give away the ending."
+    source:
+      name: "No Film School"
+      url: https://nofilmschool.com/les-diaboliques-psycho-connection
   what:
     ja: "『悪魔のような女』の権利をわずかの差で逃し、のちの『サイコ』の着想になった"
     en: "Narrowly lost the rights to Les Diaboliques, which helped inspire Psycho"

@@ -3,6 +3,14 @@
 
 - from: john-ford
   to: kurosawa-akira
+  via:
+    - { year: 1939, ja: "駅馬車", en: "Stagecoach", side: from }
+  carried:
+    ja: "兄ヘイゴに、ラングやフォード、プドフキン、エイゼンシュテインの映画を教えられた。MoMAの解説は、黒澤が手本にしようとしたのはジョン・ウェインと組んだフォードの西部劇だったと書く。"
+    en: "His brother Heigo introduced him to the films of Lang, Ford, Pudovkin and Eisenstein, and MoMA writes that he admired and tried to emulate Ford's Westerns made with John Wayne."
+    source:
+      name: "MoMA"
+      url: https://www.moma.org/explore/inside_out/2013/09/10/akira-kurosawas-yojimbo/
   what:
     ja: "「本当に影響を受けたのはジョン・フォードだ」と書き残した"
     en: "Wrote that “the one who really influenced me was John Ford”"

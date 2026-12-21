@@ -5,8 +5,14 @@
   to: josh-safdie
   kind: work
   via:
-    ja: "アンカット・ダイヤモンド"
-    en: "Uncut Gems"
+    - { year: 1990, ja: "グッドフェローズ", en: "Goodfellas", side: from }
+    - { year: 2019, ja: "アンカット・ダイヤモンド", en: "Uncut Gems", side: to }
+  carried:
+    ja: "スコセッシを「マスター」と呼び、グッドフェローズを好きな5本に挙げた。アンカット・ダイヤモンドでは製作総指揮に入った。"
+    en: "The brothers call Scorsese the master and name Goodfellas among their top five; he executive-produced Uncut Gems."
+    source:
+      name: "Rotten Tomatoes"
+      url: https://editorial.rottentomatoes.com/article/the-safdie-brothers-five-favorite-films
   what:
     ja: "好きな監督の筆頭で、『アンカット・ダイヤモンド』では製作総指揮に入った"
     en: "A favourite director, who then executive-produced Uncut Gems"

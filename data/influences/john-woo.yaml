@@ -18,8 +18,11 @@
 - from: sam-peckinpah
   to: john-woo
   via:
-    ja: "ワイルドバンチ"
-    en: "The Wild Bunch"
+    - { year: 1969, ja: "ワイルドバンチ", en: "The Wild Bunch", side: from }
+    - { year: 1992, ja: "ハード・ボイルド 新・男たちの挽歌", en: "Hard Boiled", side: to }
+  carried:
+    ja: "ワイルドバンチの振付と見せ方を手本にしたと語り、スローモーションの使い方でもペキンパーとスコセッシの影響を挙げた。ハード・ボイルドはそのオマージュと評される。"
+    en: "He says he tried to emulate The Wild Bunch's choreography and staging and cites Peckinpah and Scorsese for slow motion; Hard Boiled is widely read as a homage to it."
   what:
     ja: "影響を受けた監督に挙げる"
     en: "Cites him as an influence"
@@ -32,8 +35,13 @@
   to: john-woo
   kind: mentor
   via:
-    ja: "刺馬"
-    en: "The Blood Brothers"
+    - { year: 1973, ja: "刺馬", en: "The Blood Brothers", side: from }
+  carried:
+    ja: "1972〜75年に張徹の助監督を6本務めた。張徹は殺陣を踊りのように振り付け、体の動きの美しさを見つけた人だとウーは語る。"
+    en: "He was Chang Cheh's assistant director on six films, 1972 to 1975; Woo says Chang choreographed action like a dance number and found the beauty in how bodies move."
+    source:
+      name: "BFI"
+      url: https://www.bfi.org.uk/interviews/john-woo-better-tomorrow-killer-hard-boiled
   what:
     ja: "助監督を務め、生涯の師と仰いだ"
     en: "Was his assistant director and regarded him as mentor"

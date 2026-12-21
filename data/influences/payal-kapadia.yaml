@@ -3,9 +3,15 @@
 
 - from: chantal-akerman
   to: payal-kapadia
-  via: 
-    ja: ニューヨーク、ニューヨーク
-    en: "News from Home"
+  via:
+    - { year: 1977, ja: "ニュース・フロム・ホーム", en: "News from Home", side: from }
+    - { year: 2024, ja: "私たちが光と想うすべて", en: "All We Imagine as Light", side: to }
+  carried:
+    ja: "私たちが光と想うすべて（2024）の冒頭は、列車の風景と声で読む手紙で、アケルマンのニュース・フロム・ホームを思わせる。カパディアは撮影中に同作を強く考えたと語った。"
+    en: "The opening of All We Imagine as Light, with train views and letters in voiceover, recalls Akerman's News from Home, which Kapadia says she thought about while shooting."
+    source:
+      name: "BFI Sight and Sound"
+      url: https://www.bfi.org.uk/sight-and-sound/reviews/all-we-imagine-light-payal-kapadias-graceful-vision-mumbai-marks-her-out-filmmaker-significant-promise
   what:
     ja: 私たちが光と想うすべての影響元
     en: "An influence on All We Imagine as Light"
@@ -17,7 +23,14 @@
 
 - from: agnes-varda
   to: payal-kapadia
-  via: null
+  via:
+    - { year: 1962, ja: "5時から7時までのクレオ", en: "Cleo from 5 to 7", side: from }
+  carried:
+    ja: "都市を舞台にした映画として研究した作品に、5時から7時までのクレオを挙げた。ヴァルダとアケルマンは、決まった形に収まらない点が大事だったと語る。"
+    en: "She cites Cleo from 5 to 7 among the city films she studied, and says Varda and Akerman mattered most because they never kept to one form."
+    source:
+      name: "Festival de Cannes"
+      url: https://www.festival-cannes.com/en/2025/interview-with-payal-kapadia-member-of-the-feature-films-jury/
   what:
     ja: 形に縛られない撮り方の手本
     en: "A model for not sticking to one form"

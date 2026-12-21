@@ -4,8 +4,13 @@
 - from: andrei-tarkovsky
   to: taika-waititi
   via:
-    ja: "ストーカー"
-    en: "Stalker"
+    - { year: 1979, ja: "ストーカー", en: "Stalker", side: from }
+  carried:
+    ja: "20代半ばに「タルコフスキーの時期」があり、ストーカーがいちばん残ったと語る。90分のアメリカ映画とは別の道があると思い出すため、今も戻るという。"
+    en: "He had a big Tarkovsky phase in his mid-twenties, says Stalker stayed with him most, and still returns to Tarkovsky to remember there is an alternative to the 90-minute American film."
+    source:
+      name: "Far Out"
+      url: https://faroutmagazine.co.uk/taika-waititi-love-of-andrei-tarkovsky/
   what:
     ja: "20代半ばにタルコフスキーに夢中になった"
     en: "Went through a big Tarkovsky phase in his twenties"

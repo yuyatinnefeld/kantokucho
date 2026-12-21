@@ -4,8 +4,11 @@
 - from: fei-mu
   to: tian-zhuangzhuang
   via:
-    ja: "春の惑い"
-    en: "Springtime in a Small Town"
+    - { year: 1948, ja: "小城之春", en: "Springtime in a Small Town", side: from }
+    - { year: 2002, ja: "春の惑い", en: "Springtime in a Small Town", side: to }
+  carried:
+    ja: "青い凧のあとに映画製作を禁じられていた田が、フェイ・ムーの小城之春をリメイクして復帰した。"
+    en: "Tian, barred from filmmaking after The Blue Kite, returned by remaking Fei Mu's Springtime in a Small Town."
   what:
     ja: "『小城之春』をリメイクした"
     en: "Remade Spring in a Small Town"

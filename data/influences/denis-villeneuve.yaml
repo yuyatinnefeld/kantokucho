@@ -3,7 +3,12 @@
 
 - from: alfred-hitchcock
   to: denis-villeneuve
-  via: null
+  via:
+    - { year: 1958, ja: "めまい", en: "Vertigo", side: from }
+    - { year: 2013, ja: "複製された男", en: "Enemy", side: to }
+  carried:
+    ja: "複製された男のサスペンスの手本にヒッチコックを挙げ、強く息苦しいほど作り込む点が似ていると語った。めまいとポランスキーのテナントを大きな参照点にしたという。"
+    en: "He cites Hitchcock as an inspiration for the suspense of Enemy, likens its forceful, almost suffocating design to Hitchcock's, and names Vertigo and Polanski's The Tenant as big reference points."
   what:
     ja: 複製された男のサスペンスのお手本
     en: One of the inspirations for the suspense of Enemy

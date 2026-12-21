@@ -4,8 +4,10 @@
 - from: robert-bresson
   to: alfonso-cuaron
   via:
-    ja: "少女ムシェット"
-    en: "Mouchette"
+    - { year: 2018, ja: "ROMA/ローマ", en: "Roma", side: to }
+  carried:
+    ja: "ROMAについて、ネオレアリズモとの比較には驚いた、小津か、むしろブレッソンを思っただろうと語った。今回は意図して参照を取らなかったが、そうした監督たちは自分の映画好きの血肉だとも述べている。"
+    en: "On Roma he said he was surprised by the neorealism comparisons and would have thought more of Ozu, or perhaps Bresson; he took no references on purpose, yet says such directors are part of his cinephile DNA."
   what:
     ja: "『ROMA』はネオレアリズモより小津やブレッソンに近いと語った"
     en: "Said Roma is closer to Ozu or Bresson than to neorealism"
@@ -17,6 +19,11 @@
 
 - from: ozu-yasujiro
   to: alfonso-cuaron
+  via:
+    - { year: 2018, ja: "ROMA/ローマ", en: "Roma", side: to }
+  carried:
+    ja: "ROMAについて、ネオレアリズモとの比較には驚いた、小津か、むしろブレッソンを思っただろうと語った。今回は意図して参照を取らなかったが、そうした監督たちは自分の映画好きの血肉だとも述べている。"
+    en: "On Roma he said he was surprised by the neorealism comparisons and would have thought more of Ozu, or perhaps Bresson; he took no references on purpose, yet says such directors are part of his cinephile DNA."
   what:
     ja: "『ROMA』はネオレアリズモより小津やブレッソンに近いと語った"
     en: "Said Roma is closer to Ozu or Bresson than to neorealism"
@@ -29,8 +36,14 @@
 - from: federico-fellini
   to: alfonso-cuaron
   via:
-    ja: "フェリーニのローマ"
-    en: "Roma"
+    - { year: 1972, ja: "フェリーニのローマ", en: "Fellini's Roma", side: from }
+    - { year: 2018, ja: "ROMA/ローマ", en: "Roma", side: to }
+  carried:
+    ja: "題名がフェリーニのローマへの目くばせだというのはAlloCinéの書き手の読みで、本人の言葉ではない。本人は、編集者に指摘された場面について、フェリーニの風を想像しがたいほどだと述べている。"
+    en: "That the title winks at Fellini's Roma is the AlloCine writer's reading, not Cuaron's statement; Cuaron did acknowledge an editor's remark that a scene recalled Fellini."
+    source:
+      name: "Milenio"
+      url: https://amp.milenio.com/espectaculos/premios-oscar/alfonso-cuaron-inspiracion-crear-roma-oscar-2019
   what:
     ja: "『ROMA』の題は『フェリーニのローマ』への目くばせとされる"
     en: "The title Roma is read as a nod to Fellini's Roma"

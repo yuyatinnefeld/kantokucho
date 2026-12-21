@@ -4,8 +4,14 @@
 - from: jean-pierre-melville
   to: kim-jee-woon
   via:
-    ja: "甘い人生"
-    en: "A Bittersweet Life"
+    - { year: 1967, ja: "サムライ", en: "Le Samourai", side: from }
+    - { year: 2005, ja: "甘い人生", en: "A Bittersweet Life", side: to }
+  carried:
+    ja: "甘い人生で、メルヴィルの間接的で遠回しな語り口を借りたと語る。冷たい殺し屋の整った生活が崩れる筋は、サムライと重なると批評は読む。"
+    en: "He says he borrowed Melville's indirect, oblique manner of narration for A Bittersweet Life; critics see the cool hitman whose ordered life is upset as echoing Le Samourai."
+    source:
+      name: "KoreanFilm.org"
+      url: https://www.koreanfilm.org/kimjw.html
   what:
     ja: "甘い人生の手本だと、くり返し語る"
     en: "Repeatedly cited as an inspiration for A Bittersweet Life"
