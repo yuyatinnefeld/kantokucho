@@ -42,7 +42,7 @@ const SITEMAP = [
 export const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, '/').replace(/^\/$/, '');
 
 // 共有したときの画像。リンクを出すアプリは URL ごとに画像を覚えているので、描き直したら番号を上げる
-const OG_IMAGE = 'assets/og.png?v=2';
+const OG_IMAGE = 'assets/og.png?v=5';
 const ogTags = ({ title, description, path }) => (SITE_URL ? `<meta property="og:type" content="website">
 <meta property="og:site_name" content="${SITE}">
 <meta property="og:title" content="${esc(title)}">
