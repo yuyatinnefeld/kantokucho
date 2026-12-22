@@ -13,6 +13,23 @@ line_en: "From a lawyer to films stitched together from fragments"
 genres: [drama, social, history]
 themes: [memory, power, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 弁護士として、アドルノのもとで, en: A lawyer under Adorno }
+    body:
+      ja: "クルーゲは、フランクフルトの社会研究所で、法律の仕事をして、テオドール・アドルノと知りあった。1950年代の終わりに、アドルノとマックス・ホルクハイマーの、国に対する賠償請求を代理した。アドルノは、1958年に、『Der Tiger von Eschnapur』（1959）の撮影中の、フリッツ・ラングに、クルーゲを紹介した。クルーゲは、のちに、アドルノは、小説を書き続けないよう、撮影現場に自分を連れていったと話した。"
+      en: "Kluge did legal work for the Institute for Social Research in Frankfurt, where he became acquainted with Theodor Adorno, and in the late 1950s represented Adorno and Max Horkheimer in their reparations claims against the State; Adorno introduced Kluge to Fritz Lang in 1958, during the filming of The Tiger of Eschnapur (1959), and Kluge later said Adorno helped him onto the set to discourage him from continuing to write stories."
+    source: https://www.sensesofcinema.com/2003/great-directors/kluge/
+  - heading: { ja: オーバーハウゼン宣言, en: The Oberhausen Manifesto }
+    body:
+      ja: "1962年に、クルーゲは、ほかの25人の映画作家とともに、ニュー・ジャーマン・シネマの創立文書、「オーバーハウゼン宣言」に署名した。クルーゲは報道官をつとめた。同じ1962年に、エドガー・ライツ、デトレフ・シュライアーマッハーと、ウルム映画造形研究所を作り、運動の理論面を担わせた。最初の長編『昨日からの別れ』は、1966年。"
+      en: "In 1962 Kluge and 25 other filmmakers cosigned the Oberhausen Manifesto, a founding charter of New German Cinema, with Kluge as its spokesman; later in 1962 he co-founded, along with Edgar Reitz and Detlev Schleiermacher, the Ulm Institut für Filmgestaltung, meant as the theoretical arm of the movement. His debut feature, Yesterday Girl, came in 1966."
+    source: https://mubi.com/en/notebook/posts/autorenfilm-a-process-of-enlightenment
+  - heading: { ja: テレビへ, en: Turning to television }
+    body:
+      ja: "1980年代なかばから、クルーゲは、テレビに目を向け、自分のテレビ番組開発会社DCTPで、さまざまな長さの映画とインタビューを作った。ドイツの複数のテレビ局のために、文化、雑誌形式、インタビューの番組も作った。"
+      en: "Kluge turned to television in the mid-1980s, producing films of varying lengths and interviews through his Development Company for Television Programs (DCTP), and his TV work includes cultural, magazine and interview programs for various German television stations."
+    source: https://www.sensesofcinema.com/2003/great-directors/kluge/
 films:
   - { year: 1966, title: { ja: "昨日からの別れ", en: "Yesterday Girl" }, representative: true, line: null }
   - { year: 1968, title: { ja: "サーカス小屋の芸人たち 処置なし", en: "Artists Under the Big Top: Perplexed" }, line: null }

@@ -13,6 +13,23 @@ line_en: "Laying women's memory over Hong Kong time"
 genres: [drama, romance]
 themes: [love, desire, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ルージュ』, en: Rouge }
+    body:
+      ja: "『ルージュ』（1987）は、関錦鵬の3本目の長編とされ、クライテリオン・チャンネルは、アニタ・ムイと、マギー・チャンに、見せ場の役を与えた、贅沢な幽霊の物語と書く。"
+      en: "Rouge (1987) is described as Kwan’s third feature, and the Criterion Channel calls it a sumptuous ghost story that gave Hong Kong cinema greats Anita Mui and Maggie Cheung showcase roles."
+    source: https://www.criterion.com/current/posts/7833-rouge-love-out-of-time
+  - heading: { ja: 『阮玲玉』, en: Center Stage }
+    body:
+      ja: "『阮玲玉』（1991年。クライテリオンの1本は1992年とする）は、マギー・チャンが主演し、阮の人生の場面の再現と、阮の映画の断片、阮についてのカメラの前の会話を、交互に重ねる。阮玲玉は、24歳で、自ら命を絶った。"
+      en: "Center Stage (1991; one Criterion piece says 1992) stars Maggie Cheung and alternates between recreations of moments from Ruan Lingyu’s life, clips from her films and on-camera conversations about Ruan, who took her own life at the age of 24."
+    source: https://www.rogerebert.com/reviews/center-stage-movie-review-2021
+  - heading: { ja: 『藍宇』, en: Lan Yu }
+    body:
+      ja: "『藍宇』（2001）は、北京で、こっそり撮られ、1990年代の終わりに、インターネットで匿名で発表された、大人気の小説が原作とされる。小説は1998年とする資料もある。関錦鵬は、テレビのドキュメンタリー『Yang ± Yin』（1996年とも1997年とも）で、自らゲイだと明かし、香港で最初の、公然のゲイの大きな監督と書く資料がある。『藍宇』は、中国のクィア映画の画期とされる。"
+      en: "Lan Yu (2001) was shot secretly in Beijing and is based on a wildly popular novel published anonymously on the internet in the late 1990s (another source says 1998). Kwan himself came out as a gay man via the made-for-TV documentary Yang ± Yin (dated 1996 or 1997), and one source calls him Hong Kong’s first major openly gay director; Lan Yu is described as a landmark in Chinese queer cinema."
+    source: https://mubi.com/en/us/films/lan-yu
 films:
   - { year: 1985, title: { ja: "Women", en: "Women" }, line: null }
   - { year: 1987, title: { ja: "ルージュ", en: "Rouge" }, representative: true, line: null }

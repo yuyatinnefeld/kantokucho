@@ -12,6 +12,18 @@ artistic_identities: [humanism, existentialism, realism]
 line_en: "Questioning betrayal and martyrdom on a march through the snow"
 genres: [drama, war]
 themes: [gender, morality, death, honor, guilt]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『翼』, en: Wings }
+    body:
+      ja: "『翼』（1966）は、シェピトコの、映画学校のあとの、最初の長編だった。ウクライナ出身のアレクサンドル・ドヴジェンコの、弟子で、後輩の映画人とされる。"
+      en: "Wings (1966) was Larisa Shepitko’s first feature after film school; she is described as a mentee and fellow Ukrainian filmmaker of Aleksandr Dovzhenko."
+    source: https://www.criterion.com/current/posts/507-eclipse-series-11-larisa-shepitko
+  - heading: { ja: 冬の『太陽のかなた』, en: The winter of The Ascent }
+    body:
+      ja: "『Ascent（上昇）』（1977）は、ロシアの冬の最も厳しいときに、ほぼ屋外で撮られ、ロケは、古い都市ムーロムの中と周りで行われた（物語は、ナチス占領下のベラルーシ）。撮影は、寒さで過酷で、シェピトコは、病気がちだったのに、最も氷のように寒い日々にも、現場にいた。1977年のベルリンで、金熊賞を受け、1978年のベルリンにも戻った。"
+      en: "The Ascent (1977) was shot almost entirely outdoors at the height of the Russian winter, on location in and around the ancient city of Murom though the story is set in Nazi-occupied Belarus; it was grueling to shoot in the cold, and Shepitko was there for the iciest days even though she was frequently ill. It won the Golden Bear at the 1977 Berlin Film Festival, and she returned to the Berlinale in 1978."
+    source: https://www.sensesofcinema.com/2017/soviet-cinema/1977-ascent-larisa-shepitko/
 films:
   - { year: 1963, title: { ja: "Heat", en: "Heat" }, representative: true, line: null }
   - { year: 1966, title: { ja: "翼", en: "Wings" }, representative: true, line: null }

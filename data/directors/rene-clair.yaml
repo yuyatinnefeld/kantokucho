@@ -13,6 +13,23 @@ line_en: "Paris's back streets, light with song and humour"
 genres: [comedy, fantasy]
 themes: [love, dream, class, tradition]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『幕間』, en: Entracte }
+    body:
+      ja: "クレールは、画家で詩人のフランシス・ピカビアと、作曲家のエリック・サティに、ダダのバレエ『本日休演』の序曲と幕間に映す映像を頼まれた。『幕間』（1924）は、ダダの映画とよく呼ばれ、マルセル・デュシャンとマン・レイが、ちょい役で出る。ピカビアが、脚本を書き、夜のあいだ、プロローグと幕間として、2部に分けて上映された。"
+      en: "Clair was asked by painter and poet Francis Picabia and composer Erik Satie to supply projections for the overture and intermission of their Dadaist ballet Relâche; Entr’acte (1924) is often labelled a Dadaist film, with cameos by Marcel Duchamp and Man Ray, and Picabia wrote the screenplay, with the film shown in two parts throughout the night as prologue and interval."
+    source: https://www.bfi.org.uk/film/d20e2874-df5a-59ee-a851-d62d5d11a068/entracte
+  - heading: { ja: トーキーへの抵抗と適応, en: Resisting and adapting to sound }
+    body:
+      ja: "クレールは、トーキーの考えに、強く抵抗したことで知られるが、1930年の『巴里の屋根の下』で、優雅に適応した。『イタリアの麦藁帽子』（1928）は、無声期の、ヴォードヴィルの脚色で、戦前の映画の、古風な編集のリズムと、広く動かない画面を、様式として勝利させた、と書く資料がある。"
+      en: "Clair was famously resistant to the idea of sound films, but adapted gracefully in 1930 with Under the Roofs of Paris; The Italian Straw Hat (1928) was his vaudeville adaptation in the silent period, credited with repurposing to stylistically triumphant effect the antiquated editing rhythms and wide, stationary frames of prewar cinema."
+    source: https://www.sensesofcinema.com/2004/comedy-and-perception/early_comedy_modernists/
+  - heading: { ja: アメリカ時代, en: The American years }
+    body:
+      ja: "クレールは、戦争のあいだ、アメリカにとどまり、パラマウントと5年の契約を結んだ。のちに、軽いファンタジー、『幽霊西へ行く』『私は魔女と結婚した』『It Happened Tomorrow』などを作った、とクライテリオンは書く。『自由を我等に』（1931）は、脱獄した囚人が、裕福な産業人になる話で、チャップリンの『モダン・タイムス』をめぐる、トビスの訴訟が、クライテリオン版の特典に入っている。"
+      en: "Clair stayed in America through the war, with a five-year contract with Paramount, and Criterion says he later produced charming comic fantasias like The Ghost Goes West, I Married a Witch and It Happened Tomorrow. À nous la liberté (1931) tells of an escaped convict who becomes a wealthy industrialist, and the Criterion release lists a special feature on the Tobis lawsuit against Charlie Chaplin’s Modern Times."
+    source: https://www.criterion.com/current/posts/2924-i-married-a-witch-it-s-such-an-ancient-pitch
 films:
   - { year: 1924, title: { ja: "幕間", en: "Entr'acte" }, line: null }
   - { year: 1928, title: { ja: "イタリア麦の帽子", en: "An Italian Straw Hat" }, line: null }

@@ -14,6 +14,23 @@ forms: [documentary]
 genres: [social]
 themes: [power, body, cinema, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『さようならCP』, en: Goodbye CP }
+    body:
+      ja: "原一男は、『さようならCP』（1972）を、脳性まひの活動家の集団「青い芝の会」と作った。映画は、街に主張を押し出す会員の映像と、生々しく、ときに対決的なインタビューを混ぜる。中心は、詩人の横田弘で、批評は、病気の詩人の日々を描く、感傷のない肖像と呼ぶ。"
+      en: "Hara made Goodbye CP (1972) with the Green Lawn, a group of activists with cerebral palsy; the film mixes on-the-fly footage of the members pushing their message into the streets with raw, sometimes confrontational interviews, and its subject is the poet Yokota Hiroshi, an unsentimental portrait of the daily life of a poet with the disease."
+    source: https://www.criterion.com/boxsets/8914-eclipse-series-49-five-radical-documentaries-by-kazuo-hara-and-sachiko-kobayashi
+  - heading: { ja: 『極私的エロス・恋歌1974』, en: Extreme Private Eros Love Song 1974 }
+    body:
+      ja: "『極私的エロス・恋歌1974』は、原、小林佐智子、原の元妻、武田美由紀の三角関係を記録する。原は、複雑な関係を、保ち、理解するために、作りはじめた。多くは、米軍基地の近くの沖縄で撮られた。"
+      en: "Extreme Private Eros: Love Song 1974 chronicles a love triangle between Hara, Sachiko Kobayashi and Hara’s ex-wife, Miyuki Takeda; Hara began it as a way both to maintain their complex relationship and to make sense of it, and much of it was shot in Okinawa, near a military base."
+    source: https://www.criterion.com/current/posts/9260-five-radical-documentaries-by-kazuo-hara-and-sachiko-kobayashi-restlessness-refusing-resolution
+  - heading: { ja: 『ゆきゆきて、神軍』, en: The Emperors Naked Army Marches On }
+    body:
+      ja: "『ゆきゆきて、神軍』（1987）は、原の最もよく知られた作品で、奥崎謙三が、かつての部隊の事件、戦争が終わったあとに2人の下級兵が処刑された真相を明らかにしようとする決意を中心にする。批評は、奥崎が映画を事実上乗っ取った、と書く。マイケル・ムーアが影響を挙げ、ドキュメンタリーの倫理の試金石として、広く論じられる。原と小林の作品は、「アクション・ドキュメンタリー」と呼ばれる。"
+      en: "The Emperor’s Naked Army Marches On (1987), Hara’s best-known work, centers on Kenzo Okuzaki’s determination to reveal the truth behind an incident involving his old unit, in which two low-ranking soldiers were executed after the war ended; critics often describe Okuzaki as effectively taking over the film, Michael Moore has cited it as an influence, and it is widely discussed as the test case for documentary ethics. Hara and Kobayashi’s work is usually called action documentaries."
+    source: https://www.criterion.com/current/posts/7775-kazuo-hara-s-dedicated-lives
 films:
   - { year: 1974, title: { ja: "極私的エロス・恋歌1974", en: "Extreme Private Eros: Love Song 1974" }, representative: true, line: null }
   - { year: 1987, title: { ja: "ゆきゆきて、神軍", en: "The Emperor's Naked Army Marches On" }, representative: true, line: null }

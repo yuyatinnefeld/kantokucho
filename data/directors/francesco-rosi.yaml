@@ -13,6 +13,23 @@ line_en: "Investigating and filming what lies behind power and scandal"
 genres: [crime, social, history]
 themes: [corruption, power, morality, social-conflict, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 実際の場所と土地の人, en: Real places and local people }
+    body:
+      ja: "ロージは、『Salvatore Giuliano』（1962年。センス・オブ・シネマは1961年）で、実際の場所で撮り、本物のジュリアーノに影響を受けた、シチリアの土地の人を出演させて、マフィアと政府の関係を調べた、とクライテリオンは書く。"
+      en: "In Salvatore Giuliano (1962; Senses of Cinema dates it 1961) Rosi filmed in the actual locations and cast native Sicilians, some of whom had been affected by the real bandit, to examine the Mafia and government relations, Criterion says."
+    source: https://www.criterion.com/films/687-salvatore-giuliano
+  - heading: { ja: 「調査映画」, en: Cine-inchieste }
+    body:
+      ja: "ロージの映画は、「cine-inchieste（調査映画）」と呼ばれ、本人は、「ドキュメンタリー」でなく、「記録された映画」と呼んだ。『Le mani sulla città』（1963）は、ナポリの都市開発計画の腐敗を描いた。『マッテイ事件』（1972）は、『ジュリアーノ』と同じ調査の手法で、非直線的に、実際と、虚構で再現した素材を、並べる。"
+      en: "Rosi’s films are called cine-inchieste, what he characterised as not documentary but documented films. Hands Over the City (1963) depicted the corruption behind the urban development program in Naples, and The Mattei Affair (1972) used the same investigative method as Giuliano, a non-linear investigative mode bringing together a range of disparate materials, both real and fictionally recreated."
+    source: https://www.sensesofcinema.com/2003/great-directors/rosi/
+  - heading: { ja: 『エボリ』, en: Christ Stopped at Eboli }
+    body:
+      ja: "『Cristo si è fermato a Eboli』（1979年。1978年とする資料もある）は、カルロ・レーヴィの、1935年のバジリカータでの流刑の小説の脚色で、ジャン・マリア・ヴォロンテが主演した。上映時間は224分。"
+      en: "Christ Stopped at Eboli (1979; some sources list 1978) adapts Carlo Levi’s novel about his exile in Basilicata in 1935 with Gian Maria Volonté in the lead, and runs 224 minutes."
+    source: https://mubi.com/en/us/films/christ-stopped-at-eboli
 films:
   - { year: 1952, title: { ja: "Red Shirts", en: "Red Shirts" }, line: null }
   - { year: 1958, title: { ja: "挑戦", en: "La sfida" }, line: null }

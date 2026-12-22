@@ -14,6 +14,23 @@ genres: [comedy, romance]
 themes: [love, dream, youth, desire]
 partial: true   # 全作品ではない
 studios: [mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ダンス指導から, en: From dance instruction }
+    body:
+      ja: "ケリーは、ダンスの指導者として経歴を始めたとする資料がある。TCMの年表は、1938年に、ピッツバーグ・プレイハウスの『Hold Your Hats』で、舞台のダンス・ディレクター兼振付師としてデビューしたと書く。"
+      en: "One source says Kelly began his career as a dance instructor, and a TCM timeline lists his 1938 debut as a stage dance director and choreographer on Hold Your Hats at the Pittsburgh Playhouse."
+    source: https://www.tcm.com/tcmdb/person/100306%7C57646/wp
+  - heading: { ja: 自分と踊り、ネズミと踊る, en: Dancing with himself and a mouse }
+    body:
+      ja: "『カバー・ガール』（1944）で、ケリーは、「分身」の場面で、自分自身と踊った。『錨を上げて』（1945）では、アニメのネズミのジェリーと、踊った。『踊る大紐育』（1949）の踊りは、ロケで、切れ目なく撮られ、ケリーの最初の監督作だった。『巴里のアメリカ人』は、ガーシュウィンの音楽で、フランス美術史をたどる、17分のバレエで終わる。"
+      en: "In Cover Girl (1944) Kelly danced with himself in the ‘Alter Ego’ sequence, and in Anchors Aweigh (1945) he jigged with Jerry Mouse. His dances for On the Town (1949), his first directing credit, were shot seamlessly on location, and An American in Paris concludes with an epic 17-minute ballet sequence set to Gershwin’s music and a tour of French art history."
+    source: https://www.bfi.org.uk/sight-and-sound/features/all-that-glitters-restless-art-movie-musical
+  - heading: { ja: アステアとの違い, en: The contrast with Astaire }
+    body:
+      ja: "ある批評家は、アステアが、「磨かれた天上の空間を、重さなく舞う」のに対し、ケリーの存在には、「必死さ、注意を引く過剰さ」があると書く。TCMは、「フレッドがタップなら、ジーンは足を踏み鳴らす」と書く。ケリーは、アステアとジンジャー・ロジャースのような、長く組む踊りの相手を避けた。『ダンスへの招待』（1956）は、ケリーが振付、監督、出演し、セリフなしで、ダンスだけで3つの話を語る。海外では成功したが、国内では失敗した。"
+      en: "One critic says Astaire ‘weightlessly swirled through a polished and heavenly space’ while Kelly’s screen presence carries something desperate, an attention-getting excessiveness; TCM puts it as where Fred tapped, Gene stomped, and Kelly eschewed long-term dance partners along the lines of Astaire’s association with Ginger Rogers. Invitation to the Dance (1956), which Kelly choreographed, directed and danced in, tells three stories only through dance, without dialogue, and was a success overseas but failed domestically."
+    source: https://www.tcm.com/articles/154948/invitation-to-the-dance
 films:
   - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Stanley Donen"], representative: true, line: null }
   - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Stanley Donen"], representative: true, line: null }

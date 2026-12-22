@@ -13,6 +13,18 @@ line_en: "Recreating a colonial war of independence like a documentary"
 genres: [war, drama, history]
 themes: [colonialism, power, social-conflict, morality, honor]
 composers: [ennio-morricone]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ニュース映画のような見た目, en: A newsreel look }
+    body:
+      ja: "ポンテコルヴォの『アルジェの戦い』（1966）は、ニュース映画のような見た目で、そのために、撮影監督たちを、1か月、スクリーンテストした、とBFIは書く。出演者は、数十人の素人で、占領軍のマチュー大佐を演じたジャン・マルタンだけが、出演のリールを持っていた。パートナーは、撮影のマルチェッロ・ガッティ、作曲のエンニオ・モリコーネ、数人のイタリア人スタッフと、経験のないアルジェリア人の群衆だった。"
+      en: "Pontecorvo’s newsreel-like look for The Battle of Algiers (1966) came from a month of screen-testing cinematographers, the BFI says; the cast was dozens of non-professionals, with only Jean Martin as the occupying Colonel Mathieu having a showreel at the time, and his partners in crime were cinematographer Marcello Gatti, composer Ennio Morricone, a handful of Italian crew members and an army of inexperienced Algerians."
+    source: https://www.bfi.org.uk/features/battle-algiers-gillo-pontecorvo
+  - heading: { ja: 「1フィートもない」, en: Not one foot }
+    body:
+      ja: "エバートの評によれば、ポンテコルヴォは、免責の文を出す必要を感じた。2時間の映画に、ドキュメンタリーやニュース映画の映像は、「1フィートもない」。モリコーネの音楽は、BFIが、「最も切迫した音楽の1つ」と呼ぶ。ポンテコルヴォは、1960年の強制収容所のドラマ『Kapò』で、名を知られた。"
+      en: "Roger Ebert’s review says Pontecorvo found it necessary to issue a disclaimer that there is ‘not one foot’ of documentary or newsreel footage in his two hours of film; the BFI describes Ennio Morricone’s score as one of his most urgent. Film Comment says he made his name with the 1960 concentration-camp drama Kapò."
+    source: https://www.rogerebert.com/reviews/great-movie-the-battle-of-algiers-1967
 films:
   - { year: 1957, title: { ja: "The Wide Blue Road", en: "The Wide Blue Road" }, line: null }
   - { year: 1957, title: { ja: "青い大きな海", en: "La grande strada azzurra" }, line: null }

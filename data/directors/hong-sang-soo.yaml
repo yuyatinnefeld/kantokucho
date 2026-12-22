@@ -13,6 +13,23 @@ themes: [relationship, desire, loneliness, communication, everyday-life]
 settings: [urban, coastal]
 artistic_identities: [minimalism, realism, formalism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 朝4時に書く, en: Writing at 4 a.m. }
+    body:
+      ja: "ホン・サンスは、その日の台本を、早朝、たいてい午前4時から書き、1日の撮影に、3〜5場面を書いて、その日のうちに撮りきる、と話している。カンヌのインタビューでは、『クレアのカメラ』は、初日の台本を書いて始め、前の晩に書くこともある、と話した。イザベル・ユペールは、『他人の国で』のやり方を、台本なしで、と話したが、即興ではなく、とても磨かれていると言う。"
+      en: "Hong has said he writes each day’s script in the early hours, usually starting at 4 a.m., writing three to five scenes for the average day of shooting and finishing shooting those scenes that day; in a Cannes interview he said that for Claire’s Camera he wrote the script for the first day of shooting, and has also written it the night before. Isabelle Huppert described a similar process for In Another Country, saying he works without a script but that his films are not at all improvised, on the contrary, they are highly polished."
+    source: https://www.festival-cannes.com/en/2025/interview-with-hong-sangsoo-member-of-the-feature-films-jury/
+  - heading: { ja: ズームと焼酎, en: The zoom and the soju }
+    body:
+      ja: "ホンは、『映画の話』（2005）から、ズームを使いはじめ、以後の全作で使う。「ズームは、離れて撮って、俳優の顔に近づける。リズムを作るために使う」と話す。焼酎は、映画に最もよく出る酒で、ほかにも、マッコリ、ビール、ワイン、白酒が出る。登場人物が、焼酎で酔って、会話する場面が多い。"
+      en: "Hong began using zooms in A Tale of Cinema (2005) and continues to use them in all his subsequent films, explaining, ‘Zooming allows me to film from a distance and get closer to the actors’ faces; I use it to create a rhythm.’ Soju is easily the most common drink in his films, though makgeolli, beer, wine and baijiu also appear, and his films rely on dialogue and conversation, frequently between characters under the effects of too much soju."
+    source: https://www.sensesofcinema.com/2016/great-directors/hong-sang-soo/
+  - heading: { ja: 少人数で速く, en: A small crew moving fast }
+    body:
+      ja: "ホンは、小さく機敏なスタッフで、速く、直感的に、即興的に撮り、脚本、監督、製作、編集、撮影、音楽をクレジットされている、とBFIは書く。Film Commentのインタビューで、製作は約3週間以内、準備は約1か月、仕上げは約1か月と見積もった。"
+      en: "Hong works quickly, instinctively and improvisationally with a small, nimble crew, and is credited as writer, director, producer, editor, director of photography and composer, according to Sight and Sound; in his Film Comment interview he estimated the production at about three weeks or less, with preproduction around a month and postproduction about a month."
+    source: https://www.filmcomment.com/interview-hong-sangsoo/
 films:
   - { year: 1996, title: { ja: "豚が井戸に落ちた日", en: "The Day a Pig Fell into the Well" }, line: null }
   - { year: 1998, title: { ja: "カンウォンドの恋", en: "The Power of Kangwon Province" }, line: null }

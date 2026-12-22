@@ -14,6 +14,23 @@ forms: [documentary]
 genres: [social]
 themes: [identity, tradition, colonialism, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『狂気の主人たち』, en: Les Maîtres fous }
+    body:
+      ja: "『狂気の主人たち』（1955）は、当時のゴールド・コーストの、アクラ近くで毎年行われる、ハウカの憑依の儀式を記録した短編で、入信者は、植民地の権威の階層を映す、精霊に憑かれる。犬が、儀式で、いけにえにされて、食べられる。BFIは、ダムレ・ジカを録音として挙げ、センス・オブ・シネマは、ルーシュの早い「挑発」の実践の例と呼ぶ。"
+      en: "Les Maîtres fous (1955) is a short film recording the annual hauka possession ceremony near Accra, then in the Gold Coast, in which initiates become possessed by spirits that mirror the hierarchy of colonial authority and a dog is ritually sacrificed and eaten; the BFI credits Damouré Zika for sound recording, and Senses of Cinema calls it one of Rouch’s early examples of his practice of provocation."
+    source: https://www.sensesofcinema.com/2002/feature-articles/rouch/
+  - heading: { ja: 『ある夏の記録』の軽いカメラ, en: The light camera of Chronicle of a Summer }
+    body:
+      ja: "ルーシュと社会学者エドガール・モランは、1960年に、パリで、『ある夏の記録』を撮った。ルーシュと技師のアンドレ・クータンが、フランスで使われた最初の、手持ちの、同時録音の16ミリカメラの試作機を作った。軽いKMTクータン＝マトー＝エクレールは、ナグラの録音機とつなげ、音と映像を同時に取れた。初期の共同作業がうまくいかず、ミシェル・ブローが、撮影に加わった。この映画で、「シネマ・ヴェリテ」の語が広まったが、観客が、「画面の真実」と読むので、2人はのちに使わなくなった。"
+      en: "Rouch and sociologist Edgar Morin shot Chronicle of a Summer in Paris in 1960; Rouch and engineer André Coutant developed a prototype of the first handheld, sync-sound 16 mm camera used in France, the lightweight KMT Coutant-Mathot Éclair, which could be connected to a Nagra tape recorder to capture sound and image at the same time. Michel Brault joined as cinematographer after the early collaborations went poorly, and the film introduced the term cinéma vérité, though both men later dropped it because audiences read it as truth on the screen."
+    source: https://www.criterion.com/current/posts/2674-chronicle-of-a-summer-truth-and-consequences
+  - heading: { ja: 『私は黒人』, en: Moi un noir }
+    body:
+      ja: "『私は黒人』（1958）は、ニジェール川の岸から来た移民労働者が、港町アビジャンでの暮らしを語り、自分自身を演じ、無言で撮った映像に、自分の考えを重ねる。"
+      en: "In Moi, un noir (1958) a migrant worker from the banks of the Niger describes his life in the port city of Abidjan, playing himself and voicing his own thoughts over silent-shot images."
+    source: https://www.sensesofcinema.com/2002/feature-articles/rouch/
 films:
   - { year: 1955, title: { ja: "狂気の主人たち", en: "Les Maîtres fous" }, representative: true, line: null }
   - { year: 1958, title: { ja: "私は黒人", en: "Moi, un noir" }, representative: true, line: null }

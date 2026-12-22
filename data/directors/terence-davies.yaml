@@ -12,6 +12,23 @@ artistic_identities: [poetic, humanism, formalism]
 line_en: "Linking Liverpool family memories with song"
 genres: [drama]
 themes: [memory, family, time, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: リヴァプールの少年, en: A boy in Liverpool }
+    body:
+      ja: "デイヴィスは、1945年に、リヴァプールで、労働者階級のカトリックの家に生まれ、10人兄弟の末っ子で、7人が生き残った。父は暴力的で、デイヴィスが7歳のときに、亡くなった。7歳で、最初に見た映画は、『雨に唄えば』だった。"
+      en: "Davies was born in Liverpool in 1945 into a working-class Catholic family, the youngest of ten children, seven surviving; his father was violent and died when he was seven, and his first film experience was Singin’ in the Rain at seven."
+    source: https://www.bfi.org.uk/news/terence-davies-obituary
+  - heading: { ja: 歌と記憶の断片, en: Songs and shards of memory }
+    body:
+      ja: "『遠い声、静かな暮らし』（1988）は、直線的な語りをやめ、家族が共有した流行歌をきっかけに、逸話的な記憶の断片を、並べた。照明、音声、断片的な構造で、感傷なしの郷愁を達成した。『The Long Day Closes』（1992）は、1950年代のリヴァプールの記憶で、デイヴィスは、この時期を、子ども時代で最も幸せだったと考えている。デビー・レイノルズの1957年のヒット曲「Tammy」にのせた、頭上からの一連のショットが、教会、学校、映画館を結ぶ。"
+      en: "Distant Voices, Still Lives (1988) forewent traditional linear narrative for a series of anecdotal memory shards triggered by popular songs that family members shared, achieving nostalgia without sentimentality through dynamic lighting, a superb soundtrack and a fragmented structure. The Long Day Closes (1992) is a memory piece on Liverpool in the 1950s, a period Davies considers the happiest of his childhood, and an extraordinary series of overhead shots set to Debbie Reynolds’s 1957 hit ‘Tammy’ unites church, school and movie theatre."
+    source: https://www.criterion.com/current/posts/3041-the-long-day-closes-in-his-own-good-time
+  - heading: { ja: 三部作と脚色, en: The trilogy and the adaptations }
+    body:
+      ja: "3本の短編、『Children』『Madonna and Child』『Death and Transfiguration』の三部作（1976〜83）は、ゲイでカトリックであることとの折り合いを描く、とても暗い作品群。自伝的な映画のあと、デイヴィスは、『歓楽の家』と『Sunset Song』を含む、4本の脚色を撮り、『歓楽の家』を、最初の成熟した仕事と話している。"
+      en: "The Terence Davies Trilogy (1976–83), the three shorts Children, Madonna and Child and Death and Transfiguration, are overwhelmingly bleak accounts of coming to terms with being gay and Catholic. After the autobiographical films Davies directed a run of four adaptations, including The House of Mirth and Sunset Song, and he singled out The House of Mirth as his first mature work."
+    source: https://www.sensesofcinema.com/2017/great-directors/terence-davies/
 films:
   - { year: 1988, title: { ja: "遠い声、静かな暮し", en: "Distant Voices, Still Lives" }, representative: true, line: null }
   - { year: 1992, title: { ja: "長い一日の終わり", en: "The Long Day Closes" }, representative: true, line: null }

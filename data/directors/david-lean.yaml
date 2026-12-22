@@ -15,6 +15,23 @@ artistic_identities: [humanism, formalism]
 partial: true   # 全作品ではない
 composers: [maurice-jarre]
 studios: [columbia, mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画が禁じられた子ども, en: A child forbidden the cinema }
+    body:
+      ja: "リーンは、ロンドン南部のクロイドンで、厳格なクエーカーの家で育ち、映画館に行くことを禁じられた。13歳の1921年に、友人と、地元の映画館にこっそり入ったのが、最初だという資料がある。のちに、「やっと映画館に行けるようになったとき、それは魔法だった」と話した。両親は、映画館を「悪徳の巣」と考えたとされる。"
+      en: "Lean grew up in Croydon in a strict Quaker household that forbade cinema-going; one account says his first cinema visit came at thirteen, in 1921, when he sneaked into a local cinema with a friend, and he later said, ‘When I was finally allowed to go to the cinema it was magic to me.’ His parents reportedly considered cinemas absolute dens of vice."
+    source: https://www.bfi.org.uk/sight-and-sound/features/his-end-empire-works-were-making-him-his-undoing-nick-james-david-lean
+  - heading: { ja: 編集者として, en: As an editor }
+    body:
+      ja: "リーンは、ゴーモン・ブリティッシュのライム・グローヴ撮影所で始め、1930年までに、『ゴーモン・サウンド・ニュース』の編集者になり、1931年に、ブリティッシュ・ムービートーン・ニュースに移った。のちに、引く手あまたの編集者となり、ひそかに、失敗した作品を救う「映画の医者」としても雇われた。『ピグマリオン』では編集を務め、マイケル・パウエルは、『49度線』のリーンを、「細かい編集者」と呼んだ。"
+      en: "Lean started at Gaumont-British’s Lime Grove Studios and by 1930 had become editor of Gaumont Sound News, moving to British Movietone News in 1931. He was later a much sought-after film editor and, secretly, a ‘film doctor’ employed to rescue botched productions; he edited Pygmalion, and Michael Powell called him ‘a meticulous cutter’ on 49th Parallel."
+    source: https://old.bfi.org.uk/lean/intro.php?isec=biography
+  - heading: { ja: 『逢びき』, en: Brief Encounter }
+    body:
+      ja: "『逢びき』（1945）は、リーンが、映画の本物の詩人であることを示した、3本目の映画とされる。雰囲気のある照明、表現豊かでロマンチックな音楽、義務と因習と、ロマンチックな自己表現の対立が、特徴と書かれる。"
+      en: "Brief Encounter (1945) announced Lean as a true poet of the cinema, its style marked by atmospheric lighting, expressive and romantic music, and the theme of duty and convention versus romantic self-expression."
+    source: https://www.criterion.com/current/posts/2218-when-noel-met-david
 films:
   - { year: 1942, title: { ja: "軍旗の下に", en: "In Which We Serve" }, co_directors: ["Noël Coward"], line: null }
   - { year: 1944, title: { ja: "幸福なる種族", en: "This Happy Breed" }, line: null }

@@ -13,6 +13,23 @@ line_en: "Filming the lives of peasants and workers like a prayer"
 genres: [drama, social, history]
 themes: [labor, tradition, class, everyday-life, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: エディソンの記録映画, en: Edison documentaries }
+    body:
+      ja: "オルミは、母が働いていた、エネルギー会社エディソン・ヴォルタの、産業記録映画を撮ることから、1950年代に、経歴を始めた。最初の劇映画『Il tempo si è fermato』（1959）は、エディソンが、山の大きなダムに置いた警備員についての、長編ドキュメンタリーとして始まった。"
+      en: "Olmi began his career in the fifties shooting short industrial documentaries for Edison Volta, the energy company where his mother worked, and his first fiction film, Time Stood Still (1959), began as a feature-length documentary about the guards Edison stationed at its big mountain dams."
+    source: https://www.bfi.org.uk/sight-and-sound/news/ermanno-olmi-obituary-maestro-italian-post-neorealist-cinema
+  - heading: { ja: 『就職』, en: Il Posto }
+    body:
+      ja: "『Il posto』（1961）は、オルミ自身の過去から生まれ、約15年前に、16歳で、エディソンの事務所に着いた経験から着想された。少年の、実業界での最初の歩みの話だ。"
+      en: "Il Posto (1961) drew on Olmi’s own past, inspired by his experience of arriving at the offices of Edison as a 16-year-old almost 15 years earlier, and tells of a young boy’s first steps in the business world."
+    source: https://www.criterion.com/current/posts/287-il-posto-handcrafted-cinema
+  - heading: { ja: 『木靴の樹』の素人と方言, en: The non-actors and dialect of The Tree of Wooden Clogs }
+    body:
+      ja: "『木靴の樹』（1978）は、もとは、国営放送RAIの3部のミニシリーズで、カンヌでパルム・ドールを受けたあと、劇場で公開された。出演者は、全員が素人で、オルミは、ベルガモの本物の方言にこだわり、イタリア人にも、字幕が必要になった。オルミは、撮影と編集を、自分でやった、1人の撮影所のようだった。「季節の光」で撮り、テレビに向く、アカデミー比だった。"
+      en: "The Tree of Wooden Clogs (1978) was originally made as a three-part miniseries for the public broadcaster Rai TV and released theatrically after winning the Palme d’Or at Cannes; its cast was entirely non-professional, and Olmi insisted on the authentic regional dialect of Bergamasque, which requires subtitles even for Italian viewers. He was practically a one-man film crew, handling the cinematography and editing himself, photographing by ‘the light of the seasons’ in a tele-friendly Academy ratio."
+    source: https://www.bfi.org.uk/features/five-reasons-tree-wooden-clogs-ermanno-olmi
 films:
   - { year: 1959, title: { ja: "Il tempo si è fermato", en: "Time Stood Still" }, line: null }
   - { year: 1961, title: { ja: "就職", en: "Il Posto" }, representative: true, line: null }

@@ -15,6 +15,23 @@ themes: [cinema, obsession, dream, love, time]
 partial: true   # 全作品ではない
 composers: [justin-hurwitz]
 studios: [blumhouse]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 18分の短編から, en: From an 18-minute short }
+    body:
+      ja: "『セッション』には、2013年の、18分の短編があり、1年後の長編の資金を集める助けになった。撮影は、シャローン・マイアーだった。"
+      en: "Whiplash had an 18-minute short from 2013 that helped secure financing for the full version a year later, shot by Sharone Meir."
+    source: https://mubi.com/en/us/films/whiplash-2013
+  - heading: { ja: 『ラ・ラ・ランド』の1台のカメラ, en: One camera for La La Land }
+    body:
+      ja: "『ラ・ラ・ランド』（2016）では、ミュージカル場面に、カメラは1台だけで、撮影のリヌス・サンドグレンは、10週間の準備のあと、チャゼルと撮った。"
+      en: "For La La Land (2016) only one camera was employed for the musical numbers, and Linus Sandgren shot it with Chazelle after 10 weeks of preproduction."
+    source: https://theasc.com/article/la-la-land-city-of-stars/
+  - heading: { ja: 『ファースト・マン』のフォーマット, en: The formats of First Man }
+    body:
+      ja: "『ファースト・マン』（2018）は、チャゼルが、自分で書かなかった最初の映画で、脚本はジョシュ・シンガー。クライテリオンは、サンドグレンが、粒子の粗い16ミリと35ミリで撮り、月の場面に70ミリIMAXを使ったと、ある批評家が書く、と伝える。"
+      en: "First Man (2018) is the first film Chazelle did not write himself, with Josh Singer writing the screenplay; Criterion quotes a critic saying Sandgren shot in deliciously grainy 16 mm and 35 mm and used 70 mm IMAX for the moon sequences."
+    source: https://www.criterion.com/current/posts/5889-damien-chazelle-s-first-man
 films:
   - { year: 2009, title: { ja: "Guy and Madeline on a Park Bench", en: "Guy and Madeline on a Park Bench" }, line: null }
   - { year: 2014, title: { ja: "セッション", en: "Whiplash" }, representative: true, line: null }

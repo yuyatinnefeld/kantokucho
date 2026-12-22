@@ -13,6 +13,23 @@ line_en: "Spread J-horror with unseen fear"
 genres: [horror]
 themes: [death, body, surveillance]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『リング』, en: Ringu }
+    body:
+      ja: "『リング』（1998）は、鈴木光司の3部作の最初の小説が原作で、黒髪の少女貞子を、観客に初めて紹介し、西洋でJホラーのブームを起こしたとされる。伝統的な日本の民話の恐怖を、2000年を前にした時代に、よみがえらせ、ハリウッドの関心を引いて、リメイクと続編の波を生んだ。"
+      en: "Ringu (1998) was adapted from the first novel in a trilogy by Koji Suzuki, introduced audiences to the dark-haired girl Sadako and is said to have launched the J-horror boom in the West; it resurrected traditional Japanese folklore frights for the Y2K era, captured the imagination of Hollywood and spawned a wave of remakes and sequels."
+    source: https://www.bfi.org.uk/lists/10-great-japanese-ghost-stories
+  - heading: { ja: 『仄暗い水の底から』とアメリカ, en: Dark Water and America }
+    body:
+      ja: "『仄暗い水の底から』（2002）は、鈴木光司の短編の脚色とされるが、資料によって、小説とも書かれる。中田は、2004年に、ドリームワークスの『ザ・リング2』で、アメリカでの監督デビューをした。スタジオは、リメイクの権利を、中田から120万ドルで買った、と書く資料もある。『仄暗い水の底から』と『カオス』（1999）は、ハリウッドでリメイクされた。"
+      en: "Dark Water (2002) is described as an adaptation of a Koji Suzuki short story, though the sources disagree on whether the source was a short story or a novel; in 2004 Nakata made his American directing debut with DreamWorks’ The Ring Two, and one source says the studio agreed to buy the remake rights from Nakata for $1.2 million. Both Dark Water (2002, Japan; 2004, USA) and Chaos (1999, Japan; 2003, USA) were remade in Hollywood."
+    source: https://www.sensesofcinema.com/2005/feature-articles/remaking_east_asia/
+  - heading: { ja: 師を撮る, en: Filming his mentor }
+    body:
+      ja: "2000年に、長編の合間に、中田は、師の小沼勝についてのドキュメンタリー『Sadistic and Masochistic』を監督した。"
+      en: "In 2000, between feature films, Nakata directed a documentary on his mentor Masaru Konuma entitled Sadistic and Masochistic."
+    source: https://cdn.festival-cannes.com/media/uploads/2023/03/71969.pdf
 films:
   - { year: 1996, title: { ja: "女優霊", en: "Ghost Actress" }, line: null }
   - { year: 1998, title: { ja: "リング", en: "Ring" }, representative: true, line: null }

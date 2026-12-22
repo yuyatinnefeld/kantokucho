@@ -13,6 +13,18 @@ line_en: "No reconstructions: letting testimony alone tell history"
 forms: [documentary]
 genres: [history, social]
 themes: [memory, death, colonialism, guilt]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: アーカイブ映像を使わない, en: No archival footage }
+    body:
+      ja: "『SHOAH ショア』（1985）は、約10年（12年とする資料もある）かけて、生存者を探して、インタビューし、350時間のインタビューから編集された。約9時間の長さで、強制収容所の跡を再訪するが、アーカイブ映像は入れない。ランズマンは、この点に、強くこだわった。"
+      en: "Shoah (1985) was made over about ten years (other sources describe twelve) spent tracing and interviewing survivors and edited from 350 hours of filmed interviews; the nearly nine-hour film revisits the camps but includes no archival footage, a point on which Lanzmann insisted."
+    source: https://www.criterion.com/current/posts/2817-claude-lanzmann-on-shoah
+  - heading: { ja: 撮影は1975年から, en: Filming from 1975 }
+    body:
+      ja: "ランズマンは、1975年に、ローマで、ベンヤミン・ムルメルシュタインにインタビューして、撮影を始めた。このインタビューは、『ショア』には入らなかった。『ショア』で使わなかった映像から作られた映画が、のちに、『ショア 四人の女性たち』になった。1960年代には、『レ・タン・モデルヌ』誌の記者だった。"
+      en: "Lanzmann began filming in 1975 with his first interview, in Rome with Benjamin Murmelstein, which never appeared in Shoah, and later films built mainly from footage he did not use in Shoah became Shoah: Four Sisters. In the 60s he worked as a journalist for Les Temps Modernes."
+    source: https://www2.bfi.org.uk/news-opinion/sight-sound-magazine/features/shoah-claude-lanzmann-memoriam
 films:
   - { year: 1973, title: { ja: "なぜイスラエルか", en: "Why Israel" }, line: null }
   - { year: 1985, title: { ja: "SHOAH ショア", en: "Shoah" }, representative: true, line: null }

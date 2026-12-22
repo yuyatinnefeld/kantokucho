@@ -13,6 +13,23 @@ line_en: "Filming young people's impatience and flight with a leap"
 genres: [drama, thriller]
 themes: [loneliness, power, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 詩人、ボクサー、ジャズ奏者, en: Poet boxer jazz musician }
+    body:
+      ja: "スコリモフスキは、ワルシャワ大学で、民族学、歴史、文学を学び、短編小説と2冊の詩集を出し、ジャズ奏者でもあった。兵役を避けるために大学に入り、ボクシングを始め、ボクシングの長編ドキュメンタリーが、最初の注目作になった。"
+      en: "Skolimowski attended the University of Warsaw, studying ethnography, history and literature, published a number of short stories and two volumes of poetry, and was a practicing jazz musician; he entered college to avoid military service and took up boxing, which was the subject of a feature-length documentary, his first notable film."
+    source: https://www.sensesofcinema.com/2003/great-directors/skolimowski/
+  - heading: { ja: ワイダとポランスキー, en: Wajda and Polanski }
+    body:
+      ja: "ワイダとの偶然の出会いで、ワイダの『Innocent Sorcerers』（1960）の脚本に参加した。ワイダの影響で、ウッチの映画学校に入り、同級生のロマン・ポランスキーと、ポランスキーの最初の長編『水の中のナイフ』（1962）の脚本を書いた。"
+      en: "Through a chance meeting with Andrzej Wajda, Skolimowski contributed to the script for Wajda’s Innocent Sorcerers (1960); Wajda’s influence enabled him to attend the Film School at Łódź, where he and fellow student Roman Polanski wrote the script for Polanski’s first feature, Knife in the Water (1962)."
+    source: https://www.tcm.com/tcmdb/person/178892%7C82098/Jerzy-Skolimowski
+  - heading: { ja: 『Moonlighting』の速さと絵筆, en: The speed of Moonlighting and the brush }
+    body:
+      ja: "1981年12月に、ポーランドで戒厳令が出たとき、スコリモフスキは、自宅にいた。その状況が、『Moonlighting』（1982）の土台になり、5月のカンヌでの上映に、驚くべき速さで間にあった。ジェレミー・アイアンズが主演した。『Success Is the Best Revenge』（1984）の失敗で、家を失い、アメリカに渡って、監督、俳優、そして、しだいに、画家になった。17年間（1991〜2008）、映画を離れ、絵に専念した。インタビューで、映画への復帰は、絵のおかげだと話し、「また芸術家のような気がした」と言った。"
+      en: "When martial law was declared in Poland in 1981, Skolimowski was staying at his home there, and this provided the basis for Moonlighting (1982), made at astonishing speed to be ready for a Cannes premiere by May 1982, with Jeremy Irons starring. After losing his house over the failure of Success Is the Best Revenge (1984) he decamped to the US, working as a director, actor and, increasingly, a painter, abandoning celluloid for canvas for 17 years (1991–2008); in an interview he described his return to film as a result of painting, saying ‘I felt like I was an artist again.’"
+    source: https://www.sensesofcinema.com/2003/great-directors/skolimowski/
 films:
   - { year: 1964, title: { ja: "身分証明書", en: "Identification Marks: None" }, line: null }
   - { year: 1965, title: { ja: "Walkover", en: "Walkover" }, line: null }

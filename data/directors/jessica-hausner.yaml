@@ -12,6 +12,23 @@ artistic_identities: [minimalism, formalism, existentialism]
 line_en: "Faith and the group, in primary-colour uniforms and stillness"
 genres: [drama]
 themes: [religion, control, body, surveillance]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ウィーンの映画アカデミーとCoop 99, en: The Vienna academy and Coop 99 }
+    body:
+      ja: "ハウスナーは、ウィーンの映画アカデミーで演出を学び、最初の短編を撮った。同期の卒業生と、製作会社Coop 99を共同で作った。撮影のマルティン・グシュラハトが、長年の協力者。"
+      en: "Hausner studied directing at the Film Academy of Vienna, where she made her first short films, co-founded the production company Coop ’99 with fellow graduates, and cinematographer Martin Gschlacht has been her longtime collaborator."
+    source: https://www.festival-cannes.com/en/p/jessica-hausner/
+  - heading: { ja: 『ルルドの泉で』と『リトル・ジョー』, en: Lourdes and Little Joe }
+    body:
+      ja: "『ルルドの泉で』（2009）は、重い多発性硬化症で、車椅子の四肢まひの若い女性クリスティーヌ（シルヴィ・テステュー）が、巡礼に同行する話で、カンヌではなく、ヴェネツィアで上映された唯一の長編。『リトル・ジョー』（2019）は、植物の育種家アリスが、新種の植物を、十代の息子ジョーへの贈り物として持ち帰る話で、ハウスナーは、前提を、『ボディ・スナッチャー』と『フランケンシュタイン』を組みあわせたものと話している。"
+      en: "Lourdes (2009) follows Christine (Sylvie Testud), a young wheelchair-bound quadriplegic with severe multiple sclerosis, on a pilgrimage, and was the one feature that did not premiere at Cannes, being shown at Venice instead. In Little Joe (2019) plant breeder Alice takes home a newly created species as a gift for her teenage son, Joe, and Hausner has said the premise combines Invasion of the Body Snatchers and Frankenstein."
+    source: https://www.bfi.org.uk/features/where-begin-with-jessica-hausner
+  - heading: { ja: 『クラブ・ゼロ』の様式, en: The style of Club Zero }
+    body:
+      ja: "『クラブ・ゼロ』（2023）で、ノヴァク先生は、国際的な寄宿学校に、「意識的な食事」の授業をしに来る。批評は、ハウスナーの様式化された手法を、色を合わせた衣装と、容赦なく幾何学的な構図、と書く。ハウスナー自身は、「苛立ちは、芸術家が持つ、最も重要な道具だ」と話している。"
+      en: "In Club Zero (2023) Miss Novak joins an international boarding school to teach a conscious eating class, and reviewers describe Hausner’s hyper-stylized approach, including color-coordinated costumes and relentlessly geometric compositions; Hausner has said in an interview that irritation is the most important tool any artist has."
+    source: https://www.sensesofcinema.com/2023/interviews/irritation-is-the-most-important-tool-any-artist-has-an-interview-with-jessica-hausner/
 films:
   - { year: 2001, title: { ja: "Lovely Rita", en: "Lovely Rita" }, line: null }
   - { year: 2004, title: { ja: "Hotel", en: "Hotel" }, line: null }

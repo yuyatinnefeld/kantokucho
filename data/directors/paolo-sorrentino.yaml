@@ -12,6 +12,23 @@ artistic_identities: [formalism, existentialism, poetic]
 line_en: "Making age and emptiness dance at a frenzied party"
 genres: [drama]
 themes: [desire, time, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: フェリーニと『グレート・ビューティー』, en: Fellini and The Great Beauty }
+    body:
+      ja: "批評は、ソルレンティーノを、フェリーニとよく比べる。『グレート・ビューティー／追憶のローマ』（2013）は、『甘い生活』の更新と読めるが、フェリーニ風でありながら、ソルレンティーノ自身の様式の結晶でもある。主演のトニ・セルヴィッロは、「パオロは、地下室まで降りる。言葉の面で、パオロは、先の巨匠を認めている」と話した。"
+      en: "Critics often compare Sorrentino to Fellini; one review says The Great Beauty (2013) can be read as an update of La Dolce Vita, but while definitely Fellini-esque it is also a crystallization of Sorrentino’s own distinctive style, and lead Toni Servillo said, ‘Paolo, on the other hand, gets down to the basement. I think that on the linguistic level, Paolo acknowledges the master who went before him.’"
+    source: https://www.rogerebert.com/reviews/the-great-beauty-2013
+  - heading: { ja: セルヴィッロとの3本, en: Three films with Servillo }
+    body:
+      ja: "ソルレンティーノとセルヴィッロの3本の共作、『愛の果てへの旅』（2004）、『イル・ディーヴォ』（2008）、『グレート・ビューティー』（2013）が、2人の協力の核とされる。BFIは、『グレート・ビューティー』が、前の2本とともに、主題の三部作をなす、と書く。"
+      en: "The three collaborations between Sorrentino and Servillo, The Consequences of Love (2004), Il Divo (2008) and The Great Beauty (2013), are the core of their partnership, and a BFI review notes that The Great Beauty makes a thematic trilogy with the other two."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/review-great-beauty
+  - heading: { ja: ナポリへの帰還, en: Returning to Naples }
+    body:
+      ja: "最初の英語映画『これは僕の人生』（2011）は、ショーン・ペンが主演し、アメリカとアイルランドで撮った。『The Hand of God』（2021）は、マラドーナに夢中の、1980年代のナポリが舞台で、鋭くおかしい、半ば自伝的な家族の話。カメラは、滑り、すべり、ひっくり返り、構図は、完璧に整えられている、と批評は書く。"
+      en: "This Must Be the Place (2011), his English-language film with Sean Penn, was shot in the US and Ireland; The Hand of God (2021) is a bitingly funny, semi-autobiographical family tale set during the Maradona-obsessed Naples of the 1980s. Reviews describe his camera as swooping, gliding and turning upside down, and his frames as immaculately composed."
+    source: https://www.sensesofcinema.com/2022/great-directors/sorrentino-paolo/
 films:
   - { year: 2001, title: { ja: "L'uomo in più", en: "One Man Up" }, line: null }
   - { year: 2004, title: { ja: "愛の果てへの旅", en: "The Consequences of Love" }, line: null }

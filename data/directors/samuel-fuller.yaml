@@ -13,6 +13,23 @@ line_en: "Film is a battlefield, directed with the fist"
 genres: [war, crime, drama, action]
 themes: [morality, death, power]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 少年新聞記者, en: A boy reporter }
+    body:
+      ja: "フラーは、12歳ごろ（14歳ごろとする資料もある）に、ハーストの新聞社で、使い走りから始め、17歳で、ニューヨーク・イブニング・グラフィックの、事件記者になった。1930年代の終わりに、同紙に、南部へ、クー・クラックス・クランの取材に送られ、『ホワイト・ドッグ』の、「白い犬」の着想を知った。"
+      en: "Fuller started at about 12 (another source says about 14) as a copyboy for a Hearst paper, then became a crime reporter for the New York Evening Graphic at 17; sent south by the paper to cover the Ku Klux Klan in the late 1930s, he learned of the ‘white dogs’ premise that became White Dog."
+    source: https://www.criterion.com/current/posts/847-white-dog-sam-fuller-unmuzzled
+  - heading: { ja: 16ミリのカメラと『最前線物語』, en: A 16mm camera and The Big Red One }
+    body:
+      ja: "フラーは、第1歩兵師団「ビッグ・レッド・ワン」の小銃兵として従軍し、16ミリのカメラで、第二次世界大戦を地上から記録した。ファルケナウで、初めて映画のカメラを使った、とセンス・オブ・シネマは書く。『最前線物語』（1980）は、自分の戦争の年月を、6時間でまとめたもので、ファルケナウで頂点になる。配給会社のカット版は、強く批判され、30年後に復元された。"
+      en: "Fuller served as a rifleman in the 1st Infantry Division, the Big Red One, and documented World War II from the ground with his 16mm camera; it was at Falkenau that Fuller first used a film camera, according to Senses of Cinema. The Big Red One (1980) was made as a six-hour chronicle of his war years climaxing at Falkenau, and Lorimar’s release cut was heavily criticized, with the film only restored three decades later."
+    source: https://www.sensesofcinema.com/2007/cteq/big-red-one-thompson/
+  - heading: { ja: 『ホワイト・ドッグ』のお蔵入り, en: The shelving of White Dog }
+    body:
+      ja: "パラミウントは、論争を恐れ、『ホワイト・ドッグ』（1982）の公開を拒み、フラーは、海外に仕事を求めなければならなかった。『拾った女』（1953年の『Pickup on South Street』）では、クライテリオンによると、フラーは、共産主義の、顔のない悪を、働く普通のアメリカの泥棒の、小さな悪事と対比させた。"
+      en: "Paramount refused to release White Dog (1982) for fear of controversy, and Fuller then had to seek work abroad. In Pickup on South Street (1953), Criterion notes, Fuller contrasted the faceless evil of Communism against the peccadilloes of the workaday American crook."
+    source: https://www.criterion.com/current/posts/847-white-dog-sam-fuller-unmuzzled
 films:
   - { year: 1949, title: { ja: "I Shot Jesse James", en: "I Shot Jesse James" }, line: null }
   - { year: 1951, title: { ja: "鬼軍曹ザック", en: "The Steel Helmet" }, line: null }

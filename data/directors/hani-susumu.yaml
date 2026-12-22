@@ -13,6 +13,23 @@ line_en: "Filming children and youth with documentary methods"
 genres: [drama]
 themes: [youth, childhood, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『不良少年』の素人と少年院, en: Bad Boys with amateurs }
+    body:
+      ja: "『不良少年』（1960年とも1961年とも）は、少年院を舞台にした、抑えた、心に残る、非行少年の暮らしの研究で、素人の俳優を使い、本物の少年院でロケした。若者が、軽い犯罪に流れ、逮捕され、更生する話に、ほかの収容者の実話が織りこまれる。"
+      en: "Bad Boys (1960 or 1961 depending on the source) is an understated and affecting study of the lives of juvenile delinquents in a reform school, using amateur actors and location shooting in a real reformatory; a young man drifts into petty crime, is arrested and is reformed, with true stories of other inmates interwoven into his experience."
+    source: https://mubi.com/en/cl/films/bad-boys
+  - heading: { ja: 劇映画と記録映画の融合, en: Fiction and documentary }
+    body:
+      ja: "羽仁進は、『彼女と彼』（1963）などで、劇映画と記録映画の手法を、先駆的に混ぜた、とBFIは書く。『初恋・地獄篇』（1968）は、寺山修司が脚本を書き、内気な17歳の少年シュンが、若いナナミを、ホテルの部屋に連れていく話で、60年代のカウンターカルチャーの、最も印象的な例とされる。"
+      en: "Hani is credited with pioneering the melding of fiction and documentary techniques in films like She and He (1963), and Nanami: The Inferno of First Love (1968), written by playwright Shuji Terayama, begins with Shun, a shy 17-year-old boy, taking young Nanami to a hotel room and is for many the most redolent example of 60s counterculture."
+    source: https://mubi.com/en/us/films/nanami-the-inferno-of-first-love
+  - heading: { ja: アフリカ、ペルー、自然番組, en: Africa Peru and nature programmes }
+    body:
+      ja: "羽仁は、ケニアで『ブワナ・トシの歌』（1965年とも1967年とも）を撮り、ペルーで『アンデスの花嫁』を撮ったのち、映画をやめて、小さなスクリーンの自然番組を作った。"
+      en: "Hani worked in Kenya on The Song of Bwana Toshi (dated 1965 or 1967) and in Peru on Bride of the Andes, and afterward quit cinema to make small-screen natural history programmes."
+    source: https://mubi.com/en/cast/susumu-hani
 films:
   - { year: 1954, title: { ja: "教室の子供たち", en: "Children of the Classroom" }, line: null }
   - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, representative: true, line: null }

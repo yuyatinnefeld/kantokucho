@@ -13,6 +13,23 @@ line_en: "People in war and crime, sharply drawn"
 genres: [drama, war, crime]
 themes: [childhood, morality, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『鉄路の闘い』, en: Battle of the Rails }
+    body:
+      ja: "クレマンは、記録短編を撮ったあとで、『鉄路の闘い』（1946）を撮った。ナチスの占領に抵抗した、フランスの鉄道労働者（「シュミノ」）への敬意で、記録映画のような様式を使う。出演者は、おもに素人で、実際の抵抗活動を再現した人もいる。"
+      en: "Clément, who had previously made documentary shorts, brought a documentary style to Battle of the Rails (1946), a salute to the role French railroad workers (les cheminots) had in thwarting the Nazi occupiers; the cast is largely non-professional, some of them recreating their resistance activities for the movie."
+    source: https://www.tcm.com/tcmdb/title/68210/battle-of-the-rails
+  - heading: { ja: 『禁じられた遊び』, en: Forbidden Games }
+    body:
+      ja: "『禁じられた遊び』（1952）の主人公ポーレット（ブリジット・フォッセー）は、ドイツ軍の空襲で両親を失った5歳の少女で、クライテリオンは、子役としては非常に優れた演技だと書く。"
+      en: "In Forbidden Games (1952) the heroine Paulette (Brigitte Fossey) is a five-year-old girl who finds herself an orphan when a German air strike massacres her parents, and Fossey’s performance is singled out as unusually accomplished for a child actor."
+    source: https://www.criterion.com/current/posts/952-forbidden-games
+  - heading: { ja: 『太陽がいっぱい』と『居酒屋』, en: Purple Noon and Gervaise }
+    body:
+      ja: "『太陽がいっぱい』（1960年。TCMは1961年）は、パトリシア・ハイスミスの『才能あるリプリー氏』の映画化で、アラン・ドロンが、トム・リプリーを演じ、一生の役を得た、とクライテリオンは書く。原題の『Plein soleil』は、地中海の日差しを指す。『居酒屋』（1956）は、ゾラの小説が原作で、マリア・シェルが主演した。クレマンは、一時、「フランスのヒッチコック」の評判を得た。"
+      en: "Purple Noon (1960; TCM lists 1961) adapts Patricia Highsmith’s The Talented Mr. Ripley with Alain Delon as Tom Ripley, who, Criterion says, gave the role of a lifetime; its original title, Plein soleil, means the Mediterranean sunlight. Gervaise (1956) adapts Zola’s L’assommoir and stars Maria Schell, and for a brief moment Clément earned the reputation of a French Hitchcock."
+    source: https://www.criterion.com/current/posts/2586-purple-noon-in-broad-sunlight
 films:
   - { year: 1946, title: { ja: "鉄路の闘い", en: "The Battle of the Rails" }, line: null }
   - { year: 1949, title: { ja: "鉄格子の彼方", en: "Beyond the Bars" }, line: null }

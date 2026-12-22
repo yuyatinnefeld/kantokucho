@@ -13,6 +13,18 @@ line_en: "Turning her own body and dreams into repeating film poems"
 forms: [experimental]
 genres: [fantasy]
 themes: [gender, dream, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『午後の網目』, en: Meshes of the Afternoon }
+    body:
+      ja: "『午後の網目』（1943）は、MoMAが、ディーレンと、夫で撮影のアレクサンダー・ハミッドの作品と書き、アメリカの、独立の前衛映画運動の、初期の一歩と呼ぶ。ハミッドは、ヨーロッパではハッケンシュミードと名乗り、1939年に、ドイツの占領を逃れて、ニューヨークに落ち着き、1942年に、ディーレンに会ったあと、この映画を撮影した。作者を、ディーレンとするのは誤りで、ハミッドが、映画の全部を撮った、と主張する研究者もいる。"
+      en: "MoMA credits Meshes of the Afternoon (1943) to Deren and her husband, cinematographer Alexander Hammid, and calls it an early step toward establishing the independent avant-garde movement in film in the United States; Hammid, who used the surname Hackenschmied in Europe, fled the German occupation in 1939 and settled in New York, and photographed the film after meeting Deren in 1942. Authorship is disputed: P. Adams Sitney refutes the notion that Deren was the director, arguing Hammid photographed the whole film."
+    source: https://www.moma.org/collection/works/299942
+  - heading: { ja: キエフから、ニューヨークへ, en: From Kyiv to New York }
+    body:
+      ja: "ディーレンは、キエフで生まれ、ウクライナの、反ユダヤのポグロムを逃れた両親とともに、1922年に、アメリカに来た。その後の映画、『At Land』（1944）、『A Study in Choreography for Camera』（1945）、『Ritual and Ordeal』（1946）、『Meditation on Violence』（1948）は、民族誌と振付を組みあわせた、先駆的な作品とBFIは書く。"
+      en: "Deren was born in Kyiv and arrived in the USA in 1922 with her parents, having fled anti-Semitic pogroms in Ukraine; her follow-up films, among them At Land (1944), A Study in Choreography for Camera (1945), Ritual and Ordeal (1946) and Meditation on Violence (1948), are described by the BFI as pioneering in the way they combined ethnography and choreography."
+    source: https://www.bfi.org.uk/features/maya-deren-meshes-of-the-afternoon
 films:
   - { year: 1943, title: { ja: "午後の網目", en: "Meshes of the Afternoon" }, co_directors: ["Alexander Hammid"], representative: true, line: null }
   - { year: 1944, title: { ja: "At Land", en: "At Land" }, representative: true, line: null }

@@ -13,6 +13,23 @@ line_en: "Drawing out the texture of loneliness from a strange premise"
 genres: [drama, romance, fantasy]
 themes: [loneliness, love, identity]
 studios: [annapurna]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: スケートボード映像, en: Skateboard videos }
+    body:
+      ja: "ジョーンズの初期のスケートの映像に、『Rubbish Heap』（1989、ワールド・インダストリーズ）、『Video Days』（1991、ブラインド）、シュールなカルト作『Mouse』（1996、ガール）がある。のちの『Yeah Right!』（2003）には、オーウェン・ウィルソンが、ガールの帽子をかぶる寸劇があり、ジョーンズのスケートボード会社への目配せだった。"
+      en: "Jonze’s early skate films include Rubbish Heap for World Industries in 1989, Video Days for Blind Skateboards in 1991 and the surreal cult classic Mouse for Girl Skateboards in 1996, and his later skate video Yeah Right! (2003) featured a skit with Owen Wilson wearing a Girl hat, a nod to Jonze’s skateboard company."
+    source: https://www.filmcomment.com/blog/street-level/
+  - heading: { ja: ミュージックビデオから長編へ, en: From music videos to features }
+    body:
+      ja: "ジョーンズは、ビースティ・ボーイズ、ビョーク、ウィーザー、ファットボーイ・スリムなどの、ミュージックビデオを撮った。『Being John Malkovich』（1999）が、長編の監督デビューで、チャーリー・カウフマンが脚本を書いた。匿名のオフィスビルに隠れた入り口をくぐって、15分、ジョン・マルコヴィッチの頭の中に入れる、という設定だ。ビョークの『It’s Oh So Quiet』や、ウィーザーの『Buddy Holly』の初期のビデオは、この映画の効果に結びつけられる。"
+      en: "Jonze’s music videos include work for Beastie Boys, Björk, Weezer and Fatboy Slim. Being John Malkovich (1999) was his feature directorial debut, written by Charlie Kaufman, with the premise that you can crawl through a portal hidden in an anonymous office building and enter the cerebral cortex of John Malkovich for fifteen minutes, and his early videos such as ‘It’s Oh So Quiet’ for Björk and ‘Buddy Holly’ for Weezer are linked to the effects work in the film."
+    source: https://www.filmcomment.com/article/head-wide-open-being-john-malkovich/
+  - heading: { ja: 『her』の脚本, en: The script of Her }
+    body:
+      ja: "『her／世界でひとつの彼女』（2013）は、ジョーンズが書き、監督し、単独で脚本を書いた最初の長編だった。批評家は、元パートナーのチャーリー・カウフマンの脚本の映画と同じくらい、おしゃべりで、複雑だ、と書く。"
+      en: "Jonze wrote and directed Her (2013), his first sole feature screenplay credit, and one critic compared it to any film scripted by his erstwhile partner Charlie Kaufman as talky and complex."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/film-week-her
 films:
   - { year: 1999, title: { ja: "マルコヴィッチの穴", en: "Being John Malkovich" }, representative: true, line: null }
   - { year: 2002, title: { ja: "アダプテーション", en: "Adaptation." }, representative: true, line: null }

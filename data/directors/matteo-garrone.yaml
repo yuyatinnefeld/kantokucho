@@ -13,6 +13,23 @@ line_en: "Italy's back streets, filmed like fable"
 genres: [drama, crime]
 themes: [power, desire, body, inequality, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 画家から映画へ, en: From painter to film }
+    body:
+      ja: "BFIは、ガッローネを、画家としての経歴をもつ、ローマ生まれの監督と書く。初期の作品に、脚本として、『Land in Between』『Guests』『Roman Summer』『The Embalmer』『First Love』があり、年は1996年から2004年。"
+      en: "The BFI calls Garrone a Rome-born director with a distinguished background as a painter; his early credits include Land in Between, Guests, Roman Summer, The Embalmer and First Love, with dates from 1996 to 2004."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/film-week-reality
+  - heading: { ja: 『リアリティ』の主演, en: Casting Reality }
+    body:
+      ja: "『リアリティ』（2012）の主演は、有罪判決を受けたカモッラの一員、アニエッロ・アレーナで、グランデ・フラテッロに出ることに取りつかれた、魚屋を演じる。ガッローネは、イタリアの主流の俳優に、この役に合う人はいないと確信し、アレーナにこだわった。カンヌのグランプリも受けた。"
+      en: "Reality (2012) stars convicted camorrista Aniello Arena as a fishmonger obsessed with appearing on Grande Fratello; Garrone insisted on casting Arena because he was convinced that no mainstream Italian actor fit the role, and the film won the Cannes Grand Prix in 2012."
+    source: https://www.festival-cannes.com/en/2012/matteo-garrone-or-when-truth-is-stranger-than-fiction/
+  - heading: { ja: 童話から『ドッグマン』へ, en: From fairy tales to Dogman }
+    body:
+      ja: "『ゴモラ』（2008）は、ネオレアリズモの現代版の始まりと呼ばれる。『五日物語』（2015）は、マフィアから童話へと、範囲を示し、キャストは国際的だった。『ドッグマン』（2018）は、ローマ郊外が舞台で、マルチェロ・フォンテが、凶暴な犯罪者との争いに巻きこまれる、犬のトリマーを演じる。ガッローネは、『五日物語』の国際的なキャストのあと、全員イタリア人の出演者に戻った。"
+      en: "Gomorrah (2008) is called the beginnings of a modern version of Italian neo-realism, and Tale of Tales (2015), Garrone’s fourth Cannes competition film, showed his range from the mafia to fairy tales with an international cast. Dogman (2018) is set in the Rome suburbs and stars Marcello Fonte as a dog groomer pulled into a dispute with a violent criminal, with Garrone going back to his roots by casting all-Italian performers."
+    source: https://www.festival-cannes.com/en/69-editions/retrospective/2018/actualites/articles/dogman-a-bitch-of-a-life-in-the-rome-suburbs
 films:
   - { year: 2000, title: { ja: "Roman Summer", en: "Roman Summer" }, line: null }
   - { year: 2002, title: { ja: "剥製師", en: "The Embalmer" }, line: null }

@@ -13,6 +13,23 @@ line_en: "Making film noir nights out of shadow and rain"
 genres: [crime, thriller]
 themes: [fate, guilt, desire, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『日曜日の人々』, en: People on Sunday }
+    body:
+      ja: "シオドマクは、『日曜日の人々』を、エドガー・G・ウルマーと共同で監督し、弟のクルト・シオドマクと、ビリー・ワイルダーが、共同脚本家だった。1929年とも、1930年とも書かれる。"
+      en: "Siodmak co-directed People on Sunday with Edgar G. Ulmer, with his brother Curt Siodmak and Billy Wilder among the co-screenwriters; it is dated 1929 or 1930 depending on the source."
+    source: https://www.sensesofcinema.com/2003/great-directors/siodmak/
+  - heading: { ja: ハリウッドのBとノワール, en: B-movies and noir in Hollywood }
+    body:
+      ja: "シオドマクは、1940年に、アメリカに着いた。『ドラキュラの息子』（1943）などのB級映画に割りあてられ、のちに、『Phantom Lady』（1944）で、批評の注目を集めた。UFAで学んだ表現主義の技法を、作品に持ちこみ、アンドリュー・サリスは、ハリウッドの映画を、「ドイツでの映画より、ドイツ的」と呼んだ。"
+      en: "Siodmak reached the U.S. in 1940 and was assigned to B-movies like Son of Dracula (1943) before Phantom Lady (1944) drew critical attention; he brought to his pictures the expressionist techniques he had learned at UFA, and critic Andrew Sarris called his Hollywood films more Germanic than his German ones."
+    source: https://www.tcm.com/articles/72452/robert-siodmak-profile
+  - heading: { ja: 『殺人者』と『Criss Cross』, en: The Killers and Criss Cross }
+    body:
+      ja: "『殺人者』（1946）は、シオドマクの代表的なノワールとされ、バート・ランカスターとエヴァ・ガードナーを世に出した。強盗の場面は、クレーン撮影の1テイクで撮られた。『Criss Cross』（1949）は、多くの人が、シオドマクの最高作と考える。ガスマスクの強盗と、ノワールの暗闇に対照的な、日の光の場面が、特徴だ。"
+      en: "The Killers (1946) is treated as his signature noir, launching Burt Lancaster and Ava Gardner, with its heist scene shot in a single take with a crane shot; Criss Cross (1949) is thought by many to be Siodmak’s best film, notable for its gas-mask heist and sunlight scenes that contrast with the usual noir darkness."
+    source: https://www.sensesofcinema.com/2003/great-directors/siodmak/
 films:
   - { year: 1930, title: { ja: "日曜日の人々", en: "People on Sunday" }, line: null }
   - { year: 1944, title: { ja: "幻の女", en: "Phantom Lady" }, representative: true, line: null }

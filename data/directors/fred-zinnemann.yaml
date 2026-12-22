@@ -13,6 +13,23 @@ themes: [honor, morality, guilt, fate, power]
 settings: [rural, historical, war-torn]
 artistic_identities: [humanism, realism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ウィーンから『日曜日の人々』へ, en: From Vienna to People on Sunday }
+    body:
+      ja: "ツィンネマンは、1907年に、ウィーンで生まれた。ウィーンに戻ってから、独立系のヒット作『日曜日の人々』で、名撮影監督オイゲン・シュフタンの助手をつとめた。ビリー・ワイルダー、ロバート・シオドマク、エドガー・G・ウルマーらと、共同した作品とされる。資料は、1929年とも1930年とも書く。"
+      en: "Zinnemann was born in Vienna in 1907 and, back in Vienna, assisted master cameraman Eugen Schüfftan on the independent hit Menschen am Sonntag (People on Sunday), collaborating with Billy Wilder, Robert Siodmak and Edgar G. Ulmer; one source dates the film to 1929 and another to 1930."
+    source: https://www.sensesofcinema.com/2004/great-directors/zinnemann/
+  - heading: { ja: 『真昼の決闘』と時計, en: High Noon and the clocks }
+    body:
+      ja: "『真昼の決闘』（1952）は、のちにブラックリストに載る脚本家、カール・フォアマンが書き、マッカーシズムの威嚇への、ハリウッドの返事と広く読まれた。ツィンネマンと編集者は、映画を実時間で進める考えを試みた、とする資料があり、時計のインサートは13カットだけ、とする資料もある。"
+      en: "High Noon (1952) was scripted by soon-to-be-blacklisted screenwriter Carl Foreman and widely interpreted as Hollywood’s reply to McCarthyite intimidation; one source says Zinnemann and editor Williams experimented with the notion of making the film play in real time, while another notes it contains only 13 insert shots of clocks."
+    source: https://www.bfi.org.uk/film/e1f85cfc-2c04-59c6-a245-be7b1c8aa844/high-noon
+  - heading: { ja: 俳優のデビューを導く, en: Guiding debuts }
+    body:
+      ja: "ツィンネマンは、『山河遥かなり』（1948）などで、モンゴメリー・クリフトら、のちに高く評価される俳優の、映画デビューを導いた。"
+      en: "Zinnemann guided the motion picture debuts of such highly regarded actors as Montgomery Clift, including in The Search (1948)."
+    source: https://www.oscars.org/film-archive/collections/fred-zinnemann-collection
 films:
   - { year: 1936, title: { ja: "Redes", en: "Redes" }, line: null }
   - { year: 1942, title: { ja: "闇に浮かぶ犯罪", en: "Eyes in the Night" }, line: null }

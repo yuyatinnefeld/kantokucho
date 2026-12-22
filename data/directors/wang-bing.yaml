@@ -13,6 +13,23 @@ line_en: "Keeps filming the people who are there, for as many hours as it takes"
 forms: [documentary]
 genres: [social, history]
 themes: [labor, memory, inequality, death, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『鉄西区』の300時間, en: 300 hours for West of the Tracks }
+    body:
+      ja: "『鉄西区』は、市場経済への移行で衰える、瀋陽の鉄西の工業地区の肖像で、3部、9時間の長さ。300時間を超える素材から切り出された。借りた小さなDVカメラで撮られた。2002年とも2003年とも書かれ、2003年のロッテルダムで上映されたとされる。"
+      en: "West of the Tracks (Tie Xi Qu) is a portrait of Shenyang’s Tie Xi industrial district as it declined during China’s move to a market economy, running nine hours in three parts and cut from over 300 hours of material, shot on a small rented DV camera; sources date it 2002 or 2003, with a premiere at the 2003 International Film Festival Rotterdam."
+    source: https://www.bfi.org.uk/film/32dceea7-1d44-5ca6-ac0c-c596fd635b0b/west-of-the-tracks
+  - heading: { ja: 『和鳳鳴』と『死霊魂』, en: Fengming and Dead Souls }
+    body:
+      ja: "『和鳳鳴』（2007）は、回想録を書いた何鳳鳴を中心にした作品で、ワンによると、のちの『死霊魂』になる夾辺溝の企画の一部として始まった。3時間の、何鳳鳴へのインタビューが中心にある。『方秀英』（2017）は、中国南部の小さな村での、方秀英と家族の最後の日々を追う、86分の映画。"
+      en: "Fengming: A Chinese Memoir (2007) centers on memoirist He Fengming and, Wang says, began as part of the Jiabiangou project that became Dead Souls, built on a three-hour interview with her. Mrs. Fang (2017), 86 minutes, follows the final days of Fang Xiuying and her family in a small village in southern China."
+    source: https://www.criterion.com/current/posts/6043-wang-bing-in-new-york
+  - heading: { ja: 『青春』の2600時間, en: 2600 hours for Youth }
+    body:
+      ja: "『青春』（原題 Youth (Spring)、2023）は、3時間半で、2014年から2019年に、おもに上海近くの衣料の製造の中心、織里で撮られた。ワンは、約2,600時間の素材があると話す。三部作の最初の作品。"
+      en: "Youth (Spring) (2023) is three and a half hours long and was shot between 2014 and 2019, mostly in Zhili near Shanghai, a garment-manufacturing hub; Wang reports about 2,600 hours of footage, and it is the first film of a trilogy."
+    source: https://www.filmcomment.com/interview-wang-bing-on-youth-spring-by-dennis-lim-cannes-2023/
 films:
   - { year: 2003, title: { ja: "鉄西区", en: "Tie Xi Qu: West of the Tracks" }, representative: true, line: null }
   - { year: 2007, title: { ja: "鳳鳴 中国の記憶", en: "Fengming, a Chinese Memoir" }, line: null }

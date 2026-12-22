@@ -13,6 +13,23 @@ line_en: "The clash of family and love, filmed bluntly"
 genres: [drama]
 themes: [family, love, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 画家から映画へ, en: From painter to filmmaker }
+    body:
+      ja: "ピアラは、先に画家として働き、第二次世界大戦のあと、絵を描き、いくつもの展覧会をした。画家としての経歴が失敗したあと、演劇と記録映画を手がけた、とする資料もある。批評は、この経歴を、彼の様式と結びつけ、磨かれた絵画的な撮影を嫌い、自然光の、粗い質感を好んだ、と書く。"
+      en: "Pialat’s painting career came first: after World War II he painted and had several exhibitions of his work, and one source says that after a failed career as a painter he dabbled in theatre and documentary filmmaking. Critics tie this to his style, noting he loathed polished pictorial cinematography, preferring rough textures from natural light."
+    source: https://www.bfi.org.uk/sight-and-sound/features/deep-focus-maurice-pialat-man-who-changed-french-cinema
+  - heading: { ja: 『悪魔の陽の下に』のブーイング, en: The booing of Under the Sun of Satan }
+    body:
+      ja: "8本目の長編『悪魔の陽の下に』（1987）が、パルム・ドールを発表されたとき、観客から野次が飛び、ピアラは、その意見への軽蔑を見せた。BFIは、このブーイングを、ピアラについて、おそらく最も有名な事実と書き、ピアラの返事、「あなたたちが私を好きでないなら、私もあなたたちが好きではないと言っておく」を伝える。"
+      en: "When his eighth feature, the austere religious drama Under the Sun of Satan (1987), was announced as the winner of the Palme d’Or at Cannes and drew catcalls from the audience, Pialat showed his contempt for their opinion; the BFI calls the booing the single most famous fact about him and quotes his reply: ‘If you don’t like me, I can tell you I don’t like you either.’"
+    source: https://www.bfi.org.uk/sight-and-sound/features/deep-focus-maurice-pialat-man-who-changed-french-cinema
+  - heading: { ja: サンドリーヌ・ボネールとデパルデュー, en: Sandrine Bonnaire and Depardieu }
+    body:
+      ja: "『ルル』（1980）は、ピアラの、ジェラール・デパルデューが出た最初の映画で、国際的な名声をもたらした。『愛盗人』（1983年の『À nos amours』）では、情緒不安定な十代の少女を、サンドリーヌ・ボネールが演じ、ピアラが、困惑する父を演じた。『ヴァン・ゴッホ』（1991）は、画家の最後の1年を、長く描き、ジャック・デュトロンが演じる。ピアラは、必要なリハーサルは、現場でするとされる。"
+      en: "Loulou (1980), his first film featuring Gérard Depardieu, brought international fame; À nos amours (1983) focused on the emotionally unstable life of a promiscuous teenager (Sandrine Bonnaire) with Pialat acting as her perplexed father, and Van Gogh (1991), an overlong look at the last year of the painter’s life, singles out Jacques Dutronc’s Vincent. What rehearsal he felt was necessary happened on set."
+    source: https://www.bfi.org.uk/features/where-begin-maurice-pialat
 films:
   - { year: 1968, title: { ja: "L'Enfance nue", en: "L'Enfance nue" }, line: null }
   - { year: 1980, title: { ja: "Loulou", en: "Loulou" }, line: null }

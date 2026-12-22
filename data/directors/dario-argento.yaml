@@ -14,6 +14,18 @@ genres: [horror, thriller, mystery]
 themes: [death, obsession, paranoia]
 partial: true   # 全作品ではない
 composers: [goblin, ennio-morricone]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 批評家から脚本家へ, en: From critic to screenwriter }
+    body:
+      ja: "アルジェントは、もとは映画批評家で脚本家だった。セルジオ・レオーネの『ウエスタン』（1968）への脚本の貢献が、プロデューサーのゴッフレード・ロンバルドの目にとまり、最初の映画を書くよう頼まれた、と書く資料がある。ベルトルッチが、アルジェントに、1949年のフレドリック・ブラウンの小説『Screaming Mimi』を渡し、これが『歓びの毒牙』の着想になった、と言われる。"
+      en: "Argento was a former film critic and screenwriter, and one source says his screenwriting contribution to Sergio Leone’s Once Upon a Time in the West (1968) brought him to the attention of producer Goffredo Lombardo, who asked him to write his first film; Bertolucci was said to have provided Argento with the 1949 Fredric Brown novel The Screaming Mimi, which inspired The Bird with the Crystal Plumage."
+    source: https://www.bfi.org.uk/features/where-begin-with-dario-argento
+  - heading: { ja: デビュー作とゴブリン, en: The debut and Goblin }
+    body:
+      ja: "『歓びの毒牙』（1970）が、アルジェントのデビュー作で、撮影のヴィットリオ・ストラーロは、「アルジェントの映画すべての青写真」と呼んだ。ジャッロの全盛期の幕開けだった。『深紅色の天使』（1975）は、アルジェントと、プログレ・ロックのバンド、ゴブリンの最初の共作で、ゴブリンは、エンニオ・モリコーネとの決別のあと、常連の音楽家になった。『サスペリア』（1977）の実験的な音楽も、ゴブリンで、撮影のルチアーノ・トヴォリは、「超カラー」の様式で組んだ。"
+      en: "The Bird with the Crystal Plumage (1970) was Argento’s debut, and its cinematographer, Vittorio Storaro, called it ‘the blueprint for all Argento movies’, kicking off the giallo’s boom years. Deep Red (1975) marks the first collaboration between Argento and prog-rock band Goblin, who became his regular musical consorts after his split with Ennio Morricone, and Suspiria (1977) has an experimental score by Goblin, with cinematographer Luciano Tovoli working with Argento in a ‘hyper-color’ style."
+    source: https://mubi.com/en/notebook/posts/false-memories-and-fearful-feminism-the-cinema-of-dario-argento
 films:
   - { year: 1970, title: { ja: "歓びの毒牙", en: "The Bird with the Crystal Plumage" }, line: null }
   - { year: 1971, title: { ja: "わたしは目撃者", en: "The Cat o' Nine Tails" }, line: null }
