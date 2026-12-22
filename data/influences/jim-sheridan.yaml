@@ -1,0 +1,19 @@
+# jim-sheridan が影響を受けた線（from → jim-sheridan）。
+# このファイルには to が jim-sheridan の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: francis-ford-coppola
+  to: jim-sheridan
+  kind: work
+  via:
+    - { year: 1972, ja: ゴッドファーザー, en: The Godfather, side: from }
+  carried:
+    ja: "シェリダンは、自分にもっとも影響を与えた映画は『ゴッドファーザー』だったと語ったと、SEMINCIの記事は伝えている。"
+    en: "SEMINCI reports that Sheridan said the film that most influenced him was The Godfather."
+  what:
+    ja: "もっとも影響を受けた映画は『ゴッドファーザー』だと語った"
+    en: "Named The Godfather as the film that most influenced him"
+  source:
+    name: "SEMINCI（Espiga de Honor 2022 インタビュー記事）"
+    url: https://www.seminci.com/en/2022/honored/jim-sheridan-espiga-de-honor-of-the-67th-seminci-conveying-emotions-in-film-is-the-most-difficult-thing-but-also-the-most-important/
+  note: "記事は Coppola の名を出さず作品名のみ。本人の直接引用ではなく記事の要約"
+  line: null

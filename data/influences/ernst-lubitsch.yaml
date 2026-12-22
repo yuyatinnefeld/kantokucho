@@ -1,0 +1,17 @@
+# ernst-lubitsch が影響を受けた線（from → ernst-lubitsch）。
+# このファイルには to が ernst-lubitsch の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: charlie-chaplin
+  to: ernst-lubitsch
+  via:
+    - { year: 1923, ja: 巴里の女性, en: A Woman of Paris, side: from }
+    - { year: 1924, ja: 結婚哲学, en: The Marriage Circle, side: to }
+  what:
+    ja: "チャップリンの『巴里の女性』の抑えた語り口が、ルビッチの洗練された喜劇に大きな影響を与えた"
+    en: "Chaplin's restrained A Woman of Paris had a major impact on Lubitsch's sophisticated comedies"
+  carried:
+    ja: "MoMAの文章は、チャップリンの『巴里の女性』（1923）がルビッチに大きな影響を与えたと書く。ルビッチは直後の『結婚哲学』（1924）で、洗練された大人の社会喜劇に進んだと評されている。"
+    en: "MoMA's essay says Chaplin's A Woman of Paris (1923) had an enormous impact on Lubitsch. He is described as moving on to the sophisticated adult social comedy of The Marriage Circle (1924) soon afterward."
+  source: { name: MoMA, url: "https://www.moma.org/explore/inside_out/2010/02/02/the-lubitsch-touch/" }
+  note: "ルビッチ本人が『巴里の女性』を絶賛した発言は報道にあるが、影響を認める逐語の発言は未確認"
+  line: null

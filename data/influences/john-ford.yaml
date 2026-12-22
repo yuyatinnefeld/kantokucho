@@ -1,0 +1,17 @@
+# john-ford が影響を受けた線（from → john-ford）。
+# このファイルには to が john-ford の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: f-w-murnau
+  to: john-ford
+  kind: work
+  via:
+    - { year: 1927, ja: サンライズ, en: "Sunrise: A Song of Two Humans", side: from }
+    - { year: 1928, ja: 四人の息子, en: Four Sons, side: to }
+  what:
+    ja: "『四人の息子』の撮影で、ムルナウが助言をした。同じフォックスで『サンライズ』の直後に撮られた"
+    en: "Murnau gave advice during the making of Four Sons, shot at Fox right after Sunrise"
+  source:
+    name: "TCM（Four Sons）"
+    url: https://www.tcm.com/articles/310645/four-sons
+  note: "助言の中身と、長回し・影などの様式の影響は批評・ブログの指摘が中心。伝記（McBride）で確認したい"
+  line: null

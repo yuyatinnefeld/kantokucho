@@ -1,0 +1,18 @@
+# jean-vigo が影響を受けた線（from → jean-vigo）。
+# このファイルには to が jean-vigo の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: dziga-vertov
+  to: jean-vigo
+  via:
+    - { year: 1929, ja: カメラを持った男, en: Man with a Movie Camera, side: from }
+    - { year: 1930, ja: ニースについて, en: À propos de Nice, side: to }
+  carried:
+    ja: "MoMAは、『ニースについて』をヴェルトフが『カメラを持った男』で確立した型に沿う作品と評する。社会への批評と、目を引く映像を組み合わせた点である。"
+    en: "MoMA describes À propos de Nice as very much in keeping with the pattern Vertov had established in Man with a Movie Camera, combining social commentary with striking imagery."
+  what:
+    ja: "ヴェルトフの型で、街への批評を撮った"
+    en: "Filmed social commentary on a city in Vertov's mold"
+  source:
+    name: "MoMA"
+    url: https://www.moma.org/explore/inside_out/2010/10/19/the-films-of-jean-vigo/
+  line: null

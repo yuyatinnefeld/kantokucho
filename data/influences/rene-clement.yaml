@@ -1,0 +1,16 @@
+# rene-clement が影響を受けた線（from → rene-clement）。
+# このファイルには to が rene-clement の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: jean-cocteau
+  to: rene-clement
+  kind: work
+  via:
+    - { year: 1946, ja: 美女と野獣, en: Beauty and the Beast, side: from }
+  what:
+    ja: "コクトーに招かれ、『美女と野獣』に技術顧問として加わった"
+    en: "Was invited by Cocteau to work on Beauty and the Beast as technical advisor"
+  source:
+    name: "Wikipedia（René Clément）"
+    url: https://en.wikipedia.org/wiki/Ren%C3%A9_Cl%C3%A9ment
+  note: 協働の記録で、本人が影響を述べた出典ではない。Sight and Sound 1950年6月（Koval の取材）や Siclier の評伝で確かめられる
+  line: null

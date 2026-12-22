@@ -1,0 +1,19 @@
+# buster-keaton が影響を受けた線（from → buster-keaton）。
+# このファイルには to が buster-keaton の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: d-w-griffith
+  to: buster-keaton
+  via:
+    - { year: 1916, ja: イントレランス, en: Intolerance, side: from }
+    - { year: 1923, ja: 滑稽恋愛三代記, en: Three Ages, side: to }
+  what:
+    ja: "『イントレランス』のパロディとして、3つの時代の物語を交互に見せる構成を借りた"
+    en: "Parodied Intolerance, borrowing its structure of three intercut stories"
+  carried:
+    ja: "キートンの初の長編監督作『滑稽恋愛三代記』（1923）は、グリフィスの『イントレランス』（1916）のパロディで、3つの時代の物語を交互に見せる構成を引き継いでいる。"
+    en: "Keaton's directorial debut Three Ages (1923) is a parody of Griffith's Intolerance (1916) and replicates its structure of three intercut stories from different eras."
+  source:
+    name: "Wikipedia（Three Ages）"
+    url: https://en.wikipedia.org/wiki/Three_Ages
+  note: 出典は Wikipedia の要約のみ。キート本人の言葉ではなく、作品の構成の指摘。アーバックルからの学び（本人談）は未登録の Roscoe Arbuckle が必要
+  line: null

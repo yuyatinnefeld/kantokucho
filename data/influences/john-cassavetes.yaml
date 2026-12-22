@@ -1,0 +1,51 @@
+# john-cassavetes が影響を受けた線（from → john-cassavetes）。
+# このファイルには to が john-cassavetes の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: luchino-visconti
+  to: john-cassavetes
+  via:
+    - { year: 1948, ja: 揺れる大地, en: La Terra Trema, side: from }
+    - { year: 1951, ja: ベリッシマ, en: Bellissima, side: from }
+    - { year: 1959, ja: アメリカの影, en: Shadows, side: to }
+  carried:
+    ja: "カサヴェテスは、『アメリカの影』を撮ったときにとくに心に残っていた作品として、ヴィスコンティの『揺れる大地』と『ベリッシマ』を挙げている。ネオレアリスモの監督たちを「人間への眼差し」で称えている。"
+    en: "Cassavetes names Visconti's La Terra Trema and Bellissima among the films particularly inspirational to him when he made Shadows, and says he admires the neo-realists for the humaneness of their vision."
+  what:
+    ja: 『アメリカの影』を撮るときに、とくに心に残っていた作品
+    en: Particularly inspirational to him when he made Shadows
+  source:
+    name: "Cassavetes on Cassavetes（Ray Carney 編・抜粋）"
+    url: https://people.bu.edu/rcarney/cassoncass/shadowstext.htm
+  line: null
+
+- from: federico-fellini
+  to: john-cassavetes
+  via:
+    - { year: 1953, ja: 青春群像, en: I Vitelloni, side: from }
+    - { year: 1959, ja: アメリカの影, en: Shadows, side: to }
+  carried:
+    ja: "カサヴェテスは、『アメリカの影』を撮ったときにとくに心に残っていた作品の一つに、フェリーニの『青春群像』を挙げている。"
+    en: "Cassavetes names Fellini's I Vitelloni among the films particularly inspirational to him when he made Shadows."
+  what:
+    ja: 『アメリカの影』を撮るときに、とくに心に残っていた作品
+    en: Particularly inspirational to him when he made Shadows
+  source:
+    name: "Cassavetes on Cassavetes（Ray Carney 編・抜粋）"
+    url: https://people.bu.edu/rcarney/cassoncass/shadowstext.htm
+  line: null
+
+- from: vittorio-de-sica
+  to: john-cassavetes
+  via:
+    - { year: 1952, ja: ウンベルトD, en: Umberto D., side: from }
+    - { year: 1959, ja: アメリカの影, en: Shadows, side: to }
+  carried:
+    ja: "カサヴェテスは、『アメリカの影』を撮ったときにとくに心に残っていた作品の一つに、デ・シーカの『ウンベルトD』を挙げている。脚本のザヴァッティーニを「史上最高の脚本家」と呼んでいる。"
+    en: "Cassavetes names De Sica's Umberto D. among the films particularly inspirational to him when he made Shadows, and calls its screenwriter Zavattini the greatest screenwriter that ever lived."
+  what:
+    ja: 『アメリカの影』を撮るときに、とくに心に残っていた作品
+    en: Particularly inspirational to him when he made Shadows
+  source:
+    name: "Cassavetes on Cassavetes（Ray Carney 編・抜粋）"
+    url: https://people.bu.edu/rcarney/cassoncass/shadowstext.htm
+  line: null

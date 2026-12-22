@@ -1,0 +1,16 @@
+# walt-disney が影響を受けた線（from → walt-disney）。
+# このファイルには to が walt-disney の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: charlie-chaplin
+  to: walt-disney
+  what:
+    ja: "ミッキーマウスの着想はチャップリンの哀愁に負うところが大きいと、本人が語っている"
+    en: "Disney said Mickey Mouse owed a debt to the wistfulness of Chaplin"
+  carried:
+    ja: "ディズニーは1931年の雑誌インタビューで、小さなネズミにチャップリンのような哀愁を持たせたかったと語っている。ミッキーの人物像の源の一つに、チャップリンの愛される放浪者像があった。"
+    en: "In a 1931 magazine interview Disney said he wanted a tiny mouse with something of Chaplin's wistfulness, crediting Chaplin as a debt behind the idea of Mickey Mouse."
+  source:
+    name: "Wikipedia (Mickey Mouse)"
+    url: https://en.wikipedia.org/wiki/Mickey_Mouse
+  note: "出典はWikipedia。1931年American Magazineの発言の引用元（一次）は未確認"
+  line: null

@@ -1,0 +1,15 @@
+# michelangelo-antonioni が影響を受けた線（from → michelangelo-antonioni）。
+# このファイルには to が michelangelo-antonioni の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: roberto-rossellini
+  to: michelangelo-antonioni
+  kind: work
+  via:
+    - { year: 1942, ja: A Pilot Returns, en: A Pilot Returns, side: from }
+  what:
+    ja: "ロッセリーニの長編『A Pilot Returns』（1942）に、脚本家の一人として加わった"
+    en: "Was one of the screenwriters on Rossellini's feature A Pilot Returns (1942)"
+  source:
+    name: "Wikipedia（A Pilot Returns）"
+    url: https://en.wikipedia.org/wiki/A_Pilot_Returns
+  line: null

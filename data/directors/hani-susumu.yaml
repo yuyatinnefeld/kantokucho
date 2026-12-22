@@ -14,6 +14,7 @@ genres: [drama]
 themes: [youth, childhood, nature]
 partial: true   # 全作品ではない
 films:
+  - { year: 1954, title: { ja: "教室の子供たち", en: "Children of the Classroom" }, line: null }
   - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, representative: true, line: null }
   - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, representative: true, line: null }
   - { year: 1965, title: { ja: "ブワナ・トシの歌", en: "Bwana Toshi" }, line: null }

@@ -1,0 +1,21 @@
+# マックス・ランデール
+id: max-linder
+wikidata: Q152764    # 2026-12-22 に Wikidata で確認
+name: { ja: マックス・ランデール, en: "Max Linder" }
+country: FR
+region: europe
+born: 1883
+died: 1925
+line: null
+line_en: null
+genres: [comedy]
+themes: [love, class, everyday-life]
+settings: [urban]
+artistic_identities: [humanism]
+forms: [silent]
+partial: true   # 全作品ではない
+films:
+  - { year: 1921, title: { ja: "Be My Wife", en: "Be My Wife" }, line: null }
+  - { year: 1921, title: { ja: "Seven Years Bad Luck", en: "Seven Years Bad Luck" }, representative: true, line: null }
+  - { year: 1922, title: { ja: "The Three Must-Get-Theres", en: "The Three Must-Get-Theres" }, representative: true, line: null }
+  - { year: 1925, title: { ja: "Le Roi du cirque", en: "King of the Circus" }, line: null }

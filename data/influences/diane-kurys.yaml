@@ -1,0 +1,15 @@
+# diane-kurys が影響を受けた線（from → diane-kurys）。
+# このファイルには to が diane-kurys の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: francois-truffaut
+  to: diane-kurys
+  via:
+    - { year: 1977, ja: ペパーミント・ソーダ, en: Peppermint Soda, side: to }
+  what:
+    ja: "『ペパーミント・ソーダ』で、甘さを抑えるカットアウェイの手法をトリュフォーから学んだと評される"
+    en: "In Peppermint Soda she tempers sweetness with cutaways, a trick learned from Truffaut"
+  carried:
+    ja: "『ペパーミント・ソーダ』で、キュリスは甘くなりがちな素材をカットアウェイで引き締めており、評者はこれをトリュフォーから学んだ手法と指摘している。"
+    en: "In Peppermint Soda, Kurys tempers the sweetness of her material with well-timed cutaways, which the Chicago Reader describes as a trick learned from Truffaut."
+  source: { name: Chicago Reader, url: "https://chicagoreader.com/film/peppermint-soda/" }
+  line: null

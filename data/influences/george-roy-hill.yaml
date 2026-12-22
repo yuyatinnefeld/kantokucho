@@ -1,0 +1,14 @@
+# george-roy-hill が影響を受けた線（from → george-roy-hill）。
+# このファイルには to が george-roy-hill の線だけを書く。source は必須、line（ひとこと）は25字まで。
+
+- from: francois-truffaut
+  to: george-roy-hill
+  via:
+    - { year: 1962, ja: 突然炎のごとく, en: Jules and Jim, side: from }
+    - { year: 1969, ja: 明日に向って撃て！, en: Butch Cassidy and the Sundance Kid, side: to }
+  what:
+    ja: "男二人と女一人の三角関係を、「突然炎のごとく」をもじって軽く描いた"
+    en: "Parodied the two-men-one-woman triangle of Jules and Jim, with a lighter touch"
+  source: { name: Time Out, url: "https://www.timeout.com/movies/butch-cassidy-and-the-sundance-kid" }
+  line: null
+  note: "批評（Time Out）の指摘のみで本人の言葉はない。出典の記述は「パロディにさえしている」の一文"
