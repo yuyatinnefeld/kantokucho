@@ -11,6 +11,7 @@ import { movementGroup } from '../movements/cards.mjs';
 import { quoteSection } from '../quotes/section.mjs';
 import { fameScores } from '../year/fame.mjs';
 import { GENRES, position, positionText } from '../artistic.mjs';
+import { buildRecs } from '../recommend.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -909,6 +910,14 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; input.value = ''; input.hidden = false; });
       out.appendChild(wrap); out.appendChild(clear); input.hidden = true;
     };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
     input.addEventListener('input', function () {
       var q = norm(input.value).trim(); list.textContent = '';
       if (!q) return;
@@ -960,7 +969,7 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
 })();
 </script>`;
 
-function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = []) {
+function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = [], rec = []) {
   const home = `../../../${lang}/`;
   const c = {
     lang, d, idx, moves, next, shelves, peers, home,
@@ -1000,6 +1009,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   <section class="dir-panel" id="compare" hidden>
   <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting, t.threeJs.rowWorks] }))}">
       <p class="next-lead">${esc(t.cmpLead(pick(d.name, lang)))}</p>
+      ${rec.length ? `<div class="cmp-rec"><h3 class="cmp-rec-h">${esc(t.recTitle)}</h3><ul class="cmp-rec-list">${rec.map((r) => `<li><span class="cmp-rec-k">${esc(t.rec.kinds[r.kind])}</span><span class="cmp-rec-n">${esc(pick(r.name, lang))}</span><p class="cmp-rec-why">${esc(r.why[lang])}</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="${esc(r.id)}">${esc(t.recCompare)}</button><a class="cmp-rec-go" href="../${esc(r.id)}/">${esc(t.recPage)}</a></div></li>`).join('')}</ul></div>` : ''}
     </section>
   </section>
   <section class="dir-panel" id="next" hidden>
@@ -1361,6 +1371,8 @@ export function buildIchigyo(data, out) {
     idx.yearFilms.get(f.year).push({ score, title: f.title, id: d.id });
   }
   const withPages = data.directors.filter(hasPage);
+  // 並べて比べる：比べると面白い監督の候補（sites/recommend.mjs）
+  const recs = buildRecs(data);
   // 監督ごとに、入っている運動（仲間）
   const movesOf = new Map();
   for (const m of data.movements || []) for (const id of m.members) {
@@ -1461,7 +1473,7 @@ export function buildIchigyo(data, out) {
     writePage(out, [lang, 'settings'], settingPage(lang, withPages));
     writePage(out, [lang, 'forms'], formPage(lang, withPages));
     writePage(out, [lang, 'themes'], themePage(lang, withPages));
-    for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : []));
+    for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : [], recs.get(d.id) || []));
   }
   return withPages.length;
 }

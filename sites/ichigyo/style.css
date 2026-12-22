@@ -900,6 +900,17 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 .cmp-list button:hover, .cmp-clear:hover { border-color: var(--accent); color: var(--accent); }
 .cmp-none { font-size: 13px; color: var(--sub); }
 .cmp-out { margin-top: 12px; }
+.cmp-rec { margin: 14px 0 6px; }
+.cmp-rec-h { margin: 0 0 8px; font: 600 13px var(--sans); letter-spacing: .04em; color: var(--sub); }
+.cmp-rec-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.cmp-rec-list li { padding: 12px 14px; border: 1px solid var(--hair); border-radius: 12px; background: var(--paper); }
+.cmp-rec-list li { display: flex; flex-direction: column; align-items: flex-start; }
+.cmp-rec-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px; }
+.cmp-rec-k { font-size: 11px; letter-spacing: .06em; color: var(--accent); }
+.cmp-rec-n { font-family: var(--serif); font-size: 18px; }
+.cmp-rec-list .cmp-rec-go { display: inline-block; margin: 0; padding: 4px 11px; border: 1px solid var(--accent); background: transparent; font-family: inherit; cursor: pointer; border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--accent); text-decoration: none; }
+.cmp-rec-list .cmp-rec-go:hover, .cmp-rec-list .cmp-rec-go:focus-visible { background: var(--accent); color: #fff; }
+.cmp-rec-why { margin: 6px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--sub); }
 .cmp-clear { margin-top: 12px; }
 .cmp-wrap { overflow-x: auto; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
 .cmp-table { width: 100%; border-collapse: collapse; font-size: 14px; }
