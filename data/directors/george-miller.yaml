@@ -14,6 +14,18 @@ genres: [action, scifi, drama]
 themes: [power, revenge, nature, control]
 composers: [tom-holkenborg]
 studios: [warner]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 医師と『マッドマックス』, en: A doctor and Mad Max }
+    body:
+      ja: "ミラーは、1970年代に、シドニーの救急医だった、と書く資料が多く、交通事故の怪我人が、印象に残ったという。メルボルンとする資料もあり、準備の資金を集めるあいだ、代診の医師として、ケネディの運転で、メルボルン西部の郊外を回った。『マッドマックス』（1979）の予算は、約35万ドル、38万ドル、BFIは約45万ドルと、資料によって違う。BFIは、12週間で撮った、と書く。"
+      en: "Several sources say Miller worked as an ER doctor in Sydney in the 1970s, the injuries sustained by victims of car crashes making an impression on him; others place it in Melbourne, where while raising money for pre-production he worked as a locum physician with Kennedy as his driver, on rounds through the western suburbs. The budget of Mad Max (1979) is given as about $350,000, $380,000 or, by the BFI, approximately $450,000, with the debut made in 12 weeks."
+    source: https://www.tcm.com/articles/160862/mad-max
+  - heading: { ja: バイロン・ケネディ, en: Byron Kennedy }
+    body:
+      ja: "バイロン・ケネディは、ミラーの製作のパートナーで、800万ドルの『マッドマックス／サンダードーム』（1985）の時には、ワランガンバ滝でのヘリコプター事故で、亡くなっていた。"
+      en: "Byron Kennedy was Miller’s producing partner; by the time of the $8 million Mad Max Beyond Thunderdome (1985), Kennedy was dead in a tragic helicopter crash at Warrangamba Falls."
+    source: https://www.tcm.com/tcmdb/person/100740%7C0/Byron-Kennedy
 films:
   - { year: 1979, title: { ja: "マッドマックス", en: "Mad Max" }, line: null }
   - { year: 1981, title: { ja: "マッドマックス2", en: "Mad Max 2" }, representative: true, line: null }

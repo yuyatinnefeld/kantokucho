@@ -13,6 +13,23 @@ line_en: "Peering into people's hearts through close-ups of faces"
 genres: [thriller, drama, comedy]
 themes: [identity, obsession, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: コーマンの下で, en: Under Corman }
+    body:
+      ja: "デミは、ロジャー・コーマンのニュー・ワールド・ピクチャーズで、始めた。女性刑務所もののパロディ『Caged Heat』（1974）が、本格的な監督デビューで、撮影はタク・フジモト。続けて、コーマンの下で、犯罪コメディ『Crazy Mama』（1975）と『Fighting Mad』（1976）を撮った。"
+      en: "Demme got his start at Roger Corman’s New World Pictures, making his full-fledged directorial debut with the tongue-in-cheek women’s prison picture Caged Heat (1974), shot by Tak Fujimoto, and he helmed two more pictures for Corman, the crime comedy Crazy Mama (1975) and Fighting Mad (1976)."
+    source: https://www.tcm.com/articles/535329/caged-heat
+  - heading: { ja: 『ストップ・メイキング・センス』, en: Stop Making Sense }
+    body:
+      ja: "『ストップ・メイキング・センス』（1984）は、1983年12月の3回のコンサートから編集された。デミは、カメラを舞台に向けつづけ、客席に切りかえない、と批評家は書く。"
+      en: "Stop Making Sense (1984) was compiled from three concerts in December 1983, and Demme keeps his cameras trained on the stage rather than cutting to the audience, one reviewer notes."
+    source: https://www.rogerebert.com/reviews/stop-making-sense-1984
+  - heading: { ja: ニール・ヤングを撮る, en: Filming Neil Young }
+    body:
+      ja: "ニール・ヤングとは、3本の映画を撮った。最初の『Neil Young: Heart of Gold』（2005）は、ナッシュビルのライマン公会堂での2回の特別な公演を撮った。続く2本は、コンサート映画『Neil Young Trunk Show』（2009）と、シネマ・ヴェリテの『Neil Young Journeys』（2011）。"
+      en: "Demme made three films with Neil Young: Neil Young: Heart of Gold (2005), which depicted the singer-songwriter during two special performances at Nashville’s Ryman Auditorium, followed by the concert film Neil Young Trunk Show (2009) and the cinema-vérité Neil Young Journeys (2011)."
+    source: https://www.rogerebert.com/balder-and-dash/a-musical-soul-jonathan-demme-1944-2017
 films:
   - { year: 1974, title: { ja: "女刑務所・白昼の暴動", en: "Caged Heat" }, line: null }
   - { year: 1975, title: { ja: "クレイジー・ママ", en: "Crazy Mama" }, line: null }

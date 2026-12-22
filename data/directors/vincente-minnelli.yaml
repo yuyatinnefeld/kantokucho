@@ -13,6 +13,18 @@ line_en: "Blooming dreams on screen with colour and dance"
 genres: [romance, comedy, drama]
 themes: [love, dream, family, desire]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: イーキンズの絵のような, en: Like paintings by Thomas Eakins }
+    body:
+      ja: "『若草の頃』（1944）は、ミネリの最初のテクニカラーの映画で、絵画の世界から、見た目を引き出した。ミネリは、「映画全体が、トマス・イーキンズの絵の見た目であるべきだと思った。ただし、まねるほどではなく」と話している。"
+      en: "Meet Me in St. Louis (1944) was Minnelli’s first Technicolor film, and he drew on the art world for its look, saying, ‘I felt the whole picture should have the look of Thomas Eakins’s paintings, though not to the point of imitation.’"
+    source: https://www.tcm.com/articles/288813/the-big-idea-meet-me-in-st-louis
+  - heading: { ja: 『巴里のアメリカ人』のパリ, en: The Paris of An American in Paris }
+    body:
+      ja: "『巴里のアメリカ人』（1951）のバレエは、約17分とされ、45万ドルで、映画のほかの部分が撮り終わったあとに撮られた。TCMの別の注は、ほぼ20分と書く。第2班の数ショットを除いて、パリは、ハリウッドのサウンドステージとバックロットに、完全に再現された。"
+      en: "The ballet of An American in Paris (1951) is often described as running about 17 minutes, the $450,000 sequence filmed after the rest of the picture was completed, though another TCM note puts it at almost twenty minutes; apart from a few second-unit shots, the film recreates Paris entirely on Hollywood soundstages and the back lot."
+    source: https://admin.tcm.com/tcmdb/title/67241/an-american-in-paris/
 films:
   - { year: 1944, title: { ja: "若草の頃", en: "Meet Me in St. Louis" }, representative: true, line: null }
   - { year: 1951, title: { ja: "巴里のアメリカ人", en: "An American in Paris" }, representative: true, line: null }

@@ -13,6 +13,18 @@ line_en: "Making song and dance leap on a rainy street corner"
 genres: [comedy, romance, drama]
 themes: [love, relationship, dream, desire]
 studios: [mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ケリーの助手から, en: Gene Kellys assistant }
+    body:
+      ja: "ドーネンは、ジーン・ケリーの助手として始めた。『カバー・ガール』（1944）と『錨を上げて』（1945）で、ケリーの振りつけを手伝った。"
+      en: "Donen had begun as Gene Kelly’s assistant, assisting Kelly with choreography for Cover Girl (1944) and then Anchors Aweigh (1945)."
+    source: https://www.tcm.com/tcmdb/person/100306%7C57646/wp
+  - heading: { ja: 『踊る大紐育』と『雨に唄えば』, en: On the Town and Singin in the Rain }
+    body:
+      ja: "『踊る大紐育』（1949）は、2人の最初の長編で、ケリーが主演し、初めて監督して、若く才能のある振付師のドーネンと、監督を分けた。通常のスタジオの撮影に、ニューヨークの名所での、ロケが加わった。『雨に唄えば』（1952）は、28歳のドーネンが、ケリーと共同で監督するよう任され、ケリーは、振りつけも担当した。BFIの追悼は、ドーネンが、『踊る大紐育』『雨に唄えば』『It’s Always Fair Weather』（1955）で、ケリーと共同監督にされた、と書く。"
+      en: "On the Town (1949), their first feature, had Kelly starring and making his directorial debut, sharing helming duties with Donen, a talented young choreographer, and the customary studio work was complemented by some New York City location shooting at various landmarks. At 28 Donen was assigned to co-direct Singin’ in the Rain (1952) with Kelly, who also served as choreographer; a BFI obituary describes Donen as saddled with Kelly as a co-director on Singin’ in the Rain, On the Town and It’s Always Fair Weather (1955)."
+    source: https://www.bfi.org.uk/sight-and-sound/news/stanley-donen-obituary-master-hollywood-expressionist
 films:
   - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Gene Kelly"], line: null }
   - { year: 1951, title: { ja: "恋愛準決勝戦", en: "Royal Wedding" }, line: null }

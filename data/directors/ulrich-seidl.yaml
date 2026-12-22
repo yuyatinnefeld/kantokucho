@@ -12,6 +12,18 @@ genres: [drama, social]
 themes: [inequality, loneliness, death, desire, control]
 settings: [urban]
 artistic_identities: [realism, social-critical, absurdism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『パラダイス』三部作, en: The Paradise trilogy }
+    body:
+      ja: "『パラダイス：愛』と『パラダイス：神』は2012年、『パラダイス：希望』は2013年。『愛』は、ウィーン生まれの女性の、ケニアでの買春ツアー、『神』は、その姉の、自分を鞭打つカトリックの狂信者、『希望』は、ダイエット合宿の13歳の少女を中心に、3本のうち、最も温かいと見られている。『愛』と『神』は、2012年にヴェネツィアで上映された。"
+      en: "Paradise: Love and Paradise: Faith are both dated 2012 and Paradise: Hope 2013. Love is about a Vienna-born woman’s sex tourism in Kenya, Faith follows her sister, a self-flagellating Catholic zealot, and Hope centers on a 13-year-old at a diet camp and is widely seen as the warmest of the three; Love and Faith were shown at Venice in 2012."
+    source: https://www.bfi.org.uk/sight-and-sound/news/remastering-venice-2012
+  - heading: { ja: ドキュメンタリーのような劇映画, en: Fiction with a documentary look }
+    body:
+      ja: "批評は、ザイドルの長編を、ドキュメンタリー的な美学で、プロの俳優と、素人が、あらすじをもとに即興で演じる、と書く。初期の作品として、『ドッグ・デイズ』（2001）と『インポート、エクスポート』（2007）が挙がる。"
+      en: "Reviewers describe Seidl’s features as having a documentary aesthetic, mixing professional actors with non-actors who improvise from an outline. Dog Days (2001) and Import/Export (2007) are named as early works in his oeuvre."
+    source: https://www.rogerebert.com/reviews/paradise-faith-2012
 films:
   - { year: 1982, title: { ja: "The Prom", en: "The Prom" }, line: null }   # Q55110362
   - { year: 1990, title: { ja: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna", en: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna" }, line: null }   # Q1537487

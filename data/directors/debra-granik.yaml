@@ -13,6 +13,23 @@ line_en: "A girl surviving in a corner of America"
 genres: [drama, social]
 themes: [gender, class, family, loneliness, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ウィンターズ・ボーン』, en: Winter’s Bone }
+    body:
+      ja: "長編のデビュー作『Down to the Bone』（2004）は、ヴェラ・ファーミガが、結婚生活に倦んで、麻薬の習慣をひそかに持つ母親を演じた。『ウィンターズ・ボーン』（2010）は、オザーク山地が舞台で、保釈中に姿を消した麻薬の売人の父を探す、10代の少女の話。グラニックとアン・ロゼリーニが脚色した。サンダンス映画祭のグランプリを受け、アカデミー作品賞にノミネートされ、ジェニファー・ローレンスの経歴を始めさせた。"
+      en: "Her feature debut Down to the Bone (2004) starred Vera Farmiga as a woman with a secret drug habit in a stale marriage. Winter’s Bone (2010), set in the Ozarks, follows a teenage girl searching for her drug-dealer father after he jumps bail, adapted by Granik and Anne Rosellini; it won the Grand Prix of the Jury at Sundance, was nominated for Best Picture at the Oscars and launched Jennifer Lawrence’s career."
+    source: https://mubi.com/en/mx/films/winter-s-bone
+  - heading: { ja: 『Stray Dog』, en: Stray Dog }
+    body:
+      ja: "『Stray Dog』（2014）は、ベトナム帰還兵のロン・「ストレイ・ドッグ」・ホールの肖像のドキュメンタリー。グラニックは、『ウィンターズ・ボーン』を作っているときに、ホールに出会った。Film Commentは、この映画を、『ウィンターズ・ボーン』の、ドキュメンタリーの続編のようなものと書く。"
+      en: "Stray Dog (2014) is a documentary profile of Vietnam veteran Ron ‘Stray Dog’ Hall, whom Granik first met while making Winter’s Bone; Film Comment describes it as a kind of documentary follow-up to the award-winning Winter’s Bone."
+    source: https://www.filmcomment.com/interview-debra-granik/
+  - heading: { ja: 『足跡はかき消して』, en: Leave No Trace }
+    body:
+      ja: "『足跡はかき消して』（2018）は、ピーター・ロックの2009年の小説『My Abandonment』が原作で、ベン・フォスターとトーマサイン・マッケンジーが出た。『ウィンターズ・ボーン』と『Stray Dog』の、社会から離れた少女と、PTSDの退役軍人という要素を合わせた映画と評される。グラニックは、前の劇映画から8年ぶりだったと話している。"
+      en: "Leave No Trace (2018), adapted from Peter Rock’s 2009 novel My Abandonment and starring Ben Foster and Thomasin McKenzie, is described as combining elements of Winter’s Bone and Stray Dog, the young girl off the grid and the troubled veteran living with PTSD. Granik told Roger Ebert’s site it had been eight years since her last narrative feature."
+    source: https://www.rogerebert.com/interviews/alternative-stakes-debra-granik-on-leave-no-trace
 films:
   - { year: 2004, title: { ja: "Down to the Bone", en: "Down to the Bone" }, representative: true, line: null }
   - { year: 2010, title: { ja: "ウィンターズ・ボーン", en: "Winter's Bone" }, representative: true, line: null }

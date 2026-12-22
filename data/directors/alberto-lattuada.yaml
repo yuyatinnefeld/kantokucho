@@ -13,6 +13,23 @@ line_en: "Walking the line between literature and Italian-style comedy"
 genres: [drama, social, romance]
 themes: [desire, class, family, youth, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ネオレアリズモ, en: Neorealism }
+    body:
+      ja: "『Il bandito』（1946）は、ネオレアリズモのメロドラマとされ、『Without Pity』（1948、原題 Senza pietà）は、リヴォルノの港町で、黒人のアメリカ兵とイタリア人の娼婦が愛しあう話。"
+      en: "Il bandito (1946) is described as a neorealist melodrama, and Without Pity (Senza pietà, 1948) is the story of a love affair between a black American GI and an Italian prostitute in the port city of Livorno."
+    source: https://mubi.com/en/notebook/posts/immoral-dignity-the-cinema-of-alberto-lattuada
+  - heading: { ja: 『寄席の脚光』, en: Variety Lights }
+    body:
+      ja: "ラトゥアーダは、フェリーニの最初の長編『寄席の脚光』（1950）を、共同で監督した。クレジットでは、2人が、監督と共同脚本で、脚本にはトゥリオ・ピネッリとエンニオ・フライアーノも加わる。クライテリオンは、フェリーニの監督デビューと呼び、TCMは、ラトゥアーダの最もよく知られた、本人お気に入りの映画と書く。"
+      en: "Lattuada co-directed Federico Fellini’s first feature, Variety Lights (1950); credits list both men as directors and co-writers, with Tullio Pinelli and Ennio Flaiano also on the screenplay. Criterion calls it Fellini’s directorial debut, and TCM says it is Lattuada’s best-known and personal favorite film."
+    source: https://www.criterion.com/films/620-variety-lights
+  - heading: { ja: 『Mafioso』, en: Mafioso }
+    body:
+      ja: "『Mafioso』（1962）は、イタリア式喜劇への大きな貢献とされる。主人公ニーノは、48時間、マフィアになったあと、勤勉で非の打ちどころのない家庭人に戻る。クライテリオンは、1963年のサン・セバスティアン映画祭で、大賞を受けたと書く。"
+      en: "Mafioso (1962) is a major contribution to the commedia all’italiana, in which Nino slips back into his life as a diligent, unimpeachable family man after 48 hours as a mafioso; Criterion notes it won the grand prize at San Sebastián in 1963."
+    source: https://www.criterion.com/current/posts/553-mafioso-meet-the-badalamentis
 films:
   - { year: 1943, title: { ja: "理想主義者ジャコモ", en: "Giacomo l'idealista" }, line: null }
   - { year: 1946, title: { ja: "Il bandito", en: "The Bandit" }, line: null }

@@ -12,6 +12,23 @@ genres: [drama, comedy, romance]
 themes: [relationship, marriage, desire, class, love]
 settings: [urban]
 artistic_identities: [humanism, realism, social-critical]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ニコルズ＆メイ, en: Nichols and May }
+    body:
+      ja: "エレイン・メイとの組は、1950年代はじめの、シカゴのコンパス劇場で始まった。コンパスは、セカンド・シティの前身だった。1956年から1961年の舞台で、広く成功した。のちに、『バードケージ』で再び組んだ。"
+      en: "The partnership with Elaine May started in Chicago at the Compass Theater, the forerunner of Second City, in the early 1950s. A run from 1956 to 1961 brought them mainstream success, and they later reunited on The Birdcage."
+    source: https://www.sensesofcinema.com/2003/great-directors/nichols/
+  - heading: { ja: 『バージニア・ウルフなんかこわくない』と『卒業』, en: Virginia Woolf and The Graduate }
+    body:
+      ja: "『バージニア・ウルフなんかこわくない』（1966）が、ニコルズの映画の監督デビューで、テイラーとバートンが彼を望み、ニコルズは、それまで映画を撮ったことがなかった。『卒業』も先に声がかかっていたが、ニコルズは、先に『ヴァージニア・ウルフ』を選んだ。『卒業』（1967）で、36歳のとき、唯一の監督賞を受けた（1968年）。ダスティン・ホフマンは、スクリーン・テストのあと、キャストされた。"
+      en: "Who’s Afraid of Virginia Woolf? (1966) marked Mike Nichols’s film directing debut; Taylor and Burton proposed him, and he had never directed a film before. He was offered The Graduate first but chose Virginia Woolf first. For The Graduate (1967), at thirty-six, he won his only Academy Award for best director, in 1968, with Dustin Hoffman cast after a screen test."
+    source: https://www.criterion.com/current/posts/890-the-graduate
+  - heading: { ja: その後の映画, en: The later films }
+    body:
+      ja: "その後、『愛の狩人』（1971）、『シルクウッド』（1983）、『チャーリー・ウィルソンズ・ウォー』（2007）などを撮った。1983年の『シルクウッド』で、長編に戻ったときには、作風に大きな変化があった、と批評は書く。"
+      en: "He went on to direct notable films such as Carnal Knowledge (1971), Silkwood (1983) and Charlie Wilson’s War (2007); when he returned to feature filmmaking with Silkwood in 1983, a critic writes, a sea change had occurred in his work."
+    source: https://www.sensesofcinema.com/2003/great-directors/nichols/
 films:
   - { year: 1966, title: { ja: "バージニア・ウルフなんかこわくない", en: "Who's Afraid of Virginia Woolf?" }, representative: true, line: null }   # Q325643
   - { year: 1967, title: { ja: "卒業", en: "The Graduate" }, representative: true, line: null }   # Q217627

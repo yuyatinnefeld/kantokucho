@@ -14,6 +14,18 @@ genres: [drama, thriller, crime]
 themes: [morality, guilt, corruption, power, desire]
 partial: true   # 全作品ではない
 studios: [fox]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ローラ殺人事件』の乗っ取り, en: Taking over Laura }
+    body:
+      ja: "プレミンジャーは、ヴェラ・キャスパリーの小説の脚色を任された。ザナックは、監督に、ルーベン・マムーリアンを見つけたが、ラッシュに失望し、撮影の約2週間後に、マムーリアンを解任して、プレミンジャーを監督にした（タイミングは、資料によって違う）。プレミンジャーは、衣裳、セット、撮影監督を含め、マムーリアンの仕事をすべて捨てた。"
+      en: "Preminger was assigned to the Vera Caspary adaptation of Laura, and Zanuck found a director in Rouben Mamoulian, but after the rushes disappointed he fired Mamoulian about two weeks into production (accounts differ on the timing) and made Preminger the director, who threw out everything Mamoulian had done, including the costumes, sets and cinematographer."
+    source: https://www.sensesofcinema.com/2002/great-directors/preminger/
+  - heading: { ja: 検閲に逆らう, en: Defying the censors }
+    body:
+      ja: "プレミンジャーは、ヘロイン中毒者を描くネルソン・オルグレンの小説『黄金の腕』（1955）を、映画にして、また、ハリウッドの検閲に逆らった。クライテリオンは、承認の印なしで公開して、利益を出した、と書く。『或る殺人』（1959）の場合は、争いは小さく、いくつかの小さな削除に、製作者が同意したあと、承認の証明書を得た。"
+      en: "Preminger flouted Hollywood censorship again by filming The Man with the Golden Arm (1955), Nelson Algren’s novel about a heroin addict, and Criterion notes he released it to a profit without Code approval. His Production Code dispute over Anatomy of a Murder (1959) was narrower: despite its frank treatment of a rape trial, it was granted a certificate of approval after the producers agreed to several minor deletions."
+    source: https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder
 films:
   - { year: 1944, title: { ja: "ローラ殺人事件", en: "Laura" }, representative: true, line: null }
   - { year: 1945, title: { ja: "堕ちた天使", en: "Fallen Angel" }, line: null }

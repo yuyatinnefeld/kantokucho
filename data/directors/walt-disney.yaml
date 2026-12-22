@@ -15,6 +15,23 @@ settings: [rural, historical]
 artistic_identities: [poetic]
 forms: [animation]
 studios: [disney]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ミッキーの誕生, en: The birth of Mickey }
+    body:
+      ja: "1928年の『蒸気船ウィリー』は、ディズニー・スタジオで最初に、音と動きを合わせたカートゥーンで、ミニーとミッキーマウスが登場した。ディズニー自身が、死ぬまで、ミッキーの声をつとめた。"
+      en: "Steamboat Willie (1928) was the Disney studio’s first cartoon to synchronize sound with movement, and it introduced Minnie and Mickey Mouse; Disney provided the voice for Mickey until his death."
+    source: https://www.tcm.com/tcmdb/person/50875%7C153163/Walt-Disney
+  - heading: { ja: マーセリーンとカンザスシティ, en: Marceline and Kansas City }
+    body:
+      ja: "ディズニーは、4歳のころ、家族とミズーリ州のマーセリーンに移った。ディズニーランドのメインストリートは、20世紀はじめの、子どものころの、この町をもとにしたとされる。カンザスシティの最初のスタジオは、短編『Alice’s Wonderland』（1923）の商業的な失敗のあと、閉じることになった。"
+      en: "Disney moved with his family to Marceline, Missouri at about four years old, and Disneyland’s Main Street, U.S.A. is said to be based on the town as it was in his childhood at the dawn of the twentieth century. His first Kansas City animation studio was forced to close following the commercial failure of the short Alice’s Wonderland (1923)."
+    source: https://www.bfi.org.uk/lists/story-disney-11-films-milestone-decade
+  - heading: { ja: 『白雪姫』という賭け, en: The gamble of Snow White }
+    body:
+      ja: "『白雪姫』（1937）は、制作中、ハリウッドの反対者から「ディズニーの愚行」と呼ばれた。大きな財政上の賭けで、ウォルトは、自宅を抵当に入れ、完成のために融資も求めた。予算は、3年で、170万ドルにふくらんだとも、約150万ポンドとも、資料によって違う。"
+      en: "Known by its Hollywood detractors as ‘Disney’s Folly’ during production, Snow White and the Seven Dwarfs (1937) was an enormous financial risk that saw Walt mortgage his home and later seek a loan to complete it; sources put its budget at $1.7 million over three years or almost £1.5 million."
+    source: https://www.bfi.org.uk/lists/story-disney-11-films-milestone-decade
 films:
   - { year: 1937, title: { ja: 白雪姫, en: Snow White and the Seven Dwarfs }, representative: true, line: null }
   - { year: 1940, title: { ja: ピノキオ, en: Pinocchio }, representative: true, line: null }

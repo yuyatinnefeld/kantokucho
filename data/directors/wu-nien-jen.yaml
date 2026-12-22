@@ -12,6 +12,23 @@ artistic_identities: [humanism, realism, poetic]
 line_en: "Wrote the stories of Taiwan's New Cinema and filmed his father's era"
 genres: [drama]
 themes: [family, memory, time, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 脚本家として, en: As a screenwriter }
+    body:
+      ja: "呉念真は、侯孝賢の『悲情城市』（1989）を、朱天文と共同で書いた。ほかに、『Super Citizen Ko』（1995）、『Buddha Bless America』（1996）、『End of the Road』（1993）の脚本もつとめた。侯孝賢のかつての執筆の相棒と書く資料もある。"
+      en: "Wu Nien-jen co-wrote Hou Hsiao-hsien’s A City of Sadness (1989) with Chu Tien-wen, and is also a screenwriter on Super Citizen Ko (1995), Buddha Bless America (1996) and End of the Road (1993); one source describes him as a onetime writing partner of Hou."
+    source: https://www.sensesofcinema.com/2003/cteq/city_of_sadness/
+  - heading: { ja: 監督として, en: As a director }
+    body:
+      ja: "呉念真は、『多桑』（1994）を、書いて、監督した。台湾で、注目の作家と書かれる。"
+      en: "Wu wrote and directed A Borrowed Life (1994), and is described as a writer of note in Taiwan."
+    source: https://mubi.com/en/cast/wu-nien-jen
+  - heading: { ja: 俳優として, en: As an actor }
+    body:
+      ja: "エドワード・ヤンの『ヤンヤン 夏の想い出』で、NJを演じ、この役は、呉のために書かれた。ほかの出演作に、ヤンの『Mahjong』（1996）と、侯の『Daughter of the Nile』（1987）がある。ヤンは、『ヤンヤン』で、カンヌの監督賞を受けた（年は、2000年とも1999年とも）。"
+      en: "Wu played NJ in Edward Yang’s Yi Yi, a part written for him, and his other acting credits include Yang’s Mahjong (1996) and Hou’s Daughter of the Nile (1987). Yang won Best Director at Cannes for Yi Yi (the film is dated 2000 or 1999 depending on the source)."
+    source: https://www.criterion.com/current/posts/429-yi-yi-time-and-space
 films:
   - { year: 1994, title: { ja: "多桑／父さん", en: "A Borrowed Life" }, representative: true, line: null }
   - { year: 1996, title: { ja: "太平天国", en: "Buddha Bless America" }, representative: true, line: null }

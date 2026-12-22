@@ -13,6 +13,23 @@ line_en: "Playing favourite records to cheer on clumsy love"
 genres: [drama, comedy, romance]
 themes: [youth, love, family]
 studios: [columbia, paramount]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 15歳のロック記者, en: A 15-year-old rock journalist }
+    body:
+      ja: "クロウは、ローリング・ストーン誌に、16歳で最初の表紙記事を書き、まもなく高校をやめて、ツアーに出た、と書く資料がある。15歳とする資料もあり、エバートは、映画では、雑誌が、彼が15歳だと知らない、という設定だと書く。『あの頃ペニー・レインと』（2000）は、半ば自伝的で、クロウ自身の十代に着想を得た、15歳のロック記者を追う。架空のバンド、スティルウォーターは、ローリング・ストーンの取材対象を合わせたものだ。"
+      en: "One source says Crowe wrote his first cover story for Rolling Stone at 16 and soon quit high school to go on the road, while others put it at 15, and Roger Ebert’s review notes that the magazine has no idea he is 15 in the film’s premise. Almost Famous (2000) is semi-autobiographical, following a 15-year-old rock journalist inspired by Crowe’s own teen years, and the fictional band Stillwater is an amalgam of Crowe’s Rolling Stone subjects."
+    source: https://www.rogerebert.com/reviews/almost-famous-2000
+  - heading: { ja: 高校に潜入した本, en: Undercover at a high school }
+    body:
+      ja: "『初体験／リッジモント・ハイ』は、1981年の本が原作で、22歳のクロウが、1年間、サンディエゴの高校に、生徒として潜入した。映画は、クロウが脚色し、1982年に、エイミー・ヘッカリングの監督で公開された。"
+      en: "Fast Times at Ridgemont High began as a 1981 book in which Crowe, a twenty-two-year-old, spent a year undercover as a high-school student in San Diego; the film, which Crowe scripted, came out in 1982 directed by Amy Heckerling."
+    source: https://www.tcm.com/articles/97178/fast-times-at-ridgemont-high
+  - heading: { ja: ワイルダーとの対話, en: Conversations with Wilder }
+    body:
+      ja: "『ジェリー・マグワイア』（1996）は、BFIが、『あの頃ペニー・レインと』の前の、クロウの最後で最良の映画と呼ぶ。クロウは、ビリー・ワイルダーへのインタビュー集『Conversations with Wilder』（1999、370ページ）も出している。"
+      en: "Jerry Maguire (1996) is called by the BFI Crowe’s last, and best, film before Almost Famous; Crowe also published Conversations with Wilder (1999), a 370-page book of interviews with Billy Wilder."
+    source: https://www.rogerebert.com/reviews/almost-famous-2000
 films:
   - { year: 1989, title: { ja: "セイ・エニシング", en: "Say Anything..." }, representative: true, line: null }
   - { year: 1992, title: { ja: "シングルス", en: "Singles" }, line: null }

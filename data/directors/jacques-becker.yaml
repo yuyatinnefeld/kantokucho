@@ -13,6 +13,18 @@ line_en: "Carefully filming Paris friends and lovers"
 genres: [crime, drama, comedy]
 themes: [honor, love, relationship, morality, everyday-life]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ルノワールの助手, en: Renoirs assistant }
+    body:
+      ja: "ベッケルは、ジャン・ルノワールの助手として、『ピクニック』（1936年の『Partie de campagne』）や、『大いなる幻影』（1937）などで、働いた。"
+      en: "Becker worked as an assistant to Jean Renoir on films including Partie de campagne (1936) and La Grande illusion (1937)."
+    source: https://www.sensesofcinema.com/2004/great-directors/becker/
+  - heading: { ja: 『肉体の冠』と『穴』, en: Casque dor and Le Trou }
+    body:
+      ja: "『肉体の冠』（1952）は、シモーヌ・シニョレが演じるマリーが、ギャングの情婦で、改心した犯罪者マンダ（セルジュ・レジアニ）に恋をする。『現金に手を出すな』、『穴』と並んで、ベッケルの頂点とされる。『穴』（1960）は、ジョゼ・ジョヴァンニの小説が原作で、パリの刑務所の独房から、自由に向かって穴を掘る5人の囚人を描く。ベッケルは、1960年に亡くなり、『穴』の編集の最中で、息子が完成させた。長編は13本だった。"
+      en: "In Casque d’Or (1952) Simone Signoret plays Marie, a gangster’s moll who falls for reformed criminal Manda (Serge Reggiani), and the film is often named alongside Touchez pas au grisbi and Le Trou as the summit of Becker’s achievement. Le Trou (1960), based on José Giovanni’s novel, follows five inmates tunneling toward freedom from a Paris prison cell; Becker died in 1960 during its editing, which was completed by his son, with only 13 narrative features to his credit."
+    source: https://www.criterion.com/films/942-casque-d-or
 films:
   - { year: 1942, title: { ja: "最後の切り札", en: "The Trump Card" }, line: null }
   - { year: 1943, title: { ja: "赤い手のグッピー", en: "It Happened at the Inn" }, line: null }

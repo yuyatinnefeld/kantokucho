@@ -13,6 +13,18 @@ line_en: "Yakuza, period dramas, children's films, he shoots them all"
 genres: [crime, horror, action, drama]
 themes: [revenge, death, desire, honor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: Vシネマから, en: From V-cinema }
+    body:
+      ja: "『新宿黒社会』は、三池の、最初に劇場公開された長編で、日本の、ビデオ直行の「Vシネマ」で、何年も、ほぼそれだけで働いたあとに作られた。年は、BFIとMUBIが1995年、センス・オブ・シネマが1996年。この映画が、「黒社会三部作」の始まりで、『Rainy Dog』（1997）と『Ley Lines』（1999）が続く。"
+      en: "Shinjuku Triad Society was Miike’s first theatrically released feature, made after several years working almost exclusively in the direct-to-video world of V-cinema in Japan; the BFI and MUBI list it as 1995, Senses of Cinema as 1996. It opened a loosely linked triptych of Black Society films, followed by Rainy Dog (1997) and Ley Lines (1999)."
+    source: https://www.sensesofcinema.com/2001/festival-reports/miike/
+  - heading: { ja: 年間の本数, en: The yearly output }
+    body:
+      ja: "年間の作品数が多く、映画祭で2、3本が上映されても、年間の半分に過ぎないことが多い、と批評は書く。BFIは、「超多作」と呼び、テレビ、低予算、主流の映画を渡る。『オーディション』は、国際的な飛躍とされる。"
+      en: "Critics note his annual output is large: one Vancouver festival report says that even when two or three films by him have been shown, that number often represents merely half of his annual output, and the BFI describes him as ultra-prolific, working across TV, low-budget filmmaking and the mainstream. Audition (1999) is widely described as his international breakthrough."
+    source: https://www.sensesofcinema.com/2003/festival-reports/2003_vancouver/
 films:
   - { year: 1995, title: { ja: "新宿黒社会 チャイナ・マフィア戦争", en: "Shinjuku Triad Society" }, line: null }
   - { year: 1996, title: { ja: "極道戦国志 不動", en: "Fudoh: The New Generation" }, line: null }

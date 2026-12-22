@@ -14,6 +14,18 @@ genres: [drama, thriller]
 themes: [gender, guilt, death, family, loneliness]
 composers: [jonny-greenwood]
 studios: [film4]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: グラスゴーの郊外, en: A Glasgow suburb }
+    body:
+      ja: "ラムジーは、1970年代なかばの、グラスゴーの労働者階級の郊外で育ち、この環境が、デビュー作『ラットキャッチャー』になった。両親は映画好きで、よく映画館に通い、ウェストエンドの映画館サロンが、最初のお気に入りだったと話している。『ラットキャッチャー』は、ごみ収集のストライキの時期が舞台で、貧しい少年が、夢と罪悪感を、周りの惨めさと折りあわせようとする。"
+      en: "Ramsay grew up in a working-class suburb of Glasgow in the mid-1970s, a milieu she drew on for her debut feature Ratcatcher; her parents were film fans who regularly went to the cinema, and she has described the West End’s Salon cinema as her first favourite. Ratcatcher is set during the mid-1970s garbage strike and follows a poor adolescent boy as he struggles to reconcile his dreams and his guilt with the abjection that surrounds him."
+    source: https://www.bfi.org.uk/sight-and-sound/my-dream-palace/lynne-ramsay-magic-behind-cinema-curtain
+  - heading: { ja: 写真から映画学校へ, en: From photography to film school }
+    body:
+      ja: "幼いころから映画好きで、1992年に、英国国立映画テレビ学校に入り、写真の技術を撮影に移そうとした。短編『Small Deaths』（1996）は、グラスゴーの団地とその周りを舞台に、子どものころの記憶にもとづく。『Gasman』（1998）は、1970年代のグラスゴーで、父の不倫を知る少女の話。『モルヴァン・カラー』では、グラスゴーの美容師のキャスリーン・マクダーモットを、親友ラナ役に起用した。"
+      en: "Ramsay was a cinephile from an early age and entered the UK’s National Film and Television School in 1992 to transfer her photography skills into cinematography. Her short Small Deaths (1996) was based on personal memories of childhood, set in and around a Glasgow housing scheme, and Gasman (1998) follows a girl in 1970s Glasgow who learns of her father’s infidelity; for Morvern Callar she cast Glaswegian hairdresser Kathleen McDermott as Morvern’s best friend Lanna."
+    source: https://www.criterion.com/current/posts/5551-a-life-at-the-pictures-a-conversation-with-lynne-ramsay
 films:
   - { year: 1999, title: { ja: "ボクと空と麦畑", en: "Ratcatcher" }, representative: true, line: null }
   - { year: 2002, title: { ja: "モーヴァン", en: "Morvern Callar" }, line: null }

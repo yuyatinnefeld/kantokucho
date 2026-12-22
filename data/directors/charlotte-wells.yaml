@@ -13,5 +13,17 @@ died: null
 line: "ビデオの粗い画面に、父の記憶を探す"
 line_en: "Searching a father's memory in grainy video"
 studios: [mubi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『aftersun／アフターサン』, en: Aftersun }
+    body:
+      ja: "『aftersun／アフターサン』（2022）は、ポール・メスカルが演じる父カラムが、新人フランキー・コリオが演じる娘ソフィとの、1990年代のトルコの海辺のリゾートでの、予算を切りつめた休暇を描く。カンヌの批評家週間で初上映され、最初の賞を受けた。ソフィが、ミニDVカメラで撮っている映像が出てくる。撮影はグレゴリー・オーク、編集はブレア・マクレンドン、音楽はオリヴァー・コーツ。メスカルは、この映画で、アカデミー賞にノミネートされた（部門は、検索の要約では分からなかった）。"
+      en: "Aftersun (2022) has Paul Mescal as Calum, a father on a budget holiday with his daughter Sophie, played by newcomer Frankie Corio, at a Turkish seaside resort in the 1990s. It premiered in Critics’ Week at Cannes, where it won the first of several awards, and features footage Sophie shoots on her mini-DV cam; Gregory Oke is credited as cinematographer, Blair McClendon as editor and Oliver Coates as composer. Mescal is described as Oscar-nominated for the film (the search did not give the category)."
+    source: https://www.criterion.com/current/posts/7963-charlotte-wells-s-aftersun
+  - heading: { ja: 短編, en: Earlier shorts }
+    body:
+      ja: "ウェルズの短編には、10代の少女が父の喪失を受けとめる『Tuesday』（2015）と、ニューヨークの地下鉄での性的暴行を描く『Laps』（2016）がある。"
+      en: "Wells’s earlier shorts include Tuesday (2015), which examined a teenage girl processing the loss of her father, and Laps (2016), which detailed a New York subway sexual assault."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/aftersun-peers-through-rosy-girlhood-memories-fathers-hidden-gloom
 films:
   - { year: 2022, title: { ja: アフターサン, en: Aftersun }, representative: true, line: null }

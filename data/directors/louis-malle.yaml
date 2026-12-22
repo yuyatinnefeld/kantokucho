@@ -13,6 +13,23 @@ themes: [childhood, youth, morality, guilt, memory]
 settings: [urban, war-torn]
 artistic_identities: [realism, humanism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 24歳のカメラ, en: A camera at twenty-four }
+    body:
+      ja: "マルは、海洋学者ジャック・クストーと、水中のドキュメンタリー『沈黙の世界』を、撮影し、共同で監督した。1956年のカンヌでパルム・ドールを受けたとき、24歳だった。BFIは、映画を1955年とし、資料によって、製作年と公開年が違う。"
+      en: "Malle photographed and co-directed the underwater documentary The Silent World with oceanographer Jacques Cousteau, winning the Palme d’Or at the 1956 Cannes Film Festival at the age of twenty-four; the BFI dates the film to 1955, so sources differ on production versus release year."
+    source: https://www.bfi.org.uk/features/where-begin-with-louis-malle
+  - heading: { ja: ブレッソンの助手とマイルス・デイヴィス, en: Bresson’s assistant and Miles Davis }
+    body:
+      ja: "マルは、ブレッソンの『抵抗』（1956）の助監督についた。『死刑台のエレベーター』（1958）では、マイルス・デイヴィスが、脚本なしで音楽を書き、マルが選んだ場面を、画面を見ながら即興で演奏した。カンヌの記事は、映像をもとに即興された、最初のオリジナルのジャズの音楽だったと書く。"
+      en: "Malle worked as an assistant on Bresson’s A Man Escaped (1956). For Elevator to the Gallows (1958) Miles Davis wrote the score without a script, improvising looking at the screen on sequences selected by Malle, and the Festival de Cannes says it was the first original jazz soundtrack to be improvised based on a film’s images."
+    source: https://www.festival-cannes.com/en/2015/cannes-classics-an-elevator-to-the-gallows-when-louis-malle-met-miles-davis/
+  - heading: { ja: 自伝的な映画, en: An autobiographical film }
+    body:
+      ja: "『さよなら子供たち』（1987）は、胸を打つ、自伝的な映画と書かれる。"
+      en: "Au revoir les enfants (1987) is described as heartbreaking and autobiographical."
+    source: https://www.bfi.org.uk/features/where-begin-with-louis-malle
 films:
   - { year: 1958, title: { ja: "死刑台のエレベーター", en: "Elevator to the Gallows" }, representative: true, line: null }
   - { year: 1958, title: { ja: "恋人たち", en: "The Lovers" }, line: null }

@@ -13,6 +13,28 @@ themes: [paranoia, guilt, desire, fate, corruption]
 settings: [rural, urban]
 artistic_identities: [realism, existentialism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『恐怖の報酬』, en: The Wages of Fear }
+    body:
+      ja: "『恐怖の報酬』は、油井の火災に、ニトログリセリンを運ぶために雇われた、絶望した4人の男の話。舞台は中南米だが、撮影は南フランスだった、とBFIは書く。反米だと非難され、アメリカ公開では、カットされた。年は、TCMが1952年、ほとんどの資料が1953年とする。"
+      en: "The Wages of Fear follows four desperate men hired to haul nitroglycerine to an oil-well fire; the BFI says it was set in Latin America but filmed in the south of France. The film was accused of anti-Americanism and cut for its US release, and TCM lists it as 1952 while most sources give 1953."
+    source: https://www.bfi.org.uk/film/3b3e22d4-e4f5-528c-9478-28a868dbdf48/le-salaire-de-la-peur
+  - heading: { ja: ヒッチコックとの競争, en: Racing Hitchcock }
+    body:
+      ja: "クルーゾーと、ヒッチコックは、同じ小説の権利を、争ったと書かれる。ピエール・ボワロとトマ・ナルスジャックの小説で、クルーゾーが、権利を取った。ヒッチコックは、『悪魔のような女』の称賛者で、『サイコ』の撮影中に、スタッフに見せた、とされる。"
+      en: "Clouzot and Hitchcock reportedly competed for the rights to Pierre Boileau and Thomas Narcejac’s novel, and Clouzot won; Hitchcock was a great admirer of Les Diaboliques and is said to have shown it to his crew during the production of Psycho."
+    source: https://www.bfi.org.uk/film/93e2f8e4-a6c8-5018-8ef1-6b9a7ea11fc7/les-diaboliques
+  - heading: { ja: 厳しい現場, en: A demanding set }
+    body:
+      ja: "クルーゾーは、必要な感情を引き出すために、俳優の頭をたたくのが好きだった、とセンス・オブ・シネマは書く。セシル・オーブリーをなぐるのを見た人がいた、とも伝える。『悪魔のような女』では、吐き気をもよおした出演者に、腐った魚を食べさせた、という極端な方法を使ったとも書かれる。"
+      en: "Clouzot had a fondness, Senses of Cinema says, for smacking actors upside their heads to create the emotion required, and one witness reportedly saw him strike Cécile Aubrey; the same source says he subjected cast members to extreme methods, including presenting his nauseated cast with rotting fish to consume for Les Diaboliques."
+    source: https://www.sensesofcinema.com/2005/great-directors/clouzot/
+  - heading: { ja: 未完の『L’Enfer』, en: The unfinished L’Enfer }
+    body:
+      ja: "1960年代の『L’Enfer』は、撮影中に、クルーゾーが重い心臓発作を起こして、完成できなかった。白黒とカラーを組み合わせる計画で、のちに、クロード・シャブロルが映画にした。2009年のドキュメンタリー『Henri-Georges Clouzot’s Inferno』は、偶然見つかった、約185缶、15時間の撮影素材を扱う。"
+      en: "Clouzot was unable to complete L’Enfer in the 1960s after suffering a major heart attack during filming; it was planned in a combination of black-and-white and color, and the story was later made by Claude Chabrol. The 2009 documentary Henri-Georges Clouzot’s Inferno covers some 185 cans, or 15 hours, of the unfinished footage that were discovered by chance."
+    source: https://www.sensesofcinema.com/2005/great-directors/clouzot/
 films:
   - { year: 1943, title: { ja: "密告", en: "Le Corbeau" }, representative: true, line: null }
   - { year: 1947, title: { ja: "オルフェーヴル河岸", en: "Quai des Orfèvres" }, line: null }

@@ -13,6 +13,18 @@ settings: [historical, war-torn]
 artistic_identities: [realism, formalism, social-critical]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: アーカイブ映像の映画, en: Films from archive footage }
+    body:
+      ja: "『国葬』（2019）は、1953年のスターリンの葬儀の、約300巻の映像からなる。ロズニツァは、この映画が、ソ連の終わりを、すでに象徴していると話している。『バビ・ヤール』（2021、公開は2022年とする批評もある）は、ドイツ占領下のウクライナを映したアーカイブ映像で、1941年9月に、3万3,771人のユダヤ人が撃たれた虐殺の背景を再現し、カンヌの特別上映だった。ロズニツァは、ドイツ、ロシア、ウクライナの国立アーカイブを探し、戦後の1946年のキエフの裁判の映像も見つけた。"
+      en: "State Funeral (2019) is built from approximately 300 reels of footage shot during Stalin’s funeral in 1953, and Loznitsa has said it already stands for the end of the Soviet Union. Babi Yar. Context (2021; reviewers date its release to 2022) reconstructs through archive footage the context of the September 1941 massacre in which 33,771 Jews were shot, and was a special screening at Cannes; Loznitsa scoured the German, Russian and Ukrainian national archives and found footage of the Kiev trial of 1946."
+    source: https://www.festival-cannes.com/en/f/babi-yar-context/
+  - heading: { ja: 『マイダン』と『ドンバス』, en: Maidan and Donbass }
+    body:
+      ja: "『マイダン』（2014）は、2013〜14年の、キエフの民衆の抗議と、その暴力的な鎮圧の記録で、カンヌの特別上映として初上映された。『ドンバス』（2018）は、「ある視点」部門に入り、同部門の監督賞を受けた。BFIは、ブラックユーモアと不条理に基づくアプローチと書く。"
+      en: "Maidan (2014) premiered as a special screening at Cannes and records the 2013–14 popular protests in Kiev and their violent suppression. Donbass (2018) was in Un Certain Regard, where it won the Best Directing award, and the BFI describes its approach as based on black humour and the absurd."
+    source: https://www.festival-cannes.com/en/p/sergei-loznitsa/
 films:
   - { year: 2012, title: { ja: "霧の中", en: "In the Fog" }, line: null }
   - { year: 2014, title: { ja: "マイダン", en: "Maidan" }, representative: true, line: null }

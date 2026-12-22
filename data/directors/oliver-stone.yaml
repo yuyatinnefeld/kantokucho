@@ -14,6 +14,23 @@ genres: [drama, war, history, thriller]
 themes: [power, corruption, morality, guilt, control]
 partial: true   # 全作品ではない
 composers: [john-williams]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ベトナムの歩兵, en: An infantryman in Vietnam }
+    body:
+      ja: "ストーンは、1967年に、歩兵になり、第25歩兵師団の、ブラヴォー中隊の、第2小隊に入った。2度負傷し、ブロンズスターと、パープルハートを受けた。"
+      en: "Stone joined the infantry in 1967 as a member of the 2d platoon of Bravo Company, 3d battalion, 25th infantry; he was twice wounded and decorated with the Bronze Star and a Purple Heart with one Oak Leaf Cluster."
+    source: https://www.sensesofcinema.com/2019/great-directors/stone-oliver/
+  - heading: { ja: 脚本家として, en: As a screenwriter }
+    body:
+      ja: "ストーンは、アラン・パーカーの『ミッドナイト・エクスプレス』と、ブライアン・デ・パルマの『スカーフェイス』の脚本を書いた。ほかに、マイケル・チミノの『イヤー・オブ・ザ・ドラゴン』（1985）の脚本も書いた。"
+      en: "He wrote the screenplays for Alan Parker’s Midnight Express and Brian De Palma’s Scarface, and a third script, Year of the Dragon (Michael Cimino, 1985), also came from him."
+    source: https://www.sensesofcinema.com/2019/great-directors/stone-oliver/
+  - heading: { ja: 『プラトーン』の訓練, en: The boot camp of Platoon }
+    body:
+      ja: "『プラトーン』（1986）は、自分の、歩兵としての経験をもとにしている。ストーンは、退役した海兵隊大尉で、ベトナム帰還兵のデイル・ダイを雇い、撮影の直前に、出演者に、2週間の新兵訓練をさせた。撮影は、フィリピンで行われた。『JFK』（1991）では、異なるフィルムの種類と形式を使い、現実の性質を問うた。"
+      en: "Platoon (1986) is based on Stone’s own experiences as a US infantryman; he hired Dale Dye, a retired U.S. Marine Corps captain and Vietnam veteran, to put his cast through a two-week boot camp just before shooting began, and filming took place on location in the Philippines. For JFK (1991) Stone used different film stocks and formats to question the nature of reality."
+    source: https://www.bfi.org.uk/lists/oliver-stone-10-essential-films
 films:
   - { year: 1974, title: { ja: "邪悪の女王", en: "Seizure" }, line: null }
   - { year: 1981, title: { ja: "キラーハンド", en: "The Hand" }, line: null }

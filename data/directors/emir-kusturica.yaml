@@ -13,6 +13,23 @@ themes: [family, fate, tradition, dream]
 settings: [war-torn, rural, historical]
 artistic_identities: [surrealism, absurdism, social-critical]
 composers: [goran-bregovic]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: サラエボとプラハ, en: Sarajevo and Prague }
+    body:
+      ja: "クストリッツァは、1954年に、サラエボで生まれた。プラハの映画アカデミー（FAMU）で映画を学び、のちに、短編とテレビ映画を撮った。サラエボの子ども時代を、自伝として書いてもいる。"
+      en: "Kusturica was born in Sarajevo in 1954, studied film at the Prague film academy (FAMU), and later made a series of shorts and TV films; he has also published an autobiographical account of his childhood in Sarajevo."
+    source: https://www.festival-cannes.com/en/p/emir-kusturica/
+  - heading: { ja: ノー・スモーキング・オーケストラ, en: The No Smoking Orchestra }
+    body:
+      ja: "自分のバンド、ノー・スモーキング・オーケストラには、1986年に、正式に参加して、何度もツアーに出た。2001年のドキュメンタリー『Super 8 Stories』は、このバンドの、ヨーロッパ・ツアーを追う。セルビアの山中に、クステンドルフという町も作った。"
+      en: "He officially joined his band, the No Smoking Orchestra, in 1986 and took part in a number of tours; his 2001 documentary Super 8 Stories follows the group on a European tour, and he founded a town, Kustendorf, in the Serbian mountains."
+    source: https://mubi.com/specials/emir-kusturica
+  - heading: { ja: 『アンダーグラウンド』をめぐる論争, en: The Underground controversy }
+    body:
+      ja: "『アンダーグラウンド』は、クストリッツァの作品の中で、最も激しい論争を呼んだ。フランスの批評家アラン・フィンキエルクロートは、セルビアの宣伝の、ロック風でポストモダンな、アメリカ版と批判した。BFIは、ユーゴスラビアの崩壊について、親セルビアと、不当に非難されたと書き、権威主義の権力が個人にもたらした歪んだ結果の研究と読む人もいる。1995年に、映画作りからの引退を発表し、復帰作『黒猫・白猫』は、分断された故郷の内輪の政治を、意図的に避けた喜劇だった。"
+      en: "Underground produced the most vociferous controversy among his works: the French critic Alain Finkielkraut called it a rock, postmodern, over-the-top, hip American version of the most drivelling Serbian propaganda, while a BFI review says it was widely (and unfairly) pilloried for its allegedly pro-Serbian take on Yugoslavia’s descent into chaos, and others read it as a study of the perverse consequences of authoritarian power. Kusturica announced his retirement from film-making in 1995, and his comeback Black Cat, White Cat was a comedy deliberately designed to steer clear of the internecine politics of his divided homeland."
+    source: https://www.sensesofcinema.com/2003/book-reviews/kusturica/
 films:
   - { year: 1981, title: { ja: "ドリー・ベルを覚えてる?", en: "Do You Remember Dolly Bell?" }, line: null }
   - { year: 1985, title: { ja: "パパは、出張中!", en: "When Father Was Away on Business" }, line: null }

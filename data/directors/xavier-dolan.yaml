@@ -12,6 +12,18 @@ artistic_identities: [expressionism, existentialism, formalism]
 line_en: "Screaming love and hate for his mother in primary colours and blasting sound"
 genres: [drama, romance]
 themes: [family, desire, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 4歳からの俳優, en: An actor since four }
+    body:
+      ja: "ドランは、4歳から俳優で、最初の長編『マイ・マザー』（2009）を、監督・主演した。カンヌの監督週間で、大きな話題になった。撮影時の年齢は、カンヌの資料が20歳、BFIが17歳と書き、食い違う。"
+      en: "Dolan has been an actor since the age of four, and directed and starred in his first feature, I Killed My Mother (2009), a big hit at the Directors’ Fortnight in 2009; the Cannes jury page says he was 20 when he shot it, while a BFI review says he made it at 17."
+    source: https://www.festival-cannes.com/en/p/xavier-dolan/
+  - heading: { ja: 『Tom at the Farm』と『Mommy』, en: Tom at the Farm and Mommy }
+    body:
+      ja: "『わたしはロランス』と『胸騒ぎの恋人』は、カンヌの「ある視点」で、2012年と2010年に上映された。『Tom at the Farm』（2013）は、ミシェル・マルク・ブシャールの戯曲が原作の、心理スリラー。『Mommy』では、アンヌ・ドルヴァルが母を、シュザンヌ・クレマンが隣人を、アントワーヌ・オリヴィエ・ピロンが息子を演じた。"
+      en: "Heartbeats and Laurence Anyways were presented in Un Certain Regard at Cannes in 2010 and 2012. Tom at the Farm (2013) is a psychological thriller adapted from Michel Marc Bouchard’s play, and in Mommy Anne Dorval plays the mother, Suzanne Clément the neighbor and Antoine Olivier Pilon the teenage son."
+    source: https://www.festival-cannes.com/en/p/xavier-dolan/
 films:
   - { year: 2009, title: { ja: "マイ・マザー", en: "I Killed My Mother" }, line: null }
   - { year: 2010, title: { ja: "胸騒ぎの恋人", en: "Heartbeats" }, representative: true, line: null }

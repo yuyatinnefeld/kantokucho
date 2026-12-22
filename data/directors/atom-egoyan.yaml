@@ -13,6 +13,23 @@ line_en: "Searching for loss in the gaps between images and memory"
 genres: [drama]
 themes: [memory, guilt, voyeurism, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: カイロ生まれ, en: Born in Cairo }
+    body:
+      ja: "エゴヤンは、カイロ生まれの脚本家兼監督と、BFIに書かれる。テーマとして、TCMは、壊れた家族、のぞき見、執着、技術を挙げる。クライテリオンは、映像が、過去を孤立させるのに関わりうる、と書く。"
+      en: "Egoyan is called a Cairo-born writer-director by the BFI, and TCM lists fractured families, voyeurism, obsession and technology among his recurring themes; Criterion says video images can be implicated in isolating the past."
+    source: https://www.bfi.org.uk/interviews/exotica-atom-egoyan
+  - heading: { ja: 『エキゾチカ』と『スウィート・ヒアアフター』, en: Exotica and The Sweet Hereafter }
+    body:
+      ja: "『エキゾチカ』（1994）は、ジャングルをテーマにしたストリップクラブを舞台に、5人の人生が、交差する。『スウィート・ヒアアフター』は、ラッセル・バンクスの小説が原作で、スクールバスの事故で、小さな町が打ちのめされる。エゴヤンの最初の文学の脚色だった。"
+      en: "Exotica (1994) is mostly set within the confines of a jungle-themed pleasure dome, a strip club where five individuals’ lives become interwoven, and The Sweet Hereafter, adapted from Russell Banks’s novel about a school bus accident that devastates a small town, was his first literary adaptation."
+    source: https://www.criterion.com/current/posts/7927-exotica-formula-for-seduction
+  - heading: { ja: アルシネ・カンジャンと『アララトの聖母』, en: Arsinée Khanjian and Ararat }
+    body:
+      ja: "アルシネ・カンジャンは、クライテリオンが、エゴヤンの「最高の共同作業者」と呼び、12本の長編に出演した。『アララトの聖母』（2002）は、トルコの否認と、家族自身の複雑な将来に向きあう、疎遠になったアルメニア系の家族を描く、1915年のアルメニア人虐殺への、エゴヤンの瞑想と、カンヌの資料は書く。"
+      en: "Criterion calls Arsinée Khanjian Egoyan’s supreme collaborator, and she has appeared in twelve of his features. Ararat (2002) is about the estranged members of a contemporary Armenian family facing both Turkey’s denial of their catastrophic past and their own complicated future, which a Festival de Cannes press kit describes as Egoyan’s meditation on the Armenian Genocide of 1915."
+    source: https://www.criterion.com/current/posts/7028-carry-that-weight-the-films-of-atom-egoyan
 films:
   - { year: 1984, title: { ja: "Next of Kin", en: "Next of Kin" }, line: null }
   - { year: 1987, title: { ja: "Family Viewing", en: "Family Viewing" }, line: null }

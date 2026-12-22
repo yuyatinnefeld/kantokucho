@@ -13,6 +13,23 @@ line_en: "Watching flesh and faith in long takes"
 genres: [drama]
 themes: [religion, family, desire, time]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ベルギーの短編から『Japón』へ, en: From Belgian shorts to Japón }
+    body:
+      ja: "レイガダスは、『Japón』（2002）を撮る前に、ベルギーで4本の短編を撮った。ロッテルダムとカンヌで、2002年に上映された。以前の経歴は、資料によって食い違い、ブリュッセルで、EUの弁護士として働いた、とも、メキシコの外務職をやめた、とも書かれる。"
+      en: "Reygadas made four short films in Belgium before filming Japón (2002), which was presented at the Rotterdam and Cannes Film Festivals in 2002; sources conflict on his earlier career, one saying he worked as a lawyer for the EU in Brussels, another that he quit the Mexican foreign service."
+    source: https://www.festival-cannes.com/en/p/carlos-reygadas/
+  - heading: { ja: 『静かな光』, en: Silent Light }
+    body:
+      ja: "レイガダスは、『静かな光』（2007）を、古いドイツ語が話される、メノナイトの共同体で撮った、と説明する。"
+      en: "Reygadas describes Silent Light (2007) as spoken in old German and shot in a Mennonite community."
+    source: https://www.festival-cannes.com/en/p/carlos-reygadas/
+  - heading: { ja: ほぼ正方形の画面, en: An almost square frame }
+    body:
+      ja: "『Post Tenebras Lux』（2012）は、1:37の画面比で撮られ、ほぼ正方形の画像になる。農村の問題に光を当てる映画とカンヌが紹介する。"
+      en: "Post Tenebras Lux (2012) was shot in the 1:37 aspect ratio, which yields an almost square image, and the Festival de Cannes presents it as a film that shines a spotlight on rural troubles."
+    source: https://www.festival-cannes.com/en/2012/carlos-reygadas-shines-a-spotlight-on-rural-troubles/
 films:
   - { year: 2002, title: { ja: "ハポン", en: "Japón" }, representative: true, line: null }
   - { year: 2005, title: { ja: "バトル・イン・ヘブン", en: "Battle in Heaven" }, line: null }

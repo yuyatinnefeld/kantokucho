@@ -13,6 +13,23 @@ line_en: "Roubaix families as literary ensemble pieces"
 genres: [drama, comedy]
 themes: [family, relationship, memory, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ルーベと父の家, en: Roubaix and his fathers house }
+    body:
+      ja: "デプレシャンは、1960年10月31日に、ルーベで生まれ、マグレブからの移民が集まる、この町で育った。2007年の、最初で唯一のドキュメンタリー『L’Aimée』は、ルーベにあった、父の家の取り壊しを描く。『ルーベ、嘆きの光』（2019）も、この町が舞台で、『Kings and Queen』では、灰色の、ルーベの風景が、批評に書かれる。"
+      en: "Desplechin was born on 31 October 1960 in Roubaix and grew up there, in a hub of Maghrebi immigration. His first and only documentary, L’Aimée (2007), is about the demolition of his father’s house in Roubaix, Roubaix, une lumière (2019) is set in the city, and one Senses of Cinema essay describes the gray, ultragray landscape of Roubaix in Kings and Queen."
+    source: https://www.sensesofcinema.com/2020/festival-reports/the-grain-of-the-real-the-grain-of-the-surreal-and-the-grain-of-light-vancouver-international-film-festival-2019/
+  - heading: { ja: 短編から『我が性活』へ, en: From a short to My Sex Life }
+    body:
+      ja: "デビューの短編『La vie des morts』（1991）は、ジャン・ヴィゴ賞を受けた。『La Sentinelle』（1992）が最初の長編で、共同脚本家は、短編を、『La Sentinelle』、そして『我が性活』へ続く、三部作のような道の第1部と話している。『我が性活』（1996）で、マチュー・アマルリックがポール・デダリュスを、エマニュエル・ドゥヴォスがエステルを演じた。構成は、人物の意識の流れに決められたような、ゆるく、ぎくしゃくしたものだ、と本人は話している。"
+      en: "His debut short La vie des morts (1991) won the Prix Jean Vigo; La Sentinelle (1992) followed as his first feature, and the co-writer later described the short as the first part of a trilogy-like path leading into La Sentinelle and then My Sex Life… or How I Got into an Argument (1996), in which Mathieu Amalric plays Paul Dédalus and Emmanuelle Devos plays Esther. Desplechin describes its structure as very loose and jolting, almost determined by the character’s stream of consciousness."
+    source: https://www.filmcomment.com/interview-arnaud-desplechin-my-golden-days/
+  - heading: { ja: 『Kings and Queen』の俳優たち, en: The actors of Kings and Queen }
+    body:
+      ja: "『Kings and Queen』（2004）で、物語は、空間と時間を飛び続けるため、俳優は、パズルを組み立てなければならなかった、とデプレシャンは話す。アマルリックに、膨大な法律や文書の文を覚えさせるのは悪夢で、モノローグも2つあり、相手のクエンティンにも、同じ作業があった、と振りかえる。映画では、ニーチェの『道徳の系譜』が読まれる。"
+      en: "On Kings and Queen (2004) the actors had to put together a puzzle because the story would continually jump around in space and time, Desplechin says; he recalls that it was a nightmare to get Mathieu to learn all those articles, and that Mathieu had two monologues as well, so it was the same work with Quentin to really master the text. The Genealogy of Morals is read in the film."
+    source: https://www.filmcomment.com/interview-arnaud-desplechin-my-golden-days/
 films:
   - { year: 1992, title: { ja: "魂を救え!", en: "The Sentinel" }, line: null }
   - { year: 1996, title: { ja: "そして僕は恋をする", en: "My Sex Life... or How I Got into an Argument" }, line: null }

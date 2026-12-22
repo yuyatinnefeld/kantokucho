@@ -15,6 +15,18 @@ themes: [identity, desire, class, loneliness, memory]
 partial: true   # 全作品ではない
 composers: [carter-burwell]
 studios: [focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: バービー人形の『Superstar』, en: Superstar with Barbie dolls }
+    body:
+      ja: "『Superstar: The Karen Carpenter Story』（1987年。BFIは1988年）は、若くして拒食症で亡くなった、70年代のポップスターを描く43分の伝記で、段ボールと粘着シートのミニチュアのセットで、バービー人形が出演する。ヘインズは、曲の権利を整理しなかった。TCMは、リチャード・カーペンターが著作権で訴えたと書き、BFIは、レコード会社A&Mが差し止めを勝ち取り、海賊版のVHSが、フェティッシュな品になったと書く。Film Commentは、1989年10月に、数々の成功した上映のあとに、A&Mが差し止めたと書く。"
+      en: "Superstar: The Karen Carpenter Story (1987; the BFI lists 1988), Haynes’s 43-minute biopic of the 70s pop star who died young of anorexia, was shot on miniature cardboard and contact-paper sets with a cast of Barbie dolls. Haynes did not clear the music rights; TCM says Richard Carpenter filed a copyright suit, the BFI says A&M Records won an injunction and bootleg VHS copies became fetish objects, and Film Comment dates the injunction to October 1989, after scores of successful bookings."
+    source: https://www.filmcomment.com/article/gentlemen-prefer-haynes-todd-haynes-safe-poison-superstar-the-karen-carpenter-story/
+  - heading: { ja: 女性映画とミュージシャン, en: The womans picture and musicians }
+    body:
+      ja: "BFIは、『Superstar』が、『エデンより彼方に』（2002）や『キャロル』（2015）と、同じ、美しく模様のある布から切られている、と書く。ヘインズの長編7本すべては、「女性映画」と、音楽家や芸術家の肖像、という2つの様式のあいだを動く。エバートの記事は、『Superstar』のカレンと、『セーフ』のキャロルを並べ、2人とも、画面の枠の中に、建築の要素で閉じこめられている、と書く。"
+      en: "The BFI says Superstar is clearly cut from the same gorgeously patterned cloth as Far from Heaven (2002) and Carol (2015), and all seven of Haynes’s features move between two modes, the woman’s picture and portraits of musicians and artists; Ebert’s piece draws a parallel between Superstar’s Karen and Safe’s Carol, both trapped in an architectural element offset within the frame."
+    source: https://www.bfi.org.uk/features/where-begin-todd-haynes
 films:
   - { year: 1991, title: { ja: "ポイズン", en: "Poison" }, line: null }
   - { year: 1995, title: { ja: "SAFE", en: "Safe" }, representative: true, line: null }

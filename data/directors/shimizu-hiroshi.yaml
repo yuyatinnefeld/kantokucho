@@ -13,6 +13,23 @@ line_en: "Filming children and travellers in location light"
 genres: [drama]
 themes: [family, childhood, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『蜂の巣の子供たち』, en: Children of the Beehive }
+    body:
+      ja: "清水宏は、松竹を離れたあと、自分で製作した最初の映画、『蜂の巣の子供たち』で、自分が作った孤児院で育った、子どもたちを出演させた。"
+      en: "Shimizu’s first film after departing from Shochiku, Children of the Beehive, was self-produced and featured a cast of children raised at the orphanage he founded."
+    source: https://mubi.com/en/notebook/posts/hiroshi-shimizu-s-floating-worlds
+  - heading: { ja: 歩く人物にカメラを添わせる, en: Letting the camera follow }
+    body:
+      ja: "清水は、歩きまわる人物に、カメラを添わせるのを好み、ロケ撮影を先駆けて好んだ、と書かれる。批評家は、ロケの方が、より安心して、より巧みだったと見ている。小津と同じ年に生まれ、2人とも、無声映画の時代に腕を磨き、松竹で働き、子役の青木富夫も共有した。1924年から1959年に、160本を超える映画を撮り、多くは失われている。"
+      en: "Shimizu’s fondness for letting his camera follow along with his forever-perambulating characters was matched only by his pioneering love for location shooting, and critics deduced that he was more at ease and more accomplished on location. Born the same year as Yasujiro Ozu, he cut his teeth in the silent era and worked at Shochiku, sharing cast members like child actor Tomio Aoki, and made over 160 films between 1924 and 1959, many of which remain lost."
+    source: https://www.rogerebert.com/features/hiroshi-shimizu-retrospective-preview
+  - heading: { ja: 『港の日本娘』, en: Japanese Girls at the Harbor }
+    body:
+      ja: "『港の日本娘』は、1931年とする資料と、1933年に撮った6本の1つとする資料がある。無声映画の時代の、頂点の1つとされる。"
+      en: "Japanese Girls at the Harbor is dated 1931 by one source, while another places it among the six films he made in the pivotal year 1933, and it is among the high points of his work in the silent form."
+    source: https://www.sensesofcinema.com/2021/cteq/shimizu-redivivus-a-woman-crying-in-spring-nakinureta-haru-no-onna-yo-hiroshi-shimizu-1933/
 films:
   - { year: 1937, title: { ja: "風の中の子供", en: "Children in the Wind" }, representative: true, line: null }
   - { year: 1941, title: { ja: "簪", en: "Ornamental Hairpin" }, representative: true, line: null }

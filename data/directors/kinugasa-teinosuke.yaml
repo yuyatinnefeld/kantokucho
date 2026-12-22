@@ -15,6 +15,23 @@ genres: [drama, history]
 themes: [fate, love, honor, tradition]
 partial: true   # 全作品ではない
 studios: [daiei]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 女形から監督へ, en: From female impersonator to director }
+    body:
+      ja: "衣笠貞之助は、1917年に、日活で、女の役を専門にする男の役者、女形として、仕事を始めた。のちに、『狂った一頁』を監督した。"
+      en: "Kinugasa began work in 1917 at Nikkatsu studios as an onnagata, a male performer who specialized in female roles, and later directed A Page of Madness."
+    source: https://mubi.com/en/us/films/a-page-of-madness
+  - heading: { ja: 『狂った一頁』, en: A Page of Madness }
+    body:
+      ja: "『狂った一頁』（1926）は、前衛の画期的な作品とされる。速いカット、字幕のなさ、直線的でない語りは、アベル・ガンスの『車輪』、ドイツ表現主義の『カリガリ博士』、日本の反自然主義に影響されたとされる。約50年、失われたと信じられ、1970年代に再発見された。衣笠は、作ったとき、『カリガリ博士』を見ていなかった、と書く批評もある。"
+      en: "A Page of Madness (1926) is called an avant-garde landmark, its rapid cutting, lack of intertitles and nonlinear narrative drawing on Abel Gance’s La roue, the German expressionism of The Cabinet of Dr. Caligari and Japanese antinaturalism; it was believed lost for nearly 50 years and rediscovered in the 1970s, and one review notes that Kinugasa had not seen Caligari when he made it."
+    source: https://mubi.com/en/us/films/a-page-of-madness
+  - heading: { ja: 『地獄門』の色, en: The colors of Gate of Hell }
+    body:
+      ja: "『地獄門』（1953）は、日本で最初のイーストマンカラーの作品だった。壊れやすい色の処理が、色あせ、映画は、ほとんど失われたも同然になり、修復で、元の色合いが取りもどされた。"
+      en: "Gate of Hell (1953) was Japan’s first Eastmancolor production; the film later became virtually lost because its fragile color process faded, and the restoration has recovered the original look."
+    source: https://www.criterion.com/current/posts/2727-gate-of-hell-a-colorful-history
 films:
   - { year: 1926, title: { ja: "狂つた一頁", en: "A Page of Madness" }, representative: true, line: null }
   - { year: 1928, title: { ja: "十字路", en: "Crossroads" }, representative: true, line: null }

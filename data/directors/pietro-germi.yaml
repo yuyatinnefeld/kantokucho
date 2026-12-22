@@ -13,6 +13,18 @@ line_en: "Sicilian codes and divorce comedies, with bitter laughter"
 genres: [drama, comedy, social, crime]
 themes: [tradition, honor, family, corruption, desire]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『イタリア式離婚狂想曲』, en: Divorce Italian Style }
+    body:
+      ja: "『イタリア式離婚狂想曲』（1961）は、マルチェロ・マストロヤンニが、離婚が違法なので、妻と別れたいシチリアの男爵を演じる。若い従妹（ステファニア・サンドレッリ）に思いを寄せる。ジェルミは、共同で脚本を書き、監督した。批評は、この映画が、イタリア式喜劇という、1つのジャンルを火つけた、と書く。"
+      en: "In Divorce Italian Style (1961) Marcello Mastroianni plays a Sicilian baron who wants to be rid of his wife because divorce is illegal, pining after his younger cousin (Stefania Sandrelli); Germi co-wrote and directed it, and the critic-approved account is that it sparked an entire genre, commedia all’italiana."
+    source: https://www.criterion.com/films/877-divorce-italian-style
+  - heading: { ja: 『誘惑されて捨てられて』, en: Seduced and Abandoned }
+    body:
+      ja: "『誘惑されて捨てられて』（1964）は、非公式の続編で、年上の男ドン・ヴィンチェンツォ・アスカローネ（サーロ・ウルツィ）を中心に描く。ジェルミは、ルチアーノ・ヴィンチェンツォーニと、原案と脚本を書いた。三部作は、オムニバスの『The Birds, the Bees and the Italians』（1966）へ続く。"
+      en: "Seduced and Abandoned (1964) is an informal sequel that focuses on an older man, Don Vincenzo Ascalone (Saro Urzì), with Germi co-writing the story and screenplay with Luciano Vincenzoni; the trilogy continued with the anthology film The Birds, the Bees and the Italians (1966)."
+    source: https://www.criterion.com/films/796-seduced-and-abandoned
 films:
   - { year: 1948, title: { ja: "法の名において", en: "In the Name of the Law" }, line: null }
   - { year: 1950, title: { ja: "越境者", en: "Path of Hope" }, line: null }

@@ -15,6 +15,23 @@ genres: [drama, epic, history]
 themes: [power, fate, time, cinema]
 partial: true   # 全作品ではない
 studios: [pathe]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 3台のカメラ, en: Three cameras }
+    body:
+      ja: "ガンスは、3台のカメラを、並べて置き、それぞれが、広大なパノラマの3分の1を撮るようにした。結果として、通常の3倍の幅のスクリーンと、同期した3台の映写機が必要になった。『ナポレオン』（1927）の画面比は、1.33:1と4:1の三連画面とされる。複数の像のショットでは、フィルムを、複雑な計算で、カメラの中で、露光と再露光した。"
+      en: "For Napoleon (1927) Gance mounted three cameras, each covering one third of a massive panorama, which needed a screen three times the normal width together with three synchronised projectors; the film’s aspect ratio is listed as 1.33:1 plus a 4:1 triptych. For multi-image shots, the film had to be exposed and re-exposed in the camera by means of complex calculations."
+    source: https://www.bfi.org.uk/sight-and-sound/features/monumental-reckoning-how-abel-gances-napoleon-was-restored-full-glory
+  - heading: { ja: 動くカメラ, en: The moving camera }
+    body:
+      ja: "撮影者のカメラは、撮影者の胸に取りつけて歩けるようにされ、三輪車に載せて移動し、レールに載せて階段を滑り下りた。『ナポレオン』は、40万メートルのフィルムを使い、290時間の素材を作った。ガンスの網膜は、生涯、傷ついたままだったと書く資料がある。"
+      en: "Operators’ cameras were attached to the chest of operators so they could walk, wheeled on tricycles so they could track, or put on rails so they could slide down stairs; Napoleon consumed 400,000 metres of film stock, providing 290 hours of raw material, and one source says Gance’s retina was impaired for life."
+    source: https://www.bfi.org.uk/sight-and-sound/features/monumental-reckoning-how-abel-gances-napoleon-was-restored-full-glory
+  - heading: { ja: ブラウンローの復元, en: Brownlow’s restoration }
+    body:
+      ja: "ケヴィン・ブラウンローは、1969年に、『ナポレオン』の復元を始めた。最初の大きな復元は、1979年にテルライドで上映され、ガンスも出席した。1981年のアメリカでの初演は、4時間足らずに縮められ、おもに、速い速度で上映した。2000年の版は、5時間半で、1927年にパリのオペラ座で初演されて以来、最も長い版とされる。BFIの、のちのデジタル復元は、カール・デイヴィスの音楽つきで、ブルーレイになっている。"
+      en: "Kevin Brownlow began reconstructing Napoleon in 1969, and his first major reconstruction was screened at Telluride in 1979 with Gance attending; the 1981 US premiere had to be reduced to less than four hours, mainly by showing the film at a faster speed, and the 2000 version is five and a half hours long, the longest version since its 1927 premiere at the Paris Opéra. The BFI’s later digital restoration with Carl Davis’s score is on Blu-ray."
+    source: https://www.bfi.org.uk/sight-and-sound/features/monumental-reckoning-how-abel-gances-napoleon-was-restored-full-glory
 films:
   - { year: 1919, title: { ja: "我は弾劾す", en: "J'accuse" }, line: null }
   - { year: 1923, title: { ja: "鉄路の白薔薇", en: "La Roue" }, representative: true, line: null }

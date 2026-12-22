@@ -12,6 +12,23 @@ themes: [body, childhood, nature, death, dream]
 artistic_identities: [poetic, formalism]
 forms: [experimental]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: カメラのない映画, en: Films without a camera }
+    body:
+      ja: "クライテリオンは、ブラケージの映画の一部、なかでも伝説的な『Mothlight』は、カメラなしで作られ、フィルムに直接、描き、塗り、削って、画像を作ったと書く。『Mothlight』は、蛾の羽と虫の部分を、2枚の透明なフィルムの間に挟み、焼きつけ、映写したと書く資料がある。別の資料は、死んだ虫と葉を、フィルムに貼ったと書き、『Dog Star Man』（1961〜64）の長い製作のあいだに組み立てられた。"
+      en: "Criterion says some of Brakhage’s films, including the legendary Mothlight, were made without using a camera at all, as he pioneered the art of making images directly on film by drawing, painting and scratching. One source describes Mothlight as sandwiching moth wings and insect parts between two strips of clear film, which was then printed and projected; another says he affixed the remains of dead insects and leaves onto the film strip, assembling it during the long production of Dog Star Man (1961–4)."
+    source: https://www.criterion.com/current/posts/272-stan-brakhage
+  - heading: { ja: 出産と絵の具, en: Birth and paint }
+    body:
+      ja: "『Window Water Baby Moving』（1959）は、最初の妻ジェーンが、最初の娘を産む場面を撮る。ブラケージは、出産のあいだに見たすべてを、映画は捉えられなかったと話し、そのため、のちに、フィルムに絵の具を塗った。自分で話した説明では、第2、第3の子の誕生で見たものを入れるため、フィルムに描き、それは、『Dog Star Man』の第2部と、『Thigh Line Lyre Triangular』（1961）に現れる。"
+      en: "Window Water Baby Moving (1959) shows his first wife, Jane, giving birth to their first daughter; Brakhage said the film did not capture everything he saw during that birth, which is why he later painted on film, and by his own account he painted on film to include what he had seen of the births of his second and third children, which appear in Dog Star Man Part 2 and in Thigh Line Lyre Triangular (1961)."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/all-that-light-stan-brakhage-film
+  - heading: { ja: 描くことへ, en: Toward painting }
+    body:
+      ja: "近年のブラケージは、フィルムの表面に、直接、描き、削ることに集中した。『The Dante Quartet』（1987）は、写真の映像の上に塗り、『Lovesong』（2001）は、完全に抽象的だ。『Dog Star Man』は、4部構成の叙事詩で、多くの層の多重露光と、密度の高い、速い編集を使う。"
+      en: "In recent years Brakhage focused largely on painting, scratching and drawing directly on the surface of the film strip, The Dante Quartet (1987) painting over photographic imagery and Lovesong (2001) fully abstract; Dog Star Man is a four-part epic that incorporates many layers of superimposition and a dense, rapid editing pattern."
+    source: https://www.sensesofcinema.com/2002/great-directors/brakhage/
 films:
   - { year: 1958, title: { ja: "Anticipation of the Night", en: "Anticipation of the Night" }, line: null }
   - { year: 1959, title: { ja: "Window Water Baby Moving", en: "Window Water Baby Moving" }, representative: true, line: null }

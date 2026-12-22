@@ -13,6 +13,18 @@ died: null
 line: "早口で走りながら、大人になる痛みを祝う"
 line_en: "Running at full speed to celebrate the pain of growing up"
 studios: [warner, columbia, a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: サクラメントとマンブルコア, en: Sacramento and mumblecore }
+    body:
+      ja: "ガーウィグは、サクラメントの生まれで、『レディ・バード』の舞台でもある。ノア・バームバックとの共作の前の、「マンブルコア」の時期に、いくつもの長編を、共同で監督し、共同で脚本を書いた。初期の作品に、共同で脚本を書き、主演した『Hannah Takes the Stairs』と、共同で監督、脚本、製作、主演した『Nights and Weekends』がある。"
+      en: "Gerwig is a Sacramento native, and Lady Bird is set there; she co-directed and co-wrote a number of features in her ‘mumblecore’ beginnings before her fruitful collaboration with Noah Baumbach, early films including Hannah Takes the Stairs, which she co-wrote and stars in, and Nights and Weekends, which she co-directed, co-wrote, co-produced and stars in."
+    source: https://www.bfi.org.uk/features/where-begin-with-greta-gerwig
+  - heading: { ja: 『レディ・バード』, en: Lady Bird }
+    body:
+      ja: "『レディ・バード』は、リベラルなカトリックの高校の、最後の1年を中心にした、半ば自伝的な脚本で、ガーウィグは、自分の人生に、ゆるやかにもとづくと話している。『フランシス・ハ』は、バームバックと共同で書いたと、本人が話している。『バービー』も、バームバックとの共同脚本。"
+      en: "Lady Bird is described as a semi-autobiographical script that centers on its heroine’s final year at her rather progressive Catholic high school, and Gerwig said it was loosely based on her life; she says she co-wrote Frances Ha with Noah Baumbach, and Barbie was also co-written with Baumbach."
+    source: https://www.filmcomment.com/article/review-lady-bird-greta-gerwig/
 films:
   - { year: 2008, title: { ja: "Nights and Weekends", en: "Nights and Weekends" }, co_directors: ["Joe Swanberg"], line: null }
   - { year: 2017, title: { ja: "レディ・バード", en: "Lady Bird" }, representative: true, line: null }

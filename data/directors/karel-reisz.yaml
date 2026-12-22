@@ -13,6 +13,23 @@ line_en: "The irritation of workers, from a factory youth's weekend"
 genres: [drama]
 themes: [labor, class, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: フリー・シネマの創立者の1人, en: A founder of Free Cinema }
+    body:
+      ja: "ライスは、チェコ生まれのイギリスの映画人で、12歳のとき、難民としてイギリスに来た。フリー・シネマの創立メンバーの1人で、トニー・リチャードソンと、短編『Momma Don’t Allow』（1955）を共同で監督し、53分の『We Are the Lambeth Boys』（TCMは1958年、BFIは1959年）も撮った。"
+      en: "Reisz was a Czech-born British filmmaker who arrived in Britain as a 12-year-old refugee. A founding member of Free Cinema, he co-directed the short Momma Don’t Allow (1955) with Tony Richardson and made the 53-minute We Are the Lambeth Boys (1958 per TCM, 1959 per the BFI)."
+    source: https://www.tcm.com/articles/473751/morgan-a-suitable-case-for-treatment
+  - heading: { ja: 『土曜の夜と日曜の朝』, en: Saturday Night and Sunday Morning }
+    body:
+      ja: "『土曜の夜と日曜の朝』は、ライスの長編のデビュー作で、『怒りをこめて振り返れ』を撮ったばかりの、リチャードソンが製作して、ライスに話を持ちこんだ。主演はアルバート・フィニー。公開年は、1960年とも、BFIの1961年とも書かれる。"
+      en: "Saturday Night and Sunday Morning was Reisz’s feature debut; Tony Richardson, who had just made Look Back in Anger, produced it and offered it to him, with Albert Finney in the lead. The film is dated 1960 in some places and 1961 by the BFI."
+    source: https://www.tcm.com/this-month/article/183496%7C0/Saturday-Night-and-Sunday-Morning.html
+  - heading: { ja: その後の作品, en: The later films }
+    body:
+      ja: "『Morgan!』（1966）は、それまでの仕事とまったく違う、とTCMは書く。『イサドラ』は、1969年のカンヌのコンペに入った。『フランス軍中尉の女』（1981）は、ヒット作の1つ。"
+      en: "Morgan! (1966) was a complete departure from his earlier work according to TCM, Isadora was a 1969 Cannes competition entry, and The French Lieutenant’s Woman (1981) was one of his hits."
+    source: https://www.tcm.com/articles/473751/morgan-a-suitable-case-for-treatment
 films:
   - { year: 1960, title: { ja: "土曜の夜と日曜の朝", en: "Saturday Night and Sunday Morning" }, representative: true, line: null }
   - { year: 1964, title: { ja: "Night Must Fall", en: "Night Must Fall" }, line: null }

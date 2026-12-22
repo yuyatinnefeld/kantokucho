@@ -13,6 +13,23 @@ themes: [desire, religion, body, identity, power]
 artistic_identities: [surrealism, expressionism, poetic]
 forms: [experimental]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 20歳の『Fireworks』, en: Fireworks at twenty }
+    body:
+      ja: "アンガーは、『Fireworks』（1947）を、南カリフォルニア大学で映画を学んでいたときの、20歳で作った（17歳とする資料もある）。船乗りに襲われる若いゲイの男の、自伝的な夢の映画で、ストーンウォール以前の、同性愛、暴力、アメリカの若者の、大胆な探究とされる。"
+      en: "Anger made Fireworks (1947) at 20 while studying film at USC (one account says 17), an autobiographical dream film about a young gay man attacked by sailors, called an audacious pre-Stonewall exploration of homosexuality, violence and American youth."
+    source: https://www.sensesofcinema.com/2003/cteq/fireworks/
+  - heading: { ja: ポップ・ソングの『Scorpio Rising』, en: Scorpio Rising and pop songs }
+    body:
+      ja: "アンガーは、コニー・アイランドで、ブルース・バイロンというバイカーを撮り、彼の星座にちなんで、題をつけた。サウンドトラックは、すべて、ポップ・ソングと、いくつかの効果音からなる。1963年とも、1964年とも書かれる。"
+      en: "Anger filmed a biker named Bruce Byron at Coney Island and named the film after Byron’s astrological sign; the soundtrack is comprised entirely of a series of pop songs and a few sound effects, and sources list Scorpio Rising as 1963 or 1964."
+    source: https://www.sensesofcinema.com/2003/great-directors/anger/
+  - heading: { ja: 『ハリウッド・バビロン』とクロウリー, en: Hollywood Babylon and Crowley }
+    body:
+      ja: "アンガーのゴシップ本『ハリウッド・バビロン』は、1959年に、フランスで最初に出版され、アメリカで広く手に入るようになったのは、1975年だった。続編は、1984年に出た。アンガーの映画は、アレイスター・クロウリーの教えと、深く結びつき、アンガーは、映画の上映を、精霊を呼び出す儀式と見ている。"
+      en: "Anger’s gossip book Hollywood Babylon was first published in France in 1959 and was not widely available in the U.S. until 1975, with a sequel following in 1984. His films are closely tied to Aleister Crowley’s teachings, and Anger regards the projection of his films as ceremonies capable of invoking spiritual forces."
+    source: https://www.criterion.com/current/posts/8165-kenneth-anger-magic-is-what-you-make-it
 films:
   - { year: 1947, title: { ja: "Fireworks", en: "Fireworks" }, representative: true, line: null }
   - { year: 1953, title: { ja: "Eaux d'artifice", en: "Eaux d'artifice" }, line: null }

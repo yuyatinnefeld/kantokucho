@@ -14,6 +14,23 @@ genres: [drama, romance]
 themes: [love, youth, memory]
 partial: true   # 全作品ではない
 composers: [kobayashi-takeshi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『Love Letter』, en: Love Letter }
+    body:
+      ja: "岩井俊二の最初の長編『Love Letter』（1995）は、中山美穂が、亡くなった夫の故郷に、悲しみを手紙に書いて送る、最近夫を亡くした女性を演じる。国際的に成功し、アメリカでは、『When I Close My Eyes』の題で公開された。"
+      en: "Iwai’s first feature, Love Letter (1995), stars Miho Nakayama as a recently widowed woman who pours out her grief in a letter sent to her dead husband’s hometown; it was an international success and received a US release under the title When I Close My Eyes."
+    source: https://mubi.com/en/cast/shunji-iwai
+  - heading: { ja: 『スワロウテイル』とイェンタウン, en: Swallowtail Butterfly and Yen Town }
+    body:
+      ja: "『スワロウテイル』（1996）は、売春婦、パンク、ギャング、「円都（イェンタウン）」と呼ばれる不法入国者が集まる、近未来を描く。主題歌はChara、Charaを中心とした「YEN TOWN BAND」は、ツアーにも出た。岩井は、映画の中に、偽のミュージックビデオと、MTV風のインタビューも入れた、と書く資料がある。"
+      en: "Swallowtail Butterfly (1996) pulls together prostitutes, punks, gangsters and illegal aliens called ‘Yentowns’ in a grimy near-future; its soundtrack included a song by Chara, and Chara’s YenTown Band wound up going on tour, and one source says Iwai concocted fake music videos and MTV-style interviews inside the film."
+    source: https://www.filmcomment.com/blog/kaiju-shakedown-shunji-iwai/
+  - heading: { ja: ネットの小説から『リリイ・シュシュ』, en: From an Internet novel to Lily Chou-Chou }
+    body:
+      ja: "『リリイ・シュシュのすべて』（2001）の前に、岩井は、登場人物のインターネット小説を書き、ファンの書き込みの要素を、脚本に取り入れた。リリイ・シュシュのチャットルームは今も残り、岩井は、元のネット小説に、ときどき書き足す。『花とアリス』（2004）のあと、撮影の篠田昇が亡くなり、岩井は、日本で長編を撮るのをやめた。"
+      en: "Iwai wrote an Internet novel based on the characters before starting production on All About Lily Chou-Chou (2001) and incorporated plot elements from fan postings into his script; the Lily Chou-Chou chat rooms still exist, and Iwai occasionally adds to the original online novel. When his cinematographer Noboru Shinoda died after shooting Hana and Alice (2004), Iwai stopped making feature films in Japan."
+    source: https://www.filmcomment.com/shunji-iwai-interview/
 films:
   - { year: 1995, title: { ja: "Love Letter", en: "Love Letter" }, representative: true, line: null }
   - { year: 1996, title: { ja: "スワロウテイル", en: "Swallowtail Butterfly" }, representative: true, line: null }

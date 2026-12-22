@@ -13,6 +13,28 @@ line_en: "Imposing absurd rules with a straight face, laughing coldly"
 genres: [satire, drama, fantasy]
 themes: [control, power, desire]
 studios: [searchlight, film4]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: アテネの広告とダンス, en: Athens commercials and dance }
+    body:
+      ja: "ランティモスは、アテネで生まれ、ギリシャの振付家とのダンス映像、テレビコマーシャル、ミュージックビデオ、短編、舞台の仕事をした。映画の経歴は、広告から始まり、広告の仕事が、のちの長編に必要な技術になった、と紹介される。"
+      en: "Lanthimos was born in Athens, and his career included dance videos with Greek choreographers, TV commercials, music videos, short films and theatre plays; a profile says his screen career began in advertising and that commercial work gave him the skills for his later feature work."
+    source: https://www.festival-cannes.com/en/2015/competition-yorgos-lanthimos-surrealism-in-a-time-of-recession/
+  - heading: { ja: 稽古のゲーム, en: Rehearsal games }
+    body:
+      ja: "稽古のゲームは、少なくとも、『Kinetta』と『籠の中の乙女』では、中心だった、と本人は話す。ゲームは、俳優、または素人の俳優と、作業する方法だ。『ロブスター』は、長い稽古をする予算がなく、それが利点になった。プロデューサーは、1つのテイクをリハーサルとして撮り、それがうまくいくこともあった、と話す。本人は、「悪いテイクだけをまねる」と話している。"
+      en: "Rehearsal games were central, at least in Kinetta and Dogtooth, Lanthimos has said, a way of working with actors or non-professional actors. The Lobster could not afford lengthy rehearsals, which proved advantageous: a producer recalled filming one take as a rehearsal, which sometimes worked well, and Lanthimos has told an interviewer, ‘I only mimic the bad takes.’"
+    source: https://www.filmcomment.com/film-comment-selects-qa-yorgos-lanthimos/
+  - heading: { ja: 照明を使わない, en: No lights }
+    body:
+      ja: "『ロブスター』では、照明を使わない、というのが、チームが自分たちに課した規則だった、と監督は話す。プロデューサーによると、ほとんど自然光だけで撮り、照明を使ったのは、夜だけだった。"
+      en: "For The Lobster, the director said it was a rule the team imposed on themselves not to use any lights, and a producer said the production worked almost entirely with natural light, using lighting only at night."
+    source: https://www.rogerebert.com/mzs/30-minutes-on-the-lobster
+  - heading: { ja: 『哀れなるものたち』のセット, en: The sets of Poor Things }
+    body:
+      ja: "『哀れなるものたち』は、ハンガリーで撮られ、国内の映画の職人の8割が働き、国内で最大の2つのサウンドステージを占めた。天井に絡まった耳が彫られ、巨大な男根のような窓と、手刺繍の詰め物の壁があった。エマ・ストーンとは、『女王陛下のお気に入り』と短編『Bleat』（2022）に続く、3度目の共作だった。エフティミス・フィリッポウとは、『籠の中の乙女』『ロブスター』『聖なる鹿殺し』も書いている。"
+      en: "Poor Things was shot in Hungary, where 80 per cent of all the film craftspeople in the country were working on it and it occupied the country’s two largest soundstages; the design included entangled ears sculpted on to a ceiling, enormous phallic windows and padded, hand-embroidered walls. It was Emma Stone and Lanthimos’s third collaboration after The Favourite and the short Bleat (2022), and Lanthimos wrote with Efthimis Filippou, as he did Dogtooth, The Lobster and The Killing of a Sacred Deer."
+    source: https://www.bfi.org.uk/sight-and-sound/features/things-come-set-visit-yorgos-lanthimoss-poor-things
 films:
   - { year: 2001, title: { ja: "My Best Friend", en: "My Best Friend" }, line: null }
   - { year: 2005, title: { ja: "Kinetta", en: "Kinetta" }, line: null }

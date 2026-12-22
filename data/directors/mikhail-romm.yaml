@@ -13,6 +13,18 @@ themes: [morality, power, human-nature, generational-change]
 settings: [urban, historical]
 artistic_identities: [humanism, social-critical, realism]
 forms: [documentary]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『九日間の一年』と『普通のファシズム』, en: Nine Days of One Year and Ordinary Fascism }
+    body:
+      ja: "MoMAは、『九日間の一年』（1961）と『普通のファシズム』（1965）を、ロムの代表作と書き、雪どけの世代の映画人を形づくったとする。1960年代の知識層の議論と不満を、映画にした。『九日間の一年』は、核融合を成功させようと、自分の命を危険にさらしてまで決意する、核物理学者の劇で、ソ連の1960年代の映画で、最もよく、最も見られていない映画の1つとされる。公開年は、1962年とする資料もある。"
+      en: "MoMA calls Nine Days of One Year (1961) and Ordinary Fascism (1965) Romm’s landmark works, which shaped a generation of Thaw filmmakers and embodied the intellectual discourse and discontent of the 1960s. Nine Days of One Year is a drama about a nuclear physicist determined to make fusion work, even at the risk of his own life, and is regarded as one of the best, and most under-seen, Soviet films of the sixties; some sources date it 1962."
+    source: https://www.tcm.com/articles/941233/nine-days-of-one-year
+  - heading: { ja: 教え子たち, en: His students }
+    body:
+      ja: "タルコフスキーが、全ロシア映画大学（VGIK）で、1959年に入学したときの教師が、ロムだった。MoMAは、ロムの影響を、フツィエフとクリモフにも結びつけ、2人が、ロムの死後、最後の映画（『それでも私は信じている…』、1974年）を完成させたと書く。"
+      en: "Tarkovsky’s teacher at VGIK was Mikhail Romm; Tarkovsky enrolled in 1959. MoMA links Romm’s influence to Marlen Khutsiev and Elem Klimov as well, and says they completed his final film, ...And Still I Believe (1974), after his death."
+    source: https://www.moma.org/calendar/events/2374
 films:
   - { year: 1934, title: { ja: "脂肪の塊", en: "Boule de Suif" }, representative: true, line: null }
   - { year: 1937, title: { ja: "十月のレーニン", en: "Lenin in October" }, line: null }

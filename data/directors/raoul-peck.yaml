@@ -13,6 +13,23 @@ settings: [historical, urban]
 artistic_identities: [social-critical, realism, humanism]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ハイチから、コンゴ、ドイツへ, en: From Haiti to Congo and Germany }
+    body:
+      ja: "ペックは、1953年にハイチで生まれ、コンゴ、ドイツ、アメリカで教育を受けた。ドイツで、技術経済学の学位を得てから、ベルリンの映画テレビアカデミー（DFFB）に入った。1962年、8歳のとき、家族とコンゴに移った。1996年には、ハイチの文化大臣で、1997年6月に、当時の首相ロスニー・スマルトとともに辞任した。"
+      en: "Peck was born in Haiti in 1953 and educated in Congo, Germany and the United States; he received an advanced degree in engineering economics in Germany before attending the Academy of Film and Television in Berlin (DFFB). He was aged eight when his family moved to the Congo in 1962. He was Haiti’s Minister of Culture in 1996 and resigned in June 1997 along with then-Prime Minister Rosny Smarth."
+    source: https://www.festival-cannes.com/en/p/raoul-peck-2/
+  - heading: { ja: 『ルムンバの叫び』, en: Lumumba }
+    body:
+      ja: "『ルムンバの叫び』（2000）は、カンヌの監督週間で上映された。ドキュメンタリー『Lumumba, la mort du Prophète』は、パトリス・ルムンバの暗殺から30年後に作られた（BFIは1990年とする）。"
+      en: "Lumumba (2000) was shown in the Directors’ Fortnight at Cannes. The documentary Lumumba, la mort du Prophète was made thirty years after Patrice Lumumba’s assassination (a BFI review dates it to 1990)."
+    source: https://www.festival-cannes.com/en/2021/lumumba-death-of-a-prophet-shines-a-light-on-the-tragic-fate-of-the-first-leader-of-the-independent-congo/
+  - heading: { ja: 『私はあなたのニグロではない』, en: I Am Not Your Negro }
+    body:
+      ja: "ジェームズ・ボールドウィンを描くドキュメンタリー『私はあなたのニグロではない』は、2017年に、アカデミーの長編ドキュメンタリー賞にノミネートされ、トロント国際映画祭とベルリン国際映画祭の観客賞を受けた。2018年に、BAFTAとセザールの、ドキュメンタリー賞を受けた。『マルクス・エンゲルス』（原題 The Young Karl Marx）は、2017年にベルリンで上映された（映画祭が出した略歴による）。"
+      en: "I Am Not Your Negro, a documentary on James Baldwin, was nominated for an Oscar for Best Documentary in 2017 and won the Audience Award at the Toronto and Berlin festivals; in 2018 it won the BAFTA and the César for Best Documentary. The Young Karl Marx was presented at the Berlinale in 2017 (according to the festival-issued biography)."
+    source: https://www.festival-cannes.com/en/p/raoul-peck-2/
 films:
   - { year: 1993, title: { ja: "The Man by the Shore", en: "The Man by the Shore" }, line: null }
   - { year: 2000, title: { ja: "ルムンバの叫び", en: "Lumumba" }, representative: true, line: null }

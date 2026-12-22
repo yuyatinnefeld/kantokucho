@@ -13,6 +13,23 @@ line_en: "Postwar Vienna in slanted angles and darkness"
 genres: [thriller, mystery, drama, war]
 themes: [guilt, morality, paranoia, fate, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ツィターの音楽, en: The zither score }
+    body:
+      ja: "リードは、ウィーンの居酒屋で演奏していたアントン・カラスを見つけ、『第三の男』（1949）の音楽を、すべてツィターで作った。ありがちなウィーンのワルツを避けた。カラスが演奏していた場所は、資料によって、ワイン酒場とも、ビールとソーセージの店とも書かれる。カラスの曲は、ヒット曲になった。"
+      en: "Reed found Anton Karas playing in a Vienna beerhouse and scored The Third Man (1949) entirely with zither music, avoiding the expected Viennese waltzes (accounts differ on the venue, a wine bar or a beer and sausage restaurant), and Karas’s composition became a hit record."
+    source: https://www.rogerebert.com/reviews/great-movie-the-third-man-1949
+  - heading: { ja: 傾いた画面と瓦礫, en: Tilted frames and rubble }
+    body:
+      ja: "傾いたショットは、まっすぐなショットより多く、ずれた世界を思わせる。撮影のロバート・クラスカーと、ほぼ常に斜めの構図と広角レンズの歪みを使った。撮影は、すべてウィーンのロケで、瓦礫と爆弾のクレーターの中で行われた。"
+      en: "More shots are tilted than held straight, suggesting a world out of joint; cinematographer Robert Krasker worked with Reed on this style, which uses almost constant off-angle compositions and wide-angle lens distortions, and Reed shot entirely on location in Vienna, among rubble and bomb craters."
+    source: https://www.sensesofcinema.com/2006/cteq/third_man/
+  - heading: { ja: グリーンとセルズニックとウェルズ, en: Greene Selznick and Welles }
+    body:
+      ja: "脚本は、グレアム・グリーン。リードは、プロデューサーのデヴィッド・O・セルズニックと、細部で争い、セルズニックは、ハリー・ライムに、ノエル・カワードを望んだ。リードは、ウェルズを主張した。ハリー・ライムの最初の登場は、編集、照明、演技を合わせた、リードの傑作の1つとされる。"
+      en: "The screenplay was by Graham Greene, and Reed fought with producer David O. Selznick over details, Selznick wanting Noel Coward as Harry Lime while Reed insisted on Welles; Harry Lime’s eventual appearance is one of Reed’s master strokes, combining editing, lighting and performance."
+    source: https://www.sensesofcinema.com/2003/great-directors/reed/
 films:
   - { year: 1940, title: { ja: "The Stars Look Down", en: "The Stars Look Down" }, line: null }
   - { year: 1940, title: { ja: "ミュンヘンへの夜行列車", en: "Night Train to Munich" }, line: null }

@@ -13,6 +13,23 @@ line_en: "Filming human absurdity with a fixed camera"
 genres: [comedy, satire, drama]
 themes: [death, loneliness, time, human-nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: スタジオの中のストックホルム, en: Stockholm built in a studio }
+    body:
+      ja: "アンダーソンの映画は、スタジオの中で作られる。ストックホルムは、セット、模型、グリーンスクリーンで作られた模造品だと、批評は書く。『散歩する惑星』（2000）は、46の編集されないシーンからなり、カメラが動くのは1つだけ。セットは、スタジオで、数か月かけて作られる。ゴヤ、ドーミエ、ディックスが、46の静止した広角のタブローに、影響した、と書く資料もある。"
+      en: "Andersson’s films are built in a studio: one critic calls his Stockholm a simulacrum conjured up in his studio, created through set design, model-work and green screen. Songs from the Second Floor (2000) consists of 46 unedited scenes, only one with a moving camera, its sets elaborately built over several months, and one source says Goya, Daumier and Dix helped influence the 46 static wide-angled tableaux."
+    source: https://www.sensesofcinema.com/2026/cteq/human-poems-roy-anderssons-songs-from-the-second-floor/
+  - heading: { ja: 広告の仕事, en: Commercials }
+    body:
+      ja: "アンダーソンは、多作のコマーシャル監督で、45年に長編を5本しか作っていない。署名ともいえる様式の重要な部分は、この広告のなかで生まれ、出演者は、ストックホルムの街から、アンダーソンが選んだ。"
+      en: "Andersson is a prolific commercials director who has made only five movies in 45 years; the key aspects of his signature style emerged in these ads, with performers plucked by Andersson from the streets of Stockholm."
+    source: https://www.bfi.org.uk/features/where-begin-with-roy-andersson
+  - heading: { ja: 『さよなら、人類』と三部作, en: A Pigeon Sat on a Branch and the trilogy }
+    body:
+      ja: "『さよなら、人類』は、2000年の『散歩する惑星』に始まった「リビング三部作」の3本目。46のタブローからなり、フェリーニ、ブニュエルと、ゴヤ、ブリューゲルなどの画家を参照したとされる。長編デビューは、『スウェーデンの恋物語』（1970年。1969年とする資料もある）。"
+      en: "A Pigeon Sat on a Branch Reflecting on Existence is the third part of Andersson’s Living trilogy, which began back in 2000 with Songs from the Second Floor; it has 46 tableaux and drew on references including Fellini, Buñuel and painters such as Goya and Bruegel the Elder. His debut feature was A Swedish Love Story (1970; one source says 1969)."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/about-endlessness-roy-andersson-tragic-tableaux
 films:
   - { year: 1970, title: { ja: "純愛日記", en: "A Swedish Love Story" }, line: null }
   - { year: 1975, title: { ja: "Giliap", en: "Giliap" }, line: null }

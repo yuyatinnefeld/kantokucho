@@ -13,6 +13,23 @@ line_en: "Starring himself, mocking the Italian left"
 genres: [drama, comedy]
 themes: [family, death, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: スーパー8のデビュー, en: A Super 8 debut }
+    body:
+      ja: "モレッティの最初の長編は、1976年の『Io sono un autarchico』で、スーパー8で撮り、16ミリに引き伸ばして、映画館で配給されたとされる。短編は、1973年から。"
+      en: "Moretti’s first feature was Io sono un autarchico in 1976, shot, according to one source, on Super 8, blown up to 16 mm and distributed in cinemas; his earlier short films date from 1973."
+    source: https://festival-cannes.com/en/infos-communiques/info/articles/nanni-moretti-filmography-of-a-director-actor
+  - heading: { ja: 自分で主演する, en: Starring in his own films }
+    body:
+      ja: "モレッティは、ほとんどの自作で主演し、タヴィアーニ兄弟の『パードレ・パドローネ』（1977）にも出ている。2023年の『A Brighter Tomorrow』では、ジョヴァンニという監督を演じる主人公に、再び戻った。"
+      en: "Moretti plays the lead in most of his films and has also played in the Taviani brothers’ Padre Padrone (1977); his 2023 film A Brighter Tomorrow has him return as the protagonist, once again playing a director called Giovanni."
+    source: https://www.festival-cannes.com/en/p/nanni-moretti/
+  - heading: { ja: ローマの映画館, en: A cinema in Rome }
+    body:
+      ja: "1986年に、製作会社サッケル・フィルムを作り、1991年から、ローマの映画館ヌオーヴォ・サッケルを、自分で運営し、上映作を選んでいる。"
+      en: "He founded the Sacher Film production company in 1986, and since 1991 he has directed and programmed the Nuovo Sacher cinema in Rome."
+    source: https://www.festival-cannes.com/en/p/nanni-moretti/
 films:
   - { year: 1985, title: { ja: "ミサは終わった", en: "La messa è finita" }, line: null }
   - { year: 1989, title: { ja: "赤いシュート", en: "Palombella rossa" }, line: null }

@@ -12,5 +12,22 @@ artistic_identities: [expressionism, poetic]
 line_en: "One film in a lifetime: a nightmarish flight of two children"
 genres: [thriller, drama]
 themes: [religion, morality, fate]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 唯一の監督作, en: The only film he directed }
+    body:
+      ja: "『狩人の夜』（1955）は、ロートンが監督した最初の映画で、最後の映画でもあった。撮影は、ロートンが選んだ、スタンリー・コーテス。ロバート・ミッチャムが説教師を、リリアン・ギッシュが子どもたちを守る女性を演じた。"
+      en: "The Night of the Hunter (1955) is the first film directed by Charles Laughton and also, sadly, the last. Laughton chose Stanley Cortez to shoot it, with Robert Mitchum as the preacher and Lillian Gish as the woman who protects the children."
+    source: https://www.tcm.com/articles/behind-the-classics/191073/behind-the-classics-the-night-of-the-hunter-1955
+  - heading: { ja: 興行の失敗, en: A box-office failure }
+    body:
+      ja: "映画は、公開時、商業的に失敗した。ユナイテッド・アーティスツが、『Not as a Stranger』を大きく宣伝して、この映画を葬った、と書く資料もある。批評の反応は、おおむね好意的だったとも、観客にも批評にも、すぐ退けられたとも書かれる。1956年に、トリュフォーは、「非常に独創的」と書き、人気を得る映画にはならないだろう、とも書いた。ロートンが、もう監督をしなかったのは、この受けとめられ方への、落ちこみが大きかったためとされる。"
+      en: "The film was a commercial flop on release, and some sources blame United Artists, which buried it while heavily promoting Not as a Stranger. Critical reaction is described both as generally favorable and as immediate dismissal by audience and critics alike; in 1956 Truffaut called it immensely inventive while noting it would never be a popular hit. Laughton is said to have directed no more largely due to his depression over the way the film was received."
+    source: https://www.tcm.com/articles/020870/essentials-box-office-duds
+  - heading: { ja: 再評価, en: Reappraisal }
+    body:
+      ja: "BFIは、コーテスの仕事を、表現豊かな白黒の撮影と呼ぶ。コーテス自身は、この映画を、『アンバーソン家の人々』を除けば、映画界で最も刺激的な経験だったと話している。絵の美しさと、恐ろしい不穏さは、その後、見直され、観客を増やしている。"
+      en: "The BFI describes Cortez’s work as marvellously expressive black and white cinematography, and Cortez himself said the film was the most exciting experience he had in the cinema apart from The Magnificent Ambersons. Its pictorial beauty and terrifying sense of menace have since been rediscovered and appreciated by growing audiences."
+    source: https://www.bfi.org.uk/film/313424b8-8d3b-5180-86ef-2887a36a393a/the-night-of-the-hunter
 films:
   - { year: 1955, title: { ja: "狩人の夜", en: "The Night of the Hunter" }, representative: true, line: null }

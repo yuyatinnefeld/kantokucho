@@ -13,6 +13,23 @@ line_en: "Dance and the sweat backstage, in sharp editing"
 genres: [drama]
 themes: [desire, power, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 少年のバーレスク, en: Burlesque as a boy }
+    body:
+      ja: "フォッシーは、9歳からダンスを習ったといわれ、高校のころには、シカゴのバーレスクの舞台で、「リフ・ブラザーズ」として巡業する、ベテランだった。父は、ヴォードヴィルに出ていた。"
+      en: "Fosse trained as a dancer from a young age in Chicago, taking dance lessons from age nine, and by high school was already a veteran of the Chicago burlesque scene, touring as The Riff Brothers; his father had performed in vaudeville."
+    source: https://www.sensesofcinema.com/2023/great-directors/fosse-bob/
+  - heading: { ja: 帽子と手袋, en: Hats and gloves }
+    body:
+      ja: "フォッシーのダンサーは、山高帽や手袋をつけることが多く、自分の手が嫌いだったことへの目くばせとされる。フォッシー自身も、若くして薄くなった頭を隠すために、山高帽など、帽子をかぶった。振りつけは、広げた指、まわす肩、鳴らす手首など、小さく正確な動きを使った。"
+      en: "Fosse’s dancers often wore bowler hats and gloves, a nod to his dislike of his own hands, and Fosse himself wore hats, including the bowler, to disguise his premature baldness; his choreography used small, precise gestures like spread fingers, rolled shoulders and snapped wrists."
+    source: https://www.tcm.com/articles/020715/directed-by-bob-fosse-9-2
+  - heading: { ja: 『キャバレー』と『オール・ザット・ジャズ』, en: Cabaret and All That Jazz }
+    body:
+      ja: "『キャバレー』（1972）は、クリストファー・イシャーウッドの『ベルリン物語』をもとにした戯曲『I Am a Camera』が原作。フォッシーは、自分の撮った映像を持ち、形を決める自由があり、小さく、人でいっぱいのキャバレーの感覚が出た。『オール・ザット・ジャズ』（1979）は、本人が自伝的と呼び、ロイ・シャイダーが、薬を飲みながら、ミュージカルを救うため、自分が死ぬしかないと決める演出家を演じる。アラン・ハイムの編集は、過去、現在、空想を、鋭いカットで行き来する。"
+      en: "Cabaret (1972) was based on the play I Am a Camera, which drew on Christopher Isherwood’s Berlin Stories, and Fosse kept his own footage and had the freedom to shape it, which gives a sense of a small, crowded cabaret. All That Jazz (1979), which Fosse called autobiographical, has Roy Scheider as a pill-popping theater director who decides he must die to save a troubled musical, and Alan Heim’s cutting moves between past, present and fantasy through hard cuts."
+    source: https://www.sensesofcinema.com/2023/great-directors/fosse-bob/
 films:
   - { year: 1969, title: { ja: "スウィート・チャリティ", en: "Sweet Charity" }, line: null }
   - { year: 1972, title: { ja: "キャバレー", en: "Cabaret" }, representative: true, line: null }

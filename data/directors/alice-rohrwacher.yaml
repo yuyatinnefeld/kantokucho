@@ -13,6 +13,23 @@ line_en: "Magic and myth slipping into country life"
 genres: [drama, fantasy]
 themes: [gender, tradition, family, class, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 養蜂家の父の村, en: The village of a beekeeper father }
+    body:
+      ja: "ローヴァルヒャーは、養蜂場で育った。父はドイツ人で、ウンブリアの、母の村、カステル・ジョルジョで、養蜂家として働いた。『夏をゆく人々』は、「自伝ではない」と、カンヌで話したが、批評は、半ば自伝的と書く。ドイツとイタリアの農村の家に生まれ、故郷の近くで撮った。映画の舞台は、トスカーナに近い農村とも、ウンブリアとも書かれる。"
+      en: "Rohrwacher grew up on a bee farm, in her mother’s village of Castel Giorgio in Umbria, where her German father worked as a beekeeper. She said at Cannes that The Wonders is not an autobiographical film, though critics describe it as semi-autobiographical, shot near her hometown; sources place it in a rural area near Tuscany or in Umbria."
+    source: https://www.filmcomment.com/interview-alice-rohrwacher/
+  - heading: { ja: 姉と蜂, en: A sister and bees }
+    body:
+      ja: "『夏をゆく人々』（原題 Le meraviglie）では、母を、監督の姉、アルバ・ローヴァルヒャーが演じた。養蜂と蜂蜜づくりの場面は本物で、俳優が、蜂の群れを、腕で木の箱にすくう。"
+      en: "In The Wonders (Le meraviglie) the director’s sister, Alba Rohrwacher, plays the mother, and the beekeeping and honey production scenes are real, even when actors are scooping a swarm of bees into a wooden box with their arms."
+    source: https://www.rogerebert.com/festivals/cannes-2014-day-four-saint-laurent-the-wonders-the-crossing
+  - heading: { ja: エレーヌ・ルヴァールと16ミリ, en: Hélène Louvart and 16mm }
+    body:
+      ja: "撮影のエレーヌ・ルヴァールとは、4本の長編すべてで組み、霧がかかった、魔法のような、この時代でないような世界を作った。『夏をゆく人々』は、16ミリで撮られ、俳優に息をする余地を与え、画面に生きた色を与える。"
+      en: "Hélène Louvart shot all four of her features, the duo crafting misty, magical worlds not quite of this time; The Wonders was shot in 16mm, her work giving actors room to breathe and images a sense of living color."
+    source: https://www.filmcomment.com/alice-rohrwacher-the-wonders/
 films:
   - { year: 2011, title: { ja: "天空のからだ", en: "Heavenly Body" }, line: null }
   - { year: 2014, title: { ja: "夏をゆく人々", en: "The Wonders" }, representative: true, line: null }

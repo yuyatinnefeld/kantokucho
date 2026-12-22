@@ -13,6 +13,18 @@ line_en: "Blasting music and running flat out through despair"
 genres: [drama, thriller, comedy]
 themes: [youth, inequality, desire, morality]
 studios: [film4, searchlight]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 舞台とテレビから, en: From stage and television }
+    body:
+      ja: "ボイルは、舞台とテレビの演出家としての経歴を経て、1993年に脚本を受けとり、『シャロウ・グレイヴ』（1994）で、長編デビューした。『トレインスポッティング』（1996）が、2本目の長編だった。"
+      en: "Boyle had a track record as a stage and television director before he got the script in 1993 and made his feature debut with Shallow Grave (1994); Trainspotting (1996) was his second feature."
+    source: https://www.criterion.com/current/posts/2338-shallow-grave-a-film-called-cruel
+  - heading: { ja: 『28日後…』の安いカメラ, en: The cheap cameras of 28 Days Later }
+    body:
+      ja: "『28日後…』（2002）は、500万ポンドの予算で、安いデジタルビデオのカメラを使い、CGは使わない計画だった。2012年のロンドン・オリンピックの開会式は、ボイルが設計した。"
+      en: "28 Days Later (2002) came with a £5 million budget and a plan to use cheap DV cameras, without the aid of CGI, and Boyle was the architect behind the opening ceremony of the 2012 London Olympics."
+    source: https://www.bfi.org.uk/features/danny-boyle-career-10-songs
 films:
   - { year: 1994, title: { ja: "シャロウ・グレイブ", en: "Shallow Grave" }, line: null }
   - { year: 1996, title: { ja: "トレインスポッティング", en: "Trainspotting" }, representative: true, line: null }

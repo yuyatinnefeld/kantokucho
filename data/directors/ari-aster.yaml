@@ -13,6 +13,18 @@ line_en: "Boiling down a family curse and serving it with a smile"
 genres: [horror, drama, thriller]
 themes: [family, death, guilt, paranoia, control]
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 人形をつくる, en: Making the dolls }
+    body:
+      ja: "アスターは、「人形が好きだ」と話し、『エディントン』に出てくる人形を、自分で設計した。工作が、とても楽しいという。短編『The Strange Thing About the Johnsons』（2011）は、初期の監督作。"
+      en: "Aster says ‘I do like dolls’ and designed the ones seen in Eddington, finding the craft quite fun; his earlier directing credits include the short The Strange Thing About the Johnsons (2011)."
+    source: https://www.rogerebert.com/interviews/ari-aster-eddington-interview
+  - heading: { ja: 『ボーはおそれている』, en: Beau Is Afraid }
+    body:
+      ja: "『ボーはおそれている』（2023）は、ボーが、ダウンタウンのアパートに一人で暮らし、起きている間じゅうが悪夢、という映画で、上映時間は179分。『エディントン』（2025）は、保安官ジョー・クロス（ホアキン・フェニックス）が、市長選で、現職のテッド・ガルシア（ペドロ・パスカル）に挑む話で、批評は割れた。"
+      en: "Beau Is Afraid (2023) has Beau living alone in a downtown apartment where every moment is a waking nightmare, and runs 179 minutes; Eddington (2025) has sheriff Joe Cross (Joaquin Phoenix) standing for mayor against incumbent Ted Garcia (Pedro Pascal), and critics split on it."
+    source: https://mubi.com/en/us/films/beau-is-afraid
 films:
   - { year: 2018, title: { ja: "ヘレディタリー/継承", en: "Hereditary" }, representative: true, line: null }
   - { year: 2019, title: { ja: "ミッドサマー", en: "Midsommar" }, representative: true, line: null }

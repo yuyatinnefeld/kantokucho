@@ -14,6 +14,23 @@ forms: [documentary]
 genres: [social]
 themes: [labor, power, control]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『Titicut Follies』, en: Titicut Follies }
+    body:
+      ja: "ワイズマンは、刑法の授業を教えているときに、最初のドキュメンタリーを撮る着想を得た、とTCMは書く。イェール大学で法律を学んでいる。『Titicut Follies』は、ブリッジウォーター州立病院で撮り、80時間の16ミリのフィルムを、6か月かけて、87分に編集した。"
+      en: "TCM says Wiseman was inspired to direct his first documentary while teaching a class in criminal law, and he studied law at Yale. Titicut Follies was shot at Bridgewater State Hospital, and he spent six months editing the 80 hours of 16mm film into an 87-minute feature."
+    source: https://www.tcm.com/articles/1584800/titicut-follies
+  - heading: { ja: 上映禁止, en: The ban }
+    body:
+      ja: "ワイズマンの最初の映画は、マサチューセッツ州で、上映を止められた。TCMによれば、上級裁判所が差し止めを認め、すべてのコピーの破棄を命じた。クライテリオンによれば、1969年に、州最高裁が、法律と医療の専門家にだけ上映してよいと命じ、制限は、1991年7月19日の判決で解かれた。ワイズマンは、患者や後見人の許可を得ていたと話し、BFIは、州に編集上の管理を与える「口約束」を破った、と伝える。"
+      en: "Wiseman’s first film was blocked in Massachusetts: per TCM, the Superior Court granted an injunction and ordered all copies destroyed, while Criterion says that in 1969 the Massachusetts Supreme Court ordered that it could only be shown to legal and medical professionals, with the ban lifted by a July 19, 1991 court decision. Wiseman said he had permission from the patients or their guardian, and the BFI reports that he had broken an ‘oral contract’ giving the state editorial control of the film."
+    source: https://www.criterion.com/current/posts/9068-the-fury-and-humor-of-frederick-wiseman
+  - heading: { ja: 施設の連作, en: The institutional series }
+    body:
+      ja: "『Titicut Follies』（1967）で、ワイズマンは、「施設」の連作を始めた。1968年から、20本を超える映画を作り、最初の1本を除く全部が、PBSで全国放送された。"
+      en: "With Titicut Follies (1967) Wiseman inaugurated his ‘institutional series’ of documentaries; since 1968 he produced over 20 films, each of which, with the exception of his first, was broadcast nationally on PBS."
+    source: https://prod-www.tcm.com/tcmdb/person/208187%7C55999/Frederick-Wiseman
 films:
   - { year: 1967, title: { ja: "チチカット・フォーリーズ", en: "Titicut Follies" }, representative: true, line: null }
   - { year: 1968, title: { ja: "高校", en: "High School" }, representative: true, line: null }

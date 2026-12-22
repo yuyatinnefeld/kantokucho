@@ -14,6 +14,23 @@ genres: [drama, romance]
 themes: [class, desire, love, family, marriage]
 partial: true   # 全作品ではない
 studios: [universal]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 劇場からUFAへ, en: From the theatre to UFA }
+    body:
+      ja: "ダグラス・サークは、1897年に、ハンブルクで、ハンス・デトレフ・ジールクとして生まれた。演劇の仕事から離れて、UFAで、1934年に映画の監督を始め、のちのハリウッドで使う主題の、いくつかのメロドラマを作った。ドイツを離れた理由は、検索した資料には書かれていなかった。"
+      en: "Sirk was born Hans Detlef Sierck in Hamburg in 1897; after leaving his career in the theatre he began directing films at UFA in 1934, producing a series of melodramas that set up themes he later used in Hollywood. The sources do not say why he left Germany."
+    source: https://www.bfi.org.uk/lists/douglas-sirk-10-essential-films
+  - heading: { ja: ファスビンダーとヘインズ, en: Fassbinder and Haynes }
+    body:
+      ja: "ファスビンダーは、サークを、自分の仕事への、最も大きな影響と話している。『不安は魂を食いつくす』（1973年とも1974年とも）は、『天はすべて許し給う』の話を作りなおしている。トッド・ヘインズは、『エデンより彼方に』（2002）で、サークの様式と、主要な場面と主題をまねた。"
+      en: "Fassbinder said Sirk was the single greatest influence on his work, and his Ali: Fear Eats the Soul (dated 1973 or 1974) reworks the story of All That Heaven Allows. Todd Haynes imitated Sirk’s style, along with key scenes and themes, for Far from Heaven (2002), which he has described as a reworking of All That Heaven Allows."
+    source: https://mubi.com/en/notebook/posts/look-twice-at-the-present-discussing-douglas-sirk-with-todd-haynes
+  - heading: { ja: 『風と共に散る』のあと, en: After Written on the Wind }
+    body:
+      ja: "サーク自身は、『風と共に散る』から、『Tarnished Angels』（1958）が生まれたと話している。『悲しみは空の彼方に』（1959）は、興行で最大のヒットになり、そのあと、スイスに引退した。"
+      en: "Sirk himself said The Tarnished Angels (1958) grew out of Written on the Wind. Imitation of Life (1959) was his biggest hit at the box office, after which he retired to Switzerland."
+    source: https://www.bfi.org.uk/lists/douglas-sirk-10-essential-films
 films:
   - { year: 1935, title: { ja: "Pillars of Society", en: "Pillars of Society" }, line: null }
   - { year: 1935, title: { ja: "沼の家の娘", en: "The Girl from the Marsh Croft" }, line: null }

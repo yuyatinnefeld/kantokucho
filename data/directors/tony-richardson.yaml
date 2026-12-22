@@ -13,6 +13,23 @@ line_en: "Taking the angry young men's theatre out into the streets"
 genres: [drama, comedy, history]
 themes: [class, youth, social-conflict, power]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ロイヤル・コートの演出家, en: A Royal Court director }
+    body:
+      ja: "イングリッシュ・ステージ・カンパニーは、ロイヤル・コート劇場を拠点に選び、3作目の、ジョン・オズボーン作、リチャードソン演出の『怒りをこめて振り返れ』（1956）で、野心を果たした。映画では、リチャードソンとオズボーンが、ウッドフォール・フィルムズを作り（1958年とも1959年とも）、最初の企画は、『怒りをこめて振り返れ』（1959）と『エンターテイナー』（1960）の映画化だったが、舞台ほどの成功は収めなかった。"
+      en: "The English Stage Company chose the Royal Court Theatre as its venue, and with its third play, Look Back in Anger, written by John Osborne and directed by Richardson in 1956, it achieved its ambition. Richardson and Osborne founded Woodfall Films (1958 or 1959 by different accounts), whose first projects were the film versions of Look Back in Anger and The Entertainer, in 1959 and 1960, which did not match their stage success."
+    source: https://www.bfi.org.uk/features/5-essential-extras-our-woodfall-boxset
+  - heading: { ja: フリー・シネマ, en: Free Cinema }
+    body:
+      ja: "リチャードソンは、22分の白黒、手持ちの、ドキュメンタリー『Momma Don’t Allow』を共同で監督した。若者が、単純な仕事をしたあと、ロンドンのジャズクラブで踊る。リチャードソン、カレル・ライス、リンジー・アンダーソンは、労働者階級の苦闘を描く、この運動の中心で、のちのイギリスのニューウェーブにつながった。"
+      en: "Richardson co-directed the documentary Momma Don’t Allow, a 22-minute black-and-white film shot handheld, showing young adults at menial jobs and then dancing at a London jazz club; he, Karel Reisz and Lindsay Anderson were central to the Free Cinema movement, which focused on the struggles of working-class people and paved the way for the British New Wave."
+    source: https://www.sensesofcinema.com/2007/great-directors/tony-richardson/
+  - heading: { ja: 『トム・ジョーンズの華麗な冒険』, en: Tom Jones }
+    body:
+      ja: "『A Taste of Honey』のあとに続いた、『長距離ランナーの孤独』は、興行と批評の両方で成功した。『トム・ジョーンズの華麗な冒険』（1963）は、ウッドフォール最大の成功作で、10部門にノミネートされ、リチャードソンは、監督賞と作品賞を受けた。"
+      en: "The Loneliness of the Long Distance Runner followed A Taste of Honey and found both box-office success and critical acclaim, and Tom Jones (1963) was Woodfall’s biggest success, garnering ten Oscar nominations and winning best director and best film for Richardson."
+    source: https://www.tcm.com/articles/220564/the-big-idea-tom-jones
 films:
   - { year: 1959, title: { ja: "怒りを込めて振り返れ", en: "Look Back in Anger" }, line: null }
   - { year: 1960, title: { ja: "寄席の脚光", en: "The Entertainer" }, line: null }

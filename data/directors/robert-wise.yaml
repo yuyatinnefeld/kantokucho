@@ -14,6 +14,23 @@ genres: [scifi, drama, thriller, horror]
 themes: [fate, control, human-nature, death, morality]
 partial: true   # 全作品ではない
 studios: [fox]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 編集者として, en: As an editor }
+    body:
+      ja: "ワイズは、RKOで、編集者として始めた。『市民ケーン』（1941）の編集でオスカーにノミネートされ、『偉大なるアンバーソン家の人々』（1942）も、ウェルズのために編集した。ウェルズが南米に撮影に出たあと、RKOの上層部は、ワイズに、「公開できる」形に、『アンバーソン家』を再編集するよう命じた。ウェルズは、のちに、損なわれたことを、ワイズのせいにし、削られた映像は、残っていない。"
+      en: "Wise began at RKO as a film editor; he was nominated for an Oscar for Citizen Kane (1941) and also cut The Magnificent Ambersons (1942) for Welles. When Welles left to shoot in South America, the RKO regime ordered Wise to recut Ambersons into releasable shape, Welles later blamed Wise for the damage, and none of the lost footage exists."
+    source: https://www.sensesofcinema.com/2020/great-directors/wise-robert/
+  - heading: { ja: 成り行きで監督に, en: Director by default }
+    body:
+      ja: "ワイズは、プロデューサーのヴァル・ルートンと、RKOが、『キャット・ピープルの呪い』（1944）に、ギュンター・フォン・フリッチュが撮影日程に間に合わなくなったあと、ワイズを割りあてたので、成り行きで、監督になった。"
+      en: "Wise became a director by default when RKO and producer Val Lewton assigned him to The Curse of the Cat People (1944) after Gunther von Fritsch failed to meet the film’s production schedule."
+    source: https://www.sensesofcinema.com/2020/great-directors/wise-robert/
+  - heading: { ja: 『地球の静止する日』と『ウエスト・サイド物語』, en: The Day the Earth Stood Still and West Side Story }
+    body:
+      ja: "フォックスのSF『地球の静止する日』（1951）は、平和のメッセージが、論点だった。国防総省が、映画の主題に同意せず、必要な機材の協力を断った、とワイズは話したとされる。『ウエスト・サイド物語』は、ジェローム・ロビンスが、ニューヨークのストリートギャングのブロードウェイ・ミュージカルを着想し、ダンスの専門知識をもたらし、ワイズが、打楽器的な編集の知識をもたらした。"
+      en: "The Day the Earth Stood Still (1951), a Fox science-fiction film, had a message of peace that was a point of contention: Wise claimed that the Department of Defense would not cooperate with the filming and provide needed equipment because it disagreed with the picture’s theme. For West Side Story, Jerome Robbins conceived the idea of a Broadway musical about New York street gangs and brought his dance expertise, while Wise, a former editor, brought his knowledge of the percussive form of film editing."
+    source: https://www.criterion.com/current/posts/822-west-side-story
 films:
   - { year: 1945, title: { ja: "死体を売る男", en: "The Body Snatcher" }, line: null }
   - { year: 1949, title: { ja: "罠", en: "The Set-Up" }, line: null }

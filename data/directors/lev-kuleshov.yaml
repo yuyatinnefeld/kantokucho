@@ -14,6 +14,18 @@ forms: [silent]
 genres: [drama]
 themes: [power, social-conflict, cinema, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: クレショフ効果, en: The Kuleshov effect }
+    body:
+      ja: "クレショフは、俳優イワン・モジューヒンの1つのクローズアップを、別々の映像につなぎ、観客が、表情が違うと信じたと報告した。映像は、毎回、同じで、ほとんど無表情だった。元のフィルムは残っていない。つないだ映像は、スープの皿、少女、女性などで、資料によって書き方が違う。プドフキンは、のちに、共同で作ったと主張した。"
+      en: "Kuleshov spliced one close-up of the actor Ivan Mosjoukine with different images and reported that audiences were convinced his expression was different in each; the footage was in fact identical and rather expressionless every time. The original film does not survive, sources differ on the images used (a bowl of soup, a girl, an old woman’s coffin, an attractive woman), and Vsevolod Pudovkin later claimed to have been co-creator of the experiment."
+    source: https://www.filmcomment.com/blog/tcm-diary-mosjoukine-effect/
+  - heading: { ja: モンタージュの父, en: The father of montage }
+    body:
+      ja: "BFIは、クレショフを、モンタージュの父として、歴史書に書かれる人と呼ぶ。好みが、クレムリンの検閲者と、いつも合ったわけではなかった。プドフキンは、映像の衝突でなく、連結に基づく編集の様式を作り、モンタージュで人物を作ろうとした。エイゼンシュテインは、クレショフの弟子で、弁証法的モンタージュを加えたとされる。"
+      en: "The BFI calls Kuleshov the father of montage, enshrined in the history books, adding that his tastes did not always coincide with the scrutineers in the Kremlin. Pudovkin developed an editing style predicated on the linkage rather than the collision of images, seeking to create character through montage, while Sergei Eisenstein is described as a disciple of Kuleshov who built on his teacher’s ideas by introducing dialectical montage."
+    source: https://www.bfi.org.uk/lists/10-great-soviet-films-1920s
 films:
   - { year: 1918, title: { ja: "Engineer Prite's Project", en: "Engineer Prite's Project" }, representative: true, line: null }
   - { year: 1920, title: { ja: "On the Red Front", en: "On the Red Front" }, line: null }

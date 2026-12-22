@@ -14,6 +14,23 @@ genres: [drama, social]
 themes: [youth, identity, loneliness, death, desire]
 composers: [danny-elfman]
 studios: [miramax]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ポートランドの最初の長編, en: A first feature in Portland }
+    body:
+      ja: "ヴァン・サントは、1971年から1975年に、ロードアイランド・スクール・オブ・デザインで学び、途中で、絵画から映画に移った。最初に公開された長編『マラノーチェ』は、故郷のオレゴン州ポートランドが舞台で、1985年（1986年とする資料もある）に、自分のお金、約2万ドルで撮った。"
+      en: "Van Sant attended the Rhode Island School of Design from 1971 to 1975, switching from painting to film partway through. His first released feature, Mala Noche, is set in his hometown of Portland, Oregon, and was made in 1985 (other sources list 1986) with roughly $20,000 of his own money."
+    source: https://www.oscars.org/film-archive/collections/gus-van-sant-collection
+  - heading: { ja: シェイクスピアと『マイ・プライベート・アイダホ』, en: Shakespeare and My Own Private Idaho }
+    body:
+      ja: "『マイ・プライベート・アイダホ』の脚本の元の1つは、シェイクスピアの『ヘンリー四世』を現代に移したものだった。"
+      en: "One of the script sources for My Own Private Idaho was a modern-day adaptation of Shakespeare’s Henry IV."
+    source: https://www.criterion.com/current/posts/596-my-own-private-idaho-private-places
+  - heading: { ja: 長回しの『Gerry』, en: The long takes of Gerry }
+    body:
+      ja: "『Gerry』は、長回しで知られ、ベーラ・タルの影響を受けた、催眠的な、途切れないテイクを使う、と批評は書く。『グッド・ウィル・ハンティング』は、ヴァン・サントの大きなスタジオでの成功で、商業的に頼れる監督として、初めて定義づけた。"
+      en: "Gerry is known for its long takes, taking influence from Béla Tarr with hypnotic, unbroken takes, while Good Will Hunting was his big studio success, which defined him for the first time as bankable in studio terms."
+    source: https://www.rogerebert.com/festivals/cannes-the-movies-reloaded
 films:
   - { year: 1985, title: { ja: "マラノーチェ", en: "Mala Noche" }, line: null }
   - { year: 1989, title: { ja: "ドラッグストア・カウボーイ", en: "Drugstore Cowboy" }, line: null }

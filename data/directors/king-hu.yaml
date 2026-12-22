@@ -14,6 +14,23 @@ genres: [action, history, drama]
 themes: [honor, power, fate, religion, tradition]
 partial: true   # 全作品ではない
 studios: [shaw-brothers]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 北京から香港へ, en: From Beijing to Hong Kong }
+    body:
+      ja: "胡金銓は、1932年4月29日に北京で生まれ、1950年に香港へ行った。香港で、李翰祥の『梁山伯と祝英台』（1963）の第1助監督を務めた。最初の武侠映画『大酔侠』は、ショウ・ブラザースが1966年に公開した（カンヌの公式は、完成を1965年と書く）。その年の、ショウ・ブラザースの、最も稼いだ作品の1つとされる。"
+      en: "King Hu was born on 29 April 1932 in Beijing and left for Hong Kong in 1950, where he served as first assistant director to Li Han-hsiang on The Love Eterne (1963). Shaw Brothers released his first martial arts film, Come Drink with Me, in 1966 (the Cannes site says he completed it in 1965), and it is described as one of the top-grossing Shaw titles of the year."
+    source: https://www.bfi.org.uk/features/where-begin-with-king-hu
+  - heading: { ja: 京劇と絵コンテ, en: Peking opera and storyboards }
+    body:
+      ja: "胡金銓は、映画の戦いの技を、京劇から引き出し、戦いの場面を、踊りに例えた。撮影のすべてのショットを、前もって絵に描き、出演者とスタッフに、コピーを渡した、と書く資料がある。時間のかかる完璧主義が、製作者のランラン・ショウとの摩擦を生んだともされる。"
+      en: "Hu derived his films’ combat techniques from Beijing opera and compared his fight scenes to dances; one source says he drew every shot in advance and supplied the cast and crew with photocopies, and another that his time-consuming perfectionism caused friction with producer Run Run Shaw."
+    source: https://www.sensesofcinema.com/2002/great-directors/hu/
+  - heading: { ja: 『侠女』の竹林, en: The bamboo forest of A Touch of Zen }
+    body:
+      ja: "台湾に移り、ユニオン・フィルムに入った。『龍門客棧』は、台湾、香港、東南アジアで公開され、ヒットした。『侠女』（1970年とも1971年とも）は、撮影が3年続いたという。竹林の戦いの場面は、強い印象を残し、胡金銓は、竹林の動きの撮影に、25日をかけたという。"
+      en: "Hu relocated to Taiwan and joined Union Film, and Dragon Inn was released in Taiwan, Hong Kong and South East Asia and became a box office hit. A Touch of Zen (dated 1970 or 1971) is said to have taken three years to shoot, and its combat scene in a bamboo forest made a big impression, with Hu reportedly spending twenty-five days shooting the bamboo-forest maneuvers."
+    source: https://www.sensesofcinema.com/2002/great-directors/hu/
 films:
   - { year: 1965, title: { ja: "Sons of Good Earth", en: "Sons of Good Earth" }, line: null }
   - { year: 1966, title: { ja: "大酔侠", en: "Come Drink with Me" }, representative: true, line: null }

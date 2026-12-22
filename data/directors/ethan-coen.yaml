@@ -14,6 +14,28 @@ settings: [rural, urban]
 artistic_identities: [absurdism, formalism, social-critical]
 composers: [carter-burwell]
 studios: [working-title]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ロデリック・ジェインズ, en: Roderick Jaynes }
+    body:
+      ja: "コーエン兄弟は、編集の名義として、2人の共通の偽名ロデリック・ジェインズを使う。アカデミーは、『ファーゴ』と『ノーカントリー』の編集部門に、この名義を記録している。『ブラッド・シンプル』の年は、1983年とも1984年とも書かれる。"
+      en: "The brothers edit most of their movies under a single pseudonym, Roderick Jaynes, which the Academy describes as a pseudonym for Joel Coen and Ethan Coen and lists for film editing on both Fargo and No Country for Old Men. Blood Simple is dated 1983 in some sources and 1984 in others."
+    source: https://awardsdatabase.oscars.org/Search/GetResults?query=%7B%22Nominee%22%3A%22Coen%22%2C%22Sort%22%3A%221-Nominee-Alpha%22%2C%22Search%22%3A%22Basic%22%7D
+  - heading: { ja: 単独の監督作, en: Directing alone }
+    body:
+      ja: "『Drive-Away Dolls』（2024）は、MUBIによると、イーサンが、監督、脚本、製作を、1人でつとめた。同じ記録は、『Honey Don’t!』（2025）も、同じ役割で、イーサン1人としている。"
+      en: "Drive-Away Dolls (2024) is credited to Ethan Coen alone as director, screenwriter and producer, per MUBI, and the same listing shows Honey Don’t! (2025) credited to him alone in the same roles."
+    source: https://mubi.com/en/cast/ethan-coen
+  - heading: { ja: ミネソタの子ども, en: Children of Minnesota }
+    body:
+      ja: "コーエン兄弟は、ミネソタで、学者の両親のもとに生まれ、中西部の、典型的な中流のユダヤ人家庭で育った。スーパー8の自主映画を、何本か撮った。"
+      en: "The Coen brothers were born in Minnesota to academic parents and raised in a typical middle-American, middle-class Jewish household; they made a few super-8 home movies."
+    source: https://www.sensesofcinema.com/2003/great-directors/coens/
+  - heading: { ja: 『ブラッド・シンプル』の予告編, en: The Blood Simple trailer }
+    body:
+      ja: "兄弟は、最初の長編『ブラッド・シンプル』（1984）の資金を集めるための予告編を撮る、撮影監督を探していた。バリー・ソネンフェルドが予告編を撮り、のちに本編も撮った。ジョエルが初めて監督し、イーサンが製作し、2人で共同で脚本を書いた作品だった。"
+      en: "The Coens were looking for a cinematographer to shoot a trailer for their first feature, Blood Simple (1984), in order to raise money; Barry Sonnenfeld shot it and later shot the feature, the first film directed by Joel Coen, produced by his brother Ethan and co-written by the two."
+    source: https://prod-www.tcm.com/tcmdb/person/181019%7C0/Barry-Sonnenfeld
 films:
   - { year: 1984, title: { ja: "ブラッド・シンプル", en: "Blood Simple" }, co_directors: ["Joel Coen"], line: null }
   - { year: 1987, title: { ja: "赤ちゃん泥棒", en: "Raising Arizona" }, co_directors: ["Joel Coen"], line: null }

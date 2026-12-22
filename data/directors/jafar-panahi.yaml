@@ -13,6 +13,23 @@ died: null
 line: "撮るなと言われても、車の中から撮り続ける"
 line_en: "Told not to film, he keeps filming from inside a car"
 studios: [mubi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: キアロスタミの助手と脚本, en: Kiarostamis assistant and script }
+    body:
+      ja: "パナヒは、キアロスタミの『オリーブの林を抜けて』（1994）の助監督をつとめ、パナヒが監督した『白い風船』（1995）は、キアロスタミが共同で脚本を書いた。クライテリオンは、キアロスタミが、最初の草稿を口述した、と書く。"
+      en: "Panahi worked as Kiarostami’s assistant on Through the Olive Trees (1994), and Kiarostami co-wrote The White Balloon (1995), which Panahi directed; Criterion adds that Kiarostami dictated the first draft."
+    source: https://www.criterion.com/current/posts/8820-panahi-s-palme-d-or-and-more
+  - heading: { ja: 映画を撮ることを禁じられて, en: Banned from filmmaking }
+    body:
+      ja: "2010年に、パナヒは、20年間、映画を撮ること、脚本を書くこと、インタビューに答えること、イランを出ることを禁じられ、6年の収監も告げられた。BFIは、のちに、イランの最高裁が、最初の有罪判決を取り消し、制限を解いたと書く。文化省の脚本承認は、今も必要だが、本人は、求めていない。"
+      en: "In 2010 Panahi was sentenced to 20 years without making films, writing screenplays, giving interviews or leaving Iran, with six years in prison threatened; the BFI says an Iranian supreme court decision later quashed the original conviction and lifted the restrictions, though he still needs script approval from the Ministry of Culture, which he refuses to seek."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/enemy-state-jafar-panahi-it-was-just-accident
+  - heading: { ja: 『これは映画ではない』と『タクシー』, en: This Is Not a Film and Taxi }
+    body:
+      ja: "『これは映画ではない』（2011）は、自宅軟禁のあいだ、アパートの中で撮られ、ケーキの中に隠したUSBメモリで、国外に持ち出され、カンヌで上映された。モジタバ・ミルタマスブと共同で監督した。『タクシー』（2015）は、すべて、タクシーの中と周りで撮られ、パナヒが、運転席に自分自身として座る。"
+      en: "This Is Not a Film (2011) was shot inside Panahi’s apartment during house arrest and smuggled out on a USB flash drive hidden in a cake to premiere at Cannes, co-directed with Mojtaba Mirtahmasb. Taxi Tehran was filmed entirely in and around a taxi, with Panahi playing himself at the wheel."
+    source: https://www.bfi.org.uk/features/where-begin-jafar-panahi
 films:
   - { year: 1995, title: { ja: "白い風船", en: "The White Balloon" }, line: null }
   - { year: 1997, title: { ja: "鏡", en: "The Mirror" }, line: null }

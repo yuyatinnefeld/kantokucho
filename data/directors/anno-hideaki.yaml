@@ -14,6 +14,23 @@ forms: [animation]
 genres: [scifi, action, fantasy]
 themes: [identity, loneliness, death]
 composers: [sagisu-shiro]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 宮崎駿に呼ばれたアニメーター, en: An animator called by Miyazaki }
+    body:
+      ja: "庵野秀明は、大阪芸術大学に通い、宮崎駿が、1984年の『風の谷のナウシカ』のために、アニメーターを増やしたいとき、大きな機会をつかんだ。のちに、宮崎の構想をもとにした『ふしぎの海のナディア』を監督した。"
+      en: "Anno attended the Osaka University of Arts and got his big break when Hayao Miyazaki needed more animators for his 1984 film Nausicaä of the Valley of the Wind; he later directed Nadia: The Secret of Blue Water, which was based on a Miyazaki concept."
+    source: https://mubi.com/en/cast/hideaki-anno
+  - heading: { ja: 『エヴァンゲリオン』の結末, en: The ending of Evangelion }
+    body:
+      ja: "1995年から1996年に、庵野は、終末を描くテレビアニメ『新世紀エヴァンゲリオン』を監督した。ファンも批評家も、新しい結末を求め、1997年の映画『THE END OF EVANGELION』で、最終回を作りなおした。"
+      en: "From 1995 to 1996 Anno directed the apocalyptic TV anime series Neon Genesis Evangelion; fans and critics alike demanded a new ending, and so he remade the finale with the 1997 film The End of Evangelion."
+    source: https://www.bfi.org.uk/features/neon-genesis-evangelion
+  - heading: { ja: 『シン・ゴジラ』, en: Shin Godzilla }
+    body:
+      ja: "『シン・ゴジラ』（2016）は、庵野が、樋口真嗣と共同で監督し、脚本も書いた。批評家は、福島への、忘れがたい哀歌を、官僚制の風刺として演じる映画と書く。"
+      en: "Anno co-directed Shin Godzilla (2016) with Shinji Higuchi and also wrote the screenplay; one critic describes it as a film that plays as a haunting elegy to Fukushima via bureaucratic satire."
+    source: https://www.rogerebert.com/reviews/shin-godzilla-2016
 films:
   - { year: 1997, title: { ja: "新世紀エヴァンゲリオン劇場版 Air/まごころを、君に", en: "The End of Evangelion" }, representative: true, line: null }
   - { year: 1998, title: { ja: "ラブ&ポップ", en: "Love & Pop" }, line: null }

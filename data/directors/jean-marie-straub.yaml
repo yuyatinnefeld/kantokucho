@@ -14,6 +14,23 @@ themes: [power, morality, social-conflict, religion]
 settings: [historical, rural, urban]
 artistic_identities: [formalism, minimalism, social-critical, existentialism, realism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『Not Reconciled』, en: Not Reconciled }
+    body:
+      ja: "ストローブ＝ユイレの『Not Reconciled』（1964〜65）は、ハインリヒ・ベルの『9時半の玉突き』が原作で、52分。批評は、これを、すき間で隔てられた断片からなる「欠落の映画」と呼ぶ。1965年のベルリンでの初上映は、左派の知識人から、敵意のある反応を受けた。"
+      en: "Not Reconciled (1964–65) by Straub and Danièle Huillet is based on Heinrich Böll’s Billiards at Half-Past Nine and runs 52 minutes; one critic calls it a lacunary film, a whole made of separated pieces with gaps between them. Its 1965 Berlin premiere drew a hostile reaction from left-leaning intellectuals."
+    source: https://www.sensesofcinema.com/2005/feature-articles/straubs/
+  - heading: { ja: 『アンナ・マグダレーナ・バッハの年代記』, en: Chronicle of Anna Magdalena Bach }
+    body:
+      ja: "『アンナ・マグダレーナ・バッハの年代記』（1967年とも1968年とも）は、アンナ・マグダレーナの、創作された手紙をもとにし、音楽は、当時としては大胆に、当時の楽器で演奏される。バッハが指揮し、演奏する静止した場面が、大部分を占める。カメラは、たいてい動かず、ときどき、前にはい寄ってピントを合わせ、後ろに滑って、広げる。ストローブは、この映画は、ほぼ、ドキュメンタリーの現実で、虚構はごく一部と話している。"
+      en: "Chronicle of Anna Magdalena Bach (dated 1967 or 1968) is built from fictionalized letters by Anna Magdalena, with music performed on period instruments, a bold choice at the time, and consists largely of static scenes of Bach conducting or playing. The camera is mostly static, though occasionally it crawls forward to focus the field or slides backward to widen it, and Straub describes the film as nearly all documentary reality, with only a small fictional share."
+    source: https://mubi.com/en/notebook/posts/a-glance-at-jean-marie-straub-and-daniele-huillets-chronik-der-anna-magdalena-bach
+  - heading: { ja: 『モーゼとアロン』と『Sicilia!』, en: Moses and Aaron and Sicilia! }
+    body:
+      ja: "『モーゼとアロン』（1973年、1974年、1975年と、資料によって違う）は、エジプト、イスラエル、アルバ・フチェンスの円形劇場で撮られ、歌手は、録音済みの管弦楽に合わせて、生で歌った。視覚と音響の両方によい場所を、数か月かけて探した。カメラは、動かないときも、歌手を回るときもある。『Sicilia!』（1998）は、エリオ・ヴィットリーニの『シチリアでの会話』が原作の、66分の映画。"
+      en: "Moses and Aaron (dated 1973, 1974 or 1975 depending on the source) was shot in Egypt, Israel and the Alba Fucens amphitheater, with singers performing live over a prerecorded orchestra; the directors searched for months for a location that was both visually and acoustically right, and the camera sometimes remains fixed and sometimes circles the singers. Sicilia! (1998), based on Elio Vittorini’s Conversations in Sicily, runs 66 minutes."
+    source: https://www.filmcomment.com/article/sound-moses-and-aaron/
 films:
   - { year: 1965, title: { ja: "Not Reconciled", en: "Not Reconciled" }, line: null }
   - { year: 1968, title: { ja: "アンナ・マグダレーナ・バッハの日記", en: "Chronicle of Anna Magdalena Bach" }, representative: true, line: null }

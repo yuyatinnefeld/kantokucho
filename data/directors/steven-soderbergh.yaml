@@ -15,6 +15,23 @@ themes: [corruption, morality, control, desire, identity]
 partial: true   # 全作品ではない
 composers: [cliff-martinez, david-holmes]
 studios: [miramax]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『セックスと嘘とビデオテープ』, en: sex lies and videotape }
+    body:
+      ja: "『セックスと嘘とビデオテープ』（1989）の脚本は、8日間で書いた、とエバートは書くが、クライテリオンは、これは神話で、8日の前に、1年間のノートの書きためがあった、と書く。予算は、クライテリオンとBFIが120万ドル、エバートが180万ドルと食い違う。ソダーバーグは、脚本、監督、編集をつとめた。"
+      en: "Roger Ebert describes the script of sex, lies, and videotape (1989) as written in eight days, but Criterion calls the eight-day story a myth, noting the eight-day week was preceded by a year of filling notebooks with ideas and observations. Criterion and the BFI give a budget of $1.2 million, Ebert $1.8 million, and Soderbergh wrote, directed and edited the film."
+    source: https://www.criterion.com/current/posts/5803-sex-lies-and-videotape-some-kind-of-skin-flick
+  - heading: { ja: 実験の時期, en: The experimental years }
+    body:
+      ja: "『Schizopolis』（1996）は、ソダーバーグが、脚本、監督、撮影、2役の主演をつとめた。故郷のバトンルージュでの、自分で決めた亡命のあいだに作られた。クライテリオンは、狂った言葉遊びと、ドッペルゲンガーの形而上学の、騒々しいメビウスの輪と呼ぶ。公開当時の1997年には、批評家に退けられた。『Kafka』は、白黒の、中央ヨーロッパの世界で、デビュー作の後の、苦労した失敗作の1つとも言われる。"
+      en: "Soderbergh wrote, directed, photographed and starred in Schizopolis (1996), playing two roles, while on self-imposed exile in his hometown of Baton Rouge; Criterion calls it a riotous Möbius strip of deranged word games and doppelgänger metaphysics, and critics dismissed it on its 1997 release. Kafka, set in an arty, black-and-white, middle-European universe, is also called one of the labored-over duds of his post-debut years."
+    source: https://www.criterion.com/current/posts/302-schizopolis
+  - heading: { ja: 『トラフィック』の色, en: The colors of Traffic }
+    body:
+      ja: "『トラフィック』（2000）は、織りまぜた複数の物語を区別するために、色で分ける映像の処理を使った。アメリカとメキシコの国境の両側の、いくつもの物語を追う。ソダーバーグは、撮影監督も、偽名で、兼ねた。"
+      en: "Traffic (2000) used an innovative color-coded cinematic treatment to distinguish its interwoven storylines on both sides of the U.S.-Mexico border, and Soderbergh also served as director of photography, under a pseudonym."
+    source: https://www.criterion.com/films/381-traffic
 films:
   - { year: 1989, title: { ja: "セックスと嘘とビデオテープ", en: "Sex, Lies, and Videotape" }, representative: true, line: null }
   - { year: 1991, title: { ja: "KAFKA/迷宮の悪夢", en: "Kafka" }, line: null }

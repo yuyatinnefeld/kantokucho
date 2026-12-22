@@ -13,6 +13,23 @@ line_en: "Telling Spain's memory through a girl's eyes and dance"
 genres: [drama]
 themes: [memory, power, tradition, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 写真から映画学校へ, en: From photography to film school }
+    body:
+      ja: "サウラの最初の情熱は、写真だった。1952年に、工学の学位をやめて、マドリードに新しくできた映画学校IIECに入った。"
+      en: "Saura’s first passion was photography, and in 1952 he abandoned a degree in engineering to enrol in Madrid’s recently opened film school, the IIEC."
+    source: https://www.bfi.org.uk/news/carlos-saura-obituary-leading-spanish-auteur-cria-cuervos
+  - heading: { ja: 『カラスの飼育』とフランコ, en: Cría cuervos and Franco }
+    body:
+      ja: "『カラスの飼育』は、フランコが死の床にあるあいだに撮られ、ファシズムの下の家族を、子どもの目で描き、個人的なものと政治的なものを溶かしあわせる。8歳の主人公を、アナ・トレントが演じた。1975年とも、1976年とも書かれる。サウラの映画で、政府の検閲との問題がなかった、最初の作品だった。"
+      en: "Cría cuervos was shot as Franco was on his deathbed and is about a child’s view of a family under fascism, melding the personal and the political, with Ana Torrent as the eight-year-old lead; sources date it 1975 or 1976, and it was the first film of his not to have trouble with the government censors."
+    source: https://www.bfi.org.uk/news/carlos-saura-obituary-leading-spanish-auteur-cria-cuervos
+  - heading: { ja: ケレヘタとチャップリンとガデス, en: Querejeta Chaplin and Gades }
+    body:
+      ja: "エリアス・ケレヘタは、サウラの長年の製作者で、2人の12本の作品は、サウラの経歴の、おそらく最も面白く、まとまった時期だった。『Peppermint Frappé』（1967）は、ジェラルディン・チャップリンとの最初の共作で、彼女は、1979年まで、パートナーだった。サウラとダンサーのアントニオ・ガデスは、1981年に、『血の婚礼』で、フラメンコ三部作を始めた。『カルメン』（1983）は、サウラの最大の国際的ヒットになった。"
+      en: "Elías Querejeta was Saura’s long-time producer, and their 12 collaborations constitute perhaps the most interesting and compact phase of Saura’s career; Peppermint Frappé (1967) was his first collaboration with Geraldine Chaplin, his partner until 1979. Saura and the dancer Antonio Gades started a flamenco trilogy in 1981 with Blood Wedding, and Carmen (1983) became Saura’s biggest international hit."
+    source: https://www.filmcomment.com/article/living-memory-carlos-saura/
 films:
   - { year: 1960, title: { ja: "The Delinquents", en: "The Delinquents" }, line: null }
   - { year: 1964, title: { ja: "Weeping for a Bandit", en: "Weeping for a Bandit" }, line: null }

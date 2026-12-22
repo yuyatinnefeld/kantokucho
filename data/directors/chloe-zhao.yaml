@@ -13,6 +13,18 @@ themes: [gender, nature, loneliness, death, tradition]
 settings: [rural]
 artistic_identities: [poetic, realism, humanism]
 studios: [searchlight, disney, focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 北京から、イギリス、アメリカへ, en: From Beijing to England and America }
+    body:
+      ja: "ジャオは、北京で生まれ、イギリスの学校に通った。ブライトン・カレッジに通い、ロサンゼルスで高校を終えたとする資料がある。マウント・ホリヨーク大学で政治学を学び、ニューヨーク大学で映画制作の修士号を得たとする資料もあるが、資料によって、細部は違う。"
+      en: "Zhao was born in Beijing and went to school in England; one source says she attended Brighton College and completed high school in Los Angeles, another that she studied political science at Mount Holyoke College and received an MFA in film production at NYU, with the details differing by source."
+    source: https://www.rogerebert.com/festivals/chloe-zhao-will-receive-tiff-ebert-director-award-during-tonights-tiff-tribute-awards-broadcast
+  - heading: { ja: 素人と居留地, en: Non-actors and the reservation }
+    body:
+      ja: "『Songs My Brothers Taught Me』は、舞台になった居留地で撮られ、俳優でなく、地元の人を出演者にした。2015年にサンダンスで初上映されたあと、カンヌでも上映された。『ザ・ライダー』（2017）では、ブレイディの家族の、実在の2人から、見事な演技を引き出した、と批評は書く。"
+      en: "Songs My Brothers Taught Me was shot and set on the same reservation and used locals instead of actors as its cast, premiering at Sundance in 2015 before screening at Cannes. In The Rider (2017), a critic writes, Zhao works miracles in the terrific performances she gets from two real-life members of Brady’s family."
+    source: https://www.rogerebert.com/reviews/the-rider-2018
 films:
   - { year: 2015, title: { ja: "Songs My Brothers Taught Me", en: "Songs My Brothers Taught Me" }, line: null }
   - { year: 2017, title: { ja: "ザ・ライダー", en: "The Rider" }, representative: true, line: null }

@@ -13,6 +13,18 @@ line_en: "Closing in from the dark with electronic music he made himself"
 genres: [horror, scifi, action, thriller]
 themes: [paranoia, fate, control]
 studios: [universal, columbia]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ハロウィン』の予算とカメラ, en: The budget and camera of Halloween }
+    body:
+      ja: "TCMは、『ハロウィン』（1978）の予算を32万5千ドルと書き、世界の興行収入は、6億ドルを超えた（TCMの書き方）とされる。撮影のディーン・カンディは、パナビジョンのアナモルフィックで撮った。冒頭の主観ショットは、5分のテイク。カーペンターは、脚本と音楽の作曲も、クレジットされている。"
+      en: "TCM gives Halloween’s (1978) budget as $325,000, with a worldwide gross of over $600 million by its account. Cinematographer Dean Cundey shot it in Panavision anamorphic, the opening POV shot was a five-minute take, and Carpenter is credited as also writer and music composer."
+    source: https://theasc.com/article/halloween-pov-on-horror/
+  - heading: { ja: 『要塞警察』とデブラ・ヒル, en: Assault on Precinct 13 and Debra Hill }
+    body:
+      ja: "カンディの資料によれば、デブラ・ヒルは、カーペンターの最初の「本物の」長編、『要塞警察』で、スクリプターだった。『ハロウィン』の成功は、限られた予算で、質の高い映画を作れる監督、という評判を、カーペンターに与えた。"
+      en: "Debra Hill was script supervisor on Carpenter’s first real feature, Assault on Precinct 13, according to the cinematographer’s account, and the success of Halloween established the reputation of John Carpenter as a director able to produce a high-quality film on a modest budget."
+    source: https://www.sensesofcinema.com/2003/great-directors/carpenter/
 films:
   - { year: 1974, title: { ja: "ダーク・スター", en: "Dark Star" }, line: null }
   - { year: 1976, title: { ja: "要塞警察", en: "Assault on Precinct 13" }, line: null }

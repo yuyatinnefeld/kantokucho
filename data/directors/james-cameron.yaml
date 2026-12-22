@@ -14,6 +14,28 @@ themes: [love, death, power, fate]
 genres: [scifi, action, epic, romance]
 composers: [james-horner]
 studios: [fox]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 物理学とトラック, en: Physics and trucks }
+    body:
+      ja: "キャメロンは、カリフォルニア州立大学フラートン校で、物理を約1年学んで、やめた。そのあとは、トラックの運転をしていた。『スター・ウォーズ』（1977）を見たことが、映画界に入るきっかけとされ、運転手の仕事をやめた。大学のころに、映画の技術の基本は、学んでいた。"
+      en: "Cameron studied physics for about a year at Cal State Fullerton and then dropped out, driving trucks; he was reportedly inspired to enter the film industry after seeing Star Wars (1977) and quit his truck-driving job, having previously learned the basics of film technology during college."
+    source: https://prod-www.tcm.com/tcmdb/person/27555%7C0/James-Cameron
+  - heading: { ja: コーマンの模型部門, en: Corman’s model department }
+    body:
+      ja: "ロジャー・コーマンの製作会社ニュー・ワールドの模型部門に入り、製作助手、模型作り、美術、特殊効果と、自分の脚本で監督するまで、仕事を上げていった。1980年の『Battle Beyond the Stars』では、ミニチュアの宇宙船とブルースクリーンの効果が、のちにコーマンの映画に使い回され、キャメロンは、美術、小道具の製作など、必要なことは何でもした。『Piranha II』では、はじめは同じ役で雇われ、監督に昇格した。本人は、数日の撮影のあとで外された、と話している。"
+      en: "He landed a job in the model department of Roger Corman’s New World Pictures and worked up through production assistant, model maker, art direction, production design and special effects before writing and directing his own material. On Battle Beyond the Stars (1980), whose miniature spaceships and blue-screen effects Corman reused in later films, Cameron did production design, art direction, prop fabrication and anything else that was needed; on Piranha II he was hired for a similar role and then promoted to director, and he later said he had been fired after a few days of shooting."
+    source: https://www.bfi.org.uk/features/where-begin-with-james-cameron
+  - heading: { ja: 悪夢から『ターミネーター』へ, en: From a nightmare to The Terminator }
+    body:
+      ja: "未来から来たロボットの暗殺者の悪夢が、キャメロンの最初の脚本を書くきっかけになった。『ターミネーター』と『ランボー／怒りの脱出』の脚本を、車の中で寝ながら書いた、という伝説がある。ランス・ヘンリクセンとは『Piranha II』で組み、『ターミネーター』の題名の役を、ヘンリクセンのために書いたとされる。"
+      en: "A nightmare Cameron had of a robot assassin from the future led him to write his first screenplay, and according to legend he worked on the scripts for The Terminator and Rambo: First Blood Part II while sleeping in his car. He had worked with Lance Henriksen on Piranha II and reportedly wrote the title part in The Terminator for him."
+    source: https://www.bfi.org.uk/interviews/terminator-james-cameron
+  - heading: { ja: 『タイタニック』の水槽, en: The Titanic tank }
+    body:
+      ja: "キャメロンは、メキシコのバハのロサリトに、実物大の船を作り、海辺の水槽（約1,700万ガロン）を作った。予算は2億ドル、設計図をもとにしたとされるが、資料によっては、9割の縮尺とも書かれる。撮影所はフォックス・バハ・スタジオで、氷山の衝突は、水中の台車に載せた氷山の模型を、スタジオの駐車場のトラックにつないだケーブルで引いて撮った。1995年の秋、撮影の初めに、沈没船への潜水の、最初の1回をして、全部で十数回潜った。"
+      en: "Cameron built a replica of the ship in Rosarito, Baja, in a purpose-built tank holding 17 million gallons beside the ocean, at Fox Baja Studios, working from the original blueprints with a $200 million budget; sources describe the replica as full-scale or built 90 percent to scale. The iceberg collision was shot in the tank with miniatures, a cable connected to a truck in a studio parking lot pulling an underwater dolly that carried the iceberg replica, and Cameron made the first of a dozen dives to the sunken ship at the start of production in fall 1995."
+    source: https://www.tcm.com/articles/afi-top-100/276970/titanic-1997
 films:
   - { year: 1982, title: { ja: "殺人魚フライングキラー", en: "Piranha II: The Spawning" }, line: null }
   - { year: 1984, title: { ja: "ターミネーター", en: "The Terminator" }, line: null }

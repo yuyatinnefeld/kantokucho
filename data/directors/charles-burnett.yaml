@@ -13,6 +13,23 @@ line_en: "Life in Watts, through work and children's games"
 genres: [drama]
 themes: [labor, class, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『キラー・オブ・シープ』, en: Killer of Sheep }
+    body:
+      ja: "バーネットは、UCLAの卒業制作として『キラー・オブ・シープ』を撮った。わずかな助成金と自分のお金で、週末に、16ミリで、素人の俳優と撮り、1973年に完成したが、公開は1977年だった。予算を1万ドルとする資料もある。バーネットは、UCLAのグループを、研究者クライド・テイラーが「LAレベリオン」と名づけた、その1人とされる。"
+      en: "Burnett made Killer of Sheep as his UCLA thesis, financed meagerly by grants and his own money and shot on 16mm over a series of weekends with non-professional actors; it was completed in 1973 but not officially released until 1977, and one source says it was filmed for $10,000. He is one of the filmmakers later grouped as the L.A. Rebellion, a name that scholar Clyde Taylor gave the UCLA group."
+    source: https://www.criterion.com/current/posts/8817-killer-of-sheep-everyday-blues
+  - heading: { ja: 登録と修復, en: Registry and restoration }
+    body:
+      ja: "議会図書館は、1990年に、『キラー・オブ・シープ』を、「文化的、歴史的、美的に重要」として、国立フィルム登録簿に選んだ。UCLAが修復して、16ミリから35ミリに拡大し、元の音楽を残した。ミルストーンが曲の権利を整理して、2007年に配給した。スティーヴン・ソダーバーグが紹介し、修復と権利の整理に、7万5千ドルを出した。"
+      en: "The Library of Congress selected it for the National Film Registry in 1990 as a work that is culturally, historically or aesthetically significant. UCLA restored the film and blew it up from 16 to 35mm, keeping the original music; Milestone cleared the song rights and distributed it in 2007, with Steven Soderbergh presenting the release and giving $75,000 toward restoring the film and clearing the music rights."
+    source: https://www.criterion.com/current/posts/8817-killer-of-sheep-everyday-blues
+  - heading: { ja: 『To Sleep with Anger』, en: To Sleep with Anger }
+    body:
+      ja: "『To Sleep with Anger』（1990）は、1991年に、インディペンデント・スピリット賞の監督賞と脚本賞をバーネットが、主演男優賞をダニー・グローヴァーが受けた。"
+      en: "To Sleep with Anger (1990) won Independent Spirit Awards in 1991 for Best Director and Best Screenplay for Burnett and Best Actor for Danny Glover."
+    source: https://www.rogerebert.com/interviews/connected-to-the-soil-charles-burnett-on-to-sleep-with-anger
 films:
   - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, representative: true, line: null }
   - { year: 1983, title: { ja: "My Brother's Wedding", en: "My Brother's Wedding" }, line: null }

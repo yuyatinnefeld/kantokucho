@@ -14,6 +14,23 @@ settings: [urban]
 artistic_identities: [formalism]
 forms: [silent, experimental, documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『Lichtspiel Opus 1』, en: Lichtspiel Opus 1 }
+    body:
+      ja: "『Lichtspiel: Opus 1』（1921年。BFIは1922年）は、暗い背景の中心に向かって脈打つ、幾何学的な形の振りつけで、1万枚の別々に彩色された画像からなり、最初の完全に抽象的な、「絶対」映画の作品とされる。"
+      en: "Lichtspiel: Opus 1 (1921; the BFI lists 1922) is a choreography of geometric forms pulsing toward the screen center against a dark background, made of 10,000 separately coloured images and considered the first fully abstract, absolute cinematic work."
+    source: https://mubi.com/en/us/films/lichtspiel-opus-1
+  - heading: { ja: 『ベルリン 大都市交響楽』, en: Berlin Symphony of a Great City }
+    body:
+      ja: "『ベルリン 大都市交響楽』（1927）は、夜明けから夕暮れまでの、ベルリンとその住民を追う。カール・フロイントの役割は、資料によって違い、MoMAは撮影とし、脚本をフロイントとカール・マイヤーとし、BFIは、ルットマンとフロイントを、脚本家として挙げる。のちの都市交響楽の手本として、よく挙げられる。"
+      en: "Berlin: Symphony of a Great City (1927) follows Berlin and its inhabitants from dawn to dusk. Karl Freund’s role is listed differently: MoMA credits him as cinematographer and gives the screenplay to Freund and Carl Mayer, while the BFI credits Ruttmann and Freund as writers. The film is often cited as the model for later city symphonies."
+    source: https://www.bfi.org.uk/film/80ef5634-f1c4-574a-9977-9fa03fd6bdfa/berlin-symphony-of-a-city
+  - heading: { ja: 音だけの映画, en: Film made only of sound }
+    body:
+      ja: "『Weekend』（1930）は、言葉、音楽の断片、音を重ねた、画像のない作品で、フィルムの音声トラックだけで、ベルリンの週末の「音の絵」を作る。ルットマンは、ロッテ・ライニガーと、『アクメッド王子の冒険』（1926）でも組んだが、具体的に何を担当したかは、検索では分からなかった。"
+      en: "Weekend (1930) is a collage of words, music fragments and sounds with no images, only sound-on-film, evoking an acoustic picture of a Berlin weekend. Ruttmann also worked with Lotte Reiniger on The Adventures of Prince Achmed (1926), though the sources found do not say what his specific contribution was."
+    source: https://mubi.com/en/us/films/weekend-1930
 films:
   - { year: 1921, title: { ja: "Lichtspiel Opus 1", en: "Lichtspiel: Opus 1" }, representative: true, line: null }
   - { year: 1927, title: { ja: "伯林 大都会交響楽", en: "Berlin: Symphony of a Great City" }, representative: true, line: null }

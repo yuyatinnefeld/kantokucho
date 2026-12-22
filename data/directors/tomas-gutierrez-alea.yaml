@@ -13,6 +13,28 @@ line_en: "Watched revolutionary Cuba with an ironic eye"
 genres: [drama, satire]
 themes: [power, identity, corruption, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ローマの映画学校, en: Film school in Rome }
+    body:
+      ja: "アレアは、1950年代のはじめに、ローマの実験映画センター（ミケランジェロ・アントニオーニを送り出した学校）で映画を学んだ。"
+      en: "Alea went in the early fifties to study film at Rome’s Centro Sperimentale di Cinematografia, the same school that had produced Michelangelo Antonioni."
+    source: https://www.criterion.com/current/posts/5883-memories-of-underdevelopment-imaging-history
+  - heading: { ja: 『ある官僚の死』, en: Death of a Bureaucrat }
+    body:
+      ja: "『ある官僚の死』（1966）は、叔父を埋葬しようとする男の、勇敢な戦いを、チャップリンとブニュエルへの目配せとともにたどる、ブラックコメディとクライテリオンは書く。"
+      en: "Death of a Bureaucrat (1966) is, Criterion says, a black comedy that traces, with nods to Chaplin and Buñuel, a man’s valiant battle to bury his uncle."
+    source: https://www.criterion.com/current/posts/5883-memories-of-underdevelopment-imaging-history
+  - heading: { ja: 『低開発の記憶』, en: Memories of Underdevelopment }
+    body:
+      ja: "『低開発の記憶』（1968）は、エドムンド・デスノエスの小説が原作で、家族がマイアミに逃げたあと、ハバナに残るブルジョワの知識人を追う。アレアの傑作とされる。1968年以降、多くの人が、革命に関わらない、受け身の知識人への、激しい告発と見たが、批評の読みは分かれる。"
+      en: "Memories of Underdevelopment (1968), based on Edmundo Desnoes’s novel, follows a bourgeois intellectual who stays in Havana after his family flees to Miami, and remains Gutiérrez Alea’s masterpiece; in 1968 and after, many saw it as a burning indictment of the passive intellectual refusing to engage in revolution, though critics read it in conflicting ways."
+    source: https://www.bfi.org.uk/film/6bb5b3dc-3a99-5d91-ac9e-9cf52c4995ca/memories-of-underdevelopment
+  - heading: { ja: フアン・カルロス・タビオと, en: With Juan Carlos Tabío }
+    body:
+      ja: "『苺とチョコレート』（1993）は、クライテリオンが、フアン・カルロス・タビオを共同監督と書き、アレアが、ハリウッドで、遅れた評価を得た作品とする。『グアンタナメラ』も、タビオとの共同とされる。アレアは、1996年に、がんで亡くなり、それまでに19本の映画を作っていた。"
+      en: "Criterion credits Juan Carlos Tabío as co-director of Strawberry and Chocolate (1993) and says the film won Alea overdue recognition in Hollywood, and Film Comment describes Tabío and Alea’s co-directing efforts on it and on Guantanamera. Alea died from cancer in 1996, having made nineteen films by then."
+    source: https://www.filmcomment.com/post-revolutionary-cuban-cinema/
 films:
   - { year: 1960, title: { ja: "Stories of the Revolution", en: "Stories of the Revolution" }, line: null }
   - { year: 1968, title: { ja: "低開発の記憶", en: "Memories of Underdevelopment" }, representative: true, line: null }

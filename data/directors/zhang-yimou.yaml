@@ -14,6 +14,23 @@ line: "赤い色彩で、中国の女たちの強さを撮る"
 line_en: "The strength of Chinese women, in red"
 partial: true   # 全作品ではない
 composers: [zhao-jiping]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 陳凱歌の撮影監督, en: Chen Kaige’s cinematographer }
+    body:
+      ja: "張藝謀は、陳凱歌の同級生で、陳のデビュー作『黄色い大地』の撮影を担当した。2人は、映像が、脚本の明示的な意味を、どう複雑にできるかを探った。張自身の監督デビュー作は、3年後の『紅いコーリャン』（1987）だった。"
+      en: "Zhang Yimou was Chen Kaige’s classmate and served as cinematographer on Chen’s debut Yellow Earth, and together they set about exploring how the image might complicate a script’s explicit meanings; his own directorial debut, Red Sorghum (1987), was three years away."
+    source: https://www.sensesofcinema.com/2015/cteq/framing-the-heavy-weight-of-history-yellow-earth/
+  - heading: { ja: コン・リーと赤, en: Gong Li and red }
+    body:
+      ja: "『紅いコーリャン』は、鞏俐の俳優としての経歴も始めさせた。色は、張の様式の中心で、『菊豆』の3つの物語では、色で性を表す、と書く批評がある。九児では、赤が男性を表し、花嫁の輿、野生のコーリャン、家族を支える高粱酒、最後に彼女を焼く火を支配する。1990年代はじめの、コン・リーとの映画では、鮮やかな赤、黄、緑が、土臭いメロドラマを高め、一番の魅力だと書かれる。"
+      en: "Red Sorghum launched Gong Li’s acting career, and color is central to Zhang’s style: one critic argues he encodes gender through color, the red of yang dominating the wedding sedan, the wild sorghum, the sorghum wine that supports Jiu’er’s family and the fire that consumes her at the end, while another notes that in his early-1990s films with Gong Li brilliant reds, yellows and greens heighten the earthy melodrama and are their main draw."
+    source: https://www.sensesofcinema.com/2002/great-directors/zhang/
+  - heading: { ja: 禁止と北京五輪, en: Bans and the Beijing Olympics }
+    body:
+      ja: "『菊豆』と『紅夢』は、中国で上映禁止になり、共産党が認めた、現代を描く映画『秋菊の物語』（1992）を撮るまで続いた。のちに、2008年の北京オリンピックの開閉会式を演出し、以前の映画が国内で検閲されたことから、体制の人になったのか、批評は割れた。"
+      en: "Both Ju Dou and Raise the Red Lantern were banned in China until he made a Communist Party-approved film on a contemporary theme, The Story of Qiu Ju (1992). He later staged the opening and closing ceremonies of the 2008 Beijing Summer Olympics, and critics divided over whether this made him an establishment figure, given his earlier films had been censored at home."
+    source: https://www.sensesofcinema.com/2015/cteq/ju-dou-zhang-yimous/
 films:
   - { year: 1987, title: { ja: "紅いコーリャン", en: "Red Sorghum" }, representative: true, line: null }
   - { year: 1990, title: { ja: "菊豆", en: "Ju Dou" }, line: null }

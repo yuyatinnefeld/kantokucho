@@ -12,6 +12,23 @@ artistic_identities: [poetic, formalism, humanism]
 line_en: "Letting sensuality seep through the screen with sunlight, sweat and skin"
 genres: [drama, romance, thriller]
 themes: [desire, love, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: パレルモとエチオピア, en: Palermo and Ethiopia }
+    body:
+      ja: "グァダニーノは、シチリアの州都パレルモで生まれたが、6歳までエチオピアで暮らした。父が、そこで、イタリア文学を教えていた。4、5歳のころ、アディスアベバの劇場で、『アラビアのロレンス』を見たのが、最初の記憶の1つで、もう1つは、パレルモの映画館ガウディウム。イタリアに戻ってから、母のスーパー8のカメラで、自分の映画を撮りはじめた。"
+      en: "Guadagnino was born in Palermo, the capital city of Sicily, but lived in Ethiopia, where his father taught Italian literature, until the age of 6; one early memory is a theatre in Addis Ababa where he saw Lawrence of Arabia at around age four or five, and another is Cinema Gaudium in Palermo. Back in Italy he began making his own movies with his mother’s Super 8 camera."
+    source: https://www.bfi.org.uk/sight-and-sound/my-dream-palace/luca-guadagnino-venice-sala-grande-cinema-gaudium-palermo-cinema-christine-21-paris
+  - heading: { ja: ティルダ・スウィントン, en: Tilda Swinton }
+    body:
+      ja: "グァダニーノの飛躍は、『ミラノ、愛に生きる』（2009）で来た。ティルダ・スウィントンは、「ミューズ」と呼ばれ、主演した5本の最初は、『Protagonisti』（1999）だった。"
+      en: "Guadagnino’s big-time breakout came with I Am Love (2009), and Tilda Swinton, whom many call his muse, starred in the first of five films with him in The Protagonists (1999)."
+    source: https://www.bfi.org.uk/features/where-begin-with-luca-guadagnino
+  - heading: { ja: 『サスペリア』のポスター, en: The Suspiria poster }
+    body:
+      ja: "子どものころ、ダリオ・アルジェントの『サスペリア』（1977）の、血まみれのバレリーナのポスターに、夢中になった。2008年のトリノ映画祭で、デイヴィッド・カイガニックと出会い、2018年のリメイクは、お金を出す人がいなくて、資金集めが難航したと話している。『君の名前で僕を呼んで』は、アンドレ・アシマンの小説を、グァダニーノとジェームズ・アイヴォリーが脚色した。"
+      en: "As a child Guadagnino fell in awestruck love with the bloodied ballerina poster for Dario Argento’s Suspiria (1977); he met David Kajganich at the Turin Film Festival in 2008, and the 2018 remake was hard to get financed, since, he says, nobody would give him the money for a start. Call Me by Your Name adapts André Aciman’s novel, by Guadagnino and James Ivory."
+    source: https://mubi.com/en/notebook/posts/killing-the-mother-luca-guadagnino-discusses-suspiria
 films:
   - { year: 1999, title: { ja: "The Protagonists", en: "The Protagonists" }, line: null }
   - { year: 2005, title: { ja: "メリッサ・P ～青い蕾～", en: "Melissa P." }, line: null }

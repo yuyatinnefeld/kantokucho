@@ -12,6 +12,28 @@ artistic_identities: [realism, minimalism, social-critical]
 line_en: "Following one ambulance night in almost real time"
 genres: [drama]
 themes: [death, morality, control, everyday-life, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ラザレスク氏の最期』, en: The Death of Mr. Lazarescu }
+    body:
+      ja: "『ラザレスク氏の最期』（2005）は、カンヌの「ある視点」部門で、賞を受けた。センス・オブ・シネマは、この映画が、ルーマニアの新しい波を、世界の地図に載せたと書く。プイウは、手持ちカメラと、非常に長いテイクで、時間が実時間で進む感覚を作った。"
+      en: "The Death of Mr. Lazarescu (2005) won the Un Certain Regard prize at Cannes, and Senses of Cinema says it put the Romanian New Wave on the international map. Puiu relied on a handheld camera and very long takes to create a sense of real-time unfolding."
+    source: https://www.sensesofcinema.com/2017/cteq/the-death-of-mr-lazarescu/
+  - heading: { ja: ルーマニアの新しい波のなかで, en: Within the Romanian New Wave }
+    body:
+      ja: "クリスティアン・ムンジウの『4ヶ月、3週間と2日』は、プイウの受賞の2年後に、パルム・ドールを受けた。BFIによると、違法な中絶についての逸話をもとにしている。"
+      en: "Cristian Mungiu’s 4 Months, 3 Weeks and 2 Days won the Palme d’Or two years after Puiu’s prize, and, according to the BFI, was based on an anecdote about an illegal abortion."
+    source: https://www.bfi.org.uk/features/where-begin-with-cristian-mungiu
+  - heading: { ja: 『Stuff and Dough』から, en: From Stuff and Dough }
+    body:
+      ja: "プイウの最初の長編は、『Stuff and Dough』（2001）で、監督週間に選ばれた。"
+      en: "Puiu’s first feature was Stuff and Dough (2001), which was chosen for the Directors’ Fortnight."
+    source: https://www.festival-cannes.com/en/p/cristi-puiu/
+  - heading: { ja: 『Sieranevada』の1つのアパート, en: The single apartment of Sieranevada }
+    body:
+      ja: "『ラザレスク氏の最期』は、孤独な63歳の男が、救急車を呼び、よい医療を求めて、ブカレストの病院をめぐる話で、撮影はオレグ・ムトゥ。『Sieranevada』（2016）は、親族の葬儀の集まりを、ブカレストの、迷路のようなアパートの中で描き、ほぼ全体が、1つのアパートの中で進む。『ラザレスク氏』と同じく、「実時間」の巧みな再現とされ、プイウが初めて、カンヌのコンペに入った作品だった。"
+      en: "The Death of Mr. Lazarescu follows a lonely 63-year-old man who calls for an ambulance and goes through Bucharest hospitals in search of proper medical care, with Oleg Mutu as cinematographer. Sieranevada (2016) centers on a funeral gathering by an extended family in a warren-like Bucharest apartment and is set largely within it; like Lazarescu it is an expertly assembled evocation of real time, and it was Puiu’s first time in Competition at Cannes."
+    source: https://www.festival-cannes.com/en/2016/sieranevada-and-the-unstoppable-cristi-puiu/
 films:
   - { year: 2001, title: { ja: "Stuff and Dough", en: "Stuff and Dough" }, line: null }
   - { year: 2005, title: { ja: "ラザレスク氏の最期", en: "The Death of Mr. Lazarescu" }, representative: true, line: null }

@@ -13,6 +13,23 @@ line_en: "Laughing at British authority through a boarding-school revolt"
 genres: [drama, satire, social]
 themes: [labor, class, youth, control, tradition]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『シークエンス』とフリー・シネマ, en: Sequence and Free Cinema }
+    body:
+      ja: "アンダーソンは、1947年に、映画雑誌『Sequence』を創刊した（1947〜52年）。フリー・シネマは、この雑誌の周りで、現実の経験に根ざした、自国の映画を求める声から生まれ、ロンドンの国立映画劇場で、1956年3月から1959年3月まで、6つの短編ドキュメンタリーのプログラムが上映された。"
+      en: "Anderson founded the film magazine Sequence in 1947 (it ran from 1947 to 1952), and Free Cinema grew partly out of the calls for an indigenous cinema alive to real experience voiced around it; six programmes of short documentaries played at London’s National Film Theatre between March 1956 and March 1959."
+    source: https://www.sensesofcinema.com/2006/dvd/free_cinema/
+  - heading: { ja: 『Every Day Except Christmas』, en: Every Day Except Christmas }
+    body:
+      ja: "『Every Day Except Christmas』（1957）は、フォード・オブ・ブリテンの短命のシリーズ「Look at Britain」のために作られ、コヴェント・ガーデンの市場を、真夜中ごろから午前11時まで描く。35ミリで撮り、同期録音の会話を使った、それまでのフリー・シネマで、最も野心的な作品だった。"
+      en: "Every Day Except Christmas (1957), made for Ford of Britain’s short-lived Look at Britain series, depicts Covent Garden market from around midnight to 11am. Shot on 35mm with carefully synchronised dialogue, it was the most ambitious Free Cinema piece up to that point."
+    source: https://www.bfi.org.uk/film/785c1a01-1e7e-5655-be2a-4132f23e9d97/every-day-except-christmas
+  - heading: { ja: 『if もしも…』と『O Lucky Man!』, en: if.... and O Lucky Man! }
+    body:
+      ja: "長編のデビュー作『This Sporting Life』（1963）は、デイヴィッド・ストーリーの小説が原作で、リチャード・ハリスが主演した。イギリスの寄宿学校を風刺した『if もしも…』は、カンヌで、パルム・ドールを受けた（カンヌの記録は1969年）。『O Lucky Man!』（1973）は、マルコム・マクドウェルが、成功を求めてイギリスを旅する、コーヒーのセールスマン、ミック・トラヴィスを演じる。約3時間の映画で、歌はアラン・プライス、BAFTAを2つ受けた。"
+      en: "His feature debut, This Sporting Life (1963), adapted from David Storey’s novel, starred Richard Harris. if...., a satire of the British public-school system, took the Palme d’Or at Cannes (the festival’s records list 1969). O Lucky Man! (1973) has Malcolm McDowell as Mick Travis, a coffee salesman travelling Britain in pursuit of success; the film runs about three hours, has songs by Alan Price, and won two BAFTA awards."
+    source: https://www.festival-cannes.com/en/p/lindsay-anderson/
 films:
   - { year: 1963, title: { ja: "孤独の報酬", en: "This Sporting Life" }, representative: true, line: null }
   - { year: 1968, title: { ja: "if もしも….", en: "If...." }, representative: true, line: null }
