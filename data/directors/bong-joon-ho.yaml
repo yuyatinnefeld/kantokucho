@@ -15,6 +15,38 @@ settings: [urban]
 artistic_identities: [social-critical, existentialism]
 composers: [jung-jae-il]
 studios: [neon, plan-b, cj-enm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 社会学から映画へ, en: From sociology to film }
+    body:
+      ja: "ソウルの延世大学で社会学を学んだ。在学中は映画サークルで、違法コピーのビデオに入った古典映画の数百本を管理した。卒業は1993年（兵役を済ませたあと）。最初の短編『白人』（1993）はサークルで撮り、その後、韓国映画アカデミーに約2年通って、卒業制作の短編『支離滅裂』（1994）を撮った。『支離滅裂』は4つのエピソードからなる約30分の作品である。"
+      en: "He read sociology at Yonsei University in Seoul and, in the campus cinema club, managed a collection of hundreds of classic films on illegal VHS copies. He graduated in 1993, after military service. His first short, White Man (1993), was made in the club; he then spent about two years at the Korean Academy of Film Arts, graduating with the short Incoherence (1994), a 30-minute film in four episodes."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/interviews/bong-joon-ho-career-story
+  - heading: { ja: 絵コンテで先に撮る, en: Shooting on paper first }
+    body:
+      ja: 撮影の前に、場面ごとに、ほぼ1ショットずつ絵コンテを描くことで知られる。『パラサイト 半地下の家族』では、その絵コンテが画集として出版された。現場で迷わないよう、画を先に決めておく。
+      en: He is known for drawing storyboards for scenes, nearly shot by shot, before filming. The storyboards for Parasite were later published as a book. Fixing the images in advance keeps the set from drifting.
+    source: https://www.openculture.com/2020/09/how-bong-joon-hos-storyboards-for-parasite-meticulously-shaped-the-acclaimed-film.html
+  - heading: { ja: 「スノーピアサー」の最終編集, en: The Snowpiercer final-cut fight }
+    body:
+      ja: "『スノーピアサー』では、最終編集をめぐるハーヴェイ・ワインスタインとの争いで、自分の主張を貫いたと評価された。その後は『オクジャ』をNetflixで作った。2006年の『グエムル』は、災害のあとに何もできない無能な政府を描いた。"
+      en: "On Snowpiercer, he was praised for standing firm against Harvey Weinstein in a fight over the final cut. He later made Okja for Netflix. His 2006 monster film The Host portrayed an incompetent government left helpless in the wake of a disaster."
+    source: https://www.malaymail.com/news/showbiz/2020/02/10/bong-joon-ho-south-koreas-boundary-pushing-satirist/1836176
+  - heading: { ja: パルム・ドールとアカデミー賞, en: Palme d’Or and the Oscars }
+    body:
+      ja: "『パラサイト 半地下の家族』は、第72回カンヌ国際映画祭で、韓国映画として初めてパルム・ドールを受けた。審査委員長のイニャリトゥは、審査員の選択は「まったく全会一致」だったと話した。第92回アカデミー賞では、作品賞、監督賞、脚本賞、国際長編映画賞の4部門を受けた。英語以外の映画が作品賞を受けたのは初めてだった。"
+      en: "Parasite won the Palme d’Or at the 72nd Cannes Film Festival, the first for a South Korean film; jury president Alejandro González Iñárritu said the decision was “absolutely unanimous”. At the 92nd Academy Awards it took Best Picture, Best Director, Best Original Screenplay and Best International Feature, the first non-English-language film to win Best Picture."
+    source: https://www.rogerebert.com/cannes/cannes-2019-bong-joon-ho-wins-palme-dor-for-parasite
+  - heading: { ja: ソン・ガンホとの仕事, en: Working with Song Kang-ho }
+    body:
+      ja: "最も長い協力関係は、俳優のソン・ガンホとのもの。最初は『殺人の追憶』で、ソンは頼りない田舎の刑事を演じた。続けて『グエムル 漢江の怪物』『スノーピアサー』『パラサイト』に出ており、ポンの映画のうち4本に出ている。"
+      en: "His best partnership is with the actor Song Kang-ho, who starred in four of Bong’s films. The first was Memories of Murder, where Song played an incompetent rural detective, followed by The Host, Snowpiercer and Parasite."
+    source: https://collider.com/bong-joon-song-kang-ho-movies-ranked/
+  - heading: { ja: 国内の大ヒット, en: Box-office hits at home }
+    body:
+      ja: "『殺人の追憶』は、2003年に、輸入されたハリウッド作品のどれよりも稼いだとされる。2006年の『グエムル』は、公開時点で、韓国で国産・外国作品を通じて最高の興行収入だったと書く資料もある。"
+      en: "Memories of Murder is said to have out-earned all Hollywood imports in 2003, and one source says The Host (2006) was the highest-grossing movie ever released in Korea, foreign or domestic, at the time."
+    source: https://amp.scmp.com/lifestyle/entertainment/article/3014071/ranked-parasite-cannes-festival-winner-and-six-other-films
 films:
   - { year: 2000, title: { ja: ほえる犬は噛まない, en: Barking Dogs Never Bite }, line: null }
   - { year: 2003, title: { ja: 殺人の追憶, en: Memories of Murder }, representative: true, line: null }

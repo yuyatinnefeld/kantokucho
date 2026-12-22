@@ -14,6 +14,43 @@ themes: [communication, relationship, human-nature, memory, desire]
 settings: [urban, rural, interior]
 artistic_identities: [realism, formalism, poetic]
 composers: [ishibashi-eiko]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画への入り口, en: Finding his way into film }
+    body:
+      ja: "1978年に神奈川に生まれた。数年間、商業映画の世界で苦労したあと、東京藝術大学の映画のプログラムに入った。黒沢清が教えていたクラスで、黒沢が開いた脚本コンペに入選している。のちに、大学院生だったころの黒沢清の授業から、大きな影響を受けたと話している。修了制作の『PASSION』（2008）は、東京フィルメックスのコンペに選ばれた。"
+      en: "He was born in Kanagawa in 1978. After floundering for a few years in the commercial film industry, he found a program at the Tokyo University of the Arts, where Kiyoshi Kurosawa taught a class; Hamaguchi won the screenwriting competition Kurosawa staged, and has said Kurosawa was a big influence on him as a graduate student. His graduation project, Passion (2008), was selected to compete at Tokyo Filmex."
+    source: https://www.bfi.org.uk/features/where-begin-with-ryusuke-hamaguchi
+  - heading: { ja: 東北記録映画三部作, en: The Tohoku documentary trilogy }
+    body:
+      ja: "酒井耕とともに、2011年の震災の生存者を訪ねて話を聞き、せんだいメディアテークの活動の一部として、3本のドキュメンタリーを作った。『なみのおと』『なみのこえ』『うたうひと』の「東北記録映画三部作」（2011〜2013）で、3本目は、民俗学者の小野和子が東北の高齢者から昔話を集めるようすを追う。災害と関係のなさそうな昔話を、あえて撮っている。"
+      en: "With Ko Sakai he traveled to interview survivors of the 2011 disaster and, as part of the Sendai Mediatheque’s Center for Remembering 3.11, made three documentaries, the Tohoku Documentary Trilogy (2011–2013): The Sound of Waves, Voices from the Waves and Storytellers. The third follows the folklorist Kazuko Ono as she collects folk tales from elders in the region; unlike the earlier films, those tales seem unrelated to the disaster."
+    source: https://mubi.com/en/notebook/posts/testing-the-waters-the-early-films-of-ryusuke-hamaguchi
+  - heading: { ja: イタリア式本読み, en: The “Italian reading” }
+    body:
+      ja: "撮影の前に、その場面に出る俳優が全員集まり、電話帳を読むように、感情も抑揚も消してセリフを何度も読む。機械的になるまで繰り返し、言葉が体にしみこんだところで現場に入る。本人はこれを、ジャン・ルノワールがミシェル・シモンから学んだ「イタリア式本読み」の自分流だと話している。"
+      en: "Before shooting, every actor in a scene gathers and reads the script aloud as if reading a telephone book, flat and without emotion, again and again until it turns mechanical. Only when the lines have seeped into their bones do they go on set. He describes it as his version of what Jean Renoir learned from Michel Simon and called the “Italian reading”."
+    source: https://seventh-row.com/2021/03/08/wheel-of-fortune-and-fantasy-interview-ryusuke-hamaguchi-on-directing-actors/
+  - heading: { ja: 俳優と時間をかける, en: Time with actors }
+    body:
+      ja: "『ハッピーアワー』（2015）は、神戸で開いた演技のワークショップに集まった、演技経験のない人たちと作った。出演した4人の女性は、ロカルノ国際映画祭で最優秀女優賞をともに受けた。『ドライブ・マイ・カー』では、この本読みの稽古そのものが物語の中に出てくる。"
+      en: "Happy Hour (2015) was made with people who had no acting experience, drawn from an acting workshop in Kobe. Its four female leads shared the Best Actress prize at Locarno. In Drive My Car, this kind of reading rehearsal appears inside the story itself."
+    source: https://seventh-row.com/2021/03/08/wheel-of-fortune-and-fantasy-interview-ryusuke-hamaguchi-on-directing-actors/
+  - heading: { ja: 映画の中の本読み, en: Reading rehearsals on screen }
+    body:
+      ja: "『ドライブ・マイ・カー』（2021）では、主人公の演出家が率いる劇団が、台本を何度も読み合わせる場面が描かれる。日本語、韓国語、中国語、韓国手話の俳優が集まる稽古だ。本人は、日本の現場では稽古の時間があまりなく、実際にも台本を何度も読むのが中心だったと話している。"
+      en: "In Drive My Car (2021), the troupe led by the protagonist, a stage director, is shown reading the script together again and again, in a rehearsal with actors speaking Japanese, Korean, Mandarin and Korean Sign Language. Hamaguchi has said Japanese productions rarely leave much time for rehearsal, and that in practice it was mostly reading the script over and over."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/hamaguchi-ryusuke-drive-my-car
+  - heading: { ja: 『ドライブ・マイ・カー』の受賞, en: The awards for Drive My Car }
+    body:
+      ja: "『ドライブ・マイ・カー』は、村上春樹の短編が原作で、脚本は濱口と大江崇允。カンヌ国際映画祭で脚本賞を受け、日本人の初の受賞者になった。アカデミー賞では4部門にノミネートされ、日本映画として初めて作品賞の候補になり、国際長編映画賞を受けた。"
+      en: "Drive My Car, based on a Haruki Murakami short story and written by Hamaguchi and Takamasa Oe, won Best Screenplay at Cannes, making them the first Japanese recipients of that award. It was nominated for four Academy Awards, the first Japanese film nominated for Best Picture, and won Best International Feature."
+    source: https://newsletter.oscars.org/news/post/drive-my-car-director-ryusuke-hamaguchi-interview-exclusive
+  - heading: { ja: 『悪は存在しない』と石橋英子, en: Evil Does Not Exist and Eiko Ishibashi }
+    body:
+      ja: "『悪は存在しない』は、2023年のヴェネチア国際映画祭で審査員大賞（銀獅子賞にあたる）を受けた。音楽の石橋英子は、『ドライブ・マイ・カー』で知り合った。石橋が、映像を一緒に作らないかと濱口に声をかけたことが、この映画の始まりだった。この映画の、開発に翻弄される住民の視点が、東北三部作に重なるという評もある。"
+      en: "Evil Does Not Exist won the Grand Jury Prize at Venice in 2023. Composer Eiko Ishibashi, whom he had met on Drive My Car, asked whether he was interested in helping put together the visual part, which is how the film began. Critics link its focus on bystanders and victims of development to his Tohoku documentaries."
+    source: https://mubi.com/en/notebook/posts/what-starts-upstream-on-gift-and-evil-does-not-exist
 films:
   - { year: 2008, title: { ja: PASSION, en: Passion }, line: null }
   - { year: 2010, title: { ja: THE DEPTHS, en: The Depths }, line: null }   # 日韓合作。Wikidata で見つけて追加

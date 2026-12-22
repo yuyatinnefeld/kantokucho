@@ -13,6 +13,28 @@ themes: [love, time, memory, communication, youth]
 settings: [coastal, urban]
 artistic_identities: [poetic, formalism]
 composers: [michel-legrand]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ローラ』とナント, en: Lola and Nantes }
+    body:
+      ja: "『ローラ』（1961年、TCMは1960年）は、デミの故郷のナントが舞台で、アヌーク・エーメが、7歳の子の父、ミシェルの帰りを待つ、キャバレーの歌手を演じる。のちの『天使の入江』（1962年とも1963年とも）は、ミシェル・ルグランの甘い音楽にのせて動くような、初期の作品のひとつ。"
+      en: "Lola (1961; TCM says 1960) is set in Demy’s hometown of Nantes and stars Anouk Aimée as a cabaret singer who yearns for the return of Michel, her long-lost love and the father of her seven-year-old child. Bay of Angels (1962 or 1963) belongs to Demy’s early run of films that seemed choreographed to Michel Legrand’s lilting scores."
+    source: https://www.sensesofcinema.com/2010/cteq/lola/
+  - heading: { ja: 『シェルブールの雨傘』, en: The Umbrellas of Cherbourg }
+    body:
+      ja: "『シェルブールの雨傘』は、1963年のルイ・デリュック賞と、1964年のカンヌのパルム・ドールを受けた。せりふがすべて歌で、音楽はミシェル・ルグラン。カトリーヌ・ドヌーヴは20歳で、この映画で国際的なスターになった。アカデミー賞の候補は、5部門とも、外国語映画賞だけとも、資料で食い違う。"
+      en: "The Umbrellas of Cherbourg won the Prix Louis Delluc in 1963 and the Palme d’Or at Cannes in 1964. Its dialogue is entirely sung, with music by Michel Legrand, and Catherine Deneuve, twenty years old, became an international star through it. Sources disagree on the Oscar count, five nominations by one account and only a Foreign Language nomination by another."
+    source: https://www.festival-cannes.com/en/2024/the-umbrellas-of-cherbourg-turn-60/
+  - heading: { ja: 『ロシュフォールの恋人たち』, en: The Young Girls of Rochefort }
+    body:
+      ja: "『ロシュフォールの恋人たち』（1967）では、カトリーヌ・ドヌーヴと、実の姉のフランソワーズ・ドルレアックが、双子を演じ、ジーン・ケリーが共演して、踊りの振り付けもした。ドルレアックは、1967年に、25歳で、自動車事故で亡くなった。"
+      en: "In The Young Girls of Rochefort (1967), Catherine Deneuve and her real-life sister Françoise Dorléac play twins, with Gene Kelly starring opposite them and choreographing the dance sequences. Dorléac died in a car accident in 1967, aged 25."
+    source: https://www.tcm.com/articles/international/1200602/the-young-girls-of-rochefort-1967
+  - heading: { ja: アメリカ、そしてヴァルダ, en: America and Varda }
+    body:
+      ja: "1967年にコロンビア映画と契約を結んで、デミは、ヴァルダとハリウッドへ移った。『モデル・ショップ』（1969）は、興行に失敗した。『ロバと王女』（1970）は、ドヌーヴが出るおとぎ話で、コクトーへのオマージュとされる。ヴァルダが撮った『ジャコ・ド・ナント』（1991）は、デミの子ども時代の映画で、デミは、インタビューで加わったが、公開の少し前、1990年10月に亡くなった。"
+      en: "After landing a contract with Columbia Pictures in 1967, Demy and Varda left for Hollywood, where Model Shop (1969) failed at the box office. Donkey Skin (1970) is a fairy tale starring Deneuve and an homage to Jean Cocteau. Varda directed Jacquot de Nantes (1991), a film about Demy’s childhood to which he contributed interviews, but he died in October 1990, shortly before its release."
+    source: https://www.sensesofcinema.com/2003/great-directors/demy/
 films:
   - { year: 1961, title: { ja: "ローラ", en: "Lola" }, representative: true, line: null }
   - { year: 1963, title: { ja: "天使の入江", en: "Bay of Angels" }, line: null }

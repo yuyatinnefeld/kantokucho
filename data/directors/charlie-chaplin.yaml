@@ -15,6 +15,28 @@ themes: [labor, migration, class, inequality, human-nature]
 settings: [urban, historical]
 artistic_identities: [humanism, social-critical, poetic, expressionism]
 studios: [united-artists]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ミュージックホールの子, en: A music-hall child }
+    body:
+      ja: "1889年にロンドンで、ミュージックホールの芸人の両親のもとに生まれた。父はアルコール依存で、早く家族を捨て、母は精神の病を抱えていた。19歳のころ、フレッド・カーノの劇団と契約し、渡米した（1906年、1908年と、資料によって年が違う）。"
+      en: "He was born in London in 1889 to two music-hall performers; his father, an alcoholic, soon abandoned the family, and his mother suffered from mental illness. At nineteen he signed with Fred Karno’s company, which took him to the United States (the joining date is given as 1906 or 1908, depending on the source)."
+    source: https://ebsco.com/research-starters/history/charles-chaplin
+  - heading: { ja: キーストンと「放浪者」, en: Keystone and the Tramp }
+    body:
+      ja: "1913年9月に、キーストン社から契約を持ちかけられた。マック・セネットは、追いかけと、パイを投げ合うドタバタ喜劇を作る名手だった。「放浪者」の最初の作品は、『ヴェニスの子供自動車競走』（1914年2月7日公開）とも、『メーベルの奇妙な窮地』とも、資料によって異なる。1919年には、ダグラス・フェアバンクス、メアリー・ピックフォード、D・W・グリフィスとユナイテッド・アーティスツを作った。"
+      en: "In September 1913 Keystone offered him a contract; Mack Sennett was adept at slapstick with chases and custard-pie fights. Sources disagree on the Tramp’s debut, Kid Auto Races at Venice (released 7 February 1914) or Mabel’s Strange Predicament. In 1919 he and Douglas Fairbanks, Mary Pickford and D.W. Griffith formed United Artists."
+    source: https://www.tcm.com/articles/featured-actors/59745/charlie-chaplin
+  - heading: { ja: 『独裁者』と国外追放, en: The Great Dictator, and exile }
+    body:
+      ja: "『独裁者』（1940）は、ヒトラーを風刺した作品で、主演男優賞と脚本賞にノミネートされた。政治的な反応は荒れ、英国政府は上映禁止を発表し、1941年には上院の委員会が、戦争宣伝の調査のために彼を召喚した。1952年9月17日、『ライムライト』のロンドン・プレミアに向かう途中、米国の再入国許可が取り消された。"
+      en: "The Great Dictator (1940), his satire of Hitler, earned nominations for Best Actor and Best Original Screenplay. The reception was contentious: the British government announced it would ban the film, and in 1941 a Senate committee investigating war propaganda subpoenaed him. On 17 September 1952, while he was in London to promote Limelight, the US revoked his permit to return."
+    source: https://www.history.com/articles/charlie-chaplin-controversies-exile
+  - heading: { ja: 20年後のオスカー, en: An Oscar twenty years later }
+    body:
+      ja: "20年間アメリカに戻らず、1972年4月10日に、映画芸術への貢献でアカデミー名誉賞を受けるまで戻らなかった。『ライムライト』は、1972年までロサンゼルスで公開されず、受賞対象にならなかった。1973年に、この映画の主題曲で、唯一の競争部門のオスカー（作曲賞）を受けた。晩年には、自作のサイレント映画に、自分で作曲した音楽をつけて再公開した。1975年に、エリザベス女王からナイトに叙された。"
+      en: "He did not return to the US for twenty years, until he was awarded an honorary Oscar on 10 April 1972. Limelight was ineligible in 1953 because it was not released in Los Angeles until 1972, and in 1973 he won his only competitive Oscar, for its score. In later years he reissued his silent films with scores he composed himself. In 1975 he was knighted by Queen Elizabeth II."
+    source: https://nofilmschool.com/charlie-chaplin-limelight
 films:
   - { year: 1921, title: { ja: "キッド", en: "The Kid" }, line: null }
   - { year: 1923, title: { ja: "巴里の女性", en: "A Woman of Paris" }, line: null }

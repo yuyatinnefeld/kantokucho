@@ -12,6 +12,28 @@ genres: [drama, fantasy, mystery]
 themes: [nature, memory, time, death, dream]
 settings: [rural, urban, wilderness]
 artistic_identities: [poetic, surrealism, minimalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 建築から映画へ, en: From architecture to film }
+    body:
+      ja: "コンケン大学で建築を学び、のちに、シカゴ美術館附属美術大学で、映画制作の美術修士号（MFA）を取った。学位の年は、学士が1994年、修士が1997年。シカゴでは、専攻と学校を変えた。『真昼の不思議な物体』（2000）が、最初の長編で、短編の実験から育った、最も控えめな長編とされる。"
+      en: "Apichatpong studied architecture at Khon Kaen University and then earned an MFA in filmmaking from the Art Institute of Chicago, with degrees dated 1994 and 1997; Criterion adds that he switched majors and schools while studying film in Chicago. Mysterious Object at Noon (2000), the most modest of his features, grew out of his short-film experiments."
+    source: https://www.sensesofcinema.com/2018/great-directors/apichatpong-weerasethakul/
+  - heading: { ja: カンヌでの最初の賞, en: First prizes at Cannes }
+    body:
+      ja: "『ブリスフリー・ユアーズ』（2002）は、カンヌの「ある視点」部門の賞を受けた。『トロピカル・マラディ』（2004）は、タイ映画として初めて、主なコンペに選ばれ、審査員賞を（同点で）受けた。"
+      en: "Blissfully Yours (2002) won the Un Certain Regard Prize at Cannes. Tropical Malady (2004), the first Thai film selected for the festival’s main competition, won the Jury Prize, tied."
+    source: https://www.festival-cannes.com/en/p/apichatpong-weerasethakul/
+  - heading: { ja: 『ブンミおじさんの森』, en: Uncle Boonmee }
+    body:
+      ja: "『ブンミおじさんの森』は、2010年のカンヌで、パルム・ドールを受けた。「プリミティブ」という、複数のメディアにまたがる美術企画の一部として作られた。関連する短編『Phantoms of Nabua』（2009）は、1965年に、タイ軍が、ラオス国境近くのナブアの村で、共産主義の共感者を殺した、暴力の出来事を描く。"
+      en: "Uncle Boonmee Who Can Recall His Past Lives won the Palme d’Or at Cannes in 2010. It was made as part of a multi-platform art project called Primitive, and the related short films, including Phantoms of Nabua (2009), dramatize violent events from 1965 in the village of Nabua near the Thai-Lao border, when the Thai army killed numerous communist sympathizers."
+    source: https://www.criterion.com/current/posts/8091-apichatpong-weerasethakul-s-cinema-of-now
+  - heading: { ja: 『光の墓』と『メモリア』, en: Cemetery of Splendour and Memoria }
+    body:
+      ja: "『光の墓』（2015）は、眠り病にかかった兵士のための、一時的な診療所を舞台に、2人の女性のボランティアを中心に描く。『メモリア』（2021）は、コロンビアで撮った、タイの外での初の長編で、ティルダ・スウィントンが出て、カンヌの審査員賞を、ナダヴ・ラピドの『Ahed’s Knee』と分けた。"
+      en: "Cemetery of Splendour (2015) is set around a temporary clinic for soldiers afflicted by a mysterious sleeping sickness and centres on two women volunteers. Memoria (2021), shot in Colombia with Tilda Swinton, was his first feature made outside Thailand and won the Jury Prize at Cannes, tied with Nadav Lapid’s Ahed’s Knee."
+    source: https://www.festival-cannes.com/en/2015/un-certain-regard-cemetery-of-splendour-interview-with-apichatpong-weerasethakul/
 films:
   - { year: 2000, title: { ja: "真昼の不思議な物体", en: "Mysterious Object at Noon" }, line: null }
   - { year: 2002, title: { ja: "ブリスフリー・ユアーズ", en: "Blissfully Yours" }, line: null }

@@ -13,6 +13,38 @@ themes: [human-nature, power, control, obsession, morality]
 settings: [urban, historical, dystopian, war-torn]
 artistic_identities: [formalism, existentialism, minimalism, surrealism]
 studios: [warner, mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 写真家として, en: A photographer first }
+    body:
+      ja: "ルーズベルト大統領が亡くなった翌日、ブロンクスの新聞売り場を撮った写真を、『ルック』誌に25ドルで売った。これがきっかけで専属の写真家になり、約4年間、同誌で働いたあと、映画に移った（写真を売った年齢は16歳とも17歳ともいわれる）。"
+      en: "The day after Franklin D. Roosevelt died, he photographed a newsstand in the Bronx and sold the picture to Look magazine for $25. That led to a staff job as a photographer, which he held for about four years before moving to film (his age at the sale is given as 16 or 17)."
+    source: https://www.sensesofcinema.com/2002/great-directors/kubrick/
+  - heading: { ja: 一点透視の構図, en: One-point perspective }
+    body:
+      ja: "キューブリックの代名詞ともいわれる一点透視の構図は、ルック時代の写真にもすでに見られる。映画の画づくりは、写真家だった時期の延長にあるといわれる。"
+      en: "The one-point perspective often seen as Kubrick’s trademark already appears in some of his early Look photographs. His visual style in film is said to be an extension of his years as a photographer."
+    source: https://nofilmschool.com/2016/11/stanley-kubrick-aesthetic-visual-style
+  - heading: { ja: ろうそくだけで撮る, en: Shooting by candlelight }
+    body:
+      ja: "『バリー・リンドン』（1975）では、電気の照明を避け、屋外は日光、室内はろうそくの光だけで、18世紀の絵画のような画を目指した。使ったのは、NASAのアポロ計画のために作られたカール・ツァイスのPlanar 50mm f/0.7。10本しか作られず、1本はツァイス、6本はNASA、3本がキューブリックに売られた。キューブリックは、ミッチェルBNCカメラにつけるために、マウントを改造した。"
+      en: "On Barry Lyndon (1975) Kubrick avoided electric light, shooting by sunlight outdoors and candlelight indoors to evoke 18th-century paintings. He used the Carl Zeiss Planar 50mm f/0.7, designed for NASA’s Apollo programme. Only ten were made: one kept by Zeiss, six sold to NASA and three to Kubrick, who had to modify the mounts to fit them on a Mitchell BNC camera."
+    source: https://www.zeiss.com/consumer-products/int/home/content/newsroom/news-overview/2022/zeiss-planar-07-50.html
+  - heading: { ja: 『突撃』と『スパルタカス』, en: Paths of Glory and Spartacus }
+    body:
+      ja: "『突撃』（1957）で、初めてカーク・ダグラスと組み、これが出世作になった。『スパルタカス』（1960）では、製作者のダグラスが、最初の監督アンソニー・マンを降ろし、新進のキューブリックを呼んだ。完全な芸術的な自由がなかったのは、この作品だけ。ダグラスとは二度と組まず、和解もしなかった。"
+      en: "Paths of Glory (1957) was his first film with Kirk Douglas and his breakthrough. On Spartacus (1960), producer Douglas fired the original director Anthony Mann and brought in the relative newcomer Kubrick. It was the only film he directed without complete artistic control; he never worked with Douglas again and they never reconciled."
+    source: https://www.yahoo.com/lifestyle/too-sexual-too-violent-too-131938131.html
+  - heading: { ja: イギリスに移る, en: Moving to England }
+    body:
+      ja: "『スパルタカス』は、撮影が始まって2週間ほどで、アンソニー・マンに代わって監督を引き受けた作品で、のちに本人は距離を置いた。『ロリータ』以降、すべての作品をイギリスで撮り、のちにその国を拠点にした。アメリカの検閲を避けるためだった、とTCMは書いている。"
+      en: "Spartacus was a film he took over from Anthony Mann about two weeks into shooting, and he later disowned it. From Lolita onward all his films were made in the UK, which eventually became his home; TCM says they shot in England to escape the scrutiny of American censors."
+    source: https://www.tcm.com/articles/60233/completely-kubrick
+  - heading: { ja: 『シャイニング』のステディカムと、遺作, en: The Shining’s Steadicam, and his last film }
+    body:
+      ja: "『シャイニング』（1980）では、ステディカムの発明者ギャレット・ブラウンを呼び、ロンドン郊外のスタジオで撮らせた。撮影のジョン・オールコットとともに、カメラを床すれすれに置く特別な仕様をつくり、ダニーが三輪車で走る場面は、この低い位置の移動に頼っている。遺作の『アイズ ワイド シャット』は、アルトゥル・シュニッツラーの1926年の中編『夢小説』が原作で、キューブリックは数十年にわたって映画にしたいと考えていた。完成の数週間後に、70歳で亡くなった。"
+      en: "For The Shining (1980) Kubrick flew in Steadicam inventor Garrett Brown to shoot on a soundstage outside London; with cinematographer John Alcott they devised a special version of the Steadicam that put the camera just above floor level, which the tracking shots of Danny on his tricycle depend on. His last film, Eyes Wide Shut, is based on Arthur Schnitzler’s 1926 novella Traumnovelle, which he had wanted to adapt for decades. He died a few weeks after finishing it, aged 70."
+    source: https://www.criterion.com/films/34534-eyes-wide-shut
 films:
   - { year: 1953, title: { ja: "恐怖と欲望", en: "Fear and Desire" }, line: null }
   - { year: 1955, title: { ja: "非情の罠", en: "Killer's Kiss" }, line: null }

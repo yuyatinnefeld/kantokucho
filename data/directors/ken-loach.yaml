@@ -15,6 +15,28 @@ settings: [urban, rural, historical]
 artistic_identities: [realism, social-critical, humanism]
 composers: [george-fenton]
 studios: [film4]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 弁護士の勉強からBBCへ, en: From law to the BBC }
+    body:
+      ja: "キング・エドワード6世文法学校を出て、オックスフォード大学のセント・ピーターズ・ホールで法律を学んだ。1963年に、BBCにテレビの演出家として採用された。"
+      en: "Loach attended King Edward VI Grammar School and went on to study law at St. Peter’s Hall, Oxford. He was then recruited by the BBC in 1963 as a television director."
+    source: https://www.bfi.org.uk/features/where-to-begin-ken-loach
+  - heading: { ja: 『キャシー・カム・ホーム』, en: Cathy Come Home }
+    body:
+      ja: "ローチとトニー・ガーネットは、ネル・ダンの小説をテレビ化した『Up the Junction』（1965）で、広く知られるようになった。『キャシー・カム・ホーム』（1966）は、BBCの『ウェンズデー・プレイ』の1本で、放送の夜に、600万人が見た。脚本のジェレミー・サンドフォードと、実際の事例から作った。1975年の『希望の日々』は、BBCの4部作で、脚本はジム・アレン。"
+      en: "Loach and Tony Garnett first gained widespread recognition for Up the Junction (1965), a TV adaptation of Nell Dunn’s work. Cathy Come Home (1966), one of the BBC’s The Wednesday Play episodes, was seen by six million viewers on its broadcast night; writer Jeremy Sandford and Loach shaped it from real case histories. Days of Hope (1975) was a four-part BBC film written by Jim Allen."
+    source: https://www.tcm.com/articles/194378/cathy-come-home
+  - heading: { ja: 『ケス』, en: Kes }
+    body:
+      ja: "『ケス』は、バリー・ハインズの1968年の小説『A Kestrel for a Knave』を、ハインズ、ローチ、ガーネットが脚色した。公開は1969年（1970年とする資料もある）。"
+      en: "Kes was adapted by Barry Hines, Loach and Garnett from Hines’s 1968 novel A Kestrel for a Knave. It is dated 1969, though one source says 1970."
+    source: https://www.criterion.com/current/posts/1822-kes-winged-hope
+  - heading: { ja: パルム・ドールを2度, en: Two Palmes d’Or }
+    body:
+      ja: "『麦の穂をゆらす風』（2006）と『私、ダニエル・ブレイク』（2016）で、カンヌのパルム・ドールを2度受けた。どちらの脚本も、ポール・ラヴァーティで、ラヴァーティは、製作のレベッカ・オブライエンと、約30年、ローチと組んでいる。ローチは、長編映画から退くと何度か言いながら、撤回してきた。2023年のカンヌに、『The Old Oak』が出た。"
+      en: "Loach won the Palme d’Or twice, for The Wind That Shakes the Barley (2006) and I, Daniel Blake (2016), both written by Paul Laverty, who has worked with Loach and producer Rebecca O’Brien for about 30 years. Loach has more than once announced his likely retirement from features and then changed his mind; The Old Oak (2023) was shown at Cannes."
+    source: https://www.festival-cannes.com/en/p/ken-loach/
 films:
   - { year: 1967, title: { ja: "夜空に星のあるように", en: "Poor Cow" }, line: null }
   - { year: 1969, title: { ja: "ケス", en: "Kes" }, representative: true, line: null }

@@ -14,6 +14,28 @@ settings: [urban, historical, interior]
 artistic_identities: [expressionism, surrealism, formalism, existentialism, realism]
 composers: [alexandre-desplat]
 studios: [paramount]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 戦時の子ども, en: A wartime childhood }
+    body:
+      ja: "1939年のドイツの侵攻のあと、ポランスキーの一家は、クラクフのゲットーに移された。母は、アウシュヴィッツで殺され、父は、収容所を生き延びた。少年は、ゲットーが解体される少し前に、脱出し、田舎をさまよって、カトリックの家族にかくまわれた。"
+      en: "After the German invasion in 1939 Polanski’s family was moved into the Kraków ghetto; his mother was murdered at Auschwitz while his father survived a camp. The boy escaped the ghetto shortly before its liquidation and roamed the countryside, relying on Catholic families who sheltered him."
+    source: https://www.sensesofcinema.com/2015/great-directors/roman-polanski-2/
+  - heading: { ja: ウッチと『水の中のナイフ』, en: Łódź and Knife in the Water }
+    body:
+      ja: "ウッチの国立映画学校で、美術史と写真を学び、短編を数本撮った。卒業の論文を出さなかったので、公式には卒業していない。最初の長編『水の中のナイフ』（1962）は、同級のイェジー・スコリモフスキが、脚本を共作した。ポランスキーは、一躍、映画祭の有名人になり、アカデミー外国語映画賞にノミネートされた。『反撥』は、初めての英語の映画で、カトリーヌ・ドヌーヴが主演した。"
+      en: "He was admitted to the national film school in Łódź, where he studied art history and photography and completed several short films, but never officially graduated because he had not submitted the required thesis. His fellow student Jerzy Skolimowski co-wrote Knife in the Water (1962), his first feature, which made him an overnight festival celebrity and earned an Oscar nomination for Best Foreign Language Film. Repulsion was his first English-language film, starring Catherine Deneuve."
+    source: https://www.sensesofcinema.com/2015/great-directors/roman-polanski-2/
+  - heading: { ja: 『ローズマリーの赤ちゃん』と『チャイナタウン』, en: Rosemary’s Baby and Chinatown }
+    body:
+      ja: "『ローズマリーの赤ちゃん』（1968）は、アイラ・レヴィンのベストセラーの脚色で、ポランスキーのハリウッドでの、最も人気のあった成功になった。『チャイナタウン』（1974）の脚本は、ロバート・タウンで、プロデューサーのロバート・エヴァンスが、1973年に買った。アカデミー賞に11部門でノミネートされ、受賞は、タウンの脚本賞だけだった。"
+      en: "Rosemary’s Baby (1968), adapted from Ira Levin’s bestseller, was Polanski’s most popular Hollywood success. The screenplay of Chinatown (1974) was by Robert Towne, which Robert Evans bought in 1973; the film was nominated for 11 of the major Oscars but won just one, for Towne’s original screenplay."
+    source: https://www.tcm.com/articles/afi-top-100/28063/chinatown-1974
+  - heading: { ja: 1978年のあと, en: After 1978 }
+    body:
+      ja: "1978年、ポランスキーは、未成年との不法な性的関係の罪を認めたあと、裁判官が司法取引を無視して、50年の刑を言い渡すと見られたため、アメリカを去った。フランス国籍で、パリに移った。『戦場のピアニスト』（2002）で、アカデミー監督賞を受けたが、アメリカの司法から逃れたまま、授賞式には出なかった。"
+      en: "In 1978, having pled guilty to unlawful sexual intercourse with a minor, Polanski fled the United States when it became clear that the judge was going to ignore the plea bargain and sentence him to fifty years; as a French citizen, he settled in Paris. He won the Best Director Oscar for The Pianist (2002), still a fugitive from American justice, and did not attend the ceremony."
+    source: https://www.rogerebert.com/scanners/roman-polanski-art-trumps-life
 films:
   - { year: 1962, title: { ja: "水の中のナイフ", en: "Knife in the Water" }, representative: true, line: null }
   - { year: 1965, title: { ja: "反撥", en: "Repulsion" }, line: null }

@@ -12,6 +12,23 @@ born: 1939
 died: 1981
 line: "飢えの美学で、ブラジルの荒野を撮る"
 line_en: "Filming the Brazilian wilderness with an aesthetic of hunger"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 「飢えの美学」, en: The Aesthetics of Hunger }
+    body:
+      ja: "1965年1月、ジェノヴァのラテンアメリカ映画の上映会で、「飢えの美学」を発表した。この文は、シネマ・ノーヴォの美学と政治の土台を整え、ヨーロッパの父権的な態度を批判した。飢えが日常の人々は、飢えを生む社会の仕組みの暴力を受けている、というのが主張の核だった。ロシャは、ネルソン・ペレイラ・ドス・サントスの『リオ40度』（1955）を、シネマ・ノーヴォの「受精点」と呼んだ。"
+      en: "Rocha presented the manifesto Aesthetics of Hunger in January 1965 at the Review of Latin American Cinema in Genoa; the text formalizes the aesthetic and political foundations of Cinema Novo and criticizes European paternalism, its core argument being that people for whom hunger is a normal condition are suffering the violence of the social system that makes them go hungry. He called Nelson Pereira dos Santos’s Rio, 40 graus (1955) the ‘fertilisation point of the Cinema Novo’."
+    source: https://www.sensesofcinema.com/2005/great-directors/rocha/
+  - heading: { ja: カンヌでの作品, en: Films at Cannes }
+    body:
+      ja: "『黒い神と白い悪魔』は、1964年のカンヌのコンペに出て、国際的な評価を得た。受けた賞は、国際批評家賞とも、パルム・ドールを逃したとも書かれる。『大地の城』（1967）は、スペインの批評家のブニュエル賞と国際批評家連盟賞を受けた。『アントニオ・ダス・モルテス』は、1969年のカンヌで、監督賞を受け、ロシャは、審査員長ルキノ・ヴィスコンティの尽力のおかげと話している。"
+      en: "Black God, White Devil was in competition at Cannes in 1964 and launched his international reputation; one Cannes page says it won the International Critics’ Prize, another that it would not win the Palme d’Or. Entranced Earth (1967) won the Luis Buñuel Award from a group of Spanish critics and the FIPRESCI prize. Antônio das Mortes won Best Director at Cannes in 1969, which Glauber attributed to the efforts of jury president Luchino Visconti."
+    source: https://www.festival-cannes.com/en/2022/1964-glauber-rocha-shook-up-cannes-with-the-black-god-white-devil/
+  - heading: { ja: 亡命とその後, en: Exile and after }
+    body:
+      ja: "亡命は1971年に始まった。キューバでの亡命は1971〜72年。イタリアでは1970〜76年とする記録もある。『七つの頭のライオン』（1971）は、ブラザヴィルで撮った植民地主義の寓話で、亡命中の最初の映画だった。『大地の時代』（1980）も、フィルモグラフィーに入る。1981年に亡くなり、母のドナ・ルシアが、作品を守るため、リオに「テンポ・グラウベル」を作った。"
+      en: "Rocha’s exile began in 1971, in Cuba from 1971 to 1972, and one documentary places him in Italy between 1970 and 1976. The Lion Has Seven Heads (1971), an allegory of colonialism shot in Brazzaville, was his first film made in exile, and The Age of the Earth (1980) is also in his filmography. After his death in 1981 his mother Dona Lúcia set up Tempo Glauber in Rio de Janeiro to preserve his work."
+    source: https://mubi.com/en/us/films/history-of-brazil
 films:
   - { year: 1962, title: { ja: "Barravento", en: "Barravento" }, line: null }
   - { year: 1964, title: { ja: "黒い神と白い悪魔", en: "Black God, White Devil" }, representative: true, line: null }

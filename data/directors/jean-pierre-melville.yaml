@@ -13,6 +13,28 @@ genres: [crime, thriller, drama, war]
 themes: [morality, honor, identity, fate]
 settings: [urban, historical, war-torn]
 artistic_identities: [minimalism, formalism, existentialism, realism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: メルヴィルという名, en: The name Melville }
+    body:
+      ja: "本名はジャン＝ピエール・グランバック。1917年にパリで、アルザスのユダヤ系の家に生まれた。名は、ハーマン・メルヴィルから取り、小説『ピエール』が元といわれる。戦後も、軍の勲章をこの名で受けたため、使いつづけたとする資料もある。"
+      en: "Melville was born Jean-Pierre Grumbach in Paris in 1917 to a Jewish Alsatian family and took his name from Herman Melville, whose novel Pierre is often cited as the inspiration; some sources say he kept the name after the war because he received his military decoration under it."
+    source: https://www.sensesofcinema.com/2002/great-directors/melville/
+  - heading: { ja: レジスタンスと自由フランス, en: Resistance and the Free French }
+    body:
+      ja: "1940年の占領のあと、ド・ゴール派のレジスタンスに加わった。1943年に、北アフリカで自由フランス軍に入り、1944年には、イタリアとフランスの解放の戦いに加わった。フォルカー・シュレンドルフは、レジスタンスとのつながりに疑問を示したが、自由フランス軍の従軍は、疑われていない。"
+      en: "He joined the Gaullist Resistance after the 1940 occupation, joined the Free French in North Africa in 1943 and fought in the Italian and French liberation campaigns in 1944. Volker Schlöndorff has questioned his Resistance connection, though his Free French service is undisputed."
+    source: https://www.criterion.com/current/posts/6608-jean-pierre-melville-my-father-in-the-art
+  - heading: { ja: 『海の沈黙』と自分の撮影所, en: Le Silence de la mer and his own studio }
+    body:
+      ja: "最初の長編『海の沈黙』（1949）は、ヴェルコールの1942年の地下出版の小説が原作。ヴェルコールが権利を渡さなかったので、メルヴィルは、ヴェルコールが選ぶレジスタンスの人々の審査団に、完成した映画を見せ、落とされたらネガを捨てる、と約束した。映画はヴェルコールの気に入った。撮影は1947年。助監督の職を断られたあと、自分の製作の場、ジェネール撮影所を作った（1946年とも1947年とも）。コクトーは、『海の沈黙』を見て、『恐るべき子供たち』をメルヴィルに任せたとされる。"
+      en: "His first feature, Le silence de la mer (1949), was adapted from Vercors’s 1942 underground novel. Vercors refused the rights, so Melville agreed to let a jury of Resistance figures chosen by Vercors judge the finished film, and to destroy the negative if they rejected it; Vercors liked the result. It was shot in 1947. After being denied a job as an assistant director he set up his own production facility, Studio Jenner (1946 or 1947 by different accounts). Criterion says Jean Cocteau hired him to direct Les enfants terribles after seeing it."
+    source: https://www.criterion.com/current/posts/3542-le-silence-de-la-mer-stranger-in-the-house
+  - heading: { ja: アメリカの犯罪映画への愛, en: A love of American crime films }
+    body:
+      ja: "メルヴィルは、アメリカの映画、とくにギャング映画と、フランスが「フィルム・ノワール」と呼んだ宿命的なジャンルを愛した。『賭博師ボブ』（1955年とも1956年とも）は、『アスファルト・ジャングル』への、気楽なオマージュで、『サムライ』（1967）の筋は、『拳銃貸します』に着想を得ている。『影の軍隊』（1969）と『仁義』（1970）、『リスボン特急』（1972）のあと、1973年に亡くなった。"
+      en: "Melville loved American movies, particularly gangster movies and the fatalistic genre the French christened film noir. Bob le flambeur (1955 or 1956) is a friendly, relaxed homage to The Asphalt Jungle, and the plot of Le samouraï (1967) is inspired by that of This Gun for Hire. After Army of Shadows (1969), Le cercle rouge (1970) and Un flic (1972) he died in 1973."
+    source: https://www.rogerebert.com/features/retrospective-jean-pierre-melville-and-the-cinematic-hitman
 films:
   - { year: 1947, title: { ja: "海の沈黙", en: "Le Silence de la mer" }, line: null }
   - { year: 1950, title: { ja: "恐るべき子供たち", en: "Les Enfants terribles" }, line: null }

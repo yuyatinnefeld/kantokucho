@@ -13,6 +13,28 @@ artistic_identities: [realism, existentialism, social-critical]
 line_en: "Searching for a secret sun in a hopeless reality"
 genres: [drama, mystery, social]
 themes: [class, guilt, desire, memory, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1954年7月4日、韓国の大邱（テグ）に生まれた。慶北大学で国語（韓国文学）を学んだ。演劇の仕事は20代ではじまり、教師と演出家を、ときどき行き来した。"
+      en: "He was born in Daegu, South Korea, on 4 July 1954 and studied Korean literature at Kyungpook National University. His theater career began in his twenties, and he moved between teaching and directing plays."
+    source: https://www.sensesofcinema.com/2014/great-directors/lee-chang-dong/
+  - heading: { ja: 小説家から映画へ, en: From novelist to filmmaker }
+    body:
+      ja: "高校の教師、演出家、短編小説の書き手、新聞のコラムニストを、行ったり来たりしながら過ごした。最初の小説『チョンリ』は1983年に出ている。映画の監督としての初作品は『グリーンフィッシュ』（1997）。小説家としての出発が作風につながっているとはよくいわれるが、本人の発言としては確かめられていない。"
+      en: "He moved between work as a high-school teacher, theater director, short-story writer and newspaper columnist. His first novel, Chonri, was published in 1983. His first film as director was Green Fish (1997). It is often said that his start as a novelist shaped his style, but this is not confirmed as his own statement."
+    source: https://www.sensesofcinema.com/2014/great-directors/lee-chang-dong/
+  - heading: { ja: 文化観光部長官, en: Minister of Culture }
+    body:
+      ja: "2003年、盧武鉉（ノ・ムヒョン）大統領に請われて文化観光部の長官に就いた。映画人が文化行政の最高の職についたのは初めてと報じられた。映画の国内上映を義務づけるスクリーン・クォータ制度の擁護者としても知られ、2004年の内閣改造で後任に代わった。任期は2003〜04年とする資料が多いが、カンヌの紹介は2002〜04年としている。"
+      en: "In 2003 he was appointed Minister of Culture and Tourism by the new president, Roh Moo-hyun, and was reported to be the first filmmaker in the highest post in the cultural sector. He was a staunch defender of the Screen Quota System and was replaced in a 2004 cabinet reshuffle. Most sources give his term as 2003–04, while the Cannes profile says 2002–04."
+    source: https://www.screendaily.com/film-maker-appointed-as-south-koreas-minister-of-culture/4012562.article
+  - heading: { ja: 賞と代表作, en: Awards and landmark films }
+    body:
+      ja: "『オアシス』は2002年のヴェネツィア国際映画祭のコンペに出て、監督賞を受けた。『ポエトリー』は2010年のカンヌで脚本賞。『バーニング』は、村上春樹の短編「納屋を焼く」が原作で、オ・ジョンミと共同で脚本を書き、2018年のカンヌのコンペで上映された。"
+      en: "Oasis premiered in competition at the 2002 Venice Film Festival and won the Best Director award. Poetry won Best Screenplay at Cannes in 2010. Burning, adapted from Haruki Murakami’s short story Barn Burning and co-written with Oh Jung-mi, screened in competition at Cannes in 2018."
+    source: https://www.festival-cannes.com/en/p/chang-dong-lee/
 films:
   - { year: 1997, title: { ja: グリーンフィッシュ, en: Green Fish }, line: null }
   - { year: 1999, title: { ja: ペパーミント・キャンディー, en: Peppermint Candy }, line: null }

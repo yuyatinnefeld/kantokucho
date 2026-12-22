@@ -13,6 +13,23 @@ died: null
 line: "血と愛と信仰を、叫びながら一気に撮る"
 line_en: "Blood, love and faith, shot in one screaming rush"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 詩と自主映画, en: Poems and independent films }
+    body:
+      ja: "『I Am Sono Sion!』（1985）は、誕生日の数日前を撮った映画で、園子温が詩を読み、友人たちと過ごす。初期の作品には、『Love Songs』（1984）、『Girls Dorm Against Boys Dorm』（1988）、『自転車吐息』（1989年とも1990年とも）が並ぶ。"
+      en: "I Am Sono Sion! (1985) is described as a film in which Sono reads a few poems and spends time with friends a few days before his birthday. Love Songs (1984), Girls Dorm Against Boys Dorm (1988) and Bicycle Sighs (1989 or 1990) are among his early films."
+    source: https://mubi.com/fr/us/films/i-am-sono-sion
+  - heading: { ja: 『愛のむきだし』と『ヒミズ』, en: Love Exposure and Himizu }
+    body:
+      ja: "『愛のむきだし』は、ベルリン映画祭で、カリガリ映画賞と、フォーラム部門の国際批評家連盟賞を受けた。『ヒミズ』は、2011年のヴェネツィアで、主演の染谷将太と二階堂ふみが、マルチェロ・マストロヤンニ賞（新人俳優賞）を受けた。"
+      en: "Love Exposure won both the Caligari Film Award and the Forum FIPRESCI Prize at the Berlinale, where it had its international premiere. At the 2011 Venice Film Festival, Shota Sometani and Fumi Nikaido won the Marcello Mastroianni Award for Best Young Actor for Sono’s Himizu."
+    source: https://mubi.com/en/notebook/posts/upskirts-for-christ-a-discussion-about-love-exposure
+  - heading: { ja: 作風の幅と空白, en: Range and a long absence }
+    body:
+      ja: "『奇妙なサーカス』（2005）をはじめ、作風は、作品ごとに大きく変わる。病気のために、表に出ない時期が長くあり、2020年の『エッシャー通りの赤いポスト』は、その空白のあとの作品と、BFIは書く。"
+      en: "His style is described as all over the map, from Strange Circus (2005) to later films. Red Post on Escher Street (2020) is described by the BFI as a return after a relatively long absence from the limelight due to health issues."
+    source: https://www.bfi.org.uk/sight-and-sound/japan-national-tourism-organization/eight-visions-japan-on-screen-2021
 films:
   - { year: 2001, title: { ja: 自殺サークル, en: Suicide Club }, line: null }
   - { year: 2005, title: { ja: 奇妙なサーカス, en: Strange Circus }, line: null }

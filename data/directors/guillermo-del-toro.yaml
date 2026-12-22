@@ -14,6 +14,28 @@ line: "怪物の側に立って、はぐれ者を抱きしめる"
 line_en: "Standing with the monster and embracing the outcasts"
 composers: [alexandre-desplat]
 studios: [searchlight, legendary]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: グアダラハラの子ども, en: A childhood in Guadalajara }
+    body:
+      ja: "メキシコのグアダラハラで生まれ育ち、敬虔なカトリックの祖母と、長い時間を過ごした。祖母は、本人に悪魔祓いを2度したという。街に特殊効果をしてくれる人がいなかったので、独学で身につけ、アカデミー賞のメイクアップ・アーティスト、ディック・スミスに学んだ。"
+      en: "Del Toro was born and raised in Guadalajara, Jalisco, and spent long stretches of time with his devout Catholic grandmother, who by his account exorcised him twice. Because there was no one in Guadalajara to do special effects for him, he taught himself and studied under the Academy Award-winning makeup artist Dick Smith."
+    source: https://www.criterion.com/current/posts/1679
+  - heading: { ja: 『クロノス』, en: Cronos }
+    body:
+      ja: "『クロノス』（1993）は、デル・トロの脚本、監督で、カンヌで受けた賞が、カンヌの公式は批評家週間の賞、クライテリオンは国際批評家賞、センシズ・オブ・シネマは金のカメラ、と食い違う。"
+      en: "Cronos (1993), which he wrote and directed, won an award at Cannes, but sources differ: the Festival de Cannes says the Semaine de la Critique prize, Criterion the International Critics’ Award, and Senses of Cinema the Golden Camera."
+    source: https://www.festival-cannes.com/en/p/guillermo-del-toro/
+  - heading: { ja: 『パンズ・ラビリンス』, en: Pan’s Labyrinth }
+    body:
+      ja: "『パンズ・ラビリンス』（2006）は、アカデミー賞の撮影賞、メイクアップ賞、美術賞の3部門を受けた。デル・トロの最初のオスカー・ノミネートは、この映画の脚本（オリジナル脚本賞）だった。"
+      en: "Pan’s Labyrinth (2006) took home three Academy Awards, for cinematography, makeup and art direction, and earned del Toro his first Oscar nomination, for Best Original Screenplay."
+    source: https://www.oscars.org/collection-highlights/guillermo-del-toro
+  - heading: { ja: 『フランケンシュタイン』, en: Frankenstein }
+    body:
+      ja: "メアリー・シェリーの小説の映画化『フランケンシュタイン』（2025）は、第82回ヴェネツィア国際映画祭のコンペで世界初上映された。アカデミー賞に9部門でノミネートされ、作品賞と脚色賞も含まれる。受賞は、美術、衣装デザイン、メイクアップ＆ヘアスタイリングの3部門。『ピノッキオ』（2022）は、初めてのストップモーションで、第95回の長編アニメーション賞の候補になった。"
+      en: "Del Toro’s adaptation of Mary Shelley’s novel, Frankenstein (2025), had its world premiere in competition at the 82nd Venice International Film Festival. It received nine Oscar nominations, including Best Picture and Best Adapted Screenplay, and won three, for production design, costume design, and makeup and hairstyling. Pinocchio (2022), his first stop-motion animation, was up for Best Animated Feature at the 95th Oscars."
+    source: https://www.labiennale.org/en/news/frankenstein-guillermo-del-toro-wins-three-academy-awards
 films:
   - { year: 1992, title: { ja: "クロノス", en: "Cronos" }, line: null }
   - { year: 1997, title: { ja: "ミミック", en: "Mimic" }, line: null }

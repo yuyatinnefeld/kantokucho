@@ -13,6 +13,28 @@ died: null
 line: "真っ赤なインテリアで、母と女たちの涙を歌わせる"
 line_en: "Making mothers' and women's tears sing in bright red interiors"
 composers: [alberto-iglesias]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 電話会社で働きながら, en: Working at the phone company }
+    body:
+      ja: "スペインの電話会社テレフォニカで、10年以上、事務員として働いた。自分の企画のために、ときどき無給の休みをとったという。1970年代の終わりのマドリードで、のちに「ラ・モビーダ」と呼ばれる、オルタナティブな文化の動きの中心にいた。"
+      en: "He worked as a clerk at the Spanish telephone company Telefónica for more than a decade, taking occasional unpaid leave for his own projects. In late-1970s Madrid he became the leading figure in the alternative cultural scene later known as La Movida."
+    source: https://www.sensesofcinema.com/2006/great-directors/almodovar/
+  - heading: { ja: 『ペピ、ルシ、ボンとその他大勢の娘たち』と、エル・デセオ, en: Pepi, Luci, Bom, and El Deseo }
+    body:
+      ja: "最初の長編は1980年の『ペピ、ルシ、ボンとその他大勢の娘たち』で、撮影に18か月かかり、完成前に、電話会社の仕事に戻らなければならなかった。1986年に、弟のアグスティンと製作会社エル・デセオを作り、最初の作品が『欲望の法則』（1987）だった。"
+      en: "His first feature, Pepi, Luci, Bom and Other Girls on the Heap (1980), took 18 months to shoot, and he had to go back to his telephone job before it was finished. In 1986 he founded the production company El Deseo with his brother Agustín; its first project, Law of Desire, came out in 1987."
+    source: https://mubi.com/en/notebook/posts/pleasure-principle-the-early-films-of-pedro-almodovar
+  - heading: { ja: オスカーとカンヌ, en: Oscars and Cannes }
+    body:
+      ja: "『神経衰弱ぎりぎりの女たち』は、アカデミー賞の外国語映画賞にノミネートされた。『トーク・トゥ・ハー』で、アカデミー賞の脚本賞を受けた。『ボルベール〈帰郷〉』（2006）は、カンヌ国際映画祭で、脚本賞と、出演者の女優賞を同時に受けた。『ペイン・アンド・グローリー』（2019）では、アントニオ・バンデラスが男優賞を受けた。"
+      en: "Women on the Verge of a Nervous Breakdown was nominated for the Oscar for Best Foreign Language Film, and Talk to Her won him the Oscar for Best Original Screenplay. Volver (2006) won Best Screenplay and a shared Best Actress prize for its cast at Cannes, and Antonio Banderas won Best Actor there for Pain and Glory (2019)."
+    source: https://www.festival-cannes.com/en/p/pedro-almodovar/
+  - heading: { ja: ヴェネツィアの金獅子賞, en: The Golden Lion }
+    body:
+      ja: "2024年に、『ザ・ルーム・ネクスト・ドア』（ティルダ・スウィントン、ジュリアン・ムーア主演）で、第81回ヴェネツィア国際映画祭の金獅子賞を受けた。2021年の『パラレル・マザーズ』は、金獅子賞にノミネートされたが、受賞しなかった。"
+      en: "In 2024 The Room Next Door, starring Tilda Swinton and Julianne Moore, won the Golden Lion at the 81st Venice Film Festival. Parallel Mothers (2021) had been nominated for the Golden Lion but did not win."
+    source: https://www.screendaily.com/news/pedro-almodovars-the-room-next-door-wins-golden-lion-at-venice-film-festival/5196994.article
 films:
   - { year: 1980, title: { ja: "ペピ、ルシ、ボンとその他大勢の娘たち", en: "Pepi, Luci, Bom" }, line: null }
   - { year: 1982, title: { ja: "セクシリア", en: "Labyrinth of Passion" }, line: null }

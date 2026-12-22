@@ -13,6 +13,38 @@ genres: [drama, romance, comedy, fantasy]
 themes: [religion, morality, identity, death, relationship]
 settings: [rural, coastal, historical, interior]
 artistic_identities: [existentialism, humanism, minimalism, expressionism, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 牧師館の子ども, en: A pastor’s son }
+    body:
+      ja: "1918年7月14日にウプサラで生まれた。父エリックはルター派の牧師で、のちにスウェーデン国王付きの司祭になった。敬虔で厳しい家で、ベルイマンは、子どものころ、戸棚に閉じこめられる罰を受けたと話している。幼いころから映画に逃げ場を見つけ、クリスマスの箱に映写機があると、形と重さで気づいたという。人形劇の舞台もつくり、1940年には、両親と決別して学校をやめ、芸術の道に進んだ。"
+      en: "He was born in Uppsala on 14 July 1918. His father, Erik, was a Lutheran minister who later became chaplain to the King of Sweden. In the devout, strict household he was, by his own account, punished by being locked in a cupboard. He found escape in cinema from early childhood, recalling that he knew from its shape and weight that a Christmas parcel held a film projector, and he built a puppet theater. In 1940 he broke with his parents and left school to pursue his artistic ambitions."
+    source: https://www.tcm.com/articles/featured-directors/60367/ingmar-bergman-bio
+  - heading: { ja: フォーロ島に住む, en: Settling on Fårö }
+    body:
+      ja: "1960年、『鏡の中にあるごとく』の撮影地を探していて、バルト海のフォーロ島の荒々しい北欧らしさに惹かれ、そこに住むと決めた。1961年以降の作品の多くが、この島で撮られた。2007年に亡くなったのも、フォーロの自宅だった。"
+      en: "In 1960 he went looking for a location for Through a Glass Darkly, was drawn to the rough Nordic austerity of the island of Fårö and decided to live there. Many of his films from 1961 onward were shot there, and he died at his home on Fårö in 2007."
+    source: https://www.ingmarbergman.se/en/ingmar-bergman-filmmaker
+  - heading: { ja: ニクヴィストと顔のクローズアップ, en: Nykvist and the close-up }
+    body:
+      ja: "1961年から、撮影のスヴェン・ニクヴィストが、グンナー・フィッシェルに代わって組むようになった。ニクヴィストと撮った『冬の光』『沈黙』などは、クローズアップ、親密な会話、言葉のない場面で組み立てられた。『仮面／ペルソナ』（1966）には、ビビ・アンデルソンとリヴ・ウルマンが出ている。ベルイマンが最も重要だと考えた作品のひとつだ。"
+      en: "From 1961 Sven Nykvist replaced Gunnar Fischer as his cinematographer. The films they made together, such as Winter Light and The Silence, were built on close-ups, intimate conversations and wordless sequences. Persona (1966) starred Bibi Andersson and Liv Ullmann and is one of the films Bergman considered most important."
+    source: https://snl.no/Ingmar_Bergman
+  - heading: { ja: 舞台の演出家として, en: On the stage }
+    body:
+      ja: "映画と並行して、ストックホルムの王立劇場（ドラマテン）を中心に舞台を演出した。最初の演目は1951年、最後は2002年。1963年から1966年には、王立劇場の責任者もつとめた。ミュンヘンのレジデンツ劇場でも、演出の責任者の時期があった。"
+      en: "Alongside film he directed for the stage, centred on Stockholm’s Royal Dramatic Theatre (Dramaten): his first play there in 1951, his last in 2002. He headed the theatre from 1963 to 1966 and also served as leading director of the Residenztheater in Munich."
+    source: https://www.ingmarbergman.se/en/node/74
+  - heading: { ja: 常連の俳優たち, en: A repertory company }
+    body:
+      ja: "自分の劇団のような顔ぶれが、映画にも舞台にも出た。ハリエット・アンデルソン、ビビ・アンデルソン、リヴ・ウルマン、グンナール・ビョルンストランド、エルランド・ヨセフソン、イングリッド・チューリン、グンネル・リンドブロム、マックス・フォン・シドー。"
+      en: "A company of actors appeared in his films and on stage: Harriet Andersson, Bibi Andersson, Liv Ullmann, Gunnar Björnstrand, Erland Josephson, Ingrid Thulin, Gunnel Lindblom and Max von Sydow."
+    source: https://www.ingmarbergman.se/en/node/74
+  - heading: { ja: 映画から、舞台から引退, en: Retiring from film, then theatre }
+    body:
+      ja: "映画からは、『ファニーとアレクサンデル』を撮ったあとに引退したと自称した。舞台からは、2002年に『幽霊』を演出したあと「これで終わりだ」と話し、2004年に引退を決めたと、スウェーデンの新聞が伝えた。2007年7月30日に、フォーロ島で亡くなった。"
+      en: "He declared a retirement from cinema after Fanny and Alexander. A July 2004 report in Dagens Nyheter said he had decided to retire from the theatre, saying after his 2002 staging of Ghosts, “this must be it”. He died on Fårö on 30 July 2007."
+    source: https://www.upi.com/Entertainment_News/2004/07/20/Ingmar-Bergman-ends-theater-career/23821090343011/
 films:
   - { year: 1946, title: { ja: "危機", en: "Crisis" }, line: null }
   - { year: 1948, title: { ja: "愛欲の港", en: "Port of Call" }, line: null }

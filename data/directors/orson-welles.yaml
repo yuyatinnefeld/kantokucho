@@ -14,6 +14,28 @@ themes: [power, morality, guilt, human-nature]
 settings: [urban, historical]
 artistic_identities: [expressionism, formalism, surrealism, humanism]
 composers: [bernard-herrmann]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1915年5月6日、ウィスコンシン州ケノーシャに生まれた。1926年に、イリノイ州ウッドストックのトッド・スクールに送られ、これが唯一の正規の教育だった。19歳で、ウッドストックの歴史ある歌劇場で、プロの演出家としてデビューした。"
+      en: "Welles was born in Kenosha, Wisconsin, on 6 May 1915. In 1926 he was sent to the Todd School in Woodstock, Illinois, his only formal education, and at nineteen he made his professional directorial debut at the historic Woodstock Opera House."
+    source: https://www.tcm.com/articles/78361/orson-welles-profile
+  - heading: { ja: マーキュリー劇場とRKO, en: The Mercury Theatre and RKO }
+    body:
+      ja: "マーク・ブリッツスタインの禁じられたミュージカル『ザ・クレイドル・ウィル・ロック』を上演しようとして、連邦の事業から外され、ジョン・ハウスマンとマーキュリー劇場を作った。CBSは、ウェルズに1時間のラジオ劇を任せ、『マーキュリー劇場』が始まった。1939年、経営難のRKOは、1本15万ドル、興行収入の歩合、完全な芸術的な管理権つきの、6本の契約を出した。"
+      en: "After being removed from a federal program for trying to stage Marc Blitzstein’s banned musical The Cradle Will Rock, Welles and John Houseman formed the Mercury Theatre, and CBS hired him to produce hour-long radio plays as The Mercury Theatre on the Air. In 1939 the financially troubled RKO offered him a six-picture contract at $150,000 per film, a percentage of the gross and total artistic control."
+    source: https://www.tcm.com/articles/78361/orson-welles-profile
+  - heading: { ja: 『市民ケーン』, en: Citizen Kane }
+    body:
+      ja: "『市民ケーン』（1941）の脚本は、はじめ『アメリカン』という題で、中心人物は、ハーストをほぼそのまま戯画にした人物だった。撮影のグレッグ・トーランドは、感度の高いフィルムと強い照明で、画面の手前から奥まで焦点を合わせる、深い焦点を可能にした。アカデミー賞は、ほかに8部門にノミネートされながら、受賞は脚本賞だけだった。脚本の功績は、ハーマン・マンキウィッツとウェルズのあいだで争われ、脚本家組合は、マンキウィッツの名を先に置いた。"
+      en: "The script of Citizen Kane (1941) began as American, with a central figure who was a thinly veiled caricature of William Randolph Hearst. Cinematographer Gregg Toland used faster film and much more powerful lighting to make deep focus possible, with everything from foreground to background sharp. The screenplay award was the film’s only Oscar despite eight other nominations; authorship was disputed, and the Screen Writers Guild ruled in favor of Herman Mankiewicz, giving him top billing over Welles."
+    source: https://www.tcm.com/articles/afi-top-100/12689/citizen-kane-1941
+  - heading: { ja: 追われた後半生, en: A career in exile }
+    body:
+      ja: "『偉大なるアンバーソン家の人々』の失敗と、『イッツ・オール・トゥルー』の中止のあと、ウェルズは、何年も監督の仕事を得られず、1947年にヨーロッパへ移った。1950年代は、俳優の稼ぎで、『オセロ』や『アーカディン氏』を、金が入るたびに、数年かけて撮った。『黒い罪』（1958）は、ユニバーサルに管理権を取られた。のちの『審判』（1962）、『フォルスタッフ』（1966年とも1965年とも）、『不滅の物語』（1968）では、最終編集権を得た。"
+      en: "After the commercial failure of The Magnificent Ambersons and the cancellation of It’s All True, Welles could not find work as a director for several years and left for Europe in 1947. Through the 1950s he acted to bankroll productions like Othello and Mr. Arkadin, shot over years as money became available. Universal took control of Touch of Evil (1958), but he got final cut on the later The Trial (1962), Chimes at Midnight (1966, sometimes dated 1965) and The Immortal Story (1968)."
+    source: https://www.bfi.org.uk/features/where-begin-orson-welles
 films:
   - { year: 1941, title: { ja: "市民ケーン", en: "Citizen Kane" }, representative: true, line: null }
   - { year: 1942, title: { ja: "偉大なるアンバーソン家の人々", en: "The Magnificent Ambersons" }, line: null }

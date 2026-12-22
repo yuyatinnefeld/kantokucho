@@ -14,6 +14,28 @@ settings: [urban, historical, rural]
 artistic_identities: [humanism, poetic, realism]
 composers: [mychael-danna]
 studios: [focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 台湾から、アメリカへ, en: From Taiwan to the United States }
+    body:
+      ja: "1954年10月23日に台湾の屏東で生まれた（出身地は、資料によって屏東とも、屏東県の潮州ともある）。1975年に国立台湾芸術専科学校（国立台湾芸術学院）を卒業し、アメリカに渡って、美術学士号を取った。"
+      en: "Born on 23 October 1954 in Pingtung, Taiwan (some sources give Chaozhou in Pingtung County), he graduated from the National Taiwan College of Arts in 1975 and then went to the US to receive a B.F.A."
+    source: https://www.imdb.com/name/nm0000487/bio
+  - heading: { ja: 初期の長編, en: Early films }
+    body:
+      ja: "最初の長編は、1992年の『推手』。続いて、『ウェディング・バンケット』（1993）、『恋人たちの食卓』（1994）を撮った。『恋人たちの食卓』は、アカデミー賞の外国語映画賞にノミネートされた。"
+      en: "His debut feature was Pushing Hands (1992), followed by The Wedding Banquet (1993) and Eat Drink Man Woman (1994), which received a nomination for the Best Foreign Film Oscar."
+    source: https://ebsco.com/research-starters/film/ang-lee
+  - heading: { ja: 『いつか晴れた日に』と『グリーン・デスティニー』, en: Sense and Sensibility, and Crouching Tiger }
+    body:
+      ja: "『いつか晴れた日に』（1995）は、作品賞にノミネートされ、エマ・トンプソンが脚色賞を受けた。『グリーン・デスティニー』は、アカデミー賞の外国語映画賞を受けたとされる。"
+      en: "Sense and Sensibility (1995) earned a Best Picture nomination and won Best Adapted Screenplay for Emma Thompson, and Crouching Tiger, Hidden Dragon is reported to have won Best Foreign Language Film."
+    source: https://www.imdb.com/name/nm0000487/bio
+  - heading: { ja: アカデミー賞の監督賞に2度, en: Two Best Director Oscars }
+    body:
+      ja: "『ブロークバック・マウンテン』で、アジア人として初めてアカデミー賞の監督賞を受けた。『ライフ・オブ・パイ／トラと漂流した227日』では、ゴールデングローブ賞の監督賞と、アカデミー賞の監督賞を受け、3D映画で監督賞を受けたのは初めてだった。"
+      en: "For Brokeback Mountain he became the first Asian to win the Academy Award for Best Director, and for Life of Pi he won the Golden Globe and a second Best Director Oscar, the first time a director won for helming a 3-D movie."
+    source: https://emanuellevy.com/oscar/1-oscar-directors-ang-lee-filmography-awards
 films:
   - { year: 1991, title: { ja: "推手", en: "Pushing Hands" }, line: null }
   - { year: 1993, title: { ja: "ウェディング・バンケット", en: "The Wedding Banquet" }, line: null }

@@ -62,6 +62,10 @@ export function validate(data = loadData()) {
     for (const st of checkMax(d.studios, 'studios', 3, where)) if (!data.studios?.[st]) errors.push(`${where}: 未対応のstudio「${st}」（data/studios.yaml）`);
     checkLine(d.line, where);
     if (d.line_en != null && (typeof d.line_en !== 'string' || !d.line_en.trim())) errors.push(`${where}: line_en は文字列か省略`);
+    if (d.story != null) {
+      if (!Array.isArray(d.story) || !d.story.length) errors.push(`${where}: story は {heading, body} の配列か省略`);
+      for (const [i, s] of (Array.isArray(d.story) ? d.story : []).entries()) { for (const k of ['heading', 'body']) if (!s?.[k]?.ja?.trim() || !s?.[k]?.en?.trim()) errors.push(`${where} / story[${i}]: ${k}.ja と ${k}.en は必須`); if (!/^https:\/\//.test(s?.source || '')) errors.push(`${where} / story[${i}]: 出典 source（https の URL）が必須`); }
+    }
     for (const [i, f] of (d.films || []).entries()) {
       const fw = `${where} / films[${i}]`;
       if (!Number.isInteger(f.year)) errors.push(`${fw}: year は整数`);

@@ -12,6 +12,28 @@ born: 1956
 died: null
 line: "ルールを作っては破り、観客の善意を試す"
 line_en: "Making rules and breaking them, testing the audience's goodwill"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 「フォン」の名, en: The ‘von’ in his name }
+    body:
+      ja: "1970年代の終わりに、デンマークの国立映画学校に入り、名前に「フォン」を足した。エーリッヒ・フォン・シュトロハイムへの敬意とも、ジョセフ・フォン・スタンバーグを含む形式主義者への会釈ともいわれ、資料により違う。入学の助けになったのは、学生時代の短編『蘭の庭師』だという。"
+      en: "Von Trier entered the National Film School of Denmark in the late 1970s and added ‘von’ to his name, as an homage to Erich von Stroheim by one account and as a nod to formalists such as Josef von Sternberg and von Stroheim by another. His student film The Orchid Gardener is said to have helped him gain admission."
+    source: https://www.sensesofcinema.com/2002/great-directors/vontrier/
+  - heading: { ja: ドグマ95, en: Dogme 95 }
+    body:
+      ja: "トリアーとトマス・ヴィンターベアは、「ドグマ95」の宣言を出した。質素な決まり「純潔の誓い」で、映画に本物らしさを取り戻す試みだった。宣言を書いたのはヴィンターベアも一緒だった。最初のドグマ映画は、ヴィンターベアの『セレブレーション』で、トリアーの公式なドグマ作品は『イディオッツ』（1998）だけ。『奇跡の海』は、宣言のあとの最初の劇場映画だが、例外が多すぎて、認定されなかった。"
+      en: "Von Trier and Thomas Vinterberg issued the Dogme 95 manifesto, a list of ascetic guidelines known as the Vow of Chastity designed to bring authenticity to cinema; Vinterberg co-wrote it. The first Dogme film was Vinterberg’s The Celebration, and von Trier’s The Idiots (1998) was his only official Dogme film. Breaking the Waves was his first theatrical film after the manifesto and did not qualify for certification because it contains too many exceptions to the Vow of Chastity."
+    source: https://www.criterion.com/current/posts/4650-lars-von-trier-presents-the-rules-of-dogme-95
+  - heading: { ja: 『ダンサー・イン・ザ・ダーク』, en: Dancer in the Dark }
+    body:
+      ja: "『ダンサー・イン・ザ・ダーク』は、2000年のカンヌで、パルム・ドールを受け、主演のビョークが女優賞を受けた。ビョークは、目が見えなくなっていく、チェコ移民の女性を演じ、ハリウッドのミュージカルに慰めを見いだす。"
+      en: "Dancer in the Dark won the Palme d’Or at Cannes in 2000, and Björk won Best Actress. She starred as a simple-minded Czech immigrant in America who takes solace in old Hollywood musicals even as she is slowly going blind."
+    source: https://www.festival-cannes.com/en/f/dancer-in-the-dark/
+  - heading: { ja: 2011年のカンヌ, en: Cannes 2011 }
+    body:
+      ja: "『メランコリア』の記者会見で、ヒトラーとナチスについて発言し、カンヌの理事会は、トリアーを、即時に「好ましからざる人物」とした。パレから100メートル以内に入れず、映画に関わる予定も取り消された。トリアーは、「好ましからざる人物であることを、とても誇りに思う」と答えた。"
+      en: "At the press conference for Melancholia, von Trier made remarks about Hitler and the Nazis, and the Cannes Board of Directors declared him persona non grata at the festival, with immediate effect. He was barred from coming within 100 metres of the Palais and all other engagements tied to the film were cancelled. Von Trier responded that he was very proud of being persona non grata."
+    source: https://mubi.com/en/notebook/posts/cannes-2011-lars-von-trier-declared-a-persona-non-grata
 films:
   - { year: 1984, title: { ja: "エレメント・オブ・クライム", en: "The Element of Crime" }, line: null }
   - { year: 1987, title: { ja: "エピデミック", en: "Epidemic" }, line: null }

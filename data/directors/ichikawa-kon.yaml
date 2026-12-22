@@ -14,6 +14,23 @@ genres: [drama, war]
 themes: [death, guilt, morality]
 partial: true   # 全作品ではない
 studios: [daiei]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ビルマの竪琴』と西側, en: The Burmese Harp and the West }
+    body:
+      ja: "『ビルマの竪琴』（1956）が、1956年のヴェネツィア国際映画祭でサン・ジョルジョ賞を受け、西側に初めて紹介された。『野火』（1959）とあわせて、戦争を問う作品とされる。脚本は和田夏十がつとめた。"
+      en: "The West was first introduced to Ichikawa when The Burmese Harp (1956) won the San Giorgio Prize at the 1956 Venice Film Festival; with Fires on the Plain (1959) it is one of his two anti-war films. The Burmese Harp’s screenplay is credited to Natto Wada."
+    source: https://bfi.org.uk/features/where-begin-with-kon-ichikawa
+  - heading: { ja: 『鍵』と『東京オリンピック』, en: The Key and Tokyo Olympiad }
+    body:
+      ja: "谷崎潤一郎の小説をもとにした『鍵』（英題 Odd Obsession）は、1960年のカンヌ国際映画祭で、審査員賞を同点で受けた。1964年の東京オリンピックの記録映画『東京オリンピック』（1965）は、TCMは英国アカデミー賞の記録映画賞を受けたと書くが、別の資料は、1966年の国連賞を挙げていて、賞の年は一致しない。"
+      en: "Kagi (Odd Obsession), based on Junichiro Tanizaki’s novel, won the Jury Prize at Cannes in 1960, shared ex aequo. For the Olympic documentary Tokyo Olympiad (1965), TCM says it won a BAFTA for Best Documentary, while another source cites a United Nations Award in 1966, so the awards and dates do not agree."
+    source: https://www.festival-cannes.com/en/f/kagi/
+  - heading: { ja: 金田一耕助シリーズ, en: The Kindaichi series }
+    body:
+      ja: "横溝正史の小説をもとにした、金田一耕助の探偵シリーズの最初が、1976年の『犬神家の一族』で、公開されると話題になった。これが商業的に成功したおかげで、市川崑は1980年代も撮り続けられた、とセンシズ・オブ・シネマは書く。"
+      en: "The first of the Kosuke Kindaichi detective films, adapted from Seishi Yokomizo’s novels, was The Inugami Family (1976), which caused a stir on release. Senses of Cinema calls it the commercial success that enabled Ichikawa to go on working through the 1980s."
+    source: https://www.sensesofcinema.com/2004/great-directors/ichikawa/
 films:
   - { year: 1956, title: { ja: "ビルマの竪琴", en: "The Burmese Harp" }, representative: true, line: null }
   - { year: 1959, title: { ja: "野火", en: "Fires on the Plain" }, representative: true, line: null }

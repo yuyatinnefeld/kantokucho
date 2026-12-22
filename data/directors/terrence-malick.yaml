@@ -12,6 +12,28 @@ born: 1943
 died: null
 line: "夕暮れの草原で、ささやきと祈りを重ねる"
 line_en: "Layering whispers and prayer on an evening meadow"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 哲学者としての出発, en: A philosopher first }
+    body:
+      ja: "1965年にハーヴァード大学を哲学の最優等で卒業し、師はスタンリー・カヴェル。ローズ奨学生としてオックスフォード大学に進み、ハイデガーの論文を書くつもりだったが、指導教官とそりが合わず、学位を取らずに去った（在籍は1学期だけとする資料もある）。その後、MITで1年ほど哲学を教えたが、自分は教師に向かないと考えたという。ハイデガーの『根拠の本質について』を『The Essence of Reasons』として英訳している。"
+      en: "He graduated summa cum laude from Harvard in 1965 with a philosophy degree, mentored by Stanley Cavell. As a Rhodes scholar at Oxford he meant to write a dissertation on Heidegger, but fell out with his advisor and left without a degree (one account says he stayed only a semester). He then taught philosophy at MIT for a year, concluding he was not a good teacher, and published an English translation of Heidegger’s Vom Wesen des Grundes as The Essence of Reasons."
+    source: https://www.thecrimson.com/article/2015/5/25/terrence-malick-1965-profile
+  - heading: { ja: 『地獄の逃避行』, en: Badlands }
+    body:
+      ja: "その後、アメリカン・フィルム・インスティテュート（AFI）で監督の修士号を取り、短編『Lanton Mills』を撮った。初監督作の長編『地獄の逃避行』（1973）は、独立資本で撮った。1958年に中西部で起きた、チャールズ・スタークウェザーと少女の、9日間の殺人行を下敷きにしている。マーティン・シーンとシシー・スペイセクが主演した。"
+      en: "He then earned an MFA in directing at the American Film Institute with the short Lanton Mills. His debut feature Badlands (1973) was made with independent financing and is loosely based on the 1958 Midwestern nine-day rampage of Charles Starkweather and his teenage girlfriend. It starred Martin Sheen and Sissy Spacek."
+    source: https://www.sensesofcinema.com/2002/great-directors/malick/
+  - heading: { ja: 『天国の日々』と魔法の時間, en: Days of Heaven and the magic hour }
+    body:
+      ja: "『天国の日々』（1978）の撮影は、ネストール・アルメンドロスが担った。夕暮れ前のごく短い時間に撮る手法を「マジックアワー」と呼び、アルメンドロスは、実際は長くても25分ほどだと話している。マリックは場面をその場で即興で作り、撮影を日没前の時間に絞ったため、予定を超えた。アルメンドロスはアカデミー撮影賞を受け、マリックはカンヌで監督賞を受けた（1979年とされる）。"
+      en: "Days of Heaven (1978) was shot by Néstor Almendros. Much of it was filmed in the ‘magic hour’, which Almendros called a euphemism since it lasts about 25 minutes at most. Malick improvised entire scenes and confined most of production to the window before sunset, which put the shoot over schedule. Almendros won the Oscar for cinematography, and Malick the Best Director prize at Cannes (given as 1979)."
+    source: https://theasc.com/articles/photographing-days-of-heaven
+  - heading: { ja: 20年の空白と復帰, en: The long gap }
+    body:
+      ja: "『天国の日々』のあと、マリックは約20年、映画を撮らず、ひとりで姿を消したと書く資料もある。1998年、ガダルカナルの戦いを描いた『シン・レッド・ライン』で戻り、作品はアカデミー賞に7部門でノミネートされた。"
+      en: "After Days of Heaven, Malick made no film for about two decades, and some accounts describe a self-imposed exile. In 1998 he returned with The Thin Red Line, about the battle of Guadalcanal, which earned seven Oscar nominations."
+    source: https://www.bfi.org.uk/features/where-begin-terrence-malick
 films:
   - { year: 1973, title: { ja: "地獄の逃避行", en: "Badlands" }, line: null }
   - { year: 1978, title: { ja: "天国の日々", en: "Days of Heaven" }, representative: true, line: null }

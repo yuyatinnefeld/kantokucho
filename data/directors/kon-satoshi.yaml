@@ -14,6 +14,28 @@ forms: [animation]
 genres: [fantasy, thriller, scifi]
 themes: [identity, dream, memory, obsession]
 composers: [hirasawa-susumu]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 大友克洋のもとで, en: Under Katsuhiro Otomo }
+    body:
+      ja: "今敏は、大友克洋の弟子で、美術の助手をつとめた。大友の最初の実写映画『World Apartment Horror』（1991）の脚本を共作した。オムニバス『MEMORIES』（1995）の『彼女の想いで』では、森本晃司の監督のもとで、脚本をつとめた。"
+      en: "Kon was a protégé and former art assistant to Katsuhiro Otomo, and he co-wrote Otomo’s first live-action film, World Apartment Horror (1991). In the sci-fi anthology Memories (1995), the segment Magnetic Rose was directed by Koji Morimoto with Kon as screenwriter."
+    source: https://www.bfi.org.uk/features/where-begin-with-satoshi-kon
+  - heading: { ja: 『パーフェクトブルー』, en: Perfect Blue }
+    body:
+      ja: "『パーフェクトブルー』（1997年、1998年とも）を、今敏に監督として薦めたのは、大友だった。もとは実写の企画だったが、阪神・淡路大震災のあとの不況で、アニメに変わった。吉田剛の原作小説を、ゆるく脚色している。"
+      en: "It was Otomo who recommended Kon as the director of Perfect Blue (1997; some sources say 1998). The project was once intended as live-action but was downgraded to anime in the economic slump following the Kobe earthquake; it is a loose adaptation of a novel by Yoshikazu Takeuchi."
+    source: https://www.bfi.org.uk/features/where-begin-with-satoshi-kon
+  - heading: { ja: 『千年女優』と『パプリカ』, en: Millennium Actress and Paprika }
+    body:
+      ja: "『千年女優』（2001）は、信用できない語り手と、同じく信用できない聞き手を通して、20世紀を描く。『パプリカ』（2006）は、筒井康隆の小説が原作で、現実と空想の境があいまいになる関心が、頂点に達した。のちの『インセプション』（2010）を先取りした作品として、よく挙げられ、影響を指摘する声もある。"
+      en: "Millennium Actress (2001) presented the twentieth century through the eyes of an unreliable narrator and an equally unreliable listener. Paprika (2006), based on Yasutaka Tsutsui’s novel, was the apex of his interest in the blurred lines between fantasy and reality; it is often noted for the uncanny manner in which it anticipates Christopher Nolan’s Inception (2010), which some credit it as having influenced."
+    source: https://www.bfi.org.uk/features/where-begin-with-satoshi-kon
+  - heading: { ja: 早すぎる死, en: An early death }
+    body:
+      ja: "今敏は、1963年10月12日に生まれ、2010年8月23日に、46歳で亡くなった。末期の膵臓がんと診断され、次作の『夢見る機械』の制作をやめて、最後の数か月を自宅で過ごした。スタッフに完成を託したいと望んだという。"
+      en: "Kon was born on 12 October 1963 and died on 23 August 2010, aged 46. Upon being diagnosed with terminal pancreatic cancer he abandoned work on his follow-up, Dreaming Machine, to spend his final months at home, and had wished for his staff to finish it."
+    source: https://www.bfi.org.uk/sight-and-sound/news/kon-satoshi-1963-2010
 films:
   - { year: 1997, title: { ja: "PERFECT BLUE", en: "Perfect Blue" }, representative: true, line: null }
   - { year: 2001, title: { ja: "千年女優", en: "Millennium Actress" }, representative: true, line: null }

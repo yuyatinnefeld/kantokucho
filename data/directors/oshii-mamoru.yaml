@@ -15,6 +15,28 @@ genres: [scifi, fantasy]
 themes: [identity, body, memory]
 partial: true   # 全作品ではない
 composers: [kawai-kenji]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『うる星やつら』から, en: From Urusei Yatsura }
+    body:
+      ja: "1951年8月8日に東京で生まれた。神学校に入ることを考えたこともあり、『天使のたまご』の制作の少し前に、キリスト教の信仰を失ったという。批評と興行の突破口は、長く続いたテレビ版『うる星やつら』の仕事のあとの、『うる星やつら2 ビューティフル・ドリーマー』（1984）だった。"
+      en: "Oshii was born in Tokyo on 8 August 1951. He reportedly considered entering a seminary and lost his Christian faith shortly before Angel’s Egg went into production. His critical and commercial breakthrough came with Beautiful Dreamer (1984), after he worked on the long-running series Urusei Yatsura."
+    source: https://www.sensesofcinema.com/2004/great-directors/oshii/
+  - heading: { ja: 『天使のたまご』, en: Angel’s Egg }
+    body:
+      ja: "『天使のたまご』（1985）は、画家の天野喜孝と作った、押井の最初のオリジナル作品。押井は、この映画で、仕事人生が終わりかけたと話し、3年間、誰からも仕事が来なかったと振り返っている。"
+      en: "Angel’s Egg (1985) was Oshii’s first original project, made with illustrator Yoshitaka Amano. Oshii later said the film nearly ended his career, recalling that for three years afterward no one offered him work."
+    source: https://www.rogerebert.com/festivals/tokyo-film-festival-2025-mamoru-oshii-on-angels-egg
+  - heading: { ja: 『攻殻機動隊』と『マトリックス』, en: Ghost in the Shell and The Matrix }
+    body:
+      ja: "ウォシャウスキー姉妹は、『攻殻機動隊』を、『マトリックス』のきっかけと、自分たちから話している。プロデューサーのジョエル・シルバーへの売り込みに、押井の映画を使った。流れる緑の文字のコードにも、はっきり影響が見える。『マトリックス』は、この映画なしにはなかったろうと書く批評家もいる。"
+      en: "The Wachowskis have openly named Ghost in the Shell as an inspiration for The Matrix; Oshii’s work was part of their pitch to producer Joel Silver, and the visual influence is clear, notably in the flowing green code. One critic argues that The Matrix probably doesn’t exist without it."
+    source: https://www.bfi.org.uk/lists/go-west-8-japanese-classics-western-films-inspired-them
+  - heading: { ja: 『アヴァロン』と『イノセンス』, en: Avalon and Innocence }
+    body:
+      ja: "『アヴァロン』は、ポーランドで、ポーランドの出演者で撮った実写映画で、2001年のカンヌに、コンペ外で出た（2000年とする資料もある）。音楽は川井憲次。ヴァーチャルな戦争ゲームに中毒になった人たちが、ゲームの中の聖杯を探す話。『イノセンス』は、2004年のカンヌのコンペに出た。"
+      en: "Avalon, a live-action film shot in Poland with a Polish cast, premiered at Cannes in 2001, out of competition (some sources say 2000), with a score by Kenji Kawai; it follows addicts of a virtual war game on a quest for their in-game Holy Grail. Innocence played in competition at Cannes in 2004."
+    source: https://www.festival-cannes.com/en/p/mamoru-oshii-2/
 films:
   - { year: 1984, title: { ja: "うる星やつら2 ビューティフル・ドリーマー", en: "Urusei Yatsura 2: Beautiful Dreamer" }, line: null }
   - { year: 1989, title: { ja: "機動警察パトレイバー the Movie", en: "Patlabor: The Movie" }, line: null }

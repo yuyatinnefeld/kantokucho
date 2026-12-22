@@ -13,6 +13,38 @@ themes: [cinema, childhood, memory, morality, human-nature]
 settings: [rural, urban, road]
 artistic_identities: [realism, minimalism, poetic, formalism, humanism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 絵から映画へ, en: From painting to film }
+    body:
+      ja: "1940年にテヘランで生まれ、絵に打ち込んで、テヘラン大学の美術学部に入った。のちにグラフィック・アートに進み、広告やCM、子どもの本の挿絵、映画のタイトルとポスターの仕事をした。1969年に、子ども向けの機関カヌーンに映画部門ができ、その立ち上げに関わった（立ち上げた人は資料により違う）。最初の短編『パンと裏通り』（1970）は、この時期に生まれた。"
+      en: "Born in Tehran in 1940, his first love was painting, which led him to the College of Fine Arts at the University of Tehran. He moved toward graphic arts and worked in commercial art and advertising, illustrating children’s books and making film titles, posters and commercials. In 1969 he was involved in founding the film department of Kanoon, the Institute for the Intellectual Development of Children and Young Adults (sources differ on who established it). His debut short, Bread and Alley (1970), came out of this period."
+    source: https://www.sensesofcinema.com/2002/great-directors/kiarostami/
+  - heading: { ja: ふつうの人を俳優にする, en: Real people as actors }
+    body:
+      ja: "俳優ではない一般の人をオーディションで選び、役についてじっくり話したうえで、車で送り出すのがキアロスタミのやり方だった。素人の出演者を、ドキュメンタリーでも劇映画でもない作品の主人公にした。"
+      en: "Kiarostami’s method was to audition real people rather than actors, talk at length with them about their characters, and then send them out in the car. He made non-professionals the protagonists of films that are neither documentary nor fiction."
+    source: https://www.rogerebert.com/reviews/ten-2003
+  - heading: { ja: 車の中の映画, en: Films in a car }
+    body:
+      ja: "『桜桃の味』（1997）で、初めて車の助手席から撮った。この作品はカンヌ国際映画祭でパルム・ドールを受け、イラン映画として初めての受賞になった。『10話』（2002）は、運転席の前の座席で起きる10の場面でできている。車は、イランで女性が自由に話せる数少ない場所のひとつだったという。"
+      en: "He first filmed from the passenger seat on Taste of Cherry (1997), which won the Palme d’Or at Cannes, the first Iranian film to do so. Ten (2002) consists of ten scenes in the front seat of a car. The car, he found, was one of the few places in Iran secluded enough for women to speak freely."
+    source: https://amp.scmp.com/magazines/post-magazine/arts-music/article/2063094/flashback-ten-2002-abbas-kiarostamis-experimental
+  - heading: { ja: 『クローズ・アップ』, en: Close-Up }
+    body:
+      ja: "『クローズ・アップ』（1990）は、映画監督モフセン・マフマルバフになりすまして、ある家族に「新作に出てもらう」とだました男の、実際の裁判を描いた作品。出来事を再現するのではなく、本人たちが出演している。"
+      en: "Close-Up (1990) tells the real-life trial of a man who impersonated the filmmaker Mohsen Makhmalbaf and conned a family into believing they would star in his new film."
+    source: https://www.criterion.com/films/1092-close-up
+  - heading: { ja: コケル三部作, en: The Koker trilogy }
+    body:
+      ja: "『友だちのうちはどこ？』『そして人生はつづく』『オリーブの林を抜けて』は、北部イランのコケル村が舞台になっていることから、評論家に「コケル三部作」と呼ばれる。作られたのは1987年から1994年にかけて。"
+      en: "Where Is the Friend’s Home?, And Life Goes On and Through the Olive Trees are called the Koker trilogy by critics because all three feature the village of Koker in northern Iran. They were made between 1987 and 1994."
+    source: https://www.criterion.com/current/posts/6555-the-koker-trilogy-journeys-of-the-heart
+  - heading: { ja: イランの外で撮る, en: Filming outside Iran }
+    body:
+      ja: "『トスカーナの贋作』（2010）は、イランの外で撮った、初めての劇映画。トスカーナで、フランス生まれの骨董店の店主（ジュリエット・ビノシュ）と、オリジナルとコピーについての本を宣伝にイタリアに来たイギリス人の作家の、1日を描く。それまでも、ドキュメンタリー『ABCアフリカ』や、イタリアが舞台のオムニバス『Tickets』など、イランの外で撮った仕事はあった。『ライク・サムワン・イン・ラブ』（2012）は、東京が舞台で、フランスと日本の合作。国外で撮った2本目の劇映画になる。"
+      en: "Certified Copy (2010) was his first dramatic feature made outside Iran. Set in Tuscany, it follows a day with a French-born antiques gallery owner (Juliette Binoche) and an English author in Italy to promote his book on originals and copies. He had worked abroad before, on the documentary A.B.C. Africa and the Italian-set omnibus Tickets. Like Someone in Love (2012), a France-Japan co-production set in Tokyo, was his second film made outside Iran."
+    source: https://www.criterion.com/current/posts/3170-like-someone-in-love-on-likeness
 films:
   - { year: 1974, title: { ja: "トラベラー", en: "The Traveller" }, line: null }
   - { year: 1987, title: { ja: "友だちのうちはどこ?", en: "Where Is the Friend's House?" }, representative: true, line: null }

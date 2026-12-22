@@ -14,6 +14,28 @@ genres: [drama, war, history]
 themes: [morality, power, honor]
 partial: true   # 全作品ではない
 composers: [takemitsu-toru]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 戦争の経験, en: The war years }
+    body:
+      ja: "1916年に北海道で生まれ、早稲田大学を出て、1941年に松竹の大船撮影所に助監督で入った。入ってほどなく召集され、満洲のハルビンに送られた。平和主義者で、昇進を何度も断った。戦争の終わりは、沖縄で、アメリカ軍の捕虜収容所に入っていた。戦後、木下惠介の助監督をつとめてから、1950年代はじめに監督になった。"
+      en: "Kobayashi was born in Hokkaido in 1916, studied at Waseda University and joined Shochiku’s Ofuna studio in 1941 as an assistant director. He was drafted shortly afterward and sent to Harbin in Manchuria; a pacifist, he refused promotion several times. He spent the final months of the war in a POW camp in Okinawa under American control. After the war he assisted Keisuke Kinoshita before becoming a director in the early 1950s."
+    source: https://www.sensesofcinema.com/2016/great-directors/masaki-kobayashi/
+  - heading: { ja: 『人間の條件』, en: The Human Condition }
+    body:
+      ja: "3本目の『壁あつき部屋』（1953）は、戦犯を扱い、松竹が3年間、公開を止めた。『人間の條件』（1959〜61）は、五味川純平の全6巻の自伝的な小説を、ほぼ忠実に映画にした。会社が渋ったが、監督が降りると脅して、実現した。主人公の梶は、小林自身の分身と読まれる。"
+      en: "His third film, The Thick-Walled Room (1953), tackled the question of Japanese war criminals, and Shochiku suppressed it for three years. The Human Condition (1959–61) is a close adaptation of Junpei Gomikawa’s six-volume autobiographical novel; the studio relented only when Kobayashi threatened to quit. Its protagonist Kaji is generally read as a stand-in for Kobayashi himself."
+    source: https://www.criterion.com/current/posts/2738-eclipse-series-38-kobayashi-against-the-system
+  - heading: { ja: 『切腹』, en: Harakiri }
+    body:
+      ja: "『切腹』（1962）の主演は、小林が見いだした仲代達矢。1963年のカンヌ国際映画祭で、審査員特別賞を受けた。『上意討ち 拝領妻始末』（1967）は、三船敏郎の製作会社が東宝と作り、家庭の場面を重んじて、松竹の『切腹』から距離をとった。"
+      en: "Harakiri (1962) starred Tatsuya Nakadai, whom Kobayashi discovered, and won the Special Jury Prize at Cannes in 1963. Samurai Rebellion (1967) was produced by Toshiro Mifune’s company with Toho, and its emphasis on domestic settings was meant to distance it from Shochiku, which had produced the successful Harakiri."
+    source: https://www.criterion.com/current/posts/381-harakiri-kobayashi-and-history
+  - heading: { ja: 『怪談』と晩年, en: Kwaidan and the later years }
+    body:
+      ja: "『怪談』（1964年とも1965年とも）は、ラフカディオ・ハーンが語り直した、4つの古い怪談をもとにしている。当時、日本映画でいちばん金のかかった映画で、カンヌでは高く評価されたが、興行は伸びなかった。のちの小林は、資金を集めにくくなり、1980年代の半ばに仕事は減った。1996年10月4日に、東京の世田谷で亡くなった。"
+      en: "Kwaidan (dated 1964 or 1965) was inspired by four traditional ghost stories retold by Lafcadio Hearn. It was the most expensive Japanese film made up to that time and, despite much critical acclaim at Cannes, was not a commercial success. Later, funding for his projects became increasingly hard to secure and his career petered out in the mid-1980s. He died on 4 October 1996 in Setagaya, Tokyo."
+    source: https://www.bfi.org.uk/features/watch-cult-classic-7-kwaidan
 films:
   - { year: 1956, title: { ja: "あなた買います", en: "I Will Buy You" }, line: null }
   - { year: 1957, title: { ja: "黒い河", en: "Black River" }, line: null }

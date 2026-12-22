@@ -664,8 +664,10 @@
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
       var id = b.getAttribute('data-id'), i = picks.indexOf(id);
+      var before = picks.length;
       if (i >= 0) picks.splice(i, 1); else if (picks.length < MAX) picks.push(id);
       save(); render();
+      if (before === 1 && picks.length === 2) showPanel('cmp', true); // 2人そろったら、「共通点を比べる」を開く
     });
   });
 

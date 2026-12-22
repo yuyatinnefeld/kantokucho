@@ -13,6 +13,23 @@ died: null
 line: "食卓の湯気と小さな嘘から、家族の輪郭を浮かべる"
 line_en: "Drawing the outline of a family from dining-table steam and small lies"
 # ドキュメンタリーはテレビ作品なので外した。『ルックバック』（Wikidata では 2026 年作品）は公開日が確かめられないので、まだ入れていない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "はじめは小説家になるつもりで、早稲田大学で文学を学び、1987年に卒業した。子どものころ、母と映画を見ていたことを懐かしく思い出すと話していて、ヒッチコックの『レベッカ』が、そのひとつだという。映画会社に入るのは難しいと考え、テレビの世界に進んだ。"
+      en: "He initially planned to be an author, studied literature at Waseda University and graduated in 1987. He recalls fondly watching movies with his mother as a child, among them Hitchcock’s Rebecca. Judging that entering a film studio would be very hard, he chose television instead."
+    source: https://www.criterion.com/current/posts/7022-hirokazu-kore-eda-s-parisian-rendezvous
+  - heading: { ja: テレビの現場から, en: From television }
+    body:
+      ja: "早稲田大学を1987年に卒業し、制作会社テレビマンユニオンに入った。受賞したドキュメンタリー番組を何本か作り、最初の自分の作品は1991年の『Lessons from a Calf』だった。同じ1991年の『However…』の撮影では、夫を亡くした妻の悲しみが続くことに心を動かされ、それが『幻の光』につながったという。『幻の光』は宮本輝の短編が原作で、1995年のヴェネツィア国際映画祭で、金のオゼッラ賞を受けた。"
+      en: "He graduated from Waseda University in 1987 and joined the production company TV Man Union, where he made several prize-winning documentary programs; his first work of his own was Lessons from a Calf (1991). While filming However… (1991) he was moved by the enduring grief of a widow, which helped motivate Maborosi. Maborosi, adapted from a short story by Teru Miyamoto, won the Golden Osella at Venice in 1995."
+    source: https://www.bfi.org.uk/features/maborosi-hirokazu-koreeda
+  - heading: { ja: 子どもへの演出, en: Directing children }
+    body:
+      ja: "子どもの俳優には、台本を前もって渡さない。撮影の直前に、場面の内容と、セリフの一部を伝えるという。『誰も知らない』（2004）では、主演の柳楽優弥が約18か月かけて撮り、そのあいだに背が伸び、声変わりもした。柳楽はカンヌで男優賞を受け、史上最年少の受賞者になった。"
+      en: "He does not give child actors the script in advance, explaining the scene and some of the dialogue shortly before shooting. For Nobody Knows (2004), Yuya Yagira filmed the role over about 18 months, during which he grew and his voice broke. He won Best Actor at Cannes, its youngest winner."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/interviews/koreeda-hirokazu-shoplifters-families-crime-politics-japan-palme-d-or
 films:
   - { year: 1995, title: { ja: 幻の光, en: Maborosi }, line: null }
   - { year: 1998, title: { ja: ワンダフルライフ, en: After Life }, line: null }

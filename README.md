@@ -19,7 +19,6 @@
 | 同年 / Year | `/<lang>/year/` | 1年を一枚で。違う地域の作品をつないだ一文と、地域ごとの作品、生まれた監督。定番の作品は `data/classics.yaml` で足せる |
 | クイズ / Quiz | `/<lang>/quiz/` | 線・作品・ひとことから、監督を当てる |
 | このサイトについて / About | `/<lang>/about/` | サイトの考え、監督の選び方、プライバシー |
-| JSON API | `/api/v1/` | `directors.json` と `influences.json`（両言語共通） |
 
 上のメニューは監督帳だけが見え、源流・推し・仲間・棚・映画祭・同年・観帳は「＋」で開きます。クイズはページ下の一覧から開きます。`<lang>` は `en` か `ja` です。URLは両方とも固定なので、人に送ったリンクは切れません。
 
@@ -273,7 +272,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 - **コード**：**Apache License 2.0**（[LICENSE](LICENSE)）。データは下の条件が別にかかる
 - **データ**（影響の線と説明、ひとこと、受賞の整理、紹介文）：**CC BY-NC 4.0**。出典「監督帳」を表示すれば、個人・研究・非営利は自由。**商用は要相談**（サービスへの組み込み、販売、AIの学習データなど）。問い合わせ先：yuyatinnefeld@gmail.com
 - 監督と作品の事実（Wikidata由来）：CC0。事実そのものは誰でも使える
-- 条件は `/api/v1/*.json` の `license` 欄と、各ページのフッターにも書いてある
+- 条件は各ページのフッターに書いてある。JSON API（`/api/v1/`）は、データを丸ごと取られないよう公開していない
 - ページのフッターの連絡先は `sites/layout.mjs` の `CONTACT`（環境変数 `CONTACT_EMAIL` があればそちら）
 - `robots.txt` で主なAIの**学習用**クローラー（GPTBot、ClaudeBot、CCBot、Google-Extended など）にだけ断りを入れている。検索や利用者の質問のために読みに来るもの（ChatGPT-User、OAI-SearchBot、PerplexityBot、Claude-User）と、普通の検索エンジンは通す。Google-Extended を断っても Google 検索の掲載や順位には影響しない。強制力はない。また **robots.txt はドメインの一番上（`https://<ユーザー名>.github.io/robots.txt`）に置かないと読まれない**ので、`/kantokucho/` に置いても効かない。独自ドメインにするか、ユーザーサイト側にも同じものを置く
 - GitHub Pages では商用サービスを動かせない（利用規約）。有料APIを作るなら Cloud Run や Cloudflare Workers など別の場所に、APIキーと回数制限を付けて置く
@@ -294,7 +293,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 
 ## 照合前の監督（status: unverified）
 名前・国・生没年だけを先に登録し、まだ Wikidata で確かめていない監督には `status: unverified` を付けます。
-- 監督ページは作りますが、作品の表は出さず、「照合前／Unverified」の印を付けます。API（`/api/v1/directors.json`）にも `status` が入ります（`verified` / `unverified`）。
+- 監督ページは作りますが、作品の表は出さず、「照合前／Unverified」の印を付けます。
 - 一覧：`make unverified`（または `grep -l "status: unverified" data/directors/*.yaml`）
 - 照合：`make import`（食い違いを表示するだけ）→ 確かめて `make import ARGS="--apply"`（Q番号・生没年・長編の監督作を Wikidata の値で書き、`status` を外す）。1人だけなら `make import ARGS="<id>"`。
 - 名前と国は自分の表記を残し、食い違いだけ表示します。候補が割れたときは、ファイルの `wikidata:` に Q番号を書いて再実行します（コーエン兄弟・ウォシャウスキー姉妹など）。

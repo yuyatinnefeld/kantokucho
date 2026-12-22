@@ -13,6 +13,28 @@ themes: [labor, class, marriage, everyday-life, loneliness]
 settings: [urban, interior]
 artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 俳優の訓練から, en: Trained as an actor }
+    body:
+      ja: "サルフォードの文法学校を出て、王立演劇アカデミー（RADA）に入った。ほかにカンバーウェル美術学校とロンドン・フィルム・スクールにも通った。リーは、俳優になるつもりはあまりなく、RADAの訓練は、即興も、物事の核心を探ることもない、表面的なものだと感じたと話している。"
+      en: "Leigh went from Salford Grammar School to the Royal Academy of Dramatic Art, and he also studied at Camberwell and the London Film School. He has said he trained as an actor but didn’t really want to be one, finding the RADA training superficial, with no improvising or exploring what a thing is really about."
+    source: https://www.bfi.org.uk/interviews/mike-leigh-interview
+  - heading: { ja: 稽古で作る, en: Made through rehearsal }
+    body:
+      ja: "リーの映画は、脚本なしで始まる。俳優を集め、何か月もかけて稽古し、調査と即興を重ねて、脚本を作っていく。撮影が始まると、勝手なセリフは許されない。即興だと思われがちだが、実際には、きっちり書かれた映画だと、批評家は書く。『ヴェラ・ドレイク』の決定的な場面は、画面で約20分のところ、10時間つづいた1回の即興から生まれた。"
+      en: "Leigh’s films start without a script. He hires actors and spends many months rehearsing, developing a script through research and improvisation, and once shooting begins no spontaneous speech is allowed; critics note that despite the impression that his films are improvised, they are tightly scripted. One key scene of Vera Drake, some 20 minutes on screen, was the result of a single improvisation that lasted an exhausting ten hours."
+    source: https://www.bfi.org.uk/features/where-begin-with-mike-leigh
+  - heading: { ja: カンヌ, en: Cannes }
+    body:
+      ja: "『ネイキッド』（1993）で、カンヌの監督賞を受け、主演のデヴィッド・シューリスは男優賞を受けた。『秘密と嘘』（1996）は、パルム・ドールを受け、ブレンダ・ブレシンが女優賞を受けた。『ターナー、光に愛を求めて』（2014）では、ティモシー・スポールが男優賞を受けた。"
+      en: "Naked (1993) won Leigh the Best Director prize at Cannes and David Thewlis Best Actor. Secrets & Lies (1996) won the Palme d’Or, with Brenda Blethyn winning Best Actress. In Mr. Turner (2014), Timothy Spall won Best Actor at Cannes."
+    source: https://www.criterion.com/films/220-naked
+  - heading: { ja: 『ヴェラ・ドレイク』, en: Vera Drake }
+    body:
+      ja: "『ヴェラ・ドレイク』（2004）は、ヴェネツィアで金獅子賞を受けた。リーは、カンヌのパルム・ドールと、ヴェネツィアの金獅子賞の両方を受けた、唯一のイギリスの監督である。"
+      en: "Vera Drake (2004) won the Golden Lion at Venice. Leigh is the only British director to have won both the Palme d’Or at Cannes (for Secrets & Lies) and the Golden Lion at Venice."
+    source: https://www.bfi.org.uk/features/where-begin-with-mike-leigh
 films:
   - { year: 1971, title: { ja: "Bleak Moments", en: "Bleak Moments" }, line: null }
   - { year: 1988, title: { ja: "ハイ・ホープス", en: "High Hopes" }, line: null }

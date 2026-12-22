@@ -12,6 +12,23 @@ genres: [romance, drama, comedy]
 themes: [love, morality, relationship, desire, communication]
 settings: [urban, rural, coastal]
 artistic_identities: [realism, humanism, minimalism, poetic, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 文学の教師から『カイエ』へ, en: From teacher to Cahiers }
+    body:
+      ja: "本名はモーリス・シェレール。1920年生まれで、生まれた場所は、チュールともナンシーとも書かれる。文学の教師で、小説家でもあった。『カイエ・デュ・シネマ』の批評家になり、編集長を、1957年から63年（1956年からとも）つとめた。ロメールの名は、エーリッヒ・フォン・シュトロハイムと、イギリスの作家サックス・ローマーを組み合わせたものといわれる。"
+      en: "Rohmer was born Maurice Schérer in 1920 (in Tulle or Nancy, depending on the source), a literature teacher and a novelist who began his career as a film critic at Cahiers du cinéma, where he was editor-in-chief from 1957 to 1963 (1956 by another account). His professional name is said to combine those of Erich von Stroheim and the English novelist Sax Rohmer."
+    source: https://www.criterion.com/current/posts/433-eric-rohmer-blueprints-for-a-brilliant-oeuvre
+  - heading: { ja: 遅い出発と「六つの教訓話」, en: A late start and Six Moral Tales }
+    body:
+      ja: "最初の長編は、1959年の『獅子座』で、興行は振るわず、次の長編は1967年まで撮れなかった。1963年に、26分の短編『モンソーのパン屋の女の子』を撮り、これが、のちに「六つの教訓話」になる連作の最初だった。同じ1963年に、弟子たちに続いて、専業の監督になった。"
+      en: "His first feature was The Sign of Leo (1959), which was not a commercial success, and his next feature wasn’t until 1967. In 1963 he directed the 26-minute The Bakery Girl of Monceau, the first of what would become the Six Moral Tales, and finally followed his protégés into full-time directing that year."
+    source: https://www.sensesofcinema.com/2003/great-directors/rohmer/
+  - heading: { ja: 『緑の光線』, en: The Green Ray }
+    body:
+      ja: "『緑の光線』（1986）は、「喜劇と格言」の6本の連作のうち、5本目。フランスのケーブルテレビで放送されたあと、ヴェネツィアで金獅子賞を受けた。予算は約61万5千ドルで、半分近くが、終盤の特殊効果の1ショットに使われた。ロメールは、場面の筋だけを決め、素人の多い出演者に、ほぼ全編を即興で演じさせた。"
+      en: "The Green Ray (1986) is the fifth film in the Comedies and Proverbs sextet. After premiering on French cable television it won the Golden Lion at Venice. Its budget was about $615,000, and almost half went to a single special-effects shot at the climax. Rohmer mapped out his scenes but had his cast, most of whom were nonprofessional, improvise almost the entire film."
+    source: https://www.bfi.org.uk/film/cf970d90-2a75-5225-94e9-a7d0d15aade3/the-green-ray
 films:
   - { year: 1959, title: { ja: "獅子座", en: "The Sign of Leo" }, line: null }
   - { year: 1967, title: { ja: "コレクションする女", en: "La Collectionneuse" }, line: null }

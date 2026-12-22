@@ -12,6 +12,28 @@ genres: [drama, social, comedy, history]
 themes: [labor, colonialism, class, inequality, corruption]
 settings: [urban, rural, historical]
 artistic_identities: [social-critical, realism, humanism, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 港湾労働者から小説家へ, en: From dockworker to novelist }
+    body:
+      ja: "フランスに移って、パリのシトロエンの工場で働いたあと、マルセイユの港で、港湾労働者として働いた。1951年に負傷し、回復のあいだに本を読みあさった。1950年に、フランス共産党に入ったとする資料もある。1960年の小説『神の木片』は、ダカール・ニジェール鉄道のストライキをもとにしている。"
+      en: "After moving to France Sembène worked in a Paris Citroën factory before settling in Marseille to work on the docks. He was injured in 1951 and read widely during his recovery; another source says he joined the French Communist Party in 1950. One of his best-received books, God’s Bits of Wood (1960), is based on the Dakar-Niger railway strike."
+    source: https://www.criterion.com/current/posts/4402-black-girl-self-possessed
+  - heading: { ja: ゴーリキー撮影所と『黒人女』, en: Gorky Studio and Black Girl }
+    body:
+      ja: "モスクワのゴーリキー撮影所に奨学金で行き、ウクライナの監督マルク・ドンスコイのもとで、1年学んだ（1961年とも、1962〜63年とも）。『黒人女』は、1966年（BFIは1965年）の作品で、サハラ以南のアフリカの人が、アフリカで撮り、国際的に注目された、最初の長編のひとつとされる。ジャン・ヴィゴ賞を受けた。"
+      en: "He was offered a scholarship to attend the Gorky Film Studio in Moscow, where he studied for a year under the Ukrainian filmmaker Mark Donskoy (in 1961, by one account, or 1962–63 by another). Black Girl (La Noire de…, 1966; the BFI lists 1965) is called the first feature made in Africa by a sub-Saharan African to attract international notice, and won the Prix Jean Vigo."
+    source: https://www.festival-cannes.com/en/2015/cannes-classics-la-noire-deblack-girl-a-look-back-at-the-origins-of-african-film/
+  - heading: { ja: 『ハラ』と、映画を見せる, en: Xala and showing films }
+    body:
+      ja: "『ハラ』（1975）は、題がセネガルの俗語で性的不能を指し、セネガルの長編として初めて、国際的に評価された。センベーヌは、できるだけ、ウォロフ語や、ジョラ語、バンバラ語など、土地のことばで撮った。作品がしばしば上映を禁じられても、村での上映と討論を自分で行った。『テイアロワの野営地』（1988）は、フランス軍の人種差別を描いた。"
+      en: "Xala (1975), whose title derives from Senegalese slang for sexual impotence, was the first feature film from Senegal to receive international recognition. Sembène filmed as much as he could in indigenous languages, Wolof and to a lesser extent Diola and Bambara, and organised in-person screenings and discussions in villages despite the frequent banning and censorship of his films. Camp de Thiaroye (1988) is about racism perpetrated by the French army."
+    source: https://www.bfi.org.uk/features/where-begin-with-ousmane-sembene
+  - heading: { ja: 『母たちの村』と最期, en: Moolaadé and the end }
+    body:
+      ja: "『母たちの村』（2004）は、カンヌの「ある視点」部門で、賞を受けた。センベーヌは、2007年6月9日に、ダカールのヨフで亡くなった。"
+      en: "Moolaadé (2004) won the Un Certain Regard Prize at Cannes in 2004. Sembène died on 9 June 2007 in Yoff, Dakar."
+    source: https://www.festival-cannes.com/en/f/moolaade/
 films:
   - { year: 1963, title: { ja: "Borom Sarret", en: "Borom Sarret" }, line: null }
   - { year: 1966, title: { ja: "Black Girl", en: "Black Girl" }, representative: true, line: null }

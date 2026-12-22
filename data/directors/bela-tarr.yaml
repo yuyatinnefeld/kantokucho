@@ -13,6 +13,28 @@ died: 2026
 line: "雨と泥の中を、7時間かけて歩かせる"
 line_en: "Making you walk through rain and mud for seven hours"
 composers: [mihaly-vig]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画との出会い, en: How he began }
+    body:
+      ja: "1955年、ハンガリーのペーチに生まれた。バラージュ・ベーラ・スタジオは、卒業資格がなくても映画を撮れる場所で、本人は、学位がなくても撮れる場所だったからそこへ行った、と話している。若いころには、不法に住みついた労働者の家族を、8ミリの短編に撮ろうとして、警察に連れていかれたことがあるという。スタジオは、わずかな資金を出して、最初の長編を支えた。"
+      en: "He was born in Pécs, Hungary, in 1955. The Béla Balázs Studio was a place where he could make a film without a diploma, and Tarr says that is why he went. As a young man he wanted to shoot an 8mm short about the family of a squatting worker, but the police took him to prison before he could. The studio gave him a little money to make his first feature."
+    source: https://www.filmcomment.com/interview-bela-tarr-the-complete-works/
+  - heading: { ja: 数日の撮影と1万ドル, en: A few days and $10,000 }
+    body:
+      ja: "バラージュ・ベーラ・スタジオは、小さな予算を出して、最初の長編『Családi tűzfészek（Family Nest）』を撮らせた。本人は、約5日間で、約1万ドルで撮ったと話している。別のインタビューでは、スタジオの条件は、まず2日撮らせ、その映像を見てから、続けるかどうかを決める、というものだったと話していて、食い違う。"
+      en: "The Béla Balázs Studio gave him a little money to make his first feature, Családi tűzfészek (Family Nest). Tarr says he shot it in about five days for around $10,000; in another interview he describes the studio’s terms as letting him shoot for two days and then watching what he had done, so the accounts differ."
+    source: https://www.filmcomment.com/interview-bela-tarr-the-complete-works/
+  - heading: { ja: 『サタンタンゴ』, en: Sátántangó }
+    body:
+      ja: "『サタンタンゴ』（1994）は、ラースロー・クラスナホルカイの小説が原作で、音楽のヴィーグ・ミハーイは、村人を魅了するイリミアーシュ役で出演もした。当初は6時間の予定が、撮影中にふくらんだという。撮影は120日で、その前に2年の準備があった。上映時間は、BFIの資料で430分、劇場の案内で439分、エバートの追悼記事で7時間19分と、数字が食い違う。"
+      en: "Sátántangó (1994) is based on László Krasznahorkai’s novel, and composer Mihály Víg also plays Irimiás, the visionary who draws the villagers under his spell. Tarr said it was planned as six hours but swelled during filming; the crew worked 120 shooting days after two years of pre-production. Its running time is given as 430 minutes by the BFI database, 439 by a BFI cinema listing and 7 hours 19 minutes in Roger Ebert’s tribute."
+    source: https://www.bfi.org.uk/interviews/bela-tarr-satantango-werckmeister-harmonies
+  - heading: { ja: 『ニーチェの馬』とその後, en: The Turin Horse and after }
+    body:
+      ja: "『ニーチェの馬』（2011）は2時間半ほどの映画を、30あまりのショットで撮っている（資料により30〜39）。初上映の場で、次回作が最後になると発表した。2013年にはサラエヴォ映画アカデミーで、国際的な映画教育プログラム「film.factory」を始めた。2026年1月に70歳で亡くなった。"
+      en: "The Turin Horse (2011) fills about two and a half hours with some thirty shots (sources say 30 to 39). At its premiere he announced that his next film would be his last. In 2013 he opened an international program, film.factory, at the Sarajevo Film Academy. He died in January 2026 at the age of 70."
+    source: https://www.bfi.org.uk/features/bela-tarr-obituary-hungary-slow-cinema-visionary
 films:
   - { year: 1979, title: { ja: "ファミリー・ネスト", en: "Family Nest" }, line: null }
   - { year: 1981, title: { ja: "アウトサイダー", en: "The Outsider" }, line: null }

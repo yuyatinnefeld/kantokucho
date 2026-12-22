@@ -14,6 +14,38 @@ line: "壮大なファミリーの物語を破産覚悟で撮りきる"   # 自�
 line_en: "Seeing a grand family saga through, ready to go bankrupt"
 composers: [nino-rota]
 studios: [paramount, american-zoetrope]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: コーマンの下で, en: Under Roger Corman }
+    body:
+      ja: "UCLAの大学院生だったコッポラは、ロジャー・コーマンに、ソ連のSF映画『Nebo Zovyot』（1959）の書き直しを頼まれ、250ドルで『Battle Beyond the Sun』（1963）を仕上げた。最初の長編『ディメンシャ13』（1963）は、コーマンが『The Young Racers』の余りの約2万ドルを出し、英国での権利を買うストロスがさらに2万ドルを出して、予算が倍になった。ダブリンのアードモア・スタジオで、9日間の予定で撮り、脚本は3日3晩で書いたという。足りない場面は、ジャック・ヒルが撮り足した。"
+      en: "While still a UCLA graduate student, Coppola was hired by Roger Corman to rewrite the Soviet science-fiction film Nebo Zovyot (1959), which became Battle Beyond the Sun (1963), for $250. His first feature, Dementia 13 (1963), had its budget doubled when Corman put in about $20,000 left over from The Young Racers and Stross added another $20,000 for British rights. He shot it at Ardmore Studios in Dublin on a nine-day schedule, having written the script in a marathon over three days and nights; Jack Hill shot additional scenes to fill it out."
+    source: https://www.tcm.com/articles/278755/dementia-13
+  - heading: { ja: 『地獄の黙示録』の撮影, en: Making Apocalypse Now }
+    body:
+      ja: "フィリピンでの撮影は4か月以内に終わると見込んでいたが、実際には37週にもなった。フィリピン政府から借りた軍用ヘリが、反政府勢力との戦闘のために撮影現場から離れる事態も起きた。コッポラは、自分のお金700万ドルをつぎ込んで製作を続けた。この混乱は、ドキュメンタリー『ハート・オブ・ダークネス／コッポラの黙示録』（1991）に記録されている。"
+      en: "He expected shooting in the Philippines to last no more than four months; it ran to 37 weeks. Military helicopters borrowed from the Philippine government were diverted from the set by a local insurgency. Coppola put in $7 million of his own money to keep the film alive. The documentary Hearts of Darkness: A Filmmaker’s Apocalypse (1991) chronicles the troubles."
+    source: https://www.denofgeek.com/movies/francis-ford-coppolas-most-legendary-on-set-stories/
+  - heading: { ja: ジョージ・ルーカスとゾートロープ, en: American Zoetrope with George Lucas }
+    body:
+      ja: "友人のジョージ・ルーカスとともに、映画制作会社アメリカン・ゾートロープを設立した。この会社は、コッポラ自身の『カンバセーション…盗聴…』と、『ゴッドファーザー』の続編2本を製作した。"
+      en: "With his friend George Lucas he founded the production company American Zoetrope, which produced his own The Conversation and the two Godfather sequels."
+    source: https://www.festival-cannes.com/en/p/francis-ford-coppola/
+  - heading: { ja: パルム・ドールを2度, en: Two Palmes d’Or }
+    body:
+      ja: "『カンバセーション…盗聴…』（1974）と『地獄の黙示録』（1979）で、カンヌのパルム・ドールを2度受けた。『地獄の黙示録』は、『ブリキの太鼓』と同時の受賞。パルム・ドールを2度受けた映画監督は、わずか10人しかいない。『地獄の黙示録』は1976年に着手し、費用は自分で出した。"
+      en: "He won the Palme d’Or twice, for The Conversation (1974) and Apocalypse Now (1979), the latter shared with The Tin Drum; he is one of only ten filmmakers to have won it twice. He began Apocalypse Now in 1976, financing it himself."
+    source: https://www.festival-cannes.com/en/p/francis-ford-coppola/
+  - heading: { ja: 『ゴッドファーザー』のキャスティング, en: Casting The Godfather }
+    body:
+      ja: "スタジオの反対を押して、マーロン・ブランドを推した。ブランドは扱いにくいという評判で、前作『ケマダの戦い』も興行で失敗していた。アル・パチーノにも、スタジオの反発があり、コッポラとプロデューサーのラディは、ボブ・エヴァンズ社長を説得するために長い交渉をした。"
+      en: "Coppola pushed for Marlon Brando against studio resistance, given Brando’s reputation for difficulty and the box-office failure of his previous film, Burn. Al Pacino also faced studio pushback, and Coppola and producer Albert Ruddy went through protracted negotiations to convince studio head Bob Evans to accept him."
+    source: https://www.wgbh.org/lifestyle/2022-03-14/imagine-the-godfather-with-a-completely-different-cast-couldve-happened
+  - heading: { ja: アカデミー賞と続編, en: The Oscars, and the sequel }
+    body:
+      ja: "1972年の『ゴッドファーザー』は、作品賞、主演男優賞（ブランド）、脚色賞（プーゾとコッポラ）の3部門を受けた。コッポラは監督賞にもノミネートされた。1974年の『ゴッドファーザー PARTII』は、作品賞と監督賞を含む6部門を受けた。"
+      en: "The 1972 Godfather won three Oscars: Best Picture, Best Actor (Brando) and Best Adapted Screenplay for Puzo and Coppola, and Coppola was nominated for Best Director. The Godfather: Part II (1974) won six, including Best Picture and Best Director."
+    source: https://www.oscars.org/collection-highlights/godfather
 films:
   - { year: 1963, title: { ja: "ディメンシャ13", en: "Dementia 13" }, line: null }
   - { year: 1966, title: { ja: "大人になれば…", en: "You're a Big Boy Now" }, line: null }

@@ -15,6 +15,28 @@ genres: [drama, epic, history]
 themes: [power, morality, love, social-conflict]
 partial: true   # 全作品ではない
 studios: [united-artists]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちとビオグラフ, en: Early life and Biograph }
+    body:
+      ja: "ケンタッキーの田舎で、南軍の将校だった父のもとに生まれた。南部の生い立ちが、のちに南北戦争と再建期を描く見方に影響した。映画の前は、小さな町を巡る俳優で、劇作家だった。ビオグラフ社には、約10年で、約400本を撮った。複数の場面を並行して追う、クロスカッティングを、広めた中心のひとりとされる。"
+      en: "Griffith was born in rural Kentucky to a Confederate Army officer, and his Southern upbringing shaped how he portrayed the Civil War and Reconstruction. Before films he was an actor and playwright touring small-town America, and he made roughly 400 films for Biograph over about ten years. One of his key contributions was pioneering the use of cross-cutting to follow parallel lines of action."
+    source: https://www.sensesofcinema.com/2006/great-directors/griffith/
+  - heading: { ja: 『國民の創生』, en: The Birth of a Nation }
+    body:
+      ja: "『國民の創生』は、1915年1月に、ロサンゼルスで『ザ・クランズマン』の題で公開され、ニューヨークで改題された（題はトマス・ディクソンの案とされる）。NAACPは、公開に抗議して、業界と検閲当局に非難を求めたが、得られたのはわずかな削除だけだった。グリフィスは、歴史の誤りを1つでも見つければ1万ドルを払うと言った。この映画が、1915年の第二次クー・クラックス・クランの組織を促したと非難されてもいる。"
+      en: "The Birth of a Nation opened in Los Angeles in January 1915 as The Clansman, with the new title supposedly suggested by Thomas Dixon in New York. The NAACP picketed it and pushed the industry and censors to condemn it, winning only a few token trims. Griffith offered a $10,000 reward to anyone who could find a historical error in the film. It has also been accused of inspiring the organisation of the second Ku Klux Klan in 1915, though its influence cannot be fully calculated."
+    source: https://www.tcm.com/articles/355211/the-birth-of-a-nation-1915-the-birth-of-a-nation
+  - heading: { ja: 『イントレランス』, en: Intolerance }
+    body:
+      ja: "『イントレランス』（1916）は、『國民の創生』への抗議の大きさに驚いたグリフィスが、その応答として作ったとされる。4つの物語を行き来して、数世紀を1つのカットでつなぐ。BFIは商業的な大失敗と書くが、センシズ・オブ・シネマは、神話で言われるほどの大赤字ではなく、グリフィスを破産させたわけではないと書く。バビロンのセットは、当時のハリウッドで最も豪華だった。"
+      en: "Intolerance (1916) was inspired by Griffith’s surprise at the loud protests against The Birth of a Nation. It cuts between four stories, bridging centuries in a single cut. The BFI calls it a commercial disaster, while Senses of Cinema argues it was not a massive box-office failure and did not financially ruin Griffith, as legend holds; its Babylon set was the most extravagant built in Hollywood at the time."
+    source: https://www.bfi.org.uk/film/510b0043-0587-5240-873d-386d476d27e7/intolerance
+  - heading: { ja: ユナイテッド・アーティスツと晩年, en: United Artists and the later years }
+    body:
+      ja: "1919年2月5日に、ピックフォード、フェアバンクス、チャップリン、グリフィスで、ユナイテッド・アーティスツを作った。『散りゆく花』（1919）と『東への道』は、この時期の作品。『東への道』は、グリフィスの最大の成功だった。1920年代半ばまでに、グリフィスは会社を離れ、1920年代末は契約監督として、同時代の監督に比べて見劣りする作品を撮った。1931年の『The Struggle』は失敗した。1948年に亡くなった。"
+      en: "Pickford, Fairbanks, Chaplin and Griffith established United Artists on 5 February 1919. Broken Blossoms (1919) and Way Down East were among the films of this period, Way Down East being the greatest success Griffith ever enjoyed. By the mid-1920s he had dropped out of UA, and in the late 1920s he was a contract director making films critics regarded as far inferior to those of his peers; his 1931 independent production The Struggle was a disaster. He died in 1948."
+    source: https://www.tcm.com/articles/1529140/100-years-of-united-artists-wednesdays-and-thursdays-in-sept
 films:
   - { year: 1914, title: { ja: "ベッスリアの女王", en: "Judith of Bethulia" }, line: null }
   - { year: 1914, title: { ja: "恐ろしき一夜", en: "The Avenging Conscience" }, line: null }

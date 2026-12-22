@@ -12,6 +12,23 @@ born: 1950
 died: 2015
 line: "じゃがいもを剥く時間まで、そのまま映す"
 line_en: "Showing even the time it takes to peel potatoes"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ブリュッセルから, en: From Brussels }
+    body:
+      ja: "1950年6月6日にブリュッセルに生まれ、ホロコーストの生存者の娘だった。映画学校INSASに入ったが、すぐに、あるいは1学期でやめた。18歳の1968年に、13分の短編『街をぶっ飛ばせ』（『Saute ma ville』）を撮った。"
+      en: "Akerman was born in Brussels on 6 June 1950, the daughter of Holocaust survivors. She entered the film school INSAS but left almost at once, or after one semester, depending on the source. In 1968, aged 18, she made the 13-minute short Saute ma ville."
+    source: https://www.sensesofcinema.com/2018/great-directors/chantal-akerman/
+  - heading: { ja: ニューヨーク, en: New York }
+    body:
+      ja: "1971年の終わりごろにニューヨークへ行き、ジョナス・メカスやマイケル・スノウの実験映画に出会った。1971〜74年に、約1年半、ヨーロッパとのあいだを行き来した。この時期の作品が、『ホテル・モンタレー』と『部屋』（ともに1972）である。"
+      en: "She moved to New York around late 1971, where she discovered the experimental cinema of Jonas Mekas and Michael Snow, which had a profound influence on the films she made there, La Chambre and Hotel Monterey (both 1972). The BFI says she stayed about a year and a half, with trips back to Europe."
+    source: https://www.bfi.org.uk/news/chantal-akerman-rebel-who-shook-cinema-bfi-celebration
+  - heading: { ja: 『ジャンヌ・ディエルマン』, en: Jeanne Dielman }
+    body:
+      ja: "『ジャンヌ・ディエルマン』（1975）は、アケルマンが24歳のときの映画で、主演はデルフィーヌ・セイリグ。中年の寡婦の、3日間の日課をたどる。上映時間は、3時間22分ほど。2022年の『サイト・アンド・サウンド』批評家投票で1位になり、女性の監督が1位になるのは、1952年に始まった投票で初めてだった。2012年の36位から、順位を上げた。"
+      en: "Jeanne Dielman (1975) was made when Akerman was just 24, with Delphine Seyrig as a middle-aged widow whose routine is followed over three days; BFI Player lists it at 3 hours 22 minutes. In the 2022 Sight & Sound critics’ poll it took first place, the first time a female filmmaker had topped the poll since it began in 1952, up from 36th in 2012."
+    source: https://www.bfi.org.uk/sight-and-sound/features/greatest-film-all-time-jeanne-dielman-23-quai-du-commerce-1080-bruxelles
 films:
   - { year: 1972, title: { ja: "Hôtel Monterey", en: "Hôtel Monterey" }, line: null }
   - { year: 1974, title: { ja: "私、あなた、彼、彼女", en: "Je Tu Il Elle" }, representative: true, line: null }

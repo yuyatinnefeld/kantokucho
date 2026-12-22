@@ -14,6 +14,38 @@ settings: [wilderness, rural, historical, dystopian]
 artistic_identities: [poetic, existentialism, formalism, surrealism, humanism]
 composers: [eduard-artemyev]
 studios: [mosfilm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 詩人の父, en: A poet for a father }
+    body:
+      ja: "1959年にモスクワの国立映画大学（VGIK）に入り、ミハイル・ロンムに学んだ。卒業制作は短編『ローラーとバイオリン』（1960）。父アルセーニーは名の知られた詩人で、アンドレイは、『鏡』『ストーカー』『ノスタルジア』で、父の詩を7編引いている。映画に詩を呼びこむやり方は、ここから来ている。"
+      en: "He enrolled at VGIK, the Moscow state film school, in 1959 and studied under Mikhail Romm; his graduation short was The Steamroller and the Violin (1960). His father, Arseny, was a noted poet, and Andrei quoted seven of his poems in Mirror, Stalker and Nostalghia. His way of bringing poetry into film comes from there."
+    source: https://www.sensesofcinema.com/2002/great-directors/tarkovsky/
+  - heading: { ja: 時間を刻む長回し, en: Sculpting in time }
+    body:
+      ja: "著書『映像のポエジア（刻印された時間）』で、映画の本質は、モンタージュではなく、時間の流れを撮ることだと説いた。アイゼンシュテインの短いカットを積む理論に異を唱え、長回しを選んだ。持続とリズムを大切にする見方は、のちの批評にも影響した。"
+      en: "In his book Sculpting in Time he argued that cinema’s essence lies in capturing the flow of time rather than in montage. He opposed Eisenstein’s theory of rapid cutting and chose the long take, and his emphasis on duration and rhythm has shaped later criticism."
+    source: https://www.sensesofcinema.com/2002/great-directors/tarkovsky/
+  - heading: { ja: 『鏡』という自画像, en: Mirror, a self-portrait }
+    body:
+      ja: "『鏡』（1975）は、死にゆく詩人の、子ども時代と戦争と結婚の回想を、夢のような論理でつないだ作品。はじめは戦時下の子ども時代についての中編小説を書くつもりで、それが映画の草稿になった。母と自分の子ども時代をもとにした自伝的な映画をモスフィルムに出したが、却下され、先に『惑星ソラリス』を撮った。父アルセーニー自身が自作の詩を読む声が入り、母も出ている。"
+      en: "Mirror (1975) strings a dying poet’s recollections of childhood, war and marriage together with a dreamlike logic. Tarkovsky first planned a novella about his wartime childhood, which became a film draft; Mosfilm rejected the autobiographical proposal based on his mother and childhood, and he made Solaris first. His father Arseny reads his own poems on the soundtrack, and his mother appears in the film."
+    source: https://www.criterion.com/films/28894-mirror
+  - heading: { ja: 亡命して撮った2本, en: Two films in exile }
+    body:
+      ja: "1980年代はじめ、イタリアでの撮影に出たまま、ソ連に戻らなかった。「国に戻れば、出国を許されない」と考えて、ロシアでの撮影も断ったという。最後の2本は国外で撮り、『ノスタルジア』（1983）はイタリア、『サクリファイス』はスウェーデンのゴットランド島で作られた。『サクリファイス』の撮影は、ベルイマンの撮影者スヴェン・ニクヴィストが担い、公開年は1985年とも1986年とも書かれる。"
+      en: "In the early 1980s he went to Italy to shoot a film and never returned to the Soviet Union; he reportedly declined to shoot scenes in Russia, reasoning that he would not be allowed to leave if he went back. His last two films were made abroad: Nostalghia (1983) in Italy, and The Sacrifice in Sweden, shot on Gotland with Bergman’s cinematographer Sven Nykvist; its release year is given as 1985 or 1986."
+    source: https://www.sensesofcinema.com/2002/great-directors/tarkovsky/
+  - heading: { ja: ソ連で撮った5本, en: Five films in the USSR }
+    body:
+      ja: "ソ連では、『僕の村は戦場だった』（1962）、『アンドレイ・ルブリョフ』（1966）、『惑星ソラリス』（1972）、『鏡』（1975）、『ストーカー』（1979）の5本の長編を撮った。『僕の村は戦場だった』はヴェネツィアで金獅子賞を受け、西側に名が知られた。『アンドレイ・ルブリョフ』は2年間上映禁止になり、公開は1971年まで遅れたとする資料もある。形而上学的な関心の強い作品は、ソ連当局の敵意を何度も招いた。"
+      en: "In the USSR he made five features: Ivan’s Childhood (1962), Andrei Rublev (1966), Solaris (1972), Mirror (1975) and Stalker (1979). Ivan’s Childhood won the Golden Lion at Venice and brought him notice in the West. Andrei Rublev was banned by the Soviet authorities for two years, with its release delayed until 1971 by one account, and the metaphysical preoccupations of his films provoked ongoing hostility from the authorities."
+    source: https://www.sensesofcinema.com/2002/great-directors/tarkovsky/
+  - heading: { ja: 原作のあるSF、撮影ユーソフ, en: Sci-fi adaptations, and cameraman Yusov }
+    body:
+      ja: "『惑星ソラリス』は、スタニスワフ・レムの小説の映画化で、レムは、宇宙で『罪と罰』を撮ったようなものだと批判した。『ストーカー』は、ストルガツキー兄弟の小説『路傍のピクニック』が原作で、ソ連で撮った最後の作品。ヴァジム・ユーソフは、『鏡』の前までの、タルコフスキーのいつもの撮影者で、『鏡』の撮影はゲオルギー・レルベルクとされる。"
+      en: "Solaris is adapted from Stanisław Lem’s novel, and Lem accused Tarkovsky of making Crime and Punishment in space. Stalker, based on the Strugatsky brothers’ Roadside Picnic, was the last film he made in the Soviet Union. Vadim Yusov was Tarkovsky’s regular cameraman up until Mirror, which is credited to Georgy Rerberg."
+    source: https://www.bfi.org.uk/features/andrei-tarkovsky-solaris-stalker
 films:
   - { year: 1962, title: { ja: "僕の村は戦場だった", en: "Ivan's Childhood" }, line: null }
   - { year: 1966, title: { ja: "アンドレイ・ルブリョフ", en: "Andrei Rublev" }, representative: true, line: null }

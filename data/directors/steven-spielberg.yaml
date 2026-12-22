@@ -15,6 +15,43 @@ settings: [urban, rural, war-torn, historical]
 artistic_identities: [humanism, formalism, poetic]
 composers: [john-williams]
 studios: [amblin, universal, dreamworks]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 8ミリの少年, en: A boy with an 8mm camera }
+    body:
+      ja: "映画づくりの出発は、父が1958年の父の日に贈られた、コダックの安い8ミリカメラだった。戦争を描いた自主映画『Escape to Nowhere』は、本物らしい特殊効果と小道具が評価され、1962〜63年の州のアマチュア映画コンテストで1位になった。賞品の16ミリカメラは、フィルムを買うために8ミリのボレックスと交換した。"
+      en: "It began with a cheap Kodak 8mm camera his father received as a Father’s Day gift in 1958. His amateur war film Escape to Nowhere took first prize at a statewide amateur contest in 1962–63, mainly for its realistic effects and props. He traded the prize, a 16mm camera, for an 8mm Bolex so he could afford more film."
+    source: https://nofilmschool.com/2014/03/firelight-17-year-old-spielbergs-lost-first-feature-film
+  - heading: { ja: 技術者の父、アーノルド, en: His father, the engineer }
+    body:
+      ja: "父アーノルド・スピルバーグは電気技師で、パソコンの誕生につながる仕事をした人だった。RCAでコンピューターの研究に加わり、世界初の、コンピューター化されたPOSレジの開発に関わり、のちにGEへ移った。スピルバーグが最初の映画を撮ったカメラも、この父のカメラだった。のちの自伝的な映画『フェイブルマンズ』で、スピルバーグはその事実を認めている。"
+      en: "His father Arnold Spielberg was an engineer whose work helped make the personal computer possible. He worked in computer research at RCA, helped develop the first computerised point-of-sale cash register, and later moved to GE. The cameras Steven used for his first films were Arnold’s, a fact he acknowledges in The Fabelmans."
+    source: https://www.smithsonianmag.com/history/the-making-of-steven-spielberg-180981184/
+  - heading: { ja: 両親の離婚と、不在の父, en: His parents’ divorce, and absent fathers }
+    body:
+      ja: "両親は1965年に離婚した。スピルバーグは、『E.T.』は両親の離婚の物語を書こうとしたことから始まったと話している。離婚の原因をめぐっては、母が父の友人と関係を持ったが、スピルバーグは長いあいだ父を責めてきたとも、父が子どもたちに「離婚は自分の考えだ」と話して母をかばったとも、伝えられている。家庭を顧みない、仕事人間の不在の父は、『未知との遭遇』のロイ・ニアリーなど、スピルバーグ作品に何度も出てくる人物だと指摘される。"
+      en: "His parents divorced in 1965. Spielberg has said E.T. began with his trying to write a story about his parents’ divorce. Accounts of the split differ: one says that although his mother had an affair with his father’s friend, he blamed his father for much of his life; another says Arnold took the blame, telling the children the divorce was his idea, to protect Leah’s bond with them. Critics note that the workaholic absent father is a recurring figure in his films, as with Roy Neary in Close Encounters."
+    source: https://collider.com/steven-spielberg-movies-broken-families/
+  - heading: { ja: 17歳の『ファイアライト』, en: Firelight at seventeen }
+    body:
+      ja: "1964年、アリゾナ州フェニックスで、17歳で、8ミリのSF『ファイアライト』を撮った。予算は500ドルで、週末に、高校の演劇部の生徒を集めて撮り、妹のナンシーも出た。本人は、長さ150分だったと話している。1晩だけ映画館を借りて上映し、600ドルを稼いだ（TCMは、1ドルの入場料で、利益は1ドルとする）。映像は、2巻をプロデューサーに預けたあと会社がつぶれて失われた。『未知との遭遇』の下敷きになったとよくいわれ、本人も、17歳のころから、UFOに興味があったと話している。"
+      en: "In 1964, living in Phoenix, Arizona, the 17-year-old Spielberg made an 8mm science-fiction film, Firelight, on a budget of $500, shooting on weekends with high school drama students, including his sister Nancy. He has said it ran 150 minutes. He told Roger Ebert he rented a theater for one night and made $600, while TCM says the tickets were $1 and the profit $1. He later gave two reels to a producer to show his abilities; the company folded and they were lost. He has said Close Encounters began when he was seventeen, and that he has always been interested in UFOs."
+    source: https://mubi.com/en/us/films/firelight-1964
+  - heading: { ja: テレビから映画へ, en: From television to features }
+    body:
+      ja: "ユニバーサルと契約して、テレビ映画を何本か撮った。最初の作品は、リチャード・マシスンの短編を映画にした『激突！』（1971）。のちに海外では劇場公開された。"
+      en: "Universal signed him to make several television films, the first being Duel (1971), adapted from a short story by Richard Matheson, which later received an international theatrical release."
+    source: https://www.tcm.com/articles/featured-directors/022053/steven-spielberg-biography
+  - heading: { ja: 夏の大作の型を作る, en: Inventing the summer blockbuster }
+    body:
+      ja: "『ジョーズ』（1975）は、夏の大作映画の型を作ったと評価される。続く『未知との遭遇』（1977）、『E.T.』（1982）が、その後の大作の流れを決めた。『ジョーズ』『E.T.』『ジュラシック・パーク』は、それぞれ公開時点で、史上最高の興行収入を記録した。"
+      en: "Jaws (1975) is credited with creating the summer blockbuster model, followed by Close Encounters (1977) and E.T. (1982). Jaws, E.T. and Jurassic Park each became the highest-grossing film at the time of its release."
+    source: https://www.tcm.com/articles/featured-directors/022053/steven-spielberg-biography
+  - heading: { ja: 『シンドラーのリスト』と財団, en: Schindler’s List and the Shoah Foundation }
+    body:
+      ja: "『シンドラーのリスト』は、アカデミー賞を7部門で受けた。撮影中にホロコーストの生存者と会った体験から、1994年に、証言を映像で残す財団を設立した。初めの名は「ショア視覚史財団」で、2006年に南カリフォルニア大学のもとに移っている。スピルバーグは、映画の収益の自分の取り分を、ユダヤ人のための活動に寄付した。"
+      en: "Schindler’s List won seven Academy Awards. After meeting survivors during its production, Spielberg founded a foundation in 1994 to record their testimony on video, first called the Survivors of the Shoah Visual History Foundation; it moved to the University of Southern California in 2006. He donated his share of the film’s profits to Jewish community causes."
+    source: https://sfi.usc.edu/news/2018/08/22891-universal-pictures-commemorates-25th-anniversary-schindlers-list-remastered-re
 films:
   - { year: 1971, title: { ja: "激突!", en: "Duel" }, line: null }
   - { year: 1974, title: { ja: "続・激突!/カージャック", en: "The Sugarland Express" }, line: null }

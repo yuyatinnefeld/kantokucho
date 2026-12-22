@@ -14,6 +14,28 @@ line: "一年に何本も撮り、愛と搾取の関係を暴く"
 line_en: "Making several films a year to expose love and exploitation"
 partial: true   # 全作品ではない
 composers: [peer-raben]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: アンチテアター, en: The Antiteater }
+    body:
+      ja: "1968年に、アクション・テアターの後継として、ミュンヘンでアンチテアターを作った。酒場も兼ねた劇団は、混乱ぶりが激しかったといわれる。ある文章は、世間の冷たさに対抗するための、あたたかい島のようなものだったと書く。常連の女優に、ハンナ・シグラとイルム・ヘルマンがいた。"
+      en: "In 1968 he established the Antiteater in Munich as the successor to the Action-Theater; doubling as a pub, it is said to have been chaotic, and one account calls it an island of warmth from which he pushed back against the world’s coldness. Hanna Schygulla and Irm Hermann were among his regular actresses."
+    source: https://www.sensesofcinema.com/2002/great-directors/fassbinder/
+  - heading: { ja: ダグラス・サークの影響, en: Douglas Sirk }
+    body:
+      ja: "いちばん好きな監督は、ダグラス・サークだった。1971年に、サークの特集上映の開催に関わった。1970年末に、ミュンヘンのフィルムミュージアムでサークの6本を見たことが、『不安は魂を食いつくす』（1974）につながった。この映画は、サークの『天はすべてを許し給う』（1955）がもとになっている。ただ、本人は、2本は別の事情から生まれたものだと話している。"
+      en: "Douglas Sirk was his favourite director, and he helped organise a Sirk retrospective in 1971. Watching six Sirk films at Munich’s Filmmuseum at the end of 1970 fed into Ali: Fear Eats the Soul (1974), which is based on Sirk’s All That Heaven Allows (1955), though Fassbinder himself said the two are products of different circumstances."
+    source: https://www.bfi.org.uk/node/41404
+  - heading: { ja: 膨大な作品数, en: A vast output }
+    body:
+      ja: "1966年から1982年に亡くなるまでに、舞台の演出31本、長編33本、テレビシリーズ4本（計23話）、ラジオドラマ4本、短編3本を、監督、または脚本として作った。1980年のテレビシリーズ『ベルリン・アレクサンダー広場』は、ワイマール共和国の崩壊と結びつけて語られる。"
+      en: "From 1966 until his death in 1982 he directed and/or wrote 31 stage productions, 33 feature films, four TV series totalling 23 episodes, four radio plays and three short films. One source ties his 1980 TV series Berlin Alexanderplatz to the collapse of the Weimar Republic."
+    source: https://lex.dk/Rainer_Werner_Fassbinder
+  - heading: { ja: 『ケレル』の公開前に, en: Before Querelle’s premiere }
+    body:
+      ja: "1982年6月10日、ミュンヘンで亡くなった。最後の映画『ケレル』の公開前だった。"
+      en: "He died in Munich on 10 June 1982, before the premiere of his final film, Querelle."
+    source: https://lex.dk/Rainer_Werner_Fassbinder
 films:
   - { year: 1969, title: { ja: "愛は死より冷酷", en: "Love Is Colder Than Death" }, line: null }
   - { year: 1969, title: { ja: "出稼ぎ野郎", en: "Katzelmacher" }, line: null }

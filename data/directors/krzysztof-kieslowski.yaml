@@ -13,6 +13,28 @@ died: 1996
 line: "青・白・赤の色で、偶然と運命をつなぐ"
 line_en: "Linking chance and fate with blue, white and red"
 composers: [zbigniew-preisner]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ウッチの映画学校へ, en: To the Łódź film school }
+    body:
+      ja: "2度落ちて、3度目の受験でウッチの映画学校に入った（1964年）。演劇の仕事に就くための道として、映画学校を選んだという。テレビで、都市の住民や労働者、兵士の日常を撮るドキュメンタリーを作り、ポーランドの現実を偽りなく描こうとして、当局と衝突した。卒業制作『ウッチの町から』の年は、1968年とも1969年とも書かれる。"
+      en: "Rejected twice, he entered the Łódź Film School on his third attempt, in 1964, having chosen it as a route into theater work. In television he made documentaries on the everyday lives of city dwellers, workers and soldiers, and his attempt to depict Polish life authentically brought him into conflict with the authorities. His graduation film From the City of Łódź is dated 1968 or 1969."
+    source: https://www.sensesofcinema.com/2003/great-directors/kieslowski/
+  - heading: { ja: ピェシェヴィチとプライスネル, en: Piesiewicz and Preisner }
+    body:
+      ja: "弁護士で脚本家のクシシュトフ・ピェシェヴィチとは、戒厳令下の政治裁判を調べるドキュメンタリーのために出会い、以後のすべての脚本を共同で書いた。作曲家のズビグニェフ・プライスネルは、『終わりなし』から音楽をつけ、『トリコロール』の音楽で最もよく知られている。キェシロフスキは、撮影監督をよく替えたことでも知られる。"
+      en: "He met the lawyer and screenwriter Krzysztof Piesiewicz while researching political trials under martial law for a planned documentary, and Piesiewicz co-wrote the screenplays of all his later films. Composer Zbigniew Preisner scored No End and most films after it and is best known for the Three Colours scores. Kieślowski was also known for frequently changing cinematographers."
+    source: https://www.sensesofcinema.com/2003/great-directors/kieslowski/
+  - heading: { ja: 『デカローグ』, en: Dekalog }
+    body:
+      ja: "『デカローグ』（1988〜89）は、ワルシャワの団地を舞台に、十戒のそれぞれをゆるやかな主題にした、10本の短い映画の連作。テレビ作品として作られた。"
+      en: "Dekalog (1988–89) is a series of ten short films set in a Warsaw tower block, each loosely based on one of the Ten Commandments, made for television."
+    source: https://www.sensesofcinema.com/2003/great-directors/kieslowski/
+  - heading: { ja: フランスで撮り、引退する, en: France, then retirement }
+    body:
+      ja: "『ふたりのベロニカ』（1991）は、フランスとポーランドの合作で、主演はイレーヌ・ジャコブ。『トリコロール』3部作の『青』（1993）、『白』（1994）、『赤』（1994）の完成後、キェシロフスキは引退を表明した。1996年3月13日、ワルシャワで、54歳で亡くなった。"
+      en: "The Double Life of Véronique (1991) was a Franco-Polish co-production starring Irène Jacob. After completing the Three Colors trilogy, Blue (1993), White (1994) and Red (1994), Kieślowski announced his retirement. He died in Warsaw on 13 March 1996, aged 54."
+    source: https://www.sensesofcinema.com/2003/great-directors/kieslowski/
 films:
   - { year: 1979, title: { ja: "アマチュア", en: "Camera Buff" }, line: null }
   - { year: 1981, title: { ja: "偶然", en: "Blind Chance" }, line: null }

@@ -160,7 +160,8 @@
 /* 旅の4つの歩み（監督ページの dir-steps を、4つに） */
 .three-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 18px 0 8px; }
 #pickTop { scroll-margin-top: 16px; margin-top: 36px; }
-@media (max-width: 640px) { .three-nav { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .three-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; } .three-nav li:nth-child(2n)::after { display: none; } }
+@media (max-width: 640px) { .three-nav { grid-template-columns: 1fr; gap: 18px; } .three-nav li::after { display: none; } }
 .empty-sec { margin: 0 0 24px; }
 .empty-sec .rt-h { color: var(--sub); }
 .three-panel { padding-top: 8px; }

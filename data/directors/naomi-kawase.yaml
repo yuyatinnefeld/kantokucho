@@ -13,6 +13,38 @@ line_en: "Seeing the cycle of life and death in Nara's forests and light"
 genres: [drama]
 themes: [nature, memory, death, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 大叔母と暮らして, en: Raised by her great-aunt }
+    body:
+      ja: "両親の離婚のあと、大叔母に育てられた。『かたつもり』（1994）は、その大叔母との、ときに難しい関係をたどった作品で、本人は、大叔母を「おばあちゃん」と呼び、この映画で2人の関係がよくなったと話している。"
+      en: "After her parents’ divorce she was raised by her great-aunt. Katatsumori (1994) explores her sometimes difficult relationship with the great-aunt, whom she called ‘grandma’; she has said the film improved their connection."
+    source: https://www.bfi.org.uk/features/where-begin-with-naomi-kawase
+  - heading: { ja: 『萌の朱雀』で最年少, en: Youngest Caméra d’Or winner }
+    body:
+      ja: "1997年、最初の長編『萌の朱雀』が、カンヌ国際映画祭の監督週間に出て、カメラ・ドールを受けた。史上最年少の受賞で、年齢は27歳とも28歳ともされる。"
+      en: "In 1997 her first feature, Suzaku, shown in the Directors’ Fortnight at Cannes, won the Camera d’Or, making her its youngest winner; her age is given as 27 or 28."
+    source: https://www.festival-cannes.com/en/p/naomi-kawase/
+  - heading: { ja: 『殯の森』でグランプリ, en: Grand Prix for The Mourning Forest }
+    body:
+      ja: "10年後の2007年に、『殯の森』でカンヌのグランプリを受けた。"
+      en: "Ten years later, in 2007, she won the Grand Prix at Cannes for The Mourning Forest."
+    source: https://www.festival-cannes.com/en/2007/grand-prize-naomi-kawase-for-the-mourning-forest/
+  - heading: { ja: カンヌ常連の作品群, en: Films for Cannes }
+    body:
+      ja: "『2つ目の窓』は、2014年のカンヌ国際映画祭で、パルム・ドールを争うコンペティションに選ばれた。2015年の『あん』は、ある視点部門で上映された。『あん』は郊外の東京が舞台で、小説を映画にした、彼女の作品では数少ない作品。その他の作品は、奈良を舞台にすることが多い。"
+      en: "Still the Water was selected for the main competition at Cannes in 2014. Sweet Bean (2015) screened in Un Certain Regard; it is set in suburban Tokyo and is among the few of her films adapted from a novel. Her other films are often set in her native Nara Prefecture."
+    source: https://www.bfi.org.uk/features/where-begin-with-naomi-kawase
+  - heading: { ja: 大阪の写真の学校から, en: From a photography school in Osaka }
+    body:
+      ja: "1989年に、大阪ビジュアルアーツ（ビジュアルアーツ専門学校・大阪）を卒業し、そのあと4年間、そこで教えた。『につつまれて』（1992）と『かたつもり』（1994）は、1995年の山形国際ドキュメンタリー映画祭で、国際的な評価を受けた。"
+      en: "She graduated from Visual Arts College Osaka in 1989 and taught there for four years. Embracing (1992) and Katatsumori (1994) received international recognition and awards at the 1995 Yamagata Documentary Film Festival."
+    source: https://www.festival-cannes.com/en/p/naomi-kawase/
+  - heading: { ja: 奈良国際映画祭, en: The Nara International Film Festival }
+    body:
+      ja: "2010年に、若い監督の作品を後押しするために、なら国際映画祭を創設した。2016年には、カンヌ国際映画祭のシネフォンダシオンと短編映画部門の審査員長をつとめた。"
+      en: "In 2010 she founded the Nara International Film Festival to promote the work of young directors, and in 2016 she was president of the Cannes Cinéfondation and Short Films Jury."
+    source: https://www.festival-cannes.com/en/2016/naomi-kawase-president-of-the-cinefondation-and-short-films-jury/
 films:
   - { year: 1997, title: { ja: "萌の朱雀", en: "Suzaku" }, representative: true, line: null }
   - { year: 2007, title: { ja: "殯の森", en: "The Mourning Forest" }, representative: true, line: null }

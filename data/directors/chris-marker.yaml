@@ -13,6 +13,28 @@ genres: [drama, scifi, history, social]
 themes: [memory, time, identity, communication, dream]
 settings: [urban, historical, dystopian, war-torn]
 artistic_identities: [poetic, formalism, existentialism, social-critical, surrealism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『彫像もまた死す』, en: Statues Also Die }
+    body:
+      ja: "アラン・レネとの共同の『彫像もまた死す』（1953）は、植民地主義への批判のため、フランスで、1953年から63年まで、国立映画センターに上映を禁じられた。完全版が観客に届いたのは、1968年だった。"
+      en: "Statues Also Die (1953), made with Alain Resnais, was banned in France by the Centre National de la Cinématographie between 1953 and 1963 owing to its controversial anti-colonialist stance; the unabridged version reached audiences only in 1968."
+    source: https://www.sensesofcinema.com/2009/cteq/les-statues-meurent-aussi/
+  - heading: { ja: 『シベリアからの手紙』, en: Letter from Siberia }
+    body:
+      ja: "『シベリアからの手紙』（1957）の最も知られる場面は、ヤクーツクの町のバスや、道路工事の人々、にらむ通行人の同じ映像を、3つの別の語りで、3度見せる。『キューバの勝利』（1961）は、ピッグス湾の事件の直前に、キューバで撮られた。"
+      en: "The most famous sequence in Letter from Siberia (1957) shows the same footage of a Yakutsk town bus, road menders and a squinting passerby three times with three different commentaries. Cuba Sí! (1961) was shot in Cuba just before the Bay of Pigs."
+    source: https://www.criterion.com/current/posts/498-chris-marker-memory-s-apostle
+  - heading: { ja: 『ラ・ジュテ』, en: La Jetée }
+    body:
+      ja: "『ラ・ジュテ』（1962、約28分）は、写真だけで作られた。『ジョリ・マイ』（1963）の撮影の合間に撮ったと、クライテリオンは書く。この映画は、ヒッチコックの『めまい』への言及を含み、のちの『サン・ソレイユ』も、『ラ・ジュテ』と『めまい』の両方に触れる。"
+      en: "La Jetée (1962, 28 minutes) was made of still photographs; Marker shot it during gaps in the shooting of Le joli mai (1963), an anatomy of May ’62 in Paris. It replays an allusion to Hitchcock’s Vertigo, and his 1983 essay film Sans soleil alludes to both Vertigo and La Jetée."
+    source: https://www.criterion.com/current/posts/485-la-jetee-unchained-melody
+  - heading: { ja: 『サン・ソレイユ』と、集団での仕事, en: Sans soleil and collective work }
+    body:
+      ja: "『サン・ソレイユ』（1982年、1983年とも）の語りは、架空のカメラマン、サンドール・クラスナの手紙を、読み上げる形をとる。マルケルは、SLONという、政治的で社会的な作品を作る集団を作り、五月革命に結びつく短いシネ・トラクトで、ゴダール、レネと組んだ。CD-ROM『Immemory』（1997年とも1998年とも）は、芸術、写真、映画、文学、マルチメディアの総合といわれる。猫は、全作品に、彫像や絵、漫画として何度も出る。"
+      en: "The narration of Sans soleil (1982; some sources say 1983) is framed around a fictional cameraman, Sandor Krasna, whose letters are read aloud. Marker founded SLON, an on-again, off-again collective devoted to socially and politically conscious works, and worked with Godard and Resnais on the cinétracts tied to the May 1968 revolt. The CD-ROM Immemory (1997 or 1998) is called a synthesis of art, photography, film, literature and multimedia technology. Cats appear throughout his work as statues, paintings, cartoons and synthesised images."
+    source: https://www.sensesofcinema.com/2002/great-directors/marker/
 films:
   - { year: 1962, title: { ja: "ラ・ジュテ", en: "La Jetée" }, representative: true, line: null }
   - { year: 1963, title: { ja: "美しき五月", en: "Le Joli Mai" }, representative: true, line: null }

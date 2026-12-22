@@ -14,6 +14,28 @@ line: "暮らしの手ざわりを、描く線そのものに込める"
 line_en: "Putting the feel of daily life into the drawn line itself"
 forms: [animation]
 studios: [ghibli]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 東大から東映動画へ, en: From the University of Tokyo to Toei }
+    body:
+      ja: "東京大学でフランス文学を学び、1959年に卒業した。東映動画に入った年は、1959年とする資料が多いが、宮崎駿と出会ったのは、1962年とも、1963〜64年とも書かれる。"
+      en: "He studied French literature at the University of Tokyo, graduating in 1959. One source says he joined Toei Animation in 1959, while others date his meeting with Hayao Miyazaki there to 1962 or to 1963–64."
+    source: https://www.sensesofcinema.com/2018/great-directors/takahata-isao/
+  - heading: { ja: 『太陽の王子 ホルスの大冒険』, en: The Little Norse Prince }
+    body:
+      ja: "『太陽の王子 ホルスの大冒険』（1968）が、初めての長編の監督作だった。宮崎駿は、場面設計と原画で参加した。興行は振るわず、高畑は、以後、助監督に降格されたまま戻れなかった。のちの評価は高く、日本のアニメの転換点とされる。"
+      en: "The Little Norse Prince (1968) was Takahata’s first feature. Miyazaki worked on it as scenic designer and key animator. After its limited run and poor box-office performance, Takahata was permanently demoted to assistant director at Toei, but it is now widely regarded as a turning point in Japanese animation."
+    source: https://www.sensesofcinema.com/2018/great-directors/takahata-isao/
+  - heading: { ja: 『ハイジ』から『赤毛のアン』へ, en: From Heidi to Anne }
+    body:
+      ja: "高畑は、テレビで、『アルプスの少女ハイジ』（1974）、『母をたずねて三千里』（1976）、『赤毛のアン』（1979）を監督し、宮崎駿は、キャラクターの設定と画面構成を手がけた。『赤毛のアン』は、原作にとても忠実に作られている。"
+      en: "Takahata directed the television adaptations Heidi: Girl of the Alps (1974), Marco (1976) and Anne of Green Gables (1979), for which Miyazaki designed characters and layouts. The Anne of Green Gables series hews closely to its literary source."
+    source: https://www.bfi.org.uk/sight-and-sound/news/takahata-isao-obituary-studio-ghiblis-quiet-visionary-real
+  - heading: { ja: ジブリと晩年, en: Ghibli and the later years }
+    body:
+      ja: "1985年に、宮崎駿、鈴木敏夫とスタジオジブリを作った。ジブリで最初の長編は『火垂るの墓』（1988）で、小説をもとに、監督自身の子ども時代の体験も入っている。高畑は、自分では絵を描かなかった。『ホーホケキョ となりの山田くん』では、細い線と水彩の色にし、『かぐや姫の物語』では、書の筆づかいと、絵巻の絵を生かして、アカデミー賞の長編アニメーション賞にノミネートされた。2018年4月5日に、肺がんで、82歳で亡くなった。"
+      en: "He co-founded Studio Ghibli in 1985 with Miyazaki and producer Toshio Suzuki. His first feature for Ghibli was Grave of the Fireflies (1988), adapted from a novella and also drawing on his own childhood experiences. Takahata himself did not draw. For My Neighbors the Yamadas he used sparse lines and a watercolour palette, and in The Tale of the Princess Kaguya the brushstrokes evoke calligraphy and medieval picture scrolls; it was nominated for the Academy Award for Best Animated Feature. He died of lung cancer on 5 April 2018, aged 82."
+    source: https://www.bfi.org.uk/sight-and-sound/news/takahata-isao-obituary-studio-ghiblis-quiet-visionary-real
 films:
   - { year: 1968, title: { ja: "太陽の王子 ホルスの大冒険", en: "The Little Norse Prince" }, line: null }
   - { year: 1987, title: { ja: "柳川堀割物語", en: "The Story of Yanagawa's Canals" }, line: null }

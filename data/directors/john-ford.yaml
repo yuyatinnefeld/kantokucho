@@ -14,6 +14,28 @@ themes: [family, honor, fate, tradition, social-conflict]
 settings: [wilderness, historical, rural, war-torn]
 artistic_identities: [humanism, realism, poetic, formalism, social-critical]
 studios: [fox]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "ショーン・アロイシアス・オフィーニー（オフェアナ）として、アイルランドから来た両親のもと、メイン州で生まれた。のちに、ジョン・フォードと名乗った。"
+      en: "John Ford was born Sean Aloysius O’Fearna (O’Feeney) in Maine, to parents who hailed from Ireland."
+    source: https://www.tcm.com/articles/60372/john-ford-bio
+  - heading: { ja: 『駅馬車』とモニュメント・ヴァレー, en: Stagecoach and Monument Valley }
+    body:
+      ja: "『駅馬車』（1939）は、フォードが初めて、モニュメント・ヴァレーで撮った映画で、のちの8本のうちの最初だった。ジョン・ウェインをリンゴ・キッドに起用し、ウェインはスターになった。7部門でアカデミー賞にノミネートされ、トーマス・ミッチェルが助演男優賞を受けた。"
+      en: "Stagecoach (1939) was the first film Ford shot in Monument Valley, the first of eight pictures he made there. He cast John Wayne as the Ringo Kid, which launched Wayne as a star. It earned seven Academy Award nominations, and Thomas Mitchell won Best Supporting Actor."
+    source: https://www.tcm.com/articles/414649/stagecoach
+  - heading: { ja: 監督賞を4度, en: Four directing Oscars }
+    body:
+      ja: "アカデミー監督賞を4度受けた。『男の敵』（1935）、『怒りの葡萄』（1940）、『わが谷は緑なりき』（1941）、『静かなる男』（1952）である。BFIは、第二次大戦中に撮った記録映画『ミッドウェイ海戦』も数えて、5つとする。"
+      en: "Ford won four Academy Awards for Best Director, for The Informer (1935), The Grapes of Wrath (1940), How Green Was My Valley (1941) and The Quiet Man (1952). The BFI counts five, adding the documentary The Battle of Midway, which he shot during World War II."
+    source: https://www.bfi.org.uk/lists/10-best-john-ford-films
+  - heading: { ja: 常連の仲間たちと『捜索者』, en: The stock company and The Searchers }
+    body:
+      ja: "フォードの組には、常連の俳優とスタッフがいた。ジョン・ウェインは14本、ウォード・ボンドは15本で組んだ。ハリー・ケリーの一家も、フォードの仲間だった。『捜索者』（1956）は、全編をモニュメント・ヴァレーで撮り、スタッフは、幌馬車の食堂で食べ、テントで寝て、撮影した。"
+      en: "Ford worked with a company of regular performers and crew. By the end of their careers Wayne and Ford had collaborated on fourteen films, Ward Bond and Ford on fifteen, and the Carey family were members of the company. The Searchers (1956) was shot entirely in Monument Valley, with cast and crew camping out, eating from a chuck wagon and sleeping in tents."
+    source: https://www.tcm.com/articles/615707/behind-the-camera-the-searchers
 films:
   - { year: 1924, title: { ja: "アイアン・ホース", en: "The Iron Horse" }, line: null }
   - { year: 1926, title: { ja: "三惡人", en: "3 Bad Men" }, line: null }

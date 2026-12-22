@@ -13,6 +13,28 @@ died: null
 line: "台北の部屋で、孤独を長く見つめる"
 line_en: "Staring at loneliness for a long time in a Taipei room"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: マレーシアから台北へ, en: From Malaysia to Taipei }
+    body:
+      ja: "1957年、マレーシア東部のクチンに生まれた。20歳で台湾に渡り、台北の中国文化大学で、映画と演劇を学んだ。1982年に卒業し、そのまま台湾で、舞台と、テレビの仕事をした。舞台は4本で、そのひとつは、1人芝居の『部屋の中の衣装だんす』。"
+      en: "Tsai was born in Kuching, East Malaysia, in 1957. At twenty he resettled in Taiwan and entered Taipei’s Chinese Culture University to study film and drama. After graduating in 1982 he stayed in Taiwan, working in theater (four plays, including the deadpan one-man show A Wardrobe in the Room) and television."
+    source: https://www.sensesofcinema.com/2003/great-directors/tsai/
+  - heading: { ja: リー・カンション, en: Lee Kang-sheng }
+    body:
+      ja: "1991年に、まったく無名だったリー・カンションを、30分のテレビドラマ『Boys』に起用した。リーは、1992年からのツァイの長編すべてに出ている。最初の長編『青春神話』の年は、1992年とも1993年とも書かれる。2020年の『日子』は、1997年の『河』の、一部の続きで、どちらも、リーの実際の、首の原因不明の痛みが元になっている。"
+      en: "In 1991 Tsai cast the completely unknown Lee Kang-sheng in a 30-minute TV drama called Boys, and Lee has been in all his features since 1992. His first full feature, Rebels of the Neon God, is dated 1992 or 1993. Days (2020) plays out as a partial continuation of The River (1997), both inspired by Lee’s real mysterious neck injury."
+    source: https://www.sensesofcinema.com/2003/great-directors/tsai/
+  - heading: { ja: 『愛情萬歳』, en: Vive L’Amour }
+    body:
+      ja: "『愛情萬歳』（1994）は、1994年のヴェネツィア国際映画祭で、ミルチョ・マンチェフスキの『ビフォア・ザ・レイン』と並んで、金獅子賞を受けた。同じ年の金馬奨で、作品賞と監督賞も受けた。"
+      en: "Vive l’amour (1994) won the Golden Lion at the 1994 Venice Film Festival, sharing it with Milcho Manchevski’s Before the Rain, and also won best film and best director at the 1994 Golden Horse Awards."
+    source: https://www.sensesofcinema.com/2003/great-directors/tsai/
+  - heading: { ja: 長いショットと沈黙, en: Long takes and silence }
+    body:
+      ja: "動かない長回しと、少ないセリフ、予測のつかない間合いで知られる。『楽日』（2003）は、閉館の前日の映画館が舞台。『郊遊＜ピクニック＞』（2013）のあと、長編映画づくりから退くと言ったが、仕事は続いた。『行者』のシリーズでは、リーが赤い僧衣で、世界各地を、ごくゆっくり歩く。『午後』（2015）は、2人の男が137分話すのを、4つの固定したショットで撮った。『日子』（2020）は、字幕が要るほどのセリフがない。"
+      en: "He is renowned for static long takes, minimal dialogue and unpredictable pacing. Goodbye, Dragon Inn (2003) is set in a movie theater a day before it closes. After Stray Dogs (2013) he vaguely announced his retirement from feature filmmaking, though his work continued. In the Walker series Lee appears in a red monk’s robe walking in slow motion in locations around the world, and Afternoon (2015) has two men talking for 137 minutes in four locked shots. Days (2020) has no intelligible dialogue."
+    source: https://www.bfi.org.uk/features/where-begin-with-tsai-ming-liang
 films:
   - { year: 1992, title: { ja: "青春神話", en: "Rebels of the Neon God" }, line: null }
   - { year: 1994, title: { ja: "愛情萬歳", en: "Vive L'Amour" }, representative: true, line: null }

@@ -12,6 +12,38 @@ born: 1928
 died: 2019
 line: "好奇心のまま街を歩き、拾ったものを映画にする"
 line_en: "Walking the streets out of curiosity and turning what she finds into films"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 写真家として, en: A photographer first }
+    body:
+      ja: 1928年にブリュッセルで生まれた。映画の前は写真家で、ジャン・ヴィラールのもと、パリの国立民衆劇場（TNP）の公式写真家を10年ほど務めた。
+      en: Born in Brussels in 1928, she worked as a photographer before films, serving for about ten years as the official photographer of the Théâtre National Populaire in Paris under Jean Vilar.
+    source: https://www.bfi.org.uk/sight-and-sound/features/seven-facets-agnes-varda
+  - heading: { ja: 新しい波より前に, en: Before the New Wave }
+    body:
+      ja: "写真家として働いたあと、南仏セートの漁師町を舞台に、最初の長編『ラ・ポワント・クールト』を撮った。完成年は1954〜56年と資料により違い、アカデミー協会の資料は1956年とする。歴史家ジョルジュ・サドゥールは、これを「ヌーヴェルヴァーグの最初の映画」と呼んだといわれる。"
+      en: "After working as a photographer she made her first feature, La Pointe Courte, in a fishing neighborhood of Sète; sources date it 1954, 1955 or 1956, and the Academy gives 1956. The historian Georges Sadoul is said to have called it truly the first film of the nouvelle vague."
+    source: https://www.criterion.com/current/posts/497-la-pointe-courte-how-agnes-varda-invented-the-new-wave
+  - heading: { ja: JRとの旅, en: A road trip with JR }
+    body:
+      ja: "ストリート・アーティストのJRと、『顔たち、ところどころ』（2017）を共同で監督した。JRの写真トラックで、フランスの村々を旅し、大きな肖像を壁に貼っていく。ヴァルダにとって、初めての共同監督だった。アカデミー賞にノミネートされ、ヴァルダの最後から2番目の映画になった。"
+      en: "She co-directed Faces Places (2017) with the street artist JR, the two traveling through rural France in a truck that prints large portraits to paste on local walls. It was her first directorial collaboration, was nominated for an Academy Award, and was her penultimate film."
+    source: https://www.criterion.com/films/30904-faces-places
+  - heading: { ja: 『5時から7時までのクレオ』, en: Cléo from 5 to 7 }
+    body:
+      ja: "『5時から7時までのクレオ』は、生検の結果を待つ2時間のあいだ、パリを歩く歌手を追う。1962年のカンヌ国際映画祭のコンペティションに出て、ジャン＝リュック・ゴダールがカメオ出演している。公開年は、Wikipediaでは1961年、カンヌの記録では1962年と食い違う。"
+      en: "Cléo from 5 to 7 follows a pop singer through two extraordinary hours as she awaits the results of a biopsy. It premiered in competition at Cannes in 1962, with a cameo from Jean-Luc Godard. Its release year is listed inconsistently: 1961 on Wikipedia, 1962 in Cannes records."
+    source: https://www.festival-cannes.com/en/medialibrary/agnes-varda-cleo-de-5-a-7/
+  - heading: { ja: 名誉賞を受ける, en: Honorary prizes }
+    body:
+      ja: "2015年、カンヌで名誉パルム・ドールを受けた。女性としては初めてだった。受賞のあいさつでは、亡き夫ジャック・ドゥミを偲び、賞は2人の家のドゥミのそばに置くと話した。また、女性の映画監督としては初めてアカデミー名誉賞を受けた（年は2017年とする資料が多いが、2018年とするものもある）。"
+      en: "In 2015 she received an Honorary Palme d’Or at Cannes, the first woman to do so, paying tribute to her late husband Jacques Demy and saying the prize would sit beside his at home. She was also the first female director to win an honorary Oscar (2017 by most sources, 2018 by one)."
+    source: https://www.rogerebert.com/cannes/agnes-varda-to-receive-honorary-palme-dor
+  - heading: { ja: 『冬の旅』の金獅子賞, en: Vagabond’s Golden Lion }
+    body:
+      ja: "『冬の旅』（1985）は、冬の南仏で、凍え死んでいるのが見つかった若い女性モナの、最後の日々をたどる。ヴェネツィア国際映画祭で、金獅子賞を含む3つの賞を受けた。主演のサンドリーヌ・ボネールは、セザール賞の主演女優賞を受けた。"
+      en: "Vagabond (1985) follows the last days of Mona, a young drifter found frozen to death in a ditch in the south of France in winter. It won three awards at the Venice Film Festival, including the Golden Lion, and Sandrine Bonnaire won the César for Best Actress."
+    source: https://www.criterion.com/current/posts/501-vagabond-freedom-and-dirt
 films:
   - { year: 1955, title: { ja: "ラ・ポワント・クールト", en: "La Pointe Courte" }, representative: true, line: null }
   - { year: 1962, title: { ja: "5時から7時までのクレオ", en: "Cléo from 5 to 7" }, representative: true, line: null }

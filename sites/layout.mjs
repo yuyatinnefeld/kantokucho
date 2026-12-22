@@ -140,7 +140,7 @@ ${NAV_HEAD}
 ${hreflang}
 ${ogTags({ title, description: description || t.description, path: `${lang}/${path}` })}
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" rel="stylesheet">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${root}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="${root}assets/ichigyo.css">
@@ -156,7 +156,7 @@ ${body}
 <footer class="foot">
   <nav class="sitemap" aria-label="${t.mapLabel}"><ul>${SITEMAP.map(([key, p]) => `<li><a href="${home}${p}">${key === 'directors' ? SITE : key === 'identity' ? t.identityPageTitle : key === 'genres' ? t.genrePageTitle : key === 'settings' ? t.settingPageTitle : key === 'forms' ? t.formPageTitle : key === 'studios' ? t.studioPageTitle : key === 'themes' ? t.themePageTitle : t.nav[key]}</a></li>`).join('')}</ul></nav>
   ${footNote ? `<p>${footNote}</p>` : ''}
-  <p>${t.foot(`${root}api/v1/directors.json`, CONTACT)}</p>
+  <p>${t.foot(CONTACT)}</p>
 </footer>
 <script>
 // 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。

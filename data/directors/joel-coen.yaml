@@ -14,6 +14,28 @@ settings: [rural, urban]
 artistic_identities: [absurdism, formalism, social-critical]
 composers: [carter-burwell]
 studios: [working-title]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ミネソタの兄弟, en: Brothers from Minnesota }
+    body:
+      ja: "ジョエルと弟イーサンは、大学教員の親のもと、ミネソタ州の、ミネアポリス郊外のセントルイス・パークで育った。映画づくりは、スーパー8のホームムービー程度だった。イーサンは、プリンストン大学で哲学を学び、ウィトゲンシュタインについての論文を書いた。ジョエルは、映画学校に進み、予算の小さい映画の編集の仕事を得た。"
+      en: "Joel and his younger brother Ethan were born in Minnesota to academic parents and grew up in St. Louis Park, a Minneapolis suburb; their filmmaking amounted to a few Super 8 home movies. Ethan went to Princeton, majored in philosophy and wrote a thesis on Wittgenstein. Joel went to film school, which helped him land editing jobs on small-budget films."
+    source: https://www.sensesofcinema.com/2003/great-directors/coens/
+  - heading: { ja: 『ブラッド・シンプル』, en: Blood Simple }
+    body:
+      ja: "最初の長編『ブラッド・シンプル』（1984）の資金は、ミネソタの地元の実業家の出資だった。ジョエルが監督、イーサンが製作で、2人で脚本を書いた。舞台はテキサスで、バリー・ソネンフェルドが撮影した。サンダンスでグランプリを受けたとされ、年は1984年とも、1983年とも書かれる。"
+      en: "The first feature, Blood Simple (1984), was financed with the help of investors from the local Minnesota business community. Joel directed, Ethan produced, and they co-wrote it; it is set in Texas and was shot by Barry Sonnenfeld. It is said to have won the Grand Prix at Sundance, dated 1984 or 1983 by different sources."
+    source: https://www.criterion.com/films/28852-blood-simple
+  - heading: { ja: 編集の偽名と、常連のスタッフ, en: A pseudonym and regular collaborators }
+    body:
+      ja: "編集は、2人で、「ロデリック・ジェインズ」という偽名の名義で行う。『ブラッド・シンプル』『バートン・フィンク』『ファーゴ』『ノーカントリー』『トゥルー・グリット』など、多くの作品に、その名が出る。作曲のカーター・バーウェルは『ファーゴ』『ノーカントリー』、撮影のロジャー・ディーキンスは『バートン・フィンク』『ファーゴ』『ノーカントリー』につく。"
+      en: "The brothers edit their films together under the pseudonym Roderick Jaynes, credited on Blood Simple, Barton Fink, Fargo, No Country for Old Men and True Grit, among others. Carter Burwell composed the music for Fargo and No Country for Old Men, and Roger Deakins shot Barton Fink, Fargo and No Country for Old Men."
+    source: https://www.sensesofcinema.com/2017/cteq/fargo/
+  - heading: { ja: パルム・ドールとオスカー, en: The Palme d’Or and the Oscars }
+    body:
+      ja: "『バートン・フィンク』は、ロマン・ポランスキーが審査員長をつとめた、1991年のカンヌで、パルム・ドールを受けた。『ノーカントリー』（2007）は、アカデミー賞の作品賞、監督賞、脚色賞の3部門を、2人で受け、ハビエル・バルデムが助演男優賞を受けた。"
+      en: "Barton Fink won the Palme d’Or at Cannes in 1991 under a jury headed by Roman Polanski. No Country for Old Men (2007) won the brothers three Academy Awards, Best Picture, Director and Adapted Screenplay, and Javier Bardem won Best Supporting Actor."
+    source: https://www.sensesofcinema.com/2017/cteq/no-country-for-old-men/
 films:
   - { year: 1984, title: { ja: "ブラッド・シンプル", en: "Blood Simple" }, co_directors: ["Ethan Coen"], line: null }
   - { year: 1987, title: { ja: "赤ちゃん泥棒", en: "Raising Arizona" }, co_directors: ["Ethan Coen"], line: null }

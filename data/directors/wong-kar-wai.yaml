@@ -13,6 +13,43 @@ themes: [memory, loneliness, time, desire, communication]
 settings: [urban]
 artistic_identities: [poetic]
 composers: [umebayashi-shigeru]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 上海から香港へ, en: From Shanghai to Hong Kong }
+    body:
+      ja: "1958年に上海で生まれ、5歳で香港に移った。まずグラフィックデザインを学び、そのあとテレビドラマの養成課程に入って、映画づくりへの入口を見つけた。"
+      en: "He was born in Shanghai in 1958 and moved to Hong Kong at the age of five. He first studied graphic design, then enrolled in a TV drama-training programme, which gave him his introduction to filmmaking."
+    source: https://www.sensesofcinema.com/2002/great-directors/wong/
+  - heading: { ja: 脚本ができないまま撮る, en: Shooting before the script is done }
+    body:
+      ja: "『恋する惑星』（1994）は、後半を書き終える前に前半の撮影を始めたといわれる。約2か月の撮影の中で、書きながら進めたと伝えられている。"
+      en: "Chungking Express (1994) is reported to have started shooting its first half before the second half was written, with the script penned as he went along over a two-month shoot."
+    source: https://www.scmp.com/lifestyle/arts-entertainment/article/1270888/rewind-film-chungking-express-directed-wong-kar-wai
+  - heading: { ja: 芝居ではなく状況を変える, en: Changing the situation, not the performance }
+    body:
+      ja: "後半を撮ったクリストファー・ドイルは、現場を「その場しのぎで、即興の連続」と語り、ウォンのやり方は「芝居ではなく、状況を変えること」だと話している。『恋する惑星』は、前半をアンドリュー・ラウ、後半をドイルと、2人の撮影監督が撮った。"
+      en: "Christopher Doyle, who shot the second half, calls the process ad hoc and improvised in many situations, saying “the Wong Kar-wai style is to change a situation rather than a performance”. Chungking Express was shot by two cinematographers: Andrew Lau on the first half and Doyle on the second."
+    source: https://www.bfi.org.uk/interviews/christopher-doyle-shooting-chungking-express
+  - heading: { ja: カンヌの監督賞, en: Best Director at Cannes }
+    body:
+      ja: "『ブエノスアイレス』（1997）で、カンヌ国際映画祭の監督賞を受けた。"
+      en: "He won Best Director at the Cannes Film Festival for Happy Together (1997)."
+    source: https://www.festival-cannes.com/en/p/kar-wai-wong/
+  - heading: { ja: 『花様年華』とカンヌ, en: In the Mood for Love at Cannes }
+    body:
+      ja: "『花様年華』（2000）は、1962年の香港が舞台で、トニー・レオンとマギー・チャンが、配偶者同士が不倫している男女を演じる。カンヌ国際映画祭で、レオンが男優賞を受け、技術賞も受けた。"
+      en: "In the Mood for Love (2000) is set in Hong Kong in 1962, with Tony Leung and Maggie Cheung as a man and woman whose spouses are having an affair. At Cannes, Leung won Best Actor and the film won a technical prize."
+    source: https://www.festival-cannes.com/en/retrospective/2000/awards/
+  - heading: { ja: デビュー作と『欲望の翼』, en: As Tears Go By and Days of Being Wild }
+    body:
+      ja: "初監督作『いますぐ抱きしめたい』（1988）は、1989年のカンヌ国際映画祭に招かれたが、監督週間とも批評家週間とも書かれる。『欲望の翼』（1990）は、香港電影金像奨で、作品賞と監督賞を含む5部門を受けた（年は1990年とも1991年とも書かれる）。"
+      en: "His directorial debut As Tears Go By (1988) was shown at Cannes in 1989, in the Directors’ Fortnight according to some sources and Critics’ Week according to others. Days of Being Wild (1990) won five Hong Kong Film Awards, including Best Film and Best Director (the year is given as 1990 or 1991)."
+    source: https://www.sensesofcinema.com/2002/great-directors/wong/
+  - heading: { ja: 『楽園の瑕』の難航、『グランド・マスター』, en: Ashes of Time, and The Grandmaster }
+    body:
+      ja: "『楽園の瑕』（1994）は、ポストプロダクションが難航したことで知られ、そのあいだにウォンは別の映画を撮った。『グランド・マスター』（2013）は、ブルース・リーの師、葉問を描き、2014年の香港電影金像奨で監督賞を受けた。"
+      en: "Ashes of Time (1994) is best known for a difficult post-production that led Wong to shoot another film in the interim. The Grandmaster (2013), about Ip Man, the teacher of Bruce Lee, won him Best Director at the 2014 Hong Kong Film Awards."
+    source: https://thefilmstage.com/features/ranking-the-films-of-wong-kar-wai-from-as-tears-go-by-to-the-grandmaster/
 films:
   - { year: 1988, title: { ja: "いますぐ抱きしめたい", en: "As Tears Go By" }, line: null }
   - { year: 1990, title: { ja: "欲望の翼", en: "Days of Being Wild" }, line: null }

@@ -12,6 +12,23 @@ artistic_identities: [poetic, existentialism, minimalism]
 line_en: "Putting wounded people on a bus and sending them on a journey"
 genres: [drama, crime, thriller, mystery]
 themes: [loneliness, death, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 立教と蓮實重彦, en: Rikkyo and Hasumi }
+    body:
+      ja: "立教大学で、蓮實重彦は、黒沢清を1975年に、青山真治を1984年に教えた。2人とも、大学の映画サークルで上映する8ミリの映画を撮っていた。青山は、のちに、蓮實の「表層批評」と、黒沢清のジャンルと芸術を混ぜる作り方から、学んだ。"
+      en: "At Rikkyo University, Shigehiko Hasumi taught Kiyoshi Kurosawa in 1975 and Shinji Aoyama in 1984, both of whom made 8mm films to screen at the school’s film clubs. Aoyama later drew on Hasumi’s ‘surface criticism’ and Kurosawa’s blend of genre and art."
+    source: https://mubi.com/en/notebook/posts/shinji-aoyama-one-hit-many-wonders
+  - heading: { ja: 『Helpless』, en: Helpless }
+    body:
+      ja: "最初の長編は、1996年の『Helpless』で、浅野忠信が出た、やくざの映画だった。青山は、監督、脚本、音楽までを手がけた。"
+      en: "His debut feature was the yakuza film Helpless (1996), with Tadanobu Asano; Aoyama is credited as director, screenwriter and composer."
+    source: https://mubi.com/en/notebook/posts/shinji-aoyama-one-hit-many-wonders
+  - heading: { ja: 『EUREKA』, en: Eureka }
+    body:
+      ja: "『EUREKA』（2000）は、バスジャックの生存者3人のひとりを、役所広司が演じ、約217分、白黒で撮られた。2000年のカンヌのコンペに出た。『月の砂漠』（2001）と『サッド ヴァケイション』（2007）は、暴力と、家族と、世代の溝の探求を続けた作品で、『サッド ヴァケイション』は、『EUREKA』のゆるやかな続編とされる。青山は、小説家、批評家でもあり、57歳で亡くなった。"
+      en: "Eureka (2000) stars Koji Yakusho as one of three survivors of a bus hijacking, runs about 217 minutes, is filmed in black and white and was in competition at Cannes in 2000. Desert Moon (2001) and Sad Vacation (2007), the loose sequel to Eureka, continued his humanist exploration of violence, family and generation gaps. He was also a prolific novelist and critic, and died at the age of 57."
+    source: https://mubi.com/en/notebook/posts/shinji-aoyama-one-hit-many-wonders
 films:
   - { year: 1996, title: { ja: Helpless, en: Helpless }, line: null }
   - { year: 1996, title: { ja: チンピラ, en: Two Punks }, line: null }

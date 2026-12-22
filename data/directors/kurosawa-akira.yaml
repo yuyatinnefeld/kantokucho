@@ -14,6 +14,48 @@ settings: [historical]
 artistic_identities: [humanism]
 composers: [hayasaka-fumio]
 studios: [toho]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと兄, en: Early life and his brother }
+    body:
+      ja: "1910年に生まれた。4歳上の兄・黒澤丙午（へいご）は、活動弁士として働き、幼い黒澤に映画、とくに外国映画を教えた人だった。トーキーの普及で弁士の仕事が立ちゆかなくなり、黒澤が23歳のころ、兄は亡くなった。"
+      en: "He was born in 1910. His brother Heigo, four years older, worked as a benshi, a silent-film narrator, and introduced the young Kurosawa to cinema, especially foreign films. When talkies ended that profession he led a strike against them in vain, and died when Akira was about twenty-three."
+    source: https://www.criterion.com/current/posts/444-kurosawa-s-early-influences
+  - heading: { ja: 複数のカメラで同時に撮る, en: Several cameras at once }
+    body:
+      ja: "『七人の侍』（1954）から、複数のカメラで同じ場面を同時に撮る方法を使い始めた。豪雨の中で野武士が村を襲う場面は、何が起きるか前もって読めなかったからだという。本人の覚え書きでは、Aカメラは最も正統な位置、Bカメラは決定的な瞬間を素早く、Cカメラは遊撃隊のような役とされる。"
+      en: "He began shooting scenes with several cameras at once on Seven Samurai (1954), reportedly because the bandits’ attack on the village in a heavy rainstorm was impossible to predict. In his own notes, camera A takes the most orthodox positions, camera B quick, decisive shots, and camera C acts as a kind of guerrilla unit."
+    source: https://tcm.com/articles/behind-the-classics/191474/behind-the-classics-the-seven-samurai-1954
+  - heading: { ja: 天気を待つ, en: Waiting for the weather }
+    body:
+      ja: "『乱』（1985）では、富士山の斜面で天候が変わるのを辛抱強く待って撮った。『七人の侍』以来、撮影監督を複数起用するのも常だった。"
+      en: "On Ran (1985) he waited patiently for the weather to change on the slopes of Mount Fuji. Since Seven Samurai, he also made a habit of using more than one cinematographer."
+    source: https://mail.theasc.com/articles/japanese-method-for-ran-kurosawa
+  - heading: { ja: 『姿三四郎』で監督に, en: Debut with Sanshiro Sugata }
+    body:
+      ja: "山本嘉次郎のもとで17本の長編を助けたあと、1943年に、柔道と柔術の争いを描いた富田常雄の小説をもとにした『姿三四郎』で監督になった。検閲官は「英米的」だとして嫌い、約17分を削ったといわれる。小津安二郎が擁護したことで、反対の声はおさまったと伝えられる。"
+      en: "After assisting Kajiro Yamamoto on 17 features, he made his directorial debut in 1943 with Sanshiro Sugata, based on Tsuneo Tomita’s novel about the rivalry between judo and jujitsu. Censors hated it as too British-American and are said to have cut about seventeen minutes; when Yasujiro Ozu came to its defense, the objections reportedly ceased."
+    source: https://www.bfi.org.uk/features/akira-kurosawas-first-last-films-sanshiro-sugata-madadayo
+  - heading: { ja: 『蜘蛛巣城』と能, en: Throne of Blood and Noh }
+    body:
+      ja: "1957年の『蜘蛛巣城』は、シェイクスピアの『マクベス』を日本の戦国に移した作品だが、台本には原作のセリフが1行もない。黒澤は、能のやり方を選んだ理由を、能では様式と物語が一体だからと話している。出演者の顔の表情は能面のようで、霧の立ちこめた空の風景は、墨絵の構図に通じると評される。"
+      en: "Throne of Blood (1957) transposes Shakespeare’s Macbeth to Japan’s age of warring states, though its script uses not a single line from the play. Kurosawa said he chose the techniques of Noh because in Noh style and story are one. Mifune’s and Yamada’s facial expressions resemble Noh masks, and the fog-filled, empty landscapes have been linked to sumi-e composition."
+    source: https://www.criterion.com/current/posts/270-throne-of-blood-shakespeare-transposed
+  - heading: { ja: 『羅生門』と世界, en: Rashomon and the world }
+    body:
+      ja: "『羅生門』は、1951年にヴェネツィア国際映画祭の金獅子賞を受けた。西側の映画祭で主要な賞を受けた、最初の日本映画だった。アカデミー賞でも、名誉賞（外国語映画賞）を受けた（年は1951年とも1952年とも書かれる）。"
+      en: "Rashomon took the Golden Lion at Venice in 1951, the first Japanese film to win a major prize at a Western festival, and received an Honorary Award for outstanding foreign language film from the Academy (dated 1951 or 1952 by different sources)."
+    source: https://www.ebsco.com/research-starters/film/kurosawas-rashomon-wins-grand-prize-venice
+  - heading: { ja: 三船敏郎とのコンビ, en: With Toshiro Mifune }
+    body:
+      ja: "三船敏郎とは、16本の映画で組んだ。映画史でも、とくに多くの作品で組んだ、監督と俳優の組み合わせとされる。"
+      en: "Kurosawa and Toshiro Mifune made 16 films together, one of the most prolific director-actor partnerships in film history."
+    source: https://www.bfi.org.uk/lists/toshiro-mifune-10-essential-films
+  - heading: { ja: ルーカスとコッポラ、晩年の栄誉, en: Lucas, Coppola and late honours }
+    body:
+      ja: "『デルス・ウザーラ』は、アカデミー賞の外国語映画賞を受けた。『影武者』（1980）は、ジョージ・ルーカスとフランシス・フォード・コッポラが、20世紀フォックスを説得して、出資を引き出した。カンヌ国際映画祭のパルム・ドールを受けた。『乱』の衣裳の和田恵美は、アカデミー賞を受賞した。黒澤自身は、1990年に、アカデミー名誉賞を受けた。"
+      en: "Dersu Uzala won the Academy Award for Best Foreign Language Film. George Lucas and Francis Ford Coppola persuaded 20th Century Fox to part-finance Kagemusha (1980), which won the Palme d’Or at Cannes. Emi Wada won an Academy Award for the costumes of Ran. Kurosawa himself received an Honorary Academy Award in 1990."
+    source: https://www.sensesofcinema.com/2002/great-directors/kurosawa/
 films:
   - { year: 1943, title: { ja: "姿三四郎", en: "Sanshiro Sugata" }, line: null }
   - { year: 1944, title: { ja: "一番美しく", en: "The Most Beautiful" }, line: null }

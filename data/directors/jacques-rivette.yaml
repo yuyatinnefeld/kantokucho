@@ -13,6 +13,28 @@ line_en: "Mystery and theatre melt into long playful hours"
 genres: [drama, mystery, fantasy]
 themes: [cinema, obsession, time, desire, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『カイエ』の批評家から, en: From Cahiers critic to director }
+    body:
+      ja: "リヴェットも、ヌーヴェルヴァーグの仲間の多くと同じく、『カイエ・デュ・シネマ』の批評家から始めた。長編の初作は『パリはわれらのもの』で、1961年（1960年とも）に公開されたが、撮影は1957〜59年だった。『カイエ』の編集長は、1963年から65年だった。"
+      en: "Like several of the French New Wave directors, Rivette began his career as a critic for Cahiers du Cinéma. His feature debut Paris nous appartient was released in 1961 (one source says 1960), though it was made between 1957 and 1959. He was editor of Cahiers from 1963 to 1965."
+    source: https://www.bfi.org.uk/sight-and-sound/news/jacques-rivette-1928-2016
+  - heading: { ja: 『修道女』の上映禁止, en: The Nun banned }
+    body:
+      ja: "『修道女』（1966）は、ディドロの小説の映画化で、リヴェットはその前に舞台化していた。1966年3月31日に、情報担当の国務長官が、カトリックの反発を受けて、上映を禁じた。ゴダールがマルローに抗議の手紙を書き、1か月後のカンヌ映画祭のコンペで、『シモーヌ・シモナン、ディドロの修道女』の題で上映された。禁止の期間は、1年とも2年ともされる。"
+      en: "La Religieuse (1966), an adaptation of Diderot’s novel which Rivette had previously directed for the stage, was banned on 31 March 1966 by the Secretary of State for Information after Catholic objections. Godard wrote to Malraux in protest, and the film was shown in competition at Cannes a month later under the title Suzanne Simonin, la Religieuse de Diderot. The ban lasted one year or two, depending on the source."
+    source: https://www.festival-cannes.com/en/2018/the-day-jacques-rivette-came-face-to-face-with-censorship/
+  - heading: { ja: 『アウト・ワン』と即興, en: Out 1 and improvisation }
+    body:
+      ja: "『アウト・ワン』は、7章で約13時間で、フランスのテレビ向けに作られたが、放送できないと拒まれた。大人数の出演者が、自由な筋を、自分たちで見つけていった。『セリーヌとジュリーは舟でゆく』は、即興を抑えた、構成された方法で、女優のジュリエット・ベルトとドミニク・ラブリエが、毎晩、翌日の撮影の前に、脚本に手を入れた。"
+      en: "Out 1 is a seven-chapter, roughly 13-hour film originally made for French TV but rejected as unshowable; its huge cast found its free-floating narrative shape through the contributions of the actors themselves. For Céline and Julie Go Boating Rivette dialed back the improvisation for a more structured but still intensely collaborative method, with actresses Juliet Berto and Dominique Labourier working on the script each night before shooting."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/jacques-rivette-out-1-celine-julie-go-boating
+  - heading: { ja: 『美しき諍い女』, en: La Belle Noiseuse }
+    body:
+      ja: "『美しき諍い女』（1991）は、バルザックの短編をもとに、画家（ミシェル・ピコリ）とモデル（エマニュエル・ベアール）のあいだの力関係を、約4時間かけて描く。"
+      en: "La Belle Noiseuse (1991), based on a Balzac story, is a four-hour inquiry into the dynamics between an artist (Michel Piccoli) and a model (Emmanuelle Béart)."
+    source: https://www.sensesofcinema.com/2007/cteq/belle-noiseuse-2/
 films:
   - { year: 1961, title: { ja: "パリはわれらのもの", en: "Paris Belongs to Us" }, representative: true, line: null }
   - { year: 1966, title: { ja: "修道女", en: "The Nun" }, line: null }

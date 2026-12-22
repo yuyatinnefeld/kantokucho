@@ -14,6 +14,28 @@ settings: [rural, urban, historical]
 artistic_identities: [humanism, realism, existentialism]
 partial: true   # 全作品ではない
 studios: [warner, dreamworks]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ローハイド』とレオーネ, en: Rawhide and Leone }
+    body:
+      ja: "俳優としての突破口は、テレビの『ローハイド』（1959〜66、1957年とする資料もある）の、ローディ・イェイツの役。レオーネの「ドル箱三部作」は、『ローハイド』の夏休みに撮った。最初の『荒野の用心棒』は1964年で、レオーネが脚本と監督をつとめた。"
+      en: "His big break as an actor came with the role of Rowdy Yates in the TV series Rawhide, dated 1959–66 by one source and 1957 by another. The Dollars Westerns he starred in for Sergio Leone were filmed during Rawhide’s summer breaks, the first being A Fistful of Dollars (1964), written and directed by Leone."
+    source: https://www.sensesofcinema.com/2003/great-directors/eastwood/
+  - heading: { ja: ドン・シーゲルと最初の監督作, en: Don Siegel and his first film as director }
+    body:
+      ja: "ドン・シーゲルは、イーストウッドを数本の映画で監督した。『ダーティハリー』は、5本のうち4本目で、シーゲルは、イーストウッドに、自分も監督したいと思わせた人でもあった。最初の監督作は、1971年11月に公開された『恐怖のメロディ』で、『ダーティハリー』の1か月前だった。監督組合に推薦してくれたお礼に、シーゲルを役に出した。製作会社マルパソは、1968年に作られ、ほとんどの作品を製作している。"
+      en: "Don Siegel directed Eastwood in several films, Dirty Harry being the fourth of five they made together, and inspired him to direct. Play Misty for Me, released in November 1971, a month before Dirty Harry, was his directing debut, and he cast Siegel in it as a way of thanking him for sponsoring his Directors Guild application. Malpaso, the production company formed in 1968, has produced the majority of his films."
+    source: https://www.bfi.org.uk/features/where-begin-with-clint-eastwood
+  - heading: { ja: 『許されざる者』, en: Unforgiven }
+    body:
+      ja: "『許されざる者』（1992）で、イーストウッドは、作品賞と監督賞を受けた。『ミリオンダラー・ベイビー』も、作品賞と監督賞の両方を受けた作品で、2作だけである。『許されざる者』は、師セルジオ・レオーネに捧げられ、ドル箱三部作から、西部劇がどう変わったかを見つめた。"
+      en: "Eastwood won Best Picture and Best Director for Unforgiven (1992), one of two films he has directed to win both awards, the other being Million Dollar Baby. The film was dedicated to his mentor Sergio Leone and took stock of the way the genre had changed since their Dollars trilogy."
+    source: https://www.oscars.org/collection-highlights/clint-eastwood
+  - heading: { ja: 円熟と晩年, en: Maturity and late work }
+    body:
+      ja: "円熟期は、よく『許されざる者』から始まると言われるが、実は、4年前の『バード』（1988、チャーリー・パーカーの伝記）から始まる、と批評家は書く。『ミスティック・リバー』（2003）は、作品賞と監督賞にノミネートされ、『アメリカン・スナイパー』（2014）は作品賞にノミネートされた。『クライ・マッチョ』（2021）では、91歳で、製作、監督、主演をつとめた。"
+      en: "It is often said that Eastwood’s mature period started with Unforgiven, but one critic argues it really begins four years earlier with the elliptical Charlie Parker biopic Bird (1988). Mystic River (2003) was nominated for Best Picture and Director, and American Sniper (2014) for Best Picture. In Cry Macho (2021) he produced, directed and starred at age 91."
+    source: https://www.bfi.org.uk/features/where-begin-with-clint-eastwood
 films:
   - { year: 1971, title: { ja: "恐怖のメロディ", en: "Play Misty for Me" }, line: null }
   - { year: 1973, title: { ja: "荒野のストレンジャー", en: "High Plains Drifter" }, line: null }

@@ -16,6 +16,48 @@ themes: [marriage, tradition, everyday-life, loneliness, generational-change]
 settings: [urban, interior]
 artistic_identities: [minimalism]
 studios: [shochiku]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 撮影所の助手から, en: From studio assistant }
+    body:
+      ja: "1923年に松竹の撮影助手として入り、1927年に『懺悔の刃』で監督になる。この初監督作の脚本を書いた野田高梧は、その後も脚本の相棒になった。"
+      en: "He joined Shochiku as an assistant cameraman in 1923 and became a director in 1927 with Sword of Penitence. Kogo Noda, who wrote that debut, remained his co-writer for the rest of his career."
+    source: https://www.tcm.com/articles/featured-directors/60008/yasujiro-ozu
+  - heading: { ja: 畳の高さのカメラ, en: A camera at tatami height }
+    body:
+      ja: "低い位置にカメラを据え、畳に座った人の目の高さで撮る。「畳ショット」と呼ばれる。カメラはほぼ動かさず、パンもなく、ワイプもフェードもディゾルブも使わなかった。場面と場面の間には、建物や木や空を撮った「枕ショット」を挟む。180度のルールは気にしなかった。"
+      en: "He set the camera low, at the eye level of a person seated on a tatami mat, the so-called ‘tatami shot’. The camera barely moved, with no pans and no wipes, fades or dissolves. Between scenes he inserted ‘pillow shots’ of buildings, trees or the sky, and he disregarded the 180-degree rule."
+    source: https://mubi.com/specials/ozu
+  - heading: { ja: 枕ショット, en: Pillow shots }
+    body:
+      ja: 場面と場面のあいだに、路地、洗濯物、駅の線路といった風景の静物を挟む。場面のあいだをやわらかく受け止めることから「枕ショット」と呼ばれる。初期のサイレント作品から、すでにこの作り方が育っていた。
+      en: Between scenes he inserts still lifes of the surroundings — an alley, laundry, a railway line. These “pillow shots” cushion the space between scenes, and the approach was already growing in his early silent films.
+    source: https://www.bfi.org.uk/features/enigmatic-pillow-shots-yasujiro-ozu
+  - heading: { ja: 常連の笠智衆と原節子, en: Chishu Ryu and Setsuko Hara }
+    body:
+      ja: "笠智衆は、『晩春』（1949）では父、『麦秋』では兄、『東京物語』では義父を演じた。原節子は『晩春』が最初の出演で、以後、小津の映画に何度も出た。『晩春』『麦秋』『東京物語』は、「紀子三部作」と呼ばれるが、『東京物語』の紀子は、前2作とは別の人物だ。"
+      en: "Chishu Ryu played the father in Late Spring (1949), the elder brother in Early Summer and the father-in-law in Tokyo Story. Setsuko Hara made her first of many Ozu films in Late Spring. The three are loosely called the Noriko trilogy, though Tokyo Story’s Noriko is a different character from the first two."
+    source: https://www.bfi.org.uk/features/tokyo-story-anatomy-classic
+  - heading: { ja: 『東京物語』と世界の投票, en: Tokyo Story in the polls }
+    body:
+      ja: "『東京物語』（1953）は、野田高梧と小津が脚本を書き、撮影は厚田雄春。英国映画協会の『サイト・アンド・サウンド』誌の2012年の投票では、映画監督358人が選んだ「史上最高の映画」の1位になった（批評家の投票では3位）。2022年の投票では4位。『晩春』も批評家の上位50に入った。"
+      en: "Tokyo Story (1953) was co-written by Kogo Noda and Ozu and shot by Yuharu Atsuta. In Sight & Sound’s 2012 poll it topped the directors’ vote, in which 358 filmmakers voted, and placed third in the critics’ poll; in 2022 it ranked fourth. Late Spring also made the critics’ top 50."
+    source: https://www.criterion.com/current/posts/2408
+  - heading: { ja: 『生れてはみたけれど』, en: I Was Born, But… }
+    body:
+      ja: "『キネマ旬報』のベスト・テンに、1930年から小津の映画が入りはじめ、6本が1位になった。1932年のサイレント喜劇『生れてはみたけれど』は、その最初の1位だった。会社員の父と東京の郊外に引っ越した兄弟が、父が上司の前で見せる卑屈な姿に、ハンストで抗議する。小津自身は、子どもの映画を撮るつもりが、大人の映画になったと話している。"
+      en: "Ozu’s films began appearing in Kinema Junpo’s annual Best Ten poll in 1930, and six of them topped it. The silent comedy I Was Born, But… (1932) was the first. Two brothers move with their salaryman father to a Tokyo suburb and go on a hunger strike after seeing his humiliating behavior toward his boss. Ozu remarked that he set out to make a film about children and ended up making one about grownups."
+    source: https://www.bfi.org.uk/lists/yasujiro-ozu-10-essential-films
+  - heading: { ja: 戦争と、初のカラー, en: War service, and his first colour film }
+    body:
+      ja: "戦争中は、軍に召集され、中国に2年、そのあとシンガポールへ送られた。プロパガンダ映画を撮るためだったとする資料もあるが、撮らなかったとするものもある。1958年の『彼岸花』が、小津の初めてのカラー映画。長く色に抵抗していたが、「今やらなければ、あとで後悔する」と1958年に話した。"
+      en: "He was drafted, posted to China for two years and then to Singapore; one source says to make propaganda films, another that he never made any. Equinox Flower (1958) was his first colour film, after he had resisted colour for years: “I felt I’d regret it later if I didn’t do it now,” he said in 1958."
+    source: https://www.sensesofcinema.com/2003/great-directors/ozu/
+  - heading: { ja: 60歳の誕生日に, en: On his sixtieth birthday }
+    body:
+      ja: "1963年12月12日、60歳の誕生日に、喉頭癌で東京で亡くなった。遺作『秋刀魚の味』の翌年だった。"
+      en: "Ozu died of throat cancer in Tokyo on 12 December 1963, his sixtieth birthday, a year after An Autumn Afternoon."
+    source: https://www.bfi.org.uk/sight-and-sound/features/ozu-yasujiro-tofu-maker
 films:
   - { year: 1927, title: { ja: 懺悔の刃, en: Sword of Penitence }, line: null }
   - { year: 1928, title: { ja: 若人の夢, en: null }, line: null }

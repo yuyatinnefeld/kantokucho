@@ -13,6 +13,43 @@ genres: [drama, romance, history]
 themes: [childhood, memory, time, family, tradition]
 settings: [urban, rural, historical, interior]
 artistic_identities: [realism, minimalism, poetic, formalism, humanism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 広東の客家の家に生まれて, en: Born into a Hakka family }
+    body:
+      ja: "1947年、広東省梅県の客家の家に生まれた。父が台中の市長の首席秘書の職を得て、台湾との縁が始まった。台湾ニューシネマを代表する監督のひとりとされる。"
+      en: "He was born in 1947 in Meixian, Guangdong, to a Hakka family. His link to Taiwan runs through Taichung, where his father took a job as Head Secretary to the Mayor. He is regarded as a leading figure of Taiwan’s New Wave."
+    source: https://cavac.at/cavacopedia/Hou%20Hsiao-Hsien
+  - heading: { ja: 動かないカメラと長回し, en: Long takes, a quiet camera }
+    body:
+      ja: "クローズアップをほとんど使わず、カメラを一定の位置に据えた長回しで撮る。撮影者には、距離をとって、もっと冷ややかにと指示したという。長い望遠のレンズで、素人の俳優を遠くから撮り、繊細な演技を引き出した。『悲情城市』（1989）では、1947年の事件を直接は見せず、省略でつないだ。『悲情城市』はヴェネツィアで金獅子賞を受けた。『海上花』は、固定ではなく、動くカメラの長回しである。"
+      en: "He rarely uses close-ups, favoring long takes with the camera fixed on an axis, and instructed his cinematographer to keep a distance and be cooler. Long lenses let him shoot inexperienced actors from far away, for more subtle performances. In A City of Sadness (1989), which won the Golden Lion at Venice, the 1947 incident is never shown directly but woven in through ellipses. Flowers of Shanghai, by contrast, uses long takes that are mobile rather than fixed."
+    source: https://www.bfi.org.uk/features/where-begin-with-hou-hsiao-hsien
+  - heading: { ja: 楊德昌の『台北ストーリー』, en: Edward Yang’s Taipei Story }
+    body:
+      ja: "友人の楊德昌（エドワード・ヤン）の『台北ストーリー』（1985）では、ホウ・シャオシェンが、元野球選手のロンを演じ、まれな出演になった。楊德昌、朱天文と脚本も共同で書いている。映画は、ロカルノ国際映画祭で批評家賞を受け、台湾ニューシネマの早い国際的な成功のひとつになった。"
+      en: "In his friend Edward Yang’s Taipei Story (1985), Hou Hsiao-hsien plays Lung, a washed-up baseball player, in a rare on-screen performance, and also helped write the script with Yang and Chu Tien-wen. The film won a critics’ prize at Locarno, an early international success for Taiwan’s new cinema."
+    source: https://www.criterion.com/films/29110-taipei-story
+  - heading: { ja: 『悲情城市』の222ショット, en: 222 shots in A City of Sadness }
+    body:
+      ja: "『悲情城市』（1989）は、ヴェネツィア国際映画祭で金獅子賞を受けた。上映時間157分に対して、ショットは222しかない。"
+      en: "A City of Sadness (1989) won the Golden Lion at Venice. It has 222 shots over 157 minutes."
+    source: https://archive.shine.cn/sunday/New-port-for-Taiwans-New-Wave-auteur/shdaily.shtml
+  - heading: { ja: 李屏賓との仕事, en: Working with Mark Lee Ping-bin }
+    body:
+      ja: "撮影の李屏賓（マーク・リー・ピンビン）は、1985年の『童年往事』から、ホウ・シャオシェンと組み、以後、約10本を撮った。『フライト・オブ・レッド・バルーン』では、リハーサルなしの10分ほどの長回しを、自然光で撮った。『海上花』では、人工の光で、油灯と朝の光を再現した。表記は「Ping-bin」と「Ping-bing」で資料によって揺れる。"
+      en: "Cinematographer Mark Lee Ping-bin began working with Hou Hsiao-hsien on A Time to Live, A Time to Die (1985) and has since made about ten films with him. One review credits him with ten-minute unrehearsed takes in natural light on Flight of the Red Balloon; for Flowers of Shanghai he built artificial light to imitate oil lamps and morning sun. His name is spelled Ping-bin or Ping-bing."
+    source: https://www.filmcomment.com/interview-mark-lee-ping-bing/
+  - heading: { ja: 朱天文との脚本, en: Chu Tien-wen }
+    body:
+      ja: "作家の朱天文は、1983年の『Growing Up』から、ホウの脚本の協力者であり続けている。『黒衣の刺客』の脚本も、ホウと朱天文、謝海盟、鍾阿城の共作。"
+      en: "Chu Tien-wen has been Hou’s consistent screenwriting collaborator since Growing Up (1983). The script of The Assassin credits Hou, Chu, Hsieh Hai-meng and Zhong Acheng."
+    source: https://www.sensesofcinema.com/2015/feature-articles/hou-hsiao-hsien-interview/
+  - heading: { ja: 『黒衣の刺客』で監督賞, en: Best Director for The Assassin }
+    body:
+      ja: "2015年、『黒衣の刺客』で、カンヌ国際映画祭の監督賞を受けた。台湾の監督としては2人目だった。"
+      en: "In 2015 he won Best Director at Cannes for The Assassin, the second Taiwanese director to do so."
+    source: https://www.moc.gov.tw/en/information_227_77053.html
 films:
   - { year: 1980, title: { ja: ステキな彼女, en: Cute Girl }, line: null }
   - { year: 1981, title: { ja: 風が踊る, en: Cheerful Wind }, line: null }

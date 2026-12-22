@@ -13,6 +13,28 @@ genres: [drama, comedy, romance, crime, war]
 themes: [class, social-conflict, morality, relationship, power]
 settings: [urban, rural, historical, war-torn]
 artistic_identities: [humanism, realism, poetic, social-critical, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 画家の息子と、陶芸, en: A painter’s son and pottery }
+    body:
+      ja: "画家ピエール＝オーギュスト・ルノワールの次男。1913年に竜騎兵に入り、第一次大戦では、1915年に重傷を負い、のち空軍の操縦士になった。戦後は、父の家のコレットで、陶芸の工房を営んだ。父は1919年12月に亡くなった。1923年に、フランス映画の1本に感動し、陶芸をやめて、映画に進む決心をしたという。"
+      en: "Jean Renoir was the second son of the Impressionist painter Pierre-Auguste Renoir. He enlisted in the dragoons in 1913, was badly wounded in 1915 and later became an air force pilot. After the war he worked as a potter at Les Collettes, his father’s house; his father died in December 1919. In 1923 he saw a French film he admired, which made him decide to abandon pottery for the cinema."
+    source: https://www.sensesofcinema.com/2003/great-directors/renoir/
+  - heading: { ja: 最初の映画と借金, en: His first films and debt }
+    body:
+      ja: "最初の妻カトリーヌ・ヘスリングのために脚本を書き、続けて『水の娘』を自分で撮った（1925年）。ゾラの小説をもとにした大作『ナナ』は1924年に準備を始め、1926年に公開された（1927年とする資料もある）。興行は失敗し、借金は、父の絵を売って払うしかなかった。"
+      en: "Unable to find a suitable screenplay for his first wife, Catherine Hessling, he wrote one himself, then another for La Fille de l’eau, shot in 1925. The big-budget Zola adaptation Nana was set up in 1924 and released in 1926 (MUBI says 1927). It was a commercial failure that left him with debts that could only be paid by selling some of his father’s paintings."
+    source: https://mubi.com/en/notebook/posts/cinema-against-all-odds-jean-renoir-s-nana-and-the-elusive-corporal
+  - heading: { ja: 『大いなる幻影』と『ゲームの規則』, en: Grand Illusion and The Rules of the Game }
+    body:
+      ja: "『大いなる幻影』（1937）は、その年のフランスの興行で首位になり、ドイツは上映を禁じた。『ゲームの規則』（1939）は、パリの試写の途中で、観客がやじり、暴動になり、3週間で上映が終わって、「士気をくじく」として禁じられた。ただし研究者は、この騒ぎの話は大げさだと示している。1972年の『サイト・アンド・サウンド』の投票で2位になり、以後、毎回その位置にある。"
+      en: "Grand Illusion (1937) was the top-ranking film at the French box office that year, though Germany banned it. At the Paris premiere of The Rules of the Game (1939) the audience started hooting and then rioted; the film closed in three weeks and was banned as demoralizing, though scholars have shown the hostile reception to be a vast exaggeration. In the 1972 Sight & Sound poll it rose to second best and has remained there in each tally since."
+    source: https://www.criterion.com/films/295-the-rules-of-the-game
+  - heading: { ja: ハリウッドとインド, en: Hollywood and India }
+    body:
+      ja: "1941年ごろ、ナチスと、『ゲームの規則』の失敗を背にして、アメリカへ渡った。『南部の人』（1945）は、初めて、スタジオから離れて作ったアメリカ映画だった。『河』（1951）は、インドで撮った初のカラー映画で、アメリカでの最後の作品。製作者は花屋のケネス・マケルドウニーで、5人のマハラジャが出資を助けたという。甥のクロード・ルノワールが撮影し、ヴェネツィアで国際賞を分け合って、亡命の終わりになった。"
+      en: "Around 1941 Renoir left Europe for the United States. The Southerner (1945) was his first independently produced American film. The River (1951), shot in India, was his first colour film and his last American film; its producer, Kenneth McEldowney, was a florist, and five maharajahs reportedly helped finance it. His nephew Claude Renoir shot it, and its success at Venice, where it shared the International Prize, marked the end of Renoir’s exile."
+    source: https://www.criterion.com/films/679-the-river
 films:
   - { year: 1926, title: { ja: "女優ナナ", en: "Nana" }, line: null }
   - { year: 1928, title: { ja: "のらくら兵", en: "Tire au flanc" }, line: null }

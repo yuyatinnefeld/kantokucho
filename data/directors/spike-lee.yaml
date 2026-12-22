@@ -15,6 +15,28 @@ line_en: "Hurling anger straight out of a hot Brooklyn summer"
 partial: true   # 全作品ではない
 composers: [terence-blanchard]
 studios: [universal, focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: モアハウスとNYU, en: Morehouse and NYU }
+    body:
+      ja: "アトランタの、男子校の歴史ある黒人大学モアハウス・カレッジに入った。家族では3代目だった。そのあと、ニューヨーク大学の大学院の映画科に進み、ジム・ジャームッシュらと同時期に学んだ。修士の制作『Joe’s Bed-Stuy Barbershop: We Cut Heads』で、1983年に、学生アカデミー賞のドラマ部門を受けた。"
+      en: "After graduating from Morehouse College in Atlanta, the all-male, historically Black school he attended as the third generation of his family, Lee enrolled in the Graduate Film School at New York University, at the same time as Jim Jarmusch, Sara Driver and Ernest Dickerson. His master’s thesis film, Joe’s Bed-Stuy Barbershop: We Cut Heads, won a Student Academy Award for dramatic merit in 1983."
+    source: https://www.oscars.org/events/spike-lee-joints-retrospective-joes-bed-stuy-barbershop-we-cut-heads
+  - heading: { ja: 『シーズ・ガッタ・ハヴ・イット』, en: She’s Gotta Have It }
+    body:
+      ja: "1986年の『シーズ・ガッタ・ハヴ・イット』は、17万5千ドルを集めて撮った、独立系の長編。2か月後に、カンヌの監督週間で、国際デビューし、最優秀新人賞のプリ・ド・ラ・ジュネスを受けた。興行収入は、700万ドルを超えた。"
+      en: "She’s Gotta Have It (1986), an independent feature, was made on $175,000. Two months later it made its international debut at Cannes in the Directors’ Fortnight, where it won the Prix de la Jeunesse for best first film, and went on to earn over $7 million at the box office."
+    source: https://www.tcm.com/articles/1150830/shes-gotta-have-it
+  - heading: { ja: 『ドゥ・ザ・ライト・シング』, en: Do the Right Thing }
+    body:
+      ja: "『ドゥ・ザ・ライト・シング』（1989）で、リーは、アカデミー賞の脚本賞（オリジナル）に初めてノミネートされ、ダニー・アイエロも助演男優賞の候補になった。作品賞は、『ドライビング Miss デイジー』が受け、『ドゥ・ザ・ライト・シング』は無視されたと見られている。リーは、自分の製作会社、40エーカーズ・アンド・ア・ミュール・フィルムワークスを持つ。"
+      en: "For Do the Right Thing (1989) Lee was nominated for the Oscar for Original Screenplay and Danny Aiello for Best Supporting Actor. The film is described as snubbed while Driving Miss Daisy picked up four Oscars, including Best Picture. Lee runs his own production company, 40 Acres and a Mule Filmworks."
+    source: https://aframe.oscars.org/features/spike-lee-do-the-right-thing-33-anniversary-tribute
+  - heading: { ja: 『ブラック・クランズマン』, en: BlacKkKlansman }
+    body:
+      ja: "『ブラック・クランズマン』（2018）は、カンヌで、グランプリを受けた。2019年の授賞式で、脚色賞を受け、カンヌの公式は、リーの映画が受けた、最初のオスカーと書く。アカデミー賞の、全体で5度目のノミネートでもあった。2015年には、アカデミー名誉賞を受けた。"
+      en: "BlacKkKlansman (2018) won the Grand Prix at Cannes, and at the 2019 ceremony Lee won Best Adapted Screenplay, which the Cannes site calls the first Oscar for one of his films; it was his fifth Oscar nomination overall. He received an Honorary Oscar in 2015 for his lifetime achievement."
+    source: https://www.festival-cannes.com/en/press/press-releases/spike-lee-militant-through-and-through/
 films:
   - { year: 1986, title: { ja: "シーズ・ガッタ・ハヴ・イット", en: "She's Gotta Have It" }, line: null }
   - { year: 1988, title: { ja: "スクール・デイズ", en: "School Daze" }, line: null }

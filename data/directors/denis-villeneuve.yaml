@@ -14,6 +14,28 @@ genres: [scifi, thriller, drama, mystery]
 themes: [identity, control, memory, communication]
 composers: [hans-zimmer, johann-johannsson]
 studios: [legendary]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ケベックの短編から, en: Short films in Quebec }
+    body:
+      ja: "1967年、ケベックのジャンティイに生まれ、ケベック大学モントリオール校（UQAM）で映画を学んだ。1990年に、ラジオ・カナダの若者向けの映画コンペ「ヨーロッパ・アジア・レース」で優勝した。1994年に、スタジオの助けなしで、短編『REW-FFD』を撮り、1996年の6本のオムニバス『Cosmos』では『Le Technetium』の章を撮った。"
+      en: "Denis Villeneuve was born in Gentilly, Quebec, in 1967 and studied film at UQAM. In 1990 he won Radio-Canada’s youth film competition La Course Europe-Asie. Without studio support he wrote and directed the short REW-FFD (1994), followed by the six-film anthology Cosmos (1996), in which he directed the segment Le Technetium."
+    source: https://www.tcm.com/tcmdb/person/534110%7C0/Denis-Villeneuve
+  - heading: { ja: 『灼熱の魂』まで, en: Toward Incendies }
+    body:
+      ja: "長編は、『Un 32 août sur terre』（1998）、『Maelström』（2000）、『ポリテクニーク』（2009）と続く。『灼熱の魂』（2010）は、アカデミー賞の外国語映画賞にノミネートされた。"
+      en: "His features run from Un 32 août sur terre (1998) and Maelström (2000) to Polytechnique (2009) and Incendies (2010), which was nominated for the Academy Award for Best Foreign Language Film."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/blood-lines-denis-villeneuve-incendies
+  - heading: { ja: 英語の映画へ, en: Into English-language films }
+    body:
+      ja: "英語の初作は、『プリズナーズ』と『複製された男』（ともに2013）。『ボーダーライン』（2015）で国際的に注目を集め、続いて『メッセージ』（2016）、『ブレードランナー 2049』（2017）を撮った。"
+      en: "He made his English-language debut with Prisoners, followed by Enemy (both 2013). Sicario (2015) was his major international breakthrough, and Arrival (2016) and Blade Runner 2049 (2017) followed."
+    source: https://www.tcm.com/tcmdb/person/534110%7C0/Denis-Villeneuve
+  - heading: { ja: 『DUNE／デューン 砂の惑星』, en: Dune }
+    body:
+      ja: "ヴィルヌーヴは、10代のとき、フランク・ハーバートの小説を初めて読んで以来、『DUNE』を撮る準備をしてきたと、アカデミーの記事は書く。2021年の『DUNE』は、アカデミー賞に10部門でノミネートされ、撮影、編集、美術、作曲、音響、視覚効果の6部門を受けた。ヴィルヌーヴ自身は、監督賞の候補にならなかった。"
+      en: "An Academy article says Villeneuve had been preparing to direct Dune since the first time he read Frank Herbert’s novel as a teenager. The 2021 Dune received ten Oscar nominations, including Best Picture, and won six: cinematography, film editing, production design, original score, sound and visual effects. Villeneuve himself was not nominated for Best Director."
+    source: https://www.bfi.org.uk/news/oscars-2022-winners-full
 films:
   - { year: 1998, title: { ja: "Un 32 août sur terre", en: "August 32nd on Earth" }, line: null }
   - { year: 2000, title: { ja: "Maelström", en: "Maelström" }, line: null }

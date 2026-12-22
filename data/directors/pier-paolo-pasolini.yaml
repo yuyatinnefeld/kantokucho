@@ -12,6 +12,28 @@ genres: [drama, history, fantasy, social]
 themes: [body, religion, desire, class, human-nature]
 settings: [urban, rural, historical]
 artistic_identities: [social-critical, surrealism, poetic, expressionism, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: フリウリの詩人, en: A poet from Friuli }
+    body:
+      ja: "パゾリーニの母はフリウリの出身で、北イタリアのカザルサは、パゾリーニにとって、いわば養子縁組で選んだ故郷だった。そこでフリウリ語を覚え、1942年、母の方言で最初の詩集『カザルサの詩』を出した。のちに母とローマに移り、郊外のバラック街に住んで、さまざまな雑用で食いつないだ。"
+      en: "Casarsa in Friuli became Pasolini’s home by adoption; he learned Friulian and in 1942 published his first book of poetry, Poesie a Casarsa, written in his mother’s dialect. He later moved to Rome with his mother, settled in one of the borgate on the city’s margins, and made a living from odd jobs."
+    source: https://www.poetryfoundation.org/poets/pier-paolo-pasolini
+  - heading: { ja: ローマの小説と、フェリーニの仕事, en: Rome and Fellini }
+    body:
+      ja: "ローマの下層の若者を描いた小説『生命ある若者たち』（1955）は、公序良俗に反するとして起訴された（政府は立証できず、本は返されたとする資料もある）。フェリーニの『カビリアの夜』（1957）と『甘い生活』（1960）の脚本にも加わり、映画の仕事は、ここから始まった。"
+      en: "His novel Ragazzi di vita (1955), about young people of Rome’s underclass, led to his being charged with offences to public decency (one account says the government could not prove its case and the book was returned). He also worked with Federico Fellini on the screenplays of Nights of Cabiria (1957) and La dolce vita (1960), which is where his film work began."
+    source: https://www.sensesofcinema.com/2002/great-directors/pasolini/
+  - heading: { ja: 『アッカトーネ』と素人の俳優, en: Accattone and non-professionals }
+    body:
+      ja: "初監督作『アッカトーネ』（1961）は、ローマの貧民街で、ヒモを気どる若者を描いた。主演のフランコ・チッティは素人で、その後もパゾリーニの作品の常連になった。素人を起用する姿勢は、生涯続いた。"
+      en: "His first film as director, Accattone (1961), follows a loafer in a Roman slum who fancies himself a pimp. Its lead, Franco Citti, was a non-professional who became a Pasolini regular. His interest in non-professional actors continued throughout his career."
+    source: https://www.sensesofcinema.com/2002/great-directors/pasolini/
+  - heading: { ja: 『奇跡の丘』, en: The Gospel According to St. Matthew }
+    body:
+      ja: "『奇跡の丘』（1964）は、素人の俳優で撮った。イエスは経済学を学ぶスペインの学生エンリケ・イラソキで、エル・グレコの描くキリストに似ていることから選ばれたという。聖母マリアの老年は、パゾリーニ自身の母スザンナが演じた。声は、プロの俳優エンリコ・マリア・サレルノが吹き替えた。ほかに、エフトゥシェンコやケルアックも、イエスの候補だったと伝えられる。"
+      en: "The Gospel According to St. Matthew (1964) was made with non-professional actors. Jesus was played by Enrique Irazoqui, a Spanish economics student chosen for his resemblance to El Greco’s paintings of Christ; the older Mary was played by Pasolini’s own mother, Susanna. Irazoqui’s voice was dubbed by the professional actor Enrico Maria Salerno. Yevgeny Yevtushenko and Jack Kerouac were reportedly considered for Christ."
+    source: https://www.bfi.org.uk/film/4cfc7d10-02ad-55ba-af04-d469256a0af3/the-gospel-according-to-st-matthew
 films:
   - { year: 1961, title: { ja: "アッカトーネ", en: "Accattone" }, representative: true, line: null }
   - { year: 1962, title: { ja: "マンマ・ローマ", en: "Mamma Roma" }, line: null }

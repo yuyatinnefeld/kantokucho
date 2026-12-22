@@ -14,6 +14,23 @@ themes: [human-nature, morality, family, religion, social-conflict]
 settings: [urban, rural, historical, war-torn]
 artistic_identities: [realism, humanism, social-critical, poetic]
 composers: [renzo-rossellini]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 焼け跡の撮影, en: Shooting amid the ruins }
+    body:
+      ja: "『無防備都市』の撮影は、1945年1月に始まった。出資していた伯爵夫人の資金はすぐ尽き、ロッセリーニは私物を売って撮影を続けたという。フィルムは、連合軍のニュース映画の余りなど、捨てられた端切れだった。シネチッタは、家を失った人の避難所になっていたため、多くの場面はロケで撮った。映像は無音で撮り、セリフと効果音はあとから入れた。"
+      en: "Shooting on Rome, Open City began in January 1945. The funds given by a local countess quickly ran out, and Rossellini reportedly sold his belongings to keep going. He used discarded film stock, including newsreel material. Because Cinecittà was being used as a shelter for the homeless and displaced, much of the film was shot on location, silent, with dialogue and sound effects added later."
+    source: https://www.criterion.com/current/posts/1356-rome-open-city-a-star-is-born
+  - heading: { ja: 素人とプロを混ぜる, en: Mixing amateurs and professionals }
+    body:
+      ja: "出演者の多くは素人で、例外は、すでに人気のあったアルド・ファブリッツィとアンナ・マニャーニだった。ファブリッツィは司祭のドン・ピエトロ、マニャーニは妊娠中のピーナを演じた。ただしBFIは、リアリズムの評判は言い過ぎだと指摘する。主な場所はセットで作られ、一部はスタジオで撮られ、脚本もメロドラマだった。"
+      en: "Most of the cast were non-professionals, the exceptions being the already established Aldo Fabrizi, who plays the priest Don Pietro, and Anna Magnani, who plays the pregnant Pina. The BFI argues, however, that the film’s realist reputation is overstated: key locations were built as sets, parts were shot in the studio, and the script was melodrama."
+    source: https://www.bfi.org.uk/features/rome-open-city-roberto-rossellinis-great-leap-realism-screen
+  - heading: { ja: 脚本のはなし, en: The screenplay }
+    body:
+      ja: "脚本は、セルジオ・アミディオ、フェデリコ・フェリーニ、ロッセリーニの名で並ぶ。アミディオ本人は、最初の脚本は、フェリーニの台所で1週間で書いたと話している。ウーゴ・ピッロは、仕事の大半はアミディオが終えていて、フェリーニはファブリッツィのセリフと少しの笑いを足しただけだと主張した。撮影用の脚本は、書かれたものが残っていない。"
+      en: "The script is credited to Sergio Amidei, Federico Fellini and Rossellini. Amidei himself said the original script was written in a week in Fellini’s kitchen. Ugo Pirro argued that Amidei had done most of the work and that Fellini only supplied dialogue and some gags for Fabrizi. No written script survives."
+    source: https://www.criterion.com/current/posts/1356-rome-open-city-a-star-is-born
 films:
   - { year: 1941, title: { ja: "白い船", en: "The White Ship" }, line: null }
   - { year: 1942, title: { ja: "A Pilot Returns", en: "A Pilot Returns" }, line: null }

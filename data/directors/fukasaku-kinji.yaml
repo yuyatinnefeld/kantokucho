@@ -14,6 +14,23 @@ line: "手持ちカメラで、仁義なき抗争に飛び込む"
 line_en: "Diving into gang wars without honour, with a handheld camera"
 partial: true   # 全作品ではない
 studios: [toei]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 戦後の廃墟で育つ, en: Growing up in the ruins }
+    body:
+      ja: "深作は、戦争の廃墟に囲まれて育ち、アメリカの占領下で、暮らしはとても苦しかったと、パトリック・メイシアスの『Tokyoscope』のインタビューで話している。10代のとき、それが強く影響したという。"
+      en: "Fukasaku said in an interview for Patrick Macias’s book Tokyoscope, ‘I grew up surrounded by the ruins of war. Life was extremely difficult’. Living under the U.S. Occupation affected him strongly as a teenager."
+    source: https://mubi.com/es/cast/kinji-fukasaku
+  - heading: { ja: 実録路線と『仁義なき戦い』, en: The jitsuroku style }
+    body:
+      ja: "実録の路線は、1972年の『現代やくざ 人斬り与太』から始まり、おもに手持ちカメラで撮る。ストップモーションの静止や、画面に文字を出す、記録映画のような手法を使う。『仁義なき戦い』（1973）は、日本の映画界に爆弾のように落ちた、といわれ、1973年と74年に、18か月で5本が作られた。シリーズは、獄中のやくざ、美能幸三の自伝的な手記をもとにしている。菅原文太が、広能昌三を演じた。"
+      en: "His jitsuroku (‘realistic’) style, shot primarily handheld, began with Street Mobster in 1972, with documentary-like techniques such as handheld cameras, freeze frames and onscreen text. Battles Without Honor and Humanity (1973) landed like a bombshell on the Japanese film industry, followed by four more films across 18 months in 1973 and 1974. The series draws on the autobiographical memoirs of the jailed gangster Kozo Mino, and Bunta Sugawara plays Shozo Hirono."
+    source: https://www.filmcomment.com/kaiju-shakedown-kinji-fukasakus-battles-without-honor-and-humanity/
+  - heading: { ja: 『バトル・ロワイアル』, en: Battle Royale }
+    body:
+      ja: "『バトル・ロワイアル』（2000）は、暴力的で、物議をかもした作品として、いちばんよく知られている。教師の役は、ビートたけし。続編の『バトル・ロワイアルII』（2003）は、深作欣二と息子の深作健太の2人が監督としてクレジットされている。"
+      en: "Fukasaku is best known for the violent and controversial Battle Royale (2000), in which Takeshi Kitano plays the teacher. For its sequel Battle Royale II, the credits list both Kinji Fukasaku and his son Kenta Fukasaku as directors."
+    source: https://www.tcm.com/tcmdb/title/534314/battle-royale-ii-requiem/
 films:
   - { year: 1968, title: { ja: "黒蜥蜴", en: "Black Lizard" }, line: null }
   - { year: 1968, title: { ja: "ガンマー第3号 宇宙大作戦", en: "The Green Slime" }, line: null }

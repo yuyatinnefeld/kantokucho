@@ -13,6 +13,28 @@ died: 2006
 line: "重なる会話と群像で、アメリカを丸ごと撮る"
 line_en: "Filming all of America with overlapping talk and ensembles"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1925年にミズーリ州カンザスシティで、上流の家に生まれた。父は保険の営業の名人だった。戦後、ハリウッドでの最初の挑戦に失敗してから、カンザスシティの産業映画の会社カルヴィン・カンパニーで、60本以上の産業映画を、脚本、撮影、編集まで手がけた。最初の長編『非行少年』（1957）が、ヒッチコックの目にとまり、『ヒッチコック劇場』の数本を任された。ほかに『ボナンザ』などのテレビの仕事も多い。"
+      en: "Altman was born in Kansas City, Missouri, in 1925, in an upper-class home, the son of an expert insurance salesman. After an unsuccessful early stint in Hollywood he worked for the Calvin Company, a Kansas City industrial film producer, on over 60 films. His first feature, The Delinquents (1957), impressed Alfred Hitchcock, who offered him work directing episodes of Alfred Hitchcock Presents; his television credits also include Bonanza and Maverick."
+    source: https://www.tcm.com/articles/151308/robert-altman-profile
+  - heading: { ja: 重なる会話, en: Overlapping dialogue }
+    body:
+      ja: "アルトマンは、マイクごとにトラックを分けて録音し、誰の声を前に出して、誰の声をつぶやきの中に沈めるかを、あとから選んだ。『ナッシュビル』のために、この方式をつくったという資料もある。ただ、会話を重ねる手法には、ハワード・ホークスという前例がある。長回しとズームレンズとの組み合わせで知られる。"
+      en: "Altman assigned each microphone its own track so that he could choose which voices to bring forward and which to push into a mumble, and one account says he invented the system used on Nashville. Film historians note that Howard Hawks was an earlier influence on overlapping speech. He is known for combining it with long takes and the zoom lens."
+    source: https://www.bfi.org.uk/features/where-begin-with-robert-altman
+  - heading: { ja: 『M★A★S★H』と1970年代, en: M*A*S*H and the 1970s }
+    body:
+      ja: "『M★A★S★H』（1970）は、カンヌで、当時の最高賞（グランプリ、のちのパルム・ドール）を受け、アカデミー賞に5部門でノミネートされた。アルトマンの監督賞のノミネートは、これが最初だった。『ナッシュビル』（1975）は、約24人の物語が交わり、ニューヨーク映画批評家協会と全米映画批評家協会が、作品賞と監督賞に選んだ。"
+      en: "M*A*S*H (1970) won the top prize at Cannes, then called the Grand Prix, and was nominated for five Oscars; Altman’s Best Director nomination was his first. Nashville (1975) follows roughly two dozen intersecting characters, and critics’ groups in New York and the National Society of Film Critics named it Best Film and gave Altman Best Director."
+    source: https://www.tcm.com/articles/featured-directors/60365/robert-altman-bio
+  - heading: { ja: 『ザ・プレイヤー』と晩年, en: The Player and the later years }
+    body:
+      ja: "1980年代は、ビデオ、舞台、小予算の映画化に費やし、批評の評価が戻ったのは、ハリウッドの風刺『ザ・プレイヤー』（1992）だった。『ショート・カッツ』は、レイモンド・カーヴァーの小説が原作。第78回のアカデミー賞で名誉賞を受けた数か月後の2006年11月20日に、白血病の合併症で、81歳で亡くなった。"
+      en: "Altman spent most of the 1980s working in video, theater and low-budget adaptations and did not regain full critical standing until The Player (1992), a Hollywood satire. Short Cuts was adapted from Raymond Carver’s stories. He accepted an honorary Oscar at the 78th Academy Awards and died of complications from leukemia on 20 November 2006, aged 81."
+    source: https://www.tcm.com/articles/151308/robert-altman-profile
 films:
   - { year: 1957, title: { ja: "The Delinquents", en: "The Delinquents" }, line: null }
   - { year: 1970, title: { ja: "M★A★S★H マッシュ", en: "MASH" }, line: null }

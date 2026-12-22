@@ -13,6 +13,28 @@ genres: [drama, romance, mystery, crime]
 themes: [identity, loneliness, time, relationship, communication]
 settings: [urban, coastal]
 artistic_identities: [existentialism, minimalism, formalism, realism, poetic]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 経済学から映画批評へ, en: From economics to film criticism }
+    body:
+      ja: "1912年9月29日にフェラーラで生まれた。1931〜35年にボローニャ大学で経済学を学び、学生演劇にも関わった。卒業後は銀行の窓口係をしながら、地元紙「コリエーレ・パダーノ」に小説と映画批評を書いた。1940年ごろにローマに移り、ファシスト政権下の映画雑誌『チネマ』に、ほかの左派の批評家とともに書いた。『チネマ』の編集は、ムッソリーニの息子ヴィットーリオだった。"
+      en: "Born in Ferrara on 29 September 1912, he studied economics at the University of Bologna from 1931 to 1935 and took part in student theater. After graduating he worked as a bank teller while contributing stories and film criticism to the Ferrara newspaper Corriere Padano. Around 1940 he moved to Rome and wrote for the film journal Cinema, which was edited by Vittorio Mussolini, son of Benito, and also published other left-leaning critics."
+    source: https://www.sensesofcinema.com/2002/great-directors/antonioni/
+  - heading: { ja: 『情事』のブーイング, en: L’avventura booed at Cannes }
+    body:
+      ja: "1960年のカンヌで、『情事』（L’avventura）は、初上映でブーイングを浴び、アントニオーニとモニカ・ヴィッティは劇場を出た。2回目の上映のあとで評価が変わり、審査員特別賞を受けた（『Odd Obsession』との同時受賞）。そのあと、批評家や映画人の35人が、この映画と監督を支持する声明を出した。"
+      en: "At Cannes in 1960 L’avventura was booed at its premiere, and Antonioni and Monica Vitti left the theatre. After the second screening perception turned and it was awarded the Special Jury Prize, tied with Odd Obsession, and 35 critics and filmmakers issued a statement supporting the film and its director."
+    source: https://www.festival-cannes.com/en/f/avventura/
+  - heading: { ja: モニカ・ヴィッティと愛の三部作, en: Monica Vitti and the love trilogy }
+    body:
+      ja: "『情事』は、「愛の三部作」の最初の作品で、『夜』『太陽はひとりぼっち』が続く。モニカ・ヴィッティが、3本すべてに出ている。"
+      en: "L’avventura is the first part of the “love trilogy”, which also includes La notte and L’eclisse, and Monica Vitti stars in all three."
+    source: https://www.rogerebert.com/festivals/cannes-1960
+  - heading: { ja: 英語圏の『欲望』と、晩年, en: Blow-Up, and his last years }
+    body:
+      ja: "英語での最初の長編が『欲望』（1966）で、1967年のカンヌでグランプリを受けたとされる。2007年7月30日、ローマで、脳卒中の合併症のため、94歳で亡くなった。"
+      en: "His English-language feature debut, Blow-Up, is said to have earned the 1967 Grand Prix at Cannes. He died in Rome on 30 July 2007, aged 94, of complications from a stroke."
+    source: https://www.criterion.com/current/posts/4578-seventy-years-of-cannes-blow-up-in-1967
 films:
   - { year: 1950, title: { ja: "愛と殺意", en: "Story of a Love Affair" }, line: null }
   - { year: 1953, title: { ja: "I vinti", en: "I vinti" }, line: null }

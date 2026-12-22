@@ -660,7 +660,8 @@ function profileFacts({ lang, t, d, home, films }) {
     ${essentials}
     ${awards}
   </div>` : '';
-  return `<div class="profile-facts">${meta}${genreBlock}</div>`;
+  const story = (d.story || []).map((s) => `<section><h3>${esc(pick(s.heading, lang))}</h3><p>${esc(pick(s.body, lang))} <a class="story-src" href="${esc(s.source)}" rel="noopener">${esc(t.lblSource)}</a></p></section>`).join('');
+  return `<div class="profile-facts">${meta}${genreBlock}</div>${story ? `<div class="dir-story">${story}</div>` : ''}`;
 }
 
 // 作曲家・制作会社：「さらに深くたどる」の中のカード（なければ出さない）

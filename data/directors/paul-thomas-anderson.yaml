@@ -15,6 +15,28 @@ settings: [urban, historical]
 artistic_identities: [formalism, existentialism, humanism]
 composers: [jonny-greenwood]
 studios: [new-line, annapurna]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ハード・エイト』から『ブギーナイツ』へ, en: From Hard Eight to Boogie Nights }
+    body:
+      ja: "最初の長編は、1996年の『ハード・エイト』。それ以前に、短編『Cigarettes & Coffee』（1993）を撮っている。『ブギーナイツ』（1997）で、批評的にも商業的にも成功し、『マグノリア』（1999）、『パンチドランク・ラブ』（2002）が続いた。『マグノリア』は、雨の降るロサンゼルスの1日を、3時間かけて、多くの登場人物で描く。"
+      en: "His debut was Hard Eight (1996), after the short Cigarettes & Coffee (1993). Boogie Nights (1997) brought critical and commercial success, followed by Magnolia (1999), a three-hour, multi-character melodrama set across a single rainy day in LA, and Punch-Drunk Love (2002)."
+    source: https://www.tcm.com/articles/featured-directors/022052/paul-thomas-anderson-biography
+  - heading: { ja: ベルリンの金熊賞と、カンヌの監督賞, en: Golden Bear, and Best Director at Cannes }
+    body:
+      ja: "『マグノリア』は、ベルリン国際映画祭で金熊賞を受けた。『パンチドランク・ラブ』（2002）では、カンヌの監督賞を、イム・グォンテクの『酔画仙』と分けた。"
+      en: "Magnolia won the Golden Bear at the Berlin Film Festival. For Punch-Drunk Love (2002) he won the Best Director award at Cannes, shared with Im Kwon-taek for Painted Fire."
+    source: https://www.festival-cannes.com/en/retrospective/2002/awards/
+  - heading: { ja: 『ゼア・ウィル・ビー・ブラッド』と『ザ・マスター』, en: There Will Be Blood and The Master }
+    body:
+      ja: "『ゼア・ウィル・ビー・ブラッド』（2007）は、21世紀の最高の映画のひとつと言われることが多い。2008年のベルリン国際映画祭で、銀熊賞（監督賞）を受け、作曲のジョニー・グリーンウッドも、銀熊賞を受けた。『ザ・マスター』（2012）では、ヴェネツィア国際映画祭の銀獅子賞（監督賞）を受けた。"
+      en: "There Will Be Blood (2007) is often cited as one of the greatest films of the 21st century. At Berlin in 2008 it won the Silver Bear for Best Director, and composer Jonny Greenwood also won a Silver Bear. For The Master (2012) he won the Silver Lion for Best Director at Venice."
+    source: https://nonesuch.com/journal/jonny-greenwood-paul-thomas-anderson-win-berlin-film-festival-silver-bears
+  - heading: { ja: 『ファントム・スレッド』から『ワン・バトル・アフター・アナザー』へ, en: Phantom Thread to One Battle After Another }
+    body:
+      ja: "『ファントム・スレッド』は、アカデミー賞の6部門にノミネートされ、作品賞と監督賞も含まれた。衣装デザイン賞を受けた。『リコリス・ピザ』は、2022年の英国アカデミー賞の監督賞にノミネートされた。『ワン・バトル・アフター・アナザー』では、英国アカデミー賞の監督賞を受けた。"
+      en: "Phantom Thread received six Academy Award nominations, including Best Picture and Best Director, and won for Best Costume Design. Licorice Pizza earned a BAFTA Best Director nomination in 2022, and One Battle After Another won him the BAFTA for Best Director."
+    source: https://au.variety.com/2026/film/news/paul-thomas-anderson-dedicates-bafta-director-prize-late-producer-33423/
 films:
   - { year: 1996, title: { ja: ハードエイト, en: Hard Eight }, line: null }
   - { year: 1997, title: { ja: ブギーナイツ, en: Boogie Nights }, line: null }

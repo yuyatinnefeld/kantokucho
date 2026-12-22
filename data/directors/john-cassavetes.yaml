@@ -13,6 +13,28 @@ genres: [drama, romance, comedy]
 themes: [relationship, family, desire, communication]
 settings: [urban, coastal, interior]
 artistic_identities: [realism, expressionism, humanism, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『アメリカの影』と即興, en: Shadows and improvisation }
+    body:
+      ja: "『アメリカの影』（1959）は、最後の字幕に「即興」とあるが、撮影のときには脚本があり、俳優はよく稽古していた。カサヴェテス本人は、感情は即興で、セリフは台本どおり、態度は即興だったと話している。公式の公開版は、最初の即興の編集版に、台本を使った再撮影の約1時間分を重ねたものだった。"
+      en: "Shadows (1959) calls itself an improvisation in its closing title, but at the time of filming there was a script and the actors were well rehearsed. Cassavetes’s own description was that the emotion was improvised, the lines were scripted and the attitudes were improvised. The official release overlaid half an hour of the original improvised footage with nearly an hour of heavily scripted reshoots."
+    source: https://www.sensesofcinema.com/2000/feature-articles/cassavetes/
+  - heading: { ja: 俳優の稼ぎで撮る, en: Financed by acting jobs }
+    body:
+      ja: "『ダーティ・ダズン』（1967）や『ローズマリーの赤ちゃん』（1968）など、高い報酬の俳優の仕事で、自分の映画の資金を稼いだ。『フェイシズ』（1968）は、スクリーン・ジェムズの短期の仕事の給料と、ドン・シーゲルのための脚本の報酬で始め、全額自分で出した。最初は1万ドルで、3年かけて27万5千ドルまでふくらんだ。ゲナ・ローランズは、カサヴェテスの脚本がすべて即興だったと思われているが、そうではないと話している。"
+      en: "Cassavetes often used high-paying acting appearances, in films such as The Dirty Dozen (1967) and Rosemary’s Baby (1968), to finance his more personal work. Faces (1968) was entirely self-financed from his salary at a short-lived day job at Screen Gems and the fee for an unproduced script he wrote for Don Siegel; it started with only $10,000, which grew over three years to $275,000. Gena Rowlands said many people thought all his scripts were improvised, and that just isn’t true."
+    source: https://www.bfi.org.uk/features/john-cassavetes-faces-indie-filmmaking
+  - heading: { ja: 『こわれゆく女』, en: A Woman Under the Influence }
+    body:
+      ja: "『こわれゆく女』（1974）の資金は、自宅を担保にした借金と、友人や家族の助けだった。配給会社が見つからず、カサヴェテスは、全国の映画館主に電話して、上映を頼んだ。ローランズと2人で、ロサンゼルスとニューヨークで、自分たちで配給した。1974年のニューヨーク映画祭で上映され、アカデミー賞の主演女優賞と監督賞にノミネートされた。"
+      en: "Cassavetes financed A Woman Under the Influence (1974) with a loan against his home and help from friends and family. Unable to find a distributor, he called theater owners across the country asking them to run it, and he and Rowlands distributed it themselves in Los Angeles and New York. It premiered at the 1974 New York Film Festival and earned Academy Award nominations for Best Actress and Best Director."
+    source: https://www.tcm.com/articles/138056/a-woman-under-the-influence
+  - heading: { ja: 『ハズバンズ』とゲナ・ローランズ, en: Husbands and Gena Rowlands }
+    body:
+      ja: "『フェイシズ』の撮影のとき、ゲナ・ローランズは妊娠していた。『ハズバンズ』（1970）には、ピーター・フォークとベン・ギャザラという、知られた俳優を迎えた。カサヴェテスは、1989年2月3日に、ロサンゼルスで亡くなった。"
+      en: "Gena Rowlands was pregnant during production of Faces. For Husbands (1970) Cassavetes recruited established actors Peter Falk and Ben Gazzara. He died in Los Angeles on 3 February 1989."
+    source: https://www.tcm.com/articles/138055/faces
 films:
   - { year: 1959, title: { ja: アメリカの影, en: Shadows }, representative: true, line: null }
   - { year: 1961, title: { ja: よみがえるブルース, en: Too Late Blues }, line: null }

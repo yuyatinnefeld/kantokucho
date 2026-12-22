@@ -14,6 +14,38 @@ line: "長い静寂のあと、乾いた青と唐突な暴力"
 line_en: "After long silence, dry blue and sudden violence"
 # オムニバス『それぞれのシネマ』の一編は外した
 composers: [hisaishi-joe]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 浅草から, en: From Asakusa }
+    body:
+      ja: "浅草のフランス座で、エレベーター係から司会までをつとめた。1973年に、ビートきよしと漫才コンビ「ツービート」を組む。テレビではビートたけし、映画の監督では本名の北野武を使い分けている。"
+      en: "At the Asakusa theater France-za he worked his way from elevator operator to emcee. In 1973 he formed the manzai duo The Two Beats with Kiyoshi Kaneko (Beat Kiyoshi). He uses the name Beat Takeshi on television and his real name, Takeshi Kitano, as a film director."
+    source: https://www.sensesofcinema.com/2003/great-directors/kitano/
+  - heading: { ja: 絵筆を持つ, en: Taking up the brush }
+    body:
+      ja: "スクーターの事故のあと、絵を描きはじめた。その絵が『HANA-BI』（1997）の中に大きく使われ、この作品はヴェネツィア国際映画祭の金獅子賞を受けた。"
+      en: "After a motor-scooter accident he took up painting. His paintings are featured prominently in Hana-bi (1997), which won the Golden Lion at the Venice Film Festival."
+    source: https://www.timeout.com/tokyo/art/beat-takeshi-kitano-gosse-de-peintre
+  - heading: { ja: 『その男、凶暴につき』で監督に, en: Debut with Violent Cop }
+    body:
+      ja: "1989年8月公開の『その男、凶暴につき』が、北野武の初監督作。もともと監督するはずだった深作欣二が降りたあと、半分冗談で名乗り出て引き継いだと伝えられる。脚本は元は喜劇だったが、コメディから離れたい北野が書き直し、笑いをすべて消した。批評家に高く評価され、小ヒットになった。"
+      en: "Violent Cop, released in August 1989, was Kitano’s directorial debut. He is said to have taken over, half-jokingly volunteering, when the originally appointed director Kinji Fukasaku dropped out. The script was originally a comedy, but Kitano, eager to break from comedy, rewrote it and removed every trace of humour. Critics praised it and it became a modest hit."
+    source: https://www.japantimes.co.jp/culture/2019/08/08/films/marking-30-years-since-takeshi-kitanos-debut-feature-violent-cop/
+  - heading: { ja: 事故のあとの『HANA-BI』, en: Hana-bi after the accident }
+    body:
+      ja: "1994年8月、バイク事故で死にかけた。療養中に絵を描きはじめた。『HANA-BI』は、事故のあとに撮った映画で、事故後に初めて自分が出演した映画でもある。1997年の第54回ヴェネツィア国際映画祭で金獅子賞を受けた。"
+      en: "In August 1994 he was nearly killed in a motorcycle crash and took up painting while recovering. Hana-bi was his first film after the accident in which he appeared on screen, and it won the Golden Lion at the 54th Venice International Film Festival in 1997."
+    source: https://www.sensesofcinema.com/2000/takeshi-kitano/hanabi/
+  - heading: { ja: 自分で編集する, en: Editing his own films }
+    body:
+      ja: "北野は、自分の映画を自分で編集する。全作を編集したとする資料もあれば、『あの夏、いちばん静かな海。』以降で、『菊次郎の夏』を除くとする資料もある。"
+      en: "Kitano edits his own films. One source says he edited all of them; another says he has done so since A Scene at the Sea, except Kikujiro."
+    source: https://www.sensesofcinema.com/2000/takeshi-kitano/hanabi/
+  - heading: { ja: 『座頭市』でヴェネツィアの監督賞, en: Zatoichi at Venice }
+    body:
+      ja: "『座頭市』（2003）で、ヴェネツィア国際映画祭の銀獅子賞（監督賞）を受けた。『HANA-BI』は1997年の第54回で、金獅子賞を受けている。"
+      en: "Zatoichi (2003) won him the Silver Lion for Best Director at the Venice Film Festival, according to Film Comment’s festival report. Hana-bi had won the Golden Lion at the 54th festival in 1997."
+    source: https://www.filmcomment.com/article/venice-international-film-festival-2003/
 films:
   - { year: 1989, title: { ja: その男、凶暴につき, en: Violent Cop }, line: null }
   - { year: 1990, title: { ja: "3-4x10月", en: Boiling Point }, line: null }

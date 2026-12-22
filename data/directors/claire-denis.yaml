@@ -13,6 +13,28 @@ died: null
 line: "汗ばむ肌と背中で、言葉にしない欲望を撮る"
 line_en: "Unspoken desire through sweating skin and backs"
 composers: [tindersticks]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: アフリカでの子ども時代, en: Childhood in Africa }
+    body:
+      ja: "パリで生まれ、父は、フランスの植民地の行政官だった。カメルーンなど、アフリカのいくつかの国で子ども時代を過ごした。フランスに移った年齢は、12歳とも、14歳とも書かれる。"
+      en: "Denis was born in Paris; her father was a French colonial administrator, and she spent her childhood in several African countries, notably Cameroon. Sources say she moved to France at twelve, or at fourteen."
+    source: https://www.bfi.org.uk/interviews/its-not-fun-be-pain-with-film-claire-denis-looks-back-chocolat-life-cinephilia
+  - heading: { ja: ヴェンダースとジャームッシュの助手, en: Assistant to Wenders and Jarmusch }
+    body:
+      ja: "ヴィム・ヴェンダースの『パリ、テキサス』（1984）と『ベルリン・天使の詩』（1987）で、助監督をつとめた。『パリ、テキサス』のためのロケハンで、ルイジアナからロサンゼルスまで、ヴェンダースとステーションワゴンで旅した。ジム・ジャームッシュの『ダウン・バイ・ロー』（1986）の仕事もある。"
+      en: "She was assistant director to Wim Wenders on Paris, Texas (1984) and Wings of Desire (1987); in the early 1980s she traveled with Wenders from Louisiana to Los Angeles in a station wagon scouting locations for Paris, Texas. She also worked with Jim Jarmusch on Down by Law (1986)."
+    source: https://www.bfi.org.uk/interviews/its-not-fun-be-pain-with-film-claire-denis-looks-back-chocolat-life-cinephilia
+  - heading: { ja: 『ショコラ』, en: Chocolat }
+    body:
+      ja: "初めての長編『ショコラ』（1988）は、自伝にもっとも近い映画とされる。大人になったフランスが、子ども時代を過ごした、独立後のカメルーンに戻る話で、撮影のアニェス・ゴダールと、俳優のイザック・ド・バンコレと、初めて組んだ作品でもある。"
+      en: "Her debut feature Chocolat (1988) is the closest Denis has come to an autobiographical film: a fictionalised account in which a woman named France returns as an adult to her childhood home in post-colonial Cameroon. It was her first collaboration with cinematographer Agnès Godard and actor Isaach de Bankolé."
+    source: https://www.bfi.org.uk/interviews/its-not-fun-be-pain-with-film-claire-denis-looks-back-chocolat-life-cinephilia
+  - heading: { ja: 『美しき仕事』と常連の仲間, en: Beau travail and her collaborators }
+    body:
+      ja: "『美しき仕事』（1999年、カンヌの資料は2000年）は、ハーマン・メルヴィルの『ビリー・バッド』を、東アフリカのジブチの外人部隊の駐屯地に移した作品で、デニス・ラヴァンが軍曹を演じる。撮影のアニェス・ゴダールは、『ホワイト・マテリアル』と『ハイ・ライフ』以外のほとんどの長編を撮った。音楽は、ティンダースティックスのスチュアート・ステイプルズが、多くの作品でつとめる。"
+      en: "Beau travail (1999; a Cannes page says 2000) transposes Melville’s Billy Budd to a French Foreign Legion outpost in Djibouti, with Denis Lavant as the sergeant. Agnès Godard shot most of Denis’s features, all except White Material and High Life according to one source, and Stuart Staples of Tindersticks has scored many of them."
+    source: https://www.sensesofcinema.com/2009/great-directors/claire-denis/
 films:
   - { year: 1988, title: { ja: "ショコラ", en: "Chocolat" }, representative: true, line: null }
   - { year: 1990, title: { ja: "S'en fout la mort", en: "No Fear, No Die" }, line: null }

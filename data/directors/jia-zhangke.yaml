@@ -13,6 +13,28 @@ died: null
 line: "変わりゆく中国の片隅で、取り残された時間を撮る"
 line_en: "Time left behind in the corners of a changing China"
 composers: [lim-giong]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 北京電影学院と『小武』, en: Beijing Film Academy and Xiao Wu }
+    body:
+      ja: "1970年、山西省の汾陽に生まれた。北京電影学院で映画理論を学び、同級生のワン・ホンウェイが、のちに『小武』の主演になった。最初の2本の長編は、故郷の汾陽が舞台。『小武』は1997年の作品で（1998年とするインタビューもある）、当局の許可を得ずに撮り、国内の当局に知られないまま、西側の映画祭に持ち込んだ。"
+      en: "Jia was born in 1970 in Fenyang, Shanxi, the setting of his first two features. At the Beijing Film Academy he studied film theory, and his classmate Wang Hongwei later played the lead in Xiao Wu. Xiao Wu (1997; one interview says 1998) was shot without official permission and taken to Western festivals behind the back of the authorities."
+    source: https://www.sensesofcinema.com/2003/great-directors/jia/
+  - heading: { ja: 第六世代と、地下の時代, en: The Sixth Generation, and the underground years }
+    body:
+      ja: "ワン・シャオシュアイやチャン・ユアンに続く、許可なしに撮る独立の監督のひとり、いわゆる「第六世代」とされる。『プラットホーム』と『青の稲妻』は、北野武のオフィス北野が支え、中国の映画館では上映できなかった。多くの観客が見たのは海賊版で、北京の海賊版の店では、『小武』が1日に約50枚売れたという。ジャ自身は、海賊版を、複雑な思いのする出来事だと話している。"
+      en: "Jia belongs to the independents often called the Sixth Generation, who shot without permission, following pioneers such as Wang Xiaoshuai and Zhang Yuan. Platform and Unknown Pleasures were supported by Beat Takeshi’s Office Kitano and could not be shown in Chinese cinemas. Most Chinese audiences saw them on pirated discs; one Beijing shop reportedly sold 50 copies of Xiao Wu a day, and Jia has called the piracy a conflicted matter."
+    source: https://www.sensesofcinema.com/2003/great-directors/jia/
+  - heading: { ja: 趙濤という主演, en: Zhao Tao }
+    body:
+      ja: "趙濤は、2000年の『プラットホーム』から、賈樟柯の映画に出つづけており、妻でもある。『青の稲妻』『世界』『長江哀歌』で、主演女優をつとめた。『青の稲妻』で初めて演じた「チャオチャオ」という名前は、『帰れない二人』と『Caught by the Tides』（2024）に、形を変えて戻ってくる。"
+      en: "Zhao Tao has been a regular in Jia’s films since Platform in 2000, and she is also his wife. She played the lead female role in Unknown Pleasures, The World and Still Life, and the name “Qiao Qiao”, first played in Unknown Pleasures, returns in part in Ash Is Purest White and in full in Caught by the Tides (2024)."
+    source: https://bfi.org.uk/sight-and-sound/reviews/caught-tides-jia-zhangke-reincarnates-his-greatest-works-sprawling-essayistic-love-story
+  - heading: { ja: 『長江哀歌』の金獅子賞, en: Still Life’s Golden Lion }
+    body:
+      ja: "2006年に、『長江哀歌』が、ヴェネツィア国際映画祭の金獅子賞を受けた。2013年に、『罪の手ざわり』が、カンヌ国際映画祭の脚本賞を受けた。『青の稲妻』は、2002年に、初めてカンヌのコンペティションに出た賈の作品。『帰れない二人』は、カンヌのコンペティションに出た、5本目の作品で、2024年の『Caught by the Tides』は、6本目になった。"
+      en: "In 2006 Still Life won the Golden Lion at Venice, and in 2013 A Touch of Sin won Best Screenplay at Cannes. Unknown Pleasures was the first of his films to compete at Cannes, in 2002, Ash Is Purest White his fifth in competition and Caught by the Tides (2024) his sixth."
+    source: https://www.scmp.com/lifestyle/entertainment/article/3263617/cannes-2024-chinese-director-jia-zhangke-film-festival-veteran-capturing-20-years-change-caught
 films:
   - { year: 1997, title: { ja: "一瞬の夢", en: "Xiao Wu" }, line: null }
   - { year: 2000, title: { ja: "プラットホーム", en: "Platform" }, representative: true, line: null }

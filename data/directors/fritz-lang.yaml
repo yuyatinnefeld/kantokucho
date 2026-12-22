@@ -15,6 +15,28 @@ genres: [thriller, crime, scifi, mystery, epic]
 themes: [control, paranoia, fate, power, guilt]
 partial: true   # 全作品ではない
 studios: [ufa, columbia, mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1890年12月、ウィーンで、建設業で成功した父のもとに生まれた。父は、芸術の道に反対した。美術学校を出て、画家、風刺画家になり、戦争が始まったときは、ミュンヘンとパリにいた。パリで「敵国人」として逮捕されたが、逃げてウィーンに戻り、オーストリア軍に召集された。"
+      en: "Lang was born in Vienna in December 1890, the son of a construction magnate who resisted his artistic ambitions. A graduate art student, painter and caricaturist, he was in Munich and Paris when the war broke out; arrested by the French as an enemy alien, he escaped to Vienna and was drafted into the Imperial Austrian Army."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/man-all-seasons-fritz-lang-interviewed-1967
+  - heading: { ja: 『メトロポリス』と『M』, en: Metropolis and M }
+    body:
+      ja: "『メトロポリス』（1927）は、巨額の費用がかかり、興行で失敗して、国営の撮影所UFAを破産寸前にした、とされる（実際に破産したかは資料で食い違う）。『M』（1931）の物語は、妻でもある共作者テア・フォン・ハルボウが、ラングの出した前提から作り、実在のデュッセルドルフの殺人犯、ペーター・キュルテンを下敷きにしている。殺人犯の役はペーター・ローレだった。"
+      en: "Metropolis (1927) was a sensational and astronomically costly flop that, by one account, bankrupted UFA, though sources differ on whether UFA actually went under. For M (1931), his wife and co-writer Thea von Harbou concocted the story from a premise Lang gave her, loosely based on the real Düsseldorf killer Peter Kürten; Peter Lorre played the killer."
+    source: https://www.sensesofcinema.com/2002/great-directors/lang/
+  - heading: { ja: 『マブゼ博士の遺言』と亡命, en: The Testament of Dr. Mabuse and exile }
+    body:
+      ja: "『マブゼ博士の遺言』（1933）は、1933年3月29日に、ゲッベルスが公序を乱すとして禁じ、初上映はウィーンになった。ラングは、ゲッベルスに呼ばれて、ドイツ映画界の長になるよう持ちかけられたと話したが、これは誰にも確かめられていない。ラングは、フランスを経て、ハリウッドへ移り、1936年に『激怒』を撮った。ハルボウは、ドイツに残った。"
+      en: "The Testament of Dr. Mabuse (1933) was banned by Goebbels, one source says on 29 March 1933, before any trade screenings, and so premiered in Vienna. Lang said Goebbels summoned him and offered him control of German film, a claim no one has ever verified. He left Germany for France and then Hollywood, making Fury in 1936; Thea von Harbou stayed behind in Germany."
+    source: https://www.criterion.com/current/posts/603-the-testament-of-dr-mabuse
+  - heading: { ja: アメリカ、そして帰国, en: America and the return }
+    body:
+      ja: "ラングは、1935年にアメリカの市民になり、約20年、約20本の映画を撮った。『スカーレット・ストリート』（1945）や『ビッグ・ヒート』（1953）のような、冷たい犯罪映画がある。1957年にドイツに戻り、『インドの墓』（1959）などを撮った。ゴダールの『軽蔑』（1963）には、本人の役で出て、自分のセリフの大半を自分で書いた。"
+      en: "Lang became an American citizen in 1935 and spent a 20-year career in Hollywood making roughly twenty films, including the tough thrillers Scarlet Street (1945) and The Big Heat (1953). Disillusioned with the Hollywood rat race, he returned to Germany in 1957 and directed a handful of films there, such as The Indian Tomb (1959). In Godard’s Contempt (1963) he played himself and wrote most of his own lines."
+    source: https://www.tcm.com/articles/90515/fritz-lang-profile-br-films-in-bold-type-will-air-on-tcm
 films:
   - { year: 1919, title: { ja: "Halbblut", en: "Halbblut" }, line: null }
   - { year: 1919, title: { ja: "Der Herr der Liebe", en: "Der Herr der Liebe" }, line: null }

@@ -14,6 +14,43 @@ genres: [comedy, drama]
 themes: [family, loneliness, memory, relationship]
 composers: [alexandre-desplat]
 studios: [searchlight, focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: テキサスの学校から, en: From a Texas school }
+    body:
+      ja: "ヒューストンのセント・ジョンズ校に通い、この学校はのちに『天才マックスの世界』の撮影場所になった。大学はテキサス大学オースティン校で、18歳のころ、授業の合間の廊下でオーウェン・ウィルソンと会った。ウィルソンは『ボトル・ロケット』と『天才マックスの世界』で共同の脚本家をつとめた。"
+      en: "He attended St. John’s School in Houston, which later served as the location for Rushmore, and then the University of Texas at Austin, where he met Owen Wilson in a corridor between classes at eighteen. Wilson co-wrote Bottle Rocket and Rushmore with him."
+    source: https://www.criterion.com/films/333-rushmore
+  - heading: { ja: 中心と左右対称, en: Centre and symmetry }
+    body:
+      ja: "正面から、被写体を画面の中央に置く、左右対称の構図で知られる。人物や建物をひとつの舞台のように並べるタブローの画面が多い。この構図をつくるために、細部まで計算して作り込むといわれる。"
+      en: "He is known for head-on, symmetrical compositions with the subject centred in the frame, often arranged like a tableau on a stage. Reaching that symmetry is said to take meticulous planning down to the smallest detail."
+    source: https://theconversation.com/the-wes-anderson-recipe-a-detailed-guide-on-how-to-recreate-the-directors-aesthetic-206886
+  - heading: { ja: パステルの色, en: A pastel palette }
+    body:
+      ja: "色は少数に絞り、パステル調にすることが多い。おとぎ話のような雰囲気を作る色づかいだ。『グランド・ブダペスト・ホテル』では、ホテルのピンクの外観が作品全体の色調を決めている。"
+      en: "His palette is usually reduced to a few essential colours, often pastel tints, which supports a fairy-tale atmosphere. In The Grand Budapest Hotel, the hotel’s pink facade sets the visual tone of the whole film."
+    source: https://theconversation.com/the-wes-anderson-recipe-a-detailed-guide-on-how-to-recreate-the-directors-aesthetic-206886
+  - heading: { ja: ビル・マーレイ, en: Bill Murray }
+    body:
+      ja: "ビル・マーレイは、アンダーソンの映画に最も多く出ている俳優。『ボトル・ロケット』を除くすべての作品に出ているとされ、出演の本数は資料によって9本とも10本ともいわれる。"
+      en: "Bill Murray has appeared in more Wes Anderson films than any other actor, reportedly in every one except his debut Bottle Rocket; sources count nine or ten."
+    source: https://screenrant.com/wes-anderson-bill-murray-movies-how-many/
+  - heading: { ja: 作曲家と美術, en: Composer and design }
+    body:
+      ja: "作曲家のアレクサンドル・デスプラは、『ファンタスティック Mr.Fox』（2009）以降、アンダーソンのすべての作品の音楽を担当している。美術のアダム・ストックハウゼンは、4本で組んだ。製作チームも固定で、4本を除くほぼ全作で、同じキャスティング・ディレクターを使っている。"
+      en: "Composer Alexandre Desplat has scored every Wes Anderson film since Fantastic Mr. Fox (2009), and production designer Adam Stockhausen has worked on four. All but four of his films share a casting director."
+    source: https://ca.movies.yahoo.com/wes-anderson-most-regular-collaborators-revealed-bill-murray-145118256.html
+  - heading: { ja: 『グランド・ブダペスト・ホテル』の賞, en: Awards for The Grand Budapest Hotel }
+    body:
+      ja: "『グランド・ブダペスト・ホテル』は、2015年のアカデミー賞で9部門にノミネートされ、美術、衣裳デザイン、メイクアップ＆ヘアスタイリング、作曲の4部門を受けた。撮影のロバート・イーマンは、これが初めてのアカデミー撮影賞のノミネートだった。"
+      en: "The Grand Budapest Hotel received nine nominations at the 2015 Academy Awards and won four, for production design, costume design, makeup and hairstyling, and original score. It was cinematographer Robert Yeoman’s first Oscar nomination."
+    source: https://www.oscars.org/oscars/ceremonies/2015/A--E
+  - heading: { ja: 『犬ヶ島』でベルリンの監督賞, en: Isle of Dogs at Berlin }
+    body:
+      ja: "2作目のストップモーション・アニメーション『犬ヶ島』（2018）で、ベルリン国際映画祭の銀熊賞（監督賞）を受けた。"
+      en: "His second stop-motion film, Isle of Dogs (2018), earned him the Silver Bear for Best Director at Berlin."
+    source: https://www.hollywoodreporter.com/movies/movie-news/hollywood-flashback-life-aquatic-almost-sank-berlin-2005-1084964/
 films:
   - { year: 1996, title: { ja: "アンソニーのハッピー・モーテル", en: "Bottle Rocket" }, line: null }
   - { year: 1998, title: { ja: "天才マックスの世界", en: "Rushmore" }, line: null }

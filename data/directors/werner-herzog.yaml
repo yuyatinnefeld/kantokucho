@@ -14,6 +14,28 @@ themes: [nature, obsession, human-nature, fate, identity]
 settings: [wilderness, road, historical, war-torn]
 artistic_identities: [existentialism, expressionism, surrealism, poetic, realism]
 composers: [popol-vuh]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: バイエルンの村と、ミュンヘン, en: A Bavarian village, and Munich }
+    body:
+      ja: "1942年9月5日にミュンヘンで生まれた。本名はヴェルナー・スティペティッチで、父はクロアチア人、母はドイツ人。空襲のあと、赤ん坊のヘルツォークが割れたガラスにおおわれていたと、母が見つけた、という話が残る。そのあと家族はバイエルンの村ザクランに移った。ヘルツォークは、そこを「バイエルンでいちばん辺鄙な場所」と話している。最初の短編『ヘラクレス』（1962）は19歳のころ。ボディビルダーの映像と、ル・マンの事故の映像を組み合わせた、編集の実験だった。"
+      en: "Herzog was born in Munich on 5 September 1942, as Werner Stipetić, son of a Croatian father and a German mother. One account says his mother found the infant covered in broken glass after an Allied bombing; the family then relocated to the Bavarian village of Sachrang, which Herzog describes as surely the remotest place in all Bavaria. His first short film, Herakles (1962), made at nineteen, was an editing experiment juxtaposing footage of bodybuilders with the racing accident at Le Mans."
+    source: https://www.sensesofcinema.com/2006/great-directors/herzog/
+  - heading: { ja: ミュンヘンからパリまで歩く, en: Walking from Munich to Paris }
+    body:
+      ja: "1974年に、病の重い映画史家ロッテ・アイスナーに会うため、ミュンヘンからパリまで歩いた。アイスナーは、そのあと8年生きた。1970年の『小人の饗宴』では、小人症の俳優だけで撮った。"
+      en: "In 1974 he walked from Munich to Paris to see the gravely ill film historian Lotte Eisner, who lived for eight more years. Even Dwarfs Started Small (1970) was cast with actors with dwarfism."
+    source: https://www.sensesofcinema.com/2006/great-directors/herzog/
+  - heading: { ja: 『フィツカラルド』の船, en: The ship in Fitzcarraldo }
+    body:
+      ja: "『フィツカラルド』（1982）は、ゴム長者が蒸気船を山越えさせる話で、ヘルツォークは、本物の蒸気船を、本物の山の上に引き上げた。この作品で、1982年のカンヌ国際映画祭の監督賞を受けた。スタッフや先住民の出演者を危険にさらしたと、批判も受けた。"
+      en: "Fitzcarraldo (1982) follows a rubber baron who hauls a steamship over a mountain, and Herzog dragged an actual steamship over an actual mountain; it won him Best Director at Cannes in 1982. He drew flak for endangering his cast and crew, including many Indigenous workers and extras."
+    source: https://www.festival-cannes.com/en/f/fitzcarraldo/
+  - heading: { ja: クラウス・キンスキー, en: Klaus Kinski }
+    body:
+      ja: "クラウス・キンスキーが主演した。2人の難しい関係は、ヘルツォークのドキュメンタリー『My Best Fiend』（1999）に描かれている。"
+      en: "Klaus Kinski starred, and Herzog’s documentary My Best Fiend (1999) covers their difficult working relationship."
+    source: https://www.festival-cannes.com/en/f/fitzcarraldo/
 films:
   - { year: 1968, title: { ja: "生の証明", en: "Signs of Life" }, line: null }
   - { year: 1970, title: { ja: "小人の饗宴", en: "Even Dwarfs Started Small" }, line: null }

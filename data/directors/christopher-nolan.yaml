@@ -14,6 +14,38 @@ settings: [dystopian, urban]
 artistic_identities: [formalism, existentialism]
 composers: [hans-zimmer]
 studios: [warner, syncopy, legendary]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 大きなフィルムで撮る, en: Large-format film }
+    body:
+      ja: "『ダンケルク』『TENET テネット』『オッペンハイマー』では、IMAX 65mmとパナビジョン65mmの大判フィルムで撮り、70mmで上映した。『オッペンハイマー』は、IMAXの65mmモノクロフィルムを使った最初の映画になった。"
+      en: "Dunkirk, Tenet and Oppenheimer were shot on large-format film, combining IMAX 65mm and Panavision 65mm, and projected in 70mm. Oppenheimer was the first movie to use IMAX black-and-white 65mm film."
+    source: https://www.denofgeek.com/movies/oppenheimer-imax-christopher-nolan/
+  - heading: { ja: できるだけカメラの中で, en: As much as possible in camera }
+    body:
+      ja: "『オッペンハイマー』では、できるだけ実写で撮り、ミニチュアや特殊効果を使って、CGやブルースクリーンを最小限に抑える方針をとった。『インセプション』の回転する廊下の格闘、『TENET』での本物のボーイング747の破壊など、実写の効果にこだわってきた。"
+      en: "On Oppenheimer his stated approach was to shoot as much as possible in camera, using practical effects and miniatures and keeping CGI and bluescreen to a minimum. From the rotating-hallway fight in Inception to the destruction of a real Boeing 747 in Tenet, he has long favoured practical effects over CGI."
+    source: https://www.kodak.com/en/motion/blog-post/oppenheimer/
+  - heading: { ja: 全編IMAXの『オデュッセイア』, en: The Odyssey, entirely in IMAX }
+    body:
+      ja: "新作『オデュッセイア』は、全編をIMAXフィルムで撮った最初の長編映画だと報じられている。新しく開発されたカメラで撮影したという。それまでの作品は、フォーマットを混ぜて撮っていた。"
+      en: "His new film The Odyssey is reported to be the first feature shot entirely on IMAX film, enabled by a newly developed camera. His earlier films mixed formats."
+    source: https://www.khaleejtimes.com/entertainment/christopher-nolan-the-odyssey-first-film-shot-entirely-on-imax
+  - heading: { ja: 父の8ミリで, en: His father’s Super 8 camera }
+    body:
+      ja: "イギリス人の父とアメリカ人の母のもとに生まれた。映画に夢中な息子を見た両親が、スーパー8のカメラを贈ったとも、7歳ごろに父のスーパー8で撮りはじめたともいわれる。"
+      en: "He was born to an English father and an American mother. His parents, noticing his focused enthusiasm for cinema, gave him a Super 8 camera, though another account says he began shooting on his father’s Super 8 by age seven."
+    source: https://newsletter.oscars.org/what-to-watch/post/essential-christopher-nolan-films-to-watch
+  - heading: { ja: 『フォロウィング』と『メメント』, en: Following and Memento }
+    body:
+      ja: "初の長編『フォロウィング』（1998）は、週末に撮り、予算は6,000ドルとも、約3,000ポンド（当時の約5,000ドル）ともいわれる。『メメント』（2000）の着想は、弟のジョナサンが、兄弟の車の旅の途中で話した。ジョナサンの短編小説はまだ書き上がっておらず、小説の執筆と脚本の執筆は並行して進んだ。"
+      en: "His first feature, Following (1998), was shot on weekends for a budget given as $6,000, or about £3,000 (roughly $5,000 at the time). The concept of Memento (2000) was dreamed up by his brother Jonathan and told to him on a road trip; Jonathan’s short story was not yet finished, so the writing of the story and of the screenplay proceeded in tandem."
+    source: https://www.criterion.com/current/posts/2596-following-nolan-begins
+  - heading: { ja: 弟ジョナサンと、シンコピー, en: Jonathan, and Syncopy }
+    body:
+      ja: "弟ジョナサンは、『プレステージ』『ダークナイト』『ダークナイト ライジング』を共同で脚本にし、『メメント』の原案も書いた。『インターステラー』の脚本も2人の名で出ている。エマ・トーマスとは、大学で知り合い、『フォロウィング』から、ずっと製作を共同でつとめる。会社は、シンコピー・フィルムズ。"
+      en: "Jonathan co-wrote The Prestige, The Dark Knight and The Dark Knight Rises with Christopher and wrote the original story for Memento; Interstellar is credited to both brothers. Emma Thomas, whom he met at university, has co-produced his films since Following; the production company is Syncopy Films."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/christopher-nolan-showmans-odyssey-oppenheimer
 films:
   - { year: 1998, title: { ja: "フォロウィング", en: "Following" }, line: null }
   - { year: 2000, title: { ja: "メメント", en: "Memento" }, representative: true, line: null }

@@ -12,6 +12,23 @@ genres: [drama, crime, history]
 themes: [morality, guilt, religion, identity, fate]
 settings: [urban, rural, historical, interior]
 artistic_identities: [minimalism, existentialism, formalism, humanism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 画家をめざして, en: Wanting to be a painter }
+    body:
+      ja: "1901年9月25日、フランス中部のブロモン＝ラモットで生まれた（1907年とする資料もあるが、1901年が正しいとされる）。パリで学び、はじめは画家をめざしたが、すぐに、絵を描くことは自分を神経質にしすぎると気づいた。1940年6月にオランダで捕虜になり、1941年3月まで帰れなかった。"
+      en: "He was born on 25 September 1901 in Bromont-Lamothe, central France (some sources list 1907, but 1901 is judged correct). Educated in Paris, he first wanted to be a painter but soon found that painting made him too nervous. He was captured in Holland in June 1940 and not repatriated until March 1941."
+    source: https://www.sensesofcinema.com/2002/great-directors/bresson/
+  - heading: { ja: プロの俳優をやめる, en: No more professional actors }
+    body:
+      ja: "『罪の天使たち』（1943）と『ブローニュの森の貴婦人たち』（1945）は、プロの俳優で撮った。『田舎司祭の日記』（1951）からは、出演者をすべて素人にした。素人の出演者を、「俳優」ではなく「モデル」と呼んだ。そもそも映画で演技することを信じていなかった、と書く資料もある。"
+      en: "The Angels of the Streets (1943) and Les Dames du Bois de Boulogne (1945) were made with professional actors. From Diary of a Country Priest (1951) on he used only non-professionals, whom he called ‘models’ rather than actors. One source says he did not believe in acting in film as such."
+    source: https://www.sensesofcinema.com/2002/great-directors/bresson/
+  - heading: { ja: 2つの機械と、音, en: Two machines, and sound }
+    body:
+      ja: "1975年の著書『シネマトグラフ覚書』は、短い箴言を集めたもので、「俳優はいらない」といった原則が並ぶ。音についても、「目が完全にとらえられているなら、耳には何も、ほとんど何も与えるな」と書いた。"
+      en: "His book Notes on the Cinematograph, a collection of short aphorisms, sets out principles such as doing without actors. On sound he wrote: ‘If the eye is entirely won, give nothing or almost nothing to the ear.’"
+    source: https://www.rogerebert.com/features/the-way-of-bresson-two-books-illuminate-the-philosophy-and-working-method-of-a-unique-filmmaker
 films:
   - { year: 1943, title: { ja: "罪の天使たち", en: "Angels of Sin" }, line: null }
   - { year: 1945, title: { ja: "ブローニュの森の貴婦人たち", en: "Les Dames du Bois de Boulogne" }, line: null }

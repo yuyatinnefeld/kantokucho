@@ -13,6 +13,43 @@ genres: [drama, social, comedy, crime, history]
 themes: [childhood, family, human-nature, tradition, generational-change]
 settings: [rural, urban, historical]
 artistic_identities: [humanism, realism, poetic, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 広告会社のデザイナー, en: An advertising-agency designer }
+    body:
+      ja: "イギリス系の広告会社D・J・キーマーで、はじめはレイアウトを描く見習い（ジュニア・ビジュアライザー）として働き、レイは、ほどなくアート・ディレクターになったと話している。本の挿絵の仕事も来て、1946年には、『大地のうた』の原作小説の子ども向けの版に絵を描いた。のちに、この本が、映画の原作として気になったと話している。"
+      en: "At the British-run advertising agency D.J. Keymer, Ray began as a kind of junior visualiser, a layout man, and says he quickly became art director. His reputation as a graphic artist brought offers to illustrate books, including an abridged edition of the novel Pather Panchali in 1946, which he later said attracted him as a possible film source."
+    source: https://www.bfi.org.uk/sight-and-sound/features/satyajit-ray-conversation-1970-folke-isaksson
+  - heading: { ja: ルノワールと『自転車泥棒』, en: Renoir and Bicycle Thieves }
+    body:
+      ja: "1949年、ジャン・ルノワールが『河』のロケ地と俳優を探しにカルカッタを訪れたときに会った。1950年、広告会社に派遣されてロンドンの本社へ行った。そこで見たデ・シーカの『自転車泥棒』に衝撃を受け、映画館を出たときには、映画監督になる決意をしていたという。ロンドン滞在は、3か月とも6か月とも伝えられる。"
+      en: "He met Jean Renoir in 1949, when Renoir visited Calcutta looking for locations and actors for The River. In 1950 the agency sent him to its London headquarters, where he saw De Sica’s Bicycle Thieves and is said to have left the cinema determined to become a filmmaker. Accounts of the trip’s length differ, from three to six months."
+    source: https://newworldencyclopedia.org/entry/Satyajit_Ray
+  - heading: { ja: 脚本のない『大地のうた』, en: Pather Panchali without a script }
+    body:
+      ja: "ビブーティブーション・バンドーパーディヤーイの小説（1928）をもとにした『大地のうた』は、脚本がなく、レイ自身の絵とメモから作られた。レイは、この小説の挿絵も描いていた。公開年は1955年とも56年とも書かれる。国際的に11の賞を受け、カンヌでは「最優秀人間記録」を受けた。"
+      en: "Pather Panchali, based on Bibhutibhushan Bandyopadhyay’s 1928 novel, had no script; it was made from Ray’s drawings and notes, and he had illustrated the novel himself. Release dates vary between 1955 and 1956. It won eleven international prizes, including Best Human Document at Cannes."
+    source: https://newworldencyclopedia.org/entry/Satyajit_Ray
+  - heading: { ja: 『大河のうた』と金獅子賞, en: Aparajito and the Golden Lion }
+    body:
+      ja: "『大地のうた』（1955）は、カンヌで「最優秀人間記録」賞を受けた。続く『大河のうた』（1956）は、ヴェネツィア国際映画祭で、金獅子賞を含む3つの主要な賞を受けた。『大地のうた』『大河のうた』『大樹のうた』の3本は、「アプー三部作」と呼ばれる。"
+      en: "Pather Panchali (1955) won the Best Human Document award at Cannes. Aparajito (1956) then won three top prizes at the Venice Film Festival, including the Golden Lion. The three films, Pather Panchali, Aparajito and The World of Apu, are called the Apu Trilogy."
+    source: https://www.criterion.com/films/28443-aparajito
+  - heading: { ja: アカデミー名誉賞, en: Honorary Oscar }
+    body:
+      ja: "1992年に、アカデミー賞の名誉賞（生涯の功績に対する賞）を受けた。亡くなる数週間前で、受け取ったのは、胸の痛みと呼吸の不調で入院していた、カルカッタの病院だった。"
+      en: "In 1992 he received the Academy’s Honorary Award for lifetime achievement. It was a few weeks before his death, and he accepted it at a hospital in Calcutta where he had been admitted with chest pains and respiratory problems."
+    source: https://www.oscars.org/oscars/ceremonies/1992/memorable-moments
+  - heading: { ja: バウンス照明のスブラタ・ミトラ, en: Subrata Mitra’s bounce lighting }
+    body:
+      ja: "撮影のスブラタ・ミトラは、『アプー三部作』で、バウンス照明の手法を先駆けたとされる。天井に白い布を何層も張り、そこに光を当てて、反射した光で撮った。レイ自身は、この方法を、自然の昼の光を驚くほど再現できる拡散照明の方式だと説明した。"
+      en: "Cinematographer Subrata Mitra is known for pioneering bounce lighting while filming the Apu trilogy, stretching layers of white cloth on the ceiling, training his lights on them and shooting in the reflected light. Ray himself described the method as a system of diffused lighting by which natural daylight can be simulated to a remarkable degree."
+    source: https://scroll.in/reel/985059/light-of-ray-the-subrata-mitra-satyajit-ray-partnership-led-to-cinemas-most-unforgettable-moments
+  - heading: { ja: 『チャルラータ』, en: Charulata }
+    body:
+      ja: "『チャルラータ』（1964）は、タゴールの短編『壊れた巣』（資料により中編とも）をもとに、19世紀のベンガルの、孤独な妻チャルを描く。レイは、音楽を1961年から、撮影を1963年ごろから、自分でも担うようになったとされる。"
+      en: "Charulata (1964), based on Tagore’s short story Nastanirh (Broken Nest; some sources call it a novella), follows Charu, a lonely wife in 19th-century Bengal. Ray is said to have composed his own music from 1961 and handled the cinematography himself from 1963."
+    source: https://www.tcm.com/articles/featured-directors/022055/satyajit-ray
 films:
   - { year: 1955, title: { ja: "大地のうた", en: "Pather Panchali" }, representative: true, line: null }
   - { year: 1956, title: { ja: "大河のうた", en: "Aparajito" }, representative: true, line: null }

@@ -13,6 +13,28 @@ genres: [drama, romance, crime, comedy]
 themes: [childhood, family, relationship, loneliness, time]
 settings: [urban, interior]
 artistic_identities: [realism, formalism, social-critical, existentialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 上海生まれ、台北育ち, en: Born in Shanghai, raised in Taipei }
+    body:
+      ja: "1947年11月6日に上海で生まれ、2歳ごろに家族とともに台湾へ移り、台北で育った。台湾で工学を学んだあと、フロリダ大学で修士号を取った（電気工学とも、コンピュータ設計とも、計算機科学とも書かれる）。南カリフォルニア大学の映画学校には1学期だけ通って離れ、シアトルのコンピュータ業界で働いた。1980年、友人に頼まれて『1905年の冬』の脚本を書き、1981年に台湾に戻った。"
+      en: "Born in Shanghai on 6 November 1947, he moved with his family to Taiwan at about age two and grew up in Taipei. After studying engineering in Taiwan he earned a master’s degree at the University of Florida (described as electrical engineering, computer design or computer science). He lasted only one semester at film school at USC and then worked in the computer industry in Seattle. In 1980 a friend asked him to write the screenplay for The Winter of 1905, and in 1981 he returned to Taiwan."
+    source: https://www.tcm.com/articles/177424/edward-yang-1947-2007
+  - heading: { ja: 侯孝賢と『台北ストーリー』, en: Hou Hsiao-hsien and Taipei Story }
+    body:
+      ja: "『台北ストーリー』（1985）で、元リトルリーグの野球選手ロンを、同じ監督の侯孝賢が演じた。侯は、脚本の進行管理も買って出て、自宅を抵当に入れて製作費を助けた。この作品で、ヤンと台湾の映画は、世界の注目を集めた。"
+      en: "In Taipei Story (1985) he cast fellow auteur Hou Hsiao-hsien as the lead, Lung, a former Little League baseball star lost in Taipei. Hou also volunteered as script supervisor and mortgaged his house to help finance it. The film brought Yang, and Taiwanese cinema, worldwide attention."
+    source: https://anothermag.com/design-living/13716/an-introduction-to-edward-yang-the-soulful-master-of-taiwanese-cinema
+  - heading: { ja: 社会の変化を撮る, en: Filming social change }
+    body:
+      ja: "主な長編に、『海辺の一日』（1983）、『台北ストーリー』（1985）、『恐怖分子』（1986）、『牯嶺街少年殺人事件』（1991）、『カップルズ』（1996）がある。作品は、社会が変わるなかでの混乱、不安、美しさを表すといわれる。"
+      en: "His award-winning features include That Day, on the Beach (1983), Taipei Story (1985), The Terroriser (1986), A Brighter Summer Day (1991), A Confucian Confusion (1994) and Mahjong (1996), and his work is said to express the confusion, anxiety and sheer beauty of societal transformation."
+    source: https://www.festival-cannes.com/en/artist/edward-yang
+  - heading: { ja: 『ヤンヤン 夏の想い出』と、早すぎる死, en: Yi Yi, and an early death }
+    body:
+      ja: "『ヤンヤン 夏の想い出』で、2000年のカンヌ国際映画祭の監督賞を受けた。台湾の監督としては初めてだった。その直後に、がんと診断され、闘病しながら企画を続けた。2007年6月29日に、ロサンゼルスのビバリーヒルズの自宅で、大腸がんのため、59歳で亡くなった。"
+      en: "Yi Yi won him Best Director at Cannes in 2000, the first Taiwanese director to earn it. He was diagnosed with cancer shortly after and kept working on projects, dying of colon cancer at his home in Beverly Hills on 29 June 2007, aged 59."
+    source: https://www.tcm.com/articles/177424/edward-yang-1947-2007
 films:
   - { year: 1983, title: { ja: 海辺の一日, en: "That Day, on the Beach" }, line: null }
   - { year: 1985, title: { ja: 台北ストーリー, en: Taipei Story }, representative: true, line: null }

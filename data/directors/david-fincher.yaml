@@ -14,6 +14,28 @@ genres: [thriller, crime, mystery]
 themes: [obsession, control, identity, paranoia, corruption]
 composers: [trent-reznor, atticus-ross]
 studios: [netflix]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ILMからミュージックビデオへ, en: From ILM to music videos }
+    body:
+      ja: "10代のうちに、特殊効果のILMで仕事を得た。のちにCMとミュージックビデオの監督になり、マドンナの「ヴォーグ」や、フリッツ・ラングの『メトロポリス』に着想を得たといわれる「エクスプレス・ユアセルフ」を撮った。ドン・ヘンリーのビデオ「The End of the Innocence」は、1990年のMTVビデオ・ミュージック・アワードの最優秀男性ビデオ賞を受けた。"
+      en: "As a teenager he landed a job at Industrial Light & Magic. He then became a director of commercials and music videos, including Madonna’s Vogue and Express Yourself, which was inspired by Fritz Lang’s Metropolis. His video for Don Henley’s The End of the Innocence won the MTV Video Music Award for Best Male Video in 1990."
+    source: https://www.sensesofcinema.com/2003/great-directors/fincher/
+  - heading: { ja: 『エイリアン3』と『セブン』, en: Alien 3 and Se7en }
+    body:
+      ja: "長編デビューは『エイリアン3』（1992）で、1990年代でもとくに混乱した現場といわれ、フィンチャーは、のちに作品から距離を置いた。次作の『セブン』（1995）は、より重く暗い空気の作品だった。"
+      en: "His feature debut was Alien 3 (1992), among the most notoriously fraught productions of the 1990s, and he later distanced himself from it. Its follow-up, Seven (1995), has an even more oppressive atmosphere."
+    source: https://www.sensesofcinema.com/2003/great-directors/fincher/
+  - heading: { ja: 常連のスタッフ, en: Regular collaborators }
+    body:
+      ja: "撮影のジェフ・クローネンウェスとは、ジョージ・マイケルの「フリーダム'90」のミュージックビデオからの付き合いで、『ファイト・クラブ』『ソーシャル・ネットワーク』『ドラゴン・タトゥーの女』『ゴーン・ガール』を撮った。『ソーシャル・ネットワーク』からは、音楽はすべて、トレント・レズナーとアティカス・ロスが担当している。それ以前は、ハワード・ショアが『セブン』などの音楽をつけた。"
+      en: "Cinematographer Jeff Cronenweth, a collaborator since the George Michael video “Freedom ’90”, shot Fight Club, The Social Network, The Girl with the Dragon Tattoo and Gone Girl. Since The Social Network all his films have been scored by Trent Reznor and Atticus Ross; Howard Shore scored earlier ones such as Se7en."
+    source: https://www.premiumbeat.com/blog/take-a-deep-dive-into-the-career-of-david-fincher/
+  - heading: { ja: アカデミー賞の監督賞に3度, en: Three Best Director nominations }
+    body:
+      ja: "『ベンジャミン・バトン 数奇な人生』『ソーシャル・ネットワーク』『Mank／マンク』で、アカデミー監督賞に3度ノミネートされた。『Mank』が3度目だった。"
+      en: "He was nominated for the Academy Award for Best Director three times, for The Curious Case of Benjamin Button, The Social Network and Mank; Mank was his third nomination."
+    source: https://www.oscars.org/sites/oscars/files/93rd_oscars_noms_factsheet.pdf
 films:
   - { year: 1992, title: { ja: "エイリアン3", en: "Alien 3" }, line: null }
   - { year: 1995, title: { ja: "セブン", en: "Se7en" }, representative: true, line: null }

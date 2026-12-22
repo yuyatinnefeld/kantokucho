@@ -14,6 +14,38 @@ themes: [cinema, relationship, communication, desire, social-conflict]
 settings: [urban, coastal, road, dystopian]
 artistic_identities: [formalism, existentialism, expressionism, social-critical, absurdism]
 composers: [georges-delerue]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 批評家から監督へ, en: From critic to director }
+    body:
+      ja: "『カイエ・デュ・シネマ』の批評家として知られた。同誌の仲間の批評家5人のうち、長編を撮りはじめたのは最後だった。フランスの映画人がハリウッド規模の映画を少ない予算で作ろうとしている、と彼らは感じていた。"
+      en: "He was a notorious critic at Cahiers du Cinéma. Of the five Cahiers critics who went on to direct, he was the last to start a feature. He and his fellow critics felt French filmmakers were trying to make Hollywood-scale films on smaller budgets."
+    source: https://www.sensesofcinema.com/2002/cteq/breathless/
+  - heading: { ja: 手持ちカメラで撮る, en: Shooting handheld }
+    body:
+      ja: "『勝手にしやがれ』（1960）は、ドキュメンタリーのようなルポルタージュとして構想された。撮影のラウール・クタールは、戦場の写真家だった人で、ほとんど照明を使わず、全編を手持ちカメラで撮った。クタールは、以後もゴダールと何度も組み、『ウィークエンド』（1968）などを撮っている。"
+      en: "Godard envisaged Breathless (1960) as a reportage, almost a documentary. Cinematographer Raoul Coutard, a former war photographer, shot the whole film handheld with next to no lighting. Coutard worked with Godard many times afterwards, notably on Weekend (1968)."
+    source: https://www.tcm.com/articles/615686/behind-the-camera-breathless
+  - heading: { ja: ジャンプカット, en: The jump cut }
+    body:
+      ja: "『勝手にしやがれ』は、編集がセシル・ドキュジスとリラ・エルマンとクレジットされている。撮ったものが長くなりすぎたため、場面まるごとを削るかわりに、場面の中を切り詰めたことが、ジャンプカットの始まりだという。批評家のジョナサン・ドーソンは、政治的というより偶然の産物に近かったと書く。ゴダールが最初に使ったわけではないが、商業長編でこの規模は、おそらく初めてだった。"
+      en: "Breathless is credited to editors Cécile Decugis and Lila Herman. The film ran long, and rather than cut whole scenes Godard trimmed within them, which is how the jump cuts came about; the critic Jonathan Dawson wrote that this was a little more accidental than political. Godard was not the first to use the technique, but was likely the first to bring it into commercial features on that scale."
+    source: https://www.rogerebert.com/reviews/great-movie-breathless-1960
+  - heading: { ja: ジガ・ヴェルトフ集団, en: The Dziga Vertov Group }
+    body:
+      ja: "『ウィークエンド』（1967）の最後で映画の終わりを宣言したあと、1968年5月の騒乱を経て政治的に急進化した。学生のジャン＝ピエール・ゴランとともに、「政治的に政治映画を作る」ために、ソ連の映画作家ジガ・ヴェルトフにちなんだ「ジガ・ヴェルトフ集団」を作った。この時期の作品は、ゴダール個人ではなく集団の名前で出され、集団は『ジェーンへの手紙』（1972）のあと解散した。"
+      en: "After declaring the end of cinema at the close of Week End (1967), he was radicalised by the May 1968 unrest and, with the student Jean-Pierre Gorin, sought to “make political films politically”, forming a group named after the Soviet filmmaker Dziga Vertov. Their films were mostly credited to the collective rather than to Godard, and it dissolved soon after Letter to Jane (1972)."
+    source: https://www.bfi.org.uk/features/jean-luc-godard-dziga-vertov-group
+  - heading: { ja: アンナ・カリーナと『気狂いピエロ』, en: Anna Karina and Pierrot le fou }
+    body:
+      ja: "アンナ・カリーナとは、長編7本で組んだ。『小さな兵隊』（1960年に撮影、1963年に公開）、『女は女である』、『女と男のいる舗道』、『はなればなれに』、『アルファヴィル』、『気狂いピエロ』（1965）、『メイド・イン・USA』（1966）である。『気狂いピエロ』には、ジャン＝ポール・ベルモンドも出ている。"
+      en: "Godard and Anna Karina made seven features together: Le petit soldat (shot 1960, released 1963), A Woman Is a Woman, Vivre sa vie, Band of Outsiders, Alphaville, Pierrot le fou (1965) and Made in U.S.A. (1966). Pierrot le fou also stars Jean-Paul Belmondo."
+    source: https://www.criterion.com/current/posts/6736-unforgettable-anna-karina
+  - heading: { ja: 『イメージの本』とスペシャル・パルム・ドール, en: The Image Book and the Special Palme d’Or }
+    body:
+      ja: "2018年の『イメージの本』で、カンヌ国際映画祭のスペシャル・パルム・ドールを受けた。"
+      en: "His 2018 film The Image Book earned him a Special Palme d’Or at Cannes."
+    source: https://www.newworldencyclopedia.org/entry/Jean-Luc_Godard
 films:
   - { year: 1960, title: { ja: "勝手にしやがれ", en: "Breathless" }, representative: true, line: null }
   - { year: 1961, title: { ja: "女は女である", en: "A Woman Is a Woman" }, line: null }

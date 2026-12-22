@@ -12,6 +12,23 @@ artistic_identities: [formalism, absurdism, social-critical]
 line_en: "Losing Monsieur Hulot and laughing at modern architecture"
 genres: [comedy, satire]
 themes: [everyday-life, communication, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: パントマイムから映画へ, en: From mime to film }
+    body:
+      ja: "本名はジャック・タチシェフ。1907年にパリ西郊のル・ペックに生まれ（1909年とする資料もある）、家業の額縁屋を継がず、寄席の舞台に立った。ミュージックホールのパントマイム芸人として出発し、看板に収まるよう、姓を縮めて「タチ」とした。"
+      en: "Born Jacques Tatischeff in Le Pecq, west of Paris, in 1907 (one source says 1909), he sidestepped his father’s picture-framing shop and went into show business. He began as a mime in French music halls and shortened his surname to fit a music hall marquee."
+    source: https://www.tcm.com/articles/208641/jacques-tati-profile
+  - heading: { ja: ユロ氏に飽きる, en: Tiring of Monsieur Hulot }
+    body:
+      ja: "『ぼくの伯父さん』（1958）は、アカデミー外国語映画賞を受けた。タチは後に、ユロ氏に飽きたと話したが、利益を生む人物なので、手放せなかった。最後の作品で、ユロを死なせる計画もあったという。『プレイタイム』は費用が膨らんで、タチは破産し、家を手放した。ユロの最後の登場は『トラフィック』（1971）である。"
+      en: "Mon oncle (1958) won the Academy Award for Best Foreign Language Film. Tati later claimed he had tired of Hulot but could not profitably let the character go, and planned to kill him off in an unmade final film. Playtime was extremely costly and bankrupted him, forcing him to sell the family home. Hulot’s last screen appearance was in Trafic (1971)."
+    source: https://www.criterion.com/current/posts/3336-scatterbrained-angel-the-films-of-jacques-tati
+  - heading: { ja: 『プレイタイム』の街と破産, en: Tativille and bankruptcy }
+    body:
+      ja: "『プレイタイム』では、自分の設計した都市のセット「タチヴィル」を建て、自由に、完全に管理して撮った。70ミリフィルムとステレオ音響で撮影した。製作費は予定を大きく超え、資料によって、約1,000万フランとも、現在の価値で1,540万ユーロとも書かれる。嵐でセットの一部が倒れ、140万フランをかけて建て直した。批評では成功したが、商業的には大失敗で、タチは破産し、自分の家と、旧作の権利を売って借金を返した。大きな予算の映画は、二度と撮れなかった。"
+      en: "For Playtime he built a city of his own design, Tativille, to shoot freely with absolute control, on 70mm film with stereophonic sound. Costs ran far over, estimated at around ten million francs or, in today’s figures, 15.4 million euros depending on the source; a storm blew over part of the set, which cost 1.4 million francs to rebuild. A critical success but a commercial failure, it bankrupted him; he sold his family home and the rights to his older films to pay his debts and never again made a big-budget film."
+    source: https://www.criterion.com/current/posts/115-playtime
 films:
   - { year: 1949, title: { ja: "のんき大将脱線の巻", en: "Jour de fête" }, line: null }
   - { year: 1953, title: { ja: "ぼくの伯父さんの休暇", en: "Monsieur Hulot's Holiday" }, representative: true, line: null }

@@ -14,6 +14,28 @@ themes: [love, morality, desire, marriage, identity]
 settings: [urban, historical]
 artistic_identities: [formalism, humanism]
 studios: [paramount, mgm, united-artists]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ベルリンの舞台から, en: From the Berlin stage }
+    body:
+      ja: "1911年に、マックス・ラインハルトの劇団に入り、1913年に映画に初めて出て、1914年に監督になった。ベルリンのビオスコープ社の喜劇で、「マイヤー」という喜劇の人物で人気になった。『デュバリイ夫人』のあと、ラインハルトは、「弟子が師を超えた」と言ったとされる。"
+      en: "Lubitsch joined Max Reinhardt’s company in 1911, appeared in his first film in 1913 and stepped behind the camera in 1914. He became well known as the comic character Meyer in slapsticks for Berlin’s Bioscop studio. Reinhardt reportedly praised him after Madame Dubarry: ‘The student has surpassed the master.’"
+    source: https://www.bfi.org.uk/features/where-begin-with-ernst-lubitsch
+  - heading: { ja: ハリウッドへ, en: To Hollywood }
+    body:
+      ja: "歴史ドラマの成功のあと、メアリー・ピックフォードに招かれ、彼女の主演で『ロジータ』（1923）を撮って、そのままハリウッドに残った。"
+      en: "After the success of his historical dramas, Mary Pickford invited him to Hollywood and hired him to direct her in Rosita (1923); he stayed on there."
+    source: https://www.bfi.org.uk/features/where-begin-with-ernst-lubitsch
+  - heading: { ja: ルビッチ・タッチ, en: The Lubitsch touch }
+    body:
+      ja: "「ルビッチ・タッチ」の言葉は、ワーナーの宣伝部のハル・ウォリスの考えだとする説がある。性は、きちんと閉じた扉の向こうで、すぐ近くにあり、眉を上げることや、閉じた扉に、すべてが込められる、と批評家は書く。『極楽特急』（1932）は、ほぼ全員が、ルビッチの最高傑作と見る。"
+      en: "The phrase ‘the Lubitsch touch’ was, by one account, the brainchild of Hal Wallis in the Warner Bros. publicity department. Critics tie it to suggestion: sex everywhere but just out of sight behind discreetly closed doors, and raised eyebrows and closed doors meaning everything in his sex farces. Trouble in Paradise (1932) is almost unanimously regarded as his masterpiece."
+    source: https://www.tcm.com/articles/59885/that-lubitsch-touch
+  - heading: { ja: 『ニノチカ』と『生きるべきか死ぬべきか』, en: Ninotchka and To Be or Not to Be }
+    body:
+      ja: "『ニノチカ』（1939）の脚本は、チャールズ・ブラケット、ビリー・ワイルダー、ウォルター・ライシュが仕上げた。ガルボが笑う場面を、ルビッチは、彼女が笑いの渦の中に入るまで、反応を見せないように撮った。ブラケットとワイルダーには、初めてのアカデミー賞のノミネートになった。『生きるべきか死ぬべきか』（1942）は、占領下のポーランドを舞台に、ファシズムを攻撃した、大胆な作品で、ルビッチのナチスへの憎しみと、ベルリンでラインハルトの劇団にいた若い俳優時代の記憶から生まれた。"
+      en: "The script of Ninotchka (1939) was completed by Charles Brackett, Billy Wilder and Walter Reisch; Lubitsch stages Garbo’s laugh by withholding her reaction until she is already in the middle of a gale of laughter, and the film earned Brackett and Wilder their first Oscar nomination. To Be or Not to Be (1942) was an audacious assault on fascism set during the occupation of Poland, and its inspiration came from both Lubitsch’s hatred of Nazis and his memories of being a young actor in Max Reinhardt’s theater company in Berlin."
+    source: https://www.tcm.com/articles/29874/ninotchka
 films:
   - { year: 1918, title: { ja: "カルメン", en: "Carmen" }, line: null }
   - { year: 1919, title: { ja: "牡蠣の王女", en: "The Oyster Princess" }, line: null }

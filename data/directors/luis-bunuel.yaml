@@ -13,6 +13,28 @@ genres: [drama, comedy, fantasy, romance, crime]
 themes: [religion, desire, dream, morality, class]
 settings: [urban, rural, historical]
 artistic_identities: [surrealism, absurdism, social-critical, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ダリと『アンダルシアの犬』, en: Dalí and Un Chien Andalou }
+    body:
+      ja: "1928年のクリスマス、カダケスで、2人はそれぞれ夢の話をした。ダリは、手の中でアリが群がる夢。ブニュエルは、人の目を切り開く夢。これが『アンダルシアの犬』（1929）の核になった。脚本は6日間で書いたと、ブニュエルは話し、2人はそれを「完全な共生」と呼んだ。ダリはのちに自分の役割を大きく語ったが、当時の記録からは、そうは見えないとされる。続く『黄金時代』（1930）は、パリで右翼に襲撃され、映画館は荒らされた。1週間後に当局が上映を禁じ、フランスでは、1981年まで公に上映されなかった。"
+      en: "At Christmas 1928 in Cadaqués the two men each described a dream: Dalí of ants swarming in his hand, Buñuel of slicing someone’s eye open. That became the core of Un Chien Andalou (1929), whose script, by Buñuel’s account, was written in six days, a collaboration he called perfect symbiosis. Dalí later claimed a larger role, which contemporaneous accounts do not seem to bear out. L’Âge d’or (1930) was attacked by the extreme right in Paris, who wrecked the cinema; a week later the authorities banned it, and it was not shown publicly in France again until 1981."
+    source: https://www.sensesofcinema.com/2005/great-directors/bunuel/
+  - heading: { ja: メキシコ時代, en: The Mexican years }
+    body:
+      ja: "1947年から1960年まで、ブニュエルは主にメキシコで撮った。『忘れられた人々』（1950）は、貧しい子どもたちを描いて国内で激しい反発を呼び、詩人オクタビオ・パスが公に擁護した。この作品でカンヌ国際映画祭の監督賞を受けたのは1951年のことである。"
+      en: "From 1947 to 1960 Buñuel worked mostly in Mexico. Los Olvidados (1950) caused outrage there, where critics saw it as an insult to the country, and the poet Octavio Paz defended it publicly. It earned him the Best Director prize at Cannes in 1951."
+    source: https://www.theartstory.org/artist/bunuel-luis/
+  - heading: { ja: 『ビリディアナ』と帰国, en: Viridiana }
+    body:
+      ja: "『ビリディアナ』（1961）はカンヌのパルム・ドールを受けたが、スペインでは上映が禁じられた。その後ブニュエルはメキシコにもどり、『皆殺しの天使』を撮っている。"
+      en: "Viridiana (1961) won the Palme d’Or at Cannes and was then banned in Spain. Buñuel went back to Mexico and made The Exterminating Angel."
+    source: https://www.larousse.fr/encyclopedie/personnage/Luis_Bu%c3%b1uel/99034
+  - heading: { ja: 共作の脚本家たち, en: His co-writers }
+    body:
+      ja: "ブニュエルはいつも誰かと脚本を書いた。はじめはルイス・アルコリサが多く、次にフリオ・アレハンドロ、最後にジャン＝クロード・カリエールが加わった。晩年のフランスでの作品は、カリエールとの共作である。"
+      en: "Buñuel always wrote in collaboration: at first mostly with Luis Alcoriza, then Julio Alejandro, and finally Jean-Claude Carrière, who co-wrote the late French films."
+    source: https://www.sensesofcinema.com/2005/great-directors/bunuel/
 films:
   - { year: 1929, title: { ja: "アンダルシアの犬", en: "Un Chien Andalou" }, representative: true, line: null }
   - { year: 1930, title: { ja: "黄金時代", en: "L'Âge d'Or" }, line: null }

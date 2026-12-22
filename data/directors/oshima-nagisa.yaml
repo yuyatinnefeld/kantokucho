@@ -13,6 +13,28 @@ themes: [youth, identity, desire, morality]
 settings: [urban, historical]
 artistic_identities: [social-critical, formalism, existentialism, absurdism]
 studios: [shochiku]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 松竹の『青春残酷物語』, en: Cruel Story of Youth at Shochiku }
+    body:
+      ja: "松竹の撮影所の監督として出発し、『青春残酷物語』（1960）は当たった。同じ年の『日本の夜と霧』は、公開の3、4日後に、社会党の浅沼稲次郎委員長が刺殺されたため、松竹が上映を打ち切った。大島は数か月後に松竹を離れ、自分の製作会社「創造社」を作った。"
+      en: "He started as a director at Shochiku, and Cruel Story of Youth (1960) was a hit. His Night and Fog in Japan the same year was pulled by Shochiku three or four days after release, following the assassination of Socialist Party leader Inejiro Asanuma. A few months later he left Shochiku and formed his own company, Sozosha."
+    source: https://www.sensesofcinema.com/2004/great-directors/oshima/
+  - heading: { ja: 創造社, en: Sozosha }
+    body:
+      ja: "その翌年、自分の製作会社の創造社を作った。創造社を1973年に解散してから、国際的な仕事に軸を移した。"
+      en: "The following year he founded his own production company, Sozosha; after dissolving it in 1973 he moved into international work."
+    source: https://www.nfsa.gov.au/latest/oshima-nagisa
+  - heading: { ja: 『愛のコリーダ』の裁判, en: The In the Realm of the Senses trial }
+    body:
+      ja: "1976年の『愛のコリーダ』は、日仏合作で、スチールの写真集の出版社も、わいせつの罪で起訴された。大島は1978年2月、法廷で証言し、表現されたものがわいせつなのではなく、隠されたものがわいせつだ、という趣旨を述べた。判決の内容は、確認できなかった。"
+      en: "In the Realm of the Senses (1976), a Japanese-French co-production, led to the prosecution for obscenity of both the film and the publisher of a book of stills. Oshima testified in February 1978, arguing that nothing that is expressed is obscene, and that what is obscene is what is hidden. The outcome of the case could not be confirmed."
+    source: https://www.sensesofcinema.com/2001/contemporary-asian-cinema/senses/
+  - heading: { ja: 『戦場のメリークリスマス』, en: Merry Christmas, Mr. Lawrence }
+    body:
+      ja: "1983年の『戦場のメリークリスマス』は、ローレンス・ヴァン・デル・ポストの小説『種子と蒔く人』を、ポール・メイヤーズバーグと脚色した作品で、ジャワの日本軍の捕虜収容所が舞台。デヴィッド・ボウイ、坂本龍一、ビートたけしが出演し、たけしにとっては、初めての本格的な演技の仕事だった。1996年に、ヒースロー空港の乗り継ぎで脳卒中で倒れ、車椅子で、1999年に『御法度』で監督に戻った。"
+      en: "Merry Christmas, Mr. Lawrence (1983), adapted by Oshima and Paul Mayersberg from Laurens van der Post’s novel The Seed and the Sower, is set in a Japanese POW camp in Java; the cast included David Bowie, Ryuichi Sakamoto and Takeshi Kitano, whose first serious acting role it was. Oshima suffered a stroke in 1996 while in transit at Heathrow Airport and, from a wheelchair, returned to direct Gohatto (Taboo) in 1999."
+    source: https://www.bfi.org.uk/sight-and-sound/news/oshima-nagisa-1932-2013
 films:
   - { year: 1959, title: { ja: "愛と希望の街", en: "A Town of Love and Hope" }, line: null }
   - { year: 1960, title: { ja: "青春残酷物語", en: "Cruel Story of Youth" }, representative: true, line: null }

@@ -14,6 +14,23 @@ themes: [childhood, class, inequality, human-nature, morality]
 settings: [urban, rural, historical]
 artistic_identities: [realism, humanism, social-critical, poetic]
 composers: [alessandro-cicognini]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 人気俳優から監督へ, en: From matinee idol to director }
+    body:
+      ja: "監督になる前は、成功した舞台と映画の俳優で、1920年代から、劇場の二枚目として人気があった。初期の監督作は、軽い喜劇で、ほかの監督の映画にも出つづけた。"
+      en: "De Sica was a successful stage and screen actor and matinee idol before he turned to directing, his acting career beginning in the 1920s as a theatre leading man. His early directing work was light comedy, and he continued acting in other directors’ films while directing."
+    source: https://www.criterion.com/current/posts/467-bicycle-thieves-a-passionate-commitment-to-the-real
+  - heading: { ja: 『自転車泥棒』, en: Bicycle Thieves }
+    body:
+      ja: "『自転車泥棒』（1948）の脚本は、チェーザレ・ザヴァッティーニとの3度目の共同作業だった。主人公アントニオ・リッチを演じたランベルト・マッジョラーニは、工場の労働者で、息子役のエンツォ・スタイオラは、撮影を見ていた子どもだった。素人との仕事がうまくいったのは、デ・シーカが優れた俳優だったからと書く資料もある。マッジョラーニは、のち、デ・シーカの映画で端役をつとめ、スタイオラは、俳優をやめて、数学教師になった。"
+      en: "Bicycle Thieves (1948) was the third official collaboration between De Sica and Cesare Zavattini. Lamberto Maggiorani, who plays Antonio Ricci, was originally a factory worker, and Enzo Staiola, who played the son, was found watching the shoot. One account says De Sica owed his success at working with non-professionals to his experience as an accomplished actor. Maggiorani later took small parts in De Sica films, and Staiola eventually gave up acting to become a math teacher."
+    source: https://www.sensesofcinema.com/2020/cteq/bicycle-thieves-vittorio-de-sica-1948/
+  - heading: { ja: おとぎ話から晩年まで, en: From fairy tales to late films }
+    body:
+      ja: "『ミラノの奇跡』（1951）は、ミラノ郊外の、家のない人たちの共同体が、土地に石油が見つかって脅かされる、おとぎ話で、BFIはパルム・ドール受賞作と書く。『ウンベルトD』（1952）は、年老いた男と犬が、街に追い出される話。『ふたりの女』（1960年とも61年とも）で、ソフィア・ローレンがオスカーを受けた。『昨日・今日・明日』（1963）は、ナポリ、ミラノ、ローマの3つの話からなる。"
+      en: "Miracle in Milan (1951) is a fairy tale about a homeless community on Milan’s outskirts threatened once oil is found on the land, called a Palme d’Or winner in a BFI listing. Umberto D. (1952) centers on an elderly man and his dog pushed onto the streets. Two Women (1960 or 1961) won Sophia Loren an Oscar. Yesterday, Today and Tomorrow (1963) has three episodes set in Naples, Milan and Rome."
+    source: https://www.sensesofcinema.com/2000/italian-cinema/desica/
 films:
   - { year: 1940, title: { ja: "紅バラ", en: "Rose scarlatte" }, line: null }
   - { year: 1941, title: { ja: "金曜日のテレーザ", en: "Teresa Venerdì" }, line: null }

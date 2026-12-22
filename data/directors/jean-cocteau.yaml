@@ -14,6 +14,28 @@ genres: [fantasy, romance]
 themes: [dream, love, death]
 partial: true   # 全作品ではない
 composers: [georges-auric]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 詩人、画家、劇作家, en: Poet painter dramatist }
+    body:
+      ja: "コクトーは、劇作家、小説家、詩人、画家、装飾家、ボクシングの興行主、エッセイスト、台本作家、ジャーナリスト、そして一日中の名士と、いくつもの名で呼ばれた。1909年に、ロシアの興行師セルゲイ・ディアギレフに会い、バレエ・リュスの舞台が、『詩人の血』にも影響した。"
+      en: "Cocteau is described as a dramatist, novelist, poet, painter, decorator, boxing promoter, essayist, librettist, journalist and full-time celebrity. In 1909 he met the Russian impresario Sergei Diaghilev, who ran the Ballets Russes, and the theatre and stage influence shows in Blood of a Poet."
+    source: https://www.sensesofcinema.com/2004/great-directors/cocteau/
+  - heading: { ja: 『詩人の血』, en: The Blood of a Poet }
+    body:
+      ja: "最初の映画『詩人の血』（1930）は、実写というより、動くアニメのように見える。のちにコクトーの特徴になる技法の多くが、ここで初めて試された。コクトーは、この主題を、「指1本でぎこちなく弾いた」と呼び、のちに『オルフェ』で作り直した。"
+      en: "His first film, The Blood of a Poet (1930), looks more like an animated cartoon than a true live-action film, and many of the techniques that became Cocteau’s trademarks were first tried out in it. Cocteau himself called the theme ‘clumsily played with one finger’, and later reworked it in Orphée."
+    source: https://www.criterion.com/films/609-the-blood-of-a-poet
+  - heading: { ja: 『美女と野獣』, en: Beauty and the Beast }
+    body:
+      ja: "『美女と野獣』（1946）は、最初の物語映画。撮影はアンリ・アレカン、主演はジャン・マレーとジョゼット・デイ。コクトーは、膿痂疹と黄疸で入院し、ルネ・クレマンが、コクトーのメモで代役した。戦後の物資不足で、カラーのフィルムが手に入らず、白黒で撮った。スタジオは停電が続き、マレーは、野獣になるため、毎朝5時間、メイクの椅子に座った。コクトーは、撮影日記を書いた。"
+      en: "Beauty and the Beast (1946), Cocteau’s second film and first narrative feature, was shot by Henri Alekan and stars Jean Marais and Josette Day. Cocteau suffered from impetigo and was hospitalized for it and jaundice, so René Clément filled in from his notes. Post-war shortages meant little colour stock was available, the studio had frequent blackouts, and Marais spent five hours in the make-up chair every morning to become the Beast. Cocteau kept a shooting journal."
+    source: https://www.criterion.com/current/posts/17-on-the-making-of-beauty-and-the-beast
+  - heading: { ja: 『オルフェ』, en: Orphée }
+    body:
+      ja: "『オルフェ』（1950年とも1949年とも）は、現代のパリが舞台で、死が、恋の三角関係の3人目になる。詩人をマレー、王女をマリア・カザレスが演じた。コクトーは、1926年に、1幕の戯曲で、オルフェウスの神話を最初に書いた。1950年のヴェネツィアと1951年のカンヌで、高い賞を受けたとする資料がある。「オルフェの三部作」は、『詩人の血』『オルフェ』『オルフェの遺言』（1959）である。"
+      en: "Orphée (1950; some sources say 1949) is set in modern-day Paris, with Death as the third partner in a romantic triangle; Marais plays the poet and Maria Casarès the princess. Cocteau had first treated the Orpheus myth in a 1926 one-act play, and one source says the film won top prizes at Venice in 1950 and Cannes in 1951. The ‘Orphic Trilogy’ groups Blood of a Poet, Orphée and Testament of Orpheus (1959)."
+    source: https://www.criterion.com/films/610-orpheus
 films:
   - { year: 1930, title: { ja: "詩人の血", en: "The Blood of a Poet" }, line: null }
   - { year: 1946, title: { ja: "美女と野獣", en: "Beauty and the Beast" }, representative: true, line: null }

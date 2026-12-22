@@ -13,6 +13,23 @@ died: 2006
 line: "虫のようにしぶとい人間の欲を、笑って見つめる"
 line_en: "Laughing at and watching human desire, tenacious as insects"
 studios: [nikkatsu]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 小津の助監督から日活へ, en: From Ozu’s assistant to Nikkatsu }
+    body:
+      ja: "1951年に卒業して松竹の助監督になり、小津安二郎の3本、『麦秋』（1951）、『お茶漬の味』（1952）、『東京物語』（1953）についた。1954年に、再建中で若手を集めていた日活に移り、川島雄三の助監督になった。BFIは、今村が、小津のもとではなく、川島の荒っぽいやり方のほうが好みだったと書く。"
+      en: "After graduating in 1951 he joined Shochiku’s assistant director program and worked on three Ozu films: Early Summer (1951), Tea Over Rice (1952) and Tokyo Story (1953). In 1954 he moved to Nikkatsu, which was rebuilding and recruiting young talent, and became an assistant to Yuzo Kawashima; the BFI says he found Kawashima’s rambunctious approach more to his taste than Ozu’s."
+    source: https://www.sensesofcinema.com/2003/great-directors/imamura/
+  - heading: { ja: ドキュメンタリーと、日本映画学校, en: Documentaries, and a film school }
+    body:
+      ja: "1970年代は、テレビとドキュメンタリーに力を注いだ。『からゆきさん』（1975）は、マレーシアに連れていかれた女性を追う。人類学的な見方を持ち、近代と消費資本主義への批判をひそかに含むと評される。1975年には、横浜放送映画専門学校（のちの日本映画大学）を創設した。卒業生に、三池崇史がいる。"
+      en: "In the 1970s he turned to television and documentary-based filmmaking; Karayuki-San, The Making of a Prostitute (1975) follows a woman taken to Malaysia. Critics note an anthropological aspect and an implicit critique of modernity and consumer capitalism. In 1975 he founded the Yokohama Vocational School of Broadcast and Film, now the Japan Institute of the Moving Image, whose alumni include Takashi Miike."
+    source: https://www.sensesofcinema.com/2003/great-directors/imamura/
+  - heading: { ja: パルム・ドールを2度, en: Two Palmes d’Or }
+    body:
+      ja: "1983年に『楢山節考』、1997年に『うなぎ』で、カンヌ国際映画祭のパルム・ドールを受けた。『うなぎ』は、キアロスタミの『桜桃の味』と同時の受賞（同点）だった。"
+      en: "He won the Palme d’Or at Cannes for The Ballad of Narayama in 1983 and for The Eel in 1997. The 1997 prize was shared ex aequo with Kiarostami’s Taste of Cherry."
+    source: https://www.festival-cannes.com/en/p/shohei-imamura/
 films:
   - { year: 1958, title: { ja: "盗まれた欲情", en: "Stolen Desire" }, line: null }
   - { year: 1958, title: { ja: "果てしなき欲望", en: "Endless Desire" }, line: null }

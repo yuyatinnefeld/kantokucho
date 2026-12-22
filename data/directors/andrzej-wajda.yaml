@@ -13,6 +13,28 @@ died: 2016
 line: "灰とダイヤモンドの若者から、連帯の労働者まで"
 line_en: "From the young man of Ashes and Diamonds to the workers of Solidarity"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 戦争と映画学校, en: War and film school }
+    body:
+      ja: "父は、ポーランドの騎兵将校ヤクブで、1940年に、カティンの森で、スターリンの秘密警察に殺された。ワイダは13歳だった。ワイダ自身は、占領中に、国内軍の地下活動に加わった。1946〜48年に、クラクフの美術アカデミーで絵を学び、画家を目指したが、のち、ウッチの映画学校に入った。"
+      en: "Wajda’s father, the cavalry officer Jakub, was killed by Stalin’s secret police in the Katyn forest in 1940, when Wajda was 13, and Wajda himself worked in the Home Army underground during the occupation. He trained at the Kraków Academy of Fine Arts (1946–48), intending to become a painter, before entering the Łódź film school."
+    source: https://www.bfi.org.uk/sight-and-sound/news/andrzej-wajda-obituary-polands-man-memory
+  - heading: { ja: 戦争三部作, en: The war trilogy }
+    body:
+      ja: "『世代』（1955年とも54年とも）、『地下水道』（1956年とも57年とも）、『灰とダイヤモンド』（1958）が、戦争三部作。『灰とダイヤモンド』の主演ズビグニェフ・ツィブルスキは、「ポーランドのジェームズ・ディーン」と呼ばれる、戦後のポーランド映画のアイコンになった。ワイダとツィブルスキは、どちらも国内軍にいた。"
+      en: "A Generation (1955; some sources say 1954), Kanal (1956 or 1957) and Ashes and Diamonds (1958) make up the war trilogy. Zbigniew Cybulski, the lead of Ashes and Diamonds, became an icon of postwar Polish cinema, often called the Polish James Dean; both he and Wajda had served in the Home Army."
+    source: https://www.criterion.com/current/posts/1053-a-generation-wajda-on-war
+  - heading: { ja: 『大理石の男』と『鉄の男』, en: Man of Marble and Man of Iron }
+    body:
+      ja: "『大理石の男』は1976年の作品で、『鉄の男』（1981）は、造船所の1980年のストライキを描き、1981年のカンヌで、ポーランド映画として初めて、パルム・ドールを受けた。カンヌの公式は、これが「連帯」自身が与えた賞でもあったと書く。アカデミー外国語映画賞にもノミネートされた。"
+      en: "Man of Marble dates from 1976, and Man of Iron (1981), which follows the shipyard strike of 1980, won the Palme d’Or at Cannes in 1981 as the first Polish film ever to do so; the festival says it was also an award granted to the film by Solidarity itself. It was nominated for the Best Foreign Language Film Oscar."
+    source: https://www.festival-cannes.com/en/f/czlowiek-z-zelaza/
+  - heading: { ja: 『カティンの森』と晩年, en: Katyn and the later years }
+    body:
+      ja: "2007年の『カティンの森』で、ワイダは、1940年の虐殺を描き、再び外国語映画賞の候補になった。2000年の第72回アカデミー賞で、名誉賞を受け、ジェーン・フォンダが授与した。「50年にわたる、非凡な映画の演出」が、賞の理由だった。2016年に、90歳で亡くなった。"
+      en: "With Katyń (2007), about the 1940 massacre, Wajda was again among the nominees for Best Foreign Language Film. At the 72nd Academy Awards in 2000 he received an Honorary Award, presented by Jane Fonda, for five decades of extraordinary film direction. He died in 2016 at the age of 90."
+    source: https://www.rogerebert.com/features/andrzej-wajda-1926-2016
 films:
   - { year: 1955, title: { ja: "世代", en: "A Generation" }, line: null }
   - { year: 1957, title: { ja: "地下水道", en: "Kanał" }, line: null }

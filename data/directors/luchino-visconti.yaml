@@ -14,6 +14,28 @@ themes: [class, family, desire, death]
 settings: [urban, rural, historical, interior]
 artistic_identities: [realism, expressionism, formalism, social-critical]
 composers: [nino-rota]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 貴族の生まれ, en: Born into nobility }
+    body:
+      ja: "1906年、ミラノの貴族の家に生まれ、モドローネ公爵の4番目の子とされる。1930年代に、ココ・シャネルの紹介で、ジャン・ルノワールの仲間に加わり、『ピクニック』（未完）では、女性の衣装を手がけ、助手もつとめた。第二次大戦では、反ファシズムのレジスタンスに加わった。"
+      en: "Visconti was born into Milanese nobility in 1906, described as a fourth child of the Duke of Modrone. In the 1930s he was introduced by Coco Chanel to Jean Renoir’s circle and worked on A Day in the Country, which was left unfinished, designing the women’s clothing and assisting. He served in the anti-fascist resistance during the Second World War."
+    source: https://www.sensesofcinema.com/2018/great-directors/luchino-visconti/
+  - heading: { ja: 『郷愁』, en: Ossessione }
+    body:
+      ja: "ルノワールが、ジェームズ・M・ケインの小説（『郵便配達は二度ベルを鳴らす』）を、ヴィスコンティに渡した。映画は、舞台をカリフォルニアから、イタリアのポー川流域に移した。脚本は、ミラノの雑誌『チネマ』の仲間の若い左派の批評家たちと書いた。ヴィットーリオ・ムッソリーニは、試写の途中で出ていき、「これはイタリアではない」と叫んだという。公開は1942年とも1943年とも書かれ、アメリカでは1975年まで公式に上映されなかった。"
+      en: "Renoir gave Visconti a copy of James M. Cain’s novel, and the film moved the story from California to Italy’s Po Valley. The screenplay was written with young left-wing critics from the Milanese magazine Cinema. Vittorio Mussolini walked out of an early screening, reportedly shouting that this wasn’t Italy. Ossessione is dated 1942 or 1943, and it was not officially shown in America until 1975."
+    source: https://www.bfi.org.uk/sight-and-sound/features/roots-neorealism
+  - heading: { ja: 『揺れる大地』, en: La terra trema }
+    body:
+      ja: "『揺れる大地』（1948）は、シチリア東岸の漁村アチ・トレッツァで、素人の漁師たちとシチリア方言で撮った。方言が、外の人間にはわからないほどだったため、ヴィスコンティは、ナレーションを足した。初めは記録映画の計画で、ヴェルガの小説『マラヴォリア家の人びと』をもとにした劇映画になり、シチリア三部作の最初のはずだった。"
+      en: "La terra trema (1948) was shot in the Sicilian fishing village of Aci Trezza with non-professional fishermen speaking Sicilian dialect so hard for outsiders to follow that Visconti added voice-over narration. It began as a planned documentary and became a fiction film based on Verga’s I Malavoglia, intended as the first of a Sicilian trilogy."
+    source: https://www.tcm.com/articles/33780/la-terra-trema
+  - heading: { ja: 『山猫』, en: The Leopard }
+    body:
+      ja: "『山猫』（1963）は、1958年に刊行されて、国際的なベストセラーになった、ランペドゥーザの小説の映画化。バート・ランカスター、アラン・ドロン、クラウディア・カルディナーレが出た。ガリバルディのパレルモでの勝利の場面を足し、人物が亡くなる、小説の最後の章は省いた。1963年5月のカンヌで、満場一致でパルム・ドールを受けた。"
+      en: "The Leopard (1963) adapts Lampedusa’s novel, which became an international bestseller after its publication in 1958, with Burt Lancaster, Alain Delon and Claudia Cardinale. Visconti added a Garibaldi victory at Palermo and dropped the novel’s ending, which moves forward to the death of the main character. It won the Palme d’Or at Cannes in May 1963, reportedly unanimously."
+    source: https://www.festival-cannes.com/en/f/il-gattopardo-2/
 films:
   - { year: 1943, title: { ja: "郵便配達は二度ベルを鳴らす", en: "Ossessione" }, line: null }
   - { year: 1948, title: { ja: "揺れる大地", en: "La Terra Trema" }, representative: true, line: null }

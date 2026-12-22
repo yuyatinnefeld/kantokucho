@@ -14,6 +14,28 @@ genres: [crime, action, drama]
 themes: [desire, death, fate]
 partial: true   # 全作品ではない
 studios: [nikkatsu]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 松竹から日活へ, en: From Shochiku to Nikkatsu }
+    body:
+      ja: "1923年に東京で、織物商の子として生まれた。東大の入試に落ちたあと、松竹の入社試験に通り（1948年）、大船撮影所で、助監督と脚本の仕事に落ち着いた。1954年に、再開した日活に、松竹の社員が大勢移った流れに加わり、1956年から監督になった。"
+      en: "Suzuki was born in Tokyo in 1923, the son of a textile merchant. After failing the Tokyo University entrance exam he passed the Shochiku entrance exam (in 1948) and settled into a niche as an assistant director and scriptwriter at its Ofuna studio. In 1954 he joined the mass exodus of Shochiku employees to the newly reopened Nikkatsu, and he began directing there in 1956."
+    source: https://www.bfi.org.uk/sight-and-sound/news/suzuki-seijun-obituary-japanese-cinemas-dazzler-deep-bs
+  - heading: { ja: 『東京流れ者』, en: Tokyo Drifter }
+    body:
+      ja: "『東京流れ者』（1966）は、会社から、決まった美学に従うよう命じられて撮った、引退したやくざの、いかにも普通の映画のはずだった。だが画面は、色の表現主義と、空間の方向感覚の混乱で知られ、鈴木は、ひとつの画面に、1色か2色の主な色だけを使う。"
+      en: "Tokyo Drifter (1966) was made after the studio ordered Suzuki to toe the aesthetic line with an ostensibly routine potboiler about a recently retired yakuza. Its look is described as colour expressionism and spatial disorientation, and Suzuki sticks to one or two major colours in any shot."
+    source: https://www.criterion.com/current/posts/54-tokyo-drifter
+  - heading: { ja: 『殺しの烙印』と解雇, en: Branded to Kill and dismissal }
+    body:
+      ja: "『殺しの烙印』（1967）は、別の企画が中止になって空いた公開の枠を埋めるため、急に撮られた。日活の社長・堀久作は、「わけがわからない」映画だとして、鈴木をじわじわと切った。鈴木は、まず日本映画監督協会に行き、そのあと、契約違反と不当解雇で会社を訴えた。決着は1971年とも書かれ、10年ほど、映画の仕事ができなかったという。"
+      en: "Branded to Kill (1967) was made at very short notice to fill a gap in Nikkatsu’s release schedule left by the cancellation of another film. Nikkatsu’s president, Kyusaku Hori, let Suzuki go gradually over the ‘incomprehensible’ film. Suzuki went to the Directors Guild of Japan and then sued the company for breach of contract and wrongful dismissal; one source says he did not win until 1971, and he was unable to work in film for ten years."
+    source: https://www.criterion.com/current/posts/2096-branded-to-kill-reductio-ad-absurdum
+  - heading: { ja: 『ツィゴイネルワイゼン』, en: Zigeunerweisen }
+    body:
+      ja: "『ツィゴイネルワイゼン』（1980、1981年とする資料もある）は、鈴木の最初の独立作品だった。専用のドームを建てて、各地で上映するという変わった方法で公開し、大ヒットになって、映画館でも公開された。「大正ロマン三部作」の最初で、続くのは『陽炎座』（1981）と『夢二』（1991）。"
+      en: "Zigeunerweisen (1980; BFI Player dates it 1981) was Suzuki’s first independent production. Its distribution was unusual: it was shown on tour in a purpose-built inflatable dome, and its huge success earned it a traditional cinema release. It opened the Taisho trilogy, followed by Kagero-za (1981) and Yumeji (1991)."
+    source: https://www.bfi.org.uk/sight-and-sound/news/suzuki-seijun-obituary-japanese-cinemas-dazzler-deep-bs
 films:
   - { year: 1963, title: { ja: "野獣の青春", en: "Youth of the Beast" }, line: null }
   - { year: 1964, title: { ja: "肉体の門", en: "Gate of Flesh" }, line: null }

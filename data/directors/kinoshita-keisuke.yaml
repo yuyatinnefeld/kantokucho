@@ -14,6 +14,28 @@ genres: [drama]
 themes: [family, tradition, love]
 partial: true   # 全作品ではない
 studios: [shochiku]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 松竹で育つ, en: Growing up at Shochiku }
+    body:
+      ja: "松竹で、フィルムの現像から、撮影助手、島津保次郎の弟子と進み、1943年に監督になった。『陸軍』（1944）は、多くの人に反戦と読まれ、ある将軍が、反逆だと責めたという。戦争が終わるまで、映画を撮れなかった。喜劇、悲劇、ミュージカル、戦争映画と、幅広く撮り、写実と強い様式化の両方を使った。小林正樹の師でもあった。"
+      en: "At Shochiku Kinoshita worked his way up from film processing to camera assistant and apprentice of Yasujiro Shimazu, and was promoted to director in 1943. Army (1944) was read by many as antiwar, a general reportedly accused him of treason, and he made no more films until after the war. He moved between comedy, tragedy, musicals and war films, using both realism and heavy stylization, and mentored Masaki Kobayashi."
+    source: https://www.criterion.com/current/posts/3403-eclipse-series-41-kinoshita-and-world-war-ii
+  - heading: { ja: 『カルメン故郷に帰る』, en: Carmen Comes Home }
+    body:
+      ja: "『カルメン故郷に帰る』（1951）は、日本で最初にカラーで公開された映画とされ、高峰秀子が、故郷の村に帰る、ストリッパーを演じた。"
+      en: "Carmen Comes Home (1951) was Japan’s first film to be released in color and one of the director’s best, with Hideko Takamine as a stripper returning to her home village."
+    source: https://www.sensesofcinema.com/2013/cteq/carmen-comes-home/
+  - heading: { ja: 『二十四の瞳』, en: Twenty-Four Eyes }
+    body:
+      ja: "『二十四の瞳』（1954）は、教師の大石久子（高峰秀子）が、教え子の成長と、時代の苦しみを見つめる、数十年の物語。木下の最も愛された作品とされ、国が、軍国主義の20年を振り払いながら、普通の日本人を責めずにすませることを可能にした、とセンシズ・オブ・シネマは書く。"
+      en: "Twenty-Four Eyes (1954) chronicles a teacher’s life across decades of Japanese history, with Hisako Oshi (Hideko Takamine) watching her pupils grow and deal with life’s harsh realities. Called his best-loved work, it allowed the nation to exorcise the previous two decades of military rule while exonerating ordinary Japanese of any guilt, in Senses of Cinema’s words."
+    source: https://www.criterion.com/films/745-twenty-four-eyes
+  - heading: { ja: 『楢山節考』, en: The Ballad of Narayama }
+    body:
+      ja: "『楢山節考』（1958）は、深沢七郎の作品を、歌舞伎の様式で映画にしたと、多くの書き手が言う。ただし、巨大なスタジオのセットは、歌舞伎の抽象とは遠く、かなり写実的だと、センシズ・オブ・シネマは指摘する。映画の最初には、義太夫の語りと、拍子木の音が入る。"
+      en: "Most writers on The Ballad of Narayama (1958) agree that Kinoshita adapts Fukazawa’s novella in a ‘kabuki style’, though Senses of Cinema argues the film is not purely kabuki, since its huge studio sets are excessively ‘naturalistic’. Its opening uses a joruri narrator with clacking oak blocks, the traditional kabuki cue."
+    source: https://www.sensesofcinema.com/2013/cteq/ballad-of-narayama/
 films:
   - { year: 1943, title: { ja: "花咲く港", en: "The Blossoming Port" }, line: null }
   - { year: 1944, title: { ja: "陸軍", en: "Army" }, line: null }

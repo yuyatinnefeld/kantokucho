@@ -15,6 +15,28 @@ themes: [fate, death, identity, morality, religion]
 settings: [urban, rural, historical]
 artistic_identities: [expressionism, surrealism, formalism, poetic]
 studios: [ufa]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1888年、ビーレフェルトで、織物工場主の子として、フリードリヒ・ヴィルヘルム・プルンペの名で生まれた。ムルナウと改名したのは、よくない響きの姓を避けるためと、ミュンヘン南の芸術家村の名にちなむため、といわれる。大学で美術と音楽を学び、1911〜14年に、ベルリンでラインハルトの教え子になって、俳優と助監督をした。"
+      en: "Murnau was born Friedrich Wilhelm Plumpe in Bielefeld in 1888, the son of a textile manufacturer, and took the name Murnau partly to avoid an unflattering surname and partly as a nod to the artists’ colony south of Munich. He studied art and music at university and, from 1911 to 1914, was a pupil of Max Reinhardt in Berlin, working as an actor and assistant director."
+    source: https://www.filmcomment.com/article/murnaus-midnight-and-sunrise/
+  - heading: { ja: 戦争と最初の映画, en: The war and his first films }
+    body:
+      ja: "1915年に召集されて、東プロイセンで歩兵になり、翌年に航空部隊へ移って、フランス上空で戦った。霧の中で緊急着陸して、スイスで抑留され、戦争の終わりまでそこにいた。最初の8本のうち、現存するのは『夜への旅』（1920）だけで、1920年代はじめの作品の多くは失われている。"
+      en: "He was called up in 1915 and served in the infantry in East Prussia; the following year he transferred to the air service, flying combat missions over France until an emergency landing in fog led to internment in neutral Switzerland for the rest of the war. Of his first eight films only Journey into the Night (1920) still exists, and several of his early 1920s films are lost."
+    source: https://old.bfi.org.uk/sightandsound/feature/92
+  - heading: { ja: 『吸血鬼ノスフェラトゥ』, en: Nosferatu }
+    body:
+      ja: "『吸血鬼ノスフェラトゥ』（1922）は、ブラム・ストーカーの『ドラキュラ』を許可なく映画にしたもので、製作者は、遺族の著作権を避けるため、名前と舞台を変えた。ストーカーの未亡人は、1925年に訴訟に勝ち、ドイツの裁判所は、プリントの破棄を命じた。それでも、ドイツの外に出た複製が、海賊版として流通し、映画は生き残った。"
+      en: "Nosferatu (1922) was an unauthorized adaptation of Bram Stoker’s Dracula, and its producers tried to circumvent the author’s estate’s copyright by changing the names and central location. Stoker’s widow won a copyright case in 1925, and a German court ordered the prints destroyed, but copies slipped past German jurisdiction and circulated for years as bootlegs, so the film survived."
+    source: https://www.bfi.org.uk/resources-events-teachers/resources-teachers/gothic-classroom/film-2-nosferatu-1922
+  - heading: { ja: 『最後の人』とアメリカ, en: The Last Laugh and America }
+    body:
+      ja: "『最後の人』（1924）は、字幕を1枚も使わず、ホテルの老ドアマンを演じたエミール・ヤニングスが主演した。可動するカメラを、撮影の中心に組み入れた最初の映画のひとつとされる。『サンライズ』（1927）はフォックスで撮り、字幕なしを望んだが、会社に押し切られた。遺作の『タブウ』（1931）は、ロバート・フラハティと、南海で撮ったが、ふたりは衝突した。公開の1週間ほど前に、カリフォルニアの海岸道路で、自動車事故で亡くなった。"
+      en: "The Last Laugh (1924) used not a single title card and starred Emil Jannings as a hotel doorman; it is described as the first film in which a mobile camera was thoroughly integrated into the production. For Sunrise (1927) at Fox he wanted no title cards but the studio overrode him. His last film, Tabu (1931), was made in the South Seas with Robert Flaherty, with whom he clashed. Murnau died in a car crash on the Pacific Coast Highway about a week before it premiered."
+    source: https://www.filmcomment.com/article/murnaus-midnight-and-sunrise/
 films:
   - { year: 1919, title: { ja: "The Boy in Blue", en: "The Boy in Blue" }, line: null }
   - { year: 1920, title: { ja: "Satan", en: "Satan" }, line: null }

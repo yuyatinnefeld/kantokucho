@@ -15,6 +15,33 @@ settings: [urban, historical]
 artistic_identities: [expressionism, formalism, realism, social-critical]
 composers: [howard-shore]
 studios: [columbia, apple]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 喘息の少年と映画館, en: An asthmatic boy at the movies }
+    body:
+      ja: "1942年にニューヨークのクイーンズで生まれ、経済的な理由で、7歳ごろに家族でマンハッタンのリトル・イタリーへ移った。重い喘息で、外で遊ぶことが制限され、テレビの前や映画館で過ごす時間が長かった。"
+      en: "He was born in Queens, New York, in 1942, and his family moved to Manhattan’s Little Italy around age seven for financial reasons. A severe asthmatic, he was limited in outdoor activities and spent much of his time in front of the television or at the movie theatre."
+    source: https://www.tcm.com/articles/featured-directors/243637/martin-scorsese-profile
+  - heading: { ja: 街と、デ・ニーロと, en: The neighbourhood, and De Niro }
+    body:
+      ja: "マンハッタンのリトル・イタリーで育った。重い喘息のために外で遊べず、親に映画館へ連れて行かれたのが、映画との出会いだった。イタリア系カトリックの少年時代は、のちの作品、とくに『ミーン・ストリート』の下地になった。ロバート・デ・ニーロとは『レイジング・ブル』で組み、2人でジェイク・ラモッタの自伝を読んで、脚本をポール・シュレイダーに頼んだ。"
+      en: "He grew up in Little Italy in Manhattan; severe childhood asthma kept him indoors, and his parents took him to the cinema, which is how he came to love movies. His Italian-American Catholic upbringing filtered into his later work, notably Mean Streets. He worked with Robert De Niro on Raging Bull; the two read Jake LaMotta’s autobiography and asked Paul Schrader to write the screenplay."
+    source: https://www.tcm.com/articles/featured-directors/243637/martin-scorsese-profile
+  - heading: { ja: 映画を守る財団, en: The Film Foundation }
+    body:
+      ja: "1990年に、世界の歴史的な映画を保存し、守ることを目的にした非営利の団体「ザ・フィルム・ファンデーション」を設立した。撮るだけでなく、映画の遺産を残す側にも立ち続けている。"
+      en: "In 1990 he established The Film Foundation, a nonprofit dedicated to preserving and protecting historic cinema from around the world. He stands on the side of safeguarding film heritage as well as making films."
+    source: https://www.film-foundation.org/preserving-a-lifetime-of-movies
+  - heading: { ja: 『タクシードライバー』のパルム・ドール, en: Taxi Driver’s Palme d’Or }
+    body:
+      ja: "『タクシードライバー』（1976）で、カンヌ国際映画祭のパルム・ドールを受けた。脚本はポール・シュレイダー、音楽はバーナード・ハーマン、主演はロバート・デ・ニーロ。アカデミー賞は作品賞など4部門にノミネートされたが、受賞はなかった。デ・ニーロとは、その前の『ミーン・ストリート』でも組んでいる。"
+      en: "Taxi Driver (1976) won the Palme d’Or at Cannes. Paul Schrader wrote the screenplay, Bernard Herrmann composed the score, and Robert De Niro starred. It earned four Oscar nominations, including Best Picture, and won none. De Niro had also worked with Scorsese on the earlier Mean Streets."
+    source: https://www.festival-cannes.com/en/f/taxi-driver/
+  - heading: { ja: コーマンの下で撮った『明日に処刑を！』, en: Boxcar Bertha under Corman }
+    body:
+      ja: "最初の長編は、ほとんど配給されなかった『Who’s That Knocking at My Door?』（1967）だった。ロサンゼルスに移って、コンサート記録映画『Medicine Ball Caravan』（1971）の編集を手伝っていたときに、ロジャー・コーマンが、『明日に処刑を！』（1972）の監督を頼んだ。予算は約60万ドルで、アーカンソーでロケした。"
+      en: "His first feature was the barely distributed Who’s That Knocking at My Door? (1967). He moved to Los Angeles to help edit the concert documentary Medicine Ball Caravan (1971), and while working as an editor there he was asked by Roger Corman to direct Boxcar Bertha (1972), made on a $600,000 budget on location in Arkansas."
+    source: https://www.sensesofcinema.com/2002/great-directors/scorsese/
 films:
   - { year: 1967, title: { ja: "ドアをノックするのは誰?", en: "Who's That Knocking at My Door" }, line: null }
   - { year: 1972, title: { ja: "Boxcar Bertha", en: "Boxcar Bertha" }, line: null }

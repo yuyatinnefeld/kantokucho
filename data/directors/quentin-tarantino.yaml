@@ -13,6 +13,28 @@ died: null
 line: "映画オタクの記憶を、血とおしゃべりで再生する"
 line_en: "Replaying a film geek's memory with blood and chatter"
 studios: [miramax]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ビデオ店の店員から, en: From a video store }
+    body:
+      ja: "ビデオ店で働き、何千本もの映画を見た、という話は、タランティーノの伝説の一部になっている。"
+      en: "It is part of the folklore that Tarantino worked in a video store, devouring movies by the thousands."
+    source: https://www.rogerebert.com/interviews/quentin-tarantino-a-pulp-hero
+  - heading: { ja: 『レザボア・ドッグス』, en: Reservoir Dogs }
+    body:
+      ja: "1992年のサンダンス映画祭で、『レザボア・ドッグス』が、無名の状態で上映された。製作費の一部は、脚本『トゥルー・ロマンス』（1993）を売った金でまかなったとされる。"
+      en: "Reservoir Dogs arrived unheralded at the 1992 Sundance Film Festival. It was reportedly funded in part by the sale of his screenplay True Romance (1993)."
+    source: https://history.sundance.org/project/1487
+  - heading: { ja: 『パルプ・フィクション』, en: Pulp Fiction }
+    body:
+      ja: "『パルプ・フィクション』（1994）は、カンヌ国際映画祭のパルム・ドールを受け、アカデミー賞では、脚本賞を受けた。クレジットは「脚本クェンティン・タランティーノ、原案タランティーノとロジャー・エイヴァリー」である。タランティーノは『ジャンゴ 繋がれざる者』でも脚本賞を受けた。『イングロリアス・バスターズ』は、作品賞をはじめ、監督賞、脚本賞にノミネートされた。"
+      en: "Pulp Fiction (1994) won the Palme d’Or at Cannes and the Oscar for Best Original Screenplay, credited as ‘Screenplay by Quentin Tarantino; Stories by Quentin Tarantino & Roger Avary’. Tarantino also won the screenplay Oscar for Django Unchained. Inglourious Basterds was nominated for Best Picture, and he for Directing and Original Screenplay."
+    source: https://www.sensesofcinema.com/2015/great-directors/quentin-tarantino/
+  - heading: { ja: フィルムにこだわる, en: Staying with film }
+    body:
+      ja: "『ヘイトフル・エイト』は、ウルトラ・パナビジョン70ミリ（65ミリとも書かれる）で撮った。『ワンス・アポン・ア・タイム・イン・ハリウッド』は、70ミリか35ミリか迷ったあと、コダックの35ミリで撮ることにした。ロサンゼルスのニュー・ビバリー劇場で、フィルムの上映を続けている。"
+      en: "The Hateful Eight was shot in Ultra Panavision 70mm (or 65mm, by another account). For Once Upon a Time in Hollywood he weighed 70mm against 35mm and decided on Kodak 35mm. He is preserving film history at the New Beverly cinema in Los Angeles."
+    source: https://www.kodak.com/en/motion/blog-post/quentin-tarantino-once-upon-a-time-in-hollywood/
 films:
   - { year: 1992, title: { ja: "レザボア・ドッグス", en: "Reservoir Dogs" }, representative: true, line: null }
   - { year: 1994, title: { ja: "パルプ・フィクション", en: "Pulp Fiction" }, representative: true, line: null }

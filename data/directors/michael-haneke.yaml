@@ -12,6 +12,38 @@ born: 1942
 died: null
 line: "答えを渡さずに、観客の安心を奪う"
 line_en: "Taking away the audience's comfort without handing over answers"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ミュンヘンに生まれ、ヴィーナー・ノイシュタットで, en: Born in Munich, raised in Wiener Neustadt }
+    body:
+      ja: "1942年3月23日にミュンヘンで生まれ、オーストリアのヴィーナー・ノイシュタットで育った。"
+      en: "He was born on 23 March 1942 in Munich and grew up in Wiener Neustadt."
+    source: https://haneke.filmmuseum.at/haneke/en/biography
+  - heading: { ja: テレビと舞台から, en: From television and the stage }
+    body:
+      ja: "1967年から南西ドイツ放送（Südwestfunk）で働いた。在籍は3〜4年といわれ、その後はテレビ映画の監督と脚本家になった。テレビ作品に、バッハマンの短編を原作にした1976年作や、1979年の2部作『Lemmings』がある。舞台では、ストリンドベリ、ゲーテ、ブルックナー、クライストなどを、ベルリン、ミュンヘン、ウィーンで演出した。"
+      en: "From 1967 he worked at the broadcaster Südwestfunk, for three or four years by different accounts, and then became a freelance television director and writer. His TV work includes a 1976 adaptation of an Ingeborg Bachmann story and the two-part Lemmings (1979). On stage he directed Strindberg, Goethe, Bruckner and Kleist in Berlin, Munich and Vienna."
+    source: https://www.sensesofcinema.com/2003/great-directors/haneke-2/
+  - heading: { ja: 見せない暴力と距離, en: Violence off screen and distance }
+    body:
+      ja: "いちばん極端な暴力を画面に出さず、音や、示唆や、人物の反応で伝える。観客に、映画が作りものだと思い出させる、距離をつくる仕掛けも使う。『ファニーゲーム』では、悪役がフィルムを巻き戻して、女がつかんだ銃を取り上げる。"
+      en: "He refrains from showing the most extreme acts of violence, creating the effect through sound, suggestion and the reactions of the characters, and he uses distancing devices that remind viewers his films are constructions. In Funny Games the villain rewinds the film so that he can remove the shotgun just as the woman reaches for it."
+    source: https://www.criterion.com/current/posts/6347-funny-games-don-t-you-want-to-see-how-it-ends
+  - heading: { ja: 2度のパルム・ドール, en: Two Palmes d’Or }
+    body:
+      ja: "『白いリボン』（2009）と『愛、アムール』（2012）で、カンヌ国際映画祭のパルム・ドールを2度受けた。『愛、アムール』は、脳卒中で倒れた80代の夫婦を描いた作品で、アカデミー賞の外国語映画賞も受けた。"
+      en: "The White Ribbon (2009) and Amour (2012) both won the Palme d’Or. Amour follows an octogenarian couple after one partner suffers a stroke, and it also won the Oscar for Best Foreign Language Film."
+    source: https://haneke.filmmuseum.at/haneke/en/biography
+  - heading: { ja: 『ピアニスト』のグランプリ, en: The Piano Teacher’s Grand Prix }
+    body:
+      ja: "エルフリーデ・イェリネクの小説をもとにした『ピアニスト』で、2001年のカンヌ国際映画祭のグランプリを受けた。主演のイザベル・ユペールとブノワ・マジメルは、それぞれ女優賞と男優賞を受けた。"
+      en: "The Piano Teacher, based on Elfriede Jelinek’s novel, won the Grand Prix at Cannes in 2001, and its leads Isabelle Huppert and Benoît Magimel won Best Actress and Best Actor."
+    source: https://www.festival-cannes.com/en/p/michael-haneke/
+  - heading: { ja: 自作のリメイクと『隠された記憶』, en: A remake of his own film, and Caché }
+    body:
+      ja: "1997年の『ファニーゲーム』を、2007年に、アメリカで英語で撮り直した。ほぼ1ショットずつ同じに撮った場面が多い。ナオミ・ワッツとティム・ロスが夫婦を、マイケル・ピットが出ている。ハネケは、お金のためではなく、アメリカの娯楽への批判を、その相手に届けたかったからと話している。『隠された記憶』（2005）では、カンヌの監督賞を受けた。"
+      en: "He remade his 1997 Funny Games in English in the United States in 2007, with many scenes shot-for-shot, and with Naomi Watts and Tim Roth as the parents and Michael Pitt in the cast. Haneke has said his motivation was not financial but that he wanted the critique of American entertainment to reach its intended audience. For Caché (2005) he won Best Director at Cannes."
+    source: https://www.criterion.com/current/posts/6347-funny-games-don-t-you-want-to-see-how-it-ends
 films:
   - { year: 1989, title: { ja: "セブンス・コンチネント", en: "The Seventh Continent" }, line: null }
   - { year: 1992, title: { ja: "ベニーズ・ビデオ", en: "Benny's Video" }, line: null }

@@ -14,6 +14,23 @@ themes: [gender, marriage, loneliness, desire, generational-change]
 settings: [urban, coastal, rural, interior]
 artistic_identities: [realism, humanism, minimalism, poetic]
 studios: [toho]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 松竹から東宝へ, en: From Shochiku to Toho }
+    body:
+      ja: "1930年に松竹の喜劇で監督として出発し、約10年の見習いのような期間を過ごした。給料の低さと、松竹の城戸四郎から小津安二郎と比べられ続けたことが、松竹を離れる原因になったとされる。1934年（1933年とする資料もある）にP.C.L.（のちの東宝）に移り、『妻よ薔薇のやうに』のトーキーで成功した。以後は、亡くなるまで東宝にいた。"
+      en: "He began as a director in comedy at Shochiku in 1930 and spent roughly a decade in a studio apprenticeship. Low pay and repeated comparisons to Yasujiro Ozu by Shochiku head Shiro Kido are said to have contributed to his leaving, for P.C.L., later Toho, in 1934 (1933 by one source), where success came with the talkie Wife! Be Like a Rose! He remained at Toho until the end of his career."
+    source: https://harvardfilmarchive.org/programs/floating-clouds-the-cinema-of-naruse-mikio
+  - heading: { ja: 林芙美子の小説を映画に, en: Adapting Fumiko Hayashi }
+    body:
+      ja: "女性作家の林芙美子の作品を、6本映画にした。『めし』（1951）がその最初で、『稲妻』（1952）、『浮雲』（1955）、『晩菊』（1954）などが続く。林は、成瀬と悲観的な見方が通じる人だったといわれる。林の伝記映画『放浪記』（1962）も撮った。小津は『浮雲』を公開時に見て、日記に「まことの傑作」と書いた。"
+      en: "He adapted six works by the novelist Fumiko Hayashi, beginning with Repast (1951) and including Lightning (1952), Floating Clouds (1955) and Late Chrysanthemums (1954), whose pessimistic outlook seemed to match his own, and he also made a biopic of her, A Wanderer’s Notebook (1962). Ozu saw Floating Clouds on release and called it “a real masterpiece” in his journals."
+    source: https://www.bfi.org.uk/features/where-begin-with-mikio-naruse
+  - heading: { ja: 高峰秀子と17本, en: Seventeen films with Hideko Takamine }
+    body:
+      ja: "女優の高峰秀子とは、1941年の喜劇『秀子の車掌さん』から17本で組み、ミューズのような存在だったとされる。いちばん知られているのは『女が階段を上る時』。『浮雲』では、嫉妬深く執着する女性を演じた。成瀬の映画は、女性の苦しみ、抵抗、耐える姿を、共感をもって描いた。"
+      en: "He made seventeen films with Hideko Takamine, starting with the 1941 comedy Hideko the Bus Conductor, and she is often regarded as a kind of muse for him; When a Woman Ascends the Stairs is the most widely seen. In Floating Clouds she plays an obsessive, jealous woman. His films centred on female protagonists, depicting their struggles, resistance and endurance with empathy."
+    source: https://www.criterionchannel.com/directed-by-mikio-naruse
 films:
   - { year: 1933, title: { ja: "夜ごとの夢", en: "Every-Night Dreams" }, line: null }
   - { year: 1933, title: { ja: "君と別れて", en: "Apart from You" }, line: null }

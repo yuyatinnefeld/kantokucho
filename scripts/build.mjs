@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { ROOT, loadData, limitPages, hasPage } from './lib.mjs';
 import { validate } from './validate.mjs';
 import { buildIchigyo } from '../sites/ichigyo/build.mjs';
-import { buildLineage, lineageData } from '../sites/lineage/build.mjs';
+import { buildLineage } from '../sites/lineage/build.mjs';
 import { buildThree } from '../sites/three/build.mjs';
 import { buildShelves } from '../sites/shelves/build.mjs';
 import { buildYear } from '../sites/year/build.mjs';
@@ -47,30 +47,6 @@ const fests = buildAwards(data, out);    // /<lang>/awards/   映画祭
 buildStudios(data, out);                 // /<lang>/studios/  制作会社（総合ページ）
 buildAbout(out);                         // /<lang>/about/    このサイトについて
 
-// /api/v1/ — 外部向けの JSON。形を変えるときは v2 を作る。
-const api = join(out, 'api', 'v1');
-mkdirSync(api, { recursive: true });
-const { directors, influences } = lineageData(data);
-// 利用条件。データ（線・説明・ひとこと・受賞の整理）は CC BY-NC 4.0。商用は要相談。事実の多くは Wikidata（CC0）由来
-const meta = {
-  version: 1,
-  license: {
-    data: 'CC BY-NC 4.0',
-    url: 'https://creativecommons.org/licenses/by-nc/4.0/',
-    facts: 'Wikidata (CC0)',
-    attribution: '監督帳 / Kantoku-cho',
-    terms: {
-      ja: '出典（監督帳）を表示すれば、個人・研究・非営利の利用は自由です。商用（サービスへの組み込み、販売、AIの学習データなど）は事前にご相談ください。',
-      en: 'Free for personal, research and non-commercial use with attribution (Kantoku-cho). Commercial use (embedding in a service, resale, AI training data, etc.) requires prior permission.',
-    },
-    contact: 'Yuya Tinnefeld',
-    email: 'yuyatinnefeld@gmail.com',
-  },
-  generated: new Date().toISOString(),
-};
-writeFileSync(join(api, 'directors.json'), JSON.stringify({ ...meta, directors }, null, 2));
-writeFileSync(join(api, 'influences.json'), JSON.stringify({ ...meta, influences }, null, 2));
-
 writeFileSync(join(out, '.nojekyll'), ''); // GitHub Pages に Jekyll 処理をさせない
 // AI の「学習用」クローラーにだけ断りを入れる（強制力はない。ドメインの一番上に置いたときだけ読まれる）。
 // 検索や利用者の質問のためにページを読みに来るもの（ChatGPT-User, OAI-SearchBot, PerplexityBot, Claude-User など）は通す。
@@ -98,4 +74,4 @@ if (SITE_URL) {
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
 }
 
-console.log(`✓ dist/ を書き出しました — ${LANGS.join(' / ')} それぞれに監督ページ ${pages} 枚、系譜、好きな5人（選べる監督 ${three} 人）、仲間 ${moves} 組、棚 ${shelves} 段、同じ年（${yearsN} 年分）、映画祭 ${fests} 件。API（線 ${influences.length} 本）`);
+console.log(`✓ dist/ を書き出しました — ${LANGS.join(' / ')} それぞれに監督ページ ${pages} 枚、系譜、好きな5人（選べる監督 ${three} 人）、仲間 ${moves} 組、棚 ${shelves} 段、同じ年（${yearsN} 年分）、映画祭 ${fests} 件`);

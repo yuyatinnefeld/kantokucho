@@ -13,6 +13,23 @@ line_en: "In a short life, boarding-school revolt and love on a barge"
 genres: [drama, comedy]
 themes: [childhood, youth, love, desire, social-conflict]
 studios: [gaumont]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 父の死と寄宿学校, en: His father’s death and boarding school }
+    body:
+      ja: "父は、無政府主義者のミゲル・アルメレイダで、1917年に、獄中で不審な状況で亡くなった。ジャンは12歳だった。ヴィゴ自身は、父は「自殺させられた」と言った。9年にわたる寄宿学校の生活は、のちの映画に反映された。"
+      en: "Vigo’s father was the anarchist Miguel Almereyda, who died in prison in suspicious circumstances in 1917, when Jean was twelve; Vigo himself described his father as having been ‘suicided’. Nine wretched years of boarding school shaped his youth and fed into his films."
+    source: https://www.sensesofcinema.com/2002/great-directors/vigo/
+  - heading: { ja: 『ニースについて』と『操行ゼロ』, en: À propos de Nice and Zero for Conduct }
+    body:
+      ja: "最初の映画『ニースについて』（1930）はサイレントで、撮影のボリス・カウフマン（ジガ・ヴェルトフの弟）との、最初の仕事だった。のちにカウフマンは、ハリウッドで『波止場』を撮った。『操行ゼロ』（1933）は、検閲で上映を禁じられ、1945年まで公開されなかった（1948年とする資料もある）。"
+      en: "His debut À propos de Nice (1930) was a silent film and the first of his collaborations with cinematographer Boris Kaufman, Dziga Vertov’s brother, who later shot On the Waterfront in Hollywood. Zero for Conduct (1933) was banned by French censors and denied a public screening until 1945 (one Criterion essay says 1948)."
+    source: https://www.criterion.com/boxsets/819-the-complete-jean-vigo
+  - heading: { ja: 『アタラント号』, en: L’Atalante }
+    body:
+      ja: "『アタラント号』（1934）は、艀の船長ジャンと、新妻ジュリエット（ディタ・パルロ）、ミシェル・シモンの船員が乗る船の話。配給会社は、流行歌「Le chaland qui passe」を挿入し、題もそれにあらためた。失われた最後の部分は、1990年に、イタリアの国営放送のアーカイブで見つかった。ヴィゴは、興行がふるわなかった最初の上映のすぐあとに、29歳で亡くなった。死因は、結核とも敗血症とも書かれる。"
+      en: "In L’Atalante (1934), a barge captain marries Juliette (Dita Parlo) and the two climb aboard a barge populated by an earthy first mate (Michel Simon). The distributors wedged a popular song, Le chaland qui passe, into the film and retitled it after it; its last missing piece was unearthed in 1990 in the vaults of Italy’s state broadcast archive. Vigo died at 29 within days of the end of its commercially dismal first run, of tuberculosis by one account and blood poisoning by another."
+    source: https://www.criterion.com/films/27758-l-atalante
 films:
   - { year: 1930, title: { ja: "ニースについて", en: "À propos de Nice" }, representative: true, line: null }
   - { year: 1931, title: { ja: "競泳選手ジャン・タリス", en: "Taris" }, line: null }
