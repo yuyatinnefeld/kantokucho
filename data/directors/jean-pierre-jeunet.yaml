@@ -12,6 +12,23 @@ artistic_identities: [formalism, surrealism, poetic]
 line_en: "Spinning oddballs' love in a sepia-and-green miniature world"
 genres: [comedy, fantasy, romance]
 themes: [love, loneliness, dream, desire, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: アニメーションとカロとの出会い, en: Animation and Marc Caro }
+    body:
+      ja: "ジュネは、シネマシオン・スタジオで学び、アヌシーのアニメーション映画祭で、のちの長年の共作者マルク・カロと親しくなった。二人の6分のアニメ短編『Le Manège』（1980）は、その年のセザール賞の短編アニメ部門を受けた。実写の短編『Foutaises』（1989年とも1990年とも）は、1991年のセザール賞の短編（劇映画）を受けている。"
+      en: "Jeunet studied at Cinémation Studios and befriended his longtime collaborator Marc Caro at the Annecy animation festival. Their six-minute animated short Le Manège (1980) won that year’s César for best animated short, and the live-action short Foutaises (dated 1989 or 1990 depending on the source) won the 1991 César for best short fiction."
+    source: https://www.bfi.org.uk/features/wes-anderson-david-lynch-indie-animation
+  - heading: { ja: 『デリカテッセン』と『ロスト・チルドレン』, en: Delicatessen and The City of Lost Children }
+    body:
+      ja: "最初の長編『デリカテッセン』（1991）は、カロとの共同監督で、ブラックコメディとして高く評価された。二人はもう一度組んで、『ロスト・チルドレン』（1995）を作った。カンヌの公式ページは、二人の共同監督として、上映時間を110分と記している。"
+      en: "Jeunet made his feature debut with the acclaimed dark comedy Delicatessen (1991), co-directed with Marc Caro. The pair reunited for The City of Lost Children (1995), which the Festival de Cannes credits to both directors and lists at 110 minutes."
+    source: https://www.festival-cannes.com/f/la-cite-des-enfants-perdus/
+  - heading: { ja: ハリウッドと『アメリ』, en: Hollywood and Amélie }
+    body:
+      ja: "『エイリアン4』（1997）は、ジュネがアメリカの大手スタジオで撮った唯一の作品。本人は、当時、英語がまったく話せなかったのに、スタジオが自由と信頼を与えてくれた、と話している。『アメリ』（2001）は、オドレイ・トトゥが内気なウェイトレスを演じ、第74回アカデミー賞で、外国語映画賞、オリジナル脚本賞、撮影賞、美術賞、音響賞の5部門にノミネートされた。"
+      en: "Alien: Resurrection (1997) was Jeunet’s only American studio film; he has said that even though he did not speak English at the time, the studio gave him freedom and trusted him. Amélie (2001), with Audrey Tautou as a shy waitress, received five nominations at the 74th Academy Awards: Foreign Language Film, Original Screenplay, Cinematography, Art Direction and Sound."
+    source: https://newsletter.oscars.org/news/post/jean-pierre-jeunet-amelie-interview
 films:
   - { year: 1991, title: { ja: "デリカテッセン", en: "Delicatessen" }, co_directors: ["Marc Caro"], representative: true, line: null }
   - { year: 1995, title: { ja: "ロスト・チルドレン", en: "The City of Lost Children" }, co_directors: ["Marc Caro"], line: null }

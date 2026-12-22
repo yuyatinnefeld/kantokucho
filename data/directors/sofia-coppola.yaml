@@ -13,6 +13,23 @@ died: null
 line: "豪華な部屋で、少女たちが退屈している"
 line_en: "Girls bored in luxurious rooms"
 studios: [a24, american-zoetrope, focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 家族と最初の長編, en: Family and a first feature }
+    body:
+      ja: "フランシス・フォード・コッポラとエレノア・コッポラの末っ子で、『ゴッドファーザー』には、赤ん坊として、『ゴッドファーザーPARTIII』（1990）には、メアリー・コルレオーネとして出た。批評家のなかには、この役への酷評が、監督へ向かうきっかけになったと書く人もいる。長編のデビューは、ジェフリー・ユージェニデスの小説が原作の『ヴァージン・スーサイズ』（1999）。"
+      en: "The youngest child of Francis Ford Coppola and Eleanor Coppola, she appeared as a newborn in The Godfather and as Mary Corleone in The Godfather Part III (1990); one critic writes that the scathing reviews of that performance reportedly pushed her toward directing. Her feature debut was The Virgin Suicides (1999), adapted from Jeffrey Eugenides’ novel."
+    source: https://www.bfi.org.uk/features/where-begin-sofia-coppola
+  - heading: { ja: 『ロスト・イン・トランスレーション』, en: Lost in Translation }
+    body:
+      ja: "『ロスト・イン・トランスレーション』（2003）は、東京で出会う、故郷を恋しがる二人を、ビル・マーレイとスカーレット・ヨハンソンが演じる。第76回アカデミー賞で、4部門にノミネートされ、コッポラは、オリジナル脚本賞を受けた。授賞式は、2004年2月29日で、スピーチで、父に感謝した。"
+      en: "Lost in Translation (2003) follows two homesick strangers who meet in Tokyo, played by Bill Murray and Scarlett Johansson. It received four nominations at the 76th Academy Awards and Coppola won Best Original Screenplay; the ceremony was on 29 February 2004, and she thanked her father in her speech."
+    source: https://www.oscars.org/oscars/ceremonies/2004/L?qt-honorees=1
+  - heading: { ja: カンヌとヴェネツィア, en: Cannes and Venice }
+    body:
+      ja: "『マリー・アントワネット』（2006）は、カンヌのコンペで、ブーイングとスタンディングオベーションの両方を受けた。『SOMEWHERE』（2010）は、ヴェネツィアの金獅子賞を受けた。『ビガイルド 欲望のめざめ』（2017）で、カンヌの監督賞を受け、音楽はフェニックス。『プリシラ』（2023）は、ヴェネツィアのコンペに入り、プリシラ・プレスリーの1985年の回想録『Elvis & Me』が原作。"
+      en: "Marie Antoinette (2006) was both booed and given a standing ovation at its Cannes competition premiere, and Somewhere (2010) won the Golden Lion at Venice. For The Beguiled (2017) she won the Best Director award at Cannes, with music by Phoenix, and Priscilla (2023) competed at Venice, based on Priscilla Presley’s 1985 memoir Elvis & Me."
+    source: https://www.festival-cannes.com/en/p/sofia-coppola/
 films:
   - { year: 1999, title: { ja: "ヴァージン・スーサイズ", en: "The Virgin Suicides" }, representative: true, line: null }
   - { year: 2003, title: { ja: "ロスト・イン・トランスレーション", en: "Lost in Translation" }, representative: true, line: null }

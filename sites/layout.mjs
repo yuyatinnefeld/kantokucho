@@ -116,7 +116,7 @@ export function layout({ lang, title, root, path, body, current, description, he
   const home = `${root}${lang}/`;
   // 最初の項目はサイト名「監督帳」（監督の一覧）。ほかの項目と同じ見た目
   const nav = NAV.map(([key, p]) => {
-    const a = `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' ? ' lang="ja"' : ''}>${key === 'directors' ? SITE : t.nav[key]}</a>`;
+    const a = `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' && lang !== 'en' ? ' lang="ja"' : ''}>${key === 'directors' ? (lang === 'en' ? 'Home' : SITE) : t.nav[key]}</a>`; // 英語では、監督の一覧（サイトの入口）を「Home」と出す
     return ALWAYS.includes(key) ? a : `<span class="nav-more">${a}</span>`;
   }).join('') + `<button type="button" class="nav-btn" aria-label="${t.navMore}" title="${t.navMore}" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>`;
   const alt = `${root}${t.other}/${path}`;

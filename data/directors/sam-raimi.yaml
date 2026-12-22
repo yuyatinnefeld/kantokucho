@@ -14,6 +14,23 @@ genres: [horror, fantasy, action, comedy]
 themes: [fate, death, morality, power]
 composers: [danny-elfman]
 studios: [columbia, disney]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 8ミリの自主映画, en: Super 8 beginnings }
+    body:
+      ja: "ライミは、デトロイトの郊外で生まれ、十代で、ブルース・キャンベルら友人と、三ばか大将の短編をもとにしたスーパー8の映画を撮った。ミシガン州立大学では、自作の8ミリを大学の映画館で上映し、入場料に1ドル50セントをとった。大学をやめて、『死霊のはらわた』を撮り、出資者に見せるために、1978年に、短編『Within the Woods』を、キャンベル、ロバート・タパートと撮った。"
+      en: "Raimi was born in a Detroit suburb and, as a teenager, made Super 8 films based on old Three Stooges shorts with friends including Bruce Campbell. At Michigan State he screened his 8mm films at the university cinema and charged $1.50; he dropped out to make The Evil Dead, shooting the Super 8 short Within the Woods in 1978 with Campbell and Robert Tapert to show investors the potential of his screenplay."
+    source: https://www.tcm.com/articles/cinematic-insights/222429/in-the-know-evil-dead-2-dead-by-dawn-1987
+  - heading: { ja: 『死霊のはらわた』と走るカメラ, en: The Evil Dead and the running camera }
+    body:
+      ja: "『死霊のはらわた』（1981）は、森の小屋を舞台にしたホラーの典型で、当時21歳のライミに、4万ドルの借金を残した。イギリスでは、ビデオ・ナスティの問題に巻きこまれ、検察は、1985年に、リストから外した。カメラは、棒の中央に取りつけ、2人のグリップが、被写体に向かって走って運ぶ。ジョエル・コーエンは、この映画の助手編集で、コーエン兄弟は『ブラッド・シンプル』で、この手法を借り、ライミは、『死霊のはらわたII』で、お返しをした。"
+      en: "The Evil Dead (1981) is the quintessential cabin-in-the-woods horror film and left the then-21-year-old Raimi $40,000 in debt; in the UK it was caught up in the video nasties controversy, and the DPP removed it from its list in 1985. Raimi’s camera method fixes the camera to the center of a pole carried by two grips running toward the subject. Joel Coen was an assistant editor on the film, the Coen brothers borrowed the technique in Blood Simple, and Raimi repaid the homage in Evil Dead 2."
+    source: https://www.bfi.org.uk/features/where-begin-with-sam-raimi
+  - heading: { ja: その後の作品, en: The later films }
+    body:
+      ja: "『死霊のはらわたII』（1987）は、1作目よりも優れていると、広く見られる。『ダークマン』（1990）は、リーアム・ニーソンが主演し、ライミの最もエネルギッシュなカメラワークがある。『キャプテン・スーパーマーケット』（1992）は、トラブルの多い製作で、ユニバーサルが再撮影を求め、元の結末が薄められた。『スパイダーマン』の3部作は、ライミが監督し、『ドラッグ・ミー・トゥ・ヘル』（2009）で、ホラーに戻った。"
+      en: "Evil Dead II (1987) is widely considered better than the original, and Darkman (1990), starring Liam Neeson, features some of Raimi’s most energetic camerawork. Army of Darkness had a troubled production in which Universal took over and called for reshoots, diluting the original ending. Raimi directed the Spider-Man trilogy and returned to horror with Drag Me to Hell (2009)."
+    source: https://www.bfi.org.uk/features/where-begin-with-sam-raimi
 films:
   - { year: 1981, title: { ja: "死霊のはらわた", en: "The Evil Dead" }, representative: true, line: null }
   - { year: 1985, title: { ja: "XYZマーダーズ", en: "Crimewave" }, line: null }

@@ -13,6 +13,28 @@ died: null
 line: "香港の女と移民の暮らしを、静かに撮る"
 line_en: "Quietly filming the lives of women and migrants in Hong Kong"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: テレビと映画学校, en: Television and film school }
+    body:
+      ja: "許鞍華（アン・ホイ）は、香港大学と、ロンドン映画学校で、1970年代のはじめに学び、香港に戻って、武侠映画の巨匠キン・フーの助監督をつとめた。1975年に、TVBに雇われ、社会的なテレビの短編で、注目された。のちに、RTHKに移り、市井の人々への関心が表に出て、『Below the Lion Rock: The Boy from Vietnam』（1978）が、その代表だった。"
+      en: "Ann Hui studied at the University of Hong Kong and at the London Film School in the early 1970s, and on returning to Hong Kong worked as assistant director to martial arts master King Hu. Hired to direct for the broadcaster TVB in 1975, she first won notice for a string of socially conscious television shorts; she later moved to RTHK, where her interest in everyday characters came to the fore, most notably with Below the Lion Rock: The Boy from Vietnam (1978)."
+    source: https://www.labiennale.org/en/news/ann-hui-and-tilda-swinton-golden-lions-lifetime-achievement
+  - heading: { ja: 香港ニューウェーブとベトナムの映画, en: The New Wave and the Vietnam films }
+    body:
+      ja: "長編のデビュー作『秘密』（1979）は、シルヴィア・チャンが主演した。ヴェネツィア・ビエンナーレは、この作品で、ツイ・ハーク、ジョン・ウー、パトリック・タムらと並ぶ、香港ニューウェーブの中心人物になったと書く。『ボート・ピープル』（1982）は、カンヌに選ばれ、ベトナムを扱った3本の1つで、ベトナム難民の苦難を描き、香港当局の対応の失敗を批判する。"
+      en: "Her feature debut was The Secret (1979), starring Sylvia Chang, which the Biennale says made her a key figure of the Hong Kong New Wave alongside Tsui Hark, John Woo and Patrick Tam. Boat People (1982), a Cannes selection and part of her Vietnam-related trilogy, dramatizes the trials of Vietnamese refugees and condemns the Hong Kong authorities for failing to help them."
+    source: https://www.sensesofcinema.com/2002/filmmaker-profiles/hui/
+  - heading: { ja: 『客途秋恨』と『女人、四十。』, en: Song of the Exile and Summer Snow }
+    body:
+      ja: "『客途秋恨』（1990年とも1989年とも）は、マギー・チャンが、ホイ自身の分身を演じる、半ば自伝的な母と娘のドラマで、カンヌで上映された。『女人、四十。』（1995年。MUBIは1994年）は、職場で脇に追いやられ、アルツハイマーの義父の世話もする、中年の女性の話で、多くの賞と、興行の成功を収めた。"
+      en: "Song of the Exile (1990, or 1989 in some sources) is a semi-autobiographical mother-daughter drama in which Maggie Cheung plays Hui’s stand-in, and it screened at Cannes. Summer Snow (1995; MUBI lists 1994), about a middle-aged woman sidelined at work while coping with her Alzheimer’s-afflicted father-in-law, reaped awards and box-office success."
+    source: https://www.filmcomment.com/article/hong-kongs-prime-movers-a-z/
+  - heading: { ja: 『桃さんのしあわせ』と金獅子賞, en: A Simple Life and the Golden Lion }
+    body:
+      ja: "『桃さんのしあわせ』（2011）は、忙しい映画プロデューサーのロジャー（アンディ・ラウ）と、年老いた家政婦のタオ（ディニー・イップ）との絆の話で、ヴェネツィアで4つの賞を受けた。2020年の第77回ヴェネツィア国際映画祭で、ティルダ・スウィントンとともに、生涯功労の金獅子賞を受けた。映画祭の監督は、アジアで最も尊敬され、多作で、多才な監督の1人と呼んだ。"
+      en: "A Simple Life (2011) studies the bond between busy film producer Roger (Andy Lau) and ageing servant Ah Tao (Deanie Ip), and won four prizes at the Venice Film Festival. At the 77th Venice International Film Festival in 2020, Hui and Tilda Swinton each received the Golden Lion for Lifetime Achievement; the festival director called her one of Asia’s most respected, prolific and versatile directors."
+    source: https://www.labiennale.org/en/news/ann-hui-and-tilda-swinton-golden-lions-lifetime-achievement
 films:
   - { year: 1979, title: { ja: "The Secret", en: "The Secret" }, line: null }
   - { year: 1980, title: { ja: "The Spooky Bunch", en: "The Spooky Bunch" }, line: null }

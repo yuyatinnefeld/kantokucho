@@ -12,6 +12,23 @@ artistic_identities: [poetic, minimalism, humanism]
 line_en: "Bringing a girl and a spirit together in the light of a beehive window"
 genres: [drama]
 themes: [childhood, memory, time, dream, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『ミツバチのささやき』, en: The Spirit of the Beehive }
+    body:
+      ja: "長編デビュー作『ミツバチのささやき』（1973）の舞台は、1940年のカスティーリャの小さな村。6歳のアナ（アナ・トレント）は、ジェームズ・ホエールの『フランケンシュタイン』（1931）を見て、心がざわつきはじめる。"
+      en: "Erice’s debut feature The Spirit of the Beehive (1973) is set in a remote Castilian village in 1940, where six-year-old Ana (Ana Torrent) becomes unsettled after seeing James Whale’s 1931 Frankenstein."
+    source: https://www.bfi.org.uk/features/where-begin-with-victor-erice
+  - heading: { ja: 『エル・スール』, en: The South }
+    body:
+      ja: "『エル・スール』（1983）は、アデライダ・ガルシア・モラレスの短い小説が原作。撮影の2週目に、プロデューサーのエリアス・ケレヘタが、国営放送RTVEの資金が引きあげられるかもしれないと告げ、撮影は48日で止まった。結末は撮られず、エリセは、不満を述べ、「未完のドラマ」と呼んでいる。"
+      en: "The South (1983) adapts a short novel by Adelaida García Morales. In the second week of filming, producer Elías Querejeta announced that funds from the state broadcaster RTVE might be withdrawn; production stopped after 48 days of shooting and the ending was never filmed. Erice has always expressed his disagreement with the decision and calls the film an unfinished drama."
+    source: https://www.criterion.com/current/posts/5759-el-sur-a-complete-incomplete-film
+  - heading: { ja: 長い空白と『瞳を閉じて』, en: The long gap and Close Your Eyes }
+    body:
+      ja: "2007年に、アッバス・キアロスタミとビデオの手紙を交わした『往復書簡』は、エリセの最後の2本の長編のあいだの30年あまりの、ちょうど中間にあたる。『瞳を閉じて』（2023）は、カンヌで上映された、約30年ぶりの長編。"
+      en: "Erice and Abbas Kiarostami exchanged video letters in Correspondences (2007), which falls at the exact mid-point of the more than 30-year gap between Erice’s last two features. Close Your Eyes (2023), his first feature in roughly three decades, premiered at Cannes."
+    source: https://www.sensesofcinema.com/2025/cteq/victor-erice-abbas-kiarostami-correspondences/
 films:
   - { year: 1973, title: { ja: "ミツバチのささやき", en: "The Spirit of the Beehive" }, representative: true, line: null }
   - { year: 1983, title: { ja: "エル・スール", en: "The South" }, representative: true, line: null }

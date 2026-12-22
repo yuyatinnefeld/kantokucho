@@ -14,6 +14,23 @@ genres: [scifi, action, epic]
 themes: [power, fate, youth]
 composers: [john-williams]
 studios: [fox, lucasfilm, american-zoetrope]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 学生映画から『THX 1138』へ, en: From a student film to THX 1138 }
+    body:
+      ja: "ルーカスは、南カリフォルニア大学の学生だった1967年に、15分の短編『THX 1138:4EB』を撮った。この短編を長編にしたのが『THX 1138』（1971）で、1969年にコッポラと共同で設立したアメリカン・ゾートロープの最初の作品になった。ワーナーは、この映画を嫌い、5分を削り、ゾートロープへの支援を引きあげた。"
+      en: "Lucas made the 15-minute short THX 1138:4EB in 1967 as a USC student; expanded into the feature THX 1138 (1971), it became the first film of American Zoetrope, which he co-founded with Francis Ford Coppola in 1969. Warner Bros. despised the film, cut five minutes and withdrew its support of Zoetrope."
+    source: https://www.sensesofcinema.com/2021/great-directors/lucas-george/
+  - heading: { ja: 『スター・ウォーズ』の取引とILM, en: The Star Wars deal and ILM }
+    body:
+      ja: "ルーカスは、『スター・ウォーズ』（1977）で、追加の監督料をあきらめ、かわりに商品化と続編の権利を得た。フォックスの経営陣は驚いた、とされ、予算は650万ドルだった。特殊効果の会社インダストリアル・ライト＆マジックは、1975年に、1971年設立のルーカスフィルムの子会社として作られた。"
+      en: "On Star Wars (1977) Lucas gave up an extra directing fee in exchange for the merchandising and sequel rights, a choice that flabbergasted Fox executives; Fox had put up a budget of six and a half million dollars. Industrial Light & Magic was formed in 1975 as a special-effects subsidiary of Lucasfilm, which had been incorporated in 1971."
+    source: https://www.sensesofcinema.com/2021/great-directors/lucas-george/
+  - heading: { ja: ディズニーへの売却, en: The sale to Disney }
+    body:
+      ja: "ルーカスは、のちに、マリン郡に、ルーカスフィルムの本拠となる複合施設（スカイウォーカー・ランチ）の資金を出した。2012年10月に、ルーカスフィルムを、ディズニーに40億5千万ドルで売り、新作では「クリエイティブ・コンサルタント」をつとめると発表された。ルーカスは、のちに、自分が出した案は採られず、ディズニーが独自に決めたと語っている。"
+      en: "Lucas later funded a Marin County complex, Skywalker Ranch, that became the headquarters of Lucasfilm. In October 2012 he sold Lucasfilm to Disney for $4.05 billion, with Disney announcing new films with Lucas as a ‘creative consultant’; he has since said that the ideas he pitched were not the ones Disney chose."
+    source: https://www.tcm.com/tcmdb/person/117164%7C58957/wp&lang=en
 films:
   - { year: 1971, title: { ja: "THX 1138", en: "THX 1138" }, representative: true, line: null }
   - { year: 1973, title: { ja: "アメリカン・グラフィティ", en: "American Graffiti" }, representative: true, line: null }

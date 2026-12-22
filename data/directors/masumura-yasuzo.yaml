@@ -14,6 +14,23 @@ genres: [drama]
 themes: [desire, power, body, gender, obsession]
 partial: true   # 全作品ではない
 studios: [daiei]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ローマと大映, en: Rome and Daiei }
+    body:
+      ja: "増村保造は、ローマの国立映画実験センターで学んだ、最初の日本人の映画学生で、アレッサンドロ・ブラゼッティのもとで学んだとBFIは書く。フェリーニ、ヴィスコンティ、アントニオーニに学んだ、という、よく言われる話には、研究者マイケル・レインが疑問を示している。1954年に大映へ戻り、溝口健二と市川崑の助監督をつとめた。"
+      en: "Masumura was the first Japanese film student to study at the Centro Sperimentale di Cinematografia in Rome, alongside Alessandro Blasetti, according to the BFI, which adds that film scholar Michael Raine disputes the usual claim that he studied with Fellini, Visconti or Antonioni. He returned to Daiei in 1954, working as an assistant to Mizoguchi and Kon Ichikawa."
+    source: https://www.bfi.org.uk/features/giant-japanese-cinema-rediscovered-wild-parables-yasuzo-masumura
+  - heading: { ja: 大映の時代, en: The Daiei years }
+    body:
+      ja: "1957年から1970年まで、大映だけで、45本を撮り、年に3〜4本を撮った。1971年に大映が倒産したあと、独立した。『くちづけ』（1957、英題 Kisses）は、東京を自転車で走り回って、騒ぎを探す、疎外された若者の映画で、日本の新しい波に結びつけられる。『巨人と玩具』（1958）は、テレビの内幕を描く、激しい映画といわれる。"
+      en: "From 1957 to 1970 Masumura worked exclusively for Daiei, making 45 pictures at three to four films a year, and after Daiei went bankrupt in 1971 he became an independent. Kisses (1957), about an alienated young hero riding his bike around Tokyo looking for trouble, is linked to the Japanese new wave, and Giants and Toys (1958) is called a ferocious exposé of the machinations of television."
+    source: https://www.bfi.org.uk/features/giant-japanese-cinema-rediscovered-wild-parables-yasuzo-masumura
+  - heading: { ja: 若尾文子と, en: With Ayako Wakao }
+    body:
+      ja: "若尾文子は、増村のミューズで、最も長く組んだ女優で、20本の長編に出た。『卍』（1964）は、谷崎潤一郎の1928年の小説が原作で、子どものいない主婦が、美しいモデルを愛する。『刺青』（1966）は、恋人と家出して、性の奴隷にされる娘の話。『赤い天使』（1966）は、若尾が、麻薬におぼれた医師に惹かれる戦時の看護婦を演じる。"
+      en: "Ayako Wakao was Masumura’s muse and longest-running collaborator, appearing in twenty of his features. Manji (1964), based on Tanizaki’s 1928 novel, follows a childless housewife who falls in love with a beautiful model; Irezumi (1966) follows a daughter tricked into sexual servitude after running away with her lover; and in Red Angel (1966) Wakao plays a wartime nurse who falls for a morphine-addicted doctor."
+    source: https://mubi.com/en/notebook/posts/the-beauties-and-the-beasts-of-yasuzo-masumura
 films:
   - { year: 1957, title: { ja: "くちづけ", en: "Kisses" }, representative: true, line: null }
   - { year: 1958, title: { ja: "巨人と玩具", en: "Giants and Toys" }, line: null }

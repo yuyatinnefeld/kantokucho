@@ -12,6 +12,18 @@ artistic_identities: [minimalism, absurdism, humanism]
 line_en: "Expressing love with a deadpan face, rock music and cigarettes"
 genres: [drama, comedy]
 themes: [loneliness, class, everyday-life, love, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『罪と罰』から, en: From Crime and Punishment }
+    body:
+      ja: "最初の監督作は、ドストエフスキーを現代のヘルシンキに移した『罪と罰』（1983）で、法学部を辞めた、食肉処理場で働く男が、ラスコーリニコフにあたる。『アリエル』（1988）は「労働者階級の三部作」の2本目で、ヨーロッパ各地で公開に成功した最初の作品。『マッチ工場の少女』（1990）は、コメディとは言えない、ほとんど唯一の作品とされる。"
+      en: "His directing debut was Crime and Punishment (1983), Dostoevsky reset in contemporary Helsinki, with a law-school dropout turned slaughterhouse worker as Raskolnikov. Ariel (1988) is the second film of his working-class trilogy and the first of his films to be successfully released across Europe, and The Match Factory Girl (1990) is called the only Kaurismäki film you couldn’t classify as a comedy, even at a stretch."
+    source: https://www.sensesofcinema.com/2009/great-directors/aki-kaurismaki/
+  - heading: { ja: 『枯れ葉』, en: Fallen Leaves }
+    body:
+      ja: "『枯れ葉』（2023）は、カンヌで審査員賞を受けた。カラオケバーで偶然会う、孤独なアンサとホラッパの話で、アルマ・ポウスティとユッシ・ヴァタネンが演じる。フィンランドの、第96回アカデミー賞の国際長編映画賞への出品作で、授賞式では、ポウスティが、カウリスマキの礼の言葉を読んだ。「プロレタリア三部作」の4本目とも呼ばれる。"
+      en: "Fallen Leaves (2023) won the Jury Prize at Cannes. It follows two lonely souls, Ansa and Holappa, played by Alma Pöysti and Jussi Vatanen, who meet by chance in a karaoke bar. It was Finland’s entry for Best International Feature at the 96th Academy Awards, where Pöysti read a thank-you from Kaurismäki, and it is also called the fourth entry in his proletariat trilogy."
+    source: https://mubi.com/en/fallenleaves
 films:
   - { year: 1983, title: { ja: "罪と罰", en: "Crime and Punishment" }, line: null }
   - { year: 1985, title: { ja: "カラマリ・ユニオン", en: "Calamari Union" }, line: null }

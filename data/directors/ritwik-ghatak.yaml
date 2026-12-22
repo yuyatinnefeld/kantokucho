@@ -12,6 +12,28 @@ born: 1925
 died: 1976
 line: "分断されたベンガルの痛みを、激しく撮る"
 line_en: "Fiercely filming the pain of a divided Bengal"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 分割の三部作, en: The Partition trilogy }
+    body:
+      ja: "『雲のかげ星』（Meghe Dhaka Tara、1960）、『Komal Gandhar』（1961）、『Subarnarekha』は、インド・パキスタンの分割がもたらした社会と経済の影響を描いた三部作とされる。『Subarnarekha』は、1962年に完成し、公開は1965年とされ、BFIは1963年と1965年の両方を挙げる。『雲のかげ星』は、ガトクの生前に商業的に成功した唯一の作品で、難民の家族のために、自分の未来を犠牲にする若い女性ニータの話。"
+      en: "Meghe Dhaka Tara (1960), Komal Gandhar (1961) and Subarnarekha are usually grouped as his Partition trilogy, about the socio-economic implications of Partition. Subarnarekha was completed in 1962 but released in 1965, with BFI pages giving both 1963 and 1965. Meghe Dhaka Tara, the only commercially successful film during Ghatak’s lifetime, centers on Neeta, a young woman who sacrifices her future for the sake of her refugee family."
+    source: https://www.bfi.org.uk/features/where-begin-with-ritwik-ghatak
+  - heading: { ja: 演劇と教壇と死, en: Theatre teaching and death }
+    body:
+      ja: "カルカッタで、ガトクは、共産党と、進歩的なインド人民演劇協会（IPTA）に入り、詩、短編、小説、戯曲を書き、ブレヒトを翻訳した。1966〜67年に、プネーのインド映画テレビ大学（FTII）の講師、副学長をつとめた。短い在任だった。1976年に、病気、アルコール依存、そして、レイが支持したにもかかわらず無視されたまま、50歳で亡くなった。"
+      en: "In Calcutta Ghatak joined the Communist Party and the progressive Indian People’s Theatre Association, wrote poetry, short stories, novels and plays, and translated Bertolt Brecht. He was an influential lecturer and vice principal at the Film and Television Institute of India in Pune from 1966 to 1967, a short tenure. He died in 1976, aged fifty, after struggling with illness, alcoholism and neglect despite Satyajit Ray’s championing of his work."
+    source: https://www.sensesofcinema.com/2003/great-directors/ghatak/
+  - heading: { ja: メロドラマと神話と音, en: Melodrama myth and sound }
+    body:
+      ja: "ガトクは、レイやセンとは違い、インドの神話と、演劇や映画のメロドラマの伝統、ユングの元型の概念を使った。『雲のかげ星』では、サウンドトラックが、ときに信じがたい飽和に達する。映画は、メロドラマ、神話、政治を、分割で傷ついた新しい国の、悲劇のビジョンに溶かす。レイとガトクは、互いの仕事を認めていた。"
+      en: "Unlike Ray and Sen, Ghatak drew on Indian mythology and the melodramatic traditions of the country’s theatre and cinema, as well as the Jungian concept of the archetype. In Meghe Dhaka Tara the soundtrack at times reaches an incredible saturation point, and his films fuse melodrama, myth and politics into a tragic vision of a new nation scarred by Partition. Ray and Ghatak admired each other’s work."
+    source: https://www.criterion.com/current/posts/8307-be-realistic-demand-the-impossible
+  - heading: { ja: 『Titash Ekti Nadir Naam』の修復, en: Restoring Titash Ekti Nadir Naam }
+    body:
+      ja: "『Titash Ekti Nadir Naam』（1973）は、修復のまえは、ほとんど知られていなかった。修復には、インド国立フィルム・アーカイブ、ドイツ連邦公文書館フィルム・アーカイブ、ワールド・シネマ・プロジェクトが関わり、ボローニャのL’Immagine Ritrovataの研究所で、2010年5月に完了した。カンヌ・クラシックス2010で、スコセッシが2007年に作ったワールド・シネマ財団のプログラムとして上映された。"
+      en: "Titash Ekti Nadir Naam (A River Called Titas, 1973) was virtually unknown before its revival. Its restoration involved the National Film Archive of India, the Bundesarchiv-Filmarchiv and the World Cinema Project, with work at Bologna’s L’Immagine Ritrovata laboratory completed in May 2010, and Cannes Classics 2010 listed it in a program presented by the World Cinema Foundation that Martin Scorsese established in 2007."
+    source: https://www.festival-cannes.com/en/2010/cannes-classics-2010/
 films:
   - { year: 1958, title: { ja: "非機械的", en: "Ajantrik" }, line: null }
   - { year: 1959, title: { ja: "Bari Theke Paliye", en: "Bari Theke Paliye" }, line: null }

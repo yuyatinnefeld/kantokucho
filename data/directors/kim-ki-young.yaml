@@ -13,6 +13,28 @@ line_en: "Desire and a maid's madness in a house with a staircase"
 genres: [horror, drama, thriller]
 themes: [desire, class, family, control, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 医師から映画へ, en: From medicine to film }
+    body:
+      ja: "クライテリオンによると、キム・ギヨンは、1920年ごろにソウルで生まれ、おもに平壌で育ち、高校のあと、しばらく日本に住み、ソウル大学で耳鼻咽喉科の学位を得た。MUBIは、京都で歯学を学んだと書き、資料は割れている。朝鮮戦争のとき、釜山の病院でインターンを務め、その後、ニュース映画を作り、医師の道をやめた。映画の資金は、おもに、妻の歯科医院の収入から出た。"
+      en: "Criterion says Kim Ki-young was born around 1920 in Seoul and raised mainly in Pyongyang, lived for some time in Japan after high school and then earned a degree in otolaryngology at Seoul National University, while MUBI says he studied dentistry in Kyoto. He served as an intern at a hospital in Busan during the Korean War, then made newsreels and abandoned his medical career; his films were funded largely by his wife’s successful dental practice."
+    source: https://www.criterion.com/current/posts/2993-the-housemaid-crossing-borders
+  - heading: { ja: 『下女』, en: The Housemaid }
+    body:
+      ja: "『下女』（1960）は、誘惑的で破滅的な家政婦が入りこむことで、中流家庭が崩れていく話。韓国映画の黄金期の傑作とされ、公開時は、興行的に成功したが、1997年の釜山国際映画祭での回顧上映まで、正当に評価されなかった。"
+      en: "The Housemaid (1960) is about the breakdown of a middle-class family through the presence of a seductive, destructive housemaid. Regarded as a masterpiece of Korea’s golden age, it was a box-office hit on release but was never given proper recognition until a retrospective of Kim’s work at the Pusan International Film Festival in 1997."
+    source: https://www.criterion.com/current/posts/2993-the-housemaid-crossing-borders
+  - heading: { ja: 修復とカンヌ, en: Restoration and Cannes }
+    body:
+      ja: "『下女』は、2008年に、韓国映像資料院が、フィルム・ファウンデーションのワールド・シネマ・プロジェクトと、HFRデジタル・フィルム研究所と協力して、修復した。ネガの2巻は失われ、最もよい資料は、英語字幕つきのポジのプリントだった。カンヌは、2008年に、マーティン・スコセッシのワールド・シネマ財団の修復として、カンヌ・クラシックスで上映した。"
+      en: "The Housemaid was restored in 2008 by the Korean Film Archive, in association with The Film Foundation’s World Cinema Project and the HFR-Digital Film laboratory; two reels of the negative were lost, and the best surviving material was a positive print with English subtitles. Cannes screened it in 2008 as part of its Classics sidebar, under the restorative patronage of Martin Scorsese’s World Cinema Foundation."
+    source: https://www.festival-cannes.com/en/f/hanyo/
+  - heading: { ja: 繰り返される物語と死, en: Retellings and death }
+    body:
+      ja: "キムは、同じ筋を、『火女』（1971）と『火女82』（1982）で、作りなおした。リメイクの回数は、資料によって違う。『虫女』（1972）は、ソウルで10万人を超える観客を集めた最初の映画とされる。1998年に、火事で亡くなった。ベルリンでの回顧上映に発つ、数日前だった。パク・チャヌクとポン・ジュノは、最も大きな韓国の影響として、キムを挙げているとされる。"
+      en: "Kim refurnished the plot of The Housemaid at least twice, in Woman of Fire (1971) and Woman of Fire ’82 (1982); sources differ on the number of his remakes. His 1972 hit Insect Woman was the first film to sell over 100,000 tickets in Seoul. He died in a house fire in 1998, a couple of days before he was scheduled to depart for a retrospective in Berlin, and Park Chan-wook and Bong Joon-ho are said to cite him as the greatest Korean influence on their work."
+    source: https://www.bfi.org.uk/lists/6-essential-directors-golden-age-south-korean-cinema
 films:
   - { year: 1955, title: { ja: "陽山道", en: "Yangsan Province" }, line: null }
   - { year: 1960, title: { ja: "下女", en: "The Housemaid" }, representative: true, line: null }

@@ -13,6 +13,28 @@ genres: [horror, scifi, comedy, crime, drama]
 themes: [power, obsession, human-nature, morality]
 settings: [urban, historical, dystopian, post-apocalyptic]
 artistic_identities: [expressionism, formalism, surrealism, absurdism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: スタンフォードと映画, en: Stanford and the movies }
+    body:
+      ja: "スタンフォード大学で、産業工学を学び、1947年に学位を得た。学生新聞の映画評の担当者が、町の映画館に無料で入れることに気づき、見本の評を書いて、最初の仕事を得た。技術者としては、4日で辞め、フォックスのメッセンジャーから始めた。"
+      en: "Corman attended Stanford University to study industrial engineering, completing his degree in 1947. Seeing that the movie reviewers for the student newspaper got free passes to all the theaters in town, he wrote up a few samples and landed his first gig; he quit as an engineer after four days and started as a messenger at Fox."
+    source: https://www.criterion.com/current/posts/8472-roger-corman-hectic-maddening-but-fun
+  - heading: { ja: 『リトル・ショップ・オブ・ホラーズ』とポー, en: Little Shop of Horrors and Poe }
+    body:
+      ja: "『リトル・ショップ・オブ・ホラーズ』（1960）は、約2日間で撮り、『血のバケツ』（1959）の使い残しのセットを使った。1960〜64年に、エドガー・アラン・ポーの8本を監督し、1本を除いてヴィンセント・プライスが主演した。最初が『アッシャー家の惨劇』（1960）で、最後が『ライジーアの墓』（1964）だった。"
+      en: "Little Shop of Horrors (1960) was shot in about two days on sets left over from A Bucket of Blood (1959). Between 1960 and 1964 Corman directed eight Poe-based films, in all but one starring Vincent Price, beginning with House of Usher (1960) and ending with The Tomb of Ligeia (1964)."
+    source: https://www.tcm.com/articles/963761/little-shop-of-horrors
+  - heading: { ja: 撮影所の外で, en: Outside the studios }
+    body:
+      ja: "『侵入者』（1962）は、わずか8万ドルで、スタジオの外で撮り、ウィリアム・シャトナーが主演した。1970年に、兄ジーンと、ニュー・ワールド・ピクチャーズを作り、最初のヒットは『Angels Die Hard』と『The Student Nurses』（ともに1970）だった。1983年に会社を売った。"
+      en: "Corman made The Intruder (1962) outside the studio system for a mere $80,000, starring William Shatner. He and his brother Gene founded New World Pictures in 1970, its first hits being Angels Die Hard and The Student Nurses (both 1970), and Corman sold it in 1983."
+    source: https://www.sensesofcinema.com/2013/cteq/the-intruder-2/
+  - heading: { ja: 新人を育てる, en: Giving people their break }
+    body:
+      ja: "プロデューサーとして、コッポラ、スコセッシ、ピーター・ボグダノヴィッチ、ジョナサン・デミ、モンテ・ヘルマン、ジョン・セイルズ、ジョー・ダンテ、ステファニー・ロスマンの経歴を始めさせた。スコセッシに、最初の雇われ監督の仕事、『明日に処刑を！』（1972）を、ジャック・ニコルソンに、最初の映画の役、『The Cry Baby Killer』（1958）を与えた。コーマンは1926年に生まれ、2024年に亡くなった。"
+      en: "As a producer Corman launched the careers of several filmmakers who would reshape Hollywood: Francis Ford Coppola, Martin Scorsese, Peter Bogdanovich, Jonathan Demme, Monte Hellman, John Sayles, Joe Dante and Stephanie Rothman. He gave Scorsese his first break as a director-for-hire on Boxcar Bertha (1972), and Jack Nicholson his first movie role in The Cry Baby Killer (1958). Corman lived from 1926 to 2024."
+    source: https://www.rogerebert.com/mzs/roger-cormans-greatest-legacy-was-giving-so-many-people-their-big-break
 films:
   - { year: 1955, title: { ja: "Five Guns West", en: "Five Guns West" }, line: null }
   - { year: 1955, title: { ja: "原子怪獣と裸女", en: "Day the World Ended" }, line: null }

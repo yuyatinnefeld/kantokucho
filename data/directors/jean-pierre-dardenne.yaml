@@ -13,6 +13,23 @@ themes: [labor, childhood, morality, class, guilt]
 settings: [urban]
 artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 記録映画から, en: From documentaries }
+    body:
+      ja: "ジャン＝ピエールは1951年にベルギーのアンジに生まれた。兄弟は、1974年から、社会的な映像や報告を撮りはじめ、制作の場「デリーヴ」から記録映画を作った。1970〜80年代には、セランで何本も撮り、2本目の劇映画『Je pense à vous』（1992）からは、セランが、ほぼ、虚構の世界の全部になった。"
+      en: "Jean-Pierre was born in 1951 in Engis, Belgium. From 1974 the brothers began shooting socially engaged videos and reports, and went on to produce and direct documentaries from their production workshop Dérives. They shot several documentaries in Seraing in the 1970s and 1980s, and since their second fiction feature, Je pense à vous (1992), the town has been the whole of their fictional universe."
+    source: https://www.festival-cannes.com/en/p/jean-pierre-dardenne/
+  - heading: { ja: 『ロゼッタ』と2度のパルム・ドール, en: Rosetta and two Palmes d’Or }
+    body:
+      ja: "『ロゼッタ』（1999）は、カンヌのコンペティションで、兄弟が最初にパルム・ドールを受けた作品で、エミリー・デケンヌが女優賞を、ほかの1人と分けた。2005年の『ある子供』で、2度目のパルム・ドールを受けた。リエージュの郊外が舞台。"
+      en: "Rosetta (1999) won the Palme d’Or in competition at Cannes, with Émilie Dequenne sharing the Best Actress prize. In 2005 the brothers took home a second Palme d’Or for The Child, set in the suburbs of Liège."
+    source: https://www.festival-cannes.com/en/f/rosetta/
+  - heading: { ja: その後のカンヌ, en: Cannes since }
+    body:
+      ja: "『息子のまなざし』（2002）で、オリヴィエ・グルメが男優賞を受けた。『少年と自転車』（2011）は、グランプリを受けた。『サンドラの週末』（2014）は、マリオン・コティヤールが主演して、コンペに入った。『その手に触れるまで』（2019）は、兄弟が、コンペに入る8本目になった、とカンヌの公式ページが書く。"
+      en: "Olivier Gourmet won Best Actor for The Son (2002), and The Kid with a Bike (2011) received the Grand Prix. Two Days, One Night (2014), starring Marion Cotillard, was in competition, and Young Ahmed (2019) was the eighth Dardenne feature to compete, according to the Festival de Cannes."
+    source: https://www.festival-cannes.com/en/2019/le-jeune-ahmed-young-ahmed-between-religious-fanaticism-and-everyday-teenage-life/
 films:
   - { year: 1987, title: { ja: "Falsch", en: "Falsch" }, line: null }
   - { year: 1992, title: { ja: "I'm Thinking of You", en: "I'm Thinking of You" }, line: null }

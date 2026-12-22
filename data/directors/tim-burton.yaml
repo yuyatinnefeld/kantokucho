@@ -13,6 +13,23 @@ line_en: "Making a place for misfits in black-and-white stripes"
 genres: [fantasy, horror, comedy]
 themes: [identity, loneliness, death, dream]
 composers: [danny-elfman]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ディズニーのアニメーター, en: A Disney animator }
+    body:
+      ja: "バートンは、カリフォルニア芸術大学（CalArts）で学び、同じ学科のヘンリー・セリックと友人になり、1980年代はじめに、ディズニーのアニメ部門で、一緒に働いた。自分の作風が会社と合わず、6分の白黒のストップモーション『ヴィンセント』（1982）などの個人作に逃げ場を求めた。ナレーションはヴィンセント・プライスで、詩で語る。実写の短編『フランケンウィニー』（1984）は、試写のあと、お蔵入りになり、バートンはディズニーを解雇された。"
+      en: "Burton studied at CalArts, where he befriended fellow animator Henry Selick, and the two later worked together at Walt Disney Animation Studios in the early 1980s. His style clashed with the studio, so he took refuge in side projects such as the six-minute black-and-white stop-motion Vincent (1982), narrated in verse by Vincent Price. The live-action short Frankenweenie (1984) was shelved after test screenings and Burton was sacked by Disney."
+    source: https://www.tcm.com/articles/1124893/frankenweenie
+  - heading: { ja: 『ピーウィーの大冒険』とエルフマン, en: Pee-wee and Elfman }
+    body:
+      ja: "ポール・ルーベンスが、『フランケンウィニー』を見て、バートンを『ピーウィーの大冒険』（1985）の監督に選んだ。映画は、製作費の5倍以上を稼いだ。この作品から、作曲家ダニー・エルフマンとの共作が始まり、エルフマンは、『ナイトメアー・ビフォア・クリスマス』まで、バートンの長編のほとんどの音楽を手がけた。次の長編が『ビートルジュース』（1988、1987年とする資料もある）で、次が『バットマン』（1989）。"
+      en: "Paul Reubens picked Burton to direct Pee-wee’s Big Adventure (1985) after screening Frankenweenie, and the film made more than five times its budget. It marked the start of Burton’s work with composer Danny Elfman, who scored Burton’s features up to The Nightmare Before Christmas. His next feature was Beetlejuice (1988; one filmography lists 1987), followed by Batman (1989)."
+    source: https://www.criterion.com/current/posts/9013-pee-wee-s-big-adventure-why-don-t-you-take-a-picture
+  - heading: { ja: ジョニー・デップとプライス, en: Johnny Depp and Vincent Price }
+    body:
+      ja: "『シザーハンズ』（1990）は、BFIがバートンの最も個人的な映画と呼び、デップが、手がはさみの青年を演じる。ヴィンセント・プライスが、発明家の役で、最後の映画出演をした。『エド・ウッド』（1994）は、デップがエド・ウッドを、マーティン・ランドウがベラ・ルゴシを演じ、批評は絶賛に近かったが、バートンの経歴で初めての商業的な失敗になった。"
+      en: "Edward Scissorhands (1990), which the BFI calls Burton’s most personal film, stars Johnny Depp as the outsider with scissors for hands, with Vincent Price in his final screen performance as the inventor who creates him. Ed Wood (1994), with Depp as the filmmaker and Martin Landau as Bela Lugosi, was Burton’s first commercial failure despite near-unanimous critical praise."
+    source: https://www.bfi.org.uk/lists/tim-burton-10-essential-films
 films:
   - { year: 1985, title: { ja: "ピーウィーの大冒険", en: "Pee-wee's Big Adventure" }, line: null }
   - { year: 1988, title: { ja: "ビートルジュース", en: "Beetlejuice" }, representative: true, line: null }

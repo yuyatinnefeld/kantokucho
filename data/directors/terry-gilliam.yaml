@@ -12,6 +12,23 @@ artistic_identities: [surrealism, absurdism, expressionism]
 line_en: "Throwing a dreamer into a nightmare of paperwork and pipes"
 genres: [fantasy, comedy, scifi, satire]
 themes: [dream, power, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『未来世紀ブラジル』をめぐる闘い, en: The fight over Brazil }
+    body:
+      ja: "『未来世紀ブラジル』（1985）は、アメリカの配給会社ユニバーサルと、その社長シド・シェインバーグとの、最初からの摩擦があった。スタジオは、ギリアムの142分の版を、約94分に縮め、「愛はすべてに勝つ」の結末にした。ギリアムは、シェインバーグに公開を迫る広告を、ヴァラエティに出し、ひそかな上映を行い、ロサンゼルス映画批評家協会は、アメリカで一般には未公開の映画に、最高賞を贈った。ユニバーサルは、結局、132分の折衷版を公開した。クライテリオン版には、94分の版と、この争いの記録が入っている。"
+      en: "Brazil (1985) ran into friction from the start with its American distributor Universal and its president Sid Sheinberg. The studio cut Gilliam’s 142-minute version down to about 94 minutes with a stitched-together ‘love conquers all’ ending; Gilliam took out a trade ad in Variety, arranged covert screenings, and the Los Angeles Film Critics Association gave top honors to a film never publicly shown in the US. Universal finally released a 132-minute compromise cut, and the Criterion release includes the 94-minute version and a documentary about the feud."
+    source: https://www.criterion.com/current/posts/2583-brazil-a-great-place-to-visit-wouldn-t-want-to-live-there
+  - heading: { ja: ドン・キホーテの挫折, en: The failed Don Quixote }
+    body:
+      ja: "『ロスト・イン・ラ・マンチャ』（2002）は、ギリアムが、最初にドン・キホーテに取り組んだ撮影の記録で、映画は未完に終わった。準備と、2000年の終わりの、撮影の最初の6日間を追い、嵐で機材が流され、戦闘機の騒音が重要な場面を妨げ、ドン・キホーテ役のジャン・ロシュフォールが、背中を痛め、病に倒れた。"
+      en: "Lost in La Mancha (2002) documents Gilliam’s first attempt at the Cervantes adaptation, which ended up uncompleted. It covers pre-production and the first six days of shooting in late 2000: a severe storm washed away equipment, jet fighters interrupted the pivotal Inquisition scene, and Jean Rochefort, who played Quixote, suffered a damaging back injury and fell ill."
+    source: https://www.bfi.org.uk/features/don-quixote-cinema
+  - heading: { ja: カンヌの閉幕作品, en: The Cannes closing film }
+    body:
+      ja: "『テリー・ギリアムのドン・キホーテ』（2018）は、ようやく完成し、カンヌの閉幕作品になった。アダム・ドライバーとジョナサン・プライスが出て、脚本はトニー・グリソーニとの共作。批評は、映画祭が始まる週まで、法的な争いが続いたと書く。"
+      en: "The Man Who Killed Don Quixote (2018) was finally finished and closed the Cannes festival. It stars Adam Driver and Jonathan Pryce, Gilliam co-wrote the script with Tony Grisoni, and one review notes it was the subject of legal wrangling until the week the festival began."
+    source: https://www.festival-cannes.com/en/2018/the-man-who-killed-don-quixote-terry-gilliam-s-fantasy-crusade/
 films:
   - { year: 1975, title: { ja: "モンティ・パイソン・アンド・ホーリー・グレイル", en: "Monty Python and the Holy Grail" }, co_directors: ["Terry Jones"], line: null }
   - { year: 1977, title: { ja: "ジャバーウォッキー", en: "Jabberwocky" }, line: null }

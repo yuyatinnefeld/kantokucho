@@ -14,6 +14,28 @@ settings: [urban, rural]
 artistic_identities: [existentialism, formalism, humanism]
 composers: [gustavo-santaolalla]
 studios: [searchlight]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ラジオから映画へ, en: From radio to film }
+    body:
+      ja: "メキシコで、いちばん聴かれていたラジオ局WFMの司会者をつとめ、テレビサのテレビ制作者を経て、いくつものメキシコ映画の音楽を作った。自分のCM制作会社ゼタ・フィルムも作った。"
+      en: "He became a radio host at Mexico’s top-rated station WFM, worked as a TV producer for Televisa, composed the scores of a number of Mexican films and founded his own commercial production company, Zeta Film."
+    source: https://www.festival-cannes.com/en/p/alejandro-gonzalez-inarritu/
+  - heading: { ja: 『アモーレス・ペロス』と『バベル』, en: Amores perros and Babel }
+    body:
+      ja: "『アモーレス・ペロス』（2000）は、カンヌの批評家週間で初めて上映され、批評家週間のグランプリを受けた。『バベル』（2006）は、カンヌで監督賞を受け、アカデミー賞に7部門でノミネートされた。イニャリトゥは、これで、アカデミー監督賞の候補になった、最初のメキシコ人の監督になった。"
+      en: "Amores perros (2000) was unveiled during the Cannes Critics’ Week and took home its Grand Prix. Babel won Best Director at Cannes in 2006 and garnered seven Oscar nominations; it was the first film to get Iñárritu nominated for Best Director, making him the first Mexican director nominated in that category."
+    source: https://www.festival-cannes.com/en/2025/2000-amores-perros-loves-a-bitch-inarritu-and-bernals-breakthrough-film/
+  - heading: { ja: 『バードマン』と『レヴェナント』, en: Birdman and The Revenant }
+    body:
+      ja: "『バードマン』（2014）は、1本の長いショットに見えるよう、ブロードウェイで30日間、ステディカムで撮った。カンヌの公式は、映画史でいちばん長い「偽の」1ショットと書く。第87回のアカデミー賞で、作品賞、監督賞、オリジナル脚本賞を受けた。翌年の『レヴェナント』で、2年続けて監督賞を受けた。撮影のルベツキも、『ゼロ・グラビティ』『バードマン』『レヴェナント』で、3年続けてオスカーを受けた。"
+      en: "For Birdman, Iñárritu spent 30 days on Broadway with a Steadicam to create the illusion of one continuous shot, which the Festival de Cannes says holds the record for the longest ‘fake’ single take in cinema. It won Best Picture, Director and Original Screenplay at the 87th Academy Awards, and the following year The Revenant won him his second consecutive Best Director Oscar; Lubezki won consecutive Oscars for Gravity, Birdman and The Revenant."
+    source: https://pstlala.oscars.org/interview/alejandro-gonzalez-inarritu/
+  - heading: { ja: 『カルネ・イ・アレーナ』と『バルド』, en: Carne y Arena and Bardo }
+    body:
+      ja: "2017年のカンヌで、VR作品『カルネ・イ・アレーナ』が、公式選出に入った、最初のVR作品になった。イニャリトゥは、特別アカデミー賞を、2018年に、理事会から受けた。『バルド』（2022）は、2000年の『アモーレス・ペロス』のあと、初めてメキシコで撮った作品。"
+      en: "Carne y Arena previewed at the 2017 Cannes Film Festival as the first VR project ever included in the Official Selection, and earned Iñárritu a special Oscar presented by the Board of Governors in 2018. Bardo (2022) was his first film shot in Mexico since Amores perros (2000)."
+    source: https://www.sensesofcinema.com/2018/feature-articles/virtually-present-physically-invisible-virtual-reality-immersion-and-emersion-in-alejandro-gonzalez-inarritus-carne-y-arena/
 films:
   - { year: 2000, title: { ja: "アモーレス・ペロス", en: "Amores perros" }, representative: true, line: null }
   - { year: 2003, title: { ja: "21グラム", en: "21 Grams" }, line: null }

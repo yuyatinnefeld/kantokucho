@@ -14,6 +14,28 @@ settings: [urban, rural]
 artistic_identities: [social-critical, surrealism]
 composers: [michael-abels]
 studios: [universal, blumhouse]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: コメディから, en: From comedy }
+    body:
+      ja: "ピールは、コメディの二人組「キー＆ピール」の片方で、2012〜15年のスケッチ番組で、人種、ポップカルチャー、アメリカの政治を取り上げて、名を知られた。"
+      en: "Peele is one half of the comedy double act Key & Peele, and made his name with the sketch show (2012–15), which tackled race, pop culture and American politics."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/jordan-peele-us-i-knew-i-was-gonna-forge-new-ground-pantheon-doppelganger-tales
+  - heading: { ja: 『ゲット・アウト』, en: Get Out }
+    body:
+      ja: "『ゲット・アウト』（2017）は、白人のリベラルの善意の人たちを風刺したホラーで、スケッチ・コメディの経験から生まれた。「沈んだ場所」は、魔法ではなく、犠牲者の心の操作で、ミッシー・アーミテージの部屋での、催眠の場面にあたる。脚本の注釈は、この場面が、母の死のトラウマに根ざすと書く。製作にはジェイソン・ブルームが加わっている。"
+      en: "Get Out (2017) is a horror satire aimed at white liberal do-gooders, and grew out of Peele’s sketch-comedy background. The ‘sunken place’ is a manipulation of the victim’s own psyche rather than a magic spell, in a hypnosis scene in Missy Armitage’s office, and the screenplay notes say it draws on the trauma surrounding the death of his mom. Jason Blum is among its producers."
+    source: https://www.filmcomment.com/excerpt-get-out-the-complete-annotated-screenplay-jordan-peele/
+  - heading: { ja: 脚本賞, en: The screenplay Oscar }
+    body:
+      ja: "『ゲット・アウト』は、2018年の第90回アカデミー賞で、オリジナル脚本賞を受けた。ピールは、この賞を受けた、最初のアフリカ系アメリカ人になった。50年前に、『招かれざる客』のウィリアム・ローズが受けたのと、同じ部門だった。"
+      en: "Get Out won Best Original Screenplay at the 90th Academy Awards in 2018, and Peele became the first African American to win that award, in the same category William Rose won for Guess Who’s Coming to Dinner fifty years earlier."
+    source: https://www.bfi.org.uk/news/oscars-2018-winners-full
+  - heading: { ja: 『アス』と『NOPE』, en: Us and Nope }
+    body:
+      ja: "『アス』（2019）は、黒人の家族が、自分たちの家が安全でないことに気づく、クローンの4人組の話。『NOPE／ノープ』（2022）は、カリフォルニアの孤立した町で、住民が謎の異常な出来事を目にする話。ピールの会社モンキーポーは、スパイク・リーの『ブラック・クランズマン』（2018）を製作した。"
+      en: "Us (2019) shows a Black family realizing they are not safe in their own home when a quartet of clones attempts to take their lives, and Nope (2022) follows residents of a lonely, isolated town in rural California who witness a mysterious and abnormal event. Peele’s company Monkeypaw produced Spike Lee’s BlacKkKlansman (2018)."
+    source: https://mubi.com/en/notebook/posts/the-horse-in-motion-jordan-peele-s-nope
 films:
   - { year: 2017, title: { ja: "ゲット・アウト", en: "Get Out" }, representative: true, line: null }
   - { year: 2019, title: { ja: "アス", en: "Us" }, representative: true, line: null }

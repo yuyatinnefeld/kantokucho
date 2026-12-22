@@ -14,6 +14,23 @@ settings: [urban, coastal]
 artistic_identities: [poetic, humanism, social-critical]
 composers: [nicholas-britell]
 studios: [plan-b, annapurna, a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『メディスン・フォー・メランコリー』, en: Medicine for Melancholy }
+    body:
+      ja: "ジェンキンスは、フロリダ州立大学を出て、ロサンゼルスに移り、オプラ・ウィンフリーのハーポ・フィルムズで働いた。最初の長編『メディスン・フォー・メランコリー』（2008）は、デジタルビデオで、15日間、1万5千ドルの予算で撮り、アメリカでの限定公開は、2009年1月30日だった。インディペンデント・スピリット賞を受けた。"
+      en: "Jenkins graduated from Florida State University, moved to Los Angeles and worked at Oprah Winfrey’s Harpo Films. His first feature, Medicine for Melancholy (2008), was shot on digital video in fifteen days on a budget of fifteen thousand dollars, and had its US limited release on 30 January 2009; it picked up an Independent Spirit Award."
+    source: https://www.criterion.com/current/posts/8179-medicine-for-melancholy-love-in-a-hopeless-place
+  - heading: { ja: 『ムーンライト』, en: Moonlight }
+    body:
+      ja: "『ムーンライト』（2016）は、劇作家タレル・アルヴィン・マクレイニーの戯曲が原作で、主人公シャロンを、3つの時代で追う。ジェンキンスとマクレイニーは、映画の舞台になった、マイアミの同じ地域で育った。予算は500万ドルで、数週間で、予算の倍を稼ぎ、A24が販売を担った。ジェンキンスは、この映画で、アカデミーの脚色賞を受けた。"
+      en: "Moonlight (2016) adapts Tarell Alvin McCraney’s play In Moonlight Black Boys Look Blue, following Chiron across three time periods; Jenkins and McCraney grew up in the same part of Miami where the film is set. Its budget was $5 million and it doubled that within weeks, with A24 as its sales company. Jenkins won the Oscar for Best Adapted Screenplay for it."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/moonlight-barry-jenkins-2017-miami-oscar-winner
+  - heading: { ja: 『ビール・ストリート』から大作へ, en: From Beale Street to a blockbuster }
+    body:
+      ja: "『ビール・ストリートの恋人たち』（2018）は、ジェームズ・ボールドウィンの小説の映画化。ドラマの『The Underground Railroad』（2021）は、コルソン・ホワイトヘッドの小説が原作の、10話の限定シリーズで、撮影はジェームズ・ラクストン、音楽はニコラス・ブリテル。『ムファサ：ライオン・キング』（2024）は、ジェンキンスの初の大作で、4本目の長編。"
+      en: "If Beale Street Could Talk (2018) adapts James Baldwin’s novel. The Underground Railroad (2021) is a 10-episode limited series based on Colson Whitehead’s novel, shot by James Laxton and scored by Nicholas Britell, and Mufasa: The Lion King (2024) is Jenkins’s first blockbuster and his fourth feature."
+    source: https://www.criterion.com/current/posts/7390-barry-jenkins-s-the-underground-railroad
 films:
   - { year: 2008, title: { ja: "Medicine for Melancholy", en: "Medicine for Melancholy" }, representative: true, line: null }
   - { year: 2016, title: { ja: "ムーンライト", en: "Moonlight" }, representative: true, line: null }

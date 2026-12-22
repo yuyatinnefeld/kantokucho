@@ -298,10 +298,12 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 .home-art { width: min(100%, 640px); aspect-ratio: 1103 / 1001; margin: -72px auto -172px; position: relative; pointer-events: none; transform: translateX(-3%); background: var(--edge-ink); opacity: .8; -webkit-mask: url("../assets/home-art.svg") center / contain no-repeat; mask: url("../assets/home-art.svg") center / contain no-repeat; }
 body > .top, header.top { position: relative; z-index: 5; }
 :root[data-nav="open"] .home-art { opacity: .16; }
+@media (min-width: 701px) { .home-art { width: min(100%, 560px); margin-top: -64px; margin-bottom: -150px; transform: translate(-3%, -28px); } } /* パソコン：絵を、少しだけ小さく */
 @media (max-width: 700px) { .home-art { width: min(96vw, 420px); margin-top: -56px; margin-bottom: -128px; } }
 .home-first h1 { position: relative; z-index: 1; margin: 0 0 24px; text-align: center; }
 @media (max-width: 700px) { html[lang="en"] .home-first h1 { font-size: clamp(20px, 6.6vw, 30px); white-space: nowrap; } } /* スマホでも英語のタイトルを1行に */
 .home-lead { margin: 0 0 40px; text-align: center; font-family: var(--serif); font-size: 15px; line-height: 2.2; color: var(--sub); }
+@media (min-width: 701px) { .home-lead { margin-bottom: 22px; } } /* パソコン：検索の欄と、その下を、少しだけ上へ */
 .home-first .find { max-width: 480px; margin: 0 auto; }
 .home-first .cchips { justify-content: center; padding-top: 16px; }
 .cchips[hidden] { display: none; }
@@ -322,6 +324,7 @@ body > .top, header.top { position: relative; z-index: 5; }
 .filter-count { margin-left: 6px; color: var(--accent); font-size: 12px; }
 .facet-group + .facet-group { margin-top: 8px; }
 .home-rest > .meet { margin-top: 0; }
+@media (min-width: 701px) { .home-rest > .meet.quote { margin-top: -14px; } } /* パソコン：台詞の欄を、少しだけ上へ */
 .cchips { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 0 12px; }
 .cchip { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); font: inherit; font-size: 14px; color: var(--ink); cursor: pointer; }
 .cchip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
@@ -573,8 +576,8 @@ button.kan[data-s="want"] .kan-want, button.kan[data-s="seen"] .kan-seen { displ
 .meet[hidden], .meet [hidden] { display: none; }
 .meet-label { margin: 0; font-size: 13px; font-weight: 500; letter-spacing: .14em; color: var(--accent); }
 .meet-line { display: flex; align-items: center; justify-content: center; min-height: 3.2em; margin: 24px 0; font-family: var(--serif); font-size: clamp(20px, 4vw, 30px); line-height: 1.9; }
-.meet-answer { max-width: 520px; margin: 0 auto 24px; padding: 18px 12px; border-block: 1px solid var(--line); }
-.meet-answer b { display: block; font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.meet-answer { max-width: 520px; margin: 0 auto 24px; padding: 6px 12px 18px; }
+.meet-answer b { display: block; font-family: var(--serif); font-size: 20px; font-weight: 600; }
 .meet-answer span { font-size: 13px; color: var(--sub); }
 .meet-act { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .meet-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border: 1px solid var(--line); border-radius: 999px; background: var(--field); color: var(--ink); font: 500 14px var(--sans); cursor: pointer; }
@@ -673,7 +676,7 @@ article.about h3 { font-size: 14px; }
 .about-start { margin-top: 32px; }
 /* 台詞で当てる：原語の台詞とヒント */
 .quote-hint p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
-.quote-hint:not(:empty) { margin-bottom: 16px; }
+.quote-hint:not(:empty) { margin-bottom: 8px; }
 
 /* 系譜の図と同い年の監督で使う色。--gen-0 が本人 */
 :root { --gen-0: var(--accent-fill); --gen-1: #C4621A; --gen-2: #94700F; --gen-3: #2F7A66; --gen-4: #2E6FB7; --gen-5: #6A4C93; --gen-6: #8C4A6B; }
@@ -729,7 +732,7 @@ a.prow:hover { background: var(--hover); color: var(--ink); }
 /* 台詞で当てる：枠をなくして上下の細い線だけ。台詞の両わきに小さな灰色の引用符 */
 .meet.quote { padding: 24px 20px; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; }
 .quote .meet-label { letter-spacing: .2em; }
-.quote .meet-line { margin: 12px 0 16px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
+.quote .meet-line { margin: 12px 0 10px; min-height: 0; font-size: clamp(19px, 3.6vw, 26px); }
 .quote .meet-line::before, .quote .meet-line::after { flex: none; margin: 0 8px; transform: translateY(6px); font-family: Georgia, serif; font-size: 24px; line-height: 0; color: var(--muted); opacity: .35; }
 .quote .meet-line::before { content: "\201C"; }
 .quote .meet-line::after { content: "\201D"; }

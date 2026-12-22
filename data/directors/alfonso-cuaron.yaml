@@ -13,6 +13,28 @@ died: null
 line: "長回しで、宇宙も台所も同じ重さで撮る"
 line_en: "Filming outer space and a kitchen with the same weight, in long takes"
 studios: [netflix]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画学校と脚本の候補, en: Film school and screenplay nominations }
+    body:
+      ja: "1979年に、メキシコの映画学校CUEC（映画研究のための大学センター）に入り、1983年に離れた。『天国の口、終りの楽園。』（2001）は、アカデミー賞のオリジナル脚本賞に、『トゥモロー・ワールド』（2006）は、脚色賞と編集賞に、ノミネートされた。"
+      en: "Cuarón enrolled at the Centro Universitario de Estudios Cinematográficos (CUEC) in 1979 and left in 1983. Y tu mamá también (2001) earned him an Academy Award nomination for Original Screenplay, and Children of Men (2006) nominations for Adapted Screenplay and Film Editing."
+    source: https://pstlala.oscars.org/interview/alfonso-cuaron/
+  - heading: { ja: 『トゥモロー・ワールド』の長回し, en: The long takes of Children of Men }
+    body:
+      ja: "クアロンと撮影のエマニュエル・ルベツキは、『トゥモロー・ワールド』を、長い1ショットの場面を軸に作った。車の待ち伏せの場面は、屋根に開けた穴からカメラの装置を出し、乗員は車の前後に固定した台の上で働いた。ASCは6分、BFIは4分の途切れないショットと書き、長さは食い違う。ルベツキは、この映画で、ASC賞とアカデミー賞のノミネートを受けた。"
+      en: "Cuarón and cinematographer Emmanuel Lubezki built Children of Men around long single-shot sequences. The car ambush was filmed with a camera rig protruding through a hole cut in the roof while crew worked on platforms bolted to the vehicle’s front and rear; the ASC calls it an uninterrupted six-minute shot, while the BFI puts it at four minutes. Lubezki earned an ASC Award and an Oscar nomination for the film."
+    source: https://theasc.com/article/children-of-men-humanitys-last-hope/
+  - heading: { ja: 『ゼロ・グラビティ』, en: Gravity }
+    body:
+      ja: "『ゼロ・グラビティ』（2013）で、クアロンは、アカデミー監督賞を受け、メキシコ人の監督として初めてだった。編集賞も受け、映画は、7部門を受けて、その夜の最多になった。"
+      en: "Cuarón won the Academy Award for Best Director for Gravity (2013), the first Mexican director to do so. The film also took Film Editing, and its seven statuettes made it the night’s biggest winner."
+    source: https://www.bfi.org.uk/news/oscars-2014-winners-full
+  - heading: { ja: 『ROMA／ローマ』, en: Roma }
+    body:
+      ja: "『ROMA／ローマ』（2018）は、1970年代はじめのメキシコ市のローマ地区での、自分の子ども時代をもとにした、半ば自伝的な映画で、家族の世話をした家政婦、子守への敬意でもある。ヴェネツィア国際映画祭で、金獅子賞を受けた。アカデミー賞に10部門でノミネートされ、3部門を受けた。"
+      en: "Roma (2018) is a semi-autobiographical look at Cuarón’s childhood in the Roma neighborhood of Mexico City in the early 1970s, a tribute to the maid and nanny who cared for his family. It won the Golden Lion at the Venice Film Festival, was nominated for 10 Oscars and won three."
+    source: https://www.oscars.org/sites/oscars/files/91st-factsheet.pdf
 films:
   - { year: 1991, title: { ja: "最も危険な愛し方", en: "Sólo con tu pareja" }, line: null }
   - { year: 1995, title: { ja: "リトル・プリンセス", en: "A Little Princess" }, line: null }

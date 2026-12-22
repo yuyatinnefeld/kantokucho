@@ -15,6 +15,23 @@ artistic_identities: [formalism, existentialism]
 partial: true   # 全作品ではない
 composers: [hans-zimmer, vangelis]
 studios: [fox, dreamworks]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 美術学校からCMへ, en: From art school to commercials }
+    body:
+      ja: "西ハートプールの美術学校から、ロイヤル・カレッジ・オブ・アートへ進み、BBCに入って、デザイナーとして、のちに監督として働いた。在学中の1962年に撮った16ミリの白黒の短編『Boy and Bicycle』（公開は1965年）が、最初の映画で、少年がハートプールを歩く、1960年代はじめの北東部への、叙情的で、個人的な映画だった。CMは、本人の数で、約2,500本撮った。"
+      en: "Scott went from West Hartlepool Art School to the Royal College of Art and then to the BBC, where he worked as a designer and later director. His first film, the 16mm black-and-white short Boy and Bicycle (shot in 1962 while he studied photography, dated 1965), follows a schoolboy around Hartlepool and is a lyrical, personal evocation of the early-sixties North East. By his own count he shot 2,500 commercials."
+    source: https://www.bfi.org.uk/features/where-begin-with-ridley-scott
+  - heading: { ja: 『エイリアン』と『ブレードランナー』, en: Alien and Blade Runner }
+    body:
+      ja: "最初の長編は、1977年の『デュエリスト／決闘者』。2作目の『エイリアン』（1979）は、脚本家ダン・オバノンとロナルド・シュセットが「宇宙のジョーズ」として売りこんだ企画だった。『ブレードランナー』（1982）は、フィリップ・K・ディックの『アンドロイドは電気羊の夢を見るか？』が原作で、その前に、スコットは、ほぼ1年を、頓挫した『DUNE』の脚色に使っていた。"
+      en: "His debut feature was The Duellists (1977), and his second, Alien (1979), was famously pitched by writers Dan O’Bannon and Ronald Shusett as ‘Jaws in space’. Blade Runner (1982), inspired by Philip K. Dick’s novel Do Androids Dream of Electric Sheep?, came after Scott spent almost a year on an ill-fated adaptation of Frank Herbert’s Dune."
+    source: https://www.bfi.org.uk/features/where-begin-with-ridley-scott
+  - heading: { ja: ディレクターズ・カットと『グラディエーター』, en: Director’s cuts and Gladiator }
+    body:
+      ja: "スコットは、『ブレードランナー ファイナル・カット』を、決定版として出した。BFIは、スコットのディレクターズ・カットのいくつかは、劇場版より優れていると書く。『テルマ＆ルイーズ』『グラディエーター』『ブラックホーク・ダウン』で、監督賞に3度ノミネートされた（計4度とも）。『グラディエーター』（2000）は、12部門でノミネートされ、作品賞を含む5部門を受け、スコットの唯一の作品賞になった。『ナポレオン』は、2023年11月22日に劇場公開された。"
+      en: "Scott released Blade Runner: The Final Cut as a ‘definitive version’, and the BFI notes that several of his director’s cuts can be counted as superior to the theatrical versions. He was nominated for the Oscar for directing Thelma & Louise, Gladiator and Black Hawk Down. Gladiator (2000) received 12 nominations and won five, including Best Picture, his only Best Picture win. Napoleon was released in theaters on 22 November 2023."
+    source: https://newsletter.oscars.org/news/post/everything-to-know-about-napoleon-ridley-scott
 films:
   - { year: 1977, title: { ja: "デュエリスト/決闘者", en: "The Duellists" }, line: null }
   - { year: 1979, title: { ja: "エイリアン", en: "Alien" }, representative: true, line: null }

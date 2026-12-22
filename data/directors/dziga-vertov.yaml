@@ -14,6 +14,23 @@ forms: [documentary, silent]
 genres: [social]
 themes: [labor, time, cinema, surveillance]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: キノ・グラースとキノ・プラウダ, en: Kino-Eye and Kino-Pravda }
+    body:
+      ja: "ヴェルトフは、1919年に、エリザヴェータ・スヴィロヴァらと、「キノキ」を作り、1922年には、内戦から戻ったミハイル・カウフマンが加わった。カメラ（キノ・グラース、映画の目）が、人間の目に勝る、というのが、その主張だった。1922〜25年に、23本のニュース映画『キノ・プラウダ』を作った。「プラウダ」は、真実と、党の新聞の題を、ともに指す。生まれた名前は、資料によって、ダヴィド・アベレヴィチ・カウフマンとも、デニス・アブラモヴィチ・カウフマンとも書かれる。"
+      en: "Vertov formed the Kinoks in 1919 with Elizaveta Svilova and others, and in 1922 they were joined by Mikhail Kaufman, just returned from the civil war; their doctrine held the primacy of the camera, the Kino-Eye, over the human eye. Between 1922 and 1925 he directed 23 newsreels called Kino-Pravda, ‘pravda’ meaning both truth and the title of the party newspaper. His birth name is given as David Abelevich Kaufman by the BFI and MoMA, and as Denis Abramovich Kaufman by Senses of Cinema and TCM."
+    source: https://www.sensesofcinema.com/2003/great-directors/vertov/
+  - heading: { ja: 『カメラを持った男』, en: Man with a Movie Camera }
+    body:
+      ja: "『カメラを持った男』（1929）は、字幕も俳優もない、物語のない都市の肖像。ヴェルトフ、編集者の妻スヴィロヴァ、撮影の弟カウフマンの「キノ・グラースの3人委員会」が、3人とも、作者としてクレジットされるべきだとされる。スヴィロヴァは、約1,775のショットの編集を監督した。中央の機関が企画を拒んだので、ウクライナのVUFKU撮影所の招きで作った。"
+      en: "Man with a Movie Camera (1929) is a narrative-free portrait of city life with no intertitles or actors. The Kino-Eye Council of Three was Vertov, his editor wife Elizaveta Svilova and his camera operator brother Mikhail Kaufman, and all three deserve authorship credit; Svilova supervised the editing from about 1,775 separate shots, and Vertov made the film on an invitation from the Ukrainian studio VUFKU, the central authorities having refused to back the project."
+    source: https://www.bfi.org.uk/film/cacbb2df-be18-5e59-b5c3-f0eb9ea3a90d/man-with-a-movie-camera
+  - heading: { ja: 音と体制, en: Sound and the regime }
+    body:
+      ja: "『熱狂』（1930年とも1931年とも1933年とも）は、屋外で、未知の録音を試みた作品で、公開時は、嘲笑と無理解で迎えられたとも、チャップリンが、その年の最高の映画と呼んだとも、書かれる。『レーニンについての三つの歌』（1934）は、レーニンの没後10周年のために作られた。ソ連の革命でのスターリンの役割を強調していない、とされ、のちに映像が加えられたという。"
+      en: "Enthusiasm (dated 1930, 1931 or 1933) pioneered untested sound recording in the field, and is variously described as received with derision and incomprehension or as called the best film of the year by Charlie Chaplin. Three Songs About Lenin (1934) was made for the tenth anniversary of Lenin’s death; it is said to have failed to emphasize Stalin’s role in the Revolution, with the proper footage subsequently added."
+    source: https://www.sensesofcinema.com/2006/feature-articles/dziga-vertov-enthusiasm/
 films:
   - { year: 1924, title: { ja: "キノ・グラース", en: "Kino-Eye" }, line: null }
   - { year: 1926, title: { ja: "世界の六分の一", en: "A Sixth Part of the World" }, line: null }

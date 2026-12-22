@@ -13,6 +13,23 @@ themes: [body, obsession, death, paranoia, desire]
 settings: [urban]
 artistic_identities: [expressionism, existentialism, surrealism]
 composers: [clint-mansell]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『π』, en: Pi }
+    body:
+      ja: "『π』（1998年、BFIは1997年）は、アロノフスキーが29歳で撮り、サンダンス映画祭で監督賞を受けた。予算は、ごく少なかった。"
+      en: "Pi (1998; the BFI dates it 1997) was made when Aronofsky was 29, and won him the directing prize at Sundance; it was made on a tiny budget."
+    source: https://www.rogerebert.com/reviews/pi-1998
+  - heading: { ja: 『レクイエム・フォー・ドリーム』とマンセル, en: Requiem for a Dream and Clint Mansell }
+    body:
+      ja: "『レクイエム・フォー・ドリーム』（2000）は、ヒューバート・セルビー・Jr.の小説をもとに、セルビーとアロノフスキーが脚本を書いた。音楽は、クリント・マンセルで、演奏はクロノス・カルテット。マンセルは、『π』（1998）で映画音楽を始め、その後のアロノフスキーの全作品を手がけているとされる。"
+      en: "Requiem for a Dream (2000) was written by Hubert Selby Jr. and Aronofsky from Selby’s novel. The score is by Clint Mansell, performed by the Kronos Quartet. Mansell’s film debut came with Pi (1998), and one interview notes that he has since scored all of Aronofsky’s subsequent films."
+    source: https://www.criterion.com/current/posts/4047-method-scoring-an-interview-with-clint-mansell
+  - heading: { ja: ヴェネツィアの金獅子賞, en: The Golden Lion }
+    body:
+      ja: "『レスラー』（2008）は、ヴェネツィア国際映画祭で、ヴィム・ヴェンダースが審査員長の審査員団から、金獅子賞を受けた。2010年には、『ブラック・スワン』が、同じ映画祭の開幕作品になった。"
+      en: "The Wrestler (2008) was awarded the Golden Lion at the Venice Film Festival by a jury chaired by Wim Wenders. In 2010 the festival opened with Aronofsky’s Black Swan."
+    source: https://www.labiennale.org/en/history-venice-film-festival
 films:
   - { year: 1998, title: { ja: "π", en: "Pi" }, line: null }
   - { year: 2000, title: { ja: "レクイエム・フォー・ドリーム", en: "Requiem for a Dream" }, representative: true, line: null }

@@ -14,6 +14,23 @@ genres: [fantasy, epic, horror]
 themes: [honor, death, fate, power, love]
 composers: [howard-shore]
 studios: [warner, new-line, miramax]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『バッド・テイスト』, en: Bad Taste }
+    body:
+      ja: "『バッド・テイスト』（1987年。TCMは1988年）は、約4年間、週末に撮った。ニュージーランド映画委員会が、撮影の完了と仕上げに、約25万ドルを出した。のちにカンヌのマーケットで上映され、海外の配給の契約を得た。"
+      en: "Bad Taste (1987; TCM lists 1988), Jackson’s debut, was shot over roughly four years of weekends, and the New Zealand Film Commission provided roughly $250,000 to complete principal photography and fund post-production. It later screened at the Cannes market and gained an international distribution deal."
+    source: https://www.bfi.org.uk/film/ef9eb4d1-2a47-5344-93fa-19c7ef6212f1/bad-taste
+  - heading: { ja: 『乙女の祈り』とウェタ, en: Heavenly Creatures and Weta }
+    body:
+      ja: "『ブレインデッド』（1992）は、スティーヴン・シンクレア、フラン・ウォルシュとの共同脚本。『乙女の祈り』（1994）は、ウォルシュと書き、実際のパーカー＝ヒューム事件が題材で、アカデミー脚本賞にノミネートされた。この映画に必要だったデジタル効果を扱うために、ウェタが作られ、のちにウェタ・デジタルと、小道具のウェタ・ワークショップは、世界で最も評価される会社になった。"
+      en: "Braindead (1992) was co-written with Stephen Sinclair and Fran Walsh. Heavenly Creatures (1994), co-written with Walsh and based on the real Parker-Hulme case, was nominated for a Best Screenplay Academy Award, and Weta was formed to handle its digital effects; Weta Digital later became one of the most respected effects companies in the world, and the Weta Workshop prop house became highly successful."
+    source: https://www.sensesofcinema.com/2008/great-directors/peter-jackson/
+  - heading: { ja: 『ロード・オブ・ザ・リング』, en: The Lord of the Rings }
+    body:
+      ja: "3本は、同時に撮られた。ニュー・ライン・シネマが、1作目の興行の前に、続編の資金も出すと決めたからで、映画史で初めてとする資料もある。2001年から2003年まで、毎年12月に公開された。『王の帰還』（2003）は、2004年の第76回アカデミー賞で、ノミネートされた11部門すべてを受けた。ジャクソンは、監督賞を受け、監督、共同脚本、製作で、3つのオスカーを受けた。3部作では、30部門にノミネートされ、17部門を受けた。"
+      en: "The three films were shot together because New Line Cinema agreed to fund the sequels before the first film’s box office was known, described by some sources as a first in film history, and were released in consecutive Decembers from 2001 through 2003. The Return of the King (2003) won all 11 awards it was nominated for at the 76th Academy Awards in 2004, and Jackson won Best Director and took home three Oscars as director, co-writer and producer. Across the trilogy the films earned 30 Oscar nominations and won 17."
+    source: https://www.oscars.org/oscars/ceremonies/2004/memorable-moments
 films:
   - { year: 1987, title: { ja: "バッド・テイスト", en: "Bad Taste" }, line: null }
   - { year: 1989, title: { ja: "ミート・ザ・フィーブルズ/怒りのヒポポタマス", en: "Meet the Feebles" }, line: null }
