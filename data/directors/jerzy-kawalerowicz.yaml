@@ -12,6 +12,18 @@ genres: [drama, history]
 themes: [religion, power, desire, fate]
 settings: [historical, rural]
 artistic_identities: [formalism, existentialism, social-critical]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと助監督", en: "Early life and assistant work" }
+    body:
+      ja: "1922年1月19日、ポーランド東部のグヴォズジェツ（現ウクライナのフヴィズデツ）で生まれた。ウクライナ人とユダヤ人が多い町で暮らす、数少ないポーランド人の一人で、父方はアルメニアの出で、姓はカヴァラリャンだった。ワンダ・ヤクボフスカらの助監督を務め、1951年の『Gromada』で初監督した（作品の年は資料で1952年とも）。"
+      en: "He was born on 19 January 1922 in Gwoździec (now Hvizdets, Ukraine), one of the few Poles in an ethnically mixed Ukrainian and Jewish town; his father’s family originated from Armenia, with the surname Kavalarian. After working as an assistant director, including for Wanda Jakubowska, he made his directorial debut with The Village Mill (Gromada) in 1951 (some sources say 1952)."
+    source: https://en.wikipedia.org/wiki/Jerzy_Kawalerowicz
+  - heading: { ja: "映画制作集団KADR", en: "The KADR production unit" }
+    body:
+      ja: "1955年に、ポーランドの名高い映画制作集団KADRの責任者に任じられた。共産党の政権が求めるプロパガンダ映画を作ることには、一貫して抵抗した。"
+      en: "In 1955 he was appointed head of the prestigious KADR production unit. He always resisted pressures from the communist administration to produce propaganda films."
+    source: https://en.wikipedia.org/wiki/Jerzy_Kawalerowicz
 films:
   - { year: 1952, title: { ja: "The village mill", en: "The village mill" }, line: null }   # Q9276527
   - { year: 1954, title: { ja: "Celuloza", en: "Celuloza" }, line: null }   # Q3814626

@@ -12,6 +12,18 @@ genres: [drama, history]
 themes: [tradition, fate, death, family]
 settings: [rural, historical, coastal]
 artistic_identities: [humanism, poetic, realism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ち", en: "Early life" }
+    body:
+      ja: "英領キプロスのリマソールで生まれた。父パナヨティス・カコヤニスは、1936年に英国王から爵位を受けている。1939年、父に法律家になるようロンドンへ送られた（生年は資料で1921年とも1927年とも）。"
+      en: "He was born in Limassol, then part of British Cyprus; his father, Panayotis Loizou Cacoyannis, was knighted in 1936. In 1939 he was sent to London by his father to become a lawyer (sources give his birth year as 1921 or 1927)."
+    source: https://en.wikipedia.org/wiki/Michael_Cacoyannis
+  - heading: { ja: "ロンドンからアテネへ", en: "From London to Athens" }
+    body:
+      ja: "ロンドンのグレイズ・イン法曹院で学び、1948年に法廷弁護士の資格を得た。セントラル・スクールとオールド・ヴィック校でも学び、1950年代の初めには、BBCのラジオ・プロデューサーと俳優をした。ギリシャへ戻り、1953年に『Windfall in Athens』で初めて監督した。"
+      en: "He studied at Gray’s Inn Law School in London and was called to the Bar in 1948. He also attended the Central School of Speech and Drama and a stage directing course at the Old Vic School, worked as a radio producer for the BBC and as an actor in the early 1950s, and then returned to Greece, directing his first film, Windfall in Athens, in 1953."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/cacoyannis-michael
 films:
   - { year: 1954, title: { ja: "Windfall in Athens", en: "Windfall in Athens" }, line: null }   # Q3226771
   - { year: 1955, title: { ja: "Stella", en: "Stella" }, line: null }   # Q1576364

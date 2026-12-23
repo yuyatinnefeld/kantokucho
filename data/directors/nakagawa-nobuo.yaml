@@ -13,6 +13,23 @@ genres: [horror, drama]
 themes: [death, guilt, human-nature, revenge, fate]
 settings: [historical, interior]
 artistic_identities: [expressionism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1905年4月18日、京都市洛西の嵯峨二尊院門前町に生まれた。橘尋常小学校のあと、兵庫県の旧制育英商業学校に入り、1924年に卒業した。文学者になるには大学を出ていなければだめだと思い、その道をあきらめて、映画の道へ進んだ。"
+      en: "He was born on 18 April 1905 at the gate-town of Nisonin in Saga, Kyoto. After Tachibana elementary school he entered the Ikuei Commercial School in Hyogo, graduating in 1924. Thinking one had to graduate from university to become a writer, he gave up that path and turned to film."
+    source: https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E4%BF%A1%E5%A4%AB
+  - heading: { ja: "投稿者から助監督、監督へ", en: "From reader to director" }
+    body:
+      ja: "『キネマ旬報』の読者投稿欄で素人の映画評を書いたあと、マキノ・プロダクションに入って助監督になり、1932年には市川右太衛門プロダクションの助監督も務めた。1934年の『弓矢八幡剣』は昇進試験で、実質的なデビュー作は1935年の『東海の顔役』とされる。"
+      en: "After writing amateur film reviews in the reader column of Kinema Junpo, he joined Makino Productions as an assistant director, and in 1932 was an assistant director at Ichikawa Utaemon Productions. Yumiya Hachiman-ken (1934) was a promotion test, and his de facto debut is said to be Tokai no kaoyaku (1935)."
+    source: https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E4%BF%A1%E5%A4%AB
+  - heading: { ja: "ワンカットと「さり気なく」", en: "One take and ‘casually’" }
+    body:
+      ja: "『雷電』では、2分半のワンシーン・ワンカットに挑んだ。『東海道四谷怪談』では、低い位置からのワンシーン・ワンカットを撮るために、新しい撮影用の車を作った。俳優には、「さり気なく演技して下さい」と言うのが口癖だった。"
+      en: "In Raiden he attempted a two-and-a-half-minute single-scene single take. For Tokaido Yotsuya Kaidan he built new camera vehicles to film low-position single-scene single takes. His catchphrase to actors was ‘please act casually’."
+    source: https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E4%BF%A1%E5%A4%AB
 films:
   - { year: 1948, title: { ja: 馬車物語, en: null }, line: null }
   - { year: 1956, title: { ja: 怪異宇都宮釣天井, en: null }, line: null }

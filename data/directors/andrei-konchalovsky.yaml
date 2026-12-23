@@ -14,6 +14,18 @@ genres: [drama, history]
 themes: [family, tradition, honor, memory]
 partial: true   # 全作品ではない
 studios: [mosfilm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1937年8月20日、モスクワで、アンドレイ・セルゲーヴィチ・ミハルコフとして生まれた。母は詩人のナターリヤ・コンチャロフスカヤ、父は作家のセルゲイ・ミハルコフで、弟は映画監督のニキータ・ミハルコフ。モスクワ音楽院で10年学び、ピアニストを目指した。"
+      en: "He was born Andrei Sergeyevich Mikhalkov in Moscow on 20 August 1937; his mother was the poet Natalia Konchalovskaya, his father the writer Sergey Mikhalkov, and his brother is the filmmaker Nikita Mikhalkov. He studied for ten years at the Moscow Conservatory, preparing for a pianist’s career."
+    source: https://en.wikipedia.org/wiki/Andrei_Konchalovsky
+  - heading: { ja: "タルコフスキーとの出会い", en: "Meeting Tarkovsky" }
+    body:
+      ja: "1960年にアンドレイ・タルコフスキーと出会い、『Ivan’s Childhood』と『Andrei Rublev』を共に作った。初めて自分で撮った長編は、1964年の『The First Teacher』。"
+      en: "In 1960 he met Andrei Tarkovsky, with whom he collaborated on Ivan’s Childhood and Andrei Rublev. His first feature as director was The First Teacher (1964)."
+    source: https://en.wikipedia.org/wiki/Andrei_Konchalovsky
 films:
   - { year: 1965, title: { ja: "The First Teacher", en: "The First Teacher" }, line: null }
   - { year: 1966, title: { ja: "愛していたが結婚しなかったアーシャ", en: "The story of Asya Klyachina" }, line: null }

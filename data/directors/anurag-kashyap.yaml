@@ -13,6 +13,23 @@ line_en: "Roughly filming the violence and youth of India"
 genres: [crime, drama]
 themes: [corruption, power, youth, desire]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1972年9月10日、ウッタル・プラデーシュ州ゴーラクプルで生まれた。父は電力会社の主任技師で、デヘラードゥーのヒルグレンジ予備校、7年生からはグワーリヤルのシンディア校に通った。デリー大学ハンスラージ・カレッジで動物学を学び、1993年に卒業した。"
+      en: "He was born on 10 September 1972 in Gorakhpur, Uttar Pradesh; his father was a retired chief engineer. He attended Hillgrange Preparatory School in Dehradun and, from grade seven, the Scindia School in Gwalior, then studied zoology at Hansraj College, University of Delhi, graduating in 1993."
+    source: https://en.wikipedia.org/wiki/Anurag_Kashyap
+  - heading: { ja: "5000ルピーでボンベイへ", en: "To Bombay with 5,000 rupees" }
+    body:
+      ja: "1993年にインド国際映画祭で『自転車泥棒』を見て、「すべて投げ出して、映画監督になるためにボンベイへ行く」と決めたと語っている。5000ルピーを持って上京し、数か月は路上で暮らした。"
+      en: "After seeing Bicycle Thieves at the International Film Festival of India in 1993, he says he decided to ‘chuck it all and leave bag-and-baggage for Bombay to be a filmmaker’. He arrived with 5,000 rupees and spent months on the streets."
+    source: https://en.wikipedia.org/wiki/Anurag_Kashyap
+  - heading: { ja: "『Satya』の脚本", en: "Writing Satya" }
+    body:
+      ja: "1998年に、俳優のマノージ・ベイパイがラーム・ゴーパール・ヴァルマに紹介し、サウラブ・シュクラと共に、『Satya』の脚本を書くことになった。"
+      en: "In 1998 the actor Manoj Bajpayee suggested him to Ram Gopal Varma, who hired him and Saurabh Shukla to write Satya."
+    source: https://en.wikipedia.org/wiki/Anurag_Kashyap
 films:
   - { year: 2003, title: { ja: "Paanch", en: "Paanch" }, line: null }
   - { year: 2004, title: { ja: "Black Friday", en: "Black Friday" }, representative: true, line: null }

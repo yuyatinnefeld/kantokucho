@@ -12,6 +12,23 @@ genres: [drama, romance, comedy, epic]
 themes: [class, love, family]
 settings: [rural, urban, historical]
 artistic_identities: [humanism, realism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "舞台の家に生まれて", en: "Born into the theatre" }
+    body:
+      ja: "1904年12月18日、カリフォルニア州オークランドで、舞台俳優のランダース・スティーヴンスとジョージー・クーパーの子として生まれた。5歳で初舞台を踏み、10歳で母からブローニーのカメラをもらった。16歳で高校をやめ、父のオーディションの送り迎えをした。"
+      en: "He was born in Oakland, California, on 18 December 1904, the son of the stage actors Landers Stevens and Georgie Cooper. He made his stage debut at five, was given a Brownie camera by his mother at ten, and at 16 dropped out of high school to drive his father to acting auditions."
+    source: https://en.wikipedia.org/wiki/George_Stevens
+  - heading: { ja: "柵を越えて撮影助手に", en: "Over the fence" }
+    body:
+      ja: "17歳で、ハル・ローチ撮影所に撮影助手として雇われた。1970年のインタビューで、助手が必要だと知り、柵を乗り越えて、自分は撮影助手だと言ったと語っている。"
+      en: "At 17 he was hired as an assistant cameraman at Hal Roach Studios. In a 1970 interview he said he climbed the fence, knowing they needed an assistant cameraman, and told them he was one."
+    source: https://en.wikipedia.org/wiki/George_Stevens
+  - heading: { ja: "『シェーン』の滑車", en: "The pulley in Shane" }
+    body:
+      ja: "PBSによれば、初めて監督を任されたのは、ローチのもとで撮った1930年の短編『Ladies Last』だった。『シェーン』では、撃たれた男の体が泥の中へ吹き飛ぶよう、俳優を滑車で吊った。"
+      en: "According to PBS, Roach gave him his first chance to direct, the 1930 short Ladies Last. For Shane, he rigged the actor up to a block and pulley system so that the shot man’s body flies backwards into the mud."
+    source: https://www.pbs.org/wnet/americanmasters/george-stevens-about-george-stevens/710/
 films:
   - { year: 1930, title: { ja: "Ladies Last", en: "Ladies Last" }, line: null }   # Q140157371
   - { year: 1933, title: { ja: "海上御難の巻", en: "The Cohens and Kellys in Trouble" }, line: null }   # Q7726620

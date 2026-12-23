@@ -14,6 +14,23 @@ genres: [crime, drama, thriller]
 themes: [power, guilt, desire]
 partial: true   # 全作品ではない
 composers: [alexandre-desplat]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1952年4月30日、パリで、脚本家ミシェル・オーディアールの子として生まれた。教師になるつもりで文学の学業に入ったが、終えなかった。ヴェンダース、ヘルツォーク、ファスビンダーらの若いドイツ映画に魅せられ、映画の編集者になった。"
+      en: "He was born in Paris on 30 April 1952, the son of the screenwriter Michel Audiard. Wanting to become a teacher, he began literature studies but never finished them; fascinated by the young German cinema of Wenders, Herzog and Fassbinder, he became a film editor."
+    source: https://www.larousse.fr/encyclopedie/personnage/Jacques_Audiard/185085
+  - heading: { ja: "父と書く脚本", en: "Writing with his father" }
+    body:
+      ja: "編集者のあと、脚本家になった。最初は父と組み、『Le Professionnel』（1981）や『Mortelle randonnée』（1983）を書いた。"
+      en: "After working as an editor he became a screenwriter, first with his father, writing Le Professionnel (1981) and Mortelle randonnée (1983)."
+    source: https://www.universalis.fr/encyclopedie/jacques-audiard/
+  - heading: { ja: "4、5年に1本", en: "One film every four or five years" }
+    body:
+      ja: "1994年の『Regarde les hommes tomber』で初めて監督した。以来、4、5年に1本のペースで撮る。物語が育つのに、それだけの時間が要るからだという。"
+      en: "He directed his first film, Regarde les hommes tomber, in 1994. He makes a film every four or five years, the maturation time he needs, in his view, for the story to develop."
+    source: https://www.larousse.fr/encyclopedie/personnage/Jacques_Audiard/185085
 films:
   - { year: 1994, title: { ja: "天使が隣で眠る夜", en: "See How They Fall" }, line: null }
   - { year: 1996, title: { ja: "つつましき詐欺師", en: "A Self Made Hero" }, line: null }

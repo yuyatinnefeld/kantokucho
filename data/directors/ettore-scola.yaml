@@ -12,6 +12,23 @@ genres: [drama, comedy, satire]
 themes: [class, family, memory]
 settings: [urban, historical]
 artistic_identities: [humanism, social-critical, realism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ち", en: "Early life" }
+    body:
+      ja: "1931年5月10日、南イタリア、アヴェッリーノ県のトレヴィコで生まれた。父は医者になることを望んだが、スコラはその道を離れた。風刺雑誌『マルカウレリオ』には、まだ中学に通っているころから投稿していたという。"
+      en: "Born on 10 May 1931 in Trevico, in the province of Avellino in southern Italy, he left the medical career his father had hoped for him. He is said to have been contributing to the satirical magazine Marc’Aurelio while still at secondary school."
+    source: https://en.ilsole24ore.com/art/a-rather-unusual-director-in-litalia-sorpasso-AIVND4qD
+  - heading: { ja: "ゴーストライターから脚本家へ", en: "From ghostwriter to screenwriter" }
+    body:
+      ja: "15歳でゴーストライターになり、1953年に脚本家として映画界に入った。クレジットのない小ネタや見せ場を、喜劇のために書くことも多かった。脚本は、生涯で89本にのぼる。"
+      en: "At 15 he became a ghostwriter, and in 1953 he entered the film industry as a screenwriter, often writing uncredited gags and set pieces for comedies. He wrote 89 screenplays in all."
+    source: https://en.wikipedia.org/wiki/Ettore_Scola
+  - heading: { ja: "ガスマンの説得", en: "Gassman’s persuasion" }
+    body:
+      ja: "初めて監督した映画は、1964年の『Let’s Talk About Women』。ヴィットリオ・ガスマンに説得されたといい、スコラは「監督は嘘つきの仕事」と話している。"
+      en: "His first film as director was Let’s Talk About Women (1964). He says Vittorio Gassman persuaded him to become a director, ‘a job for a liar’."
+    source: https://www.bfi.org.uk/sight-and-sound/news/ettore-scola-1931-2016
 films:
   - { year: 1964, title: { ja: "もしお許し願えれば女について話しましょう", en: "Let's Talk About Women" }, line: null }   # Q1469311
   - { year: 1965, title: { ja: "Hard Time for Princes", en: "Hard Time for Princes" }, line: null }   # Q3821881

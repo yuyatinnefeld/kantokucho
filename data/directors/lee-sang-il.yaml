@@ -12,6 +12,23 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "Reshooting dozens of takes to burn an actor's karma into the film"
 genres: [drama, crime]
 themes: [guilt, labor, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1974年1月6日、新潟県新潟市で生まれた。4歳のころ家族で横浜へ移り、朝鮮初級学校、朝鮮中高級学校に通った。大学は神奈川大学経済学部に進んだ。"
+      en: "He was born in Niigata on 6 January 1974. When he was about four, his family moved to Yokohama, and he attended Korean schools from elementary to high school, then studied economics at Kanagawa University."
+    source: https://ja.wikipedia.org/wiki/%E6%9D%8E%E7%9B%B8%E6%97%A5
+  - heading: { ja: "映画の道へ", en: "Into film" }
+    body:
+      ja: "大学在学中、Vシネマの製作にアルバイトで加わったことが、映画の道へ進むきっかけになった。卒業後、日本映画学校（現・日本映画大学）で演出コースに進み、約1年はフリーの助監督として現場を経験した。卒業制作の『青〜chong〜』は、ぴあフィルムフェスティバルで4つの賞を受けた。"
+      en: "While at university he took a part-time job on a V-cinema production, which led him to choose filmmaking. After graduating he entered the Japan Academy of Moving Images, took the directing course, and worked for about a year as a freelance assistant director. His graduation film Blue (chong) won four awards at the PIA Film Festival."
+    source: https://ja.wikipedia.org/wiki/%E6%9D%8E%E7%9B%B8%E6%97%A5
+  - heading: { ja: "俳優を仕込む", en: "Preparing the actors" }
+    body:
+      ja: "『国宝』では、吉沢亮が撮影開始の1年3か月前から、1対1で舞踊の稽古を受けた。『二人道成寺』と『曽根崎心中』の場面は、吹き替えなしで撮った。『怒り』では、妻夫木聡と綾野剛が、撮影の前から実際に一緒に暮らした。"
+      en: "For Kokuho, Ryo Yoshizawa received one-on-one dance training from 15 months before shooting began, and the Dojoji and Sonezaki Shinju scenes were shot without body doubles. For Rage, Satoshi Tsumabuki and Go Ayano actually lived together before the shoot."
+    source: https://ja.wikipedia.org/wiki/%E6%9D%8E%E7%9B%B8%E6%97%A5
 films:
   - { year: 1999, title: { ja: 青〜chong〜, en: Chong }, line: null }
   - { year: 2002, title: { ja: BORDER LINE, en: Border Line }, line: null }

@@ -201,9 +201,12 @@ ${ogTags({ title: `${SITE} — Kantokuchō`, description: `${T.en.tagline} ${T.e
 <link rel="stylesheet" href="assets/ichigyo.css">
 </head>
 <body>
+<img class="gate-art" src="assets/director-photo-3.svg" alt="" width="1085" height="1432">
 <div class="wrap gate">
-  <img class="seal" src="assets/icon.svg" alt="" width="72" height="72">
-  <h1 class="site" lang="ja">${SITE}</h1>
+  <div class="gate-head">
+    <img class="seal" src="assets/icon.svg" alt="" width="72" height="72">
+    <h1 class="site" lang="ja">${SITE}</h1>
+  </div>
   <p class="tagline">${esc(T.en.subtitle)}</p>
   <div class="gate-links">
     <a href="en/" hreflang="en" lang="en" data-lang="en"><span class="gate-name">English</span><span class="gate-sub">${esc(T.en.tagline)}</span></a>

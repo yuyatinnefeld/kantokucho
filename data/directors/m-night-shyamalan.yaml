@@ -13,6 +13,23 @@ line_en: "Build and build, then flip everything at the end"
 genres: [thriller, horror, mystery]
 themes: [family, death, fate]
 studios: [blumhouse]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1970年8月6日、インドのポンディシェリ連邦直轄領のマヘで生まれた。父は神経科医、母は産婦人科医で、生後6週間で渡米し、ペンシルベニア州ペン・バレーで育った。カトリックのワルドロン・マーシー・アカデミーを経て、エピスコパル・アカデミーに通い、1988年にNYUの奨学金を得た。"
+      en: "He was born on 6 August 1970 in Mahé, in the Union Territory of Pondicherry, India, the son of a neurologist and an OB-GYN who emigrated when he was six weeks old. Raised in Penn Valley, Pennsylvania, he attended Waldron Mercy Academy and then the Episcopal Academy, and won an NYU merit scholarship in 1988."
+    source: https://en.wikipedia.org/wiki/M._Night_Shyamalan
+  - heading: { ja: "45本の短編", en: "Forty-five short films" }
+    body:
+      ja: "10歳でカメラをもらい、15歳までに少なくとも45本の短編を撮ったと伝えられる（別の資料は、17歳までに45本のホームムービーとする）。"
+      en: "He was given a camera at ten and is reported to have made no fewer than 45 short films by the time he was 15 (another source says 45 home movies by 17)."
+    source: https://www.biography.com/movies-tv/m-night-shyamalan
+  - heading: { ja: "在学中の初長編", en: "A first feature while a student" }
+    body:
+      ja: "半自伝的なドラマ『Praying with Anger』は、NYUの学生のうちに、家族や友人から借りたお金で撮った初めての映画だった。"
+      en: "His first film, the semi-autobiographical drama Praying with Anger, was made while he was still an NYU student, using money borrowed from family and friends."
+    source: https://tisch.nyu.edu/film-tv/alumni/m--night-shyamalan
 films:
   - { year: 1992, title: { ja: "Praying with Anger", en: "Praying with Anger" }, line: null }
   - { year: 1998, title: { ja: "翼のない天使", en: "Wide Awake" }, line: null }

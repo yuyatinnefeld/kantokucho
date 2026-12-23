@@ -12,6 +12,18 @@ artistic_identities: [minimalism, realism, poetic]
 line_en: "Lining up arrows of mismatched affection, and adoring them"
 genres: [drama]
 themes: [love, relationship, youth, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1981年2月1日、福島県郡山市に生まれた。福島県立安積高校を出て、名古屋市立大学の芸術工学部視覚情報デザイン学科を卒業した。"
+      en: "He was born in Koriyama, Fukushima, on 1 February 1981. He graduated from Fukushima Prefectural Asaka High School and from the Department of Visual Information Design at Nagoya City University’s School of Design and Architecture."
+    source: https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B3%89%E5%8A%9B%E5%93%89
+  - heading: { ja: "監督を諦めて、養成所へ", en: "Giving up directing, then comedy school" }
+    body:
+      ja: "卒業制作が不満足な出来で、いったん監督を諦め、吉本総合芸能学院（大阪NSC）に1年通った。のち映画の道へ戻り、上京して、映画館のアルバイトや、ENBUゼミナールの職員として山下敦弘のワークショップの助手を務め、自主制作映画を撮った。"
+      en: "His graduation film was unsatisfying, and he gave up directing for a while, spending a year at the Yoshimoto comedy school NSC in Osaka. He then returned to film, moved to Tokyo, worked part-time at a cinema and as a staff member of ENBU Seminar, assisting Nobuhiro Yamashita’s workshop, and made independent films."
+    source: https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B3%89%E5%8A%9B%E5%93%89
 films:
   - { year: 2010, title: { ja: たまの映画, en: A Film of Tama }, line: null }
   - { year: 2011, title: { ja: 青春H 終わってる, en: "It's Over Now" }, line: null }

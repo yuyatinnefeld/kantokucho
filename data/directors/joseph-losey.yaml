@@ -13,6 +13,18 @@ line_en: "The coldness of British class, seen from the outside"
 genres: [drama, thriller]
 themes: [class, power, desire, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ち", en: "Early life" }
+    body:
+      ja: "1909年1月14日、ウィスコンシン州ラクロスで生まれた。ラクロス・セントラル高校では、ニコラス・レイが同級生だった。医学生として始め、演劇で終わったと伝えられる。"
+      en: "He was born on 14 January 1909 in La Crosse, Wisconsin, where he and Nicholas Ray were high-school classmates at La Crosse Central High School. He is said to have begun as a student of medicine and ended in drama."
+    source: https://en.wikipedia.org/wiki/Joseph_Losey
+  - heading: { ja: "大学から舞台、映画へ", en: "From college to stage and film" }
+    body:
+      ja: "ダートマス大学を1929年に卒業し、ハーバード大学で1930年に英文学の修士を得た。1932年から34年は、ニューヨークで舞台演出家として働いた。1948年に、ドア・シャリーに雇われてRKOで映画を撮り始めた。"
+      en: "He took a degree at Dartmouth in 1929 and an M.A. in English literature at Harvard in 1930. He worked as a stage director in New York from 1932 to 1934, and in 1948 he was hired by Dore Schary at RKO."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/joseph-losey
 films:
   - { year: 1948, title: { ja: "緑色の髪の少年", en: "The Boy with Green Hair" }, line: null }
   - { year: 1950, title: { ja: "暴力の街", en: "The Lawless" }, line: null }

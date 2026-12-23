@@ -12,6 +12,23 @@ genres: [drama, comedy, satire]
 themes: [class, death, relationship, identity]
 settings: [urban]
 artistic_identities: [humanism, social-critical]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ち", en: "Early life" }
+    body:
+      ja: "1941年6月25日、ケベック市の南西約40キロにある川沿いの村デシャンボーで生まれた。信心深いカトリックの家で育ち、10代のうちに家族でモントリオールへ移った。プロのテニス選手を夢見たこともあり、イエズス会の学校に9年間通った。"
+      en: "He was born on 25 June 1941 in Deschambault, a riverside village about 40 km southwest of Quebec City, and grew up in a devoutly Roman Catholic home before the family moved to Montreal in his teens. He dreamed of being a professional tennis player and attended a Jesuit school for nine years."
+    source: https://en.wikipedia.org/wiki/Denys_Arcand
+  - heading: { ja: "大学の短編とNFB", en: "A student short and the NFB" }
+    body:
+      ja: "モントリオール大学で歴史を学ぶ一方、雑誌『Parti pris』に関わった。1962年に、デニ・エロー、ステファヌ・ヴェンヌと短編『Seul ou avec d’autres』を作り、1963年にカナダ国立映画制作庁（NFB）に入った。"
+      en: "While studying history at the Université de Montréal he worked on the magazine Parti pris. In 1962 he co-directed the short Seul ou avec d’autres with Denis Héroux and Stéphane Venne, and in 1963 he joined the National Film Board."
+    source: https://thecanadianencyclopedia.ca/en/article/denys-arcand
+  - heading: { ja: "6年間公開されなかった記録映画", en: "A documentary shelved for six years" }
+    body:
+      ja: "繊維産業の労働搾取を描く長編記録映画『On est au coton』は、1970年に完成したが、あまりに論争を呼ぶとして、6年間公開されなかった。"
+      en: "The feature documentary On est au coton, about labour abuses in the textile industry, was completed in 1970 but suppressed for six years as too controversial."
+    source: https://thecanadianencyclopedia.ca/en/article/denys-arcand
 films:
   - { year: 1962, title: { ja: "Alone or with Others", en: "Alone or with Others" }, line: null }   # Q23900052
   - { year: 1970, title: { ja: "On est au coton", en: "On est au coton" }, line: null }   # Q3352213

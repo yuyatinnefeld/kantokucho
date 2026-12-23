@@ -12,6 +12,23 @@ genres: [drama, fantasy]
 themes: [memory, dream, time, identity, desire]
 settings: [historical, urban]
 artistic_identities: [surrealism, poetic, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1925年4月1日、クラクフで生まれた。ドイツ占領下は、クラクフの商科の学校に通い、1943年まで、美術アカデミーの地下授業に出た。1946年に、1年の映画コースを修了した。"
+      en: "He was born in Kraków on 1 April 1925. During the German occupation he studied at the Kraków Business and Commerce College and, until 1943, in clandestine classes at the Kraków Academy of Fine Arts. In 1946 he completed a one-year course in film."
+    source: https://en.wikipedia.org/wiki/Wojciech_Has
+  - heading: { ja: "記録映画から長編へ", en: "From documentaries to features" }
+    body:
+      ja: "ワルシャワの記録映画スタジオで、教育映画や記録映画を撮ったあと、ウッチの国立映画スタジオへ移った。1948年に中編『Harmonia』で初めて監督し、長編を撮り始めたのは1957年だった。"
+      en: "He began by producing educational and documentary films at the Warsaw Documentary Film Studio and then moved to the National Film Studio in Łódź. He debuted with the medium-length Harmonia in 1948 and began making full-length features in 1957."
+    source: https://en.wikipedia.org/wiki/Wojciech_Has
+  - heading: { ja: "長い撮影と10年の空白", en: "Long takes and a ten-year gap" }
+    body:
+      ja: "ハスの映画には、動き回る長回しへの好みが見える。『Hourglass Sanatorium』（1973）は、ポーランドの当局には行きすぎで、次の映画までに10年かかった。"
+      en: "Has’s fondness for long exploratory takes remains. The Hour-Glass Sanatorium (1973) was a step too far for the Polish authorities, and it was ten years before Has made another film."
+    source: https://www.bfi.org.uk/sight-and-sound/features/wojciech-has-curiouser-curiouser
 films:
   - { year: 1957, title: { ja: "縛り首の縄", en: "Noose" }, line: null }   # Q3225097
   - { year: 1958, title: { ja: "Farewells", en: "Farewells" }, line: null }   # Q3230386

@@ -12,6 +12,23 @@ artistic_identities: [formalism, absurdism]
 line_en: "Racing through London with fast-talking crooks and fast-forward"
 genres: [crime, comedy, action]
 themes: [corruption, relationship, obsession]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学校", en: "Early life and schools" }
+    body:
+      ja: "1968年9月10日、ハートフォードシャーのハットフィールドに生まれた。父は元軍人で広告会社の重役、母はアンバー。ウィンドルシャム・ハウス校、のちスタンブリッジ・アールズ校に通い、15歳で退学になった。理由を、本人は薬物と話し、父は授業をさぼり部屋に女の子を入れたことだと話している。"
+      en: "He was born in Hatfield, Hertfordshire, on 10 September 1968, the second of two children of Amber and Captain John Vivian Ritchie, a former Seaforth Highlanders officer and advertising executive. He attended Windlesham House School and Stanbridge Earls School and was expelled at 15; he has said the reason was drug use, while his father said he was cutting class and entertaining a girl in his room."
+    source: https://en.wikipedia.org/wiki/Guy_Ritchie
+  - heading: { ja: "10校を転々として", en: "Ten schools" }
+    body:
+      ja: "勉強に苦しみ、通った学校は10校に及び、16歳で学校を出たとき持っていた資格は、映画学の1科目だけだった。シャーロック・ホームズなどの物語の録音を聞くのが好きだった。"
+      en: "He struggled with schoolwork and attended ten different schools, leaving at 16 with only one qualification, in film studies. He loved listening to stories on tape, Sherlock Holmes being a particular favorite."
+    source: https://dyslexiahelp.umich.edu/success-story/guy-ritchie
+  - heading: { ja: "使い走りから短編へ", en: "From runner to short film" }
+    body:
+      ja: "バーテンダーやレンガ積み、下水道の工事を経て、1993年に現場の使い走りになり、まもなくミュージックビデオとCMを撮るようになった。1995年の短編『The Hard Case』を見たトルーディ・スタイラーが、『Lock, Stock and Two Smoking Barrels』に出資した。"
+      en: "After tending bar, laying bricks and digging sewer lines, he started as a runner in 1993 and was soon directing music videos and commercials. On the strength of his short The Hard Case (1995), Trudie Styler invested in his British gangster movie Lock, Stock and Two Smoking Barrels."
+    source: https://www.hellomagazine.com/profiles/20091008959/guy-ritchie/
 films:
   - { year: 1998, title: { ja: "ロック、ストック&トゥー・スモーキング・バレルズ", en: "Lock, Stock and Two Smoking Barrels" }, representative: true, line: null }
   - { year: 2000, title: { ja: "スナッチ", en: "Snatch" }, representative: true, line: null }

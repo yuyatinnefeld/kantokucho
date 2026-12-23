@@ -12,6 +12,18 @@ genres: [drama, romance, history]
 themes: [class, love, tradition, desire, memory]
 settings: [historical, urban]
 artistic_identities: [humanism, poetic, realism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1928年6月7日、バークレーで、リチャード・ジェローム・ヘイゼンとして生まれ、生後まもなく養子になった。養父は製材所を営み、オレゴン州クラマスフォールズで育った。オレゴン大学で学び、南カリフォルニア大学（USC）を1957年に卒業した。学位は、美術とも建築ともされる。"
+      en: "He was born Richard Jerome Hazen in Berkeley on 7 June 1928 and adopted shortly after birth by a sawmill operator and his wife, growing up in Klamath Falls, Oregon. He studied at the University of Oregon (a degree in fine arts, though one source says architecture) and graduated from USC in 1957."
+    source: https://en.wikipedia.org/wiki/James_Ivory
+  - heading: { ja: "『The Sword and the Flute』", en: "The Sword and the Flute" }
+    body:
+      ja: "USC時代の1953年に、短編『Four in the Morning』を撮った。1959年の短編『The Sword and the Flute』が、プロデューサーのイスマイル・マーチャントの目に留まり、2人は1959年に出会った。"
+      en: "At USC he made the short Four in the Morning (1953). His 1959 short The Sword and the Flute caught the attention of the producer Ismail Merchant, and the two met in 1959."
+    source: https://www.dga.org/craft/visualhistory/interviews/james-ivory
 films:
   - { year: 1963, title: { ja: "新婚生活", en: "The Householder" }, line: null }   # Q3633897
   - { year: 1965, title: { ja: "インドのシェイクスピア", en: "Shakespeare Wallah" }, line: null }   # Q3481272

@@ -12,6 +12,18 @@ artistic_identities: [realism, minimalism, existentialism]
 line_en: "Coldly observing the gaps between people that never close"
 genres: [drama]
 themes: [relationship, family, communication, marriage]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1980年1月5日、東京都小金井市に生まれた。大正大学文学部に進み、1999年に映画美学校の第3期フィクション・コースに入った。"
+      en: "He was born in Koganei, Tokyo, on 5 January 1980. He studied literature at Taisho University and in 1999 entered the third Fiction Course at Eiga Bigakko."
+    source: https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E6%99%83%E5%8F%B8
+  - heading: { ja: "映画美学校から青年団へ", en: "From film school to Seinendan" }
+    body:
+      ja: "2001年に『蘇州の猫』で助監督とスクリプターを務め、青山真治の作品の制作部にも就いた。2002年には、長編の自主映画『椅子』で初めて監督した。2005年に劇団青年団へ、演出部として入った。"
+      en: "In 2001 he worked as assistant director and script supervisor on Soshu no neko and in the production department on a film by Shinji Aoyama. In 2002 he directed his first feature, the independent film Isu, and in 2005 he joined the theatre company Seinendan as part of its directing department."
+    source: https://ja.wikipedia.org/wiki/%E6%B7%B1%E7%94%B0%E6%99%83%E5%8F%B8
 films:
   - { year: 2004, title: { ja: 椅子, en: The Chair }, line: null }
   - { year: 2006, title: { ja: ざくろ屋敷 バルザック「人間喜劇」より, en: Zakuro Yashiki }, line: null }

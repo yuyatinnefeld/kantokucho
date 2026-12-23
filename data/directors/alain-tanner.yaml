@@ -13,6 +13,23 @@ line_en: "Still talking about dreams in Switzerland after '68"
 genres: [drama, social]
 themes: [youth, class, identity, time]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1929年12月6日、ジュネーブで生まれた。ジュネーブ大学で経済学を学び、1951年に、クロード・ゴレッタが大学に作ったばかりの映画クラブに加わった。"
+      en: "He was born in Geneva on 6 December 1929 and studied economics at the University of Geneva, where in 1951 he joined the film club Claude Goretta had recently established."
+    source: https://en.wikipedia.org/wiki/Alain_Tanner
+  - heading: { ja: "ロンドンのBFIで", en: "At the BFI in London" }
+    body:
+      ja: "貨物船で短期間働いたあと、ロンドンへ渡り、1955年に英国映画協会（BFI）で、字幕や翻訳、資料の整理の仕事に就いた。1957年にゴレッタと撮った短編『Nice Time』は、フリー・シネマの上映で披露された。"
+      en: "After a short stint working on a cargo ship he moved to London, and in 1955 found work at the British Film Institute, subtitling, translating and organizing the archive. The short Nice Time (1957), made with Claude Goretta, was shown in a Free Cinema programme."
+    source: https://en.wikipedia.org/wiki/Alain_Tanner
+  - heading: { ja: "理論を使ってものを撮る", en: "Using theory to film things" }
+    body:
+      ja: "1976年の発言で、タネールは、ゴダールのようなことは自分にはまったくできないと言い、自分がしたいのは、理論を使ってものを撮ることだと話している。"
+      en: "In 1976 Tanner said he would be completely incapable of doing what Godard does: what he wanted to do was to use theory to film things."
+    source: https://www.bfi.org.uk/news/alain-tanner-obituary
 films:
   - { year: 1969, title: { ja: "どうなってもシャルル", en: "Charles, Dead or Alive" }, representative: true, line: null }
   - { year: 1971, title: { ja: "サラマンドル", en: "La Salamandre" }, line: null }

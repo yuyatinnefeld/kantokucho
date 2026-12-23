@@ -13,6 +13,23 @@ line_en: "From hangover comedy to the story of a clown who isn't funny"
 genres: [comedy, crime, drama]
 themes: [identity, relationship, obsession]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1970年12月20日、ブルックリンのユダヤ系の家庭に、トッド・フィリップ・バンツルとして生まれ、ロングアイランドのディックス・ヒルズで育った。NYUの映画学科に入ったが、最初の映画と学費を同時に払えず、卒業せずにやめた。"
+      en: "He was born Todd Philip Bunzl in Brooklyn on 20 December 1970 to a Jewish family and raised in Dix Hills, Long Island. He attended NYU’s film school but dropped out because he could not afford to complete his first film and pay tuition at the same time."
+    source: https://en.wikipedia.org/wiki/Todd_Phillips
+  - heading: { ja: "『Hated』", en: "Hated" }
+    body:
+      ja: "NYUの3年生のとき、最初の記録映画『Hated: GG Allin and the Murder Junkies』（1993）を撮った。そのころは、キムズ・ビデオ・アンド・ミュージックで働いていた。"
+      en: "While a junior at NYU he made his first documentary, Hated: GG Allin and the Murder Junkies (1993). Around that time he worked at Kim’s Video and Music."
+    source: https://en.wikipedia.org/wiki/Todd_Phillips
+  - heading: { ja: "ライトマンとの出会い", en: "Meeting Ivan Reitman" }
+    body:
+      ja: "アンドリュー・ガーランドと共に撮った『Frat House』（1998）でサンダンスに行ったとき、監督で製作者のアイヴァン・ライトマンと出会った。これが、『Road Trip』や『Old School』を書いて監督する道につながった。"
+      en: "At Sundance with Frat House (1998, made with Andrew Gurland) he met the director-producer Ivan Reitman, who led him into writing and directing the comedies Road Trip and Old School."
+    source: https://en.wikipedia.org/wiki/Todd_Phillips
 films:
   - { year: 2000, title: { ja: "ロード・トリップ", en: "Road Trip" }, line: null }
   - { year: 2003, title: { ja: "オールド・スクール", en: "Old School" }, representative: true, line: null }

@@ -222,7 +222,8 @@ html[lang="en"] .title.solo { font-family: Georgia, var(--serif); }
 
 /* トップ（/）の言語の入口 */
 .gate { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 48px; padding-bottom: 48px; }
-.gate .seal { margin-bottom: 20px; }
+.gate-head { display: flex; align-items: center; gap: 18px; }
+.gate .seal { flex: none; }
 .gate h1.site { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(44px, 10vw, 72px); letter-spacing: .06em; }
 .gate .tagline { margin: 12px 0 0; font-size: 15px; color: var(--sub); }
 .gate-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 48px; }
@@ -609,6 +610,11 @@ body:not(.p-movements) .rule { color: var(--deep); }
 .theme-btn .i-sun, :root[data-theme="dark"] .theme-btn .i-moon { display: none; }
 :root[data-theme="dark"] .theme-btn .i-sun { display: block; }
 .gate .theme-btn { margin-top: 24px; align-self: flex-start; }
+/* 入口：大きな線画を背に敷き、言語ボタンは地を半分透かす */
+.gate-art { position: fixed; right: calc(-4vw - 5vh); bottom: 0; height: min(70vh, 740px); width: auto; max-width: none; z-index: -1; pointer-events: none; opacity: .85; mix-blend-mode: multiply; }
+:root[data-theme="dark"] .gate-art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .7; }
+.gate-links a { background: color-mix(in srgb, var(--card) 50%, transparent); }
+@media (max-width: 700px) { .gate-art { opacity: .22; } :root[data-theme="dark"] .gate-art { opacity: .2; } }
 
 /* 暗い画面：色の変数だけを差し替える。<html data-theme="dark"> は layout.mjs が付ける */
 :root[data-theme="dark"] {
