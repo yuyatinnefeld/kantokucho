@@ -7,7 +7,6 @@ import { layout, SITE } from '../layout.mjs';
 import { writePage, regionChips, kanBtn } from '../common.mjs';
 import { T, LANGS, pick } from '../i18n.mjs';
 import { esc, years, byDecade, hasPage, isUnverified, index, LINE_MAX, awardLabel, dirLine, lineLang } from '../../scripts/lib.mjs';
-import { movementGroup } from '../movements/cards.mjs';
 import { quoteSection } from '../quotes/section.mjs';
 import { fameScores } from '../year/fame.mjs';
 import { GENRES, position, positionText } from '../artistic.mjs';
@@ -576,12 +575,22 @@ const CARD_ICONS = {
   style: '<path class="f" d="M12 3.5c4.3.9 7 4.2 6.6 8.6S14.7 20 10.6 19.3 4.2 15.5 5.2 11.2 8.4 4 12 3.5z"/><path d="M8.6 12.6c1.7-1.8 3.6-1.8 5.4-.2"/>',
   // 作曲家・制作会社：2つの音符
   crew: '<path d="M9.5 17.5V6.2l8.5-2v11.3"/><path class="f" d="M7.2 20c-1.6 0-2.6-.9-2.6-2s1-2 2.6-2 2.3.8 2.3 2-.9 2-2.3 2z"/><path class="f" d="M15.7 17.6c-1.6 0-2.6-.9-2.6-2s1-2 2.6-2 2.3.8 2.3 2-.9 2-2.3 2z"/>',
+  // 系譜：2本の線が1つに合わさる（手書きふうの3つの点）
+  lineage: '<path d="M6 6.4c.3 3.9 2.5 5.6 6 6.4 3.5.8 5.5 2.3 5.8 5.2"/><path d="M18 6.4c-.3 3.9-2.5 5.6-6 6.4"/><circle class="f" cx="6" cy="5" r="2.1"/><circle class="f" cx="18" cy="5" r="2.1"/><circle class="f" cx="17.8" cy="19" r="2.1"/>',
   // 同じ仲間：重なり合う3つの円
   era: '<path class="f" d="M9.6 4.4C12.6 4 14.2 7.2 13.6 9.8C13 12.6 10.6 14.6 8 14C5.2 13.4 3.8 10.6 4.4 8.2C5 5.8 7 4.4 10.2 4.8"/><path class="f" d="M15.8 4.2C18.8 4.6 20 7.6 19.4 10C18.8 12.6 16.4 14.6 13.8 14.2C11.2 13.8 10 11.2 10.6 8.6C11.2 6 13 4.4 15.6 4.7"/><path class="f" d="M12.6 10.2C15.4 10.4 16.8 13 16.4 15.6C16 18.2 13.8 20 11.4 19.5C8.8 19 7.2 16.8 7.8 14.4C8.4 12 10 10.4 12.8 10.7"/>',
   // その年の世界：中心から広がる波紋
   world: '<path class="f" d="M12.1 9.7C13.4 9.6 14.4 10.7 14.3 12C14.2 13.3 13.1 14.3 11.9 14.3C10.7 14.2 9.7 13.1 9.8 11.9C9.9 10.7 10.9 9.7 12.1 9.7"/><path class="f" opacity=".65" d="M12.3 5.8C15.6 5.7 18.3 8.5 18.1 11.9C17.9 15.3 15.3 18.1 11.8 18C8.5 17.9 5.8 15.2 5.9 11.8C6 8.5 8.9 5.9 12.3 5.8"/><path class="f" opacity=".35" d="M12.4 2.5C17.4 2.3 21.7 6.7 21.5 11.8C21.3 17 17 21.7 11.7 21.5C6.7 21.3 2.4 17 2.5 11.9C2.6 6.9 7.2 2.7 12.4 2.5"/>',
 };
 const cardIcon = (name) => `<svg class="cinema-card-icon" viewBox="0 0 24 24" aria-hidden="true">${CARD_ICONS[name]}</svg>`;
+
+// 「さらに深く」の1ブロック：左に小さな見出しとアイコン、右に題・一行・ひと目で分かる中身（preview）。くわしい中身（more）は「すべて見る」で開く
+// 手書きふうのアイコン（CARD_ICONS）の名前。仲間は 'era'、時代は 'world' を、これまでどおり使う
+const ICON_OF = { work: 'work', style: 'style', crew: 'crew', move: 'era', era: 'world', lineage: 'lineage' };
+const deepBlock = ({ t, icon, title, lead = '', preview = '', more = '', moreLabel, bodyClass = '' }) => `<section class="deep-block">
+  <div class="deep-lab">${cardIcon(ICON_OF[icon])}<span>${esc(t.deepLab[icon])}</span></div>
+  <div class="deep-main"><h4 class="deep-t">${esc(title)}</h4>${lead ? `<p class="deep-lead">${lead}</p>` : ''}${preview}${more ? `<details class="deep-more"><summary>${esc(moreLabel || t.deepAll)}</summary><div class="${bodyClass}">${more}</div></details>` : ''}</div>
+</section>`;
 
 // ---- 監督ページ ----
 // directorPage が ctx（言語・監督・リンクの作り方など）を作り、カードごとの関数に渡して組み立てる。
@@ -592,7 +601,6 @@ const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.tit
 const tagJoin = (lang) => (lang === 'ja' ? '・' : ', ');
 
 // 「意外な接点」の印：離れた2点を、点線の弧でつなぐ
-const SURPRISE_ICON = '<svg class="next-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="7" r="2.2"/><path d="M7 15.5C10 13 9 9 12 8.5S16.5 8 17 8.7" stroke-dasharray="2.5 3"/><path d="M12 3v3M10.5 4.5h3" /></svg>';
 
 // 同い年の監督：本人を含めて、年齢の軸の上に作品を点で置く。最初の1本が早い順
 function peersChart(c) {
@@ -672,12 +680,7 @@ function crewCard({ lang, t, d, home }) {
   const studios = (d.studios || []).map((id, k) => `<a class="genre-tag" href="${home}studios/#${id}">${esc(studioLabel(id, lang))}${k === 0 && d.studios.length > 1 ? `<span class="tag-main">${esc(t.studioMain)}</span>` : ''}</a>`).join('');
   if (!composers && !studios) return '';
   const row = (label, v) => v ? `<div class="profile-tag-group"><span class="profile-label">${esc(label)}</span><div class="profile-tags profile-genres">${v}</div></div>` : '';
-  return `<details class="cinema-card cinema-card-crew">
-      <summary>${cardIcon('crew')}<span class="cinema-card-text"><strong>${esc(t.crewTitle)}</strong><span>${esc(t.crewLead)}</span></span></summary>
-      <div class="cinema-card-body crew-body">
-        ${row(t.lblComposer, composers)}${row(t.lblStudio, studios)}
-      </div>
-    </details>`;
+  return deepBlock({ t, icon: 'crew', title: t.crewTitle, lead: esc(t.crewLead), preview: `<div class="crew-body">${row(t.lblComposer, composers)}${row(t.lblStudio, studios)}</div>` });
 }
 
 // 作品：代表作と年代ごとの作品リスト
@@ -707,14 +710,12 @@ function workCard({ lang, t, d, home, films, idx, link }) {
   <h4 class="filmography-label">${esc(t.execTitle)}</h4>
   ${execs}
 </section>` : '';
-  return `<details class="cinema-card cinema-card-work">
-      <summary>${cardIcon('work')}<span class="cinema-card-text"><strong>${esc(t.careerTitle)}</strong><span>${esc(t.workLead)} · ${esc(t.worksCount(films.length))}</span>${d.partial ? `<span class="partial">${esc(t.partialNote)}</span>` : ''}</span></summary>
-      <div class="cinema-card-body cinema-work-body">
-        ${meta}
+  const shown = [...films.filter((f) => f.representative), ...films.filter((f) => !f.representative && f.line), ...films.filter((f) => !f.representative && !f.line)].slice(0, 3);
+  const preview = shown.length ? `<p class="deep-films">${shown.map((f) => `<span>${esc(filmTitle(f, lang))} ${f.year}</span>`).join('')}</p>` : '';
+  return deepBlock({ t, icon: 'work', title: t.careerTitle, lead: `${esc(t.workLead)} · ${esc(t.worksCount(films.length))}${d.partial ? ` · ${esc(t.partialNote)}` : ''}`, preview,
+    more: `${meta}
         <details class="work-scope"><summary><span>${esc(t.workScopeShort)}</span><i class="work-scope-q" role="img" aria-label="${esc(t.workScopeAbout)}">?</i></summary><p>${esc(t.workScope)}</p></details>
-        ${filmography}${execSection}
-      </div>
-    </details>`;
+        ${filmography}${execSection}`, bodyClass: 'cinema-work-body' });
 }
 
 // 作風と棚：立ち位置（見出し）・運動の核との比べ方・世界観・棚。表現上の個性の説明は、チップを押したときだけ出す
@@ -728,42 +729,37 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
   const core = pos?.movement?.artistic_identities || [];
   // 表現上の個性のチップ。押すと説明が開く（JS が使えないときは主義のページへ移る）
   const idChip = (identity, cls) => `<a class="id-chip ${cls}" href="${home}identity/#${identity}" aria-expanded="false" data-name="${esc(artisticIdentityLabel(identity, lang))}" data-go="${esc(t.idLink(artisticIdentityLabel(identity, lang)))}" data-desc="${esc(ARTISTIC_IDENTITY_DESCRIPTIONS[identity].focus[lang])}">${esc(artisticIdentityLabel(identity, lang))}</a>`;
-  const fixedChip = (identity) => `<a class="id-chip fixed" href="${home}identity/#${identity}">${esc(artisticIdentityLabel(identity, lang))}</a>`;
   let head = '', identities = '';
   if (pos) {
-    head = `<div class="style-head"><span class="style-pos">${esc(t.artistic.posName[pos.pattern])}</span><p class="style-sentence">${esc(positionText(pos, t.artistic, label))}</p></div>`;
+    // 運動の名前は、文の中でリンクにする
+    let sentence = esc(positionText(pos, t.artistic, label));
+    if (pos.movement) {
+      const mname = esc(pick(pos.movement.name, lang));
+      sentence = sentence.replace(mname, `<a class="id-move" href="${home}m/${pos.movement.id}/">${mname}</a>`);
+    }
+    head = `<p class="style-sentence"><span class="style-pos">${esc(t.artistic.posName[pos.pattern])}</span> ${sentence}</p>`;
   }
-  if (pos?.movement) {
-    // 運動の核と並べる：受け継いだタグは塗り、本人独自のタグは枠だけ
-    identities = `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblMovementCore)}（<a class="id-move" href="${home}m/${pos.movement.id}/">${esc(pick(pos.movement.name, lang))}</a>）</span><div class="id-chips">${core.map(fixedChip).join('')}</div></div>
-    <div class="profile-tag-group"><span class="profile-label">${esc(t.lblIdentity)}</span><div class="id-chips">${mine.map((identity) => idChip(identity, core.includes(identity) ? 'inherited' : 'own')).join('')}</div></div>`;
-  } else if (mine.length) {
-    identities = `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblIdentity)}</span><div class="id-chips">${mine.map((identity) => idChip(identity, 'own')).join('')}</div></div>`;
+  // 運動から受け継いだタグは実線の枠、本人独自のタグは点線の枠
+  if (mine.length) {
+    identities = `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblIdentity)}</span><div class="id-chips">${mine.map((identity) => idChip(identity, core.includes(identity) ? 'inherited' : 'own')).join('')}</div></div>`;
   }
   const idPanel = mine.length ? `<div class="id-desc" hidden><strong class="id-desc-t"></strong><p class="id-desc-p"></p><a href="${home}identity/"></a></div>` : '';
   const themes = (d.themes || []).map((theme) => `<a class="setting-tag" href="${home}themes/#${theme}">${esc(themeLabel(theme, lang))}</a>`).join('');
   const themeRow = themes ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblTheme)}</span><div class="profile-tags profile-themes">${themes}</div></div>` : '';
   const settings = (d.settings || []).map((setting) => `<a class="setting-tag" href="${home}settings/#${setting}">${esc(settingLabel(setting, lang))}</a>`).join('');
   const settingRow = settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblSetting)}</span><div class="profile-tags profile-themes">${settings}</div></div>` : '';
-  const shelfRow = shelves.length ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.onShelves)}</span><div class="style-shelves">${shelves.map(({ sh }) => `<a href="${home}shelves/#${sh.id}">${esc(sh.name[lang])}</a>`).join('')}</div></div>` : '';
-  const q = [['g', d.genres], ['f', d.forms], ['t', d.themes], ['i', d.artistic_identities], ['s', d.settings]].filter(([, v]) => (v || []).length).map(([k, v]) => `${k}=${encodeURIComponent(v.join(','))}`).join('&');
-  const searchRow = q && (themes || settings || mine.length) ? `<p class="profile-search"><a href="${home}search/#${q}">${esc(t.searchSame)}</a></p>` : '';
-  const body = [head, identities, idPanel, themeRow, settingRow, shelfRow, searchRow].filter(Boolean).join('\n    ');
-  return body ? `<details class="cinema-card cinema-card-style">
-    <summary>${cardIcon('style')}<span class="cinema-card-text"><strong>${esc(t.styleTitle)}</strong><span>${esc(t.styleLead)}</span></span></summary>
-    <div class="cinema-card-body style-body">
-    ${body}
-    </div>
-  </details>` : '';
+  // 表現上の個性・テーマ・世界観は、スマホでは「すべて見る」で折りたたむ（広い画面では、いつも開いていて、見出しは出さない）
+  const tagRows = [identities, idPanel, themeRow, settingRow].filter(Boolean).join('\n    ');
+  const fold = tagRows ? `<details class="deep-more style-fold" open><summary>${esc(t.deepAll)}</summary><div class="style-fold-body">${tagRows}</div></details>` : '';
+  const body = [head, fold].filter(Boolean).join('\n    ');
+  return body ? deepBlock({ t, icon: 'style', title: t.styleTitle, lead: esc(t.styleLead), preview: `<div class="style-body">${body}</div>` }) : '';
 }
 
 // 系譜：本人を真ん中に、左へ影響を受けた監督、右へ影響を与えた監督を2世代ずつ（共作の線は除く）。一覧は系譜ページに集める
 function lineagePanel({ t, d, idx, lang, home, link }) {
   const cards = lineageCards({ t, d, idx, lang, home, link });
-  return `<section class="dir-panel" id="lineage" hidden>
-    ${cards || `<p class="no-lineage">${t.noLineage}</p>`}
-    ${idx.incoming.has(d.id) || idx.outgoing.has(d.id) ? `<a class="lg-go" href="${home}roots/?graph=1#${d.id}"><strong>${t.lgGo}</strong><span>${t.lgGoLead}</span></a>` : ''}
-  </section>`;
+  const go = idx.incoming.has(d.id) || idx.outgoing.has(d.id) ? `<a class="lg-go" href="${home}roots/?graph=1#${d.id}"><strong>${t.lgGo}</strong><span>${t.lgGoLead}</span></a>` : '';
+  return deepBlock({ t, icon: 'lineage', title: t.lgTitle, preview: `<div id="lineage">${cards || `<p class="no-lineage">${t.noLineage}</p>`}${go}</div>` });
 }
 
 // 影響を受けた線ごとのカード：受け継いだもの（carried）、たどる作品（via）、出典。carried がない線は一言（what）と「調査中」
@@ -785,18 +781,21 @@ function lineageCards({ t, d, idx, lang, home, link }) {
     const sources = `<p class="lg-src">${t.source}：${e.carried?.source ? `${src(e.carried.source)}（${t.lgLineSrc}：${src(e.source)}）` : src(e.source)}</p>`;
     return `<article class="lg-card"><header><a class="lg-who" href="${link(e.from)}">${esc(pick(o.name, lang))}</a>${kind}${country}</header>${body}${trail}${sources}</article>`;
   };
-  return `<section class="lg-cards" aria-labelledby="lgTitle"><h3 id="lgTitle">${t.lgTitle}</h3><p class="lg-lead">${t.lgLead}</p><div class="lg-bar"><span class="lg-count" aria-live="polite">1 / ${list.length}</span><span class="lg-nav"><button type="button" class="lg-prev" aria-label="${t.lgPrev}">←</button><button type="button" class="lg-next" aria-label="${t.lgNext}">→</button></span></div><div class="lg-track" tabindex="0" role="group" aria-label="${t.lgTitle}">${list.map(card).join('')}</div></section>`;
+  return `<section class="lg-cards" aria-label="${esc(t.lgTitle)}"><div class="lg-bar"><span class="lg-count" aria-live="polite">1 / ${list.length}</span><span class="lg-nav"><button type="button" class="lg-prev" aria-label="${t.lgPrev}">←</button><button type="button" class="lg-next" aria-label="${t.lgNext}">→</button></span></div><div class="lg-track" tabindex="0" role="group" aria-label="${t.lgTitle}">${list.map(card).join('')}</div></section>`;
 }
 
 // 同じ仲間（同じ運動の監督）
 function movementCard({ t, d, idx, lang, home, link, moves }) {
-  const groups = moves.map((m) => movementGroup(m, { idx, lang, link, home, selfId: d.id })).join('');
-  return groups ? `<details class="cinema-card">
-      <summary>${cardIcon('era')}<span class="cinema-card-text"><strong>${esc(t.eraTitle)}</strong><span>${esc(t.eraLead)}</span></span></summary>
-      <div class="cinema-card-body">
-        ${groups}
-      </div>
-    </details>` : '';
+  const SHOW = 5; // 仲間は、はじめに5人まで。残りは「仲間を見る」で開く
+  const group = (m) => {
+    const members = m.members.filter((id) => id !== d.id && idx.byId.has(id)).map((id) => idx.byId.get(id)).sort((a, b) => (a.born || 9999) - (b.born || 9999));
+    if (!members.length) return '';
+    const row = (o) => `<li><a href="${link(o.id)}">${esc(pick(o.name, lang))}</a>${dirLine(o, lang) ? `<span lang="${lineLang(o, lang)}">${esc(dirLine(o, lang))}</span>` : ''}</li>`;
+    const rest = members.slice(SHOW);
+    return `<div class="move-group" style="--g:${m.color}"><h5><a href="${home}m/${m.id}/">${esc(m.name[lang])}</a>${m.era ? `<span>${esc(m.era[lang])}</span>` : ''}</h5>${m.about ? `<p class="move-about">${esc(m.about[lang])}</p>` : ''}<ul class="move-members">${members.slice(0, SHOW).map(row).join('')}</ul>${rest.length ? `<details class="deep-more"><summary>${esc(t.deepMembers)}</summary><ul class="move-members">${rest.map(row).join('')}</ul></details>` : ''}</div>`;
+  };
+  const groups = moves.map(group).join('');
+  return groups ? deepBlock({ t, icon: 'move', title: t.eraTitle, lead: esc(t.eraLead), preview: groups }) : '';
 }
 
 // その年の世界：最初の長編の年（なければ生まれた年）に、どの運動が進んでいたか・これから始まるか、どんな作品が撮られたか
@@ -818,38 +817,24 @@ function eraCard(c) {
   }).join('');
   const peersBox = peers.length ? `<details class="era-peers"><summary>${esc(t.peersTitle(d.born))}</summary>${peersChart(c)}</details>` : '';
   if (!moveRows && !filmRows && !peersBox) return '';
-  return `<details class="cinema-card">
-      <summary>${cardIcon('world')}<span class="cinema-card-text"><strong>${esc(t.eraYearTitle(year))}</strong><span>${esc(year !== d.born ? t.eraYearLeadFilm : t.eraYearLeadBorn)}</span></span></summary>
-      <div class="cinema-card-body era-body">
-        ${moveRows ? `<h4 class="era-h">${esc(t.eraMoves)}</h4><ul class="era-list">${moveRows}</ul>` : ''}
-        ${filmRows ? `<h4 class="era-h">${esc(t.eraFilms)}</h4><ul class="era-list">${filmRows}</ul>` : ''}
+  return deepBlock({ t, icon: 'era', title: t.eraYearTitle(year), lead: esc(year !== d.born ? t.eraYearLeadFilm : t.eraYearLeadBorn),
+    preview: filmRows ? `<ul class="era-list deep-era">${filmRows}</ul>` : '',
+    more: `${moveRows ? `<h4 class="era-h">${esc(t.eraMoves)}</h4><ul class="era-list">${moveRows}</ul>` : ''}
         <p class="era-more"><a href="${home}year/#${year}">${esc(t.peersYear(year))}</a></p>
-        ${peersBox}
-      </div>
-    </details>`;
+        ${peersBox}`, bodyClass: 'era-body' });
 }
 
 // 次の監督へ
-function nextSection({ lang, t, idx, home, next }) {
+function nextSection({ lang, t, idx, home, next, name }) {
   const join = tagJoin(lang);
-  const reason = (why) => {
-    if (why.kind === 'surprise') return t.nextSurprise(why.identities.map((identity) => esc(artisticIdentityLabel(identity, lang))).join(join), why.themes.map((theme) => esc(themeLabel(theme, lang))).join(join));
-    if (why.kind === 'style') {
-      return [...why.shelves.map((shelf) => t.nextShelf(esc(shelf.name[lang]))), ...(why.genres.length ? [t.nextGenres(why.genres.map((genre) => esc(genreLabel(genre, lang))).join(join))] : [])].join(lang === 'ja' ? ' / ' : ' · ');
-    }
-    if (why.kind === 'move') return t.nextMove(why.movements.map((movement) => esc(movement.name[lang])).join(join));
-    return '';
-  };
-  const category = (why) => (why.kind === 'influence' ? t.nextInfluenceCategory
-    : why.kind === 'surprise' ? t.nextSurpriseCategory
-      : why.kind === 'style' ? t.nextStyleCategory
-        : t.nextMoveCategory);
+  const reason = (why) => (why.kind === 'move' ? t.nextMove(why.movements.map((movement) => esc(movement.name[lang])).join(join)) : '');
+  const category = (why) => (why.kind === 'influence' ? t.nextInfluenceCategory : why.kind === 'heir' ? t.nextHeirCategory : t.nextMoveCategory);
   const item = (cand) => {
     const o = idx.byId.get(cand.id);
     const why = reason(cand.why);
-    return `<li${cand.why.kind === 'surprise' ? ' class="next-surprise"' : ''}><a href="${home}d/${o.id}/"><span class="next-category">${cand.why.kind === 'surprise' ? SURPRISE_ICON : ''}${esc(category(cand.why))}</span><strong>${esc(pick(o.name, lang))}</strong>${why ? `<span class="why-detail">${esc(why)}</span>` : ''}${dirLine(o, lang) ? `<span class="nl" lang="${lineLang(o, lang)}">${esc(dirLine(o, lang))}</span>` : ''}</a></li>`;
+    return `<li><a href="${home}d/${o.id}/"><span class="next-category">${esc(category(cand.why))}</span><strong>${esc(pick(o.name, lang))}</strong>${why ? `<span class="why-detail">${esc(why)}</span>` : ''}${dirLine(o, lang) ? `<span class="nl" lang="${lineLang(o, lang)}">${esc(dirLine(o, lang))}</span>` : ''}<span class="next-go">${esc(t.nextGo)}</span></a></li>`;
   };
-  return next.length ? `<ul class="next-recommendations">${next.map(item).join('')}</ul>` : '';
+  return next.length ? `<ol class="next-recommendations"><li class="next-now"><span class="next-category">${esc(t.nextNow)}</span><strong>${esc(pick(name, lang))}</strong></li>${next.map(item).join('')}</ol>` : '';
 }
 
 // 作品の番号つきリンク（#f3）で来たときは折りたたみを開いて作品まで進み、系譜の図は真ん中の監督へ寄せる
@@ -878,22 +863,29 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       panel.hidden = false;
     });
   });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
   // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
   var box = document.getElementById('dirCompare');
   if (box && window.KDATA) {
     var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
     var li = L === 'ja' ? 0 : 1;
     var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-    var input = el('input', 'cmp-find'); input.type = 'search'; input.placeholder = T.find; input.autocomplete = 'off'; input.setAttribute('aria-label', T.find);
-    var list = el('ul', 'cmp-list'), out = el('div', 'cmp-out');
-    var wrap = el('span', 'cmp-find-wrap'); wrap.appendChild(input); box.appendChild(wrap); box.appendChild(list); box.appendChild(out);
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
     var C = null, J = null;
     var norm = function (x) { return x.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase(); };
     var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
     var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
     var loadFilms = function (ids) { return KDATA.detail(ids); };
     var show = function (other) {
-      list.textContent = ''; out.textContent = '';
+      out.textContent = '';
       var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
       var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
       var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
@@ -907,8 +899,8 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
         row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
       });
       var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
-      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; input.value = ''; input.hidden = false; });
-      out.appendChild(wrap); out.appendChild(clear); input.hidden = true;
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
     };
     // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
     var recBox = box.querySelector('.cmp-rec');
@@ -918,15 +910,6 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       });
       var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
     }
-    input.addEventListener('input', function () {
-      var q = norm(input.value).trim(); list.textContent = '';
-      if (!q) return;
-      load().then(function () {
-        var hits = C.directors.filter(function (d) { return d.id !== me && norm([d.name.ja, d.name.en].join(' ')).indexOf(q) >= 0; }).slice(0, 8);
-        if (!hits.length) { list.appendChild(el('li', 'cmp-none', T.none)); return; }
-        hits.forEach(function (d) { var li2 = el('li'), b = el('button', null, nm(d.id)); b.type = 'button'; b.addEventListener('click', function () { loadFilms([me, d.id]).then(function () { show(d.id); }); }); li2.appendChild(b); list.appendChild(li2); });
-      });
-    });
   }
   // 系譜のカード：横にスワイプ（または矢印）で次の線へ。何枚目かを出す
   (function () {
@@ -964,15 +947,17 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       }
     });
   });
-  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目を開く
-  if (stepBtns.some(function (b) { return '#' + b.getAttribute('data-panel') === location.hash; })) showPanel(location.hash.slice(1));
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
 })();
 </script>`;
 
 function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = [], rec = []) {
   const home = `../../../${lang}/`;
   const c = {
-    lang, d, idx, moves, next, shelves, peers, home,
+    lang, d, idx, moves, next, shelves, peers, home, name: d.name,
     t: T[lang],
     films: d.films,
     link: (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}roots/#${id}`),
@@ -989,32 +974,32 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   <figure class="director-photo"><img src="../../../assets/director-photo.svg" alt="" width="1512" height="2010" loading="lazy" decoding="async"></figure>
 </section>
 <h2 class="dir-journey"><span>${esc(t.dirJourney)}</span></h2>
-<ol class="dir-steps" aria-label="${esc(t.dirSteps.join(' → '))}">
-  ${['know', 'lineage', 'deeper', 'compare', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
+<ol class="dir-steps dir-steps-3" aria-label="${esc(t.dirSteps.join(' → '))}">
+  ${['know', 'deeper', 'next'].map((id, i) => `<li><button type="button" class="dir-step" data-panel="${id}" aria-expanded="false" aria-controls="${id}"><span class="dir-step-n">${i + 1}</span><span class="dir-step-t">${esc(t.dirSteps[i])}</span></button></li>`).join('')}
 </ol>
 <div class="dir-panels">
   <section class="dir-panel" id="know" hidden>
     ${profileFacts(c)}
   </section>
   <section class="dir-panel" id="deeper" hidden>
-    <div class="cinema-cards">
+    <div class="deep-blocks">
       ${workCard(c)}
       ${styleCard(c)}
       ${crewCard(c)}
       ${movementCard(c)}
       ${eraCard(c)}
+      ${lineagePanel(c)}
     </div>
   </section>
-  ${lineagePanel(c)}
-  <section class="dir-panel" id="compare" hidden>
-  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting, t.threeJs.rowWorks] }))}">
-      <p class="next-lead">${esc(t.cmpLead(pick(d.name, lang)))}</p>
-      ${rec.length ? `<div class="cmp-rec"><h3 class="cmp-rec-h">${esc(t.recTitle)}</h3><ul class="cmp-rec-list">${rec.map((r) => `<li><span class="cmp-rec-k">${esc(t.rec.kinds[r.kind])}</span><span class="cmp-rec-n">${esc(pick(r.name, lang))}</span><p class="cmp-rec-why">${esc(r.why[lang])}</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="${esc(r.id)}">${esc(t.recCompare)}</button><a class="cmp-rec-go" href="../${esc(r.id)}/">${esc(t.recPage)}</a></div></li>`).join('')}</ul></div>` : ''}
-    </section>
-  </section>
   <section class="dir-panel" id="next" hidden>
-    <p class="next-lead">${esc(t.nextLead(pick(d.name, lang)))}</p>
-    ${nextSection(c)}
+  <section class="dir-compare" id="dirCompare" data-id="${esc(d.id)}" data-lang="${lang}" data-t="${esc(JSON.stringify({ heading: t.cmpTitle, lead: t.cmpLead(pick(d.name, lang)), find: t.cmpFind, none: t.cmpNone, clear: t.cmpClear, lede: t.threeJs.compareLead, rows: [t.threeJs.rowBorn, t.threeJs.rowGenre, t.threeJs.rowForm, t.threeJs.rowTheme, t.threeJs.rowIdentity, t.threeJs.rowSetting, t.threeJs.rowWorks] }))}">
+      ${rec.length ? `<div class="cmp-rec"><h3 class="cmp-rec-h">${esc(t.recTitle)}</h3><ul class="cmp-rec-list">${rec.map((r) => `<li><span class="cmp-rec-n">${esc(pick(r.name, lang))}</span><span class="cmp-rec-k">${esc(t.rec.kinds[r.kind])}</span><p class="cmp-rec-why">${esc(r.why[lang])}</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="${esc(r.id)}">${esc(t.recCompare)}</button><a class="cmp-rec-go" href="../${esc(r.id)}/">${esc(t.recPage)}</a></div></li>`).join('')}</ul></div>` : ''}
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">${esc(t.nextTitle)}</h3>
+      <p class="next-lead">${esc(t.nextLead(pick(d.name, lang)))}</p>
+      ${nextSection(c)}
+    </section>
   </section>
 </div>
 `;
@@ -1404,35 +1389,11 @@ export function buildIchigyo(data, out) {
       .filter((candidate) => pageIds.has(candidate.id))
       .sort((a, b) => hash(d.id + a.id) - hash(d.id + b.id))[0];
     add(influence, { kind: 'influence' });
-
-    // 意外な接点：表現上の個性が共通なのに、直接の影響の線も同じ運動もない監督。国と時代が離れているほど優先
-    const linked = new Set([...(idx.incoming.get(d.id) || []).map((e) => e.from), ...(idx.outgoing.get(d.id) || []).map((e) => e.to)]);
-    const sameMove = new Set((movesOf.get(d.id) || []).flatMap((m) => m.members));
-    // 表現上の個性とテーマの両方が共通するときだけ。「権力」「家族」「アイデンティティ」は、ほぼ全員に付いているので、共通に数えない
-    const BROAD = new Set(['power', 'family', 'identity']);
-    const surprises = withPages.map((o) => {
-      const identities = (d.artistic_identities || []).filter((identity) => (o.artistic_identities || []).includes(identity));
-      const themes = (d.themes || []).filter((theme) => !BROAD.has(theme) && (o.themes || []).includes(theme));
-      const apart = d.country !== o.country;
-      const gap = Number.isInteger(d.born) && Number.isInteger(o.born) ? Math.abs(d.born - o.born) : 0;
-      return { id: o.id, identities, themes, apart, far: gap >= 20, score: identities.length * 10 + themes.length * 8 + (apart ? 6 : 0) + (gap >= 25 ? 4 : gap >= 12 ? 2 : 0) + (hash(d.id + o.id) % 9) };
-    }).filter((o) => o.id !== d.id && o.identities.length && o.themes.length && !linked.has(o.id) && !sameMove.has(o.id))
-      .sort((a, b) => b.score - a.score);
-    const takeSurprise = () => {
-      const c = surprises.find((x) => !selected.has(x.id));
-      return c && add(c, { kind: 'surprise', identities: c.identities, themes: c.themes, apart: c.apart, far: c.far });
-    };
-    takeSurprise();
-
-    const shelfIds = new Set((shelvesOf.get(d.id) || []).map(({ sh }) => sh.id));
-    const styleMatches = withPages.map((o) => ({
-      id: o.id,
-      shelves: (shelvesOf.get(o.id) || []).filter(({ sh }) => shelfIds.has(sh.id)).map(({ sh }) => sh),
-      genres: (d.genres || []).filter((genre) => (o.genres || []).includes(genre)),
-    })).filter((o) => o.id !== d.id && (o.shelves.length || o.genres.length))
-      .sort((a, b) => (b.shelves.length * 2 + b.genres.length) - (a.shelves.length * 2 + a.genres.length) || hash(d.id + a.id) - hash(d.id + b.id));
-    const style = styleMatches.find((candidate) => !selected.has(candidate.id));
-    if (style) add(style, { kind: 'style', shelves: style.shelves, genres: style.genres });
+    const heir = (idx.outgoing.get(d.id) || [])
+      .map((edge) => ({ id: edge.to }))
+      .filter((candidate) => pageIds.has(candidate.id))
+      .sort((a, b) => hash(d.id + a.id) - hash(d.id + b.id))[0];
+    add(heir, { kind: 'heir' });
 
     const currentMovements = movesOf.get(d.id) || [];
     const movementMatches = withPages.map((o) => ({
@@ -1440,15 +1401,7 @@ export function buildIchigyo(data, out) {
       movements: currentMovements.filter((movement) => movement.members.includes(o.id)),
     })).filter((o) => o.id !== d.id && o.movements.length)
       .sort((a, b) => b.movements.length - a.movements.length || hash(d.id + a.id) - hash(d.id + b.id));
-    const movement = movementMatches.find((candidate) => !selected.has(candidate.id));
-    if (movement) add(movement, { kind: 'move', movements: movement.movements });
-
-    // 4件に満たなければ、意外な接点をもう1人。それでも2件に満たなければ、作風のつながり（棚・ジャンル）を足す
-    if (recommendations.length < 4) takeSurprise();
-    for (const c of styleMatches) {
-      if (recommendations.length >= 2) break;
-      if (!selected.has(c.id)) add(c, { kind: 'style', shelves: c.shelves, genres: c.genres });
-    }
+    for (const movement of movementMatches.filter((candidate) => !selected.has(candidate.id)).slice(0, 2)) add(movement, { kind: 'move', movements: movement.movements });
 
     nextOf.set(d.id, recommendations.slice(0, 4));
   }
