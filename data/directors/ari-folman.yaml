@@ -14,6 +14,23 @@ forms: [animation]
 genres: [drama, war]
 themes: [memory, death, body, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 記憶の空白と『戦場でワルツを』, en: A memory gap and Waltz with Bashir }
+    body:
+      ja: "『戦場でワルツを』（2008）は、1982年のレバノン戦争に従軍した、フォルマン自身の、記憶の空白についての映画。バーで、旧友が、繰りかえす悪夢をフォルマンに話し、フォルマンは、自分が何も覚えていないことに気づいて、昔の戦友に、インタビューすることにした。"
+      en: "Waltz with Bashir (2008) is about Folman’s own memory gap from his 1982 Lebanon War service: one night at a bar an old friend tells Ari about a recurring nightmare, and Ari realizes that he can’t remember anything about it and decides to interview his old comrades."
+    source: https://mubi.com/en/us/films/waltz-with-bashir
+  - heading: { ja: 先に撮り、そのあと描く, en: Shot first then drawn }
+    body:
+      ja: "映画は、90ページの脚本をもとに、まず、実際の映像として、サウンドスタジオで撮られ、90分の映像に編集された。それを絵コンテにし、2,300枚のイラストを描いて、アニメにした。フォルマンは、実写の上に絵を描くロトスコープは使っていない、と話す。技法は、フォルマンはフラッシュと古典的なアニメと3Dの組みあわせと説明し、BFIは、アドビのフラッシュの切り抜きと、伝統的な技法の組みあわせと書く。"
+      en: "The film was made first as real video based on a 90-page script, shot in a sound studio and cut as a 90-minute video film, then made into a storyboard and drawn with 2300 illustrations turned into animation; Folman says it was not made by rotoscope, meaning they did not paint over the real video, describing a combination of Flash animation, classic animation and 3D, while the BFI describes Adobe Flash cutouts combined with more traditional techniques."
+    source: https://www.festival-cannes.com/en/2008/press-conference-waltz-with-bashir/
+  - heading: { ja: その後のアニメーション, en: Later animation }
+    body:
+      ja: "『コングレス未来学会議』（2013）は、俳優が、自分の姿を所有しなくなる未来の、不気味に写実的な幻想から始まる。エバートは、『戦場でワルツを』ほどすごくはないが、野心的だと書く。『Where Is Anne Frank』（2021）は、フォルマンの、3本目のアニメの長編で、アンネの空想の友だち、キティの視点で語る。"
+      en: "The Congress (2013) starts with a disturbingly realistic vision of a future in which actors and actresses won’t own their own likenesses, and Ebert calls it not quite as remarkable as Bashir but wildly ambitious; Where Is Anne Frank (2021) is Folman’s third animated feature, told through Frank’s favorite imaginary friend Kitty."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/where-anne-frank-warm-uncynical-tribute-victims-persecution
 films:
   - { year: 2008, title: { ja: "戦場でワルツを", en: "Waltz with Bashir" }, representative: true, line: null }
   - { year: 2013, title: { ja: "コングレス未来学会議", en: "The Congress" }, representative: true, line: null }

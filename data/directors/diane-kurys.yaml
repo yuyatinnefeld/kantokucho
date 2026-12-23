@@ -13,6 +13,18 @@ line_en: "Postwar mothers and daughters, from her own memories"
 genres: [drama]
 themes: [youth, family, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 自伝的なデビュー作, en: An autobiographical debut }
+    body:
+      ja: "『ペパーミント・ソーダ』（1977）は、キュリスの自伝的なデビュー作で、1963年を舞台に、両親が別れた、10代の2人の姉妹を追う。キュリスは、映画の経験がなく、1960年代のパリでの、自分と姉妹の経験から、少女の目の青春の苦悩を、描いた。"
+      en: "Peppermint Soda (1977) is Kurys’s autobiographical directorial debut, set in 1963 and following two teenage sisters whose parents have separated; Kurys, who had no prior filmmaking experience, conceived of it as a girl’s-eye-view tale of teen angst drawn from her experience and that of her sisters in 1960s Paris."
+    source: https://www.bfi.org.uk/lists/10-great-french-debut-features-women-directors
+  - heading: { ja: 母をモデルにした『アントレ・ヌー』, en: Entre Nous and her mother }
+    body:
+      ja: "『アントレ・ヌー』（1983）で、イザベル・ユペールが、母がモデルの、ベルギーのユダヤ人、レナを演じる。強制収容所からの脱出を助けた男と結婚する。キュリスは、両親の離婚を、非難なく見つめなおし、少なくとも画面の上で、2人を再会させる機会だったと話す。1984年の式で、外国語映画賞にノミネートされた。"
+      en: "In Entre Nous (1983) Isabelle Huppert plays Lena, a Belgian Jew based on Kurys’s mother, who marries the man who helped her escape a concentration camp; for Kurys it was a chance to revisit her parents’ divorce non-judgmentally and reunite the two, at least on screen, and the film received an Oscar nomination for Best Foreign Language Film at the 1984 ceremony."
+    source: https://www.tcm.com/articles/1584803/entre-nous
 films:
   - { year: 1977, title: { ja: "ペパーミント・ソーダ", en: "Peppermint Soda" }, representative: true, line: null }
   - { year: 1983, title: { ja: "女ともだち", en: "Entre Nous" }, representative: true, line: null }

@@ -14,6 +14,23 @@ genres: [comedy, drama, romance]
 themes: [morality, family, honor, love]
 partial: true   # 全作品ではない
 studios: [columbia]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: シチリアからカリフォルニアへ, en: From Sicily to California }
+    body:
+      ja: "カプラは、パレルモで生まれ、子どものころ、家族とカリフォルニアに来た。化学工学の学位を得たが、その分野では仕事が見つからなかった、とする資料があり、別の資料は、カリフォルニア工科大学で学んだと書く。来たときの年齢は、6歳とも、1903年に家族が出発したとも書かれる。"
+      en: "Capra was born in Palermo and came to California as a child; one source says he earned a degree in chemical engineering but failed to find work in that field, another that he studied at Caltech, and accounts differ on his age at arrival, one saying he immigrated with his family at the age of 6, another giving 1903 as the year his family left Sicily."
+    source: https://www.tcm.com/articles/featured-directors/35398/frank-capra
+  - heading: { ja: 『或る夜の出来事』とコロンビア, en: It Happened One Night and Columbia }
+    body:
+      ja: "『或る夜の出来事』（1934）が、カプラの名声を確立し、主要部門のすべてでオスカーを受けた最初の映画になった。コロンビアの社長ハリー・コーンは、『スミス都へ行く』のあとで、カプラの契約を終わらせた。ジョセフ・P・ケネディは、1939年に、この映画が、ヨーロッパでのアメリカの威信を傷つけるのを恐れて、公開に反対する手紙を、コーンに書いた。"
+      en: "It Happened One Night (1934) established Capra’s reputation and was the first movie to win Oscars in all the top categories; Columbia’s studio chief Harry Cohn later ended Capra’s contract after Mr. Smith Goes to Washington, and Joseph P. Kennedy wrote to Cohn in 1939 to warn against releasing that film over fears it could damage America’s prestige in Europe."
+    source: https://www.tcm.com/articles/626793/the-name-above-the-title-director-frank-capra
+  - heading: { ja: 『なぜ我々は戦うのか』, en: Why We Fight }
+    body:
+      ja: "戦時中、カプラは、参謀総長ジョージ・C・マーシャルに直接報告し、「なぜ我々は戦うのか」シリーズの数本を監督した。シリーズは、1942〜45年の7本で、カプラとアナトール・リトヴァクが監督した。最初の『戦争への序曲』（1942）は、記録映画のオスカーを受けた。戦後に作った『素晴らしき哉、人生！』（1946）は、期待したほど、温かく受けとめられなかった、とされる。"
+      en: "In wartime Capra reported directly to Chief of Staff George C. Marshall and directed several of the Why We Fight films, a series of seven (1942–1945) directed by Capra and Anatole Litvak, whose first, Prelude to War (1942), won the Academy Award for Best Documentary; the film he made after the war, It’s a Wonderful Life (1946), was not accepted as warmly as expected."
+    source: https://www.tcm.com/articles/718934/war-comes-to-america
 films:
   - { year: 1926, title: { ja: "当りっ子ハリー", en: "The Strong Man" }, line: null }
   - { year: 1927, title: { ja: "初恋ハリイ", en: "Long Pants" }, line: null }

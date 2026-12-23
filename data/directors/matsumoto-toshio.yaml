@@ -13,6 +13,18 @@ line_en: "Breaking the form of story with an avant-garde gaze"
 forms: [experimental]
 genres: [drama]
 themes: [identity, desire, body, cinema]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ドキュメンタリーと前衛の融合, en: Fusing documentary and the avant-garde }
+    body:
+      ja: "MoMAの略歴は、松本俊夫が、1950年代の終わりに、前衛とドキュメンタリーの要素を融合した、新しい種類のドキュメンタリーを作りはじめた、と書く。1960年代の終わりには、『つぶれた右目のために』（1968）で、実験映画と拡張映画に打ちこんだ。同時に、映画理論のエッセイも書いた。"
+      en: "MoMA’s biography says that in the late ’50s Matsumoto began making a new type of documentary that fused avant-garde and documentary elements, and that in the late ’60s he began to devote himself to experimental films and expanded cinema with For the Damaged Right Eye (1968); at the same time he wrote essays on film theory."
+    source: https://post.moma.org/matsumoto-toshio-selected-works/
+  - heading: { ja: 『薔薇の葬列』, en: Funeral Parade of Roses }
+    body:
+      ja: "『薔薇の葬列』（1969年。TCMとBFIは1970年）は、松本の最初の長編で、母を殺した若いトランスヴェスタイト、エディを描き、ギリシャ神話のオイディプスを、ゆるやかにもとづく。ドキュメンタリーのインタビューと、漫画の吹き出しが、オイディプスの災いの予感と並ぶ。主演のピーターを、TCMは、ソフォクレスの『オイディプス王』の、性別を越える、60年代の更新と呼ぶ。"
+      en: "Funeral Parade of Roses (1969; TCM and the BFI list 1970), Matsumoto’s first feature, follows a young transvestite named Eddie who has previously murdered his mother, drawing obliquely from Greek mythology and setting documentary interviews and cartoon balloons beside Oedipal premonitions of disaster; TCM credits the lead as Peter and calls it a gender-bending, swinging ’60s updating of Sophocles’ Oedipus Rex."
+    source: https://prod-www.tcm.com/tcmdb/title/563342/funeral-parade-of-roses
 films:
   - { year: 1969, title: { ja: "薔薇の葬列", en: "Funeral Parade of Roses" }, representative: true, line: null }
   - { year: 1971, title: { ja: "修羅", en: "Demons" }, representative: true, line: null }

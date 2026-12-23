@@ -13,6 +13,23 @@ line_en: "Small people in small towns, with deadpan laughter"
 genres: [comedy, drama, war]
 themes: [youth, love, power]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『厳重に監視された列車』, en: Closely Watched Trains }
+    body:
+      ja: "『厳重に監視された列車』（1966）は、ボフミル・フラバルの小説が原作の、メンツェルの長編デビュー作。第二次世界大戦中の小さな鉄道の駅が舞台で、外国語映画賞のオスカーを受けた（授賞の年は1967年とも1968年とも書かれる）。メンツェルは、ブラベク医師の役で、自分の映画に出ている。"
+      en: "Closely Watched Trains (1966) was Menzel’s feature debut, adapted from Bohumil Hrabal and set at a tiny railway station during the Second World War; it won the Oscar for best foreign film (ceremony dated 1967 or 1968), and Menzel appears in it as Doctor Brabec."
+    source: https://www.tcm.com/articles/97227/closely-watched-trains
+  - heading: { ja: FAMUとチェコ・ニューウェーブ, en: FAMU and the Czech New Wave }
+    body:
+      ja: "メンツェルは、1946年に設立された、プラハの国立映画学校FAMUの卒業生で、フォルマン、パッサーらと並ぶ世代だった。『気まぐれな夏』（1967年とも1968年とも書かれる）は、「チェコの酢をきかせた、ルノワールのサラダ」と、豪州の批評家に評された。"
+      en: "Menzel is a graduate of FAMU, the state film school in Prague established in 1946, alongside Forman, Passer and others. Capricious Summer (dated 1967 or 1968) was described by one Australian critic as a ‘Renoir salad, spiced with Czech vinegar’."
+    source: https://www.sensesofcinema.com/2024/cteq/capricious-summer/
+  - heading: { ja: 1968年のあと, en: After 1968 }
+    body:
+      ja: "次の作品、『Skylarks on a String』（1969）は、1968年のソ連の侵攻のあと、20年間、上映を禁じられた。1970年代に仕事を続けるため、書面で、ニューウェーブを批判することに同意した、とBFIは書く。のちに、フラバルの6本目の脚色、『英国王給仕人に乾杯！』（2006）は、ベルリンでFIPRESCI賞を受け、チェコ・ライオン賞を4つ受けた。"
+      en: "Menzel’s next film, Skylarks on a String (1969), was banned for 20 years after the Soviet invasion of 1968, and the BFI says he later agreed to denounce the New Wave in print to keep working in the 1970s. I Served the King of England (2006), his sixth Hrabal adaptation, won the FIPRESCI Prize in Berlin and four Czech Lions."
+    source: https://www.bfi.org.uk/sight-and-sound/news/obituaries/jiri-menzel-czech-new-wave-great
 films:
   - { year: 1966, title: { ja: "厳重に監視された列車", en: "Closely Watched Trains" }, representative: true, line: null }
   - { year: 1966, title: { ja: "Pearls of the Deep", en: "Pearls of the Deep" }, line: null }

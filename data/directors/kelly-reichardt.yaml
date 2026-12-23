@@ -14,6 +14,23 @@ genres: [drama]
 themes: [nature, loneliness, class, everyday-life]
 partial: true   # 全作品ではない
 studios: [a24, mubi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ジョン・レイモンドとオレゴン, en: Jon Raymond and Oregon }
+    body:
+      ja: "ライカートの長編は、『リバー・オブ・グラス』（1994）、『オールド・ジョイ』（2006）、『ウェンディ＆ルーシー』（2008）、『ミークス・カットオフ』（2010年とも2011年とも）、『Night Moves』（2013）、『Certain Women』（2016）、『ファースト・カウ』（2019）。ポートランドの作家、ジョン・レイモンドが、メイル・メロイの短編集をもとにした『Certain Women』以外の、以降の全作を、共同で書いた。『オールド・ジョイ』は、レイモンドの短編から生まれた。"
+      en: "Reichardt’s features include River of Grass (1994), Old Joy (2006), Wendy and Lucy (2008), Meek’s Cutoff (2010, or 2011 in one source), Night Moves (2013), Certain Women (2016) and First Cow (2019); Portland-based writer Jon Raymond co-wrote all her subsequent films except Certain Women, which she adapted from stories by Maile Meloy, and Old Joy came from one of his short stories."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/kelly-reichardt-first-cow
+  - heading: { ja: ルーシー, en: Lucy }
+    body:
+      ja: "ルーシーは、ライカートの愛犬で、『オールド・ジョイ』と『ウェンディ＆ルーシー』に出る。『ウェンディ＆ルーシー』では、ミシェル・ウィリアムズが、主人公を演じる。ミシェル・ウィリアムズは、ライカートの最も近い協力者の1人とされる。"
+      en: "Lucy is Reichardt’s beloved dog and appears in Old Joy and in Wendy and Lucy, in which Michelle Williams plays the title character, one of the director’s closest collaborators."
+    source: https://www.sensesofcinema.com/2014/great-directors/kelly-reichardt/
+  - heading: { ja: 『ファースト・カウ』と教壇, en: First Cow and the classroom }
+    body:
+      ja: "『ファースト・カウ』は、レイモンドの2004年のデビュー小説『The Half-Life』をもとに、1820年代の太平洋岸北西部が舞台で、4:3の画面の親密さをもつ。ライカートは、ニューヨークのバード・カレッジで、今も教えている。"
+      en: "First Cow draws on Raymond’s 2004 debut novel The Half-Life, is set in the Pacific Northwest in the 1820s and has the intimacy of a 4:3 frame; Reichardt still teaches at Bard College in New York."
+    source: https://www.criterion.com/current/posts/6619-kelly-reichardt-s-first-cow
 films:
   - { year: 1994, title: { ja: "River of Grass", en: "River of Grass" }, line: null }
   - { year: 2006, title: { ja: "オールド・ジョイ", en: "Old Joy" }, representative: true, line: null }

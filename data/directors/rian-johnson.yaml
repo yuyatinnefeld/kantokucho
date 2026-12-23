@@ -13,6 +13,23 @@ line_en: "Twisting and playing with the rules of genre"
 genres: [mystery, comedy, thriller]
 themes: [class, morality, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『BRICK』, en: Brick }
+    body:
+      ja: "『BRICK ブリック』（2005）は、ジョンソンの長編デビュー作で、ダシール・ハメットのハードボイルドの探偵小説の、様式化された決まりを、カリフォルニアの高校に移した、新ノワールとBFIは書く。南カリフォルニア大学の映画学科を卒業した。"
+      en: "Brick (2005), Johnson’s feature debut, is a neo-noir that ingeniously transposed the stylized tropes of Dashiell Hammett’s hardboiled detective fiction to a Californian high school setting, and Johnson is a graduate of the USC School of Cinematic Arts."
+    source: https://www.bfi.org.uk/profile/rian-johnson
+  - heading: { ja: ゴードン＝レヴィットと『ルーパー』, en: Gordon-Levitt and Looper }
+    body:
+      ja: "『LOOPER／ルーパー』（2012）は、タイムトラベルのSFスリラーで、ジョセフ・ゴードン＝レヴィットと再び組み、ブルース・ウィリス、エミリー・ブラントが出た。ジョンソンは、『ブレイキング・バッド』の、いくつかの好評の回も、監督したとされる。"
+      en: "Looper (2012) is a time-travel sci-fi thriller that reunited Johnson with Joseph Gordon-Levitt, starring alongside Bruce Willis and Emily Blunt, and one source says he also directed several lauded episodes of Breaking Bad."
+    source: https://www.filmcomment.com/filmmakers/rian-johnson/
+  - heading: { ja: 『ナイブズ・アウト』, en: Knives Out }
+    body:
+      ja: "ジョンソンは、『スター・ウォーズ／最後のジェダイ』（2017）を、書いて、監督し、2017年の最高の興行収入になった。『ナイブズ・アウト』（2019）では、ダニエル・クレイグが、探偵ブノワ・ブランを演じ、犯人探しの物語を、観客を喜ばせる巧みさで、よみがえらせた、とBFIは書く。"
+      en: "Johnson wrote and directed The Last Jedi (2017), which became the highest grossing film of 2017, and in Knives Out (2019) Daniel Craig plays detective Benoit Blanc, the BFI saying Johnson revives the whodunnit with crowd-pleasing panache."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/knives-out-review-rian-johnson-revives-whodunnit-with-crowd-pleasing-panache
 films:
   - { year: 2005, title: { ja: "BRICK ブリック", en: "Brick" }, representative: true, line: null }
   - { year: 2012, title: { ja: "LOOPER／ルーパー", en: "Looper" }, representative: true, line: null }

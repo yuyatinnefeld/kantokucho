@@ -13,6 +13,23 @@ line_en: "Placing his silent self in the absurdity of occupation, and laughing"
 genres: [comedy, drama]
 themes: [migration, identity, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 黙った主人公, en: The silent persona }
+    body:
+      ja: "スレイマンの画面の中の自分は、口をきかない。センス・オブ・シネマは、完全に黙っていると書く。暴力のさなかでも、表情を変えない、ふざけた人物だ。カンヌの公式は、タチとキートンとよく比べられる、と書く。"
+      en: "Suleiman’s on-screen self is silent, entirely mute according to one Senses of Cinema piece, and his deadpan character never changes expression even amid violence; the festival site says he is often compared to Tati and Keaton."
+    source: https://www.festival-cannes.com/en/p/elia-suleiman/
+  - heading: { ja: 『消えゆく者たちの年代記』, en: Chronicle of a Disappearance }
+    body:
+      ja: "最初の長編『消えゆく者たちの年代記』（1996）は、ヴェネツィアで、最優秀新人作品賞を受けた。センス・オブ・シネマは、ラストの画が、映画祭で最も雄弁だと書く。"
+      en: "Chronicle of a Disappearance (1996), his first feature, won the Best First Film Prize at Venice, and Senses of Cinema calls its final image probably the most eloquent, resonant moment of the festival."
+    source: https://www.sensesofcinema.com/2003/festival-reports/dreams_of_a_nation/
+  - heading: { ja: 『D.I.』と『天国にちがいない』, en: Divine Intervention and It Must Be Heaven }
+    body:
+      ja: "『D.I.』（2002）は、第二次インティファーダのさなかのナザレが舞台で、断片的で、中心がずらされた、エピソードの構成。パレスチナ映画として初めて、カンヌのコンペに入り、審査員賞を受けた。『天国にちがいない』（2019）は、スレイマンが、ナザレから、パリ、ニューヨークへ行き、どこでも、故郷を思い出させるものに出会う。以前の作品より、軽く、世界的だと、インタビューは書く。"
+      en: "Divine Intervention (2002), set in Nazareth during the Second Intifada, has an episodic structure that is purposefully decentred and fragmented; it was the first Palestinian film in Cannes’ official competition and won the Jury Prize. It Must Be Heaven (2019) follows Suleiman from Nazareth to Paris and New York, where something always reminds him of home, a lighter, more globalized work than his earlier films, an interview says."
+    source: https://www.sensesofcinema.com/2025/cteq/quiet-resistance-elia-suleimans-divine-intervention/
 films:
   - { year: 1996, title: { ja: "Chronicle of a Disappearance", en: "Chronicle of a Disappearance" }, line: null }
   - { year: 2002, title: { ja: "D.I.", en: "Divine Intervention" }, representative: true, line: null }

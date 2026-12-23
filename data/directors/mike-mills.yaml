@@ -13,6 +13,23 @@ line_en: "Filming his own family like a gentle letter"
 genres: [drama]
 themes: [family, relationship, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: グラフィックデザイナーから, en: From graphic design }
+    body:
+      ja: "ミルズは、映画の前に、グラフィックデザイナーとして、ビースティ・ボーイズ、ソニック・ユース、X-Girlなどの仕事をし、のちに、エールやヨーコ・オノのミュージックビデオを撮った。"
+      en: "Mills worked as a graphic designer for clients like the Beastie Boys, Sonic Youth and X-Girl before starting a career in music videos for acts like Air and Yoko Ono."
+    source: https://www.criterion.com/current/posts/9231--a-radical-democracy-of-images-mike-mills-on-his-work-outside-of-feature-filmmaking
+  - heading: { ja: 『サムサッカー』の6年, en: Six years for Thumbsucker }
+    body:
+      ja: "『サムサッカー』（2005）は、ミルズの最初の長編で、親と子の隔たりを描く、のちの作品と似た主題を扱う。完成まで、つらい6年の道のりだったとされる。"
+      en: "Thumbsucker (2005) was Mills’s first feature, exploring somewhat similar gulfs between parents and children to his later films, and its making was a tough six-year journey."
+    source: https://www.criterion.com/current/posts/9229-the-films-of-mike-mills-a-human-space
+  - heading: { ja: 父と母の映画, en: Films about his father and mother }
+    body:
+      ja: "『人生はビギナーズ』（2010）は、クリストファー・プラマーが、75歳でゲイだと打ち明ける父を、ユアン・マクレガーが、グラフィックデザイナーの息子を演じ、ミルズの父の話にもとづく。『20センチュリー・ウーマン』（2016）では、アネット・ベニングが、ミルズの母の、脚色された人物を演じ、1979年が舞台で、年のちがう3人の女性が、10代の少年を、大きな社会の変化のなかで導く。"
+      en: "Beginners (2010), about Mills’s father, has Christopher Plummer as a father who comes out as gay at 75 and Ewan McGregor as his son, a graphic designer; in 20th Century Women (2016), set in 1979, Annette Bening plays a fictionalized version of Mills’s mother and three women of different ages guide a teenage boy through major social change."
+    source: https://www.criterion.com/boxsets/8869-i-ll-remind-you-of-everything-the-films-of-mike-mills
 films:
   - { year: 2005, title: { ja: "サムサッカー", en: "Thumbsucker" }, line: null }
   - { year: 2010, title: { ja: "人生はビギナーズ", en: "Beginners" }, representative: true, line: null }

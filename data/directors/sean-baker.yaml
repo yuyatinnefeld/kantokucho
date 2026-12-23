@@ -13,6 +13,23 @@ themes: [labor, class, loneliness, inequality, everyday-life]
 settings: [urban]
 artistic_identities: [realism, humanism, social-critical]
 studios: [a24, neon]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: iPhoneの『タンジェリン』, en: Tangerine on an iPhone }
+    body:
+      ja: "『タンジェリン』（2015）は、改造したiPhone 5sだけで撮られ、2台のカメラと、自転車から撮った移動ショットを使った。主演は、トランスジェンダーの素人、マヤ・テイラーとキタナ・キキ・ロドリゲス。"
+      en: "Tangerine (2015) was shot entirely on a souped-up iPhone 5s, with two cameras and dolly shots filmed from cycles, and its leads were transgender non-actors Mya Taylor and Kitana Kiki Rodriguez."
+    source: https://player.bfi.org.uk/subscription/film/watch-tangerine-2015-online
+  - heading: { ja: 35ミリと16ミリ, en: 35mm and 16mm }
+    body:
+      ja: "『フロリダ・プロジェクト』（2017）は、35ミリで、35日で撮った。ディズニー・ワールドから1マイルのモーテルが舞台で、6歳のムーニー（ブルックリン・プリンス）を追う。『レッド・ロケット』（2021）は、撮影のドリュー・ダニエルズと、16ミリで撮った。"
+      en: "The Florida Project (2017) was shot on 35mm over a thirty-five day shoot, set at a motel a mile away from Florida’s Disney World and following six-year-old Moonee, played by Brooklynn Prince; for Red Rocket (2021) Baker shoots on 16 mm with cinematographer Drew Daniels."
+    source: https://www.filmcomment.com/interview-sean-baker-florida-project/
+  - heading: { ja: プロの俳優へ, en: Toward professional actors }
+    body:
+      ja: "ベイカーは、以前は、ソーシャルメディアで出演者を探したが、『アノーラ』（2024）では、ミッキー・マディソンとユーリー・ボリソフを起用した。『Take Out』（2004）は、ツォウ・シーチンと共同で監督し、ニューヨークの、密航の借金を返す中国人移民を描いた。"
+      en: "Baker had previously favoured castings via social media, but for Anora (2024) he cast Mikey Madison and Yuriy Borisov; Take Out (2004), co-directed with Tsou Shih-Ching, is about a New York-based Chinese immigrant coping with the pressures of repaying a smuggling debt."
+    source: https://www.festival-cannes.com/en/2024/sean-baker-explores-new-horizons-in-competition/
 films:
   - { year: 2000, title: { ja: "Four Letter Words", en: "Four Letter Words" }, line: null }
   - { year: 2004, title: { ja: "Take Out", en: "Take Out" }, co_directors: ["Shih-Ching Tsou"], line: null }

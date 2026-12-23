@@ -14,6 +14,18 @@ genres: [drama]
 themes: [memory, love, migration, time]
 partial: true   # 全作品ではない
 studios: [mubi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ワルシャワからイギリスへ, en: From Warsaw to England }
+    body:
+      ja: "パヴリコフスキは、1957年に、ワルシャワで生まれ、14歳のとき、母とイギリスに移った。のちに、西ドイツとパリでも過ごした。1980年代に、イギリスで、テレビのドキュメンタリーを作りはじめ、1990年代に、受賞したドキュメンタリーで、評価を築いた。"
+      en: "Pawlikowski was born in Warsaw in 1957 and his mother took him to England at 14, and he later spent time in West Germany and Paris; he began making television documentaries in Britain in the 1980s and built his reputation on award-winning documentaries in the 1990s."
+    source: https://www.festival-cannes.com/en/p/pawel-pawlikowski/
+  - heading: { ja: 『イーダ』と『COLD WAR』の白黒, en: The black and white of Ida and Cold War }
+    body:
+      ja: "『イーダ』（2013）は白黒の映画で、外国語映画賞のオスカーを受けた最初のポーランド映画になった。『COLD WAR あの歌、2つの心』（2018）は、白黒の4:3の画面比で撮られ、撮影はウカシュ・ジャルで、『イーダ』と同じ人。カンヌで、監督賞を受けた。"
+      en: "Ida (2013) is a black-and-white film and won the Academy Award for Foreign Language Film, the first Polish film to do so; Cold War (2018) was shot in black and white in the 4:3 aspect ratio with Łukasz Żal as cinematographer, the same cinematographer as Ida, and won Best Director at Cannes."
+    source: https://www.rogerebert.com/reviews/ida-2014
 films:
   - { year: 1998, title: { ja: "The Stringer", en: "The Stringer" }, line: null }
   - { year: 2000, title: { ja: "Last Resort", en: "Last Resort" }, line: null }

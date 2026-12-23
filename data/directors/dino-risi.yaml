@@ -13,6 +13,23 @@ line_en: "Laughing at the giddy men of postwar Italy in the Italian comedy style
 genres: [comedy, satire]
 themes: [class, fate, desire]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『追い越し野郎』, en: Il sorpasso }
+    body:
+      ja: "『追い越し野郎』（1962）は、ガスマンとトランティニャンが、ローマからトスカーナへの旅に出る、自由な独身者と、控えめな法学生を演じる。批評は、はじめ、これを退けたが、のちに、愛されるイタリアのロードムービーになった。アレクサンダー・ペインは、『サイドウェイ』の着想として挙げた。"
+      en: "Il sorpasso (1962) has Gassman and Trintignant play a freewheeling bachelor and a reserved law student on a trip from Rome to Tuscany; critics dismissed it at first, and the film later became a beloved Italian road movie, which Alexander Payne has cited as an inspiration for Sideways."
+    source: https://www.criterion.com/films/28429-il-sorpasso
+  - heading: { ja: ガスマンとイタリア式喜劇, en: Gassman and commedia all’italiana }
+    body:
+      ja: "リージは、イタリア式喜劇の主要な人物とされ、『追い越し野郎』は、このジャンルの頂点の1つとされる。ガスマンは、リージの常連の主演で、ジャンルを確立するのを助けた。リージの息子マルコは、2005年に、2人の関係のドキュメンタリーを作った。ミラノ出身で、ほとんど偶然に監督になり、精神医学を学んだとする資料がある。"
+      en: "Risi is described as a leading figure of commedia all’italiana, with Il sorpasso one of its high points; Gassman was Risi’s frequent star and helped establish the genre, and Risi’s son Marco made a 2005 documentary on their relationship. One source says Risi was a native of Milan who became a director almost by chance, having studied psychiatry."
+    source: https://www.sensesofcinema.com/2014/2014-melbourne-international-film-festival-dossier/commedia-allitaliana-comedy-italian-style/
+  - heading: { ja: 『セント・オブ・ウーマン』（1974年）, en: Scent of a Woman (1974) }
+    body:
+      ja: "『Profumo di donna』（英題 Scent of a Woman）は、ジョヴァンニ・アルピーノの小説が原作で、目が見えなくなった陸軍大尉を、ガスマンが演じる。年は、BFIが1974年、カンヌの記録が1975年。ガスマンは、カンヌで男優賞を受け、アメリカでは、20世紀フォックスが公開した。"
+      en: "Profumo di donna (Scent of a Woman) adapts Giovanni Arpino’s novel and follows a blinded army captain played by Gassman; the BFI lists 1974 while Cannes lists 1975, Gassman won Best Actor at Cannes, and 20th Century Fox released it in the US."
+    source: https://www2.bfi.org.uk/films-tv-people/4ce2b6b394e7a
 films:
   - { year: 1951, title: { ja: "ギャングと過ごすヴァカンス", en: "Vacanze col gangster" }, line: null }
   - { year: 1955, title: { ja: "ヴィーナスのサイン", en: "The Sign of Venus" }, line: null }

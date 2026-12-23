@@ -13,6 +13,23 @@ line_en: "Lonely people and journalists, filmed plainly"
 genres: [drama]
 themes: [guilt, communication, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『The Station Agent』, en: The Station Agent }
+    body:
+      ja: "『The Station Agent』（2003）は、列車が好きな男を、ピーター・ディンクレイジが演じ、孤独が、孤独な女性と、ホットドッグ屋の男に破られる。サンダンスで初上映され、3つの賞を受け、BAFTAの脚本賞も受けた。"
+      en: "The Station Agent (2003) has Peter Dinklage as a man who loves trains whose solitude is interrupted by a lonely woman and a hot dog stand owner; it was an instant hit following its premiere at Sundance, where it won three prizes, and also won a BAFTA for Best Screenplay."
+    source: https://mubi.com/en/us/films/the-station-agent
+  - heading: { ja: 『スポットライト』, en: Spotlight }
+    body:
+      ja: "『スポットライト 世紀のスクープ』（2015）は、ボストン・グローブ紙の取材チーム、「スポットライト」の名からつけられ、2001年の、ボストン大司教区での、児童虐待と、その隠蔽の調査を追う。マッカーシーと、共同脚本のジョシュ・シンガーが、脚本を書いた。"
+      en: "Spotlight (2015) is named for the Spotlight reporting team at The Boston Globe and follows the team’s 2001 investigation into child abuse and its cover-up in the Boston archdiocese, with McCarthy and co-writer Josh Singer writing the screenplay."
+    source: https://www.filmcomment.com/deep-focus-spotlight/
+  - heading: { ja: 『Win Win』, en: Win Win }
+    body:
+      ja: "『Win Win』（2011）は、がっかりした弁護士で、高校のレスリングの副業のコーチが、スター選手を見つけて、状況が上向く話で、ポール・ジアマッティとエイミー・ライアンが出る。批評は割れ、温かさを褒める人と、この話に特別なことをしていないという人がいた。"
+      en: "Win Win (2011) is about a disheartened attorney moonlighting as a high school wrestling coach who stumbles across a star athlete, with Paul Giamatti and Amy Ryan; reviews were mixed, one critic praising the film’s warmth and another saying McCarthy doesn’t do anything exceptional with the story."
+    source: https://www.rogerebert.com/reviews/win-win-2011
 films:
   - { year: 2003, title: { ja: "ステーション・エージェント", en: "The Station Agent" }, representative: true, line: null }
   - { year: 2007, title: { ja: "扉をたたく人", en: "The Visitor" }, representative: true, line: null }

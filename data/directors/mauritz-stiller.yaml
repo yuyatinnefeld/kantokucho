@@ -13,6 +13,23 @@ genres: [drama, romance]
 themes: [love, fate, class, desire]
 settings: [rural, historical]
 artistic_identities: [poetic, formalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ガルボを見いだす, en: Discovering Garbo }
+    body:
+      ja: "スティッレルは、17歳のガルボが、スヴェンスク・フィルムインドゥストリで、スクリーンテストを受けに来たときに会い、『イェスタ・ベーリング物語』（1924）に、起用した。教え方、服の着方、考え方まで、ガルボを導き、ガルボの「スヴェンガーリ」と呼ばれた。"
+      en: "Stiller first met the 17-year-old Garbo when she came to Svensk Filmindustri for a screen test and cast her in The Saga of Gösta Berling (1924); he became Garbo’s Svengali, teaching her how to act, dress and think."
+    source: https://www.sensesofcinema.com/2022/great-actors/garbo-greta/
+  - heading: { ja: MGMで外される, en: Removed at MGM }
+    body:
+      ja: "この映画が、ガルボを、ベルリンのMGMの幹部の目に留まらせ、ルイス・B・メイヤーとの面会につながった。2人は、まもなく、スタジオと契約し、1925年に、ハリウッドへ向かった。スティッレルは、『Temptress』の監督を任されたが、英語の苦労と、主演のアントニオ・モレノとの衝突で外され、フレッド・ニブロに代わった。ガルボは、ほかの監督と、成功を重ねた。"
+      en: "The film brought Garbo to the attention of Metro-Goldwyn-Mayer executives in Berlin, which led to a meeting with Louis B. Mayer, and shortly afterwards they both signed contracts and left for Hollywood in 1925. Stiller was assigned to direct The Temptress but was fired from the picture, due to his difficulty with the English language and his quarrels with star Antonio Moreno, and Fred Niblo replaced him; Garbo went on to many more successes with other directors."
+    source: https://www.tcm.com/articles/376282/wild-orchids
+  - heading: { ja: パラマウントへ, en: To Paramount }
+    body:
+      ja: "スティッレルは、パラマウントに移り、『Hotel Imperial』（1927）で、ガルボのライバルのポーラ・ネグリを演出した。ガルボは、MGMに残った。1928年に亡くなった。フィンランド生まれで、ストックホルムのスヴェンスカ・ビオの撮影所で、ショーストレムと並んだ。"
+      en: "Stiller moved to Paramount to direct Garbo’s main rival, Pola Negri, in Hotel Imperial (1927), while Garbo stayed at MGM; he died in 1928. Finnish-born, he worked at Stockholm’s Svenska Bio studio alongside Sjöström."
+    source: https://www.moma.org/calendar/events/453
 films:
   - { year: 1912, title: { ja: "Saved in Mid-Air", en: "Saved in Mid-Air" }, line: null }   # Q10467429
   - { year: 1913, title: { ja: "Barnet", en: "Barnet" }, line: null }   # Q10426524

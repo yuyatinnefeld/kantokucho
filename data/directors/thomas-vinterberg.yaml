@@ -13,6 +13,23 @@ line_en: "Exposing the lies of family and community, handheld"
 genres: [drama]
 themes: [family, guilt, childhood, communication]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: デンマーク映画学校から『ビッゲスト』へ, en: From the Danish film school to The Biggest }
+    body:
+      ja: "ヴィンターベアは、1993年に、デンマーク映画学校を卒業し、『ザ・ビッゲスト』（1996）で、長編デビューした。"
+      en: "Vinterberg graduated from the Danish Film School in 1993 and made his feature debut with The Biggest (1996)."
+    source: https://www.bfi.org.uk/features/where-begin-with-thomas-vinterberg
+  - heading: { ja: ドグマ95と『セレブレーション』, en: Dogme 95 and The Celebration }
+    body:
+      ja: "ヴィンターベアは、ラース・フォン・トリアー、クリスチャン・レヴリング、ソアン・クラウ・ヨハンセンと、禁欲的で、本質だけを残す運動、ドグマ95を始めた。『セレブレーション』（1998）は、その規則で作られた最初の映画で、カンヌの審査員賞を受けた。"
+      en: "Vinterberg established Dogme 95, an austere and essentialist filmmaking movement, with fellow Danes Lars von Trier, Kristian Levring and Søren Kragh-Jacobsen; Festen (The Celebration, 1998) was the first film made according to its tenets, and it won the Cannes Jury Prize."
+    source: https://www.bfi.org.uk/features/where-begin-with-thomas-vinterberg
+  - heading: { ja: マッツ・ミケルセンと, en: With Mads Mikkelsen }
+    body:
+      ja: "『偽りなき者』（2012年とも2013年とも）で、マッツ・ミケルセンは、虐待の濡れ衣を着せられた幼稚園の先生を演じ、カンヌで、男優賞を受けた。『アナザーラウンド』（2020、原題 Druk）で、2人は再び組み、アルコールの理論を試す教師たちを描いた。手持ちの撮影が、『セレブレーション』と結びつけられる。"
+      en: "In The Hunt (2012; some list 2013) Mads Mikkelsen plays a kindergarten teacher wrongly accused of abuse and won Best Actor at Cannes; the two reteamed for Another Round (2020, Druk), about teachers who test a theory about alcohol, and its handheld style is linked to Festen."
+    source: https://www.bfi.org.uk/london-film-festival/features/what-watch-mads-mikkelsen-another-round
 films:
   - { year: 1998, title: { ja: "セレブレーション", en: "The Celebration" }, representative: true, line: null }
   - { year: 2010, title: { ja: "サブマリノ", en: "Submarino" }, line: null }

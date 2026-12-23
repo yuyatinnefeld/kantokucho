@@ -14,6 +14,18 @@ genres: [horror, drama, thriller]
 themes: [gender, body, identity, desire, death]
 partial: true   # 全作品ではない
 studios: [neon]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『RAW』, en: Raw }
+    body:
+      ja: "『RAW 少女のめざめ』（2016）は、ドゥクルノーの長編デビューで、肉への渇望に目覚める、ベジタリアンの獣医学生の話。批評は、暗いユーモアの辛辣さを交え、『キャリー』や『ジンジャー・スナップス』『ザ・クラフト』など、数々の映画への言及を、脚本に見る。ドゥクルノーは、短編『Junior』の、ジュスティーヌ（十代のコメディ）に、深く自分を重ねると話している。"
+      en: "Raw (2016) is Ducournau’s feature debut, about a vegetarian veterinary student who develops a craving for flesh; the BFI says she laces the sanguinary story with a caustic streak of dark humour, and the script smoothly references films from Carrie to Ginger Snaps and The Craft. She has said she very much identifies with the character Justine in her short film Junior, a teen comedy."
+    source: https://bfi.org.uk/news-opinion/sight-sound-magazine/reviews-recommendations/raw-first-look
+  - heading: { ja: 『TITANE／チタン』, en: Titane }
+    body:
+      ja: "『TITANE／チタン』（2021）は、頭蓋にチタンの板を持つ女性アレクシア（アガト・ルセル）が、車と、奇妙なつながりを持つ話。ルセルの演技は、「サイクロン的」と書かれる。批評は、クローネンバーグの『クラッシュ』、ズー・ウィトックの『ジャンボ』、塚本晋也の『鉄男』の面影を見る。撮影はリューベン・インペンスで、『RAW』も撮った。"
+      en: "In Titane (2021) Agathe Rousselle plays Alexia, a woman with a titanium plate in her skull who develops an unusual connection to motor vehicles, a performance described as cyclonic; reviewers see shades of David Cronenberg’s Crash, Zoé Wittock’s Jumbo and Shinya Tsukamoto’s Tetsuo: The Iron Man, and Ruben Impens shot both Raw and Titane."
+    source: https://www.rogerebert.com/reviews/titane-movie-review-2021
 films:
   - { year: 2016, title: { ja: "RAW〜少女のめざめ〜", en: "Raw" }, representative: true, line: null }
   - { year: 2021, title: { ja: "TITANE／チタン", en: "Titane" }, representative: true, line: null }

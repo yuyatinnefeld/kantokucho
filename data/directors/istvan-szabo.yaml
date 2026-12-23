@@ -13,6 +13,18 @@ line_en: "The glory and fall of an artist who sells his soul to power"
 genres: [drama, history]
 themes: [power, identity, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『メフィスト』, en: Mephisto }
+    body:
+      ja: "『メフィスト』（1981）は、ザボーが監督し、共同で脚本を書いた作品で、クラウス・マンの小説が原作。ハンガリーの作品として、初めて、アカデミー外国語映画賞を受けた。クラウス・マリア・ブランダウアーが、ナチスの下で、長く求めた成功と喝采を手にする俳優ヘンドリック・ヘーフゲンを演じ、物語は、グスタフ・グリュンドゲンスの人生にゆるやかにもとづく。"
+      en: "Szabó directed and co-wrote Mephisto (1981), adapted from Klaus Mann’s novel, the first Hungarian entry to win the Academy Award for Best Foreign Film; Klaus Maria Brandauer plays the actor Hendrik Hoefgen, who receives the success and adulation he has long sought under the Nazis, in a story loosely based on the life and career of Gustaf Gründgens."
+    source: https://www.rogerebert.com/reviews/great-movie-mephisto-1981
+  - heading: { ja: ブランダウアーとの三部作, en: The Brandauer trilogy }
+    body:
+      ja: "ザボーは、『大佐レドル』（1985）と『ハヌッセン』（1988）も、ブランダウアーと作り、3本が、ヨーロッパの歴史についての三部作の一部になった。ザボーは、1938年に生まれ、ブダペストの映画アカデミーで学んだ。"
+      en: "Szabó made Colonel Redl (1985) and Hanussen (1988) with Brandauer, the three films becoming part of Szabó’s trilogy on European history; he was born in 1938 and studied at the Budapest Academy of Film."
+    source: https://admin.tcm.com/tcmdb/title/83326/mephisto
 films:
   - { year: 1966, title: { ja: "Apa", en: "Father" }, line: null }
   - { year: 1970, title: { ja: "ラヴフィルム", en: "Lovefilm" }, line: null }

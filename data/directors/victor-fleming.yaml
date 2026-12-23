@@ -13,6 +13,18 @@ line_en: "In 1939, shot two great epics at the same time"
 genres: [drama, epic, fantasy]
 themes: [love, fate, honor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 1939年の2本, en: The two films of 1939 }
+    body:
+      ja: "フレミングは、1939年に、『オズの魔法使』と『風と共に去りぬ』の、両方で、前の監督のあとを継いだ。『オズ』では、リチャード・ソープが最初に撮影現場に入ったが、長く続かず、ジョージ・キューカーが、テストとカンザスの場面のために、短く入り、フレミングが、制作の大部分を引き継いだ。"
+      en: "In 1939 Fleming succeeded the previous director on both The Wizard of Oz and Gone with the Wind: on Oz Richard Thorpe was first on set but didn’t last long, George Cukor came in briefly for tests and the Kansas sequence, and Fleming took over most of the production."
+    source: https://www.tcm.com/articles/72510/the-wonderful-wizard-of-oz-50-years-of-magic
+  - heading: { ja: 『風と共に去りぬ』の引き継ぎ, en: Taking over Gone with the Wind }
+    body:
+      ja: "キューカーは、約1か月の撮影のあとで外された。クラーク・ゲイブルの不満と、デヴィッド・O・セルズニックの不満が、変更に結びつけられる。フレミングが引き継いだが、疲労で倒れ、サム・ウッドとウィリアム・キャメロン・メンジーズに交代した。フレミングは、『オズ』から外され、キング・ヴィダーが、残りを仕上げた。"
+      en: "Cukor was removed from Gone with the Wind after roughly a month of shooting, with the change tied to Clark Gable’s objections and David O. Selznick’s dissatisfaction; Fleming replaced him, then collapsed from exhaustion and was relieved by Sam Wood and William Cameron Menzies, and Fleming was pulled off Oz to work on it, with King Vidor finishing the loose ends."
+    source: https://www.rogerebert.com/reviews/great-movie-gone-with-the-wind-1939
 films:
   - { year: 1934, title: { ja: "宝島", en: "Treasure Island" }, line: null }
   - { year: 1937, title: { ja: "我は海の子", en: "Captains Courageous" }, representative: true, line: null }

@@ -13,6 +13,23 @@ line_en: "A long migrant journey, with his own camera"
 genres: [drama, history]
 themes: [migration, class, family, fate]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 自分で撮り、自分で編集する, en: Writing shooting and editing himself }
+    body:
+      ja: "トロエルは、『ここがあなたの人生』の前は、短編とドキュメンタリーだけを撮り、ボー・ヴィーデルベリの『Barnvagnen』（1963）で、撮影を担当した。トロエルは、自分で編集もする。脚本、撮影、編集、監督をこなす力が、映画に、探求する勢いと自由を与える、と書かれる。"
+      en: "Before Here Is Your Life he had only made shorts and documentaries and had been the cinematographer on Bo Widerberg’s Barnvagnen (1963); Troell acts as his own editor too, and his ability to write, shoot and edit as well as direct gives his movies an exploratory dynamism and freedom all their own."
+    source: https://www.criterion.com/current/posts/3965-jan-troell-enduring-film-pioneer
+  - heading: { ja: 『移民者たち』, en: The Emigrants }
+    body:
+      ja: "『移民者たち』（1971）は、マックス・フォン・シドーとリヴ・ウルマンが、カール・オスカルとクリスティーナを演じ、アメリカへの移民が、長い苦難の連続になる、19世紀なかばの叙事詩。続編の『新しい土地』は、前作の終わりの場所から始まる。公開年は、資料によって違う。"
+      en: "The Emigrants (1971) stars Max von Sydow and Liv Ullmann as Karl Oskar and Kristina, a couple whose emigration to America is a long series of hardships, a monumental mid-nineteenth-century epic, and The New Land picks up exactly where the first film left off; release dates vary by source."
+    source: https://www.criterion.com/current/posts/3899-the-emigrants-the-new-land-homelands
+  - heading: { ja: ハリウッドで, en: In Hollywood }
+    body:
+      ja: "『Zandy’s Bride』（1973年とも1974年とも）は、トロエルの最初のアメリカ映画で、ジーン・ハックマンとリヴ・ウルマンが出た。クライテリオンは、この映画では、自分で編集することも、撮影することも許されなかったと書き、トロエルは、ハックマンが怒ったと話した。批評は、おおむね冷淡だった。"
+      en: "Zandy’s Bride (1973 or 1974), Troell’s first American film with Gene Hackman and Liv Ullmann, is one where, Criterion notes, he wasn’t permitted to be his own editor or cinematographer, and Troell said Hackman got upset one day; critics were mostly mixed."
+    source: https://www.tcm.com/articles/1092583/zandys-bride
 films:
   - { year: 1966, title: { ja: "Here Is Your Life", en: "Here Is Your Life" }, representative: true, line: null }
   - { year: 1968, title: { ja: "Who Saw Him Die?", en: "Who Saw Him Die?" }, line: null }

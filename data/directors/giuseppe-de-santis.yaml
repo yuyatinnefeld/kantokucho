@@ -13,6 +13,23 @@ line_en: "Women working the rice fields, filmed with popular heat"
 genres: [drama, social]
 themes: [class, desire, social-conflict, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『Ossessione』の脚本に, en: Writing on Ossessione }
+    body:
+      ja: "デ・サンティスは、見習いの時期に、ヴィスコンティの『Ossessione』（1943）の脚本家の1人だった。ヴィスコンティは、左翼の知識人、マリオ・アリカータ、ジャンニ・プッチーニ、デ・サンティスと、この脚色に取り組んだとBFIは書く。デ・サンティスは、多くのネオレアリズモの映画作家と同じく、左翼の考えを持っていた。"
+      en: "De Santis served part of his apprenticeship as one of the writers on Visconti’s Ossessione (1943), on which, the BFI adds, Visconti worked with left-wing intellectuals Mario Alicata, Gianni Puccini and Giuseppe De Santis; TCM says he shared the left-wing sentiments held by most neorealist filmmakers."
+    source: https://www.tcm.com/articles/443068/bitter-rice
+  - heading: { ja: 『にがい米』, en: Bitter Rice }
+    body:
+      ja: "『にがい米』（1949）は、ポー川流域の北イタリアの、田植えの季節が舞台で、シルヴァーナ・マンガーノが、米の労働者を演じる。社会的な関心とパルプの混ざりあいは、「ひとつかみのパルプを足したネオレアリズモ」と評される。BFIは、ネオレアリズモの様式から離れ、ノワールの美学、暗い官能、暴力的なメロドラマを持つ、と書く。"
+      en: "Bitter Rice (1949) is set during planting season in northern Italy’s Po Valley, where Silvana Mangano plays a rice worker; its mix of social concern and pulp is captured in the claim that it is neorealism with a heaping dose of pulp, and the BFI notes it diverges from neorealist style with its noir aesthetics, dark sensuality and violent melodrama."
+    source: https://www.criterion.com/current/posts/3868-bitter-rice-a-field-in-italy
+  - heading: { ja: 『ローマ11時』の事故, en: The staircase accident behind Rome 11 oclock }
+    body:
+      ja: "『ローマ11時』（1952）は、実際の事件にもとづき、当時22歳の記者エリオ・ペトリの報道が元になった。1951年に、ローマで、低賃金のタイピストの仕事を求めて並んだ約200人の女性が、階段が崩れて負傷した事故を再現する。政府もメディアも、この映画をボイコットした、とBFIは書く。"
+      en: "Rome 11:00 (1952) was inspired by a real event, based on reportage by the then twenty-two-year-old journalist Elio Petri about a tragedy in which a staircase collapsed during a rush for a single low-paid job, reconstructing an accident that occurred in Rome in 1951 when 200 women queuing for a low-paying typist job were injured; the film was boycotted by both the government and the media, according to the BFI."
+    source: https://www.criterion.com/current/posts/3868-bitter-rice-a-field-in-italy
 films:
   - { year: 1947, title: { ja: "荒野の抱擁", en: "Tragic Hunt" }, line: null }
   - { year: 1949, title: { ja: "にがい米", en: "Bitter Rice" }, representative: true, line: null }

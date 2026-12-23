@@ -14,6 +14,23 @@ genres: [drama, history, action]
 themes: [honor, tradition, fate, love]
 partial: true   # 全作品ではない
 studios: [toho]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: サイレントの俳優から, en: From a silent-era actor }
+    body:
+      ja: "稲垣浩は、サイレント期に、俳優として始め、伊藤大輔の助監督を務め、1927年に、監督を始めた。1950〜51年に、『佐々木小次郎』の3部作を、1967年に、4本目を撮った。"
+      en: "Inagaki began as an actor in the silent era, assisted Daisuke Ito and started directing in 1927; he made a Sasaki trilogy in 1950–51 and a fourth Sasaki film in 1967."
+    source: https://www.tcm.com/tcmdb/person/91999%7C70737/Hiroshi-Inagaki
+  - heading: { ja: 『宮本武蔵』三部作, en: The Samurai Trilogy }
+    body:
+      ja: "『宮本武蔵』（1954）、『続宮本武蔵 一乗寺の決闘』（1955）、『宮本武蔵 完結篇 決闘巌流島』（1956）の三部作は、吉川英治の小説を追い、武蔵が10代なかばから、29歳で、巌流島で佐々木小次郎を破るまでを描く。第1作は、1955年の外国語映画賞のオスカーを受けた。"
+      en: "The Samurai Trilogy, Musashi Miyamoto (1954), Duel at Ichijoji Temple (1955) and Duel at Ganryu Island (1956), follows the novel from Musashi’s midteens until his defeat of Kojiro Sasaki on Ganryu Island when he was twenty-nine; the first film won an Academy Award for best foreign-language film of 1955."
+    source: https://www.criterion.com/boxsets/40-the-samurai-trilogy
+  - heading: { ja: 三船敏郎と, en: With Toshiro Mifune }
+    body:
+      ja: "三船敏郎は、黒澤明より、稲垣浩と、多くの映画を撮った。侍の映画以外の、主な共作に、『無法松の一生』（1958）と『Tatsu』（1962）がある。撮影の山田一夫が、『無法松の一生』と、カラーとワイドスクリーンの『忠臣蔵』（1962）を撮った。"
+      en: "Mifune made more films with Inagaki than with Kurosawa; their notable collaborations outside the samurai genre include The Rickshaw Man (1958) and Tatsu (1962), and cinematographer Kazuo Yamada shot The Rickshaw Man and Chushingura (1962), a color and widescreen version of the 47 ronin story."
+    source: https://www.sensesofcinema.com/2017/feature-articles/toshiro-mifune-between-extravagance-and-subtlety/
 films:
   - { year: 1943, title: { ja: "無法松の一生", en: "The Rickshaw Man" }, line: null }
   - { year: 1944, title: { ja: "狼煙は上海に揚る", en: "Noroshi wa Shanghai ni agaru" }, line: null }

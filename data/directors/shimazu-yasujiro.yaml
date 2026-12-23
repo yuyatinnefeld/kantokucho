@@ -14,6 +14,23 @@ themes: [family, marriage, youth, everyday-life, generational-change]
 settings: [urban, interior]
 artistic_identities: [realism, humanism]
 studios: [shochiku]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 蒲田の松竹, en: Shochiku at Kamata }
+    body:
+      ja: "松竹の蒲田撮影所と養成所は、1924年にできた。島津保次郎は、そこの安定した監督で、五所平之助らとともに、形づくった世代だった。小津安二郎とともに、松竹が最も有名になるジャンル、庶民劇の先駆者だった。"
+      en: "Shochiku’s Kamata studio and training school dates to 1924, where Shimazu was a stable director alongside formative masters like Heinosuke Gosho; together with Yasujiro Ozu he was a pioneer of shomin-geki, the genre for which Shochiku would become most famous."
+    source: https://www.filmcomment.com/article/the-directors-studio-shochiku/
+  - heading: { ja: 弟子たち, en: His assistants }
+    body:
+      ja: "島津は、五所平之助と木下惠介の、重要な師で、2人は初期の助監督だった。MoMAの注は、川島雄三、豊田四郎、吉村公三郎も、松竹で、島津の助監督だったと書く。島津の映画は、小津、成瀬、黒澤に深く影響したとする資料がある。"
+      en: "Shimazu was an important mentor to Heinosuke Gosho and Keinosuke Kinoshita, who were his assistants in the early days at the studio, and MoMA’s notes name Yuzo Kawashima, Shiro Toyoda and Kozaburo Yoshimura among those who served as his assistants at Shochiku; one source says his films deeply influenced Ozu, Naruse and Kurosawa."
+    source: https://www.moma.org/calendar/events/1063
+  - heading: { ja: 『隣の八重ちゃん』と『兄とその妹』, en: Our Neighbor Miss Yae and An Older Brother and His Younger Sister }
+    body:
+      ja: "『隣の八重ちゃん』（1934）には、茶でぬれた畳が、2人の中流の野心家の、いちゃつきを表す場面がある。『兄とその妹』（1939）は、島津の脚本・監督で、おそらく、最高作とMoMAは書く。蒲田の「蒲田調」は、ホームドラマの、家族のシットコムを、ほかのジャンルと混ぜあわせた、と書く。"
+      en: "In Our Neighbor, Miss Yae (1934) a tea-soaked mat represents the flirtation of two middle-class strivers; An Older Brother and His Younger Sister (1939), written and directed by Shimazu, is called probably his masterpiece by MoMA; the Kamata team’s distinctive genre of family sitcom was welded seamlessly with other genres into what became known as the Kamata touch."
+    source: https://www.moma.org/calendar/events/7923
 films:
   - { year: 1925, title: { ja: 村の先生, en: null }, line: null }
   - { year: 1932, title: { ja: 上陸第一歩, en: null }, line: null }

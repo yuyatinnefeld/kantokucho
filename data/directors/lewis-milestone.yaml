@@ -13,6 +13,18 @@ line_en: "Following young men in the trenches with a moving camera"
 genres: [war, drama]
 themes: [death, honor, youth, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『西部戦線異状なし』の戦場, en: The battlefield of All Quiet on the Western Front }
+    body:
+      ja: "マイルストンは、1895年に、ウクライナで、ルイス・ミルシュタインとして生まれたとTCMは書く。『西部戦線異状なし』（1930）で、監督賞を受け、作品賞と監督賞を同時に受けた最初の映画になった。戦場の見た目には、クレーンに載せたカメラで、泥の土手、死体、有刺鉄線の広がりを撮った。クレーンのショットは、無音で撮られた。カメラが、普通、防音の箱に閉じこめられていたためだ。"
+      en: "TCM says Milestone was born Lewis Milstein in the Ukraine in 1895; All Quiet on the Western Front (1930) won him the Academy Award for Directing and was the first film to win Academy Awards for both best picture and best director. For the battlefield look he used crane-mounted cameras to capture the scale of mud embankments, corpses and barbed wire, shooting the crane shots silent since the camera was usually confined to a soundproof box."
+    source: https://www.tcm.com/articles/357365/the-essentials-all-quiet-on-the-western-front
+  - heading: { ja: 『フロント・ページ』から『オーシャンと11人の仲間』へ, en: From The Front Page to Ocean’s Eleven }
+    body:
+      ja: "『フロント・ページ』（1931）は、マイルストンに、もう1度、監督賞の候補をもたらした。マッカーシー時代に、国外に住まざるをえなかったあと、『オーシャンと11人の仲間』（1960）で、ハリウッドの表舞台に戻った。『戦艦バウンティ号の叛乱』（1962）は、マーロン・ブランドのリメイクで、困難な製作で、興行も失敗し、MGMを倒産寸前にしたとされる。"
+      en: "The Front Page (1931) brought another nomination for Milestone’s direction, and after being forced to live abroad during the McCarthy era he returned to Hollywood prominence with Ocean’s Eleven (1960); Mutiny on the Bounty (1962), the Marlon Brando remake, was a troubled production whose box-office failure almost bankrupted MGM."
+    source: https://www.tcm.com/articles/376200/lewis-milestone-profile
 films:
   - { year: 1930, title: { ja: "西部戦線異状なし", en: "All Quiet on the Western Front" }, representative: true, line: null }
   - { year: 1931, title: { ja: "犯罪都市", en: "The Front Page" }, representative: true, line: null }

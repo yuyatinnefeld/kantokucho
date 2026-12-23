@@ -13,6 +13,23 @@ line_en: "Filming the fear of folklore, down to the old language and tools"
 genres: [horror, fantasy, history]
 themes: [religion, fate, death, paranoia]
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 17世紀の言葉, en: The language of the 17th century }
+    body:
+      ja: "エガースの2015年の長編デビュー作、『ウィッチ』は、17世紀はじめに、浸ることから生まれた。当時にできるだけ近い、台詞と方言で、脚本を書いた。この進め方は、その後の全作に続く。『ライトハウス』では、エガースと弟のマックスが、ハーマン・メルヴィル、ロバート・ルイス・スティーヴンソン、実際の灯台の日誌を、着想として挙げた。"
+      en: "Eggers’s 2015 debut The Witch came out of immersion in the early 17th century, and he wrote a script with dialogue and a dialect as close to that era as he could achieve, an element of his process that continued through all his subsequent work; for The Lighthouse he and his brother Max cited Herman Melville, Robert Louis Stevenson and actual lighthouse journals as inspiration."
+    source: https://www.bfi.org.uk/london-film-festival/interviews/robert-eggers-werwulf
+  - heading: { ja: 白黒と古い画面比, en: Black and white and an old frame }
+    body:
+      ja: "『ライトハウス』（2019）は、白黒のフィルムで、初期トーキーの、1.19:1のムーヴィートーンの画面比を、よみがえらせた。撮影のジャリン・ブラシュキは、エガースの長編すべてを撮った。"
+      en: "One review says Eggers shot The Lighthouse (2019) on black-and-white film stock and revived the old 1.19:1 Movietone aspect ratio of the early sound era, and Jarin Blaschke has shot all of Eggers’s features."
+    source: https://www.rogerebert.com/cannes/cannes-2019-the-lighthouse-lux-aeterna
+  - heading: { ja: 『ノスフェラトゥ』のろうそく, en: The candles of Nosferatu }
+    body:
+      ja: "『ノスフェラトゥ』（2024）では、エガースとブラシュキは、長回しを好み、高速レンズと、感度の高いフィルムを使えるのがうれしかった、とエガースは話す。いくつかの場面は、おもに3芯のろうそくで照らされた。エガースは、実際のロケより、セットを組むほうが、制御できると好み、ブラシュキは、映画の約8割を、セットで撮ったと見積もる。画の影響は、カスパー・ダーヴィト・フリードリヒらの、ドイツのロマン派の画家たち。"
+      en: "On Nosferatu (2024) Eggers and Blaschke favored longer takes, Eggers saying it was great to be able to use high-speed lenses and fast film, with some scenes lit primarily by triple-wick candles; Eggers prefers the control of set builds to real locations, Blaschke estimating about 80 percent of the film was shot on set, and the main visual influences were German Romantic painters like Caspar David Friedrich."
+    source: https://theasc.com/article/nosferatu-exhumes-a-vampire-classic/
 films:
   - { year: 2015, title: { ja: "ウィッチ", en: "The Witch" }, representative: true, line: null }
   - { year: 2019, title: { ja: "ライトハウス", en: "The Lighthouse" }, representative: true, line: null }

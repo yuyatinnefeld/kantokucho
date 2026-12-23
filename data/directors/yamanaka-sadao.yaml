@@ -13,6 +13,23 @@ line_en: "Filmed the subtleties of human feeling in light period dramas"
 genres: [drama]
 themes: [honor, everyday-life, death]
 studios: [toho]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 28歳での死, en: Dying at 28 }
+    body:
+      ja: "山中貞雄は、1937年に徴兵され、満州で、28歳で亡くなった（BFIは没年を1938年とする）。1932年から1937年に、22本（20本とする資料もある）の長編を監督したが、残っているのは、3本だけとされる。"
+      en: "Yamanaka perished aged 28 in Manchuria after being drafted in 1937 (the BFI lists his death year as 1938); of the 22 features (another source says 20) he directed between 1932 and 1937, only three remain."
+    source: https://www2.bfi.org.uk/films-tv-people/4ce2b9f877256
+  - heading: { ja: 『人情紙風船』, en: Humanity and Paper Balloons }
+    body:
+      ja: "『人情紙風船』（1937）は、山中の最後の監督作で、江戸の、徳川時代の長屋が舞台。誘拐の陰謀に巻きこまれる浪人を描く。『河内山宗俊』（1936）は、時代劇で、やくざの頭が主役になる。上映された版は、状態が悪く、筋が追えないほどのときもあったが、マスターズ・オブ・シネマのDVDセットに、復元版が入る。"
+      en: "Humanity and Paper Balloons (1937), his last outing as director, is set in Tokugawa-era Edo and follows a ronin caught in a kidnapping plot; Kōchiyama Sōshun (1936) is a jidaigeki starring the leader of a yakuza gang, one review noting its print was so degraded in a screening that the narrative was almost impossible to follow, with a restored version on the Masters of Cinema DVD set."
+    source: https://mubi.com/en/us/films/humanity-and-paper-balloons
+  - heading: { ja: のちの監督たち, en: Later directors }
+    body:
+      ja: "黒澤明は、自伝で、山中の早い死を、小津らとともに悼んだ。市川崑は、山中の映画を見て、実写の長編の可能性に、興奮したと話した。批評は、山中を、小津や黒澤より、ジャン・ヴィゴとよく比べる。"
+      en: "Kurosawa wrote about Yamanaka’s early death in his memoir, grouping him with Ozu and other directors he mourned, and Kon Ichikawa said that seeing Yamanaka’s films excited him about the possibilities of live-action features; critics often compare Yamanaka with Jean Vigo rather than with Ozu or Kurosawa."
+    source: https://www.filmcomment.com/blog/festivals-il-cinema-ritrovato-2013/
 films:
   - { year: 1933, title: { ja: "盤嶽の一生", en: "Bangaku no Isshō" }, line: null }
   - { year: 1934, title: { ja: "風流活人剣", en: "Fūryū katsujinken" }, line: null }

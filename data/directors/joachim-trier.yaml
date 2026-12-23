@@ -13,6 +13,23 @@ line_en: "Quietly watching young people and families lost in Oslo"
 genres: [drama]
 themes: [identity, relationship, youth, love]
 studios: [neon]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『リプライズ』から『オスロ、8月31日』へ, en: From Reprise to Oslo August 31st }
+    body:
+      ja: "トリアーの最初の長編は、『リプライズ』（2006）で、作家になる野心に駆られた、2人の情熱的な若者を描く。『オスロ、8月31日』（2011）は、カンヌの「ある視点」で上映された。『ラウダー・ザン・ボムズ』（2015）は、コンペに入った。"
+      en: "Trier’s first feature was Reprise (2006), a portrait of two passionate young men driven by their ambition to be writers; Oslo, August 31st (2011) played in Un Certain Regard at Cannes, and Louder Than Bombs (2015) was in Competition."
+    source: https://www.festival-cannes.com/en/p/joachim-trier/
+  - heading: { ja: 『わたしは最悪。』, en: The Worst Person in the World }
+    body:
+      ja: "『わたしは最悪。』（2021）は、トリアーの、ほかの長編、『テルマ』（2017）などに続く作品で、レナーテ・レインスヴェが、この役で、カンヌの女優賞を受けた。"
+      en: "The Worst Person in the World (2021) followed his other features including Thelma (2017), and Renate Reinsve won the Cannes Best Actress award for the role."
+    source: https://www.festival-cannes.com/en/p/joachim-trier/
+  - heading: { ja: 『センチメンタル・バリュー』, en: Sentimental Value }
+    body:
+      ja: "『センチメンタル・バリュー』（2025）は、成功した舞台女優ノーラが、疎遠だった父、かつて名のある映画監督だったグスタフ・ボルグと再会する話で、父は、家族をもとにした脚本で、復帰を狙っている。ステラン・スカルスガルドと、エル・ファニングが共演した。ノルウェー映画として、国際的に最高の興行になったとされる。"
+      en: "Sentimental Value (2025) is set around Nora, a successful stage actress, who reunites with her estranged father, Gustav Borg, a once-renowned film director planning a comeback with a script based on their family; Stellan Skarsgård and Elle Fanning co-star, and it is described as the highest-grossing Norwegian film ever internationally."
+    source: https://www.festival-cannes.com/en/2025/affeksjonverdi-sentimental-value-trier-and-reinsve-return-in-competition/
 films:
   - { year: 2006, title: { ja: "リプライズ", en: "Reprise" }, representative: true, line: null }
   - { year: 2011, title: { ja: "オスロ、8月31日", en: "Oslo, August 31st" }, representative: true, line: null }

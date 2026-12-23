@@ -13,6 +13,23 @@ line_en: "Making the Bible and the circus as big as possible"
 genres: [epic, drama, history]
 themes: [power, religion, honor, fate, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ハリウッドの納屋で, en: In a Hollywood barn }
+    body:
+      ja: "デミルは、ハリウッドの、ヴァインとセルマの角の納屋を借りて、最初の長編、西部劇の『スコーマン』（1914）を撮った。のちに、1918年と1931年に、リメイクした。"
+      en: "DeMille rented a barn at the corner of Vine and Selma in Hollywood and made his first film, a feature length western, The Squaw Man (1914), which he later remade in 1918 and again in 1931."
+    source: https://www.sensesofcinema.com/2013/great-directors/cecil-b-demille/
+  - heading: { ja: 『十戒』の紅海, en: The Red Sea of The Ten Commandments }
+    body:
+      ja: "1923年の『十戒』は、律法を授ける話と、現代の2人の兄弟の話を組みあわせた、3部構成だった。1956年の『十戒』は、デミルの最大の映画の業績で、最後の監督作とされる。紅海が割れる場面は、20世紀の、旧約聖書の最も象徴的な描写の1つとされる。石板の文字は、1コマごとに、3種類の絵を動かして作った。この映画は、特殊効果でオスカーを受けた。"
+      en: "The 1923 silent film was a three-part picture pairing the giving of the Law with a modern-day story of two brothers, and the Oscar-winning The Ten Commandments (1956) was DeMille’s greatest filmic achievement and his last directorial effort; its Red Sea parting is singled out as one of the most iconographical Old Testament depictions of the twentieth century, and the tablet writing was made by animating three different drawings for each frame."
+    source: https://www.bfi.org.uk/film/4f49bd56-f17a-5e4c-abae-59307c84a22b/the-ten-commandments
+  - heading: { ja: 『サムソンとデリラ』, en: Samson and Delilah }
+    body:
+      ja: "『サムソンとデリラ』（1949）は、費用300万ドルで、約1,200万ドルを稼ぎ、パラマウントの、それまでで最も稼いだ映画になった。神殿が崩れる場面のために、デミルは、プリニウスの著作に、同じような建物と、壮観な崩壊の記述を見つけた。"
+      en: "Samson and Delilah (1949) cost $3 million and earned an estimated $12 million, making it Paramount’s highest-grossing film to date; for the temple collapse DeMille found a description of just such a building, and just such a spectacular collapse, in the writings of Pliny."
+    source: https://www.tcm.com/articles/188851/samson-and-delilah
 films:
   - { year: 1914, title: { ja: "スコウ・マン", en: "The Squaw Man" }, line: null }
   - { year: 1915, title: { ja: "チート", en: "The Cheat" }, representative: true, line: null }

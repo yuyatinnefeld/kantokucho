@@ -12,5 +12,22 @@ artistic_identities: [poetic, humanism]
 line_en: "Making Greek myth dance in Rio's carnival"
 genres: [drama, romance]
 themes: [love, death, fate, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: リオのカーニバルで撮った『黒いオルフェ』, en: Black Orpheus shot in Rio }
+    body:
+      ja: "『黒いオルフェ』（1959）は、オルフェウスとエウリュディケの神話を、カーニバルの、リオのファヴェーラに移した。カミュは、1957年のリオのカーニバルのパレードの映像を、撮影のジャン・ブルゴワンの、磨かれた撮影と混ぜた。3年の仕事の頂点だった。"
+      en: "Black Orpheus (1959) adapts the Orpheus and Eurydice myth to the favelas of Rio de Janeiro during Carnaval, with Camus mixing in footage filmed at the 1957 Carnaval parade in Rio with cinematographer Jean Bourgoin’s polished photography, the culmination of three years’ work."
+    source: https://www.criterion.com/films/344-black-orpheus
+  - heading: { ja: ボサノヴァ, en: Bossa nova }
+    body:
+      ja: "映画は、ヴィニシウス・ジ・モライスの1956年の舞台『Orfeu da Conceição』をゆるやかな原作にし、クレジットでは、音楽は、アントニオ・カルロス・ジョビンとルイス・ボンファが担当した。アメリカで、ボサノヴァのブームの火つけ役になったとされる。"
+      en: "The film is loosely based on Vinicius de Moraes’s 1956 musical play Orfeu da Conceição, with the credits listing Antonio Carlos Jobim and Luiz Bonfá as music, and it kicked off the bossa nova craze in America."
+    source: https://www.tcm.com/articles/253504/black-orpheus
+  - heading: { ja: パルム・ドールと批判, en: The Palme dOr and the criticism }
+    body:
+      ja: "『黒いオルフェ』は、パルム・ドールと、アカデミー外国語映画賞を受けた。カミュは、スラムの貧困を、きれいに描いたと批判された。ジャン＝リュック・ゴダールらの批評家は、パルム・ドールの受賞のとき、手厳しかったが、観客は、熱狂した。"
+      en: "Black Orpheus won the Palme d’Or and the Academy Award for Best Foreign Film; Camus was criticized for glossing over the poverty in the slums, and critics including Jean-Luc Godard were scathing when it won the Palme d’Or, while the public adored it."
+    source: https://www.festival-cannes.com/en/2021/interview-with-amir-labaki-about-black-orpheus-orfeu-negro-the-1959-palme-d-or/
 films:
   - { year: 1959, title: { ja: "黒いオルフェ", en: "Black Orpheus" }, representative: true, line: null }

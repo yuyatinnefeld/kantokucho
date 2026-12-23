@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Laying Italy's postwar history over two brothers' forty years"
 genres: [drama, history]
 themes: [family, memory, power]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『輝ける青春』, en: The Best of Youth }
+    body:
+      ja: "『輝ける青春』（2003）は、イタリアのテレビのミニシリーズで、2部構成。第1部は183分で、2人の兄弟を、1966年から2000年まで追う。ロジャー・エバートは、2005年のベスト10に選んだ。"
+      en: "The Best of Youth (2003) is an Italian TV mini-series in two parts, Part 1 running 183 minutes and following two brothers from 1966 to 2000, and Roger Ebert named it one of his best films of 2005."
+    source: https://mubi.com/en/us/films/the-best-of-youth-part-1
+  - heading: { ja: 『百歩』と『フォンターナ広場』, en: The Hundred Steps and Piazza Fontana }
+    body:
+      ja: "『Cento passi（百歩）』（2000）は、1970年代に、マフィアに挑んだあと殺された、若い左翼の活動家を描く、114分の伝記的な犯罪ドラマ。『フォンターナ広場 イタリアの陰謀』（2012）は、1969年12月12日の、ミラノでの爆破事件で、17人が死に、88人が負傷した事件を扱い、犯人は特定されず、裁判は無罪に終わった。129分。ジョルダーナは、『パゾリーニを殺したのは誰だ？』（1995）も監督した。"
+      en: "The Hundred Steps (2000) is a 114-minute Italian biographical crime drama about a young leftist activist murdered in the 1970s after he challenged the Mafia; Piazza Fontana: The Italian Conspiracy (2012), 129 minutes, concerns the December 12, 1969 bombing in Milan which killed 17 people and wounded 88, the perpetrators never identified despite years of court cases that ended in acquittals. Giordana also directed Who Killed Pasolini? (1995)."
+    source: https://mubi.com/en/us/films/the-hundred-steps
 films:
   - { year: 1980, title: { ja: "To Love the Damned", en: "To Love the Damned" }, line: null }
   - { year: 1991, title: { ja: "夜ごとの夢", en: "Especially on Sunday" }, line: null }

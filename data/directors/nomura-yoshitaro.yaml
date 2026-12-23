@@ -13,6 +13,23 @@ died: 2005
 line: "罪の底に、人が背負う宿命を見る"
 line_en: "Sees in the depths of crime the fate people carry"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 松竹の40年と黒澤の助監督, en: Four decades at Shochiku and assisting Kurosawa }
+    body:
+      ja: "野村芳太郎は、40年の経歴のすべてを、松竹で過ごし、松竹には、サイレント期に働いた、父の野村芳亭もいた。黒澤明のドストエフスキーの脚色、『白痴』の助監督を務めたあと、『鳩』（1952）で、監督デビューした。"
+      en: "Nomura spent the entirety of his four-decade career at Shochiku, where his father Hotei Nomura had worked in the silent era; he served as assistant director on Akira Kurosawa’s Dostoyevsky adaptation, The Idiot, before making his own directorial debut with Pigeon (1952)."
+    source: https://www.criterion.com/current/posts/4713-the-crime-thrillers-of-studio-maverick-yoshitaro-nomura
+  - heading: { ja: 松本清張の映画化, en: Adapting Seicho Matsumoto }
+    body:
+      ja: "野村は、松本清張の作品を、8本映画にした。『張込み』（1958）、『ゼロの焦点』（1961）、『影の車』（1970）、『砂の器』（1974）、『鬼畜』などが、清張の作品の脚色で、橋本忍が、脚本を提供した。『ゼロの焦点』は、橋本忍と山田洋次が書いた。"
+      en: "Nomura made eight films based on works by Matsumoto; Stakeout (1958), Zero Focus (1961), The Shadow Within (1970), The Castle of Sand (1974) and The Demon are all adaptations of Matsumoto works, with Shinobu Hashimoto furnishing scripts for several, and Zero Focus was written by Hashimoto and Yoji Yamada."
+    source: https://www.bfi.org.uk/sight-and-sound/features/journeys-into-night-police-thrillers-yoshitaro-nomura
+  - heading: { ja: 『砂の器』, en: The Castle of Sand }
+    body:
+      ja: "『砂の器』（1974）は、野村の、日本で最もよく知られた映画で、キネマ旬報の1975年のベストテンで、2位になり、モスクワ国際映画祭の最高賞を受けた。原作は、英語で、『Inspector Imanishi Investigates』として読め、謎の中心は、ハンセン病の患者を隔離した政策という、論争の歴史の問題にある。"
+      en: "The Castle of Sand (1974) is Nomura’s best-known film in Japan, ranked second in Kinema Junpo’s 1975 poll and earning the top prize at the Moscow International Film Festival; it adapts a Matsumoto novel available in English as Inspector Imanishi Investigates, whose mystery pivots around a controversial historical issue, the policy of isolation for sufferers from leprosy."
+    source: https://www.tcm.com/articles/1082430/the-castle-of-sand
 films:
   - { year: 1958, title: { ja: 張込み, en: Stakeout }, line: null }
   - { year: 1961, title: { ja: ゼロの焦点, en: Zero Focus }, line: null }

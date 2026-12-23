@@ -13,6 +13,23 @@ line_en: "Quietly seeing off youth as it slips away"
 genres: [drama]
 themes: [love, youth, death, time]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『鞄を持った女』, en: Girl with a Suitcase }
+    body:
+      ja: "『鞄を持った女』（1961）は、クラウディア・カルディナーレが主演し、1961年のカンヌのコンペに入った。MUBIの注は、「見落とされた逸品」と呼び、年の差のある恋を軸にし、カルディナーレが、伝説の美しさを、破壊的な効果で使う、と書く。"
+      en: "Girl with a Suitcase (1961), starring Claudia Cardinale, was in competition at Cannes in 1961; a MUBI curator note calls it an underseen gem framed around a May–December romance, with Cardinale harnessing her legendary beauty to devastating effect."
+    source: https://mubi.com/en/it/collections/valerio-zurlini
+  - heading: { ja: 『激しい夏』, en: Violent Summer }
+    body:
+      ja: "『激しい夏』（1959）は、フランスとイタリアの製作で、ジャン＝ルイ・トランティニャンが出る。ズルリーニは、リッチョーネでの、10代の記憶を引いた。1943年の夏、リミニ県のリッチョーネ地区の、裕福な若者たちが遊ぶあいだに、戦争が近づく。"
+      en: "Violent Summer (1959), a France–Italy production starring Jean-Louis Trintignant, drew on Zurlini’s teenage memories of Riccione: in the summer of 1943 wealthy youth in the Riccione district of Rimini play while the war gets closer."
+    source: https://mubi.com/en/us/films/violent-summer
+  - heading: { ja: 『タタール人の砂漠』, en: The Desert of the Tartars }
+    body:
+      ja: "『タタール人の砂漠』（1976）は、イタリアとフランスの共同製作で、約148分、遠くの要塞に配属された、若い中尉を追う。MUBIは、ズルリーニの最高作と呼び、2013年に、カンヌ・クラシックスで上映された。ズルリーニの戦後の映画は、メランコリーと郷愁の筋が通り、ネオレアリズモにも、大衆的な風刺にも、収まらない、とMUBIの文は書く。"
+      en: "The Desert of the Tartars (1976), an Italy–France co-production running about 148 minutes, follows a young lieutenant assigned to a remote fortress, which MUBI describes as Zurlini’s magnum opus, and it was screened in Cannes Classics (2013); a MUBI essay says Zurlini’s postwar films are streaked with melancholy and nostalgia and don’t fit neorealism or popular satire."
+    source: https://mubi.com/en/gb/films/the-desert-of-the-tartars
 films:
   - { year: 1959, title: { ja: "Estate violenta", en: "Violent Summer" }, line: null }
   - { year: 1961, title: { ja: "鞄を持った女", en: "Girl with a Suitcase" }, representative: true, line: null }

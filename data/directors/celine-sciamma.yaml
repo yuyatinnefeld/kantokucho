@@ -13,6 +13,23 @@ line_en: "Girls' faces and gazes in the light of one summer"
 genres: [drama, romance]
 themes: [gender, desire, identity, youth]
 studios: [neon]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ラ・フェミスの脚本科から, en: From the screenwriting course at La Fémis }
+    body:
+      ja: "シアマは、国立映画学校ラ・フェミスの脚本科を卒業した。デビュー作『水の中のつぼみ』（2007）は、カンヌの「ある視点」で上映され、ルイ・デリュック賞の最優秀新人作品賞を受けた。『水の中のつぼみ』『トムボーイ』（2011）『ガールフッド』（2014）は、成長の三部作と呼ばれる。"
+      en: "Sciamma graduated from the national film school La Fémis with a degree in screenwriting, and her debut Water Lilies (2007) premiered in Un Certain Regard at Cannes and won the Prix Louis-Delluc for Best First Film; Water Lilies, Tomboy (2011) and Girlhood (2014) are grouped as a coming-of-age trilogy."
+    source: https://www.criterion.com/shop/collection/723-celine-sciamma
+  - heading: { ja: 『燃ゆる女の肖像』, en: Portrait of a Lady on Fire }
+    body:
+      ja: "『燃ゆる女の肖像』（2019）は、アデル・エネルが、結婚を控えたエロイーズを、ノエミ・メルランが、肖像を描くために雇われた若い画家マリアンヌを演じる。従来の写実から、そぎ落とした、想像力の詩的な様式への移行を示すと書く資料がある。エネルは、『水の中のつぼみ』でも、欲望の対象でありながら、見かけよりずっと複雑な人物を演じた、と批評は書く。"
+      en: "In Portrait of a Lady on Fire (2019) Adèle Haenel plays Héloïse, a future bride, and Noémie Merlant plays Marianne, a young artist tasked with painting her portrait; one source says the film marked a shift from conventional realism into a stripped-back, imaginative poetic style, and one critic writes that in both Water Lilies and Portrait Haenel plays an object of desire who reveals herself to be much more complex than she initially seems."
+    source: https://www.festival-cannes.com/en/2019/celine-sciamma-or-the-vicissitudes-of-love-in-the-18th-century/
+  - heading: { ja: 『プチ・ママン』, en: Petite maman }
+    body:
+      ja: "『プチ・ママン』（2021）は、8歳のネリーが、祖母の死のあと、取り乱した母とともに、母の子ども時代の家に行き、同じ年ごろの少女と出会う話。双子のガブリエルとジョゼフィーヌ・サンツが、2人の少女を演じる。シアマは、家族向けの映画『ぼくの名前はズッキーニ』の脚本を書いた経験のあとで、この映画を書いた。"
+      en: "Petite maman (2021) follows eight-year-old Nelly, who accompanies her distraught mother to her childhood home after her grandmother’s death and meets another young girl, with twins Gabrielle and Joséphine Sanz playing the two girls; Sciamma wrote it after her experience writing the family film My Life as a Courgette."
+    source: https://www.bfi.org.uk/sight-and-sound/features/celine-sciamma-petite-maman-mother-invention
 films:
   - { year: 2007, title: { ja: "水の中のつぼみ", en: "Water Lilies" }, line: null }
   - { year: 2011, title: { ja: "トムボーイ", en: "Tomboy" }, representative: true, line: null }

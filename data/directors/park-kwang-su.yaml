@@ -13,6 +13,23 @@ line_en: "Filming the democratization era through workers' eyes"
 genres: [drama]
 themes: [class, labor, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『チルスとマンス』, en: Chilsu and Mansu }
+    body:
+      ja: "『チルスとマンス』（1988）は、パク・クァンスの長編デビュー作で、看板描きと、父が政治犯の、有能な労働者の友情を描く。1989年2月に、ベルリン国際映画祭のフォーラムで上映された。"
+      en: "Chilsu and Mansu (1988) was Park Kwang-su’s feature debut, following a billboard painter and his friendship with a capable worker whose father is a political prisoner, and it was screened at the Berlin Film Festival Forum in February 1989."
+    source: https://mubi.com/en/us/films/chilsu-and-mansu
+  - heading: { ja: 1988年の検閲の緩み, en: The easing of censorship in 1988 }
+    body:
+      ja: "1988年に、ノ・テウの憲法で、政治的な検閲が、しだいに緩み、ソウルでのオリンピックの後、穏やかに政治的な映画が可能になった。ダーシー・パケットの歴史は、この映画の美しさと、隠れた政治的な主張が、若い映画作家の波を促した、と書く。1980年代の韓国映画は、「アエマ夫人」シリーズのような、ソフトポルノが中心で、政治的な内容は、光州での民間人の虐殺のあと、強く抑えられていた。"
+      en: "Censorship lightened enough in the late 1980s, after Seoul hosted the Olympics, with military leader Roh Tae-woo’s 1988 constitution leading to the gradual easing of political censorship, and Darcy Paquet’s history notes that the film’s aesthetic qualities and hidden political messages inspired a wave of young filmmakers; 1980s Korean cinema was marked by soft pornography such as the Madame Aema series, with political content highly constrained after the army’s massacre of protesting civilians at Kwangju in 1980."
+    source: https://www.koreanfilm.org/history.html
+  - heading: { ja: イ・チャンドンと『星に向かう島』, en: Lee Chang-dong and To the Starry Island }
+    body:
+      ja: "『あの島へ行きたい』（原題 To the Starry Island、1993）は、死を前にした男が、生まれた島への埋葬を頼むが、島の人々が、遺体の上陸を拒む話で、朝鮮戦争の癒えない傷を明らかにする。イ・チャンドンは、共同脚本と助監督で、韓国で最初の独立製作会社の、最初の完成作だった。『ひとつの火花』（1995）は、労働活動家チョン・テイルの伝記で、イ・チャンドンが共同で脚本を書き、助監督も務め、これが、自分で監督する自信につながった。"
+      en: "To the Starry Island (1993) tells of a dying man who asks for burial on his native island whose islanders refuse to let the body come ashore, uncovering unhealed wounds remaining from the Korean War; Lee Chang-dong was co-writer and assistant director on it, the first film completed by the first independent production company in Korea. A Single Spark (1995), Park’s biopic of labor activist Jeon Tae-il, was co-written by Lee Chang-dong, who also worked as assistant director, which gave him the confidence to start directing."
+    source: https://www.sensesofcinema.com/2014/great-directors/lee-chang-dong/
 films:
   - { year: 1988, title: { ja: "チルスとマンス", en: "Chilsu and Mansu" }, representative: true, line: null }
   - { year: 1990, title: { ja: "Black Republic", en: "Black Republic" }, line: null }

@@ -12,6 +12,23 @@ genres: [drama, thriller, romance]
 themes: [family, guilt, relationship, morality]
 settings: [urban]
 artistic_identities: [realism, humanism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: デンマーク映画学校から, en: From the Danish film school }
+    body:
+      ja: "ビアは、1987年に、デンマーク国立映画学校を卒業し、卒業作品が、ミュンヘンの映画学校の映画祭で、賞を受けた。長編デビュー作の『Freud Leaving Home』（1990）は、国際的な称賛を受け、『Family Matters』（1993）と『Like It Never Was Before』（1995）も、同じだった。"
+      en: "Bier graduated from the National Danish Film School in 1987, her diploma film winning an award at the Munich Festival of Film Schools, and her feature debut Freud Leaving Home (1990) received a number of international plaudits, as did Family Matters (1993) and Like It Never Was Before (1995)."
+    source: https://www.festival-cannes.com/en/p/susanne-bier/
+  - heading: { ja: ドグマ95の『オープン・ハーツ』, en: Open Hearts under Dogme }
+    body:
+      ja: "『オープン・ハーツ』（2002）は、ドグマ95の規則で撮られ、ビアの、感情の強さの傑作とBFIは書く。『アフター・ウェディング』（2006）は、アカデミー外国語映画賞にノミネートされた。"
+      en: "Open Hearts (2002) was shot according to the strictures of Dogme 95 and is, the BFI says, Bier’s masterpiece of emotional intensity, and After the Wedding (2006) was nominated for Best Foreign Film at the Academy Awards."
+    source: https://www.bfi.org.uk/lists/10-great-danish-films
+  - heading: { ja: 『ある愛の風景』と『未来を生きる君たちへ』, en: Brothers and In a Better World }
+    body:
+      ja: "『ある愛の風景』（原題 Brothers、2004）は、欧州映画賞の11部門にノミネートされ、サン・セバスティアンで、演技賞を受けた。『未来を生きる君たちへ』（2010）は、脚本のアナス・トーマス・イェンセンとの協力で、オスカーを受けた。ビアは、のち、ハリウッドで、『Things We Lost in the Fire』などを撮った。"
+      en: "Brothers (2004) was nominated for 11 European Film Academy Awards and won Best Acting Awards at San Sebastian, and In a Better World (2010), one of Bier’s collaborations with Anders Thomas Jensen, won the Oscar; she later made Hollywood films including Things We Lost in the Fire."
+    source: https://www.bfi.org.uk/lists/10-great-danish-films
 films:
   - { year: 1991, title: { ja: "Freud Leaving Home", en: "Freud Leaving Home" }, line: null }   # Q10498919
   - { year: 1993, title: { ja: "Family Matters", en: "Family Matters" }, line: null }   # Q12308417
