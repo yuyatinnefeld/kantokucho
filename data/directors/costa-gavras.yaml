@@ -13,6 +13,18 @@ line_en: "Denouncing political violence through suspense films"
 genres: [thriller, social, history]
 themes: [corruption, power, morality, control, surveillance]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1933年2月12日、アテネの地区ロウトラ・イライアスで生まれた（アルカディアの村とする資料もある）。父はロシア人、母はギリシャ人。1952年にアテネを離れてパリへ渡り、作家を志してソルボンヌで文学の学位を取った。その後、映画高等研究院（IDHEC）に進んだ。"
+      en: "He was born on 12 February 1933 in Loutra-Iraias, described as a district of Athens (other sources call it a village in Arcadia), to a Russian father and a Greek mother. He left Athens in 1952 for Paris, where he took a degree in literature at the Sorbonne with the aim of becoming a writer, then entered the film school IDHEC."
+    source: https://www.universalis.fr/encyclopedie/constantin-costa-gavras/
+  - heading: { ja: 助監督から初監督へ, en: From assistant to director }
+    body:
+      ja: "フランス映画で、第2、第3、ときには第4助監督を務めた。練習として書いた脚色を製作者が読み、1965年の『Compartiment tueurs』で初めて長編を撮った。助監督についた監督は、資料によりルネ・クレマン、ジャック・ドゥミ、アンリ・ヴェルヌイユなど名が分かれる。"
+      en: "He worked as a second, third and sometimes fourth assistant director on French films. After he wrote an adaptation as an exercise, a producer read it and offered him his first feature, The Sleeping Car Murders (1965). Sources name different directors he assisted, including René Clément, Jacques Demy and Henri Verneuil."
+    source: https://www.dga.org/Craft/VisualHistory/Interviews/Costa-Gavras
 films:
   - { year: 1965, title: { ja: "七人目に賭ける男", en: "The Sleeping Car Murders" }, line: null }
   - { year: 1967, title: { ja: "奇襲戦隊", en: "Shock Troops" }, line: null }

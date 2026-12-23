@@ -13,6 +13,13 @@ line_en: "Brought primary-colour dreams and the peeping eye into British film"
 genres: [drama, war, fantasy]
 themes: [cinema, love, fate]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: プレスバーガーとの二人組, en: The partnership with Pressburger }
+    body:
+      ja: "1939年の『The Spy in Black』は、エメリック・プレスバーガーがパウエルの監督作のために初めて書いた映画だった。のち「アーチャーズ」として組む2人のうち、プレスバーガーは、ほとんどの物語を作り、製作の大半を受け持ち、監督にも関わった。ただし撮影現場には立たなかった。"
+      en: "The Spy in Black (1939) was the first film Emeric Pressburger wrote for Powell to direct. Of the pair who became The Archers, Pressburger created most of their stories, was responsible for most of the producing, and collaborated in the directing, though never on the floor."
+    source: https://www.bfi.org.uk/sight-and-sound/features/emeric-pressburger-the-archers-michael-powell-england-exile
 films:
   - { year: 1937, title: { ja: "The Edge of the World", en: "The Edge of the World" }, line: null }
   - { year: 1940, title: { ja: "バグダッドの盗賊", en: "The Thief of Bagdad" }, co_directors: ["Ludwig Berger", "Tim Whelan"], line: null }

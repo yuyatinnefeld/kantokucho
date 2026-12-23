@@ -13,6 +13,13 @@ line_en: "Rebellious youth with nowhere to belong, in CinemaScope red"
 genres: [drama, crime]
 themes: [youth, morality, family, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 脚本家が替わった『理由なき反抗』, en: Rewriting Rebel Without a Cause }
+    body:
+      ja: "『理由なき反抗』の脚本は、すぐには決まらなかった。最初に書いたリーオン・ユーリスは、レイの考えと合わず去った。次のアーヴィング・シュルマンもうまくいかず、スチュワート・スターンに替わった。スターンは1955年3月までに最終稿を仕上げた。"
+      en: "The script for Rebel Without a Cause did not come together at once. Leon Uris, the first writer, left because his vision did not gel with Ray’s. Irving Shulman did not work out either and was replaced by Stewart Stern, who completed the final version by March 1955."
+    source: https://www.tcm.com/articles/27004/the-big-idea-rebel-without-a-cause
 films:
   - { year: 1948, title: { ja: "夜の人々", en: "They Live by Night" }, line: null }
   - { year: 1950, title: { ja: "孤独な場所で", en: "In a Lonely Place" }, representative: true, line: null }

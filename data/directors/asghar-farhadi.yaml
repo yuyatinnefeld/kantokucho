@@ -12,6 +12,18 @@ born: 1972
 died: null
 line: "ひとつの隠しごとが、善人たちを追い詰める"
 line_en: "One secret drives good people into a corner"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 10歳の戯曲から, en: Plays at ten }
+    body:
+      ja: "1972年、イスファハン郊外のホマーユーンシャフルに生まれた。10歳で戯曲と短編を書き始め、11歳のとき、イスファハンの国営の青少年映画センターに通った。1991年にテヘラン大学の芸術学部に入り、演劇を専攻した。"
+      en: "He was born in 1972 in Humayunshahr, on the outskirts of Isfahan. He started to write plays and short films at the age of ten, and at eleven applied to the government-run Youth Cinema Center in Isfahan. In 1991 he enrolled at the University of Tehran’s Faculty of Fine Arts, where he was steered towards a theater concentration."
+    source: https://cinema.iranicaonline.org/article/farhadi-asghar/
+  - heading: { ja: ひとつの場面から物語へ, en: From a single image to a story }
+    body:
+      ja: "物語は、自分の生活で思い浮かんだ一つの画や、経験した一瞬から、一本の物語へと育っていく書き方をする、とイラン百科事典（Encyclopaedia Iranica）の記事は分析している。"
+      en: "His writing moves from a single image conjured up, or a moment experienced in his own life, to a fully-fledged story, according to the Encyclopaedia Iranica article."
+    source: https://cinema.iranicaonline.org/article/farhadi-asghar/
 films:
   - { year: 2003, title: { ja: "Dancing in the Dust", en: "Dancing in the Dust" }, line: null }
   - { year: 2004, title: { ja: "The Beautiful City", en: "The Beautiful City" }, line: null }

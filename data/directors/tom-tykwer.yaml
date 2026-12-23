@@ -13,6 +13,18 @@ line_en: "Like Lola running, redoing fate again and again"
 genres: [thriller, drama]
 themes: [fate, time, love, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画館で育つ, en: Growing up in cinemas }
+    body:
+      ja: "1965年5月23日、ヴッパータールで生まれた。9歳のときテレビで『キングコング』を見て、作りたい衝動に駆られ、スーパー8のカメラで、人形を爆発させる場面などを撮った。子ども時代はヴッパータールの映画館で過ごし、14歳で映画団体の切符切り、16歳で映画館の番組担当になった。"
+      en: "He was born on 23 May 1965 in Wuppertal. At nine he saw King Kong on TV, and the creative urge it left him with went into Super 8 filming, including puppets blown up. He spent his childhood in Wuppertal’s cinemas, becoming a ticket-taker at a film initiative at 14 and a programmer at a cinema at 16."
+    source: https://www.uni-due.de/literarikon/tykwer_kurzbiographie
+  - heading: { ja: 映画学校に落ちて、映画館へ, en: Rejected by film schools }
+    body:
+      ja: "ベルリン、ロンドン、アムステルダム、ミュンヘンの映画学校には、すべて不合格だった。1980年にベルリンへ移り、クロイツベルクの映画館モヴィメントで番組を組み、1988年からは運営を任された。ベルリン自由大学で哲学を4学期学び、やめた。映画音楽は、ジョニー・クリメク、ラインホルト・ハイルと共に作っている。"
+      en: "The film schools in Berlin, London, Amsterdam and Munich all rejected him. In 1980 he moved to Berlin and worked as a programmer at the Moviemento cinema in Kreuzberg, taking over its management in 1988. He studied philosophy at the Freie Universität for four semesters and dropped out. He writes the music for his films together with Johnny Klimek and Reinhold Heil."
+    source: https://www.uni-due.de/literarikon/tykwer_kurzbiographie
 films:
   - { year: 1993, title: { ja: "Deadly Maria", en: "Deadly Maria" }, line: null }
   - { year: 1997, title: { ja: "ウィンタースリーパー", en: "Winter Sleepers" }, line: null }

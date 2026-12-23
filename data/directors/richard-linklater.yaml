@@ -13,6 +13,18 @@ line_en: "Making conversation and the flow of time into film as they are"
 genres: [drama, comedy, romance]
 themes: [time, relationship, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 野球の奨学生から, en: From a baseball scholarship }
+    body:
+      ja: "ヒューストン生まれ。野球の奨学金でサム・ヒューストン州立大学に入ったが、心臓の病で競技を続けられなくなり、大学をやめて海上の石油掘削で働いたと伝えられる。のち1985年にオースティン映画協会を創設し、1988年にスーパー8の長編『It's Impossible to Learn to Plow by Reading Books』を完成させた。"
+      en: "Born in Houston, he attended Sam Houston State University on a baseball scholarship. When a heart condition ended his sports career, he is reported to have dropped out and gone to work on an offshore oil rig. In 1985 he founded the Austin Film Society, and in 1988 he completed the Super 8 feature It's Impossible to Learn to Plow by Reading Books."
+    source: https://www.cbsnews.com/amp/news/filmmaker-richard-linklater-on-boyhood-and-time
+  - heading: { ja: 12年かけた撮影, en: Twelve years of shooting }
+    body:
+      ja: "『6才のボクが、大人になるまで。』は、少年を起用して、その成長を12年にわたって撮った。子役と結べる契約は、法律上、最長でも7年だった。"
+      en: "For Boyhood he cast a young boy and watched him grow up, for 12 years. The longest legal contract to which he could sign his young star was seven years."
+    source: https://www.dga.org/craft/dgaq/issues/1403-summer-2014/richard-linklater
 films:
   - { year: 1990, title: { ja: "スラッカー", en: "Slacker" }, line: null }
   - { year: 1993, title: { ja: "バッド・チューニング", en: "Dazed and Confused" }, representative: true, line: null }

@@ -13,6 +13,18 @@ line_en: "Rewinding memory with cardboard and handmade magic"
 genres: [fantasy, comedy, romance]
 themes: [memory, love, dream]
 studios: [focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 発明家か、画家か, en: Inventor or painter }
+    body:
+      ja: "子どもの頃は、夢や悪夢をよく見たという。本人は、発明家か画家になりたかったが、最初のカメラを買ったとき、その二つを一つにできると気づいた、と話している。"
+      en: "He says he had a lot of dreams and nightmares as a kid. He wanted to be either an inventor or a painter, he says, and when he bought his first camera he realised he could be both of those things combined together."
+    source: https://www.denofgeek.com/movies/michel-gondry-interview-mood-indigo-eternal-sunshine-ubik/
+  - heading: { ja: カメラの中で作る効果, en: Effects made in the camera }
+    body:
+      ja: "『エターナル・サンシャイン』の撮影のエレン・クラスによると、ゴンドリーは、固定したカメラの二重露光ではなく、カメラを揺らして、手持ちの効果がカメラの中で起きたと分かる画を望んだ。撮影では常に2台の手持ちカメラが回り、ほぼ360度を捉えたため、照らすのは俳優ではなく部屋になった。"
+      en: "According to Eternal Sunshine cinematographer Ellen Kuras, Gondry wanted her to shake the camera so that the effect read as handheld and in camera, not as a locked-off superimposition or double exposure. Two handheld cameras were running at all times, covering near-360 degrees, so she ended up lighting the room, not the actors."
+    source: https://theasc.com/article/forget-me-not-eternal-sunshine-of-the-spotless-mind/
 films:
   - { year: 2001, title: { ja: "ヒューマン・ネイチュア", en: "Human Nature" }, line: null }
   - { year: 2004, title: { ja: "エターナル・サンシャイン", en: "Eternal Sunshine of the Spotless Mind" }, representative: true, line: null }

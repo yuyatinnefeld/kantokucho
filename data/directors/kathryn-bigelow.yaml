@@ -14,6 +14,13 @@ genres: [action, thriller, war, drama]
 themes: [gender, morality, honor, death, control]
 partial: true   # 全作品ではない
 studios: [annapurna]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 画家から映画へ, en: From painting to film }
+    body:
+      ja: "もとは画家として学んだ。1970年代の終わりにコロンビア大学の映画科の学生になり、ミロス・フォアマンから、映画で物語を語る技術を学んだ。"
+      en: "She was trained as a painter. In the late 1970s she became a film student at Columbia, where she learned the art of cinematic storytelling from Milos Forman."
+    source: https://magazine.columbia.edu/article/hollywood-transgressor
 films:
   - { year: 1982, title: { ja: "ラブレス", en: "The Loveless" }, line: null }
   - { year: 1987, title: { ja: "ニア・ダーク／月夜の出来事", en: "Near Dark" }, line: null }

@@ -12,6 +12,18 @@ genres: [drama, comedy, social]
 themes: [class, identity, relationship]
 settings: [urban]
 artistic_identities: [realism, social-critical, humanism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1941年6月20日、レスターで生まれた。父は医師、母はソーシャルワーカーだった。1953年に一家はノッティンガムへ移った。ケンブリッジ大学で法律を学んだが、力を入れたのは法律よりも演劇の演出だった。1963年に卒業したあと、グラナダ・テレビの研修生にも、BBCにも落ちた。"
+      en: "He was born in Leicester on 20 June 1941, the son of a doctor and a social worker; in 1953 the family moved to Nottingham. At Cambridge he devoted far more energy to theatre directing than to his law studies. After graduating in 1963 he applied for a traineeship at Granada Television but was turned down, and he was also turned down by the BBC."
+    source: https://film.iksv.org/en/honorary-awards/stephen-frears
+  - heading: { ja: ロイヤル・コート劇場の助手, en: Assistant at the Royal Court }
+    body:
+      ja: "休暇で訪れたマヨルカ島でリンゼイ・アンダーソンに会い、ロイヤル・コート劇場でアンダーソンの助手になった。そこからカレル・ライスの『Morgan!』、アルバート・フィニーの『Charlie Bubbles』、アンダーソンの『if....』で助監督を務めた。監督としては、BBCを中心にテレビで多く撮り、初の長編は『Gumshoe』だった。"
+      en: "On holiday in Majorca he met the director Lindsay Anderson, who invited him to become his assistant at the Royal Court Theatre. From there he worked as an assistant director on Karel Reisz’s Morgan!, Albert Finney’s Charlie Bubbles and Anderson’s if.... As a director he spent most of his early career in television, mainly for the BBC, and his first feature was Gumshoe."
+    source: https://www.dga.org/craft/visualhistory/interviews/stephen-frears
 films:
   - { year: 1971, title: { ja: "Gumshoe", en: "Gumshoe" }, line: null }   # Q1984419
   - { year: 1984, title: { ja: "殺し屋たちの挽歌", en: "The Hit" }, line: null }   # Q1760278

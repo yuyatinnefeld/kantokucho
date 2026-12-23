@@ -13,6 +13,18 @@ line_en: "One film a year, changing genres to film desire"
 genres: [drama, thriller, comedy]
 themes: [desire, family, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1967年11月15日、パリで生まれた。父は生物学者、母はフランス語の教師で、4人きょうだいの家庭に育ち、カトリックの教育を受けた。子どものころは、家族を出演させたスーパー8の短編を何本か撮った。"
+      en: "He was born in Paris on 15 November 1967, the son of a biologist father and a French teacher mother, in a family of four children, and received a Catholic education. As a young man he shot several amateur Super 8 short films featuring his family members."
+    source: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Ozon
+  - heading: { ja: ソルボンヌからラ・フェミスへ, en: From the Sorbonne to La Fémis }
+    body:
+      ja: "パリ第1大学（ソルボンヌ）で映画学の修士を取り、1990年に国立映画学校ラ・フェミスの演出科に入って、1994年に卒業した。のちに組むプロデューサーのオリヴィエ・ドルボスとマルク・ミッシュニエとは、ここで出会った。長編の第1作は、1998年の『Sitcom』。"
+      en: "He earned a master’s degree in film studies at Paris I (the Sorbonne), then entered the Directing Department at La Fémis in 1990 and graduated with the Class of 1994. There he first met his future recurrent producers, Olivier Delbosc and Marc Missonnier. His first feature was Sitcom (1998)."
+    source: https://en.wikipedia.org/wiki/Fran%C3%A7ois_Ozon
 films:
   - { year: 1998, title: { ja: "ホームドラマ", en: "Sitcom" }, line: null }
   - { year: 1999, title: { ja: "クリミナル・ラヴァーズ", en: "Criminal Lovers" }, line: null }

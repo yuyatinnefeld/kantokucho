@@ -13,6 +13,13 @@ line_en: "Men chasing treasure, knowing they'll lose"
 genres: [drama, crime]
 themes: [fate, morality, obsession, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 絵コンテつきの『マルタの鷹』, en: A sketched-out Maltese Falcon }
+    body:
+      ja: "『マルタの鷹』は、原作に忠実に、場面ごとの視覚と文章の指示を細かく書いた脚本で撮った。製作用のスケッチも多く描き、ウィリアム・ワイラーに見せている。撮影も、いくつかの外景を除き、多くを物語の順に進めた。一場面ずつ指示を書き込むこの方法を使ったのは、ヒューストンではこの1本だけだった。"
+      en: "For The Maltese Falcon he stuck close to the novel and wrote a script with visual and written instructions for each scene breakdown. He drew many production sketches and showed them to William Wyler, and shot much of the film in sequence, with the exception of a few exterior shots. This shot-by-shot method was used by Huston only for The Maltese Falcon."
+    source: https://www.tcm.com/articles/136747/behind-the-camera-the-maltese-falcon
 films:
   - { year: 1941, title: { ja: "マルタの鷹", en: "The Maltese Falcon" }, representative: true, line: null }
   - { year: 1942, title: { ja: "パナマの死角", en: "Across the Pacific" }, line: null }

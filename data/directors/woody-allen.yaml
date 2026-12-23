@@ -14,6 +14,28 @@ genres: [comedy, romance, drama]
 themes: [love, relationship, marriage, identity, death]
 partial: true   # 全作品ではない
 studios: [united-artists]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "ブルックリンのミッドウッドで、ユダヤ系の中流家庭に育った。父マーティンは、セールスマンや宝石の彫り師、タクシー運転手、バーテンダーなどを転々とした。高校時代から、モノローグを書いて舞台に立ち、17歳のとき法律上の名前をヘイウッド・アレンに改めた。1953年にニューヨーク大学に入ったが、「映画製作」の授業を落とした。"
+      en: "He grew up in the Midwood section of Brooklyn, in a Jewish middle-class family. His father, Martin, worked as a salesman, a jewelry engraver, a taxi driver and a bartender. While still in high school he wrote monologues and performed stand-up, and at 17 he legally changed his name to Heywood Allen. He attended New York University in 1953, promptly failing a course in motion picture production."
+    source: https://www.biography.com/movies-tv/woody-allen
+  - heading: { ja: ジョークを書く少年, en: A teenager writing jokes }
+    body:
+      ja: "15歳で短いジョークを書き始め、翌年、ブロードウェイの作家たちに持ち込んだ。高校ではウッディと名乗り始めた。1955年、19歳でNBCの作家育成プログラムに入り、のちにシド・シーザーの特番を書くコメディ作家のチームに加わった。"
+      en: "He began writing short jokes at 15 and, the next year, offered them to Broadway writers. He began calling himself Woody in high school. In 1955, at 19, he joined the NBC Writer’s Development Program, and he later became part of a team of comedy writers for several Sid Caesar specials."
+    source: https://en.wikipedia.org/wiki/Woody_Allen
+  - heading: { ja: 別の題だった『アニー・ホール』, en: Annie Hall, once another film }
+    body:
+      ja: "『アニー・ホール』は、もう少しで『Anhedonia』という題で公開されるところだった。最初の編集版は2時間20分あり、編集のラルフ・ローゼンブラムと助手のスーザン・E・モースが、約10万フィートの撮影素材を93分にまとめる作業に入った。もとの殺人の筋や、1946年の映画『Angel on My Shoulder』をもじった幻想の場面などは、削られた。"
+      en: "Annie Hall almost reached the screen under the title Anhedonia. The first cut ran 2 hours 20 minutes, and editor Ralph Rosenblum and his assistant Susan E. Morse set about condensing some 100,000 feet of footage to a 93-minute running time. The original murder plot and fantasy scenes, including a takeoff on the 1946 film Angel on My Shoulder, were eliminated."
+    source: https://www.tcm.com/articles/71589/behind-the-camera-annie-hall-1977
+  - heading: { ja: ベルイマンに寄せた『インテリア』, en: Interiors, after Bergman }
+    body:
+      ja: "『インテリア』（1978）は、アレンが初めて撮ったシリアスなドラマで、イングマール・ベルイマンの映画へのオマージュだった。評は割れ、本人も台詞に満足しきれなかった。編集のラルフ・ローゼンブラムは、アレンには撮る前から「ベルイマン的な傾向」があったと話している。"
+      en: "Interiors (1978) was Allen’s first serious dramatic film, a stylistic homage to the films of Ingmar Bergman. Reviews were mixed, and even Allen wasn’t sure he was satisfied with the dialogue. Editor Ralph Rosenblum said that even before Allen made a movie, he had that Bergmanesque streak."
+    source: https://www.tcm.com/articles/153613/interiors
 films:
   - { year: 1969, title: { ja: "泥棒野郎", en: "Take the Money and Run" }, line: null }
   - { year: 1971, title: { ja: "バナナ", en: "Bananas" }, line: null }

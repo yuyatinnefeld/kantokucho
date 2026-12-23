@@ -14,6 +14,18 @@ line: "京劇と激動の中国を、絢爛に撮る"
 line_en: "Peking opera and turbulent China, filmed in splendour"
 partial: true   # 全作品ではない
 composers: [zhao-jiping]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1952年8月12日、北京で、映画監督 Chen Huai’ai の子として生まれた。文化大革命のとき、紅衛兵として自分の父を批判した。1967年には雲南省のゴム農園へ送られ、軍隊に入り、1975年から78年まで北京の現像所で働いた。"
+      en: "He was born in Beijing on 12 August 1952, the son of film director Chen Huai’ai. As a Red Guard during the Cultural Revolution he denounced his own father. He was sent to work on a rubber plantation in Yunnan province in 1967, served in the army, and worked in a film processing lab in Beijing from 1975 to 1978."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/chen-kaige
+  - heading: { ja: 北京電影学院へ, en: To the Beijing Film Academy }
+    body:
+      ja: "本人の文章によれば、子どものころ、監督だった父の撮影現場に通って見ていた。電影学院の入試は最初は落ち、3000人が受けて、受かったのは28人だった。1982年に卒業し、北京電影撮影所に入った。"
+      en: "In his own essay he writes that as a child he used to go on the set to watch his father, a director. The first time he took the Film Academy entrance test, he failed; three thousand people had applied and only 28 were accepted. When he graduated in 1982, he went to the Beijing Film Studio."
+    source: https://time.com/archive/6955519/china-goes-to-the-movies/
 films:
   - { year: 1984, title: { ja: "黄色い大地", en: "Yellow Earth" }, representative: true, line: null }
   - { year: 1987, title: { ja: "子供たちの王様", en: "King of the Children" }, line: null }

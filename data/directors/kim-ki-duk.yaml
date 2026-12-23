@@ -13,6 +13,18 @@ line_en: "Lonely men and women, in violence of few words"
 genres: [drama, thriller, romance]
 themes: [desire, guilt, loneliness, religion, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1960年、慶尚北道の奉化で、貧しい家に生まれた。9歳のとき家族とともに移り住み、小学校を出たあとは、普通の学校に通えず、無認可の農業訓練学校に入った。10代の初めから工場で働き、ソウルの九老や清渓川の工場街で働いたあと、20歳で海兵隊に入った。映画は独学で身につけたとされる。"
+      en: "He was born in Bonghwa, North Gyeongsang Province, in 1960, to impoverished parents. At nine he moved with his family, and after elementary school, because his parents could not afford an ordinary school, he entered an unauthorized agriculture training school. He started working in factories as a young teenager, including in Seoul’s Guro and Cheonggyecheon industrial areas, until he joined the Marines at 20. He is said to have learned his art through self-learning."
+    source: https://www.koreaherald.com/kh/view.php?ud=20120909000065
+  - heading: { ja: パリの路上画家, en: A street painter in Paris }
+    body:
+      ja: "1990年、30歳のとき、とくに計画もなくパリへ渡り、路上の画家として暮らしながら、独りで美術を学んだ。そこで見た『羊たちの沈黙』と『ポンヌフの恋人』が、人生を変えたという。1993年にソウルへ戻って脚本を書き始め、1996年の『Crocodile』で、長編の監督デビューをした。"
+      en: "In 1990, at 30, Kim moved to Paris without any plans, working as a street painter while studying art by himself. There he saw two films that changed his life, The Silence of the Lambs and Les Amants du Pont-Neuf. He returned to Seoul in 1993 and started writing screenplays, and released his first feature, Crocodile, in 1996."
+    source: https://www.koreaherald.com/kh/view.php?ud=20120909000304
 films:
   - { year: 1996, title: { ja: "鰐 ワニ", en: "Crocodile" }, line: null }
   - { year: 1997, title: { ja: "野生動物保護区域", en: "Wild Animals" }, line: null }

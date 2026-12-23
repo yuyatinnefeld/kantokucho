@@ -13,6 +13,18 @@ line_en: "Reflecting American society in a horde of zombies"
 genres: [horror]
 themes: [death, social-conflict, body, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1940年2月4日、ニューヨークのブロンクスで生まれた。父は商業画家のジョージ・M・ロメロで、キューバ人。母アンはリトアニア系だった。パークチェスターで育ち、地下鉄でマンハッタンへ出ては、映画のフィルムを借りて家で見た。『ホフマン物語』を繰り返し借りたのは、自分とマーティン・スコセッシだけだったという。ピッツバーグのカーネギーメロン大学に進んだ。"
+      en: "He was born on 4 February 1940 in the Bronx, the son of Anne Romero (née Dvorsky), who was Lithuanian, and George M. Romero, a commercial artist and Spanish-born Cuban. Raised in Parkchester, he would ride the subway into Manhattan to rent film reels to view at home. He was one of only two people who repeatedly rented The Tales of Hoffmann; the other was future director Martin Scorsese. He went on to attend Carnegie Mellon University in Pittsburgh."
+    source: https://en.wikipedia.org/wiki/George_A._Romero
+  - heading: { ja: 広告の会社から, en: From a commercial house }
+    body:
+      ja: "学生のころは、ピッツバーグの現像所の使い走りをした。卒業後はルディ・リッチ、ラス・ストライナーと、広告制作の会社 Latent Image を作った。資金の一部は、叔父からの2万ドルの借金だった。アイアンシティ・ビールやUSスチール、ハインツ・ケチャップの広告を撮り、『ミスター・ロジャース』の「Picture, Picture」の部分も作った。"
+      en: "As a student he worked as an unpaid courier for the Pittsburgh Motion Picture Laboratory. After leaving school he joined fellow filmmakers Rudy Ricci and Russ Streiner to form The Latent Image, a commercial production house, funded by a $20,000 loan from Romero’s uncle. It made spots for clients such as Iron City Beer, U.S. Steel and Heinz Ketchup, and Romero created the ‘Picture, Picture’ segments for Mister Rogers’ Neighborhood."
+    source: https://library.cmu.edu/about/news/2017-10/legacy-dead-introduction
 films:
   - { year: 1968, title: { ja: "ナイト・オブ・ザ・リビングデッド", en: "Night of the Living Dead" }, representative: true, line: null }
   - { year: 1972, title: { ja: "Season of the Witch", en: "Season of the Witch" }, line: null }

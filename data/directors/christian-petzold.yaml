@@ -13,6 +13,18 @@ line_en: "Postwar Germany through ghost-like women"
 genres: [drama, romance, mystery]
 themes: [memory, identity, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1960年9月14日、ヒルデンで3人兄弟の長男として生まれた。育ったのはハーンで、1979年に高校を卒業した。兵役の代わりの社会奉仕を終えて、1981年にベルリンへ移り、自由大学でドイツ文学と演劇学を学び始めた。"
+      en: "He was born on 14 September 1960 in Hilden, the oldest of three sons. He grew up in Haan, where he finished his high school degree in 1979. After finishing civil service, he went to Berlin in 1981 and started to study German studies and dramatics at the Freie Universität."
+    source: https://www.filmportal.de/en/node/263489
+  - heading: { ja: ファロッキとの出会い, en: Meeting Farocki }
+    body:
+      ja: "その後、ベルリンのドイツ映画テレビアカデミー（dffb）で学んだ。ハルトムート・ビトムスキと、ハルーン・ファロッキの助監督を務め、映画批評も書いた。ファロッキは、のちのペッツォルトの長編すべてに関わった。卒業制作は、1994年の『Pilotinnen』。"
+      en: "He went on to study at the Deutsche Film- und Fernsehakademie Berlin (dffb). He worked as an assistant director for Hartmut Bitomsky and Harun Farocki, and as a film critic for newspapers and magazines. Farocki contributed to all of Petzold’s later feature films. His graduation film for the dffb, Pilotinnen, was finished in 1994."
+    source: https://www.filmportal.de/en/node/263489
 films:
   - { year: 2000, title: { ja: "The State I Am In", en: "The State I Am In" }, line: null }
   - { year: 2003, title: { ja: "Wolfsburg", en: "Wolfsburg" }, line: null }

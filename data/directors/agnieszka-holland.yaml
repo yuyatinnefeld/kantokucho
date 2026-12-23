@@ -13,6 +13,18 @@ line_en: "Filming people hunted by war and borders, past the censors"
 genres: [drama, history]
 themes: [morality, power, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ち, en: Early life }
+    body:
+      ja: "1948年11月28日、ワルシャワで生まれた。13歳のとき、父が警察の拘束中に亡くなり、共産党の当局は自殺と発表した。この父の死のため、名門のウッチ映画学校へ進むことはできず、プラハで映画を学んだ。"
+      en: "She was born in Warsaw on 28 November 1948. When she was 13, her father died in police custody; the Communist authorities called it suicide. Because of this, going to the renowned Łódź Film School was out of the question, and she studied filmmaking in Prague instead."
+    source: https://www.bfi.org.uk/sight-and-sound/features/agnieszka-holland-staying-power
+  - heading: { ja: プラハからワイダの下へ, en: From Prague to Wajda }
+    body:
+      ja: "プラハの映画学校FAMUで演出を学んだ。1968年のプラハの春のあと、ソ連の弾圧の中で逮捕された。1971年に卒業してポーランドへ戻り、1972年に、アンジェイ・ワイダが率いる映画集団「X」に入った。1973年には、クシシュトフ・ザヌーシの『Illumination』で製作助手を務めた。"
+      en: "She studied directing at the FAMU film school in Prague. She was arrested during the Soviet repression that followed the 1968 Prague Spring. She graduated in 1971 and returned to Poland, where in 1972 she joined the film collective ‘X’ headed by Andrzej Wajda, and in 1973 she was a production assistant to Krzysztof Zanussi on Illumination."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/holland-agnieszka
 films:
   - { year: 1979, title: { ja: "Provincial Actors", en: "Provincial Actors" }, line: null }
   - { year: 1981, title: { ja: "Fever", en: "Fever" }, line: null }

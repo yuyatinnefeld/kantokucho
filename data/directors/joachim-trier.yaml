@@ -15,6 +15,11 @@ themes: [identity, relationship, youth, love]
 studios: [neon]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "1974年3月1日にコペンハーゲンで生まれた。父ヤコブ・トリアーは音響技師で、母方の祖父は映画監督・プロデューサーのエリック・ロッケン。デンマークのエベルトフトにあるヨーロッパ映画学校と、ロンドンの国立映画テレビ学校（NFTS）で学んだ。オスロは、本人が強い結びつきをもつ故郷とされる。"
+      en: "He was born in Copenhagen on 1 March 1974. His father, Jacob Trier, was a sound technician, and his maternal grandfather was the film director and producer Erik Løchen. He trained at the European Film College in Ebeltoft, Denmark, and at the National Film and Television School in London. Oslo is described as his home city, to which he has a strong attachment."
+    source: https://snl.no/Joachim_Trier
   - heading: { ja: 『リプライズ』から『オスロ、8月31日』へ, en: From Reprise to Oslo August 31st }
     body:
       ja: "トリアーの最初の長編は、『リプライズ』（2006）で、作家になる野心に駆られた、2人の情熱的な若者を描く。『オスロ、8月31日』（2011）は、カンヌの「ある視点」で上映された。『ラウダー・ザン・ボムズ』（2015）は、コンペに入った。"
