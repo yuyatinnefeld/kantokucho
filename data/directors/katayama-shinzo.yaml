@@ -12,6 +12,33 @@ artistic_identities: [absurdism, formalism]
 line_en: "Letting impulse run wild to the point where you can't tell if you may laugh"
 genres: [drama]
 themes: [family, youth, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "14歳で漫画家になるのをやめ、同級生に絵で負けたことをきっかけに映画を志した。映画の専門学校は学費が高くて断念し、高田馬場の映像塾（学費は約30万円）に1年通った。その流れで撮影現場を紹介され、最初に入ったのは廣木隆一監督のBSドラマの現場だったという。"
+      en: "At 14 he gave up on becoming a manga artist after losing a drawing contest to a classmate, and turned to film. Film school was too expensive, so he spent a year at a video school in Takadanobaba (about 300,000 yen in tuition). Through it he was introduced to a set; the first he worked on was, he thinks, a BS drama directed by Ryuichi Hiroki."
+    source: https://www.skipcity-kiff.jp/2018/news/news/18071002.html
+  - heading: { ja: ポン・ジュノの現場へ, en: On Bong Joon-ho’s sets }
+    body:
+      ja: "26歳のころ、『TOKYO！』の助監督の話を人づてにもらい、続けて『母なる証明』（2009年、韓国）で、現場の唯一の日本人スタッフとして助監督についた。「勉強させてください」と言って参加したという。ポン・ジュノは自分で絵コンテを描き、テイクを重ねる人だった。片山本人は、アクションやCGの場面をのぞいて、絵コンテは基本的に描かない。"
+      en: "Around 26 he was offered an assistant director job on Tokyo! through an acquaintance, and went on to Mother (2009) in Korea as the only Japanese crew member on set, saying he came to learn. Bong Joon-ho drew his own storyboards and did many takes. Katayama himself basically does not draw storyboards, except for action and CG scenes."
+    source: https://ecrito.fever.jp/20190310220347
+  - heading: { ja: 韓国で書いた脚本, en: A script written in Korea }
+    body:
+      ja: "『岬の兄妹』の土台は、『母なる証明』の撮影で韓国に滞在していたときに書いた脚本で、普通の男と障がいのある女性の話だった。主演の松浦祐也と話すうちに、兄妹の話に置き換えた。"
+      en: "The base of Cape Nostalgia’s story (Misaki no kyodai) was a script he wrote while staying in Korea for Mother, about an ordinary man and a woman with a disability. Talking with the lead, Yuya Matsuura, he turned it into a story about siblings."
+    source: https://ecrito.fever.jp/20190310220347
+  - heading: { ja: 約1年かけた撮影, en: A year-long shoot }
+    body:
+      ja: "『岬の兄妹』の撮影は冬に始まり、春・夏・秋・冬と約1年かけた。脚本は「あってないようなもの」で、現場でその場にあるものを取り入れ、同じ場所に何度も足を運んで撮った。助監督時代の経験から、「なんとかなるだろう」と思っていたという。"
+      en: "Shooting began in winter and took about a year, through spring, summer, autumn and winter again. The script was something “that hardly exists,” and he worked in whatever was on hand at each location, returning to the same places many times. From his assistant director days, he says, he figured it would work out somehow."
+    source: https://www.skipcity-kiff.jp/2018/news/news/18071002.html
+  - heading: { ja: 予算は300万円, en: A 3-million-yen budget }
+    body:
+      ja: "『岬の兄妹』は全部自分のお金で作り、予算は300万円だった。のちの『さがす』では、撮影期間を増やすために、スタッフを最低限にした。"
+      en: "He made Cape Nostalgia entirely with his own money, on a budget of 3 million yen. For his later film Missing he kept the crew to a minimum in order to lengthen the shooting period."
+    source: https://cinemore.jp/jp/news-feature/2316/article_p3.html
 films:
   - { year: 2019, title: { ja: 岬の兄妹, en: Siblings of the Cape }, representative: true, line: null }
   - { year: 2022, title: { ja: さがす, en: Missing }, representative: true, line: null }

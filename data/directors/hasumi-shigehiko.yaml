@@ -9,4 +9,31 @@ died: null
 line: "批評と教室から、次の監督たちを送り出す"
 line_en: "Sending the next directors out from criticism and the classroom"
 role: critic   # 映画批評家。監督作はないが、系譜の線のために置く
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1936年、東京に生まれた。東京大学文学部仏文学科を卒業。1985年に映画雑誌『リュミエール』の創刊編集長となり、1997年から2001年まで第26代の東京大学総長をつとめた。"
+      en: "Born in Tokyo in 1936. He graduated from the French literature department of the University of Tokyo, became founding editor of the film magazine Lumiere in 1985, and served as the University’s 26th president from 1997 to 2001."
+    source: https://kangaeruhito.jp/interview/14526
+  - heading: { ja: 立教の「映画表現論」, en: The Rikkyo film course }
+    body:
+      ja: "1970年、非常勤講師として立教大学で「映画表現論」を始めた。授業を始めた1年目に三島由紀夫が自殺し、授業中にその話が聞こえて興奮した、と回想している。学生の8ミリ作品を毎年授業で上映して講評した。「これが映画だというものに触れてほしかった」と話す。"
+      en: "In 1970 he began teaching a film course at Rikkyo University as a part-time lecturer. He recalls that in the first year Yukio Mishima killed himself, and that he grew excited hearing the news during class. Each year he screened and critiqued students’ 8mm films. He says he wanted them to touch what film truly is."
+    source: https://bunshun.jp/articles/-/79068
+  - heading: { ja: 何が見えましたか, en: "“What did you see?”" }
+    body:
+      ja: "授業では「何が見えましたか？」と問い、ストーリーやテーマを語ることを戒めた。聞き手の小中和哉がそう語り、蓮實も認めている。蓮實は「映画で物語をたどることと画面を見ることとは、まったく異なる体験」だと話す。"
+      en: "In class he would ask what they had seen and warn against talking about story and theme; the interviewer, Kazuya Konaka, says so and Hasumi agrees. Hasumi says that following a story in a film and looking at the screen are entirely different experiences."
+    source: https://bunshun.jp/articles/-/79068
+  - heading: { ja: 黒沢清の8ミリ, en: Kiyoshi Kurosawa’s 8mm films }
+    body:
+      ja: "立教の学生だった黒沢清は、授業に積極的に参加し、映写機を教室に持ち込んで自作の8ミリを上映した。蓮實が最初に見た黒沢の作品は、エレベーターが各階で開くたびに死体が見えるホラーで、聞き手は『白い肌に狂う牙』と特定している。黒沢は、授業のあと蓮實と喫茶店でリチャード・フライシャーなどについて話した、と語っている。"
+      en: "Kiyoshi Kurosawa, then a Rikkyo student, took an active part in the course and brought a projector into the classroom to show his own 8mm films. The first Kurosawa work Hasumi saw was a horror film in which a corpse appears each time an elevator opens on a floor; the interviewer identifies it as White Skin, Mad Fangs. Kurosawa says that after class he talked with Hasumi in a coffee shop about Richard Fleischer and others."
+    source: https://bunshun.jp/articles/-/79068
+  - heading: { ja: ショットが撮れる監督, en: Directors who can get the shot }
+    body:
+      ja: "2020年のメールインタビューで、被写体に向けるキャメラの位置、照明、その持続時間に「正解はない」のに、優れた監督は「これしかない」ように撮る、と話した。「ショットとは何か」という書物を準備中で、第1章は『群像』2020年5月号に載った。評価する監督として、濱口竜介や三宅唱らの名前を挙げている。"
+      en: "In a 2020 email interview he said there is no right answer for where to point the camera, how to light, or how long to hold a shot, yet good directors shoot as if it could only be done one way. He was preparing a book, What Is a Shot?, whose first chapter appeared in Gunzo in May 2020. Among directors he values he named Ryusuke Hamaguchi and Sho Miyake."
+    source: https://kangaeruhito.jp/interview/14526
 films: []

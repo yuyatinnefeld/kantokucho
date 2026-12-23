@@ -14,6 +14,28 @@ themes: [honor, tradition, fate, human-nature]
 settings: [historical]
 artistic_identities: [humanism]
 studios: [toei]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画屋の家に生まれて, en: Born into a film family }
+    body:
+      ja: "1908年、京都に生まれた。「日本映画の父」といわれる牧野省三の長男で、子役のころから撮影現場を知っていた。18歳でメガホンを握った。"
+      en: "Born in Kyoto in 1908, he was the eldest son of Shozo Makino, called the father of Japanese cinema, and knew film sets from his days as a child actor. He took up the megaphone at 18."
+    source: https://showa-g.org/men/view/14
+  - heading: { ja: 父の死と、脚本の考え, en: His father’s death, and his view of scripts }
+    body:
+      ja: "父の死後、37万円の負債を背負いながら作品を送り出したとされる。本人は「ホンさえよかったら、誰でもいい演出家になれる」と話した。"
+      en: "After his father’s death he is said to have kept turning out films while carrying a debt of 370,000 yen. He said that anyone can be a good director if the script is good."
+    source: https://showa-g.org/men/view/14
+  - heading: { ja: スジ・ヌケ・ドウサ, en: Suji, nuke, dosa }
+    body:
+      ja: "自伝『映画渡世』（1977年）には、「スジ（脚本）、ヌケ（画面）、ドウサ（演技力）で写真の良し悪しが決まる」という一節がある。井筒和幸が、このコラムで読み返したと書いている。"
+      en: "His autobiography Eiga tosei (1977) has a passage saying a picture is made or broken by suji (script), nuke (the look of the frame) and dosa (acting). Kazuyuki Izutsu wrote that he reread it for his column."
+    source: https://www.creators-station.jp/column/getitup/99876
+  - heading: { ja: 高倉健と藤純子, en: Ken Takakura and Junko Fuji }
+    body:
+      ja: "東映で1964年から『日本侠客伝』を9作撮り、高倉健を大スターに育てた。藤純子は自宅に住まわせて女優として磨き、梶芽衣子の芸名も付けた。"
+      en: "At Toei from 1964 he made nine Japanese Chivalry films, turning Ken Takakura into a big star. He let Junko Fuji live in his house while he trained her as an actress, and he also gave Meiko Kaji her stage name."
+    source: https://showa-g.org/men/view/14
 films:
   - { year: 1928, title: { ja: 浪人街, en: Roningai }, line: null }
   - { year: 1937, title: { ja: 血煙高田の馬場, en: null }, line: null }

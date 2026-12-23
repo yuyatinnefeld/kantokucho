@@ -13,6 +13,28 @@ line_en: "On the side of the weak, filming injustice in Japan"
 genres: [drama, social]
 themes: [class, power, labor, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1912年1月8日、東京に生まれた。旧制水戸高校のころから学生の左翼運動に打ち込み、1935年に東京帝国大学美学科を中退した（事典により学科の表記に差がある）。同じ年、京都のJOスタジオに助監督として入り、1939年に東宝『沼津兵学校』で監督になった。"
+      en: "Born in Tokyo on January 8, 1912. From his days at Mito High School he threw himself into the student left-wing movement, and in 1935 he dropped out of the aesthetics department of Tokyo Imperial University (encyclopedias differ on the department’s name). That year he joined Kyoto’s JO Studio as an assistant director, and in 1939 he directed Numazu Military Academy at Toho."
+    source: https://kotobank.jp/word/%E4%BB%8A%E4%BA%95%E6%AD%A3-32196
+  - heading: { ja: 東宝争議のあとで, en: After the Toho dispute }
+    body:
+      ja: "1950年の東宝争議で組合側に加わり、レッド・パージの対象になって東宝を去り、フリーになった（退社の年は事典により1948年とも）。独立プロの新星映画に参加し、『どっこい生きてる』（1951年）、『山びこ学校』（1952年）、『にごりえ』（1953年）を撮った。"
+      en: "In the 1950 Toho dispute he sided with the union, was targeted in the Red Purge, left Toho and became freelance (some references give 1948 for his departure). He joined the independent company Shinsei Eiga and made They Who Live (1951), Yamabiko School (1952) and Nigorie (1953)."
+    source: https://kotobank.jp/word/%E4%BB%8A%E4%BA%95%E6%AD%A3-32196
+  - heading: { ja: マキノ光雄に招かれて, en: Invited by Mitsuo Makino }
+    body:
+      ja: "東映にはマキノ光雄が招いた。1953年正月公開の東映『ひめゆりの塔』は津島恵子主演。1957年3月の『米』は、東映初のカラー作品だった。"
+      en: "Mitsuo Makino invited him to Toei. Toei’s The Tower of Lilies, starring Keiko Tsushima, opened at New Year 1953, and Rice (March 1957) was Toei’s first color film."
+    source: https://note.com/toei70th/n/ndfebb705c814
+  - heading: { ja: 冤罪を扱った自主興行, en: A self-distributed film about a wrongful conviction }
+    body:
+      ja: "1956年の『真昼の暗黒』（現代ぷろだくしょん）は冤罪事件を扱い、圧力のため自主興行を余儀なくされた。のち東映では、岡田茂から大奥物を頼まれ、八木保太郎と準備稿『大奥物語』を作ったが、方針が合わずに却下され、東映を去った。"
+      en: "Daylight Darkness (1956, Gendai Productions) dealt with a wrongful-conviction case, and under pressure it had to be self-distributed. Later at Toei, Shigeru Okada asked him for an Ooku film; he and Yataro Yagi drafted Ooku Monogatari, but it was rejected over differences of direction and he left Toei."
+    source: https://note.com/toei70th/n/ndfebb705c814
 films:
   - { year: 1950, title: { ja: "また逢う日まで", en: "Until We Meet Again" }, line: null }
   - { year: 1953, title: { ja: "ひめゆりの塔", en: "Tower of Lilies" }, representative: true, line: null }

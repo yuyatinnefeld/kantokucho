@@ -15,6 +15,18 @@ themes: [youth, class, labor, family, everyday-life]
 settings: [urban]
 artistic_identities: [realism, social-critical]
 studios: [nikkatsu]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1930年12月14日、兵庫県相生町（現・相生市）に生まれた。1954年に名古屋大学文学部仏文科を卒業し、同じ年に日活に入った。"
+      en: "Born on December 14, 1930, in Aioi, Hyogo. He graduated from the French literature department of Nagoya University in 1954 and joined Nikkatsu the same year."
+    source: https://kotobank.jp/word/%E6%B5%A6%E5%B1%B1%E6%A1%90%E9%83%8E-441971
+  - heading: { ja: 今村昌平と川島雄三のもとで, en: Under Imamura and Kawashima }
+    body:
+      ja: "今村昌平と川島雄三に師事して助監督をつとめ、1962年に吉永小百合主演の『キューポラのある街』で監督デビューした。監督作は9本と寡作で、粘り強い演出ぶりと、女優を育てることに定評があった。遺作は、吉永小百合主演の『夢千代日記』（1985年）。"
+      en: "He served as an assistant director under Shohei Imamura and Yuzo Kawashima, and made his directing debut in 1962 with Cupola, Where the Furnaces Glow, starring Sayuri Yoshinaga. He made only nine films, and was known for his tenacious direction and for developing actresses. His last film was Dreams of Chiyo (Yumechiyo nikki, 1985), again with Yoshinaga."
+    source: https://kotobank.jp/word/%E6%B5%A6%E5%B1%B1%E6%A1%90%E9%83%8E-441971
 films:
   - { year: 1962, title: { ja: キューポラのある街, en: Foundry Town }, representative: true, line: null }
   - { year: 1963, title: { ja: 非行少女, en: Delinquent Girl }, line: null }

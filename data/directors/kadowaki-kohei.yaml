@@ -12,5 +12,32 @@ themes: [youth, relationship, time, loneliness]
 settings: [rural]
 artistic_identities: [humanism, realism]
 forms: [animation]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "幼いころから絵が好きで、小学3年生から絵画教室に通った。最初の課題は父親を描くこと。中学生のころは、友人とデジカメで撮ったコメディ映像や、電子辞書の手書きメモ機能で作ったパラパラマンガ（棒人間がミサイルに追われる絵）で遊び、これが「人生初のアニメーション」になった。中学生までは画家志望。のち東京藝術大学デザイン学科を出て、アニメ制作会社に就職した。"
+      en: "He loved drawing from a young age and went to a painting class from third grade; the first assignment was to draw his father. In junior high he and friends shot comedy clips on a digital camera, and he made a flip-book on his electronic dictionary’s handwriting-memo function (a stick figure chased by a missile), which he calls his first animation. He wanted to be a painter until then. He later graduated from Tokyo University of the Arts’ design department and joined an animation studio."
+    source: https://otocoto.jp/interview/ikenobe296/
+  - heading: { ja: ドラえもんで泣いた春, en: The spring he cried at Doraemon }
+    body:
+      ja: "高校1年の春、友人宅でドラえもんの映画『のび太とふしぎ風使い』『のび太のワンニャン時空伝』を見返して泣き、「明日から映画監督になろう」と思った。"
+      en: "In the spring of his first year of high school, he rewatched the Doraemon films Nobita and the Windmasters and Nobita in the Wan-Nyan Spacetime Odyssey at a friend’s house, cried, and decided he would become a film director starting the next day."
+    source: https://eiga.com/movie/105075/interview/
+  - heading: { ja: MVを自分で描く, en: Drawing the music videos himself }
+    body:
+      ja: "YOASOBI「優しい彗星」などのMVを、作画も含めて自分で描いた。当時はアシスタントをあまり頼めず、自分で描くしかなかったという。20代後半はMVの仕事をやめ、『我々は宇宙人』に専念した。"
+      en: "He drew music videos such as YOASOBI’s “Yasashii Suisei” himself, animation included; at the time he could not hire many assistants and had no choice but to draw himself. In his late twenties he stopped taking music-video work to focus on We Are Aliens."
+    source: https://otocoto.jp/interview/ikenobe296/
+  - heading: { ja: 3年半の作画, en: Three and a half years of drawing }
+    body:
+      ja: "作画に3年半かかった。Vコンテを何十回も作ってプロデューサーとやり取りし、背景、キャラクター、空気のレイヤー、ビジュアルエフェクトなど全パートの発注と監修を、監督一人で担った。作画スタジオは最初2人で、5人になり、最後は約20人。最初の約1年半は男性スタッフがいなかった。"
+      en: "Drawing took three and a half years. He made dozens of animatics and went back and forth with the producer, and he alone ordered and supervised every part: backgrounds, characters, atmosphere layers, visual effects. The animation studio began with two people, grew to five, and ended at about twenty. For the first year and a half there were no men on staff."
+    source: https://eiga.com/movie/105075/interview/
+  - heading: { ja: 子どもの動きを観察して, en: Watching the children move }
+    body:
+      ja: "子どもに「踊りながら下校してみて」「ランドセルを持って引き止めてみて」などと頼み、動きを観察した。アングルは絵コンテで厳密に決めてからプレビズを撮った。暁太郎の目の高さに合わせて、カメラの高さは120センチ、センター配置にした。"
+      en: "He asked children to dance while walking home, or to hold a schoolbag and hold someone back, and watched how they moved. He fixed the angles strictly in storyboards before shooting previz. To match the eye level of the character Akitaro, the camera was set at 120 centimeters, centered."
+    source: https://www.ch-files.net/2609wearealiens/
 films:
   - { year: 2026, title: { ja: "我々は宇宙人", en: "We Are Aliens" }, representative: true, line: null }

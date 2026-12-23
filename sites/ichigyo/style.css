@@ -56,7 +56,8 @@ a:hover { color: var(--link); }
 /* 絵は枠に入れず、見出しの下の罫線の少し上に立たせる（スマホ幅では罫線に接する） */
 .hero.has-photo { display: grid; grid-template-columns: minmax(0, 1fr) clamp(190px, 22vw, 260px); grid-template-rows: auto auto auto 1fr; column-gap: clamp(24px, 5vw, 56px); align-items: start; padding-bottom: 0; border-bottom: 1.6px solid var(--ink); }
 .hero.has-photo > :not(.director-photo) { grid-column: 1; }
-.director-photo { grid-column: 2; grid-row: 1 / span 4; align-self: end; position: relative; box-sizing: border-box; margin: 0 0 clamp(24px, 4vw, 44px); opacity: .86; }
+.director-photo { grid-column: 2; grid-row: 1 / span 4; align-self: end; position: relative; box-sizing: border-box; margin: 0 0 clamp(24px, 4vw, 44px); opacity: .7; }
+:root[data-theme="dark"] .director-photo { opacity: .86; }
 @media (min-width: 701px) { .hero.has-photo > :first-child { margin-top: clamp(32px, 5vw, 64px); } } /* PC：名前とひとことを、絵の高さの中ほどまで下げる */
 .director-photo img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
 :root[data-theme="dark"] .director-photo img { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }

@@ -12,6 +12,28 @@ artistic_identities: [humanism, realism]
 line_en: "A great actress who filmed women's ways of living herself"
 genres: [drama]
 themes: [gender, family, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと松竹, en: Early life and Shochiku }
+    body:
+      ja: "1909年、山口県下関に生まれた。1924年8月に松竹下賀茂撮影所に入り、清水宏の監督第一作『村の牧場』（1924年）で注目された。"
+      en: "She was born in Shimonoseki, Yamaguchi, in 1909. She joined Shochiku’s Shimogamo studio in August 1924 and drew attention in Hiroshi Shimizu’s first film as director, Village Pasture (1924)."
+    source: https://wpjc.h.kyoto-u.ac.jp/woman/308/
+  - heading: { ja: 溝口の反対, en: Mizoguchi’s objection }
+    body:
+      ja: "戦後、溝口健二作品に主演を重ね、『西鶴一代女』（1952年）、『雨月物語』（1953年）、『山椒大夫』（1954年）にも出た。1953年、溝口の反対にもかかわらず、成瀬巳喜男の『あにいもうと』で助監督の修行を始めた（45歳）。溝口は「田中絹代のアタマで監督はできない」と言ったとされる。本人は、1945年ごろ、女性映画人として生き延びる問題に直面したことが監督に挑戦した理由にあったと語ったとされる。"
+      en: "After the war she starred repeatedly for Kenji Mizoguchi, including The Life of Oharu (1952), Ugetsu (1953) and Sansho the Bailiff (1954). In 1953, despite Mizoguchi’s objection, she began training as an assistant director on Mikio Naruse’s Older Brother, Younger Sister (aged 45). Mizoguchi is said to have remarked that a director could not be made with Tanaka Kinuyo’s head. She is said to have explained that one reason for trying directing was the problem, around 1945, of surviving as a woman in film."
+    source: https://wpjc.h.kyoto-u.ac.jp/woman/308/
+  - heading: { ja: 『恋文』の現場, en: On the set of Love Letter }
+    body:
+      ja: "第1作『恋文』（1953年）の原作は丹羽文雄。プロデューサーは、香川京子の叔父の永島一朗だった。木下惠介、小津安二郎、成瀬巳喜男が、脚本からスタッフ選びまで全面的に協力した。田中は渋谷ロケにこだわり、自分もカメオ出演した。"
+      en: "Her first film, Love Letter (1953), was adapted from a novel by Fumio Niwa. The producer was Ichiro Nagashima, an uncle of Kyoko Kagawa. Keisuke Kinoshita, Yasujiro Ozu and Mikio Naruse helped fully, from the script to choosing the staff. Tanaka insisted on shooting in Shibuya and made a cameo herself."
+    source: https://wpjc.h.kyoto-u.ac.jp/woman/308/
+  - heading: { ja: 小津の脚本、自分で望んだ企画, en: Ozu’s script, and her own project }
+    body:
+      ja: "第2作『月は上りぬ』（日活製作、1955年）は、小津が松竹で撮れなかった自分の脚本を田中に託したものだった。第3作『乳房よ永遠なれ』（日活、1955年）は、田中自身が強く望んで実現した企画で、歌人の中城ふみ子が題材。下関市立近代先人顕彰館には、書き込みのある田中の撮影台本が残っている。"
+      en: "Her second film, The Moon Has Risen (Nikkatsu, 1955), was a script Ozu had been unable to make at Shochiku and entrusted to her. Her third, Forever a Woman (Nikkatsu, 1955), was a project she herself strongly wanted, about the tanka poet Fumiko Nakajo. Her annotated shooting script survives at the Shimonoseki Memorial Hall of Distinguished Persons."
+    source: https://wpjc.h.kyoto-u.ac.jp/woman/308/
 films:
   - { year: 1953, title: { ja: "恋文", en: "Love Letter" }, representative: true, line: null }
   - { year: 1955, title: { ja: "乳房よ永遠なれ", en: "Forever a Woman" }, representative: true, line: null }
