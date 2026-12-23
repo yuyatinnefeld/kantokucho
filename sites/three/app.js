@@ -633,6 +633,14 @@
     el.style.scrollMarginTop = ((bar ? bar.offsetHeight : 0) + 16) + 'px';
     el.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }
+  // 選んだ監督の欄は、画面の上に張りついたときだけ紙色の面にする（ふだんは背景の絵が透ける）
+  (function () {
+    var pb = document.querySelector('.pick-bar');
+    if (!pb) return;
+    var sync = function () { pb.classList.toggle('stuck', pb.getBoundingClientRect().top <= 0.5); };
+    window.addEventListener('scroll', sync, { passive: true });
+    sync();
+  })();
   var stepBtns = [].slice.call(document.querySelectorAll('.three-nav .dir-step'));
   var treeSec = document.getElementById('tree'), PN = ['cmp', 'tree', 'sug'];
   var openName = 'pick';

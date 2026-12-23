@@ -50,7 +50,8 @@
 .picked button.on::after { content: " ×"; opacity: .8; }
 .picked button.slot { padding: 8px 18px; border: 1.5px dashed var(--field-line); border-radius: 999px; background: transparent; color: var(--sub); font-size: 15px; cursor: pointer; }
 .picked button.slot:hover { border-color: var(--accent); color: var(--accent); }
-.pick-bar { position: sticky; top: 0; z-index: 5; margin: 0 0 20px; padding: 6px 0 10px; background: var(--paper); border-bottom: 1px solid var(--hair); }
+.pick-bar { position: sticky; top: 0; z-index: 5; margin: 0 0 20px; padding: 6px 0 10px; background: transparent; border-bottom: 1px solid var(--hair); } /* ふだんは背景の絵が透ける。画面の上に張りついたときだけ、紙色の面にする */
+.pick-bar.stuck { background: var(--paper); }
 .pick-bar .hint { margin: 8px 0 0; }
 .hint { margin: 15px 0 24px; font-size: 14px; color: var(--sub); }
 .hint.next { color: var(--accent); font-weight: 500; }
@@ -161,7 +162,18 @@
 .three-nav { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 18px 0 8px; }
 #pickTop { scroll-margin-top: 16px; margin-top: 36px; }
 @media (max-width: 1000px) { .three-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; } .three-nav li:nth-child(2n)::after { display: none; } }
-@media (max-width: 640px) { .three-nav { grid-template-columns: 1fr; gap: 18px; } .three-nav li::after { display: none; } }
+/* 推しページの背景：大きな手描きの絵を、右うしろに敷く（画面に固定。文字やボタンと重なってよい） */
+body.p-three::before { content: ''; position: fixed; z-index: -1; right: 0; bottom: -4vh; height: 92vh; aspect-ratio: 1334 / 1613; max-width: 62vw; background: url(faves-bg.svg) right bottom / contain no-repeat; opacity: .16; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-three::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) {
+  /* スマホ：ボタンは半分ほどの幅で左に寄せ、右の背景に大きな絵を敷く（ボタンと重なってよい） */
+  .three-nav { grid-template-columns: 1fr; gap: 10px; width: 52%; min-width: 168px; }
+  .three-nav li::after { display: none; }
+  body.p-three .three-nav .dir-step { gap: 8px; padding: 8px 10px; font-size: 13px; }
+  body.p-three .three-nav .dir-step-n { width: 26px; height: 26px; font-size: 14px; }
+  body.p-three::before { content: ''; position: fixed; z-index: -1; right: -22vw; top: 22vh; bottom: auto; height: auto; max-width: none; width: 108vw; aspect-ratio: 1334 / 1613; background: url(faves-bg.svg) center / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+  :root[data-theme="dark"] body.p-three::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+}
 .empty-sec { margin: 0 0 24px; }
 .empty-sec .rt-h { color: var(--sub); }
 .three-panel { padding-top: 8px; }

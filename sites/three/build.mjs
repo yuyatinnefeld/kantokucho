@@ -18,7 +18,7 @@ const PANELS = ['pick', 'cmp', 'tree', 'sug'];
 const EXAMPLE = ['michelangelo-antonioni', 'edward-yang', 'hamaguchi-ryusuke'];
 
 export function buildThree(data, out) {
-  copyAssets(out, 'three', HERE, ['app.js', 'style.css']);
+  copyAssets(out, 'three', HERE, ['app.js', 'style.css', 'faves-bg.svg']);
   const payload = lineageData(data);
   // 選べるのは、監督ページがあるか、さかのぼれる影響元が1人以上いる監督（最近生まれた順）
   const hasRoots = new Set(payload.influences.map((e) => e.to));

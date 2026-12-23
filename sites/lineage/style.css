@@ -377,9 +377,9 @@ html.graph-lock { overflow: hidden; }
 /* 監督を探す：見出しの下に、大きな検索欄を置く（図の道具列から移した） */
 .lineage-search { margin: 18px 0 4px; max-width: 560px; }
 .lineage-search .dsearch { width: 100%; }
-.lineage-search .dsearch-btn { height: 44px; min-width: 44px; }
+.lineage-search .dsearch-btn { height: 44px; min-width: 44px; background: color-mix(in srgb, var(--card) 40%, transparent); }
 .lineage-search .dsearch-pop { flex: 1; width: auto; }
-.lineage-search .dsearch-pop input { padding: 11px 16px; font-size: 16px; }
+.lineage-search .dsearch-pop input { padding: 11px 16px; font-size: 16px; background: color-mix(in srgb, var(--card) 40%, transparent); }
 .lineage-search .dsearch-pop ul { left: 0; right: 0; width: auto; }
 
 /* 初回の合図：図の上に1行。「×」で消す */
@@ -518,3 +518,8 @@ a.pcard:hover .pcard-cta { color: var(--accent); }
 .lt-dir-mate { color: var(--gold-ink); }
 .lt-dir::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: currentColor; }
 .lt-more { white-space: nowrap; display: inline-block; }
+
+/* 源流ページの背景：手描きの絵を、画面の右下に、とても薄く敷く（透かし。文字や部品の邪魔にならない） */
+body.p-lineage::before { content: ''; position: fixed; z-index: -1; right: -40px; bottom: -30px; width: min(70vw, 760px); aspect-ratio: 1064 / 898; background: url(roots-bg.svg) center / contain no-repeat; opacity: .09; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-lineage::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-lineage::before { width: 90vw; right: -20px; bottom: 22vh; opacity: .07; } }

@@ -21,7 +21,7 @@ const topFilms = (d, m, n = 3) => {
 export function buildMovements(data, out) {
   const moves = data.movements || [];
   const idx = index(data);
-  copyAssets(out, 'movements', HERE, ['style.css']);
+  copyAssets(out, 'movements', HERE, ['style.css', 'waves-bg.svg']);
 
   for (const lang of LANGS) {
     const t = T[lang];
@@ -128,6 +128,14 @@ ${cards}
 <nav class="mv-era-nav" aria-label="${t.movesByEra}" hidden><button type="button" data-tpl="${esc(t.movesPrevEra('{l}'))}"></button><button type="button" data-tpl="${esc(t.movesNextEra('{l}'))}"></button></nav>
 ${panels}
 <script>
+// 年代の欄は、画面の上に張りついたときだけ紙色の面にする（ふだんは背景の絵が透ける）
+(() => {
+  const bar = document.querySelector('.mv-filter');
+  if (!bar) return;
+  const sync = () => bar.classList.toggle('stuck', bar.getBoundingClientRect().top <= 0.5);
+  window.addEventListener('scroll', sync, { passive: true });
+  sync();
+})();
 // 年代のボタン：最大2つまで選べる（3つ目を押すと古い方がはずれる）。最初は一番古い2つの年代。下の「前・次の年代」は、選んだ範囲の前後へ動く。「すべて」だと全部出る
 (() => {
   const chips = [...document.querySelectorAll('.mv-filter .cchip')];

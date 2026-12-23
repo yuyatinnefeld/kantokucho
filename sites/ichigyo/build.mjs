@@ -954,6 +954,14 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
 })();
 </script>`;
 
+// 監督ページの写真：3枚から、監督のIDで決める（ビルドのたびに変わらない、ばらばらの割り当て）
+const PHOTOS = [{ n: 1, w: 1221, h: 1424 }, { n: 2, w: 1334, h: 1613 }, { n: 3, w: 1085, h: 1432 }];
+function directorPhoto(id) {
+  let h = 2166136261;
+  for (const ch of id) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); }
+  return PHOTOS[(h >>> 0) % PHOTOS.length];
+}
+
 function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = [], rec = []) {
   const home = `../../../${lang}/`;
   const c = {
@@ -963,6 +971,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
     link: (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}roots/#${id}`),
   };
   const { t } = c;
+  const photo = directorPhoto(d.id);
   const otherName = lang === 'ja' ? d.name.en.toUpperCase() : d.name.ja ? d.name.en.toUpperCase() : d.name.ja;
   const body = `
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="hand-wobble" x="-12%" y="-12%" width="124%" height="124%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
@@ -971,7 +980,7 @@ function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers =
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
   ${themeSentence(c)}
-  <figure class="director-photo"><img src="../../../assets/director-photo.svg" alt="" width="1512" height="2010" loading="lazy" decoding="async"></figure>
+  <figure class="director-photo"><img src="../../../assets/director-photo-${photo.n}.svg" alt="" width="${photo.w}" height="${photo.h}" loading="lazy" decoding="async"></figure>
 </section>
 <h2 class="dir-journey"><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps dir-steps-3" aria-label="${esc(t.dirSteps.join(' → '))}">
@@ -1413,7 +1422,7 @@ export function buildIchigyo(data, out) {
   copyFileSync(join(HERE, 'apple-touch-icon.png'), join(out, 'assets', 'apple-touch-icon.png'));
   copyFileSync(join(HERE, 'og.png'), join(out, 'assets', 'og.png'));
   copyFileSync(join(HERE, 'home-art.svg'), join(out, 'assets', 'home-art.svg')); // トップの絵
-  copyFileSync(join(HERE, 'director-photo.svg'), join(out, 'assets', 'director-photo.svg')); // 監督ページの写真（仮の1枚）
+  for (const { n } of PHOTOS) copyFileSync(join(HERE, `director-photo-${n}.svg`), join(out, 'assets', `director-photo-${n}.svg`)); // 監督ページの写真（3枚）
   copyFileSync(join(HERE, 'kancho.js'), join(out, 'assets', 'kancho.js')); // 観帳（全ページが読む） // 共有したときの画像（全ページ共通）
   // 全ページで分けあうデータ（assets/data/。検索・観帳・系譜・同じ年などが読む）
   buildData(data, out);

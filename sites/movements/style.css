@@ -97,7 +97,8 @@
 .mv-more .mv-names { display: block; margin-top: 2px; }
 
 /* 地域で絞りこむボタン（時代の帯と下の一覧の両方に効く） */
-.mv-filter { position: sticky; top: 0; z-index: 2; background: var(--paper); margin: 4px 0 8px; }
+.mv-filter { position: sticky; top: 0; z-index: 2; background: transparent; margin: 4px 0 8px; }
+.mv-filter.stuck { background: var(--paper); }
 .tl-row[hidden], .mv[hidden] { display: none; }
 .mv-filter { gap: 6px; padding: 6px 0 8px; }
 .mv-filter .cchip { padding: 4px 11px; font-size: 13px; gap: 4px; }
@@ -110,7 +111,7 @@
 .guide a:hover { text-decoration-color: currentColor; }
 
 /* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
-.mv-filter .cchip { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--field); --hl: var(--line); }
+.mv-filter .cchip { position: relative; isolation: isolate; border: 0; background: transparent; --hf: color-mix(in srgb, var(--field) 50%, transparent); --hl: var(--line); }
 .mv-filter .cchip::before, .mv-filter .cchip::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
 .mv-filter .cchip::before { z-index: -2; background: var(--hf); }
 .mv-filter .cchip::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
@@ -134,3 +135,8 @@
 .mv-era-nav button[hidden] { display: none; }
 .mv-era-nav button:last-child { margin-left: auto; }
 .mv-era-nav button:hover { color: var(--accent); border-bottom-color: currentColor; }
+
+/* 仲間（Waves）ページの背景：大きな手描きの絵を、右上にうすく敷く。ナビの後ろまで入ってよい（ページと一緒に流れる） */
+body.p-movements::before { content: ''; position: absolute; z-index: -1; top: 70px; right: 0; width: min(56vw, 640px); aspect-ratio: 1221 / 1424; background: url(waves-bg.svg) right top / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-movements::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-movements::before { width: 78vw; opacity: .14; } }

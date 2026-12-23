@@ -36,3 +36,13 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 /* カードの顔：線画を上に、名前と場所は中央に */
 .entry:not(.mini) .motif { display: block; width: 56px; height: 56px; margin: 0 auto 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
+/* 映画祭ページの背景：大きな手描きの絵を、右上にうすく敷く（ナビの後ろまで入ってよい。スクロールしても動かない） */
+body.p-awards::before { content: ''; position: fixed; z-index: -1; top: 40px; right: 0; width: min(52vw, 560px); aspect-ratio: 1085 / 1432; background: url(awards-bg.svg) right top / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-awards::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-awards::before { width: 74vw; opacity: .14; } }
+
+/* ページ内ジャンプのボタン：面を50%透明にして、背景の絵を透かす（ホバーは、これまでどおり） */
+:root body.p-awards .jumps a { --hf: color-mix(in srgb, var(--field) 50%, transparent); }
+
+/* 映画祭のカード：面を30%透明にして、背景の絵を透かす */
+body.p-awards .entry { background: color-mix(in srgb, color-mix(in srgb, var(--tint, var(--card)) 13%, var(--card)) 70%, transparent); }

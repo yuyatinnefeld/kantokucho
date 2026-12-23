@@ -117,3 +117,14 @@ body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible {
 .tonight-all button:hover .chev { transform: translateY(3px) rotate(45deg); }
 details.cut[hidden] { display: none; }
 @media (max-width: 640px) { .tonight-ask { font-size: 20px; margin-bottom: 24px; } .tonight-about { font-size: 21px; } .tonight-why { font-size: 15px; } .tonight-film { font-size: 34px; } .tq-index .tq-name { font-size: 24px; } }
+
+/* 棚ページの背景：手描きの絵を、見出しの右うしろに薄く敷く（文字の邪魔にならないように、うすく・ポインターは通す） */
+body.p-shelves .shelves-top { position: relative; isolation: isolate; }
+body.p-shelves .shelves-top::before { content: ''; position: absolute; z-index: -1; top: -20px; right: 0; width: min(58%, 580px); aspect-ratio: 1445 / 1156; background: url(shelves-bg.svg) right top / contain no-repeat; opacity: .22; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-shelves .shelves-top::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-shelves .shelves-top::before { top: 0; width: 80%; opacity: .16; } }
+
+/* 「何で選びますか？」までは動かさず、その下の選択肢だけスクロールする（画面が低い（高さ560px未満）ときは、ふつうに流す） */
+body.p-shelves .tonight-head { padding-bottom: 6px; }
+body.p-shelves .tonight-head .tonight-ask { margin-bottom: 14px; }
+@media (min-height: 560px) { body.p-shelves .shelves-top { position: sticky; top: 0; z-index: 6; background: var(--paper); } }

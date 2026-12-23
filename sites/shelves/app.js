@@ -23,7 +23,7 @@
   var box = document.querySelector('.tonight');
   if (!box) return;
   var pool = JSON.parse(box.getAttribute('data-pool')), T = JSON.parse(box.getAttribute('data-t'));
-  var qBox = box.querySelector('.tonight-q'), out = box.querySelector('.tonight-out'), ctl = box.querySelector('.tonight-ctl');
+  var head = document.querySelector('.tonight-head'), qBox = box.querySelector('.tonight-q'), out = box.querySelector('.tonight-out'), ctl = box.querySelector('.tonight-ctl');
   var cut = null, shelf = null, last = null, ready = false; // ready：最初の表示では動かさない
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function btn(label, cls, fn) { var b = el('button', cls, label); b.type = 'button'; b.addEventListener('click', fn); return b; }
@@ -35,10 +35,10 @@
     window.scrollTo({ top: window.pageYOffset + r.top - 24, behavior: calm ? 'auto' : 'smooth' });
   }
   function ask(step, text, options) {
-    qBox.textContent = ''; out.textContent = ''; ctl.hidden = true;
+    head.textContent = ''; qBox.textContent = ''; out.textContent = ''; ctl.hidden = true;
     var dots = el('p', 'tonight-step'); [1, 2].forEach(function (n) { dots.appendChild(el('i', n === step ? 'on' : '')); });
-    qBox.appendChild(dots);
-    qBox.appendChild(el('p', 'tonight-ask', text));
+    head.appendChild(dots);
+    head.appendChild(el('p', 'tonight-ask', text));
     var row = el('div', 'tq-index');
     options.forEach(function (o, i) {
       var b = btn('', 'tq-item', o.fn);
@@ -65,7 +65,7 @@
     var all = shelf.picks, r;
     do { r = all[Math.floor(Math.random() * all.length)]; } while (all.length > 1 && r === last);
     last = r;
-    qBox.textContent = ''; out.textContent = '';
+    head.textContent = ''; qBox.textContent = ''; out.textContent = '';
     if (shelf.about) out.appendChild(el('p', 'tonight-about', shelf.about));
     out.appendChild(el('p', 'tonight-film', r.t));
     out.appendChild(el('p', 'tonight-year', r.y));

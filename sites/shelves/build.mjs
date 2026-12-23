@@ -16,7 +16,7 @@ const YOUNG_BORN = 1990; // 「若手の作品」：この年以降に生まれ�
 export function buildShelves(data, out) {
   const shelves = data.shelves || [];
   const idx = index(data);
-  copyAssets(out, 'shelves', HERE, ['style.css', 'app.js']);
+  copyAssets(out, 'shelves', HERE, ['style.css', 'app.js', 'shelves-bg.svg']);
 
   for (const lang of LANGS) {
     const t = T[lang];
@@ -114,10 +114,13 @@ ${c.shelves.map(shelfHtml).join('\n')}
   <p class="tonight-all"><button type="button">${tn.all}<i class="chev"></i></button></p>
 </section>` : '';
     const body = `
+<div class="shelves-top">
 <section class="page-intro shelves-intro">
   <h1>${t.shelvesH1}</h1>
   <p>${t.shelvesLead}</p>
 </section>
+${tonight ? '<div class="tonight-head"></div>' : ''}
+</div>
 ${tonight}
 <section class="shelves">
 ${list}

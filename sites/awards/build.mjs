@@ -15,7 +15,7 @@ const GROUPS = ['big3', 'discover', 'regions', 'oscars'];
 
 export function buildAwards(data, out) {
   const fests = data.festivals || [];
-  copyAssets(out, 'awards', HERE, ['style.css']);
+  copyAssets(out, 'awards', HERE, ['style.css', 'awards-bg.svg']);
   copyAssets(out, 'entries', join(HERE, '..', 'entries'), ['style.css']);
 
   for (const lang of LANGS) {
