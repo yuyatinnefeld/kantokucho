@@ -39,4 +39,26 @@ html[lang="en"] .qz-quote::before { content: '“'; } html[lang="en"] .qz-quote:
 .qz-r-you { display: block; color: var(--accent); font-size: 13px; }
 
 /* 枠：細い線と紙の色でそろえる */
-.quiz { margin-bottom: 60px; padding: 36px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.quiz { margin-bottom: 60px; padding: 36px 20px; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--card) 50%, transparent); }
+
+/* レベル選び */
+.qz-pick { font-family: var(--serif); font-size: 19px; margin: 0 0 18px; }
+.qz-levels { display: grid; gap: 10px; }
+.qz-levels button { padding: 16px 18px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--field); color: var(--ink); text-align: left; cursor: pointer; }
+.qz-levels button:hover, .qz-levels button:focus-visible { border-color: var(--accent); }
+.qz-levels strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 19px; }
+.qz-levels span { display: block; margin-top: 4px; font-size: 13.5px; color: var(--sub); }
+.qz-story { display: block; font-size: 17px; line-height: 2; }
+.qz-ghost { margin-left: 10px; padding: 10px 20px; border: 1px solid var(--accent-hair); border-radius: 999px; background: transparent; color: var(--ink); font-size: 14px; cursor: pointer; }
+.qz-ghost:hover { border-color: var(--accent); }
+
+/* 背景の絵：右に大きく敷く。パネルは地を半分透かす */
+.quiz-art { position: fixed; right: -6vw; bottom: 0; height: min(92vh, 900px); width: auto; max-width: none; z-index: -1; pointer-events: none; opacity: .7; mix-blend-mode: multiply; }
+:root[data-theme="dark"] .quiz-art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .6; }
+@media (max-width: 700px) { .quiz-art { height: 70vh; right: -22vw; opacity: .3; } :root[data-theme="dark"] .quiz-art { opacity: .28; } }
+
+/* PC：パネルは今の6割の幅で、左に寄せる */
+@media (min-width: 701px) { .quiz { width: 60%; min-width: 440px; margin-right: auto; } }
+
+/* パネルの中のボタン：地を4割透かす（正解の色は、そのまま） */
+.qz-opts button:not(.ok), .qz-levels button { background: color-mix(in srgb, var(--field) 60%, transparent); }

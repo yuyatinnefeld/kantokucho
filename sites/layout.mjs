@@ -17,6 +17,7 @@ const NAV = [
   ['shelves', 'shelves/'],
   ['awards', 'awards/'],
   ['year', 'year/'],
+  ['quiz', 'quiz/'],
   ['kancho', 'kancho/'],
 ];
 const ALWAYS = ['directors'];
@@ -34,7 +35,6 @@ const SITEMAP = [
   ['themes', 'themes/'],
   ...NAV.slice(5),
   ['search', 'search/'],
-  ['quiz', 'quiz/'],
   ['about', 'about/'],
 ];
 

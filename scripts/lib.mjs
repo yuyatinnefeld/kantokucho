@@ -96,7 +96,10 @@ export function loadData() {
   for (const d of directors) if (d._execs) d._execs.sort((x, y) => x.film.year - y.film.year);
   // 名台詞（data/quotes.yaml）。なくてもよい
   const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
-  return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched, enriched };
+  // クイズに出す監督（data/quiz.yaml）。easy ⊂ pool として扱う。なくてもよい
+  const quizDoc = readYaml(join(DATA, 'quiz.yaml'), {});
+  const quiz = { easy: quizDoc.easy || [], pool: [...new Set([...(quizDoc.easy || []), ...(quizDoc.pool || [])])] };
+  return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched, enriched, quiz };
 }
 
 // 監督IDで引ける形にして、影響関係を両方向から引けるようにする

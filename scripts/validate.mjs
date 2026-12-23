@@ -200,6 +200,13 @@ export function validate(data = loadData()) {
     for (const id of a.directors || []) if (!ids.has(id)) errors.push(`${where}: 監督「${id}」がいない`);
     if (!a.film?.ja || !a.film?.en) errors.push(`${where}: film.ja と film.en は必須`);
   }
+  // クイズの監督（data/quiz.yaml）：いない監督・重複・easy が少なすぎないか
+  for (const key of ['easy', 'pool']) {
+    const list = (key === 'easy' ? data.quiz?.easy : data.quiz?.pool) || [];
+    if (new Set(list).size !== list.length && key === 'easy') errors.push('data/quiz.yaml: easy に同じ監督が重複');
+    for (const id of list) if (!ids.has(id)) errors.push(`data/quiz.yaml / ${key}: 監督「${id}」がいない`);
+  }
+  if (data.quiz && data.quiz.easy.length < 20) errors.push(`data/quiz.yaml: easy は20人以上（現在 ${data.quiz.easy.length} 人）`);
   // 作曲家の語彙（data/tags.yaml の composers）：id の形と日英のラベル
   for (const [cid, c] of Object.entries(data.tags?.composers || {})) {
     const where = `data/tags.yaml / composers / ${cid}`;
