@@ -14,6 +14,28 @@ settings: [rural, urban]
 artistic_identities: [surrealism, expressionism, poetic]
 forms: [experimental]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 恐山のふもとで, en: At the foot of Osorezan }
+    body:
+      ja: "1935年、青森県に生まれた。恐山のふもとは幽霊やシャーマンが集まる霊山とされる土地で、少年のころ、地元の神話や伝説を吸収したという。"
+      en: "He was born in Aomori in 1935. The foot of Mt. Osore is known as a sacred mountain where ghosts and shamans gather, and as a boy he absorbed the local myths and legends."
+    source: https://www.bfi.org.uk/sight-and-sound/features/where-mountain-meets-street-terayama-shuji
+  - heading: { ja: 新宿の病室で, en: A hospital bed in Shinjuku }
+    body:
+      ja: "学生のころ、腎炎で東京・新宿の病院に入院した。病室の窓の外の新宿では、学生運動やストリート・シアターが起きていた。恐山を行き来する幽霊と新宿の路上の生活を重ねる着想は、このときに得たという。退院後、天井桟敷を共同で設立した。"
+      en: "As a student he was hospitalized with nephritis in a Shinjuku hospital. Outside the window, Shinjuku was alive with student protest and street theater. He is said to have conceived of overlaying the ghosts of Osorezan with life on Shinjuku’s streets there. After leaving the hospital he co-founded Tenjo Sajiki."
+    source: https://www.bfi.org.uk/sight-and-sound/features/where-mountain-meets-street-terayama-shuji
+  - heading: { ja: 俳優との集団即興, en: Group improvisation with actors }
+    body:
+      ja: "初期の短編は、俳優との集団即興でつくった。長編は、同名の演劇的なヴェリテ作品から出発した『書を捨てよ、町へ出よう』（1971年）がデビュー作で、舞台の題材や自作の詩を映画に持ち込んだ。"
+      en: "His early shorts were made through group improvisation with actors. His feature debut, Throw Away Your Books, Let’s Go Out into the Streets (1971), grew out of a theatrical verite piece of the same name, and he brought stage material and his own poems into his films."
+    source: https://www.bfi.org.uk/sight-and-sound/features/where-mountain-meets-street-terayama-shuji
+  - heading: { ja: 映像で交わした手紙, en: Letters in video }
+    body:
+      ja: "最後に完成した作品は、詩人の谷川俊太郎と映像で手紙を交わした『Video Letter』（1982年）。寺山は1983年、腎臓病で亡くなった。"
+      en: "The last film he finished was Video Letter (1982), an exchange of video letters with the poet Shuntaro Tanikawa. Terayama died of kidney disease in 1983."
+    source: https://www.bfi.org.uk/sight-and-sound/features/where-mountain-meets-street-terayama-shuji
 films:
   - { year: 1971, title: { ja: "書を捨てよ町へ出よう", en: "Throw Away Your Books, Rally in the Streets" }, representative: true, line: null }
   - { year: 1971, title: { ja: "トマトケチャップ皇帝", en: "Emperor Tomato Ketchup" }, line: null }

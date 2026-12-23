@@ -14,6 +14,18 @@ themes: [honor, fate, power, social-conflict]
 settings: [historical]
 artistic_identities: [realism]
 forms: [silent]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 「移動大好き」, en: "“Ido daisuki”" }
+    body:
+      ja: "「時代劇の父」と呼ばれ、カメラの移動を好んだことから、「Ido daisuki（移動大好き）」とあだ名された。"
+      en: "Called the father of jidaigeki, he was nicknamed “Ido daisuki” (“loves camera movement”) for his fondness for moving the camera."
+    source: https://japansociety.org/events/a-diary-of-chujis-travels/
+  - heading: { ja: 欠けた三部作, en: A trilogy with a missing part }
+    body:
+      ja: "『忠次旅日記』（1927年）は、博徒の国定忠治を描いた無声映画で、主演は大河内傳次郎。三部作だったが第一部は失われ、第二部・第三部の断片だけが残る。もとは約4時間の作品だった。"
+      en: "A Diary of Chuji’s Travels (1927) is a silent film about the gambler Kunisada Chuji, starring Denjiro Okochi. It was a trilogy, but the first part is lost and only fragments of the second and third survive. The original ran about four hours."
+    source: https://japansociety.org/events/a-diary-of-chujis-travels/
 films:
   - { year: 1927, title: { ja: 忠次旅日記, en: A Diary of Chuji's Travels }, representative: true, line: null }
   - { year: 1929, title: { ja: 斬人斬馬剣, en: null }, line: null }

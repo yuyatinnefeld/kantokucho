@@ -12,6 +12,23 @@ artistic_identities: [realism, humanism, existentialism]
 line_en: "Never missing people's lies, yet never abandoning them"
 genres: [drama]
 themes: [family, guilt, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1974年、広島県生まれ。1994年に早稲田大学第一文学部に入り、専修は美術史学。選んだ理由は「型にはまらないものが寄り集まっていると思ったから」。広告研究会は2年生の頃に辞め、地下に暗室のある写真部で学生時代の多くを過ごした。"
+      en: "Born in Hiroshima in 1974, she entered Waseda University’s School of Letters in 1994 and specialized in art history. She chose Waseda because she thought “things that don’t fit the mold gather there.” She left the advertising club in her second year and spent much of her student life in the photography club, which had a darkroom in the basement."
+    source: https://www.waseda.jp/inst/weekly/?p=83676
+  - heading: { ja: 是枝裕和からの電話, en: A call from Hirokazu Kore-eda }
+    body:
+      ja: "就職活動中、一度不採用だったテレビマンユニオンから電話があり、是枝裕和に「会社として採用はできないけど、映画をやりたいなら、今つくっている映画の取材を手伝ってほしい」と言われた。『ワンダフルライフ』（1999年公開）の取材の手伝いから、そのまま現場の演出助手になった。"
+      en: "While job-hunting she got a call from TV Man Union, which had turned her down. Hirokazu Kore-eda told her that the company could not hire her, but if she wanted to make films she could help research the one he was making. Helping with the research for After Life (1999) turned straight into a job as an assistant director on set."
+    source: https://www.waseda.jp/inst/weekly/?p=83676
+  - heading: { ja: 卒論と撮影のあいだで, en: Between thesis and shoot }
+    body:
+      ja: "撮影は4年生の12月から翌1月。卒論指導の先生に「10月までに提出させてください」と頼み込んだ。先生の評は「読み物としては面白いけど、論文とは言えない」。本人は「自主映画を撮ったこともなく、監督志望だったわけでもなかった」と話す。2002年、オリジナル脚本の『蛇イチゴ』で監督デビューした。"
+      en: "The shoot ran from December of her fourth year into January. She begged her thesis advisor to let her submit by October; the advisor’s verdict was that it was “interesting to read, but not a thesis.” She says she had never made a student film and had not set out to be a director. In 2002 she debuted as a director with Wild Berries (Hebi Ichigo), from her own original script."
+    source: https://www.waseda.jp/inst/weekly/?p=83676
 films:
   - { year: 2003, title: { ja: 蛇イチゴ, en: Wild Berries }, line: null }
   - { year: 2006, title: { ja: ゆれる, en: Sway }, representative: true, line: null }

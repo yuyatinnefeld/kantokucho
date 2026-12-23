@@ -15,6 +15,18 @@ genres: [romance, fantasy]
 themes: [love, time, nature, memory]
 partial: true   # 全作品ではない
 composers: [radwimps]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "長野県小海町の、標高1000メートル以上の町で生まれ育った。大学は東京の中央大学文学部で、本人は「モラトリアム的な気分で文学部に行きました」と話している。就職先はゲーム会社の日本ファルコム。"
+      en: "He was born and raised in Koumi, Nagano, a town more than 1,000 metres above sea level. He studied literature at Chuo University in Tokyo, saying he chose the faculty “in a moratorium kind of mood.” His first job was at the game company Nihon Falcom."
+    source: https://www.nippon.com/ja/people/e00107/
+  - heading: { ja: 会社を辞めて、ひとりで作る, en: Quitting to make a film alone }
+    body:
+      ja: "日本ファルコムを5年で辞め、『ほしのこえ』を個人で作った。25分の作品で、2002年に下北沢のミニシアター、トリウッドで公開された。海外でもDVDが発売されている。"
+      en: "After five years at Nihon Falcom he left and made Voices of a Distant Star on his own. The 25-minute film opened in 2002 at Tollywood, a small theater in Shimokitazawa, and was later released on DVD abroad."
+    source: https://www.nippon.com/ja/people/e00107/
 films:
   - { year: 2004, title: { ja: "雲のむこう、約束の場所", en: "The Place Promised in Our Early Days" }, line: null }
   - { year: 2007, title: { ja: "秒速5センチメートル", en: "5 Centimeters per Second" }, representative: true, line: null }

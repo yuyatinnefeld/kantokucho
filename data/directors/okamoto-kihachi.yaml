@@ -14,6 +14,18 @@ genres: [action, history]
 themes: [honor, body, youth]
 partial: true   # 全作品ではない
 studios: [toho]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1924年、鳥取県米子市に生まれた（本名は岡本喜八郎）。1943年に明治大学専門部を卒業して東宝に入り、成瀬巳喜男の助監督として映画づくりに加わった。"
+      en: "He was born in 1924 in Yonago, Tottori (given name Kihachiro). In 1943 he graduated from Meiji University’s professional division, joined Toho, and worked as an assistant director to Mikio Naruse."
+    source: https://bunshun.jp/bungeishunju/articles/h7653
+  - heading: { ja: 豊橋の空襲, en: The air raid at Toyohashi }
+    body:
+      ja: "1944年8月に特別甲種幹部候補生に合格し、翌1945年1月に陸軍工兵学校へ入った。のち豊橋陸軍予備士官学校へ移り、21歳でここで終戦を迎えた。豊橋ではB29の爆撃で戦友を失い、この体験が戦争を題材にした作品を多く撮ることにつながったとされる。空襲の死者数は、本人の発言でも「30人近い」から「10人くらい」まで幅がある。"
+      en: "He passed the special officer-candidate exam in August 1944 and entered the Army Engineering School in January 1945. He was later moved to the Toyohashi Army Reserve Officer School, where the war ended when he was 21. At Toyohashi he lost comrades in B-29 bombing, an experience said to have led him to make many war films. His own accounts of the death toll range from nearly 30 to about 10."
+    source: https://bunshun.jp/bungeishunju/articles/h7653
 films:
   - { year: 1959, title: { ja: "独立愚連隊", en: "Desperado Outpost" }, representative: true, line: null }
   - { year: 1965, title: { ja: "侍", en: "Samurai Assassin" }, line: null }

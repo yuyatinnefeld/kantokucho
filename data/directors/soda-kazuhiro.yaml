@@ -13,6 +13,23 @@ settings: [urban, coastal]
 artistic_identities: [realism, minimalism]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1970年、栃木県足利市生まれ。東京大学文学部を出たあと、ニューヨークのスクール・オブ・ビジュアル・アーツを卒業した。1993年からアメリカで暮らしている（2018年の取材で「もう25年になります」と話した）。"
+      en: "Born in Ashikaga, Tochigi, in 1970. After graduating from the University of Tokyo’s Faculty of Letters he graduated from the School of Visual Arts. He has lived in the United States since 1993; in a 2018 interview he said it had been “25 years already.”"
+    source: https://bunshun.jp/articles/-/7670
+  - heading: { ja: 17人で、行き当たりばったりに, en: Seventeen people, no plan }
+    body:
+      ja: "『ザ・ビッグハウス』は、ミシガン大学のマーク・ノーネス教授に「学生と一緒に観察映画を撮る授業をするから来ないか」と誘われて始まった。撮影は2016年9〜12月、想田を含む17人。先にテーマを決めると観察に徹せなくなるので、学生には「行き当たりばったりでカメラを回し続けなさい」と言い、「1時間ぐらいは録画停止ボタンを押しちゃダメ」と伝えた。"
+      en: "The Big House began when Michigan professor Mark Nornes invited him to teach a class on making an observational film with students. Shooting ran from September to December 2016 with 17 people including Soda. Deciding a theme first would stop them from simply observing, so he told the students to keep the camera rolling at random and not to press stop for about an hour."
+    source: https://bunshun.jp/articles/-/7670
+  - heading: { ja: 幻のエンディング, en: The ending that wasn’t }
+    body:
+      ja: "解釈は観客にゆだねるが、意味や視点は編集で示すと本人は話す。たとえばジム・ハーボー監督（年俸9億9000万円）のコメントのあとに、厨房の皿洗いを映してアイロニーを出した。トランプ当選直後の反トランプデモの映像をエピローグにする案は、17人の議論のすえ、投票で採用されなかった。"
+      en: "He says he leaves interpretation to the audience but shows a viewpoint through editing. After a comment from head coach Jim Harbaugh (salary about 990 million yen), for example, he cut to dishwashing in the kitchen for irony. A proposed epilogue of anti-Trump protest footage shot right after the election was voted down after discussion among all 17."
+    source: https://bunshun.jp/articles/-/7670
 films:
   - { year: 2007, title: { ja: "選挙", en: "Campaign" }, representative: true, line: null }
   - { year: 2008, title: { ja: "精神", en: "Mental" }, representative: true, line: null }

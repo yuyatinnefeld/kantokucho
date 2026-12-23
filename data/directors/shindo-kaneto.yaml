@@ -13,6 +13,18 @@ line_en: "Filmed the karma of the living until he was one hundred"
 genres: [drama]
 themes: [death, labor, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 溝口健二の助手として, en: Assisting Mizoguchi }
+    body:
+      ja: "1941年、松竹で『元禄忠臣蔵』の撮影中、脚本部の駆け出しだった新藤は、美術監督の助手として溝口健二の下についた。溝口は「討ち入りのシーンは撮りません」と言い、斬るなら本当に斬らねばならないが、斬ったら刑務所行きだから撮らない、と話したという。最初は傲慢な人だと思ったが、ラッシュを見て衝撃を受けた、と新藤は書いている。"
+      en: "In 1941, while Mizoguchi Kenji was shooting The 47 Ronin at Shochiku, Shindo, a rookie in the screenwriting department, was assigned to him as an assistant to the art director. Mizoguchi said he would not film the raid scene: a killing would have to be done for real, and that would mean prison. Shindo writes that he first thought Mizoguchi arrogant, then was shaken when he saw the rushes."
+    source: https://bunshun.jp/bungeishunju/articles/h10929
+  - heading: { ja: 溝口の口癖, en: Mizoguchi’s catchphrases }
+    body:
+      ja: "溝口は現場で「反射してください」「心理的にやってください」と言い、役者には「君、月給分だけのことはやりなさい！」と言ったとされる。新藤は、ラッシュで見たものを「『映画』ではなく、『真実』としか見えないもの」と書き、のちに『ある映画監督の生涯―溝口健二の記録』を撮った。"
+      en: "On set Mizoguchi would say “react” and “do it psychologically,” and is said to have told an actor, “Do at least what your monthly salary is worth!” Shindo describes what he saw in the rushes as something that looked not like “film” but like “truth,” and later made the documentary Kenji Mizoguchi: The Life of a Film Director."
+    source: https://bunshun.jp/bungeishunju/articles/h10929
 films:
   - { year: 1952, title: { ja: "原爆の子", en: "Children of Hiroshima" }, line: null }
   - { year: 1960, title: { ja: "裸の島", en: "The Naked Island" }, representative: true, line: null }

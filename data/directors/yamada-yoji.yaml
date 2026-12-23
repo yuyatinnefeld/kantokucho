@@ -14,6 +14,28 @@ genres: [drama, comedy]
 themes: [family, everyday-life, labor]
 partial: true   # 全作品ではない
 studios: [shochiku]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 小津がいた撮影所, en: The studio where Ozu worked }
+    body:
+      ja: "山田洋次が松竹に入ったころ、小津安二郎はまだ現役で、『彼岸花』などを撮っていた。当時の山田は20代の生意気な助監督で、小津を古いと思っていたが、監督になってから、小津の映画は本当にすごいと思うようになったという。「松竹撮影所で育った」と話す。"
+      en: "When Yamada joined Shochiku, Yasujiro Ozu was still active and making films like Equinox Flower. Yamada, then a cocky assistant director in his twenties, thought Ozu old-fashioned, but after becoming a director he came to feel that Ozu’s films were truly amazing. He says he grew up at Shochiku Studios."
+    source: https://dentsu-ho.com/en/articles/7056
+  - heading: { ja: 渥美清に選ばれた, en: Chosen by Atsumi }
+    body:
+      ja: "フジテレビの13話のシリーズのうち1話を山田が担当したのが、渥美清との始まりだった。渥美とは28年間いっしょに仕事をし、山田は「渥美さんが自分を選んだ」と考えている。『男はつらいよ』の第1作から50年、シリーズは49作になった（2019年の対談時）。"
+      en: "His start with Kiyoshi Atsumi was directing one episode of a 13-episode Fuji TV series. They worked together for 28 years, and Yamada feels that Atsumi chose him. The first Otoko wa Tsurai yo came out 50 years before this 2019 talk, and the series ran to 49 films."
+    source: https://dentsu-ho.com/en/articles/7056
+  - heading: { ja: 釧路の看板からリリーが, en: Lily and a sign in Kushiro }
+    body:
+      ja: "リリー（浅丘ルリ子）の発想のきっかけは、釧路のキャバレーの看板に「コロムビア専属 リリー松岡」とあったことだという。"
+      en: "He says the idea for Lily (played by Ruriko Asaoka) started from a sign at a Kushiro cabaret reading “Columbia exclusive artist Lily Matsuoka.”"
+    source: https://dentsu-ho.com/en/articles/7056
+  - heading: { ja: 「ネタバレ」という言葉, en: "The word “spoiler”" }
+    body:
+      ja: "『幸福の黄色いハンカチ』（1977年）のポスターをめぐり、宣伝部は結末を見せるとネタバレになると主張した。山田は「ネタバレ」という言葉は本当にひどい言葉だと思う、と反論したという。"
+      en: "Over the poster for The Yellow Handkerchief (1977), the publicity department argued that showing the ending would be a spoiler. Yamada says he replied that “spoiler” is a really awful word."
+    source: https://dentsu-ho.com/en/articles/7056
 films:
   - { year: 1969, title: { ja: "男はつらいよ", en: "It's Tough Being a Man" }, representative: true, line: null }
   - { year: 1977, title: { ja: "幸福の黄色いハンカチ", en: "The Yellow Handkerchief" }, representative: true, line: null }

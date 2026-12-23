@@ -12,6 +12,28 @@ artistic_identities: [expressionism, formalism]
 line_en: "Painting human darkness in garish pop colours"
 genres: [drama, crime]
 themes: [desire, guilt, youth, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 封印した方法論, en: Setting his methods aside }
+    body:
+      ja: "『告白』（2010年）では、それまでの華やかな演出を封印した。「今までやってきた方法論は邪魔になる気がしました」「ちょっと物足りないくらいにシンプルな映像で」と話す。主演の松たか子には「中学生たちをボコボコにしてやってくれ」という手紙を送った。"
+      en: "For Confessions (2010) he put aside his earlier flamboyant style, saying his old methods felt like they would get in the way, and that he wanted images simple to the point of being slightly unsatisfying. He sent the star, Takako Matsu, a letter asking her to beat up the junior-high students."
+    source: https://eiga.com/movie/55065/interview/
+  - heading: { ja: 演出家は出しゃばらない, en: The director who stays back }
+    body:
+      ja: "俳優の芝居をまず見つめて受け止め、それに刺激を受けてさらに演出の手を加えるやり方を、「全然幸せだな」と話す。「現場では演出家がなるべくしゃしゃり出ないほうが絶対にいい」とも語っている。"
+      en: "He says it makes him happy to first watch and take in an actor’s performance, and then add direction inspired by it. He also says it is always better when the director on set pushes himself forward as little as possible."
+    source: https://eiga.com/movie/55065/interview/
+  - heading: { ja: 考えるのは100のうちの10, en: Ten out of a hundred }
+    body:
+      ja: "映像や色、音楽について、考えなければならないことが100あるとしたら、考えているのはそのうちの10くらいだという。『告白』では、物語を語るのに不必要なものを一切排除した。『下妻物語』はコミックのアニメーションを挿入し、『嫌われ松子の一生』はミュージカル仕立てにするなど、原作をどう描くのが一番効果的かで形を変えてきた。"
+      en: "He says that if there are 100 things to think about, he thinks about only about ten of them when it comes to image, color and music. In Confessions he removed everything unnecessary to telling the story. Earlier he had inserted comic animation into Kamikaze Girls and given Memories of Matsuko a musical form, changing shape according to what would most effectively portray each source novel."
+    source: https://www.cinematoday.jp/news/N0024902
+  - heading: { ja: 書店で第1章を読んで, en: Reading chapter one in the shop }
+    body:
+      ja: "『告白』の原作は、書店で第1章をその場で読み、ハードカバーで買った。「だって、このタイトル。どれだけ自信があるんだ！」と思ったという。観客の反応はアンケートや信頼できるスタッフから聞き、「劇場に自分の映画を観に行ったことはないですね」と話す。"
+      en: "He read the first chapter of the Confessions novel on the spot in a bookshop and bought the hardcover, thinking of the title: how confident can you be? He hears audience reactions through questionnaires and trusted staff, and says he has never gone to a theater to watch his own film."
+    source: https://www.cinematoday.jp/news/N0028725
 films:
   - { year: 2004, title: { ja: "下妻物語", en: "Kamikaze Girls" }, representative: true, line: null }
   - { year: 2006, title: { ja: "嫌われ松子の一生", en: "Memories of Matsuko" }, representative: true, line: null }

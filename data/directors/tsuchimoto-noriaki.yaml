@@ -14,6 +14,28 @@ settings: [coastal, rural]
 artistic_identities: [social-critical, realism, humanism]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "岐阜県生まれで、東京で比較的貧しく育った。戦争末期は、東宝撮影所の隣にあたる世田谷区の親戚の家に住んだ。夜の空襲警戒のなかで撮影所のカメラマンと話すうちに、映画の仕事を志したという。その推薦で岩波映画製作所に入り、1956年からロケーション・マネージャーを務めた。"
+      en: "Born in Gifu, he grew up relatively poor in Tokyo. Near the end of the war he lived with relatives in Setagaya, next to the Toho studios. During night air-raid watches he talked with a studio cameraman and decided to work in film. On that cameraman’s recommendation he joined Iwanami Productions, where he worked as a location manager from 1956."
+    source: https://www.documentary.org/feature/enduring-ethics-noriaki-tsuchimotos-cinema
+  - heading: { ja: お蔵入りになった交通安全映画, en: The road-safety film that was shelved }
+    body:
+      ja: "1964年、警視庁の依頼で交通安全映画を撮った。だがタクシー運転手の組合と組んで運転手たちの苦境を記録したため、完成した作品は使われずにお蔵入りになり、岩波との関係はここで終わった。"
+      en: "In 1964 he made a road-safety film commissioned by the Metropolitan Police. But he teamed up with a taxi drivers’ union and documented the drivers’ plight, so the finished film went unused, and his relationship with Iwanami ended there."
+    source: https://www.documentary.org/feature/enduring-ethics-noriaki-tsuchimotos-cinema
+  - heading: { ja: 撮らせてもらう, en: "“Let me film you”" }
+    body:
+      ja: "1965年2月、初めて水俣を訪れた。湯堂地区で住民に拒まれ、子どもの患者を無断で撮ったと責められて、撮影を続けられなくなった。以来、撮る前に必ず許可を求めることを自分に課した。信条は「撮らせてもらう」だった。"
+      en: "In February 1965 he visited Minamata for the first time. In the Yudo district residents turned him away and accused him of filming a child patient without permission, and he could not continue. From then on he made it a rule to always ask permission before filming. His creed was to be “allowed to film.”"
+    source: https://www.mdpi.com/2076-0752/8/1/37
+  - heading: { ja: 病棟へ向かう2分, en: Two minutes to the ward }
+    body:
+      ja: "『水俣 患者さんとその世界』（1971年）には、水俣市立病院の入口から患者の病棟まで、約2分の手持ちの移動ショットがある。病棟のなかは窓からの自然光で撮った。患者の家では、外で手招きを待ってから中に入った場面もある。"
+      en: "In Minamata: The Victims and Their World (1971) there is a handheld tracking shot of about two minutes from the entrance of Minamata City Hospital to the patients’ ward. Inside the ward he shot by natural light from the windows. At one patient’s home he waited outside until the patient beckoned him in."
+    source: https://www.mdpi.com/2076-0752/8/1/37
 films:
   - { year: 1963, title: { ja: "ある機関助士", en: "An Engineer's Assistant" }, line: null }
   - { year: 1971, title: { ja: "水俣 患者さんとその世界", en: "Minamata: The Victims and Their World" }, representative: true, line: null }

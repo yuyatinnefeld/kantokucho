@@ -13,6 +13,28 @@ line_en: "Drawing a crumbling city in meticulous lines"
 forms: [animation]
 genres: [scifi, action]
 themes: [power, control, body, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 漫画家をめざして, en: Aiming to be a manga artist }
+    body:
+      ja: "1954年、宮城県生まれ。中学生のころ、石ノ森章太郎の『マンガ家入門』を読んで漫画家を志した。高校時代は映画に夢中だったという。"
+      en: "Born in Miyagi in 1954. In junior high he read Shotaro Ishinomori’s Introduction to Becoming a Manga Artist and decided to become one. In high school he was absorbed in film."
+    source: https://www.fashion-press.net/profiles/46503
+  - heading: { ja: 十代で見たもの, en: What he saw as a teenager }
+    body:
+      ja: "高校時代、村野守美に原稿を持ち込んだ。影響を受けた人に、写実的なリアリズムの宮谷一彦がいる。十代で見たアメリカン・ニューシネマやATG映画も画に影響した。デビュー作の短編「銃声」は、1973年に『漫画アクション』の増刊号に載った。19歳だった。"
+      en: "In high school he took his manuscripts to Moriyoshi Murano. He was influenced by Kazuhiko Miyaya’s realistic style, and by the American New Cinema and ATG films he saw as a teenager. His debut short, Gunsei, ran in a special issue of Manga Action in 1973, when he was 19."
+    source: https://edist.ne.jp/dust/manga38_otomo/
+  - heading: { ja: 「Fire-ball」という転機, en: "A turning point: Fire-ball" }
+    body:
+      ja: "1979年初頭の「Fire-ball」は、初めてのSF作品だった。大友自身は未完成と考えていたとされ、約10年後に短編集『彼女の想いで…』に収められた。『童夢』は1980年から、『AKIRA』は1982年12月20日号の『ヤングマガジン』から連載された。"
+      en: "Fire-ball, in early 1979, was his first science-fiction work. Otomo reportedly considered it unfinished, and it was collected about ten years later in the volume Kanojo no omoide. Domu began serialization in 1980, and Akira in the December 20, 1982 issue of Young Magazine."
+    source: https://edist.ne.jp/dust/manga38_otomo/
+  - heading: { ja: 実写を独学で, en: Teaching himself live action }
+    body:
+      ja: "『AKIRA』の連載中に、実写映画を自主制作して独学した。1991年の『ワールド・アパートメント・ホラー』が、商業映画として初めての実写監督作になった。レイアウトを自分で手がけることを大切にしてきたという。"
+      en: "While Akira was running he made live-action films independently and taught himself. World Apartment Horror (1991) was his first commercial live-action film as director. He has valued doing the layouts himself."
+    source: https://www.fashion-press.net/profiles/46503
 films:
   - { year: 1988, title: { ja: "AKIRA", en: "Akira" }, representative: true, line: null }
   - { year: 1991, title: { ja: "ワールド・アパートメント・ホラー", en: "World Apartment Horror" }, line: null }

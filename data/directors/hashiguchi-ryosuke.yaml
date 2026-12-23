@@ -13,6 +13,18 @@ line_en: "Gently watching people with nowhere to belong"
 genres: [drama]
 themes: [love, desire, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "高校2年のとき、8ミリカメラで自主映画を撮り始め、大阪芸術大学に進んだ。高校のころは『ゴジラ』『ガメラ』『風と共に去りぬ』『サウンド・オブ・ミュージック』が映画だと思っていて、初めにSF映画、次にミュージカル映画を撮った。芸大で実験映画やアニメーションを知り、「自分はモノマネしかしていない」と気づいたという。"
+      en: "In his second year of high school he began making films on an 8mm camera, and he went on to Osaka University of Arts. Back then he thought films meant Godzilla, Gamera, Gone with the Wind and The Sound of Music, and he made a sci-fi film first, then a musical. At art school he discovered experimental film and animation and realized, he says, that he had been doing nothing but imitation."
+    source: https://bunshun.jp/articles/-/71929
+  - heading: { ja: 自分を見つめることが出発点, en: Looking inward as a starting line }
+    body:
+      ja: "主人公が同性の親友に思いを寄せる自主映画『夕辺の秘密』を、自分で演じて撮った。本人は「自分のなかを見つめるということが、映画監督としてのスタートラインだった」と話す。初の長編は1993年の『二十才の微熱』。"
+      en: "He starred in and shot the student film Yube no himitsu, in which the protagonist falls for his best friend. He says that “looking into myself was the starting line for me as a director.” His first feature was Hatachi no binetsu (A Touch of Fever) in 1993."
+    source: https://bunshun.jp/articles/-/71929
 films:
   - { year: 1995, title: { ja: "渚のシンドバッド", en: "Like Grains of Sand" }, representative: true, line: null }
   - { year: 2001, title: { ja: "ハッシュ！", en: "Hush!" }, representative: true, line: null }

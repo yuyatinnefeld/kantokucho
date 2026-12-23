@@ -12,6 +12,23 @@ themes: [everyday-life, memory, family, childhood, time]
 settings: [historical, coastal, war-torn]
 artistic_identities: [humanism, realism, poetic]
 forms: [animation]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 学生時代の脚本, en: Writing as a student }
+    body:
+      ja: "学生のころ、宮崎駿が監督した『名探偵ホームズ』の脚本を手がけた。そこからアニメ業界で本格的に仕事をするようになった。"
+      en: "As a student he wrote scripts for Hayao Miyazaki’s Sherlock Hound, which led to full-time work in the anime industry."
+    source: https://bunshun.jp/articles/-/53970
+  - heading: { ja: 魔女の宅急便の監督候補, en: The would-be director of Kiki }
+    body:
+      ja: "『魔女の宅急便』（1989年）は、最初に東映動画の佐藤順一に声がかかり、佐藤が離れたあとに片渕に白羽の矢が立った。片渕はロケハンに行き、キャラクターデザインも進めていた。ラストに難破船の救助の話を提案したが、宮崎から「この企画は通過儀礼がすべてで、事件性は盛り込む必要がない」と退けられたという。"
+      en: "For Kiki’s Delivery Service (1989), Toei’s Junichi Sato was approached first, and after he left, Katabuchi was chosen. He went location scouting and had begun on the character designs. He proposed a shipwreck rescue for the ending, but Miyazaki rejected it, saying the project was all about the rite of passage and needed no eventful action."
+    source: https://bunshun.jp/articles/-/53970
+  - heading: { ja: 監督から演出補へ, en: From director to assistant director }
+    body:
+      ja: "ある主要スポンサーが「宮崎駿監督作品以外に出資するつもりはない」と言ったため、片渕は監督を降り、演出補として作品に参加した。のちに『アリーテ姫』『この世界の片隅に』を手がけた。"
+      en: "A major sponsor said it would not invest in anything other than a Hayao Miyazaki film, so Katabuchi stepped down as director and joined the film as assistant director. He later made Princess Arete and In This Corner of the World."
+    source: https://bunshun.jp/articles/-/53970
 films:
   - { year: 2001, title: { ja: "アリーテ姫", en: "Princess Arete" }, line: null }
   - { year: 2009, title: { ja: "マイマイ新子と千年の魔法", en: "Mai Mai Miracle" }, representative: true, line: null }

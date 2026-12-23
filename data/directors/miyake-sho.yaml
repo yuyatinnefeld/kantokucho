@@ -12,6 +12,33 @@ artistic_identities: [minimalism, realism, poetic]
 line_en: "Time spent with the rhythm of bodies that no words can capture"
 genres: [drama]
 themes: [family, time, memory, loneliness, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: くせと好きなもの, en: Habits and favorites }
+    body:
+      ja: "ロケハンは「まずは散歩してみよう」と歩き回って場所を探す。俳優との衣装合わせの時間が「大好き」で、『ケイコ』で会長役の三浦友和がかぶるピンクの帽子は「どちらかというと直感」で選んだ。大好きな監督にトニー・スコット、大好きな映画に『ローラーガールズ・ダイアリー』を挙げている。"
+      en: "For location scouting he starts with “let’s take a walk” and wanders around. He loves costume fittings with actors, and says he chose the pink cap worn by Tomokazu Miura in Keiko mostly on instinct. He names Tony Scott as a favorite director and Whip It as a favorite film."
+    source: https://bunshun.jp/articles/-/59349
+  - heading: { ja: 元の話でなければ、撮れない, en: "“Not without this story”" }
+    body:
+      ja: "『ケイコ 目を澄ませて』では、実録寄りだった元の脚本を、時代を現代に変えて組み直した。「元々の話でないとだめなら、僕はこの映画を監督できない」と伝えたと話す。16ミリフィルムで撮ることを決め、無観客・無声援の試合を「すごくポジティブな気持ちで」撮った。"
+      en: "For Keiko, Looking at the Sky, he reworked the original, more documentary-style script and moved it to the present day. He says he told the team that if it had to be the original story, he could not direct the film. He decided to shoot on 16mm, and filmed the matches with no crowd and no cheering, “in a very positive frame of mind.”"
+    source: https://bunshun.jp/articles/-/59349
+  - heading: { ja: 脚本にない場面, en: A scene not in the script }
+    body:
+      ja: "ジムの練習を見て「うわ、これってもうダンスじゃん！　これを撮りたい！」と思い、脚本になかった場面を現場で演出した。このため三浦友和を約3時間待たせたという。ボクサーの生き方に触れて、「自分は今までなんてだらしなくふにゃふにゃ生きてきたんだろう」と思ったとも話している。"
+      en: "Watching a gym workout he thought, “Whoa, this is already dancing! I want to film this!” and staged a scene on set that was not in the script, keeping Tomokazu Miura waiting about three hours. Meeting boxers, he says, made him think how sloppily and limply he had lived until then."
+    source: https://bunshun.jp/articles/-/59349
+  - heading: { ja: 教えるのではなく、必死でやる, en: Not teaching, but keeping up }
+    body:
+      ja: "『ワイルドツアー』（2019年、YCAM製作）では、中高生の出演者たちと、クリント・イーストウッドの『許されざる者』の芝居とショットを分析した。「教えるなんて立場じゃなくて、こっちも必死でやらないと置いていかれます」と話す。演技の褒め言葉に使われる「生々しい」「リアル」では物足りず、「ワイルド＝野生がしっくりくる」と題名にした。"
+      en: "For Wild Tour (2019, produced by YCAM) he analyzed the acting and shots of Clint Eastwood’s Unforgiven with the teenage cast. He says he was not in a position to teach, and had to work desperately himself or be left behind. “Vivid,” “real” and “natural” felt insufficient as praise for acting, so “wild” felt right, and became the title."
+    source: https://realsound.jp/movie/2019/03/post-336584_2.html
+  - heading: { ja: 現場にいる人たちへの責任, en: Responsibility to the crew }
+    body:
+      ja: "撮影現場で働く四、五十人が「映画の仕事をしてよかった」と思える現場を作る責任があり、それは仕上がりにも関わる、と話す。「優しい映画」と言われることがあるが、「優しい映画」を作ろうと思ったことはない、とも語っている（2026年のインタビュー）。"
+      en: "He says he is responsible for making a set where the forty or fifty people working on it feel glad they chose film, and that this affects the result. He is often told he makes “gentle films,” but says he has never set out to make one (2026 interview)."
+    source: https://bunshun.jp/bungeishunju/articles/h11519
 films:
   - { year: 2010, title: { ja: やくたたず, en: Good for Nothing }, line: null }
   - { year: 2012, title: { ja: Playback, en: Playback }, line: null }

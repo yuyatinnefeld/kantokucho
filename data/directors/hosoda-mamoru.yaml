@@ -13,6 +13,28 @@ settings: [rural, urban, interior]
 artistic_identities: [humanism, poetic]
 forms: [animation]
 composers: [takagi-masakatsu]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1967年生まれ、富山県出身。金沢美術工芸大学を卒業して東映動画（現・東映アニメーション）に入った。1999年の『劇場版デジモンアドベンチャー』で映画監督としてデビューしている。"
+      en: "Born in 1967 in Toyama. After graduating from Kanazawa College of Art he joined Toei Animation (then Toei Doga). He made his feature directing debut with Digimon Adventure: The Movie in 1999."
+    source: https://xtrend.nikkei.com/atcl/contents/18/01241/00015/
+  - heading: { ja: 中学生のときの最初のアニメ, en: His first animation, in junior high }
+    body:
+      ja: "最初にアニメーションを作ったのは中学生のとき。費用は「お小遣いの中から全部出していました」と話す。中学のときから変わらず、あるのは「作りたい衝動」だという。大学時代には実写映画も撮り、東映アニメーションでは『ゲゲゲの鬼太郎』『デジモン』『おジャ魔女どれみ』『ひみつのアッコちゃん』に携わった。"
+      en: "He made his first animation in junior high and says he paid for all of it out of his allowance. What he has felt since then, he says, is simply an urge to make things. He also shot live-action films at university, and at Toei Animation worked on Gegege no Kitaro, Digimon, Ojamajo Doremi and Himitsu no Akko-chan."
+    source: https://www.fashion-press.net/news/147760
+  - heading: { ja: 公開初期は6館, en: Six screens at first }
+    body:
+      ja: "『時をかける少女』（2006年）は、公開初期は6館だった。本人は「これで監督生命は終わりだと思いました」と話す。初日舞台挨拶はテアトル新宿。最終的に100館以上に広がり、9カ月のロングランになって、そのあと『サマーウォーズ』を作れた。"
+      en: "The Girl Who Leapt Through Time (2006) opened on only six screens. He says he thought it was the end of his career as a director. The first-day stage greeting was at Theatre Shinjuku; the film eventually spread to more than 100 screens and ran for nine months, after which he was able to make Summer Wars."
+    source: https://www.fashion-press.net/news/147760
+  - heading: { ja: 父になって, en: Becoming a father }
+    body:
+      ja: "長男の誕生で父親になった変化を『バケモノの子』（2015年）に描き、娘の誕生が『未来のミライ』（2018年）の出発点になったと話している。"
+      en: "He says the change of becoming a father with the birth of his son went into The Boy and the Beast (2015), and that the birth of his daughter was the starting point of Mirai (2018)."
+    source: https://www.fashion-press.net/news/147760
 films:
   - { year: 2006, title: { ja: "時をかける少女", en: "The Girl Who Leapt Through Time" }, representative: true, line: null }
   - { year: 2009, title: { ja: "サマーウォーズ", en: "Summer Wars" }, representative: true, line: null }
