@@ -16,21 +16,31 @@ themes: [identity, loneliness, death]
 composers: [sagisu-shiro]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 宮崎駿に呼ばれたアニメーター, en: An animator called by Miyazaki }
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
     body:
-      ja: "庵野秀明は、大阪芸術大学に通い、宮崎駿が、1984年の『風の谷のナウシカ』のために、アニメーターを増やしたいとき、大きな機会をつかんだ。のちに、宮崎の構想をもとにした『ふしぎの海のナディア』を監督した。"
-      en: "Anno attended the Osaka University of Arts and got his big break when Hayao Miyazaki needed more animators for his 1984 film Nausicaä of the Valley of the Wind; he later directed Nadia: The Secret of Blue Water, which was based on a Miyazaki concept."
-    source: https://mubi.com/en/cast/hideaki-anno
-  - heading: { ja: 『エヴァンゲリオン』の結末, en: The ending of Evangelion }
+      ja: "1960年、山口県宇部市に生まれた。高校では美術部の部長をつとめ、2年生のときに8ミリフィルムの機材を買った。大阪芸術大学に進み、在学中から自主制作を続けた。在学中、大阪で開かれた第20回日本SF大会のオープニングアニメ『DAICON III』（1981年）を、庵野はふたりの友人と作った。アマチュアとは思えない出来で、関係者の度肝を抜いた。"
+      en: "Born in 1960 in Ube, Yamaguchi. In high school he was president of the art club, and in his second year he bought 8mm film equipment. He went on to Osaka University of Arts, where he kept making independent work. For the 20th Japan SF Convention in Osaka, Anno made the opening animation DAICON III (1981) with two friends. Its quality, hard to believe from amateurs, astonished the people involved."
+    source: https://www.museum.or.jp/report/104287
+  - heading: { ja: DAICON FILMがガイナックスに, en: DAICON FILM becomes Gainax }
     body:
-      ja: "1995年から1996年に、庵野は、終末を描くテレビアニメ『新世紀エヴァンゲリオン』を監督した。ファンも批評家も、新しい結末を求め、1997年の映画『THE END OF EVANGELION』で、最終回を作りなおした。"
-      en: "From 1995 to 1996 Anno directed the apocalyptic TV anime series Neon Genesis Evangelion; fans and critics alike demanded a new ending, and so he remade the finale with the 1997 film The End of Evangelion."
-    source: https://www.bfi.org.uk/features/neon-genesis-evangelion
-  - heading: { ja: 『シン・ゴジラ』, en: Shin Godzilla }
+      ja: "大阪芸大で同人サークル「DAICON FILM」を作り、日本SF大会に『DAICON III』『DAICON IV』のオープニングを出した。このサークルが、のちのアニメ制作会社ガイナックスの母体になった。山賀博之、赤井孝美、貞本義行、前田真宏らがメンバーだった。"
+      en: "At Osaka University of Arts he formed the doujin circle DAICON FILM and supplied the openings for DAICON III and DAICON IV at the Japan SF Convention. The circle became the core of the animation studio Gainax; members included Hiroyuki Yamaga, Takami Akai, Yoshiyuki Sadamoto and Masayuki Maeda."
+    source: https://tokusengai.com/_ct/17492278
+  - heading: { ja: 巨神兵を描く, en: Drawing the Giant Warrior }
     body:
-      ja: "『シン・ゴジラ』（2016）は、庵野が、樋口真嗣と共同で監督し、脚本も書いた。批評家は、福島への、忘れがたい哀歌を、官僚制の風刺として演じる映画と書く。"
-      en: "Anno co-directed Shin Godzilla (2016) with Shinji Higuchi and also wrote the screenplay; one critic describes it as a film that plays as a haunting elegy to Fukushima via bureaucratic satire."
-    source: https://www.rogerebert.com/reviews/shin-godzilla-2016
+      ja: "『超時空要塞マクロス』にアニメーターとして加わり、『風の谷のナウシカ』のスタッフ募集に応じて上京した。巨神兵が登場するシーンの絵コンテと原画は、庵野がほぼ独りで仕上げたとされる（会場展示での説明）。"
+      en: "He joined Super Dimension Fortress Macross as an animator, then moved to Tokyo when he applied for the staff of Nausicaä of the Valley of the Wind. He is said to have finished almost single-handedly the storyboards and key animation for the Giant Warrior scenes (as explained in the exhibition)."
+    source: https://tokusengai.com/_ct/17492278
+  - heading: { ja: 「シンジは自分を反映している」, en: "“Shinji reflects me”" }
+    body:
+      ja: "『新世紀エヴァンゲリオン』は、漫画原作のないオリジナル企画のテレビシリーズとして1995年に始まった。庵野は1996年のアニメ・エキスポで、「シンジは、意識の部分も無意識の部分も、自分の性格を反映している」と話した。エヴァの姿は、頭に2本の角がある日本の鬼がもとになっている、とも話している。"
+      en: "Neon Genesis Evangelion began in 1995 as an original TV series with no manga source. At Anime Expo in 1996 Anno said that Shinji reflects his character, both the conscious and unconscious parts. He also said the look of the Eva is based on the Japanese oni, a monster with two horns on its head."
+    source: https://www.evamonkey.com/writings/wong-amos-interview-with-hideaki-anno-director-of-neon-genesis-evangelion.php
+  - heading: { ja: 政府はどう動くか, en: "How would the government respond?" }
+    body:
+      ja: "『シン・ゴジラ』（2016年）の美術監督は林田裕至で、『式日』に続く2度目の組み合わせだった。最初の打ち合わせで庵野は「実際にゴジラが東京に現れたら政府はどんな対応をとるか、それを現実に基づいて描きたい」と話したと林田は語る。ロケハンは首相官邸や自衛隊の基地で行い、作戦本部には立ち入れなかった。林田はゴジラの移動ルートを自転車で回った。撮影では、通常のカメラ3台のほか小型カメラやiPhoneも使い、同時に7台で撮ることもあった。"
+      en: "The art director of Shin Godzilla (2016) was Yuji Hayashida, their second collaboration after Shikijitsu. Hayashida says that at the first meeting Anno said he wanted to depict, based on reality, how the government would respond if Godzilla really appeared in Tokyo. Location scouting took place at the Prime Minister’s official residence and Self-Defense Force bases, and the operations headquarters was off-limits. Hayashida rode a bicycle along Godzilla’s route. Besides three regular cameras he also used small cameras and iPhones, sometimes shooting with seven at once."
+    source: https://www.cinematoday.jp/page/A0005073
 films:
   - { year: 1997, title: { ja: "新世紀エヴァンゲリオン劇場版 Air/まごころを、君に", en: "The End of Evangelion" }, representative: true, line: null }
   - { year: 1998, title: { ja: "ラブ&ポップ", en: "Love & Pop" }, line: null }
