@@ -15,6 +15,11 @@ themes: [migration, identity, social-conflict]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ナザレからニューヨークへ, en: From Nazareth to New York }
+    body:
+      ja: "スレイマンは、1960年にナザレで生まれた。パレスチナ人で、イスラエルの市民である。1980年代にニューヨークへ移り、約12年暮らした。映画への関心が育ったのは、移ってからだとされる。そこで短編や実験的な映像を撮り、1990年には、ジェイス・サルームとドキュメンタリーを共同監督した。1990年代半ばにビルゼイト大学で教えるため戻り、最初の長編を撮った。"
+      en: "Suleiman was born in Nazareth in 1960, a Palestinian and a citizen of Israel. He moved to New York in the 1980s and lived there for about twelve years; his interest in cinema is said to have grown only after the move. There he made shorts and experimental films, and in 1990 co-directed a documentary with Jayce Salloum. In the mid-1990s he returned to teach at Birzeit University and made his first feature."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/suleiman-elia-1960
   - heading: { ja: 黙った主人公, en: The silent persona }
     body:
       ja: "スレイマンの画面の中の自分は、口をきかない。センス・オブ・シネマは、完全に黙っていると書く。暴力のさなかでも、表情を変えない、ふざけた人物だ。カンヌの公式は、タチとキートンとよく比べられる、と書く。"

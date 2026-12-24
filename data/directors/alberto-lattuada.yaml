@@ -15,6 +15,11 @@ themes: [desire, class, family, youth, morality]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 建築と映画クラブ, en: Architecture and a film club }
+    body:
+      ja: "アルベルト・ラトゥアーダは、1914年に生まれた。父フェリーチェは作曲家で、息子に建築を学ばせた。本人は、映画を学びたかったという。学生のころ、師のマリオ・フェラーリと、映画クラブを作った。これがのちの、ミラノのチネテカ・イタリアーナになる。ルノワールの『大いなる幻影』など、禁じられた映画を上映しようとして、警察に目をつけられた。"
+      en: "Alberto Lattuada was born in 1914. His father, Felice, was a composer who pushed his son to train as an architect, though the boy wanted to study film. As a student he founded a film club with his mentor Mario Ferrari. It later became the Cineteca Italiana in Milan. He tried to screen banned films such as Renoir's La Grande Illusion and got into trouble with the police."
+    source: https://www.swissinfo.ch/eng/culture/alberto-lattuada-a-breath-of-fresh-air-from-the-past/46865848
   - heading: { ja: ネオレアリズモ, en: Neorealism }
     body:
       ja: "『Il bandito』（1946）は、ネオレアリズモのメロドラマとされ、『Without Pity』（1948、原題 Senza pietà）は、リヴォルノの港町で、黒人のアメリカ兵とイタリア人の娼婦が愛しあう話。"

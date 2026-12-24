@@ -16,6 +16,11 @@ themes: [memory, death, body, dream]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ハイファの生まれ, en: Born in Haifa }
+    body:
+      ja: "フォルマンは、1962年12月17日に、イスラエルのハイファで生まれた。両親は、ウッチのゲットー出身のポーランド系ユダヤ人で、ホロコーストを生きのびた。高校を出ると、ゴラニ旅団に入った。1991年には、オリ・シヴァンと、短編ドキュメンタリー『Sha'anan Si』を撮った。1996年には、同じシヴァンと、『Saint Clara』を共同で監督した。"
+      en: "Folman was born on 17 December 1962 in Haifa, Israel. His parents were Polish-Jewish Holocaust survivors from the Lodz Ghetto. After high school he joined the Golani Brigade. In 1991 he made the short documentary Sha'anan Si with Ori Sivan. In 1996 the two co-directed Saint Clara."
+    source: https://en.wikipedia.org/wiki/Ari_Folman
   - heading: { ja: 先に撮り、そのあと描く, en: Shot first then drawn }
     body:
       ja: "映画は、90ページの脚本をもとに、まず、実際の映像として、サウンドスタジオで撮られ、90分の映像に編集された。それを絵コンテにし、2,300枚のイラストを描いて、アニメにした。フォルマンは、実写の上に絵を描くロトスコープは使っていない、と話す。技法は、フォルマンはフラッシュと古典的なアニメと3Dの組みあわせと説明し、BFIは、アドビのフラッシュの切り抜きと、伝統的な技法の組みあわせと書く。"
