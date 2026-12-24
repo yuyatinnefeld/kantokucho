@@ -15,11 +15,6 @@ themes: [youth, body, relationship]
 # 『おやすみ、また向こう岸で』（2019）は中編のため外した
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 河合優実を撮る, en: Filming Yuumi Kawai }
-    body:
-      ja: "『ナミビアの砂漠』（2024年）は、脚本を書く前に河合優実に会い、「所在のなさ」の話をしたところから始まった。山中は「河合さんを魅力的に撮るかということが先にあって、物語が前提ではないです」と話す。"
-      en: "Desert of Namibia (2024) began with her meeting Yuumi Kawai before writing the script and talking about a sense of not having a place. Yamanaka says that how to film Kawai attractively came first, and that story was not a premise."
-    source: https://ecrito.fever.jp/20240927200000
   - heading: { ja: セリフはぜんぶ脚本通り, en: Every line as written }
     body:
       ja: "「セリフについては、絶対にアドリブを好まないので、ぜんぶ脚本通り」と話す。動きのアドリブは、金子清文による後半のカップラーメンの場面など、数点だけ。リハーサルは念入りに行い、俳優がまず「実際にやってみます」と動いた。"
@@ -29,6 +24,11 @@ story:
     body:
       ja: "リハーサル中に、ジャック・ドワイヨンの『ラブバトル』（2013年）をスタッフと観た。喧嘩の「滑稽な暴力」のニュアンスを共有するためだった。参考にした作品には、カサヴェテスの『ラヴ・ストリームス』、クレール・ドゥニ、ジャン・ユスターシュの名もあがる。撮影の終盤、腕が疲れてぶれた映像も、そのまま使った。"
       en: "During rehearsals she watched Jacques Doillon’s Love Battles (2013) with the crew, to share the nuance of the comic violence in a fight. References she mentions include Cassavetes’ Love Streams, Claire Denis and Jean Eustache. Late in the shoot, footage that shook because the operator’s arms were tired was used as is."
+    source: https://ecrito.fever.jp/20240927200000
+  - heading: { ja: 河合優実を撮る, en: Filming Yuumi Kawai }
+    body:
+      ja: "『ナミビアの砂漠』（2024年）は、脚本を書く前に河合優実に会い、「所在のなさ」の話をしたところから始まった。山中は「河合さんを魅力的に撮るかということが先にあって、物語が前提ではないです」と話す。"
+      en: "Desert of Namibia (2024) began with her meeting Yuumi Kawai before writing the script and talking about a sense of not having a place. Yamanaka says that how to film Kawai attractively came first, and that story was not a premise."
     source: https://ecrito.fever.jp/20240927200000
 films:
   - { year: 2017, title: { ja: あみこ, en: Amiko }, representative: true, line: null }

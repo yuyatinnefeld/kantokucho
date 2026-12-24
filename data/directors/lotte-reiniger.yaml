@@ -14,6 +14,11 @@ artistic_identities: [poetic, formalism]
 forms: [silent, animation]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: イギリスで, en: In Britain }
+    body:
+      ja: "第二次世界大戦のあと、夫のカール・コッホと、イギリスに落ち着いた。移住は、戦争の勃発で余儀なくされたとTCMは書く。短編とコマーシャルを、生涯作り続け、イギリスでは、『眠れる森の美女』と『ヘンゼルとグレーテル』（ともに1950年代なかば）を作った。"
+      en: "Reiniger continued to make short films and commercials for the rest of her life, in Germany and then in Britain, where she settled with her husband Carl Koch after the Second World War; her move to England was forced by the outbreak of World War II, per TCM, and her British-era fairy tale films include The Sleeping Beauty and Hansel and Gretel, both from the mid-1950s."
+    source: https://admin.tcm.com/tcmdb/title/438055/the-adventures-of-prince-achmed
   - heading: { ja: 切り紙の影絵, en: Cut-paper silhouettes }
     body:
       ja: "『アクメッド王子の冒険』（1926）は、切り抜いた影絵で作られ、各人物は、ライニガーが、はさみで1つずつ、手で切り抜いて、1コマずつ動かしたとされる。厚紙と薄い鉛の板を、1コマずつ動かし、ジャワのワヤンの影絵芝居に似た見た目だとも書かれる。動きの方法は、ライニガー自身が考え、後ろから照らした切り抜きを、ワイヤーで引いた。"
@@ -24,11 +29,6 @@ story:
       ja: "夫で撮影のカール・コッホは、初期のマルチプレーン・カメラを使って、層になった、立体的な効果を作った。ライニガーは、のちに、ヴァルター・ルットマンが、魔法の出来事、火、火山、善と悪の精霊の戦いの、すばらしい動きを作り、ベルトルト・バルトッシュが、嵐の海の波を担当したと振りかえった。"
       en: "Her husband, cinematographer Carl Koch, made use of an early multiplane camera to achieve the film’s layered, dimensional effects, and Reiniger later recalled that Walter Ruttmann invented and created wonderful movements for the magic events, fire, volcanoes and battles of good and evil spirits, while Berthold Bartosch handled the sea-storm waves."
     source: https://www.moma.org/calendar/events/12023
-  - heading: { ja: イギリスで, en: In Britain }
-    body:
-      ja: "第二次世界大戦のあと、夫のカール・コッホと、イギリスに落ち着いた。移住は、戦争の勃発で余儀なくされたとTCMは書く。短編とコマーシャルを、生涯作り続け、イギリスでは、『眠れる森の美女』と『ヘンゼルとグレーテル』（ともに1950年代なかば）を作った。"
-      en: "Reiniger continued to make short films and commercials for the rest of her life, in Germany and then in Britain, where she settled with her husband Carl Koch after the Second World War; her move to England was forced by the outbreak of World War II, per TCM, and her British-era fairy tale films include The Sleeping Beauty and Hansel and Gretel, both from the mid-1950s."
-    source: https://admin.tcm.com/tcmdb/title/438055/the-adventures-of-prince-achmed
 films:
   - { year: 1926, title: { ja: "Die Abenteuer des Prinzen Achmed", en: "The Adventures of Prince Achmed" }, representative: true, line: null }
   - { year: 1928, title: { ja: "Doktor Dolittle und seine Tiere", en: "Doctor Dolittle and His Animals" }, line: null }

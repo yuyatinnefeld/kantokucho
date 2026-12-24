@@ -15,6 +15,11 @@ forms: [documentary]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 数学者から映画へ, en: From mathematics to film }
+    body:
+      ja: "カンヌの略歴は、ロズニツァが、1987年に、キエフ工科大学で応用数学を修め、キエフのサイバネティクス研究所で、人工知能の研究をした、と書く。モスクワの全ロシア映画大学（VGIK）は、1997年に卒業したと書くが、クライテリオンは、1991年に入学したと書き、年は食い違う。"
+      en: "A Cannes biography says Loznitsa graduated from Kiev Polytechnic in applied mathematics in 1987 and worked at the Kiev Institute of Cybernetics on artificial intelligence research, and that he graduated from VGIK in Moscow in 1997, while Criterion says he entered the Gerasimov Institute of Cinematography in 1991, so the dates conflict."
+    source: https://www.festival-cannes.com/en/p/sergei-loznitsa/
   - heading: { ja: アーカイブ映像の映画, en: Films from archive footage }
     body:
       ja: "『国葬』（2019）は、1953年のスターリンの葬儀の、約300巻の映像からなる。ロズニツァは、この映画が、ソ連の終わりを、すでに象徴していると話している。『バビ・ヤール』（2021、公開は2022年とする批評もある）は、ドイツ占領下のウクライナを映したアーカイブ映像で、1941年9月に、3万3,771人のユダヤ人が撃たれた虐殺の背景を再現し、カンヌの特別上映だった。ロズニツァは、ドイツ、ロシア、ウクライナの国立アーカイブを探し、戦後の1946年のキエフの裁判の映像も見つけた。"
@@ -24,11 +29,6 @@ story:
     body:
       ja: "『マイダン』（2014）は、2013〜14年の、キエフの民衆の抗議と、その暴力的な鎮圧の記録で、カンヌの特別上映として初上映された。『ドンバス』（2018）は、「ある視点」部門に入り、同部門の監督賞を受けた。BFIは、ブラックユーモアと不条理に基づくアプローチと書く。"
       en: "Maidan (2014) premiered as a special screening at Cannes and records the 2013–14 popular protests in Kiev and their violent suppression. Donbass (2018) was in Un Certain Regard, where it won the Best Directing award, and the BFI describes its approach as based on black humour and the absurd."
-    source: https://www.festival-cannes.com/en/p/sergei-loznitsa/
-  - heading: { ja: 数学者から映画へ, en: From mathematics to film }
-    body:
-      ja: "カンヌの略歴は、ロズニツァが、1987年に、キエフ工科大学で応用数学を修め、キエフのサイバネティクス研究所で、人工知能の研究をした、と書く。モスクワの全ロシア映画大学（VGIK）は、1997年に卒業したと書くが、クライテリオンは、1991年に入学したと書き、年は食い違う。"
-      en: "A Cannes biography says Loznitsa graduated from Kiev Polytechnic in applied mathematics in 1987 and worked at the Kiev Institute of Cybernetics on artificial intelligence research, and that he graduated from VGIK in Moscow in 1997, while Criterion says he entered the Gerasimov Institute of Cinematography in 1991, so the dates conflict."
     source: https://www.festival-cannes.com/en/p/sergei-loznitsa/
   - heading: { ja: 『Landscape』と『封鎖』, en: Landscape and Blockade }
     body:

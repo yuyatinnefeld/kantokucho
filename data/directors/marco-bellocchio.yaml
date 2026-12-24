@@ -14,16 +14,6 @@ settings: [urban, historical]
 artistic_identities: [surrealism, social-critical, existentialism]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 生家で撮った『ポケットの中の握り拳』, en: Fists in the Pocket shot at home }
-    body:
-      ja: "ベッロッキオは、ミラノの演劇アカデミーと、実験映画センターで学んでから、1965年に、最初の長編を撮った。『ポケットの中の握り拳』は、家族の核を鋭く風刺し、北イタリアのボッビオの、実家で撮られ、両親が、協力者だった。弟のお金で、業界の外で作られ、批評家は、ゴダール以来、最も印象的なデビューと賞賛した。主人公を、本人は、「退廃的なだけでなく、半ばファシスト」と話した。"
-      en: "Bellocchio studied at Milan’s Dramatic Art Academy and the Experimental Cinema Centre before directing his first feature in 1965. Fists in the Pocket, a sharp satire of the nuclear family, was shot in the family home in Bobbio, northern Italy, with his own parents as willing collaborators, produced outside the industry with his brother’s money, and a critic praised it as the most impressive debut since Godard’s; Bellocchio described the protagonist as ‘not only decadent but semi-fascist’."
-    source: https://www2.bfi.org.uk/news-opinion/sight-sound-magazine/features/marco-bellocchio-nonconformist-protest-cinema
-  - heading: { ja: 『夜よ、こんにちは』と『Vincere』, en: Good Morning Night and Vincere }
-    body:
-      ja: "『夜よ、こんにちは』（2003）は、1978年のアルド・モーロの誘拐と殺害を、赤い旅団の、迷う若い女性の視点で描く。アンナ・ラウラ・ブラゲッティとパオラ・タヴェッラの回想録が原作。『Vincere』（2009）は、ムッソリーニの最初の妻、イーダ・ダルサーを中心に描き、ファシズムは、背景として扱われる、と批評は書く。"
-      en: "Good Morning, Night (2003) dramatises the 1978 kidnapping and murder of Aldo Moro by the Red Brigades from the perspective of a conflicted young woman in the Red Brigade ranks, adapted from a memoir by Anna Laura Braghetti and Paola Tavella. Vincere (2009) is about Mussolini’s first wife, Ida Dalser, with Mussolini’s fascism treated primarily as backdrop, one critic says."
-    source: https://www.filmcomment.com/interview-marco-bellocchio/
   - heading: { ja: スレード校とロンドン, en: The Slade in London }
     body:
       ja: "ベッロッキオは、1963年に、ロンドンのスレード美術学校の、新しい映画学科に、トロルド・ディッキンソンのもとで入った。ローマの実験映画センターは、すでに卒業していた。1939年11月9日に、ボッビオで生まれ、『ポケットの中の握り拳』の室内は、皮肉にも、母の持ち物の田舎の家で撮った。"
@@ -34,6 +24,16 @@ story:
       ja: "精神分析医のマッシモ・ファジョーリと、論争を呼んだ4本のドラマ、『肉体の悪魔』（1986）、『Il sabba』、『La condanna』（1991）、『Il sogno della farfalla』（1994）を作った。『父の名において』（1971）は、宗教を批判した。『肉体の悪魔』は、1986年に、カンヌで、物議をかもした。ドキュメンタリー『Marx Can Wait』（2021）は、29歳で自ら亡くなった双子の兄を、あとから、謙虚に理解しようとする。"
       en: "He worked with his psychoanalyst, Massimo Fagioli, on a foursome of controversial dramas, Devil in the Flesh (1986), The Witches’ Sabbath, The Conviction (1991) and The Butterfly’s Dream (1994); In the Name of the Father (1971) criticised religion, and Devil in the Flesh sparked a scandal in Cannes in 1986. His documentary Marx Can Wait (2021) attempts to understand, humbly and retrospectively, the suicide of his twin brother Camillo at the age of 29."
     source: https://www.festival-cannes.com/en/p/marco-bellocchio/
+  - heading: { ja: 生家で撮った『ポケットの中の握り拳』, en: Fists in the Pocket shot at home }
+    body:
+      ja: "ベッロッキオは、ミラノの演劇アカデミーと、実験映画センターで学んでから、1965年に、最初の長編を撮った。『ポケットの中の握り拳』は、家族の核を鋭く風刺し、北イタリアのボッビオの、実家で撮られ、両親が、協力者だった。弟のお金で、業界の外で作られ、批評家は、ゴダール以来、最も印象的なデビューと賞賛した。主人公を、本人は、「退廃的なだけでなく、半ばファシスト」と話した。"
+      en: "Bellocchio studied at Milan’s Dramatic Art Academy and the Experimental Cinema Centre before directing his first feature in 1965. Fists in the Pocket, a sharp satire of the nuclear family, was shot in the family home in Bobbio, northern Italy, with his own parents as willing collaborators, produced outside the industry with his brother’s money, and a critic praised it as the most impressive debut since Godard’s; Bellocchio described the protagonist as ‘not only decadent but semi-fascist’."
+    source: https://www2.bfi.org.uk/news-opinion/sight-sound-magazine/features/marco-bellocchio-nonconformist-protest-cinema
+  - heading: { ja: 『夜よ、こんにちは』と『Vincere』, en: Good Morning Night and Vincere }
+    body:
+      ja: "『夜よ、こんにちは』（2003）は、1978年のアルド・モーロの誘拐と殺害を、赤い旅団の、迷う若い女性の視点で描く。アンナ・ラウラ・ブラゲッティとパオラ・タヴェッラの回想録が原作。『Vincere』（2009）は、ムッソリーニの最初の妻、イーダ・ダルサーを中心に描き、ファシズムは、背景として扱われる、と批評は書く。"
+      en: "Good Morning, Night (2003) dramatises the 1978 kidnapping and murder of Aldo Moro by the Red Brigades from the perspective of a conflicted young woman in the Red Brigade ranks, adapted from a memoir by Anna Laura Braghetti and Paola Tavella. Vincere (2009) is about Mussolini’s first wife, Ida Dalser, with Mussolini’s fascism treated primarily as backdrop, one critic says."
+    source: https://www.filmcomment.com/interview-marco-bellocchio/
 films:
   - { year: 1965, title: { ja: "ポケットの中の握り拳", en: "Fists in the Pocket" }, representative: true, line: null }   # Q2704744
   - { year: 1967, title: { ja: "中国は近い", en: "China is Near" }, line: null }   # Q3207351

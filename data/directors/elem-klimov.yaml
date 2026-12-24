@@ -14,21 +14,21 @@ genres: [war, drama]
 themes: [death, memory, power]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 8年の検閲, en: Eight years of censorship }
-    body:
-      ja: "『炎628』（1985）の作業は、1977年に始まったが、国家当局が、脚本を、「汚さの美学」を理由に拒み、8年の検閲で止まった。"
-      en: "Work on Come and See (1985) began in 1977 but was stalled by eight years of censorship, with state authorities refusing the screenplay on the grounds of its ‘aesthetics of dirtiness’."
-    source: https://www.criterion.com/films/28895-come-and-see
-  - heading: { ja: 実弾と順撮り, en: Real bullets and shooting in order }
-    body:
-      ja: "クリモフは、事件が起きた場所の近くの、ベラルーシで撮り、プロの俳優は使わなかった、と話している。映画は、9か月かけて、順番に撮られ、若い俳優が、恐怖が深まる感覚を経験できるようにした。撮影では、実弾が使われ、俳優のすぐそばを通った、とされる。クリモフは、13歳のアレクセイ・クラフチェンコを催眠にかけて、一生のトラウマを避ける計画だった、と伝える資料もあるが、完全にはうまくいかなかった、と書かれる。"
-      en: "Klimov said the film was shot in Byelorussia (now Belarus) near where the events took place and that he used no professional actors; it was shot in chronological order over nine months so the young actors could experience the growing sense of horror. The production used real bullets, some passing within inches of the actors, and one source says Klimov supposedly planned to hypnotize the 13-year-old Aleksei Kravchenko so as not to forever traumatize the boy, though the plan did not fully work."
-    source: https://www.filmcomment.com/deep-focus-come-and-see/
   - heading: { ja: シェピトコの『別れ』, en: Shepitkos Farewell }
     body:
       ja: "ラリサ・シェピトコは、1979年に、レニングラードの南の道路での交通事故で、映画『別れ』の撮影の最初の日々に亡くなり、のちに、夫のエレム・クリモフが完成させたとする資料がある。クリモフは、1980年に、妻への短い追悼映画『Larisa』を作った。"
       en: "One source says Larisa Shepitko died in a car accident on a highway south of Leningrad in 1979, during the first days of production on her film Farewell, which was later finished by her husband Elem Klimov; Klimov made the short tribute Larisa in 1980 after her death."
     source: https://www.sensesofcinema.com/2019/cteq/the-ascent-1977-larisa-shepitkos-final-word/
+  - heading: { ja: 実弾と順撮り, en: Real bullets and shooting in order }
+    body:
+      ja: "クリモフは、事件が起きた場所の近くの、ベラルーシで撮り、プロの俳優は使わなかった、と話している。映画は、9か月かけて、順番に撮られ、若い俳優が、恐怖が深まる感覚を経験できるようにした。撮影では、実弾が使われ、俳優のすぐそばを通った、とされる。クリモフは、13歳のアレクセイ・クラフチェンコを催眠にかけて、一生のトラウマを避ける計画だった、と伝える資料もあるが、完全にはうまくいかなかった、と書かれる。"
+      en: "Klimov said the film was shot in Byelorussia (now Belarus) near where the events took place and that he used no professional actors; it was shot in chronological order over nine months so the young actors could experience the growing sense of horror. The production used real bullets, some passing within inches of the actors, and one source says Klimov supposedly planned to hypnotize the 13-year-old Aleksei Kravchenko so as not to forever traumatize the boy, though the plan did not fully work."
+    source: https://www.filmcomment.com/deep-focus-come-and-see/
+  - heading: { ja: 8年の検閲, en: Eight years of censorship }
+    body:
+      ja: "『炎628』（1985）の作業は、1977年に始まったが、国家当局が、脚本を、「汚さの美学」を理由に拒み、8年の検閲で止まった。"
+      en: "Work on Come and See (1985) began in 1977 but was stalled by eight years of censorship, with state authorities refusing the screenplay on the grounds of its ‘aesthetics of dirtiness’."
+    source: https://www.criterion.com/films/28895-come-and-see
 films:
   - { year: 1964, title: { ja: "Welcome, or No Trespassing", en: "Welcome, or No Trespassing" }, line: null }
   - { year: 1965, title: { ja: "Adventures of a Dentist", en: "Adventures of a Dentist" }, line: null }

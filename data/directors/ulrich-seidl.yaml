@@ -14,11 +14,6 @@ settings: [urban]
 artistic_identities: [realism, social-critical, absurdism]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 『パラダイス』三部作, en: The Paradise trilogy }
-    body:
-      ja: "『パラダイス：愛』と『パラダイス：神』は2012年、『パラダイス：希望』は2013年。『愛』は、ウィーン生まれの女性の、ケニアでの買春ツアー、『神』は、その姉の、自分を鞭打つカトリックの狂信者、『希望』は、ダイエット合宿の13歳の少女を中心に、3本のうち、最も温かいと見られている。『愛』と『神』は、2012年にヴェネツィアで上映された。"
-      en: "Paradise: Love and Paradise: Faith are both dated 2012 and Paradise: Hope 2013. Love is about a Vienna-born woman’s sex tourism in Kenya, Faith follows her sister, a self-flagellating Catholic zealot, and Hope centers on a 13-year-old at a diet camp and is widely seen as the warmest of the three; Love and Faith were shown at Venice in 2012."
-    source: https://www.bfi.org.uk/sight-and-sound/news/remastering-venice-2012
   - heading: { ja: ドキュメンタリーのような劇映画, en: Fiction with a documentary look }
     body:
       ja: "批評は、ザイドルの長編を、ドキュメンタリー的な美学で、プロの俳優と、素人が、あらすじをもとに即興で演じる、と書く。初期の作品として、『ドッグ・デイズ』（2001）と『インポート、エクスポート』（2007）が挙がる。"
@@ -29,6 +24,11 @@ story:
       ja: "ザイドルは、自作を、「演出された現実」と呼び、俳優でない人が、思うようには演じないこともある、と話す。長編とドキュメンタリーを同じように扱い、自分を、ドキュメンタリー作家だけとは思っていない、と繰りかえし話している。"
       en: "Seidl describes his films as ‘staged reality’, with non-actors who don’t always act the way one expects, treats features and documentaries alike, and has repeatedly emphasised in interviews that he does not see himself solely as a documentary filmmaker."
     source: https://www.sensesofcinema.com/2004/53rd-melbourne-international-film-festival/ulrich_seidl/
+  - heading: { ja: 『パラダイス』三部作, en: The Paradise trilogy }
+    body:
+      ja: "『パラダイス：愛』と『パラダイス：神』は2012年、『パラダイス：希望』は2013年。『愛』は、ウィーン生まれの女性の、ケニアでの買春ツアー、『神』は、その姉の、自分を鞭打つカトリックの狂信者、『希望』は、ダイエット合宿の13歳の少女を中心に、3本のうち、最も温かいと見られている。『愛』と『神』は、2012年にヴェネツィアで上映された。"
+      en: "Paradise: Love and Paradise: Faith are both dated 2012 and Paradise: Hope 2013. Love is about a Vienna-born woman’s sex tourism in Kenya, Faith follows her sister, a self-flagellating Catholic zealot, and Hope centers on a 13-year-old at a diet camp and is widely seen as the warmest of the three; Love and Faith were shown at Venice in 2012."
+    source: https://www.bfi.org.uk/sight-and-sound/news/remastering-venice-2012
   - heading: { ja: 『ドッグ・デイズ』の3年, en: Three years for Dog Days }
     body:
       ja: "『ドッグ・デイズ』は、ウィーンの郊外が舞台で、いちばん暑い日だけで撮るために、3年かけて撮った。俳優の多くが素人だったので、協力を得られた。『Rimini』（2022）では、ミヒャエル・トーマスが、落ちぶれたシュラーガー歌手を演じ、批評は、ザイドルを、世界で最も優れた、俳優の演出家の1人と書き、俳優が終わるまで切らずに、中景で撮り続けると書く。"

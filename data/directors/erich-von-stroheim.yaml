@@ -17,6 +17,11 @@ partial: true   # 全作品ではない
 studios: [mgm]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ウィーンの貴族の偽り, en: The Viennese aristocrat persona }
+    body:
+      ja: "BFIは、シュトロハイムが、オーストリアの伯爵とドイツの男爵夫人の息子で、広い軍事訓練を受けた、と自分を紹介した、と書く。D・W・グリフィスの内輪に、「技術顧問」として入りこんだ、とも書く。"
+      en: "One BFI piece says Stroheim presented himself as the son of an Austrian count and German baroness with extensive military training, and insinuated himself into D.W. Griffith’s inner circle as a ‘technical advisor’."
+    source: https://www.bfi.org.uk/london-film-festival/features/where-begin-with-erich-von-stroheim
   - heading: { ja: 死の谷の『グリード』, en: Greed in Death Valley }
     body:
       ja: "『グリード』（1924）の撮影は、1923年の春から秋まで続き、多くは、シエラネバダ山脈、サンフランシスコ、そして最も有名な、死の谷の、厳しい夏の暑さの中のロケだった。荒編集は、ハリー・カーが、42巻と書いた。初期の試写の長さは、40〜47巻と、資料によって違い、最長は9時間を超えた。"
@@ -27,11 +32,6 @@ story:
       ja: "映画は、22〜28巻の版を経て、スタジオが、10巻に削り、それが今に残る。シュトロハイムは、MGMの初期の編集を、「わが死んだ子の、骨格だけ」と呼んだ。1999年に、TCMとリック・シュミドリンが、残った映像と、製作中に撮った数百枚のスチール写真を混ぜて、4時間版を作った。"
       en: "The film went through various cuts, from somewhere between twenty-two to twenty-eight reels, before the studio intervened, cutting it down to the ten-reel version in which it survives to the present day; Stroheim called the MGM edit ‘only the skeleton of my dead child’. In 1999 TCM and Rick Schmidlin assembled a four-hour cut mixing extant footage with the hundreds of still photographs taken during production."
     source: https://www.sensesofcinema.com/2016/cteq/greed-erich-von-stroheim-1924/
-  - heading: { ja: ウィーンの貴族の偽り, en: The Viennese aristocrat persona }
-    body:
-      ja: "BFIは、シュトロハイムが、オーストリアの伯爵とドイツの男爵夫人の息子で、広い軍事訓練を受けた、と自分を紹介した、と書く。D・W・グリフィスの内輪に、「技術顧問」として入りこんだ、とも書く。"
-      en: "One BFI piece says Stroheim presented himself as the son of an Austrian count and German baroness with extensive military training, and insinuated himself into D.W. Griffith’s inner circle as a ‘technical advisor’."
-    source: https://www.bfi.org.uk/london-film-festival/features/where-begin-with-erich-von-stroheim
 films:
   - { year: 1919, title: { ja: "アルプス颪", en: "Blind Husbands" }, line: null }
   - { year: 1920, title: { ja: "悪魔の合鍵", en: "The Devil's Pass Key" }, line: null }

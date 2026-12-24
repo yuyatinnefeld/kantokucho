@@ -15,11 +15,6 @@ themes: [class, fate, everyday-life]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: スチェーノとの共同, en: Working with Steno }
-    body:
-      ja: "モニチェッリは、1949年から、ステーノ（ステファノ・ヴァンツィーナ）と、共同で監督した。2人は、1949年に会い、1951年の『Guardie e ladri』（アルド・ファブリツィとトトが出る）などを共同で監督した。モニチェッリは、「ステーノは、脚本家としては輝いていたが、監督としてはそうでもなかった」と話した。2人の協力は、1950年代なかばに、円満に終わった。"
-      en: "Monicelli co-directed films with Steno (Stefano Vanzina) starting in 1949, the two meeting in 1949 and going on to co-direct several films such as 1951’s Guardie e ladri (Cops and Robbers), featuring Aldo Fabrizi and Totò; Monicelli said ‘Steno was brilliant as a screenwriter but less so as a director’, and the partnership ended amicably in the mid-1950s."
-    source: https://mubi.com/en/notebook/posts/mario-monicelli-1915-2010
   - heading: { ja: 『いつもの顔ぶれ』と『La grande guerra』, en: Big Deal on Madonna Street and The Great War }
     body:
       ja: "1958年に、多くの批評家と歴史家が、イタリア式喜劇の最初の例とみなす映画、『I soliti ignoti』（英題 Big Deal on Madonna Street）を作った。国際的に大ヒットした。『La grande guerra』（1959）は、ガスマンとソルディを組ませ、第一次世界大戦の愛国の神話を、さらにあばく機会になった。"
@@ -30,6 +25,11 @@ story:
       ja: "『I compagni（米題 The Organizer）』（1963）は、世紀の変わり目の、トリノの織物工場の労働争議を描き、マストロヤンニが主演した。モニチェッリは、1915年に、ヴィアレッジョで生まれ、10代のうちに短編を監督した。ローマ生まれだったと考える批評家もいる。"
       en: "The Organizer (I compagni, 1963) is about a labor uprising in a Turin textile factory at the turn of the century, with Mastroianni in the lead; born in Viareggio in 1915, Monicelli was a precocious youngster, directing short films while still in his teens, though one critic argues he was likely born in Rome instead."
     source: https://www.criterion.com/current/posts/2268-the-organizer-description-of-a-struggle
+  - heading: { ja: スチェーノとの共同, en: Working with Steno }
+    body:
+      ja: "モニチェッリは、1949年から、ステーノ（ステファノ・ヴァンツィーナ）と、共同で監督した。2人は、1949年に会い、1951年の『Guardie e ladri』（アルド・ファブリツィとトトが出る）などを共同で監督した。モニチェッリは、「ステーノは、脚本家としては輝いていたが、監督としてはそうでもなかった」と話した。2人の協力は、1950年代なかばに、円満に終わった。"
+      en: "Monicelli co-directed films with Steno (Stefano Vanzina) starting in 1949, the two meeting in 1949 and going on to co-direct several films such as 1951’s Guardie e ladri (Cops and Robbers), featuring Aldo Fabrizi and Totò; Monicelli said ‘Steno was brilliant as a screenwriter but less so as a director’, and the partnership ended amicably in the mid-1950s."
+    source: https://mubi.com/en/notebook/posts/mario-monicelli-1915-2010
 films:
   - { year: 1958, title: { ja: "いつもの見知らぬ男たち", en: "Big Deal on Madonna Street" }, representative: true, line: null }
   - { year: 1959, title: { ja: "戦争・はだかの兵隊", en: "The Great War" }, representative: true, line: null }

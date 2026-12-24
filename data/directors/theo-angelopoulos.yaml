@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 composers: [eleni-karaindrou]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 最後の撮影, en: The last shoot }
+    body:
+      ja: "2012年1月24日、未完の『The Other Sea』の撮影現場の近くで、ピレウスで、オートバイにはねられて亡くなった。76歳だった（早い報道には77歳とするものもある）。"
+      en: "On 24 January 2012 Angelopoulos was knocked down by a motorcyclist near the set of his unfinished film The Other Sea in Piraeus and died, aged 76 (one early report said 77)."
+    source: https://www.festival-cannes.com/en/2012/theo-angelopoulos-has-died/
   - heading: { ja: 『旅芸人の記録』, en: The Travelling Players }
     body:
       ja: "『旅芸人の記録』（1975）は、ほぼ4時間（222分とする資料もある）かけて、1939年から1952年までを描き、ショットは約80しかない。旅芸人の一座が、さまざまな抑圧の体制をくぐりぬける。"
@@ -30,11 +35,6 @@ story:
     body:
       ja: "『ユリシーズの瞳』（1995）は、グエッラとペトロス・マルカリスの脚本、撮影ヨルゴス・アルヴァニティス、音楽カラインドルー。この年のパルム・ドールは『アンダーグラウンド』で、この映画は審査員特別賞を受けたと、批評は書く。『永遠と一日』（1998）で、パルム・ドールを受けた。死を前にした詩人をブルーノ・ガンツが演じる。"
       en: "Ulysses’ Gaze (1995) was written by Guerra and Petros Markaris, shot by Yorgos Arvanitis and scored by Karaindrou; one review says it won the Special Jury Prize that year, with the Palme d’Or going to Underground. Eternity and a Day (1998) won the Palme d’Or, starring Bruno Ganz as a dying poet."
-    source: https://www.festival-cannes.com/en/2012/theo-angelopoulos-has-died/
-  - heading: { ja: 最後の撮影, en: The last shoot }
-    body:
-      ja: "2012年1月24日、未完の『The Other Sea』の撮影現場の近くで、ピレウスで、オートバイにはねられて亡くなった。76歳だった（早い報道には77歳とするものもある）。"
-      en: "On 24 January 2012 Angelopoulos was knocked down by a motorcyclist near the set of his unfinished film The Other Sea in Piraeus and died, aged 76 (one early report said 77)."
     source: https://www.festival-cannes.com/en/2012/theo-angelopoulos-has-died/
 films:
   - { year: 1970, title: { ja: "Reconstruction", en: "Reconstruction" }, line: null }

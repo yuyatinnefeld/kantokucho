@@ -16,11 +16,6 @@ partial: true   # 全作品ではない
 studios: [film4, plan-b, searchlight]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: ターナー賞と美術作品, en: The Turner Prize }
-    body:
-      ja: "1999年に、ターナー賞を受けた。BFIは、『ドラムロール』を挙げ、自作のカメラで撮った、約22分の3画面の映像作品とする。『ディープパン』（1997）は、バスター・キートンのスタントで、家が倒れる中、表情を変えないアーティスト自身を再現した。『ベア』（1993）などは、物語を避け、ギャラリーのために作られた。"
-      en: "McQueen won the Turner Prize in 1999; the BFI ties it to Drumroll, a three-channel, 22-minute video installation shot with a specialised camera of his own invention. Deadpan (1997) restages a Buster Keaton stunt in which a house collapses around the impassive artist, and works like Bear (1993) avoided narrative and were made for the gallery context."
-    source: https://www.bfi.org.uk/features/steve-mcqueen-making-history
   - heading: { ja: 『ハンガー』, en: Hunger }
     body:
       ja: "最初の長編『ハンガー』（2008）は、カンヌで、カメラ・ドールを受け、イギリス人として初めての受賞だった。ハンガー・ストライキのボビー・サンズの最後の日々を、マイケル・ファスベンダーが演じ、後半の場面のため、医師の管理のもとで減量した。"
@@ -35,6 +30,11 @@ story:
     body:
       ja: "『スモール・アックス』（2020）は、ロンドンの西インド諸島系の人々の、5本の独立した長編の連作で、2014年から、BBCと準備した。『オキュパイド・シティ』（2023）は、ビアンカ・ステイガーの『占領された都市のアトラス アムステルダム1940-1945』をもとに、アムステルダムの130か所を記録した。『ブリッツ』（2024）は、ロンドン映画祭の開幕作品だった。"
       en: "Small Axe (2020) is a series of five feature-length, stand-alone stories of the West Indian community in London, developed with the BBC since 2014. Occupied City (2023) is a documentary adaptation of Bianca Stigter’s book Atlas of an Occupied City, Amsterdam 1940–1945, observing 130 locations in present-day Amsterdam, and Blitz (2024) opened the BFI London Film Festival."
+    source: https://www.bfi.org.uk/features/steve-mcqueen-making-history
+  - heading: { ja: ターナー賞と美術作品, en: The Turner Prize }
+    body:
+      ja: "1999年に、ターナー賞を受けた。BFIは、『ドラムロール』を挙げ、自作のカメラで撮った、約22分の3画面の映像作品とする。『ディープパン』（1997）は、バスター・キートンのスタントで、家が倒れる中、表情を変えないアーティスト自身を再現した。『ベア』（1993）などは、物語を避け、ギャラリーのために作られた。"
+      en: "McQueen won the Turner Prize in 1999; the BFI ties it to Drumroll, a three-channel, 22-minute video installation shot with a specialised camera of his own invention. Deadpan (1997) restages a Buster Keaton stunt in which a house collapses around the impassive artist, and works like Bear (1993) avoided narrative and were made for the gallery context."
     source: https://www.bfi.org.uk/features/steve-mcqueen-making-history
 films:
   - { year: 2008, title: { ja: "HUNGER／ハンガー", en: "Hunger" }, representative: true, line: null }

@@ -15,16 +15,16 @@ themes: [family, tradition, memory, fate]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 『パードレ・パドローネ』, en: Padre Padrone }
-    body:
-      ja: "タヴィアーニ兄弟は、1977年に、カンヌの最高賞を受けた『父 パードレ・パドローネ』で、農村の苦難を、変身の幻想と、演劇性で貫いた映画にした。審査員長は、ロッセリーニだった。カンヌの記録は、兄弟の両方を、監督と脚本として挙げる。"
-      en: "The brothers took the 1977 Cannes top prize with Padre Padrone, an odyssey of rural hardship shot through with transformative fantasy and theatricality, with Rossellini chairing that jury; the Festival de Cannes listing credits both brothers as directors and screenwriters."
-    source: https://festival-cannes.com/en/festival/films/padre-padrone
   - heading: { ja: サン・ミニアートの1944年, en: San Miniato 1944 }
     body:
       ja: "『サン・ミニアートの月、1944年7月』（1954）は、兄弟の最初の短編で、故郷のトスカーナの町での、ドイツ軍の残虐行為を記録した。『夜の騎士道、星降る夜に』（1982）は、この記憶を、夢のように描き直した、とBFIは書く。"
       en: "Their first short film, San Miniato, luglio ’44 (1954), documented German atrocities in their hometown in Tuscany, and the BFI notes that The Night of the Shooting Stars (1982) harks back to it as an oneiric depiction of the evacuation of a town in Tuscany."
     source: https://www.bfi.org.uk/features/where-begin-with-taviani-brothers
+  - heading: { ja: 『パードレ・パドローネ』, en: Padre Padrone }
+    body:
+      ja: "タヴィアーニ兄弟は、1977年に、カンヌの最高賞を受けた『父 パードレ・パドローネ』で、農村の苦難を、変身の幻想と、演劇性で貫いた映画にした。審査員長は、ロッセリーニだった。カンヌの記録は、兄弟の両方を、監督と脚本として挙げる。"
+      en: "The brothers took the 1977 Cannes top prize with Padre Padrone, an odyssey of rural hardship shot through with transformative fantasy and theatricality, with Rossellini chairing that jury; the Festival de Cannes listing credits both brothers as directors and screenwriters."
+    source: https://festival-cannes.com/en/festival/films/padre-padrone
   - heading: { ja: 『塀の中のジュリアス・シーザー』, en: Caesar Must Die }
     body:
       ja: "『塀の中のジュリアス・シーザー』（2012）は、ローマの刑務所の受刑者と、『ジュリアス・シーザー』を上演する。暗殺の場面で、受刑者とスタッフの間に緊張があった、とヴィットリオは振りかえった。兄ヴィットリオは、2018年に88歳で、弟パオロは、2024年に92歳で亡くなった。"

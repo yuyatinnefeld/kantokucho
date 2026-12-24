@@ -16,16 +16,6 @@ partial: true   # 全作品ではない
 studios: [fox]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 『ローラ殺人事件』の乗っ取り, en: Taking over Laura }
-    body:
-      ja: "プレミンジャーは、ヴェラ・キャスパリーの小説の脚色を任された。ザナックは、監督に、ルーベン・マムーリアンを見つけたが、ラッシュに失望し、撮影の約2週間後に、マムーリアンを解任して、プレミンジャーを監督にした（タイミングは、資料によって違う）。プレミンジャーは、衣裳、セット、撮影監督を含め、マムーリアンの仕事をすべて捨てた。"
-      en: "Preminger was assigned to the Vera Caspary adaptation of Laura, and Zanuck found a director in Rouben Mamoulian, but after the rushes disappointed he fired Mamoulian about two weeks into production (accounts differ on the timing) and made Preminger the director, who threw out everything Mamoulian had done, including the costumes, sets and cinematographer."
-    source: https://www.sensesofcinema.com/2002/great-directors/preminger/
-  - heading: { ja: 検閲に逆らう, en: Defying the censors }
-    body:
-      ja: "プレミンジャーは、ヘロイン中毒者を描くネルソン・オルグレンの小説『黄金の腕』（1955）を、映画にして、また、ハリウッドの検閲に逆らった。クライテリオンは、承認の印なしで公開して、利益を出した、と書く。『或る殺人』（1959）の場合は、争いは小さく、いくつかの小さな削除に、製作者が同意したあと、承認の証明書を得た。"
-      en: "Preminger flouted Hollywood censorship again by filming The Man with the Golden Arm (1955), Nelson Algren’s novel about a heroin addict, and Criterion notes he released it to a profit without Code approval. His Production Code dispute over Anatomy of a Murder (1959) was narrower: despite its frank treatment of a rape trial, it was granted a certificate of approval after the producers agreed to several minor deletions."
-    source: https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder
   - heading: { ja: ウィーンの舞台から, en: From the Vienna stage }
     body:
       ja: "プレミンジャーは、1905年に、ウィーンで生まれ、17歳でマックス・ラインハルトの一座に入り、のちに、ラインハルトの引退で、その劇場を引き継いだ、と書く資料がある。ウィーンで法律を学び、ラインハルトの地元の本拠、ヨーゼフシュタット劇場で、演技を続けた。1936年に、20世紀フォックスで監督するために、ハリウッドに来た。"
@@ -36,6 +26,16 @@ story:
       ja: "1960年の『栄光への脱出』で、ダルトン・トランボを脚本家としてクレジットし、ブラックリストを崩すのを助けた。現場では、独裁で知られ、多くの俳優に嫌われたが、何度も組む俳優も多かった。"
       en: "He helped to bust the blacklist by crediting Dalton Trumbo as screenwriter on 1960’s Exodus, and was notorious for his tyranny on the set and his exercise of control, causing many of his actors to loathe him, yet many chose to work with him several more times."
     source: https://www.criterion.com/current/posts/2952-otto-preminger-his-way
+  - heading: { ja: 『ローラ殺人事件』の乗っ取り, en: Taking over Laura }
+    body:
+      ja: "プレミンジャーは、ヴェラ・キャスパリーの小説の脚色を任された。ザナックは、監督に、ルーベン・マムーリアンを見つけたが、ラッシュに失望し、撮影の約2週間後に、マムーリアンを解任して、プレミンジャーを監督にした（タイミングは、資料によって違う）。プレミンジャーは、衣裳、セット、撮影監督を含め、マムーリアンの仕事をすべて捨てた。"
+      en: "Preminger was assigned to the Vera Caspary adaptation of Laura, and Zanuck found a director in Rouben Mamoulian, but after the rushes disappointed he fired Mamoulian about two weeks into production (accounts differ on the timing) and made Preminger the director, who threw out everything Mamoulian had done, including the costumes, sets and cinematographer."
+    source: https://www.sensesofcinema.com/2002/great-directors/preminger/
+  - heading: { ja: 検閲に逆らう, en: Defying the censors }
+    body:
+      ja: "プレミンジャーは、ヘロイン中毒者を描くネルソン・オルグレンの小説『黄金の腕』（1955）を、映画にして、また、ハリウッドの検閲に逆らった。クライテリオンは、承認の印なしで公開して、利益を出した、と書く。『或る殺人』（1959）の場合は、争いは小さく、いくつかの小さな削除に、製作者が同意したあと、承認の証明書を得た。"
+      en: "Preminger flouted Hollywood censorship again by filming The Man with the Golden Arm (1955), Nelson Algren’s novel about a heroin addict, and Criterion notes he released it to a profit without Code approval. His Production Code dispute over Anatomy of a Murder (1959) was narrower: despite its frank treatment of a rape trial, it was granted a certificate of approval after the producers agreed to several minor deletions."
+    source: https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder
 films:
   - { year: 1944, title: { ja: "ローラ殺人事件", en: "Laura" }, representative: true, line: null }
   - { year: 1945, title: { ja: "堕ちた天使", en: "Fallen Angel" }, line: null }

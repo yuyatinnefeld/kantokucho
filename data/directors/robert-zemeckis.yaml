@@ -17,6 +17,11 @@ composers: [alan-silvestri]
 studios: [amblin, universal, dreamworks]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 『ポーラー・エクスプレス』のパフォーマンス・キャプチャー, en: Performance capture in The Polar Express }
+    body:
+      ja: "『ポーラー・エクスプレス』（2004）は、完全にデジタルの、パフォーマンス・キャプチャーの最初の長編とされ、トム・ハンクスが、5つの役を演じる。人間の俳優が動きを演じ、それが、本物そっくりのアニメーションに変換される。『フォレスト・ガンプ』の冒頭の、舞う羽根は、その自由さが、『ポーラー・エクスプレス』の、舞う切符に比べられる。"
+      en: "The Polar Express (2004) is the first fully digital performance-captured feature film ever made, with Tom Hanks playing five separate roles, human actors performing movements that are translated into lifelike animation; a review compares the lost ticket’s flutter to the famous floating feather at the start of Forrest Gump."
+    source: https://www.rogerebert.com/reviews/the-polar-express-2004
   - heading: { ja: 実写とアニメの『ロジャー・ラビット』, en: Live action and animation in Roger Rabbit }
     body:
       ja: "『ロジャー・ラビット』（1988）は、実写とアニメを組みあわせ、3つのオスカーを受けた、視覚効果賞を含むとされる。ゼメキスは、『ポーラー・エクスプレス』で、この2つを、さらに混ぜあわせた、と批評は書く。"
@@ -27,11 +32,6 @@ story:
       ja: "ゼメキスは、ケン・ラルストンと、ILMのスタッフを、『バック・トゥ・ザ・フューチャー PART2』（1989）と『PART3』（1990）にも、再び雇った。"
       en: "Zemeckis hired Ken Ralston and his ILM crew back for Back to the Future II (1989) and Back to the Future III (1990)."
     source: https://www.tcm.com/tcmdb/person/157384%7C0/Ken-Ralston
-  - heading: { ja: 『ポーラー・エクスプレス』のパフォーマンス・キャプチャー, en: Performance capture in The Polar Express }
-    body:
-      ja: "『ポーラー・エクスプレス』（2004）は、完全にデジタルの、パフォーマンス・キャプチャーの最初の長編とされ、トム・ハンクスが、5つの役を演じる。人間の俳優が動きを演じ、それが、本物そっくりのアニメーションに変換される。『フォレスト・ガンプ』の冒頭の、舞う羽根は、その自由さが、『ポーラー・エクスプレス』の、舞う切符に比べられる。"
-      en: "The Polar Express (2004) is the first fully digital performance-captured feature film ever made, with Tom Hanks playing five separate roles, human actors performing movements that are translated into lifelike animation; a review compares the lost ticket’s flutter to the famous floating feather at the start of Forrest Gump."
-    source: https://www.rogerebert.com/reviews/the-polar-express-2004
 films:
   - { year: 1984, title: { ja: "ロマンシング・ストーン 秘宝の谷", en: "Romancing the Stone" }, line: null }
   - { year: 1985, title: { ja: "バック・トゥ・ザ・フューチャー", en: "Back to the Future" }, representative: true, line: null }

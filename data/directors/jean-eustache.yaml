@@ -14,6 +14,11 @@ genres: [drama]
 themes: [desire, relationship, memory]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 『カイエ』の周縁, en: On the fringe of Cahiers }
+    body:
+      ja: "ユスターシュは、『カイエ・デュ・シネマ』の、批評家と監督の輪の、周縁の一員だった。妻が、『カイエ』の秘書をしていて、その場へのつながりをもたらした。"
+      en: "Eustache was a fringe member of the Cahiers du cinéma circle of film critics and directors; his wife worked there as a secretary, which gave him access to that milieu."
+    source: https://www.criterion.com/current/posts/8183-the-dirty-stories-of-jean-eustache
   - heading: { ja: 自伝的な『ママと娼婦』, en: The autobiographical The Mother and the Whore }
     body:
       ja: "『ママと娼婦』（1973）で、ジャン＝ピエール・レオーが演じるアレクサンドルは、パリの怠け者で、ベルナデット・ラフォンが演じるマリーと暮らしながら、フランソワーズ・ルブランが演じるヴェロニカを、カフェで追う。クライテリオンは、この映画を「手のこんだ自伝的」と呼び、ユスターシュが、何年も前に、ルブランと恋愛関係にあったこと、マリーのモデルとなった女性が、最初の上映の直後に亡くなったことを書く。ルブランは、この映画が、その時期のユスターシュにとって、「絶対の必要」だったと話す。"
@@ -24,11 +29,6 @@ story:
       ja: "『ヌメロ・ゼロ』は、ユスターシュの、オデットへのインタビューで、カチンコが区切りを打つ。オデットは、ユスターシュが、13歳ごろに、学校へ行かなくなったとき、ナルボンヌの母のもとへ送り返したと明かす。ユスターシュが撮ったドキュメンタリーには、豚の解体など、田舎の儀式も出る。"
       en: "Numéro zéro is a documentary-style interview with Odette, punctuated by Eustache’s clapboard, in which she reveals that when Eustache, a good student, stopped going to class around the age of 13 she sent him back to his mother in Narbonne; his documentaries also film rural rituals such as the disembowelment of a pig."
     source: https://www.filmcomment.com/article/blue-collar-dandy-jean-eustache-luc-moullet/
-  - heading: { ja: 『カイエ』の周縁, en: On the fringe of Cahiers }
-    body:
-      ja: "ユスターシュは、『カイエ・デュ・シネマ』の、批評家と監督の輪の、周縁の一員だった。妻が、『カイエ』の秘書をしていて、その場へのつながりをもたらした。"
-      en: "Eustache was a fringe member of the Cahiers du cinéma circle of film critics and directors; his wife worked there as a secretary, which gave him access to that milieu."
-    source: https://www.criterion.com/current/posts/8183-the-dirty-stories-of-jean-eustache
 films:
   - { year: 1971, title: { ja: "Numéro zéro", en: "Numéro zéro" }, representative: true, line: null }
   - { year: 1973, title: { ja: "ママと娼婦", en: "The Mother and the Whore" }, representative: true, line: null }

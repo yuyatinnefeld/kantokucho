@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [daiei]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 人形アニメの短編から, en: From a puppet short }
+    body:
+      ja: "市川は、学校を出たあと、京都のJ.O.スタジオの、アニメ部門で働いた。スタジオで、徐々に上がり、最初の映画は、人形を使った20分の短編『娘道成寺』（1946）だった。"
+      en: "After formal schooling Ichikawa moved to Kyoto to work in the animation department of J.O. Studios and, working his way up, made his first film, a 20-minute short called A Girl at Dojo Temple (1946), using a cast of puppets."
+    source: https://tcm.com/tcmdb/person/91706%7C94488/Kon-Ichikawa
   - heading: { ja: 『ビルマの竪琴』と西側, en: The Burmese Harp and the West }
     body:
       ja: "『ビルマの竪琴』（1956）が、1956年のヴェネツィア国際映画祭でサン・ジョルジョ賞を受け、西側に初めて紹介された。『野火』（1959）とあわせて、戦争を問う作品とされる。脚本は和田夏十がつとめた。"
@@ -26,21 +31,16 @@ story:
       ja: "横溝正史の小説をもとにした、金田一耕助の探偵シリーズの最初が、1976年の『犬神家の一族』で、公開されると話題になった。これが商業的に成功したおかげで、市川崑は1980年代も撮り続けられた、とセンシズ・オブ・シネマは書く。"
       en: "The first of the Kosuke Kindaichi detective films, adapted from Seishi Yokomizo’s novels, was The Inugami Family (1976), which caused a stir on release. Senses of Cinema calls it the commercial success that enabled Ichikawa to go on working through the 1980s."
     source: https://www.sensesofcinema.com/2004/great-directors/ichikawa/
-  - heading: { ja: 人形アニメの短編から, en: From a puppet short }
-    body:
-      ja: "市川は、学校を出たあと、京都のJ.O.スタジオの、アニメ部門で働いた。スタジオで、徐々に上がり、最初の映画は、人形を使った20分の短編『娘道成寺』（1946）だった。"
-      en: "After formal schooling Ichikawa moved to Kyoto to work in the animation department of J.O. Studios and, working his way up, made his first film, a 20-minute short called A Girl at Dojo Temple (1946), using a cast of puppets."
-    source: https://tcm.com/tcmdb/person/91706%7C94488/Kon-Ichikawa
-  - heading: { ja: 和田夏十と『野火』, en: Natto Wada and Fires on the Plain }
-    body:
-      ja: "1950年代なかばから60年代後半の、最も重要な時期は、脚本家の妻、和田夏十との共作で特徴づけられる。2人の結婚は、1948年から、1983年の彼女の死まで続いた。和田は、1965年に、ほぼ書くのをやめた。『野火』は、大岡昇平の小説が原作で、脚本は和田夏十。肺結核なのに入院を拒まれた田村一等兵が、フィリピンの風景をさまよう。公開年は、ほとんどの資料が1959年だが、TCMは1962年と書く。"
-      en: "His most significant period, from the mid-1950s to the late 1960s, was characterized by collaborations with his screenwriter wife Natto Wada; they were married from 1948 until her death in 1983, and she essentially retired from writing in 1965. Fires on the Plain adapts Shohei Ooka’s novel with the screen story by Wada, and its hero, Private Tamura, is denied hospital treatment for tuberculosis and wanders a Philippine landscape; most sources list 1959, while TCM lists 1962."
-    source: https://tcm.com/tcmdb/person/91706%7C94488/Kon-Ichikawa
   - heading: { ja: 『東京オリンピック』の撮影, en: Filming Tokyo Olympiad }
     body:
       ja: "1964年の東京大会の記録映画は、はじめ、黒澤明が任されたが、予算を割り当ての2倍以上に求め、開会式の演出権も求めて断られ、降りた。市川が引き継いだ。数十台、150台を超えるとする資料もあるカメラと、最新の望遠レンズ、美しいスローモーションで、ワイドスクリーンの画面に収めた。70時間のフィルムが、3時間足らずに編集された。"
       en: "Akira Kurosawa had originally been appointed to make the film of the 1964 Tokyo Games but withdrew when he was denied more than twice the allocated budget and the right to organize the Opening Ceremony, and Ichikawa took over. He used scores of cameras (another source says more than 150), cutting-edge telephoto lenses and exquisite slow motion in widescreen, and the film was edited from seventy hours of footage down to under three hours."
     source: https://www.criterion.com/films/709-tokyo-olympiad
+  - heading: { ja: 和田夏十と『野火』, en: Natto Wada and Fires on the Plain }
+    body:
+      ja: "1950年代なかばから60年代後半の、最も重要な時期は、脚本家の妻、和田夏十との共作で特徴づけられる。2人の結婚は、1948年から、1983年の彼女の死まで続いた。和田は、1965年に、ほぼ書くのをやめた。『野火』は、大岡昇平の小説が原作で、脚本は和田夏十。肺結核なのに入院を拒まれた田村一等兵が、フィリピンの風景をさまよう。公開年は、ほとんどの資料が1959年だが、TCMは1962年と書く。"
+      en: "His most significant period, from the mid-1950s to the late 1960s, was characterized by collaborations with his screenwriter wife Natto Wada; they were married from 1948 until her death in 1983, and she essentially retired from writing in 1965. Fires on the Plain adapts Shohei Ooka’s novel with the screen story by Wada, and its hero, Private Tamura, is denied hospital treatment for tuberculosis and wanders a Philippine landscape; most sources list 1959, while TCM lists 1962."
+    source: https://tcm.com/tcmdb/person/91706%7C94488/Kon-Ichikawa
 films:
   - { year: 1956, title: { ja: "ビルマの竪琴", en: "The Burmese Harp" }, representative: true, line: null }
   - { year: 1959, title: { ja: "野火", en: "Fires on the Plain" }, representative: true, line: null }

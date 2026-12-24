@@ -15,11 +15,6 @@ themes: [body, identity, death]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 劇団と仲間のアパート, en: A theatre troupe and a friends apartment }
-    body:
-      ja: "『鉄男』は、独立の製作で、塚本の劇団「海獣シアター」が作った。撮影の拠点は、撮影と出演を兼ねた藤原京のアパートで、それが、スタッフを疲れさせた。塚本は、「少しずつ、衣装を足していって、これだというところまで作った」と話している。藤原は、鉄男の象徴的な、ドリルも作った。年は、ほとんどの資料が1989年だが、BFIは1988年とする。"
-      en: "Tetsuo was an independently produced effort by Tsukamoto’s underground theatre troupe Kaijyu Theater, with cinematographer and actor Kei Fujiwara’s apartment as its production base and a primary set, which wore down the crew. Tsukamoto said they built up the costume gradually, adding bits and pieces until they felt it looked right, and Fujiwara engineered Tetsuo’s iconic drill; most sources give 1989, while the BFI lists 1988."
-    source: https://www.sensesofcinema.com/2024/film-genre-now-rmit-university-student-dossier/the-industrial-nightmare-of-tetsuo-the-iron-man/
   - heading: { ja: 自分で演じる, en: Acting in his own films }
     body:
       ja: "塚本は、『鉄男』で、金属フェチを演じる。好きな監督の映画に出演して、自分で資金を出す映画作りを支えている。『野火』では、主演の田村一等兵を演じる。2014年の『野火』は、市川崑の1959年版の、リメイクで、市川は白黒で、人物にカメラを絞ったが、塚本版は、血と泥を、自分に塗って、監督と素材の距離を消す、と批評は書く。"
@@ -30,6 +25,11 @@ story:
       ja: "BFIの記録では、塚本は、多くの作品で、監督、製作、脚本、撮影、編集、美術を、1人で兼ねている。"
       en: "The BFI credits list Tsukamoto as director, producer, writer, cinematographer, editor and art director on many of his films."
     source: https://www2.bfi.org.uk/films-tv-people/4ce2ba9b75095
+  - heading: { ja: 劇団と仲間のアパート, en: A theatre troupe and a friends apartment }
+    body:
+      ja: "『鉄男』は、独立の製作で、塚本の劇団「海獣シアター」が作った。撮影の拠点は、撮影と出演を兼ねた藤原京のアパートで、それが、スタッフを疲れさせた。塚本は、「少しずつ、衣装を足していって、これだというところまで作った」と話している。藤原は、鉄男の象徴的な、ドリルも作った。年は、ほとんどの資料が1989年だが、BFIは1988年とする。"
+      en: "Tetsuo was an independently produced effort by Tsukamoto’s underground theatre troupe Kaijyu Theater, with cinematographer and actor Kei Fujiwara’s apartment as its production base and a primary set, which wore down the crew. Tsukamoto said they built up the costume gradually, adding bits and pieces until they felt it looked right, and Fujiwara engineered Tetsuo’s iconic drill; most sources give 1989, while the BFI lists 1988."
+    source: https://www.sensesofcinema.com/2024/film-genre-now-rmit-university-student-dossier/the-industrial-nightmare-of-tetsuo-the-iron-man/
   - heading: { ja: 都市と身体, en: The city and the body }
     body:
       ja: "塚本は、『東京フィスト』（1995）を、『鉄男』『バレット・バレエ』と同じ、高度技術の、コンクリートの密林という都市と、人間の関係を描く作品群に入れている。『バレット・バレエ』（1998）では、塚本が、暴走する、コマーシャルの監督を演じる。『ヴィタール』（2004）は、解剖を主題とし、自然環境が、人間の身体の内部で表されている、と本人は話している。"

@@ -17,6 +17,11 @@ partial: true   # 全作品ではない
 studios: [gaumont]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: シュルレアリストと『ジュデックス』, en: Surrealists and Judex }
+    body:
+      ja: "ブルトンとアラゴンは、「この世紀の大きな現実は、『ポーリンの危難』や『吸血ギャング団』のなかにある」と書き、ブニュエルは、『ファントマ』と『吸血ギャング団』を手本に挙げた、とFilm Commentは書く。『ジュデックス』の主人公は、正義の側に立ち、これは、以前の連続活劇が犯罪を美化するという苦情への、フイヤード（とゴーモン）の譲歩だった。12章で、5時間ある。"
+      en: "Breton and Aragon wrote that ‘It is in The Perils of Pauline, it is in Les Vampires that one must look for the great reality of this century’, and Buñuel named Fantômas and Les Vampires as his models, according to Film Comment. The hero of Judex is squarely on the side of justice, a concession by Feuillade (and Gaumont) to complaints that the earlier serials glorified criminality, and its 12 chapters run to five hours."
+    source: https://www.criterion.com/current/posts/7788-the-eyes-that-fascinate
   - heading: { ja: 街で撮る連続活劇, en: Serials shot in the streets }
     body:
       ja: "フイヤードは、1907年から、ゴーモンで、監督を雇い、脚本を買い、スターを選ぶ仕事をしながら、自分の映画も撮った。アメリカの連続活劇『ポーリンの危難』への対応として、連続活劇を作るよう命じられた。『ファントマ』は、ほとんど、ロケで撮った。ラ・ヴィレット通りや、ラ・シャペルからピガールへの高架の地下鉄など、本物の場所を使った。"
@@ -27,11 +32,6 @@ story:
       ja: "『吸血ギャング団』（1915〜16）は、フイヤードが、書きながら進めたので、『ファントマ』より優れた作品だ、とFilm Commentは書く。BFIは、何も前もって決めていなかったと書き、TCMは、のちの連続活劇は、その場で即興されることが多かったと書く。ただ、クライテリオンは、脚本が残っており、場面ごとの、1〜2文の説明つきの、場所の年代順のリストだと書く。パリ警察に一度は禁止されたが、ミュジドラの訴えで、解除された。"
       en: "Film Comment says Les Vampires (1915–16) is a greater work than Fantômas because Feuillade wrote it as he went along; the BFI states that nothing was pre-planned, and TCM says the later serial stories were often improvised on the spot, though Criterion reports that his script for Les Vampires has survived, much of it a chronological list of settings with one- or two-sentence descriptions of each scene. The serial was initially banned by the Paris police, and Musidora’s ‘jobs’ argument won the reversal."
     source: https://www.filmcomment.com/article/louis-feuillade-les-vampires-irma-vep-judex/
-  - heading: { ja: シュルレアリストと『ジュデックス』, en: Surrealists and Judex }
-    body:
-      ja: "ブルトンとアラゴンは、「この世紀の大きな現実は、『ポーリンの危難』や『吸血ギャング団』のなかにある」と書き、ブニュエルは、『ファントマ』と『吸血ギャング団』を手本に挙げた、とFilm Commentは書く。『ジュデックス』の主人公は、正義の側に立ち、これは、以前の連続活劇が犯罪を美化するという苦情への、フイヤード（とゴーモン）の譲歩だった。12章で、5時間ある。"
-      en: "Breton and Aragon wrote that ‘It is in The Perils of Pauline, it is in Les Vampires that one must look for the great reality of this century’, and Buñuel named Fantômas and Les Vampires as his models, according to Film Comment. The hero of Judex is squarely on the side of justice, a concession by Feuillade (and Gaumont) to complaints that the earlier serials glorified criminality, and its 12 chapters run to five hours."
-    source: https://www.criterion.com/current/posts/7788-the-eyes-that-fascinate
 films:
   - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, representative: true, line: null }
   - { year: 1913, title: { ja: "Juve vs. Fantômas", en: "Juve vs. Fantômas" }, line: null }

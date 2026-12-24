@@ -15,11 +15,6 @@ themes: [labor, class, power, corruption]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
-  - heading: { ja: 『マニラ、光る爪』, en: Manila in the Claws of Light }
-    body:
-      ja: "『マニラ、光る爪』（1975）は、ブロッカの代表作とされ、主流の映画を撮ってきた経歴から、より真剣な映画づくりへ移る転機になった。田舎から出てきた若者が、都会の貧困に磨りつぶされる姿を描く。カンヌ・クラシックスは、のちに、復元版を上映した。"
-      en: "Manila in the Claws of Light (1975), regarded as Brocka’s magnum opus, marked his shift toward more serious filmmaking after a career of mainstream work, portraying country youth who come to the city only to be ground down by urban poverty; Cannes Classics later screened a restoration."
-    source: https://www.criterion.com/films/29221-manila-in-the-claws-of-light
   - heading: { ja: 劇団PETAと戒厳令下の3週間, en: The PETA troupe and three weeks under martial law }
     body:
       ja: "ブロッカは、自分の劇団、PETAカリナンガン・アンサンブルの俳優を、よく映画に使った。舞台では、『欲望という名の電車』と『ゴドーを待ちながら』も演出した。『Insiang』（1976）は、マルコスの戒厳令による夜間外出禁止令のもと、わずか3週間で撮られた。"
@@ -30,6 +25,11 @@ story:
       ja: "フィリピンの検閲当局は、『Insiang』のカンヌへの輸出を止めようとし、ピエール・リシエンが、この映画を、フィリピン映画として初めてカンヌに招かれる作品に導いた。『Bayan Ko』（1984）は、マルコス政権に抑圧の標的にされたが、カンヌで、大きな賞の候補になった。"
       en: "The Philippine censors tried to stop Insiang’s export to the Cannes Film Festival, and it was the first Philippine film to be invited to Cannes, brought there by Pierre Rissient; Bayan Ko (1984) was targeted for suppression by the Marcos regime, yet was nominated for a major prize at the Cannes film festival."
     source: https://www.festival-cannes.com/en/2015/cannes-classics-lino-brocka-the-revolutionary-of-filipino-cinema/
+  - heading: { ja: 『マニラ、光る爪』, en: Manila in the Claws of Light }
+    body:
+      ja: "『マニラ、光る爪』（1975）は、ブロッカの代表作とされ、主流の映画を撮ってきた経歴から、より真剣な映画づくりへ移る転機になった。田舎から出てきた若者が、都会の貧困に磨りつぶされる姿を描く。カンヌ・クラシックスは、のちに、復元版を上映した。"
+      en: "Manila in the Claws of Light (1975), regarded as Brocka’s magnum opus, marked his shift toward more serious filmmaking after a career of mainstream work, portraying country youth who come to the city only to be ground down by urban poverty; Cannes Classics later screened a restoration."
+    source: https://www.criterion.com/films/29221-manila-in-the-claws-of-light
 films:
   - { year: 1974, title: { ja: "Weighed But Found Wanting", en: "Weighed But Found Wanting" }, line: null }
   - { year: 1975, title: { ja: "マニラ・光る爪", en: "Manila in the Claws of Light" }, representative: true, line: null }
