@@ -12,6 +12,28 @@ artistic_identities: [existentialism, social-critical, formalism]
 line_en: "Filming Russia through absent fathers and cold families"
 genres: [drama, thriller]
 themes: [family, guilt, corruption, morality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "8〜10歳のころ、1970年代初めのKiev-16Uという映画カメラを手に入れ、友達と5分の短編を撮ったが、現像すると白紙だった。16歳でノヴォシビルスクの演劇学校に入ったが、3年半で中退し、地元の劇場で働いた。"
+      en: "At eight to ten he got a Kiev-16U film camera from the early 1970s and shot a five-minute short with friends, but when it was developed the film was blank. At 16 he entered a theater school in Novosibirsk, left after three and a half years, and worked in a local theater."
+    source: https://afisha.london/en/2023/10/08/cinema-is-not-a-consolation-pill-film-director-and-screenwriter-andrey-zvyagintsev-about-creativity-international-success-and-life-after-a-coma/
+  - heading: { ja: アル・パチーノと『情事』, en: Al Pacino and L’Avventura }
+    body:
+      ja: "1982年ごろ、アル・パチーノ主演の『Bobby Deerfield』を見て衝撃を受け、俳優を志した。1986年にモスクワのGITISの俳優科に入り、1年目に友人の紹介でアントニオーニの『情事』を見て、映画に熱中した。"
+      en: "Around 1982 he was struck by Bobby Deerfield, starring Al Pacino, and decided to become an actor. In 1986 he entered the acting department of GITIS in Moscow, and in his first year, through a friend, he saw Antonioni’s L’Avventura and became absorbed in cinema."
+    source: https://afisha.london/en/2023/10/08/cinema-is-not-a-consolation-pill-film-director-and-screenwriter-andrey-zvyagintsev-about-creativity-international-success-and-life-after-a-coma/
+  - heading: { ja: 用務員の日々, en: Years as a caretaker }
+    body:
+      ja: "GITISを出たあとは演劇の道に進まず、1993年まで用務員として働いた（職員寮に住めた）。監督としてはCMから始め、2003年の『The Return』で評価された。"
+      en: "After GITIS he did not go into theater and worked as a caretaker until 1993, which let him live in staff housing. As a director he began with commercials and drew attention with The Return in 2003."
+    source: https://afisha.london/en/2023/10/08/cinema-is-not-a-consolation-pill-film-director-and-screenwriter-andrey-zvyagintsev-about-creativity-international-success-and-life-after-a-coma/
+  - heading: { ja: 1日に撮れる量, en: How much he can shoot in a day }
+    body:
+      ja: "テレビシリーズが1日に12〜15分を作る体制は「職業の堕落」だと批判し、自分は1日に1.5〜3分の完成映像が限界だと話す。「俳優を愛していないなら、旅は始められない」とも話している。"
+      en: "He criticizes the way TV series produce 12 to 15 minutes a day as a corruption of the profession, and says his own limit is 1.5 to 3 minutes of finished footage a day. He also says that if you do not love actors, you cannot begin the journey."
+    source: https://afisha.london/en/2023/10/08/cinema-is-not-a-consolation-pill-film-director-and-screenwriter-andrey-zvyagintsev-about-creativity-international-success-and-life-after-a-coma/
 films:
   - { year: 2003, title: { ja: "父、帰る", en: "The Return" }, representative: true, line: null }
   - { year: 2007, title: { ja: "The Banishment", en: "The Banishment" }, line: null }

@@ -13,6 +13,28 @@ line_en: "Peeling off reason to melt the line between human and AI"
 genres: [scifi, thriller, horror]
 themes: [identity, control, body, surveillance]
 studios: [a24, film4]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1970年生まれ。父は政治漫画家のニコラス・ガーランドで、デイリー・テレグラフ、プライベート・アイ、スペクテイターに描いていた。ロンドン北部ハムステッドの学校に通い、マンチェスター大学で美術史の学位を取った。代父は外国特派員で、子どものころは特派員を尊敬していたという。"
+      en: "Born in 1970. His father, Nicholas Garland, was a political cartoonist who drew for the Daily Telegraph, Private Eye and the Spectator. He went to school in Hampstead, north London, and took a degree in art history at Manchester University. His godfather was a foreign correspondent, and as a child he admired correspondents."
+    source: https://www.irishtimes.com/culture/film/2024/04/13/civil-war-director-alex-garland-journalists-are-seen-with-contempt-by-a-lot-of-people-now-i-really-object-to-that/
+  - heading: { ja: 漫画から小説へ, en: From comics to novels }
+    body:
+      ja: "最初は父の後を継いで漫画家を目指したが、「漫画家の仕事の口はあまりない」と思い、小説に転じた。17歳のときに学校の旅行でインドへ行き、その後も年に数回、東南アジアを訪れた。"
+      en: "He first aimed to follow his father as a cartoonist, but thought there were few jobs for cartoonists and turned to novels. At 17 he went to India on a school trip, and afterward he visited Southeast Asia several times a year."
+    source: https://spikemagazine.com/0599alexgarland/
+  - heading: { ja: 『The Beach』, en: The Beach }
+    body:
+      ja: "『The Beach』は23歳ごろに書き始め、1996年に刊行された。大きな宣伝なしで、1年以内にベストセラーになった。本人は「小説を書くなんて子どもの頃は思っていなかった。偶然出会ったもの」と話す。"
+      en: "He began The Beach around 23, and it was published in 1996. Without a big publicity push it became a bestseller within a year. He says he never imagined as a child that he would write novels; it was something he came across by chance."
+    source: https://spikemagazine.com/0599alexgarland/
+  - heading: { ja: 小説をやめて脚本へ, en: Leaving novels for screenplays }
+    body:
+      ja: "2作目『The Tesseract』、3作目『The Coma』を出したあと、前払い金を返して小説をやめ、ダニー・ボイルの『28 Days Later』（2002年）の脚本に移った。映画は多くの人のチームで作るものだとして、「A film by」というクレジットには違和感があると話す。"
+      en: "After his second and third novels, The Tesseract and The Coma, he returned his advances, gave up novels, and moved to writing Danny Boyle’s 28 Days Later (2002). He says film is made by a team of many people, and that the “A film by” credit feels odd to him."
+    source: https://www.irishtimes.com/culture/film/2024/04/13/civil-war-director-alex-garland-journalists-are-seen-with-contempt-by-a-lot-of-people-now-i-really-object-to-that/
 films:
   - { year: 2014, title: { ja: "エクス・マキナ", en: "Ex Machina" }, representative: true, line: null }
   - { year: 2018, title: { ja: "アナイアレイション -全滅領域-", en: "Annihilation" }, representative: true, line: null }

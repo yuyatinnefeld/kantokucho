@@ -14,6 +14,33 @@ genres: [scifi, comedy, drama]
 themes: [identity, time, relationship]
 partial: true   # 全作品ではない
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 3Dアニメの授業で, en: In a 3D animation class }
+    body:
+      ja: "ダニエル・クワンとダニエル・シャイナートは、2人ともエマーソン大学の卒業生で、同大学の3DCGアニメーションの授業（教授はジョン・クレイグ・フリーマン）で出会った。"
+      en: "Daniel Kwan and Daniel Scheinert both graduated from Emerson College and met in a 3D computer animation class there, taught by John Craig Freeman."
+    source: https://www.boston.com/culture/entertainment/2016/07/06/two-emerson-grads-made-weirdest-movie-2016/
+  - heading: { ja: サマーキャンプの助手, en: Summer camp counselors }
+    body:
+      ja: "2009年、ハーバード大学で開かれたニューヨーク・フィルム・アカデミーのサマーキャンプの助手を務めたことが、いっしょに仕事を始めるきっかけになった。シャイナートは「子どもたちと変な映画を作るのが好きすぎて、同じ感性の持ち主だと気づいた」と話す。"
+      en: "In 2009 they worked as counselors at a New York Film Academy summer camp held at Harvard, which is how they began working together. Scheinert says they loved making strange films with the kids so much that they realized they shared a sensibility."
+    source: https://www.boston.com/culture/entertainment/2016/07/06/two-emerson-grads-made-weirdest-movie-2016/
+  - heading: { ja: 最初の短編, en: Their first short }
+    body:
+      ja: "最初の短編『Swingers』（2009年）は、シャイナートがCanon 5D Mark IIを手に入れたので、クワンはAfter Effects、シャイナートは実写の撮り方を、教え合った。撮影は1時間で終わり、1週間後にVimeoに載せるとスタッフ・ピックに選ばれた。"
+      en: "For their first short, Swingers (2009), Scheinert had just gotten a Canon 5D Mark II, so Kwan taught him After Effects and Scheinert taught Kwan live-action shooting. The shoot took an hour, and a week later it was posted on Vimeo and chosen as a Staff Pick."
+    source: https://www.bostonglobe.com/2022/03/30/arts/long-way-emerson/
+  - heading: { ja: 惨めだった大学, en: A miserable first degree }
+    body:
+      ja: "クワンはコネチカット大学でビジネスを専攻したが、「とても惨めだった」。母親に「何かに本気になった時にだけ上達する。映画学校に行きなさい」と言われたという。"
+      en: "Kwan studied business at the University of Connecticut and found it miserable. His mother told him he only gets good when he is serious about something, and that he should go to film school."
+    source: https://www.bostonglobe.com/2022/03/30/arts/long-way-emerson/
+  - heading: { ja: 最初の稿, en: The first draft }
+    body:
+      ja: "『Everything Everywhere All at Once』の初期の主人公は、エヴリンの夫のウェイモンドだった。最初の稿では、ジャッキー・チェンとミシェル・ヨーを考えた。チェンは高額で、中国映画が中心だったため断念し、ヨーに決めた。シャイナートは、人に次々と物事が起き、本人が選択も意見も持たない脚本はダメだと考え、母親の話を取り入れて、エヴリンの視点に変えた。"
+      en: "In an early version of Everything Everywhere All at Once the protagonist was Evelyn’s husband, Waymond. The first draft imagined Jackie Chan and Michelle Yeoh; Chan was expensive and mostly worked in Chinese films, so they gave him up and settled on Yeoh. Scheinert felt a script where things happen to a person who has no choices or opinions is no good, so they drew on a story about his mother and changed it to Evelyn’s point of view."
+    source: https://www.bostonglobe.com/2022/03/30/arts/long-way-emerson/
 films:
   - { year: 2016, title: { ja: "スイス・アーミー・マン", en: "Swiss Army Man" }, representative: true, line: null }
   - { year: 2022, title: { ja: "エブリシング・エブリウェア・オール・アット・ワンス", en: "Everything Everywhere All at Once" }, representative: true, line: null }

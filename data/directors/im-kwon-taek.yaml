@@ -13,6 +13,18 @@ line_en: "Over a hundred films of Korea's traditions and pain"
 genres: [drama]
 themes: [tradition, colonialism, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1936年5月2日、全羅南道長城郡に生まれた。南部の都市、光州で育ち、光州で高校を卒業した。朝鮮戦争のあいだ、家族は戦闘で大きな苦難と損失を被り、仕事を求めて釜山へ移った。"
+      en: "Born on May 2, 1936 in Jangseong, South Jeolla. He grew up in the southern city of Gwangju and finished high school there. During the Korean War his family suffered great hardship and loss in the fighting, and he moved to Busan to look for work."
+    source: https://www.seoulselection.com/usa/product.php?id_product=60
+  - heading: { ja: 助監督から監督へ, en: From assistant to director }
+    body:
+      ja: "1955年にソウルへ移り、映画監督のチョン・チャンファに出会った。チョンの『The Story of Janghwa & Hongryun』（1956年）で、制作助手として働いた。5年後、チョンの推薦で監督になり、第1作『Dumanganga Jal Ikkora』を1962年に完成させた。2007年には100本目の映画を撮っている。"
+      en: "In 1955 he moved to Seoul and met the director Chung Chang-hwa. He worked as a production assistant on Chung’s The Story of Janghwa & Hongryun (1956). Five years later, on Chung’s recommendation, he became a director and finished his first film, Dumanganga Jal Ikkora, in 1962. In 2007 he made his hundredth film."
+    source: https://www.seoulselection.com/usa/product.php?id_product=60
 films:
   - { year: 1981, title: { ja: "Mandala", en: "Mandala" }, line: null }
   - { year: 1986, title: { ja: "The Surrogate Woman", en: "The Surrogate Woman" }, line: null }

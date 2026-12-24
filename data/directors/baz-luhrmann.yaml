@@ -13,6 +13,18 @@ line_en: "Piling on songs, colour and romance like a stage show"
 genres: [romance, drama]
 themes: [love, dream, cinema, desire]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "ニューサウスウェールズ州北部の小さな田舎町ヘロンズ・クリーク（ポート・マッコーリーの南）で育った。両親はガソリンスタンド、農場、小さな店を営んだ。父は農家の出で、のちに海軍の潜水士になり、子どもたちにブッシュの技術を教えた。十代でボールルームダンスを始め、NIDAで演技を学び、同級生と『Strictly Ballroom』の舞台版を考えた。"
+      en: "He grew up in Herons Creek, a small rural town in northern New South Wales, south of Port Macquarie. His parents ran a petrol station, a farm and a small shop. His father came from a farming family and later became a navy clearance diver, and taught the children bush skills. In his teens he took up ballroom dancing, studied acting at NIDA, and developed a stage version of Strictly Ballroom with classmates."
+    source: https://www.timetoroam.com.au/celebrity-camper-baz-luhrmann/
+  - heading: { ja: キンバリーの夜, en: A night in the Kimberley }
+    body:
+      ja: "『Australia』は北部のキンバリーで撮影した。夜中、現場に置いた車で寝ていると、スタントチームがワイヤーフェンスを張っていた。大型のワニへの備えだったと、あとで聞いたという。"
+      en: "Australia was shot in the Kimberley in the north. Sleeping in a car at the location at night, he found the stunt team putting up wire fencing; he later learned it was against large crocodiles."
+    source: https://www.timetoroam.com.au/celebrity-camper-baz-luhrmann/
 films:
   - { year: 1992, title: { ja: "ダンシング・ヒーロー", en: "Strictly Ballroom" }, representative: true, line: null }
   - { year: 1996, title: { ja: "ロミオ＋ジュリエット", en: "Romeo + Juliet" }, line: null }

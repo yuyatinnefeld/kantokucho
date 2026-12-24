@@ -13,6 +13,28 @@ line_en: "Love and anger between Hamburg and Turkey"
 genres: [drama, crime]
 themes: [migration, identity, love, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "ハンブルクで生まれ育った、トルコ系移民の息子。12歳のころ初めてクラブに通い始めた。同じ12歳で『トップガン』を観て兵士になりたい少年になり、14、15歳で『プラトーン』や『ミシシッピー・バーニング』を観た。16歳で『ミシシッピー・バーニング』を観たあと、アムネスティ・インターナショナルに入った。"
+      en: "He was born and raised in Hamburg, the son of Turkish immigrants. At around 12 he began going to clubs. At 12 he also saw Top Gun and became a boy who wanted to be a soldier; at 14 or 15 he saw Platoon and Mississippi Burning. After seeing Mississippi Burning at 16, he joined Amnesty International."
+    source: https://www.avclub.com/director-fatih-akin-1798221345
+  - heading: { ja: 父の言葉, en: His father’s words }
+    body:
+      ja: "父には「まともなことをしろ！」と言われた。20歳のときに最初の長編を売ることができ、「映画で金を稼げるようになった途端、その話題は終わった」と話す。"
+      en: "His father told him to do something sensible. He sold his first feature at 20, and says that as soon as he could make money from film, the subject was closed."
+    source: https://www.der-kultur-blog.de/fatih-akin-interview/
+  - heading: { ja: 冒険映画とウェスタン, en: Adventure films and Westerns }
+    body:
+      ja: "「冒険映画とウェスタンが大好きだ。それが自分を育てた」と話す。ニュー・ハリウッドの作品が自分の映像言語を作った。『The Cut』（2014年）はシネマスコープで撮り、イエスの描き方はパゾリーニの『奇跡の丘』を参考にした。「映画のエピソードは、鶴から井戸まで、すべて実際に起きたことだ」と話す。"
+      en: "He says he loves adventure films and Westerns, and that they raised him. New Hollywood films shaped his visual language. He shot The Cut (2014) in CinemaScope and took Pasolini’s The Gospel According to St. Matthew as a reference for how to portray Jesus. He says every anecdote in the film, from the crane to the well, really happened."
+    source: https://www.der-kultur-blog.de/fatih-akin-interview/
+  - heading: { ja: 『ソウル・キッチン』は日記, en: Soul Kitchen as a diary }
+    body:
+      ja: "「すべての映画が非常に個人的だ。脚本も書き、製作もし、監督もする」と話す。『Soul Kitchen』（2009年）はハンブルクのレストランが舞台で、「日記のようなもの」だという。ドイツで約130万人が観た。宣伝では、オバマの選挙のインターネット戦略を真似て、ツイッターやブログ、フェイスブックを使った。"
+      en: "He says all his films are very personal: he writes, produces and directs. Soul Kitchen (2009), set in a Hamburg restaurant, he calls a kind of diary. Almost 1.3 million people saw it in Germany. For publicity he copied Obama’s internet campaign strategy, using Twitter, blogs and Facebook."
+    source: https://www.avclub.com/director-fatih-akin-1798221345
 films:
   - { year: 1998, title: { ja: "Short Sharp Shock", en: "Short Sharp Shock" }, line: null }
   - { year: 2000, title: { ja: "太陽に恋して", en: "In July" }, line: null }

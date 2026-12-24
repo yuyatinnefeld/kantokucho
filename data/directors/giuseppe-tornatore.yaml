@@ -14,6 +14,33 @@ genres: [drama]
 themes: [memory, love, cinema, nature]
 partial: true   # 全作品ではない
 composers: [ennio-morricone]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 毎日1本の映画館, en: One film a day }
+    body:
+      ja: "7歳から26歳まで、ほぼ毎日、映画館で1本は観ていた。若い人には「なんでも観ろ」と言うと話す。"
+      en: "From seven to 26 he saw about one film almost every day in a cinema. He says he tells young people to see everything."
+    source: https://www.huffpost.com/entry/giuseppe-tornatore-rememb_b_6136350
+  - heading: { ja: 映画館を片づけた1977年, en: Clearing a cinema in 1977 }
+    body:
+      ja: "『Cinema Paradiso』の着想は、1977年の秋にさかのぼる。故郷の村で、1930年代の初めに建てられた古い映画館の撤去作業を、3、4日手伝った。その後10年ほどメモを取り、古い映写技師たちに話を聞いて脚本を書いた。"
+      en: "The idea for Cinema Paradiso goes back to autumn 1977, when he helped for three or four days to clear out an old cinema built in the early 1930s in his home village. He then took notes for about ten years and wrote the script after talking with old projectionists."
+    source: https://www.huffpost.com/entry/giuseppe-tornatore-rememb_b_6136350
+  - heading: { ja: 『Cinema Paradiso』の公開, en: Releasing Cinema Paradiso }
+    body:
+      ja: "当初は5作目か6作目に撮るつもりだったが、1作目のあとのプロデューサーに打ち明け、2作目になった。撮影は1988年の初め、31歳のとき。公開時は約30分を削るよう求められ、削った2時間4分の版は興行に失敗して、興行収入は10万ドルに届かなかった。"
+      en: "He had meant to make it his fifth or sixth film, but told the producer after his first, and it became his second. Shooting began in early 1988, when he was 31. On release he was asked to cut about thirty minutes, and the two-hour-four-minute version failed at the box office, earning under $100,000."
+    source: https://www.huffpost.com/entry/giuseppe-tornatore-rememb_b_6136350
+  - heading: { ja: フィリップ・ノワレの出演, en: Getting Philippe Noiret }
+    body:
+      ja: "フィリップ・ノワレは、ほかに4本の契約があり、一度は断ったが、台本を読んで出演を決めた。"
+      en: "Philippe Noiret had four other contracts and turned the part down at first, but read the script and decided to do it."
+    source: https://www.huffpost.com/entry/giuseppe-tornatore-rememb_b_6136350
+  - heading: { ja: モリコーネと13本, en: Thirteen films with Morricone }
+    body:
+      ja: "『Cinema Paradiso』（1988年）から2020年のモリコーネの死まで、13本の映画で音楽を頼んだ。プロデューサーのフランコ・クリスタルディが依頼し、モリコーネは一度断ったが、台本を読んで引き受けた。モリコーネはテーマを毎回3、4案出し、トルナトーレが1つを選び、ほかは捨てたという。『The Legend of 1900』（1998年）では、脚本を書いているあいだ、毎日話し合った。"
+      en: "From Cinema Paradiso (1988) until Morricone’s death in 2020, Morricone scored thirteen of his films. The producer Franco Cristaldi approached him; Morricone turned it down at first but read the script and accepted. Morricone would offer three or four themes each time, Tornatore chose one and the rest were discarded. For The Legend of 1900 (1998) they talked every day while he was writing the script."
+    source: https://filmint.nu/giuseppe-tornatore-on-ennio-and-working-with-morricone-ali-moosavi/
 films:
   - { year: 1988, title: { ja: "ニュー・シネマ・パラダイス", en: "Cinema Paradiso" }, representative: true, line: null }
   - { year: 1990, title: { ja: "みんな元気", en: "Everybody's Fine" }, line: null }

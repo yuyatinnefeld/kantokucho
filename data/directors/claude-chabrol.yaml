@@ -13,6 +13,28 @@ line_en: "Laughing coldly at the murderous intent inside bourgeois homes"
 genres: [thriller, crime, mystery]
 themes: [guilt, class, desire, morality, marriage]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1930年6月24日、パリに生まれた。父は薬剤師で、父の勧めでソルボンヌに進んだ。医学と法律を学び、最終的に学校をやめた（別の出典では「文学と法律」とされ、学歴の記述は割れている）。"
+      en: "Born in Paris on June 24, 1930. His father was a pharmacist, and at his father’s urging he went to the Sorbonne. He studied medicine and law and in the end left school altogether (other sources say literature and law, so accounts of his studies differ)."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/claude-chabrol
+  - heading: { ja: 納屋の映画館, en: The cinema in the barn }
+    body:
+      ja: "ドイツ占領期、一家はパリから中部クルーズ県のサルダン村へ移った。叔父が映画館チェーンを持っていて映画に惹かれ、友人と納屋に自作の映画館を作り、占領下の制限のなかで手に入る作品を上映した。"
+      en: "During the German occupation his family moved from Paris to the village of Sardent in Creuse. An uncle owned a chain of cinemas, which drew him to film, and with friends he built a cinema in a barn and showed whatever films could be had under the occupation’s restrictions."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/claude-chabrol
+  - heading: { ja: ロメールと『ヒッチコック』, en: Rohmer and Hitchcock }
+    body:
+      ja: "戦後のシネクラブでトリュフォー、ゴダール、ロメールと知り合い、『カイエ・デュ・シネマ』で映画評を書くようになった（1953〜57年）。ロメールとの共著『ヒッチコック』は1957年にパリで出た。"
+      en: "At postwar ciné-clubs he met Truffaut, Godard and Rohmer, and began writing film criticism for Cahiers du Cinéma (1953–57). His book Hitchcock, co-written with Rohmer, was published in Paris in 1957."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/claude-chabrol
+  - heading: { ja: 妻の遺産で撮った処女作, en: A first film paid for by an inheritance }
+    body:
+      ja: "『Le Beau Serge』（1958年）は生まれ故郷のサルダンで撮り、資金は資産家だった妻の遺産でまかなった。この作品に贈られたジャン・ヴィゴ賞の賞金で、次作『Les Cousins』（1959年）を撮った。"
+      en: "He shot Le Beau Serge (1958) in Sardent, and financed it with an inheritance from his wealthy wife. He used the prize money from the Jean Vigo Prize awarded to that film to make his next film, Les Cousins (1959)."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/claude-chabrol
 films:
   - { year: 1958, title: { ja: "美しきセルジュ", en: "Le Beau Serge" }, representative: true, line: null }
   - { year: 1959, title: { ja: "いとこ同志", en: "Les Cousins" }, line: null }

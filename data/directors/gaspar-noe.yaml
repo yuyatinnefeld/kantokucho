@@ -12,6 +12,28 @@ artistic_identities: [expressionism, existentialism, formalism]
 line_en: "Keeping the camera rolling to sink the audience into vertigo"
 genres: [drama, horror]
 themes: [body, desire, death, time, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "ブエノスアイレスに生まれた。父は画家で作家のルイス・フェリペ・ノエで、幼いころ、父のグッゲンハイム・フェローシップでニューヨークへ行き、のちアルゼンチンに戻って10代の初めまで暮らした。左翼的な家族の政治的立場のため、1976年のクーデターのころに国外へ出た。パリでは、映画館に通い、漫画を読む少年だった。「アルゼンチンは私の子ども時代」と話す。"
+      en: "He was born in Buenos Aires. His father was the painter and writer Luis Felipe Noé; as a small child he went to New York on his father’s Guggenheim fellowship, then returned to Argentina and lived there until his early teens. Because of the family’s left-wing politics they left the country around the time of the 1976 coup. In Paris he was a boy who went to cinemas and read comics. He says Argentina is his childhood."
+    source: https://remezcla.com/features/film/gasper-noe-climax-interview/
+  - heading: { ja: 7歳で見た『2001年』, en: 2001 at seven }
+    body:
+      ja: "ブエノスアイレスで7歳ごろに『2001年宇宙の旅』を観た。Sight & Soundには、それは「最初の幻覚体験で、大きな芸術的転機だった」と語っている。外国映画を観て育った。"
+      en: "At around seven, in Buenos Aires, he saw 2001: A Space Odyssey. He told Sight & Sound that it was his first hallucinogenic experience and his great artistic turning point. He grew up on foreign films."
+    source: https://faroutmagazine.co.uk/decoding-spectacle-of-gaspar-noe/
+  - heading: { ja: よそ者の視点, en: An outsider’s view }
+    body:
+      ja: "政治的な理由で、親は自宅教育を選んだ。当時は誘拐や拷問が多かったため、政府を信用していないという。「よそ者は、より明晰な視点を持つ」と話す。パリでは国立高等ルイ・リュミエール学校に進み、短編『Carne』（1991年）を撮った。"
+      en: "For political reasons his parents homeschooled him; he says kidnappings and torture were common then, and that his family did not trust the government. He says an outsider has a clearer vision. In Paris he went to the École Nationale Supérieure Louis Lumière and made the short Carne (1991)."
+    source: https://www.hotpress.com/culture/take-noe-for-an-answer-7220025
+  - heading: { ja: 台本のない『Climax』, en: Climax, without a script }
+    body:
+      ja: "『Climax』には台本がなく、踊りのグループのパーティーがひどく崩れていく、という動きのコンセプトだけがあった。出資者について、「映画が好きだから出資している」と話したという。"
+      en: "Climax had no script, only the concept of a dance group’s party falling horribly apart. He reportedly said that his financiers back him because they love cinema."
+    source: https://remezcla.com/features/film/gasper-noe-climax-interview/
 films:
   - { year: 1998, title: { ja: "カノン", en: "I Stand Alone" }, line: null }
   - { year: 2002, title: { ja: "アレックス", en: "Irréversible" }, representative: true, line: null }

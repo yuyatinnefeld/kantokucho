@@ -12,6 +12,23 @@ artistic_identities: [poetic, surrealism, formalism]
 line_en: "Wandering his hometown Kaili in dreamlike long takes"
 genres: [drama, fantasy]
 themes: [memory, dream, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画学校に行かず, en: Without film school }
+    body:
+      ja: "映画学校には行かず、中国のコミュニティカレッジのような授業を受けた。図書館と資料館で映画を観て、映画人の講演やワークショップに参加し、オンラインの掲示板で仲間と議論し、海賊版DVDを観ては議論した。「ノートは取らない。よく見て、繰り返し見て、身体に入れる」と話す。"
+      en: "He did not go to film school but took community-college-style classes in China. He watched films in a library and an archive, attended talks and workshops by filmmakers, argued with peers on online forums, and watched and debated pirated DVDs. He says he does not take notes; he watches closely, watches again and again, and takes it into his body."
+    source: https://nofilmschool.com/2018/10/long-days-journey-night
+  - heading: { ja: 友人たちの出資, en: Money from friends and teachers }
+    body:
+      ja: "『Kaili Blues』の資金は、友人、大学の教授、先生からの出資で集めた。"
+      en: "The money for Kaili Blues was raised from investments by friends, professors and teachers."
+    source: https://nofilmschool.com/2018/10/long-days-journey-night
+  - heading: { ja: 1時間半のワンカット, en: The hour-and-a-half take }
+    body:
+      ja: "『Long Day’s Journey into Night』には、約1時間半のワンカット（3Dメガネで観る場面）がある。本人は「私はうまくやれなかった。だから予算オーバーになり、予定より長く撮影した」と話す。「基礎がしっかりしていれば、他人の助言はいらない」とも語っている。"
+      en: "Long Day’s Journey into Night contains a take of about an hour and a half, which is watched with 3D glasses. He says he did not do it well, so it went over budget and the shoot ran longer than planned. He also says that with solid fundamentals you do not need other people’s advice."
+    source: https://nofilmschool.com/2018/10/long-days-journey-night
 films:
   - { year: 2015, title: { ja: "凱里ブルース", en: "Kaili Blues" }, representative: true, line: null }
   - { year: 2018, title: { ja: "ロングデイズ・ジャーニー この夜の涯てへ", en: "Long Day's Journey into Night" }, representative: true, line: null }

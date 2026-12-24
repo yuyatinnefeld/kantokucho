@@ -12,6 +12,33 @@ artistic_identities: [realism, minimalism, social-critical]
 line_en: "People chased by the system, in one night's long takes"
 genres: [drama, social]
 themes: [power, morality, corruption, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "北東部のヤシに生まれた。「40万人の大学都市」で、父は医師、母は教師、本人は「気楽なインテリ家庭」と話す。4歳上の姉が先にジャーナリストとして新聞社で働き、同じ新聞社に紹介して、映画をやるよう勧めた。ヤシの大学で語学を学び、英語教師とジャーナリストを務めたあと、ブカレストで映画を4年学んだ。"
+      en: "He was born in Iași in the northeast, a university city of 400,000. His father was a doctor and his mother a teacher, in what he calls a family of easy-going intellectuals. His sister, four years older, was already a journalist at a newspaper, introduced him there and encouraged him to do film. He studied languages at university in Iași, worked as an English teacher and journalist, then studied film in Bucharest for four years."
+    source: https://bombmagazine.org/articles/2013/01/01/cristian-mungiu/
+  - heading: { ja: 助監督が「もう一つの学校」, en: "Assistant directing as “another school”" }
+    body:
+      ja: "映画学校の学費を自分で払う必要があり、在学中、ルーマニアで撮影されていた米仏映画の助監督として働いた。本人は、それが「もう一つの学校」だったと話す。法律が変わった直後に卒業したため、脚本コンペに応募して、3つ続けて勝った。"
+      en: "He had to pay his own film school fees, so while studying he worked as an assistant director on American and French films shot in Romania. He calls it another school. He graduated just after the law changed, entered screenplay competitions and won three in a row."
+    source: https://artsmania.ca/2016/11/13/interview-with-cristian-mungiu/
+  - heading: { ja: 資金が尽きた処女作, en: A first film that ran out of money }
+    body:
+      ja: "処女作『Occident』（2002年）は、資金が「少なすぎた」。撮影の途中で資金が尽き、持っている物をすべて持ち帰って撮影を終えた。後期制作の資金も見つからず、カンヌ監督週間の選定担当者から電話があったあと、映画基金から資金を得て完成させた。"
+      en: "His first film, Occident (2002), had too little money. It ran out partway through the shoot, and he took everything he had and finished shooting. He could not find money for post-production either, and finished the film with funds from a film fund after a call from a Directors’ Fortnight selector at Cannes."
+    source: https://artsmania.ca/2016/11/13/interview-with-cristian-mungiu/
+  - heading: { ja: 12分のワンカット, en: The twelve-minute take }
+    body:
+      ja: "『4 Months, 3 Weeks and 2 Days』（2007年）の食事のシーンは、「最も難しいショット」だった。撮影は2日の予定が4日に延び、12分のワンカットで、のちに約2分30秒を切り落とした。7分目に俳優が台詞を忘れた。現場に電話がなかったので、電話の音は本人が作った。"
+      en: "The dinner scene in 4 Months, 3 Weeks and 2 Days (2007) was the hardest shot. Shooting it took four days instead of two; it was a twelve-minute take, from which about two and a half minutes were later cut. At the seven-minute mark an actor forgot a line. There was no telephone on set, so he made the phone sound himself."
+    source: https://www.ioncinema.com/news/uncategorized/interview-cristian-mungiu-4-months-3-weeks-and-2-days
+  - heading: { ja: カットしない, en: Not cutting }
+    body:
+      ja: "「私はカットしない。より重要なものを寄って見せることもしない。観客が自分で、そのショットの中で何が大事か決められるように、出来事を目撃させるように撮る」と話す。撮影監督のオレグ・ムトゥとは映画学校のころから組んでいる。重さ約30キロのカメラを、Easy Rigというブレース装置で支えた。"
+      en: "He says he does not cut, and does not move in to show what matters more; he films so that the audience witnesses events and decides for itself what is important in the shot. He has worked with the cinematographer Oleg Mutu since film school. The camera, around 30 kilograms, was carried with a brace device called the Easy Rig."
+    source: https://bombmagazine.org/articles/2013/01/01/cristian-mungiu/
 films:
   - { year: 2002, title: { ja: "Occident", en: "Occident" }, line: null }
   - { year: 2007, title: { ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }, representative: true, line: null }
