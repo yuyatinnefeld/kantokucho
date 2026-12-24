@@ -13,6 +13,29 @@ line_en: "Seeing the sacred and the beastly in northern France's fields and amat
 genres: [drama]
 themes: [religion, everyday-life, nature, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1958年生まれ。北フランス、ノール＝パ・ド・カレー地方の出身で、いまもここで多くの作品を撮る。1980年代に映画学校IDHECに落ち、親も映画の道に反対した。そこで哲学を学び、教師になった。本人は自分を「シネフィルではない」と話す。神秘や宗教をめぐる哲学の問いが、映画に向かわせたという。"
+      en: "Born in 1958, he comes from the Nord Pas de Calais region of northern France, where he still shoots most of his films. In the 1980s he was rejected by the film school IDHEC, and his parents opposed his ambitions. He studied philosophy instead and began as a teacher. He calls himself not really a cinephile. He says philosophical questions about the mystic and religion pushed him toward film."
+    source: https://screendaily.com/features/bruno-dumont-film-school-is-not-much-use-for-becoming-a-director/5115660.article
+  - heading: { ja: 工場で撮った修業時代, en: Apprenticeship in factories }
+    body:
+      ja: "同世代のローラン・カンテやアルノー・デプレシャンがIDHECで学んでいたころ、デュモンは産業映画を撮っていた。トラクター工場や食品加工場が舞台だった。最初はコーヒーを淹れる係で、やがて脚本を書き、工場で労働者に話を聞き、演出と編集へ進んだ。本人はこの仕事を「見習い期間」と呼ぶ。"
+      en: "While contemporaries such as Laurent Cantet and Arnaud Desplechin studied at IDHEC, Dumont was making industrial films, shot in a tractor factory and a food processing plant. He started by making coffee, then wrote scripts, visited factories to talk with workers, and moved on to directing and editing. He later called this work his apprenticeship."
+    source: https://screendaily.com/features/bruno-dumont-film-school-is-not-much-use-for-becoming-a-director/5115660.article
+  - heading: { ja: 素人を選ぶ理由, en: Why non-professionals }
+    body:
+      ja: "プロの俳優と組んで不満が残った経験から、同じ時期に素人の起用を始めた。現場の空気がよくなるとも話す。『La vie de Jésus』では、プロデューサーの反対を押し切ってダヴィッド・ドゥーシュを主役に選んだ。脚本の人物は「スケッチ」で、近い人を探せばよいと考えている。"
+      en: "Unhappy with his results with professional actors, he began using non-professionals during this period, and says the atmosphere on set is better. For La vie de Jésus he cast David Douche as Freddy over the producers' objections. He treats a character in the script as a sketch and looks for a performer who roughly matches it."
+    source: https://screendaily.com/features/bruno-dumont-film-school-is-not-much-use-for-becoming-a-director/5115660.article
+  - heading: { ja: 喜劇へ向かう, en: Turning to comedy }
+    body:
+      ja: "テレビシリーズ『P'tit Quinquin』や『Slack Bay』（2016）で、デュモンは喜劇を撮った。本人はこれを笑わせたいからではなく、「哲学的な考察」から生まれたものだと話す。『Camille Claudel 1915』（2013）のように難しい役には、ジュリエット・ビノシュのようなプロの俳優も使う。素人とプロを、役に合わせて選ぶ。"
+      en: "In the TV series Li'l Quinquin and in Slack Bay (2016), Dumont turned to comedy. He says these works came from a philosophical reflection, not from a wish to make people laugh. For more complex roles, as in Camille Claudel 1915 (2013), he has cast professionals such as Juliette Binoche. He chooses between amateurs and professionals by the part."
+    source: https://screendaily.com/features/bruno-dumont-film-school-is-not-much-use-for-becoming-a-director/5115660.article
+
 films:
   - { year: 1997, title: { ja: "ジーザスの日々", en: "The Life of Jesus" }, representative: true, line: null }
   - { year: 1999, title: { ja: "ユマニテ", en: "Humanité" }, representative: true, line: null }

@@ -13,6 +13,28 @@ line_en: "Filming romantic encounters with music, cars and a handheld camera"
 genres: [drama, romance]
 themes: [love, fate, time, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1937年、パリに生まれた。1956年から58年まで、短い映像を撮る「シネ・リポーター」として働いた。そのあと1958年から60年まで、軍の映画部門に勤めた。1960年には自分の製作会社 Les Films 13 を立ち上げた。62年までに、約250本の音楽ショートフィルムを撮っている。"
+      en: "He was born in Paris in 1937. From 1956 to 1958 he worked as a \"cinereporter\", making short films. From 1958 to 1960 he served in the army's film service. In 1960 he founded his own company, Les Films 13, and by 1962 had made about 250 short musical films for jukeboxes."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/lelouch-claude
+  - heading: { ja: "映画館に隠れた子供、レーニン廟の隠し撮り", en: "Hidden in cinemas, and filming Lenin's tomb" }
+    body:
+      ja: "ナチス占領下のフランスで、母は幼い彼を映画館に隠した。彼はそこで同じ映画を何度も見たという。のちに、レーニン廟でレーニンとスターリンの遺体をこっそり撮り、カナダの会社から1万ドルを得た。これが最初の有料の監督仕事になった。1961年、初の長編『Le propre de l'homme』を撮る。"
+      en: "As a small child in Nazi-era France, he was hidden by his mother in movie theaters, where he watched films over and over. Later he secretly filmed the bodies of Lenin and Stalin in Lenin's mausoleum and won $10,000 from a Canadian company, his first paid directing job. In 1961 he made his first feature, Le propre de l'homme."
+    source: https://www.dga.org/Craft/VisualHistory/Interviews/Claude-Lelouch
+  - heading: { ja: "父のカメラと、ひとり何役もの現場", en: "His father's camera, and doing every job" }
+    body:
+      ja: "成績が悪かった彼に、父は学校の代わりにカメラを与えた。本人は「最初のカメラをもらった瞬間、人生の愛を見つけたと分かった」と話す。1966年の『男と女』では、監督・製作・撮影・編集を自分で受け持った。脚本は Pierre Uytterhoeven との共作だ。音楽は Francis Lai が書いた。"
+      en: "Seeing he was a poor student, his father gave him a camera instead. He says that the moment he received his first camera, he knew he had found the love of his life. On A Man and a Woman (1966) he directed, produced, shot and edited. He co-wrote the script with Pierre Uytterhoeven, and Francis Lai composed the score."
+    source: https://filmtalk.org/2019/07/15/claude-lelouch-the-moment-my-father-gave-me-my-first-camera-i-knew-i-had-found-the-love-of-my-life/
+  - heading: { ja: "53年後の再会、10日間の撮影", en: "Reunion after 53 years, shot in ten days" }
+    body:
+      ja: "1966年、27歳の彼は『男と女』でカンヌの最高賞を得た。それから53年後の2019年、主演の Jean-Louis Trintignant と Anouk Aimée が戻ってきた。撮影は10日間。仲間うちで見るだけの自主映画のように撮ったと話す。主題歌は、亡くなる前に Francis Lai が書き上げていた。"
+      en: "In 1966, at 27, he won the top prize at Cannes with A Man and a Woman. Fifty-three years later, in 2019, the two leads, Jean-Louis Trintignant and Anouk Aimée, came back. The shoot took ten days, and he says the crew filmed it like an amateur project meant for friends. Francis Lai had written the main pieces, including the title song, before he died."
+    source: https://www.festival-cannes.com/en/festival/films/les-plus-belles-annees-dune-vie
 films:
   - { year: 1966, title: { ja: "男と女", en: "A Man and a Woman" }, representative: true, line: null }
   - { year: 1967, title: { ja: "パリのめぐり逢い", en: "Live for Life" }, line: null }

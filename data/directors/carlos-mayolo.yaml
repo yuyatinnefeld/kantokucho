@@ -12,6 +12,28 @@ artistic_identities: [expressionism, social-critical]
 line_en: "Filming tropical gothic in the heat of Cali"
 genres: [drama]
 themes: [power, colonialism, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1945年、カリに生まれた。映画は独学で、1968年から劇映画とドキュメンタリーを撮り、俳優もこなした。仲間の Luis Ospina、Andrés Caicedo、Ramiro Arbeláez と映画クラブを興す。映画誌『Ojo al Cine』も出した。この集まりが、のちにカリウッドと呼ばれる。"
+      en: "Born in Cali in 1945. Self-taught, he began in 1968 directing fiction and documentary films, and also acted. With Luis Ospina, Andrés Caicedo and Ramiro Arbeláez he founded a film club. They also published the magazine Ojo al Cine. The group later became known as Caliwood."
+    source: https://radionacional.co/cultura/cine/carlos-mayolo-peliculas-en-tres-momentos
+  - heading: { ja: "庶民の街を撮りたかった", en: "Wanting to film the working-class city" }
+    body:
+      ja: "1971年のパンアメリカン競技大会で、カリは上流層の顔を前に出した。マヨロらが撮りたかったのは、庶民の街だった。ラジオでそう語っている。1977年の『Agarrando pueblo』は、ラテンアメリカの記録映画のつくり方を風刺した作品とされる。本人は、貧しさを商品にする風潮への答えだと説明し、それを「pornomiseria」と呼んだ。"
+      en: "At the 1971 Pan American Games, Cali's elite was put in front. Mayolo and his peers wanted to show the working-class neighborhoods instead, as he said on the radio. Agarrando pueblo (1977) is described as a satire of how Latin American documentaries were made. He explained it as a response to turning poverty into a commodity, a practice he called “pornomiseria”."
+    source: https://www.elespectador.com/el-magazin-cultural/carlos-mayolo-por-ultima-vez-article-4215/
+  - heading: { ja: "熱帯ゴシックの屋敷", en: "The tropical gothic mansion" }
+    body:
+      ja: "マヨロは自作の作風を「gótico tropical（熱帯ゴシック）」と呼んだ。1986年の『La mansión de Araucaima』は、Álvaro Mutis の1973年の小説が原作だ。編集と脇役を務めたのは、盟友の Ospina だった。現実と幻想が混ざる空気は、ブニュエルに触発されたとされる。この作風は、やがてテレビにも持ち込まれた。"
+      en: "Mayolo called his style “gótico tropical”, tropical gothic. La mansión de Araucaima (1986) is based on Álvaro Mutis's 1973 novel. His close ally Ospina served as editor and played a supporting role. Its blend of reality and fantasy is said to be inspired by Buñuel. The style would soon carry over to television."
+    source: https://radionacional.co/cultura/cine/carlos-mayolo-peliculas-en-tres-momentos
+  - heading: { ja: "製糖工場のテレビドラマ", en: "A TV series about the sugar mills" }
+    body:
+      ja: "1989年、マヨロはテレビに『Azúcar』を持ち込んだ。全83話の連続ドラマで、舞台はバジェ・デル・カウカの製糖工場だ。そこで働く人々を描いた。熱帯ゴシックの空気は、ここにも続いた。黒人の登場人物が画面に出る、コロンビア最初期のドラマの一つとされる。"
+      en: "In 1989 Mayolo brought Azúcar to television. The 83-episode series was set in the sugar mills of the Valle del Cauca and followed the people who worked there. The tropical gothic atmosphere continued here too. It is described as one of the first Colombian series to show Black characters on screen."
+    source: https://radionacional.co/cultura/cine/carlos-mayolo-peliculas-en-tres-momentos
 films:
   - { year: 1983, title: { ja: "Carne de tu carne", en: "Flesh of Your Flesh" }, representative: true, line: null }
   - { year: 1986, title: { ja: "La mansión de Araucaima", en: "The Mansion of Araucaima" }, representative: true, line: null }

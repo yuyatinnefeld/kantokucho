@@ -13,6 +13,29 @@ line_en: "Irish-American brothers in love, on a low budget"
 genres: [drama, comedy]
 themes: [family, relationship, love, marriage, everyday-life]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1968年、バーンズはニューヨーク・クイーンズのウッドサイドで生まれた。育ったのはロングアイランドのヴァレー・ストリームだ。父は警察官、母は空港の連邦機関で働いた。両親は映画好きだった。バーンズはハンター・カレッジで学び、映画界では『ドアーズ』の助手から始めた。生活費は、テレビ番組『エンターテインメント・トゥナイト』の裏方で稼いだ。"
+      en: "Edward Burns was born in 1968 in Woodside, Queens, and grew up in Valley Stream on Long Island. His father was a police officer, and his mother worked for a federal agency at an airport. Both loved movies. Burns studied at Hunter College and entered the film business as an assistant on The Doors. He paid his bills by working behind the scenes on Entertainment Tonight."
+    source: https://qns.com/story/2013/01/13/filmmaker-ed-burns-grew-up-in-woodside-valley-stream/
+  - heading: { ja: 2万5千ドルの12日間, en: Twelve days on $25,000 }
+    body:
+      ja: "『マクマレン兄弟』は2万5千ドルの予算で、本業の合間に撮った。出演者は雑誌「バックステージ」の広告で集めた。報酬はなく、昼食が出るだけだった。撮影は両親の家の中と、許可のいらない公園などで行った。本人は、この12日間を人生で最高だったと話す。完成した作品は、映画祭に選ばれなかった。"
+      en: "Burns shot The Brothers McMullen on a $25,000 budget in his off hours. He found his cast through a Backstage ad that offered no pay, only lunch. He filmed inside his parents' home and in parks and other public spaces that needed no permits. He still calls those 12 days the best of his life. The finished film was passed over by festivals."
+    source: https://theweek.com/articles/537631/ed-burns-brothers-mcmullen-finding-voice-meat-grinderof-independent-filmmaking
+  - heading: { ja: エレベーターの前で, en: At the elevator }
+    body:
+      ja: "映画祭に落とされたあと、バーンズは『エンターテインメント・トゥナイト』の取材現場でロバート・レッドフォードを追った。エレベーターに乗る前に、テープを手渡して見てほしいと頼んだ。映画はのちにサンダンスで審査員大賞を取った。この作品を買い取ったのが、フォックス・サーチライトだ。"
+      en: "After the festivals passed, Burns chased Robert Redford through an Entertainment Tonight interview setting. Before Redford reached the elevator, Burns handed him a tape and asked him to watch it. The film later won the Grand Jury Prize at Sundance. Fox Searchlight bought it."
+    source: https://theweek.com/articles/537631/ed-burns-brothers-mcmullen-finding-voice-meat-grinderof-independent-filmmaking
+  - heading: { ja: トム・ペティの家, en: Tom Petty's house }
+    body:
+      ja: "第2作『彼女は最高』で、フォックス・サーチライトは主題歌になる流行曲を求めた。社員の1人がトム・ペティのマネージャーを知っていて、映画がペティに送られた。ペティは気に入り、バーンズをロサンゼルスの自宅に招いた。バーンズは1曲ではなく、歌で組み立てた音楽を頼んだ。約3週間後、ペティとバンドは映像に合わせて録音した。"
+      en: "For the second film, She's the One, Fox Searchlight wanted a pop song over the title credits. An employee knew Tom Petty's manager, and the film was sent to Petty. He liked it and invited Burns to his home in Los Angeles. Burns asked for a score built from songs instead of a single track. About three weeks later, Petty and his band recorded it to picture."
+    source: https://thefilmstage.com/edward-burns-on-the-family-mcmullen-his-underseen-films-and-getting-tom-petty-to-score-his-second-movie
+
 films:
   - { year: 1995, title: { ja: "マクマレン兄弟", en: "The Brothers McMullen" }, representative: true, line: null }
   - { year: 1996, title: { ja: "彼女は最高", en: "She's the One" }, representative: true, line: null }

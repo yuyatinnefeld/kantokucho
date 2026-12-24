@@ -13,6 +13,29 @@ line_en: "Suburban anxiety and a city of finance, seen with a cold eye"
 genres: [drama, thriller]
 themes: [power, corruption, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1972年7月10日、ミュンヘンで生まれた。最初に学んだのは建築で、1993年から95年までベルリンで通った。1996年にミュンヘン映画テレビ大学（HFF）の演出科に入り、2004年まで学んだ。短編を撮る前は、絵コンテ描きや音響編集、助監督の仕事もした。卒業制作の『Milchwald』（2003）は、ヘンゼルとグレーテルを現代に置き換えた作品だ。"
+      en: "He was born in Munich on 10 July 1972. He first studied architecture in Berlin, from 1993 to 1995. In 1996 he entered the directing program at the University of Television and Film Munich (HFF), where he studied until 2004. Along the way he worked as a storyboard artist, sound editor and assistant director. His graduation film Milchwald (2003) is a contemporary take on Hansel and Gretel."
+    source: https://www.filmportal.de/en/node/276459
+  - heading: { ja: 映画学校の外で作った雑誌, en: A magazine of their own }
+    body:
+      ja: "映画学校の在学中、ミュンヘンで映画誌「Revolver」を作った。学校に知的な議論が足りないと感じた仲間と、自分たちの場を作ろうとしたのだ。批評より作り方に重きを置き、工房のような雰囲気だった。手本は、トリュフォーがヒッチコックに聞いた本。「どうやって撮ったのか」を聞く姿勢を引き継いだ。"
+      en: "While still in film school he co-founded the film magazine Revolver in Munich. He and his peers felt their school lacked intellectual engagement and wanted a place of their own. The magazine leaned toward craft rather than criticism, in a workshop-like atmosphere. Truffaut's book on Hitchcock was the template, with its focus on how a film was made."
+    source: https://disapprovingswede.com/interview-with-christoph-hochhausler
+  - heading: { ja: 写真家の事務所の写真, en: Photographs of 1990s offices }
+    body:
+      ja: "『Unter dir die Stadt』（2010）は、2009年にフランクフルトで撮った。脚本はウルリヒ・ペルツァーとの共作だ。撮影の前に、撮影監督と長い時間をかけて核になる画を固める。この作品では、スウェーデンの写真家ラース・トゥンビョルクが撮った、1990年代のオフィスの写真を手がかりにした。"
+      en: "Unter dir die Stadt (2010) was shot in Frankfurt in 2009, co-written with Ulrich Peltzer. Hochhäusler builds his core images through long collaboration with his cinematographer. For this film he drew on photographs of 1990s offices by the Swedish photographer Lars Thunbjörk."
+    source: https://disapprovingswede.com/interview-with-christoph-hochhausler
+  - heading: { ja: 同じ部屋で書く共作, en: Writing in the same room }
+    body:
+      ja: "脚本家ウルリヒ・ペルツァーとは、同じ部屋で書く。まず本人が大まかな筋を渡し、そのあと二人で言葉にしていく。タイプするのは、たいていペルツァーだ。『Die Lügen der Sieger』は、昔書いて使わなかったスリラーの脚本が元になった。残したのは主人公ファビアン・グロイスの名前だけで、職業は記者に変えた。"
+      en: "He writes with Ulrich Peltzer in the same room. Hochhäusler gives broad story suggestions, and they then work it out together, with Peltzer usually doing the typing. The Lies of the Victors grew from an earlier thriller script that was never used. They kept only the main character's name, Fabian Groys, and changed his profession to journalist."
+    source: https://screenanarchy.com/2015/04/interview-christoph-hochhausler-on-the-lies-of-the-victors-and-dangers-of-being-labeled.html
+
 films:
   - { year: 2005, title: { ja: "I Am Guilty", en: "I Am Guilty" }, representative: true, line: null }
   - { year: 2010, title: { ja: "The City Below", en: "The City Below" }, representative: true, line: null }

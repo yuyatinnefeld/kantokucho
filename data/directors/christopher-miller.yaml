@@ -12,6 +12,29 @@ artistic_identities: [absurdism, formalism]
 line_en: "Joking around with Lord, and serious underneath"
 themes: [youth, identity, relationship]
 genres: [comedy]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1975年、ワシントン州エバレットに生まれる。シアトルのレイクサイド・スクールを出て、ニューハンプシャー州のダートマス大学で美術を学んだ。アニメーションに関心を持ったのもこの頃だ。新入生の年にフィル・ロードと出会う。この友人がのちの共同監督になる。"
+      en: "Chris Miller was born in Everett, Washington, in 1975. After Lakeside School in Seattle, he studied art at Dartmouth College in New Hampshire, where his interest in animation grew. He met Phil Lord as a freshman. That friend would become his co-director."
+    source: https://ebsco.com/research-starters/biography/chris-miller
+  - heading: { ja: クローン学園の企画, en: Pitching Clone High }
+    body:
+      ja: "1997年にダートマスを卒業し、ディズニーと開発契約を結んだ。1999年から脚本家として働く。2000年、ロードと組んで、タッチストーン・テレビジョンに新しいアニメを売り込んだ。歴史上の人物のクローンが通う高校の話だ。これが「Clone High」になる。"
+      en: "Miller graduated from Dartmouth in 1997 and signed a development deal with Disney. He began writing for television in 1999. In 2000 he and Lord pitched a cartoon to Touchstone Television about a high school for clones of historical figures. It became Clone High."
+    source: https://ebsco.com/research-starters/biography/chris-miller
+  - heading: { ja: 途中から入った監督席, en: Taking over Meatballs }
+    body:
+      ja: "「Clone High」は2002年から全13話で放送された。カナダのテレトゥーンで始まり、のちにMTVでも流れた。短期間で打ち切られたが、熱心なファンがついた。2006年、2人はソニー・ピクチャーズ・アニメーションに呼ばれる。最初に選ばれた監督が降りた企画を引き継いだ。"
+      en: "Clone High aired for 13 episodes from 2002, first on Canada's Teletoon and later on MTV. It was cancelled quickly but gained a cult following. In 2006 the two were brought to Sony Pictures Animation. They took over a project after the studio's first choice as director left."
+    source: https://ebsco.com/research-starters/biography/chris-miller
+  - heading: { ja: ソロの降板, en: Leaving Solo }
+    body:
+      ja: "その企画は、ジュディ・バレットの1978年の絵本が原作だった。「Cloudy with a Chance of Meatballs」として2009年に公開され、2億4000万ドル超を稼いだ。のち2人は「Solo: A Star Wars Story」の監督に雇われた。だが撮影の終盤にロン・ハワードと交代する。製作総指揮の名前は残った。"
+      en: "The project was based on Judi Barrett's 1978 book. It was released in 2009 as Cloudy with a Chance of Meatballs and grossed over 240 million dollars. Later the pair were hired to direct Solo: A Star Wars Story. Late in production, Ron Howard replaced them over creative differences. They kept executive producer credits."
+    source: https://ebsco.com/research-starters/biography/chris-miller
+
 films:
   - { year: 2009, title: { ja: "くもりときどきミートボール", en: "Cloudy with a Chance of Meatballs" }, representative: true, line: null }
   - { year: 2012, title: { ja: "21ジャンプストリート", en: "21 Jump Street" }, representative: true, line: null }

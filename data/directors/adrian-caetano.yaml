@@ -12,6 +12,34 @@ artistic_identities: [realism, social-critical]
 line_en: "People living at the bottom of the city, seen with a dry eye"
 genres: [drama]
 themes: [class, labor, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "カエターノは1969年、ウルグアイのモンテビデオに生まれた。16歳のとき、家族とともにアルゼンチンのコルドバへ移る。短いビデオ作品「Visite Carlos Paz」「Calafate」を撮った。1995年には脚本コンテストで賞金を得て、短編「Cuesta abajo」を35mmで撮る。翌年はニューヨークで助成を受けた。"
+      en: "Caetano was born in 1969 in Montevideo, Uruguay. At sixteen his family moved to Córdoba, Argentina. He shot short videos such as Visite Carlos Paz and Calafate. In 1995 he won a script contest, and the prize money paid for his first 35mm work, Cuesta abajo. In 1996 he received a fellowship in New York."
+    source: https://en.wikipedia.org/wiki/Adri%C3%A1n_Caetano
+  - heading: { ja: 短編集で出会った二人, en: Two directors from one anthology }
+    body:
+      ja: "ブルーノ・スタグナロとは、若手の短編を集めた「Historias Breves」で知り合った。二人はケーブルテレビ向けの長編コンテストに応募し、勝って製作費を得る。きっかけは録音だった。スタグナロがチャコで会った医師が、タクシー強盗の話を語った。許可を得て録ったその数分が、映画の冒頭5分になった。"
+      en: "Caetano met Bruno Stagnaro through Historias Breves, an anthology of shorts by young directors. They entered a feature contest for cable television and won the funding. The spark was a recording. In Chaco, Stagnaro met a doctor who told of a taxi robbery. With permission he recorded it, and those minutes became the film's first five."
+    source: https://www.lanacion.com.ar/espectaculos/cine/a-20-anos-pizza-birra-faso-recuerdo-nid2162599/
+  - heading: { ja: オベリスコの無許可撮影, en: Shooting at the Obelisk without a permit }
+    body:
+      ja: "冒頭のショットは偶然だった。小道具の銃を積んだ車が警察に止まり、署に連れていかれた。スタグナロは警官を撮り、それが最初のカットになった。オベリスコでは許可がなく、扉が開いていたので入った。終わると警察が来て、映画学生だと答えた。最後の逃走シーンでは、運転手役が時速約120kmで走った。"
+      en: "The opening shot happened by chance. A patrol car stopped their car, saw the prop guns and took them to the station. Stagnaro filmed the police, and that became the first shot. At the Obelisk they had no permit and walked in through an open door. When police arrived, they said they were film students. In the final escape scene, the driver went about 120 km/h."
+    source: https://www.lanacion.com.ar/espectaculos/cine/a-20-anos-pizza-birra-faso-recuerdo-nid2162599/
+  - heading: { ja: 古いフィルムとバイレンタ, en: Old film stock and bailanta }
+    body:
+      ja: "撮影監督のラビントマンは、画をきれいに整えたくなかった。そこで新型ではなく、古いフィルムを使った。音楽にも緊張を煽る曲は置かない。作曲家レオ・スヤトビッチは、登場人物の世界に合わせてバイレンタのレコードを買い込んだ。ケーブル向けだった作品は、INCAAの出資で劇場版になり、1998年に公開された。"
+      en: "Cinematographer Lavintman did not want a stylized image, so they used old film stock instead of the newer stock. They also avoided tension-building score. Composer Leo Sujatovich bought bailanta records to match the characters' world. Made for cable, the film became a theatrical version with INCAA funding and was released in 1998."
+    source: https://www.lanacion.com.ar/espectaculos/cine/a-20-anos-pizza-birra-faso-recuerdo-nid2162599/
+  - heading: { ja: 迷ったらジャンルに戻る, en: Returning to genre when in doubt }
+    body:
+      ja: "迷ったとき、カエターノはジャンルに頼る。そこに物語や映像の道具があるからだ。小説を警察もの、黒いユーモア付きの形にしたのもそのためだ。「Tumberos」は旧カセロス刑務所で撮り、形は最後に見つかるという。空間に興味があり、自作は閉所的だと本人は話す。"
+      en: "When in doubt, Caetano turns to genre, because it gives him narrative and aesthetic tools. That led him to turn a novel into a crime film with black humor. He shot the series Tumberos in the former Caseros prison. He says form is the last thing he finds, that he cares about spaces, and that his films are claustrophobic."
+    source: https://www.tiempoar.com.ar/ta_article/adrian-caetano-hay-una-fantasia-con-que-las-historias-oscuras-me-pertenecen/amp/
+
 films:
   - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, representative: true, line: null }
   - { year: 2001, title: { ja: "Bolivia", en: "Bolivia" }, representative: true, line: null }

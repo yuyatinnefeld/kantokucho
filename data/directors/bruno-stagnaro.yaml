@@ -12,5 +12,28 @@ artistic_identities: [realism, social-critical]
 line_en: "Young people on the streets of Buenos Aires"
 genres: [crime, drama]
 themes: [class, labor, inequality, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1973年6月、ブエノスアイレスに生まれた。父は映画監督のフアン・バウティスタ・スタグナロ、兄弟のマティアスも監督になった。通ったのはブエノスアイレス国立高校。14歳の1987年には、映画『Debajo del mundo』に出演している。映画はまず、家の中の仕事だった。"
+      en: "He was born in Buenos Aires in June 1973, the son of director Juan Bautista Stagnaro. His brother Matías also became a director. He attended the Colegio Nacional de Buenos Aires. In 1987, at 14, he appeared in the film Debajo del mundo. Film was a family trade first."
+    source: https://es.wikipedia.org/wiki/Bruno_Stagnaro
+  - heading: { ja: 忘れられた兵士の短編, en: A short about forgotten soldiers }
+    body:
+      ja: "初めて脚本と演出を手がけた短編が『Guarisove, los olvidados』だ。マルビナス（フォークランド）の兵士たちが、戦争が終わったことに気づかない話である。1994年にINCAAの短編コンテスト「Historias breves」で選ばれ、1995年に初めて上映された。この短編のあと、長編の準備に入る。"
+      en: "His first short as writer and director was Guarisove, los olvidados, about soldiers in the Malvinas who do not realize the war has ended. It won the INCAA short-film contest Historias breves in 1994 and premiered in 1995. After it, he turned to a feature."
+    source: https://es.wikipedia.org/wiki/Bruno_Stagnaro
+  - heading: { ja: 30万ドルの長編, en: A feature on a small budget }
+    body:
+      ja: "『Pizza, birra, faso』はイスラエル・アドリアン・カエターノとの共同監督で、製作費は約30万ドルとされる。INCAA（国立映画庁）などが出資した。ブラジルのグラマード映画祭では、作品・監督・脚本の3部門で金のキカイトを取った。この映画のあと、スタグナロはテレビへ進む。"
+      en: "Pizza, birra, faso, co-directed with Israel Adrián Caetano, reportedly cost about 300,000 dollars. It was financed by INCAA, the national film institute, and others. At the Gramado Film Festival in Brazil it took the Golden Kikito for best film, director and screenplay. After it, Stagnaro moved on to television."
+    source: https://es.wikipedia.org/wiki/Bruno_Stagnaro
+  - heading: { ja: テレビの連続ドラマ『Okupas』, en: Okupas on television }
+    body:
+      ja: "2000年、全11話のミニシリーズ『Okupas』が公共放送のカナル7で始まった。主演はロドリゴ・デ・ラ・セルナ。のちの2020年にはNetflixが配信権を取っている。2025年には、HGOとソラノ・ロペスの漫画を原作にした『El Eternauta』を監督し、Netflixが世界に配信した。"
+      en: "In 2000 the 11-episode miniseries Okupas began on public broadcaster Canal 7, starring Rodrigo de la Serna. Netflix acquired the rights in 2020. In 2025 he directed El Eternauta, an adaptation of the comic by HGO and Solano López, released worldwide by Netflix."
+    source: https://es.wikipedia.org/wiki/Bruno_Stagnaro
+
 films:
   - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, representative: true, line: null }

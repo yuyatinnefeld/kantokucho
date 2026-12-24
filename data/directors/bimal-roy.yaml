@@ -12,6 +12,28 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Honestly filming the lives of the poor"
 genres: [drama]
 themes: [class, labor, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1909年7月12日、ダッカ近郊の地主の家に生まれた。父が亡くなると、領地の管理人に家を追われた。母と幼い弟妹とともにカルカッタへ移る。そこで写真を独学で覚え、写真館でも働いた。バイオリンも弾いた。この腕を手に、やがて撮影の仕事へ進む。"
+      en: "He was born on 12 July 1909 into a landowning family near Dhaka. When his father died, the estate manager drove the family out. He moved to Calcutta with his widowed mother and younger siblings. There he taught himself photography and worked in a photographer's studio. He also played the violin. That skill would lead him into camera work."
+    source: https://www.dawn.com/news/1254557
+  - heading: { ja: 撮影助手から監督へ, en: "From camera assistant to director" }
+    body:
+      ja: "1930年代の初め、ドキュメンタリーの撮影助手や撮影技師として働いた。カルカッタのニュー・シアターズでは、撮影のニティン・ボースの助手についた。照明と構図の腕で知られ、撮影技師として約10本に関わった。初めて監督したのは1944年のベンガル語映画『Udayer Pathey』で、翌年ヒンディー語でリメイクされた。"
+      en: "In the early 1930s he worked as an assistant cameraman and cameraman on documentaries. At New Theatres in Calcutta he assisted the cameraman Nitin Bose. He gained a name for lighting and composition, and shot close to ten films. His first film as director was the Bengali Udayer Pathey (1944), remade in Hindi the following year."
+    source: https://southasia.ucla.edu/culture/cinema/directors/bimal-roy
+  - heading: { ja: 小説は20回読め, en: "Read the novel twenty times" }
+    body:
+      ja: "女優カミニ・カウシャルは、『Biraj Bahu』の撮影の前に、原作を2回ではなく20回読むよう言われたと振り返っている。ロイは完璧主義で、1つのショットに何時間も、ときには何日もかけた。ほかの監督のために、カメラや照明を手伝うこともあった。やがて、その拠点はボンベイへ移る。"
+      en: "Before Biraj Bahu, the actress Kamini Kaushal recalled, he told her to read the novel twenty times rather than twice. Roy was a perfectionist who sometimes spent hours or even days on a single shot. He also helped other directors with camera and lighting work. Before long, his base would shift to Bombay."
+    source: https://www.dawn.com/news/1254557
+  - heading: { ja: 人力車を引く農民, en: "A farmer pulling a rickshaw" }
+    body:
+      ja: "ニュー・シアターズの崩壊と戦時の事情、ボンベイ映画の台頭で、ロイは拠点を移した。ボンベイ・トーキーズで『Maa』（1952）を撮り、翌年、自分の製作会社の第1作『Do Bigha Zameen』を作った。借金で土地を失いかけた農民シャンブーは、都会で自転車の人力車を引く。演じたのはバルラージ・サーニーだ。"
+      en: "The collapse of New Theatres, wartime pressures on Calcutta and the rise of Bombay cinema led Roy to move. He made Maa (1952) for Bombay Talkies, then the next year the first film of his own company, Do Bigha Zameen. Its peasant Shambu, in debt and facing the auction of his land, becomes a cycle rickshaw puller in the city. He is played by Balraj Sahni."
+    source: https://southasia.ucla.edu/culture/cinema/directors/bimal-roy
 films:
   - { year: 1953, title: { ja: "Do Bigha Zamin", en: "Do Bigha Zamin" }, representative: true, line: null }
   - { year: 1958, title: { ja: "Madhumati", en: "Madhumati" }, representative: true, line: null }

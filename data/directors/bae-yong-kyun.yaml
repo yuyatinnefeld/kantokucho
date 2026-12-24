@@ -12,5 +12,27 @@ artistic_identities: [poetic, minimalism]
 line_en: "An old monk and a boy searching for enlightenment in a mountain temple"
 genres: [drama]
 themes: [religion, nature, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1951年生まれ。画家で、韓国の大学で美術を教える教授でもある。仏教のある文化の中で育ったが、はじめて自分から向き合ったのは大学時代だった。厳しい学校制度に苦しんだあとのことだという。本人は仏教徒とは名乗らず、「信仰は簡単には得られず、測れもしない」と話す。"
+      en: "Born in 1951, Bae is a painter and a professor of fine arts in Korea. He grew up in a culture shaped by Buddhism but first engaged with it consciously in college, after struggling with the rigid school system. He does not call himself a Buddhist, saying belief cannot be attained easily nor measured."
+    source: https://tricycle.org/magazine/ox-herding-pictures/
+  - heading: { ja: "ひとりで作る", en: "Doing it alone" }
+    body:
+      ja: "構想を始めたのは1980年代の初めだった。韓国の映画界での経験はなく、機会もなかったと本人は言う。脚本を書き、機材を扱い、資金も自分で出した。俳優を指導し、撮影場所を探し、カメラも自分で回した。完成まで約10年。肉体的にも金銭的にも精神的にも「きびしい試練」で、同時に修行でもあったと話す。"
+      en: "He conceived the film in the early 1980s with no experience or opportunity in the Korean film industry, he says. He wrote the screenplay, handled the camera equipment and paid for it himself. He trained the cast, found the locations and shot the film. It took about ten years, which he calls a severe ordeal physically, financially and spiritually, and also a kind of practice."
+    source: https://tricycle.org/magazine/ox-herding-pictures/
+  - heading: { ja: "素人の俳優と山の寺", en: "Amateurs in a mountain temple" }
+    body:
+      ja: "出演者はすべて演技の素人だった。物語は、山の小さな寺にいる老いた禅の師と、若い弟子、孤児の少年を中心に進む。撮影は韓国の山深い土地で行われ、大邱の周辺とされる。女性の役がないのは、伝統的な仏教では僧と尼が一緒に修行しないからだ、と本人は説明している。"
+      en: "All the actors were nonprofessionals. The story centers on an old Zen master, his young disciple and an orphan boy at a small mountain monastery. It was shot on location in remote mountains in Korea, reportedly around Taegu. Bae explains there is no female role because traditional Buddhist monks and nuns do not practice together."
+    source: https://tricycle.org/magazine/ox-herding-pictures/
+  - heading: { ja: "動かないカメラ", en: "The still camera" }
+    body:
+      ja: "この映画のカメラは動かない。評者は、小津安二郎を思い出させると書いている。素人の俳優とドキュメンタリーのような撮り方は、西洋風の映画の見た目を避けるためだった。上映時間は135分。本人は、知的な理解ではなく、深い瞑想を通して見てほしいと話している。"
+      en: "The camera in this film stays still, which the reviewer compares to Yasujiro Ozu. The amateur cast and documentary-like approach were meant to avoid the look of Western-style cinema. The film runs 135 minutes. Bae says he hopes people see it through deep meditation, not intellectual understanding."
+    source: https://tricycle.org/magazine/ox-herding-pictures/
 films:
   - { year: 1989, title: { ja: "達磨はなぜ東へ行ったのか", en: "Why Has Bodhi-Dharma Left for the East?" }, representative: true, line: null }

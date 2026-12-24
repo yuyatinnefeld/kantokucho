@@ -12,6 +12,29 @@ genres: [drama]
 themes: [class, loneliness, desire, youth]
 settings: [rural, urban]
 artistic_identities: [realism, humanism, minimalism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1929年6月23日、ジュネーヴのプティ・サコネに生まれる。父は銀行の資金管理者だった。ジュネーヴ大学で法律を学ぶ。1952年にアラン・タネールと映画クラブを作り、映画批評も書き始めた。3年後、2人はロンドンへ向かう。"
+      en: "Goretta was born on 23 June 1929 in Petit-Saconnex, Geneva, the son of a bank fund manager. He studied law at the University of Geneva. In 1952 he founded a film club with Alain Tanner and began writing film criticism. A few years later the two headed to London."
+    source: https://hls-dhs-dss.ch/fr/articles/009171
+  - heading: { ja: ピカデリーの短編, en: The Piccadilly short }
+    body:
+      ja: "ロンドンでは英国映画協会で学んだ。1957年、タネールと共同で短編「Nice Time」を撮る。ピカデリー・サーカスを撮った実験的な作品だ。ヴェネツィア映画祭で賞を得たとされる。1958年にスイスへ戻り、テレビ局に入った。"
+      en: "In London he trained at the British Film Institute. In 1957 he co-directed the short Nice Time with Tanner, an experimental film about Piccadilly Circus. Sources say it won a prize at the Venice Film Festival. In 1958 he returned to Switzerland and joined television."
+    source: https://hls-dhs-dss.ch/fr/articles/009171
+  - heading: { ja: テレビの現場とグループ5, en: Television and Groupe 5 }
+    body:
+      ja: "スイス・フランス語圏のテレビで、報道やドキュメンタリー、文学や演劇の脚色を撮った。初期にはチェーホフの短編の脚色も多い。1968年、タネールらとテレビと映画の共同製作会社「グループ5」を作る。初の長編「Le Fou」は1970年に撮った。"
+      en: "At Swiss French-language television he made reports, documentaries and adaptations of literary and stage works, including many Chekhov stories early on. In 1968 he helped found Groupe 5, a television and cinema co-production company, with Tanner and others. His first feature, Le Fou, followed in 1970."
+    source: https://hls-dhs-dss.ch/fr/articles/009171
+  - heading: { ja: 論じない映画, en: Films that avoid a discourse }
+    body:
+      ja: "1977年の「La Dentellière」では、イザベル・ユペールが初めて大きな役を得た。撮影はジャン・ボフェティ。ゴレッタはタネールとの違いをこう話す。「タネールの映画には必ず主張がある。私の映画は主張を避けるためにあらゆることをする」。好んだ俳優の1人はフランソワ・シモンだった。"
+      en: "In La Dentellière (1977), Isabelle Huppert had her first major role, shot by Jean Boffety. Goretta described the difference from Tanner: Tanner's films always have a discourse, while his do everything to avoid one. One of his favorite actors was François Simon."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/goretta-claude
+
 films:
   - { year: 1970, title: { ja: "The Madman", en: "The Madman" }, line: null }   # Q56311407
   - { year: 1971, title: { ja: "The Wedding Day", en: "The Wedding Day" }, line: null }   # Q55688136

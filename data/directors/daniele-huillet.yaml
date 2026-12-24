@@ -14,6 +14,23 @@ forms: [experimental]
 genres: [drama, history]
 themes: [power, memory, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 1954年、パリ, en: Paris, 1954 }
+    body:
+      ja: "1954年のパリで、21歳のジャン＝マリー・ストローブが18歳のダニエル・ユイレに会った。ストローブの頭には、すでにバッハの映画の構想があった。エステル・マイネルが書いたバッハ夫人の架空の伝記が、その種だった。ストローブは会ってすぐ、ユイレに脚本の共同執筆を頼んだ。"
+      en: "In Paris in 1954, 21-year-old Jean-Marie Straub met 18-year-old Danièle Huillet. Straub already had a film about Bach in mind. Its seed was Esther Meynell's fictional biography of Bach's wife. He asked Huillet to co-write the script almost at once."
+    source: https://mubi.com/notebook/posts/a-straub-huillet-companion-chronicle-of-anna-magdalena-bach
+  - heading: { ja: 同時録音と撤退した出資者, en: Sync sound, and the backers who left }
+    body:
+      ja: "1958年、ストローブは兵役を逃れ、ユイレとミュンヘンへ移った。『アンナ・マグダレーナ・バッハの日記』は、バッハゆかりの土地で撮り、楽器は博物館から借りた。ストローブは、音をすべて現場で同時録音すると譲らなかった。吹き替えを認めない姿勢に、最初の出資者は手を引いた。ジャン＝リュック・ゴダールが急場の資金を出した。"
+      en: "In 1958 Straub fled military conscription and moved with Huillet to Munich. Chronicle of Anna Magdalena Bach was shot on Bach's actual locations, with instruments borrowed from museums. Straub insisted on recording all sound live on location. The original backers withdrew over the refusal to dub. Jean-Luc Godard provided emergency money."
+    source: https://www.quinzaine-cineastes.fr/en/director/daniele-huillet
+  - heading: { ja: バッハを演じた人, en: Who would play Bach }
+    body:
+      ja: "二人はこの企画を10年以上あきらめなかった。その間は文学の翻訳で食いつなぎ、ミュンヘンの1DKに7年暮らしたとされる。撮影は1967年末、予算は47万ドイツマルクだった。バッハ役はチェンバロ奏者のグスタフ・レオンハルトと決めていた。ドイツ人でない俳優にしたいと考えたのは、1933年から45年に起きたことのためだった。"
+      en: "The two pursued the project for over a decade. They supported themselves as literary translators and are said to have lived seven years in a one-bedroom Munich apartment. The film was made in late 1967 for 470,000 Deutschmarks. They insisted that harpsichordist Gustav Leonhardt play Bach. They wanted a non-German in the role because of what happened in Germany from 1933 to 1945."
+    source: https://mubi.com/notebook/posts/a-straub-huillet-companion-chronicle-of-anna-magdalena-bach
 films:
   - { year: 1965, title: { ja: "Not Reconciled", en: "Not Reconciled" }, line: null }
   - { year: 1968, title: { ja: "アンナ・マグダレーナ・バッハの日記", en: "Chronicle of Anna Magdalena Bach" }, representative: true, line: null }

@@ -12,5 +12,27 @@ artistic_identities: [formalism, existentialism]
 line_en: "A woman who looks and a city that looks back, in night colours"
 genres: [drama]
 themes: [desire, voyeurism, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "父のケネスは写真家で、最初のカメラを娘に渡し、ものの見方を教えた。ゴードンはウィスコンシン大学マディソン校でフランス語を学び、そこでジェームズ・ベニングと出会う。2人は『Michigan Avenue』『I-94』（ともに1974）などを共同で監督した。1970年代の初めにはパリで1年を過ごし、シネマテーク・フランセーズに通った。"
+      en: "Her father, Kenneth, a photographer, gave her her first camera and taught her how to look. She studied French at the University of Wisconsin–Madison, where she met James Benning. The two co-directed Michigan Avenue and I-94 (both 1974), among other films. In the early 1970s she spent a year in Paris, where she frequented the Cinémathèque Française."
+    source: https://mubi.com/en/notebook/posts/bette-gordon-usa
+  - heading: { ja: ベルリンで届いた申し出, en: An offer from Berlin }
+    body:
+      ja: "1970年代の終わりにニューヨークへ移り、『Empty Suitcases』（1980）を撮った。この作品を1981年のベルリン国際映画祭で見たドイツのテレビ局ZDFのプロデューサーが気に入り、次の企画への出資を申し出た。それが『Variety』になる。脚本は作家のキャシー・アッカーが共同で書いた。"
+      en: "She moved to New York in the late 1970s and directed Empty Suitcases (1980). A producer from the German broadcaster ZDF, who had fallen for the film at the 1981 Berlinale, offered to help finance her next project. That project became Variety. The writer Kathy Acker co-wrote the script."
+    source: https://mubi.com/en/notebook/posts/bette-gordon-usa
+  - heading: { ja: タイムズスクエアの切符売り場, en: The ticket booth }
+    body:
+      ja: "主人公は、ポルノ映画館の切符売り場で働く。ゴードンは、この映画館を偶然見つけて好きになったと話している。舞台はタイムズスクエア近くに置かれ、バーのBaby Doll Loungeや、Tin Pan Alleyで撮られた。主人公の友人のバーテンダーを演じたのは、写真家のナン・ゴールディンだ。宣伝用の写真もゴールディンが撮った。"
+      en: "The heroine works in the ticket booth of a porn theater. Gordon has said she found the Variety theater by chance and fell in love with it. The film is set near Times Square and was shot at a bar called the Baby Doll Lounge and on Tin Pan Alley. The photographer Nan Goldin played the heroine's friend, a bartender, and also took the promotional photographs."
+    source: https://mubi.com/en/notebook/posts/bette-gordon-usa
+  - heading: { ja: 見ることの映画, en: A film about looking }
+    body:
+      ja: "ゴードンは、雑誌『Framework』の文章で『Variety』を、見ること、誘惑、のぞき見についての映画だと書いた。ソフィ・カルの『Suite vénitienne』（1982）などの作品から大きな影響を受けたという。公開時は、Waverly Cinemaで『Blood Simple』（1984）と並んで上映された。のちの『Handsome Harry』（2009）は、本人が自作でいちばん好きな作品だと話す。"
+      en: "In an essay for Framework, Gordon called Variety a film about looking, seduction and voyeurism. Sophie Calle's work, including Suite vénitienne (1982), was a major influence. On release it played at the Waverly Cinema, alongside Blood Simple (1984) on a second screen. Of her own films, she calls Handsome Harry (2009) her favorite."
+    source: https://mubi.com/en/notebook/posts/bette-gordon-usa
 films:
   - { year: 1983, title: { ja: "Variety", en: "Variety" }, representative: true, line: null }

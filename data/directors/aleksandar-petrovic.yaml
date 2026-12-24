@@ -12,5 +12,27 @@ artistic_identities: [surrealism, social-critical]
 line_en: "A Roma man selling feathers on the muddy roads of Yugoslavia"
 genres: [drama]
 themes: [desire, inequality, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1929年、アレクサンダル・ペトロヴィッチはパリで生まれた。戦後はプラハのFAMU（映画学校）で学び、その後ユーゴスラビアに戻った。やがて映画についての記事や本を数多く書く書き手にもなった。"
+      en: "Aleksandar Petrović was born in Paris in 1929. After the war he studied at the film school FAMU in Prague, then returned to Yugoslavia. He also became a prolific writer of articles and books on cinema."
+    source: https://klassiki.online/director/aleksandar-petrovic/
+  - heading: { ja: 撮る人、書く人, en: Filming and writing }
+    body:
+      ja: "1955年から65年まで、ペトロヴィッチは短編の記録映画を撮り続けた。『Shoulder to Shoulder』（1955年）や『The Roads』（1958年）などだ。1958年には最初の長編『The Only Way Out』を撮った。並行して記事を数百本、本も数冊書いた。『Novi film』の連作もその一つである。"
+      en: "From 1955 to 1965, Petrović kept making short documentaries, including Shoulder to Shoulder (1955), The Roads (1958) and Record (1964). In 1958 he directed his first feature, The Only Way Out. Alongside this he wrote hundreds of articles and several books, among them the Novi film volumes."
+    source: https://en.wikipedia.org/wiki/Aleksandar_Petrovi%C4%87_(film_director)
+  - heading: { ja: ロマ語の映画, en: A film in Romani }
+    body:
+      ja: "1967年の『ジプシーの唄をきいた』は、ロマ語で撮られた最初の長編とされる。出演者の多くは、実際のロマの人々だった。ペトロヴィッチは「子どもの頃、彼らを眺め、その中に信仰と不合理を見た」と話した。翌1968年には、ドストエフスキー『悪霊』に着想を得た『It Rains in My Village』を撮った。"
+      en: "I Even Met Happy Gypsies (1967) is described as the first feature in the Romani language, with mostly Romani actors. Petrović said: As a child, I observed them and saw in these people faith and irrationality. In 1968 he followed it with It Rains in My Village, inspired by Dostoevsky's The Possessed."
+    source: https://en.wikipedia.org/wiki/Aleksandar_Petrovi%C4%87_(film_director)
+  - heading: { ja: 追われた教壇, en: Leaving the academy }
+    body:
+      ja: "1972年、ブルガーコフの小説を原作に、イタリアとの合作『The Master and Margaret』を撮った。翌1973年、ベオグラードの映画アカデミーでの職を追われた。当局に反共産主義的だと見なされたためだ。1989年末には、セルビア初の反共野党となる民主党の設立委員会に加わった。"
+      en: "In 1972 he made The Master and Margaret, an Italian-Yugoslav co-production based on Bulgakov's novel. In 1973 he was forced to leave his post at the Belgrade Film Academy, after the authorities accused him of anti-communist views. In late 1989 he joined the founding committee of the Democratic Party, Serbia's first anti-communist opposition party."
+    source: https://en.wikipedia.org/wiki/Aleksandar_Petrovi%C4%87_(film_director)
 films:
   - { year: 1967, title: { ja: "ジプシーの唄をきいた", en: "I Even Met Happy Gypsies" }, representative: true, line: null }

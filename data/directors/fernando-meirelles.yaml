@@ -14,6 +14,28 @@ genres: [crime, drama]
 themes: [inequality, youth, corruption]
 partial: true   # 全作品ではない
 studios: [miramax, focus-features]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and training" }
+    body:
+      ja: "メイレレスは建築を学んだ。卒業制作は、日本で撮った中編映画だった。卒業後、サンパウロ大学の仲間と制作会社オリャール・エレトローニコを作る。仲間にはマルセロ・タスもいた。やり方は、マニュアルを読んで一から覚えた。本人は「文字どおり、マニュアルを見て全部を学んだ」と話す。"
+      en: "Meirelles studied architecture. His graduation project was a medium-length film shot in Japan. After graduating he set up the production company Olhar Eletrônico with friends from the University of São Paulo, including Marcelo Tas. They taught themselves the techniques from manuals. He says they learned everything, literally, by consulting manuals."
+    source: https://portal.sescsp.org.br/online/artigo/compartilhar/6530_A+PUBLICIDADE+ME+ENSINOU
+  - heading: { ja: 600本のCMのあとで, en: "After 600 commercials" }
+    body:
+      ja: "1980年代、オリャール・エレトローニコには広告の依頼が入り始めた。やがて会社は解散する。メイレレスはパウロ・モレッリと、制作会社O2フィルムスを作った。当時のブラジルに映画の仕事はほとんどなかった。彼は600本を超えるCMを演出したと話す。広告は自分を厳密にしてくれた、とも言う。"
+      en: "In the 1980s Olhar Eletrônico began to receive advertising commissions. The company was then dissolved. Meirelles founded O2 Filmes with Paulo Morelli. At the time, he says, there was no cinema in Brazil. He says he directed more than 600 commercials. He adds that advertising made him more rigorous."
+    source: https://portal.sescsp.org.br/online/artigo/compartilhar/6530_A+PUBLICIDADE+ME+ENSINOU
+  - heading: { ja: ファヴェーラの入口で, en: "At the edge of the favela" }
+    body:
+      ja: "メイレレスは、パウロ・リンスの小説を読んで映画化を考えた。リンスは彼をファヴェーラに連れて行った。2ブロック進んだところで、武装した男に止められる。同行者が保証してやっと通れた。この出来事で、本が正確だと確信したという。次にカティア・ルンジが共同監督として加わった。"
+      en: "Meirelles read Paulo Lins's novel and wanted to adapt it. Lins took him into the favela. Two blocks in, an armed man confronted them until Lins's companion vouched for them. That convinced Meirelles the book was accurate. Next, Katia Lund joined as co-director."
+    source: https://www.bfi.org.uk/interviews/city-god-phenomenon-new-interview-with-fernando-meirelles
+  - heading: { ja: 台本のない少年たち, en: "Boys who never saw a script" }
+    body:
+      ja: "出演者は、素人の少年たちだった。撮影の前に、4か月半から5か月の稽古を重ねた。台詞は即興で作り、本人は「少年たちは台本を受け取っても読んでもいない」と話す。2000年に同じ顔ぶれで短編「Golden Gate」を撮ったが、撮影中に誘拐事件が起きた。そのため長編は別の地区で撮った。"
+      en: "The actors were non-professional boys. Before shooting they took about four and a half to five months of classes. They improvised the dialogue, and Meirelles says the boys never got or read a script. He shot the short Golden Gate with the same cast in 2000, but a kidnapping by drug dealers occurred during that shoot. The feature was therefore filmed in other communities."
+    source: https://www.bfi.org.uk/interviews/city-god-phenomenon-new-interview-with-fernando-meirelles
 films:
   - { year: 2002, title: { ja: "シティ・オブ・ゴッド", en: "City of God" }, representative: true, line: null }
   - { year: 2005, title: { ja: "ナイロビの蜂", en: "The Constant Gardener" }, representative: true, line: null }

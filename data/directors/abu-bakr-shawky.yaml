@@ -12,6 +12,29 @@ artistic_identities: [humanism, realism]
 line_en: "Warmly following the journey of people cast out of society"
 genres: [drama]
 themes: [family, migration, relationship]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "シャウキーはエジプトで生まれ育った。父はエジプト人、母はオーストリア人だ。カイロのアメリカン大学で政治学と歴史を学び、カイロの高等映画学院にも通った。2010年にはニューヨーク大学の大学院へ進む。のちの長編「Yomeddine」の脚本は、そこで卒業制作として書いた。"
+      en: "Shawky was born and raised in Egypt to an Egyptian father and an Austrian mother. He studied political science and history at the American University in Cairo and attended Cairo's Higher Institute of Cinema. In 2010 he began graduate studies at NYU, where he wrote the script for Yomeddine as his graduation project."
+    source: https://www.middleeasteye.net/features/tale-underdog-egyptian-debut-shaking-cannes-2018
+  - heading: { ja: 大学時代の記録映画, en: A student documentary }
+    body:
+      ja: "出発点は、約10年前に学部の映画学校で撮った短い記録映画だった。ハンセン病の療養地を、本人は子どものころ噂で聞いただけだった。その短編を、のちにロードムービーとして書き直した。大学院の最後の年に再び取り組んだ。主役が文字を読めないため、準備に4か月かけ、ワークショップを重ねた。"
+      en: "The starting point was a short documentary he made about ten years earlier at undergraduate film school. He had only heard about leper colonies as a child. He later saw a road movie in it and returned to it in his last year of grad school. His lead could not read, so he held workshops for four months."
+    source: https://www.thewrap.com/a-b-shawky-director-yomeddine-turned-illiterate-amateurs-into-actors/
+  - heading: { ja: 段ボール箱のオーディション, en: The cardboard-box audition }
+    body:
+      ja: "シャウキーは、本物のハンセン病の人に主役を演じてほしかった。選んだのは、素人のラディ・ガマルだった。準備中、有名なエジプト人俳優も試した。指ではなく手のひらで段ボール箱を運ぶ動きを頼むと、「まったくうまくいかなかった」という。ガマルには役を作る余地が与えられた。"
+      en: "Shawky wanted a real leper for the lead and cast Rady Gamal, a non-professional actor with leprosy. In pre-production, a well-known Egyptian actor auditioned. Asked to carry a cardboard box with his palms, not his fingers, as Gamal does, he could not make it work. Gamal was given room to build the role."
+    source: https://www.middleeasteye.net/features/tale-underdog-egyptian-debut-shaking-cannes-2018
+  - heading: { ja: 借金で作った一本, en: A film built on borrowed money }
+    body:
+      ja: "予算は約30万ドルで、スターはいない。シャウキーと製作者のディナ・エマームは、家族や友人から借りて資金を作った。2017年末までに、欧米の大きな映画祭3つから落選している。音響の仕上げ費は、モハメド・ヘフジーが出した。完成した作品は、のちにカンヌの本選に入る。"
+      en: "The budget was about 300,000 dollars and there were no stars. Shawky and producer Dina Emam borrowed money from family and friends. By the end of 2017, three major festivals in Europe and North America had rejected the film. Mohammed Hefzy paid for the sound work, and the finished film later entered the Cannes competition."
+    source: https://www.middleeasteye.net/features/tale-underdog-egyptian-debut-shaking-cannes-2018
+
 films:
   - { year: 2018, title: { ja: "Yomeddine", en: "Yomeddine" }, representative: true, line: null }
   - { year: 2025, title: { ja: "The Stories", en: "The Stories" }, representative: true, line: null }

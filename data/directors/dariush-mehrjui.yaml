@@ -13,6 +13,28 @@ died: 2023
 line: "牛を失った男から、イランの新しい波を開く"
 line_en: "Opening Iran's new wave with a man who lost his cow"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "メールジュイはUCLAの映画学科で学び、哲学の学位も得た。教わった一人にジャン・ルノワールがいる。作風には、ルノワールとイタリアのネオレアリズモの影響があるとされる。1966年にはテヘランで、商業的なスパイ映画を撮った。2作目の『牛』につながる最初の一歩だった。"
+      en: "Mehrjui studied film at UCLA and also took a philosophy degree. One of his teachers there was Jean Renoir. Renoir and Italian neorealism are cited as influences on his work. In 1966 he directed a commercial spy movie in Tehran. It was the first step toward his second film, The Cow."
+    source: https://cinema.ucla.edu/blog/dariush-mehrjuis-the-cow-1969
+  - heading: { ja: 白く塗られた村, en: The whitewashed village }
+    body:
+      ja: "『牛』（1969年）は、イラン国王の資金で作られた。出演は、これが映画初出演の舞台俳優たちだった。ハミド・ナフィシーによれば、監督は撮影前に村を白く塗り、さびれて見えないようにした。完成直後、貧しい農村の描き方を理由に上映は禁じられた。フィルムは国外へ持ち出され、1971年のヴェネチアで国際批評家連盟賞を受けた。"
+      en: "The Cow (1969) was made with funding from the Shah of Iran. Its cast were stage actors making their first films. According to Hamid Naficy, Mehrjui whitewashed the village before shooting so it looked less decrepit. Iran banned the film right after completion for its portrayal of the impoverished countryside. It was smuggled out and won the FIPRESCI prize at Venice in 1971."
+    source: https://cinema.ucla.edu/blog/dariush-mehrjuis-the-cow-1969
+  - heading: { ja: サエディとの二本, en: Two films with Saedi }
+    body:
+      ja: "『牛』の原作は、ゴラームホセイン・サエディの戯曲と小説だった。サエディは「コミットした文学」の中心にいた作家だ。二人は『サイクル』でも組んだ。サエディは1970年代に14回逮捕され、『サイクル』の撮影中には拷問を受けたと伝えられる。『牛』はヴェネチアに字幕なしで上映された。"
+      en: "The Cow was adapted from Gholam-Hossein Saedi's own play and novel. Saedi was a key figure in the Committed Literature movement. The two worked together again on The Cycle. Saedi was arrested 14 times in the 1970s and was reportedly tortured during the filming of The Cycle. The Cow had been screened at Venice without subtitles."
+    source: https://artreview.com/cinema-like-poetry-cannot-take-sides-dariush-mehrjui-obituary/
+  - heading: { ja: 検閲と、女たちへ, en: Censorship, and a turn to women }
+    body:
+      ja: "メールジュイの映画は、生涯にわたって検閲を受けた。撮影許可を得るのも苦労が多かった。1992年の『婦人』は、国内で永久に上映禁止になった。革命後は労働者から女性へと関心を移した。女性を最も弱い立場の人々と見たからだ。1997年の『レイラ』は、女性を主人公にした4作のうちの1本にあたる。"
+      en: "Mehrjui's films faced censorship throughout his career, and he often struggled to get shooting permits. The Lady (1992) was permanently banned in Iran. After the revolution he shifted his focus from the working class to women, whom he saw as the most vulnerable group in society. Leila (1997) is one of four films centring female protagonists."
+    source: https://artreview.com/cinema-like-poetry-cannot-take-sides-dariush-mehrjui-obituary/
 films:
   - { year: 1969, title: { ja: "牛", en: "The Cow" }, representative: true, line: null }
   - { year: 1977, title: { ja: "The Cycle", en: "The Cycle" }, representative: true, line: null }

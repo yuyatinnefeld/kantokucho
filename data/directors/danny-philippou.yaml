@@ -12,6 +12,23 @@ artistic_identities: [expressionism]
 line_en: "YouTube twins make their feature debut with a séance horror"
 genres: [horror]
 themes: [death, family, body, obsession]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 父のカムコーダー, en: Dad's camcorder }
+    body:
+      ja: "フィリッポウ兄弟は双子で、豪州アデレードの郊外で育った。6歳のころ、父のカムコーダーで撮り始めた。『グースバンプス』の場面を、アクションフィギュアで再現した。手描きのVHSカバーも付けた。10代では『バフィー』のパロディ『Tamuffy』を作り、地元の劇場で家族や友人に見せた。2013年には、地元プーラカにちなんだ名のYouTubeチャンネル「RackaRacka」を始めた。"
+      en: "The Philippou twins grew up in suburban Adelaide, Australia. At about six they began filming with their dad's camcorder. They restaged scenes from Goosebumps with action figures and drew VHS covers by hand. As teens they made Tamuffy, a Buffy the Vampire Slayer parody, and screened it at a local theater for family and friends. In 2013 they launched the YouTube channel RackaRacka, a play on their hometown Pooraka."
+    source: https://www.theringer.com/2023/07/28/movies/talk-to-me-philippou-brothers-rackaracka-youtube
+  - heading: { ja: 家をこわしたレスリング, en: Wrestling that wrecked the house }
+    body:
+      ja: "9歳のころ、二人はプロレスや剣のけんかを撮った。プーラカの家は荒れた。カメラを壊し、天井や壁を突き破っても撮り続けたという。2014年には、200ドルで作った『ハリー・ポッター』対『スター・ウォーズ』の決闘動画が1100万回再生された。これが渡米のきっかけになった。"
+      en: "At nine, the twins filmed wrestling matches and sword fights that trashed their home in Pooraka. They kept filming through the damage, breaking cameras and going through ceilings and walls. In 2014 a $200 Harry Potter versus Star Wars duel was watched 11 million times. It won them a trip to the US."
+    source: https://www.indailysa.com.au/inreview/archive/2023/07/21/be-afraid-the-wild-ride-of-youtubers-turned-filmmakers-danny-and-michael-philippou
+  - heading: { ja: 『ババドック』の現場から, en: From The Babadook set }
+    body:
+      ja: "『ババドック』（2014年）の現場で、兄弟は撮影の進み方を見て学んだ。そこで製作会社コーズウェイ・フィルムズと知り合った。2018年、ダニーは80ページの脚本を書いた。ある米スタジオが舞台をアメリカに移すよう求めると、コーズウェイは独自に出資を決めた。撮影は8週間から5週間に切り詰められた。"
+      en: "On the set of The Babadook (2014), the brothers watched how a production ran. There they connected with Causeway Films. In 2018 Danny wrote an 80-page spec script. When a studio proposed moving the setting to America, Causeway financed the film independently. The shoot was cut from eight weeks to five."
+    source: https://www.theringer.com/2023/07/28/movies/talk-to-me-philippou-brothers-rackaracka-youtube
 films:
   - { year: 2022, title: { ja: "TALK TO ME トーク・トゥ・ミー", en: "Talk to Me" }, co_directors: ["Michael Philippou"], representative: true, line: null }
   - { year: 2025, title: { ja: "Bring Her Back", en: "Bring Her Back" }, co_directors: ["Michael Philippou"], representative: true, line: null }

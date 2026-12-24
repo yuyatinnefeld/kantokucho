@@ -14,6 +14,29 @@ genres: [comedy, drama, romance]
 themes: [love, marriage, identity, relationship]
 partial: true   # 全作品ではない
 studios: [mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1899年、ニューヨークのロウアー・イースト・サイドで、ハンガリー系ユダヤ人の移民の家に生まれた。幼いころから素人芝居に出て、ダンスを習った。7歳の発表会では、のちに師となるDavid O. Selznickと同じ舞台に立つ。高校最終学年にはメトロポリタン歌劇場でエキストラをした。1917年に卒業し、大学は短期間で去る。向かった先は舞台だった。"
+      en: "He was born in 1899 on Manhattan's Lower East Side to Hungarian-Jewish immigrants. As a child he acted in amateur plays and took dance lessons. At seven he shared a recital stage with David O. Selznick, later his mentor. In his last year of high school he worked as an extra at the Metropolitan Opera. After graduating in 1917 he left college quickly, and the stage was where he went next."
+    source: https://en.wikipedia.org/wiki/George_Cukor
+  - heading: { ja: 巡業の舞台裏から, en: Backstage on tour }
+    body:
+      ja: "1920年、ニッカーボッカー・プレイヤーズの舞台監督になった。その前は巡業公演「The Better 'Ole」で助手と端役をしていた。1921年にはライシーアム・プレイヤーズの総支配人になり、1926年には「The Great Gatsby」の舞台版を演出する。1929年にハリウッドへ渡り、最初の仕事は「River of Romance」の南部なまりの指導だった。"
+      en: "In 1920 he became stage manager of the Knickerbocker Players. Before that he had been an assistant stage manager and bit player on a touring production of The Better 'Ole. In 1921 he became general manager of the Lyceum Players, and in 1926 he directed a stage adaptation of The Great Gatsby. In 1929 he left for Hollywood, where his first job was coaching a Southern accent for River of Romance."
+    source: https://en.wikipedia.org/wiki/George_Cukor
+  - heading: { ja: ルビッチに奪われた現場, en: Lubitsch takes over }
+    body:
+      ja: "1932年の「One Hour with You」では、撮影が進むほどErnst Lubitschが場面を演出するようになった。キューカーは訴え、助監督のクレジットで和解する。そのあとSelznickとともにRKOへ移った。同じ年、Katharine Hepburnが「A Bill of Divorcement」で映画デビューし、翌年二人は「若草物語」を撮る。"
+      en: "On One Hour with You in 1932, Ernst Lubitsch increasingly directed scenes himself. Cukor sued and settled for an assistant director credit. He then moved to RKO with Selznick. That same year Katharine Hepburn made her screen debut in A Bill of Divorcement, and the next year the two made Little Women."
+    source: https://en.wikipedia.org/wiki/George_Cukor
+  - heading: { ja: 外された「風と共に去りぬ」, en: Dismissed from Gone with the Wind }
+    body:
+      ja: "1936年、Selznickはキューカーを「Gone with the Wind」に雇った。キューカーは約2年、準備にかかわり、Vivien LeighとOlivia de Havillandを念入りに指導した。1939年の初め、Selznickは進みの遅さと出来を理由に彼を外す。社内メモがそう示すと出典は述べる。同じ年、「The Wizard of Oz」の現場に1週間入り、Judy Garlandのかつらと化粧と衣装を変えた。"
+      en: "Selznick hired Cukor for Gone with the Wind in 1936. He spent about two years in preparation and coached Vivien Leigh and Olivia de Havilland extensively. In early 1939 Selznick dismissed him over slow pace and quality of work, as the source says internal memos show. That same year he spent a week on the set of The Wizard of Oz, changing Judy Garland's wig, makeup and costume."
+    source: https://en.wikipedia.org/wiki/George_Cukor
+
 films:
   - { year: 1933, title: { ja: "若草物語", en: "Little Women" }, line: null }
   - { year: 1933, title: { ja: "晩餐八時", en: "Dinner at Eight" }, line: null }

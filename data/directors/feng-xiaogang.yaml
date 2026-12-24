@@ -13,6 +13,28 @@ line_en: "Turning the anger of ordinary Chinese people into comedy"
 genres: [comedy, drama]
 themes: [class, everyday-life, labor, marriage]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1958年、北京生まれ。高校を出て、北京軍区の芸術団で舞台美術の仕事についた。1977年は徴兵の時期に間に合わなかった。軍服を借りて部隊の宣伝隊に入り込み、1978年に正式に入隊した。この7年の芸術団の日々は、のちに『芳華-Youth-』の土台になった。"
+      en: "Feng was born in Beijing in 1958. After high school he joined a Beijing Military Region arts troupe as a stage designer. In 1977 he missed the conscription window and got into a unit's propaganda team by borrowing a uniform. He enlisted officially in 1978. His seven years in the troupe later inspired Youth."
+    source: https://en.wikipedia.org/wiki/Feng_Xiaogang
+  - heading: { ja: 軍のあとのテレビ局, en: After the army }
+    body:
+      ja: "1984年、軍の人員削減で除隊した。穀物倉庫の職は断り、建設会社の労働組合の仕事に就いた。1985年に北京電視芸術センターへ移り、美術デザイナーになった。1994年、『Lost My Love』で監督デビューする。そのあと、検閲の壁に当たった。"
+      en: "In 1984 he was discharged during a military downsizing. He turned down a post at a grain warehouse and took a union job at a construction firm. In 1985 he joined the Beijing Television Arts Center as an art designer. He made his directing debut in 1994 with Lost My Love."
+    source: https://en.wikipedia.org/wiki/Feng_Xiaogang
+  - heading: { ja: 止められた企画とコメディ, en: Turning to comedy }
+    body:
+      ja: "作家の王朔と進めた3本の企画は、検閲で止められた。そこでコメディに向かった。コメディのほうが安全とされたからだ。1996年に完成した『Father』は、中国では上映されなかった。2000年、ロカルノ映画祭で、王朔を監督名として初めて上映された。"
+      en: "Three projects developed with writer Wang Shuo were blocked by censors. He turned to comedy, considered safer. Father was finished in 1996 but never screened in China. It premiered at the 2000 Locarno Film Festival with Wang Shuo credited as director."
+    source: https://en.wikipedia.org/wiki/Feng_Xiaogang
+  - heading: { ja: 正月映画の顔, en: New Year films }
+    body:
+      ja: "主に俳優の葛優と組み、旧正月に公開する正月映画の中心になった。『Be There or Be Square』（1998年）、『Sorry Baby』（1999年）などが当たった。国際的な評価より、本土の興行で名を上げた。2003年の『Cell Phone』は、范冰冰の出世のきっかけになった。"
+      en: "Working mainly with actor Ge You, Feng became central to the Chinese New Year film genre. Hits included Be There or Be Square (1998) and Sorry Baby (1999). He built his reputation on mainland box-office success rather than international acclaim. In 2003, Cell Phone helped launch Fan Bingbing's career."
+    source: https://en.wikipedia.org/wiki/Feng_Xiaogang
 films:
   - { year: 2004, title: { ja: "天下無賊", en: "A World Without Thieves" }, line: null }
   - { year: 2007, title: { ja: "戦場のレクイエム", en: "Assembly" }, representative: true, line: null }

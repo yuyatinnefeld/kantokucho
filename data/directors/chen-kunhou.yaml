@@ -13,6 +13,24 @@ line_en: "From cinematographer to director, filming a boy growing up"
 genres: [drama]
 themes: [family, youth, tradition]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 撮影助手から始める, en: Starting behind the camera }
+    body:
+      ja: "映画の仕事は1960年代、撮影助手として始まった。1961年には中央電影公司（CMPC）に入っている。台湾映画が白黒からカラーへ移る時期だった。やがて撮影技師として仕事を重ね、1973年の『Story of Mother』などに名前が載る。監督になるのは、その長い現場経験のあとだった。"
+      en: "He began in film in the 1960s as an assistant cinematographer. He joined the Central Motion Picture Corporation (CMPC) in 1961, just as Taiwanese cinema was moving from black and white to colour. He went on to become a prolific cinematographer, with credits such as Story of Mother (1973). Directing came after those years on set."
+    source: https://www.bfi.org.uk/features/many-voices-behind-taiwan-new-cinema
+  - heading: { ja: 侯孝賢の最初の6本, en: Hou Hsiao-hsien's first six films }
+    body:
+      ja: "撮影を受け持ったのは、侯孝賢の最初の6本だった。1980年の『Cute Girl』から、1984年の『A Summer at Grandpa's』までになる。1979年の『Good Morning Taipei』にも、Hsiao Yeh、Li Hsing、Huang Yu-shan らと一緒に関わった。同じ仲間と、会社を立ち上げる話が進んでいく。"
+      en: "He was director of photography on Hou Hsiao-hsien's first six films, from Cute Girl (1980) to A Summer at Grandpa's (1984). He also worked on Good Morning Taipei (1979), a collaboration with Hsiao Yeh, Li Hsing and Huang Yu-shan. The same circle was about to start a company of its own."
+    source: https://www.bfi.org.uk/features/many-voices-behind-taiwan-new-cinema
+  - heading: { ja: 常青影業と『Growing Up』, en: Evergreen and Growing Up }
+    body:
+      ja: "1982年、製作会社エバーグリーン（常青影業）の共同設立者になった。会社が作った『Growing Up』（1983）では、自分で監督も務めた。脚本は、朱天文の短編小説を朱天文と一緒に映画向けに書き直したものだ。本人は、台湾ニューシネマの根は『The Green, Green Grass of Home』（1982）と『Growing Up』にあると話している。"
+      en: "In 1982 he co-founded the production company Evergreen Film. It produced Growing Up (1983), which he also directed. He co-wrote the adaptation of Chu Tien-wen's short story with Chu herself. Chen has said the roots of Taiwan New Cinema lie in The Green, Green Grass of Home (1982) and Growing Up."
+    source: https://www.bfi.org.uk/features/many-voices-behind-taiwan-new-cinema
+
 films:
   - { year: 1983, title: { ja: "小畢的故事", en: "Growing Up" }, representative: true, line: null }
   - { year: 1985, title: { ja: "最想念的季節", en: "My Favorite Season" }, representative: true, line: null }

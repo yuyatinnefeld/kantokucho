@@ -13,6 +13,29 @@ line_en: "Filming the conflicts of class and sex in Sweden"
 genres: [drama, social]
 themes: [class, youth, power, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1903年6月21日、ストックホルムに生まれた。1925年から王立劇場（ドラマーテン）に所属し、亡くなるまでそこを離れなかった。演出家としての初舞台は1930年である。社会主義への関わりから、民衆のための演劇という理想を形にしようとした。"
+      en: "He was born in Stockholm on 21 June 1903. From 1925 he was attached to the Royal Dramatic Theatre (Dramaten) and stayed there until his death. He made his debut as a director there in 1930. Out of a socialist commitment, he worked to realise the ideal of a folk theatre."
+    source: https://lex.dk/Alf_Sj%C3%B6berg
+  - heading: { ja: エイゼンシュテインを見た年, en: The year he saw Eisenstein }
+    body:
+      ja: "1929年、エイゼンシュテインの映画を見たあと、最初の映画『Den Starkaste』を撮った。ところがトーキーの到来で、映画から長く遠ざかる。その間は舞台に打ちこみ、約50年で約100本を演出した。映画に戻ったのは1940年から1942年にかけてで、『Himlaspelet』（1942）などを撮った。"
+      en: "In 1929, after seeing Eisenstein’s films, he directed Den Starkaste. The arrival of sound then pulled him away from film for a long time. He threw himself into the theatre, staging about a hundred plays over roughly fifty years. He returned to cinema between 1940 and 1942, with films including Himlaspelet (1942)."
+    source: https://www.universalis.fr/encyclopedie/alf-sjoberg/
+  - heading: { ja: ベルイマンのノート, en: Bergman’s notebook }
+    body:
+      ja: "病で寝ていたイングマール・ベルイマンが、古いラテン語のノートに台本を書いた。いったん引き出しにしまって忘れ、1943年にSF社へ送る。読んだグスタフ・モランデルは、欠点はあっても誠実だと評した。同じころ脚本を探していたシェーベリが受け取り、二人で書き直して『Hets』（1944）になる。ベルイマンは助監督を望んだが断られ、進行管理の役で現場に入った。"
+      en: "While bedridden with illness, Ingmar Bergman wrote a script in an old Latin notebook. He put it in a chest of drawers and forgot it, then sent it to SF Studios in 1943. Gustaf Molander read it and praised it as honest despite its shortcomings. Sjöberg, who was looking for a screenplay at the time, was given it, and the two rewrote it together; it became Hets (1944). Bergman wanted to be Sjöberg’s assistant director but was refused, and joined the shoot to handle continuity."
+    source: https://sfstudios.se/100years/films/torment
+  - heading: { ja: 舞台から映画へ『Fröken Julie』, en: Fröken Julie, from stage to screen }
+    body:
+      ja: "1949年、ドラマーテンでストリンドベリの『Fröken Julie』を演出した。この舞台は、画期的な上演とされる。のちの映画版は、時間と空間を実験的にあつかった点で、シェーベリの主な映画作品と見なされている。1967年には、『Troilus and Cressida』を、ベトナム戦争をめぐる論争への論評として演出した。"
+      en: "In 1949 he staged Strindberg’s Fröken Julie at Dramaten, a production regarded as a landmark. The later film version is considered his main film work because of its experimental handling of time and space. In 1967 he staged Troilus and Cressida as a commentary on the Vietnam debate."
+    source: https://lex.dk/Alf_Sj%C3%B6berg
+
 films:
   - { year: 1944, title: { ja: "もだえ", en: "Torment" }, representative: true, line: null }
   - { year: 1951, title: { ja: "令嬢ジュリー", en: "Miss Julie" }, representative: true, line: null }

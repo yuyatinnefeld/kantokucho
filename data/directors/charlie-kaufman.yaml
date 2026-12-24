@@ -12,6 +12,24 @@ born: 1958
 died: null
 line: "自分という迷路を、劇中劇の奥へ奥へ歩く"
 line_en: "Walks deeper into the maze of the self, play within play"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1958年11月にニューヨークで生まれ、ロングアイランドのマサピクアで育った。高校のころは芝居に出て、スーパー8で映画も撮っていた。高校はコネチカット州ウェスト・ハートフォードで終えている。大学はボストン大学のあと、ニューヨーク大学で映画を学んだが、学位は取らなかったとされる。"
+      en: "He was born in New York in November 1958 and grew up in Massapequa, on Long Island. In high school he acted in plays and shot Super-8 movies. He finished school in West Hartford, Connecticut. After Boston University he studied filmmaking at New York University, though he reportedly never took a degree."
+    source: https://encyclopedia.com/books/culture-magazines/kaufman-charlie
+  - heading: { ja: ミネアポリスの新聞社, en: The Minneapolis years }
+    body:
+      ja: "1980年代の終わり、ツインシティーズで暮らし、ミネアポリスの新聞スター・トリビューンで購読部門の仕事をしていた。美術館では館内放送も担当した。書いたものは「ナショナル・ランプーン」の記事が数本あるだけだった。1991年、古いフォルクスワーゲンで西海岸へ向かい、テレビコメディの世界を目指した。"
+      en: "In the late 1980s he lived in the Twin Cities and worked in the circulation department of the Minneapolis Star Tribune. At the Minneapolis Institute of Arts he made the public-address announcements. His only writing credits were a few articles in National Lampoon. In 1991 he drove his old Volkswagen to Los Angeles to break into TV comedy."
+    source: https://encyclopedia.com/books/culture-magazines/kaufman-charlie
+  - heading: { ja: 人形師とマルコヴィッチの頭, en: A puppeteer and a door }
+    body:
+      ja: "最初の長編脚本の主人公は、ニューヨークの内気な人形師だ。ある日、俳優ジョン・マルコヴィッチの頭の中へ通じる扉を見つける。スタジオは尻込みし、本人は求められた書き直しを断った。売るときの条件は、製作総指揮のクレジットだった。映画『Being John Malkovich』になったのは1999年で、約5年の足止めのあとだった。"
+      en: "His first screenplay follows Craig, a timid New York puppeteer who finds a door into the head of the actor John Malkovich. Studios were wary, and Kaufman refused the rewrites they asked for. He made executive-producer credit a condition of the sale. Being John Malkovich reached screens in 1999, after about five years of delays."
+    source: https://encyclopedia.com/books/culture-magazines/kaufman-charlie
+
 films:
   - { year: 2008, title: { ja: 脳内ニューヨーク, en: Synecdoche, New York }, representative: true, line: null }
   - { year: 2015, title: { ja: アノマリサ, en: Anomalisa }, representative: true, line: null }

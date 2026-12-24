@@ -12,6 +12,29 @@ born: 1929
 died: null
 line: "砂漠と聖なる山で、魂の修行を見世物にする"
 line_en: "Turning the training of the soul into a spectacle in the desert and on a holy mountain"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "チリのトコピージャで、ロシア系ユダヤ人の家に生まれた。父は店を営み、両親は長く働いて、息子を医者にしたがった。少年は本の世界に逃げ、やがて演劇に向かう。20代はじめには、30人ほどの前衛劇団を率いていた。23歳のとき、パントマイムのマルセル・マルソーに学ぶためパリへ向かう。"
+      en: "He was born in Tocopilla, Chile, to Russian-Jewish parents. His father ran a shop, and his parents worked long hours and wanted their son to become a doctor. The boy escaped into reading and then theatre. By his early twenties he led an avant-garde troupe of about 30 people. At 23 he left for Paris to train with the mime Marcel Marceau."
+    source: https://www.irishtimes.com/culture/film/alejandro-jodorowsky-i-never-seek-money-i-make-films-to-lose-money-1.2902873
+  - heading: { ja: マルソーのために書いた「The Cage」, en: Writing “The Cage” for Marceau }
+    body:
+      ja: "1953年のパリには、目当てが三つあった。マルソーとの仕事、ソルボンヌでの哲学、アンドレ・ブルトンのシュルレアリスムの集まりである。マルソーのために、いくつもパントマイムを書いた。代表作「The Cage」は、見えない壁に手をつく芸だ。映画の最初は、自室でわずかな金で撮った短編『La Cravate』（1957）で、もとはパントマイムの記録だった。"
+      en: "In Paris in 1953 he had three aims: to work with Marceau, to study philosophy at the Sorbonne, and to join André Breton’s Surrealist group. He wrote a number of pantomimes for Marceau. The best known, “The Cage,” has the mime press his hands against an invisible wall. His first film was the short La Cravate (1957), which began as a filmed pantomime shot in his room on very little money."
+    source: https://www.filmcomment.com/an-interview-with-alejandro-jodorowsky/
+  - heading: { ja: 縄でつないだ撮影, en: Tied to the cinematographer }
+    body:
+      ja: "『Fando and Lis』（1968）の撮影で、本人は撮影監督ラファエル・コルキディと自分を縄で結んだと話す。『El Topo』（1970）もコルキディが撮り、編集は本人が自分でやった。コルキディが自分で監督したがり、二人は衝突したという。『The Holy Mountain』（1973）では、コルキディは1日に3ショットほどしか撮らなかったと本人は語る。"
+      en: "On Fando and Lis (1968), Jodorowsky says he tied himself to the cinematographer Rafael Corkidi with a rope. Corkidi also shot El Topo (1970), which Jodorowsky edited himself. He says the two clashed because Corkidi wanted to direct. On The Holy Mountain (1973), he says, Corkidi shot only about three shots a day."
+    source: https://www.filmcomment.com/an-interview-with-alejandro-jodorowsky/
+  - heading: { ja: 撮られなかった『Dune』, en: The Dune that was never shot }
+    body:
+      ja: "『Dune』の企画で、2年あまりを絵コンテに費やした。出演や協力の候補には、デヴィッド・キャラダイン、ミック・ジャガー、オーソン・ウェルズの名があった。サルバドール・ダリは、上映1分あたり10万ドルを求めたとされる。映画は撮られなかった。その経緯は、フランク・パヴィッチ監督の『Jodorowsky’s Dune』（2013）に残る。"
+      en: "He spent more than two years on storyboards for Dune. Planned cast and collaborators included David Carradine, Mick Jagger and Orson Welles. Salvador Dalí reportedly asked for $100,000 per minute of screen time. The film was never shot. The story is told in Frank Pavich’s documentary Jodorowsky’s Dune (2013)."
+    source: https://www.irishtimes.com/culture/film/alejandro-jodorowsky-i-never-seek-money-i-make-films-to-lose-money-1.2902873
+
 films:
   - { year: 1968, title: { ja: "ファンドとリス", en: "Fando y Lis" }, line: null }
   - { year: 1970, title: { ja: "エル・トポ", en: "El Topo" }, representative: true, line: null }

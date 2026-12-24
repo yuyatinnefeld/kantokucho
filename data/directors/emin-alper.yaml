@@ -12,6 +12,28 @@ artistic_identities: [existentialism, social-critical]
 line_en: "Suspicion and violence among men of Anatolia"
 genres: [drama]
 themes: [power, nature, paranoia]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1974年生まれ。出身地はカラマン県とされる。ボアジチ大学では映画サークルに入り、脚本や映画評を書き始めた。仲間と映画誌「Görüntü」も出した。卒業は経済学。のちに近現代トルコ史で博士号を取る。"
+      en: "Born in 1974, reportedly in Karaman Province. At Boğaziçi University he joined the cinema club and began writing scripts and film reviews. With friends he co-published the film magazine Görüntü. He graduated in economics and later earned a PhD in modern Turkish history."
+    source: https://en.wikipedia.org/wiki/Emin_Alper
+  - heading: { ja: 大学で教えながら書く, en: Writing before filming }
+    body:
+      ja: "博士号のあと、イスタンブール工科大学の社会科学部で教えた。『Altyazı』など複数の雑誌に、映画と政治について書いた。2005年には短編『The Letter』で撮る側に回った。次の2006年の短編『Rıfat』は、2008年にブカレストの映画祭で短編賞を取った。"
+      en: "After his doctorate he taught in the social science department at Istanbul Technical University. He wrote on cinema and politics for several magazines, including Altyazı. In 2005 he turned to directing with the short The Letter. His 2006 short Rıfat won Best Short Film in Bucharest in 2008."
+    source: https://en.wikipedia.org/wiki/Emin_Alper
+  - heading: { ja: 休暇中の家族の暴力, en: Beyond the Hill }
+    body:
+      ja: "2012年、初の長編『Beyond the Hill』を撮った。休暇を過ごす家族の、抑えられた暴力と思い込みを描く。ベルリン国際映画祭ではカリガリ映画賞を受けた。この作品が出世作になった。10年後、次作『Burning Days』はカンヌで上映される。"
+      en: "In 2012 he made his first feature, Beyond the Hill. It deals with the repressed violence and projections of a family on holiday. It won the Caligari Film Prize at the Berlinale. The film became his breakthrough, and a decade later he returned with Burning Days, which screened at Cannes."
+    source: https://en.wikipedia.org/wiki/Emin_Alper
+  - heading: { ja: 公開後の補助金返還要求, en: After Burning Days }
+    body:
+      ja: "『Burning Days』は2022年、カンヌの「ある視点」部門で初上映された。同年12月、トルコの映画総局が制作助成金の返還を求めた。公式な理由は示されていない。作品のLGBTQ+の主題と関係があるとも言われる。"
+      en: "Burning Days premiered in Un Certain Regard at Cannes in 2022. In December that year, Turkey's General Directorate of Cinema demanded repayment of its production funding. No official reason was given. The article says it is believed to relate to the film's LGBTQ+ themes."
+    source: https://en.wikipedia.org/wiki/Emin_Alper
 films:
   - { year: 2012, title: { ja: "Beyond the Hill", en: "Beyond the Hill" }, representative: true, line: null }
   - { year: 2022, title: { ja: "Burning Days", en: "Burning Days" }, representative: true, line: null }

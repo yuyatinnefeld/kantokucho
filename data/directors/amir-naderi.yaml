@@ -12,6 +12,28 @@ artistic_identities: [minimalism, existentialism, poetic]
 line_en: "Filming the obsession of those who keep running"
 genres: [drama]
 themes: [loneliness, childhood, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 船と列車の家, en: Home in ships and trains }
+    body:
+      ja: "港町アバダンで、孤児として育った。廃船や廃列車の中で暮らしたと、本人は話す。イランに大きな都市があると知ったのは、あとだったという。十代でテヘランへ出たが、落ち着けなかった。それでも1960年代の終わりから70年代、テヘランで映画を作った。そんな彼が、映画一本のために国境を越えたことがある。"
+      en: "Naderi grew up an orphan in the port city of Abadan. He says he lived inside abandoned ships and trains. He did not learn until later that Iran had large cities. He moved to Tehran as a teenager but never felt at ease there. Still, he worked as a filmmaker in Tehran from the late 1960s through the 1970s. Once, he crossed several borders just to see one film."
+    source: https://salon.com/2003/06/11/naderi
+  - heading: { ja: 2001年のチケット, en: A ticket to 2001 }
+    body:
+      ja: "1968年、友人たちが賭けをした。キューブリックの『2001: A Space Odyssey』の初日の切符を買えるか、というものだ。ナデリはバスで出発した。トルコ、オーストリア、ドイツ、ベルギーを経て、イギリスへ着く。ロンドンで切符を買い、約3か月滞在して映画を見続けた。のち、1980年代のはじめに米国へ移る。"
+      en: "In 1968 friends bet Naderi that he could not buy the first ticket for Kubrick's 2001: A Space Odyssey. He set out by bus through Turkey, Austria, Germany and Belgium to England. He bought the ticket in London and stayed about three months, watching films. In the early 1980s he moved to the United States."
+    source: https://salon.com/2003/06/11/naderi
+  - heading: { ja: 街を歩く猟師, en: A hunter on the streets }
+    body:
+      ja: "米国で最初の映画を撮るまで、約10年かかった。その間、街を歩き、人と話し続けたという。撮り方は猟に近い。出来事を待たず、画のほうを起こそうとする。参考にしたのは、カルティエ＝ブレッソンのスナップ撮影だ。音は全作で自分で設計する。部屋の外の音も、ふだんから録っている。その成果の一つが、1992年に撮った米国作だ。"
+      en: "It took Naderi about ten years in the US before he felt ready to make an American film. He spent them walking the streets and talking to people. He describes himself as a hunter. He does not wait for events but tries to make images happen, drawing on Cartier-Bresson's snap shooting. He designs the sound for every film, and regularly records the sounds outside his apartment. He made that American film in 1992."
+    source: https://salon.com/2003/06/11/naderi
+  - heading: { ja: 午前4時の地下鉄, en: The subway at 4 a.m. }
+    body:
+      ja: "『Marathon』は、ほぼ全編がニューヨークの地下鉄で撮られた。撮影は午前4時に行った。ときには警官を含む人々に、撮影隊が脅された。そのため素早く撮って、すぐに離れた。クルーは15人で始まり、終わりには3人になった。"
+      en: "Marathon is set almost entirely in the New York subway. The crew shot at 4 a.m. People, sometimes including police, threatened them. They had to get shots quickly and leave. The crew started at 15 people and ended with 3."
+    source: https://salon.com/2003/06/11/naderi
 films:
   - { year: 1984, title: { ja: "駆ける少年", en: "The Runner" }, representative: true, line: null }
   - { year: 2011, title: { ja: "CUT", en: "Cut" }, representative: true, line: null }

@@ -13,6 +13,28 @@ line_en: "Boston's back alleys and a true-story escape"
 genres: [crime, drama, thriller]
 themes: [morality, guilt, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1972年にカリフォルニア州バークリーで生まれ、幼いころにマサチューセッツ州ケンブリッジへ移った。母は教師だった。地元のケンブリッジ・リンジ・アンド・ラテン高校で、のちの共作者マット・デイモンと出会い、いっしょに演劇の授業を受けた。1992年の『School Ties』では、そのデイモンと共演している。"
+      en: "He was born in Berkeley, California, in 1972 and moved to Cambridge, Massachusetts, while still young. His mother was a teacher. At Cambridge Rindge and Latin High School he met Matt Damon, his future writing partner, and the two took drama classes together. They acted together again in School Ties (1992)."
+    source: https://ebsco.com/research-starters/film/ben-affleck
+  - heading: { ja: 大学の授業の脚本, en: A class assignment }
+    body:
+      ja: "デイモンはハーバード大の創作の授業で、のちの『Good Will Hunting』の元になる脚本を書き始めた。2人はそれを長編の脚本にふくらませた。ロブ・ライナーは、FBIの筋を削って2人の関係に絞るよう助言した。キャッスル・ロックが67万5000ドルで買い、のちにミラマックスが100万ドルで権利を買って、2人の出演を認めた。"
+      en: "Damon began the script that became Good Will Hunting in a creative writing class at Harvard. The two expanded it into a feature screenplay. Rob Reiner advised cutting the FBI storyline and focusing on the relationship between the leads. Castle Rock bought it for $675,000; Miramax later bought the rights for $1 million and let the two star."
+    source: https://ebsco.com/research-starters/film/ben-affleck
+  - heading: { ja: ボストンの街で, en: Back to Boston }
+    body:
+      ja: "初監督作は2007年の『Gone Baby Gone』で、ボストンを舞台にした犯罪ドラマだ。弟のケイシー・アフレックが主演し、モーガン・フリーマンとエド・ハリスも出演した。2010年の『The Town』も、同じボストンの話になった。育った街を舞台にすることが多いと、EBSCOは記している。2012年の『Argo』では、舞台を1979年のイランに移した。"
+      en: "His directing debut, Gone Baby Gone (2007), is a crime drama set in Boston. His brother Casey Affleck starred, with Morgan Freeman and Ed Harris in the cast. The Town (2010) is also set in Boston. EBSCO notes that he often sets his films in the city where he grew up. With Argo (2012), he moved the story to Iran in 1979."
+    source: https://ebsco.com/research-starters/film/ben-affleck
+  - heading: { ja: 偽の映画スタジオ, en: A fake film studio }
+    body:
+      ja: "『Argo』は、1979年のイラン人質事件でCIAが使った偽の映画の話だ。偽の映画の台本は、ロジャー・ゼラズニイの小説『Lord of Light』を下敷きにして、題名だけ変えたものだった。偽の制作事務所の住所には、事務所が閉じたあとも26本の脚本が届き、スピルバーグの分もあった。撮影は2011年8月にロサンゼルスで始まり、イスタンブールでも行われた。予算は4450万ドル。"
+      en: "Argo is about a fake film the CIA used during the 1979 Iran hostage crisis. The cover-story script was an adaptation of Roger Zelazny's novel Lord of Light, retitled Argo. After the fake production office closed, 26 scripts still arrived at its address, one of them from Steven Spielberg. Shooting began in Los Angeles in August 2011 and also took place in Istanbul. The budget was $44.5 million."
+    source: https://en.wikipedia.org/wiki/Argo_(2012_film)
 films:
   - { year: 2007, title: { ja: "ゴーン・ベイビー・ゴーン", en: "Gone Baby Gone" }, representative: true, line: null }
   - { year: 2010, title: { ja: "ザ・タウン", en: "The Town" }, representative: true, line: null }

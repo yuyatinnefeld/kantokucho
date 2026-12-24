@@ -12,6 +12,28 @@ artistic_identities: [expressionism, social-critical]
 line_en: "Slashing the body that craves youth with blood and excess"
 genres: [horror, thriller]
 themes: [gender, body, desire, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1976年、パリに生まれ、パリで育った。16、17歳のころに映画監督になると決めたとされる。パリ政治学院（シアンスポ）で学んだあと、映画の現場で働いた。2003年の短編『Le télégramme』は、13の映画祭賞を得ている。2010年にはフェミスの脚本ワークショップに参加した。"
+      en: "She was born in Paris in 1976 and raised there. She is said to have decided at 16 or 17 to become a filmmaker. After studying at Sciences Po, she worked on film sets. Her 2003 short Le télégramme won 13 festival awards. In 2010 she joined the screenwriting workshop at La Fémis."
+    source: https://en.wikipedia.org/wiki/Coralie_Fargeat
+  - heading: { ja: "すべての扉が閉まっていた", en: "Every door was closed" }
+    body:
+      ja: "最初の長編『REVENGE リベンジ』は、フランス語と英語が半々の、性暴力への復讐を描くスリラーだった。2017年にトロントで初上映された。本人は、フランスの映画界ではこういう映画はふつう作られず、撮るまで「すべての扉が閉まっていた」と話す。北米ではNeonが公開し、続いてShudderが配信した。"
+      en: "Her first feature, Revenge, was a half-French, half-English thriller about retaliation after a rape. It premiered in Toronto in 2017. She says it was a fight to get made, because French film culture did not usually make such films and every door was closed. Neon released it in North America, followed by Shudder."
+    source: https://www.screendaily.com/features/coralie-fargeat-on-making-the-substance-her-own-way-everything-had-to-be-in-excess/5199519.article
+  - heading: { ja: "英語で2年書いた脚本", en: "Two years of writing in English" }
+    body:
+      ja: "『サブスタンス』の脚本は、売り込み用に先に書いた。協力者に、自分の望むものを正確に伝えるためだった。英語で書くのに2年かかった。製作は、パリの自社Blacksmithで行い、Working Titleと組んだ。予算は1800万ドルで、ロサンゼルスは費用が高いため、撮影はフランスにした。"
+      en: "She wrote the script of The Substance on spec so collaborators would know exactly what she wanted. Writing it in English took two years. She produced through her Paris company Blacksmith, partnering with Working Title. The budget was $18 million, and she shot in France partly because Los Angeles costs far more."
+    source: https://www.screendaily.com/features/coralie-fargeat-on-making-the-substance-her-own-way-everything-had-to-be-in-excess/5199519.article
+  - heading: { ja: "109日間と5000ガロンの血", en: "109 days and 5,000 gallons of blood" }
+    body:
+      ja: "撮影は2022年5月から10月まで、合計109日かかった。パリ近郊のエピネ撮影所と、コート・ダジュールで撮っている。物語はすべてロサンゼルスが舞台だが、ロケは現地ではしていない。さらに8〜15人の少人数で21日間、クローズアップとプロテーゼのアニメーションを撮り足した。ある場面には、偽の血が5000ガロン必要だった。"
+      en: "Principal photography ran from May to October 2022 for 109 days, at Epinay Studios near Paris and on the Cote d'Azur, though the story is set entirely in Los Angeles. A further 21 days with a crew of eight to fifteen captured close-up inserts and prosthetics animation. One key scene required 5,000 gallons of fake blood."
+    source: https://www.screendaily.com/features/coralie-fargeat-on-making-the-substance-her-own-way-everything-had-to-be-in-excess/5199519.article
 films:
   - { year: 2017, title: { ja: "REVENGE リベンジ", en: "Revenge" }, representative: true, line: null }
   - { year: 2024, title: { ja: "サブスタンス", en: "The Substance" }, representative: true, line: null }

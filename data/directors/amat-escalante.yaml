@@ -12,6 +12,33 @@ artistic_identities: [realism, expressionism, social-critical]
 line_en: "Coldly confronting us with violence in Mexico"
 genres: [drama, crime]
 themes: [power, desire, body, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "15歳のころ、高校をやめた。同じ15歳で学校をやめたヴェルナー・ヘルツォークに倣ったという。両親の離婚後、15歳から17歳までテキサス州オースティンの父のもとで暮らした。そこでオースティン・フィルム・ソサエティに通い、実験映画や芸術映画を観た。協会の設立には、リチャード・リンクレイターが関わった。"
+      en: "At about 15 he dropped out of high school, inspired by Werner Herzog doing the same at that age. After his parents divorced he lived with his father in Austin, Texas, from 15 to 17. There he went to the Austin Film Society, which Richard Linklater helped set up, and saw experimental and art-house films."
+    source: https://remezcla.com/features/film/amat-escalante-interview-la-region-salvaje-los-cabos-film-festival-2016/
+  - heading: { ja: カメラ代の4000ドル, en: "Four thousand dollars for a camera" }
+    body:
+      ja: "ビデオ店やファストフード店で働き、約3年で4000ドルをためた。映画用のカメラと録音機を買うためだ。最初の短編『Amarrados』は1998年に撮り、完成は2002年だった。地元の映画祭は落としたが、ロッテルダム映画祭が選んだ。次に、カメラを探す話が思わぬ縁を呼ぶ。"
+      en: "Working in video stores and fast-food restaurants, he saved about 4,000 dollars over roughly three years to buy a film camera and a digital recorder. His first short, Amarrados, was shot in 1998 and finished in 2002. His own city's festival rejected it, but the Rotterdam festival accepted it. His search for a camera would soon lead to an unexpected connection."
+    source: https://remezcla.com/features/film/amat-escalante-interview-la-region-salvaje-los-cabos-film-festival-2016/
+  - heading: { ja: ファンメールへの返事, en: "A fan email answered" }
+    body:
+      ja: "カルロス・レイガダスの『Japón』を観て、強く心を引かれた。カメラを探していると、共通の友人の映画作家ペドロ・アギレラが、レイガダスが売っていると教えた。エスカランテは長いファンメールを書いた。返事が来て、レイガダスはカメラを貸すと申し出た。短編を観たあとも手を貸した。"
+      en: "He saw Carlos Reygadas's Japón and felt a strong connection to it. Looking for a camera, he heard from a mutual friend, the filmmaker Pedro Aguilera, that Reygadas was selling his. He wrote Reygadas a long fan email. Reygadas replied and offered to lend the camera, and helped him again after seeing his short."
+    source: https://remezcla.com/features/film/amat-escalante-interview-la-region-salvaje-los-cabos-film-festival-2016/
+  - heading: { ja: レイガダスの現場から長編へ, en: "From Reygadas's set to a first feature" }
+    body:
+      ja: "2005年、レイガダスの『Battle in Heaven』で、第2班の助監督を務めた。同じ年、初の長編『Sangre』が、レイガダスとハイメ・ロマンディアの製作で生まれた。出演者はほとんど演技経験のない人で、セリフもごく少ない。このやり方は、次の作品にも受け継がれる。"
+      en: "In 2005 he was second-unit assistant director on Reygadas's Battle in Heaven. That same year his debut feature Sangre was produced by Reygadas and Jaime Romandía. It used mostly non-professional actors and very little dialogue. He carried this way of working into his next films."
+    source: https://www.acmi.net.au/ideas/read/amat-escalante-interview
+  - heading: { ja: 役者に先に脚本を見せる, en: "Letting actors read the script first" }
+    body:
+      ja: "最初の3本の長編では、出演者は先に脚本を読み、殴り合いや裸の場面に出るかどうかを自分で決められた。人物の筋書きは役者に伏せ、セリフは話し方に合わせてしばしば変えた。『The Untamed』（2016）では、出演者は演技を望む素人だったが、台本の読み合わせとリハーサルを重ねる、ふつうのやり方で進めた。"
+      en: "On his first three features, performers could read the script and decide whether to take part in difficult scenes such as fights or nudity. He kept the characters' storylines from them and often changed dialogue to suit how they spoke. For The Untamed (2016), the non-professional actors wanted to act, and he worked with them conventionally, with script readings and rehearsal."
+    source: https://www.acmi.net.au/ideas/read/amat-escalante-interview
 films:
   - { year: 2005, title: { ja: "サングレ", en: "Sangre" }, line: null }
   - { year: 2013, title: { ja: "エリ", en: "Heli" }, representative: true, line: null }

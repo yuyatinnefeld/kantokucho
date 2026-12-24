@@ -12,6 +12,24 @@ artistic_identities: [poetic, social-critical]
 line_en: "The traditions and bodies of the islands, filmed like poetry"
 genres: [drama]
 themes: [tradition, power, body, nature, colonialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1961年6月6日、ジョグジャカルタに生まれた。両親は郵便の仕事をしており、7人きょうだいの4番目だった。父は貸本屋を営み、文章も書いていて、ガリンも早くから書くようになる。小学校はイスラム系、中等教育はカトリック系の学校に通い、1981年に卒業した。その後ジャカルタへ出て、映画を学ぶ。"
+      en: "He was born on 6 June 1961 in Yogyakarta, the fourth of seven children of postal workers. His father ran a lending library and also wrote, and Garin began writing young. He attended an Islamic elementary school and then Catholic secondary schools, graduating in 1981. He then moved to Jakarta to study filmmaking."
+    source: https://en.wikipedia.org/wiki/Garin_Nugroho
+  - heading: { ja: 師のもとで撮った短編, en: Shorts under a teacher }
+    body:
+      ja: "ジャカルタ芸術大学で映画を学び、1985年に卒業した。師はTeguh Karyaだった。勉強の合間にドキュメンタリーと短編を撮り、並行してインドネシア大学で法律と政治も学んで、1991年に修了する。同じ1991年、長編デビュー作「Cinta dalam Sepotong Roti」を発表した。"
+      en: "He studied filmmaking at the Jakarta Institute of Arts, graduating in 1985, under Teguh Karya. In his spare time he made documentaries and short films. He also studied law and politics at the University of Indonesia, finishing in 1991. That same year came his debut feature, Cinta dalam Sepotong Roti."
+    source: https://en.wikipedia.org/wiki/Garin_Nugroho
+  - heading: { ja: 母を亡くした翌年の「Opera Jawa」, en: Opera Jawa }
+    body:
+      ja: "2005年に母を亡くしたあと、ガリンは「Opera Jawa」を撮った。公開は2006年。オーストリア政府が、モーツァルト生誕250年の記念として依頼した作品だった。物語は「ラーマーヤナ」に基づく。のちに2008年、この作品を下敷きにした舞台「The Iron Bed」がチューリッヒで上演された。"
+      en: "Opera Jawa was made after his mother's death in 2005, and released in 2006. The Austrian government commissioned it for the 250th anniversary of Mozart's birth. It is based on the Ramayana. In 2008 a stage work adapted from it, The Iron Bed, was performed in Zurich."
+    source: https://en.wikipedia.org/wiki/Garin_Nugroho
+
 films:
   - { year: 1998, title: { ja: "枕の上の葉", en: "Leaf on a Pillow" }, representative: true, line: null }
   - { year: 2018, title: { ja: "Memories of My Body", en: "Memories of My Body" }, representative: true, line: null }

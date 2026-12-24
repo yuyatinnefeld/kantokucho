@@ -12,6 +12,29 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "Seeing Italy's wounds beside children and migrants"
 genres: [drama]
 themes: [family, morality, childhood, migration, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1944年、カラブリア州の村サン・ピエトロ・ディ・マジサーノに生まれたとされる。父は生まれてまもなくアルゼンチンへ渡り、母と祖母のもとで育った。のちの作品に、父の不在が繰り返し出てくると言われる。大学ではメッシーナで哲学を学んだ。"
+      en: "Born in 1944, by most accounts, in San Pietro di Magisano, a village in Calabria. His father left for Argentina soon after his birth, and he grew up with his mother and grandmother. The absence of a father figure is often noted in his later work. He studied philosophy at the University of Messina."
+    source: https://en.wikipedia.org/wiki/Gianni_Amelio
+  - heading: { ja: 批評から現場へ, en: From criticism to the set }
+    body:
+      ja: "メッシーナの大学で映画に関心を持ち、地元の雑誌に映画評を書いた。1965年にローマへ出る。そこでは、リリアーナ・カヴァーニやヴィットリオ・デ・セータのもとで、撮影係や助監督を務めた。そのあと、テレビの仕事が来た。"
+      en: "At Messina he took up an interest in cinema and wrote film reviews for a local magazine. In 1965 he moved to Rome. There he worked as an operator and assistant director for Liliana Cavani and Vittorio De Seta. Television work followed."
+    source: https://en.wikipedia.org/wiki/Gianni_Amelio
+  - heading: { ja: テレビで撮った歳月, en: Years in television }
+    body:
+      ja: "1973年、RAIのテレビ映画「La città del sole」を撮った。トンマーゾ・カンパネッラに着想を得た作品だ。1976年には、ベルトルッチの「1900年」の撮影を追うドキュメンタリーも作った。これらを経て、映画に進む。"
+      en: "In 1973 he made La città del sole, a TV film for RAI inspired by Tommaso Campanella. In 1976 he made a documentary about the shooting of Bertolucci's 1900. These led him to cinema."
+    source: https://en.wikipedia.org/wiki/Gianni_Amelio
+  - heading: { ja: 初めての映画, en: The first feature }
+    body:
+      ja: "1982年、長編映画の第1作「Colpire al cuore」を発表した。イタリアのテロリズムを題材にした作品で、ヴェネツィアで上映された。その後、1992年の「小さな旅人」へと進む。"
+      en: "His first cinema feature, Colpire al cuore, came in 1982. It deals with Italian terrorism and was shown at Venice. He went on to make The Stolen Children in 1992."
+    source: https://en.wikipedia.org/wiki/Gianni_Amelio
+
 films:
   - { year: 1992, title: { ja: "小さな旅人", en: "The Stolen Children" }, representative: true, line: null }
   - { year: 1994, title: { ja: "Lamerica", en: "Lamerica" }, representative: true, line: null }

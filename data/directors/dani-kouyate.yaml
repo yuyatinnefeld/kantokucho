@@ -12,6 +12,18 @@ artistic_identities: [poetic, humanism]
 line_en: "Passing the griot's storytelling on to film"
 genres: [drama]
 themes: [tradition, identity, colonialism, memory, generational-change]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "父のソティギ・クヤテは俳優で、祖父とともにグリオだった。ダニは子どものころ、父についてブルキナファソの撮影現場を回った。青少年向けの映画クラブでは、チャップリンの短編を見た。高校を終えるころ、ワガドゥグ大学に映画学校ができた。その後はパリに数年とどまり、人類学と映画を学んだ。"
+      en: "His father, the actor Sotigui Kouyaté, and his grandfather were both griots. As a child, Dani followed his father around film sets across Burkina Faso. At a youth film club he saw Charlie Chaplin shorts. When he finished high school, the University of Ouagadougou had just opened a film school. He later spent several years in Paris studying anthropology and film."
+    source: https://www.africasacountry.com/2014/10/5-questions-for-a-filmmaker-dani-kouyate
+  - heading: { ja: 映画は記憶を守れる, en: Film can keep memory alive }
+    body:
+      ja: "グリオは一族の歴史と物語を口で伝えてきた。ダニは、映画も同じ役目を果たせると気づいたと話す。本人は、記憶を生かし続けるという点で同じだと言う。1995年の『Keïta! l’héritage du griot』は、FESPACOで最優秀新人作品賞の金の種馬を受けた。歴史家ジョゼフ・キ＝ゼルボを追った記録映画も撮っている。"
+      en: "Griots passed on their people's history and stories by word of mouth. Dani says he realised film could serve the same purpose of keeping memories alive. His 1995 feature Keïta! l’héritage du griot won the Golden Stallion for Best First Film at FESPACO. He has also made a documentary about the historian Joseph Ki-Zerbo."
+    source: https://www.africasacountry.com/2014/10/5-questions-for-a-filmmaker-dani-kouyate
 films:
   - { year: 1995, title: { ja: "Keïta! l’héritage du griot", en: "Keïta! The Heritage of the Griot" }, representative: true, line: null }
   - { year: 2001, title: { ja: "Sia, le rêve du python", en: "Sia, the Dream of the Python" }, representative: true, line: null }

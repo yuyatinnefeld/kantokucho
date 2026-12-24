@@ -12,6 +12,29 @@ artistic_identities: [humanism, realism]
 line_en: "Stephen King's most faithful adapter"
 genres: [drama]
 themes: [morality, death, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1959年、フランスの難民キャンプで生まれた。両親は1956年のハンガリー動乱で国を逃れた人だった。幼いころ米国へ渡ってシカゴに住み、5歳でロサンゼルスへ移った。1977年にハリウッド高校を出て、大学へは行かなかった。映画を志したきっかけは『THX 1138』とされる。"
+      en: "Darabont was born in 1959 in a refugee camp in France to Hungarian parents who had fled after the 1956 revolution. As an infant he moved to the US and lived in Chicago, then moved to Los Angeles at five. He graduated from Hollywood High School in 1977 and did not go to college. He is said to have been drawn to film by THX 1138."
+    source: https://en.wikipedia.org/wiki/Frank_Darabont
+  - heading: { ja: 映画館の売店から現場へ, en: From the concession stand to the set }
+    body:
+      ja: "ハリウッドのグローマンズ・エジプシャン劇場で、売店と案内係の仕事に就いた。働けば映画をただで観られた。1981年の『Hell Night』で製作助手になる。その後は輸送担当や美術部など、現場の仕事を渡り歩いた。1983年には自分の短編を撮ることになる。"
+      en: "He took a job at Grauman's Egyptian Theatre in Hollywood, working the concession stand and as an usher. The job let him watch films for free. In 1981 he became a production assistant on Hell Night. He then moved through jobs such as transportation captain and the art department. In 1983 he would make a short film of his own."
+    source: https://en.wikipedia.org/wiki/Frank_Darabont
+  - heading: { ja: キングの短編を撮る, en: A Stephen King short }
+    body:
+      ja: "1983年、スティーヴン・キングの短編を『The Woman in the Room』として自ら脚本・監督した。キングが映画化を認める「ダラー・ベイビー」の最初期の一本だった。本人は出来に不満だったという。それでもこれが縁で、キングは「Rita Hayworth and Shawshank Redemption」の映画化を認めた。約束は握手だけだった。"
+      en: "In 1983 he wrote and directed The Woman in the Room, adapted from a Stephen King story. It was one of the earliest of King's 'Dollar Babies'. He was reportedly unhappy with the result. Even so, it led King to grant him a handshake deal for Rita Hayworth and Shawshank Redemption."
+    source: https://en.wikipedia.org/wiki/Frank_Darabont
+  - heading: { ja: 250万ドルの申し出, en: A $2.5 million offer }
+    body:
+      ja: "『ショーシャンクの空に』の映画化で、ロブ・ライナーが250万ドルを提示した。ライナーはトム・クルーズやハリソン・フォードの起用を考えていた。ダラボンは自分で監督する道を選んだ。1994年の公開時は興行が振るわず、翌1995年に最もレンタルされた映画になった。"
+      en: "Rob Reiner offered Darabont $2.5 million for The Shawshank Redemption, with Tom Cruise and Harrison Ford in mind. Darabont chose to direct it himself. It underperformed at the box office on its 1994 release. In 1995 it became the most-rented film of the year."
+    source: https://en.wikipedia.org/wiki/Frank_Darabont
+
 films:
   - { year: 1994, title: { ja: "ショーシャンクの空に", en: "The Shawshank Redemption" }, representative: true, line: null }
   - { year: 1999, title: { ja: "グリーンマイル", en: "The Green Mile" }, representative: true, line: null }

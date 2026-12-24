@@ -12,6 +12,23 @@ artistic_identities: [poetic, social-critical]
 line_en: "Brazil's people and history in festival colours"
 genres: [drama]
 themes: [tradition, class, colonialism, religion]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1940年5月19日、ブラジル北東部のマセイオに生まれた。学校はサント・イナシオ学院、大学はPUCリオの法学部。学生自治会の会長を務め、映画クラブも作った。そこで David Neves、Arnaldo Jabor と映画に踏み出す。1961年には Neves、Affonso Beato と短編『Domingo』を撮った。"
+      en: "Born in Maceió, in northeastern Brazil, on 19 May 1940. He attended the Colégio Santo Inácio, then studied law at PUC-Rio. He became president of the student council and set up a film club. There he took his first steps in film with David Neves and Arnaldo Jabor. In 1961 he made the short Domingo with Neves and Affonso Beato."
+    source: https://www.cnnbrasil.com.br/pop/cinema/quem-foi-caca-diegues-um-dos-fundadores-do-cinema-novo/
+  - heading: { ja: "サンバ学校を撮った1962年", en: "The 1962 samba school episode" }
+    body:
+      ja: "同じころ、民衆文化センター（CPC）に加わった。ここでは Glauber Rocha らと映画を議論した。1962年、オムニバス『Cinco Vezes Favela』の一編を監督する。題材はサンバ学校で、カーニバルへの民衆の関わり方を批判し、労働者に組合結成を促した。翌1963年の『Ganga Zumba』は、17世紀の奴隷制と抵抗を描いた。"
+      en: "Around this time he joined the Popular Cultural Centers (CPC), where he discussed film with Glauber Rocha and others. In 1962 he directed an episode of the omnibus Cinco Vezes Favela. Set around a samba school, it criticized how the people took part in Carnival and urged workers to unionize. In 1963 came Ganga Zumba, about seventeenth-century slavery and resistance."
+    source: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/diegues-carlos-1940
+  - heading: { ja: "左派の集まりから離れて", en: "Stepping away from the left" }
+    body:
+      ja: "1960年代なかば、Diegues らはCPCや左派の集まりから距離を置いた。芸術と政治参加をめぐる考えが合わなくなったためとされる。作品は美学の面で洗練され、商業性も増した。1976年の『Xica da Silva』は、18世紀に権力を得た黒人女性を描き、公の議論を呼んだ。左派の批評家は、平板だと評した。"
+      en: "In the mid-1960s Diegues and others distanced themselves from the CPCs and leftist groups, reportedly over differing views on engaged art. Their films grew more refined in aesthetics and more commercial. Xica da Silva (1976) portrayed an eighteenth-century Black woman who gained power, and it sparked public debate. Leftist critics called it banal."
+    source: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/diegues-carlos-1940
 films:
   - { year: 1963, title: { ja: "Ganga Zumba", en: "Ganga Zumba" }, representative: true, line: null }
   - { year: 1972, title: { ja: "When Carnival Comes", en: "When Carnival Comes" }, line: null }

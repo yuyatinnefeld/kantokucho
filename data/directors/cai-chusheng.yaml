@@ -13,6 +13,29 @@ line_en: "Painting the tears of ordinary Shanghai people as a great river"
 forms: [silent]
 genres: [drama]
 themes: [class, labor, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1906年1月、広東人の両親のもとに上海で生まれ、広東の潮陽で育った。学校に通ったのは4年ほどで、家で儒学と書、絵を学んだ。1920年代は、小さな撮影所の下働きをして過ごす。やがて明星影片公司で、監督の鄭正秋の助手になった。"
+      en: "He was born in Shanghai in January 1906 to Cantonese parents and raised in Chaoyang, Guangdong. He had only four years of formal schooling and studied Confucianism, calligraphy and painting at home. In the 1920s he held low-level jobs at small studios. He then became assistant to director Zheng Zhengqiu at Mingxing Film Company."
+    source: https://en.wikipedia.org/wiki/Cai_Chusheng
+  - heading: { ja: 一週間のはずの撮影, en: A one-week shoot }
+    body:
+      ja: "1934年、約30人の撮影隊が上海の聯華の撮影所から、浙江省象山県の石浦村へ向かった。『漁光曲』（Song of the Fishermen）の撮影で、予定は1週間だった。実際は1か月以上かかった。宿に電気はなく、雨が降れば茅葺きの屋根が漏れた。借りられたのは小さな漁船1隻で、俳優は船酔いに苦しんだ。"
+      en: "In 1934 a crew of about thirty left the Lianhua studio in Shanghai for Shipu Village in Xiangshan County, Zhejiang, to shoot Song of the Fishermen. They planned one week, but shooting lasted over a month. The lodging had no electricity, and rain leaked through the thatched roofs. Cai could get only a small fishing boat, and many actors suffered motion sickness."
+    source: https://silentfilm.org/song-of-the-fishermen/
+  - heading: { ja: 村人に歌う, en: Singing to the villagers }
+    body:
+      ja: "『漁光曲』は無声で撮られ、音楽はあとで中国初の録音会社が合わせた。蔡楚生は作曲家の聶耳を現場に連れて行き、曲づくりを任せた。聶耳は高熱のまま、漁師の小さな役でも出た。主題歌ができると、主演の王人美が石浦の村人の前で歌った。村人は深く心を動かされたという。"
+      en: "The film was shot silent, and its music was synchronized later by China's first sound company. Cai brought composer Nie Er to the location to help with the songs, and Nie Er even played a small fisherman's role while running a high fever. When the title song was done, star Wang Renmei sang it for the Shipu villagers, who were deeply moved."
+    source: https://silentfilm.org/song-of-the-fishermen/
+  - heading: { ja: 香港、重慶、そして上海へ, en: Hong Kong, Chongqing, then Shanghai }
+    body:
+      ja: "戦争が始まると、蔡楚生は香港に逃れ、司徒慧敏らと北京語映画の立ち上げを助けた。広東語や潮州語の映画も先駆けて撮っている。香港が日本に落ちると重慶へ移り、国民政府の中央撮影所に加わった。戦後は上海に戻る。1947年には、鄭君里と共同で『一江春水向東流』を監督した。"
+      en: "During the war Cai fled to Hong Kong and helped launch Mandarin-language cinema with Situ Huimin, and pioneered films in Cantonese and Chaozhou dialect. After Hong Kong fell to Japan he moved to Chongqing and joined the Nationalist Central Film Studio. After the war he returned to Shanghai, and in 1947 he co-directed The Spring River Flows East with Zheng Junli."
+    source: https://en.wikipedia.org/wiki/Cai_Chusheng
+
 films:
   - { year: 1934, title: { ja: "漁光曲", en: "Song of the Fishermen" }, representative: true, line: null }
   - { year: 1947, title: { ja: "春の河、東へ流る", en: "The Spring River Flows East" }, representative: true, line: null }

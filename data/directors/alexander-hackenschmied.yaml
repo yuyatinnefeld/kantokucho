@@ -14,6 +14,33 @@ forms: [experimental]
 genres: [drama]
 themes: [dream, time, cinema, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1907年、ハッケンシュミードはオーストリアで生まれ、プラハで育った。写真を撮り始めたのは21歳のときだ。写真から映画へ進み、『Prague Castle』や『Aimless Walk』などの短編を撮った。ほかの監督の作品では、撮影や編集も受け持った。"
+      en: "Hackenschmied was born in Austria in 1907 and grew up in Prague. He began taking photographs at the age of 21. He moved from photography into film and made shorts including Prague Castle and Aimless Walk. On other directors' films he worked as cinematographer and editor."
+    source: https://english.radio.cz/node/8089157
+  - heading: { ja: 前衛を持ち込んだ1930年, en: Bringing the avant-garde to Prague }
+    body:
+      ja: "1930年、最初の映画『Aimless Walk』を撮った。チェコスロバキアの前衛映画運動の始まりとされる。同じ年、プラハで新チェコ写真の展覧会を開いた。コトヴァ映画館では、ヨーロッパの前衛映画を上映する催しも開いた。週刊誌『Pestrý týden』に、写真と映画の記事も書いた。"
+      en: "In 1930 he made his first film, Aimless Walk, said to have started the avant-garde film movement in Czechoslovakia. The same year he organized an exhibition of new Czech photography in Prague. He also put on a showcase of European avant-garde films at the Kotva Cinema. He wrote articles on photography and film for the weekly Pestrý týden."
+    source: https://en.wikipedia.org/wiki/Alexandr_Hackenschmied
+  - heading: { ja: 靴会社の撮影所, en: A shoe company's film studio }
+    body:
+      ja: "のちにハッケンシュミードは、ズリーンのバチャ社の映画撮影所で働いた。撮るのは、ほとんど宣伝や記録の映画だった。1937年の『The Highway Sings』は、バチャのタイヤを宣伝する約4分の映画だ。エルマル・クロス、ヤン・ルカスと作り、回るタイヤを前衛的なモンタージュでつないだ。"
+      en: "Hackenschmied later worked at the Baťa film studio in Zlín, making mostly advertising and documentary films. The Highway Sings (1937) is a roughly four-minute commercial for Bata tires. He made it with Elmar Klos and Jan Lukas, cutting tires in motion together in avant-garde montage."
+    source: https://en.wikipedia.org/wiki/Alexandr_Hackenschmied
+  - heading: { ja: 国を離れて、デレンと, en: Leaving home, meeting Deren }
+    body:
+      ja: "1939年、ハーバート・クラインとファシズムの台頭を描く『Crisis』に協力した。そのあとチェコスロバキアを離れざるをえなくなり、米国に渡ってアレクサンダー・ハミッドと名乗った。1942年にマヤ・デレンと結婚し、翌1943年に二人で『午後の網目』を撮った。二人が主演し、彼はその後もデレンの作品で撮影と編集を担当した。"
+      en: "In 1939 he worked with Herbert Kline on Crisis, a film about the rise of Fascism. He was then forced to leave Czechoslovakia, settled in the United States and took the name Alexander Hammid. He married Maya Deren in 1942, and in 1943 the two made Meshes of the Afternoon, playing the leads themselves. He went on working with Deren as cinematographer and editor."
+    source: https://english.radio.cz/node/8089157
+  - heading: { ja: 世界博の映画から IMAX へ, en: From the World's Fair to IMAX }
+    body:
+      ja: "1964年、ニューヨーク万国博のために『To Be Alive!』をフランシス・トンプソンと共同で監督した。翌1965年、アカデミー短編記録映画賞を受けた。トンプソンとの仕事は25年以上続いた。二人の『To Fly!』（1976年）は、最初のIMAX方式の映画とされる。"
+      en: "In 1964 he co-directed To Be Alive! with Francis Thompson for the New York World's Fair. It won the Academy Award for Best Documentary Short Subject in 1965. He worked with Thompson for more than 25 years. Their To Fly! (1976) is listed as the first IMAX-format film."
+    source: https://en.wikipedia.org/wiki/Alexandr_Hackenschmied
 films:
   - { year: 1930, title: { ja: "Aimless Walk", en: "Aimless Walk" }, representative: true, line: null }
   - { year: 1941, title: { ja: "The Forgotten Village", en: "The Forgotten Village" }, co_directors: ["Herbert Kline"], representative: true, line: null }

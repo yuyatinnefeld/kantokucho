@@ -13,6 +13,29 @@ line_en: "Bitter little journeys of unremarkable men"
 genres: [comedy, drama]
 themes: [family, identity, loneliness]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "オマハで育った。父の家の食堂は1920年に開店し、父は最後の約20年を切り盛りした。父がクラフト社の景品でもらった8ミリ映写機を、本人が自分のものにした。中学1年で映画史を語り、翌年は8ミリ映像を持ち込んだ。親は弁護士にしたがったが、大学のあとで映画学校を選んだ。進んだのはスタンフォードに続き、UCLAである。"
+      en: "He grew up in Omaha. His father’s family restaurant opened in 1920, and his father ran it for its last 20 years or so. A projector his father got as a Kraft Foods promotional bonus ended up with Payne. In seventh grade he lectured on film history, and the next year he brought in 8mm film to show. His parents wanted him to be a lawyer, but after college he chose film school. He went to Stanford and then UCLA."
+    source: https://flatwaterfreepress.org/id-rather-be-making-a-film-before-walking-oscars-red-carpet-alexander-payne-sits-down-with-ffp
+  - heading: { ja: オマハで撮った『Citizen Ruth』, en: Citizen Ruth, shot in Omaha }
+    body:
+      ja: "『Citizen Ruth』はオマハで撮った。製作費は約200万ドルで、興行収入はほとんど無かったが、これが仕事の出発点になった。取材の時点で、27年間に8本を撮っている。いちばん時間がかかるのは脚本だと本人は話す。今もオマハに住み、エルクホーン公共図書館などで書くことがある。"
+      en: "Citizen Ruth was shot in Omaha. It cost about $2 million and earned almost nothing at the box office, yet it launched his career. At the time of the interview he had made eight films in 27 years. He says the screenplay is the slowest step. He still lives in Omaha and sometimes works at the Elkhorn Public Library."
+    source: https://flatwaterfreepress.org/id-rather-be-making-a-film-before-walking-oscars-red-carpet-alexander-payne-sits-down-with-ffp
+  - heading: { ja: 本物の部屋と土地の人, en: Real rooms and local faces }
+    body:
+      ja: "ペインは、実在の室内で撮ることが多い。狭くてカメラの置き場が限られても、そこで撮る。撮影地の近くの素人を、エキストラや小さな役に入れる。『The Descendants』『About Schmidt』『Nebraska』では、やや広角のレンズを使い、家が周りの景色の中で目立つようにした。ねらいは、本人の言う「生々しく撮った現実」である。"
+      en: "Payne often shoots in real interiors, even when that limits his camera setups. He casts local non-actors from the filming area as extras and in small roles. In The Descendants, About Schmidt and Nebraska, a slightly wide-angle lens makes the houses stand out within their surroundings. His stated goal is what he calls vividly shot reality."
+    source: https://www.davidbordwell.net/blog/?p=27700
+  - heading: { ja: 白黒の『Nebraska』, en: Nebraska in black and white }
+    body:
+      ja: "『Nebraska』は白黒で、製作費は1200万ドルだった。本人はパラマウントに、この予算で成り立つと説明した。フィルムで撮りたかったが、白黒のフィルムは感度ASA200で、夜の撮影には遅すぎた。そこでデジタルで撮り、あとからコントラストと粒子を足して、フィルムらしい質感にした。"
+      en: "Nebraska was shot in black and white on a $12 million budget, which Payne argued to Paramount was viable. He wanted to shoot on film, but the available black-and-white stock was rated ASA 200, too slow for night shooting. So he shot digitally, then added contrast and grain to get a film look."
+    source: https://www.davidbordwell.net/blog/?p=27700
+
 films:
   - { year: 1996, title: { ja: "Citizen Ruth", en: "Citizen Ruth" }, line: null }
   - { year: 1999, title: { ja: "ハイスクール白書／優等生ギャルに気をつけろ！", en: "Election" }, line: null }

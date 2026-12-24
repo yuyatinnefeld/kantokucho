@@ -12,6 +12,28 @@ artistic_identities: [formalism, existentialism]
 line_en: "Filming the twentieth century like an enormous building"
 genres: [drama]
 themes: [power, migration, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "コロラドで、シングルマザーに育てられた。近所にキャスティングの拠点があり、祖父にすすめられて、シットコム「The King of Queens」のゲスト役に応募して受かった。短編は10歳のころから撮っている。十代の終わりには、キャサリン・ハードウィックやグレッグ・アラキの作品に出た。そのあと、ヨーロッパの監督の作品へ移っていく。"
+      en: "He grew up in Colorado, the only child of a single mother, near a regional casting centre. His grandfather encouraged him to audition for a guest role on the sitcom The King of Queens, and he got it. He had been making short films since age 10. In his late teens he worked with Catherine Hardwicke and Gregg Araki, and then moved toward European auteurs."
+    source: https://www.irishtimes.com/culture/film/2025/01/25/this-centurys-the-godfather-how-brady-corbet-made-the-astonishing-film-the-brutalist/
+  - heading: { ja: 居心地の悪い俳優, en: An uneasy actor }
+    body:
+      ja: "2004年、リメイク版「Thunderbirds」で主要な役を演じた。その後はラース・フォン・トリアーやミヒャエル・ハネケなど、ヨーロッパの監督の作品に出た。ただ、演じることには居心地の悪さがあり、報酬も低かったと本人は話す。2015年、サルトルの短編小説をもとにした『シークレット・オブ・モンスター』で監督デビューした。"
+      en: "In 2004 he had a lead role in the Thunderbirds reboot, then worked with European auteurs including Lars von Trier and Michael Haneke. He has said he was never comfortable performing and that the pay was poor. In 2015 he made his directing debut with The Childhood of a Leader, based on a short story by Jean-Paul Sartre."
+    source: https://www.irishtimes.com/culture/film/2025/01/25/this-centurys-the-godfather-how-brady-corbet-made-the-astonishing-film-the-brutalist/
+  - heading: { ja: 机を分け合う2人, en: Sharing the desk }
+    body:
+      ja: "パートナーのモナ・ファストヴォルドとは、脚本を共同で書く。2人は交代で監督を務め、それぞれ別の時間に書いたあと、昼ごろに合流するという。『ブルータリスト』は、2人が組んだ5本目の作品だ。この体制で、数年にわたる資金集めに入った。"
+      en: "He writes with his partner, Mona Fastvold. They take turns directing, and they write on separate schedules before working together around midday. The Brutalist is their fifth film together. With that arrangement in place, they set out on years of fundraising."
+    source: https://www.nbcnews.com/pop-culture/movies/director-brady-corbet-bringing-brutalist-life-was-family-affair-rcna192504
+  - heading: { ja: 7年かかった資金集め, en: Seven years of financing }
+    body:
+      ja: "『ブルータリスト』は、資金集めに約7年かかり、企画は何度も崩れた。コロナでヨーロッパでの撮影が流れ、ウクライナ侵攻でポーランドも使えなくなった。結局ハンガリーで撮り、仕上げは英国で行った。製作費は約1000万ドルとされる。本人は、1セントも残さず画面に出すため、削れるものは全部削ったと話す。撮影は、大判のビスタビジョンで行われた。"
+      en: "Financing The Brutalist took about seven years, and the project collapsed repeatedly. Covid scuttled plans to shoot in Europe, and the war in Ukraine ruled out Poland. It was set up in Hungary, with postproduction in the U.K. The budget was roughly $10 million. Corbet says they cut every corner so that every single cent was on screen. It was shot in the large-format VistaVision."
+    source: https://au.variety.com/?p=17903
 films:
   - { year: 2015, title: { ja: "シークレット・オブ・モンスター", en: "The Childhood of a Leader" }, representative: true, line: null }
   - { year: 2018, title: { ja: "ポップスター", en: "Vox Lux" }, representative: true, line: null }

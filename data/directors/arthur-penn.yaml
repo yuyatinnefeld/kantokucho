@@ -13,6 +13,33 @@ themes: [social-conflict, morality, identity, power]
 settings: [rural, road]
 artistic_identities: [realism, social-critical]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アーサー・ペンの両親はロシア系ユダヤ人の移民だった。父ハリーはフィラデルフィアで時計修理の店を営み、母ソニアは看護師だった。両親はペンが3歳のときに離婚する。十代で父のもとに戻り、そこで演劇に出会った。1943年に父が亡くなると徴兵され、サウスカロライナの基地で小さな劇団をつくる。そこでフレッド・コーと知り合った。"
+      en: "Arthur Penn's parents were Russian Jewish immigrants. His father, Harry, ran a watch-repair business in Philadelphia, and his mother, Sonia, was a nurse. They divorced when Penn was three. As a teenager he went back to live with his father and discovered theater there. After his father died in 1943, Penn was drafted. At a base in South Carolina he formed a small theater group and met Fred Coe."
+    source: https://ebsco.com/research-starters/biography/arthur-penn
+  - heading: { ja: 戦場から山の大学へ, en: From the Ardennes to a mountain college }
+    body:
+      ja: "ペンは歩兵としてアルデンヌで戦った。そのあと、ジョシュア・ローガンの兵士向け劇団に加わり、パリへ行く。除隊後も、ドイツのヴィースバーデンでその劇団を1年率いた。戦後はノースカロライナのブラック・マウンテン大学で哲学と心理学を学び、演技も教える。続けて2年、イタリアのフィレンツェとペルージャの大学で文学を学んだ。"
+      en: "Penn fought as an infantryman in the Ardennes. He then joined Joshua Logan's Soldier Show Company in Paris. After his discharge he ran the company for a year in Wiesbaden, Germany. After the war he studied philosophy and psychology at Black Mountain College in North Carolina, where he also taught acting. He then spent two years studying literature at universities in Florence and Perugia."
+    source: https://ebsco.com/research-starters/biography/arthur-penn
+  - heading: { ja: 生放送のテレビ劇, en: Live television drama }
+    body:
+      ja: "1951年、ペンはNBCのフロア・マネージャーになり、『The Colgate Comedy Hour』についた。1953年からは生放送のドラマを演出する。1957年にはCBSの『Playhouse 90』で、ウィリアム・ギブソンの『The Miracle Worker』を演出した。映画に移るまでに、テレビ劇を36本撮っている。映画の最初の仕事は、ワーナーからきた。"
+      en: "In 1951 Penn became a floor manager at NBC, working on The Colgate Comedy Hour. From 1953 he directed live dramas. In 1957 he directed William Gibson's The Miracle Worker for CBS's Playhouse 90. By the time he moved to film he had directed thirty-six television plays. His first film job came from Warner Bros."
+    source: https://ebsco.com/research-starters/biography/arthur-penn
+  - heading: { ja: 太陽に向けたカメラ, en: Shooting into the sun }
+    body:
+      ja: "1958年、ワーナーは『The Left-Handed Gun』の監督にペンを選んだ。主演はビリー・ザ・キッドを演じるポール・ニューマン。ペンは、カメラを太陽に直接向けて撮った。撮影監督のJ・ペヴァレル・マーリーはこれに怒った。公開前にスタジオは映画を編集し直し、ペンは仕上がりを見ようとしなかった。"
+      en: "In 1958 Warner Bros. hired Penn for The Left-Handed Gun, starring Paul Newman as Billy the Kid. Penn shot directly into the sun, which angered cinematographer J. Peverell Marley. The studio reedited the film before release. Penn refused to watch the result."
+    source: https://ebsco.com/research-starters/biography/arthur-penn
+  - heading: { ja: 断られた企画, en: The project others turned down }
+    body:
+      ja: "『Mickey One』（1965年）は、ヌーヴェル・ヴァーグ風の断片的な作りで、批評家に独りよがりと言われた。主演のウォーレン・ベイティとは、撮影中ずっと言い争ったという。それでもベイティは、自分が製作する『Bonnie and Clyde』をペンに持ちかけた。ゴダールとトリュフォーに断られたあとだったとされる。"
+      en: "Mickey One (1965) borrowed the fragmented style of the French New Wave, and critics dismissed it as self-indulgent. Penn and its star Warren Beatty argued constantly during the shoot. Even so, Beatty offered Penn Bonnie and Clyde, which he was producing. Godard and Truffaut are said to have turned it down first."
+    source: https://ebsco.com/research-starters/biography/arthur-penn
 films:
   - { year: 1958, title: { ja: "左ききの拳銃", en: "The Left Handed Gun" }, line: null }
   - { year: 1962, title: { ja: "奇跡の人", en: "The Miracle Worker" }, line: null }

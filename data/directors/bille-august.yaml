@@ -12,6 +12,28 @@ artistic_identities: [humanism, realism]
 genres: [drama, history]
 themes: [family, class, love, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1948年11月9日に生まれた。まずストックホルムで、撮影と写真の技術を学んだ。そのあとデンマーク国立映画学校に進み、1973年に撮影で卒業したとされる。デンマーク映画協会の記録には、1972年の『Anomi』、1973年の『Ø』の撮影が並ぶ。"
+      en: "He was born on 9 November 1948. He first trained as a cinematographer and photographer in Stockholm, then attended the National Film School of Denmark, where he is said to have graduated in cinematography in 1973. The Danish Film Institute's database lists him as cinematographer on Anomi (1972) and Ø (1973)."
+    source: https://dfi.dk/en/viden-om-film/filmdatabasen/person/1192
+  - heading: { ja: 撮影の名前が並ぶ時期, en: Years behind the camera }
+    body:
+      ja: "1970年代の後半、記録の中心は撮影の仕事だ。『Christiania』（1977）、『Hemåt i natten』（1977）、『Love』（1980）、『Killing Heat』（1981）、『Sova räv』（1982）などがある。1976年には、記録映画『Kim G.』の監督も記録にある。1983年の『Zappa』からは、監督作が続く。"
+      en: "In the late 1970s his record is mostly cinematography: The Time Limit Is 12 Weeks (1976), Christiania (1977), Hemåt i natten (1977), Love (1980), Killing Heat (1981) and Sova räv (1982), among others. The database also credits him as director of the documentary Kim G. – At the Cycling Track in Ordup (1976). From Zappa (1983) on, directing credits follow one after another."
+    source: https://dfi.dk/en/viden-om-film/filmdatabasen/person/1192
+  - heading: { ja: 原作のある物語, en: Stories from books }
+    body:
+      ja: "1987年の『Pelle Erobreren』は、Martin Andersen Nexøの長編小説が原作だ。19世紀のデンマークで働く、出稼ぎの農場労働者の苦しさを描く。1992年の『Den goda viljan』は、ベルイマンの自伝的な作品が原作。1997年には、Peter Høegの小説による作品を撮った。2001年の『En sång för Martin』は、アルツハイマー病を描く。"
+      en: "Pelle Erobreren (1987) is based on Martin Andersen Nexø's epic novel and depicts the hardships of nineteenth-century migrant farm labourers in Denmark. Den goda viljan (1992) adapts Ingmar Bergman's autobiographical work. In 1997 he made Frøken Smillas fornemmelse for sne, from Peter Høeg's thriller. En sång för Martin (2001) depicts Alzheimer's."
+    source: https://nordics.info/show/artikel/bille-august-b-1948
+  - heading: { ja: 杭州のスタジオ, en: A studio in Hangzhou }
+    body:
+      ja: "2011年、中国の杭州にスタジオを開き、Tianpeng Mediaのアート・ディレクターになった。この会社が雇った初の外国人監督だった。2013年の『Night Train to Lisbon』は、第63回ベルリン国際映画祭でコンペ外で上映された。2021年には、カレン・ブリクセン原作の『Ehrengard』をNetflixとSF Studiosで撮ると発表した。完成は2023年とされる。"
+      en: "In 2011 he opened a studio in Hangzhou, China, and became Art Director of Tianpeng Media, the first foreign director the company hired. Night Train to Lisbon (2013) premiered out of competition at the 63rd Berlin International Film Festival. In 2021 he was announced as director of Ehrengard, a Karen Blixen adaptation for Netflix and SF Studios. The film is listed as released in 2023."
+    source: https://en.wikipedia.org/wiki/Bille_August
 films:
   - { year: 1984, title: { ja: "ツイスト＆シャウト", en: "Twist and Shout" }, line: null }
   - { year: 1987, title: { ja: "ペレ", en: "Pelle the Conqueror" }, representative: true, line: null }

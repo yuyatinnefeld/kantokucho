@@ -13,6 +13,28 @@ line_en: "Filming Kurdish children in the snow at the border"
 genres: [drama, social]
 themes: [migration, childhood, identity, tradition, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1969年2月1日、イラン・クルディスタンのバーネに生まれた。1983年、イラン・イラク戦争のさなかに、家族でサナンダジへ移っている。早くから写真に関心があり、テヘランのイラン放送大学で学んだ。学士を得たのは1992年。テヘラン大学でも映画を学んだが、修了はしていない。"
+      en: "Ghobadi was born on 1 February 1969 in Baneh, Iranian Kurdistan. In 1983, during the Iran-Iraq war, his family moved to Sanandaj. He took an early interest in photography and studied at the Iranian Broadcasting College in Tehran, earning a B.A. in 1992. He also studied film at Tehran University but did not finish."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ghobadi-bahman-1969
+  - heading: { ja: "キアロスタミの現場", en: "On Kiarostami's set" }
+    body:
+      ja: "テヘランで、8ミリの短編を何本か撮った。そのあと、クルディスタンで映画を撮ろうとしていたアッバス・キアロスタミに近づく。『The Wind Will Carry Us』（1999）では第二班の監督を務め、小さな役でも出た。2000年ごろには、クルド語の映画文化を育てるため、製作会社Mij Film（クルド語で「霧」）を作った。"
+      en: "In Tehran he made several short films on 8mm. He then approached Abbas Kiarostami, who was planning a film in Kurdistan. On The Wind Will Carry Us (1999) he worked as second unit director and had a small role. Around 2000 he founded Mij Film, Kurdish for \"fog\", to encourage Kurdish film culture."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ghobadi-bahman-1969
+  - heading: { ja: "初の長編", en: "The first feature" }
+    body:
+      ja: "『A Time for Drunken Horses』（2000）は、孤児のきょうだいが市場で働き、イラクへ物資を密輸する話だ。次兄マディには手術が必要になる。冒頭で、この映画は自分の文化への敬意だと示される。混乱と焦りは手持ちカメラで伝えた。カンヌでは、カメラ・ドールを分け合った。"
+      en: "A Time for Drunken Horses (2000) follows orphaned siblings who work in the local market and smuggle goods into Iraq. The middle brother, Madi, needs an operation. A prologue presents the film as a tribute to his cultural heritage, and handheld camerawork conveys the confusion and panic. It shared the Camera d'Or at Cannes."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ghobadi-bahman-1969
+  - heading: { ja: "国境の村へ", en: "To the border village" }
+    body:
+      ja: "『Turtles Can Fly』（2004）の舞台は、トルコ国境に近いイラク北部のクルド地域だ。2003年の米軍主導の侵攻の前後にあたる。衛星放送のアンテナを村に持ち込む少年サテライトと、不発弾を集める子どもたちが描かれる。サダム・フセイン失脚後のイラクで撮られた最初の映画とされる。"
+      en: "Turtles Can Fly (2004) is set in Iraqi Kurdistan near the Turkish border, in the days before and at the start of the 2003 U.S.-led invasion. It follows a boy named Satellite, who helps bring satellite reception to the village, and children who collect unexploded ordnance. It is described as the first film made in Iraq after Saddam Hussein's fall."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/ghobadi-bahman-1969
 films:
   - { year: 2000, title: { ja: "酔っぱらった馬の時間", en: "A Time for Drunken Horses" }, representative: true, line: null }
   - { year: 2004, title: { ja: "亀も空を飛ぶ", en: "Turtles Can Fly" }, representative: true, line: null }

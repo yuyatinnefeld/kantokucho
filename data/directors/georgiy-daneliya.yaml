@@ -13,6 +13,24 @@ line_en: "The sadness of the little people of the USSR, told with laughter"
 genres: [comedy, drama]
 themes: [everyday-life, loneliness, dream, relationship, generational-change]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1930年、ジョージア（当時はグルジア）のトビリシに生まれる。父は地下鉄建設の技師、母は映画監督・助監督だった。一家は1歳ごろモスクワに移った。戦時中は母とトビリシに2年いて、1943年にモスクワで家族がそろった。"
+      en: "Born in Tbilisi in 1930. His father was an engineer with the Moscow metro builders, and his mother worked as a film director and assistant director. The family moved to Moscow when he was about one. During the war he and his mother spent two years in Tbilisi, and the family reunited in Moscow in 1943."
+    source: https://en.wikipedia.org/wiki/Georgiy_Daneliya
+  - heading: { ja: 建築家から映画へ, en: From architect to filmmaker }
+    body:
+      ja: "1955年にモスクワ建築大学を出て、建築家として約2年働いた。それ以前に、おじの映画監督ミヘイル・チアウレリの作品で端役を演じていた。その後、モスフィルムの高等監督コースに入り、1959年に修了した。翌1960年、イーゴリ・タランキンと「セリョージャ」で長編デビューした。"
+      en: "He graduated from the Moscow Architecture Institute in 1955 and worked as an architect for about two years. Earlier he had played small parts in films by his uncle, the director Mikheil Chiaureli. He then entered the Higher Director's Courses at Mosfilm and graduated in 1959. In 1960 he made his feature debut, Seryozha, with Igor Talankin."
+    source: https://en.wikipedia.org/wiki/Georgiy_Daneliya
+  - heading: { ja: レオーノフとキカビッゼ, en: Leonov and Kikabidze }
+    body:
+      ja: "エフゲニー・レオーノフは、約30年にわたり、ダネリヤが撮るほぼ全作に出た。ジョージア人の友人ヴァフタング・キカビッゼも、多くの作品に顔を出した。「不思議惑星キン・ザ・ザ」では、ダネリヤ自身も惑星アルファの支配者アブラドクスを演じている。"
+      en: "Yevgeny Leonov appeared in nearly every film Daneliya directed for about 30 years. His Georgian friend Vakhtang Kikabidze also turned up in many of them. In Kin-dza-dza! Daneliya himself plays Abradox, the ruler of the planet Alpha."
+    source: https://en.wikipedia.org/wiki/Georgiy_Daneliya
+
 films:
   - { year: 1979, title: { ja: "秋のマラソン", en: "Autumn Marathon" }, representative: true, line: null }
   - { year: 1986, title: { ja: "不思議惑星キン・ザ・ザ", en: "Kin-dza-dza!" }, representative: true, line: null }

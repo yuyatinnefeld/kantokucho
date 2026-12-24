@@ -14,6 +14,18 @@ genres: [scifi, comedy, drama]
 themes: [identity, family, relationship]
 partial: true   # 全作品ではない
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ダニエル・シャイナートは1987年、米アラバマ州バーミングハムに生まれた。高校はジェファーソン郡のIB校で、2004年に卒業した。進んだのはボストンのエマーソン大学の映画学科で、2009年に学位を得ている。ここでダニエル・クワンと出会った。2009年に短編『Swingers』、翌年に『Puppets』を撮っている。"
+      en: "Daniel Scheinert was born in 1987 in Birmingham, Alabama. He graduated from Jefferson County International Baccalaureate School in 2004. He went on to study film at Emerson College in Boston and earned his BFA in 2009. There he met Daniel Kwan, who graduated in 2010. The two made the shorts Swingers in 2009 and Puppets in 2010."
+    source: https://en.wikipedia.org/wiki/Daniels_(directors)
+  - heading: { ja: 冗談の売り込みから, en: Pitched as a joke }
+    body:
+      ja: "『スイス・アーミー・マン』は、冗談として売り込んだ企画だった。ハリウッドの製作者に「なぜ本当に作らないのか」と返された。2013年に脚本をサンダンス・ラボへ出し、2014年にラボへ参加した。2015年6月にポール・ダノとダニエル・ラドクリフが決まった。撮影は同年7月14日から8月7日までの22日間で、予算は300万ドルだった。"
+      en: "Swiss Army Man began as a pitch made as a joke. Hollywood producers answered, \u201cWhy don't you just make it?\u201d The Daniels submitted a draft to the Sundance Labs in 2013 and attended in 2014. Paul Dano and Daniel Radcliffe joined in June 2015. Shooting ran 22 days, from July 14 to August 7, 2015, on a budget of $3 million."
+    source: https://en.wikipedia.org/wiki/Swiss_Army_Man
 films:
   - { year: 2016, title: { ja: "スイス・アーミー・マン", en: "Swiss Army Man" }, representative: true, line: null }
   - { year: 2019, title: { ja: "The Death of Dick Long", en: "The Death of Dick Long" }, representative: true, line: null }

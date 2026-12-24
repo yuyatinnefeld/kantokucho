@@ -13,6 +13,19 @@ line_en: "A master documentarian who listens to people's stories"
 forms: [documentary]
 genres: [social]
 themes: [everyday-life, memory, inequality, communication]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1933年5月11日、サンパウロで生まれた。法学部を卒業し、1954年から1957年まで雑誌「Visão」で校閲の仕事をした。その後フランスへ渡り、Institut des Hautes Études Cinématographiques で監督を学んだ。1960年にブラジルへ戻った。"
+      en: "He was born in São Paulo on 11 May 1933. He graduated from law school and worked as a copy editor at the magazine Visão from 1954 to 1957. He then went to France to study film direction at the Institut des Hautes Études Cinématographiques. He returned to Brazil in 1960."
+    source: https://en.wikipedia.org/wiki/Eduardo_Coutinho
+  - heading: { ja: クーデターで止まった撮影, en: A shoot stopped by the coup }
+    body:
+      ja: "帰国後は文化団体CPCで働き、1962年に『Cinco Vezes Favela』を製作した。次に任されたのは、農民指導者の殺害を題材にした劇映画だった。農民が本人役で出演し、未亡人のElizabeth Teixeiraも加わる予定だった。1964年の軍事クーデターで撮影は止まり、スタッフの一部が拘束された。"
+      en: "Back in Brazil he worked with the cultural group CPC and produced Cinco Vezes Favela in 1962. His next assignment was a fiction film about the killing of a peasant leader. Rural workers were to play themselves, along with the leader's widow, Elizabeth Teixeira. The 1964 military coup halted the shoot, and part of the crew was imprisoned."
+    source: https://en.wikipedia.org/wiki/Eduardo_Coutinho
+
 films:
   - { year: 1984, title: { ja: "Cabra Marcado para Morrer", en: "Twenty Years Later" }, representative: true, line: null }
   - { year: 2002, title: { ja: "Edifício Master", en: "Edifício Master" }, representative: true, line: null }

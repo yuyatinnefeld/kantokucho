@@ -12,6 +12,28 @@ artistic_identities: [realism, poetic]
 line_en: "Dreamers in the corners of New York"
 genres: [drama, comedy]
 themes: [family, youth, relationship, everyday-life, dream]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1956年、アレクサンドル・ロックウェルはボストンで生まれ、ケンブリッジで育った。学校は苦手で、ピンボールで遊び、アートハウス映画を見て過ごした。祖父は、ピンスクリーンを発明したロシアのアニメーター、アレクサンドル・アレクセイエフである。パリでは祖父を手伝い、シネマテークで一日に三本まで見た。"
+      en: "Alexandre Rockwell was born in Boston in 1956 and grew up in Cambridge, Massachusetts. He struggled in school, playing pinball and watching arthouse films. His grandfather was the Russian animator Alexandre Alexeieff, inventor of the pinscreen. In Paris he assisted his grandfather and watched up to three films a day at the Cinémathèque."
+    source: https://en.wikipedia.org/wiki/Alexandre_Rockwell
+  - heading: { ja: カサヴェテスへの手紙, en: Letters to Cassavetes }
+    body:
+      ja: "18歳でヨーロッパへ渡り、演技を学び、ヒッチハイクで各地を回った。パリで『こわれゆく女』を見た夜は、街を歩き通した。ジョン・カサヴェテスに長い手紙を書くと、返事が来た。帰国後、ニューヨークで給仕をしながら電話をかけると、映画を撮ることがいちばん大事だと言われたという。最初の映画『Lenz』は、その後に撮った。"
+      en: "At 18 Rockwell went to Europe to study acting and hitchhiked around the continent. After seeing A Woman Under the Influence in Paris, he walked all night. He wrote John Cassavetes long letters and, to his surprise, got a reply. Back in New York, waiting tables, he phoned Cassavetes, who told him that making a film was the most important thing. His first film, Lenz, followed."
+    source: https://talkhouse.com/alexandre-rockwell-in-the-soup-talks-his-friendship-with-john-cassavetes/
+  - heading: { ja: サックスを売ったお金で, en: A saxophone sold for film stock }
+    body:
+      ja: "ロックウェルは、サックスを売ってフィルムを買った。無一文の彼の広告を見て、フランクという男が映画の出資を申し出た。この出来事を下敷きに、『イン・ザ・スープ』が生まれた。制作は1万5000ドルで始まった。撮影はカラーだったが、劇場公開は白黒のままにした。1992年1月22日、作品はサンダンスで初めて上映された。"
+      en: "Rockwell sold his saxophone to buy film stock. A man named Frank answered one of his ads and offered to fund a movie. In the Soup was loosely based on that episode. Production began with $15,000. It was shot in color, but the US theatrical release stayed in black and white. The film premiered at Sundance on 22 January 1992."
+    source: https://en.wikipedia.org/wiki/In_the_Soup
+  - heading: { ja: 古いボレックスと子どもたち, en: An old Bolex and his children }
+    body:
+      ja: "ロサンゼルスで行き詰まったロックウェルは、子どもたちと映画を撮り始めた。『Little Feet』は、ラナとニコが3歳と6歳の頃に撮った白黒の中編だ。16歳で買った古いボレックス16ミリを使い、冷蔵庫に何年も入れていた期限切れのフィルムで撮った。出演者やスタッフは、レストランや近所の公園で出会った人たちだった。"
+      en: "Stuck in Los Angeles, Rockwell began making films with his children. Little Feet is an hourlong black-and-white feature he shot when Lana and Nico were three and six. He used an old 16mm Bolex he had bought at 16, and expired film that had sat in his refrigerator for years. The cast and crew were people he met in restaurants and neighborhood parks."
+    source: https://talkhouse.com/moviemaking-starts-at-home
 films:
   - { year: 1992, title: { ja: "イン・ザ・スープ", en: "In the Soup" }, representative: true, line: null }
   - { year: 1995, title: { ja: "フォー・ルームス", en: "Four Rooms" }, representative: true, line: null }

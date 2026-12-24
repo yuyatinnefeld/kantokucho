@@ -13,6 +13,33 @@ line_en: "Laughing at police and revolution through shifts in the meaning of wor
 genres: [drama, comedy]
 themes: [morality, communication, corruption, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "ヴァスルイの少年とサッカー", en: "A boy in Vaslui and football" }
+    body:
+      ja: "1975年、ヴァスルイに生まれた。母はルーマニア語の教師で、父は元サッカー選手の審判だった。本人も地元のスポーツクラブでミッドフィールダーをしていた。数学・物理の高校に通ううち、毎日の練習と週末の試合が両立できなくなり、サッカーをやめた。かわりに、母にすすめられて本をよく読んだ。"
+      en: "He was born in Vaslui in 1975; his mother taught Romanian and his father, a footballer, became a referee. He played central midfield for the local sports club. At the math and physics high school, daily practice and weekend games became unmanageable, and he gave up football. He read heavily instead, encouraged by his mother."
+    source: https://culturaladuba.ro/corneliu-porumboiu-a-man-from-vaslui-in-basque-country-when-will-you-make-your-next-film/
+  - heading: { ja: "経済学から映画学校へ", en: "From economics to film school" }
+    body:
+      ja: "従兄に連れられてシネマテークに行き、フェリーニやアントニオーニなど、監督ごとの特集に通うようになった。高校のあとはブカレストの経済大学（ASE）に進んだ。在学中に映画学校を受けたが、1年目は落ちた。ASEを卒業してから再び受け、2回目で国立演劇映画大学（UNATC）に入り、学生映画を撮りはじめた。"
+      en: "A cousin took him to the Cinematheque, and he kept going, especially to its months devoted to single directors such as Fellini and Antonioni. After high school he went to the Academy of Economic Studies (ASE) in Bucharest. While there he took the film school entrance exam and failed. He finished ASE, passed on his second try at UNATC, and began making student films."
+    source: https://culturaladuba.ro/corneliu-porumboiu-a-man-from-vaslui-in-basque-country-when-will-you-make-your-next-film/
+  - heading: { ja: "「革命はあったか」というテレビ番組", en: "The TV show that asked if there was a revolution" }
+    body:
+      ja: "きっかけは、故郷ヴァスルイの住民に「この町に革命はあったのか」と尋ねる地方のテレビ番組だった。その数年後、彼はそれを脚本にした。2年かけて書いていた別の脚本から離れるため、約1か月で書き上げたという。前半は固定した正面のカメラで、室内はフェルメールを参考にした。構成はジャームッシュの影響を受けたと話す。"
+      en: "The starting point was a local TV show in which residents of his hometown Vaslui were asked whether their town had had a revolution. Years later he turned it into a script, writing it in about a month to step away from another screenplay he had worked on for two years. The first half uses a fixed, perpendicular camera, with interiors drawn from Vermeer. He says Jim Jarmusch influenced its structure."
+    source: https://www.ioncinema.com/?p=18626
+  - heading: { ja: "「良心」の辞書の場面", en: "The dictionary scene on \"conscience\"" }
+    body:
+      ja: "『Police, Adjective』は、新聞の事件記事と、警官の友人の話から生まれた。友人は、解決したくない事件を抱えていた。脚本は3稿を重ねた。辞書の場面は、友人たちに「良心」を自分の言葉で定義してもらい、その答えをもとに書いた。舞台は彼が通りごとに知っている、故郷ヴァスルイだ。"
+      en: "Police, Adjective grew from a newspaper story and a policeman friend's case that he did not want to solve. The script went through three drafts. The dictionary scene came from asking friends for their own definitions of \"conscience\". The film is set in Vaslui, his hometown, which he knows street by street."
+    source: https://cinema-scope.com/spotlight/spotlight-cannes-2009-corneliu-porumboiu/
+  - heading: { ja: "埋められた宝を探すドキュメンタリー", en: "A documentary about buried treasure" }
+    body:
+      ja: "友人から、祖父母が共産党の政権になる前に村に宝を埋めたと聞いた。彼は最初、ドキュメンタリーにするつもりで、金属探知機の操作者を雇って探しに行った。だが撮れた映像に満足できず、劇映画にすることにした。撮影のあいだに、その家がのちに幼稚園、薬局、革命後のストリップバーになったと知った。"
+      en: "A friend told him that his grandparents had buried treasure in their village before the Communists took power. He first meant to make a documentary and hired a metal-detector operator to search with him. He found the footage unsatisfying and decided to make a fiction film instead. During the shoot he learned the house had been a kindergarten, a pharmacy, and after the revolution a strip bar."
+    source: https://mubi.com/notebook/posts/a-historical-background-an-interview-with-corneliu-porumboiu
 films:
   - { year: 2006, title: { ja: "12:08 East of Bucharest", en: "12:08 East of Bucharest" }, representative: true, line: null }
   - { year: 2009, title: { ja: "Police, Adjective", en: "Police, Adjective" }, representative: true, line: null }

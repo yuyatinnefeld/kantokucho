@@ -12,5 +12,17 @@ artistic_identities: [poetic, realism]
 line_en: "Dreaming of somewhere other than here, in Lagos"
 genres: [drama]
 themes: [family, migration, youth, dream]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 二つの映画学校, en: Two film schools }
+    body:
+      ja: "アリー・エシリと兄弟のチュコは、同じ時期に米国の別々の映画学校へ通った。アリーは「アップタウン」、チュコは「ダウンタウン」だった。アリーは撮影部で現場に入った。チュコの脚本は、入学願書に出した企画書から始まる。のちに卒業制作へ育てた。学生のあいだに、二人でチュコ脚本の短編も撮った。"
+      en: "Arie Esiri and his brother Chuko attended film school in the US at the same time, at separate schools. Arie was uptown and Chuko downtown. Arie worked on sets in the camera department. Chuko's screenplay began as the treatment for his film school application, and he later developed it into his graduation thesis. While at school, the brothers also made a short film together, written by Chuko."
+    source: https://moveablefest.com/arie-chuko-esiri-eyimofe/
+  - heading: { ja: 48地区のラゴス, en: Lagos in 48 districts }
+    body:
+      ja: "『Eyimofe』は、ラゴスの48の地区で撮られた。ブラジル出身の美術のタイサ・マロウフは、撮影の5週間以上前に入った。家々を回り、やかんなどの小道具を古いものに替えて質感を足した。市場など、実在の場所も使った。劇の周りで続く日常を、そのまま撮っている。チュコは国民奉仕でナイジェリアに戻り、国と再び出会った。"
+      en: "Eyimofe was shot in 48 districts of Lagos. Production designer Taisa Malouf, from Brazil, arrived at least five weeks before shooting. She visited homes and swapped household items such as kettles for older ones to add texture. Some locations, such as the market, were real places, and the crew filmed everyday life unfolding around the drama. Chuko had moved back to Nigeria for national service and reconnected with the country."
+    source: https://moveablefest.com/arie-chuko-esiri-eyimofe/
 films:
   - { year: 2020, title: { ja: "Eyimofe", en: "Eyimofe (This Is My Desire)" }, representative: true, line: null }

@@ -13,5 +13,27 @@ line_en: "A dark crime story that begins with a magical-girl dream"
 genres: [drama, thriller]
 themes: [desire, control, obsession, gender, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "マドリード出身。子どものころから絵が好きで、最初は漫画を描いた。映画は、手の届かないものだと思っていた。安い機材が出回り、ようやく自分で撮れるようになった。本人は、漫画は自由すぎて不安になり、映画は制約があるから面白いと話す。好きな漫画家に Daniel Clowes と Charles Burns を挙げる。"
+      en: "A Madrid native, he loved drawing as a child and began by making comics. He saw cinema as almost out of reach. Cheaper equipment finally let him shoot his own projects. He says comics make him anxious because of their total freedom, while film's limits are stimulating. He cites Daniel Clowes and Charles Burns as comics references."
+    source: https://www.sensacine.com/noticias/cine/noticia-18521407/
+  - heading: { ja: "三本の映画を一つに", en: "Three films in one" }
+    body:
+      ja: "2011年の『Diamond Flash』は、超人ヒーローの話の中に三つの別々の映画を入れた作品だ。物語は、登場人物たちの体験をつなぐための口実だという。次の『Magical Girl』では、登場人物がぐっと絞られ、美学も凝縮された。"
+      en: "Diamond Flash (2011) packs three distinct films inside a superhero tale. The story serves as a pretext for connecting the characters' experiences. In the next film, Magical Girl, the cast of characters was far smaller and the aesthetic more concentrated."
+    source: https://www.sensacine.com/noticias/cine/noticia-18521407/
+  - heading: { ja: "人物を裁かない", en: "Not judging the characters" }
+    body:
+      ja: "Vermut は、人物を先に決めつけて裁かないと話す。善人が悪をなし、悪人が善をなすこともある。まず人物を見せ、それから筋に組み込む。どの人物も無謬ではないはずだ、と本人は言う。笑いはとても不気味で、効いているか自分でも分からないという。影響を受けた監督には Almodóvar、Buñuel、Tarantino、Lynch を挙げる。"
+      en: "Vermut says he tends to work with characters he does not judge in advance. Good people can do bad things, and bad people good ones. He introduces the characters first and then fits them into the plot. In his words, no character should be infallible. His humor is very macabre, and he is not always sure it works. He names Almodóvar, Buñuel, Tarantino and Lynch as influences."
+    source: https://www.sensacine.com/noticias/cine/noticia-18521407/
+  - heading: { ja: "一週間の小さな企画", en: "A small one-week project" }
+    body:
+      ja: "『Magical Girl』は、最初は小さな企画だった。低予算で、撮影は1週間の予定だったという。そこでプロデューサーの Pedro Hernández Santos が、もっと出資すると申し出た。脚本と予算は、いっしょに大きくなった。内容の決定権は自分にあったと、本人は話す。2014年、サン・セバスティアン映画祭の公式部門で上映された。"
+      en: "Magical Girl began as a small, low-budget project with a one-week shoot. Producer Pedro Hernández Santos then proposed investing more. The script and the budget grew together. Vermut says he had total control over the content. It screened in the official selection at the San Sebastián Film Festival in 2014."
+    source: https://www.sensacine.com/noticias/cine/noticia-18521407/
 films:
   - { year: 2014, title: { ja: "マジカル・ガール", en: "Magical Girl" }, representative: true, line: null }

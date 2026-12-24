@@ -12,6 +12,19 @@ artistic_identities: [poetic, minimalism]
 line_en: "Watching a family's end from the back seat of a car"
 genres: [drama]
 themes: [childhood, family, youth, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1985年（1986年とする記載もある）、サンティアゴで生まれた。2007年にチリ・カトリック大学で視聴覚演出の学位を得た。2005年の短編『Cessna』など、学生のころから短編を撮った。のちにESCACで映画監督の修士課程を修めた。"
+      en: "She was born in Santiago in 1985, though some listings give 1986. In 2007 she earned a degree in audiovisual direction from the Universidad Católica de Chile. She made shorts from her student years, including Cessna in 2005. She later completed a master's in film directing at ESCAC."
+    source: https://en.wikipedia.org/wiki/Dominga_Sotomayor_Castillo
+  - heading: { ja: 初の長編と製作会社, en: A first feature and a company }
+    body:
+      ja: "2009年、ベルリン国際映画祭の人材育成事業Berlinale Talentsに参加した。初の長編『Thursday Till Sunday』は、カンヌ映画祭のCinéfondation「La Résidence」の枠で企画が育った。2015年からはプロデューサーとしても働き、Omar Zuñigaと製作会社Cinestacionを設立した。"
+      en: "She took part in Berlinale Talents in 2009. Her first feature, Thursday Till Sunday, was developed in Cannes' Cinéfondation programme La Résidence. Since 2015 she has also worked as a producer. With Omar Zuñiga she co-founded the production company Cinestacion."
+    source: https://en.wikipedia.org/wiki/Dominga_Sotomayor_Castillo
+
 films:
   - { year: 2012, title: { ja: "Thursday Till Sunday", en: "Thursday Till Sunday" }, representative: true, line: null }
   - { year: 2018, title: { ja: "Too Late to Die Young", en: "Too Late to Die Young" }, representative: true, line: null }

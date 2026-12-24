@@ -12,6 +12,24 @@ artistic_identities: [realism, social-critical]
 line_en: "The weight on the heart of those who carry out executions"
 genres: [drama]
 themes: [death, morality, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1985年5月19日、ナイジェリアのポートハーコートで生まれた。1歳すぎで家族とオクラホマへ移り、6歳でアラスカのフェアバンクスへ移った。大学はデポー大学で英文学を学び、そのあとテンプル大学の映画学校に進んだ。2010年には短編『The Dance Lesson』を撮り、ロサンゼルス国際映画祭で佳作に選ばれた。"
+      en: "She was born on 19 May 1985 in Port Harcourt, Nigeria. Her family moved to Oklahoma when she was just over a year old, then to Fairbanks, Alaska when she was six. She studied English at DePauw University and then went to film school at Temple University. In 2010 she made the short The Dance Lesson, which received an honorable mention at the Los Angeles International Film Festival."
+    source: https://en.wikipedia.org/wiki/Chinonye_Chukwu
+  - heading: { ja: 選ばれなかった初長編, en: A debut that was passed over }
+    body:
+      ja: "2012年の最初の長編『alaskaLand』は、応募した映画祭とラボのどれにも通らなかった。のちに本人は、当時は映像の言葉をつかめていなかったと話している。そのあと、映画学校で出会った作品を見直した。ベーラ・タルの『Werckmeister Harmonies』の長回しや、スティーヴ・マックィーンの『Hunger』の静けさを、自分の画づくりに取り入れていく。"
+      en: "Her first feature, alaskaLand (2012), was rejected by every festival and lab program she applied to. She later said that at the time she didn't have a grasp on visual language. She turned to films she had first seen in film school. The long takes of Béla Tarr's Werckmeister Harmonies and the stillness of Steve McQueen's Hunger became part of her own approach."
+    source: https://newsletter.oscars.org/what-to-watch/post/chinonye-chukwu-5-films-that-inspire-me-to-this-day
+  - heading: { ja: トロイ・デイヴィスの処刑, en: The execution of Troy Davis }
+    body:
+      ja: "2017年、『Clemency』を撮るためにロサンゼルスへ移った。この作品は、2011年のトロイ・デイヴィスの処刑から着想を得ている。舞台は刑務所で、死刑囚の刑を執行する所長が主人公だ。『Hunger』の静けさと沈黙を、この刑務所の場面に生かしたと本人は話している。2019年、サンダンスの審査員大賞を受けた。"
+      en: "In 2017 she moved to Los Angeles to shoot Clemency, which drew inspiration from the 2011 execution of Troy Davis. It is set in a prison and follows a warden who carries out death sentences. She has said Hunger's use of stillness and silence directly inspired the prison setting. It won the Sundance U.S. Dramatic Grand Jury Prize in 2019."
+    source: https://en.wikipedia.org/wiki/Chinonye_Chukwu
+
 films:
   - { year: 2019, title: { ja: "Clemency", en: "Clemency" }, representative: true, line: null }
   - { year: 2022, title: { ja: "Till", en: "Till" }, representative: true, line: null }

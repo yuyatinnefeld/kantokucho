@@ -13,6 +13,29 @@ line_en: "Quietly watching, for a long time, people living at the borders"
 forms: [documentary]
 genres: [social, history]
 themes: [death, inequality, memory, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1963年、当時エチオピア領だったアスマラに生まれる。父はイタリアの銀行の海外部門を預かっていた。エリトリア独立戦争のため、11歳でイタリアへ戻され、イタリアとトルコで育った。19歳でピサ大学の医学部をやめ、ニューヨーク大学の映画学校に入った。"
+      en: "Born in 1963 in Asmara, then part of Ethiopia. His father ran the foreign section of an Italian bank. Because of the Eritrean War of Independence, he was sent back to Italy at 11, and grew up in Italy and Turkey. At 19 he left medical studies at the University of Pisa for the NYU film school."
+    source: https://en.wikipedia.org/wiki/Gianfranco_Rosi
+  - heading: { ja: ガンジスの船頭, en: The boatman on the Ganges }
+    body:
+      ja: "1993年の「Boatman」では、ベナレス（ヴァラナシ）でガンジス川の暮らしを5年かけて撮った。のちの「Below Sea Level」は、カリフォルニアのスラブ・シティの住人を4年追った。どの作品も、被写体のそばに長く居つく撮り方をしている。"
+      en: "For Boatman (1993) he spent five years filming life along the Ganges in Benares (Varanasi). Below Sea Level later followed the residents of Slab City, California, for four years. His method in every film relies on staying a long time beside his subjects."
+    source: https://en.wikipedia.org/wiki/Gianfranco_Rosi
+  - heading: { ja: 環状線のトレーラー, en: A trailer by the ring road }
+    body:
+      ja: "「ローマ環状線、めぐりゆく人生たち」のため、ローマを囲む環状道路の脇のトレーラーに、3年近く住んだ。道沿いに暮らす人びとを、そこから撮っていった。次の作品の話は、イタリアの映画会社ルーチェからの依頼で始まる。"
+      en: "For Sacro GRA he lived for almost three years in a trailer beside the Grande Raccordo Anulare, the ring road around Rome. From there he filmed the people living along it. His next project began with a request from Istituto Luce."
+    source: https://en.wikipedia.org/wiki/Gianfranco_Rosi
+  - heading: { ja: 短編のはずだった島, en: An island meant for a short film }
+    body:
+      ja: "イタリアの映画会社ルーチェは、2013年のランペドゥーザ沖の難破について、短編を頼んだ。ロージは長編にすることにして、約1年島で撮った。映したのは12歳の少年サムエレや、医師ピエトロ・バルトロら島の人びとだ。それが「海は燃えている」になった。"
+      en: "Istituto Luce asked him for a short film on the 2013 shipwreck off Lampedusa. He made a feature instead and filmed on the island for almost a year. He followed islanders such as 12-year-old Samuele and the doctor Pietro Bartolo. The result was Fire at Sea."
+    source: https://en.wikipedia.org/wiki/Gianfranco_Rosi
+
 films:
   - { year: 2013, title: { ja: "ローマ環状線、めぐりゆく人生たち", en: "Sacro GRA" }, representative: true, line: null }
   - { year: 2016, title: { ja: "海は燃えている　イタリア最南端の小さな島", en: "Fire at Sea" }, representative: true, line: null }

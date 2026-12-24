@@ -13,5 +13,23 @@ line_en: "Mali's kings and people, told as fable"
 genres: [drama]
 themes: [colonialism, power, tradition, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1945年、フランス領スーダン（現在のマリ）のサンで生まれた。のちにパリへ渡り、社会科学高等研究院（EHESS）で、アフリカ史と社会学のDEAと、歴史と映画の免状を取った。そのあと、国立ルイ・リュミエール校で映画を学んだ。歴史と社会の学びを先に積んでから、カメラの技術に進んだ順番だった。"
+      en: "He was born in 1945 in San, in what was then French Sudan, now Mali. In Paris he took a DEA in African history and sociology and a diploma in history and cinema at the École des hautes études en sciences sociales. He then studied film at the École nationale Louis Lumière. History and sociology came first, and camera craft after."
+    source: https://en.wikipedia.org/wiki/Cheick_Oumar_Sissoko
+  - heading: { ja: 国の映画センターで, en: At the national film centre }
+    body:
+      ja: "マリに戻ると、国立映画製作センター（CNPC）で監督を始めた。1984年の『Sécheresse et Exode rural』は、そこで撮った作品として載っている。やがて自分の製作会社コラ・フィルムを作った。1986年には、ごみをめぐる『Nyamanton』を撮っている。"
+      en: "Back in Mali, he began directing at the Centre National de la Production Cinématographique (CNPC). Sécheresse et Exode rural (1984) is listed among the films he made there. He later founded his own production company, Kora Film. In 1986 he made Nyamanton, la leçon des ordures."
+    source: https://en.wikipedia.org/wiki/Cheick_Oumar_Sissoko
+  - heading: { ja: 映画から政党へ, en: From cinema to politics }
+    body:
+      ja: "1996年、オマール・マリコとともに、政党SADI（アフリカ連帯・民主独立）を作り、代表になった。2002年10月16日には、アメド・モハメド・アグ・アマニ内閣の文化大臣に指名された。2004年の内閣でも文化大臣を務め、2007年8月8日には国民教育大臣も兼ねた。"
+      en: "In 1996 he and Oumar Mariko founded the party SADI, African Solidarity for Democracy and Independence, and he became its president. On 16 October 2002 he was named Minister of Culture in Prime Minister Ahmed Mohamed Ag Hamani's government. He stayed in the post in the 2004 cabinet, and on 8 August 2007 he also took the education portfolio."
+    source: https://en.wikipedia.org/wiki/Cheick_Oumar_Sissoko
+
 films:
   - { year: 1995, title: { ja: "ギンバ", en: "Guimba the Tyrant" }, representative: true, line: null }

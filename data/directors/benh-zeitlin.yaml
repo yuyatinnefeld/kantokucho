@@ -13,6 +13,28 @@ line_en: "Handheld, with children on a sinking island"
 genres: [fantasy, drama]
 themes: [childhood, family, death, tradition, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1982年にニューヨークのクイーンズで生まれた。両親は都市の民俗を調べる民俗学者で、街の人びとの話を集める非営利団体City Loreをつくった。6歳のとき、バットマンのファン映画を初めて撮った。のちにウェスレアン大学で映画を学び、プラハでアニメーションも学んだ。2004年には、仲間とCourt 13という制作集団をつくる。"
+      en: "He was born in Queens, New York, in 1982. His parents were urban folklorists who founded City Lore, a nonprofit that collects New Yorkers' stories. At six he made his first film, a Batman fan movie. He later studied film at Wesleyan University and spent a summer studying animation in Prague. In 2004 he co-founded the collective Court 13."
+    source: https://ebsco.com/research-starters/biography/benh-zeitlin
+  - heading: { ja: スカッシュコートの集団, en: The squash court }
+    body:
+      ja: "Court 13の名は、ウェスレアン大学の使われていないスカッシュコートに由来する。集団は本人の地下室を出て、そこを占拠した。短編『Glory at Sea』（2008）は、ハリケーン・カトリーナ後のニューオーリンズから着想した25分の作品だ。南ルイジアナで撮ったあと、本人はニューヨークへ戻らず、妹のエリザら仲間と移り住んだ。"
+      en: "Court 13 takes its name from an abandoned squash court at Wesleyan that the group took over after leaving his basement. The 25-minute short Glory at Sea (2008) was inspired by New Orleans after Hurricane Katrina. After shooting it in southern Louisiana, he meant to return to New York but never did. He and his sister Eliza, along with other members, settled there for good."
+    source: https://ebsco.com/research-starters/biography/benh-zeitlin
+  - heading: { ja: 沼の道の先, en: The road into the marsh }
+    body:
+      ja: "ロケ地は、沼で行き止まりになる道を車でたどって探した。3度目にIsle de Jean Charlesに行き当たり、島の地形に合わせて物語を書き直した。セットは仮設ではなく、家を実際に建てた。出演者の多くは素人で、パン屋のドワイト・ヘンリーが父を演じた。稽古は3、4か月、夜にそのパン屋で行われた。撮影は7週間、16ミリで行った。"
+      en: "He found the setting by driving roads that end in the marsh. On the third trip he reached Isle de Jean Charles and rewrote the story around its geography. The crew built real houses instead of flyaway sets. Most of the cast were non-professionals, and the baker Dwight Henry played the father. Rehearsals ran three or four months, at night in Henry's bakery. The shoot lasted seven weeks, on 16mm."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/rebel-charm-benh-zeitlin-beasts-southern-wild
+  - heading: { ja: 迫る原油, en: Oil at the set }
+    body:
+      ja: "撮影はルイジアナ州南部のMontegutなどで行われた。撮影中にはディープウォーター・ホライズンの原油流出が起き、スタッフは油がセットに近づくのを見ていた。いくつかのロケ地を手放しかけたこともあった。原作はルーシー・アリバーの戯曲『Juicy and Delicious』で、アリバーが脚本を共同で書いた。音楽はDan Romerと共作した。"
+      en: "Filming took place in south Terrebonne Parish, Louisiana, including Montegut. During the shoot the Deepwater Horizon oil spill occurred, and crews watched oil approach their sets. At one point they nearly had to abandon several locations. The film is adapted from Lucy Alibar's play Juicy and Delicious, and Alibar co-wrote the screenplay. Zeitlin co-scored it with Dan Romer."
+    source: https://hnoc.org/publishing/first-draft/benh-zeitlin-recalls-when-his-louisiana-made-beasts-southern-wild-charmed
 films:
   - { year: 2012, title: { ja: "ハッシュパピー バスタブ島の少女", en: "Beasts of the Southern Wild" }, representative: true, line: null }
   - { year: 2020, title: { ja: "ウェンディ", en: "Wendy" }, representative: true, line: null }

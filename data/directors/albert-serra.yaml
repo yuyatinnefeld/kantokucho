@@ -13,6 +13,29 @@ line_en: "Staring at the boring hours of historical figures"
 genres: [drama, history]
 themes: [death, time, tradition, desire, power]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "セラは文学と美術史を学んだ。最初の長編『Honor of the Knights』（2006）は、ドン・キホーテとサンチョ・パンサの話だった。次の『Birdsong』（2008）は、東方の三博士を撮った。サンチョ役のリュイス・セラートは、バニョーレスの素人である。以来、セラのすべての作品に出ている。"
+      en: "Serra studied literature and art history. His first feature, Honor of the Knights (2006), took up Don Quixote and Sancho Panza. His next, Birdsong (2008), followed the Three Wise Men. Lluís Serrat, who plays Sancho, is a non-professional from Banyoles. He has appeared in all of Serra’s films since."
+    source: https://cinema-scope.com/cinema-scope-online/tiff-2013-cinema-scope-56-preview-albert-serra-on-story-of-my-death-albert-serra-spainfrance/
+  - heading: { ja: パーティーの数分間, en: A few minutes at a party }
+    body:
+      ja: "24歳のとき、あるパーティーで数分間の「魔法」のような時間があり、映画を撮ると決めたという。以来、主に素人の俳優と組む。撮影中は俳優への「憎しみ」をわざと育て、感傷的な型に流れるのを防ぐと話す。組むのは好きな相手だが、現場はあわただしく混乱する。セラはその混乱を、実りのあるものと見ている。"
+      en: "At 24, a few minutes of “magic” at a party led him to decide to become a filmmaker. Since then he has worked mainly with non-professional actors. He says he deliberately cultivates a “hate” for actors during shooting to avoid sentimental clichés, though he works with people he likes. His shoots are stressful and chaotic, and he sees that disorder as productive."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/interviews/against-against-creative-destruction-albert-serra
+  - heading: { ja: 稽古をしない現場, en: A set with no rehearsal }
+    body:
+      ja: "『Story of My Death』は、カサノヴァとドラキュラを重ねた作品で、ルーマニアで撮った。セラは稽古をしない。撮影初日が、俳優と初めて仕事をする日になる。演技の指示も、狙いの説明もしない。2、3台のカメラで即興を回し、素材は約440時間に達した。セリフの多くは編集で組み立てる。"
+      en: "Story of My Death combines Casanova and Dracula and was shot in Romania. Serra never rehearses; the first day of shooting is the first day he works with the actors. He gives no direction on performance and does not explain his intentions. He runs improvised scenes on two or three cameras, and the film has about 440 hours of material. The dialogue is largely built in the edit."
+    source: https://cinema-scope.com/cinema-scope-online/tiff-2013-cinema-scope-56-preview-albert-serra-on-story-of-my-death-albert-serra-spainfrance/
+  - heading: { ja: 4:3で撮り、シネスコで切る, en: Shot in 4:3, cut to CinemaScope }
+    body:
+      ja: "『Story of My Death』は4:3で撮ったあと、シネマスコープに切り直した。画面の約40パーセントを捨てたと、本人は話す。撮影中はモニターを見ず、枠だけを決めて、あとはカメラに記録を任せる。編集も自分でやる。この作品は、ロカルノ映画祭で金豹賞を受けた。"
+      en: "Story of My Death was shot in 4:3 and later reframed to CinemaScope, which Serra says cut about 40 per cent of the image. He never looks at monitors while shooting; he sets the frame and lets the camera record. He edits his own films. The film won the Golden Leopard at Locarno."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/interviews/against-against-creative-destruction-albert-serra
+
 films:
   - { year: 2006, title: { ja: "騎士の名誉", en: "Honor of the Knights" }, representative: true, line: null }
   - { year: 2013, title: { ja: "Story of My Death", en: "Story of My Death" }, line: null }

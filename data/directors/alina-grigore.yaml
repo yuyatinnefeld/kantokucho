@@ -12,5 +12,22 @@ artistic_identities: [realism, humanism]
 line_en: "The suffocation of a daughter who wants to escape her rural family"
 genres: [drama]
 themes: [family, gender, tradition, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ブカレストにいた少女は、子どものころネアムツ地方の農村へ移った。本人は、教育への関心の薄さや暴力に触れて、文化の衝撃を受けたと話す。高校はピアトラ・ネアムツで過ごした。母は女優になりたかったという。本人は医学を考えていたが、入試の1か月前に進路を変えた。"
+      en: "As a child, Grigore moved from Bucharest to a rural community in Neamt County. She says she was shocked by the lack of interest in education and by the violence she saw. She went to high school in Piatra Neamt. Her mother had wanted to be an actress. Grigore had planned to study medicine, but changed her mind a month before the entrance exam."
+    source: https://filmsinframe.com/en/interviews/emerging-voices-filmmaker-alina-grigore
+  - heading: { ja: 俳優の道と自分の学校, en: Acting, and a school of her own }
+    body:
+      ja: "2003年、UNATC（演劇映画大学）に入った。映画の演技は、クリスティ・プイウから2年学んだ。2007年に学士を取り、卒業後は約2年、連続ドラマに出た。4本目でやめて米国へ渡り、シカゴのセカンド・シティでも学んでいる。いまは演技学校InLightを約10年運営する。その学校で俳優と本の場面を試すうちに、監督への関心が育った。"
+      en: "She entered UNATC, the film and theater university, in 2003. She studied film acting for two years under Cristi Puiu. After her bachelor's degree in 2007, she spent about two years in soap operas and left after the fourth. She then went to the US and took courses at Second City in Chicago. She has run the InLight acting school for about ten years. Working on scenes from her book with actors there, she grew interested in directing."
+    source: https://filmsinframe.com/en/interviews/emerging-voices-filmmaker-alina-grigore
+  - heading: { ja: 12日の撮影, en: Twelve days of shooting }
+    body:
+      ja: "『Blue Moon』の元は、20代に書いた本だ。5歳から20歳まで、1年を1章にして少女を追う。準備に約3年かけた。2年続けて夏に現地で約5日ずつ稽古し、俳優には日記を書かせた。撮影は12日だった。CNCには4回申請したが、資金は出なかったという。2021年にサン・セバスティアンで金の貝殻賞を得た。"
+      en: "Blue Moon grew out of a book Grigore wrote in her twenties. It follows a girl from age 5 to 20, one chapter per year. Preparation took about three years. The team rehearsed on location for about five days each summer for two years, and the actors kept diaries. Shooting took 12 days. She applied to the CNC four times and received no funding. In 2021 the film won the Golden Shell at San Sebastian."
+    source: https://filmsinframe.com/en/interviews/emerging-voices-filmmaker-alina-grigore
 films:
   - { year: 2021, title: { ja: "Blue Moon", en: "Blue Moon" }, representative: true, line: null }

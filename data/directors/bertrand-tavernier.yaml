@@ -13,6 +13,23 @@ line_en: "Watching the people of France with a film lover's eye"
 genres: [drama, history, crime]
 themes: [morality, power, class, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1941年にリヨンで生まれた。父は作家で詩人のルネ・タヴェルニエで、父の知人にはレジスタンスの関係者や知識人がいた。13歳のとき、ジョン・フォードの『Fort Apache』（1948）と『She Wore a Yellow Ribbon』（1949）に夢中になった。そして監督になると決めた。のちにソルボンヌで法律を学んだが、やめて映画批評に進んだ。"
+      en: "He was born in Lyon in 1941. His father, René Tavernier, was a writer and poet, and his acquaintances included Resistance members and intellectuals. At 13 he was enthralled by John Ford's Fort Apache (1948) and She Wore a Yellow Ribbon (1949) and knew he wanted to direct. He later studied law at the Sorbonne but abandoned it for film criticism."
+    source: https://www.dga.org/Craft/VisualHistory/Interviews/Bertrand-Tavernier
+  - heading: { ja: 助監督は向いていなかった, en: Not cut out to assist }
+    body:
+      ja: "批評家として『Positif』と『Cahiers du Cinéma』に書いた。ジャン＝ピエール・メルヴィルが目をとめ、助監督の仕事を持ちかけた。だがタヴェルニエ自身は、自分には向いていないと悟る。メルヴィルの口添えで、プロデューサーのジョルジュ・ド・ボールガールの宣伝担当になった。ゴダール、シャブロル、ヴァルダのほか、ウォルシュ、ホークス、フォードとも仕事をした。"
+      en: "As a critic he wrote for Positif and Cahiers du Cinéma. Jean-Pierre Melville noticed him and offered him a job as assistant director, but Tavernier realized he was not cut out for it. With Melville's help he became a publicist for the producer Georges de Beauregard. He worked with Jean-Luc Godard, Claude Chabrol and Agnès Varda, and with Raoul Walsh, Howard Hawks and John Ford."
+    source: https://www.dga.org/Craft/VisualHistory/Interviews/Bertrand-Tavernier
+  - heading: { ja: シムノンの小説から, en: From a Simenon novel }
+    body:
+      ja: "最初の長編は『L'Horloger de Saint-Paul』。原作は、ジョルジュ・シムノンの小説『L'Horloger d'Everton』だ。脚本はジャン・オーランシュ、ピエール・ボストと共同で書いた。作品はルイ・デリュック賞とベルリン国際映画祭の銀熊賞に選ばれた。1986年の『’Round Midnight』では、デヴィッド・レイフィエルと共同で脚本を書いている。"
+      en: "His first feature, L'Horloger de Saint-Paul, is based on Georges Simenon's novel L'Horloger d'Everton. He co-wrote the screenplay with Jean Aurenche and Pierre Bost. The film won the Prix Louis Delluc and a Silver Bear at the Berlin festival. For ’Round Midnight (1986), he co-wrote the screenplay with David Rayfiel."
+    source: https://encyclopedia.com/education/news-wires-white-papers-and-books/tavernier-bertrand-1941
 films:
   - { year: 1974, title: { ja: "サン・ポールの時計屋", en: "The Clockmaker of St. Paul" }, representative: true, line: null }
   - { year: 1976, title: { ja: "Le Juge et l'assassin", en: "The Judge and the Assassin" }, line: null }

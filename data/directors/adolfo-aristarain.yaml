@@ -12,6 +12,29 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Telling Argentina's conscience through genre films"
 genres: [drama, thriller]
 themes: [power, morality, corruption, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "アリスタラインは1943年、ブエノスアイレスのパルケ・チャス地区に生まれた。自分は叩き上げだと本人は言う。映画現場の見習いから始め、録音、編集、制作助手を重ねた。のちに助監督となり、マリオ・カムスやセルジオ・レオーネらに付いた。カムスとは、脚本も共作する仲になる。"
+      en: "Aristarain was born in 1943 in the Parque Chas neighborhood of Buenos Aires. He described himself as self-made. He started as an unpaid trainee on film sets, then worked in sound, editing and production. He later became an assistant director for Mario Camus, Sergio Leone and others, and later co-wrote scripts with Camus."
+    source: https://www.lanacion.com.ar/espectaculos/cine/de-que-murio-adolfo-aristarain-a-los-82-anos-nid26042026/
+  - heading: { ja: 二冊のノートと32回目のテイク, en: Two notebooks and the 32nd take }
+    body:
+      ja: "「Martín (Hache)」の脚本の前に、アリスタラインは100ページのノートを2冊、人物の覚え書きで埋めた。撮影は時間順に進め、日々の感情がそのまま次の日へ続いた。予定は54日。ある場面は、31回失敗して32回目で決まったという。俳優は台本を一語も変えられなかった。"
+      en: "Before writing Martín (Hache), Aristarain filled two 100-page notebooks with notes on the characters. The shoot ran in chronological order, so each day's emotional weight carried into the next. It was planned for 54 days. One take worked only on the 32nd attempt, after 31 failures. Actors could not change a single comma of the script."
+    source: https://otroscines.com/post/adolfo-aristarain-y-federico-luppi-todos-sabiamos-que-en-cada-dia-de-rodaje-ibamos-a-dejar-la-vida
+  - heading: { ja: ルッピとの七本, en: Seven films with Luppi }
+    body:
+      ja: "1981年の「Tiempo de revancha」で、アリスタラインはフェデリコ・ルッピをペドロ・ベンゴア役に据えた。翌1982年は「Últimos días de la víctima」。以後、1992年の「Un lugar en el mundo」、1997年の「Martín (Hache)」と組み続けた。2002年の「Lugares comunes」まで、二人の作品は七本になる。"
+      en: "In Tiempo de revancha (1981), Aristarain cast Federico Luppi as Pedro Bengoa. Últimos días de la víctima followed in 1982. They kept working together on Un lugar en el mundo (1992) and Martín (Hache) (1997). By Lugares comunes (2002), they had made seven films together."
+    source: https://otroscines.com/post/adolfo-aristarain-y-federico-luppi-todos-sabiamos-que-en-cada-dia-de-rodaje-ibamos-a-dejar-la-vida
+  - heading: { ja: 撮らなくなった20年, en: Twenty years without a film }
+    body:
+      ja: "アリスタラインは2010年以降、映画を撮っていない。最後に準備したのは、アストル・ピアソラの映画だった。ピアソラの娘ディアナの本の権利を得て、遺族と交渉した。だがパンデミックで話が止まり、本人は費用が大きすぎると見た。2019年には心臓の手術も受けている。"
+      en: "Aristarain made no films after 2010. His last project was a film about Ástor Piazzolla. He obtained the rights to a book by Piazzolla's daughter Diana and negotiated with the family. The pandemic stalled it, and he judged it too expensive. In 2019 he also underwent heart surgery."
+    source: https://www.lanacion.com.ar/espectaculos/cine/de-que-murio-adolfo-aristarain-a-los-82-anos-nid26042026/
+
 films:
   - { year: 1981, title: { ja: "Time for Revenge", en: "Time for Revenge" }, representative: true, line: null }
   - { year: 1992, title: { ja: "A Place in the World", en: "A Place in the World" }, representative: true, line: null }

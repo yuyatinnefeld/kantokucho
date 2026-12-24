@@ -12,6 +12,28 @@ artistic_identities: [expressionism, absurdism]
 line_en: "From YouTube sketches to the horror of wishes coming true too well"
 genres: [horror]
 themes: [paranoia, obsession, death, desire]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1999年、アラバマ州モービルに生まれた。自分では「Cと Dばかりの生徒」だったと話し、マーチングバンドとロックバンドにも入っていた。11歳のとき『The Texas Chainsaw Massacre』（2003）を見て、ホラーに興味を持った。父は精神科の看護師から、のちに脚本家になった。18歳でロサンゼルスに出た。"
+      en: "He was born in Mobile, Alabama, in 1999. He calls himself a straight-C and -D student, and he played in the marching band and a rock band. At 11 he watched The Texas Chainsaw Massacre (2003) and became interested in horror. His father went from psychiatric nurse practitioner to professional screenwriter. At 18 he moved to Los Angeles."
+    source: https://en.wikipedia.org/wiki/Curry_Barker
+  - heading: { ja: "リビングのコントと、スターバックス", en: "Living-room sketches and Starbucks" }
+    body:
+      ja: "ロサンゼルスに出たとき、本人は俳優になるつもりだった。映画学校でクーパー・トムリンソンと出会い、2人とも約11か月で学校をやめた。コロナ禍の時期だった。居間でコントを撮ってYouTubeに載せ、バーカーはスターバックスで働いた。ドラマ『This Is Us』の現場でコロナ対策係をして、スタッフから照明を学んだ。"
+      en: "He moved to Los Angeles intending to act. He met Cooper Tomlinson at film school, and both dropped out after about eleven months, during COVID. They shot sketches in their living room and posted them to YouTube while Barker worked at Starbucks. He also worked as a COVID monitor on This Is Us, where crew members taught him about lighting."
+    source: https://offlineonline.substack.com/p/i-dont-think-well-ever-settle
+  - heading: { ja: "800ドルのホラーをYouTubeに", en: "An $800 horror film on YouTube" }
+    body:
+      ja: "『Milk & Serial』は、聞き手によれば予算800ドルで、制作の経験もないまま走りながら撮った。完成後、マネージャーやエージェント、弁護士がつき、配信会社も決まりかけた。だが配信先では有料の壁の向こうに置かれると分かり、待っていたファンのために自分たちのYouTubeで公開した。怖いサムネイルが広まるきっかけになったとされる。"
+      en: "Milk & Serial had an $800 budget, according to the interviewer, and was shot run-and-gun with no formal production experience. After it was finished they got managers, agents and lawyers, and a streaming distributor was lined up. The distributor would have put it behind a paywall, so they uploaded it to their own YouTube channel for fans who had been waiting. A scary thumbnail is credited with helping it take off."
+    source: https://offlineonline.substack.com/p/i-dont-think-well-ever-settle
+  - heading: { ja: "「叶いすぎる願い」の脚本", en: "A script about a wish that comes true" }
+    body:
+      ja: "『Obsession』の脚本は、最初の稿を2、3週間で書いた。そのあと6、7か月かけて直した。着想は、望んだものが手に入っても、期待したほどよくないことがある、という考えだった。予算は100万ドル未満。スピルバーグからは、映画は1本ごとにやり直しで、毎回証明しなければならないと言われたと話す。"
+      en: "He wrote the first draft of Obsession in roughly two or three weeks, then spent six or seven months revising it. The idea was that you may get what you want and find it is not as good as you hoped. The budget was under $1 million. He says Steven Spielberg told him each movie is a fresh start, and he has to prove himself again on every project."
+    source: https://au.variety.com/2026/film/global/curry-barker-chris-rock-obsession-movies-sex-43842/
 films:
   - { year: 2024, title: { ja: "Milk & Serial", en: "Milk & Serial" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Obsession", en: "Obsession" }, representative: true, line: null }

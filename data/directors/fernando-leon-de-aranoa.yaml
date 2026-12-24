@@ -13,6 +13,18 @@ line_en: "Filming unemployed men with bitter laughter"
 genres: [drama, comedy]
 themes: [class, inequality, labor, everyday-life, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and training" }
+    body:
+      ja: "1968年5月26日、フェルナンド・レオン・デ・アラノアはマドリードに生まれた。マドリード・コンプルテンセ大学で、画像科学（映像）の学位を取った。卒業後は、ほかの人のために脚本を書いて働く。テレビのクイズ番組「Un, dos, tres」の仕事もした。アントニオ・デル・レアルの喜劇にも加わっている。"
+      en: "Fernando León de Aranoa was born in Madrid on 26 May 1968. He took a degree in Image Sciences at the Universidad Complutense de Madrid. After that he worked as a screenwriter for others. His jobs included the TV show Un, dos, tres. He also wrote for Antonio del Real's comedies."
+    source: https://decine21.com/biografias/Fernando-Leon-de-Aranoa-56537
+  - heading: { ja: 短編から三人の少年へ, en: "From a short film to three teenagers" }
+    body:
+      ja: "1994年、自分で撮った初の作品として短編「Sirenas」を作る。1996年の初長編「Familia」は、エリアス・ケレヘタが製作した。次の「Barrio」は、マドリードの街で夏を過ごす、仕事のない3人の少年を追う。やがて、失業を正面から描く「月曜日にひなたぼっこ」（2002年）に進む。主演はハビエル・バルデムだった。"
+      en: "In 1994 he directed his first work, the short Sirenas. His first feature, Familia (1996), was produced by Elías Querejeta. His next film, Barrio, follows three idle teenagers through a summer in a Madrid neighborhood. He then made Mondays in the Sun (2002), which deals with unemployment head-on. Javier Bardem played the lead."
+    source: https://decine21.com/biografias/Fernando-Leon-de-Aranoa-56537
 films:
   - { year: 2002, title: { ja: "月曜日にひなたぼっこ", en: "Mondays in the Sun" }, representative: true, line: null }
   - { year: 2021, title: { ja: "ベスト・ボス", en: "The Good Boss" }, representative: true, line: null }

@@ -14,6 +14,28 @@ forms: [silent]
 genres: [drama]
 themes: [tradition, death, nature, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1894年、ドヴジェンコはウクライナ北部のソスニツャで生まれた。父は読み書きのできない農民で、コサックの血を引く。14人の子のうち、成人したのは本人と姉妹ひとりだけだった。のちに「葬式は見るのも耐えられない」と話した。教員の学校で学び、1914年から教壇に立った。"
+      en: "Dovzhenko was born in 1894 in Sosnytsia, northern Ukraine. His father was an illiterate farmer of Cossack descent. Of fourteen children, only Dovzhenko and one sister survived to adulthood. He later said he still could not bear to look at funerals. He trained as a teacher and taught school from 1914."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dovzhenko-alexander
+  - heading: { ja: 外交官になった画学生, en: A diplomat studying painting }
+    body:
+      ja: "ロシア内戦では、赤軍に1年間いた。1921年にはワルシャワのウクライナ大使館に勤め、のちにベルリンの大使館へ移った。ベルリンでは、表現主義の画家エーリヒ・ヘッケルに絵を学んだ。帰国後はハルキウで、風刺漫画家・挿絵画家として働いた。1925年ごろには、文学グループVAPLITEの創設にも加わった。"
+      en: "He spent a year in the Red Army during the Russian civil war. In 1921 he became chargé d'affaires at the Ukrainian embassy in Warsaw, and was later posted to the embassy in Berlin. In Berlin he studied painting with the Expressionist Erich Heckel. Back in Kharkiv he worked as a political cartoonist and illustrator. Around 1925 he helped found the literary group VAPLITE."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dovzhenko-alexander
+  - heading: { ja: かま焚きの役, en: Playing a stoker }
+    body:
+      ja: "ドヴジェンコはオデッサの映画撮影所に入り、映画づくりを学んだ。最初の作品は、1926年の喜劇『Vasya-reformator』だ。1927年の『The Diplomatic Pouch』には、かま焚きの役で一度だけ出演している。画家と風刺漫画家の目を持つ新人は、3年後に『大地』を撮ることになる。"
+      en: "Dovzhenko joined the Odessa film studios to learn filmmaking. His first film was the 1926 comedy Vasya-reformator. In The Diplomatic Pouch (1927) he made his only on-screen appearance, as a furnace stoker. Three years later he would make Earth."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dovzhenko-alexander
+  - heading: { ja: 『大地』のあと, en: After Earth }
+    body:
+      ja: "『大地』（1930年）は、ウクライナ民族主義の宣伝だと非難された。ドヴジェンコはキエフ映画大学の講師の職を外され、父も集団農場から追い出された。モスクワに移り、最初のトーキー『イワン』（1932年）を撮った。スターリンの指示でシベリアのタイガへ行き、『Aerograd』（1935年）を撮った。1939年の『シチョールス』には4年近くかかった。"
+      en: "Earth (1930) was denounced as Ukrainian nationalist propaganda. Dovzhenko lost his lecturing post at the Kiev Film Institute, and his father was expelled from his collective farm. He moved to Moscow and made his first sound film, Ivan (1932). Stalin sent him to the Siberian taiga to make Aerograd (1935). Shchors (1939) took nearly four years."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dovzhenko-alexander
 films:
   - { year: 1928, title: { ja: "ズヴェニゴーラ", en: "Zvenigora" }, representative: true, line: null }
   - { year: 1929, title: { ja: "武器庫", en: "Arsenal" }, representative: true, line: null }

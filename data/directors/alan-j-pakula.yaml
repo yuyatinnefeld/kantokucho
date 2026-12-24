@@ -13,6 +13,29 @@ line_en: "The conspiracies of the '70s, told through reporters' desks and wireta
 genres: [thriller, drama, mystery]
 themes: [paranoia, power, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1928年、ブロンクスで、ポーランド移民の子として生まれた。1948年にイェール大学を卒業する。家業は印刷業だったが、継がずにハリウッドへ向かった。1950年代初めに、ワーナー、MGM、パラマウントで働いた。1957年、Robert Mulliganと組み、製作作『Fear Strikes Out』を世に出す。二人の会社は1969年まで続いた。"
+      en: "He was born in 1928 in the Bronx, the son of a Polish immigrant. He graduated from Yale in 1948. Instead of joining the family printing business, he went to Hollywood and worked at Warner Brothers, MGM and Paramount in the early 1950s. In 1957 he produced Fear Strikes Out with the director Robert Mulligan. Their company, Pakula-Mulligan Productions, ran until 1969."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/pakula-alan-jay
+  - heading: { ja: 影のない世界を下から撮る, en: Shooting a shadowless world from below }
+    body:
+      ja: "『大統領の陰謀』の前に、パクラは数週間、ワシントン・ポスト紙の編集局に通って新聞づくりを見た。本物の編集局で撮れるのは、午前3時から6時だけだった。パクラはその内部を、影のない硬い蛍光灯の世界と見ていた。天井の照明が写るよう、下から撮ることが多い。政府の建物の前では、二人の記者が巨大な花崗岩の壁に向かうように撮った。"
+      en: "Before shooting All the President’s Men, Pakula spent weeks in the Washington Post newsroom. The real newsroom could be filmed only from 3 a.m. to 6 a.m. Pakula saw its interior as a hard, shadowless fluorescent world, and he often shot from below so that the ceiling lights showed. Against government buildings he framed the two reporters like two men against enormous blocks of granite."
+    source: https://www.dga.org/craft/dgaq/issues/1204-fall-2012/all-the-presidents-men
+  - heading: { ja: 撮影所に建てた編集局, en: The newsroom built in Burbank }
+    body:
+      ja: "編集局は、バーバンクの撮影所に丸ごと建てられた。2つのステージをつなぎ、広さは約3万2000平方フィート、机は250台、天井の照明器具は675以上である。蛍光灯は約700基で、安定器は壁の外に出して音を防いだ。セットだけで45万ドルを超えた。撮影監督のGordon Willisは、本物の蛍光灯の冷たい光を残そうとした。"
+      en: "The newsroom was built whole at the Burbank Studios. It merged two sound stages and covered about 32,000 square feet, with 250 desks and over 675 ceiling fixtures. About 700 fluorescent units were used, with the ballasts moved outside the stage wall to avoid hum. The set alone cost over $450,000. The cinematographer Gordon Willis wanted to keep the cool look of the real newsroom’s fluorescent light."
+    source: https://theasc.com/articles/flashback-all-the-presidents-men
+  - heading: { ja: 議会図書館の上昇ショット, en: The Library of Congress shot }
+    body:
+      ja: "議会図書館の場面のカメラの動きを提案したのは、パクラだった。Gordon Willisは初め「たぶん」と答えた。カメラはカードの束に寄った位置から、100フィート以上上がってドームを見せる。遠隔操作のケーブルと電動ウィンチを使い、撮影は別々の2日にわたり、2回行われた。主な撮影は1974年5月12日に始まり、9月23日に終わった。"
+      en: "Pakula proposed the shot in the Library of Congress. Gordon Willis at first said it was a maybe. The camera starts close on file cards and rises over 100 feet to the dome. It ran on a remote-controlled cable system with an electric winch, and it took two attempts on two separate days. Principal photography ran from May 12 to September 23, 1974."
+    source: https://theasc.com/articles/flashback-all-the-presidents-men
+
 films:
   - { year: 1969, title: { ja: "The Sterile Cuckoo", en: "The Sterile Cuckoo" }, line: null }
   - { year: 1971, title: { ja: "コールガール", en: "Klute" }, representative: true, line: null }

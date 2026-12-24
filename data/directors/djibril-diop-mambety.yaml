@@ -12,6 +12,24 @@ artistic_identities: [poetic, absurdism, social-critical]
 line_en: "Riding a motorbike with horns to escape Dakar"
 genres: [drama]
 themes: [class, power, colonialism, dream]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1945年1月23日、ダカール近郊のコロバーヌで生まれた。父はイスラム教の聖職者で、レブ族の出とされる。演劇への関心から俳優学校を出て、ダカールのダニエル・ソラノ国立劇場の舞台に立った。しかし規律上の問題で劇場を追われた。"
+      en: "He was born on 23 January 1945 in Colobane, near Dakar. His father was a Muslim cleric, and the family is described as Lebou. His interest in cinema began in the theatre; he graduated from acting school and played on the stage of Dakar's Daniel Sorano National Theatre. He was expelled for disciplinary reasons."
+    source: https://en.wikipedia.org/wiki/Djibril_Diop_Mamb%C3%A9ty
+  - heading: { ja: 予算3万ドルの長編, en: A feature on about $30,000 }
+    body:
+      ja: "映画の訓練は受けないまま、短編『Contras'city』を撮った。年は1968年とも1969年とも書かれ、出典で割れる。1970年の短編『Badou Boy』のあと、1973年に初の長編『トゥキ・ブゥキ ハイエナの旅』を撮った。自作の物語と脚本で、予算は約3万ドル。一部はセネガル政府が出した。"
+      en: "With no formal training, he made the short Contras'city; sources give 1968 or 1969. After the 1970 short Badou Boy, he made his first feature, Touki Bouki, in 1973. It was based on his own story and script, with a budget of about $30,000, partly from the Senegalese government. Nearly twenty years passed before his next feature."
+    source: https://en.wikipedia.org/wiki/Djibril_Diop_Mamb%C3%A9ty
+  - heading: { ja: 二十年ぶりの長編, en: The return after twenty years }
+    body:
+      ja: "1989年に短編『Parlons Grandmère』を撮ったあと、1992年に長編『Hyènes』を完成させた。原作はFriedrich Dürrenmattの戯曲『The Visit』。本人は『トゥキ・ブゥキ』の続きと考えていた。音楽は弟のWasis Diopが担当した。"
+      en: "After the 1989 short Parlons Grandmère, he completed the feature Hyènes in 1992. It adapts Friedrich Dürrenmatt's play The Visit. He considered it a continuation of Touki Bouki. His younger brother, Wasis Diop, composed the soundtrack."
+    source: https://en.wikipedia.org/wiki/Djibril_Diop_Mamb%C3%A9ty
+
 films:
   - { year: 1973, title: { ja: "トゥキ・ブゥキ ハイエナの旅", en: "Touki Bouki" }, representative: true, line: null }
   - { year: 1992, title: { ja: "Hyènes", en: "Hyènes" }, representative: true, line: null }

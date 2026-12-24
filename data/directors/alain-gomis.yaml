@@ -13,6 +13,23 @@ line_en: "A man living his last day in the streets of Dakar"
 genres: [drama, social]
 themes: [migration, memory, identity, loneliness, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1972年3月6日、アラン・ゴミスはフランスで生まれた。父はセネガル人とされる。フランスで育ち、まず美術史を学んだ。1993年にはパリのソルボンヌで映画学の修士を得た。3年後の1996年に、短編『Caramels et chocolats』を撮っている。"
+      en: "Alain Gomis was born in France on 6 March 1972, and his father is described as Senegalese. He grew up in France and first studied art history. In 1993 he earned a master's degree in film studies at the Sorbonne in Paris. Three years later, in 1996, he made the short Caramels et chocolats."
+    source: https://en.wikipedia.org/wiki/Alain_Gomis
+  - heading: { ja: キンシャサという舞台, en: Why Kinshasa }
+    body:
+      ja: "『フェリシテ』の種は二つあった。ひとつはセネガルの家族にいる強い女性。もうひとつは、南セネガルでの撮影中に見た、甥の脚のけがだった。のちにカサイ・オールスターズの歌手の映像を見て、舞台をキンシャサにすると決めた。本人はそこを「アフリカで交響楽団がある唯一の街」と話す。"
+      en: "Félicité grew from two seeds. One was a strong woman in his Senegalese family. The other was a nephew's leg injury, which he saw while working on a film in southern Senegal. After watching a video of a Kasai Allstars singer, he decided to set the film in Kinshasa. He calls it the only city in Africa where you can find a symphony orchestra."
+    source: https://www.filminrevolt.org/interviewalaingomis/
+  - heading: { ja: 半年のオーディション, en: Six months of auditions }
+    body:
+      ja: "主役の選考は、俳優以外にも開かれていた。ゴミスは劇団を訪ね歩き、オーディションは半年に及んだ。ヴェロニク・ベヤ・ムプトゥは、友人の勧めで受けにきた。想像していたより背が高く、若かったと本人は話す。現場では決めすぎず、即興に開いておく。散らばったメモが少しずつ映画になるという。"
+      en: "Casting was open to non-actors. Gomis visited theatre troupes, and the auditions lasted six months. Véronique Beya Mputu came to audition on a friend's suggestion. He says she was taller and younger than he had imagined. On set he stays open to improvisation rather than fixing everything in advance. He says notes scattered everywhere gradually become a film."
+    source: https://www.filminrevolt.org/interviewalaingomis/
 films:
   - { year: 2001, title: { ja: "L'Afrance", en: "L'Afrance" }, representative: true, line: null }
   - { year: 2006, title: { ja: "Andalucia", en: "Andalucia" }, line: null }

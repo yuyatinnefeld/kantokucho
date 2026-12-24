@@ -13,6 +13,28 @@ died: null
 line: "すれ違った縁を、ニューヨークの夜に並べる"
 line_en: "Lines up missed connections on a New York night"
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "バーでの一夜", en: "One night at a bar" }
+    body:
+      ja: "『パスト ライブス/再会』の最初の場面は、実際の夜から生まれた。公開の約5年前、Song はマンハッタンのバーにいた。夫と、ソウルから訪ねてきた幼なじみの間に座っていた。片方とは英語で、もう片方とは韓国語で話した。この場面が、彼女が最初に書いたシーンになった。"
+      en: "The opening of Past Lives came from a real evening. About five years before the film's release, Song sat in a Manhattan bar between her husband and a childhood sweetheart visiting from Seoul. She spoke English to one man and Korean to the other. It became the first scene she ever wrote."
+    source: https://newsletter.oscars.org/features/past-lives-celine-song-greta-lee-interview
+  - heading: { ja: "12年ずつの三つの時間", en: "Three times, twelve years apart" }
+    body:
+      ja: "物語は三つに分かれる。韓国で、少女 Na Young（のちの Nora）と Hae Sung が出会う。12年後、二人はスカイプでつながる。さらに12年後、Nora はニューヨークで夫の Arthur と暮らしている。Song はこの映画を「謎」だと話す。終盤でバーの場面に戻ると、三人の関係が観客に分かる。"
+      en: "The story falls into three parts. In Korea, Na Young (later Nora) and Hae Sung meet as children. Twelve years later they reconnect over Skype. Twelve years after that, Nora lives in New York with Arthur. Song calls the film a mystery. When it returns to the bar scene near the end, the audience can finally understand how the three are related."
+    source: https://newsletter.oscars.org/features/past-lives-celine-song-greta-lee-interview
+  - heading: { ja: "会わせない、触れさせない", en: "Keeping them apart" }
+    body:
+      ja: "配役では、うまい俳優より、役と「魂の合う人」を探した。大人の主演三人に、相性テストはしなかった。直感で選び、あとで互いを知る時間を作った。撮影では、二人の男性を画面で出会うまで会わせなかった。Greta Lee と Teo Yoo は、初めて抱き合う場面まで触れ合わなかった。"
+      en: "In casting, Song looked for a soul match for each role, not just a strong actor. There were no chemistry tests with the adult leads. She relied on instinct, then gave the actors time to get to know each other. On set she kept the two men apart until they met on screen. Greta Lee and Teo Yoo did not touch until their first on-screen hug."
+    source: https://newsletter.oscars.org/features/past-lives-celine-song-greta-lee-interview
+  - heading: { ja: "「Hell Week」の一週間", en: "Hell Week" }
+    body:
+      ja: "撮影は35ミリのフィルムで行った。山場は「Hell Week」と呼ぶ1週間に集めた。月曜は Dumbo、火曜は地下鉄、水・木はバー、金曜はイースト・ビレッジの帰り道だった。バーのあとに帰り道を撮り、感情を積み上げた。別れの場面は、午前3時にワンテイクで何度も撮った。"
+      en: "The film was shot on 35mm. The emotional climax was packed into a week Song calls Hell Week. Monday was Dumbo, Tuesday the subway, Wednesday and Thursday the bar, and Friday the walk home in the East Village. She shot the walk after the bar so the emotions would build. The goodbye sequence was filmed in one take, repeatedly, at 3 a.m."
+    source: https://newsletter.oscars.org/features/past-lives-celine-song-greta-lee-interview
 films:
   - { year: 2023, title: { ja: パスト ライブス/再会, en: Past Lives }, representative: true, line: null }
   - { year: 2025, title: { ja: マテリアリスト 結婚の条件, en: Materialists }, line: null }

@@ -13,6 +13,33 @@ line_en: "Cutting out explanation, filming only gestures and pauses"
 genres: [drama]
 themes: [time, relationship, loneliness]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1962年、アンゲラ・シャーネレクはドイツ南部のアーレンで生まれたとされる。1982年から84年、フランクフルトの音楽・演劇大学で俳優を学んだ。そのあと1991年まで、ハンブルクのタリア劇場やベルリンのシャウビューネなどの舞台に立つ。1990年には、ベルリンの映画テレビアカデミーで監督の勉強を始めた。"
+      en: "Angela Schanelec was born in Aalen, in southern Germany, in 1962. From 1982 to 1984 she studied acting at the university of music and performing arts in Frankfurt. Until 1991 she worked on stage, at theatres such as the Thalia Theater in Hamburg and the Schaubuehne in Berlin. In 1990 she also began studying directing at the Berlin film academy."
+    source: https://www.filmportal.de/en/node/1003466
+  - heading: { ja: ファロッキの教室, en: Harun Farocki's classroom }
+    body:
+      ja: "ベルリンの映画テレビアカデミーで、シャーネレクはハルーン・ファロッキに学んだ。卒業制作は『I Stayed in Berlin All Summer』。2001年の『Passing Summer』では、建築を学ぶ学生ヴァレリーの夏を撮った。事件は起きない。ドラマは、何もない夏の時間のなかから生まれる。"
+      en: "At the Berlin film academy, Schanelec studied under Harun Farocki. Her thesis film was I Stayed in Berlin All Summer. In Passing Summer (2001) she filmed the summer of Valerie, an architecture student. Nothing much happens. The drama comes out of the empty stretches of time."
+    source: https://bfi.org.uk/features/where-begin-with-angela-schanelec
+  - heading: { ja: 1行が1ショット, en: One line, one shot }
+    body:
+      ja: "シャーネレクは脚本を、1行が1ショットになる形で書く。始まりは台詞のこともあれば、いくつかの像のこともある。『The Dreamed Path』は、数枚の像とホームレスの人物ケネスから始まった。撮影の半年ほど前に、いらない部分を削る。ショットは前もって決め、即興の余地は残さない。"
+      en: "Schanelec writes her scripts in lines, with each line standing for one shot. The starting point may be a line of dialogue or a few images. The Dreamed Path began with a few images and a homeless character, Kenneth. About half a year before shooting, she cuts what is no longer needed. The shots are fixed in advance, leaving no room for improvisation."
+    source: https://www.filmcomment.com/blog/interview-angela-schanelec
+  - heading: { ja: ダンサーを探したキャスティング, en: Casting dancers }
+    body:
+      ja: "シャーネレクは、身体を意識している俳優を求めて、ダンサーにも声をかけた。顔のない身体を撮ることが多いので、俳優にはこう伝える。顔も身体の一部で、その場にない感情を無理に見せなくていい。同じ俳優が2つの時代を演じ、老けメイクはしない。どの映画にも、犬が出てくる。"
+      en: "Schanelec looked for performers aware of their bodies and approached dancers. She often frames bodies without faces. So she tells actors the face is part of the body, and they should never force an emotion that is not there. The same actors play both time periods, with no age makeup. Every one of her films has a dog."
+    source: https://www.filmcomment.com/blog/interview-angela-schanelec
+  - heading: { ja: 空港で、近づかずに, en: At the airport, without close-ups }
+    body:
+      ja: "2004年の『Marseille』には、街の全景を見せる説明のショットがない。そのため、街の場所がぼやける。2010年の『Orly』は、オルリー空港で、浅い被写界深度とクローズアップなしで撮った。偶然の出会いが前に出てくる。2016年の『The Dreamed Path』は、初めてデジタルで撮って編集した作品だ。"
+      en: "Marseille (2004) has no establishing shots, so the city feels placeless. Orly (2010) was shot at Orly airport with shallow depth of field and no close-ups. Chance encounters come to the fore. The Dreamed Path (2016) was her first film shot and edited digitally."
+    source: https://bfi.org.uk/features/where-begin-with-angela-schanelec
 films:
   - { year: 2004, title: { ja: "Marseille", en: "Marseille" }, representative: true, line: null }
   - { year: 2007, title: { ja: "Afternoon", en: "Afternoon" }, representative: true, line: null }

@@ -13,6 +13,28 @@ line_en: "Watching borders and exile in long takes"
 genres: [drama, social]
 themes: [identity, power, migration, colonialism, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1950年、アモス・ギタイはハイファで生まれた。父ムニオ・ヴァインラウプはバウハウスで学んだ建築家で、1933年にナチスを逃れた。母エフラティアは教師で、聖書の研究者でもあった。ギタイ自身も建築を学び、のちにカリフォルニア大学バークレー校で博士号を得る。その学生のころ、戦争が始まった。"
+      en: "Amos Gitai was born in Haifa in 1950. His father, Munio Weinraub, was an architect trained at the Bauhaus who fled the Nazis in 1933. His mother, Efratia, was a teacher and a biblical scholar. Gitai studied architecture too, and later earned a doctorate at UC Berkeley. Then, while he was still a student, war broke out."
+    source: https://www.college-de-france.fr/en/chair/amos-gitai-artistic-creation-annual-chair/biography
+  - heading: { ja: 撃たれたヘリコプター, en: The helicopter hit by a missile }
+    body:
+      ja: "1973年、ヨム・キプール戦争。建築学生だったギタイは、救護ヘリコプターに乗っていた。ヘリはシリアのミサイルに撃たれ、ギタイは負傷した。この体験が、のちの仕事を形づくったとされる。戦場の映像を撮る手は、すでに回り始めていた。"
+      en: "In 1973, during the Yom Kippur War, Gitai was an architecture student riding in a medevac helicopter. A Syrian missile hit it, and he was wounded. This experience is said to have shaped his later work. His camera, though, was already running."
+    source: https://www.college-de-france.fr/en/chair/amos-gitai-artistic-creation-annual-chair/biography
+  - heading: { ja: 禁じられた「家」, en: The banned film about a house }
+    body:
+      ja: "1980年、最初の映画『House』ができた。西エルサレムの一軒の家が建て替えられていく記録だ。この作品はイスラエルですぐに上映を禁じられた。1982年の『Diary of the Country』も論争を呼び、当局との関係はさらに悪くなる。ギタイはパリに移り、『Esther』『Berlin-Jerusalem』などを撮った。帰国は1993年になる。"
+      en: "His first film, House, came in 1980. It documents the building of a house in West Jerusalem. It was banned in Israel almost at once. Diary of the Country (1982) stirred more controversy and strained his relations with the authorities. Gitai moved to Paris and made films such as Esther and Berlin-Jerusalem. He did not return until 1993."
+    source: https://www.college-de-france.fr/en/chair/amos-gitai-artistic-creation-annual-chair/biography
+  - heading: { ja: 戦場の8ミリから長回しへ, en: From Super 8 at war to the long take }
+    body:
+      ja: "出撃のあいだ、ギタイはスーパー8のカメラで戦争を撮っていた。のちにその時期の実験作『Before and After』『Black and White』を展示している。2000年の『Kippur』は、1973年の傷をめぐる短編やドキュメンタリーを重ねたあとの作品だ。2013年の『Ana Arabia』は、81分を1つの長回しで撮った。"
+      en: "On his missions, Gitai filmed the war with a Super 8 camera. He later exhibited two experimental films from that time, Before and After and Black and White. Kippur (2000) came after years of shorts and documentaries about the trauma of 1973. Ana Arabia (2013) is a single 81-minute take."
+    source: https://en.wikipedia.org/wiki/Amos_Gitai
 films:
   - { year: 1999, title: { ja: "カドッシュ", en: "Kadosh" }, representative: true, line: null }
   - { year: 2000, title: { ja: "キプールの記憶", en: "Kippur" }, representative: true, line: null }

@@ -12,6 +12,28 @@ artistic_identities: [realism, humanism]
 line_en: "Watching over clumsy people in the Czech countryside"
 genres: [drama]
 themes: [family, love, youth, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1967年、ボフダン・スラーマはオパヴァに生まれた。最初はチェコ工科大学に通い、そのあとプラハの映画大学FAMUで監督を学んだ。1996年に卒業制作White Acaciasを撮り、1997年に課程を終えている。いまはFAMUの監督学科を率いている。"
+      en: "Bohdan Sláma was born in Opava in 1967. He first studied at the Czech Technical University, then completed feature film direction at FAMU in Prague in 1997, with the graduation film White Acacias (1996). He now heads the film direction department at FAMU."
+    source: https://dafilms.com/director/10102-bohdan-slama
+  - heading: { ja: 初長編の詩情, en: The first feature }
+    body:
+      ja: "2001年の初長編Wild Beesは、1960年代のチェコスロバキア・ヌーヴェルヴァーグの詩的な作風を受け継ぐとされる。チェコの米アカデミー賞外国語映画賞の出品作に選ばれた。4年後のSomething Like Happiness（2005）は、サン・セバスティアン映画祭で最高賞に選ばれている。"
+      en: "His first feature, Wild Bees (2001), is described as drawing on the poetic style of the 1960s Czechoslovak New Wave. It was the Czech entry for the Academy Award for Best Foreign Language Film. Four years later, Something Like Happiness (2005) took the top prize at San Sebastián."
+    source: https://dafilms.com/director/10102-bohdan-slama
+  - heading: { ja: 氷の水に入る, en: Into the ice water }
+    body:
+      ja: "Ice Mother（2017）の主人公ハナは、60代で冬の水泳の仲間に入る。演じたズザナ・クローネロヴァーは、凍る水に約20分入っていられた。ネオプレンも特殊効果も使っていない。少年役のダニエル・ヴィーゼクは、演技の経験がなく、テレビの公開オーディションで見つかった。"
+      en: "In Ice Mother (2017), Hana, a woman in her sixties, joins a community of winter swimmers. Zuzana Krónerová, who plays her, could stay in freezing water for about twenty minutes, and the film used no neoprene or special effects. Daniel Vízek, who plays the boy, had no acting experience and was found through an open TV audition."
+    source: https://www.filmcenter.gov.cz/en/news/to-be-human-is-a-never-ending-struggle
+  - heading: { ja: 8稿の脚本, en: Eight drafts }
+    body:
+      ja: "スラーマは、脚本をまず妻とプロデューサーに見せ、次に信頼する同業者と教え子たちにも見せて意見を聞く。Ice Motherの脚本は、2年、8稿を重ねた。非俳優と組むのを好み、変われる人物を選ぶと話す。ハナの変われる力が、この作品の希望の源だという。"
+      en: "Sláma shows scripts first to his wife and producers, then to respected colleagues and his students. The Ice Mother script took two years and eight drafts. He prefers working with non-actors and chooses characters who can change, and says Hana's ability to change is the source of the film's optimism."
+    source: https://www.filmcenter.gov.cz/en/news/to-be-human-is-a-never-ending-struggle
 films:
   - { year: 2001, title: { ja: "Wild Bees", en: "Wild Bees" }, representative: true, line: null }
   - { year: 2005, title: { ja: "Something Like Happiness", en: "Something Like Happiness" }, representative: true, line: null }

@@ -12,5 +12,22 @@ artistic_identities: [humanism, social-critical, poetic]
 line_en: "Love and struggle meeting in Zanzibar before independence"
 genres: [drama]
 themes: [identity, colonialism, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ダルエスサラームで生まれた。学者の家に育ち、大学の研究室で多くの時間を過ごしたという。いまはダルエスサラーム大学で教える。高校では、アダム・シャフィのスワヒリ語の小説『Vuta N'Kuvute』を読んだ。1950年代のザンジバルを舞台にした、恋の物語だ。この本は、のちに最初の長編の行き詰まりを救うことになる。"
+      en: "Shivji was born in Dar es Salaam. He grew up in a family of academics and says he spent much time in a university research lab. He now lectures at the University of Dar es Salaam. In high school he read Adam Shafi's Swahili novel Vuta N'Kuvute, a love story set in 1950s Zanzibar. Years later, the book would help him through a block on his first feature."
+    source: https://okayafrica.com/tanzania-tiff-siviji-tug-of-war
+  - heading: { ja: 行き詰まりの夜に読み返した本, en: Rereading the novel }
+    body:
+      ja: "2016年、『T-Junction』の脚本が書けなくなった。そこで高校以来の『Vuta N'Kuvute』を読み返した。権利は2年間オプション契約で押さえた。その間に自分の脚本を書き、政治観に合わせて変えた部分もある。そのうえで権利を買った。『T-Junction』は2017年、ザンジバル国際映画祭の開幕作になった。"
+      en: "In 2016 Shivji was stuck on the script for T-Junction. He reread Vuta N'Kuvute, which he had first read in high school. He optioned the rights for two years. During that time he drafted his own script and changed elements to reflect his politics. Then he bought the rights. T-Junction opened the Zanzibar International Film Festival in 2017."
+    source: https://www.rosalux.de/en/news/id/45080/an-anti-colonial-in-the-mood-for-love
+  - heading: { ja: クルアーン教師と作った言葉, en: Language from Qur'an teachers }
+    body:
+      ja: "『Tug of War』はスワヒリ語で撮った。1950年代の言葉づかいを再現するため、ザンジバルの年配のクルアーン教師と台詞を練った。今の観客にも通じる言葉で、当時の響きを残すためだ。出演者とスタッフの約95%は地元の人で、オーディションもザンジバルで開いた。2021年、トロント国際映画祭に出た初のタンザニア長編になった。"
+      en: "Tug of War was shot in Swahili. To recapture how Swahili sounded in the 1950s, Shivji worked on the dialogue with elderly Qur'an teachers in Zanzibar. The aim was language that today's audiences can follow but that keeps the sound of the period. About 95% of the cast and crew were local, and auditions were held in Zanzibar. In 2021 it became the first Tanzanian feature at the Toronto International Film Festival."
+    source: https://www.rosalux.de/en/news/id/45080/an-anti-colonial-in-the-mood-for-love
 films:
   - { year: 2022, title: { ja: "Tug of War", en: "Tug of War" }, representative: true, line: null }

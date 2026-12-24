@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical]
 line_en: "Raising the next generation of directors in Turkey's studios"
 genres: [drama]
 themes: [class, gender, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アトゥフ・ユルマズ・バトゥベキは、メルスィンに生まれた。1925年生まれとされるが、生年月日は資料で割れる。はじめイスタンブール大学の文学部に入り、のちに美術アカデミーの絵画科に移った。絵の勉強が、のちの映画の語り方を形づくったと、出典は書く。"
+      en: "Atıf Yılmaz Batıbeki was born in Mersin, in 1925 according to most accounts, though sources differ on the exact date. He first studied at the Faculty of Letters of Istanbul University, then moved to the painting department of the Academy of Fine Arts. The source says this training shaped his cinematic storytelling."
+    source: https://kureansiklopedi.com/en/detay/atif-yilmaz-44efa
+  - heading: { ja: 助手から監督へ, en: From assistant to director }
+    body:
+      ja: "映画に関心を持ったユルマズは、リュトフィ・アクドの助手として映画界に入った。1951年、Kanlı Feryatで監督デビューする。そこから、イェシルチャムと呼ばれるトルコの撮影所の映画で、メロドラマを撮り続けた。1964年のKeşanlı Ali DestanıやKöyden İndim Şehireが、その時期の作品だ。"
+      en: "Drawn to cinema, Yılmaz entered the industry as an assistant to Lütfi Akad. He began directing in 1951 with Kanlı Feryat, and went on to make Yeşilçam melodramas such as Keşanlı Ali Destanı and Köyden İndim Şehire, both from 1964."
+    source: https://kureansiklopedi.com/en/detay/atif-yilmaz-44efa
+  - heading: { ja: 女性を中心に、実験へ, en: "Women at the centre, then experiments" }
+    body:
+      ja: "1978年のSelvi Boylum Al Yazmalımは、アイトマートフの小説をもとにした社会派のリアリズムだ。1980年代には、Mine（1982）やAdı Vasfiye（1985）など、女性を中心にした作品を撮った。1990年代、イェシルチャムが衰えると、実験的な独立系の映画へ向かい、Düş Gezginleri（1992）を撮った。"
+      en: "Selvi Boylum Al Yazmalım (1978), adapted from Cengiz Aytmatov, was social realism. In the 1980s he made women-centred films including Mine (1982) and Adı Vasfiye (1985). After Yeşilçam declined in the 1990s he turned to experimental, independent films such as Düş Gezginleri (1992)."
+    source: https://kureansiklopedi.com/en/detay/atif-yilmaz-44efa
 films:
   - { year: 1959, title: { ja: "Alageyik", en: "Fallow Deer" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Mine", en: "Mine" }, representative: true, line: null }

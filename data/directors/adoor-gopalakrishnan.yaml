@@ -12,6 +12,33 @@ artistic_identities: [realism, social-critical, minimalism]
 line_en: "Watching the stagnation that settles in a Kerala house"
 genres: [drama]
 themes: [tradition, class, time, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1941年、ケーララ南部のアドゥール近くのパリカルに生まれた。若いころの関心は文学と演劇で、自分で芝居を書き、演出もした。国の標本調査（National Sample Survey）で働いたのち、プネーのFTII（Film & Television Institute of India）に入った。"
+      en: "Adoor Gopalakrishnan was born in 1941 in Pallickal, near Adoor in southern Kerala. His early interests were literature and theatre, and he wrote and directed plays. After working with the National Sample Survey, he joined the Film & Television Institute of India (FTII) in Pune."
+    source: https://www.sahapedia.org/cs-venkiteswaran-conversation-adoor-gopalakrishnan-part-2-film-societies-festivals-and-early-films
+  - heading: { ja: プネーの3つの約束, en: "A manifesto in Pune" }
+    body:
+      ja: "プネーでの2年目、仲間と小さなチームを作った。音、撮影、編集、広報を分け、アドゥールが監督と脚本を受け持った。掲げたのは3つ。ケーララ中に映画協会を作ること、映画の良い文章を出すこと、製作と配給に進むことだ。最終学年には、ボンベイで巨匠の助手につく道を選ばなかった。"
+      en: "In his second year at Pune he formed a unit with batchmates, who took sound, camera, editing and publicity, while Adoor handled direction and scripting. Their manifesto had three goals: film societies across Kerala, good writing on cinema, and a move into production and distribution. In his final year he chose not to go to Bombay to assist an established director."
+    source: https://www.sahapedia.org/cs-venkiteswaran-conversation-adoor-gopalakrishnan-part-2-film-societies-festivals-and-early-films
+  - heading: { ja: 自分で回した映写機, en: "Running the projector himself" }
+    body:
+      ja: "1965年、仲間とティルヴァナンタプラムでチトラレーカ映画協会と協同組合を始めた。組合員は20〜25人ほどで、アドゥールの出資金は100ルピーだった。上映会では自分で映写機を回し、のちにタゴール劇場で35ミリも扱った。組合は家賃と人件費が重く、舞い込む仕事を何でも受けた。"
+      en: "In 1965 he and his friends started the Chitralekha Film Society and a cooperative in Thiruvananthapuram. It had some 20 to 25 members, and Adoor's share was 100 rupees. He ran the screenings himself, and later handled a 35mm projector at Tagore Theatre. The rent and staff costs weighed on the cooperative, so it took whatever work came in."
+    source: https://www.sahapedia.org/cs-venkiteswaran-conversation-adoor-gopalakrishnan-part-2-film-societies-festivals-and-early-films
+  - heading: { ja: 10か所で21本, en: "Twenty-one films in ten towns" }
+    body:
+      ja: "1965年末から翌年初め、作家M・ゴーヴィンダンの提案で、全インド作家会議に合わせた映画祭を開いた。1週間に、ケーララの10か所で21本を上映した。インドの監督はサタジット・レイとリトウィク・ガタクの2人だけだった。『The Cranes Are Flying』は、配給権を持つグル・ダットが無料で上映を許した。"
+      en: "From December 1965 to January 1966, at the suggestion of the writer M. Govindan, he held a film festival alongside the Fifth All India Writers' Conference. It showed 21 films across 10 centres in Kerala in one week. Only two Indian filmmakers were included, Satyajit Ray and Ritwik Ghatak. Guru Dutt, who held the Indian rights to The Cranes Are Flying, let it be shown free of charge."
+    source: https://www.sahapedia.org/cs-venkiteswaran-conversation-adoor-gopalakrishnan-part-2-film-societies-festivals-and-early-films
+  - heading: { ja: 25万ルピーの初長編, en: "A first feature on 250,000 rupees" }
+    body:
+      ja: "Film Finance Corporation（FFC）は、他の人が書いた脚本を断った。そこでアドゥールは『Swayamvaram』を自分で書いた。FFCは15万ルピーを年利18%で貸し、記録映画の稼ぎから10万ルピーを足して、総額は25万ルピーになった。配給会社が手を引くと、仲間と自分たちの配給会社を作った。1972年に公開された。"
+      en: "The Film Finance Corporation (FFC) rejected a script by another writer, so Adoor wrote Swayamvaram himself. The FFC lent 150,000 rupees at 18% interest, and he added 100,000 from his documentary earnings, for a total of 250,000. When a distributor backed out, the team set up its own distribution company. The film was released in 1972."
+    source: https://www.sahapedia.org/cs-venkiteswaran-conversation-adoor-gopalakrishnan-part-2-film-societies-festivals-and-early-films
 films:
   - { year: 1972, title: { ja: "Swayamvaram", en: "Swayamvaram" }, representative: true, line: null }
   - { year: 1981, title: { ja: "Elippathayam", en: "Rat-Trap" }, representative: true, line: null }

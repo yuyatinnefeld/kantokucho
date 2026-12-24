@@ -13,6 +13,24 @@ themes: [love, death, honor, family]
 settings: [war-torn, rural]
 artistic_identities: [humanism, realism, poetic]
 studios: [mosfilm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1921年、ウクライナのメリトポリに生まれる。両親はともに赤軍の兵士だった。3歳のとき両親が離婚し、母は警察の捜査官として働いた。義父はコルホーズの長だったとされる。"
+      en: "Born in Melitopol, Ukraine, in 1921. Both parents were Red Army soldiers. They divorced when he was three, and his mother later worked as a police investigation officer. His stepfather was head of a kolkhoz."
+    source: https://en.wikipedia.org/wiki/Grigory_Chukhray
+  - heading: { ja: 空挺部隊まで, en: Up to the airborne troops }
+    body:
+      ja: "1939年に召集され、通信大隊に入った。南部方面、スターリングラード、ドン方面の戦線で戦う。1943年からは空挺部隊に移り、ドニエプル渡河の作戦に加わった。3度負傷し、1944年に共産党に入った。戦後は映画の道に進む。"
+      en: "He was drafted in 1939 into a communications battalion. He fought on the Southern, Stalingrad and Don Fronts. From 1943 he served in airborne troops and took part in the Dnieper operation. He was wounded three times and joined the Communist Party in 1944. After the war he turned to film."
+    source: https://en.wikipedia.org/wiki/Grigory_Chukhray
+  - heading: { ja: 映画大学とキエフ, en: VGIK and Kiev }
+    body:
+      ja: "戦後、全ソ国立映画大学（VGIK）に入る。教えたのはセルゲイ・ユトケヴィッチとミハイル・ロンムの課程だ。卒業後は、キエフ撮影所で監督助手を務めた。1956年、モスフィルムで「女狙撃兵マリュートカ」を撮り、監督デビューした。"
+      en: "After the war he studied at VGIK, in the course led by Sergei Yutkevich and Mikhail Romm. He then worked as a director's assistant at the Kiev Film Studio. In 1956 he made his debut as director with The Forty-First at Mosfilm."
+    source: https://en.wikipedia.org/wiki/Grigory_Chukhray
+
 films:
   - { year: 1956, title: { ja: "女狙撃兵マリュートカ", en: "The Forty-First" }, representative: true, line: null }   # Q2445353
   - { year: 1959, title: { ja: "誓いの休暇", en: "Ballad of a Soldier" }, representative: true, line: null }   # Q1305092

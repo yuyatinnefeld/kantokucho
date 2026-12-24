@@ -13,6 +13,29 @@ line_en: "A family's summer, seen through a child's eyes"
 genres: [drama]
 themes: [gender, childhood, death, memory, youth]
 studios: [mubi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1986年にバルセロナで生まれた。両親をエイズで亡くし、6歳ごろ、母方のおばとおじに引き取られる。育ったのは、カタルーニャ北部ガロッチャ地方のレス・プラネス・ドスタレスだ。バルセロナ自治大学で視聴覚コミュニケーションを学び、ロンドン映画学校で修士号を取った。ロンドンで、2012年にドキュメンタリー『Born Positive』を撮る。"
+      en: "She was born in Barcelona in 1986. Her parents died of AIDS and, at about six, she was adopted by her maternal aunt and uncle and raised in Les Planes d'Hostoles, in La Garrotxa. She studied Audiovisual Communication at the UAB and earned a Master of Arts at the London Film School. In London she made the documentary Born Positive (2012)."
+    source: https://barcelona.cat/metropolis/en/contents/i-think-that-the-fear-death-what-brings-me-make-films
+  - heading: { ja: 記憶を調べ直す, en: Researching her own memories }
+    body:
+      ja: "初長編『Estiu 1993』（Summer 1993）のために、育った家をもう一度訪ね、育ての両親に話を聞き、子どものころの写真を見返した。最初の草稿は構成のない場面の寄せ集めだった。そのあと、子どもが死をどう理解するか、養子縁組の手続きを調べる。実際の記憶は5場面ほどで、残りは創作だと話す。"
+      en: "For her first feature, Summer 1993, she revisited her childhood home, talked with her adoptive parents and scanned old photos. Her first draft was a collection of moments with no structure. She then studied how children understand death and how adoption works. She estimates only about five scenes are real memories; the rest is fiction."
+    source: https://www.nofilmschool.com/2018/05/summer-1993-carla-simon
+  - heading: { ja: 千人の少女から選ぶ, en: One thousand girls }
+    body:
+      ja: "主人公フリダ役のキャスティングに約6か月かけ、キャスティング・ディレクターは約1000人の少女に会った。役に近い子を選ぶ方針で、ライア・アルティガスとパウラ・ロブレスが決まった。演技は与えず、家族写真にある衣装と化粧の遊びを再現させた。母の手紙の言葉は、セリフとして渡した。"
+      en: "Casting took about six months, and the casting director saw roughly a thousand girls for the role of Frida. Simón wanted children who already resembled their characters, and cast Laia Artigas and Paula Robles. She drew on family photos of dress-up and makeup games, and gave Laia specific lines taken from her mother's letters."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/carla-simon-summer-1993-you-have-forget-fact-that-its-your-story
+  - heading: { ja: 桃農家の家族を撮る, en: A family of peach farmers }
+    body:
+      ja: "2作目『Alcarràs』（2022）は、レリダ県セグリアで桃を育てる一家が、太陽光パネルのために土地を失う話だ。育ての母の家族が小農家で、それが着想になった。プロの俳優は姉のベルタ・ピポだけで、ほかは素人だった。脚本は細かく書き込み、撮影では偶然も受け入れる。撮った素材は約90時間になった。"
+      en: "Her second feature, Alcarràs (2022), follows a family of peach farmers in El Segrià, Lleida, who lose their land to solar panels. Her adoptive mother's family, small farmers, inspired it. Her sister Berta Pipó is the only professional actress; most of the cast are non-professionals. She writes a very detailed script but lets the shoot open to chance. She shot about 90 hours of footage."
+    source: https://barcelona.cat/metropolis/en/contents/i-think-that-the-fear-death-what-brings-me-make-films
+
 films:
   - { year: 2017, title: { ja: "悲しみに、こんにちは", en: "Summer 1993" }, representative: true, line: null }
   - { year: 2022, title: { ja: "太陽と桃の歌", en: "Alcarràs" }, representative: true, line: null }

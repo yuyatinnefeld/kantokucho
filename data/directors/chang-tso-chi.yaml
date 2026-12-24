@@ -12,6 +12,28 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "Warmly filming families at the bottom of Taiwanese society"
 genres: [drama]
 themes: [youth, family, labor, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "台湾の中国文化大学で演劇を学んだ。映画を志したのは、『Fist of Fury』を見たからだという。デビュー前の14年間は、記録（スクリプター）係として現場にいた。Hou Hsiao-hsien、Tsui Hark らの作品に付いた。1990年代に監督になり、第2作が『Ah Chung』だった。"
+      en: "He studied drama at Chinese Culture University in Taiwan. He says he was drawn to film after seeing Fist of Fury. Before his debut he spent 14 years in the industry as a continuity clerk. He worked with Hou Hsiao-hsien, Tsui Hark and others. He became a director in the 1990s, and Ah Chung was his second film."
+    source: https://www.taipeitimes.com/News/feat/archives/2008/06/18/2003415003
+  - heading: { ja: "嘉義の少年たち", en: "The boys of Chiayi" }
+    body:
+      ja: "嘉義の外省人の家で育った。それでも、遊び相手は台湾人や客家の友だちだった。やくざの世界とその言葉に引かれたと話す。言葉には独特のリズムがあるという。『Ah Chung』は、廟の儀式に関わる少年たちを追う。儀式はしばしば暴力団と結びつく。海外で上映された、彼の最初の作品になった。"
+      en: "He grew up in a mainlander family in Chiayi but spent much of his time with Taiwanese and Hakka friends. He says he was fascinated by gangster culture and its language, which has a particular rhythm. Ah Chung follows teenage boys involved in temple ceremonies, which are often linked to gangs. It was his first film to be seen overseas."
+    source: https://www.taipeitimes.com/News/feat/archives/2002/08/17/0000164580
+  - heading: { ja: "北京語には味がない", en: "Mandarin has no taste" }
+    body:
+      ja: "外省人の二世だが、作品の人物は台湾語や客家語で話す。北京語には「実際の暮らしの味がない」と本人は言う。俳優は、素人や新人を好む。プロは台本への固定した見方を持ち込むと考えるからだ。「脚本には温度も湿度もない」とも話す。回想を使わず、物語は家族の関係から組み立てる。"
+      en: "He calls himself a second-generation mainlander, yet his characters speak Taiwanese and Hakka. He says Mandarin “doesn't have the taste of real life”. He prefers amateur and novice actors, arguing that professionals bring a fixed sense of the script. “A script has no temperature and humidity,” he says. His films avoid flashbacks and build stories around family relationships."
+    source: https://www.taipeitimes.com/News/feat/archives/2008/06/18/2003415003
+  - heading: { ja: "街で見つけた俳優と四か月の訓練", en: "Cast from the street, four months of training" }
+    body:
+      ja: "『Darkness and Light』の盲目の出演者は、街で見つけた。『The Best of Times』の父親役は、街の公園で探した。主演の二人は、監督やスタッフとスタジオで暮らした。訓練は4か月以上。雨の中を走り、何ブロックも先から聞こえるよう名前を叫んだ。3分の潜水場面には8か月かけ、スタジオの水中セットを断って本物の水で撮った。"
+      en: "He found the blind cast of Darkness and Light on the street, and the veteran father in The Best of Times in city parks. The two leads lived with the director and crew in the studio. Training lasted over four months and included running in the rain and shouting their names so he could hear them from blocks away. The three-minute diving scene took eight months of preparation, and he rejected a studio underwater set to shoot in real water."
+    source: https://www.taipeitimes.com/News/feat/archives/2002/08/17/0000164580
 films:
   - { year: 1996, title: { ja: "忠仔", en: "Ah Chung" }, representative: true, line: null }
   - { year: 2002, title: { ja: "美麗時光", en: "The Best of Times" }, representative: true, line: null }

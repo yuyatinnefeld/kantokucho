@@ -15,6 +15,29 @@ artistic_identities: [realism]
 forms: [silent]
 partial: true   # 全作品ではない
 studios: [gaumont]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1873年にパリの裕福な家に生まれた。家は3度破産している。4歳ごろ一家でチリのサンティアゴに渡り、6歳ごろ帰国した。修道院で教育を受けた。父の死後は、速記とタイプを覚えて働く道を選ぶ。母の慈善活動のつてで、レオン・ゴーモンの秘書になった。"
+      en: "She was born in 1873 into a comfortable Paris family that went bankrupt three times. Around the age of four the family moved to Santiago, Chile, and returned when she was about six. She was educated at a convent. After her father’s death she learned shorthand and typing. Through her mother’s charity connections she was hired as a secretary by Léon Gaumont."
+    source: https://www.bfi.org.uk/sight-and-sound/features/out-oblivion-alice-guy-blache
+  - heading: { ja: 秘書が任された劇映画, en: The secretary who made the fiction films }
+    body:
+      ja: "1898年、ゴーモン社は映写機の大量生産を始めた。映写機を売るには、見せる映画が要る。劇映画づくりを任されたのが、秘書だった彼女である。最初の作品『La Fée aux Choux』の制作年は、1896年説と1900年説がある。1906年から翌春にかけては、音つきのクロノフォン用の短編を約100本監督した。"
+      en: "In 1898 Gaumont began mass-producing projectors, which created demand for fiction films to show. She was the one put in charge of making them. The year of her first film, La Fée aux Choux, is disputed: sources give 1896 or 1900. From 1906 to the spring of 1907 she directed about a hundred short films for the Chronophone, Gaumont’s sound-on-disc system."
+    source: https://www.bfi.org.uk/sight-and-sound/features/out-oblivion-alice-guy-blache
+  - heading: { ja: ニュージャージーの撮影所, en: A studio in New Jersey }
+    body:
+      ja: "1907年、撮影技師のHerbert Blachéと結婚した。夫がゴーモンのニューヨーク事務所を任され、彼女も監督の仕事を離れて渡米した。1910年9月にSolax社を登録し、約4年で約325本を製作する。うち少なくとも35本は本人の監督作である。1912年にはフォート・リーに撮影所を構え、2月3日に最初の披露会を開いた。"
+      en: "In 1907 she married the cameraman Herbert Blaché. He was put in charge of Gaumont’s New York office, and she gave up directing and her Gaumont post to follow him. She registered the Solax Company in September 1910, and it produced about 325 films in under four years, at least 35 of them directed by her. In 1912 she announced a studio at Fort Lee, New Jersey, and Solax held its first gala there on February 3."
+    source: https://www.bfi.org.uk/sight-and-sound/features/out-oblivion-alice-guy-blache
+  - heading: { ja: 探しても見つからなかったフィルム, en: The films she could not find }
+    body:
+      ja: "米国での彼女の仕事は、1920年の『Tarnished Reputations』で終わった。1927年、失った自作を探しに米国へ戻ったが、見つからなかった。現存する短編は6本ほどとされる。1953年にパリへ戻り、80歳でレジオン・ドヌール勲章を受けた。回想録は1976年にフランス語で出て、英語版は1986年に続いた。"
+      en: "Her work in the United States ended with Tarnished Reputations in 1920. In 1927 she returned to the U.S. to search for her lost films, without success. Only about six of her one-reelers are said to survive. In 1953 she went back to Paris and was made a Knight of the Legion of Honor at 80. Her memoir came out in French in 1976, with an English edition in 1986."
+    source: https://www.encyclopedia.com/arts/educational-magazines/guy-alice-1873-1968
+
 films:
   - { year: 1896, title: { ja: "La Fée aux choux", en: "The Cabbage Fairy" }, representative: true, line: null }
   - { year: 1906, title: { ja: "La Vie du Christ", en: "The Life of Christ" }, representative: true, line: null }

@@ -12,6 +12,28 @@ artistic_identities: [realism, humanism]
 line_en: "Filming tables and faces until they sweat"
 genres: [drama, romance]
 themes: [desire, class, youth, love, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1960年12月7日、チュニスで生まれた。幼いころ、両親とニースへ移った。若いころはニースのシネマテークに通い、書くことにも憧れた。ただ、最初の物語は受け入れられなかった。やがて音楽院の演劇クラスに入り、すぐに舞台で働き始めた。"
+      en: "He was born in Tunis on 7 December 1960. As a young child he moved to Nice with his parents. As a young man he frequented the Cinémathèque de Nice and wanted to write. His first stories were not accepted. He then joined the drama class at the conservatoire and was soon working in the theatre."
+    source: https://www.universalis.fr/encyclopedie/abdellatif-kechiche/
+  - heading: { ja: 俳優の現場で気づいたこと, en: "What acting showed him" }
+    body:
+      ja: "1984年、アブデルクリム・バフルール監督の『Le Thé à la menthe』に出演した。この撮影中に、書きたいという思いは、作者として映画を撮りたいという願いだと気づいた。1987年にはアンドレ・テシネの『Les Innocents』にも出た。俳優としての最後は、1992年の『Bezness』だった。"
+      en: "In 1984 he acted in Abdelkrim Bahloul's Le Thé à la menthe. During the shoot he realised that his urge to write was really a wish to make films as an author-director. In 1987 he appeared in André Téchiné's Les Innocents. His last acting role was Bezness in 1992."
+    source: https://www.universalis.fr/encyclopedie/abdellatif-kechiche/
+  - heading: { ja: 断られ続けた脚本, en: "Scripts that kept being refused" }
+    body:
+      ja: "1990年代は苦しい十年だった。脚本は何本も、興行収入の前払い援助の審査で断られた。そのあと、国立映画センター（CNC）から執筆の助成を受けた『La Faute à Voltaire』で、ようやく前払い金が下りた。この作品は2000年、ヴェネツィア映画祭で新人の作品に贈られる金獅子賞を受けた。"
+      en: "The 1990s were a hard decade. Several scripts were refused when submitted for advance funding against box-office receipts. Then he received a writing grant from the CNC for La Faute à Voltaire, and the advance followed. In 2000 the film won the Golden Lion for best first work at Venice."
+    source: https://www.universalis.fr/encyclopedie/abdellatif-kechiche/
+  - heading: { ja: マリヴォーを演じる生徒たち, en: "Pupils performing Marivaux" }
+    body:
+      ja: "2005年の『L'Esquive』は、郊外の学校の生徒たちが、マリヴォーの芝居を演じる話だ。郊外の若者の話し言葉と、芝居の言葉が混ざり合う。2008年の『La Graine et le mulet』は、セートで水上レストランを開く計画を軸にした作品で、題名はクスクスの材料を指す。"
+      en: "L'Esquive (2005) follows schoolchildren in the suburbs who perform a play by Marivaux. The speech of the suburbs mixes with the language of the play. La Graine et le mulet (2008) centres on a plan for a floating restaurant in Sète, and its title refers to the ingredients of couscous."
+    source: https://www.universalis.fr/encyclopedie/abdellatif-kechiche/
 films:
   - { year: 2000, title: { ja: "Poetical Refugee", en: "Poetical Refugee" }, line: null }
   - { year: 2003, title: { ja: "身をかわして", en: "Games of Love and Chance" }, representative: true, line: null }

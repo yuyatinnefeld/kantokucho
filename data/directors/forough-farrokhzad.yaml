@@ -12,5 +12,18 @@ artistic_identities: [poetic, realism]
 line_en: "Filming the beauty of a leper village with a poet's eye"
 themes: [loneliness, death, identity]
 genres: [drama, social]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "テヘランで、軍人の父のもとに生まれた。7人きょうだいの4番目だった。学校には9年生まで通った。そのあと女子の技芸学校で、絵と裁縫を学んだ。1958年には、ヨーロッパに9か月滞在することになる。"
+      en: "She was born in Tehran to a father who was a colonel, the fourth of seven children. She attended school through the ninth grade. She then studied painting and sewing at a girls' school for manual arts."
+    source: https://en.wikipedia.org/wiki/Forugh_Farrokhzad
+  - heading: { ja: タブリーズの12日間, en: Twelve days in Tabriz }
+    body:
+      ja: "1958年、ヨーロッパに9か月いてイランに戻り、仕事を探していた。そこで映画人のエブラヒム・ゴレスターンと出会う。1962年、タブリーズでハンセン病の人々を撮った。撮影は12日間だった。撮影中、両親ともハンセン病の少年ホセイン・マンスーリになつかれた。のちに彼を養子にし、母の家で暮らさせた。"
+      en: "In 1958, after nine months in Europe, she returned to Iran looking for work and met the filmmaker Ebrahim Golestan. In 1962 she went to Tabriz to film people with leprosy. Shooting took 12 days. During it she became attached to Hossein Mansouri, the child of two lepers. She adopted him and brought him to live at her mother's house."
+    source: https://en.wikipedia.org/wiki/Forugh_Farrokhzad
+
 films:
   - { year: 1962, title: { ja: "あの家は黒い", en: "The House Is Black" }, representative: true, line: null }

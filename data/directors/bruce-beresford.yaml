@@ -13,6 +13,29 @@ line_en: "Looking closely at people and telling stories with a steady hand"
 genres: [drama]
 themes: [class, tradition, colonialism, relationship, honor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "シドニー西部のトゥーンガビーで育った。地元の高校には卒業資格の課程がなく、母に頼んで名門のキングス・スクールに入った。15歳の1956年、友人と英国映画『The Shiralee』の撮影現場を見に行く。プロの仕事を間近で見たかったからだ。そこで露出計を手に写真に収まっている。"
+      en: "He grew up in Toongabbie, in western Sydney. His local high school did not offer the leaving certificate, so he asked his mother for another option and ended up at The King's School in Parramatta. In 1956, at 15, he and a friend visited the set of the English film The Shiralee, wanting to watch professionals work. A photo shows him there with a light meter."
+    source: https://sydney.edu.au/news-opinion/news/2018/08/30/bruce-beresford-talks-ladies-in-black-and-directing-movies.html
+  - heading: { ja: 検閲で禁止された短編, en: The banned short }
+    body:
+      ja: "シドニー大学では演劇協会に入った。不条理劇の上演のために、6分の短編『It Droppeth as the Gentle Rain』を撮る。この短編は検閲で上映を禁じられた。それでも映画づくりにはまった。大学ではジャーメイン・グリア、クライヴ・ジェームズ、マデリン・セントジョンらと知り合い、同じ関心の仲間に初めて会ったと話している。"
+      en: "At the University of Sydney he joined the Theatrical Society. For an absurdist theatre piece he directed a six-minute short, It Droppeth as the Gentle Rain. Government censors banned it, but he was hooked on filmmaking. He met Germaine Greer, Clive James and Madeleine St John there, and says it was the first time he had met a group with interests like his own."
+    source: https://sydney.edu.au/news-opinion/news/2018/08/30/bruce-beresford-talks-ladies-in-black-and-directing-movies.html
+  - heading: { ja: ナイジェリアの編集室, en: An editing job in Nigeria }
+    body:
+      ja: "大学を出て英国へ渡ったが、映画界には入れなかった。求人広告を見て応募し、ナイジェリアのエヌグで編集の仕事に就く。そこで2年を過ごした。英国に戻ると、英国映画協会（BFI）で新人監督の短編をつくる仕事をした。1968年にはドキュメンタリー『Lichtenstein in London』を撮っている。"
+      en: "He went to England but could not break into the film industry there. He answered an advertisement for an editing job and spent two years in Enugu, Nigeria. Back in England, he worked for the British Film Institute producing short films by first-time directors. In 1968 he made the documentary Lichtenstein in London."
+    source: https://en.wikipedia.org/wiki/Bruce_Beresford
+  - heading: { ja: 「間違い」と呼んだ初長編, en: A first feature he called a mistake }
+    body:
+      ja: "初の長編『The Adventures of Barry McKenzie』（1972）は、バリー・ハンフリーズと共同で脚本を書いた。英国でもオーストラリアでもヒットした。だがのちに本人は、これを「間違い」だったと話す。悪評のせいで次の仕事が見つかりにくくなったからだという。そのあと『Don's Party』（1976）を撮る話をくれたのは、プロデューサーのフィリップ・アダムズだった。"
+      en: "His first feature, The Adventures of Barry McKenzie (1972), was co-written with Barry Humphries and was a hit in both England and Australia. He later called making it a mistake, because the bad reviews made other work hard to find. It was producer Phillip Adams who then offered him Don's Party (1976), which he says saved his life."
+    source: https://en.wikipedia.org/wiki/Bruce_Beresford
+
 films:
   - { year: 1980, title: { ja: "英雄モラント", en: "Breaker Morant" }, representative: true, line: null }
   - { year: 1983, title: { ja: "テンダー・マーシー", en: "Tender Mercies" }, line: null }

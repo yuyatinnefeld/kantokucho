@@ -12,5 +12,17 @@ artistic_identities: [poetic, humanism]
 line_en: "An old love returns to a town of collapsed walls"
 genres: [drama]
 themes: [love, memory, time, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1906年、上海生まれ。祖籍は江蘇省の蘇州とされる。監督になる前は、映画の先駆者・侯曜の助手をしていた。1933年、聯華影業公司で初の監督作『Night in the City』を撮った。27歳だった。この作品は今は失われている。"
+      en: "Fei Mu was born in Shanghai in 1906, with ancestral roots in Suzhou. Before directing he worked as an assistant to film pioneer Hou Yao. In 1933, at age 27, he made his first film, Night in the City, for Lianhua. That film is now lost."
+    source: https://en.wikipedia.org/wiki/Fei_Mu
+  - heading: { ja: よみがえった一本, en: Spring in a Small Town }
+    body:
+      ja: "1948年の『小城之春』は、戦後の中国を舞台にした三角関係の物語だ。1980年代に、中国電影資料館が元のネガから新しいプリントを作った。これで再び注目された。2002年には田壮壮がリメイクした。王家衛は、彼を「中国で知る唯一の映画詩人」と呼んだ。"
+      en: "Spring in a Small Town (1948) is a love-triangle story set in post-war China. In the 1980s the China Film Archive made a new print from the original negative, reviving interest in Fei. In 2002 Tian Zhuangzhuang remade it. Wong Kar-wai called him the only film poet he knew in China."
+    source: https://en.wikipedia.org/wiki/Fei_Mu
 films:
   - { year: 1948, title: { ja: "小城之春", en: "Spring in a Small Town" }, representative: true, line: null }

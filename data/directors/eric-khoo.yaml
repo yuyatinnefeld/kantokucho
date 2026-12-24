@@ -12,6 +12,28 @@ artistic_identities: [realism, humanism]
 line_en: "Showing the world Singapore's loneliness"
 genres: [drama]
 themes: [class, death, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1965年、シンガポール生まれ。15人きょうだいの末っ子だった。映画好きの母に、3歳で映画を教わった。インターナショナルスクールを経て、シドニーのシティ・アート・インスティテュートで撮影を学んだ。帰国後に短編を撮り始める。"
+      en: "Eric Khoo was born in Singapore in 1965, the youngest of 15 children. His mother, a cinephile, introduced him to cinema at age three. He attended the United World College of South East Asia, then studied cinematography at the City Art Institute in Sydney. He began making short films back home."
+    source: https://en.wikipedia.org/wiki/Eric_Khoo
+  - heading: { ja: 上映禁止になった短編, en: Banned shorts }
+    body:
+      ja: "1990年、短編『Barbie Digs Joe』で監督を始めた。1992年の『Carcass』は、国内で初めてR(A)指定を受けた。1994年の『Pain』は暴力描写のため、国内で上映禁止になった。それでも次は、初の長編に踏み出す。"
+      en: "He began directing with the 1990 short Barbie Digs Joe. In 1992 Carcass became the first local film to receive an R(A) rating. His 1994 short Pain was banned in Singapore over its violent scenes. His next step was a first feature."
+    source: https://en.wikipedia.org/wiki/Eric_Khoo
+  - heading: { ja: 低予算の第一作, en: Mee Pok Man }
+    body:
+      ja: "1995年の『Mee Pok Man』は、自主制作の長編だった。予算は7万〜10万シンガポールドル前後とされる。孤独な麺売りの男が、娼婦に恋をする話だ。国際的に高く評価され、国内の自主映画づくりを後押ししたとされる。"
+      en: "Mee Pok Man (1995) was made independently. Its budget is put at roughly S$70,000 to S$100,000. It follows a lonely noodle seller who falls for a prostitute. It drew strong international praise and is said to have encouraged independent filmmaking in Singapore."
+    source: https://en.wikipedia.org/wiki/Eric_Khoo
+  - heading: { ja: カンヌに呼ばれた二作目, en: 12 Storeys }
+    body:
+      ja: "1997年、二作目の長編『12 Storeys』を監督し、共同で脚本も書いた。シンガポール映画として初めてカンヌに招かれ、「ある視点」部門の候補になった。同じ年、国の芸術評議会の若手芸術家賞を映画部門で初めて受けた。"
+      en: "In 1997 he directed and co-wrote his second feature, 12 Storeys. It was the first Singapore film invited to Cannes, where it was nominated in Un Certain Regard. That year he became the first film recipient of the National Arts Council's Young Artist Award."
+    source: https://en.wikipedia.org/wiki/Eric_Khoo
 films:
   - { year: 1995, title: { ja: "Mee Pok Man", en: "Mee Pok Man" }, representative: true, line: null }
   - { year: 1997, title: { ja: "12 Storeys", en: "12 Storeys" }, representative: true, line: null }

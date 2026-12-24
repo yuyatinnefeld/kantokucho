@@ -12,5 +12,23 @@ artistic_identities: [realism, social-critical]
 line_en: "A couple's race for promotion breaks them apart"
 genres: [drama, thriller]
 themes: [power, relationship, desire, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 脚本家部屋の唯一の女性, en: The only woman in the writers' room }
+    body:
+      ja: "ニューヨーク大学の映画学部を出たが、卒業生に監督の仕事はすぐには回ってこない。生活のためテレビの世界に入り、脚本家のアシスタントから始めた。やがて男性ばかりの脚本家部屋で、ただ一人の女性になる。本人はそこでの空気を、セクハラよりも「おまえは強いか」と試される、しごきに近かったと話す。"
+      en: "She graduated from NYU's film school, but directing jobs are not handed to graduates like her. To earn a living she went into television, starting as a writer's assistant. She later became the only woman in an all-male writers' room. She describes the atmosphere there as closer to hazing than harassment, a test of whether you are tough."
+    source: https://ca.news.yahoo.com/chloe-domont-hazing-television-inspired-230000254.html
+  - heading: { ja: パンデミック中の脚本, en: A script written in lockdown }
+    body:
+      ja: "『Fair Play』は、新型コロナの流行中に書いた。邪魔の入らない時間ができたからだ。まず、関係の力が逆転するというアイデアから、昇進が決まる場面を書いた。ヘッジファンドの話にするため、そこで働く人たちを飲みに連れ出し、質問を重ねた。2023年1月のサンダンスで初上映され、ネットフリックスが2000万ドルで世界配信権を買った。"
+      en: "She wrote Fair Play during the COVID-19 pandemic, when she had uninterrupted time. She began with the idea of a power flip in a relationship and first wrote the scene in which a character is promoted. For the hedge fund world, she took a group of hedge fund employees out for drinks and questioned them. It premiered at Sundance in January 2023, and Netflix won worldwide rights for $20 million."
+    source: https://ca.news.yahoo.com/chloe-domont-hazing-television-inspired-230000254.html
+  - heading: { ja: クレーンで撮った最後の場面, en: The final scene on a crane }
+    body:
+      ja: "撮影でいちばん大変だったのは、長くて、スタントと特殊効果も入る最後の場面だった。丸1日かかる見込みだったので、事前にスタッフと動きの山場を稽古した。クレーンで俳優を途切れなく追い、カットを細かく割らずに、芝居の流れを保った。テレビの編集は約4日だが、長編の編集はずっと長く、ときに全体が見えなくなったという。"
+      en: "The most demanding day was the final scene, which is long and involves stunts and special effects. Expecting it to take a full day, the cast and crew rehearsed its beats beforehand. A crane tracked the actors continuously, so the performances were not interrupted by many setups. She contrasts TV, with about four days in the edit, with the far longer feature edit, in which she sometimes lost perspective."
+    source: https://newsletter.oscars.org/news/post/chloe-domont-fair-play-interview
+
 films:
   - { year: 2023, title: { ja: "フェア・プレー", en: "Fair Play" }, representative: true, line: null }

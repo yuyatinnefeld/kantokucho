@@ -13,6 +13,28 @@ line_en: "Iranian women, in the forms of myth and theatre"
 genres: [drama]
 themes: [tradition, gender, childhood, colonialism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1938年12月、テヘランに生まれた。家には詩人や学者が多く、父ネマトッラー・ベイザイは詩人で研究者だった。母と祖母は物語や民話を好み、それが文学や神話への関心のきっかけになったとされる。先祖には、タズィエ（受難劇）の作者や演出者もいた。19歳で、詩をもとにした最初の戯曲『Arash』を書いた。"
+      en: "Beyzai was born in Tehran in December 1938 into a family of poets and scholars. His father, Ne'metallah Beyzaie, was a poet and researcher. His mother and grandmother loved stories and folktales, which is said to have sparked his interest in literature and myth. Some ancestors wrote and directed Ta'ziyeh plays. At 19 he wrote his first play, Arash, adapted from a poem."
+    source: https://www.newarab.com/features/bahram-beyzai-legacy-irans-film-theatre-and-literature
+  - heading: { ja: "脅しのあとで", en: "After the threats" }
+    body:
+      ja: "1969年、マシュハドで『The King Snake』を上演している最中に脅迫を受け、舞台の仕事を控えるようになった。1972年、最初の長編映画『Downpour』を撮る。イランのニューウェーブを開いた作品とされる。テヘラン大学では舞台芸術学科の客員から始め、1973年に専任の教員になった。"
+      en: "In 1969, threats during performances of The King Snake in Mashhad led him to scale back his theatre work. In 1972 he made his first feature, Downpour, which helped usher in the Iranian New Wave. At Tehran University he began as a visiting professor in the performing arts department and became full-time faculty in 1973."
+    source: https://www.newarab.com/features/bahram-beyzai-legacy-irans-film-theatre-and-literature
+  - heading: { ja: "禁じられた『Bashu』", en: "Bashu, held back" }
+    body:
+      ja: "1981年、ベイザイはイスラーム主義の当局にテヘラン大学を解雇された。革命後は、多くの作品が禁じられている。『Bashu, the Little Stranger』は1986年に完成したが、数年間は上映できず、イランで広く公開されたのは1989年だった。戦火の村から逃げたアフリカ系イラン人の少年を、北部の女性と子どもたちがかくまう物語である。"
+      en: "In 1981 Beyzai was dismissed from Tehran University by Islamist authorities, and many of his works were banned after the revolution. Bashu, the Little Stranger was completed in 1986, but it was held back for several years and widely released in Iran only in 1989. It follows an Afro-Iranian boy who flees his war-torn village and is sheltered by a woman and her children in the north."
+    source: https://www.newarab.com/features/bahram-beyzai-legacy-irans-film-theatre-and-literature
+  - heading: { ja: "国を出る", en: "Leaving Iran" }
+    body:
+      ja: "脅しや圧力は続き、ベイザイは最終的に国を出ることになった。2010年からは米国のスタンフォード大学でイラン研究を教えた。女性を中心に据えた最初の作品は『Ballad of Tara』とされ、舞台でも女性や労働者を書き続けた。2025年、87歳の誕生日に米国で亡くなった。"
+      en: "The threats and pressure continued, and Beyzai eventually had to leave Iran. From 2010 he taught Iranian studies at Stanford University. Ballad of Tara was the first of his works fully centered on a woman, and his plays kept including women and working-class people. He died in the United States in 2025, on his 87th birthday."
+    source: https://www.newarab.com/features/bahram-beyzai-legacy-irans-film-theatre-and-literature
 films:
   - { year: 1972, title: { ja: "Downpour", en: "Downpour" }, representative: true, line: null }
   - { year: 1974, title: { ja: "Stranger and the Fog", en: "Stranger and the Fog" }, representative: true, line: null }

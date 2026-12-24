@@ -12,6 +12,28 @@ artistic_identities: [poetic, expressionism, humanism]
 line_en: "A daughter who inherited her mother's fear, in body and song"
 genres: [drama]
 themes: [memory, gender, body, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1976年、リマに生まれた。母はイタリア生まれの美術家、父は技術畑の仕事をしていたとされる。リマのニュートン・カレッジを出て、リマ大学で学んだ。1990年代の終わりにマドリードへ渡り、1998年から2001年まで映画学校 Escuela TAI に通った。最初の長編の脚本は、この留学の終わりごろに書き始めている。"
+      en: "She was born in Lima in 1976; her mother is an Italian-born artist and her father reportedly worked in engineering. She attended Newton College in Lima, then studied at the University of Lima. In the late 1990s she moved to Madrid and studied at the Escuela TAI film academy from 1998 to 2001. She began writing her first feature script near the end of those studies."
+    source: https://en.wikipedia.org/wiki/Claudia_Llosa
+  - heading: { ja: "詩から映像へ", en: "From poems to images" }
+    body:
+      ja: "幼いころは詩を書いていた。やがて、画像で語れる映画のほうが自分には自由だと感じた。子どものころの夢は、監督ではなく脚本家だった。本人は、映画監督になったのは偶然だと話す。2015年の取材は、バルセロナの自宅から、スカイプで受けている。"
+      en: "As a small child she wrote poetry, and later she found film, which is closer to images, freer for her. As a child she dreamed of becoming a screenwriter rather than a director. She says she became a filmmaker by chance. She gave her 2015 interview over Skype from her apartment in Barcelona."
+    source: https://www.vice.com/en/article/avygd8/aloft-is-the-newest-film-from-perus-leading-director-claudia-llosa-456
+  - heading: { ja: "撮るつもりのなかった脚本", en: "A script she never meant to shoot" }
+    body:
+      ja: "映画監督になるつもりはなく、最初の脚本は個人的な作品として書いた。その脚本がハバナ映画祭の「未撮影脚本」部門で選ばれ、『Madeinusa』が撮られることになった。主演のマガリ・ソリエは、まだとても若いときに彼女が見つけた。ソリエは、せりふなしでも感情を伝える力があると彼女は話す。"
+      en: "She never planned to be a filmmaker and wrote her first script as a personal project. It won the best unshot script prize at the Havana Film Festival, which led to Madeinusa. She found its lead, Magaly Solier, when Solier was very young. Llosa says Solier has a gift for conveying emotion without speaking."
+    source: https://www.eyeforfilm.co.uk/feature/2010-05-04-claudia-llosa-interview-about-the-milk-of-sorrow-feature-story-by-amber-wilkinson
+  - heading: { ja: "本物の結婚式ではない結婚式", en: "A wedding that was not a real wedding" }
+    body:
+      ja: "『悲しみのミルク』の結婚式の場面は、実際の結婚式では撮っていない。夫婦を撮影に招き、自分たちの服を着て、友人や家族といっしょに来てもらった。段取りはキャスティング班が手伝った。映画には、歌、ケチュア語、じゃがいも、ミイラ化した遺体などが出てくる。本人は、記号を解かなくても感情で入れると話す。"
+      en: "The wedding scenes in The Milk of Sorrow were not filmed at real weddings. She invited couples to the shoot in their own clothes, with their friends and family, and the casting team helped organise it. The film uses singing, the Quechua language, the potato and a mummified body. She says viewers can engage emotionally without decoding the symbols."
+    source: https://www.eyeforfilm.co.uk/feature/2010-05-04-claudia-llosa-interview-about-the-milk-of-sorrow-feature-story-by-amber-wilkinson
 films:
   - { year: 2009, title: { ja: "悲しみのミルク", en: "The Milk of Sorrow" }, representative: true, line: null }
   - { year: 2014, title: { ja: "Aloft", en: "Aloft" }, representative: true, line: null }

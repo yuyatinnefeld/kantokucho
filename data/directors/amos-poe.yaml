@@ -13,6 +13,28 @@ line_en: "Punk New York, filmed with a bare camera"
 forms: [experimental]
 genres: [drama]
 themes: [youth, cinema, body, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1949年9月30日、テルアビブで生まれた。本名はエイモス・ポルゲスで、両親はヨーロッパから移住していた。8歳ごろ、一家はニューヨーク州イースト・メドウへ移る。バッファロー大学に進んだが、1972年に中退した。そのころ姓をポーに変えている。"
+      en: "Amos Poe was born Amos Porges in Tel Aviv on September 30, 1949, to parents who had immigrated from Europe. The family moved to East Meadow, New York, when he was about eight. He attended the State University of New York at Buffalo and dropped out in 1972. By then he had changed his surname to Poe."
+    source: https://en.wikipedia.org/wiki/Amos_Poe
+  - heading: { ja: 予算なしの『Unmade Beds』, en: No-budget Unmade Beds }
+    body:
+      ja: "1976年の『Unmade Beds』は、予算のない映画だった。手本にしたのは、フランスのヌーヴェルヴァーグと、ウォーホルのファクトリー映画だ。ニューヨークの写真家が、路上の人々と出会っていく。フランスかぶれの男でもある。デボラ・ハリーも出ている。同じ年、ポーはライブハウスにカメラを持ち込んだ。"
+      en: "Unmade Beds (1976) was a no-budget project. Poe took his models from the French New Wave and Andy Warhol's Factory films. It follows a New York photographer, a Francophile, as he meets people on the street. Debbie Harry appears in it. In the same year, Poe took his camera into the rock clubs."
+    source: https://www.aol.com/articles/amos-poe-underground-york-filmmaker-235310611.html
+  - heading: { ja: CBGBの『The Blank Generation』, en: The Blank Generation at CBGB }
+    body:
+      ja: "1976年、ポーはイヴァン・クラールと『The Blank Generation』を撮った。場所は、マックス・カンザスシティ、CBGB、ボトム・ライン。パティ・スミス・グループ、ブロンディ、ラモーンズ、トーキング・ヘッズが映っている。のちに彼は、ブロンディのクリス・スタインらが作った公共放送の番組『TV Party』も演出した。次に、予算のある映画へ進む。"
+      en: "In 1976 Poe shot The Blank Generation with Ivan Kral at Max's Kansas City, CBGB and the Bottom Line. It captured the Patti Smith Group, Blondie, the Ramones and Talking Heads, among others. He also directed TV Party, the public-access show created by Glenn O'Brien and Blondie's Chris Stein. Next, he moved to films with bigger budgets."
+    source: https://www.aol.com/articles/amos-poe-underground-york-filmmaker-235310611.html
+  - heading: { ja: 大きな予算のあとで, en: After the bigger budgets }
+    body:
+      ja: "1985年の『Alphabet City』は、ポーとしては大きな予算の犯罪劇だった。音楽はナイル・ロジャース。1988年には『Rocket Gibraltar』の脚本を書いた。バート・ランカスターとマコーレー・カルキンが出た。本人は、これでハリウッドに入れると思ったと後に話す。結果は二作とも興行の失敗だった。1991年の『Triple Bogey on a Five Par Hole』は、自主制作に戻った作品で、フィリップ・シーモア・ホフマンの映画初出演作でもある。"
+      en: "Alphabet City (1985) was a crime drama with a bigger budget by Poe's standards, with music by Nile Rodgers. In 1988 he wrote Rocket Gibraltar, starring Burt Lancaster and Macaulay Culkin. He later said he believed it would make him a Hollywood player. Both films were financial flops. Triple Bogey on a Five Par Hole (1991) went back to independent production and was Philip Seymour Hoffman's first film appearance."
+    source: https://www.aol.com/articles/amos-poe-underground-york-filmmaker-235310611.html
 films:
   - { year: 1976, title: { ja: "Unmade Beds", en: "Unmade Beds" }, representative: true, line: null }
   - { year: 1978, title: { ja: "The Foreigner", en: "The Foreigner" }, representative: true, line: null }

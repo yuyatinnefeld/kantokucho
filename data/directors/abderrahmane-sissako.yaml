@@ -13,6 +13,28 @@ died: null
 line: "海辺の町で、去る者と残る者を見つめる"
 line_en: "Watching those who leave and those who stay in a seaside town"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1961年にモーリタニアで生まれ、人生の大半をマリで過ごした。1983年から1989年まで、モスクワの国立映画学校（Federal State Film Institute）で学んだ。留学先のモスクワでの日々は、のちの短編の舞台になる。映画作家としての出発点は、短編だった。"
+      en: "Abderrahmane Sissako was born in Mauritania in 1961 and lived most of his life in Mali. From 1983 to 1989 he studied at the Federal State Film Institute in Moscow. Those years in Moscow would become the setting of a later short. His career began with short films."
+    source: https://www.bfi.org.uk/features/abderrahmane-sissako-beginners
+  - heading: { ja: モスクワを舞台にした白黒の短編, en: "A black-and-white short set in Moscow" }
+    body:
+      ja: "1993年の短編『October』は、ほとんどセリフのない白黒の映画だ。1980年代のモスクワを舞台に、アフリカ人の留学生とロシア人の恋人を描く。1998年には記録映画の短編『Rostov-Luanda』を撮り、アフリカが、旧宗主国の外の世界とどう関わるかを見つめた。"
+      en: "October (1993) is a near-silent black-and-white short about an African student and his Russian girlfriend in 1980s Moscow. In 1998 he made the documentary short Rostov-Luanda, which looks at Africa's relationship with the world beyond its former colonisers."
+    source: https://www.bfi.org.uk/features/abderrahmane-sissako-beginners
+  - heading: { ja: 電球をほしがる少年, en: "A boy who wants a lightbulb" }
+    body:
+      ja: "2002年の『Waiting for Happiness』は、モーリタニアの少年が電球をほしがる話だ。小さな願いを軸にした長編で、この映画で国際的に注目された。カンヌでは批評家連盟賞（FIPRESCI）を受けた。次の『Bamako』では、舞台が一転して、マリの首都の中庭になる。"
+      en: "Waiting for Happiness (2002) tells of a Mauritanian boy who wants a lightbulb. Built around that small wish, the feature brought him international attention and a FIPRESCI prize at Cannes. In his next film, Bamako, the setting turns to a courtyard in the Malian capital."
+    source: https://www.bfi.org.uk/features/abderrahmane-sissako-beginners
+  - heading: { ja: 中庭の法廷, en: "A courtroom in a courtyard" }
+    body:
+      ja: "2006年（公開は2007年とする資料もある）の『Bamako』は、マリの首都の泥壁の中庭に設けた屋外の法廷が舞台だ。マリの人々が、世界銀行とIMFを裁判にかける。2014年の『Timbuktu』は、ジハード主義者に占領されたマリの町の住民の物語を織り合わせ、占領者を、もろく人間的な存在として描いた。"
+      en: "Bamako (2006, or 2007 by some accounts) is set in an outdoor courtroom in a mud-walled compound in the Malian capital, where Malians put the World Bank and the IMF on trial. Timbuktu (2014) interweaves stories of residents of the Malian city during the jihadist occupation and portrays the jihadists as fragile, human figures."
+    source: https://www.bfi.org.uk/features/abderrahmane-sissako-beginners
 films:
   - { year: 1998, title: { ja: "Life on Earth", en: "Life on Earth" }, line: null }
   - { year: 2002, title: { ja: "Heremakono", en: "Waiting for Happiness" }, representative: true, line: null }

@@ -13,6 +13,33 @@ line_en: "Assembling a whole life from archive footage alone"
 forms: [documentary]
 genres: [social]
 themes: [death, cinema, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1972年、アシフ・カパディアはロンドンのハックニーで生まれた。5人きょうだいの末っ子だ。のちにエイミー・ワインハウスを描くが、彼女も同じ東ロンドンの出身だった。映画はニューポート・フィルム・スクールでHNDを取り、ウェストミンスター大学でも学んだ。学生映画の雑用から始め、王立芸術大学で映画・テレビ演出の修士を修める。"
+      en: "Asif Kapadia was born in Hackney, London, in 1972, the youngest of five children. He grew up in the same part of east London as Amy Winehouse, whom he would later film. He completed an HND at Newport Film School and studied film-making at the University of Westminster. He started as a runner on student films, then took a Master's in film and TV direction at the Royal College of Art."
+    source: https://www.hackneycitizen.co.uk/2015/08/05/amy-film-asif-kapadia-interview/
+  - heading: { ja: 40分のインタビュー計画, en: A plan for 40 minutes of interviews }
+    body:
+      ja: "『Senna』の最初の計画は、ふつうの作りだった。新しいインタビューが約40分、同じくらいの資料映像、図表が約10分。権利交渉は8か月かかった。その間にカパディアは、YouTubeの映像で最初の稿をつくる。チームはこの資料映像だけで組む方向を支持した。"
+      en: "The first plan for Senna was conventional: about 40 minutes of new interviews, a similar amount of archive material, and about 10 minutes of charts. The rights negotiation took eight months. During that time Kapadia built a first draft from YouTube footage. His team came to back the archive-based approach."
+    source: https://www.nzherald.co.nz/entertainment/director-of-diego-maradona-reveals-how-to-bring-a-football-hero-to-life/A4DCGEBZTNKEW65QH3VB7F5IHE
+  - heading: { ja: エクレストンのビデオ棚, en: Ecclestone's video collection }
+    body:
+      ja: "カパディアは、セナ本人にはインタビューできないと言い、語りは出さなかった。バーニー・エクレストンは、自分のビデオ・コレクションを見せた。カパディアはそれを「発見」と呼ぶ。公開されないはずだった約45分の記者会見映像には、反応や中寄りの別カットも残っていた。編集は7時間版、5時間版を経て、2時間足らずになる。"
+      en: "Kapadia said he could interview people but could not interview Senna, so the film uses no talking heads. Bernie Ecclestone opened his personal video collection, which the director called a revelation. A press-conference sequence of about 45 minutes, never meant for release, held extra reaction and medium shots. The team cut a seven-hour version, then a five-hour one, then under two hours."
+    source: https://www.irishtimes.com/culture/film/senna-back-on-track-1.587087
+  - heading: { ja: 音声が先にあった映画, en: A film that began with audio }
+    body:
+      ja: "『Amy』は、『Senna』と順番が逆だった。まず約100人の音声インタビューを録り、映画はそこから生まれた。映像の約9割はデジタルで、ほとんどが素人の撮影だ。形式がばらばらなので、効果を重ねて1本に見せた。約10年の時間は、2時間に収められた。"
+      en: "Amy reversed the order of Senna. The team first recorded about 100 audio interviews, and the film came out of them. About 90% of the footage was digital files in many formats, mostly amateur. The team layered effects to make it feel like one film. Roughly ten years had to fit into two hours."
+    source: https://www.bfi.org.uk/interviews/making-amy-how-we-created-our-winehouse-documentary
+  - heading: { ja: 悪い映像を音で直す, en: Fixing bad images with sound }
+    body:
+      ja: "カパディアと編集のクリス・キングは、元の音を外して、映画らしい音響を足す。カパディアは「見た目の悪い映像は、音をよくすれば良く見える」と話す。『Diego Maradona』では、2017年の初めに6人の調査員が素材を整理した。マラドーナは存命の初めての被写体で、インタビューは3回とれた。"
+      en: "Kapadia and editor Chris King strip the original audio and add cinematic sound design. Kapadia says, 'The way to make something that looks bad look good is to make it sound good.' On Diego Maradona, six researchers began sorting the material in early 2017. Maradona was his first living subject, and he got three interviews."
+    source: https://www.nzherald.co.nz/entertainment/director-of-diego-maradona-reveals-how-to-bring-a-football-hero-to-life/A4DCGEBZTNKEW65QH3VB7F5IHE
 films:
   - { year: 2001, title: { ja: "ザ・ウォリアー", en: "The Warrior" }, line: null }
   - { year: 2010, title: { ja: "アイルトン・セナ　～音速の彼方へ", en: "Senna" }, representative: true, line: null }

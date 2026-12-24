@@ -14,6 +14,23 @@ genres: [drama]
 themes: [youth, body, desire]
 partial: true   # 全作品ではない
 studios: [a24, neon]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1973年、カリフォルニア州ボリナスに生まれる。幼いころは、サンフランシスコ周辺のコミューンで暮らした。1980年代の初め、一家はテネシー州ナッシュビルへ移る。高校を出ると、ニューヨークの祖母のもとに身を寄せた。夏にはサンフランシスコへ通い、スケートボードに乗っていた。"
+      en: "Harmony Korine was born in Bolinas, California, in 1973. He spent his early childhood on a commune in the San Francisco Bay Area. In the early 1980s his family moved to Nashville, Tennessee. After high school he went to New York to live with his grandmother. He spent summers in San Francisco skateboarding."
+    source: https://en.wikipedia.org/wiki/Harmony_Korine
+  - heading: { ja: ワシントン・スクエア公園の依頼, en: A request in Washington Square Park }
+    body:
+      ja: "1990年代前半、友人とワシントン・スクエア公園でスケートをしていた。そこで写真家のラリー・クラークと出会う。クラークは、スケーターたちを題材にした脚本を書くよう頼んだ。コリンは『KIDS／キッズ』の脚本を約3週間で書き上げた。映画は1995年に公開された。"
+      en: "In the early 1990s Korine skated with friends in Washington Square Park. There he met the photographer Larry Clark. Clark asked him to write a script about skaters. Korine wrote the screenplay for Kids in about three weeks. The film was released in 1995."
+    source: https://en.wikipedia.org/wiki/Harmony_Korine
+  - heading: { ja: テネシーで集めた出演者, en: A cast gathered in Tennessee }
+    body:
+      ja: "1997年、自分の脚本で『ガンモ』を監督した。舞台はオハイオ州ザイニアの町という設定だった。出演者の多くは、準備の時期にテネシー州で探した。映画は同年8月、テルライド映画祭で初めて上映された。前作『KIDS／キッズ』の公開から、2年後のことだった。"
+      en: "In 1997 Korine wrote and directed Gummo. It is set in Xenia, Ohio. Much of the cast was found during pre-production in Tennessee. The film premiered at the Telluride Film Festival in August 1997, two years after Kids was released."
+    source: https://en.wikipedia.org/wiki/Harmony_Korine
 films:
   - { year: 1997, title: { ja: "ガンモ", en: "Gummo" }, representative: true, line: null }
   - { year: 1999, title: { ja: "ジュリアン", en: "Julien Donkey-Boy" }, representative: true, line: null }

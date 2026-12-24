@@ -14,6 +14,28 @@ settings: [urban]
 artistic_identities: [humanism]
 forms: [silent]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1893年4月20日、ネブラスカ州バーチャードに生まれる。1910年、両親の離婚後に父とサンディエゴへ移った。高校のころから芝居に興味を持ち、劇団で働く。若く見える顔を隠すために、化粧も工夫した。トーマス・エジソンの映画で、小さな役も演じた。"
+      en: "Harold Lloyd was born on 20 April 1893 in Burchard, Nebraska. After his parents divorced, he moved with his father to San Diego in 1910. He became interested in theater and worked in repertory companies. He experimented with makeup to disguise his youthful appearance. He also had a small role in a Thomas Edison film."
+    source: https://en.wikipedia.org/wiki/Harold_Lloyd
+  - heading: { ja: ハル・ローチとの出会い, en: Meeting Hal Roach }
+    body:
+      ja: "20歳ごろにロサンゼルスへ出て、キーストン社の喜劇で若者の役を演じた。ここで、1913年に自分のスタジオを持ったハル・ローチと親しくなる。二人はチャップリンの成功にならい、ロンサム・ルークという人物をつくった。1917年、ロイドはもっと独自の人物を望んだ。レンズのない角縁の眼鏡をかけた青年を演じ始める。"
+      en: "At about 20 Lloyd moved to Los Angeles and took juvenile roles in Keystone comedies. There he befriended Hal Roach, who had formed his own studio in 1913. Inspired by Chaplin's success, they created the comic character Lonesome Luke. In 1917 Lloyd wanted a more original persona and began playing an everyday young man in lensless horn-rimmed glasses."
+    source: https://en.wikipedia.org/wiki/Harold_Lloyd
+  - heading: { ja: 小道具の爆弾, en: The prop bomb }
+    body:
+      ja: "1919年8月24日、ロイドは宣伝用の写真を撮っていた。ロイドは小道具の爆弾だと思ったものを手に取り、タバコで火をつけた。爆弾は爆発し、右手の親指と人さし指を失う。視力は無事だった。のちには義指のついた手袋で、この傷を画面から隠した。"
+      en: "On 24 August 1919, while posing for publicity photos, Lloyd picked up what he thought was a prop bomb and lit it with a cigarette. It exploded and cost him his right thumb and index finger. He kept his sight. A prosthetic glove later hid the injury on screen."
+    source: https://en.wikipedia.org/wiki/Harold_Lloyd
+  - heading: { ja: 時計にぶら下がる, en: Hanging from the clock }
+    body:
+      ja: "1923年の『要心無用』は大ヒットし、ロイドの人気を決めた。高い建物の時計にぶら下がる姿が、この映画でいちばん知られている。危険な場面は、スタントの代役ハーヴェイ・パリーが演じた。1924年にはローチと別れ、自分の会社ハロルド・ロイド映画社を設立する。"
+      en: "Safety Last! (1923) was a major hit and cemented Lloyd's stardom. Its best-known image is Lloyd hanging from a clock high above the street. The more dangerous sequences were handled by the stunt double Harvey Parry. In 1924 Lloyd parted ways with Roach and formed his own company, the Harold Lloyd Film Corporation."
+    source: https://en.wikipedia.org/wiki/Harold_Lloyd
 films:
   - { year: 1922, title: { ja: "Grandma's Boy", en: "Grandma's Boy" }, line: null }
   - { year: 1923, title: { ja: "要心無用", en: "Safety Last!" }, representative: true, line: null }

@@ -12,6 +12,23 @@ artistic_identities: [humanism, realism]
 line_en: "The overwhelming tenderness between a mother and daughter"
 genres: [drama]
 themes: [family, gender, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1978年、アラウダ・ルイス・デ・アスアはスペイン北部ビスカヤ県のバラカルドで生まれた。デウスト大学で英文学を修め、のちにマドリードのECAMで映画監督を学ぶ。『Dicen』『Nena』などの短編を撮りながら、広告の仕事も続けた。"
+      en: "Alauda Ruiz de Azúa was born in 1978 in Barakaldo, Biscay, in northern Spain. She studied English philology at the University of Deusto and later film direction at ECAM in Madrid. She made shorts such as Dicen and Nena while also working in advertising."
+    source: https://en.wikipedia.org/wiki/Alauda_Ruiz_de_Az%C3%BAa
+  - heading: { ja: 広告と、最初の長編, en: Commercials and a first feature }
+    body:
+      ja: "ルイス・デ・アスアの収入の中心は広告だった。長編デビュー作『Cinco lobitos』は、儲けのためではなく、芸術への愛から撮ったと本人は話す。主演の選び方は直感的で早かった。ライア・コスタは年齢とエネルギーで選び、母役のスシ・サンチェスには家庭的な役に洗練と複雑さを求めた。作品は2022年2月、ベルリン映画祭のパノラマ部門に選ばれた。"
+      en: "Commercials were Ruiz de Azúa's main source of income. She says she made her debut feature, Cinco lobitos, for the love of art rather than for money. Her casting was intuitive and quick. She chose Laia Costa for her age and energy, and asked Susi Sánchez to bring sophistication and complexity to a domestic role. The film was selected for the Berlinale's Panorama section in February 2022."
+    source: https://orain.eus/es/cultura/cine/2022/05/19/entrevista-con-directora-alauda-ruiz-de-azua-que-estrena-en-cines-su-primer-largometraje-cinco-lobitos/
+  - heading: { ja: 見えないカメラ, en: An almost invisible camera }
+    body:
+      ja: "コスタとは、狙う調子を探る対話を続けた。めざしたのは「自然さ、有機的な感じ、真実味」だという。カメラは少し見えない存在で、俳優の近くにいながら、大きくは動かない。この自然さは、出演者全員と時間をかけて作ったと本人は話す。"
+      en: "She kept an open conversation with Laia Costa to find the tone she wanted. She says she aimed for naturalness, an organic feel and truth. The camera is a little invisible: it stays close to the actors but makes few big movements. She says this naturalness was something she worked on at length with the whole cast."
+    source: https://orain.eus/es/cultura/cine/2022/05/19/entrevista-con-directora-alauda-ruiz-de-azua-que-estrena-en-cines-su-primer-largometraje-cinco-lobitos/
 films:
   - { year: 2022, title: { ja: "Cinco lobitos", en: "Lullaby" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Los domingos", en: "Sundays" }, representative: true, line: null }

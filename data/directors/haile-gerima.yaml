@@ -13,6 +13,28 @@ line_en: "Filming the memory of slavery through Black eyes of today"
 genres: [drama, history, social]
 themes: [migration, colonialism, memory, inequality, tradition]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1946年、エチオピアのゴンダールに生まれ、10人きょうだいの4番目だった。両親はどちらも教師だった。父のタフェカ・ゲリマは劇作家で、劇団をつくっていた。少年のゲリマも舞台に立った。1967年、演劇を学ぶためにシカゴのグッドマン演劇学校へ渡る。"
+      en: "Haile Gerima was born in Gondar, Ethiopia, in 1946, the fourth of ten children. Both his parents were teachers. His father, Tafeka Gerima, was a playwright who founded a theater troupe, and the boy performed with it. In 1967 he went to Chicago to study drama at the Goodman School of Drama."
+    source: https://encyclopedia.com/education/news-wires-white-papers-and-books/gerima-haile-1946
+  - heading: { ja: シカゴで見た立ち退き, en: The eviction in Chicago }
+    body:
+      ja: "シカゴの冬、黒人の女性が家を追い出される場面を目にした。この光景が、のちの『Bush Mama』の出発点になる。ゲリマはその後UCLAに進む。そこでラテンアメリカの映画に触れ、自分の文化に根ざした映画を作ろうと考えた。『Bush Mama』はUCLAの卒業制作になった。"
+      en: "One winter in Chicago, Gerima saw a Black woman being evicted from her home. That scene became the starting point of Bush Mama. He went on to UCLA, where Latin American films led him to draw on his own cultural heritage. Bush Mama became his UCLA thesis film."
+    source: https://www.cinema.ucla.edu/collections/la-rebellion/filmmakers/haile-gerima
+  - heading: { ja: 1976年、最初の長編と教壇, en: A first feature and a classroom }
+    body:
+      ja: "1976年、UCLAで映画の修士号を取る。同じ年に長編第1作『Harvest: 3,000 Years』を発表した。村人が封建的な地主を倒す物語で、舞台はエチオピアの農村だった。ハリウッドには進まず、ワシントンDCのハワード大学で教え始める。"
+      en: "In 1976 Gerima earned his MFA at UCLA. The same year he made his first feature, Harvest: 3,000 Years. It follows a village that overthrows its feudal landlord, set in rural Ethiopia. He did not pursue Hollywood. He took a teaching job at Howard University in Washington, D.C."
+    source: https://encyclopedia.com/education/news-wires-white-papers-and-books/gerima-haile-1946
+  - heading: { ja: 劇場を自分で借りる, en: Renting the theaters himself }
+    body:
+      ja: "『Sankofa』の構想は1980年代の初めにあった。資金が集まらず、撮影が始まったのは1991年だった。完成した映画は1993年にベルリンで上映されたが、配給会社は引き受けなかった。ゲリマは全米の劇場を自分で借り、黒人の観客に向けて売り込んだ。"
+      en: "Gerima conceived Sankofa in the early 1980s. Funding was hard to find, and filming did not begin until 1991. The film screened in Berlin in 1993, but distributors declined to handle it. Gerima rented theaters across the country and marketed it himself to African American audiences."
+    source: https://encyclopedia.com/education/news-wires-white-papers-and-books/gerima-haile-1946
 films:
   - { year: 1976, title: { ja: "Harvest: 3,000 Years", en: "Harvest: 3,000 Years" }, representative: true, line: null }
   - { year: 1979, title: { ja: "Bush Mama", en: "Bush Mama" }, representative: true, line: null }

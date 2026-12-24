@@ -12,5 +12,27 @@ artistic_identities: [humanism, realism, social-critical]
 line_en: "A mother protecting her son in a vanishing New York"
 genres: [drama]
 themes: [family, childhood, inequality, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "A・V・ロックウェルは、ニューヨークのクイーンズ区ジャマイカ地区で育った。両親はジャマイカ出身で、ひとり親の家庭だった。母は、放課後の創作のプログラムに通えるよう支えた。高校では、市の競技会で、与えられたテーマの作品を自分で書いて演出した。これが最初の本格的な執筆だったと話す。大学では映画を進路とは見ておらず、音楽に関心があった。"
+      en: "A. V. Rockwell grew up in Jamaica, Queens, in a single-parent household with Jamaican parents. Her mother helped her get into after-school and creative programs. In a New York city high school competition she wrote and directed an original piece on a given theme, which she calls her first real writing experience. In college she did not see filmmaking as a path and was more interested in music."
+    source: https://thewrap.com/av-rockwell-interview-a-thousand-and-one
+  - heading: { ja: 母たちの映画, en: A film for the mothers }
+    body:
+      ja: "A Thousand and Oneは、育った街の変化から生まれた。主人公イネズのまわりの女性は、家族や、育った場所の女性、友人の母親たちをもとにしている。本人は、彼女たちを祝福し、尊厳を与えたかったと話す。物語は1990年代のハーレムから始まる。時代の経過は、ジュリアーニとブルームバーグ両市長の音声で示される。"
+      en: "A Thousand and One grew out of the changes she watched in her city. The women around its heroine, Inez, are based on women in her family, women she grew up around, and her friends' mothers. She has said she wanted to celebrate them and dignify them. The story begins in 1990s Harlem, and audio clips of Mayors Giuliani and Bloomberg mark the passage of time."
+    source: https://www.thefader.com/2023/04/07/a-thousand-and-one-av-rockwell-interview
+  - heading: { ja: 90年代は古いレンズで, en: Vintage lenses for the 90s }
+    body:
+      ja: "撮影のエリック・ユエ（Eric Yue）とは、同じクイーンズ育ちだ。90年代の場面は、35ミリで撮る案が予算で消え、ヴィンテージのレンズとフィルターを付けたデジタルで撮った。2000年代は現代のレンズで、より鋭く冷たい画にした。ロックウェルは、室内に照明器具を置かず、光は窓だけにすることを求めた。"
+      en: "She and cinematographer Eric Yue both grew up in Queens. Shooting the 1990s on 35mm was the original plan, but budget ruled it out, so those scenes were shot digitally with vintage lenses and filtration. The 2000s used modern lenses for a sharper, cooler image. Rockwell did not want practical lights in interiors, so the light comes only from windows."
+    source: https://www.focusfeatures.com/article/interview_cinematographer_eric_yue_a-thousand-and-
+  - heading: { ja: 手持ちから三脚へ, en: From handheld to tripod }
+    body:
+      ja: "ハーレムの店先や壁は、古さと質感で選んだ。ブルックリンのブラウンズヴィルやイースト・ニューヨークでも撮った。母子の部屋は、1階の3ベッドルームで、夏に10日間かけて撮った。イネズは、90年代は手持ち、2000年代は三脚で撮り、暮らしが落ち着いていく様子をカメラで表した。"
+      en: "Crews scouted Harlem storefronts and walls for age and texture, and also shot in Brownsville and East New York in Brooklyn. Inez and Terry's apartment, a ground-floor three-bedroom, was shot over 10 days in summer. Inez is handheld in the 1990s and on tripods in the 2000s, as her life becomes more settled."
+    source: https://www.focusfeatures.com/article/interview_cinematographer_eric_yue_a-thousand-and-
 films:
   - { year: 2023, title: { ja: "A Thousand and One", en: "A Thousand and One" }, representative: true, line: null }

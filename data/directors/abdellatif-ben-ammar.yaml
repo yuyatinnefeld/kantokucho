@@ -12,5 +12,28 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "A woman finding independence in a changing Tunis"
 genres: [drama]
 themes: [tradition, gender, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "チュニス生まれのベン・アンマールは、アラウイ高校で高等数学を学んだ。そこから選んだのは、数学ではなく映画だった。フランスに渡り、パリのIDHECで映画を学び、ディプロマを得る。帰国後は、国営のSATPECが作るニュース映画の撮影に就いた。"
+      en: "Abdellatif Ben Ammar was born in Tunis and studied advanced mathematics at the Lycée Alaoui. He chose cinema over mathematics, went to France and earned a diploma at IDHEC in Paris. Back home, he shot newsreels for the state company SATPEC."
+    source: https://letemps.news/2023/02/06/le-cineaste-abdellatif-ben-ammar-nous-a-quittes
+  - heading: { ja: ニュース映画と撮影助手, en: Newsreels and camera assisting }
+    body:
+      ja: "1965年から68年、ベン・アンマールは「Actualités tunisiennes」の撮影を担当した。「Otobre 65」では撮影技師も務めている。1966年から73年には、「Les Aventuriers」などで撮影助手に付いた。現場で技を覚える日々だった。同じ頃、助監督の仕事も増えていった。"
+      en: "From 1965 to 1968 Ben Ammar shot the newsreel series Actualités tunisiennes. He also worked as cinematographer on Otobre 65. Between 1966 and 1973 he was a camera assistant on films such as Les Aventuriers. Around the same time, he began taking assistant director jobs."
+    source: https://letemps.news/2023/02/06/le-cineaste-abdellatif-ben-ammar-nous-a-quittes
+  - heading: { ja: 外国の撮影隊で, en: On foreign sets }
+    body:
+      ja: "1968年から75年、ベン・アンマールは助監督として外国の撮影隊を支えた。ジョセフ・ストリックの「Justine」、ロッセリーニの「Le Messie」、シャブロルの「Les Magiciens」などだ。1976年にはゼッフィレッリの「Jésus de Nazareth」で製作主任に就く。その合間に、友人と自分の会社も興していた。"
+      en: "From 1968 to 1975 Ben Ammar worked as an assistant director on foreign productions, including Joseph Strick's Justine, Rossellini's Le Messie and Chabrol's Les Magiciens. In 1976 he was production manager on Zeffirelli's Jésus de Nazareth. In between, he had started a company with a friend."
+    source: https://letemps.news/2023/02/06/le-cineaste-abdellatif-ben-ammar-nous-a-quittes
+  - heading: { ja: 友人と作った会社, en: A company with a friend }
+    body:
+      ja: "相棒は友人のAbdellatif Layouniだった。二人は「Latif Productions」を作り、記録映画、劇映画、CMを手がけた。ベン・アンマール自身は1966年、短編「2 + 2 = 5」をハッセン・ダルドゥルらと共同で撮っている。長編第2作「Sejnane」は、1976年にFESPACOで審査員特別賞を受けた。"
+      en: "His partner was his friend Abdellatif Layouni. Together they founded Latif Productions, which made documentaries, fiction films and commercials. In 1966 Ben Ammar co-directed the short 2 + 2 = 5 with Hassen Daldoul and others. His second feature, Sejnane, won the special jury prize at FESPACO in 1976."
+    source: https://letemps.news/2023/02/06/le-cineaste-abdellatif-ben-ammar-nous-a-quittes
+
 films:
   - { year: 1980, title: { ja: "Aziza", en: "Aziza" }, representative: true, line: null }

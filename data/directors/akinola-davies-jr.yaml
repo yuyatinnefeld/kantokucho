@@ -12,5 +12,28 @@ artistic_identities: [poetic, humanism, realism]
 line_en: "One day with a father he never met, filmed in Lagos"
 genres: [drama]
 themes: [family, memory, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "8歳のころ、デイヴィスは建築家になりたかった。建築模型に惹かれたが、数学が得意でないと気づいて諦めた。ナイジェリアでは、おじが実家でノリウッドの映画を撮っていた。本人は「一家の厄介者」と呼ぶ。映画への関心はそこで芽生えたが、口に出せる自信は長いあいだなかった。"
+      en: "At about eight, Davies wanted to be an architect, drawn to architectural miniatures, but realized he was not strong at maths. In Nigeria, his uncle, whom he calls the black sheep of the family, made Nollywood films at the family home. That sparked his curiosity about filmmaking, though he lacked the confidence to say so for a long time."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/i-want-make-films-about-my-community-akinola-davies-jr
+  - heading: { ja: 六年間の助手と音楽ビデオ, en: Six years of assisting and music videos }
+    body:
+      ja: "デイヴィスは約6年、草の根の映像作家やミュージックビデオの現場で助手を務めた。そのあと、ファッションや音楽の道を目指す友人のために、ビデオを撮り始める。転機は、英国系ナイジェリア人アーティストのクライン(Klein)のビデオだった。2016年ごろ、映画が現実の道だと思えるようになったという。"
+      en: "Davies spent almost six years assisting grassroots and music-video filmmakers. He then began making music videos for friends trying to break into fashion and music. A video for British Nigerian artist Klein was a turning point. Around 2016 he began to believe filmmaking was a realistic path."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/i-want-make-films-about-my-community-akinola-davies-jr
+  - heading: { ja: 弟ウェイルと母のメモ, en: His brother Wale and their mother's notes }
+    body:
+      ja: "「My Father's Shadow」は、弟のウェイルと共同で書いた。二人の子ども時代をゆるく土台にしている。デイヴィスは12、3歳でナイジェリアを離れた。父の記憶は、兄弟でも違う。弟は畏敬を、兄は母の存在を強く覚えている。母は父の人物像のメモを、すべて二人に渡した。"
+      en: "Davies co-wrote My Father's Shadow with his brother Wale, loosely based on their childhoods. He left Nigeria at about 12 or 13. The brothers remember their father differently: Wale with awe, Akinola as a mother's boy. Their mother gave them all the notes for the father's character."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/children-give-you-permission-dream-akinola-davies-jr-my-fathers-shadow
+  - heading: { ja: 編集で足した実際の映像, en: Real footage added in the edit }
+    body:
+      ja: "舞台は1993年、M・K・O・アビオラの勝利を期待した選挙の時期だ。映画の約3年前、デイヴィスはアダム・カーティスと会い、90年代のアフリカの報道映像を見せられた。そこにはアビオラの葬儀もあった。編集で、1993年6月12日の選挙当日の映像を加えた。脚本にはなく、編集者の提案だった。"
+      en: "The film is set around the 1993 election, when people hoped M.K.O. Abiola would defeat the military regime. About three years before the film, Davies met Adam Curtis, who showed him 1990s reportage footage from Africa, including Abiola's funeral. In editing he added footage from election day, 12 June 1993. It was not in the script; his editor suggested it."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/children-give-you-permission-dream-akinola-davies-jr-my-fathers-shadow
+
 films:
   - { year: 2025, title: { ja: "My Father's Shadow", en: "My Father's Shadow" }, representative: true, line: null }

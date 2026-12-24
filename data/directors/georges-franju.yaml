@@ -12,6 +12,24 @@ artistic_identities: [expressionism, surrealism, poetic]
 line_en: "A beautiful, cruel nightmare behind a white mask"
 genres: [horror, drama]
 themes: [control, body, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1912年、フランス西部のフージェールに生まれる。保険会社と麺の工場で働いたあと、軍に入り、1932年に除隊した。その後は舞台美術を学び、カジノ・ド・パリやフォリー・ベルジェールの背景画を描いた。"
+      en: "Born in Fougères, western France, in 1912. He worked at an insurance company and a noodle factory, then served briefly in the army and was discharged in 1932. He went on to study set design and painted backdrops for music halls such as the Casino de Paris and the Folies Bergère."
+    source: https://en.wikipedia.org/wiki/Georges_Franju
+  - heading: { ja: 500フランで始めた映画クラブ, en: A film club started on 500 francs }
+    body:
+      ja: "双子の兄弟ジャックを通じて、1930年代なかばにアンリ・ラングロワと出会う。1935年に16ミリの短編「Le Métro」を共同で撮った。借りた500フランで映画クラブを始め、1936年にシネマテークを2人で作った。"
+      en: "Through his twin brother Jacques, he met Henri Langlois in the mid-1930s. In 1935 they co-directed the 16mm short Le Métro. With 500 francs borrowed from Langlois' parents they ran a film club, and in 1936 the two founded the Cinémathèque Française."
+    source: https://en.wikipedia.org/wiki/Georges_Franju
+  - heading: { ja: 屠殺場の一日, en: A day in the slaughterhouse }
+    body:
+      ja: "初のドキュメンタリー「獣の血」は、パリの屠殺場の一日を撮った。語りは男の声と女の声が交互に入る。屠殺の場面には、流行歌が重ねられた。歌詞と殺しの映像の落差が、見る人を揺さぶる。"
+      en: "His first documentary, Blood of the Beasts, follows a day inside a Paris slaughterhouse. Male and female narrators alternate. A popular song is laid over a slaughter scene. The gap between the lyrics and the killing was meant to unsettle the viewer."
+    source: https://en.wikipedia.org/wiki/Georges_Franju
+
 films:
   - { year: 1949, title: { ja: "獣の血", en: "Blood of the Beasts" }, representative: true, line: null }
   - { year: 1960, title: { ja: "顔のない眼", en: "Eyes Without a Face" }, representative: true, line: null }

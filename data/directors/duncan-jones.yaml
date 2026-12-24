@@ -12,6 +12,19 @@ artistic_identities: [existentialism, formalism]
 line_en: "Putting a man all alone into a closed world"
 genres: [scifi, thriller]
 themes: [identity, control, loneliness, body, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1971年、ロンドン南東のブロムリーで生まれた。1980年に両親が離婚し、8歳で父に引き取られた。ロンドン、ベルリン、スイスのヴェヴェイで暮らし、14歳でスコットランドの寄宿学校ゴードンストウンに入った。大学ではカレッジ・オブ・ウースターで哲学を学んだ。"
+      en: "He was born in Bromley, south-east London, in 1971. His parents divorced in 1980, and at eight he went to live with his father. He grew up in London, Berlin and Vevey, Switzerland, and at 14 entered Gordonstoun, a Scottish boarding school. At the College of Wooster he studied philosophy."
+    source: https://en.wikipedia.org/wiki/Duncan_Jones
+  - heading: { ja: 博士課程をやめて映画学校へ, en: Leaving a PhD for film school }
+    body:
+      ja: "卒業後、ヴァンダービルト大学の博士課程に進んだが、修了せずに離れた。2001年にロンドン・フィルム・スクールを卒業した。ゲーム「Republic: The Revolution」ではゲーム内映像の監督を務め、脚本の一部も書いた。2006年には広告キャンペーンも監督した。"
+      en: "After college he began a PhD at Vanderbilt University but left before finishing. He graduated from the London Film School in 2001. On the game Republic: The Revolution he directed the in-game cinematics and scripted parts of it. In 2006 he also directed an advertising campaign."
+    source: https://en.wikipedia.org/wiki/Duncan_Jones
+
 films:
   - { year: 2009, title: { ja: "月に囚われた男", en: "Moon" }, representative: true, line: null }
   - { year: 2011, title: { ja: "ミッション：8ミニッツ", en: "Source Code" }, representative: true, line: null }

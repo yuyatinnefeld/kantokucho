@@ -12,6 +12,28 @@ artistic_identities: [realism, social-critical]
 line_en: "Young Palestinians shut in by the wall"
 genres: [drama, thriller]
 themes: [migration, identity, power, social-conflict]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1961年、ナザレに生まれる。実家は運送と配達の商売をしていた。ラクダで始まった商売が、のちにバンになったという。1981年、おじに勧められてオランダへ渡る。ハールレムで技術工学を学び、アムステルダムで2年間、工程エンジニアとして働いた。"
+      en: "Hany Abu-Assad was born in Nazareth in 1961. His family ran a transport and delivery business that grew from camels to vans. In 1981 an uncle persuaded him to move to the Netherlands. He studied technical engineering in Haarlem, then worked two years as a process engineer in Amsterdam."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/abu-assad-hany-1961
+  - heading: { ja: エンジニアから映画の現場へ, en: From engineer to film sets }
+    body:
+      ja: "エンジニアのあと、テレビと映画のプロデューサーに転じた。関わったのは、移民を扱うオランダのテレビ番組『Dar O Dar』。BBCのドキュメンタリー『Long Days in Gaza』にも参加した。1990年に制作会社アイルール（Ayloul）を設立する。1992年には短編『Paper House』を書いて監督した。"
+      en: "After engineering he moved into television and film as a producer. He worked on the Dutch TV show Dar O Dar, which focused on immigrants, and on the BBC documentary Long Days in Gaza. In 1990 he founded the Ayloul Film Production Company. In 1992 he wrote and directed the short Paper House."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/abu-assad-hany-1961
+  - heading: { ja: オランダでの長編づくり, en: Features in the Netherlands }
+    body:
+      ja: "1994年には長編『Hatta Ishar Akhar』をプロデュースした。1998年、『Het 14e kippetje』で脚本と監督を初めて務める。2000年にはドキュメンタリー『Nazareth 2000』を撮った。同じ年、ベロ・ベイヤーと制作会社アウグストゥス（Augustus）を共同で設立する。2002年に『Rana's Wedding』を監督する。"
+      en: "In 1994 he produced the feature Hatta Ishar Akhar. In 1998 he made his debut as writer and director with Het 14e kippetje. In 2000 he directed the documentary Nazareth 2000 and co-founded the Augustus Film Production Company with Bero Beyer. In 2002 he directed Rana's Wedding."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/abu-assad-hany-1961
+  - heading: { ja: 『パラダイス・ナウ』とその後, en: Paradise Now and after }
+    body:
+      ja: "2005年、『パラダイス・ナウ』の脚本と監督を手がけた。自爆攻撃に志願する二人のパレスチナ人の友人を描く。この作品はアカデミー賞にノミネートされ、ゴールデングローブ賞も受けた。そのあとハリウッドへ移り、『L.A. Cairo』の仕事に取りかかる。"
+      en: "In 2005 he wrote and directed Paradise Now, about two Palestinian friends who volunteer as suicide bombers. The film was nominated for an Academy Award and won a Golden Globe. He then moved to Hollywood to work on L.A. Cairo."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/abu-assad-hany-1961
 films:
   - { year: 2005, title: { ja: "パラダイス・ナウ", en: "Paradise Now" }, representative: true, line: null }
   - { year: 2013, title: { ja: "オマールの壁", en: "Omar" }, representative: true, line: null }

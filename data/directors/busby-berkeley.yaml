@@ -13,6 +13,29 @@ themes: [love, desire, dream]
 settings: [urban]
 artistic_identities: [formalism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1895年11月、ロサンゼルスの芸人の家に、ウィリアム・バークレー・イーノスとして生まれた。5歳で、家族の舞台に立っている。のちに陸軍の野戦砲兵の中尉になり、大勢の人を揃えて動かす訓練のやり方を覚えた。この経験が、あとの振付の下地になる。"
+      en: "He was born William Berkeley Enos in Los Angeles in November 1895 into a theatrical family. At five he made his stage debut in the family act. He later served as a field artillery lieutenant and learned how to drill large groups of people. That training would underlie his later choreography."
+    source: https://www.newworldencyclopedia.org/entry/Busby_Berkeley
+  - heading: { ja: 行進の訓練が振付になる, en: Parade drills as choreography }
+    body:
+      ja: "1917年、フランスに駐留したバークレーは、大隊のために複雑な行進の訓練を組み立てた。これが最初の振付になった。正式なダンスの訓練は受けていない。戦後は俳優をして、1921年には舞台劇やミュージカルを演出していた。舞台ではまもなく、ダンスの振付家として知られるようになる。"
+      en: "Stationed in France in 1917, Berkeley designed complex parade drills for his battalion, his first choreography. He had no formal dance training. After the war he acted, and by 1921 he was directing plays and musicals. On stage he soon became known for staging movement."
+    source: https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/berkeley-busby-1895-1976
+  - heading: { ja: 踊りより、並び方, en: Patterns over steps }
+    body:
+      ja: "1920年代のブロードウェイで、20作近いミュージカルの振付をした。1927年の『A Connecticut Yankee』もその一つだ。バークレーが気にしたのは、踊り手の腕前より、コーラスの女性たちが描く幾何学の模様だった。数も隊列の正確さもブロードウェイで最大級で、映画ならもっと大きくできると考えた。"
+      en: "In the 1920s he was dance director on nearly two dozen Broadway musicals, among them A Connecticut Yankee (1927). He cared more about his chorus girls forming attractive geometric patterns than about their dance skill. His numbers were among the largest and most precisely drilled on Broadway, and film let him make them bigger."
+    source: https://www.newworldencyclopedia.org/entry/Busby_Berkeley
+  - heading: { ja: 天井に穴をあける, en: Holes in the ceiling }
+    body:
+      ja: "1930年、サミュエル・ゴールドウィンに呼ばれてハリウッドに来た。最初の仕事は『Whoopee!』の踊りだ。まず隣のセットを見て、カメラの使い方を学んだ。当時は据え置きの4台のカメラが普通だった。バークレーは1台を動かし、編集でなく撮影で踊りを組み立てた。スタジオの天井に穴をあけて真上から撮り、のちにはカメラ用のモノレールも造った。"
+      en: "Samuel Goldwyn brought him to Hollywood in 1930 to direct dance numbers for Whoopee! He first watched neighboring sets to see how cameras were used. Earlier musicals used four stationary cameras. Berkeley used one camera that moved around the set, so filming, not editing, shaped the numbers. He sometimes cut holes in studio ceilings for overhead shots and eventually built a monorail for his camera."
+    source: https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/berkeley-busby-1895-1976
+
 films:
   - { year: 1935, title: { ja: "Gold Diggers of 1935", en: "Gold Diggers of 1935" }, representative: true, line: null }
   - { year: 1939, title: { ja: "青春一座", en: "Babes in Arms" }, representative: true, line: null }

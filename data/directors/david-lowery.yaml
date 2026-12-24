@@ -14,6 +14,23 @@ genres: [drama, fantasy]
 themes: [time, death, memory]
 partial: true   # 全作品ではない
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "デヴィッド・ロウリーは1980年にミルウォーキーで生まれた。9人きょうだいの長男だ。7歳のとき、父の仕事で家族はテキサス州アーヴィングへ移った。19歳で短編『Lullaby』を撮り、2009年に長編『St. Nick』をSXSWで上映した。編集者としても、『Upstream Color』などに関わっている。"
+      en: "David Lowery was born in 1980 in Milwaukee, the eldest of nine children. At seven, his family moved to Irving, Texas, for his father's work. At 19 he wrote and directed his first short, Lullaby. His first feature, St. Nick, premiered at SXSW in 2009. He has also edited films including Upstream Color."
+    source: https://en.wikipedia.org/wiki/David_Lowery_(director)
+  - heading: { ja: 休暇のつもりの映画, en: A summer vacation movie }
+    body:
+      ja: "『ピートと秘密の友達』を終えると、公開までの約2カ月が空いた。ロウリーはその間に『A Ghost Story』を撮った。テキサスへ戻る戻らないで妻と言い争った場面を、脚本の種にしたと話す。ロスで仕上げ中は、週末ごとにテキサスへ飛び、家を探した。出資は自分たちで、準備期間はほぼなかった。撮影は『ピート』の完了から2日後に始まった。"
+      en: "After finishing Pete's Dragon, Lowery had about two months before its release. He used them to shoot A Ghost Story. He says an argument with his wife about moving back to Texas became the seed of the script. While finishing the Disney film in Los Angeles, he flew to Texas on weekends to scout houses. The shoot was self-financed with almost no prep. Shooting began two days after Pete's Dragon wrapped."
+    source: https://nofilmschool.com/2017/07/david-lowery-a-ghost-story-interview-review
+  - heading: { ja: 空き家を家に戻す, en: A condemned house }
+    body:
+      ja: "舞台の家は、アーヴィングにあった完全な空き家だった。美術のジェイド・ヒーリーらが、これを家に作り替えた。撮影監督のアンドリュー・ドローズ・パレルモは、光の変化を知るため、家を1日に何度も撮った。撮影は19日間で、10月に約10日の追加撮影をした。画面は4対3で、シーツのゴーストは衣装デザイナーのアネル・ブロドゥーが作った。"
+      en: "The house was a completely abandoned property in Irving, Texas. Production designers including Jade Healy transformed it. Cinematographer Andrew Droz Palermo photographed the house several times a day to study how the light would change. The shoot lasted 19 days, with about 10 days of additional photography in October. The frame is 4:3, and the sheet ghost was developed by costume designer Annell Brodeur."
+    source: https://theasc.com/articles/a-ghost-story-haunted-house
 films:
   - { year: 2013, title: { ja: "セインツ －約束の果て－", en: "Ain’t Them Bodies Saints" }, line: null }
   - { year: 2016, title: { ja: "ピートと秘密の友達", en: "Pete's Dragon" }, line: null }

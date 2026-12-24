@@ -12,6 +12,28 @@ artistic_identities: [realism, social-critical]
 line_en: "Following a day in the slums with a handheld camera"
 genres: [drama, crime]
 themes: [class, corruption, inequality, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 美術の仕事から, en: Starting in design }
+    body:
+      ja: "1980年代なかば、ブリランテ・メンドーサは、映画の美術デザイナーとして働き始めた。チト・S・ロニョらの作品についた。1990年代には映画界を離れ、テレビ広告の世界へ入る。そこでも美術を担当し、アーティストを雇ってCMを作った。本人は、美術を映画の欠かせない一部だと考えていると話す。"
+      en: "Brillante Mendoza began in the mid-1980s as a production designer, working for directors such as Chito S. Roño. In the 1990s he left the film industry for television advertising, where he again did production design and hired artists for commercials. He says he sees design as an integral part of a film."
+    source: https://culture360.asef.org/insights/interview-brillante-mendoza-part-1/
+  - heading: { ja: 45歳のデビュー, en: A debut at 45 }
+    body:
+      ja: "2005年、制作会社センターステージ・プロダクションズを立ち上げ、映画に戻った。同じ年に、Masahista（The Masseur）で監督デビューした。45歳だった。そのあと5年ほどで、さらに8本の長編を撮っている。"
+      en: "In 2005 he founded Centerstage Productions and returned to film. He made his directing debut that year with Masahista (The Masseur), at age 45. Over the next five years or so he directed eight more features."
+    source: https://culture360.asef.org/insights/interview-brillante-mendoza-part-1/
+  - heading: { ja: 俳優を追いかける, en: Running after the actors }
+    body:
+      ja: "メンドーサは、フィルムよりビデオを好む。安く、動きやすいからだ。Slingshotは、俳優を追って走り回ることがほとんどで、フィルムでは撮れなかったと話す。立ち位置も決めない。場面を説明し、動きは俳優に任せ、大事なセリフ以外は即興を認める。ケンカの場面では、俳優ごとに、他の人には知らせない目的を渡した。"
+      en: "Mendoza prefers video to film for its lower cost and mobility. He says he cannot imagine shooting Slingshot on film because he was running after the actors most of the time. He does not block his actors: he explains the scene, lets them find their movement, and allows improvisation around key lines. For the fight in Slingshot, he gave each actor a private objective the others did not know."
+    source: https://culture360.asef.org/insights/interview-brillante-mendoza-part-1/
+  - heading: { ja: 一晩を実時間で, en: One night in real time }
+    body:
+      ja: "Kinatay（2009）は、朝から翌朝までを、ほぼ実時間で追う。主人公が一夜で別の人間になる、その変化を、観客にも同じ時間で体験させたかったと本人は話す。映像に映らないものも、音と声で伝わると考え、音と音楽を重く見た。"
+      en: "Kinatay (2009) follows its protagonist from early morning to the next morning, in real time. Mendoza said he wanted the audience to experience the character's change alongside him, since he is a different person by the next day. He added that sound and music are vital, because viewers can sense people and events through sounds and voices even without seeing them."
+    source: https://www.festival-cannes.com/en/2009/brillante-mendoza-discusses-kinatay/
 films:
   - { year: 2009, title: { ja: "Kinatay", en: "Kinatay" }, representative: true, line: null }
   - { year: 2016, title: { ja: "ローサは密告された", en: "Ma' Rosa" }, representative: true, line: null }

@@ -13,6 +13,29 @@ line_en: "Straight portraits of women who choose their own path"
 genres: [drama]
 themes: [identity, gender, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1950年、メルボルンに生まれ、郊外のヴァーモントで育つ。父は不動産業で、趣味は写真だった。母は小学校の教師だった。1968年にスウィンバーン工科大学へ入り、1年目は美術全般、その後は映画を専攻した。"
+      en: "Born in Melbourne in 1950 and raised in the suburb of Vermont. Her father was a real estate agent and an amateur photographer. Her mother was a primary school teacher. In 1968 she entered Swinburne Technical College, studying general art first, then film."
+    source: https://en.wikipedia.org/wiki/Gillian_Armstrong
+  - heading: { ja: 12人の枠, en: One of twelve places }
+    body:
+      ja: "大学のあと、1年間、商業映画の会社で編集助手をした。1973年、オーストラリア映画テレビ学校の1年制の監督コースに入る。選ばれたのは12人だけだった。在学中の1973年にも、短編「Gretel」などを撮っている。"
+      en: "After college she spent a year as an assistant editor at a commercial film house. In 1973 she entered the one-year directors course at the Australian Film and Television School. Only 12 students were chosen. In 1973 she also made shorts such as Gretel."
+    source: https://en.wikipedia.org/wiki/Gillian_Armstrong
+  - heading: { ja: 同じ少女たちを追う, en: Following the same girls }
+    body:
+      ja: "1976年、南オーストラリア映画公社の依頼で、アデレードの10代の少女たちのドキュメンタリー「Smokes and Lollies」を撮った。1980年には同じ少女たちを撮り直した。その後も、年を重ねた彼女たちを訪ね続けた。1996年の「Not Fourteen Again」もその1本だ。"
+      en: "In 1976 the South Australian Film Corporation commissioned her to film Smokes and Lollies, about teenage girls in Adelaide. In 1980 she returned to the same girls. She kept visiting them as they grew older. Not Fourteen Again (1996) is one of those films."
+    source: https://en.wikipedia.org/wiki/Gillian_Armstrong
+  - heading: { ja: 初の女性監督作, en: A first for a woman }
+    body:
+      ja: "1979年、マイルズ・フランクリンの小説を映画にした「わが青春の輝き」を発表した。オーストラリアの長編映画を女性が監督するのは、46年ぶりだった。主演はジュディ・デイヴィスで、サム・ニールも出た。"
+      en: "In 1979 she released My Brilliant Career, adapted from Miles Franklin's novel. It was the first Australian feature directed by a woman in 46 years. Judy Davis starred, with Sam Neill in the cast."
+    source: https://en.wikipedia.org/wiki/Gillian_Armstrong
+
 films:
   - { year: 1979, title: { ja: "わが青春の輝き", en: "My Brilliant Career" }, representative: true, line: null }
   - { year: 1984, title: { ja: "Mrs. Soffel", en: "Mrs. Soffel" }, line: null }

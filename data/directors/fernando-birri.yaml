@@ -13,6 +13,28 @@ line_en: "Father of the new Latin American cinema"
 forms: [documentary]
 genres: [social]
 themes: [inequality, colonialism, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and training" }
+    body:
+      ja: "1925年、フェルナンド・ビッリはアルゼンチンのサンタフェに生まれた。映画の前は、詩人であり人形遣いでもあった。1942年から47年までサンタフェのリトラル国立大学で学ぶ。1950年にはローマの実験映画センターへ渡り、ネオレアリズモの最盛期に52年まで通った。やがて故郷に戻り、教える側に回る。"
+      en: "Fernando Birri was born in Santa Fe, Argentina, in 1925. Before film he worked as a poet and a puppeteer. He studied at the Universidad Nacional del Litoral in Santa Fe from 1942 to 1947. In 1950 he went to the Centro Sperimentale di Cinematografia in Rome and stayed until 1952, when Italian neorealism was at its height. Then he went home to teach."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/birri-fernando
+  - heading: { ja: 4日間のセミナーから学校へ, en: "From a four-day seminar to a film school" }
+    body:
+      ja: "1956年、ビッリはサンタフェに映画学校を開いた。出発点は、本人が開いた4日間の撮影セミナーだった。学校はのちに「サンタフェ記録映画学校」と呼ばれる。狙いは「国民的で、写実的で、大衆的」な地方の映画だった。完成品より過程を重んじ、1本ごとを学生の実習にした。"
+      en: "In 1956 Birri founded the Instituto de Cinematografia in Santa Fe. It grew out of a four-day filmmaking seminar he had led. It later became known as the Escuela Documental de Santa Fe. He aimed for a regional cinema that was national, realist and popular. He valued process over product and made each film training for as many students as possible."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/birri-fernando
+  - heading: { ja: 洪水で家を追われた一家, en: "A family driven out by the floods" }
+    body:
+      ja: "ビッリの長編「Los inundados」は、毎年の洪水で家を追われる不法居住の一家を追う。ネオレアリズモの流れをくむ、とぼけた味の喜劇だった。地元では大勢の観客が見に来た。一方で、全国には広く配給されなかった。のちにヴェネツィアで金獅子賞を受けたが、国内の空気は冷たいままだった。"
+      en: "Birri's feature Los inundados follows a squatter family displaced by seasonal floods. It is a picaresque comedy in the neorealist style. Large local audiences came to see it, but it never got wide national distribution. It later won the Golden Lion at Venice. The political climate at home stayed unwelcoming."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/birri-fernando
+  - heading: { ja: 亡命とハバナ, en: "Exile and Havana" }
+    body:
+      ja: "1963年、ビッリは政治的に居づらくなり、アルゼンチンを離れた。サンパウロに滞在し、そこで記録映画の動きのきっかけになったとされる。1964年にはイタリアへ移った。長く目立たない時期が続く。1979年のハバナでの新ラテンアメリカ映画祭に姿を見せ、活動を再開した。"
+      en: "In 1963 Birri left Argentina because the political climate had turned against him. He spent time in São Paulo, where his presence helped spark a documentary movement. In 1964 he moved on to Italy. He then stayed in relative obscurity for years. His appearance at the 1979 Havana festival of New Latin American Cinema marked his return to activity."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/birri-fernando
 films:
   - { year: 1960, title: { ja: "Tire dié", en: "Tire dié" }, representative: true, line: null }
   - { year: 1962, title: { ja: "Los inundados", en: "Flooded Out" }, representative: true, line: null }

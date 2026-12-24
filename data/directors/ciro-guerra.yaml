@@ -12,6 +12,24 @@ artistic_identities: [poetic, surrealism, social-critical]
 line_en: "The memory of the Amazon, filmed in black and white"
 genres: [drama]
 themes: [colonialism, tradition, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 日誌から始まった映画, en: Starting from the journals }
+    body:
+      ja: "「Embrace of the Serpent」の下地は、2人の探検家の日誌だった。オランダのテオドール・コッホ＝グリューンベルクと、アメリカのリチャード・エヴァンズ・シュルテスだ。ゲーラは3、4年かけてアマゾンの先住民の文化を調べたと話す。シュルテスの日誌は、蓄音機でハイドンを聴く場面のもとになった。"
+      en: "The base of Embrace of the Serpent was the journals of two explorers, Theodor Koch-Grünberg of the Netherlands and Richard Evans Schultes of the US. Guerra says he spent about three or four years studying Amazonian indigenous cultures. Schultes' diaries inspired the scene of a gramophone playing Haydn."
+    source: https://cine-vue.com/2016/06/interview-ciro-guerra-dir-embrace-of-the-serpent.html
+  - heading: { ja: シャーマンの許し, en: The shaman's protection }
+    body:
+      ja: "撮影の前、ゲーラは主任リサーチャーとバウペス地方へ行き、有力な治療師に会った。7つの部族の信頼を得るには、儀式が必要だった。部族はペイェ（呪術師）を1人つけ、毎日、守りの儀式を行った。ゲーラは、大きな事故が起きなかったのはそのおかげだと話す。"
+      en: "Before shooting, Guerra and the film's lead researcher went to the Vaupés region to meet a prominent healer. Winning the trust of seven tribes required ceremonies. The tribes assigned a payé, a shaman, who performed protection rituals every day. Guerra credits him with the shoot having no major accidents."
+    source: https://www.sbs.com.au/movies/article/2016/07/28/make-oscar-nominated-amazonian-epic-embrace-serpent-its-filmmaker-had-embrace
+  - heading: { ja: 5隻の船と35ミリ, en: Five boats and 35mm }
+    body:
+      ja: "撮影は白黒の35ミリで、ジャングルで約8週間続いた。スタッフは40人。メイク用の船を含む5隻で川を移動した。使える映像30秒を撮るのに、約1時間かかった。2マイル先まで届くモーターの音が消えるまで、撮影は止まった。"
+      en: "The film was shot on black-and-white 35mm over about eight weeks in the jungle with a crew of 40. A flotilla of five boats, including one for makeup, moved along the river. Every 30 seconds of usable footage took about an hour. When motorboat noise carried two miles, shooting stopped until it faded."
+    source: https://www.sbs.com.au/movies/article/2016/07/28/make-oscar-nominated-amazonian-epic-embrace-serpent-its-filmmaker-had-embrace
+
 films:
   - { year: 2015, title: { ja: "彷徨える河", en: "Embrace of the Serpent" }, representative: true, line: null }
   - { year: 2018, title: { ja: "夏の鳥", en: "Birds of Passage" }, representative: true, line: null }

@@ -14,6 +14,23 @@ genres: [crime, thriller, drama]
 themes: [obsession, fate, family]
 composers: [daniel-lopatin]
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ニューヨークで育ち、母はマンハッタン、父はクイーンズに住んだ。父はVideo 8のカムコーダーを持っていた。小学生のころ、兄ジョシュと父のために偽の禁煙CMを撮った。のちにオーバリン大学で物理を専攻していたベニーは、ボストン大学にいた兄に誘われ、映画の授業に出た。最初に観たのは、エルマンノ・オルミの『Il Posto』（1961）だった。"
+      en: "He grew up in New York, with his mother in Manhattan and his father in Queens. His father owned a Video 8 camcorder, and in elementary school Benny and his brother Josh made a fake anti-smoking commercial for him. Later, while Benny was a physics major at Oberlin, Josh, then at Boston University, invited him to sit in on a film class. The first film he saw there was Ermanno Olmi's Il Posto (1961)."
+    source: https://www.dga.org/craft/dgaq/issues/2002-spring-2020/gen-next-josh-benny-safdie
+  - heading: { ja: 「アクション」と言わない現場, en: No “action” }
+    body:
+      ja: "『Il Posto』から、実際の場所と素人の俳優に引かれるようになった。兄弟の現場では、場面の動きを決めず、立ち位置の印も求めず、「アクション」とも言わない。出来事が初めて起きているように見せるためだ。素人がカメラを忘れるよう、とても長いレンズで離れて撮る。プレイバックは現場の勢いが落ちるので避ける。ベニー自身がブームを持つこともあった。"
+      en: "Il Posto sparked his interest in real locations and nonprofessional performers. On the brothers' sets, scenes are not blocked, actors are not asked to hit marks, and nobody calls “action,” so events seem to unfold for the first time. They shoot from a distance with very long lenses so first-time actors forget the camera. They avoid playback because it drains energy from the set. Benny sometimes ran the boom himself."
+    source: https://www.dga.org/craft/dgaq/issues/2002-spring-2020/gen-next-josh-benny-safdie
+  - heading: { ja: 47丁目のエレベーター, en: The elevator on 47th Street }
+    body:
+      ja: "『Uncut Gems』の宝石商の事務所を探して、兄弟はダイヤモンド街の47丁目を歩いた。安息日の金曜と土曜は、エレベーターが全階に止まると分かった。撮影の妨げになる。そこで店と奥の事務所を、サウンドステージに建てた。費用はかさんだが、出入口を1つにするなど現場を管理できた。予算は2000万ドルとされ、撮影は32日ほど。前作『Good Time』は約450万ドルだった。"
+      en: "For Howard's Diamond District headquarters in Uncut Gems, the brothers scouted 47th Street. They learned that a Shabbat elevator, which stops at every floor on Fridays and Saturdays, would hamper production. So they built the showroom and back office on a soundstage. It was expensive, but it let them control the set, including limiting actors to one entrance. The budget was reported at $20 million, with about 32 shooting days; Good Time had cost an estimated $4.5 million."
+    source: https://www.dga.org/craft/dgaq/issues/2002-spring-2020/gen-next-josh-benny-safdie
 films:
   - { year: 2009, title: { ja: "Daddy Longlegs", en: "Daddy Longlegs" }, co_directors: ["Josh Safdie"], line: null }
   - { year: 2014, title: { ja: "神様なんかくそくらえ", en: "Heaven Knows What" }, co_directors: ["Josh Safdie"], representative: true, line: null }

@@ -12,5 +12,22 @@ artistic_identities: [existentialism, humanism, social-critical]
 line_en: "The daily courage of young people tired of ideals"
 genres: [drama]
 themes: [identity, morality, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1931年、プラハ生まれ。幼いころは、ムラドー・ヴォジツェ近くの実家の農場で育った。共産党政権に農場を没収され、学校を追われた。両親とプラハ近郊へ移り、建設の仕事をした。1956年にFAMUへ入り、1963年に監督科を卒業した。"
+      en: "Schorm was born in Prague in 1931 and grew up on his family's farm near Mladá Vožice. The communists confiscated the farm, and he was expelled from school. He moved with his parents near Prague and worked in construction. He entered FAMU in 1956 and graduated in direction in 1963."
+    source: https://en.wikipedia.org/wiki/Evald_Schorm
+  - heading: { ja: 記録映画から長編へ, en: From documentaries }
+    body:
+      ja: "卒業後は、記録映画スタジオで撮影のヤン・シュパータと組んだ。人間味のある短編や記録映画を撮った。1964年、初の長編『Everyday Courage』を発表する。同じ年から1970年まで、母校のFAMUで教えた。"
+      en: "He began at the Studio of Documentary Film, working with cameraman Jan Špáta. Their short films and documentaries had a strong humanistic content. In 1964 he made his first feature, Everyday Courage. From that year until 1970 he also taught at FAMU."
+    source: https://en.wikipedia.org/wiki/Evald_Schorm
+  - heading: { ja: 舞台へ移った七〇年代, en: Back to the stage }
+    body:
+      ja: "1970年代から80年代、彼は政治的に好ましくない人物とされた。チェコの映画界からは事実上外れ、仕事は舞台が中心になった。プラハの劇場やラテルナ・マギカ（1982年から）で演出した。1988年の最後の長編『Nothing Really Happened』の年に、プラハで亡くなった。"
+      en: "In the 1970s and 1980s Schorm was regarded as politically undesirable. Kept out of Czech filmmaking, he worked mainly as a stage director. He directed at Prague theatres and at Laterna Magika from 1982. He made his last film, Nothing Really Happened, in 1988, the year he died in Prague."
+    source: https://en.wikipedia.org/wiki/Evald_Schorm
 films:
   - { year: 1964, title: { ja: "Everyday Courage", en: "Everyday Courage" }, representative: true, line: null }

@@ -12,6 +12,29 @@ artistic_identities: [realism, social-critical]
 line_en: "Independent films about Hong Kong's youth around the handover"
 genres: [drama]
 themes: [class, migration, colonialism, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1959年4月15日、中国の広東省で生まれた。1971年7月に香港へ移る。家が貧しく、電子部品の工場で働いた。昼は工場、夜は夜間学校に通い、中学1年から3年までを終えた。のちに映写技師の仕事に就く。"
+      en: "Chan was born on 15 April 1959 in Guangdong, China. He moved to Hong Kong in July 1971. His family was poor, so he worked in an electronics factory. He finished Forms 1 to 3 at night school. He later became a projectionist."
+    source: https://en.wikipedia.org/wiki/Fruit_Chan
+  - heading: { ja: 映写技師から助監督へ, en: From projectionist to assistant director }
+    body:
+      ja: "その後、九龍のジョーダンで映写技師になり、世界の映画に関心を持った。中等教育の学歴を偽って、映画文化協会の1年間の映画講座に入ったとされる。学費は日雇いの仕事で払った。1982年、助監督として『Mid-Night Girls』の現場に加わった。"
+      en: "He then worked as a projectionist in Jordan, Hong Kong, and became interested in international cinema. He is said to have entered a one-year film course at the Film Culture Society by misrepresenting his schooling. He paid the tuition with odd jobs. In 1982 he began as an assistant director on Mid-Night Girls."
+    source: https://en.wikipedia.org/wiki/Fruit_Chan
+  - heading: { ja: 止まった現場, en: A stalled production }
+    body:
+      ja: "助監督としては、ジャッキー・チェン、カーク・ウォン、ロニー・ユーらの現場に付いた。転機は1991年に来た。関わっていた作品の撮影が止まり、同じスタジオを使って『Finale in Blood』(1993)を撮る。批評家には褒められたが、客はあまり入らなかった。"
+      en: "As an assistant he worked with Jackie Chan, Kirk Wong and Ronny Yu, among others. His break came in 1991, when a film he was working on stopped production. He used the same studio to direct Finale in Blood (1993). Critics praised it more than the public did."
+    source: https://en.wikipedia.org/wiki/Fruit_Chan
+  - heading: { ja: 余りフィルムの香港, en: Leftover film stock }
+    body:
+      ja: "1994年、50万香港ドルと、ほかの現場の余りフィルムを集めて撮影を始めた。素人の俳優を使い、サム・リーも出演した。1997年の『メイド・イン・ホンコン』は「1997三部作」の1本目になる。続くのが1998年の『The Longest Summer』と1999年の『Little Cheung』だ。"
+      en: "In 1994 he raised HKD 500,000 and leftover film stock from other productions to begin shooting. He used amateur actors, including Sam Lee. Made in Hong Kong (1997) was the first part of his '1997 Trilogy'. It was followed by The Longest Summer (1998) and Little Cheung (1999)."
+    source: https://en.wikipedia.org/wiki/Fruit_Chan
+
 films:
   - { year: 1997, title: { ja: "メイド・イン・ホンコン", en: "Made in Hong Kong" }, representative: true, line: null }
   - { year: 2000, title: { ja: "ドリアン ドリアン", en: "Durian Durian" }, representative: true, line: null }

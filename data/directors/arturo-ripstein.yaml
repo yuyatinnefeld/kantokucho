@@ -13,6 +13,28 @@ line_en: "Poor love and sin in Mexico, filmed in long takes"
 genres: [drama, crime]
 themes: [desire, guilt, power, loneliness]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 15歳のときの事務所, en: The office visit at fifteen }
+    body:
+      ja: "アルトゥーロ・リプスタインの父アルフレド・リプスタインは、メキシコの映画プロデューサーだった。リプスタインは、ブニュエルの1959年の映画『Nazarín』を見て、監督になろうと決める。15歳でブニュエルの事務所を訪れ、監督になると告げた。ブニュエルは『Un Chien Andalou』を見せ、撮影現場に出入りさせた。"
+      en: "Arturo Ripstein's father, Alfredo Ripstein, was a Mexican film producer. Ripstein decided to become a director after seeing Luis Buñuel's 1959 film Nazarín. At 15 he went to Buñuel's office and announced he would be a director. Buñuel showed him Un Chien Andalou and let him watch his sets."
+    source: https://www.yahoo.com/entertainment/greatest-mexican-filmmaker-youve-never-130036163.html
+  - heading: { ja: 父の出した条件, en: His father's terms }
+    body:
+      ja: "リプスタインは、父を説得して映画の資金を出させた。本人の言葉でいえば「脅しと恐怖」によってだ。父の条件は、決まった俳優を使うことと、西部劇にすることだった。こうして21歳でデビュー作『Time to Die』を撮る。脚本には、当時広告の仕事をしていたガブリエル・ガルシア＝マルケスが加わった。"
+      en: "Ripstein persuaded his father to finance a film, through what he describes as 'threats and fright.' His father required a specific cast and a Western. So he made his debut, Time to Die, at 21. Gabriel García Márquez, then working in publicity, co-wrote the screenplay. García Márquez's collaboration with Ripstein lasted for the rest of his career."
+    source: https://www.yahoo.com/entertainment/greatest-mexican-filmmaker-youve-never-130036163.html
+  - heading: { ja: 18年閉じ込めた家, en: Eighteen years behind a locked door }
+    body:
+      ja: "1973年の『The Castle of Purity』のもとは、1959年の新聞記事だ。ある男が妻と子どもたちを、18年間家に閉じ込めたという事件である。リプスタインはこれを映画にした。作品は、彼の初めてのヒットになった。1978年には、ホセ・ドノソの小説を原作に『The Place Without Limits』を撮る。"
+      en: "The Castle of Purity (1973) grew out of news reports from 1959. A man had locked his wife and children inside their home for 18 years. Ripstein turned it into a film, and it became his first box-office hit. In 1978 he made The Place Without Limits, based on a novel by José Donoso."
+    source: https://www.yahoo.com/entertainment/greatest-mexican-filmmaker-youve-never-130036163.html
+  - heading: { ja: 小説のような脚本, en: Scripts like novels }
+    body:
+      ja: "パス・アリシア・ガルシアディエゴは、リプスタインの脚本家で妻でもある。もとは子どもの教育者で、テレビの脚本も書いていた。1980年代の『The Realm of Fortune』で初めて組み、この作品は9つのアリエル賞を取った。リプスタインによれば、彼女の脚本は説明が細かく、台詞つきの小説のように読める。"
+      en: "Paz Alicia Garciadiego is Ripstein's screenwriter and wife. She was a former children's educator and TV writer. They first worked together in the 1980s on The Realm of Fortune, which won nine Ariel Awards. Ripstein says her scripts are highly descriptive and read like novels with dialogue."
+    source: https://www.yahoo.com/entertainment/greatest-mexican-filmmaker-youve-never-130036163.html
 films:
   - { year: 1978, title: { ja: "El lugar sin límites", en: "Hell Without Limits" }, line: null }
   - { year: 1993, title: { ja: "始まりと終わり", en: "The Beginning and the End" }, representative: true, line: null }

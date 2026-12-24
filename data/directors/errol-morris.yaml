@@ -13,6 +13,28 @@ settings: [interior]
 artistic_identities: [formalism, social-critical]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1948年、ニューヨーク州ヒューレット生まれ。2歳で父を亡くし、ピアノ教師の母に育てられた。1969年にウィスコンシン大学を歴史学で卒業する。プリンストンで科学史を学んだが、1972年に離れた。その後バークレーで哲学の博士課程に進むが、2、3年で去った。"
+      en: "Errol Morris was born in Hewlett, New York, in 1948. His father died when he was two, and his mother, a piano teacher, raised him. He earned a history degree at the University of Wisconsin in 1969. He left Princeton's history of science program in 1972, then quit a Berkeley philosophy doctorate after two or three years."
+    source: https://en.wikipedia.org/wiki/Errol_Morris
+  - heading: { ja: ヘルツォークの靴, en: Gates of Heaven }
+    body:
+      ja: "脚本が進まないころ、サンフランシスコの新聞の見出しが目に留まった。「450匹の死んだペットがナパ・ヴァレーへ」。彼はそこで撮影を始め、『Gates of Heaven』が生まれた。ヘルツォークは「完成したら靴を食べる」と賭けていた。1978年の初上映のあと、ヘルツォークは本当に靴を食べた。"
+      en: "A stalled fiction script left Morris looking at a San Francisco Chronicle headline: 450 dead pets going to Napa Valley. He began filming there, and Gates of Heaven was the result. Werner Herzog had bet he would eat his shoe if Morris finished it. After the 1978 premiere, Herzog did, and Les Blank filmed it."
+    source: https://en.wikipedia.org/wiki/Errol_Morris
+  - heading: { ja: 読み直した裁判記録, en: The Thin Blue Line }
+    body:
+      ja: "1985年、ダラスの精神科医グリグソンに関心を持ち、ランドール・デイル・アダムズに行き着いた。アダムズは1976年の警官殺害で終身刑だった。モリスは最初、無実を信じていなかった。裁判記録を読み、真犯人とされるデヴィッド・ハリスに会って、考えを変えた。"
+      en: "In 1985 Morris became interested in Dallas psychiatrist James Grigson and was led to Randall Dale Adams. Adams was serving a life sentence for the 1976 killing of a police officer. Morris was at first unconvinced of his innocence. After reading the trial transcripts and meeting David Harris, he changed his view."
+    source: https://en.wikipedia.org/wiki/Errol_Morris
+  - heading: { ja: 目を見て話す装置, en: The Interrotron }
+    body:
+      ja: "モリスは「インタロトロン」という装置を考え出した。聞き手の顔の映像を、テレプロンプターのように鏡へ映す。話す人は、聞き手の目を見ながら、同時にレンズを見る形になる。2003年の『フォッグ・オブ・ウォー』では、元国防長官マクナマラが、この形で語った。"
+      en: "Morris invented the Interrotron. It projects the interviewer's live image onto a two-way mirror, much like a teleprompter. The subject can look into the interviewer's eyes and the lens at once. In The Fog of War (2003), former defense secretary McNamara spoke to the camera this way."
+    source: https://en.wikipedia.org/wiki/Errol_Morris
 films:
   - { year: 1978, title: { ja: "Gates of Heaven", en: "Gates of Heaven" }, representative: true, line: null }
   - { year: 1981, title: { ja: "Vernon, Florida", en: "Vernon, Florida" }, line: null }

@@ -12,6 +12,29 @@ artistic_identities: [poetic, realism]
 line_en: "The quiet loneliness of people who have lost their place"
 genres: [drama]
 themes: [identity, family, migration, loneliness, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 祖父の漢詩, en: Her grandfather's poetry }
+    body:
+      ja: "子ども時代の大半を、マカオ、次に香港で過ごした。英語で育てられたが、祖父からは漢詩と書道を教わった。香港大学では英文学を専攻する。母は、法律や医学のような安定した道でないことを不満に思った。卒業後は香港のラジオ・テレビ局に入った。"
+      en: "She spent much of her childhood in Macau and then Hong Kong, with an English upbringing. Her grandfather taught her Chinese poetry and calligraphy. At the University of Hong Kong she studied English literature, and her mother was unhappy she did not choose a secure career like law or medicine. She then joined Radio Television Hong Kong."
+    source: https://www.screenslate.com/articles/art-poor-thing-conversation-clara-law
+  - heading: { ja: 自分が主演した卒業作, en: The graduation film she starred in }
+    body:
+      ja: "局では、撮影監督が彼女の案に抵抗して、いらだった。奨学金を得て英国の国立映画テレビ学校に進む。外国人は年に5人しか入れなかった。卒業作「They Say the Moon Is Fuller Here」(1985)は、長編にするつもりの企画だった。学校の求めに合わせて40分にした。女優が間に合わず、自分で主役を演じた。"
+      en: "At the station, a cinematographer resisted her ideas and she grew frustrated. With a scholarship she entered Britain's National Film and Television School, which admitted five foreign students a year. Her thesis film They Say the Moon Is Fuller Here (1985) was meant as a feature. She cut it to 40 minutes for the school, and played the lead herself when she could not find an actress in time."
+    source: https://www.screenslate.com/articles/art-poor-thing-conversation-clara-law
+  - heading: { ja: 脚本家エディ・フォンとの共作, en: Writing with Eddie Fong }
+    body:
+      ja: "パートナーのエディ・フォンは脚本家で、2人は映画の話で親しくなった。本人は、フォンは分析的で、自分は直感的だと話す。「Farewell China」の準備中、フォンは中国で仕事をしていて、2人はファックスで連絡を取った。1994年、2人はメルボルンに移る。"
+      en: "Her partner Eddie Fong was a screenwriter, and they bonded over films. She describes him as analytical and herself as intuitive. While Farewell China was in preparation, he was working in China and they communicated by fax. In 1994 the two moved to Melbourne."
+    source: https://www.screenslate.com/articles/art-poor-thing-conversation-clara-law
+  - heading: { ja: ショットリストと長回し, en: Shot lists and long takes }
+    body:
+      ja: "現場に入る前に、ショットリストと間取り図で段取りを細かく決める。無駄を出さないためだ。カットはあまり割らず、長回しを好む。初期作は撮影比が約1対10で、これは非常に低いとされた。低予算のほうが創作の自由が増すと本人は話す。"
+      en: "Before the shoot she plans in detail with shot lists and floor-plan maps, to avoid waste. She prefers long takes and rarely cuts. Her early films were shot at roughly 1 to 10, considered very low. She says a low budget gives her more creative freedom."
+    source: https://www.screenslate.com/articles/art-poor-thing-conversation-clara-law
+
 films:
   - { year: 1992, title: { ja: "秋月", en: "Autumn Moon" }, representative: true, line: null }
   - { year: 1996, title: { ja: "浮生", en: "Floating Life" }, representative: true, line: null }

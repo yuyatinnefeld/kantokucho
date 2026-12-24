@@ -12,6 +12,23 @@ artistic_identities: [poetic, formalism, minimalism]
 line_en: "Telling the wounds of Thai history by shifting time"
 genres: [drama]
 themes: [memory, time, power]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1976年生まれ。映画を学ぶため、ニューヨークのコロンビア大学へ渡った。卒業したらタイに戻るつもりだったと、本人は話す。修了作の短編『Graceland』は2006年に完成した。そのころ30歳ほどで、帰国してバンコクに着いたばかりだった。そこでクーデターが起きる。"
+      en: "Anocha was born in 1976. She went to Columbia University in New York to study film, and says she intended to return to Thailand afterward. Her thesis short, Graceland, was made in 2006. She was about 30 and had just returned to Bangkok. Then the coup happened."
+    source: https://metrograph.com/anocha-suwichakornpong_kirsten_tan/
+  - heading: { ja: 戦車のバラ, en: Roses on the tanks }
+    body:
+      ja: "2006年のクーデターで、バンコクの多くの人が兵士を支持した。戦車の上の兵士にバラを渡す人々もいた。彼女はその光景に衝撃を受け、タイの政治を調べ始めた。地下の政治フォーラムにも通った。長編1作目『Mundane History』の撮影中、近くで親王党派の抗議が続いていた。撮影した家は、その会場に近かった。声が聞こえるため、抗議の場面を映画に入れた。"
+      en: "After the 2006 coup, many Bangkok residents supported the soldiers. Some gave roses to soldiers on tanks. Anocha was shocked and began studying Thai politics, including underground political forums. While she developed and shot her first feature, Mundane History, ultra-royalist protests were under way. The house where they filmed was near a protest site, and the crew could hear the protesters. She put a scene with them into the film."
+    source: https://metrograph.com/anocha-suwichakornpong_kirsten_tan/
+  - heading: { ja: 歌から始まる映画, en: A film that starts from a song }
+    body:
+      ja: "彼女が生まれた1976年は、タンマサート大学の虐殺があった年だ。本人は、十代の前半に知ったと話す。2作目『暗くなるまでには』の脚本は2009年に書き始め、最初は職を転々とする女の話だった。虐殺の主題は、あとで戻ってきた。映画はタイの各地を移動する。題名はヨ・ラ・テンゴが歌った曲から取った。本人は、映画を歌から来る画で始めることが多いと話す。"
+      en: "Anocha was born in 1976, the year of the Thammasat University massacre. She says she learned of it in her early teens. She began writing her second feature, By the Time It Gets Dark, in 2009, first as the story of a woman who keeps changing jobs. The massacre theme came back later. The film moves across many locations in Thailand. Its title comes from a Yo La Tengo song. She says she often begins a project with an image that comes from a song."
+    source: https://www.filmcomment.com/locarno-interview-anocha-suwichakornpong/
 films:
   - { year: 2009, title: { ja: "Mundane History", en: "Mundane History" }, representative: true, line: null }
   - { year: 2016, title: { ja: "暗くなるまでには", en: "By the Time It Gets Dark" }, representative: true, line: null }

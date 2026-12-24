@@ -12,5 +12,28 @@ artistic_identities: [surrealism, poetic]
 line_en: "Faith in the water goddess wavers in a black-and-white sea"
 genres: [horror, fantasy]
 themes: [tradition, fate, religion, death, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 頭文字とサーバー室, en: Initials and the server room }
+    body:
+      ja: "幼い頃から作家になりたかった。H・P・ラヴクラフトやC・S・ルイスに憧れ、名前をC・J・オバシと頭文字で署名し始めたという。大学を出て、朝9時から5時の仕事に就く。ときには夜勤も重なった。サーバー室の夜勤では、サンダンスの映画人の動画を流していた。"
+      en: "He wanted to be a writer as a child. Admiring authors like H.P. Lovecraft and C.S. Lewis, he started signing his name with initials, C.J. Obasi. After his degree he worked a 9-to-5 job, sometimes followed by a 5-to-9 shift. On night shifts in a server room, he streamed videos of filmmakers at Sundance."
+    source: https://www.sundance.org/blogs/give-me-the-backstory-get-to-know-c-j-fiery-obasi-the-writer-director-of-mami-wata/
+  - heading: { ja: 海に立つ巨人の幻, en: The vision at the sea }
+    body:
+      ja: "2015年の2作目「O-Town」は、期待したほどの反応を得られなかった。次に何を撮るか迷った。そのころ、赤く光る目の巨人が海にいて、少女を呼ぶ姿を見たと本人は話す。これがマミ・ワタだと考えた。2016年1月に書き始める。"
+      en: "His second feature, O-Town in 2015, did not get the reception he hoped for, and he was unsure what to do next. He says he then saw a giant figure with glowing red eyes in the ocean, beckoning a young woman. He believes it was Mami Wata. He began writing in January 2016."
+    source: https://www.okayafrica.com/cj-obasi-on-bringing-the-legend-of-mami-wata-to-the-big-screen/295421
+  - heading: { ja: 2人の姉, en: His two sisters }
+    body:
+      ja: "脚本は8〜10稿を書いては捨て、完成まで7年かかった。主人公のプリスカとジンウェは、2人の姉ナンネとエベレをもとにしている。姉たちはすでに亡くなっている。「Mami Wata」は2人に捧げられた。撮影の場所に選んだのは、ベナンの遠い村だった。"
+      en: "He wrote about eight to ten drafts, scrapped them, and took seven years to finish. The main characters, Prisca and Zinwe, were inspired by his sisters Nnenna and Ebere, who have since died. Mami Wata is dedicated to them. For the shoot he chose a remote village in Benin."
+    source: https://www.sundance.org/blogs/give-me-the-backstory-get-to-know-c-j-fiery-obasi-the-writer-director-of-mami-wata/
+  - heading: { ja: ロックダウン下の配役, en: Casting in lockdown }
+    body:
+      ja: "配役は、ロックダウンのさなかに、すべて対面なしで行った。西アフリカ中に募集を出し、英語圏とフランス語圏の俳優が集まった。俳優たちは、役のことばに合わせて、ピジンのような共通語を作った。撮影の初期には、機材の提供元が理由なく手を引いた。"
+      en: "Casting took place entirely at the peak of lockdown, with nobody meeting in person. A call went out across West Africa, drawing Anglophone and Francophone actors. They developed a pidgin to communicate, mirroring the film's language. Early in production, the equipment partner withdrew without explanation."
+    source: https://www.sundance.org/blogs/give-me-the-backstory-get-to-know-c-j-fiery-obasi-the-writer-director-of-mami-wata/
+
 films:
   - { year: 2023, title: { ja: "Mami Wata", en: "Mami Wata" }, representative: true, line: null }

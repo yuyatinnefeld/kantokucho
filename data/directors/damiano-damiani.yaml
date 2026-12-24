@@ -13,6 +13,28 @@ line_en: "Making entertainment out of the dark side of mafia and politics"
 genres: [crime, drama]
 themes: [corruption, power, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1922年7月23日、イタリア北東部フリウリのパジアーノ・ディ・ポルデノーネに生まれた。ミラノのブレラ美術アカデミーで絵を学んだ。映画に入る前は漫画家で、Hugo Pratt らの「ヴェネツィア派」に加わった。『Asso di Picche』（1945〜49）などを描いたとされる。1947年には短い記録映画『La banda d'Affori』を撮った。"
+      en: "He was born on 23 July 1922 in Pasiano di Pordenone, in Friuli. He studied painting at the Brera Academy in Milan. Before film he was a comic cartoonist in the Venice group around Hugo Pratt, and is credited with Asso di Picche (1945-49). In 1947 he made a short documentary, La banda d'Affori."
+    source: https://en.wikipedia.org/wiki/Damiano_Damiani
+  - heading: { ja: "Zavattini の後押し", en: "A push from Zavattini" }
+    body:
+      ja: "ミラノの美術アカデミーで、Alberto Lattuada や Luigi Comencini と出会った。1946年、映画には美術の装飾係として入り、脚本や記録映画も手がけた。1960年、Cesare Zavattini の助けで『Il rossetto』を監督する。殺人にかかわる少女を描いた作品だった。2年後の『禁じられた恋の島』は、Elsa Morante の小説が原作だった。"
+      en: "At the academy in Milan he met Alberto Lattuada and Luigi Comencini. In 1946 he entered film as a set decorator, and also wrote scripts and made documentaries. With the help of Cesare Zavattini he directed Il rossetto in 1960, about a teenage girl involved in a murder. Two years later came Arturo's Island, based on Elsa Morante's novel."
+    source: https://www.universalis.fr/encyclopedie/damiano-damiani/
+  - heading: { ja: "西部劇から、告発の映画へ", en: "From the western to films of denunciation" }
+    body:
+      ja: "1966年、Franco Solinas と書いた政治的な西部劇『群盗荒野を裂く』を撮った。1968年には、Leonardo Sciascia の小説を映画にした『Il giorno della civetta』が続く。1971年からの数年は、市民が権力を告発する映画を撮り続けた。たとえば1971年の『Confessione di un commissario di polizia...』がある。1975年には『Perché si uccide un magistrato』を撮った。"
+      en: "In 1966 he made the political western A Bullet for the General, written with Franco Solinas. In 1968 came Il giorno della civetta, adapted from Leonardo Sciascia's novel. From 1971 he made films about civic denunciation for several years. They included Confessione di un commissario di polizia... (1971) and Perche si uccide un magistrato (1975)."
+    source: https://www.universalis.fr/encyclopedie/damiano-damiani/
+  - heading: { ja: "テレビの『La piovra』", en: "Television and La piovra" }
+    body:
+      ja: "1982年には、Dino De Laurentiis のためにホラー『Amityville II: The Possession』を撮った。1984年には、マフィアと政治のつながりを描くテレビシリーズ『La piovra』の第1シリーズを監督した。最後の長編は、2002年の『Assassini dei giorni di festa』だった。"
+      en: "In 1982 he directed the horror film Amityville II: The Possession for Dino De Laurentiis. In 1984 he directed the first season of La piovra, a television series about the Mafia and its links to politics. His final feature was Assassini dei giorni di festa in 2002."
+    source: https://en.wikipedia.org/wiki/Damiano_Damiani
 films:
   - { year: 1962, title: { ja: "禁じられた恋の島", en: "Arturo's Island" }, representative: true, line: null }
   - { year: 1966, title: { ja: "群盗荒野を裂く", en: "A Bullet for the General" }, representative: true, line: null }

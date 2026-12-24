@@ -14,6 +14,23 @@ forms: [documentary]
 genres: [social, drama]
 themes: [colonialism, power, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and training" }
+    body:
+      ja: "1936年2月16日、フェルナンド・ソラナスはブエノスアイレスのオリボスに生まれた。国立演劇学院で演劇を学ぶ。映画に入ったのは1962年で、最初の短編は「Seguir andando」だった。翌1963年には短編「Reflexión ciudadana」を発表している。この数年後、仲間とともに長い作品に取りかかる。"
+      en: "Fernando Solanas was born in Olivos, Buenos Aires, on 16 February 1936. He studied theater at the National Conservatory of Dramatic Art. He entered film in 1962 with the short Seguir andando. In 1963 he released the short Reflexión ciudadana. A few years later he began a very long project with a partner."
+    source: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/solanas-fernando-e-1936
+  - heading: { ja: 人目を避けた撮影, en: "A film shot in secret" }
+    body:
+      ja: "1966年、ソラナスはオクタビオ・ヘティーノと「燃えたぎる時」に着手した。16ミリで、音なしで、人目を避けて撮った。撮影は2年以上かかり、1968年に完成した。ヘティーノ、ジェラルド・バジェホ、エドガルド・パジェロと「解放映画集団」を作る。宣言文「第三の映画へ」を出し、1971年にはペロンを扱う記録映画2本を作った。"
+      en: "In 1966 Solanas began The Hour of the Furnaces with Octavio Getino. It was shot in secret, in 16mm without sound, over more than two years. It was completed in 1968. With Getino, Gerardo Vallejo and Edgardo Pallero he formed the Liberation Film Group. The group issued the manifesto Hacia un tercer cine. In 1971 it produced two documentaries on Juan Domingo Perón."
+    source: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/solanas-fernando-e-1936
+  - heading: { ja: 亡命先のパリで, en: "In exile in Paris" }
+    body:
+      ja: "1976年、軍事クーデターが起き、ソラナスはヨーロッパへ亡命した。1985年に公開した「Tangos: el exilio de Gardel」は、フランスとアルゼンチンの合作だった。描いたのは、パリで暮らすアルゼンチン人の亡命者たちである。その後に撮った「スール」は、民主主義の回復を重ねた作品とされる。1991年5月22日には脚を撃たれた。メネム政権への告発への報復と推定されている。"
+      en: "In 1976 a military coup forced Solanas into exile in Europe. His 1985 film Tangos: el exilio de Gardel was a French-Argentine co-production. It is about Argentines exiled in Paris. His later film Sur is a metaphor for the return of democracy to Argentina. On 22 May 1991 he was shot in the legs, presumed retaliation for his accusations against the Menem government."
+    source: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/solanas-fernando-e-1936
 films:
   - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, representative: true, line: null }
   - { year: 1985, title: { ja: "Tangos: el exilio de Gardel", en: "Tangos: el exilio de Gardel" }, line: null }

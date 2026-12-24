@@ -12,6 +12,29 @@ artistic_identities: [poetic, realism, minimalism]
 line_en: "A quiet love beginning in a town after the tsunami"
 genres: [drama, romance]
 themes: [memory, loneliness, love, death, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アサラットの父はタイ人、母はアメリカ人だ。15歳までタイで育った。15歳でニューヨークに渡り、歴史を学ぶ。いちばん楽に取れる学位だったから、と本人は話す。授業を抜けて映画館に通ううち、映画を作る側に関心が移った。タイに戻ったのは30歳近くだった。"
+      en: "Assarat has a Thai father and an American mother, and grew up in Thailand until he was 15. At 15 he moved to New York to study history, which he says he chose because it seemed the easiest degree. He skipped classes to go to the movies and became interested in filmmaking. He returned to Thailand when he was almost 30."
+    source: https://www.bkmagazine.com/entertainment/first-person-aditya-assarat/
+  - heading: { ja: 大学院の卒業制作と幼なじみ, en: A thesis film and a childhood friend }
+    body:
+      ja: "2000年、アサラットは南カリフォルニア大学で映画制作の修士を得た。卒業制作の15分の短編「Motorcycle」は、息子をバイク事故で亡くした父を描く。2002年には、幼なじみのスキが入るバンド、プルーのコンサート記録映画も撮った。次は長編の準備に入る。"
+      en: "In 2000 Assarat earned a master's degree in film production at USC. His 15-minute thesis film Motorcycle is about a father grieving his son's motorcycle crash. In 2002 he also made a concert documentary about the Thai rock band Pru, with his childhood friend Suki, a band member. A feature came next."
+    source: https://en.wikipedia.org/wiki/Aditya_Assarat
+  - heading: { ja: 津波から2年後の町, en: A town two years after the tsunami }
+    body:
+      ja: "「Wonderful Town」のもとは、タイ南部の町タクアパーだ。2004年の津波で約8000人が亡くなった。アサラットが訪れたのは、その2年後だった。道も家も直り、傷あとは消えたように見えた。それでも住民は、目覚めたばかりのようにぼんやりしていたという。この空気を映画に写そうとした。"
+      en: "Wonderful Town grew out of Takua Pa, a town in southern Thailand where about 8,000 people died in the 2004 tsunami. Assarat visited two years later. Roads and houses had been rebuilt and the traces seemed erased. Yet residents still seemed dazed, as if just awake. He wanted the film to carry that atmosphere."
+    source: https://trigon-film.org/en/films/wonderful-town/
+  - heading: { ja: 英語で書く脚本, en: Writing scripts in English }
+    body:
+      ja: "2006年、アサラットは仲間と製作会社ポップ・ピクチャーズを作った。大手スタジオから監督の誘いもあったが、独立を続けている。脚本は英語で書き、あとでタイ語に訳す。2007年のインタビューで、これを自分の悩みだと語った。作業が遅くなるからだ。"
+      en: "In 2006 Assarat formed the production company Pop Pictures with colleagues. He has stayed independent, even after an offer to direct for a major Thai studio. He writes his scripts in English and has them translated into Thai. In a 2007 interview he called this a dilemma, because it slows his work."
+    source: https://en.wikipedia.org/wiki/Aditya_Assarat
+
 films:
   - { year: 2007, title: { ja: "ワンダフル・タウン", en: "Wonderful Town" }, representative: true, line: null }
   - { year: 2010, title: { ja: "Hi-So", en: "Hi-So" }, representative: true, line: null }

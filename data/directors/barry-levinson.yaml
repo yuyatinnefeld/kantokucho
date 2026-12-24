@@ -13,6 +13,33 @@ line_en: "The talk of men in Baltimore"
 genres: [drama, comedy]
 themes: [family, relationship, youth, everyday-life]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1942年、ボルチモアに生まれ、郊外のフォレスト・パークで育った。この町は、のちに『Diner』の舞台になる。家族は1914年にロシアからボルチモアへ移り、その話が『Avalon』のもとになった。ワシントンのアメリカン大学で放送ジャーナリズムを学び、1960年代半ばにロサンゼルスへ出て、コメディの出演者・書き手になった。"
+      en: "Levinson was born in Baltimore in 1942 and grew up in the suburb of Forest Park, later the setting of Diner. His family had emigrated from Russia to Baltimore in 1914, and Avalon is based on them. He studied broadcast journalism at American University in Washington, D.C., then moved to Los Angeles in the mid-1960s as a comedy performer and writer."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/levinson-barry
+  - heading: { ja: "メル・ブルックスの教室", en: "Mel Brooks's classroom" }
+    body:
+      ja: "テレビの仕事は、相棒のルディ・デルーカと書くことから始まった。最初のネットワークの仕事は『The Tim Conway Show』で、そのあと『The Carol Burnett Show』を書いた。プロデューサーの紹介でメル・ブルックスに企画を話すと、2人は誘われて『Silent Movie』を書き始める。約3年、『High Anxiety』も含め、脚本から編集までの現場にいた。本人はそれを一種の映画学校だったと話す。"
+      en: "His television career began writing with his partner Rudy DeLuca, first on The Tim Conway Show and then The Carol Burnett Show. A producer arranged a meeting with Mel Brooks, who liked their idea and invited them to write Silent Movie. For about three years, including High Anxiety, Levinson sat in on writing, casting, filming and editing. He describes it as a kind of film school."
+    source: https://www.pbs.org/wnet/americanmasters/archive/interview/barry-levinson/
+  - heading: { ja: "3週間で書いた脚本", en: "A script in three weeks" }
+    body:
+      ja: "『High Anxiety』の仕事のころ、レヴィンソンはブルックスにボルチモアの昔話をしていた。ブルックスは、それを脚本にするよう勧めた。書き上げるまでに、約3週間かかった。通っていたヒルトップ・ダイナーでの会話が、そのまま入った場面もある。ただし登場人物は、いとこのエディなどを混ぜた合成だったという。"
+      en: "While working on High Anxiety, Levinson told Brooks stories about Baltimore, and Brooks told him to write them as a screenplay. He wrote it in about three weeks. Some conversations in the film came straight from the Hilltop Diner, which he often visited. The characters, though, were composites that drew on his cousin Eddie and other friends."
+    source: https://www.baltimoremagazine.com/section/artsentertainment/barry-levinson-kevin-bacon-steve-guttenberg-give-history-of-movie-diner/
+  - heading: { ja: "42日間の夜", en: "Forty-two nights" }
+    body:
+      ja: "MGMが出した予算は約500万ドル。レヴィンソンは約600人の俳優を見た。撮影は42日間で、ほとんどが夜だった。借りられなかったダイナーは、ニュージャージーから買った本物をフェルズ・ポイントへ運んで置いた。その場面を最後に撮ったのは、出演者が先に一緒に過ごす時間を作るためだ。「ローストビーフ」の場面は、ほぼアドリブだった。"
+      en: "MGM financed the film at about $5 million, and Levinson saw about 600 actors. Shooting took 42 days, mostly at night. When a real diner could not be rented, a diner bought in New Jersey was trucked to Fells Point. He shot the diner scenes last so the cast could spend time together first. The roast beef scene was largely ad-libbed."
+    source: https://www.baltimoremagazine.com/section/artsentertainment/barry-levinson-kevin-bacon-steve-guttenberg-give-history-of-movie-diner/
+  - heading: { ja: "宙に浮いた公開", en: "A release in limbo" }
+    body:
+      ja: "MGMが期待したのは、『Porky's』のような青春コメディだった。レヴィンソンは、これは成長物語ではないと考えていた。試写の反応は悪く、公開日は決まらないままになる。ポーリン・ケイルが褒めたのを受け、MGMはマンハッタンの1館で公開した。プリントは約200本に抑えられ、全国には広がらなかった。"
+      en: "MGM wanted a teen comedy in the vein of Porky's, while Levinson said the film was not a coming-of-age story. Early test screenings went poorly, and the film sat without a release date. After Pauline Kael praised it, MGM opened it in one Manhattan theater. Prints were capped at about 200, and it never went wide."
+    source: https://www.baltimoremagazine.com/section/artsentertainment/barry-levinson-kevin-bacon-steve-guttenberg-give-history-of-movie-diner/
 films:
   - { year: 1982, title: { ja: "ダイナー", en: "Diner" }, representative: true, line: null }
   - { year: 1984, title: { ja: "ナチュラル", en: "The Natural" }, line: null }

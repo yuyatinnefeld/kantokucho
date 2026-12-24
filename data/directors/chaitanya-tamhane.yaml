@@ -12,6 +12,28 @@ artistic_identities: [realism, social-critical, minimalism]
 line_en: "Watching courtrooms and music from a distance, for a long time"
 genres: [drama]
 themes: [class, power, labor, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ムンバイで育ち、ほかの街で暮らしたことはないと話す。家の近くの長屋に、芝居の録音スタジオがあった。叔父はマラーティー語演劇のプロデューサーで、俳優がよく訪れた。六年生のころには、理系でも商業でもなく芸術の道に進むと決めていた。映画学校へは行かず、失敗を重ねて学んだという。"
+      en: "He grew up in Mumbai and says he has lived nowhere else. A recording studio for plays stood near the family's chawl. His uncle, a producer of Marathi plays, brought actors around. By the sixth standard he had decided on the arts rather than science or commerce. He did not attend film school and says he learned by making mistakes."
+    source: https://www.filmcompanion.in/interviews/marathi-interview/chaitanya-tamhane-the-disciple-netflix-purity-of-process-alfonso-cuaron
+  - heading: { ja: "法廷に通う", en: "Sitting in the courts" }
+    body:
+      ja: "『Court』の脚本のため、ムンバイの下級裁判所に通った。法律家、判事、記者、活動家にも話を聞いた。実際の裁判は乾いていて専門的で、映画の法廷とは違った。先に弁護士たちの私生活を作り、事件を探すのが一番長くかかった。ヒントは、下水作業員を扱った『Tehelka』誌の記事と、誤って死刑判決を受けた抗議の歌い手 Jiten Marandi の件だった。"
+      en: "To write Court he visited Mumbai's lower courts and interviewed legal experts, judges, journalists and activists. The trials he saw were dry and technical, unlike film courtrooms. He developed the lawyers' personal lives first, and finding a case took the longest. The case drew on a Tehelka article about manhole workers and on Jiten Marandi, a protest singer wrongly sentenced to death."
+    source: https://reverseshot.org/features/2147/tamhane_interview
+  - heading: { ja: "二千人の素人と一日一シーン", en: "Two thousand amateurs, one scene a day" }
+    body:
+      ja: "出演者は、ほぼ2000人のデータベースから選んだ。一人ずつオーディションし、演技のワークショップも開いた。ほとんどが演技の経験のない人たちだった。撮影は1日1シーンで、長回しが中心になる。間違えれば、最初からやり直しだ。ロケは実在のムンバイにこだわり、街の混沌と埃っぽさを撮った。"
+      en: "He built a database of nearly 2,000 people, auditioned them and ran acting workshops. Most of the cast had never acted. He shot one scene per day, relying on long takes with few cuts, so a mistake meant starting over. He insisted on real Mumbai locations to capture the city's chaos and grit."
+    source: https://reverseshot.org/features/2147/tamhane_interview
+  - heading: { ja: "Cuarón の現場で", en: "On Cuarón's set" }
+    body:
+      ja: "ロレックスの助成を受け、Alfonso Cuarón の『Roma』に助手として加わった。二人は友人になり、Cuarón は『The Disciple』の製作総指揮に入った。照明だけに一、二日かける『Roma』のやり方は、恵まれた例外で、普通と思ってはいけないと Tamhane は考えている。『The Disciple』は、ヒンドゥスターニー古典音楽の歌い手の話だ。コンサートに通って調べた。"
+      en: "After winning a Rolex grant, he worked as an assistant on Alfonso Cuarón's Roma. The two became friends, and Cuarón is an executive producer of The Disciple. Tamhane sees Cuarón's way of spending a day or two just on lighting as an exceptional, privileged style, not the norm. The Disciple follows a Hindustani classical vocalist, and he researched it by attending concerts."
+    source: https://www.filmcompanion.in/interviews/marathi-interview/chaitanya-tamhane-the-disciple-netflix-purity-of-process-alfonso-cuaron
 films:
   - { year: 2014, title: { ja: "裁き", en: "Court" }, representative: true, line: null }
   - { year: 2020, title: { ja: "The Disciple", en: "The Disciple" }, representative: true, line: null }

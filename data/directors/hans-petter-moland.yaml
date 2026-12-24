@@ -12,6 +12,23 @@ artistic_identities: [absurdism, existentialism]
 line_en: "Revenge in the snow, with dry laughter"
 genres: [drama, comedy]
 themes: [morality, nature, revenge]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1955年10月17日、オスロに生まれる。1974年から1978年まで、アメリカのボストンで学んだ。帰国後は、世界各地の企業を相手にコマーシャルの監督として働いた。その仕事は何年も続いた。この二つの時期を経て、1993年に最初の長編を撮ることになる。"
+      en: "Hans Petter Moland was born in Oslo on 17 October 1955. From 1974 to 1978 he studied in Boston, in the United States. Back in Norway, he worked for many years as a commercials director for clients around the world. His first feature came in 1993."
+    source: https://snl.no/Hans_Petter_Moland
+  - heading: { ja: 最初の2本, en: The first two features }
+    body:
+      ja: "最初の長編は1993年の『Secondløitnanten』だった。1940年のドイツ軍によるノルウェー攻撃を描く、実話にもとづく作品である。2作目は1995年の『Kjærlighetens kjøtere』で、グリーンランドの猟師たちを描く室内劇だった。後者はノルウェーのアマンダ賞で作品賞を受けた。"
+      en: "His first feature was Secondløitnanten (1993), based on a true story of the German attack on Norway in 1940. His second, Kjærlighetens kjøtere (1995), was a chamber drama among hunters in Greenland. The latter won the Amanda Award for best film."
+    source: https://snl.no/Hans_Petter_Moland
+  - heading: { ja: 除雪車の復讐, en: The snowplow revenge story }
+    body:
+      ja: "『ファイティング・ダディ　怒りの除雪車』はステラン・スカルスガルド主演の復讐劇だった。原題は『Kraftidioten』という。この物語は2019年に『Cold Pursuit』としてリメイクされ、リーアム・ニーソンが主演した。同じ年、モーランドはペール・ペテルセンの小説を映画にした『Out Stealing Horses』も発表している。"
+      en: "In Order of Disappearance (original title Kraftidioten) is a revenge story starring Stellan Skarsgård. The story was remade in 2019 as Cold Pursuit, with Liam Neeson in the lead. In the same year Moland also released Out Stealing Horses, based on the novel by Per Petterson."
+    source: https://snl.no/Hans_Petter_Moland
 films:
   - { year: 2014, title: { ja: "ファイティング・ダディ　怒りの除雪車", en: "In Order of Disappearance" }, representative: true, line: null }
   - { year: 2019, title: { ja: "Out Stealing Horses", en: "Out Stealing Horses" }, representative: true, line: null }

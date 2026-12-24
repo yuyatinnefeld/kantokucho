@@ -15,6 +15,28 @@ themes: [love, memory, death, guilt]
 partial: true   # 全作品ではない
 composers: [gabriel-yared]
 studios: [miramax]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1954年1月6日、アンソニー・ミンゲラはイングランドのワイト島、ライドで生まれた。両親エドワードとグロリアは、アイスクリーム工場を営んでいた。ミンゲラはハル大学で英語と演劇を学び、1975年に学位を得る。1976年から81年まで、同じ大学で演劇を教えた。ただ、書くことは大学の外でも始まっていた。"
+      en: "Anthony Minghella was born on 6 January 1954 in Ryde, on the Isle of Wight. His parents, Edward and Gloria, ran an ice cream factory. He studied English and drama at the University of Hull and graduated in 1975. From 1976 to 1981 he lectured in drama at Hull. But his writing had already begun to reach beyond the campus."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/anthony-minghella
+  - heading: { ja: 年中無休のカフェから, en: From the all-year cafe }
+    body:
+      ja: "ミンゲラの家は、ワイト島の家族経営のカフェだった。朝8時から深夜まで、1年中開いていた。ハル大学の最終学年、彼は自作の歌をつなぐ場面を書き、自分で演じた。それを見た劇作家アラン・プレイターが、地元の劇場のために書くよう頼んだ。生まれた『Whale Music』は、全国を巡演した。周りの反対を押して大学を辞め、ロンドンへ向かう。"
+      en: "Minghella grew up in a family cafe on the Isle of Wight, open from 8am to midnight every day of the year. In his final year at Hull he wrote scenes to link his own songs and performed them. The playwright Alan Plater saw it and asked him to write for the local arts theatre. The result, Whale Music, toured nationally. Despite colleagues' warnings, he quit his job and moved to London to write."
+    source: https://timeshighereducation.com/node/96792
+  - heading: { ja: 脚本の下積みと長編1作目, en: Script editing and a first feature }
+    body:
+      ja: "1983年から88年、ミンゲラは『Grange Hill』と『EastEnders』で脚本の編集を務めた。1988年には『Inspector Morse』の1話「Dead of Jericho」も書く。1986年、戯曲『Made in Bangkok』がロンドンのオルドウィッチ劇場にかかった。1991年の『Truly, Madly, Deeply』が、監督としての長編1作目になる。"
+      en: "From 1983 to 1988 Minghella was a script editor on Grange Hill and EastEnders. In 1988 he wrote an Inspector Morse episode, Dead of Jericho. His play Made in Bangkok reached London's Aldwych Theatre in 1986. Truly, Madly, Deeply (1991) became his first feature as a director."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/anthony-minghella
+  - heading: { ja: 英雄は本当にロマンチックか, en: A hero in dispute }
+    body:
+      ja: "『The English Patient』の原作は、ブッカー賞を取ったマイケル・オンダーチェの小説だ。ラルフ・ファインズが演じたアルマシー伯爵をめぐり、描き方に異論が出た。ナチスに協力したと訴える関係者もいて、歴史家の意見も割れた。ミンゲラは、自分は歴史の授業ではなく小説を脚色したのだと話す。映画は12部門でアカデミー賞にノミネートされた。"
+      en: "The English Patient was adapted from Michael Ondaatje's Booker Prize-winning novel. Ralph Fiennes played Count Almasy, and his portrayal as a romantic hero drew dispute. Relatives of people he allegedly endangered accused him of Nazi collaboration, and historians were divided. Minghella said he was adapting a novel, not writing a history lesson. The film received 12 Oscar nominations."
+    source: https://timeshighereducation.com/node/96792
 films:
   - { year: 1990, title: { ja: "Truly, Madly, Deeply", en: "Truly, Madly, Deeply" }, line: null }
   - { year: 1996, title: { ja: "イングリッシュ・ペイシェント", en: "The English Patient" }, representative: true, line: null }

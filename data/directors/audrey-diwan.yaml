@@ -13,6 +13,33 @@ line_en: "Following, up close, a woman's body in an age that gave her no choice"
 genres: [drama]
 themes: [gender, desire, control, family, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1980年生まれ。インタビューでは、祖父母はとても貧しく、父は経済的に成功した人だったと語っている。育ったのは、その二つの階層のあいだだった。映画を撮るまでには、まだ長い脚本の仕事が間にある。"
+      en: "Born in 1980. In interviews she says her grandparents were very poor while her father did very well, and she grew up between those two social classes. Years of screenwriting still lay ahead before she directed a film."
+    source: https://www.filmink.com.au/audrey-diwan-its-all-happening/
+  - heading: { ja: "脚本家として", en: "Years as a screenwriter" }
+    body:
+      ja: "映画を撮る前のディワンは、映画とテレビの脚本を書いていた。セドリック・ジメネス監督のスリラー『Bac Nord』『La French』に加わり、アルテの青春ドラマ『The Twenty Show』も書いた。初の長編は2019年の『Mais vous êtes fous』で、依存症を隠す若い父親の話だ。次に選んだ原作は、アニー・エルノーの小説だった。"
+      en: "Before directing, Diwan wrote for film and television. She worked on Cedric Jimenez's thrillers Bac Nord and La French, and wrote The Twenty Show, an Arte series about young people. Her first feature, Mais vous êtes fous (2019), is about a young father hiding his addiction. Her next source was a novel by Annie Ernaux."
+    source: https://eyeforfilm.co.uk/feature/2022-03-08-happening-director-audrey-diwan-on-abortion-prizes-equality-and-truth-feature-story-by-richard-mowe
+  - heading: { ja: "エルノーに送った脚本", en: "Scripts sent to Ernaux" }
+    body:
+      ja: "『L'événement』は、エルノーが学生のころの違法な中絶を書いた小説が原作だ。脚本はマルシア・ロマーノと共同で書いた。ディワンは稿ができるたびにエルノーへ送り、意見をもらった。エルノーの返事は「あなたは真実の映画を作った」だったという。撮影は2020年の夏、コロナ禍の2度のロックダウンのあいだに行われた。"
+      en: "L'événement is based on Ernaux's novel about the illegal abortion she had as a student. Diwan co-wrote the script with Marcia Romano and sent Ernaux several versions for feedback. Ernaux's reaction, Diwan recalls, was: \"You've made a truthful film.\" Shooting took place in summer 2020, between France's first and second Covid lockdowns."
+    source: https://eyeforfilm.co.uk/feature/2022-03-08-happening-director-audrey-diwan-on-abortion-prizes-equality-and-truth-feature-story-by-richard-mowe
+  - heading: { ja: "延びた2か月", en: "Two extra months" }
+    body:
+      ja: "感染拡大で、撮影は2か月延びた。ディワンはその間、主演のAnamaria Vartolomeiと映画の話を重ねた。参照にしたのは、アニエス・ヴァルダの『Vagabond』と、ダルデンヌ兄弟の『Rosetta』。主人公は作家になる人物なので、文学の話もしたという。カメラは人物のすぐそばに置くことにした。"
+      en: "The pandemic pushed the shoot back two months. Diwan used the time to talk films with her lead, Anamaria Vartolomei, including Agnes Varda's Vagabond and the Dardenne brothers' Rosetta. Since the heroine is meant to become a writer, they also talked about literature. The camera would stay close to the actress."
+    source: https://www.filmink.com.au/audrey-diwan-its-all-happening/
+  - heading: { ja: "1カットで撮った場面", en: "The scene in one take" }
+    body:
+      ja: "ディワンは長回しを好む。中絶の場面は1カットで撮った。本人は、そうすることで観客が「彼女の感じていることを感じ始める」と話す。時代劇のようには見せたくなかった、とも言う。中絶をめぐる沈黙は、今も変わらないと考えているからだ。"
+      en: "Diwan favors long takes, and she shot the central abortion scene in a single take. She says this lets viewers \"start feeling what she feels.\" She also wanted to avoid a period-piece feel, because she sees the silence around abortion as unchanged today."
+    source: https://time.com/6174169/happening-audrey-diwan-interview
 films:
   - { year: 2019, title: { ja: "Mais vous êtes fous", en: "Losing It" }, line: null }
   - { year: 2021, title: { ja: "あのこと", en: "Happening" }, representative: true, line: null }

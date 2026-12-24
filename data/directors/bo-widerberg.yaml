@@ -12,6 +12,33 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Defying Bergman, filming outdoor light and working people"
 genres: [drama]
 themes: [love, class, labor, relationship]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1930年6月8日、スウェーデンのマルメに生まれた。映画より先に、文章の世界に出た。1957年に小説『Erotikon』で作家としてデビューしている。映画監督になる前の肩書きは、まず小説家だった。ここから、映画を論じる本へと筆を進める。"
+      en: "Bo Widerberg was born in Malmö, Sweden, on 8 June 1930. He came to writing before film. In 1957 he made his debut as a novelist with Erotikon. Before he was a film director, he was first a novelist. From there, he turned his pen to a book about film."
+    source: https://lex.dk/Bo_Widerberg
+  - heading: { ja: 映画界への一冊, en: "A book aimed at Swedish film" }
+    body:
+      ja: "1962年、評論の本『Visionen i svensk film』を出した。イングマール・ベルイマンを批判し、同時代にふさわしい映画芸術を求めた内容だ。口で言うだけでなく、翌年から自分で映画を撮り始める。批判した側から、撮る側に回ったことになる。"
+      en: "In 1962 he published the debate book Visionen i svensk film. It criticised Ingmar Bergman and called for a film art of its own time. The next year he began making films himself. The critic had become a director."
+    source: https://lex.dk/Bo_Widerberg
+  - heading: { ja: 自伝的な青春, en: "A coming-of-age story from his own life" }
+    body:
+      ja: "1963年に『Barnvagnen』と『Kvarteret Korpen』を撮った。『Kvarteret Korpen』は、自伝的な青春の物語だ。続けて1965年に『Kärlek 65』、1966年に『Heja Roland!』を発表した。次の『Elvira Madigan』で、名前は国外にも広がる。"
+      en: "In 1963 he made Barnvagnen and Kvarteret Korpen. Kvarteret Korpen is an autobiographical coming-of-age story. Kärlek 65 followed in 1965 and Heja Roland! in 1966. His next film, Elvira Madigan, would carry his name abroad."
+    source: https://lex.dk/Bo_Widerberg
+  - heading: { ja: モーツァルトの流れる実話, en: "A true story set to Mozart" }
+    body:
+      ja: "1967年の『Elvira Madigan』は、デンマークの綱渡り芸人エルヴィラ・マディガンと、スウェーデンの中尉シクステン・スパッレの実話をもとにした時代劇だ。映像にはモーツァルトの音楽をのせた。この作品が国際的な出世作になった。"
+      en: "Elvira Madigan (1967) is a period film based on the true story of the Danish tightrope walker Elvira Madigan and the Swedish lieutenant Sixten Sparre. He set it to the music of Mozart. It became his international breakthrough."
+    source: https://lex.dk/Bo_Widerberg
+  - heading: { ja: アメリカでの苦労, en: "Trouble in America" }
+    body:
+      ja: "1969年の『Ådalen 31』では、印象主義的な映像と、記録映画のように事件を再現する場面を組み合わせた。続く『Joe Hill』（1971）は、スウェーデン系アメリカ人の労働運動の先駆者を描き、一部をアメリカで撮った。制作の困難で、映画を撮る意欲はしばらく鈍った。"
+      en: "In Ådalen 31 (1969) he combined impressionistic sequences with reconstructions in the style of a documentary report. Joe Hill (1971), about a Swedish-American union pioneer, was partly shot in the United States. Production difficulties dampened his desire to make films for a time."
+    source: https://lex.dk/Bo_Widerberg
 films:
   - { year: 1967, title: { ja: "みじかくも美しく燃え", en: "Elvira Madigan" }, representative: true, line: null }
   - { year: 1969, title: { ja: "Ådalen 31", en: "Ådalen 31" }, representative: true, line: null }

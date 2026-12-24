@@ -12,5 +12,27 @@ artistic_identities: [realism, existentialism]
 line_en: "Drifting along as a woman with nowhere to go"
 genres: [drama]
 themes: [gender, identity, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1932年、ノースカロライナ州マリオンに生まれた。俳優としての訓練はアクターズ・スタジオで受け、のちに教える側にもなった。エリア・カザン監督の『Splendor in the Grass』に出て、アーサー・ミラーの舞台『After the Fall』ではトニー賞を受けた。映画を撮る前のローデンは、まず俳優だった。"
+      en: "Loden was born in 1932 in Marion, North Carolina. She trained at the Actors Studio and later taught there. She acted in Elia Kazan's Splendor in the Grass and won a Tony Award for Arthur Miller's After the Fall. Before she directed, she was first of all an actress."
+    source: https://cinema-scope.com/features/the-exorcist-barbara-loden-and-wanda/
+  - heading: { ja: "新聞記事から", en: "From a newspaper story" }
+    body:
+      ja: "『Wanda』の出発点は、新聞記事だった。銀行強盗の共犯として有罪になった女性が、裁判官に懲役20年を言い渡され、礼を言った。ローデンは、その女性の安堵したような様子に引かれた。長年、俳優コーチのポール・マンに学び、自分の経験と記憶を使う演技の考え方を身につけていた。"
+      en: "Wanda began with a newspaper article about a woman convicted as an accomplice to a bank robber. When the judge sentenced her to 20 years, she thanked him. Loden was fascinated by her apparent sense of relief. For years she had studied with the acting coach Paul Mann, whose approach draws on an actor's own experience and memory."
+    source: https://cinema.ucla.edu/blog/wanda-at-50
+  - heading: { ja: "4人のスタッフと16ミリ", en: "Four crew members, 16mm" }
+    body:
+      ja: "撮影は16ミリで、10週間かけた。スタッフは4人だけだった。撮影はニコラス・プロフェレスが務めた。予算は11万5000ドルで、出したのは出資者のハリー・シャスターだ。ローデンは監督と主演を兼ねた。完成した映画は、1970年のヴェネチア映画祭に、アメリカ唯一の出品作として選ばれた。"
+      en: "The film was shot on 16mm over ten weeks with a four-person crew, with Nicholas Proferes as cinematographer. The budget was $115,000, provided by the producer Harry Shuster. Loden both directed and starred. The finished film was the sole American entry at the 1970 Venice Film Festival."
+    source: https://cinema-scope.com/features/the-exorcist-barbara-loden-and-wanda/
+  - heading: { ja: "2011年の修復", en: "The 2011 restoration" }
+    body:
+      ja: "ローデンは1980年、48歳でがんのため亡くなった。長編は『Wanda』の1本だけだった。2011年、ロス・リプマンが16ミリのカメラ・フィルムから映画を修復した。UCLA映画テレビアーカイブが保存し、今はクライテリオン・コレクションで見られる。"
+      en: "Loden died of cancer in 1980 at age 48, and Wanda was her only feature. In 2011 Ross Lipman restored the film from the 16mm camera rolls. The UCLA Film & Television Archive preserved it, and it is now available through the Criterion Collection."
+    source: https://cinema.ucla.edu/blog/wanda-at-50
 films:
   - { year: 1970, title: { ja: "WANDA/ワンダ", en: "Wanda" }, representative: true, line: null }

@@ -13,6 +13,29 @@ line_en: "Getting inside people who don't fit the mould"
 genres: [drama]
 themes: [class, colonialism, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1939年12月26日、メルボルン郊外のリッチモンドで生まれた。幼いころ、マリスト修道会の学寮に18か月いた。学校を出たのは14歳ごろで、父の自動車販売場で整備工をしたが向かなかった。次に入ったのは広告会社カーデン・アドバタイジングで、最初は使い走りだった。"
+      en: "Schepisi was born on 26 December 1939 in Richmond, a Melbourne suburb. He spent 18 months at a Marist Brothers juniorate. He left school at about 14 and tried working as a mechanic in his father's car yards, without aptitude for it. He then joined Carden Advertising, starting as a messenger."
+    source: https://en.wikipedia.org/wiki/Fred_Schepisi
+  - heading: { ja: 年齢を偽って, en: Lying about his age }
+    body:
+      ja: "広告会社では使い走りからコピーライターになり、CMの演出も始めた。1964年、24歳のとき、年齢を偽ってシネサウンド・プロダクションズのビクトリア支社長になる。スウィンバーンの映画科の学生を使い、フォルクスワーゲンなどの前衛的なCMを作った。"
+      en: "At the agency he rose from messenger to copywriter and began directing commercials. In 1964, at 24, he lied about his age to become Victorian manager of Cinesound Productions. He used film students from Swinburne and made avant-garde commercials for clients such as Volkswagen."
+    source: https://en.wikipedia.org/wiki/Fred_Schepisi
+  - heading: { ja: 買い取った撮影所, en: Buying out the studio }
+    body:
+      ja: "1966年、ブルース・ウェザーヘッド、アレックス・スティットと3人でシネサウンドのビクトリア部門を買い取った。社名はザ・フィルム・ハウスに改めた。この会社はやがて、オーストラリア・ニューウェーブの要の一つになる。ジリアン・アームストロング、ブルース・ベレスフォード、ピーター・ウィアーらと同じ時代の流れだった。"
+      en: "In 1966, with Bruce Weatherhead and Alex Stitt, he bought out Cinesound Victoria and renamed it The Film House. It became a key player in the Australian New Wave. That wave also included Gillian Armstrong, Bruce Beresford and Peter Weir."
+    source: https://en.wikipedia.org/wiki/Fred_Schepisi
+  - heading: { ja: 修道院の記憶から長編へ, en: From the juniorate to features }
+    body:
+      ja: "長編第1作は1976年の『The Devil's Playground』で、自身のマリスト修道会での経験を下敷きにした。1978年の『ジミー・ブラックスミスの歌』は、トーマス・キニーリーの小説が原作だ。アボリジニの物語を扱った先駆けの大作の一つとされる。1982年の『Barbarosa』は、ウィリー・ネルソン主演で、初の米国製作作品になった。"
+      en: "His first feature, The Devil's Playground (1976), drew on his own experience with the Marist Brothers. The Chant of Jimmie Blacksmith (1978) was based on Thomas Keneally's novel. It is regarded as one of the first big-screen films to tell an Aboriginal story. Barbarosa (1982), a Western starring Willie Nelson, was his first US-produced film."
+    source: https://en.wikipedia.org/wiki/Fred_Schepisi
+
 films:
   - { year: 1976, title: { ja: "The Devil's Playground", en: "The Devil's Playground" }, representative: true, line: null }
   - { year: 1978, title: { ja: "ジミー・ブラックスミスの歌", en: "The Chant of Jimmie Blacksmith" }, representative: true, line: null }
