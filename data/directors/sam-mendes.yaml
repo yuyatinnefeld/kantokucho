@@ -13,6 +13,14 @@ line_en: "Suburban homes and battlefields, composed with poise"
 genres: [drama, crime, war]
 themes: [family, desire, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "サム・メンデスは1965年8月1日、英国バークシャーのレディングで生まれた。父は大学教授で、母は児童書を書いていた。1987年にケンブリッジ大学を卒業し、同じ年にチチェスターの劇場で下働きの制作の仕事についた。のちに代役として演出を任され、自分の劇場で演出する道が開けた。"
+      en: "Sam Mendes was born on August 1, 1965, in Reading, Berkshire, England. His father was a university professor, and his mother wrote children's books. He graduated from Cambridge University in 1987 and the same year took a low-level production job at the Chichester theatre. A later stand-in directing job there led to a theatre of his own to direct."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/mendes-sam
+
 films:
   - { year: 1999, title: { ja: "アメリカン・ビューティー", en: "American Beauty" }, representative: true, line: null }
   - { year: 2002, title: { ja: "ロード・トゥ・パーディション", en: "Road to Perdition" }, representative: true, line: null }

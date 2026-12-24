@@ -13,6 +13,28 @@ line_en: "Provocatively pasting together the nation's history and the present"
 genres: [drama, satire, social]
 themes: [power, corruption, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1977年、ブカレストに生まれた。1989年の革命のあと、1990年代に歴史の本を読んだ。そこでロマの奴隷制と、ホロコーストへのルーマニアの関わりを知った。チャウシェスク時代に教わった公式の国の物語とは食い違っていた。のちに彼は、友人たちと1時間の映画を撮る。"
+      en: "Radu Jude was born in Bucharest in 1977. After the 1989 revolution, in the 1990s, he read history books. They told him about Roma slavery and Romania's part in the Holocaust. This contradicted the official national story taught under Ceausescu. Later he made a one-hour film with friends."
+    source: https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/radu-jude-il-faut-a-la-fois-aimer-et-hair-le-cinema
+  - heading: { ja: 固定カメラ1台の撮影, en: One fixed shot }
+    body:
+      ja: "2014年、A Film for Friends を友人たちと撮った。固定カメラの1ショットだけの映画である。約20テイクを予定したが、終えられたのは最初の1テイクだった。血のりを落とした工業用洗剤が俳優 Gabriel Spahiu の目に入り、彼は入院した。この映画は、のちにネット上でファンを得た。"
+      en: "In 2014 Jude shot A Film for Friends with friends, as a single fixed shot. He had planned about twenty takes but finished only the first. A harsh industrial detergent used to clean off fake blood got into the eyes of actor Gabriel Spahiu, who was hospitalized. The film later gained fans online."
+    source: https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/radu-jude-il-faut-a-la-fois-aimer-et-hair-le-cinema
+  - heading: { ja: 文書をそのまま台詞に, en: Dialogue from old documents }
+    body:
+      ja: "2015年の『アフェリム！』は、台詞のすべてが19世紀の文書や大衆文学からの引用である。ギリシャ語やトルコ語の単語も混ざる。歴史顧問とも組んだ。絵づくりは Barry Lyndon を手本にしたと、本人は話す。同じ引用の手法は、2016年の Scarred Hearts でも使われた。"
+      en: "The dialogue of Aferim! (2015) is built entirely from quotations of 19th-century documents and popular literature. Greek and Turkish words appear in it too. Jude worked with a historical consultant. He says the look of the film was modeled on Barry Lyndon. The same quotation method was used again in Scarred Hearts (2016)."
+    source: https://www.centrepompidou.fr/fr/pompidou-plus/magazine/article/radu-jude-il-faut-a-la-fois-aimer-et-hair-le-cinema
+  - heading: { ja: 10日間のiPhone撮影, en: Ten days on an iPhone }
+    body:
+      ja: "2025年の Kontinental '25 は、撮影に10日ほどかけた。照明も補助機材もなく、iPhone で撮った。直前の Dracula と同じスタッフで、俳優も何人か重なる。元は2011年の、数秒で終わる短いニュースだった。カフェの場面は、広場のベンチに俳優を座らせて撮った。"
+      en: "Kontinental '25 (2025) was shot in about ten days on an iPhone, with no lights or grip equipment. It was made right after Dracula, with the same crew and several of the same actors. It began from a 2011 news item that lasted a few seconds. The cafe scenes were shot with the actors seated on a bench in a square."
+    source: https://www.hammertonail.com/interviews/radu-jude-kontinental-25/
 films:
   - { year: 2015, title: { ja: "アフェリム！", en: "Aferim!" }, representative: true, line: null }
   - { year: 2018, title: { ja: "I Do Not Care If We Go Down in History as Barbarians", en: "I Do Not Care If We Go Down in History as Barbarians" }, representative: true, line: null }

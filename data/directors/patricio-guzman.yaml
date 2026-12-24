@@ -14,6 +14,24 @@ forms: [documentary]
 genres: [social, history]
 themes: [nature, memory, power]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1941年、サンティアゴに生まれた。経済的な理由で大学を早く離れ、広告の仕事に就いた。その後、チリのカトリック大学で映画を学び、さらにマドリードでも学んだ。1970年にアジェンデ政権が発足すると、その政治の動きを撮りはじめた。"
+      en: "Guzmán was born in Santiago in 1941. He left university early for financial reasons and worked in advertising. He then studied film at the Catholic University in Chile, and later in Madrid. When Allende took office in 1970, he began filming the political process."
+    source: https://www.bfi.org.uk/features/patricio-guzman-obituary-documentary-chronicler-chile-turbulent-political-history
+  - heading: { ja: フランスから届いたフィルム, en: Film stock from France }
+    body:
+      ja: "「チリの闘い」の撮影は1973年の初めに始まった。フランスからChris Markerがフィルムを送った。クーデターの直後、撮った素材は国外へ持ち出された。編集はキューバのICAICで、亡命チリ人のPedro Chaskelが担当した。第1部は1975年、最終部は1979年に出た。"
+      en: "Shooting for The Battle of Chile began in early 1973, with film stock sent from France by Chris Marker. Right after the coup, the footage was smuggled out of the country. Pedro Chaskel, a fellow Chilean exile, edited it at ICAIC in Cuba. Part 1 appeared in 1975 and the final part in 1979."
+    source: https://www.bfi.org.uk/features/patricio-guzman-obituary-documentary-chronicler-chile-turbulent-political-history
+  - heading: { ja: 砂漠と海へ, en: To the desert and the sea }
+    body:
+      ja: "2010年の「光のノスタルジア」の舞台は、アタカマ砂漠だった。天文学と、行方不明者の捜索を結びつけた。2015年の「真珠のボタン」では、水と海を軸にした。1830年にイギリスへ連れて行かれたJemmy Buttonの話と、独裁政権の犠牲者が海に投げ込まれた話をたどった。"
+      en: "Nostalgia for the Light (2010) is set in the Atacama Desert and links astronomy to the search for the disappeared. The Pearl Button (2015) turns to water and the sea. It traces the story of Jemmy Button, taken to England in 1830, and that of the dictatorship's victims thrown into the sea."
+    source: https://www.bfi.org.uk/features/patricio-guzman-obituary-documentary-chronicler-chile-turbulent-political-history
+
 films:
   - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, representative: true, line: null }
   - { year: 2010, title: { ja: "光のノスタルジア", en: "Nostalgia for the Light" }, representative: true, line: null }

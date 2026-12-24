@@ -13,6 +13,19 @@ line_en: "Gently filming broken families and small towns"
 genres: [drama]
 themes: [family, marriage, childhood, relationship, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1932年9月29日、ベントンはテキサスで生まれた。テキサス大学とコロンビア大学で学ぶ。映画の世界に入る前は、雑誌Esquireでアートディレクターを務めた。1967年には、脚本家として Bonnie and Clyde で世に出る。"
+      en: "Robert Benton was born in Texas on 29 September 1932. He studied at the University of Texas and Columbia University. Before moving into film he worked as an art director at the magazine Esquire. In 1967 he broke through as a screenwriter on Bonnie and Clyde."
+    source: https://lex.dk/Robert_Benton
+  - heading: { ja: 父が語った無法者の話, en: His father's outlaw stories }
+    body:
+      ja: "ベントンの父は、大恐慌時代のテキサスの無法者の話を語って聞かせた。その話が、Bonnie and Clyde の脚本のもとになった。脚本は、Esquire 誌の同僚 David Newman と一緒に書いた。この脚本で二人はアカデミー脚本部門にノミネートされた。"
+      en: "Benton's father told Depression-era stories about Texas outlaws, and those stories became the basis for the Bonnie and Clyde screenplay. He wrote it with David Newman, a fellow Esquire editor. The two writers received an Oscar nomination for it."
+    source: https://www.dga.org/Craft/VisualHistory/Interviews/Robert-Benton
+
 films:
   - { year: 1977, title: { ja: "The Late Show", en: "The Late Show" }, line: null }
   - { year: 1979, title: { ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" }, representative: true, line: null }

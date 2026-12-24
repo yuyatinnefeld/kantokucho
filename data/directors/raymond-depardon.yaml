@@ -13,6 +13,18 @@ settings: [urban, rural, interior]
 artistic_identities: [realism, minimalism, humanism]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 兄のカメラと農場, en: The farm and a borrowed camera }
+    body:
+      ja: "ル・ガレは、南フランスのヴィルフランシュ＝シュル＝ソーヌ近くにある両親の農場だった。休みには牛を放牧に連れ出し、収穫期には干し草を集めた。兄がクリスマスにリュミエールのカメラをもらい、まもなく自分も同じカメラで身の回りを撮り始めた。最初の被写体は子猫、子牛、アヒル、鶏だった。16歳でパリに出た。"
+      en: "Le Garet was his parents' farm near Villefranche-sur-Saône in southern France. In school holidays he took cows out to graze and gathered hay at harvest. His brother got a Lumiere camera for Christmas, and Depardon soon got one too and began photographing his surroundings. His first subjects were kittens, calves, ducks and hens. At 16 he left for Paris."
+    source: https://www.magnumphotos.com/arts-culture/nature/living-with-the-land-raymond-depardon-explores-his-rural-roots/
+  - heading: { ja: ガンマからチャドへ, en: From Gamma to Chad }
+    body:
+      ja: "1966年、ドゥパルドンはGamma通信社を共同で設立し、世界各地を取材した。1974年から77年にかけては、写真家・映画作家としてチャド北部で起きたフランス人民族学者の誘拐事件を追った。1978年にマグナムに加わり、翌年に正会員になる。1981年には映画「Reporters」が公開された。"
+      en: "In 1966 Depardon co-founded the Gamma agency and reported from around the world. From 1974 to 1977, as photographer and filmmaker, he covered the kidnapping of a French ethnologist in northern Chad. He joined Magnum in 1978 and became a full member in 1979. His film Reporters came out in 1981."
+    source: https://www.magnumphotos.com/photographer/raymond-depardon
 films:
   - { year: 1981, title: { ja: "Reporters", en: "Reporters" }, line: null }
   - { year: 1983, title: { ja: "Faits divers", en: "Faits divers" }, representative: true, line: null }

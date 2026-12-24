@@ -117,8 +117,10 @@ export function layout({ lang, title, root, path, body, current, description, he
   // 最初の項目はサイト名「監督帳」（監督の一覧）。ほかの項目と同じ見た目
   const nav = NAV.map(([key, p]) => {
     const a = `<a href="${home}${p}"${key === current ? ' aria-current="page"' : ''}${key === 'directors' && lang !== 'en' ? ' lang="ja"' : ''}>${key === 'directors' ? (lang === 'en' ? 'Home' : SITE) : t.nav[key]}</a>`; // 英語では、監督の一覧（サイトの入口）を「Home」と出す
-    return ALWAYS.includes(key) ? a : `<span class="nav-more">${a}</span>`;
-  }).join('') + `<button type="button" class="nav-btn" aria-label="${t.navMore}" title="${t.navMore}" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>`;
+    return [ALWAYS.includes(key), a];
+  });
+  // 「＋」で開く項目は1つの箱にまとめる（携帯で、増えても次の行へ送らず一行に置くため）
+  const navHtml = nav.filter(([always]) => always).map(([, a]) => a).join('') + `<span class="nav-more">${nav.filter(([always]) => !always).map(([, a]) => a).join('')}</span>` + `<button type="button" class="nav-btn" aria-label="${t.navMore}" title="${t.navMore}" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>`;
   const alt = `${root}${t.other}/${path}`;
   // 言語の切り替え。並びはいつも JP・EN。今の言語は PC だけで出す
   const toOther = `<a class="lang" href="${alt}" hreflang="${t.other}" lang="${t.other}" data-lang="${t.other}">${t.otherLabel}</a>`;
@@ -148,7 +150,7 @@ ${head}
 </head>
 <body class="p-${current || 'none'}">
 <header class="top">
-  <nav aria-label="${t.navLabel}">${nav}${langs}<span class="tools"><a class="search-btn" href="${home}search/" aria-label="${t.nav.search}" title="${t.nav.search}"${current === 'search' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a>${themeBtn(t.themeLabel)}<a class="help-btn" href="${home}about/" aria-label="${t.nav.about}" title="${t.nav.about}"${current === 'about' ? ' aria-current="page"' : ''}>?</a></span></nav>
+  <nav aria-label="${t.navLabel}">${navHtml}${langs}<span class="tools"><a class="search-btn" href="${home}search/" aria-label="${t.nav.search}" title="${t.nav.search}"${current === 'search' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a>${themeBtn(t.themeLabel)}<a class="help-btn" href="${home}about/" aria-label="${t.nav.about}" title="${t.nav.about}"${current === 'about' ? ' aria-current="page"' : ''}>?</a></span></nav>
 </header>
 <div class="wrap">
 ${body}

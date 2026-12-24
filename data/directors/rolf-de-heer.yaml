@@ -13,6 +13,19 @@ line_en: "Misfits, in a different form each time"
 genres: [drama]
 themes: [identity, body, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1951年5月4日、オランダのHeemskerkに生まれた。子どものころの一時期はインドネシアで過ごし、のちに家族とオランダへ戻る。1959年、8歳のときに家族でシドニーへ移住した。18歳でABCに入り、約7年働く。1977年に映画テレビ学校へ入り、3年の課程を1980年に終えた。"
+      en: "He was born on 4 May 1951 in Heemskerk, the Netherlands. He spent part of his childhood in Indonesia before his family returned to the Netherlands. In 1959, aged eight, he emigrated with his family to Sydney. At 18 he joined the ABC and stayed about seven years. He entered the Australian Film and Television School in 1977 and finished its three-year course in 1980."
+    source: https://dutchaustralianculturalcentre.com.au/archive/dutch-culture/art/rolf-de-heer-dutch-australian-filmmaker-1951/
+  - heading: { ja: Raminginingの共同体と作った映画, en: Making a film with Ramingining }
+    body:
+      ja: "「10カヌー」（2006）は、Arnhem Land北東部のRaminginingの共同体とともに作られた。Yolngu出身のPeter Djigirrが共同監督を務め、制作と共同体をつないだ。使われたのは主にGanalbingu語などの土地の言葉で、全編が先住民の言語のオーストラリア初の長編とされる。英語のナレーションはDavid Gulpilil。共同体は言葉や文化の知識、演技、物語の扱い方への助言を出した。"
+      en: "Ten Canoes (2006) was made with the Ramingining community in north-eastern Arnhem Land. Yolngu co-director Peter Djigirr helped connect the production to the community. The main language was Ganalbingu, alongside other local languages, and it is described as the first Australian feature performed entirely in Aboriginal languages. David Gulpilil gave the English narration. The community contributed language, cultural knowledge, performances and guidance on how its stories were represented."
+    source: https://dutchaustralianculturalcentre.com.au/archive/dutch-culture/art/rolf-de-heer-dutch-australian-filmmaker-1951/
+
 films:
   - { year: 1993, title: { ja: "Bad Boy Bubby", en: "Bad Boy Bubby" }, representative: true, line: null }
   - { year: 2002, title: { ja: "The Tracker", en: "The Tracker" }, line: null }

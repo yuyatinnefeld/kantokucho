@@ -14,6 +14,28 @@ forms: [silent]
 genres: [horror, drama]
 themes: [fate, dream, paranoia]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1873年、ブレスラウに生まれた。父の Carl Wiene は俳優で、のちに作家にもなった。弟の Conrad Wiene も俳優で、のちに監督になった。1894年からウィーンとベルリンで法律を学び、ワイマールで法律家として働いた時期もある。やがて道は舞台へ向かった。"
+      en: "Robert Wiene was born in Breslau in 1873. His father, Carl Wiene, was an actor who later became a writer. His younger brother Conrad Wiene also became an actor and later a director. From 1894 Wiene studied law in Vienna and Berlin, and he later worked as a jurist in Weimar. His path then turned toward the stage."
+    source: https://www.deutsche-biographie.de/sfz107644.html
+  - heading: { ja: 小さな劇場から映画へ, en: From a small theatre to film }
+    body:
+      ja: "1908年、ウィーンの Kleines Schauspielhaus を数か月ほど率いた。同じ年に Adolf Steinert と Neue Wiener Bühne を作り、翌年に離れた。1912年から映画の監督・脚本家になり、1914年からは主にベルリンの Messter-Film で撮った。取り違え喜劇とメロドラマが多く、Henny Porten が主演することが多かった。"
+      en: "In 1908 Wiene ran Vienna's Kleines Schauspielhaus for a few months. The same year he co-founded the Neue Wiener Bühne with Adolf Steinert, and he left it in 1909. From 1912 he worked as a film director and screenwriter, mainly for Berlin's Messter-Film from 1914. He made mistaken-identity comedies and melodramas, often starring Henny Porten."
+    source: https://www.deutsche-biographie.de/sfz107644.html
+  - heading: { ja: Decla からの依頼, en: The call from Decla }
+    body:
+      ja: "Erich Pommer の Decla 社が、「カリガリ博士」の監督に Wiene を起用した。主演は Werner Krauss、Lil Dagover、Conrad Veidt。表現主義の美術で、Wiene は国際的に知られるようになった。その後は定まった契約をほとんど結ばず、自分の製作会社を立ち上げて撮り続けた。"
+      en: "Erich Pommer's company Decla hired Wiene to direct The Cabinet of Dr. Caligari. Werner Krauss, Lil Dagover and Conrad Veidt starred. Its expressionist design brought Wiene international recognition. Afterwards he rarely took steady contracts, and he founded his own production companies and kept making films."
+    source: https://www.deutsche-biographie.de/sfz107644.html
+  - heading: { ja: 消えた名前とパリ, en: A name removed from the credits }
+    body:
+      ja: "1933年、ナチスが政権を取ると、Taifun はドイツで切られ、手を加えられた。Wiene の名もクレジットから外された。9月にハンガリー経由でイギリスへ着き、トーキー版「カリガリ博士」を試みたが、実現しなかった。パリに移り、最後の作品 Ultimatum (1938) の撮影中に倒れ、2日後に亡くなった。"
+      en: "After the Nazis took power in 1933, Taifun was cut and altered in Germany, and Wiene's name was removed from the credits. In September he reached Britain via Hungary and tried to make a sound remake of Caligari, without success. He later moved to Paris. He collapsed on the set of his last film, Ultimatum (1938), and died two days later."
+    source: https://www.deutsche-biographie.de/sfz107644.html
 films:
   - { year: 1920, title: { ja: "カリガリ博士", en: "The Cabinet of Dr. Caligari" }, representative: true, line: null }
   - { year: 1923, title: { ja: "Raskolnikow", en: "Raskolnikow" }, representative: true, line: null }

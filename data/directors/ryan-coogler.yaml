@@ -13,6 +13,19 @@ line_en: "Turning history's pain into high-energy entertainment"
 genres: [drama, action]
 themes: [identity, inequality, colonialism, family, labor]
 studios: [disney]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ライアン・クーグラーはオークランド北部のブッシュロッド地区で育った。母は地域活動家、父は少年向け施設の保護観察カウンセラーだった。7歳でバークリーのユースのフットボールチームに入った。高校では主将を務め、陸上とバスケットボールもした。2003年の最終学年には、ハーバードなどから誘われた。"
+      en: "Ryan Coogler grew up in Bushrod, a neighborhood in North Oakland. His mother was a community organizer, and his father a juvenile hall probation counselor. At seven he joined the Berkeley Cougars youth football team. In high school he captained the football team and also ran track and played basketball. In his senior year, 2003, Harvard, Princeton and Penn recruited him."
+    source: https://andscape.com/features/black-panther-director-ryan-coogler-prep-college-football-star-sacramento-state/
+  - heading: { ja: 化学の授業と創作の授業, en: From chemistry lab to a writing class }
+    body:
+      ja: "奨学金で入ったSaint Mary's College of Californiaで、1年目は化学の実験に苦しんだ。創作の授業で、講師のRosemary Grahamが彼の文章を読み、脚本を書くよう勧めた。2004年、大学はフットボール部を廃止した。彼はサクラメント州立大学へ移り、金融を専攻しつつ映画制作の授業を取った。"
+      en: "As a freshman at Saint Mary's College of California on a scholarship, Coogler struggled in chemistry labs. In a creative writing class, instructor Rosemary Graham read his work and suggested he write screenplays. In 2004 the school dropped its football program. He moved to Sacramento State, where he majored in finance and took film production classes."
+    source: https://andscape.com/features/black-panther-director-ryan-coogler-prep-college-football-star-sacramento-state/
+
 films:
   - { year: 2013, title: { ja: "フルートベール駅で", en: "Fruitvale Station" }, representative: true, line: null }
   - { year: 2015, title: { ja: "クリード チャンプを継ぐ男", en: "Creed" }, line: null }

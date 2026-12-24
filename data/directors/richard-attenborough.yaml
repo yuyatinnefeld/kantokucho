@@ -13,6 +13,23 @@ line_en: "Standing figures of history on a big screen"
 genres: [drama, history, war]
 themes: [power, morality, colonialism, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1923年、ケンブリッジに生まれる。父はレスターの大学カレッジで1932年から51年まで学長を務めた。1940年、RADAにLeverhulme奨学金で入る。RADAで唯一の競争制の奨学金だった。1942年に映画「In Which We Serve」でデビューし、舞台の「Brighton Rock」のピンキー役で、20歳前に全国的なスターになった。"
+      en: "He was born in Cambridge in 1923. His father was principal of University College, Leicester, from 1932 to 1951. In 1940 Attenborough entered RADA on a Leverhulme Scholarship, the academy's only competitive award. He made his film debut in In Which We Serve in 1942. As Pinkie in the stage Brighton Rock, he became a national star before he turned 20."
+    source: https://www.bfi.org.uk/features/remembering-richard-attenborough
+  - heading: { ja: ビーバー・フィルムズ, en: Beaver Films }
+    body:
+      ja: "1959年、俳優のアッテンボローはBryan ForbesとBeaver Filmsを共同で設立した。製作した「The Angry Silence」（1960年）の予算は10万ポンドだった。並行して「The Great Escape」（1963年）などに出演を続けた。1969年、パラマウントの出資を受け、「素晴らしき戦争」で初めて監督した。"
+      en: "In 1959 Attenborough co-founded Beaver Films with Bryan Forbes. The Angry Silence (1960) had a budget of 100,000 pounds. He kept acting, appearing in films such as The Great Escape (1963). In 1969, backed by Paramount, he directed for the first time with Oh! What a Lovely War."
+    source: https://www.bfi.org.uk/features/remembering-richard-attenborough
+  - heading: { ja: 20年かけた「ガンジー」, en: Two decades for Gandhi }
+    body:
+      ja: "1962年、アッテンボローはガンジーの映画化を追い始めた。実現まで約20年かかった。資金には、1952年から2年間出演した舞台「The Mousetrap」の10パーセントの持ち分を売って充てた。主演はBen Kingsleyで、1982年に「ガンジー」が公開された。"
+      en: "In 1962 Attenborough began pursuing a film about Gandhi. It took about two decades to get made. To help finance it, he sold his 10 per cent share in the stage play The Mousetrap, in which he had appeared for two years from 1952. Ben Kingsley played the lead, and Gandhi came out in 1982."
+    source: https://www.bfi.org.uk/features/remembering-richard-attenborough
 films:
   - { year: 1969, title: { ja: "素晴らしき戦争", en: "Oh! What a Lovely War" }, line: null }
   - { year: 1977, title: { ja: "遠すぎた橋", en: "A Bridge Too Far" }, representative: true, line: null }

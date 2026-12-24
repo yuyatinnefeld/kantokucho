@@ -12,6 +12,24 @@ artistic_identities: [existentialism, expressionism, social-critical]
 line_en: "Sending off dying men with slow-motion blood"
 genres: [action, crime, drama, history]
 themes: [honor, death, revenge, power]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "サム・ペキンパーはカリフォルニア州フレズノで生まれた。父と祖父は判事だったが、彼自身は牧場で育った。1943年に海兵隊に入り、第二次大戦中に服務した。のちにFresno State Collegeで演劇を学び、南カリフォルニア大学で修士号を得たとされる。"
+      en: "Sam Peckinpah was born in Fresno, California. His father and grandfather were judges, but he grew up on a ranch. He enlisted in the Marine Corps in 1943 and served during World War II. He is said to have studied drama at Fresno State College and later earned an M.A. at the University of Southern California."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/sam-peckinpah
+  - heading: { ja: ネクタイを拒んだ現場, en: Fired over a suit }
+    body:
+      ja: "ロサンゼルスのテレビ局KLACで、小道具係や舞台係として働いた。1951年から53年はCBSで助手の編集者を務めた。Liberaceのテレビ番組では、スーツを着るのを拒んで解雇された。1954年にはDon Siegelの助手につき、Invasion of the Body Snatchers の脚本を手伝った。"
+      en: "Peckinpah worked as a propman and stagehand at KLAC-TV in Los Angeles. From 1951 to 1953 he was an assistant editor at CBS. He was fired from Liberace's TV show for refusing to wear a suit on set. In 1954 he became an assistant to Don Siegel and helped write the script for Invasion of the Body Snatchers."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/sam-peckinpah
+  - heading: { ja: 最初の10分で席を立つ客, en: Walkouts at the first screening }
+    body:
+      ja: "『ワイルドバンチ』の最初の試写では、上映の最初の10分で何十人もが席を立った。公開後、成績が振るわず、会社は米国内の全プリントから8分を切った。銃撃を振り付けのように見せ、スローモーションを使った場面は、のちに多くの映画に真似された。"
+      en: "At the first screening of The Wild Bunch, dozens of people walked out in the first ten minutes. After the film underperformed in the US, the studio cut eight minutes from every American print. Its choreographed, slow-motion violence was widely imitated later."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/sam-peckinpah
+
 films:
   - { year: 1962, title: { ja: "昼下りの決斗", en: "Ride the High Country" }, representative: true, line: null }
   - { year: 1969, title: { ja: "ワイルドバンチ", en: "The Wild Bunch" }, representative: true, line: null }

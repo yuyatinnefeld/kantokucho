@@ -1116,7 +1116,12 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
   .top nav .tools { order: 3; margin-left: 4px; }
   .top nav .nav-btn { order: 4; }
   .top nav::after { content: ""; order: 5; flex-basis: 100%; height: 0; }
-  .top nav .nav-more a { order: 6; margin-right: 12px; } /* 2行目は、左から同じ間隔で並べる（1行目の間隔は変えない） */
+  /* 2行目は、左から同じ間隔で並べる。項目が増えても次の行へ送らず、入りきらない幅だけ横にずらして見る */
+  .top nav .nav-more { display: flex; order: 6; flex-basis: 100%; flex-wrap: nowrap; gap: 12px; overflow-x: auto; scrollbar-width: none; }
+  .top nav .nav-more::-webkit-scrollbar { display: none; }
+  .top nav .nav-more a { flex: none; white-space: nowrap; }
+  :root[data-nav="closed"] .top nav .nav-more { display: none; }
+  @media (max-width: 380px) { .top nav .nav-more { gap: 8px; } }
   /* 今いるページも、ほかの項目と同じ場所（2行目）に置く。印は、緑の字と緑の下線だけ */
   :root[data-nav="closed"] .top nav .nav-more a[aria-current] { display: none; }
   .top nav a[aria-current] { font-weight: inherit; text-decoration-color: var(--accent); }

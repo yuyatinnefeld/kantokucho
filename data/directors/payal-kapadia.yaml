@@ -12,6 +12,18 @@ artistic_identities: [poetic, realism, social-critical]
 line_en: "Walking Mumbai at night with working women"
 genres: [drama]
 themes: [relationship, labor, gender, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 寄宿学校と映画学校, en: Boarding school and film school }
+    body:
+      ja: "寄宿学校の化学の先生はベンガル人で、Satyajit Ray や Ritwik Ghatak の映画を見せてくれたと、本人は話す。のちにムンバイの映画祭 Experimenta で Amit Dutta の学生時代の作品を見て、FTII に行こうと決める。最初の試験には受からず、長く待つことになった。"
+      en: "Kapadia says a Bengali chemistry teacher at her boarding school showed her films by Satyajit Ray and Ritwik Ghatak. At the Experimenta festival in Mumbai she saw Amit Dutta's student films and decided she wanted to go to FTII. She did not get in on her first attempt and had to wait a long time."
+    source: https://www.filmcomment.com/interview-payal-kapadia-on-a-night-of-knowing-nothing/
+  - heading: { ja: 2015年のストライキのあとで, en: After the 2015 strike }
+    body:
+      ja: "2015年、FTII で学生のストライキが起きた。新しい学長の任命への抗議だった。翌2016年、Kapadia は学生のまま Ranabir Das と撮影を始める。当初は友人へのインタビューで、恋愛やカースト、結婚の圧力を撮る計画だった。2018年に卒業。映画では、語り手 L が恋人に宛てた手紙を読む。"
+      en: "In 2015 students at FTII went on strike to protest the appointment of the institute's new chairman. In 2016, still a student, Kapadia began filming with Ranabir Das. The first plan was to interview friends about love, caste and pressure to marry. They graduated in 2018. In the film, a narrator called L reads letters to a lover."
+    source: https://www.filmcomment.com/interview-payal-kapadia-on-a-night-of-knowing-nothing/
 films:
   - { year: 2021, title: { ja: "A Night of Knowing Nothing", en: "A Night of Knowing Nothing" }, representative: true, line: null }
   - { year: 2024, title: { ja: "私たちが光と想うすべて", en: "All We Imagine as Light" }, representative: true, line: null }

@@ -14,6 +14,24 @@ genres: [drama]
 themes: [class, identity, inequality, communication, morality]
 partial: true   # 全作品ではない
 studios: [lionsgate]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1953年、オンタリオ州ロンドンに生まれた。父は1948年の五輪の短距離走者で、のちに建設会社を営んだ。ハギスは父を手伝い、教会を使った劇場Gallery Theatreの運営に関わった。19歳でイギリスのロンドンへ渡り、約1年ファッション写真家として働いた。帰国後はFanshawe Collegeで撮影を学んだが、卒業はしなかった。"
+      en: "Haggis was born in London, Ontario, in 1953. His father, a sprinter at the 1948 Olympics, later ran a construction company. Haggis helped him manage the Gallery Theatre, set in an old church. At 19 he moved to London, England, and worked about a year as a fashion photographer. Back home he studied cinematography at Fanshawe College but did not graduate."
+    source: https://www.thecanadianencyclopedia.ca/en/article/paul-haggis
+  - heading: { ja: ロサンゼルスの下積み, en: Years of waiting in Los Angeles }
+    body:
+      ja: "1975年、テレビの脚本を書くためロサンゼルスへ移った。最初の脚本を「ラブボート」に売るまで、3年以上かかった。1983年、Norman Learが「Diff'rent Strokes」の仕事を彼に与えた。これが最初の脚本家としての仕事だった。"
+      en: "In 1975 Haggis moved to Los Angeles to write for television. It took him more than three years to sell his first script, for The Love Boat. In 1983 Norman Lear gave him his first writing job, on Diff'rent Strokes."
+    source: https://www.thecanadianencyclopedia.ca/en/article/paul-haggis
+  - heading: { ja: テレビで断られた「クラッシュ」, en: Crash, turned down by TV }
+    body:
+      ja: "「クラッシュ」の元になったのは、1991年の自動車強盗の体験だった。最初はテレビシリーズとして売り込んだが、スタジオは断った。そこで約5年かけ、独立系の映画として実現させた。2004年9月、監督第1作としてトロント国際映画祭で初上映された。"
+      en: "Crash drew on a carjacking in 1991. Haggis first pitched it as a TV series, but studios rejected it. He then spent about five years getting it made as an independent film. It premiered at the Toronto International Film Festival in September 2004, his first feature as director."
+    source: https://www.thecanadianencyclopedia.ca/en/article/paul-haggis
+
 films:
   - { year: 2004, title: { ja: "クラッシュ", en: "Crash" }, representative: true, line: null }
   - { year: 2007, title: { ja: "告発のとき", en: "In the Valley of Elah" }, representative: true, line: null }

@@ -12,6 +12,24 @@ artistic_identities: [poetic, humanism]
 line_en: "A letter begins from a lunchbox delivered by mistake"
 genres: [drama, romance]
 themes: [love, loneliness, communication]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1979年、ムンバイの中流家庭に生まれる。中等教育をムンバイで終え、アメリカへ渡った。アイオワ州のドレイク大学で経済学を学ぶ。その後デロイトで3年間、コンサルタントとして働いた。映画を学ぶために大学へ戻り、ニューヨーク大学に通う。やがて短編が映画祭で注目され、大学は中退した。"
+      en: "Batra was born in 1979 into a middle-class family in Mumbai and finished secondary school there before moving to the United States. He studied economics at Drake University in Iowa, then worked for three years as a consultant at Deloitte. He went back to college to study film and attended New York University. When his short films drew attention on the festival circuit, he dropped out."
+    source: https://www.irishtimes.com/culture/film/ritesh-batra-filmmaker-bringing-believable-romance-to-bollywood-1.3965808
+  - heading: { ja: 長いテイクを重ねる, en: Long takes }
+    body:
+      ja: "撮影では、複数の長いテイクを重ねることを好む。ピックアップ撮影は俳優に対して不公平だと考えている。本人は「書いて、編集して、監督していなければならない」と話す。自分で書いた題材のほうが撮りやすいとも言う。書くときの一人の時間も大切にしている。"
+      en: "On set he prefers several long takes to pick-up shots, which he considers unfair to actors. He says, \"I have to be writing, I have to be editing, I have to be directing.\" He finds it easier to direct material he has written himself. He also values the solitude of writing."
+    source: https://www.irishtimes.com/culture/film/ritesh-batra-filmmaker-bringing-believable-romance-to-bollywood-1.3965808
+  - heading: { ja: 脚本と二人きりの四年, en: Four years with a script }
+    body:
+      ja: "2013年の『めぐり逢わせのお弁当』は、初の長編だった。完成までに約4年かかった。題材はムンバイの弁当配達の仕組みで、主人公は退屈した主婦と気難しい会計係だ。本人は「長い間、あったのは自分と脚本だけだった」と話す。"
+      en: "The Lunchbox (2013) was his first feature, and it took about four years to develop. It draws on Mumbai's lunchbox delivery system and centers on a bored housewife and a grouchy accountant. Batra says that for many years, it was just him and the script."
+    source: https://www.irishtimes.com/culture/film/ritesh-batra-filmmaker-bringing-believable-romance-to-bollywood-1.3965808
+
 films:
   - { year: 2013, title: { ja: "めぐり逢わせのお弁当", en: "The Lunchbox" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ベロニカとの記憶", en: "The Sense of an Ending" }, representative: true, line: null }

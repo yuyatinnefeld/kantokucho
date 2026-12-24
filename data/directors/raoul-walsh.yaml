@@ -13,6 +13,28 @@ line_en: "Fast, hot action of hunted men"
 genres: [action, crime]
 themes: [fate, honor, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1887年、ニューヨークに生まれた。父は衣装デザイナーだった。15歳のころ母が亡くなり、街を出て、叔父の船でハバナ行きのキャビンボーイになった。嵐でベラクルスに寄り、投げ縄を覚えてカウボーイとして働いた。この時期は、のちの自伝 Each Man in His Time に書かれている。"
+      en: "Raoul Walsh was born in New York in 1887, the son of a clothing designer. His mother died when he was about fifteen, and he left the city as a cabin boy on an uncle's ship trading with Havana. A storm forced a stop at Veracruz, where he learned to use a lasso and worked as a cowboy. He later wrote about these years in his autobiography, Each Man in His Time."
+    source: https://www.universalis.fr/encyclopedie/raoul-walsh/
+  - heading: { ja: グリフィスのもとへ, en: Following Griffith }
+    body:
+      ja: "ニューヨークに戻った彼は、舞台に立った。1913年からは、フランス人 Émile Couteau の短編映画にも出た。そこで D. W. Griffith と出会い、ハリウッドへの移動についていった。グリフィスの映画ではリンカーン暗殺犯を演じ、1914年の Home by the Sea で初めて監督した。"
+      en: "Back in New York, Walsh acted on stage. From 1913 he also appeared in short films by the Frenchman Émile Couteau. There he met D. W. Griffith and followed him to Hollywood. He played Lincoln's assassin in a Griffith film, and directed his first film, Home by the Sea, in 1914."
+    source: https://www.universalis.fr/encyclopedie/raoul-walsh/
+  - heading: { ja: メキシコの戦場, en: The Mexican front }
+    body:
+      ja: "Life of Villa（1915年）のため、Walsh はメキシコへ革命を撮りに行った。Pancho Villa は、撮影に十分な光が残るよう戦闘を遅らせたとされる。兵士たちは敵の軍服を着て、直前に終わった戦闘を撮り直せるようにした。帰国後は Fox で監督になり、1924年に『バグダッドの盗賊』を撮る。"
+      en: "For Life of Villa (1915), Walsh went to Mexico to film the revolution. Pancho Villa reportedly delayed a battle so that there would be enough light. Villa's soldiers wore enemy uniforms so a battle that had just ended could be restaged. Back in the US, Walsh became a director at Fox and made The Thief of Bagdad in 1924."
+    source: https://www.universalis.fr/encyclopedie/raoul-walsh/
+  - heading: { ja: 事故で降りた主演作, en: The accident }
+    body:
+      ja: "1929年の In Old Arizona は、Walsh が監督と、Cisco Kid の主演を兼ねる予定だった。ところが「思いがけない自動車事故」で片目を失い、彼は映画を降りた。Cisco Kid を演じた Warner Baxter は、この役で主演男優賞を得た。続く The Big Trail では、John Wayne が初めて主演を務めた。"
+      en: "In Old Arizona (1929) was to be directed by Walsh, who was also set to star as the Cisco Kid. A freak auto accident cost him an eye, and he gave up the film. Warner Baxter, who played the Cisco Kid, won the Best Actor Oscar for the role. Walsh recovered with The Big Trail, in which John Wayne had his first starring role."
+    source: https://www.tcm.com/articles/37437/raoul-walsh-profile-films-in-bold-type-will-air-on-tcm
 films:
   - { year: 1924, title: { ja: "バグダッドの盗賊", en: "The Thief of Bagdad" }, line: null }
   - { year: 1939, title: { ja: "彼奴は顔役だ！", en: "The Roaring Twenties" }, representative: true, line: null }

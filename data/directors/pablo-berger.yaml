@@ -12,6 +12,18 @@ artistic_identities: [formalism, poetic]
 line_en: "Moving hearts with pictures and music, not dialogue"
 genres: [drama]
 themes: [love, loneliness, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "パブロ・ベルヘルは1963年にビルバオで生まれた。1988年、短編 Mamá をエランディオで撮る。出演は Ramón Barea、美術は Álex de la Iglesia だった。作品は映画祭 ZINEBI で上映され、British Film Institute にも選ばれた。この成功で、ビスカヤ県議会の奨学金を得てニューヨーク大学へ進んだ。"
+      en: "Pablo Berger was born in Bilbao in 1963. In 1988 he shot the short Mamá in Erandio, with Ramón Barea in the cast and Álex de la Iglesia as art director. It screened at the ZINEBI festival and was selected by the British Film Institute. The success won him a Bizkaia Provincial Council scholarship to study at New York University."
+    source: https://zinebi.eus/en/?p=41716
+  - heading: { ja: ニューヨークの白黒短編, en: A black-and-white short in New York }
+    body:
+      ja: "ニューヨークで、ベルヘルは1994年に短編 Truth and Beauty を作った。1950年代を舞台にした白黒作品で、本物らしさとメディアの見世物がテーマだ。Schools of Cinema and Television のエミー賞候補になった。この時期にはニューヨーク・フィルム・アカデミーでも教えた。長編1作目 Torremolinos 73 は2003年に公開された。"
+      en: "In New York, Berger made the short Truth and Beauty in 1994. Set in the 1950s and shot in black and white, it deals with authenticity and media spectacle. It was nominated for an Emmy from the Schools of Cinema and Television. During these years he also taught at the New York Film Academy. His first feature, Torremolinos 73, followed in 2003."
+    source: https://zinebi.eus/en/?p=41716
 films:
   - { year: 2003, title: { ja: "トレモリノス73", en: "Torremolinos 73" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ブランカニエベス", en: "Blancanieves" }, representative: true, line: null }

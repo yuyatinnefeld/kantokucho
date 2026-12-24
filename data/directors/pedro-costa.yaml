@@ -13,6 +13,23 @@ line_en: "Shining light into the dark of a poor Lisbon neighbourhood"
 genres: [drama, social]
 themes: [labor, memory, inequality, time, loneliness]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 届けた手紙と荷物, en: Parcels and letters }
+    body:
+      ja: "1989年に O Sangue を撮り、1994年にはカーボベルデで映画を撮った。そのあと Costa は、カーボベルデ人がポルトガルへ移った親戚に宛てた荷物や手紙を届ける役をした。届け先の多いリスボンのフォンタイーニャス地区に通うようになり、ここで最初に住民と撮ったのが Ossos（1997年）である。"
+      en: "Costa made O Sangue in 1989 and a film in Cape Verde in 1994. Afterwards he carried parcels and letters from Cape Verdeans to relatives who had moved to Portugal. The trips took him to the Fontainhas neighbourhood of Lisbon, where many migrants lived. He kept returning, and his first film with its residents was Ossos (1997)."
+    source: https://sabzian.be/text/interview-with-pedro-costa
+  - heading: { ja: 夜の撮影と午前2時の照明, en: Lights at 2 a.m. }
+    body:
+      ja: "骨（1997年）は、プロデューサーと標準的な大きさの撮影隊を置く普通の制作で、主に夜に撮った。ある夜、工事の作業員が午前2時の照明に苦情を言った。Costa は金で解決せず、照明を消した。のちに本人は、このやり方に不満だったし、住民も不満だったと話す。"
+      en: "Ossos (1997) was a conventional production with a producer and a fairly large, standard crew, mostly shooting at night. At 2 a.m. a construction worker complained about the lights. Costa switched them off instead of paying to settle it. He later said he was unhappy with this way of working, and that the residents were unhappy too."
+    source: https://sabzian.be/text/interview-with-pedro-costa
+  - heading: { ja: 一人で来たビデオカメラ, en: Alone with a video camera }
+    body:
+      ja: "ヴァンダは骨に出ていた。その後、Costa とは別のやり方で撮ることにした。2000年、Costa は小型ビデオカメラ、バックパック、三脚、MiniDVテープを持って一人で現れる。使ったのは Panasonic DVX-100で、撮影隊もプロデューサーもいない。こうして撮ったヴァンダの部屋は3時間になった。"
+      en: "Vanda had appeared in Ossos, and afterwards she and Costa agreed to work differently. In 2000 Costa arrived alone with a small video camera, a backpack, a tripod and MiniDV tapes. He used a Panasonic DVX-100, with no crew and no producer. The film they made, In Vanda's Room, runs three hours."
+    source: https://sabzian.be/text/interview-with-pedro-costa
 films:
   - { year: 1989, title: { ja: "O Sangue", en: "O Sangue" }, line: null }
   - { year: 1997, title: { ja: "骨", en: "Ossos" }, representative: true, line: null }

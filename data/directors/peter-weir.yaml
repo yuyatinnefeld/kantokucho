@@ -14,6 +14,23 @@ genres: [drama, mystery]
 themes: [identity, control, nature]
 partial: true   # 全作品ではない
 composers: [maurice-jarre]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1944年、シドニーに生まれたとされる。シドニー大学で芸術と法律を学んだが、中退してヨーロッパを旅した。本人は「自分はヨーロッパ人だと強く感じた」と話す。帰国後は家業の不動産業で働き、1967年にテレビ局ATN 7へ入った。1969年にはコモンウェルス映画ユニットで助手に就く。"
+      en: "Weir was born in Sydney in 1944, according to some sources. He studied arts and law at the University of Sydney, then left to travel in Europe. He has said, \"It struck me very strongly that I was a European.\" Back home he worked in the family real estate business, and in 1967 he joined the TV station ATN 7. In 1969 he became an assistant at the Commonwealth Film Unit."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/peter-weir
+  - heading: { ja: チュニジアの浜辺の彫刻, en: A sculpture on a Tunisian beach }
+    body:
+      ja: "ヨーロッパの旅は、のちの作品の種にもなった。チュニジアの浜辺で見つけた彫刻が、「ザ・ラスト・ウェーブ」の着想になった。フランスの高速道路で道をそれた体験は、1974年の長編「The Cars That Ate Paris」につながる。この作品が、国外で配給された最初の長編になった。"
+      en: "The European trip also seeded later films. A sculpture found on a Tunisian beach inspired The Last Wave. A detour off a French highway led to his 1974 feature The Cars That Ate Paris. It became the first of his features to be distributed abroad."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/peter-weir
+  - heading: { ja: マニラを追われた撮影, en: Driven out of Manila }
+    body:
+      ja: "1982年の「危険な年」は、暴力の脅しを受けてマニラでの撮影ができなくなった。制作はシドニーの郊外にジャカルタの街を作り直した。ビリー・クワン役は Linda Hunt に配役し直している。続く1985年の「刑事ジョン・ブック 目撃者」が、ハリウッドでの最初の作品になる。"
+      en: "On The Year of Living Dangerously (1982), threats of violence forced the production out of Manila. The crew rebuilt Djakarta in a Sydney suburb. The role of Billy Kwan was recast with Linda Hunt. His next film, Witness (1985), was his first made in Hollywood."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/peter-weir
 films:
   - { year: 1975, title: { ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }, representative: true, line: null }
   - { year: 1977, title: { ja: "ザ・ラスト・ウェーブ", en: "The Last Wave" }, line: null }

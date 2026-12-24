@@ -13,6 +13,19 @@ line_en: "Digging into the memory of genocide with clay figures and words"
 forms: [documentary]
 genres: [social, history]
 themes: [memory, death, colonialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "思春期に、クメール・ルージュの殺戮から逃れて亡命した。パリでは映画づくりを学んだ。最初のドキュメンタリー『Site 2』は、タイの難民キャンプに残る自分の過去の痕跡をたどる作品だ。本人は「トリュフォーやゴダールに魅了されて映画に来たのではない。自分の物語のためだ」と話す。"
+      en: "In adolescence he went into exile to escape the killing machine of the Khmer Rouge, and he studied filmmaking in Paris. His first documentary, Site 2, explores the traces of his past in a refugee camp in Thailand. He says it was not because he was dazzled by Truffaut or Godard that he came to film, but because of his story."
+    source: https://www.festival-cannes.com/en/2016/rithy-panh-exile-and-a-life-of-remembering/
+  - heading: { ja: 粘土の人形, en: Clay figurines }
+    body:
+      ja: "『消えた画』の撮影は、すでに1年半続いていた。そこへ粘土の人形というアイデアが来て、方針が変わった。人形は彫られ、場面として撮影される。そこにクメール・ルージュのプロパガンダ映画の記録映像を組み合わせた。本人は、形を探しながら撮るので記録映画には2〜5年かかると話す。"
+      en: "The team had already been shooting The Missing Picture for a year and a half when the idea of clay figurines arrived and changed the approach. The figurines are carved and filmed as tableaux, then combined with archival Khmer Rouge propaganda films. Panh says his documentaries often take two to five years because he films to discover the form."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/memories-murder-rithy-panh-missing-picture
+
 films:
   - { year: 2003, title: { ja: "S21 クメール・ルージュの虐殺者たち", en: "S-21: The Khmer Rouge Killing Machine" }, representative: true, line: null }
   - { year: 2013, title: { ja: "消えた画", en: "The Missing Picture" }, representative: true, line: null }
