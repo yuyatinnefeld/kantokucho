@@ -13,6 +13,28 @@ line_en: "Filming the deadpan dreams of a lonely man"
 genres: [drama]
 themes: [loneliness, labor, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "子どものころの夢は、プロのサッカー選手だった。大学はニューヨークのPratt Institute。映画には興味がなく、ハリウッド映画をふつうの観客として見ていた。1年目にフェリーニの『8 1/2』を見て、翌日また見に行った。意味は分からなかったが圧倒された、と本人は話す。"
+      en: "He dreamed of becoming a professional footballer. He went to the Pratt Institute in New York. He had no interest in cinema and watched Hollywood films like any other viewer. In his first year he saw Fellini's 8 1/2 and went back the next day. He did not understand it, but it blew him away, he says."
+    source: https://keyframe.fandor.com/contemplating-pen-ek-rataranuang/
+  - heading: { ja: "友人の誘いで入った広告の世界", en: "An interview that led to advertising" }
+    body:
+      ja: "タイに戻ったら、難民キャンプで働くはずだった。ところが友人に誘われ、広告会社の面接に行った。ニューヨークでも、その友人の会社でデザインの仕事をしていた。そのまま広告会社に4年いた。やがて友人が制作会社を作り、テレビCMの監督を頼まれた。これが、映画を本気で考えるきっかけになった。"
+      en: "Back in Thailand, he was supposed to work for a refugee camp. A friend asked him to interview at an advertising agency instead. In New York he had also done design work for that friend's agency. He ended up spending four years at an agency. Then the friend opened a production company and asked him to direct TV commercials. That made him consider films seriously."
+    source: https://keyframe.fandor.com/contemplating-pen-ek-rataranuang/
+  - heading: { ja: "20回見たアレンの映画", en: "Twenty viewings of a Woody Allen film" }
+    body:
+      ja: "映画の学校には行っていない。最初の長編『Fun Bar Karaoke』（1997）は、脚本を書き、資金を探して撮った。撮る前に、ウディ・アレンの『Bullets Over Broadway』（1994）を約20回見た。場面ごとに時間を測り、作りを調べた。本人は、最初の作品は場面にリズムがなかったと振り返る。"
+      en: "He had no film school training. He wrote the script for his first feature, Fun Bar Karaoke (1997), and raised the money himself. Before shooting, he watched Woody Allen's Bullets Over Broadway (1994) about twenty times. He timed each scene to see how it was built. He says his first film lacked rhythm in its scenes."
+    source: https://keyframe.fandor.com/contemplating-pen-ek-rataranuang/
+  - heading: { ja: "引き出しの脚本", en: "A script from the drawer" }
+    body:
+      ja: "最初の脚本は、自殺に失敗し続ける男の黒い喜劇だった。主人公はタイ人。『69』に似ていたので、引き出しにしまった。1年ほどして、プロデューサーのWouter Barendrechtが企画を持ち込んだ。組む相手はTadanobu AsanoとChris Doyle。脚本はPrabda Yoonが書き直し、主人公は日本人になった。"
+      en: "The first script was a black comedy about a man who keeps failing at suicide. The hero was Thai. It resembled 69, so he put it in a drawer. About a year later, producer Wouter Barendrecht proposed a project with Tadanobu Asano and Chris Doyle. Prabda Yoon rewrote the script, and the lead became Japanese."
+    source: https://culture360.org/insights/conversation-pen-ek-ratanaruang-director-last-life-universe/
 films:
   - { year: 2001, title: { ja: "Monrak Transistor", en: "Monrak Transistor" }, representative: true, line: null }
   - { year: 2003, title: { ja: "地球で最後のふたり", en: "Last Life in the Universe" }, representative: true, line: null }

@@ -12,6 +12,18 @@ artistic_identities: [humanism, poetic, social-critical]
 line_en: "Painted India's dream with a vagabond's song"
 genres: [drama, romance]
 themes: [love, class, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: カチンコ係の少年, en: "The clapper boy" }
+    body:
+      ja: "ラージ・カプールは、カルカッタとボンベイで学んだ。映画界には1930年代の終わりごろ、カチンコ係として入ったとされる。のちにBombay Talkiesで助手を務めた。1940年代の初めには、Prithvi Theatresで制作主任、美術、俳優をこなした。初めての主演作は1947年の『Neel Kamal』である。"
+      en: "Raj Kapoor was schooled in Calcutta and Bombay. He is said to have entered the film industry in the late 1930s as a clapper boy. He then worked as an assistant at Bombay Talkies. In the early 1940s he served as production manager, art director and actor at Prithvi Theatres. His first leading role was Neel Kamal in 1947."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/kapoor-raj
+  - heading: { ja: 初監督『Aag』, en: "Directing Aag" }
+    body:
+      ja: "1948年の『Aag』は、カプールが監督し、製作し、自分でも出演した初めての作品である。翌1949年の『Barsaat』でも、監督と出演を兼ねた。1951年の『放浪者』、1955年の『Shree 420』も同じ形で撮った。歌の詞はShailendra、曲はShankar-Jaikishenが書いた。"
+      en: "Aag (1948) was Kapoor's directing debut, which he also produced and acted in. He directed and acted in Barsaat the following year, 1949. Awaara (1951) and Shree 420 (1955) followed in the same way. The lyricist was Shailendra, and the composers were Shankar-Jaikishen."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/kapoor-raj
 films:
   - { year: 1951, title: { ja: "放浪者", en: "Awaara" }, representative: true, line: null }
   - { year: 1955, title: { ja: "Shree 420", en: "Shree 420" }, representative: true, line: null }

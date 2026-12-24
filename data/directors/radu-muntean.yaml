@@ -13,6 +13,18 @@ line_en: "The fraying of couples and families, in long takes"
 genres: [drama]
 themes: [morality, marriage, communication]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 兵役と三人の書き手, en: "Army service and two writers" }
+    body:
+      ja: "2002年の長編1作目『Furia』は、ジャンル映画風のスリラーだった。2006年の『The Paper Will Be Blue』には、1989年の革命のときの兵役が入っている。脚本は、Răzvan RădulescuとAlexandru Baciuと組んで書く。『Tuesday, After Christmas』は3度目の共作で、「個人的な内容」ゆえに最も難しかったと、本人は話す。"
+      en: "His 2002 debut feature Furia was a genre-style thriller. The Paper Will Be Blue (2006) draws on his army service during the 1989 revolution. He writes with Răzvan Rădulescu and Alexandru Baciu. Tuesday, After Christmas was their third collaboration. He calls it the hardest, because it was kind of personal."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/radu-muntean-threes-crowd
+  - heading: { ja: 11分の長回し, en: "An eleven-minute take" }
+    body:
+      ja: "『Tuesday, After Christmas』は、脚本に約1年をかけ、そのあと密な稽古を重ねた。即興は一切ない。撮影は3週間で、順番どおりに進めた。二人の女性が会う唯一の場面、歯科医院のシーンは、11分の長回し1回で撮っている。"
+      en: "For Tuesday, After Christmas, the script took about a year, followed by intense rehearsals. Nothing was improvised. Shooting took three weeks, in chronological order. The dental office scene, the only encounter between the two women, was filmed in a single 11-minute take."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/radu-muntean-threes-crowd
 films:
   - { year: 2006, title: { ja: "The Paper Will Be Blue", en: "The Paper Will Be Blue" }, representative: true, line: null }
   - { year: 2010, title: { ja: "Tuesday, After Christmas", en: "Tuesday, After Christmas" }, representative: true, line: null }

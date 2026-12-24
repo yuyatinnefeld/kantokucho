@@ -14,6 +14,23 @@ forms: [silent]
 genres: [horror, drama]
 themes: [fate, body, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1885年7月8日、シュトゥットガルトに生まれた。本名はPaul Josef Levi。装飾鉄工所で見習いをしながら、絵や衣装のデザインを磨く。1902年ごろ、父の死後にベルリンへ出て、美術アカデミーで絵画を学んだ。"
+      en: "Paul Leni was born Paul Josef Levi in Stuttgart on 8 July 1885. He was apprenticed at an ornamental ironworks while developing his skills as a painter and costume designer. Around 1902, after his father's death, he moved to Berlin and enrolled at the Academy of Fine Arts to study painting."
+    source: https://euppublishingblog.com/2021/04/29/the-life-and-career-of-paul-leni
+  - heading: { ja: "ポスターから映画の美術へ", en: "From posters to film sets" }
+    body:
+      ja: "最初の映画関連の仕事は、1908年のベルリンの映画博覧会のポスターだった。1911年から1913年は、Max Reinhardtの劇団や映画館のポスターを描く。1913年にJoe Mayの映画の美術を担当し、1916年まで同じ探偵シリーズ5本の美術を続けた。"
+      en: "His first film-related work was a 1908 poster for a Berlin cinematograph exhibition. From 1911 to 1913 he made posters for Max Reinhardt's theater company and for film theaters. In 1913 he designed the sets for a Joe May film, and by 1916 he had done five films of May's detective series."
+    source: https://euppublishingblog.com/2021/04/29/the-life-and-career-of-paul-leni
+  - heading: { ja: "ニューヨークの前口上", en: "A prologue in New York" }
+    body:
+      ja: "1926年、ユニバーサルの社長Carl Laemmleに招かれ、4月20日にニューヨークへ着いた。まず映画の上映前に流す前口上の舞台を作り、評判を得る。そのあとハリウッドへ移り、1927年9月9日公開の「猫とカナリヤ」で米国の長編を初めて撮った。"
+      en: "In 1926 Universal president Carl Laemmle invited him to the US, and he arrived in New York on 20 April. He first created stage prologues for films, one of which drew considerable praise. He then moved to Hollywood and made his first US feature, The Cat and the Canary, which opened on 9 September 1927."
+    source: https://euppublishingblog.com/2021/04/29/the-life-and-career-of-paul-leni
 films:
   - { year: 1924, title: { ja: "裏町の怪老窟", en: "Waxworks" }, representative: true, line: null }
   - { year: 1927, title: { ja: "猫とカナリヤ", en: "The Cat and the Canary" }, representative: true, line: null }

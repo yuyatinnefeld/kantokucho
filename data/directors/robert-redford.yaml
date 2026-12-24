@@ -13,6 +13,18 @@ line_en: "Quietly filming the wavering of family and conscience"
 genres: [drama]
 themes: [family, morality, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Robert Redford は家族と Van Nuys に移り、1955年に高校を卒業した。野球の奨学金で University of Colorado at Boulder に進んだ。だが飲酒と欠席で、奨学金を失った。Standard Oil の油田で働き、その金でヨーロッパを巡って絵を学んだ。1958年、New York に移り、Pratt Institute で絵を学び始めた。"
+      en: "Robert Redford's family moved to Van Nuys, and he graduated from high school there in 1955. A baseball scholarship took him to the University of Colorado at Boulder, but he lost it after drinking problems and missed classes. He worked in Standard Oil's oil fields and used the earnings to travel Europe and study painting. In 1958 he moved to New York and began studying painting at the Pratt Institute."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/redford-charles-robert-jr
+  - heading: { ja: コメディの癖を禁じる, en: Banning the sitcom habits }
+    body:
+      ja: "1980年の「普通の人々」は、Redford の初監督作だった。Redford は、喜劇で知られる Mary Tyler Moore の暗い面を引き出そうとした。彼女のおなじみのコメディ的なしぐさを、使わせなかった。Redford が監督に向かったのは、俳優の自分が「漫画のように大きな華やかさの人物」になったと感じたためともされる。同じ1980年5月、Sundance Film Institute の設立を発表した。"
+      en: "Ordinary People (1980) was Redford's first film as a director. Redford wanted to draw out the dark side of Mary Tyler Moore, who was known for comedy. He barred her familiar comedic mannerisms. He is also said to have turned to directing because he felt he had become “a glamour figure of cartoon proportions” as an actor. In May 1980 he announced the Sundance Film Institute."
+    source: https://www.tcm.com/articles/18955/ordinary-people
 films:
   - { year: 1980, title: { ja: "普通の人々", en: "Ordinary People" }, representative: true, line: null }
   - { year: 1992, title: { ja: "リバー・ランズ・スルー・イット", en: "A River Runs Through It" }, representative: true, line: null }

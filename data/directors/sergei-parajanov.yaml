@@ -12,6 +12,28 @@ artistic_identities: [poetic, surrealism, formalism]
 line_en: "Laying pomegranates and prayer in tableau-like images"
 genres: [drama, fantasy]
 themes: [tradition, dream, religion, body, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1924年、Parajanov はトビリシで生まれた。Tbilisi State Conservatory で声楽とヴァイオリンを学んだ。1945年にモスクワへ移り、映画学校に入った。卒業制作はモルドバで撮った。Emilian Bukov の童話が原作で、のちに長編 Andriesh に作り直した。"
+      en: "Parajanov was born in Tbilisi in 1924. He studied voice and violin at the Tbilisi State Conservatory. In 1945 he moved to Moscow and entered film school. His graduation film was shot in Moldova, based on a fairy tale by Emilian Bukov. He later reworked it into the feature Andriesh."
+    source: https://newlinesmag.com/review/remembering-sergei-parajanov-the-bard-of-the-caucasus/
+  - heading: { ja: Ivan's Childhood を見た日, en: Seeing Ivan's Childhood }
+    body:
+      ja: "Parajanov は映画の仕事をウクライナで始めた。1962年、Andrei Tarkovsky の Ivan's Childhood を見た。これをきっかけに社会主義リアリズムを捨てたと紹介される。「火の馬」はウクライナの伝承を下敷きにしている。"
+      en: "Parajanov began his filmmaking career in Ukraine. Seeing Andrei Tarkovsky's Ivan's Childhood (1962) is said to have led him to abandon socialist realism. Shadows of Forgotten Ancestors draws on legends from Ukraine."
+    source: https://www.bfi.org.uk/features/where-begin-with-sergei-parajanov
+  - heading: { ja: 1973年の逮捕, en: Arrest in 1973 }
+    body:
+      ja: "1969年、Parajanov は Yerevan で「ざくろの色」を撮った。1973年に逮捕され、4年あまりをウクライナの刑務所で過ごした。記事は罪状を大半が作り上げられたものと書く。Louis Aragon が Leonid Brezhnev に釈放を求めた。1982年にも拘束されたが、すぐ釈放された。"
+      en: "In 1969 Parajanov made The Color of Pomegranates in Yerevan. He was arrested in 1973 and spent over four years in prison in Ukraine. The article calls the charges largely concocted. Louis Aragon petitioned Leonid Brezhnev for his release. He was imprisoned again in 1982 but freed quickly."
+    source: https://newlinesmag.com/review/remembering-sergei-parajanov-the-bard-of-the-caucasus/
+  - heading: { ja: コラージュの10年, en: A decade of collages }
+    body:
+      ja: "出所後の Parajanov は、事実上の締め出しを受けた。約10年、映画を撮れなかった。その間はスケッチとコラージュを作った。一部は、のちにモスクワの Solyanka Gallery で展示された。映画に戻ったのは1980年代半ばで、「スラム砦の伝説」を撮った。1988年には「アシク・ケリブ」を撮った。"
+      en: "After his release Parajanov was effectively blacklisted. For about a decade he could not make films. During that time he made sketches and collages. He returned to film in the mid-1980s with The Legend of Suram Fortress. In 1988 he made Ashik Kerib."
+    source: https://www.themoscowtimes.com/2014/02/27/parajanovs-influence-still-spreading-on-90th-anniversary-a32541
 films:
   - { year: 1965, title: { ja: "火の馬", en: "Shadows of Forgotten Ancestors" }, representative: true, line: null }
   - { year: 1969, title: { ja: "ざくろの色", en: "The Color of Pomegranates" }, representative: true, line: null }

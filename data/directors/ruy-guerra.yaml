@@ -13,6 +13,18 @@ line_en: "Coldly filming a land of hunger and violence"
 genres: [drama]
 themes: [power, class, colonialism, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: モザンビークからブラジルへ, en: "From Mozambique to Brazil" }
+    body:
+      ja: "ルイ・ゲハは1931年8月22日、ポルトガル領モザンビークで、ポルトガル人の両親のもとに生まれた。ポルトガルで学んだあと、パリで映画の勉強に移った。1958年、ブラジルへ渡った。そこでは、1960年代のCinema Novoの先駆けの一人になった。"
+      en: "Ruy Guerra was born on August 22, 1931, to Portuguese parents in the Portuguese colony of Mozambique. He studied in Portugal, then switched to filmmaking studies in Paris. In 1958 he moved to Brazil, where he became a pioneer of the Cinema Novo movement of the 1960s."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/guerra-ruy-1931
+  - heading: { ja: 禁じられた長編, en: "A banned feature" }
+    body:
+      ja: "1962年の『Os Cafajestes』は、暴力的な内容のためブラジルとアメリカで上映を禁じられた。1964年の『Os Fuzis』は、ブラジル北東部の奥地の暴力と宗教による抑圧を描いた。1970年代の終わり、ゲハは独立したばかりのモザンビークに戻り、国の映画機関づくりに加わった。"
+      en: "Os Cafajestes (1962) was banned in Brazil and the United States for its violent content. Os Fuzis (1964) deals with violence and religious oppression in the rural backlands of northeastern Brazil. In the late 1970s Guerra returned to newly independent Mozambique and helped create the country's film institute."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/guerra-ruy-1931
 films:
   - { year: 1962, title: { ja: "Os Cafajestes", en: "Os Cafajestes" }, line: null }
   - { year: 1964, title: { ja: "Os Fuzis", en: "The Guns" }, representative: true, line: null }

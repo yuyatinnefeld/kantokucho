@@ -13,6 +13,23 @@ line_en: "Filming the coldest gunshots in a Western of mud and snow"
 genres: [action, crime]
 themes: [revenge, death, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early career }
+    body:
+      ja: "Sergio Corbucci は1948年の初めに助監督として映画界に入った。1951年、Salvate mia figlia で長編監督になった。1950年代はコメディとメロドラマを数本撮った。1959年、Sergio Leone の頼みで The Last Days of Pompeji の第二班を引き受けた。1964年の Minnesota Clay が西部劇での本格的な出発になった。"
+      en: "Sergio Corbucci entered the film business in early 1948 as an assistant director. In 1951 he made his feature debut with Salvate mia figlia. In the 1950s he directed a few comedies and melodramas. In 1959 he took over the second unit on The Last Days of Pompeji as a favour to Sergio Leone. Minnesota Clay in 1964 was his real start in the western."
+    source: https://www.spaghetti-western.net/index.php/Sergio_Corbucci_and_his_westerns
+  - heading: { ja: クリスマス前日の撮影開始, en: Shooting began before Christmas }
+    body:
+      ja: "「続・荒野の用心棒」には、きちんとした脚本がなかった。Sergio と Bruno Corbucci が場面の概要を書いた。Franco Nero によれば、予算はなく、費用は10万ドル未満だった。撮影はクリスマスの前日に始まり、年末年始を挟んでスペインへ移った。Nero は重い棺を引いて丘を上り、川まで行けと言われた。"
+      en: "Django had no proper script. Sergio and Bruno Corbucci wrote a scene outline. According to Franco Nero, there was no budget and the film cost less than a hundred thousand dollars. Shooting began one day before Christmas and moved to Spain after the holidays. Nero was told to drag a heavy coffin up a hill and keep going to the river."
+    source: https://www.flashbackfiles.com/franco-nero-interview
+  - heading: { ja: 棺のもとになったコミック, en: The coffin and the comic }
+    body:
+      ja: "助監督の Ruggero Deodato は、棺を引く着想は Corbucci が読んだコミックに由来すると話す。撮影は Enzo Barboni が担当した。Franco Nero は最初の候補ではなかった。Sergio Leone が現場を訪れ、Nero を認めたという。"
+      en: "Assistant director Ruggero Deodato said the image of the dragged coffin came from a comic Corbucci once read. Enzo Barboni was the cinematographer. Franco Nero was not the first choice. Sergio Leone visited the set and approved of him."
+    source: https://filmint.nu/corbucci-django-1966-jeremy-carr/
 films:
   - { year: 1964, title: { ja: "Minnesota Clay", en: "Minnesota Clay" }, line: null }
   - { year: 1966, title: { ja: "続・荒野の用心棒", en: "Django" }, representative: true, line: null }

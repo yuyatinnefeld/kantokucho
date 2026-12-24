@@ -13,6 +13,23 @@ line_en: "Angry young people of Scotland"
 genres: [drama, social]
 themes: [class, family, guilt, religion, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "グラスゴーのMosspark育ち。母は看護師、父は検査技師だった。若いころはストリートギャングに入ったが、やがて抜けて、グラスゴー大学へ進んだ。卒業後は舞台に立ち、WildcatやSeven 84という政治色の強い劇団で、イギリス各地を回った。"
+      en: "He grew up in Mosspark, Glasgow, where his mother was a nurse and his father a lab technician. As a young man he joined a street gang, but he left it and went to Glasgow University. After university he worked in the theatre. He toured the UK with the political companies Wildcat and 7:84."
+    source: https://www.irishtimes.com/culture/film/this-is-scotland-1.1277688
+  - heading: { ja: "チャンネルを回して出会った番組", en: "A documentary found while channel surfing" }
+    body:
+      ja: "『マグダレンの祈り』（2002）の発想は、チャンネルを回していて出会ったドキュメンタリーだった。監督としては2作目にあたる。アイルランドのMagdalene asylumに送られた4人の少女を描くが、中心人物は複数の人を合わせた人物像だ。撮影は、おもに資金の都合で、アイルランドの外で行った。"
+      en: "The idea for The Magdalene Sisters (2002) came from a documentary he came across while channel surfing. It was his second film as director. It follows four girls sent to one of Ireland's Magdalene asylums, though the central characters are composites. It was shot outside Ireland, mainly for financial reasons."
+    source: https://time.com/archive/6893364/gritty-scot
+  - heading: { ja: "父の台詞", en: "His father's lines" }
+    body:
+      ja: "『NEDS ネッズ』は、グラスゴーのギャングの少年たちの映画だ。題名はnon-educated delinquentsの略だと本人は話す。ミュラン自身が、主人公の少年の暴力的でアルコール依存の父を演じた。父の台詞のほとんどは、実の父が言った言葉だと本人は話す。『マグダレンの祈り』から10年近く空いたのは、家族と長く離れたくなかったからだ。"
+      en: "Neds is a film about gangs in Glasgow. Mullan says the title stands for non-educated delinquents. He plays the violent, alcoholic father of the boy at the centre. He says nearly every line the father speaks is one his real father said. The film came nearly a decade after The Magdalene Sisters because he did not want to be away from his family for long."
+    source: https://www.irishtimes.com/culture/film/this-is-scotland-1.1277688
 films:
   - { year: 2002, title: { ja: "マグダレンの祈り", en: "The Magdalene Sisters" }, representative: true, line: null }
   - { year: 2010, title: { ja: "NEDS ネッズ", en: "Neds" }, representative: true, line: null }

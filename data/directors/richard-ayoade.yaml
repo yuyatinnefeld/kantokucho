@@ -12,6 +12,18 @@ born: 1977
 died: null
 line: "ぎこちない孤独を、洒落た画面で笑いにする"
 line_en: "Turns awkward loneliness into wit with a stylish frame"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 原作者への草稿, en: "Drafts for the author" }
+    body:
+      ja: "リチャード・アヨアデの最初の長編は、ジョー・ダンソーンの2008年の小説の映画化だった。それまでは、Arctic Monkeysなどのミュージックビデオを撮っていた。アヨアデは脚本の草稿を何度かダンソーンに見せた。ダンソーンは「とても協力的」だったと、アヨアデは話す。"
+      en: "Richard Ayoade's first narrative feature adapted Joe Dunthorne's 2008 novel. Before that he had directed music videos for bands such as Arctic Monkeys. Ayoade showed Dunthorne several drafts of the screenplay. He describes Dunthorne as very accommodating."
+    source: https://www.sundance.org/blogs/meet-the-artists-richard-ayoade-3/
+  - heading: { ja: 二種類の音楽, en: "Two kinds of music" }
+    body:
+      ja: "アヨアデは、音楽を二種類に分けて考えた。一つはオリヴァーの内面を表すオーケストラの劇伴。もう一つは歌である。歌は、Arctic MonkeysのAlex Turnerが新しいソロ曲を書いた。早い段階では、John Caleの曲をカバーする案もあった。劇伴は、よく組むAndrew Hewittが作曲した。"
+      en: "Ayoade planned two kinds of music. One was an orchestral score representing Oliver's inner world. The other was songs. Alex Turner of Arctic Monkeys wrote a set of new solo songs. Early on, the team had considered having him cover John Cale songs instead. Andrew Hewitt, a regular collaborator, composed the score."
+    source: https://thequietus.com/?p=6734
 films:
   - { year: 2010, title: { ja: サブマリン, en: Submarine }, representative: true, line: null }
   - { year: 2013, title: { ja: ザ・ダブル, en: The Double }, line: null }

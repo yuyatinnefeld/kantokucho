@@ -12,6 +12,23 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Seeing war only from inside a tank"
 genres: [drama, war]
 themes: [guilt, death, body, paranoia]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Samuel Maoz は1982年、20歳で戦車の砲手になり、第1次レバノン戦争に加わった。6月6日の午前6時15分、初めて人を殺した。のちに Beit Zvi Academy of the Arts を1987年に卒業した。少年のころから短編を撮ったが、暮らしは他人の作品の美術で立てた。"
+      en: "In 1982, at 20, Samuel Maoz was a tank gunner in the first Lebanon war. At 6:15 a.m. on June 6, he killed a man for the first time. He graduated from the Beit Zvi Academy of the Arts in 1987. He had made short films since boyhood, but earned his living as a production designer on other people's films and TV shows."
+    source: https://www.jta.org/2010/08/03/ny/samuel-maozs-20-years-war
+  - heading: { ja: 友人の一人息子, en: A friend's only son }
+    body:
+      ja: "Maoz は初の長編で、自分の戦争体験を書こうとした。だが、書こうとするたび「焼ける肉」の感覚が残った。友人の一人息子が、第2次レバノン戦争で志願して戦闘に出て、亡くなった。そのとき「命を救えるかもしれない」と思い、脚本を書かねばと感じた。"
+      en: "Maoz wanted to write about his war experience for his first feature. Each attempt left him with a sense of 「burning flesh」. Then the only son of a friend volunteered for combat in the second Lebanon war and was killed. He thought, 「Maybe I can save a life」, and felt he had to write the screenplay."
+    source: https://www.jta.org/2010/08/03/ny/samuel-maozs-20-years-war
+  - heading: { ja: コンテナの中の稽古, en: Rehearsing in a container }
+    body:
+      ja: "「レバノン」の稽古で、Maoz は俳優を小さく暗く暑いコンテナに数時間閉じこめた。そのあと、鉄パイプで壁を叩き、戦車への不意の攻撃を再現した。俳優は長い待ち時間と、突然の衝撃を交互に味わった。映画は砲手の照準器と潜望鏡を通して見せる作りになった。"
+      en: "To prepare for Lebanon, Maoz locked each actor in a small, dark, hot container for several hours. He then knocked on the walls with iron pipes to simulate a sudden attack on a tank. Long waits alternated with sudden jolts. The film is largely shown through the gunner's viewfinder and periscope."
+    source: https://www.tribecafilm.com/news/512c00a31c7d76d9a9000150-inside-lebanon-with-samue
 films:
   - { year: 2009, title: { ja: "レバノン", en: "Lebanon" }, representative: true, line: null }
   - { year: 2017, title: { ja: "運命は踊る", en: "Foxtrot" }, representative: true, line: null }

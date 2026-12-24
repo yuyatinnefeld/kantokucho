@@ -12,5 +12,22 @@ artistic_identities: [realism, social-critical, poetic]
 line_en: "Angola's independence struggle, through a woman's eyes"
 genres: [drama]
 themes: [migration, colonialism, power, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1929年、フランス南西部に生まれた。母はフランス人、父はグアドループ出身である。本名は Marguerite Sarah Ducados だった。のちに Comte de Lautréamont の散文詩にちなむ名を名乗った。20代で、フランス初期の黒人劇団のひとつを共同で立ち上げた。"
+      en: "Sarah Maldoror was born in south-west France in 1929 to a French mother and a Guadeloupean father. Her birth name was Marguerite Sarah Ducados; she later took a name from a prose poem by the Comte de Lautréamont. In her twenties she co-founded one of France's first Black theatre groups."
+    source: https://www.bfi.org.uk/sight-and-sound/features/dancing-revolution-cinema-sarah-maldoror
+  - heading: { ja: モスクワからアルジェへ, en: From Moscow to Algiers }
+    body:
+      ja: "1960年代の初め、モスクワの映画学校で学んだ。同じ学校に Ousmane Sembène がいた。卒業後は Gillo Pontecorvo の The Battle of Algiers（1966）に加わった。最初の短編は18分、モノクロの16mmで、José Luandino Vieira の短編が原作だった。"
+      en: "In the early 1960s she studied at film school in Moscow, alongside Ousmane Sembène. After graduating she worked with Gillo Pontecorvo on The Battle of Algiers (1966). Her first short ran 18 minutes on monochrome 16mm and adapted a story by José Luandino Vieira."
+    source: https://www.bfi.org.uk/sight-and-sound/features/dancing-revolution-cinema-sarah-maldoror
+  - heading: { ja: アンゴラを撮れず、コンゴへ, en: Shooting Angola in Congo }
+    body:
+      ja: "Sambizanga の脚本は、夫の Mário de Andrade が共同で書いた。当時、彼は MPLA で活動していた。アンゴラでは撮影できず、コンゴで撮った。出演者の多くは素人で、革命の戦士もいた。言葉はポルトガル語、Kimbundu、Lingala が混じった。"
+      en: "Her husband Mário de Andrade, then active with the MPLA, co-wrote the script of Sambizanga. Filming in Angola was impossible, so it was shot in Congo. The cast was largely non-professional and included revolutionary fighters. They spoke a mix of Portuguese, Kimbundu and Lingala."
+    source: https://www.bfi.org.uk/sight-and-sound/features/dancing-revolution-cinema-sarah-maldoror
 films:
   - { year: 1972, title: { ja: "サンビザンガ", en: "Sambizanga" }, representative: true, line: null }

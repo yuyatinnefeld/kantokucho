@@ -12,6 +12,18 @@ artistic_identities: [minimalism, realism]
 line_en: "Time of youth and age under Icelandic light"
 genres: [drama]
 themes: [family, loneliness, nature, childhood, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: デンマークの映画学校, en: "Film school in Denmark" }
+    body:
+      ja: "ルーナル・ルーナルソンの故郷はレイキャビクである。彼はデンマークの国立映画学校で学び、そこで撮影監督のSophia Olssonと出会った。以来、Olssonは彼の全作品を撮影している。2011年、初の長編『Volcano』がカンヌの監督週間で上映された。"
+      en: "Rúnar Rúnarsson's hometown is Reykjavik. He studied at the National Film School of Denmark, where he met cinematographer Sophia Olsson. Olsson has shot all his films since. In 2011 his debut feature, Volcano, premiered in the Directors' Fortnight at Cannes."
+    source: https://nordiskfilmogtvfond.com/news/stories/nordic-film-talks-runar-runarsson
+  - heading: { ja: 16mmで撮った24時間, en: "Twenty-four hours on 16mm" }
+    body:
+      ja: "『When the Light Breaks』は、衝撃的な出来事のあとの24時間を、若者たちの姿で描く。Olssonは16mmで撮影した。ルーナルソンは、物語・映像・音の3つが一緒に働くようにしたと話す。撮影は、レイキャビクの個人宅や、よく知られた名所で行われた。"
+      en: "When the Light Breaks follows a group of young people over the 24 hours after a shocking event. Olsson shot it on 16mm. Rúnarsson says the crew aimed to make story, visuals and sound work together. Filming took place in private homes and recognizable landmarks in Reykjavik."
+    source: https://nordiskfilmogtvfond.com/news/stories/nordic-film-talks-runar-runarsson
 films:
   - { year: 2011, title: { ja: "Volcano", en: "Volcano" }, representative: true, line: null }
   - { year: 2015, title: { ja: "Sparrows", en: "Sparrows" }, representative: true, line: null }

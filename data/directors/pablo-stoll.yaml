@@ -12,6 +12,23 @@ artistic_identities: [minimalism, absurdism]
 line_en: "The dry humour of men and women of few words"
 genres: [comedy, drama]
 themes: [loneliness, everyday-life, relationship, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 大学の仲間たち, en: Friends from college }
+    body:
+      ja: "ストールは、映画に近づくためにコミュニケーション学に入った。大学で Juan Pablo Rebella と Fernando Epstein に出会う。16歳で通ったビデオ講座では Arauco Hernández と知り合った。ストールと Rebella が場面を書き、Hernández が撮り、Epstein が音と編集を担当した。"
+      en: "Stoll enrolled in Communication Sciences to get closer to cinema. At college he met Juan Pablo Rebella and Fernando Epstein. At 16 he had met Arauco Hernández in a video course. Stoll and Rebella wrote scenes, Hernández shot them, and Epstein handled sound and then editing."
+    source: https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein
+  - heading: { ja: コンテストのミュージックビデオ, en: A music video for a contest }
+    body:
+      ja: "卒業後、ウルグアイの映画機関のコンテストに応募した。作ったのは Exilio Psíquico の曲「Nico」のミュージックビデオ。製作がストール、監督が Rebella、編集が Epstein だった。費用は賞金でまかなった。2001年の 25 Watts は16ミリで撮り、現像はブエノスアイレスで行った。"
+      en: "After graduating, they entered a contest run by a Uruguayan film institute. They made a music video for Exilio Psíquico's song Nico: Stoll produced, Rebella directed, and Epstein edited. The prize money paid for it. 25 Watts (2001) was shot on 16mm and developed in Buenos Aires."
+    source: https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein
+  - heading: { ja: 靴下工場の案, en: The sock factory }
+    body:
+      ja: "ウィスキー の工場という設定は、Epstein の父の靴下工場から来た。ストールと Rebella は最初の10ページの原案をスペインの脚本コンテストに出したが、受賞は逃した。それでも案を育て続けた。のちに Gonzalo Delgado が書き手に加わった。条件は、全力で取り組むことだった。"
+      en: "The factory in Whisky came from Epstein's father's sock factory. Stoll and Rebella wrote a ten-page treatment for a Spanish script competition. They did not win, but they kept developing the idea. Gonzalo Delgado later joined as a writer, on the condition that everyone fully commit."
+    source: https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein
 films:
   - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, representative: true, line: null }
   - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, representative: true, line: null }

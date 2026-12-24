@@ -12,6 +12,23 @@ artistic_identities: [absurdism, formalism]
 line_en: "With Miller, joking around and serious underneath"
 themes: [youth, identity, relationship]
 genres: [comedy]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "クリス・ミラーはワシントン州Everett、フィル・ロードはマイアミで育った。ふたりはDartmouth Collegeの1997年卒。共通の友人が「同じくらい変わっている」と引き合わせた。どちらも大きな蝶ネクタイと変わったシャツで知られた。学生新聞に別々の漫画を連載し、アニメの教授に勧められて、それぞれ学生映画も作った。"
+      en: "Chris Miller grew up in Everett, Washington, and Phil Lord in Miami. Both are in the Dartmouth Class of 1997. A mutual friend introduced them, saying they were equally odd. Both were known for oversized bow ties and unusual shirts. They drew separate comic strips for the student paper, and an animation professor encouraged each to make a student film."
+    source: https://dartmouthalumnimagazine.com/node/10146
+  - heading: { ja: "子ども向けには大人すぎた", en: "Too adult for children" }
+    body:
+      ja: "ミラーが4年生のとき、Disneyのテレビアニメ部門の責任者から連絡が来た。ロサンゼルスに移ると開発契約を結んだが、企画は子ども向けには大人すぎた。MTVで放送した『Clone High』（2002）は、JFKやGandhiの10代版が出る学園ものだ。Gandhiへの抗議がインドで起き、早く打ち切られた。"
+      en: "While Miller was a senior, the head of Disney's TV animation contacted him. After they moved to Los Angeles they got a development deal, but their pitches were too adult for children. Clone High (MTV, 2002) put teenage versions of JFK, Gandhi and others in a high school. A protest in India over the Gandhi character contributed to its quick cancellation."
+    source: https://dartmouthalumnimagazine.com/node/10146
+  - heading: { ja: "徹夜の売り込み", en: "An all-night pitch" }
+    body:
+      ja: "『くもりときどきミートボール』は、Sony Pictures Animationの最初期の企画だった。最初の面談のあと、売り込みに呼ばれた。ミラーは、本当は案がなかったと話す。1日延ばしてもらい、徹夜で企画を作った。ふたりに映画を書いた経験はなかった。のちに創作上の対立で外されたが、呼び戻された。"
+      en: "Cloudy with a Chance of Meatballs was one of Sony Pictures Animation's first projects. After a first general meeting, the studio invited them to pitch. Miller says they did not actually have any ideas. They asked for an extra day and pulled an all-nighter. Neither had written a movie before. They were later removed over creative differences, then asked to return."
+    source: https://www.slashfilm.com/1151864/phil-lord-chris-miller-had-no-idea-how-to-make-a-movie-when-joining-cloudy-with-a-chance-of-meatballs
 films:
   - { year: 2009, title: { ja: "くもりときどきミートボール", en: "Cloudy with a Chance of Meatballs" }, representative: true, line: null }
   - { year: 2012, title: { ja: "21ジャンプストリート", en: "21 Jump Street" }, representative: true, line: null }

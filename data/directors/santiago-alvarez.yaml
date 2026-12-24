@@ -13,6 +13,23 @@ line_en: "Turned newsreels into angry montage"
 forms: [documentary]
 genres: [social]
 themes: [power, colonialism, cinema]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Santiago Álvarez は1919年に生まれた。若いころ、New York で皿洗いをし、鉱山でも働いた。不正に逆らう政治的な若者だったという。14〜15歳のころ、子ども向けのラジオ番組に関わった。のちに CMQ 放送の音楽資料室で、番組用の曲を整理した。本人は、これが「音楽の耳」を鍛えたと話す。"
+      en: "Santiago Álvarez was born in 1919. In his youth he worked as a dishwasher in New York and as a miner. He was a politically engaged young rebel against injustice. At 14 or 15 he worked on a children's radio hour. Later, in the music archive at CMQ radio, he sorted music bought for programs. He says this trained his 「musical ear」."
+    source: https://revista.drclas.harvard.edu/with-santiago-alvarez-chronicler-of-the-third-world
+  - heading: { ja: 友人が置いていった録音, en: A recording from a friend }
+    body:
+      ja: "Robert Williams は黒人の指導者で、Álvarez の友人だった。キューバを訪れたとき、一つの録音を渡した。Álvarez は何度も聴き、曲の長さに合わせて記録映画を組み立てることにした。脚本は書かなかった。曲が構成になった。米国で人種差別を目にした経験が、映像の元になった。"
+      en: "Robert Williams, a Black leader and friend of Álvarez, gave him a recording during a visit to Cuba. Álvarez listened to it repeatedly, then conceived a documentary timed to the song's length. He wrote no script. The song served as the structure. His firsthand experience of racial discrimination in the United States fed the imagery."
+    source: https://revista.drclas.harvard.edu/with-santiago-alvarez-chronicler-of-the-third-world
+  - heading: { ja: 脚本のない撮り方, en: Filming without a script }
+    body:
+      ja: "Álvarez は、ふつうの脚本を書かなかった。「脚本」は経験と感情として記憶の中にあったという。まず題名を決め、日記のように毎日、重要なことを撮った。編集と音楽の準備は同時に進めた。ベトナム編は Hanoi で、限られた16ミリ機材で、音を録らずに撮り、編集で組んだ。"
+      en: "Álvarez never wrote conventional scripts. He says the 「script」 lived in his memory and feelings, built from accumulated experience. He needed a title first, and filmed like keeping a diary, noting each day what seemed most important. He edited and prepared the music at the same time. For his Vietnam films he shot in Hanoi with limited 16 mm equipment and no sound recording, then built them in the edit."
+    source: https://revista.drclas.harvard.edu/with-santiago-alvarez-chronicler-of-the-third-world
 films:
   - { year: 1965, title: { ja: "NOW", en: "Now!" }, representative: true, line: null }
   - { year: 1968, title: { ja: "LBJ", en: "LBJ" }, representative: true, line: null }

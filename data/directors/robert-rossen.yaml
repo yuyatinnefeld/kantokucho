@@ -13,6 +13,28 @@ line_en: "Ambition and defeat, in black-and-white shadows"
 genres: [drama, crime]
 themes: [power, corruption, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Robert Rossen は New York の Lower East Side の荒れた地区で生まれ育った。New York University に通い、やめたあと、短い間プロボクサーになった。やがて舞台に進んだ。1932年には The Tree と Birthright を演出した。Birthright は初期の反ナチスの劇だった。"
+      en: "Robert Rossen was born and raised in a rough neighborhood on New York's Lower East Side. He attended New York University, and after leaving it he worked briefly as a professional boxer. He then turned to the theater. In 1932 he directed The Tree and Birthright. Birthright was an early anti-Nazi play."
+    source: https://ebsco.com/research-starters/biography/robert-rossen
+  - heading: { ja: 4回で幕を閉じた芝居, en: A play that closed in four performances }
+    body:
+      ja: "1935年、Rossen の初のブロードウェイ作 The Body Beautiful は、4回の上演で打ち切られた。それでも Warner Bros. が契約を申し出た。Rossen は1936年にハリウッドへ移った。1942年までに Warner で10本を撮り、自分では They Won't Forget が最良だと考えた。"
+      en: "In 1935 Rossen's first Broadway play, The Body Beautiful, closed after four performances. Even so, Warner Bros. offered him a contract. Rossen moved to Hollywood in 1936. By 1942 he had made ten films for Warner, and he considered They Won't Forget the best of them."
+    source: https://ebsco.com/research-starters/biography/robert-rossen
+  - heading: { ja: 証人席に立つ, en: Before the committee }
+    body:
+      ja: "1951年6月、Rossen は House Un-American Activities Committee に呼ばれ、非協力的な証人とされた。1953年5月、今度は協力した。委員会の名簿に沿い、共産党と関わった映画人の名を挙げた。Columbia Pictures は契約を取り消した。ブラックリストには載らなかったが、経歴は元に戻らなかったとされる。"
+      en: "In June 1951 Rossen appeared before the House Un-American Activities Committee and was labeled an unfriendly witness. In May 1953 he cooperated, naming film people who had associated with the Communist Party from a list the committee provided. Columbia Pictures canceled its contract with him. He was not blacklisted, but his career is said to have never quite recovered."
+    source: https://ebsco.com/research-starters/biography/robert-rossen
+  - heading: { ja: 玉突き場の戯曲, en: A pool-hall play }
+    body:
+      ja: "1961年の「ハスラー」には元の戯曲があった。上演されなかった Rossen 自作の「Corner Pocket」だ。舞台は玉突き場だった。Rossen は Sidney Carroll と脚本を共同で書いた。出演は Jackie Gleason、George C. Scott、Paul Newman、Piper Laurie だった。"
+      en: "The Hustler (1961) grew out of Rossen's own unproduced play, “Corner Pocket”, set in a pool hall. Rossen wrote the screenplay with Sidney Carroll. The cast included Jackie Gleason, George C. Scott, Paul Newman and Piper Laurie."
+    source: https://ebsco.com/research-starters/biography/robert-rossen
 films:
   - { year: 1947, title: { ja: "ボディ・アンド・ソウル", en: "Body and Soul" }, representative: true, line: null }
   - { year: 1949, title: { ja: "オール・ザ・キングスメン", en: "All the King's Men" }, representative: true, line: null }

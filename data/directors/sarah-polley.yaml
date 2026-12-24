@@ -12,6 +12,13 @@ artistic_identities: [humanism, realism]
 line_en: "Confirming family memory by telling it again"
 genres: [drama]
 themes: [memory, relationship, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 父へのインタビューから, en: It began with two fathers }
+    body:
+      ja: "『物語る私たち』は、父へのインタビューから始まった。相手は育ての父 Michael Polley と、生物学上の父 Harry Gulkin だった。次にきょうだいにも話を聞き、5人全員が参加した。完成まで5年かかった。素材の約40パーセントは本物で、母の役は Rebecca Jenkins が演じた。"
+      en: "Stories We Tell began with interviews with Sarah Polley's father Michael Polley and her biological father Harry Gulkin. She then interviewed her siblings, and all five agreed to take part. The film took five years. About 40 percent of the material is real, and Rebecca Jenkins plays her mother."
+    source: https://www.sbs.com.au/whats-on/article/stories-we-tell-sarah-polley-interview/p8ssb1g2a
 films:
   - { year: 2006, title: { ja: "アウェイ・フロム・ハー 君を想う", en: "Away from Her" }, representative: true, line: null }
   - { year: 2011, title: { ja: "テイク・ディス・ワルツ", en: "Take This Waltz" }, line: null }

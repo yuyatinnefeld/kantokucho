@@ -12,5 +12,27 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Roughly filming the violence of Hong Kong's streets"
 genres: [crime, action]
 themes: [honor, body, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "リンゴ・ラムは、豆腐を作る家の7人きょうだいの末っ子だった。学校へ通ったのは、きょうだいで本人だけだ。家業は手伝わず、勉強に専念した。1970年代後半には、香港のテレビ局TVBで訓練を受ける。その後、別の局CTVに引き抜かれた。"
+      en: "Ringo Lam was the youngest of seven children in a family that made tofu. He was the only one who went to school, and he was excused from the family business to study. In the late 1970s he trained at the Hong Kong broadcaster TVB. He was then recruited by the rival CTV."
+    source: https://metrograph.com/ringo-lam-on-fire/
+  - heading: { ja: トロントの夜学, en: Night school in Toronto }
+    body:
+      ja: "1978年、CTVで大型の刑事ドラマ「The Vanguard」を任された。現場の重さに押され、撮影を投げ出して、妻のいるトロントへ渡る。昼は工場で働き、夜は映画を学んだ。William Friedkin の「The French Connection」（1971）を好んだという。80年代初め、Chow Yun-fat に帰国を勧められる。"
+      en: "In 1978 Lam made The Vanguard, a big-budget detective series at CTV. The production overwhelmed him, and he abandoned the shoot to join his wife in Toronto. He took factory jobs and studied film at night. He admired William Friedkin's The French Connection (1971). In the early 1980s Chow Yun-fat encouraged him to return."
+    source: https://metrograph.com/ringo-lam-on-fire/
+  - heading: { ja: 映画城の外の人, en: An outsider at Cinema City }
+    body:
+      ja: "Tsui Hark の紹介で、Lam は映画会社シネマシティに入る。喜劇に関心がなく、社内では外の人と見られた。1983年、監督を外された Leong Po-chih の作品「Esprit D'Amour」を完成させる。1985年の「Cupid One」は当たらなかった。その後、ニュージーランド撮影の「Aces Go Places IV」がヒットし、自由に撮れるようになる。"
+      en: "Tsui Hark helped Lam get a job at Cinema City, where he was seen as an outsider because he had no interest in comedy. In 1983 he finished Esprit D'Amour after the original director, Leong Po-chih, was removed. Cupid One flopped in 1985. Karl Maka then sent him to New Zealand to direct Aces Go Places IV. It was a hit and earned him creative freedom."
+    source: https://metrograph.com/ringo-lam-on-fire/
+  - heading: { ja: 許可なしの街頭撮影, en: Shooting without permits }
+    body:
+      ja: "「友は風の彼方に」（1987）は、1985年の時計店強盗事件が元になった。Lam は裁判を傍聴し、実際の犯人たちに強い印象を受けなかった。それが、より荒い描き方につながったという。撮影は許可を取らず、街頭でゲリラ的に行った。興行収入は約2000万香港ドルで、製作費の3倍を超えた。"
+      en: "City on Fire (1987) was based on the 1985 Time Watch Company robbery. Lam attended the trial and found the real robbers unimpressive, which shaped his grittier take. He shot guerrilla-style on city streets without permits. The film grossed almost HK$20 million, more than three times its budget."
+    source: https://metrograph.com/ringo-lam-on-fire/
 films:
   - { year: 1987, title: { ja: "友は風の彼方に", en: "City on Fire" }, representative: true, line: null }

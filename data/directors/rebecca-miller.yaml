@@ -13,6 +13,23 @@ line_en: "Women's turning points, filmed like novels"
 genres: [drama]
 themes: [family, gender, marriage]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "レベッカ・ミラーはコネチカット州の生まれで、父は劇作家のアーサー・ミラー、母は写真家のInge Morathである。イェール大学で美術と絵画を学び、画家として出発した。のちに俳優になり、何人もの監督の現場で学んだ。本人はこの時期を「映画学校のようだった」と話す。"
+      en: "Rebecca Miller is a Connecticut native, the daughter of the playwright Arthur Miller and the photographer Inge Morath. She studied art and painting at Yale and began as a painter. She then worked as an actress and learned from several well-known directors. She describes that period as like going to film school."
+    source: https://www.dga.org/craft/dgaq/issues/0901-spring-2009/independent-voice-rebecca-miller
+  - heading: { ja: 短編『Florence』から, en: "Starting with Florence" }
+    body:
+      ja: "初めて監督した作品は、1990年の短編『Florence』である。長編を撮る望みは、胸にしまっていた。最初の長編脚本『Angela』を書き終えるまで、人には話さなかった。『Angela』は1995年に自分で監督した。"
+      en: "Her first directing effort was the 1990 short Florence. She kept her ambition to direct features private. She told no one until she had finished her first full-length screenplay, Angela. She directed Angela herself in 1995."
+    source: https://www.dga.org/craft/dgaq/issues/0901-spring-2009/independent-voice-rebecca-miller
+  - heading: { ja: 手持ちカメラと順撮り, en: "Handheld and in sequence" }
+    body:
+      ja: "『パーソナル・ベロシティ』は、自作の短編集が原作である。Fairuza Balkが演じる章は、手持ちカメラと顔の寄りで撮った。見る人を、混乱した人物の視点の中に置くためだった。2005年の『The Ballad of Jack and Rose』では、俳優がカメラと一緒に部屋から部屋へ動けるセットを組み、場面を順番に撮った。"
+      en: "Personal Velocity was adapted from her own short story collection. She shot Fairuza Balk's segment with handheld cameras and tight close-ups to place the viewer inside a disoriented perspective. For The Ballad of Jack and Rose (2005), she built sets that let actors move with the camera from room to room. Scenes were shot in sequence."
+    source: https://www.dga.org/craft/dgaq/issues/0901-spring-2009/independent-voice-rebecca-miller
 films:
   - { year: 2002, title: { ja: "パーソナル・ベロシティ", en: "Personal Velocity" }, representative: true, line: null }
   - { year: 2015, title: { ja: "マギーズ・プラン", en: "Maggie's Plan" }, representative: true, line: null }

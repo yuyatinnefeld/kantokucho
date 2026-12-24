@@ -13,6 +13,13 @@ line_en: "Straightforwardly filming women who live as themselves"
 genres: [drama]
 themes: [identity, desire, gender, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 電話から始まった企画, en: A phone call before the script }
+    body:
+      ja: "Lelio には、58歳の女性を主人公にした映画が撮れるという直感があった。脚本を書く前に、共同脚本家と Paulina García に電話をかけた。これは彼女のための映画だと伝えた。車の中でいつも歌っていた母のおかげで、主人公の感性が生まれたと本人は話す。"
+      en: "Lelio had an intuition that a film could be made about a 58-year-old woman. Before the script was written, he and his co-writer called Paulina García and told her it was a movie for her. He says he owes the character's sensibility to his mother, who sang constantly in the car."
+    source: https://screenanarchy.com/2013/10/morelia-2013-interview-sebastian-lelio-talks-gloria-and-the-jodorowsky-family.html
 films:
   - { year: 2013, title: { ja: "グロリアの青春", en: "Gloria" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ナチュラルウーマン", en: "A Fantastic Woman" }, representative: true, line: null }

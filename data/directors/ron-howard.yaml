@@ -14,6 +14,18 @@ genres: [drama, history]
 themes: [honor, family, obsession, time]
 partial: true   # 全作品ではない
 composers: [james-horner, hans-zimmer]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1954年、ロン・ハワードは俳優の両親のもと、オクラホマ州ダンカンで生まれた。1960年10月3日、6歳でオーピー役を始め、「The Andy Griffith Show」に8年出た。両親は彼を公立の学校に通わせた。1972年に高校を出て、USCの映画課程に進んだ。それを1970年代半ばに離れ、現場で映画づくりを学ぶことにした。"
+      en: "Ron Howard was born in 1954 in Duncan, Oklahoma, to actor parents. On October 3, 1960, at age six, he began playing Opie on The Andy Griffith Show, a role he kept for eight years. His parents kept him in public schools. After high school in 1972, he entered the film program at USC. He left in the mid-1970s to learn filmmaking on the job."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ron-howard
+  - heading: { ja: コーマンとの取引, en: "A deal with Roger Corman" }
+    body:
+      ja: "1975年、ハワードはジョン・ウェイン最後の映画『The Shootist』に出て、プロデューサーのロジャー・コーマンと出会った。コーマンは、ハワードが『Eat My Dust』に主演するなら、長編の監督を手伝うと約束した。『Eat My Dust』はヒットした。1977年の『バニシングIN TURBO』は、22日間で撮られた。製作費は602,000ドルで、約1,500万ドルを稼いだ。"
+      en: "In 1975 Howard appeared in John Wayne's last film, The Shootist, and met producer Roger Corman. Corman agreed to help him direct a feature if he starred in Eat My Dust. That film became a hit. Grand Theft Auto (1977) was shot in 22 days for $602,000 and grossed about $15 million."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ron-howard
 films:
   - { year: 1977, title: { ja: "バニシングIN TURBO", en: "Grand Theft Auto" }, line: null }
   - { year: 1984, title: { ja: "スプラッシュ", en: "Splash" }, line: null }

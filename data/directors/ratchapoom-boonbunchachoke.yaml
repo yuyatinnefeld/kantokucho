@@ -12,5 +12,22 @@ artistic_identities: [surrealism, poetic, absurdism]
 line_en: "Falling in love with a ghost living in a vacuum cleaner"
 genres: [drama]
 themes: [time, love, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 歴史上の人物の短編, en: "Shorts on historical figures" }
+    body:
+      ja: "長編の前に、ラチャプームはタイの歴史にもとづく短編を何本か撮った。歴史上や架空の人物を一人選び、公式の語られ方を読み替えるやり方だった。2020年の短編『Red Aninsri; Or, Tiptoeing on the Still Trembling Berlin Wall』は、タイの大衆文化を捉え直した。テレビドラマの脚本も書いている。"
+      en: "Before his first feature, Ratchapoom made several shorts based on Thai history. He would pick a historical or fictional figure and reinterpret the official version of that character. His 2020 short Red Aninsri; Or, Tiptoeing on the Still Trembling Berlin Wall reframed Thai popular culture. He has also written TV drama scripts."
+    source: https://mubi.com/en/program-notes/love-is-stronger-than-death-ratchapoom-boonbunchachoke-on-a-useful-ghost
+  - heading: { ja: 四稿目で足した語り手, en: "Characters added at the fourth draft" }
+    body:
+      ja: "『A Useful Ghost』は、タイのメー・ナークの伝説を下敷きにしている。人間と幽霊の禁じられた絆を、ラチャプームはクィアな物語として見る。初期の草稿には、Academic LadyboyとKrongという人物がいなかった。四稿目が書き終わらなかったとき、この二人を足した。"
+      en: "A Useful Ghost draws on the Mae Nak legend. Ratchapoom sees the forbidden bond between a human and a ghost as a queer story. Early drafts lacked the characters Academic Ladyboy and Krong. He added them when he could not finish the fourth draft."
+    source: https://mubi.com/en/program-notes/love-is-stronger-than-death-ratchapoom-boonbunchachoke-on-a-useful-ghost
+  - heading: { ja: 掃除機の設計, en: "Designing the vacuum" }
+    body:
+      ja: "Natの掃除機は、シンガポールの共同制作者の紹介で、技術者が設計した。技師はジャック・タチの映画を見てから、6案を描いた。選ばれた型は「Soft Obedience」と呼ばれた。殻は2つ作り、片方は動く。ホースの近い動きは人が操り、後で消した。CGは使っていない。"
+      en: "Nat's vacuum was designed by an engineer introduced through the Singaporean coproducer. He watched Jacques Tati's films before creating six designs. The chosen model was nicknamed Soft Obedience. Two shells were built, one of them motorized. Close-up tube movements were puppeteered and then removed in postproduction. The film uses no CGI."
+    source: https://mubi.com/en/program-notes/love-is-stronger-than-death-ratchapoom-boonbunchachoke-on-a-useful-ghost
 films:
   - { year: 2025, title: { ja: "A Useful Ghost", en: "A Useful Ghost" }, representative: true, line: null }

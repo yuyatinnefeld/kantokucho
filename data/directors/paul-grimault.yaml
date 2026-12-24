@@ -14,6 +14,23 @@ themes: [power, control, dream, class, nature]
 settings: [historical]
 artistic_identities: [poetic]
 forms: [animation]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1905年3月23日、パリ近郊のヌイイ＝シュル＝セーヌに生まれた。パリの応用美術学校で学び、グラフィック・デザイナーとして働く。舞台の背景を描き、舞台や映画に俳優として出ることもあった。その後、広告代理店に入る。"
+      en: "Paul Grimault was born on 23 March 1905 in Neuilly-sur-Seine. He trained at the École des Arts Appliqués in Paris and worked as a graphic designer. He painted stage scenery and sometimes acted on stage and in films. He then joined an advertising agency."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/grimault-paul
+  - heading: { ja: "広告の短編から自分の会社へ", en: "From advertising shorts to his own company" }
+    body:
+      ja: "広告代理店では、宣伝用の短編映画を数多く作った。1936年から1951年まで、制作会社レ・ジュモーを共同で率いた。1951年には自分の会社を興し、アニメーション短編や広告映画、光学効果を手がけた。"
+      en: "At the agency he made many short publicity films. From 1936 to 1951 he co-directed the production company Les Gémeaux. In 1951 he founded Les Films Paul Grimault, which made animated shorts, advertising films and optical effects."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/grimault-paul
+  - heading: { ja: "30年かかった羊飼い", en: "A film that took over thirty years" }
+    body:
+      ja: "1948年、「羊飼いの娘と煙突掃除人」に着手した。1952年、相棒のAndré Sarrutが、未完成のまま本人の意に反して上映し、二人は決裂した。制作は止まった。1967年に権利を取り戻し、1980年に「王と鳥」として完成させた。"
+      en: "In 1948 Grimault began La Bergère et le Ramoneur. In 1952 his partner André Sarrut showed the unfinished film against his wishes, causing a rift and halting production. Grimault regained the film in 1967 and completed it in 1980 as Le Roi et l'oiseau, with the original animators and younger ones."
+    source: https://www.acmi.net.au/creators/19571--paul-grimault
 films:
   - { year: 1942, title: { ja: Le Marchand de notes, en: The Music Seller }, line: null }
   - { year: 1943, title: { ja: L'Épouvantail, en: The Scarecrow }, line: null }

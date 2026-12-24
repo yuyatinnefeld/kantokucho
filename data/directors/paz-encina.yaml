@@ -12,6 +12,28 @@ artistic_identities: [poetic, minimalism]
 line_en: "Only voices carry the memory of war"
 genres: [drama]
 themes: [memory, colonialism, childhood, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1971年、パラグアイに生まれた。子どものころ、文字より先に音符を覚えたという。父はストロエスネル独裁に反対し、二度亡命し、投獄された。のちに本人は、自分の考え方には「音楽的な構造」があると語り、時間と音と映像の扱いに結びつけている。"
+      en: "Paz Encina was born in 1971 in Paraguay. As a child she learned musical notes before the alphabet. Her father opposed Stroessner's dictatorship, and was exiled twice and imprisoned. She later described a musical structure of thought that shapes how she works with time, sound and image."
+    source: https://post.moma.org/an-always-open-circle/
+  - heading: { ja: "口から出ない声", en: "Voices that do not come from the mouths" }
+    body:
+      ja: "2006年の「Hamaca paraguaya」は、グアラニー語で撮った。チャコ戦争へ行った息子の知らせを待つ両親を描く。二人の言葉は声だけで、映像とずれて聞こえる。脚本は地図のようなもので、音の設計から始め、映像はあとで作ると話す。"
+      en: "Hamaca paraguaya (2006) was shot in Guaraní and follows two parents waiting for news of their son, who left for the Chaco War. Their words are heard as voices out of sync with the images. She says her scripts function as maps, and she starts with sound design and develops the visuals afterward."
+    source: https://post.moma.org/an-always-open-circle/
+  - heading: { ja: "14軒の家", en: "Fourteen houses" }
+    body:
+      ja: "2010年ごろ、「恐怖の公文書館」で記録映像をすべて見て聞く作業を始めた。そこから短編3本、インスタレーション、「Ejercicios de memoria」(2016)が生まれた。撮影前に、失踪した政治家の子どもたちと、亡命中に住んだ14軒の家を一緒に訪ねた。"
+      en: "Around 2010 she began working in the Archives of Terror, watching and listening to all the archival footage. This led to three shorts, several installations, and Ejercicios de memoria (2016). Before filming, she traveled with the grown children of a disappeared opposition leader to the fourteen houses they had lived in during exile."
+    source: https://post.moma.org/an-always-open-circle/
+  - heading: { ja: "森と世界", en: "Forest and world" }
+    body:
+      ja: "「EAMI」の企画は、2022年の取材の約6年前、2016年ごろに育ち始めた。パラグアイのチャコに住むアヨレオ族のトトビエゴソデの人々と、森を追われる彼らの神話を描く。「eami」は、彼らの言葉で「森」と「世界」の両方を指す。"
+      en: "The EAMI project began incubating about six years before a 2022 interview, around 2016. It follows the Ayoreo-Totobiegosode people of the Paraguayan Chaco and their mythology as they are forced from their lands. For them, eami means both forest and world."
+    source: https://iffr.com/en/blog-interview-with-eami-director-paz-encina
 films:
   - { year: 2006, title: { ja: "Hamaca paraguaya", en: "Paraguayan Hammock" }, representative: true, line: null }
   - { year: 2016, title: { ja: "Ejercicios de memoria", en: "Memory Exercises" }, representative: true, line: null }

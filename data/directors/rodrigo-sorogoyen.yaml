@@ -11,6 +11,23 @@ genres: [thriller, drama, crime]
 themes: [corruption, power, guilt, loneliness, human-nature]
 settings: [urban, rural, coastal]
 artistic_identities: [realism, social-critical]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 誘拐を描かなかった長編, en: The feature that skips the kidnapping }
+    body:
+      ja: "「Madre」の長編は、同名の短編の続きとして作られた。短編には、息子が誘拐される場面がある。長編では、その場面を描かず、10年後の母を追った。理由を、Sorogoyen は「より面白く、他の映画に繰り返されていないから」と説明している。脚本は Isabel Peña と書いた。2人は長く話し込み、重なる点を探す。"
+      en: "The feature Madre grew out of a short film of the same name. The short shows the kidnapping of the son. In the feature, Sorogoyen chose not to tell the kidnapping and followed the mother ten years later. He found that more interesting and less repeated in other films. He wrote the script with Isabel Peña, working through long conversations and then finding where they agreed."
+    source: https://www.sensacine.com/noticias/cine/noticia-18580060/
+  - heading: { ja: 失踪者の会との対話, en: Talking with families of the missing }
+    body:
+      ja: "調べるために、Sorogoyen は失踪者の家族の会の人々と話した。分からないまま待つ家族の不安を知るためだ。長編では、登場人物の関係に、答えを出さない省略をひとつ残した。観客ごとに受け取り方が違っても、映っている画は同じだという。2019年11月15日に劇場で公開され、セビリア映画祭の幕を開けた。"
+      en: "For research, Sorogoyen spoke with members of an association for the families of the disappeared, to understand their uncertainty. In the feature he left one ellipsis in the relationship between the characters unresolved. Each viewer reads it differently, he says, because the shots are the same. The film opened in cinemas on 15 November 2019 and opened the Seville Film Festival."
+    source: https://www.sensacine.com/noticias/cine/noticia-18580060/
+  - heading: { ja: 父と娘と、映画の中の映画, en: A father, a daughter, a film within a film }
+    body:
+      ja: "「The Beloved」の売り込みは短かった。「父と娘、見捨てること、映画の世界」。出演を頼んだ Bardem は「興味がある」と答えた。そこで脚本を先に書くことになる。Sorogoyen は、撮影現場を描く短編を共同脚本の Isabel に提案した。そこから、父を映画監督にする案が生まれた。"
+      en: "The pitch for The Beloved was short: father and daughter, abandonment, the world of cinema. Bardem answered that he was interested, so the team wrote the script first. Sorogoyen had suggested a short about a film shoot to his co-writer Isabel. That led them to make the father a director."
+    source: https://www.espinof.com/entrevistas/rodrigo-sorogoyen-director-ser-querido-a-bardem-solo-le-dijimos-padre-e-hija-abandono-mundo-cine-le-intereso
 films:
   - { year: 2013, title: { ja: "Stockholm", en: "Stockholm" }, line: null }
   - { year: 2016, title: { ja: "May God Save Us", en: "May God Save Us" }, line: null }

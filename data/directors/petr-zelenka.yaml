@@ -13,5 +13,22 @@ line_en: "Linking the chance events of a Prague night in pieces"
 genres: [comedy]
 themes: [everyday-life, communication, relationship, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "6歳のテープレコーダー", en: "A tape recorder at age six" }
+    body:
+      ja: "6歳のころ、テレビドラマの音楽を、父に頼んで古いオープンリールのテープレコーダーに録音してもらった。ポーランドの連続ドラマ『Czterej pancerni i pies』だ。その録音は今も持っている。高校の終わりに、数学と脚本のどちらかを選ぶことになった。現実に縛られず創作したくて、脚本を選んだ。"
+      en: "At about six, he had his father record the music of a TV series on an old two-reel tape recorder. It was the Polish series Czterej pancerni i pies. He still has the recording. At the end of secondary school he had to choose between mathematics and scriptwriting. He chose scriptwriting because he wanted to create independently of reality."
+    source: https://english.radio.cz/node/8067567
+  - heading: { ja: "カメラに触れない脚本科", en: "A film school where writers could not touch cameras" }
+    body:
+      ja: "FAMUの脚本科は、実技から切り離されていた。学生はカメラも編集台もフィルムも触れない決まりだった。同期は5人で、教授より互いの批評から学んだと本人は話す。同級のJan Hrebejkが、ゼレンカの短編小説をもとに小さな映画を撮り、学内のコンペで勝った。脚本家でも撮れると示し、学科の空気が変わった。"
+      en: "At FAMU, scriptwriting was kept separate from practical filmmaking. Students were not supposed to touch cameras, editing tables or film stock. His group had five students, and he says they learned more from criticising each other than from the professors. His schoolmate Jan Hrebejk made a small film from Zelenka's short story and won a student competition. It showed that scriptwriters could make films, and it helped change the department."
+    source: https://english.radio.cz/node/8067567
+  - heading: { ja: "チェコのウディ・アレン", en: "Czech Woody Allens" }
+    body:
+      ja: "好きな作家はウディ・アレンで、会話と状況で笑わせるところに惹かれる。Hrebejkと「チェコのウディ・アレン」になろうとした、と本人は話す。登場人物には共感を持ち、一人ひとりを唯一の人として扱う。『ボタン屋』がチェコで受けたのは、ふつうの人がみな唯一の存在だと示したからだと、本人は考えている。"
+      en: "He admires Woody Allen's humour, which comes from dialogue and situations. He says he and Hrebejk tried to be Czech Woody Allens. He tries to feel compassion for his characters and treats each as a unique person. He believes Buttoners was popular in the Czech Republic because it showed that every ordinary person is unique."
+    source: https://english.radio.cz/node/8067567
 films:
   - { year: 1997, title: { ja: "ボタン屋", en: "Buttoners" }, representative: true, line: null }

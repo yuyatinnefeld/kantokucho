@@ -12,6 +12,23 @@ artistic_identities: [humanism, absurdism]
 line_en: "Keeps making his son laugh, even in the camp"
 genres: [comedy, drama, war]
 themes: [love, family, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ロベルト・ベニーニは、1952年にトスカーナで生まれた。貧しい家に育ち、育った村は小さかった。10歳か11歳のころ、即興で歌と詩を作る旅芸人の一座に加わる。一座はトスカーナの田舎をめぐった。数か月は、サーカスで道化もしている。"
+      en: "Roberto Benigni was born in Tuscany in 1952. He was raised in poverty in a small village. At 10 or 11 he joined a troubadour act that traveled rural Tuscany, improvising songs and poetry. He also spent several months as a circus clown."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/benigni-roberto
+  - heading: { ja: 広場での即興演説, en: A speech in the town square }
+    body:
+      ja: "16歳ごろ、ベニーニはトスカーナの町プラートの広場で、台の上に飛び乗った。政治演説のまねを始めると、聴衆は大笑いした。その場にいた前衛劇の演出家が、ローマの劇団に来ないかと声をかけた。1960年代の終わり、ベニーニはローマへ移り、実験的な地下劇場に立つ。"
+      en: "At about 16, Benigni leaped onto a platform in the town square of Prato, in Tuscany. He gave a mock political speech, and the crowd laughed heartily. An avant-garde theater director in the crowd invited him to join his company in Rome. In the late 1960s Benigni moved to Rome and acted in underground experimental theater."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/benigni-roberto
+  - heading: { ja: 「Cioni Mario」から映画へ, en: From a monologue to film }
+    body:
+      ja: "舞台やテレビで、ベニーニは独り語りで人気を得た。なかでも当たったのが、女のことばかり考える故郷の男を演じる「Cioni Mario」だ。1976年、この独り語りが映画になる。監督は Giuseppe Bertolucci。ベニーニは Cioni Mario を演じ、脚本も共同で書いた。監督デビューは1982年の「Tu mi turbi」である。"
+      en: "On stage and television, Benigni found early success with monologues. The best known was Cioni Mario, about a sex-obsessed man from his hometown. In 1976 it was adapted into a film directed by Giuseppe Bertolucci. Benigni played Cioni Mario and co-wrote the script. His own directing debut came in 1982 with Tu mi turbi."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/benigni-roberto
 films:
   - { year: 1991, title: { ja: "ジョニーの事情", en: "Johnny Stecchino" }, representative: true, line: null }
   - { year: 1997, title: { ja: "ライフ・イズ・ビューティフル", en: "Life Is Beautiful" }, representative: true, line: null }

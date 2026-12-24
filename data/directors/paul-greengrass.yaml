@@ -13,6 +13,28 @@ line_en: "Reenacting real events with a shaking handheld camera"
 genres: [thriller, drama, war]
 themes: [power, control, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "スポーツ調査員から", en: "From sports researcher" }
+    body:
+      ja: "1977年、グラナダ・テレビにスポーツの調査員として入った。その後、報道番組「World in Action」に移る。そこでLouis Edwardsをめぐる調査が、番組の一本になった。グラナダを離れたのは1987年だ。"
+      en: "In 1977 he joined Granada as a sports researcher. He later moved to the current affairs programme World in Action. An investigation into Louis Edwards became one of its stories. He left Granada in 1987."
+    source: https://www.granadaland.org/interviewees/paul-greengrass/
+  - heading: { ja: "24時間で編集する", en: "Twenty-four hours to cut" }
+    body:
+      ja: "ケンブリッジ大学を出たグリーングラスは、約10年を「World in Action」で過ごした。調査員、書き手、監督を務めた。20代はベイルートや南アフリカの取材先から戻り、放送まで24時間で編集することもあった。"
+      en: "After Cambridge, Greengrass spent about ten years on World in Action. He worked as researcher, writer-producer and director. In his twenties he sometimes flew back from places like Beirut and South Africa and had 24 hours to cut a film."
+    source: https://www.dga.org/craft/dgaq/issues/0702-summer-2007/director-profile-paul-greengrass
+  - heading: { ja: "実在の人々を呼ぶ", en: "Casting people who were there" }
+    body:
+      ja: "「ユナイテッド93」(2006)では、素人と少数の俳優を混ぜた。管制官や客室乗務員など、事件に実際に関わった人々も配役した。撮影前に数週間、集中的に稽古した。撮影は、757の機内に似たセットでの長回しで、最長50分に及んだ。"
+      en: "For United 93 (2006) he mixed amateurs with a few professionals. He cast people with real links to the events, such as air-traffic controllers and flight stewards. The cast rehearsed intensively for several weeks. The shoot used long takes inside a set resembling a 757, some up to 50 minutes."
+    source: https://www.dga.org/craft/dgaq/issues/0702-summer-2007/director-profile-paul-greengrass
+  - heading: { ja: "小さな飛行機から747へ", en: "From a small plane to a 747" }
+    body:
+      ja: "「ブラディ・サンデー」(2002)のあと、グリーングラスは「ボーン・スプレマシー」(2004)の監督に招かれた。小さな作品から大作スタジオ映画への移行を、本人は「小さなパイパー・チェロキーから747に乗り換えるようなもの」と話す。"
+      en: "After Bloody Sunday (2002), Greengrass was recruited to direct The Bourne Supremacy (2004). He compared the move from his smaller films to a big studio production to flying a very small Piper Cherokee to a 747."
+    source: https://www.dga.org/craft/dgaq/issues/0702-summer-2007/director-profile-paul-greengrass
 films:
   - { year: 2002, title: { ja: "ブラディ・サンデー", en: "Bloody Sunday" }, representative: true, line: null }
   - { year: 2004, title: { ja: "ボーン・スプレマシー", en: "The Bourne Supremacy" }, line: null }

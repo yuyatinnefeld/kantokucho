@@ -13,6 +13,28 @@ line_en: "The lives of a mother and daughters at a Taipei night market"
 genres: [drama]
 themes: [family, labor, gender]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 編集のクラスで, en: In an editing class }
+    body:
+      ja: "Shih-Ching Tsou は台湾出身で、いまはニューヨークを拠点にしている。1999年、編集のクラスで Sean Baker と出会った。2人は Dogma 95 の話で意気投合した。2004年には2人で「テイクアウト」を共同監督した。予算は3000ドルで、スタッフは2人だった。"
+      en: "Shih-Ching Tsou is a native of Taiwan, now based in New York. She met Sean Baker in an editing class in 1999. They bonded over the Dogma 95 movement. In 2004 they co-directed Take Out. It was made on a $3,000 budget with a two-person team."
+    source: https://scriptmag.com/city-as-character-shih-ching-tsou-discusses-left-handed-girl
+  - heading: { ja: 祖父の左手, en: Her grandfather's left hand }
+    body:
+      ja: "祖父は、左手は悪魔の手だと信じていた。この幼いころの記憶が、「左利きの少女」のもとになった。Tsou が最初に Baker に出した案だった。2001年に2人は物語を探しに台湾へ行ったが、大きすぎて始められなかった。2010年には台湾に1か月滞在し、昼は脚本を書き、夜は夜市を回った。"
+      en: "Her grandfather believed the left hand is the devil's hand. This childhood memory inspired Left-Handed Girl, the first idea she pitched to Baker. In 2001 they went to Taiwan to look for a story but found the project too big to start. In 2010 they spent a month in Taiwan, writing by day and visiting night markets at night."
+    source: https://scriptmag.com/city-as-character-shih-ching-tsou-discusses-left-handed-girl
+  - heading: { ja: 証明用の短い映像, en: A proof-of-concept clip }
+    body:
+      ja: "夜市は、ロケ地探しとキャスティングの場も兼ねた。2人は若い女優を使った試作の映像を作り、2つの映画マーケットへ持ち込んだ。脚本は Tsou が物語を声に出し、Baker が打ち込んだ。2021年、Red Rocket がカンヌのコンペに出たあと、フランスの配給会社が最初に支援を申し出た。"
+      en: "The night markets doubled as location scouting and casting. They made a proof-of-concept clip with a young actress and took it to two film markets. Tsou told the stories aloud while Baker typed them. In 2021, after Red Rocket screened in the Cannes main competition, a French distributor was the first to say it would support the film."
+    source: https://scriptmag.com/city-as-character-shih-ching-tsou-discusses-left-handed-girl
+  - heading: { ja: 夜市とiPhone, en: The night market on an iPhone }
+    body:
+      ja: "撮影には iPhone 13 を使った。Tsou は、予算のためではなく表現の選択だったと話す。クルーを隠し、夜市をほぼドキュメンタリーのように撮りたかった。全員そろっての正式なリハーサルはしなかった。俳優には、自分の経験を役に持ち込むよう頼んだ。"
+      en: "The film was shot on an iPhone 13. Tsou says this was a creative choice, not a budget decision. She wanted a near-documentary style with the crew hidden. There was no formal rehearsal with the full cast. She asked the actors to bring their own life experiences to their roles."
+    source: https://scriptmag.com/city-as-character-shih-ching-tsou-discusses-left-handed-girl
 films:
   - { year: 2004, title: { ja: "テイクアウト", en: "Take Out" }, representative: true, line: null }
   - { year: 2025, title: { ja: "左利きの少女", en: "Left-Handed Girl" }, representative: true, line: null }

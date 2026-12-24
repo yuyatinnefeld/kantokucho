@@ -12,6 +12,23 @@ artistic_identities: [minimalism, poetic, realism]
 line_en: "A father and son's last summer at the sea"
 genres: [drama]
 themes: [tradition, family, childhood, death, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "広告の撮影から", en: "From advertising shoots" }
+    body:
+      ja: "メキシコシティで、広告の撮影監督を1年ほど務めた。そのあと、初のドキュメンタリー「Toro negro」(2005)を作る。次にプラヤ・デル・カルメンへ移り、環境団体のために短い記録映画を撮りながら、ユカタンを旅した。"
+      en: "He worked for a year as a cinematographer on advertising in Mexico City, then made the documentary Toro negro (2005). He then moved to Playa del Carmen, where he made short documentaries for an ecological organization and travelled in the Yucatán."
+    source: https://cinema-scope.com/cinema-scope-magazine/interviews-surfing-on-the-wave-of-reality-pedro-gonzalez-rubios-alamar/
+  - heading: { ja: "礁の上の家で寝る", en: "Sleeping in the stilt house" }
+    body:
+      ja: "「Alamar」の舞台は、漁師が高床の家に住む珊瑚礁バンコ・チンチョーロだ。出演は案内人のホルヘ、5歳の息子ナタン、ローマに住むその母。ゴンサレス＝ルビオ自身がほぼ全編をHDカメラ1台で撮り、高床の家でハンモックに寝た。子どもの自発性を守るため、リハーサルはしなかった。"
+      en: "Alamar is set on Banco Chinchorro, a coral reef where fishermen live in stilted houses. The cast is Jorge, a guide, his five-year-old son Natan, and Natan's mother in Rome. Gonzalez-Rubio shot almost all of it himself on a single HD camera and slept in a hammock in the stilt house. He held no rehearsals, to preserve the child's spontaneity."
+    source: https://cinema-scope.com/cinema-scope-magazine/interviews-surfing-on-the-wave-of-reality-pedro-gonzalez-rubios-alamar/
+  - heading: { ja: "2人きりの撮影班", en: "A crew of two" }
+    body:
+      ja: "「Alamar」は、場所が先にあった。次にホルヘに会い、はじめは故郷で最期を過ごす男の話を考えた。ナタンに会って筋が変わった。主な撮影班は監督と録音の2人で、水中だけ別の撮影者が2人入った。大人数だと気が散る、と本人は話す。"
+      en: "For Alamar the location came first. He then met Jorge, and the original idea was a man returning to his roots to spend his last days there. Meeting Natan changed the story's direction. The main crew was the director and a soundman, with two cameramen for underwater scenes. He says a bigger crew would have distracted him."
+    source: https://archive.starandshadow.org.uk/work/review/278
 films:
   - { year: 2005, title: { ja: "Toro negro", en: "Toro negro" }, representative: true, line: null }
   - { year: 2009, title: { ja: "Alamar", en: "Alamar" }, representative: true, line: null }

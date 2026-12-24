@@ -13,6 +13,23 @@ line_en: "Making puzzles of time and memory almost single-handedly"
 genres: [scifi, thriller]
 themes: [time, paranoia, obsession, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "父がエンジニアだった。Shane Carruth は子どものころ、よく引っ越した。行き先は Myrtle Beach、Seoul、Biloxi、Rapid City、Alexandria などだ。9年生からは Dallas に住む。大学では数学を専攻し、20代はソフトウェア技術者として働いた。30歳で仕事を辞め、「プライマー」に取りかかった。"
+      en: "Carruth's father was an engineer, and as a kid he moved often, to Myrtle Beach, Seoul, Biloxi, Rapid City and Alexandria. He has lived in Dallas since the ninth grade. He majored in math and spent his 20s as a software engineer. At 30 he quit his job to make Primer."
+    source: https://grantland.com/features/getting-drunk-upstream-color-director-shane-carruth/
+  - heading: { ja: 7000ドルの現場, en: Primer on $7,000 }
+    body:
+      ja: "「プライマー」は7000ドルで撮った。Carruth はほぼ独学で、監督、主演、編集、作曲、ロケ地探しをこなした。食事の世話は母が受け持った。そのあと A Topiary という SF の企画を進め、2010年に資金を探した。予算は縮み続け、企画は消えた。"
+      en: "Carruth shot Primer for $7,000. Largely self-taught, he handled directing, starring, editing, composing and location scouting. His mother handled catering. He then developed a sci-fi project called A Topiary and sought financing in 2010. The budget kept shrinking and the project died."
+    source: https://grantland.com/features/getting-drunk-upstream-color-director-shane-carruth/
+  - heading: { ja: 自宅で撮った2作目, en: Upstream Color at home }
+    body:
+      ja: "「アップストリーム・カラー」の脚本は3か月で書いた。撮影は Dallas 周辺で、ほぼ秘密のまま進んだ。資金は Primer の残りと、映画界の外の友人の助けで出した。自宅でも撮り、母も出演した。David Lowery が編集に加わり、配給は Carruth 自身が手がけた。"
+      en: "He wrote the script of Upstream Color in three months. It was shot around Dallas in near-total secrecy. He financed it with money left over from Primer and help from friends outside film finance. Filming took place at his own house, and his mother acted in the film. David Lowery co-edited it, and Carruth distributed it himself."
+    source: https://grantland.com/features/getting-drunk-upstream-color-director-shane-carruth/
 films:
   - { year: 2004, title: { ja: "プライマー", en: "Primer" }, representative: true, line: null }
   - { year: 2013, title: { ja: "アップストリーム・カラー", en: "Upstream Color" }, representative: true, line: null }

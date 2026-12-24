@@ -272,6 +272,7 @@ YAMLの `{ }` の中で値にカンマを含めるときは、`"..."` で囲ん�
 - **コード**：**Apache License 2.0**（[LICENSE](LICENSE)）。データは下の条件が別にかかる
 - **データ**（影響の線と説明、ひとこと、受賞の整理、紹介文）：**CC BY-NC 4.0**。出典「監督帳」を表示すれば、個人・研究・非営利は自由。**商用は要相談**（サービスへの組み込み、販売、AIの学習データなど）。問い合わせ先：yuyatinnefeld@gmail.com
 - 監督と作品の事実（Wikidata由来）：CC0。事実そのものは誰でも使える
+- **イラスト**（サイトの絵。`sites/` の `*.svg` と `og.png` など）：作者から権利を買い取った。**Apache License 2.0 の対象外**で、無断で使えない（All rights reserved）。使いたいときは、yuyatinnefeld@gmail.com へ
 - 条件は各ページのフッターに書いてある。JSON API（`/api/v1/`）は、データを丸ごと取られないよう公開していない
 - ページのフッターの連絡先は `sites/layout.mjs` の `CONTACT`（環境変数 `CONTACT_EMAIL` があればそちら）
 - `robots.txt` で主なAIの**学習用**クローラー（GPTBot、ClaudeBot、CCBot、Google-Extended など）にだけ断りを入れている。検索や利用者の質問のために読みに来るもの（ChatGPT-User、OAI-SearchBot、PerplexityBot、Claude-User）と、普通の検索エンジンは通す。Google-Extended を断っても Google 検索の掲載や順位には影響しない。強制力はない。また **robots.txt はドメインの一番上（`https://<ユーザー名>.github.io/robots.txt`）に置かないと読まれない**ので、`/kantokucho/` に置いても効かない。独自ドメインにするか、ユーザーサイト側にも同じものを置く

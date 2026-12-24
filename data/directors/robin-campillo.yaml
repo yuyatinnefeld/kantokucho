@@ -12,6 +12,23 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "The heated debates and loves of friends who fought AIDS"
 genres: [drama]
 themes: [love, death, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ロバン・カンピヨは、モロッコで生まれた。エイズが初めてフランスの新聞に載ったとき、20歳だった。記事は「ゲイのがん」と書いていた。若い同性愛者だった本人は、怖かったと話す。その後およそ10年、ゲイの男たちは沈黙のなかにいた。その沈黙のあと、パリのACT UPに入る。"
+      en: "Robin Campillo was born in Morocco. He was 20 when AIDS first appeared in French newspapers. The first article called it the gay cancer. As a young gay man, he says, he was frightened. For about 10 years afterward, gay men felt confined to the closet. After that decade of silence he joined ACT UP Paris."
+    source: https://bfi.org.uk/interviews/120-bmp-beats-per-minute-robin-campillo-influences
+  - heading: { ja: 3台のカメラと、切らない撮影, en: Three cameras, no cuts }
+    body:
+      ja: "「BPM ビート・パー・ミニット」の現場では、撮影が始まって30分ほどで最初のテイクが回った。カメラは3台で、本人は「生放送のよう」と話す。撮影中はカットをかけず、場面を通して何度も撮った。編集では、初めの即興的なテイクと、あとの整ったテイクを混ぜる。本人はこれを「俳優が演じるドキュメンタリー」と呼ぶ。"
+      en: "On the set of BPM, the first take came about half an hour after shooting began. He used three cameras, like live TV, he says. He did not cut during shooting but recorded whole scenes, with several takes through the day. In editing he combined early, improvised takes with later, more polished ones. He calls it a documentary about actors playing."
+    source: https://www.filmcomment.com/interview-robin-campillo/
+  - heading: { ja: 撮影の前に録った音楽, en: Music recorded before the shoot }
+    body:
+      ja: "音楽は、当時DJだった Arnaud Rebotini が担当した。古いシンセサイザーに、フルートなどの生の楽器を重ねた。Campillo は急いで作るよう頼み、曲は撮影の前に録音された。最後のクラブの場面では、俳優たちが録音済みの曲に合わせて踊った。そのあいだ、ストロボの光が回り続けた。"
+      en: "The composer was Arnaud Rebotini, a DJ at the time. He used period synthesizers and natural instruments such as flutes. Campillo asked him to work quickly, and the music was recorded before shooting. For the final club scene, the actors danced to the recorded score. The strobe lights ran throughout."
+    source: https://www.filmcomment.com/interview-robin-campillo/
 films:
   - { year: 2013, title: { ja: "Eastern Boys", en: "Eastern Boys" }, representative: true, line: null }
   - { year: 2017, title: { ja: "BPM ビート・パー・ミニット", en: "BPM (Beats per Minute)" }, representative: true, line: null }

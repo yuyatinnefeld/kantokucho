@@ -13,6 +13,23 @@ line_en: "The wounds of dictatorship and the figures of history"
 genres: [drama, history]
 themes: [power, memory, colonialism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "家族はみな法律を学んでいた。ラライン自身も、はじめは法学に進むつもりだった。写真が好きで、その技術面にも惹かれていた。映画に向かわせたのは Fitzcarraldo と Back to the Future だと本人は話す。映画が時間を操れることに驚いたという。演劇学校では Alfredo Castro が師になった。"
+      en: "His whole family had studied law, and Larraín first meant to do the same. He loved photography and its technical side. He says two films pushed him toward cinema: Fitzcarraldo and Back to the Future. He was struck by how film can play with time. At theater school, Alfredo Castro became his mentor."
+    source: https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2017/11/22/director-pablo-larrain-soy-cineasta-porque-no-pude-ser-musico.shtml
+  - heading: { ja: もう1本だけの約束, en: One more film }
+    body:
+      ja: "デビュー作 Fuga は、ラライン自身と兄の Juan de Dios が出した製作費を回収できなかった。兄は、もう1本撮ったらやめるという条件を出した。2人はその後、製作会社 Fábula で15年ほど一緒に働いている。次に撮ったのが、トニー・マネロだった。"
+      en: "His debut, Fuga, did not earn back the money that he and his brother Juan de Dios had put in. His brother said he could make one more film before quitting. The two have since worked together for about 15 years at their company, Fábula. Next came Tony Manero."
+    source: https://www.biobiochile.cl/noticias/artes-y-cultura/actualidad-cultural/2017/11/22/director-pablo-larrain-soy-cineasta-porque-no-pude-ser-musico.shtml
+  - heading: { ja: 20台のカメラ, en: Twenty cameras }
+    body:
+      ja: "NO は、1988年の国民投票の記録映像に合わせ、U-matic のビデオテープで撮られた。米ユタで見つけた20台のカメラをハリウッドに送り、組み立てられたのは4台。1台は輸送中に壊れ、撮影を最後まで持ちこたえたのも1台だった。国民投票の日、ラライン自身は12歳だった。"
+      en: "No was shot on U-matic videotape to match the footage of the 1988 plebiscite. The crew found 20 cameras in Utah and sent them to Hollywood, where four were assembled. One died in flight, and only one survived the shoot. Larraín himself was 12 at the time of the plebiscite."
+    source: https://www.sbs.com.au/whats-on/article/no-pablo-larrain-interview/mdry4fb4i
 films:
   - { year: 2008, title: { ja: "トニー・マネロ", en: "Tony Manero" }, line: null }
   - { year: 2012, title: { ja: "NO", en: "No" }, representative: true, line: null }

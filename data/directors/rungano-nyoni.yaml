@@ -12,6 +12,18 @@ artistic_identities: [absurdism, social-critical]
 line_en: "A girl branded a witch, filmed with dry laughter"
 genres: [drama]
 themes: [tradition, gender, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ルサカからカーディフへ, en: "From Lusaka to Cardiff" }
+    body:
+      ja: "ルンガノ・ニョニはザンビアで生まれた。幼いころ、ルサカからウェールズのカーディフへ移った。自分のことを「Welsh-Zambian」と呼ぶ。2017年5月、初の長編『I Am Not a Witch』がカンヌで初上映された。舞台はザンビアだが、下調べはガーナで行われた。"
+      en: "Rungano Nyoni was born in Zambia. As a child she moved from Lusaka to Cardiff, Wales. She describes herself as Welsh-Zambian. In May 2017 her debut feature, I Am Not a Witch, premiered at Cannes. It is set in Zambia, but her research took place in Ghana."
+    source: https://www.bfi.org.uk/interviews/i-am-not-witch-interview-rungano-nyoni
+  - heading: { ja: ガーナの魔女キャンプ, en: "A witch camp in Ghana" }
+    body:
+      ja: "ニョニは、ガーナの実在の魔女キャンプに数週間滞在した。住人の多くは70歳を超える女性で、近所や家族から魔女だと名指しされた人たちだった。出演者の多くは、ザンビア各地から集めた素人だった。主役を演じたMaggie Mulubwaは、それまで学校に通ったことがなく、現場には家庭教師が置かれた。"
+      en: "Nyoni spent several weeks at a real witch camp in Ghana. Most residents were women over 70, and most had been denounced as witches by neighbours or family. The cast was mostly non-professional, drawn from across Zambia. Lead Maggie Mulubwa had never attended school, so a tutor was arranged on set."
+    source: https://www.bfi.org.uk/interviews/i-am-not-witch-interview-rungano-nyoni
 films:
   - { year: 2017, title: { ja: "I Am Not a Witch", en: "I Am Not a Witch" }, representative: true, line: null }
   - { year: 2024, title: { ja: "On Becoming a Guinea Fowl", en: "On Becoming a Guinea Fowl" }, representative: true, line: null }

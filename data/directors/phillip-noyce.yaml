@@ -13,6 +13,28 @@ line_en: "Keeping the thread of tension taut to the end"
 genres: [thriller, drama]
 themes: [power, colonialism, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "大学のポスター", en: "A poster at Sydney University" }
+    body:
+      ja: "Sydney Universityの上映会のポスターで、アンダーグラウンド映画を知った。映画産業のなかったオーストラリアで、撮る道に見えたという。4か月後には監督していた。下水の溝掘りで製作費を作り、主役の座を友人に300ドルで売った。最初の映画は『Better To Reign In Hell』。役者に選ばれるより、自分が選ぶべきだと学んだと本人は話す。"
+      en: "A poster for a screening at Sydney University introduced him to underground cinema. In an Australia with no film industry, he saw it as a way in. Within four months he was directing. He paid for production by digging sewage ditches and sold the lead role to a friend for $300. His first film was Better To Reign In Hell. He says he learned it is better to choose your actors than have them choose you."
+    source: https://www.avclub.com/phillip-noyce-on-the-road-from-underground-films-to-tom-1798270508
+  - heading: { ja: "60分1秒の長編", en: "A feature of 60 minutes and 1 second" }
+    body:
+      ja: "『Backroads』（1977）の上映時間は60分1秒だった。本人は、これを「長編の長さ」と呼ぶ。次の『ニュースフロント』（1978）は、50週近く、オーストラリアの映画館にかかった。『Mad Max』を送り出したKennedy-Millerでも働いた。テレビのミニシリーズは「最高の映画学校」だったと話す。"
+      en: "Backroads (1977) ran 60 minutes and 1 second, which he calls feature length. Newsfront (1978) ran for almost 50 weeks in Australian cinemas. He also worked at Kennedy-Miller, the company behind Mad Max. He calls TV miniseries work the most glorious film school he could have attended."
+    source: https://www.avclub.com/phillip-noyce-on-the-road-from-underground-films-to-tom-1798270508
+  - heading: { ja: "4か月のボイスコーチ", en: "Four months with a voice coach" }
+    body:
+      ja: "『デッド・カーム／戦慄の航海』（1989）の原作は、Orson Wellesも映画化に挑んだ小説だった。Nicole Kidmanは当時20歳前で、年上の妻を演じるため、4か月ボイスコーチについた。相手役はSam Neill。この映画が、ノイスのハリウッド入りのきっかけになった。"
+      en: "The novel behind Dead Calm (1989) was one Orson Welles had tried to film. Nicole Kidman, then under 20, trained with a voice coach for four months to play an older wife opposite Sam Neill. The film launched Noyce's Hollywood career."
+    source: https://www.avclub.com/phillip-noyce-on-the-road-from-underground-films-to-tom-1798270508
+  - heading: { ja: "300万ドルの映画", en: "A $3 million film" }
+    body:
+      ja: "『裸足の1500マイル』（2002）は、『愛の落日』と続けて撮った。2本の公開は6週間しか離れていない。先住民の少女が同化政策で家族から引き離される話だ。ノイスは、雇われ監督として撮る自分の気持ちが重なったと話す。原点に戻るため、300万ドルの映画を撮った。"
+      en: "Rabbit-Proof Fence (2002) was shot back-to-back with The Quiet American, and the two were released within six weeks of each other. It tells of an Aboriginal girl taken from her family under an assimilation policy. Noyce says it reflected his feeling of being a hired director. He made a $3 million film to return to his roots."
+    source: https://www.avclub.com/phillip-noyce-on-the-road-from-underground-films-to-tom-1798270508
 films:
   - { year: 1978, title: { ja: "ニュースフロント", en: "Newsfront" }, representative: true, line: null }
   - { year: 1989, title: { ja: "デッド・カーム／戦慄の航海", en: "Dead Calm" }, representative: true, line: null }

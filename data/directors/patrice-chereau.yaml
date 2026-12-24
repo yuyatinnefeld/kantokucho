@@ -13,6 +13,28 @@ line_en: "Bringing the heat of the stage into a cinema of flesh"
 genres: [drama, history]
 themes: [desire, power, body, death, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1944年、Lézigné に生まれ、パリのセーヌ左岸で育った。父は画家、母はグラフィックデザイナーで、ルーヴルによく連れて行かれた。12歳ごろから芝居を見始めた。リセ Louis-le-Grand では映画の資料館に通い、演劇部で舞台装置や衣装を手伝った。1964年、Victor Hugo の L'Intervention で初めて演出した。"
+      en: "Chéreau was born in 1944 in Lézigné and grew up on Paris's Left Bank. His father was a painter and his mother a graphic designer, and they often took him to the Louvre. He began attending theatre at about twelve. At the Lycée Louis-le-Grand he frequented the film archives and helped build sets and costumes for the theatre group. In 1964 he directed Victor Hugo's L'Intervention."
+    source: https://operadeparis.fr/en/visits/exhibitions/patrice-chereau-staging-the-opera/i-the-early-years
+  - heading: { ja: カメラで俳優に近づく, en: Closer to the actors }
+    body:
+      ja: "シェローは、俳優ではなく、全体をまとめる演出家になりたかった。Théâtre des Amandiers を率い、Bernard-Marie Koltès の作品を後押しした。映画に移ったのは、カメラなら俳優に近づけるからだという。客席にいると、俳優から離れてしまう。1974年に最初の映画 Flesh and the Orchid を撮った。"
+      en: "Chéreau wanted to be a director who pulls a production together, not an actor. He ran the Théâtre des Amandiers and championed Bernard-Marie Koltès. He moved to film because a camera let him prowl around and get close to his actors, while in the stalls he was removed from them. His first film, Flesh and the Orchid, came in 1974."
+    source: https://www.eyeforfilm.co.uk/feature/2013-10-08-obituary-tribute-to-patrice-chereau-feature-story-by-richard-mowe
+  - heading: { ja: 俳優に従う, en: Following the actors }
+    body:
+      ja: "シェローは、舞台もオペラも映画も同じ仕事だと考えた。道具は同じで、俳優の仕事を助けることだ。映画の初期は定石どおりに撮ったが、それは自分ではなかったと話す。愛する者よ、列車に乗れ で自分のやり方に行き着いた。「唯一の決まりは、俳優に従うことだ」と言う。"
+      en: "Chéreau saw theatre, opera and film as the same job, done with the same tools: helping actors with their work. Early in his film career he followed conventional grammar, but says it was not him. With Those Who Love Me Can Take the Train he found his own approach. He says, 'The only law is to follow the actors.'"
+    source: https://mubi.com/notebook/posts/languages-an-interview-with-patrice-chereau
+  - heading: { ja: 冷たい反応のあとで, en: After a cool reception }
+    body:
+      ja: "1994年の王妃マルゴは、16世紀のカトリックとプロテスタントの争いを描いた大作だった。カンヌでの反応は冷たく、シェローは一部を編集し直して物語を引き締めた。2001年の インティマシー／親密 は唯一の英語作品で、脚本は Hanif Kureishi が書いた。"
+      en: "Queen Margot (1994) was an epic about the 16th-century conflict between Catholics and Protestants. It got a frosty reception at Cannes, and Chéreau recut parts to tighten the narrative. Intimacy (2001), his only English-language film, was written by Hanif Kureishi."
+    source: https://www.eyeforfilm.co.uk/feature/2013-10-08-obituary-tribute-to-patrice-chereau-feature-story-by-richard-mowe
 films:
   - { year: 1983, title: { ja: "L'Homme blessé", en: "The Wounded Man" }, line: null }
   - { year: 1994, title: { ja: "王妃マルゴ", en: "Queen Margot" }, representative: true, line: null }

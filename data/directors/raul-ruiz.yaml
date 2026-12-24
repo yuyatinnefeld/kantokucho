@@ -12,6 +12,23 @@ artistic_identities: [surrealism, poetic, formalism]
 line_en: "Labyrinthine stories, made in exile in Paris"
 genres: [drama, fantasy]
 themes: [dream, memory, cinema]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "ラウル・ルイスは1941年7月25日、チリのプエルトモンで生まれた。神学と法学を学んでから、映画の道に入った。十代のころには、およそ百本の戯曲を書いている。のちにメキシコで、テレビシリーズの書き直しの仕事を数年続けた。最初の長編は、チリで撮った1968年の作品である。"
+      en: "Raúl Ruiz was born in Puerto Montt, Chile, on 25 July 1941. He studied theology and law before entering cinema. As a teenager he wrote about a hundred plays. He later spent several years in Mexico rewriting television series. His first feature, made in Chile, came in 1968."
+    source: https://www.universalis.fr/encyclopedie/raul-ruiz/
+  - heading: { ja: 上映を禁じられた作品, en: "A film he could not show" }
+    body:
+      ja: "1972年の『L'Expropriation』は、人民連合の政権が発足したあと、上映を禁じられた。ルイスはこれをアジェンデ政権の崩壊後、フランスで完成させた。1973年9月11日のクーデターのあと、本人は「難民」と呼ばれることを拒んだ。1974年の『Dialogues d'exilés』では、パリのチリ人亡命者たちを風刺した。"
+      en: "His 1972 film L'Expropriation was banned from screening after the Unidad Popular government took power. Ruiz finished it in France after Allende's fall. After the coup of 11 September 1973, he rejected the label of refugee. His 1974 film Dialogues d'exilés satirized Chilean exiles in Paris."
+    source: https://www.universalis.fr/encyclopedie/raul-ruiz/
+  - heading: { ja: ベルヴィルの日曜日, en: "Sundays in Belleville" }
+    body:
+      ja: "パリでの亡命の初期は、お金のない暮らしだった。友人たちは、ルイスと妻のValeria Sarmientoのベルヴィルのアパートに集まった。そこで「日曜日の映画」を撮り、新しいカメラの置き方や形式を試した。作曲家のJorge Arriagadoも加わった。やがてINAの支援を受け、短い文化ドキュメンタリーから長編へ移った。"
+      en: "His early years of exile in Paris were impecunious. Friends gathered at the Belleville apartment of Ruiz and Valeria Sarmiento to make Sunday films, trying out new camera setups and forms. The composer Jorge Arriagada joined them. With support from INA, he later moved from short cultural documentaries to features."
+    source: https://www.bfi.org.uk/sight-and-sound/features/nomad-paris-revisiting-films-raoul-ruiz
 films:
   - { year: 1978, title: { ja: "盗まれた絵の仮説", en: "The Hypothesis of the Stolen Painting" }, representative: true, line: null }
   - { year: 1999, title: { ja: "見出された時", en: "Time Regained" }, representative: true, line: null }

@@ -12,5 +12,22 @@ artistic_identities: [formalism, poetic]
 line_en: "Carved the memory of ancient Egypt into one film"
 genres: [drama, history]
 themes: [death, religion, colonialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Shadi Abdel Salam は1930年3月15日、アレクサンドリアで生まれた。1948年に Victoria College を出た。1949年から50年はイギリスで演劇を学んだ。1955年にカイロの美術学部を建築家として卒業した。1957年、建築家 Ramsis W. Wassef の助手になった。"
+      en: "Shadi Abdel Salam was born in Alexandria on 15 March 1930. He graduated from Victoria College in 1948. In 1949 and 1950 he studied theater arts in England. In 1955 he graduated as an architect from the Faculty of Fine Arts in Cairo. In 1957 he became an assistant to the architect Ramsis W. Wassef."
+    source: https://africanfilmny.org/directors/chadi-abdel-salam/
+  - heading: { ja: 衣装と装飾の仕事, en: Costumes and sets }
+    body:
+      ja: "歴史を扱うエジプト映画で、装飾と衣装を手がけた。Wa Islamah や Al Nasser Salah Ad-Din などがある。ポーランド映画 Pharaoh では、Jerzy Kawalerowicz 監督のもとで歴史顧問を務めた。装飾・衣装・小道具の部門も監督した。1963年から69年は Cinema Higher Institute of Egypt で教えた。"
+      en: "He designed decorations and costumes for historical Egyptian films, including Wa Islamah and Al Nasser Salah Ad-Din. On the Polish film Pharaoh, directed by Jerzy Kawalerowicz, he was historical consultant. He also supervised the decoration, costume and accessories departments. From 1963 to 1969 he taught at the Cinema Higher Institute of Egypt."
+    source: https://africanfilmny.org/directors/chadi-abdel-salam/
+  - heading: { ja: 実現しなかった Akhenaton, en: The unmade Akhenaton }
+    body:
+      ja: "1968年から69年にかけて、「ミイラ」を監督した。1970年には文化省の実験映画センターの所長になり、短編 The Eloquent Peasant を撮った。1974年から85年まで、Akhenaton の準備と調査を続けた。エジプトの資金が集まらず、完成しなかった。外国からの申し出は、エジプト製にこだわって断った。"
+      en: "He directed The Night of Counting the Years in 1968 and 1969. In 1970 he became director of the Ministry of Culture's Center for Experimental Films and made the short The Eloquent Peasant. From 1974 to 1985 he prepared and researched Akhenaton. It was never completed for lack of Egyptian financing. He turned down foreign offers because he wanted the film to be fully Egyptian."
+    source: https://africanfilmny.org/directors/chadi-abdel-salam/
 films:
   - { year: 1969, title: { ja: "ミイラ", en: "The Night of Counting the Years" }, representative: true, line: null }

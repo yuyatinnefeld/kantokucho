@@ -13,6 +13,23 @@ line_en: "Walking through Britain with the invisible man Robinson"
 forms: [documentary, experimental]
 genres: [social]
 themes: [time, memory, nature, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: イタリアの16ミリ, en: Sixteen millimetres in Italy }
+    body:
+      ja: "1980年代初め、キーラーはおもに工芸系の学校の非常勤講師として働いた。建築のドキュメンタリー企画を進めたが、実現したものはなかった。1983年9月、イタリアを旅して16ミリのモノクロを100フィートのロール8本分撮った。これを短編 The End に仕上げたのは1986年夏だった。"
+      en: "In the early 1980s Keiller worked mainly as a part-time polytechnic lecturer. He tried to develop architectural documentary projects, but none were realised. In September 1983 he shot eight 100-foot rolls of 16mm monochrome on a trip to Italy. He finished the short The End in summer 1986."
+    source: https://www.bfi.org.uk/interviews/patrick-keiller-london-robinson-trilogy
+  - heading: { ja: ゲルツェンの一節, en: A passage by Herzen }
+    body:
+      ja: "キーラーは Ends and Beginnings で、ロンドンを語る Herzen の一節を見つけた。これは Constance Garnett 訳 My Past and Thoughts の抜粋集だ。1989年夏には、Chris Marker と Pierre Lhomme の Le Joli Mai (1963) をきっかけに、ロンドンの映画を考え始めた。"
+      en: "In Ends and Beginnings, a selection from Constance Garnett's translation of My Past and Thoughts, Keiller found a passage by Herzen about London. In summer 1989, Chris Marker and Pierre Lhomme's Le Joli Mai (1963) led him to consider a film about London."
+    source: https://www.bfi.org.uk/interviews/patrick-keiller-london-robinson-trilogy
+  - heading: { ja: 1992年のロンドン, en: London in 1992 }
+    body:
+      ja: "撮影は1992年。キーラーは手持ちもできる35ミリのシネカメラと、流体雲台の三脚を買った。完成した映画でカメラはほとんど動かない。撮影の多くは急ぎの即興だった。語りは Paul Scofield。主人公は架空の遊歩者 Robinson で、Daniel Defoe の漂流者を思わせる名だ。"
+      en: "Filming took place in 1992. Keiller bought a 35mm cine camera that could be hand-held, and a tripod with a fluid head. The camera rarely moves in the finished film. Most of the shooting was improvised and done in a hurry. The narrator is Paul Scofield. The hero is a fictional flaneur named Robinson, a name that alludes to Defoe's castaway."
+    source: https://www.bfi.org.uk/interviews/patrick-keiller-london-robinson-trilogy
 films:
   - { year: 1994, title: { ja: "London", en: "London" }, representative: true, line: null }
   - { year: 1997, title: { ja: "Robinson in Space", en: "Robinson in Space" }, representative: true, line: null }

@@ -12,6 +12,23 @@ artistic_identities: [absurdism, social-critical, formalism]
 line_en: "Making you laugh by holding an awkward silence"
 genres: [satire, comedy, drama]
 themes: [class, power, control, inequality, morality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: スキー映画から, en: "Starting with ski films" }
+    body:
+      ja: "リューベン・オストルンドは、ヨーテボリ南の多島海にあるStyrsöで育った。映画学校に入る前、ウィンドサーフィンの映画を撮り、数年間スキー映画も作っていた。本人は「私の経歴はスキーを撮ることから始まった」と話す。1998年、彼はHögskolan för Fotografi（HFF）に入学した。"
+      en: "Ruben Östlund grew up on Styrsö, in the southern archipelago of Gothenburg. Before film school he made windsurfing films and, for a few years, ski films. He says, \"My career began with filming skiing.\" In 1998 he enrolled at the Högskolan för Fotografi (HFF)."
+    source: https://www.gu.se/en/news/ruben-ostlund-the-student-who-became-the-professor
+  - heading: { ja: 同級生が見せた映画, en: "A classmate's recommendation" }
+    body:
+      ja: "学校で、彼はKalle Bomanに出会った。Bomanは彼にRoy Anderssonの作品を教えた。2年目、Roy Anderssonの『Songs from the Second Floor』がカンヌで初上映された。これが彼の志に影響した。同級生は今も大切な協力者で、いまも一緒に仕事をしている。"
+      en: "At school he met Kalle Boman, who introduced him to the work of Roy Andersson. In his second year, Roy Andersson's Songs from the Second Floor premiered at Cannes, which shaped Östlund's ambitions. His classmates remain important collaborators, and he still works with them."
+    source: https://www.gu.se/en/news/ruben-ostlund-the-student-who-became-the-professor
+  - heading: { ja: 学生の提案, en: "A student's suggestion" }
+    body:
+      ja: "オストルンドはHDK-Valandで客員教授を務め、常勤の10%の時間を教えに充てている。修士の監督クラスでは、一部の場面を即興で試す自分の方法を伝える。ある学生の提案で、『逆転のトライアングル』の掃除係は、男性の機関士ではなく、船の女性になった。本人は、学生が自分の作品に影響していると話す。"
+      en: "Östlund is an adjunct professor at HDK-Valand, working 10% of full time. In his master's directing class he shares his method, which includes using improvisation to workshop certain scenes. A student's suggestion led him to make the cleaning lady in Triangle of Sadness a woman from the ship rather than a male mechanic. He says students have influenced his work."
+    source: https://www.gu.se/en/news/ruben-ostlund-the-student-who-became-the-professor
 films:
   - { year: 2004, title: { ja: "The Guitar Mongoloid", en: "The Guitar Mongoloid" }, line: null }
   - { year: 2008, title: { ja: "Involuntary", en: "Involuntary" }, line: null }

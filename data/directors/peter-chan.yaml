@@ -13,6 +13,23 @@ line_en: "Hong Kong love and migration, bittersweet"
 genres: [drama, romance]
 themes: [love, relationship, youth, memory, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "香港で、タイ系中国人の監督Chan Tung-manの子として生まれた。子ども時代はタイで過ごし、のちにアメリカで学んだ。1983年に香港へ戻ると、Golden HarvestのChua Lamに偶然会った。Chua Lamの助監督兼助プロデューサーとなり、『Wheels on Meals』（1984）などに関わった。"
+      en: "He was born in Hong Kong to the Thai-Chinese director Chan Tung-man. He spent his youth in Thailand and later studied in the United States. After returning to Hong Kong in 1983, he met Golden Harvest's Chua Lam by chance. He became Chua Lam's assistant director and assistant producer, working on Wheels on Meals (1984) and other films."
+    source: https://www.pcf.gov.hk/en/programmes/peter-ho-sun-chan/
+  - heading: { ja: "UFOを作る", en: "Founding UFO" }
+    body:
+      ja: "1991年、United Filmmakers Organization（UFO）を作った。共同設立者はEric TsangとClaudie Chung。同じ年、自身の初監督作『Alan & Eric: Between Hello and Goodbye』を撮った。当時は時代劇が続いていた。UFOは、現代の都会を舞台にした喜劇を作った。"
+      en: "In 1991 he co-founded the United Filmmakers Organization (UFO) with Eric Tsang and Claudie Chung. The same year he directed his first film, Alan & Eric: Between Hello and Goodbye. Period dramas were the trend then. UFO made urban comedies set in the present day."
+    source: https://www.pcf.gov.hk/en/programmes/peter-ho-sun-chan/
+  - heading: { ja: "ハリウッドを経てアジアへ", en: "From Hollywood to pan-Asian projects" }
+    body:
+      ja: "1999年、DreamWorksで『The Love Letter』を監督した。2000年には、タイ、日本、韓国の監督と組むApplause Picturesを作った。2005年からは中国本土でも撮り、『ウィンター・ソング』『ウォーロード／男たちの誓い』などを監督した。"
+      en: "In 1999 he directed The Love Letter for DreamWorks. In 2000 he founded Applause Pictures, which worked with directors from Thailand, Japan and South Korea. From 2005 he also worked in mainland China, directing films such as Perhaps Love and The Warlords."
+    source: https://www.pcf.gov.hk/en/programmes/peter-ho-sun-chan/
 films:
   - { year: 1996, title: { ja: "ラヴソング", en: "Comrades: Almost a Love Story" }, representative: true, line: null }
   - { year: 2005, title: { ja: "ウィンター・ソング", en: "Perhaps Love" }, representative: true, line: null }

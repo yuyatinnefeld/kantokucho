@@ -13,6 +13,23 @@ line_en: "Buenos Aires' working men, in rough images"
 genres: [drama, crime]
 themes: [power, family, labor, corruption, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生まれ育った街、マタンサ, en: Matanza, his home neighborhood }
+    body:
+      ja: "Carancho の撮影の一部は、トラペロが生まれ育ったブエノスアイレスのマタンサ地区で行われた。地名は「殺戮」を意味する。出演には Ricardo Darín がいた。この映画で彼は脚本、監督、製作、編集を担った。製作会社の名も Matanza Cine という。"
+      en: "Several sequences of Carancho were shot in Matanza, the Buenos Aires neighborhood where Trapero was born and raised. The name literally means the killing. Ricardo Darín was in the cast. On the film he wrote, directed, produced and edited. His production company is called Matanza Cine."
+    source: https://screenanarchy.com/2010/11/tiff-2010-afi-fest-2010-carancho-interview-with-pablo-trapero.html
+  - heading: { ja: 待ち続けた俳優, en: Waiting for the right project }
+    body:
+      ja: "Carancho は、トラペロが俳優 Ricardo Darín と組んだ最初の作品だった。本人によれば、彼にふさわしい企画が来るのを何年も待っていた。2人は友人でもあると話す。Darín はその後、White Elephant (Elefante Blanco) にも出ている。"
+      en: "Carancho was Trapero's first film with the actor Ricardo Darín. He says he waited years for a project worthy of him, and describes them as friends. Darín then appeared in White Elephant (Elefante Blanco) as well."
+    source: https://www.festival-cannes.com/en/2014/interview-pablo-trapero-what-attracts-me-most-in-fiction-is-this-really-fuzzy-boundary-with-reality/
+  - heading: { ja: 事件の日常を撮る, en: The family's daily life }
+    body:
+      ja: "2007年、トラペロは1980年代初めの誘拐事件を映画にすると決めた。既存の本は犯行現場に目を向けていた。彼は一家の日常を描きたかった。調べは友人、近所の人、弁護士、裁判官、被害者の親族に及んだ。父役の Guillermo Francella には脚本の最終稿の前に声をかけ、「完全に準備できている」と返された。"
+      en: "In 2007 Trapero decided to make a film about the kidnappings of the early 1980s. Existing books focused on the crime scene. He wanted to portray the family's daily life. His research reached friends, neighbors, lawyers, judges and victims' relatives. He asked Guillermo Francella to play the father before the final draft, and Francella said he was totally ready."
+    source: https://interviewmagazine.com/film/pablo-trapero-the-clan
 films:
   - { year: 1999, title: { ja: "クレーン・ワールド", en: "Crane World" }, representative: true, line: null }
   - { year: 2010, title: { ja: "Carancho", en: "Carancho" }, line: null }

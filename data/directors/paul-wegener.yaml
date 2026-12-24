@@ -14,6 +14,28 @@ forms: [silent]
 genres: [fantasy, horror]
 themes: [fate, cinema, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1874年12月11日、東プロイセンのアルノルツドルフに生まれた。ケーニヒスベルクの学校で劇の会を仲間と作り、自分で書いて演じた。1894年から翌年、父の望みで法学を学ぶ。だが関心は美術史と哲学にあり、俳優を志して学業をやめ、父から仕送りを止められた。"
+      en: "Paul Wegener was born on 11 December 1874 in Arnoldsdorf, East Prussia. At school in Königsberg he co-founded a drama club and wrote and acted in plays. In 1894-95 he studied law at his father's wish, but focused on art history and philosophy. He left to become an actor, and his father cut off his allowance."
+    source: https://www.dhm.de/lemo/biografie/paul-wegener
+  - heading: { ja: "ラインハルトの舞台", en: "On Reinhardt's stage" }
+    body:
+      ja: "私的に演技を習い、1896年から地方の劇場で小さな役を重ねた。1904年にハンブルクでゴーリキーの「どん底」の主役級を得る。1905年から1920年はベルリンのドイツ座で、Max Reinhardtのもと、リチャード3世やオセロなどを演じた。"
+      en: "After private acting lessons, he took minor engagements in provincial theaters from 1896. His first major role was in Gorky's Nachtasyl in Hamburg in 1904. From 1905 to 1920 he worked at Max Reinhardt's Deutsches Theater in Berlin, playing roles such as Richard III and Othello."
+    source: https://www.dhm.de/lemo/biografie/paul-wegener
+  - heading: { ja: "二重の自分", en: "The double" }
+    body:
+      ja: "1913年8月22日、映画初出演作「Der Student von Prag」が封切られた。ドッペルゲンガーを扱う初期の作品で、ドイツ初期の重要な長編とされる。サイレント約30本に出て、ファンタジーやおとぎ話を好んだ。"
+      en: "His film debut, Der Student von Prag, premiered on 22 August 1913. It is an early doppelgänger film and counted among the most significant early German features. He appeared in about 30 silent films and preferred fantasy and fairy-tale genres."
+    source: https://www.dhm.de/lemo/biografie/paul-wegener
+  - heading: { ja: "ゴーレムを二度", en: "The Golem, twice" }
+    body:
+      ja: "1915年に「ゴーレム」、1920年に「巨人ゴーレム」を、自ら脚本と監督に関わって作った。後者は国際的な成功を収めた。セットはHans Poelzigが手がけた。"
+      en: "He co-wrote and directed Der Golem in 1915 and Der Golem, wie er in die Welt kam in 1920. The latter was an international success, with sets by Hans Poelzig."
+    source: https://www.dhm.de/lemo/biografie/paul-wegener
 films:
   - { year: 1915, title: { ja: "ゴーレム", en: "The Golem" }, co_directors: ["Henrik Galeen"], representative: true, line: null }
   - { year: 1916, title: { ja: "Rübezahl's Wedding", en: "Rübezahl's Wedding" }, line: null }

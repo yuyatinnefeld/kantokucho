@@ -14,6 +14,23 @@ forms: [documentary, silent]
 genres: [social]
 themes: [nature, tradition, labor, colonialism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Robert J. Flaherty は鉄鉱石を掘る技師の息子で、ミシガンとカナダの鉱山の町で育った。20代半ば、鉄道王 William Mackenzie に雇われ、鉱石探しの旅に出た。Mackenzie は旅を撮影するよう勧めた。Flaherty は Bell & Howell のカメラを買い、ロチェスターで3週間、撮影を学んだ。"
+      en: "Robert J. Flaherty was the son of an engineer who extracted iron ore, and grew up in mining camps in Michigan and Canada. In his mid-twenties, the railway tycoon William Mackenzie hired him to prospect for ore. Mackenzie suggested he film his travels. Flaherty bought a Bell & Howell camera and spent three weeks in Rochester learning cinematography."
+    source: https://publicdomainreview.org/collection/nanook-of-the-north/
+  - heading: { ja: 燃えたフィルム, en: The burned film }
+    body:
+      ja: "1916年、トロントの編集室で、Flaherty は火のついたたばこを落とした。3万フィート超のフィルムが燃えた。両手に大やけどを負い、病院で手当てを受けた。第一次世界大戦で計画は遅れ、焼け残った粗い焼き付けにも出資者は興味を示さなかった。1920年、毛皮会社 Revillon Frères が支援を決めた。"
+      en: "In 1916, in his Toronto editing studio, Flaherty dropped a lit cigarette on more than 30,000 feet of film, and it burned. His hands were badly burned and needed hospital treatment. World War I delayed his plans, and funders showed no interest in the rough print that survived. In 1920 the fur company Revillon Frères backed him."
+    source: https://publicdomainreview.org/collection/nanook-of-the-north/
+  - heading: { ja: ナヌークを探す, en: Finding Nanook }
+    body:
+      ja: "1920年6月、Flaherty はカヌーで出発した。Moose River を下り、James Bay の Moose Factory に着いた。現地で現像し試写するため、7万5千フィートのフィルムと映写幕も運んだ。そこから帆船で進み、8月に Inukjuak に着いた。オーディションの末、Itivimuit の Allakariallak を主役に選んだ。この男が「ナヌーク」になった。"
+      en: "In June 1920 Flaherty set out by canoe and traveled the Moose River to Moose Factory on James Bay. He carried 75,000 feet of film and a projection screen, so he could develop and screen rough cuts in the field. He then took a schooner and reached Inukjuak in August. After auditions he chose Allakariallak, of the Itivimuit people, as his lead. This man became 「Nanook」."
+    source: https://publicdomainreview.org/collection/nanook-of-the-north/
 films:
   - { year: 1922, title: { ja: "極北のナヌーク", en: "Nanook of the North" }, representative: true, line: null }
   - { year: 1926, title: { ja: "モアナ", en: "Moana" }, line: null }

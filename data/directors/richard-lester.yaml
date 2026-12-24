@@ -13,6 +13,28 @@ line_en: "Running through Swinging London with light editing"
 genres: [comedy]
 themes: [youth, cinema, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1932年、リチャード・レスターはフィラデルフィアに生まれた。15歳でペンシルベニア大学に入ったとされる。近くの映画館で、イギリスのエリング・スタジオの作品を何本も見た。1951年に卒業し、CBS系列のWCAUで舞台係になる。生放送のテレビで、監督まで進んだ。"
+      en: "Richard Lester was born in Philadelphia in 1932. He is said to have entered the University of Pennsylvania at 15. At a nearby theater he watched many British films, including Ealing Studios productions. After graduating in 1951 he became a stagehand at the CBS station WCAU. He worked his way up to director in live television."
+    source: https://www.salon.com/1999/06/26/lester/
+  - heading: { ja: 失敗した番組のあとの電話, en: A call after a failed show }
+    body:
+      ja: "ロンドンのテレビ局で、レスターは「The Dick Lester Show」という番組を作った。評判は悪かった。翌日、Peter Sellers から電話が来る。「最悪の番組か、何かをつかんでいるかのどちらかだ」と話したという。昼食の席で、BBCラジオ「The Goon Show」のテレビ版が持ちかけられた。"
+      en: "At a London television company, Lester made a variety program, The Dick Lester Show. It failed. The next day Peter Sellers phoned him. He said it was either one of the worst shows he had seen, or Lester was on to something. Over lunch he proposed a television version of the BBC radio series The Goon Show."
+    source: https://www.salon.com/1999/06/26/lester/
+  - heading: { ja: 11分の短編, en: An 11-minute short }
+    body:
+      ja: "テレビ版は「Idiot Weekly」として1956年に放送され、すぐに人気になった。1959年、レスターは Sellers と Spike Milligan を使って短編を撮る。「The Running, Jumping, and Standing Still Film」は11分の作品だ。アカデミー賞にノミネートされた。"
+      en: "The television version aired as Idiot Weekly in 1956 and was an immediate hit. In 1959 Lester directed Sellers and Spike Milligan in a short. The Running, Jumping, and Standing Still Film runs 11 minutes. It was nominated for an Academy Award."
+    source: https://www.salon.com/1999/06/26/lester/
+  - heading: { ja: 初日のラッシュが消えた日, en: The day the rushes were lost }
+    body:
+      ja: "「ビートルズがやって来る　ヤァ！ヤァ！ヤァ！」（1964）は、プロデューサーの Walter Shenson に呼ばれて撮った。脚本は Alun Owen。撮影初日、ビートルズ風の髪型のスタッフがファンに襲われた。本物のビートルズと間違えられたのだ。初日のラッシュはこのとき壊された。"
+      en: "Lester made A Hard Day's Night (1964) after producer Walter Shenson hired him. Alun Owen wrote the script. On the first day, a crew assistant with Beatle-style hair was mistaken for a Beatle and attacked by fans. The first day's rushes were destroyed. According to Lester, only the train sequence survived intact from the script."
+    source: https://www.salon.com/1999/06/26/lester/
 films:
   - { year: 1964, title: { ja: "ビートルズがやって来る　ヤァ！ヤァ！ヤァ！", en: "A Hard Day’s Night" }, representative: true, line: null }
   - { year: 1965, title: { ja: "ナック", en: "The Knack ...and How to Get It" }, representative: true, line: null }

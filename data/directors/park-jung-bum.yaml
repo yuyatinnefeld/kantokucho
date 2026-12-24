@@ -12,6 +12,23 @@ artistic_identities: [realism, humanism]
 line_en: "A North Korean defector's winter in Seoul"
 genres: [drama]
 themes: [inequality, youth, migration, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "パクは体育を専攻し、高校では体育大学に向けて鍛えていた。映画に向かわせたのは、兵役中に見た Takeshi Kitano の Hana-bi (1997) だった。Yonsei 大学の体育大学では、北朝鮮から来た Jeon Seung-chul と知り合い、新村で同じ家に住んだ。"
+      en: "Park majored in physical education and trained hard for PE college in high school. Watching Takeshi Kitano's Hana-bi (1997) during military service led him to filmmaking. At Yonsei University's PE college he met Jeon Seung-chul, a defector from North Korea, and they shared a home in Sinchon."
+    source: https://www.koreaherald.com/article/10351844
+  - heading: { ja: 短編「125」, en: The short 125 }
+    body:
+      ja: "Jeon Seung-chul は脱北から約6年後の2008年、胃がんで亡くなった。パクは短編「125 Jeon Seung-chul」を、その2日前に仕上げた。125は、脱北者に与えられる番号の最初の3桁だ。この短編が、のちの長編のもとになった。"
+      en: "Jeon Seung-chul died of stomach cancer in 2008, about six years after defecting. Park finished the short 125 Jeon Seung-chul two days before. The 125 refers to the first three digits of the number given to defectors. That short became the basis for his feature."
+    source: https://www.koreaherald.com/article/10351844
+  - heading: { ja: 4か月の休み, en: A four-month leave }
+    body:
+      ja: "パクは Lee Chang-dong 監督の Poetry (2010) で助監督をしていた。4か月の有給休暇を取り、ムサン日記　白い犬を撮った。大学院の卒業制作でもあった。パクは自分に近い役を演じ、役作りで約10キロ増やした。編集は約2か月半で、150分の初稿は127分になった。"
+      en: "Park was assistant director to Lee Chang-dong on Poetry (2010). He took a four-month paid break and shot The Journals of Musan, which was also his graduate school final project. He played a version of himself and gained about 10 kilograms for the role. Editing took about two and a half months, cutting a 150-minute first version to 127 minutes."
+    source: https://www.koreaherald.com/article/10351844
 films:
   - { year: 2011, title: { ja: "ムサン日記　白い犬", en: "The Journals of Musan" }, representative: true, line: null }
   - { year: 2014, title: { ja: "Alive", en: "Alive" }, representative: true, line: null }

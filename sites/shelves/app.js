@@ -85,3 +85,15 @@
   q1();
   ready = true;
 })();
+
+// 背景の絵は、見出し（.shelves-top）の下、選択肢や結果（.tq-index・.tonight-out）に重なるところだけ透けさせる。
+// 見出しの高さは問いと結果で変わるので、その境目の位置を CSS の変数に渡す
+(function () {
+  'use strict';
+  var top = document.querySelector('.shelves-top');
+  if (!top) return;
+  function fade() { top.style.setProperty('--shelf-fade', (top.offsetHeight + 20) + 'px'); } // 絵は見出しの上端より20px上から始まる
+  fade();
+  window.addEventListener('resize', fade);
+  if (window.ResizeObserver) new ResizeObserver(fade).observe(top);
+})();
