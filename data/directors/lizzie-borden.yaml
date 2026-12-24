@@ -12,6 +12,24 @@ artistic_identities: [social-critical, realism]
 line_en: "Facing women's anger and labour head-on"
 genres: [drama]
 themes: [gender, inequality, labor, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ボーデンはウェルズリー大学で美術史を学んだ。はじめは画家を志したが、「知りすぎている」と感じたと本人は話す。ニューヨークでは批評を書き、絵を描き、Joan Jonas や Richard Serra ら美術家と知り合った。ゴダールの回顧上映を見て映画に本気になった。ドキュメンタリーより多くの自由がほしかった。"
+      en: "Borden studied art history at Wellesley College. She first wanted to paint but felt she knew too much about it, she says. In New York she wrote criticism, painted, and met artists such as Joan Jonas and Richard Serra. A Godard retrospective made her serious about film. She wanted more control than documentary allowed."
+    source: https://www.walkerart.org/reader/interview-lizzie-borden-born-in-flames/
+  - heading: { ja: 一度に200ドルの撮影, en: Shooting $200 at a time }
+    body:
+      ja: "『Born in Flames』は、完成まで5年近くかかった。予算は約4万ドルで、200ドルほどたまるたびに撮った。カメラと Nagra 録音機は、最初は25ドルずつで借り、のちに買った。出演もした Ed Bowes が、三灯の照明の組み方を教えた。撮った素材は、自宅のロフトに運んだ。"
+      en: "Born in Flames took nearly five years to finish. It cost about $40,000, shot whenever she had raised roughly $200. She first rented the camera and a Nagra recorder for $25 at a time, then bought them. Ed Bowes, who also appears in the film, taught her a three-light setup. The footage went to her loft."
+    source: https://www.walkerart.org/reader/interview-lizzie-borden-born-in-flames/
+  - heading: { ja: ロフトの編集台, en: The loft editing bench }
+    body:
+      ja: "編集は、ロフトに置いた Steenbeck で行った。空いた時間は、1シフト25ドルでNYUの学生に貸した。脚本からではなく、素材から話を立ち上げる進め方だったと本人は話す。主な役の多くは素人で、Adele Bertei や Florynce Kennedy は本人役で出た。"
+      en: "She edited on a Steenbeck in her loft and rented it to NYU students for $25 a shift when she was not using it. She says she let the story emerge from the footage rather than from a script. Most key roles went to non-actors, and Adele Bertei and Florynce Kennedy played themselves."
+    source: https://www.walkerart.org/reader/interview-lizzie-borden-born-in-flames/
+
 films:
   - { year: 1983, title: { ja: "Born in Flames", en: "Born in Flames" }, representative: true, line: null }
   - { year: 1986, title: { ja: "Working Girls", en: "Working Girls" }, representative: true, line: null }

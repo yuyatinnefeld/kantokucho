@@ -12,6 +12,19 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Algiers' young people, with laughter and irony"
 genres: [drama, social]
 themes: [colonialism, power, identity, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: バブ・エル・ウエドの少年, en: Growing up in Algiers }
+    body:
+      ja: "アルジェで生まれ、アルジェリアの独立をめぐる戦いのなかで育った。のちにパリのIDHECで映画を学ぶ。帰国後は、長編、記録映画、テレビ番組の演出に進んだ。1976年、最初の長編を撮る。舞台はアルジェのバブ・エル・ウエド地区で、成功を収めた作品だ。"
+      en: "He was born in Algiers and grew up during the Algerian struggle for independence. He later studied filmmaking at IDHEC in Paris. He then moved into directing features, documentaries and television programs. In 1976 he made his first feature, set in Bab el-Oued, a district of Algiers. It was a success."
+    source: https://quinzaine-cineastes.fr/en/director/merzak-allouache
+  - heading: { ja: 同じ地区へ戻った2本, en: Back to Bab el-Oued }
+    body:
+      ja: "その初の長編が、1976年の「Omar Gatlato」である。クインゼーヌの紹介文は、この映画がアルジェリア映画の流れを変えたと書く。1994年の「Bab el-Oued City」は、最初の長編と同じ地区で撮られた。内戦の初期を描き、カンヌで国際批評家賞を受けた。"
+      en: "That first feature was Omar Gatlato (1976). The Quinzaine biography says it changed the course of Algerian cinema. Bab el-Oued City (1994) was filmed in the same neighborhood. It depicts the early stages of the Algerian civil war and won the International Critics' Prize at Cannes."
+    source: https://quinzaine-cineastes.fr/en/director/merzak-allouache
+
 films:
   - { year: 1976, title: { ja: "Omar Gatlato", en: "Omar Gatlato" }, representative: true, line: null }
   - { year: 1996, title: { ja: "Salut cousin!", en: "Hi Cousin!" }, representative: true, line: null }

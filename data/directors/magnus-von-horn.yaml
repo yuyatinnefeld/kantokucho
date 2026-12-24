@@ -12,6 +12,18 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Looking at postwar guilt in a black-and-white nightmare"
 genres: [drama]
 themes: [guilt, memory, death, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 架空の縫い子, en: An invented seamstress }
+    body:
+      ja: "『ガール・ウィズ・ニードル』は、デンマークの実在の女性Dagmar Overbyeの事件に基づく。彼女は、女性たちが赤ん坊を手放すのを手伝った人物だ。Magnus von Hornは、伝記映画にはしなかった。主人公のKarolineは、作り出した人物だ。彼女を通して、女性たちがDagmarのもとへ向かった社会の事情を描いた。脚本はLine Langebekと書いた。"
+      en: "The Girl with the Needle is based on the true story of Dagmar Overbye, a Danish woman who helped women give up their babies. Magnus von Horn did not make a biopic. The lead, Karoline, a seamstress, is a fictional figure. Through her he showed the social conditions that led women to Dagmar. He co-wrote the script with Line Langebek."
+    source: https://seventh-row.com/2024/12/11/interview-magnus-von-horn-girl-with-the-needle/
+  - heading: { ja: 30から40のミニチュア, en: Thirty to forty miniatures }
+    body:
+      ja: "舞台は約100年前、第一次世界大戦のころのデンマークだ。映画は白黒で、当時の写真に近い3:2の画面比で撮った。室内の多くはセットを建て、廊下は細く長くして遠近感をゆがめた。街並みは約30〜40のミニチュアの建物を作ってスキャンし、VFXで足した。カメラの動きは、現実にありえる範囲にとどめた。"
+      en: "The film is set about 100 years ago, around the First World War in Denmark. It is in black and white and in the 3:2 ratio of photographs of the period. Most interiors were built as sets, with corridors made long and narrow to warp perspective. The crew built roughly 30 to 40 miniature buildings, scanned them and added them with VFX. The camera was kept realistic, with no impossible movements."
+    source: https://seventh-row.com/2024/12/11/interview-magnus-von-horn-girl-with-the-needle/
 films:
   - { year: 2015, title: { ja: "The Here After", en: "The Here After" }, representative: true, line: null }
   - { year: 2020, title: { ja: "Sweat", en: "Sweat" }, representative: true, line: null }

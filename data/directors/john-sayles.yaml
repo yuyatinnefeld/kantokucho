@@ -13,6 +13,28 @@ line_en: "Communities in corners of America, as ensemble portraits"
 genres: [drama]
 themes: [class, labor, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "ジョン・セイルズは、ニューヨーク州スケネクタディで育った。父は学校の管理職だった。本人はこの街を「アメリカの縮図」のような場所と話す。高校では運動部に入り、遊びで物語も書いた。大学はウィリアムズ・カレッジで、本格的に書き始め、芝居にも出た。"
+      en: "John Sayles grew up in Schenectady, New York, where his father was a school administrator. He calls it a real cross-section of America. In high school he played sports and wrote stories for fun. At Williams College he began to write more seriously and started acting."
+    source: https://www.chronogram.com/arts/born-in-the-usa-2192511/
+  - heading: { ja: 不採用通知の壁, en: "A wall of rejection slips" }
+    body:
+      ja: "ボストンで、セイルズは届いた不採用通知を部屋の壁に貼った。75ページの短編の唯一の原稿が、隣家の浸水で失われたこともある。雑誌「The Atlantic」の編集者は励まし、短編を2本載せた。ソーセージ工場を解雇されたあと長編に広げた「Pride of the Bimbos」は、同誌が2500ドルで買った。"
+      en: "In Boston, Sayles pinned his rejection slips to his apartment wall. A neighbor's flood once destroyed the only copy of a 75-page story he had sent to The Atlantic. Its editor encouraged him, and the magazine ran two of his stories. After he was laid off from a sausage factory, he expanded Pride of the Bimbos into a novel, which The Atlantic bought for $2,500."
+    source: https://www.chronogram.com/arts/born-in-the-usa-2192511/
+  - heading: { ja: コーマンの現場, en: "On Roger Corman's sets" }
+    body:
+      ja: "次の小説「Union Dues」で、セイルズは代理人を得た。それが脚本の仕事につながる。彼はMaggie Renziとカリフォルニアへ移り、B級映画の製作者ロジャー・コーマンのために脚本を3本書いた。3本とも映画になった。撮影現場では、Joe DanteとLewis Teagueの演出を見て学んだ。"
+      en: "His next novel, Union Dues, got Sayles an agent, which led to screenwriting work. He moved to California with Maggie Renzi and wrote three screenplays for the B-movie producer Roger Corman. All three were made. On set he watched the directors Joe Dante and Lewis Teague work."
+    source: https://www.chronogram.com/arts/born-in-the-usa-2192511/
+  - heading: { ja: 「私たちの映画」, en: "Our film" }
+    body:
+      ja: "1980年から、セイルズとRenziは16本の映画を作ってきた。最初が低予算の「セコーカス・セブン」だ。2人は作品を「私たちの映画」と呼び、「ジョン・セイルズ作品」というクレジットを避ける。「Honeydripper」は配給が見つからず、2人が8か国35都市へ自ら運んだ。"
+      en: "Since 1980, Sayles and Renzi have made 16 films, beginning with the low-budget Return of the Secaucus 7. Sayles calls them 'our film' and avoids the credit 'A John Sayles film.' When Honeydripper found no distributor, the two carried it by hand to 35 cities in 8 countries."
+    source: https://www.chronogram.com/arts/born-in-the-usa-2192511/
 films:
   - { year: 1979, title: { ja: "セコーカス・セブン", en: "Return of the Secaucus 7" }, representative: true, line: null }
   - { year: 1984, title: { ja: "ブラザー・フロム・アナザー・プラネット", en: "The Brother from Another Planet" }, line: null }

@@ -12,6 +12,19 @@ artistic_identities: [realism, social-critical]
 line_en: "Calmly watching the city at night and faith"
 genres: [drama]
 themes: [class, religion, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and studies" }
+    body:
+      ja: "1938年9月30日、マニラに生まれた。フィリピン大学で英語を学び、1962年に学士号を得た。在学中は大学の演劇クラブで活動した。その後、エクス＝アン＝プロヴァンス大学でフランス文学と哲学を学んだ。1970年にはインドのプネーの映画学院で、映画監督の課程を修めた。"
+      en: "He was born in Manila on 30 September 1938. He earned a BA in English from the University of the Philippines in 1962 and was active in its Dramatic Club. He then studied French literature and philosophy at the University of Aix-en-Provence. In 1970 he completed a film directing diploma at the Film Institute of India in Poona."
+    source: https://www.oocities.org/philmovies/filmmakers/bernal/bernal.html
+  - heading: { ja: "記録映画の現場から初監督へ", en: "From documentary work to a first feature" }
+    body:
+      ja: "大学を出て、Lamberto Avellana の記録映画の組織で働いた。1960年代には、マラテの会場で舞台作品を上演した。1971年、Pagdating Sa Dulo で初めて脚本と監督を務めた。以後、歴史劇、喜劇、実験映画、社会派と幅広く撮った。女性を主人公にした話も多い。"
+      en: "After university he worked with Lamberto Avellana's documentary outfit. In the 1960s he staged a play at a venue in Malate. In 1971 he wrote and directed his first film, Pagdating Sa Dulo. He went on to range across historical drama, comedy, experimental film and social drama. Many of his stories centre on women."
+    source: https://www.oocities.org/philmovies/filmmakers/bernal/bernal.html
+
 films:
   - { year: 1980, title: { ja: "Manila by Night", en: "Manila by Night" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Himala", en: "Himala" }, representative: true, line: null }

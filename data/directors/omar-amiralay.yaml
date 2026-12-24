@@ -13,6 +13,23 @@ line_en: "Questioning Syria's villages and power through documentary"
 forms: [documentary]
 genres: [social]
 themes: [power, colonialism, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アミラレイは1944年にダマスカスで生まれた。シリアの大学に通ったあと、1965年にパリへ渡る。そこでは Théâtre des Nations で演劇を学んだ。1967年からは IDHEC で映画を学び、1968年の学生運動にも加わった。1970年にシリアへ戻る。"
+      en: "Amiralay was born in Damascus in 1944. After college in Syria he left for Paris in 1965. There he studied drama at the Théâtre des Nations. From 1967 he studied cinema at IDHEC and took part in the 1968 student movement. He returned to Syria in 1970."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/amiralay-umar-1944
+  - heading: { ja: ダムを讃え、のちに問う, en: Praising the dam, then questioning it }
+    body:
+      ja: "帰国した1970年、最初の映画「Essay on the Euphrates Dam」を発表した。ダムによる近代化を讃える作品だった。4年後の1974年、「Everyday Life in a Syrian Village」を発表する。ダム計画が近くの村に与えた影響を、批判した作品だった。"
+      en: "In 1970, back in Syria, he released his first film, Essay on the Euphrates Dam. It celebrated the dam's modernization. Four years later, in 1974, Everyday Life in a Syrian Village criticized the dam project's effects on a nearby village."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/amiralay-umar-1944
+  - heading: { ja: 13時間の取り調べ, en: Thirteen hours of questioning }
+    body:
+      ja: "2001年、アミラレイは逮捕され、13時間の取り調べを受けた。その日に釈放されたが、出国は禁じられた。その後の「A Flood in Baath Country」は、シリアの学校での思想教育を鋭く批判する作品とされる。のちにこの映画の放送を受けて、再び取り調べを受けたという。"
+      en: "In 2001 Amiralay was arrested and questioned for thirteen hours. He was released that day but barred from leaving the country. His next film, A Flood in Baath Country, is described as a potent critique of indoctrination in Syrian schools. After it aired on al-Arabiyya, he was interrogated again."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/amiralay-umar-1944
 films:
   - { year: 1974, title: { ja: "Everyday Life in a Syrian Village", en: "Everyday Life in a Syrian Village" }, representative: true, line: null }
   - { year: 2003, title: { ja: "A Flood in Baath Country", en: "A Flood in Baath Country" }, representative: true, line: null }

@@ -12,5 +12,17 @@ artistic_identities: [poetic, formalism]
 line_en: "The father of Brazilian cinema. Filmed the light of the countryside"
 genres: [drama]
 themes: [tradition, nature, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: Ganga Bruta までの三年, en: Three years at Cinédia }
+    body:
+      ja: "1925年から、ミナスジェライス州の田舎でのちに「地方サイクル」と呼ばれる映画を撮った。リオの批評家アデマール・ゴンザガと組み、観客にも出資者にも国にも受け入れられる国産映画を目指す。1930年からはリオのシネジアで撮った。「Ganga Bruta」は製作が長引き、音をつけざるをえなくなった。1933年に完成したが失敗し、ゴンザガとの協力は終わった。"
+      en: "From 1925 Mauro made films in the countryside of Minas Gerais, later called the Regional Cycle. He worked with the Rio critic Adhemar Gonzaga to build a national cinema that audiences, investors and the State would accept. From 1930 he shot at Cinédia in Rio. Production of Ganga Bruta dragged on until sound had to be added. It was finished in 1933 but failed, and his partnership with Gonzaga ended."
+    source: https://revistapesquisa.fapesp.br/en/portraitist-of-brazil/
+  - heading: { ja: 失業のあとの教育映画, en: Educational films at INCE }
+    body:
+      ja: "1936年、リオで職を失っていたマウロは、ロケッテ＝ピント率いる国立教育映画研究所（INCE）に技術監督として入った。1964年までここで働き、357本を監督したとされる。国の姿を撮る映画から、食品の保存法のような暮らしの映画へと題材が移った。手づくりで金のかからない作り方は、のちのシネマ・ノーヴォの監督たちに影響したと評される。1950年代にはミナスにランチョ・アレグレ撮影所を開き、最後の長編を撮った。"
+      en: "In 1936, unemployed in Rio, Mauro became technical director at the National Educative Cinema Institute (INCE), run by Roquette-Pinto. He worked there until 1964 and is said to have directed 357 films. The subjects moved from portraits of the nation to everyday matters such as preserving foodstuffs. His handcrafted, low-cost way of working is said to have influenced the Cinema Novo filmmakers. In the 1950s he opened the Rancho Alegre studio in Minas Gerais, where he made his last feature."
+    source: https://revistapesquisa.fapesp.br/en/portraitist-of-brazil/
 films:
   - { year: 1933, title: { ja: "Ganga Bruta", en: "Ganga Bruta" }, representative: true, line: null }

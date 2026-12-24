@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical, formalism]
 line_en: "Re-filming an incident with the real person and an actor side by side"
 genres: [drama, social]
 themes: [identity, inequality, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "シディ・ブジッドで生まれ、映画はまずチュニジアのEDACで学んだ。その後パリに渡り、ラ・フェミスとソルボンヌで学んでいる。短編を撮り続けた。2006年に「Me, My Sister and the Thing」、2013年に「Wooden Hand」を発表している。2010年には、ドキュメンタリー「Imams Go to School」がIDFAで上映された。"
+      en: "She was born in Sidi Bouzid and first studied cinema at EDAC in Tunisia. She then moved to Paris and studied at La Fémis and the Sorbonne. She kept making shorts, including Me, My Sister and the Thing (2006) and Wooden Hand (2013). In 2010 her documentary Imams Go to School premiered at IDFA."
+    source: https://africanfilmny.org/directors/kaouther-ben-hania/
+  - heading: { ja: 9つの長回し, en: Nine long takes }
+    body:
+      ja: "「Beauty and the Dogs」は、2012年にチュニジアで報じられた事件にゆるく着想を得ている。警官に暴行された若い女性が、その警官たちを訴える物語だ。全編は9つの長回しでできていて、1つが約10〜15分ある。失敗やためらいがあれば、最初から撮り直しになったと監督は話す。この作品は2017年にカンヌの「ある視点」部門で上映された。"
+      en: "Beauty and the Dogs was loosely inspired by a news item from Tunisia in 2012. A young woman raped by police officers goes on to press charges against them. The film is made of nine sequence shots, each about ten to fifteen minutes long. Ben Hania says any mistake or hesitation meant starting the take over. It screened in Un Certain Regard at Cannes in 2017."
+    source: https://www.festival-cannes.com/en/2017/aala-kaf-ifrit-beauty-and-the-dogs-an-interview-with-kaouther-ben-hania/
+  - heading: { ja: テレビで見た母親, en: A mother on television }
+    body:
+      ja: "2016年、ベン・ハニアはテレビで、母オルファ・ハムルーニのインタビューを見た。2人の長女が、悲劇的な形で家族と国を離れていた。すぐ連絡を取り、通常のドキュメンタリーを撮り始めたが、出来に満足せず棚上げした。その間に「皮膚を売った男」を撮り、のちに企画を組み直した。再現場面には俳優を使い、本人たちが演技を指示した。"
+      en: "In 2016, Ben Hania saw a TV interview with Olfa Hamrouni, whose two eldest daughters had left the family and the country in tragic circumstances. She contacted Olfa right away and began a conventional documentary. Unhappy with it, she shelved the project and made The Man Who Sold His Skin. She later reworked it with actors for the re-enactments, directed by the real subjects."
+    source: https://screendaily.com/features/why-four-daughters-director-chose-to-blend-documentary-and-fiction/5190885.article
 films:
   - { year: 2014, title: { ja: "The Blade of Tunis", en: "The Blade of Tunis" }, line: null }
   - { year: 2016, title: { ja: "Zaineb Hates the Snow", en: "Zaineb Hates the Snow" }, line: null }

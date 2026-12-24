@@ -13,5 +13,22 @@ line_en: "Made real martial arts into cinema"
 genres: [action]
 themes: [honor, body, tradition]
 studios: [shaw-brothers]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Born into a kung fu family }
+    body:
+      ja: "広州の武術一家に生まれた。父に武術を習った。父は、伝説の武術家ウォン・フェイフォンの弟子に学んでいた。10代で、ウォン・フェイフォンを描いた人気映画シリーズにスタントと端役で出る。当時の撮影所は、武術家を日雇いとして扱った。劉は、仕事が来るのを撮影所で待ち続けた。"
+      en: "Lau was born into a martial arts family in Guangzhou and studied under his father, who had trained under a disciple of the folk hero Wong Fei-hung. As a teenager he got into films through the popular Wong Fei-hung series, as a stuntman and bit actor. Studios treated trained martial artists as day laborers. He often waited at the studio in case someone needed a kung fu expert."
+    source: https://www.avclub.com/r-i-p-lau-kar-leung-legendary-martial-arts-choreograp-1798238889
+  - heading: { ja: チャン・チェとの衝突, en: Clashes with Chang Cheh }
+    body:
+      ja: "1963年、広東語映画『South Dragon, North Phoenix』で、初めて殺陣の振付を任された。60年代半ばにはショウ・ブラザースに雇われ、チャン・チェ監督の作品を振り付ける。チャンは真実味より見た目を重んじ、2人はよくぶつかった。それでも『The One-Armed Swordsman』(1967年)など、数本を一緒に作った。"
+      en: "In 1963 he was hired as fight choreographer for the Cantonese-language South Dragon, North Phoenix. In the mid-1960s Shaw Brothers hired him to choreograph fights for director Chang Cheh. Chang cared more about aesthetics than authenticity, and the two often clashed. Even so, they made The One-Armed Swordsman (1967) and other films together."
+    source: https://www.avclub.com/r-i-p-lau-kar-leung-legendary-martial-arts-choreograp-1798238889
+  - heading: { ja: 笑いを入れた武術映画, en: Action with comedy }
+    body:
+      ja: "劉が監督になったのは1975年。本物の武術に、笑いと見せ場を組み合わせた。1984年の取材では「アクション映画には笑える場面が必要だ」と話している。1978年の『少林寺三十六房』は、幼なじみのゴードン・リューが主演した。劉の作品の中では、珍しく真面目な映画だ。"
+      en: "Lau began directing in 1975, combining authentic martial arts with humor and showmanship. In a 1984 interview he said an action movie must have funny parts. The 36th Chamber of Shaolin (1978) starred his childhood friend Gordon Liu. It is unusually serious compared with the rest of his work."
+    source: https://www.avclub.com/r-i-p-lau-kar-leung-legendary-martial-arts-choreograp-1798238889
 films:
   - { year: 1978, title: { ja: "少林寺三十六房", en: "The 36th Chamber of Shaolin" }, representative: true, line: null }

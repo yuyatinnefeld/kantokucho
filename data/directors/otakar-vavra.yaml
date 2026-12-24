@@ -13,6 +13,18 @@ line_en: "A teacher of Czech cinema, filming history and literature"
 genres: [drama, history]
 themes: [power, tradition, love, fate]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 1930年代の最初の映画, en: The first films of the 1930s }
+    body:
+      ja: "ヴァーヴラの最初の映画は、1930年代の終わりに作られた。ヒューゴ・ハース、アディナ・マンドロヴァー、ズデニェク・シュチェパーネクら名の通った俳優や、国民劇場の俳優が出ている。彼は文学作品をよく映画にした。アロイス・イラーセクの作品もその一つだ。脚本には細かさで知られた。"
+      en: "Vávra's first films date from the late 1930s. They featured leading actors such as Hugo Haas, Adina Mandlová and Zdeněk Štěpánek, and National Theatre performers. He often adapted literary works, such as those of Alois Jirásek. He was known for his perfectionism with screenplays."
+    source: https://english.radio.cz/node/8560428
+  - heading: { ja: FAMU の教室, en: The FAMU classroom }
+    body:
+      ja: "ヴァーヴラは、プラハの映画学校 FAMU の監督科を作った一人である。教え子には Věra Chytilová、Miloš Forman、Jiří Menzel がいる。Chytilová と Forman は、最も影響を受けた教師の一人に彼を挙げている。教える一方で、監督した映画は50本を超える。"
+      en: "Vávra co-founded the directing department at FAMU, the film academy in Prague. His students included Věra Chytilová, Miloš Forman and Jiří Menzel. Chytilová and Forman named him among their most influential teachers. He also directed more than 50 films."
+    source: https://english.radio.cz/node/8560428
 films:
   - { year: 1937, title: { ja: "Virginity", en: "Virginity" }, line: null }
   - { year: 1939, title: { ja: "Humoreska", en: "Humoreska" }, line: null }

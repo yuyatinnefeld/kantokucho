@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical]
 line_en: "Confronting us with Rio's violence from the inside"
 genres: [crime, drama]
 themes: [corruption, power, inequality, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生中継されたバス", en: "The bus on live TV" }
+    body:
+      ja: "2000年6月12日、リオ中心部でバスが乗っ取られた。包囲は全国に生中継され、国が止まりかけた。パジーリャは、報道が犯人サンドロ・ド・ナシメントを一面的な人物に縮めたと感じた。本人は、サンドロを「理解すべき最も重要な人物」と考えたと話す。そこで彼の生活と、リオの暴力が見せるものを追うことにした。"
+      en: "On 12 June 2000 a bus was hijacked in central Rio. The siege was broadcast live nationwide and nearly halted the country. Padilha felt the coverage reduced the hijacker, Sandro do Nascimento, to a one-dimensional figure. He says he thought Sandro was 'the most important person we needed to understand'. So he set out to follow Sandro's life and what it revealed about violence in Rio."
+    source: https://www.eyeforfilm.co.uk/feature/2004-04-05-jose-padilha-on-bus-174-feature-story-by-david-haviland
+  - heading: { ja: "覆面の警官", en: "Masked officers" }
+    body:
+      ja: "物理学の素養をもつパジーリャは、事件の映像を24時間以上見直した。警官やソーシャルワーカー、サンドロを知るストリートチルドレンにも話を聞いた。実名で話せば職を失いかねない警官は、覆面で撮った。人質の証言は事件の数か月後に集め、撮影映像の印象とは食い違った。リオ市も制作費の一部を出した。"
+      en: "A physicist by training, Padilha went through more than 24 hours of footage of the hijacking. He also interviewed police officers, social workers and street kids who knew Sandro. Some officers were filmed masked, since speaking openly could cost them their jobs. A hostage's testimony, gathered months after the event, contradicted the impression the footage gave. The city of Rio partly financed the film."
+    source: https://www.salon.com/2003/10/08/padilha/
 films:
   - { year: 2002, title: { ja: "バス174", en: "Bus 174" }, representative: true, line: null }
   - { year: 2007, title: { ja: "エリート・スクワッド", en: "Elite Squad" }, representative: true, line: null }

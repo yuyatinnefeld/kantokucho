@@ -13,5 +13,18 @@ line_en: "Lovingly filming the making of the worst movie ever"
 genres: [drama]
 themes: [cinema, identity, dream, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "ドライブスルーで訛りを練習", en: "Practicing accents at the drive-thru" }
+    body:
+      ja: "高校のころ、演じたいと思いながら、自分には無理だと感じていたと本人は話す。UCLAには1年通って、やめた。演技の教師ロバート・カーネギーは、授業料は「あとで返せばいい」と言ったという。やめたあとはマクドナルドのドライブスルーで働き、客相手に訛りの練習をした。"
+      en: "In high school he wanted to act but felt he had missed his chance, he says. He attended UCLA for a year, then dropped out. His acting teacher Robert Carnegie told him he could pay him back later for the classes. He then worked a McDonald's drive-thru, practicing accents on customers."
+    source: https://therumpus.net/2010/12/06/james-franco-in-a-chair-on-a-stage
+  - heading: { ja: "The Room を撮り直す", en: "Remaking The Room" }
+    body:
+      ja: "グレッグ・セステロの2014年の回想録を、読み終える前に映画にしたいと思った。バンクーバーの上映会で、セステロ本人にそう伝えた。トミー・ウィゾーを演じながら、撮影全体を監督したと伝えられる。「Oh hai, Mark」の場面は30回以上撮り直した。"
+      en: "He wanted to film Greg Sestero's 2014 memoir before he had finished reading it. He told Sestero so at a screening in Vancouver. Reports from the set say he directed the whole production while playing Tommy Wiseau. The scene where he says 'Oh hai, Mark' took more than 30 takes."
+    source: https://www.dazeddigital.com/film-tv/article/38246/1/james-franco-on-playing-tommy-wiseau-making-disaster-artist
+
 films:
   - { year: 2017, title: { ja: "ディザスター・アーティスト", en: "The Disaster Artist" }, representative: true, line: null }

@@ -12,6 +12,23 @@ artistic_identities: [expressionism, poetic]
 line_en: "A suburban boy's violence, and dreams like poetry"
 genres: [drama, thriller]
 themes: [desire, obsession, body, voyeurism, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 教師と映画の二重生活, en: A teacher who made films }
+    body:
+      ja: "ブリソーは学校の教師をしながら、映画を撮った。エリック・ロメールも約20年前に、同じ二重生活を送っていた。ロメールは友人として、作品の間が長く空く時期を支えた。1975年の素人時代のデビュー作『La Croisée des chemins』は、いまも公開されていない。その後に撮った長編が、郊外の少年たちを描くことになる。"
+      en: "Brisseau worked as a schoolteacher and made films part-time, a double life Eric Rohmer had led about 20 years earlier. Rohmer was a friend and supporter during the long gaps between Brisseau's films. His nonprofessional debut, La Croisée des chemins (1975), has never been shown publicly. A later feature would turn to boys in the suburbs."
+    source: https://www.filmcomment.com/article/anti-social-realism-jean-claude-brisseau?print
+  - heading: { ja: 郊外の団地へ, en: Into the housing projects }
+    body:
+      ja: "『De bruit et de fureur』はカンヌで上映され、批評でも興行でも成功した。団地と、そこに生まれた少年たちのギャングを描いた最初のフランス映画とされる。ブリソーは、手本の一つにブニュエルの『Los Olvidados』を挙げる。次作『Noce blanche』は、ブリュノ・クルメールとヴァネッサ・パラディが出て、大きな成功を収めた。ただし10本の映画は、どれも苦しい闘いの結果だったと記事は書く。"
+      en: "Sound and Fury (De bruit et de fureur) screened at Cannes and was a critical and box-office success. It is described as the first French film to depict youth in suburban housing projects and the gangs they formed. Brisseau names Buñuel's Los Olvidados as a model. His next film, White Wedding (Noce blanche), with Bruno Cremer and Vanessa Paradis, was a major public success. Yet the article says each of his ten films was the result of a hard struggle."
+    source: https://www.filmcomment.com/article/anti-social-realism-jean-claude-brisseau?print
+  - heading: { ja: 『サイコ』を分解する, en: Taking apart Psycho }
+    body:
+      ja: "ブリソーは、『Psycho』を繰り返し分解して、映画の作り方を学んだと話す。友人を自宅に呼び、好きな映画を一緒に見て分析する。自作について「どれも写実的ではない」と言い、ジャンルの混合と超現実の要素で作る。おなじみの図像を使えば、物語が早く伝わるからだという。古典的なアメリカ映画の熱心な崇拝者でもある。"
+      en: "Brisseau says he learned filmmaking by repeatedly taking apart Psycho. He invites friends to his home to screen and analyze favorite films. He says none of his films are realistic and that he works through genre mixing and surrealist elements. Familiar iconography, he says, makes a story understood faster. He is also a great admirer of classic American cinema."
+    source: https://www.filmcomment.com/article/anti-social-realism-jean-claude-brisseau?print
 films:
   - { year: 1988, title: { ja: "De bruit et de fureur", en: "Sound and Fury" }, representative: true, line: null }
   - { year: 2012, title: { ja: "La fille de nulle part", en: "The Girl from Nowhere" }, representative: true, line: null }

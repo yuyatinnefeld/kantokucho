@@ -13,6 +13,28 @@ line_en: "Filming street children without mercy"
 genres: [drama]
 themes: [class, childhood, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1946年2月7日、アルゼンチンのマル・デル・プラタで、ポーランド系ユダヤ人の家に生まれたとされる。高校を中退し、アルゼンチンで雑用の仕事を転々とした。その後、約5年をヨーロッパで過ごし、イタリアのマカロニ・ウェスタンにエキストラで出た。これが映画との最初の接点だった。"
+      en: "Hector Babenco is said to have been born on 7 February 1946 in Mar del Plata, Argentina, to a Polish-Jewish family. He dropped out of high school and took odd jobs in Argentina. He then spent about five years in Europe, appearing as an extra in Italian spaghetti Westerns. That was his first work in film."
+    source: https://encyclopedia.com/arts/educational-magazines/babenco-hector-eduardo-1946
+  - heading: { ja: 寓話に飽きた観客, en: "People were tired of allegory" }
+    body:
+      ja: "1969年にブラジルへ移り、のちに市民権を得た。当時のブラジル映画は寓意に富む芸術映画が主流だった。バベンコは、ブラジルの暮らしを写実的に描く道を選んだ。「人々は寓意に飽きていた」と本人は話す。初期の作品に、1977年の Lucio Flavio, o passageiro da agnoia がある。"
+      en: "Babenco moved to Brazil in 1969 and later became a citizen. Brazilian cinema then favored allegorical art films. He chose to make realistic films about life in Brazil. “People were tired of allegory,” he explained. His early credits include Lucio Flavio, o passageiro da agnoia (1977)."
+    source: https://encyclopedia.com/arts/educational-magazines/babenco-hector-eduardo-1946
+  - heading: { ja: 脱走する子どもたち, en: "Children on the run" }
+    body:
+      ja: "「ピショット」は、ジョルジェ・ドゥランとの共同脚本だ。原作はジョゼ・ルイゾウロの A infancia dos mortos。感化院を脱走した子どもたちが、さらに厳しい路上の暮らしに落ちていく。配給はユニフィルムス。これがバベンコ初のヒット作になった。"
+      en: "Pixote was co-written with Jorge Duran, based on Jose Louzeiro's book A infancia dos mortos. Children escape a brutal reform school and fall into an even harsher street life in Sao Paulo. It was distributed by Unifilms and became Babenco's first hit."
+    source: https://encyclopedia.com/arts/educational-magazines/babenco-hector-eduardo-1946
+  - heading: { ja: 隣り合った夕食の席, en: "The same table at a dinner" }
+    body:
+      ja: "「蜘蛛女のキス」は、マヌエル・プイグの小説の映画化だ。女装の男と政治犯が、同じ牢で過ごす。企画のきっかけは、ロサンゼルスの批評家協会の晩餐会だった。「ピショット」の席で、バート・ランカスターと同じテーブルになった。ランカスターが、企画を動かす助けをした。"
+      en: "Kiss of the Spider Woman adapts Manuel Puig's novel about a transvestite and a political prisoner sharing a cell. The project began at the Los Angeles awards dinner for Pixote, where Babenco shared a table with Burt Lancaster. Lancaster helped get the project started."
+    source: https://encyclopedia.com/arts/educational-magazines/babenco-hector-eduardo-1946
 films:
   - { year: 1980, title: { ja: "ピショット", en: "Pixote" }, representative: true, line: null }
   - { year: 1985, title: { ja: "蜘蛛女のキス", en: "Kiss of the Spider Woman" }, representative: true, line: null }

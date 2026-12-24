@@ -13,6 +13,24 @@ line_en: "The father who filmed Brazil's poverty with a dry eye"
 genres: [drama]
 themes: [class, nature, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1928年10月22日、サンパウロに生まれた。イタリア系の家とされる。法律を学び、記者として働いてから映画へ移った。1949年に短編ドキュメンタリー Juventude を撮った。1951年ごろには、Rodolfo Nanni の長編 O Saci で助監督についた。"
+      en: "Nelson Pereira dos Santos was born in Sao Paulo on 22 October 1928, reportedly into a family of Italian descent. He studied law and worked as a journalist before turning to cinema. In 1949 he directed the short documentary Juventude. Around 1951 he was assistant director to Rodolfo Nanni on O Saci."
+    source: https://www.cinematropical.com/cinema-tropical/in-memoriam-nelson-pereira-dos-santos-1928-2018
+  - heading: { ja: 27歳の長編第1作, en: A first feature at 27 }
+    body:
+      ja: "1955年、27歳で『Rio, 40 Graus』を撮った。リオの街でのロケで、出演者の多くは演技の素人だった。イタリアのネオレアリズモの影響を受けた作品とされる。ファヴェーラ（貧民街）を映画で初めて描いたものとも言われる。Glauber Rocha は、これをシネマ・ノーヴォの先ぶれと見た。"
+      en: "In 1955, at 27, he made Rio, 40 Graus. It was shot on location in Rio with a largely non-professional cast, and was inspired by Italian neorealism. It is described as the first cinematic depiction of the favela. Glauber Rocha saw it as a forerunner of Cinema Novo."
+    source: https://www.cinematropical.com/cinema-tropical/in-memoriam-nelson-pereira-dos-santos-1928-2018
+  - heading: { ja: 土地を持たない一家, en: A landless family }
+    body:
+      ja: "『乾いた人生』(1963) は、Graciliano Ramos の小説を映画にした。描いたのは、ブラジル北東部の乾いた土地で暮らす、土地を持たない貧しい一家である。Rocha、Ruy Guerra、Carlos Diegues と並ぶ、シネマ・ノーヴォの中心人物になった。2012年の最後の作品は、Tom Jobim を扱うドキュメンタリーだった。"
+      en: "Vidas Secas (1963) adapts a novel by Graciliano Ramos. It follows a landless family living in poverty in Brazil's arid Northeast. He became a central figure of Cinema Novo alongside Rocha, Ruy Guerra and Carlos Diegues. His last films, in 2012, were documentaries on Tom Jobim."
+    source: https://www.cinematropical.com/cinema-tropical/in-memoriam-nelson-pereira-dos-santos-1928-2018
+
 films:
   - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, representative: true, line: null }
   - { year: 1963, title: { ja: "乾いた人生", en: "Vidas Secas" }, representative: true, line: null }

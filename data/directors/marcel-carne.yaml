@@ -13,6 +13,28 @@ line_en: "A fated love ends in a foggy harbour"
 genres: [drama, romance]
 themes: [love, fate, death, class]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1906年、パリに生まれた。5歳で母を亡くし、祖母と叔母に育てられたという。17歳のころは保険会社で働き、アール・エ・メティエで写真の授業も受けた。女優 Françoise Rosay との友情が、撮影所の扉を開いた。"
+      en: "He was born in Paris in 1906. He lost his mother at five and was raised mostly by his grandmother and an aunt. At 17 he worked for an insurance company and took photography classes at the Arts et Métiers. His friendship with the actress Françoise Rosay opened the film studios to him."
+    source: https://www.larousse.fr/encyclopedie/personnage/Marcel_Carn%C3%A9/111803
+  - heading: { ja: "フェデーとクレールの助手", en: "Assistant to Feyder and Clair" }
+    body:
+      ja: "1929年、Jacques Feyder の Les Nouveaux Messieurs で助手に付いた。同じ年に記録映画 Nogent, Eldorado du dimanche も撮っている。フェデーが渡米すると、批評の仕事に移った。1930年には René Clair に呼ばれ、Sous les toits de Paris の助手を務めた。"
+      en: "In 1929 he worked as assistant to Jacques Feyder on Les Nouveaux Messieurs. The same year he made the documentary Nogent, Eldorado du dimanche. When Feyder left for Hollywood, he turned to journalism and criticism. In 1930 René Clair hired him as assistant on Sous les toits de Paris."
+    source: https://www.larousse.fr/encyclopedie/personnage/Marcel_Carn%C3%A9/111803
+  - heading: { ja: "初監督作の脚本はプレヴェールに", en: "Insisting on Prévert" }
+    body:
+      ja: "その後、彼はフェデーの助手にさらに3本付いた。1936年の初監督作 Jenny では、脚本を Jacques Prévert に頼むよう求めた。1937年の Drôle de drame で二人の世界ができた。続く『霧の波止場』（1938）と『陽は昇る』（1939）は、どちらも Jean Gabin の主演だった。"
+      en: "He then assisted Feyder on three more films. For his 1936 directorial debut, Jenny, he insisted that Jacques Prévert write the screenplay. Drôle de drame (1937) established the Carné-Prévert world. Port of Shadows (1938) and Le jour se lève (1939) followed, both starring Jean Gabin."
+    source: https://www.larousse.fr/encyclopedie/personnage/Marcel_Carn%C3%A9/111803
+  - heading: { ja: "プレヴェールと別れたあと", en: "After Prévert" }
+    body:
+      ja: "1947年以降、イタリアのネオレアリズモが詩的リアリズムに取って代わった。彼はプレヴェールと別れ、1950年にシムノン原作の La Marie du port を撮った。1953年の『嘆きのテレーズ』は、その後の大きな成功となった。1958年の Les Tricheurs も興行で当たった。"
+      en: "After 1947, Italian neorealism displaced poetic realism. He split from Prévert and in 1950 made La Marie du port, adapted from Simenon. Thérèse Raquin (1953) was a major success of the period that followed. Les Tricheurs (1958) was also a box-office hit."
+    source: https://www.larousse.fr/encyclopedie/personnage/Marcel_Carn%C3%A9/111803
 films:
   - { year: 1938, title: { ja: "霧の波止場", en: "Port of Shadows" }, representative: true, line: null }
   - { year: 1939, title: { ja: "陽は昇る", en: "Le jour se lève" }, representative: true, line: null }

@@ -13,6 +13,28 @@ line_en: "Filming Georgia's faith and violence in long takes"
 genres: [drama]
 themes: [religion, desire, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 停電の夜のテレビ, en: Films by generator }
+    body:
+      ja: "子どものころ、映画は近所の発電機つきの家で見た。夜9時の映画チャンネルで、ジョージア映画も「ランボー」も流れた。17歳のころ、トビリシのシネマハウスに通い始める。入場料は約30セント。授業を抜けて朝から晩まで座った。映写技師のセルゲイが番組を決めていた。"
+      en: "As a child she watched films at home or at a neighbour's house when it had a generator. The 9pm cinema channel ran Georgian films and Rambo alike. At 17 she began going to the Cinema House in Tbilisi. Tickets cost about 30 cents. She skipped class and sat there from morning to night. A projectionist named Sergey chose the programme."
+    source: https://www.bfi.org.uk/sight-and-sound/features/dea-kulumbegashvili-cinema-house-tbilisi-georgia
+  - heading: { ja: 父方の親戚の礼拝, en: The services her relatives attended }
+    body:
+      ja: "父方の親戚がエホバの証人に改宗した。彼女は戻った故郷で、自分も礼拝に通う。「ビギニング」で書けていたのは最初の場面だけだった。仮題は「Naked Sky」。舞台は育った町ラゴデヒで、主人公の家は実家から歩いて約20分にある。川は、その家の裏手を流れている。"
+      en: "Relatives on her father's side had converted to Jehovah's Witnesses. Back in Georgia she began attending services herself. Only the first scene of Beginning was written by then. The working title was Naked Sky. It is set in Lagodekhi, the town where she grew up. The lead character's house is about a 20-minute walk from her family home. The river lies behind it."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/dea-kulumbegashvili-beginning-georgia
+  - heading: { ja: 6分間の閉じた目, en: Six minutes with eyes closed }
+    body:
+      ja: "森に横たわるヤナの顔を、カメラは6分間とらえ続ける。サン・セバスティアンでは落ち着かない観客もいた。編集者は半分に切ることを望み、プロデューサーも迫った。彼女は切らなかった。暴行の場面では、撮影現場でも見るのがつらく、カメラをあえて遠くに置いた。"
+      en: "The camera stays on Yana lying in a forest for six minutes. Some viewers at San Sebastián grew restless. The editor wanted to halve the shot, and producers pressed her. She kept it. The assault scene was hard to watch on set, so she placed the camera further away."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/dea-kulumbegashvili-beginning-georgia
+  - heading: { ja: 2020年の帰郷, en: Back home in 2020 }
+    body:
+      ja: "2020年、新型コロナの流行で、彼女は家族のもとに戻った。故郷は子どものころとほとんど変わっていなかった。高校の同級生と話すうち、ほかの女性たちも話を聞かせてくれるようになる。これが「エイプリル」の出発点になった。長回しで全員を撮る手法は、この作品でも続く。"
+      en: "In 2020, during the COVID-19 pandemic, she went back to stay with family. She saw how little had changed since her childhood. Talking with former high school classmates led more women to share their stories. This became the starting point of April. She kept shooting long takes with the whole cast."
+    source: https://www.sundance.org/?p=26197
 films:
   - { year: 2020, title: { ja: "ビギニング", en: "Beginning" }, representative: true, line: null }
   - { year: 2024, title: { ja: "エイプリル", en: "April" }, representative: true, line: null }

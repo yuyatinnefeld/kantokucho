@@ -12,5 +12,22 @@ artistic_identities: [social-critical, formalism]
 line_en: "Declared \"Third Cinema\" with Solanas"
 genres: [social]
 themes: [power, colonialism, cinema]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "スペインに生まれたヘティノは、1952年にアルゼンチンへ移った。映画の仕事の前は、書き手として文章を書く仕事をしていた。1960年代初めには、短編ドキュメンタリー「Trasmallos」を撮っている。その数年後、彼は一つの映画集団に加わる。"
+      en: "Born in Spain, Getino moved to Argentina in 1952. Before film he worked as a writer. In the early 1960s he made the short documentary Trasmallos. A few years later he joined a film group."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/solanas-fernando-e-and-octavio-getino
+  - heading: { ja: 地下の映画集団, en: An underground film group }
+    body:
+      ja: "1966年、ヘティノはソラナスとともに Cine Liberación に加わり、地下で映画を作った。1968年の「燃えたぎる時」では、脚本を共同で書き、音も担当した。1971年にはこの集団でペロンの映画を2本作る。1973年には「El familiar」を1人で監督した。同じ年、ソラナスと共著「Cine, cultura y descolonización」も出している。"
+      en: "In 1966 Getino joined Cine Liberación with Solanas and made underground films. For The Hour of the Furnaces (1968) he co-wrote the script and worked on sound. In 1971 the group made two films on Perón. In 1973 he directed El familiar alone and co-authored Cine, cultura y descolonización with Solanas."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/solanas-fernando-e-and-octavio-getino
+  - heading: { ja: クーデターのあとのペルー, en: Peru after the coup }
+    body:
+      ja: "1976年、ペロンに対する軍のクーデターのあと、ヘティノはペルーへ移った。そこでは、テレビの仕事に就いた。1978年に「La familia Pichilin」を監督している。1982年にはメキシコへ移り、大学の映画学科に加わった。1984年には、アルゼンチンとラテンアメリカの映画についての本を1人で出した。"
+      en: "In 1976, after the military coup against Perón, Getino moved to Peru and worked in television. In 1978 he directed La familia Pichilin. In 1982 he moved to Mexico and joined a university film department. In 1984 he published a book on Argentine and Latin American cinema alone."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/solanas-fernando-e-and-octavio-getino
 films:
   - { year: 1968, title: { ja: "燃えたぎる時", en: "The Hour of the Furnaces" }, representative: true, line: null }

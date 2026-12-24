@@ -13,6 +13,18 @@ line_en: "Crime in a Chinese provincial city, in the darkness of neon"
 genres: [crime, thriller]
 themes: [guilt, desire, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 工場の街の西安, en: Xi'an, a city of factories }
+    body:
+      ja: "刁亦男は陝西省の西安に生まれた。工場の多い街で、その工業の背景がとても魅力的だと本人は話す。「薄氷の殺人」で彼が好んだのは、巨大な工場を背にした孤独な人物だ。それを「残酷な美しさ」と呼ぶ。主演の廖凡とは友人で、最初から彼を選んだ。廖凡も以前、別の企画で刁を監督に選んでいた。"
+      en: "Diao Yinan was born in Xi'an, Shaanxi. The city has many factories, and he says the industrial background is very attractive to him. In Black Coal, Thin Ice he favoured lone figures set against huge factories. He calls it a cruel beauty. The lead actor Liao Fan is a friend, and he chose him from the very beginning. Liao had also picked Diao to direct a previous project."
+    source: https://fourthreefilm.com/2014/06/black-coal-thin-ice-an-interview-with-diao-yinan-writerdirector/
+  - heading: { ja: 氷の街ハルビンの撮影, en: Shooting in the Ice City }
+    body:
+      ja: "撮影の大半は、黒竜江省の省都ハルビンで行われた。中国の大都市で最も冬が寒く、「氷の都」と呼ばれる。中国語の題「白日焔火」は、友人から受け取った言葉だ。昼の花火は、現実とは別の幻想を指す。英題の石炭と氷が現実を指し、二つの題で現実と幻想が対になる。"
+      en: "Most of the shooting took place in Harbin, capital of Heilongjiang province. It has the coldest winters of China's major cities and is known as the Ice City. The Chinese title, Bai Ri Yan Huo, came from a friend. Daylight fireworks stand for fantasy. The English title points to coal and ice, which stand for reality."
+    source: https://govt.chinadaily.com.cn/s/202002/18/WS5e4ba001498ea01b9aea10b6/black-coal-thin-ice-2014.html
 films:
   - { year: 2014, title: { ja: "薄氷の殺人", en: "Black Coal, Thin Ice" }, representative: true, line: null }
   - { year: 2019, title: { ja: "鵞鳥湖の夜", en: "The Wild Goose Lake" }, representative: true, line: null }

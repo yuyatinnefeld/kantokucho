@@ -12,6 +12,19 @@ artistic_identities: [realism, humanism]
 line_en: "A woman who can't be a mother, and an unconventional teacher"
 genres: [drama]
 themes: [youth, childhood, gender, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: Stadtallendorfの教室, en: A classroom in Stadtallendorf }
+    body:
+      ja: "舞台は、ドイツのStadtallendorfにあるGeorg Büchner 校の教室。担任のDieter Bachmannは、教師歴17年で、まもなく退職する。生徒は12歳から14歳で、トルコ、カザフスタン、ブルガリアなどにルーツを持つ移民の1世・2世だ。授業では、教科書と並んで、体験を語り合う時間がある。"
+      en: "The setting is a classroom at the Georg Büchner School in Stadtallendorf, Germany. The teacher, Dieter Bachmann, has taught for 17 years and is about to retire. His pupils are aged 12 to 14, first- or second-generation immigrants with roots in Turkey, Kazakhstan, Bulgaria and elsewhere. Alongside the curriculum, the class holds open discussions about personal experience."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/mr-bachmann-his-class-maria-speth-migrant-school-teacher-stadtallendorf-germany
+  - heading: { ja: 2年間の撮影許可, en: Two years of access }
+    body:
+      ja: "Spethは、Bachmannの授業に2年間立ち会うことを許された。彼とは長年の友人で、そのため信頼されたと評される。撮影は観察の形をとり、作品は3時間半を超える。2021年のベルリン国際映画祭で上映された。"
+      en: "Speth was given two years of access to Bachmann's lessons. She is a longtime friend of his, which is said to be why she was trusted. The film observes the class and runs over three and a half hours. It was shown at the 2021 Berlinale."
+    source: https://www.bfi.org.uk/sight-and-sound/reviews/mr-bachmann-his-class-maria-speth-migrant-school-teacher-stadtallendorf-germany
+
 films:
   - { year: 2001, title: { ja: "The Days Between", en: "The Days Between" }, representative: true, line: null }
   - { year: 2007, title: { ja: "Madonnas", en: "Madonnas" }, representative: true, line: null }

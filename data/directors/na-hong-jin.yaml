@@ -12,6 +12,23 @@ artistic_identities: [expressionism, existentialism]
 line_en: "A relentless chase, filmed with mud and grit"
 genres: [thriller, horror, crime]
 themes: [guilt, fate, religion]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 祖母の町コクソン, en: Grandmother's hometown }
+    body:
+      ja: "「哭声／コクソン」は、ひとつの映像から始まった。遠くの見知らぬ人が近づき、毛穴や汗が見えるほどになる。本人はそれを「遠くから来る悪が正体を見せる」と話す。舞台に選んだコクソンは、祖母の故郷だ。子どものころの多くを過ごした町で、迫害されたカトリック信者が移り住んだ歴史がある。"
+      en: "The Wailing began with a single image. Someone far away approaches until you can see their pores and sweat. He describes it as evil approaching from far away to show its identity. He set the film in Gokseong, his grandmother's hometown, where he spent much of his childhood. Persecuted Catholics had settled there."
+    source: https://screendaily.com/cannes/cannes-qanda-na-hong-jin-the-wailing/5104060.article
+  - heading: { ja: 教科書は西洋のホラー, en: Horror films as textbooks }
+    body:
+      ja: "ナ・ホンジンは、オカルトそのものに強い関心があったわけではない。日常にそれがあることに興味があったという。「エクソシスト」「シャイニング」「オーメン」「ローズマリーの赤ちゃん」を、本人は「教科書」と呼ぶ。そこに東洋の、韓国のひねりを加えたかった。"
+      en: "Na Hong-jin was not especially interested in the occult itself. He was curious about its presence in everyday life. He cites The Exorcist, The Shining, The Omen and Rosemary's Baby as his textbooks. He wanted to give that tradition an Eastern, Korean twist."
+    source: https://screendaily.com/cannes/cannes-qanda-na-hong-jin-the-wailing/5104060.article
+  - heading: { ja: 空間を撮り、感情を置かせる, en: Shooting the space }
+    body:
+      ja: "撮影監督には、人物より空間を撮るよう伝えた。同じ場所を2時間見せれば、出番の少ない人物の重みも伝わる、と本人は話す。俳優には、カメラの前で感情をいったん置き、「精密な理性」で演じるよう求める。俳優のクァク・ドウォンは、これが初の主演になった。"
+      en: "He told his director of photography to focus mostly on the space. Holding the setting on screen for two hours, he says, lets the audience feel the impact of characters with limited screen time. He asks actors to set aside their emotions in front of the camera and act with precise rationality. He cast Kwak Do-won in his first lead."
+    source: https://screendaily.com/cannes/cannes-qanda-na-hong-jin-the-wailing/5104060.article
 films:
   - { year: 2008, title: { ja: "チェイサー", en: "The Chaser" }, representative: true, line: null }
   - { year: 2016, title: { ja: "哭声／コクソン", en: "The Wailing" }, representative: true, line: null }

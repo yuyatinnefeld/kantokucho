@@ -13,6 +13,23 @@ line_en: "Filming human kindness behind the laughter"
 genres: [comedy, drama, romance]
 themes: [love, family, marriage]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "レオ・マッケリーは1898年ロサンゼルス生まれとされる。法律を学んだが、1918年に映画界へ入った。最初の仕事は、監督 Tod Browning の助手だった。1923年からは Hal Roach Studios で、ギャグを詰めた1巻物の短編を撮り始める。"
+      en: "Leo McCarey is said to have been born in Los Angeles in 1898. He trained as a lawyer, but entered the film business in 1918. His first job was as an assistant to director Tod Browning. From 1923 he made gag-filled one-reelers at Hal Roach Studios."
+    source: https://www.dga.org/craft/dgaq/issues/1201-winter-2012/dvd-classics-leo-mccarey
+  - heading: { ja: ピアノのまわりの打ち合わせ, en: Songs at the piano }
+    body:
+      ja: "撮影の前、マッケリーは俳優たちとピアノの前に座った。曲を弾きながら、物語の案を出し合った。この習慣は生涯続いた。のちに本人は、「新婚道中記」では何も決めずに場面へ入ることが多かったと話す。この打ち合わせの習慣は、短編の時代から続いていた。"
+      en: "Before shooting, McCarey sat at a piano with his stars. They played melodies and pitched story ideas. He kept this practice throughout his career. He later said that on The Awful Truth he often went into a scene with nothing decided. The habit went back to his years in shorts."
+    source: https://www.dga.org/craft/dgaq/issues/1201-winter-2012/dvd-classics-leo-mccarey
+  - heading: { ja: いちばん好きだった一本, en: His favorite feature }
+    body:
+      ja: "1937年、マッケリーは Paramount で「明日は来らず」を撮った。本人は、長編でいちばん好きな作品だと考えていた。だが興行は振るわなかった。彼はそのあと Paramount を離れた。同じ年、Columbia で「新婚道中記」を撮る。"
+      en: "In 1937 McCarey made Make Way for Tomorrow at Paramount. He considered it his favorite of his features. It failed at the box office. He left Paramount afterward. The same year, at Columbia, he made The Awful Truth."
+    source: https://www.dga.org/craft/dgaq/issues/1201-winter-2012/dvd-classics-leo-mccarey
 films:
   - { year: 1933, title: { ja: "我輩はカモである", en: "Duck Soup" }, line: null }
   - { year: 1937, title: { ja: "明日は来らず", en: "Make Way for Tomorrow" }, line: null }

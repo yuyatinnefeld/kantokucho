@@ -12,6 +12,34 @@ themes: [communication, body, cinema]
 artistic_identities: [formalism, poetic]
 forms: [experimental, animation]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1914年、スコットランドのスターリングに生まれた。3人きょうだいの末っ子である。1932年にグラスゴー美術学校へ入り、インテリアデザインを学ぶつもりだった。だが1年目から映画を作りはじめ、アニメーションへ進んだ。学生のころ、お金を節約する方法を見つける。"
+      en: "He was born in Stirling, Scotland, in 1914, the youngest of three children. In 1932 he entered the Glasgow School of Art, intending to study interior design. But he began making films in his first year and moved toward animation. As a student he found a way to save money."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/norman-mclaren
+  - heading: { ja: 古いフィルムに絵を描く, en: Painting on old film }
+    body:
+      ja: "学生のマクラーレンは、使い古した35ミリフィルムの乳剤を水に浸して落とした。むき出しのセルロイドに、直接絵を描いた。1934年に『Seven till Five』、1935年に『Camera Makes Whoopee』を作った。後者はピクシレーションの作品である。スコットランドのアマチュア映画祭で、賞はJohn Grierson自身の手から渡された。"
+      en: "As a student, McLaren soaked the emulsion off used 35mm film and painted directly onto the bare celluloid. He made Seven till Five in 1934 and Camera Makes Whoopee in 1935, the latter using pixilation. At the Scottish Amateur Film Festival, his award was presented by John Grierson himself."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/norman-mclaren
+  - heading: { ja: ニューヨークと合成音, en: New York and synthetic sound }
+    body:
+      ja: "戦争の宣伝映画を作るのを避けて、1939年ごろ米国へ渡ったとされる。ニューヨークでは、グッゲンハイムの美術館のために『Dots』『Loops』などの抽象短編を作った。音は、サウンドトラックの帯に模様を直接描いて作った。これを「合成音」と呼んだ。1941年、Griersonに呼ばれてオタワへ向かう。"
+      en: "He moved to the US around 1939, reportedly to avoid making war propaganda in London. In New York he made abstract shorts such as Dots and Loops for the Guggenheim's museum. He made their sound by drawing patterns directly onto the audio strip, a method called synthetic sound. In 1941 Grierson recruited him to Ottawa."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/norman-mclaren
+  - heading: { ja: 鶏小屋と中国, en: A chicken coop and China }
+    body:
+      ja: "オタワのカナダ国立映画制作庁で、アニメーション部門の長になった。『Hen Hop』のために、鶏小屋で何日も過ごしたという。1949年にユネスコの旅で中国を訪れ、これが『Neighbours』に影響した。1952年のこの作品はピクシレーションで反戦を描き、本人は最も重要な作品と考えていた。"
+      en: "At the National Film Board in Ottawa he headed the animation department. For Hen Hop he reportedly spent days in a chicken coop. A 1949 UNESCO trip to China shaped Neighbours. The 1952 film used pixilation to tell an anti-war story, and McLaren considered it his most important work."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/norman-mclaren
+  - heading: { ja: 踊り手のための映画, en: Films for dancers }
+    body:
+      ja: "1960年代から、ダンスと動きに力を注いだ。『Pas de deux』では、ステッププリンティングとストロボのような効果を使った。『Ballet Adagio』（1972年）も同じ手法で、踊り手の道具になることを一部ねらっていた。最後の作品は1983年の『Narcissus』で、約20分と最も長い。"
+      en: "From the 1960s he focused on dance and movement. Pas de deux used step printing and a strobe-like effect. Ballet Adagio (1972) did the same, and both were intended partly as tools for dancers. His last film was Narcissus (1983), at about 20 minutes his longest."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/norman-mclaren
+
 films:
   - { year: 1940, title: { ja: "Dots", en: "Dots" }, line: null }
   - { year: 1942, title: { ja: "Hen Hop", en: "Hen Hop" }, line: null }

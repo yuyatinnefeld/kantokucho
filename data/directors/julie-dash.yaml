@@ -12,6 +12,24 @@ artistic_identities: [poetic, social-critical, humanism]
 line_en: "The memories of Black women left on the sea islands"
 genres: [drama]
 themes: [gender, identity, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1952年生まれのダッシュは、ニューヨークのクイーンズブリッジ住宅で幼い日を過ごした。17歳で友人についてハーレムのスタジオ・ミュージアムの撮影ワークショップへ行く。19歳でスーパー8を手に、Jet誌の写真をパイプクリーナーに付けた初の映画を撮った。体育教師を志して心理学を学んだが、大学で映画課程を知り、映画制作へ進んだ。"
+      en: "Dash was born in 1952 and spent her early years in the Queensbridge Housing Projects in New York. At 17 she followed a friend to a cinematography workshop at the Studio Museum in Harlem. At 19 she shot her first film on Super-8, using Jet magazine photos attached to pipe cleaners. She had planned to teach physical education and studied psychology, but found a film program at her college and moved into film production."
+    source: https://www.encyclopedia.com/arts/culture-magazines/dash-julie
+  - heading: { ja: ロサンゼルスの現場, en: Working in Los Angeles }
+    body:
+      ja: "卒業後はロサンゼルスへ移り、Larry Clark の『Passing Through』で音響助手についた。やがてアメリカン・フィルム・インスティチュートのフェローに選ばれ、最も若い一人になる。William Friedkin、Jan Kadar、Slavko Vorkapich に学び、のちにUCLAで修士号を得た。1981年にはグッゲンハイムの助成を受け、黒人女性を描く連作の資金にした。"
+      en: "After graduating she moved to Los Angeles and worked as a sound assistant on Larry Clark's Passing Through. She then won a fellowship to the American Film Institute and became one of its youngest fellows. She studied under William Friedkin, Jan Kadar and Slavko Vorkapich, and later earned an M.F.A. at UCLA. A 1981 Guggenheim grant helped fund her series of films about Black women."
+    source: https://www.encyclopedia.com/arts/culture-magazines/dash-julie
+  - heading: { ja: シー諸島の家族, en: A family from the Sea Islands }
+    body:
+      ja: "1975年、ダッシュはシー諸島から本土へ移る家族を描く、短い無声映画を考えた。1984年に娘が生まれ、物語には生まれる前の子の霊が加わる。舞台は1926年、ジョージア州とサウスカロライナ州の沖の島々である。1988年にアトランタで制作会社を立ち上げたが、配給側は「市場がない」と言った。これが『自由への旅立ち』になる。"
+      en: "In 1975 Dash began with the idea of a short silent film about a family migrating from the Sea Islands to the mainland. The birth of her daughter in 1984 added the spirit of an unborn child to the story. The film is set in 1926 on the islands off the Georgia and South Carolina coast. In 1988 she founded Geechee Girls Productions in Atlanta, but distributors said there was no market. The project became Daughters of the Dust."
+    source: https://www.encyclopedia.com/arts/culture-magazines/dash-julie
+
 films:
   - { year: 1982, title: { ja: "Illusions", en: "Illusions" }, representative: true, line: null }
   - { year: 1991, title: { ja: "自由への旅立ち", en: "Daughters of the Dust" }, representative: true, line: null }

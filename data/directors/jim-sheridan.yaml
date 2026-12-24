@@ -13,6 +13,28 @@ line_en: "Irish families and resistance"
 genres: [drama]
 themes: [family, honor, colonialism, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1949年2月6日、ジム・シェリダンはダブリンで生まれた。父ピーターは鉄道で働き、俳優もつとめた。シェリダンはダブリンのユニバーシティ・カレッジで学び、学位を得る。卒業後に向かったのは、映画ではなく劇場だった。"
+      en: "Jim Sheridan was born in Dublin on 6 February 1949. His father, Peter, worked on the railways and also acted. Sheridan studied at University College Dublin and earned a degree. After graduating, he went into the theatre, not film."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/jim-sheridan
+  - heading: { ja: ダブリンの劇場からニューヨークへ, en: "A stage in Dublin, then New York" }
+    body:
+      ja: "1976年から1980年まで、シェリダンはダブリンのプロジェクト・アーツ・センターで演出をした。1978年には自作の戯曲「Mobile Homes」が、同じ劇場で上演されている。1981年、一家でニューヨークへ移る。のちにニューヨーク大学の映画学校でも学んだ。"
+      en: "From 1976 to 1980 Sheridan directed at the Project Arts Centre in Dublin. In 1978 his own play Mobile Homes was staged there. In 1981 the family moved to New York City. He later studied at New York University's film school as well."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/jim-sheridan
+  - heading: { ja: クリスティ・ブラウンの著作から, en: "A first feature from Christy Brown's writings" }
+    body:
+      ja: "1989年、シェリダンは初の長編「マイ・レフトフット」を撮った。脳性麻痺のクリスティ・ブラウンの著作をもとに、シェーン・コノートンと脚本を共同で書いた。撮影はアイルランドで行われた。主演のダニエル・デイ=ルイスは、この役でオスカーを得ている。"
+      en: "In 1989 Sheridan made his first feature, My Left Foot. He co-wrote the script with Shane Connaughton, based on the writings of Christy Brown, who had cerebral palsy. It was shot in Ireland. Daniel Day-Lewis won an Oscar for the lead role."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/jim-sheridan
+  - heading: { ja: ジェリー・コンロンの自伝から, en: "From Gerry Conlon's book" }
+    body:
+      ja: "1993年の「父の祈りを」は、ジェリー・コンロンの自伝「Proved Innocent」が原作だ。コンロンら4人は Guildford Four と呼ばれ、15年以上投獄されたのち、有罪判決が覆された。シェリダンは脚本の共同執筆と製作を担った。コンロン役は、またダニエル・デイ=ルイスだった。"
+      en: "In the Name of the Father (1993) is based on Gerry Conlon's autobiography, Proved Innocent. Conlon and three others, known as the Guildford Four, spent more than fifteen years in prison before their convictions were reversed. Sheridan co-wrote and produced the film. Daniel Day-Lewis again played the lead, as Conlon."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/sheridan-jim
 films:
   - { year: 1989, title: { ja: "マイ・レフトフット", en: "My Left Foot" }, representative: true, line: null }
   - { year: 1990, title: { ja: "フィールド", en: "The Field" }, line: null }

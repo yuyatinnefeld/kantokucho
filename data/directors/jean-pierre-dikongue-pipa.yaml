@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "A love torn apart by a dowry, in black and white"
 genres: [drama]
 themes: [tradition, colonialism, marriage]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ジャン＝ピエール・ディコンゲ・ピパは、1940年にカメルーンのドゥアラで生まれたとされる。映画へは演劇を通じて進んだ。パリの映画学校で学んでいる。のちに劇作家・演劇プロデューサーにもなり、約30本の芝居を演出し、出演もした。一方で、彼の映画は、カメルーンの伝統文化と外の世界との関係を描いていく。"
+      en: "Jean-Pierre Dikongué Pipa was born in 1940 in Douala, Cameroon. He came to film through the theater and studied at a cinema school in Paris. He also became a playwright and theater producer, directing and acting in about thirty plays. His films deal with the relationship between traditional Cameroonian culture and the wider world."
+    source: https://africanfilmny.org/directors/jean-pierre-dikongue-pipa/
+  - heading: { ja: 三本の短編から長編へ, en: From three shorts to a feature }
+    body:
+      ja: "1965年と1966年に、彼は短編を3本つくった。『Un simple』『Les Cornes』『Rendez-moi mon père』である。そのあと撮った『Muna Moto』は、カメルーン初の長編映画とされる。89分で、バサ語、ドゥアラ語、フランス語が使われている。"
+      en: "In 1965 and 1966 he made three short films: Un simple, Les Cornes and Rendez-moi mon père. His next film, Muna Moto, is described as Cameroon's first full-length feature. It runs 89 minutes and uses the Basaa, Duala and French languages."
+    source: https://africanfilmny.org/directors/jean-pierre-dikongue-pipa/
 films:
   - { year: 1975, title: { ja: "Muna Moto", en: "Muna Moto" }, representative: true, line: null }
   - { year: 1978, title: { ja: "Le Prix de la liberté", en: "The Price of Freedom" }, representative: true, line: null }

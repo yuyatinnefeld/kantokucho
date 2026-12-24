@@ -12,6 +12,24 @@ artistic_identities: [realism, humanism]
 line_en: "Staying with an uncontrollable child's anger to the end"
 genres: [drama]
 themes: [youth, childhood, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1983年、ブラウンシュヴァイクに生まれた。子どものころは、ドイツとアルゼンチンを行き来した。2003年からベルリンで、自主運営の映画学校filmArcheの立ち上げに加わった。2008年から2017年まで、バーデン＝ヴュルテンベルク映画アカデミーで演出を学んだ。2017年にはドキュメンタリー『Without This World』を発表した。"
+      en: "She was born in Braunschweig in 1983. As a child she moved between Germany and Argentina. From 2003 she helped build filmArche, a self-run film school in Berlin. From 2008 to 2017 she studied directing at the Film Academy Baden-Wurttemberg. In 2017 she released the documentary Without This World."
+    source: https://www.luxfilmfest.lu/en/guests/nora-fingscheidt
+  - heading: { ja: 施設で聞いた言葉, en: A word heard at a shelter }
+    body:
+      ja: "きっかけは、慈善団体カリタスの依頼仕事だった。シュトゥットガルトのホームレス女性の施設を撮ることになった。そこで入居したばかりの14歳の子に会い、「Systemsprenger」という言葉を初めて聞いた。調べるうちに気持ちが重くなり、1年休んで別の映画を撮った。戻ってからは、青少年局の職員や訓練士に話を聞いた。"
+      en: "It began with a commissioned job for the charity Caritas, portraying a shelter for homeless women in Stuttgart. There she met a 14-year-old who had just moved in, and first heard the word Systemsprenger. The research weighed on her, and she took a year off to make another film. After returning, she spoke with youth welfare staff and trainers."
+    source: https://taz.de/!5624622&SuchRahmen=Print/
+  - heading: { ja: 九歳の主役との半年, en: Six months of rehearsal }
+    body:
+      ja: "『システム・クラッシャー』の調べものには、約5年をかけた。脚本は2017年にKompagnon Fellowshipを受けた。主役のBenniを演じたHelena Zengelは、当時9歳だった。監督は半年かけて稽古をし、撮影は約5か月続いた。"
+      en: "Research for System Crasher took about five years. The screenplay received the Kompagnon Fellowship in 2017. Helena Zengel, who played Benni, was nine at the time. Fingscheidt rehearsed with her for six months, and principal photography lasted about five months."
+    source: https://www.berlinale.de/en/2025/topics/systemsprenger-2019.html
+
 films:
   - { year: 2019, title: { ja: "システム・クラッシャー", en: "System Crasher" }, representative: true, line: null }
   - { year: 2021, title: { ja: "消えない罪", en: "The Unforgivable" }, representative: true, line: null }

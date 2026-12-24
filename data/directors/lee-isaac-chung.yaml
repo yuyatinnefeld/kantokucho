@@ -14,6 +14,24 @@ genres: [drama]
 themes: [family, tradition, identity]
 partial: true   # 全作品ではない
 studios: [plan-b]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アーカンソー州の農場に、家族が引っ越してきた。リー・アイザック・チョンは、子どものころからそこで育った。周りは白人の多い地域だった。大学では生態学と進化生物学を学ぶ。最終学年に、芸術の単位を埋めるため「Video as Art」の授業を取った。これが映画への入口になり、のちにユタ大学で MFA を取る。"
+      en: "His family moved to a farm in Arkansas when he was a child, and he grew up there in a mostly white community. In college he studied ecology and evolutionary biology. In his senior year he took a Video as Art course to fill an arts requirement. It led him to filmmaking, and he later earned an MFA at the University of Utah."
+    source: https://newsletter.oscars.org/features/tilling-the-cinematic-soil-of-memory-and-family
+  - heading: { ja: 韓国へ移った秋, en: The fall he moved to Korea }
+    body:
+      ja: "クリスマス休暇のオーランドで、両親に医学部へは行かないと伝えた。両親は落胆した。2007年、長編「Munyurangabo」はカンヌの公式選出に入る。それでも2018年、40歳を目前に、映画では食べていけないと考えかけていた。その秋、家族を連れて韓国へ移り、大学でドキュメンタリーや脚本を教えた。"
+      en: "During a Christmas vacation in Orlando he told his parents he would not go to medical school, and they were dismayed. His feature Munyurangabo was in the Cannes Official Selection in 2007. Still, in 2018, about to turn 40, he had nearly given up on filmmaking as a living. That fall he moved his family to South Korea to teach documentary, screenwriting and film history at a university."
+    source: https://newsletter.oscars.org/features/tilling-the-cinematic-soil-of-memory-and-family
+  - heading: { ja: 母への何気ない質問, en: Casual questions to his mother }
+    body:
+      ja: "チョンは、父が一家でアーカンソーへ移ったときと同じ年齢になっていた。母には、自分の経験や祖母の話を、日々の会話の中で何気なく尋ねた。両親は、映画が自分たちの話だとは、見るまで知らなかった。撮影はオクラホマの夏の暑さの中で25日間。サンダンスの締切が迫っていた。"
+      en: "Chung was now the age his father had been when the family moved to Arkansas. In everyday conversation he casually asked his mother about her experiences and his grandmother's history. His parents did not know the film was about them until they saw it. Shooting took 25 days in Oklahoma's summer heat, with a Sundance deadline looming."
+    source: https://newsletter.oscars.org/features/tilling-the-cinematic-soil-of-memory-and-family
+
 films:
   - { year: 2007, title: { ja: "Munyurangabo", en: "Munyurangabo" }, line: null }
   - { year: 2010, title: { ja: "Lucky Life", en: "Lucky Life" }, representative: true, line: null }

@@ -13,6 +13,23 @@ died: null
 line: "革命の若者から、詩的な寓話の監督へ"
 line_en: "From a young revolutionary to a director of poetic fable"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと獄中, en: Early life and prison }
+    body:
+      ja: "1957年、テヘランで生まれたとされる（1952年説もある）。厳格なイスラムの家庭で育ち、映画を見たのは思春期のあとだった。15歳で学校をやめ、家計を支えた。1974年、シャー政権への武装活動で逮捕される。若さを理由に死刑は免れたとされる。1979年のイスラム革命で釈放された。"
+      en: "He was born in Tehran in 1957, though some sources say 1952. He grew up in a fundamentalist Islamic household and saw no movie until after adolescence. He left school at fifteen to support his family. In 1974 he was arrested for activities against the Shah's government. He is said to have been spared the death penalty because of his youth. The 1979 revolution set him free."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/makhmalbaf-mohsen
+  - heading: { ja: モスクで映した最初の作品, en: First films, shown in mosques }
+    body:
+      ja: "釈放後は、イスラム宣伝機構の共同設立に加わった。最初の作品はモスクで上映されたという。初期の長編は、教え諭す宣伝色の強いものだった。1985年の Boycott は、自身の1974年の逮捕の経験が下敷きになっている。のちに本人は、関心が政治から日常の美しさと詩へ移ったと Sight and Sound に語った。"
+      en: "After his release he co-founded the Islamic Propagation Organization, and his earliest films were screened in mosques. His early features were didactic and close to propaganda. Boycott (1985) is based on his own 1974 arrest. He later told Sight and Sound his focus shifted from politics to the beauty and poetry of everyday life."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/makhmalbaf-mohsen
+  - heading: { ja: オーディションが映画になった, en: The audition became the film }
+    body:
+      ja: "Salaam Cinema（1994年）は、素人俳優を募る告知から始まった。オーディションと、監督と志願者のやりとりがそのまま作品になる。1996年の『パンと植木鉢』では、1974年に刺した警官が監督の家を訪ねてくる場面から始まる。二人は若き日の自分を演じる俳優を選び、事件を再現した。"
+      en: "Salaam Cinema (1994) began as a casting call for nonprofessional actors. The auditions and the exchanges between director and applicants became the film. A Moment of Innocence (1996) opens with the policeman he stabbed in 1974 coming to his house. The two cast actors as their younger selves and reenacted the incident."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/makhmalbaf-mohsen
 films:
   - { year: 1987, title: { ja: "サイクリスト", en: "The Cyclist" }, representative: true, line: null }
   - { year: 1996, title: { ja: "ギャベ", en: "Gabbeh" }, representative: true, line: null }

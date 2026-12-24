@@ -12,5 +12,22 @@ artistic_identities: [absurdism, social-critical]
 line_en: "A husband turns into a chicken, and his wife carries the house"
 genres: [comedy, drama]
 themes: [family, class, marriage, tradition, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 卒業制作の短編, en: A graduation short }
+    body:
+      ja: "ゾハイリーの卒業制作は、ダークコメディの短編だった。題は「The Aftermath Of The Inauguration Of The Public Toilet At Kilometer 375」。のちの長編デビュー作が「Feathers」である。その着想は、空港で浮かんだ。"
+      en: "El Zohairy's graduation short was a dark comedy. It was titled The Aftermath Of The Inauguration Of The Public Toilet At Kilometer 375. His debut feature would be Feathers. Its idea came to him at an airport."
+    source: https://screendaily.com/features/egyptian-director-omar-el-zohairy-talks-feathers-backlash-next-film/5164536.article
+  - heading: { ja: 空港で浮かんだ話, en: An idea at the airport }
+    body:
+      ja: "空港で、夫がニワトリになってしまう女性の話を思いついた。本人は、カフカの「変身」が着想の一部になったと話す。登場人物に名前はなく、映画にもレッテルは貼らないという。舞台については「エジプトではない。私が作った、どこでもない場所だ」と語った。"
+      en: "At an airport he thought of a woman whose husband turns into a chicken. He says Kafka's Metamorphosis partly inspired it. The characters have no names, and he says the film carries no labels. Of the setting he says, it is not Egypt but a nowhere place he created."
+    source: https://screendaily.com/features/egyptian-director-omar-el-zohairy-talks-feathers-backlash-next-film/5164536.article
+  - heading: { ja: 目の色で選んだ出演者, en: Casting by first impressions }
+    body:
+      ja: "出演者には、演技の素人を選んだ。決め手は第一印象と、目の表情だった。その人を役の中に思い描けるかどうかも見た。その製作は、フランスの Still Moving が中心となった。そこにエジプトの Film Clinic など、オランダ、ギリシャの会社が加わった。"
+      en: "He cast non-professional actors. He chose them mainly on first impressions and the look in their eyes. He also asked whether he could imagine them in the roles. France's Still Moving led the production, joined by companies from Egypt, the Netherlands and Greece."
+    source: https://screendaily.com/features/egyptian-director-omar-el-zohairy-talks-feathers-backlash-next-film/5164536.article
 films:
   - { year: 2021, title: { ja: "Feathers", en: "Feathers" }, representative: true, line: null }

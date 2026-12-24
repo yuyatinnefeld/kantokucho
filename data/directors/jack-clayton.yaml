@@ -13,6 +13,24 @@ line_en: "The uphill climb of class, and ghosts in a manor"
 genres: [drama, horror]
 themes: [class, desire, childhood, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "14歳のお茶くみ", en: "A tea boy at fourteen" }
+    body:
+      ja: "14歳のとき、お茶くみの少年として映画の仕事を始めた。そこから助監督、アソシエイト・プロデューサーへと上がっていった。1955年には短編 The Bespoke Overcoat を撮り、これがオスカーを取った。長編の第一作へは、そのあとに進む。"
+      en: "He began in films at fourteen as a tea boy. He rose to assistant director and then associate producer. In 1955 he made the short The Bespoke Overcoat, which won an Oscar. His first feature came after that."
+    source: https://www.bfi.org.uk/features/where-begin-with-jack-clayton
+  - heading: { ja: "原作のある映画ばかり", en: "Always an adaptation" }
+    body:
+      ja: "クレイトンが監督した長編は、すべて原作のある映画化だった。1961年の『回転』は、ヘンリー・ジェームズが1898年に書いた中編小説が原作だ。デボラ・カーが、孤児2人の世話をする家庭教師ギデンズ嬢を演じた。長編は7本、ほかにテレビ映画が1本ある。"
+      en: "Every feature Clayton directed was an adaptation. The Innocents (1961) is based on Henry James's 1898 novella The Turn of the Screw. Deborah Kerr plays Miss Giddens, the governess of two orphans. He made seven features and one TV film."
+    source: https://www.bfi.org.uk/features/where-begin-with-jack-clayton
+  - heading: { ja: "ディズニーの再編集", en: "Disney's re-edit" }
+    body:
+      ja: "1983年の『何かが道をやってくる』は、ディズニーが製作した。ディズニーは仕上げを引き取り、再撮影を行った。音楽も差し替え、映画を再編集した。同じ1983年、クレイトンは The Bourne Identity の映画化も試みたが、実現しなかった。"
+      en: "Something Wicked This Way Comes (1983) was produced by Disney. Disney took over post-production and conducted re-shoots. It also replaced the score and re-edited the film. In the same year Clayton tried to film The Bourne Identity, but it did not happen."
+    source: https://www.bfi.org.uk/features/where-begin-with-jack-clayton
+
 films:
   - { year: 1959, title: { ja: "年上の女", en: "Room at the Top" }, representative: true, line: null }
   - { year: 1961, title: { ja: "回転", en: "The Innocents" }, representative: true, line: null }

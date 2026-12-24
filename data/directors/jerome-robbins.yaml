@@ -13,5 +13,27 @@ line_en: "Turning a street fight into dance"
 genres: [romance, drama]
 themes: [love, social-conflict, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ジェローム・ロビンズは1918年10月11日、ニューヨークで生まれた。父ハリーは、ニュージャージー州ウィホーケンで義兄とコルセット会社を始める。ジェロームは、その工場で働く気がなかった。1935年にNYUへ入るが、2科目で落第しかけた。1936年、不況で家は学費を払えなくなる。"
+      en: "Jerome Robbins was born in New York on 11 October 1918. His father Harry and a brother-in-law founded a corset company in Weehawken, New Jersey. Jerome had no wish to work in the factory. He entered NYU in 1935 but was failing two courses. In 1936 the Depression left the family unable to pay his tuition."
+    source: https://jeromerobbins.org/a-biography-in-brief/
+  - heading: { ja: 姉のつてで踊りの道へ, en: Dance, through his sister }
+    body:
+      ja: "姉ソニアは、プロのダンサーだった。ジェロームは、姉を通じてセーニャ・グラック＝サンドルのダンス・センターに弟子入りする。バレエはエラ・ダガノヴァに習った。1937年の夏には、ポコノ山地のリゾート、タミメントで踊り、振付も始める。舞台用の姓は、ロビンズにした。"
+      en: "His sister Sonia was a professional dancer. Through her, Jerome apprenticed at Senya Gluck-Sandor's Dance Center and studied ballet with Ella Daganova. In the summer of 1937 he began dancing and choreographing at Tamiment, a resort in Pennsylvania's Pocono Mountains. For the theater he took the surname Robbins."
+    source: https://jeromerobbins.org/a-biography-in-brief/
+  - heading: { ja: 三人の水兵, en: Three sailors on shore leave }
+    body:
+      ja: "1940年夏、ロビンズはバレエ・シアターに入った。群舞から、ソロ役へと上がっていく。1944年4月18日、『Fancy Free』がメトロポリタン歌劇場で初演される。休暇中の水兵3人の話で、音楽はバーンスタインだった。同じ1944年の12月、これを元にしたミュージカル『On the Town』が開く。"
+      en: "In summer 1940 Robbins joined Ballet Theatre and rose from the corps de ballet to solo roles. Fancy Free, about three sailors on shore leave, premiered at the Metropolitan Opera House on 18 April 1944, with a score by Bernstein. In December 1944 the Broadway musical On the Town, based on the ballet, opened with Robbins's dances."
+    source: https://jeromerobbins.org/a-biography-in-brief/
+  - heading: { ja: 映画版から外される, en: Dismissed from the film }
+    body:
+      ja: "1957年の舞台『ウエスト・サイド物語』を、ロビンズは演出した。街のけんかの振付を、筋の中に組み込んだ。1961年の映画版でも監督に加わる。ただ、完璧を求める厳しさが一因で、映画の監督は外された。それでもロバート・ワイズと共に、監督でアカデミー賞を受けた。"
+      en: "Robbins directed the 1957 stage production of West Side Story and wove his street-style choreography into the action. He was also a director on the 1961 film. His reputation as a demanding perfectionist was a factor in his dismissal from that role. He still shared an Academy Award for direction with Robert Wise."
+    source: https://jeromerobbins.org/a-biography-in-brief/
 films:
   - { year: 1961, title: { ja: "ウエスト・サイド物語", en: "West Side Story" }, representative: true, line: null }

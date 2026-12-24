@@ -12,6 +12,24 @@ artistic_identities: [social-critical, realism, humanism]
 line_en: "Māori voices, filmed by Māori hands"
 genres: [drama]
 themes: [tradition, colonialism, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1942年、北島のマケトゥに生まれる。Ngati PikiaoとNgai Te Rangiの出である。育ったのは、一族の土地だった。そこで、マラエ（集会所）の壁に映された「Scott of the Antarctic」を見た。1980年、土地の占拠をめぐる現場でカメラを持つことになる。"
+      en: "She was born in 1942 in Maketu on the North Island, of the Ngati Pikiao and Ngai Te Rangi iwi. She grew up largely in a traditional way on her whanau's land. There she saw Scott of the Antarctic projected on the side of the marae. In 1980 she would take a camera to a land occupation."
+    source: https://www.bfi.org.uk/sight-and-sound/features/merata-maori-film-legend-her-legacy
+  - heading: { ja: ベイスティオン・ポイントの現場, en: Bastion Point }
+    body:
+      ja: "Bastion Pointでは、Ngati Whatuaの土地を抗議者が、抗議者が2年近く占拠していた。警察と軍の強制排除が近いと知った長老たちは、ミタと撮影のLeon Narbeyらに撮影を頼んだ。現場では、警察も彼らを撮り返した。26分の「Bastion Point Day 507」は、少ない資金で、編集に約2年かかった。"
+      en: "At Bastion Point, protesters had occupied Ngati Whatua land for nearly two years. Knowing a police and army raid was coming, the elders asked Mita, cinematographer Leon Narbey and Gerd Barney to attend with cameras. The police filmed them in turn. The 26-minute Bastion Point Day 507 took about two years to edit, with little funding."
+    source: https://www.bfi.org.uk/sight-and-sound/features/merata-maori-film-legend-her-legacy
+  - heading: { ja: Patu! の撮影, en: Filming Patu! }
+    body:
+      ja: "1981年、南アフリカのラグビー代表の遠征に抗議する運動が、ニュージーランドで起きた。ミタは子どもたちとデモを撮った。撮影中、警察が自宅に踏み込み、完成した映像を証拠として押さえようとした。警察の監視と政府資金の取り下げで、完成は1983年にずれ込んだ。"
+      en: "In 1981, protests against the South African Springbok rugby tour broke out across New Zealand. Mita filmed them, and her children helped her. During filming, police raided the family home and later tried to remand the finished footage as evidence. Police surveillance and the withdrawal of government funding delayed completion until 1983."
+    source: https://www.bfi.org.uk/sight-and-sound/features/merata-maori-film-legend-her-legacy
+
 films:
   - { year: 1983, title: { ja: "Patu!", en: "Patu!" }, representative: true, line: null }
   - { year: 1988, title: { ja: "Mauri", en: "Mauri" }, representative: true, line: null }

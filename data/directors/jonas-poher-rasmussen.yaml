@@ -12,5 +12,23 @@ themes: [migration, identity, memory, family]
 settings: [war-torn, road]
 artistic_identities: [humanism, realism]
 forms: [documentary, animation]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1981年にデンマークで生まれた。コペンハーゲンの映画集団Super16を、2010年に修了している。『Noget om Halfdan』（2006年）で長編デビューした。続けて『Searching for Bill』（2012年）、『What He Did』（2015年）を撮った。高校時代の友人Aminは、16歳で単身アフガニスタンからデンマークへ来ていた。"
+      en: "He was born in Denmark in 1981 and graduated from the Copenhagen film collective Super16 in 2010. He made his feature debut with Noget om Halfdan (2006), then Searching for Bill (2012) and What He Did (2015). His high school friend Amin had arrived in Denmark alone from Afghanistan at 16."
+    source: https://www.dfi.dk/en/node/48668
+  - heading: { ja: 目を閉じて語る, en: Eyes closed, in the present tense }
+    body:
+      ja: "Aminは最初、過去を語りたがらなかった。ラスムセンはそれを尊重した。約1年の試しのあと、二人は映画にすると決めた。ラジオの経験から、Aminに横になって目を閉じ、現在形で語ってもらった。場所を細かく思い出せるようになり、アニメーターの材料になった。インタビューは4〜5年で約22回に及んだ。"
+      en: "Amin did not want to discuss his past at first, and Rasmussen respected that. After a trial period of about a year, they committed to the film. Drawing on his radio background, Rasmussen recorded Amin lying down, eyes closed, speaking in the present tense. This helped him describe places in detail, giving the animators material. There were about 22 interviews over four or five years."
+    source: https://www.sbs.com.au/movies/article/2022/02/22/flee-filmmaker-animating-authenticity-and-films-surreal-path-oscars
+  - heading: { ja: 二つの絵のタッチ, en: Two styles of drawing }
+    body:
+      ja: "1980年代のアフガニスタンや1990年代のモスクワなど、事実を描く場面は手描きの2Dで作った。Aminの記憶が途切れ、語りが遅くなる場面では、絵が表現的で非現実的なタッチに変わる。Aminは台本や下書きを読んで事実の誤りを直し、昔の家やモスクワの場所も自分で描いた。"
+      en: "Factual scenes, such as Afghanistan in the 1980s and Moscow in the 1990s, are hand-drawn 2D animation. When Amin's memories of trauma became fragmented, the animation shifted to a more expressive, surreal style. Amin checked transcripts and drafts, corrected factual errors, and sketched his former home and Moscow settings."
+    source: https://www.sbs.com.au/movies/article/2022/02/22/flee-filmmaker-animating-authenticity-and-films-surreal-path-oscars
+
 films:
   - { year: 2021, title: { ja: "FLEE フリー", en: "Flee" }, representative: true, line: null }

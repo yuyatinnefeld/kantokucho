@@ -14,6 +14,23 @@ genres: [drama]
 themes: [class, family, inequality]
 partial: true   # 全作品ではない
 studios: [lionsgate]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "リー・ダニエルズは、フィラデルフィア南西部の公営団地で育った。周りには貧しさと死があり、幼いうちに友だちが目の前で殺されるのを見たと話す。8、9歳のころ「Who's Afraid of Virginia Woolf」を読んだ。家族や近所の人に、登場人物を演じさせた。このころから演出を始めていた。父は警察官だった。のちに故郷を出て、ロサンゼルスへ向かう。"
+      en: "Lee Daniels grew up in the projects of Southwest Philadelphia, surrounded by poverty and grief. He says you see friends killed in front of you at a very young age. Around age 8 or 9, after reading Who's Afraid of Virginia Woolf, he had family and neighbors act out the characters. That was when he began directing. His father was a police officer. He later left Philadelphia for Los Angeles."
+    source: https://thedailytexan.com/2017/03/14/sxsw-lee-daniels-speaks-on-journey-to-hollywood
+  - heading: { ja: 看護師派遣会社, en: A nursing agency }
+    body:
+      ja: "ロサンゼルスに出たダニエルズは、自分の看護師派遣会社を始めた。AIDS Project L.A.と契約した最初の人物だったと話す。看護師は自宅でエイズ患者の世話をした。のちに会社を売り、ワーナー・ブラザースの制作アシスタントになる。そこを離れて、俳優のマネージャーに転じた。仕事から取り残された人に仕事を見つけたかったと、本人は話す。"
+      en: "In Los Angeles, Daniels started his own nursing agency. He says he was the first person under contract with AIDS Project L.A., whose nurses cared for people with AIDS at home. He later sold the agency and became a production assistant at Warner Bros. He then left to manage actors and actresses. He says he wanted to find work for people who were disenfranchised."
+    source: https://thedailytexan.com/2017/03/14/sxsw-lee-daniels-speaks-on-journey-to-hollywood
+  - heading: { ja: 400人のなかの一人, en: One among 400 }
+    body:
+      ja: "友人に勧められた1996年の小説「Push」(Sapphire作)を、ダニエルズは自分で映画にすると決めた。主役のために面接した少女は約400人で、「400人で数えるのをやめた」と話す。見つかったのは、ブルックリンの心理学専攻の学生Gabourey Sidibeだった。初めての演技の仕事だった。「プレシャス」の撮影は、ニューヨークで5週間半、許可なしで行った。"
+      en: "A friend told Daniels to read Push (1996) by Sapphire, and he decided to direct the adaptation himself. He interviewed about 400 girls for the title role: I stopped counting after 400, he said. Gabourey Sidibe, a Brooklyn psychology student, came through a casting agent's tape, and it was her first acting job. Precious was shot in New York in five and a half weeks, without permits."
+    source: https://www.straight.com/article-272074/vancouver/director-finds-precious-mettle-tragedy
 films:
   - { year: 2009, title: { ja: "プレシャス", en: "Precious" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ペーパーボーイ 真夏の引力", en: "The Paperboy" }, line: null }

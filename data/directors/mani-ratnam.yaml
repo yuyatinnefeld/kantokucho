@@ -12,6 +12,18 @@ artistic_identities: [poetic, formalism, social-critical]
 line_en: "Painting politics and love big with songs and light"
 genres: [drama, romance]
 themes: [love, social-conflict, religion, colonialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 最初の映画, en: The first film }
+    body:
+      ja: "ラトナムの最初の長編は『Pallavi Anu Pallavi』だった。本人は「最初の映画を撮ったとき、映画作りについて何も知らないと感じた」と話す。3本目か4本目には熟達すると思っていたが、今もどの映画も最初の作品のように感じるという。ゴルフにたとえ、監督は一度もうまくいかないから続けられると語る。"
+      en: "Ratnam's debut feature was Pallavi Anu Pallavi. He says, \"I felt I knew nothing about filmmaking when I made my first film.\" He thought he would be an expert by his third or fourth film, but says every film still feels like his first. He compares directing to golf and says that never getting it right is what keeps him going."
+    source: https://www.filmcompanion.in/features/quick-reads/every-film-feels-like-my-first-film-mani-ratnam
+  - heading: { ja: 列車の上の安全帯, en: The harness on the train }
+    body:
+      ja: "『ディル・セ 心から』の列車の場面は、撮影できる時間が限られ、光が落ちていく中で撮った。狭軌の列車はカメラには小さすぎ、広軌の列車は速すぎて、スタッフに危険だった。ラトナムは乗っていた全員に安全帯をつけさせたが、シャー・ルク・カーンだけは最後まで拒んだ。車両の空間を使い切って演じたかったからだと、監督は話す。"
+      en: "For the train scenes of Dil Se.., the team had a limited span of time and was losing light. The narrow-gauge train was too small for the cameras, and broad-gauge trains were too fast to be safe for the crew. Ratnam convinced everyone on board to wear a safety harness, but Shah Rukh Khan refused until the end. Ratnam says Khan wanted to use the full space of the coaches for his performance."
+    source: https://www.outlookindia.com/art-entertainment/mani-ratnam-everyone-except-shah-rukh-khan-agreed-to-wear-harness-for-chaiyya-chaiyya--news-226258
 films:
   - { year: 1995, title: { ja: "ボンベイ", en: "Bombay" }, representative: true, line: null }
   - { year: 1998, title: { ja: "ディル・セ 心から", en: "Dil Se.." }, representative: true, line: null }

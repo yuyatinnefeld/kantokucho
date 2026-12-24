@@ -12,5 +12,18 @@ artistic_identities: [formalism, social-critical]
 line_en: "Telling Cuban history through women of three eras"
 themes: [class, power, memory]
 genres: [drama]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1941年12月14日、ハバナに生まれた。14歳のとき、バティスタ政権に対するキューバの抵抗運動に加わったという。1959年、17歳でキューバ映画芸術産業庁（ICAIC）に入る。そこでの仕事が、1960年代のラテンアメリカ新映画の動きにつながった。"
+      en: "Humberto Solás was born in Havana on 14 December 1941. At fourteen he is said to have fought in the Cuban resistance against President Batista. In 1959, at seventeen, he joined the Cuban Film Institute (ICAIC). His work there made him a key part of the New Latin American Cinema of the 1960s."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/solas-humberto-1941
+  - heading: { ja: 三人のルシア, en: Three women named Lucía }
+    body:
+      ja: "「ルシア」には、同じ名前の女性が三人出てくる。スペインからの独立闘争、1930年代のマチャド大統領への抵抗、革命の初期と、それぞれ違う時代を生きる。1968年の作品で、1969年のモスクワ映画祭で金賞を得た。70年代の初めには、反革命的とされた芸術家への締めつけが起き、ソラスは論争になりうる題材を撮れなくなった。"
+      en: "Lucía follows three women of that name, each in a different period: the independence struggle against Spain, the 1930s resistance to President Machado, and the early Revolution. The film dates from 1968. In the early 1970s a crackdown on artists seen as antirevolutionary left Solás barred from making films on controversial subjects."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/solas-humberto-1941
+
 films:
   - { year: 1968, title: { ja: "ルシア", en: "Lucía" }, representative: true, line: null }

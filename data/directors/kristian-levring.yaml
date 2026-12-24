@@ -12,6 +12,23 @@ artistic_identities: [existentialism, expressionism]
 line_en: "The thin civilization of people placed in the wilderness"
 genres: [drama]
 themes: [loneliness, nature, human-nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "1957年生まれとされる。子ども時代はフランスとスイスで過ごした。デンマーク国立映画学校で編集を学ぶ。のちに約20年、メルセデスやBMW、カールスバーグなどのCMを撮った。ラース・フォン・トリアーらとともに、ドグマ95を起こした4人の1人でもある。"
+      en: "Born in 1957, he spent part of his childhood in France and Switzerland. He studied editing at the National Film School of Denmark. He then spent about two decades directing commercials for Mercedes, BMW and Carlsberg. He is also one of the four Dogme 95 founders, with Lars von Trier and others."
+    source: https://www.dfi.dk/en/english/wild
+  - heading: { ja: 砂漠の廃墟の町, en: A ghost town in the desert }
+    body:
+      ja: "『キング・イズ・アライヴ』の舞台は、ナミブ砂漠のそばのコールマンスコップ。1951年に捨てられた町だ。撮影は6週間、物語の順に進めた。手持ちのデジタルカメラ3台と16トラック録音で、全員の声を拾った。撮影素材は約140時間。砂に埋もれた病院を掘り出し、俳優の控室に使った。"
+      en: "The King Is Alive was shot in Kolmanskop, a town near the Namib Desert abandoned in 1951. Filming took six weeks and followed the story in order. Three handheld digital cameras and 16-track sound captured every actor, and about 140 hours of footage was shot. The crew dug the town's hospital out of the sand to use as dressing rooms."
+    source: https://mg.co.za/article/2001-08-02-dogme-in-the-namib
+  - heading: { ja: 自分で建てた西部の町, en: A Western town built from scratch }
+    body:
+      ja: "Zentropa の Peter Aalbæk Jensen が、西部劇を撮るよう勧めた。脚本は『悪党に粛清を』でもAnders Thomas Jensen と書いた。アメリカでの撮影は費用で断念。ヨハネスブルク北約70キロの農場に約18棟の建物を建て、8週間撮った。約900カットは後で加工し、ユタとモンタナの映像も足している。"
+      en: "Zentropa's Peter Aalbæk Jensen urged him to make a Western. He developed the story with Anders Thomas Jensen. Shooting in America was ruled out for cost. On a farm about 70 km north of Johannesburg, the crew built about 18 buildings and shot for eight weeks. About 900 shots were altered in post, with footage from Utah and Montana added."
+    source: https://www.dfi.dk/en/english/wild
 films:
   - { year: 2000, title: { ja: "キング・イズ・アライヴ", en: "The King Is Alive" }, representative: true, line: null }
   - { year: 2014, title: { ja: "悪党に粛清を", en: "The Salvation" }, representative: true, line: null }

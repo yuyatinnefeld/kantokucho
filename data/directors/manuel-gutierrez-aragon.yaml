@@ -12,6 +12,18 @@ artistic_identities: [surrealism, poetic, social-critical]
 line_en: "Telling the Franco era in the guise of fable"
 genres: [drama, fantasy]
 themes: [power, desire, dream, tradition, fate]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1942年（1940年とする資料もある）、トレラベガに生まれた。1961年にマドリードへ出る。哲学・文学の学位を取った。映画監督を学んだのは、Escuela Oficial de Cinematografía である。"
+      en: "He was born in Torrelavega in 1942 (some sources say 1940). In 1961 he moved to Madrid. He earned a degree in philosophy and letters and studied film direction at the Escuela Oficial de Cinematografía."
+    source: https://www.biografiasyvidas.com/biografia/g/gutierrez_aragon.htm
+  - heading: { ja: "脚本家から監督へ", en: "From screenwriter to director" }
+    body:
+      ja: "長編を撮る前に、短編を何本か撮った。José Luis Borau、Jaime Camino、José Luis Garci の脚本も書いた。1973年、Elías Querejeta の製作で、初の長編 Habla mudita を撮った。その4年後が Camada negra（1977）だった。"
+      en: "Before his first feature he made several short films. He also worked as a screenwriter for José Luis Borau, Jaime Camino and José Luis Garci. In 1973 he directed his debut feature, Habla mudita, produced by Elías Querejeta. Camada negra (1977) came four years later."
+    source: https://www.biografiasyvidas.com/biografia/g/gutierrez_aragon.htm
 films:
   - { year: 1977, title: { ja: "Camada negra", en: "Black Litter" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Demonios en el jardín", en: "Demons in the Garden" }, representative: true, line: null }

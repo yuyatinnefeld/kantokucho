@@ -11,6 +11,28 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "Street boys on a journey to reclaim their land"
 genres: [drama, crime]
 themes: [social-conflict, death, childhood, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "メデジンで、麻薬取引の暴力が最も激しい時期に育つ。のちにメルボルンのRMITで映画の監督と制作を学んだ。さらにAFTRSで脚本と演出の修士を取る。オーストラリア時代に、短編「West」(2006年)と「Brotherhood」(2008年)を監督した。その地で見た夢が、のちの長編の出発点になる。"
+      en: "Mora grew up in Medellín during the height of the drug-trade violence. She studied film direction and production at RMIT in Melbourne, then earned a master's in script and directing at AFTRS. While living in Australia she directed the shorts West (2006) and Brotherhood (2008). A dream she had there became the starting point of her later feature."
+    source: https://globalamericans.org/an-interview-with-laura-mora-award-winning-film-director-and-screenwriter
+  - heading: { ja: 夢から書きはじめた脚本, en: A script that began with a dream }
+    body:
+      ja: "2002年、法律家で大学教授でもあった父が殺された。数年後、オーストラリアで暮らしていたモラは、見た夢をきっかけに物語を書きはじめる。それが「Killing Jesus」の脚本になった。完成まで10年かかっている。主人公は、父を殺した男ジェズスを捜す22歳の写真学生パウラだ。映画は2017年にトロントで初上映された。"
+      en: "In 2002 Mora's father, a lawyer and professor, was assassinated. Several years later, while living in Australia, a dream led her to start writing the story. It became the script of Killing Jesus, and took ten years to finish. Its heroine is Paula, a 22-year-old photography student who seeks her father's killer, Jesús. The film premiered in Toronto in 2017."
+    source: https://globalamericans.org/an-interview-with-laura-mora-award-winning-film-director-and-screenwriter
+  - heading: { ja: 山道を行く少年たち, en: Boys on a mountain road }
+    body:
+      ja: "2016年、モラは「Killing Jesus」の撮影を終えた。そのあと、メデジンから山脈を越えて海へ向かう道を車で走った。何度も通った道だ。景色を横切る少年たちが思い浮かんだ。前作のキャスティングで会った少年たちは、安全に居られる場所を求めていた。立ち寄った先で書きとめたのが「私たちは世界の王だ」という一文だった。"
+      en: "In 2016 Mora finished shooting Killing Jesus. She then drove the road from Medellín across the mountains to the coast, a trip she had made many times. She began picturing boys crossing that landscape. At the casting for her first film she had met boys who wanted a place to be safe. At a stop on the road she wrote the line: We are the kings of the world."
+    source: https://www.vozpopuli.com/altavoz/cultura/reyes-mundo.html
+  - heading: { ja: 逆向きの旅, en: A journey against the current }
+    body:
+      ja: "「Los reyes del mundo」の舞台は、メデジンから山脈を抜けて海へ続く道だ。農村から都市へ出る人を描くコロンビア映画が多いなか、少年たちは都市から田舎へ向かう。モラは、風景が人にかける圧力と緊張を撮りたかったと話す。物語は、和平プロセスが揺れた2016年に置かれている。土地の返還が、この映画の中心にある。"
+      en: "The Kings of the World is set on the road from Medellín through the cordillera to the sea. Much Colombian cinema follows migration from countryside to city, but here the boys travel from city to countryside. Mora says she wanted to film the landscape so viewers would feel its pressure and tension. The story is set in 2016, when the peace process was in crisis. Land restitution is at its centre."
+    source: https://www.vozpopuli.com/altavoz/cultura/reyes-mundo.html
 films:
   - { year: 2017, title: { ja: "Killing Jesus", en: "Killing Jesus" }, representative: true, line: null }
   - { year: 2022, title: { ja: "Los reyes del mundo", en: "The Kings of the World" }, representative: true, line: null }

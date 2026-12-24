@@ -12,6 +12,23 @@ artistic_identities: [absurdism, realism]
 line_en: "The awkwardness of father and daughter, filmed long enough to be funny"
 genres: [comedy, drama]
 themes: [family, labor, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "二人の人物から", en: "Starting with two characters" }
+    body:
+      ja: "彼女は、まず二人の人物を思い浮かべるという。Everyone Else は、ずっと話し続ける二人の話から始まった。次に、思いついたことを検閲せずに書き出す。そのあと6、7週間かけて脚本を書き、読み返す。脚本には1、2年かかる。"
+      en: "She starts with a pair of characters. Everyone Else grew from the idea of a couple talking the whole time. She first brainstorms without censoring herself. Then she spends roughly six or seven weeks writing the script and analysing the draft. Each script takes her one to two years."
+    source: https://www.bfi.org.uk/sight-and-sound/features/10-screenwriting-tips-from-maren-ade
+  - heading: { ja: "49日の撮影", en: "A 49-day shoot" }
+    body:
+      ja: "Toni Erdmann の脚本には、ほぼ2年かかった。他の映画の共同プロデューサーを務めながら書いたという。予算は500万ドルで、前作の2倍を超えた。撮影は5か月にわたり、49日間。ルーマニアで始め、冒頭と終わりの場面はドイツで撮った。"
+      en: "The Toni Erdmann script took almost two years, written while she co-produced other films. The budget was $5m, more than double her previous film. The shoot ran 49 days over five months. It began in Romania and moved to Germany for the opening and closing scenes."
+    source: https://www.screendaily.com/features/the-surprising-story-behind-hit-german-comedy-toni-erdmann/5111233.article
+  - heading: { ja: "100時間の素材", en: "100 hours of footage" }
+    body:
+      ja: "端役を含め、配役はすべて自分で決めた。男女を二人ずつ組ませて試し、Sandra Hüller と Peter Simonischek を、別々に見つけた。二人は一緒に試して選ばれた。編集は素材約100時間から、18か月かかった。撮影中は悲しすぎると案じたが、笑いは編集室で戻ってきたと話す。"
+      en: "She cast every role, including close background parts. She auditioned men and women in pairs, found Sandra Hüller and Peter Simonischek separately, and cast them after they tested together. The edit drew on about 100 hours of footage and took 18 months. She had worried mid-shoot that the film was too sad, and says the comedy came back in the editing room."
+    source: https://www.screendaily.com/features/the-surprising-story-behind-hit-german-comedy-toni-erdmann/5111233.article
 films:
   - { year: 2003, title: { ja: "The Forest for the Trees", en: "The Forest for the Trees" }, representative: true, line: null }
   - { year: 2009, title: { ja: "Everyone Else", en: "Everyone Else" }, representative: true, line: null }

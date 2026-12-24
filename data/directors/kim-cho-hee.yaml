@@ -12,5 +12,17 @@ artistic_identities: [minimalism, realism]
 line_en: "Still dreaming of film after losing her film work"
 genres: [drama]
 themes: [relationship, cinema, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ホン・サンスの会社で, en: At Hong Sang-soo's company }
+    body:
+      ja: "キム・チョヒは、ホン・サンス監督の誘いで、映画制作会社で働き始めた。映画の知識は多くなかったが、制作管理、投資、配給、宣伝まで担当した。最初は無給で、月給はのちに70万ウォンから200万ウォンまで上がった。やがて彼女は、ホン監督に辞めたいと伝えた。"
+      en: "Kim Cho-hee began working at a film production company after director Hong Sang-soo offered her the job. She knew little about filmmaking, yet handled production management, investment, distribution and marketing. She was unpaid at first, and her monthly pay later rose from 700,000 to 2 million won. Eventually she told Hong she wanted to resign."
+    source: https://kbizoom.com/?p=915920
+  - heading: { ja: モントリオールの訪問, en: A visit to Montreal }
+    body:
+      ja: "辞意を伝えたキム・チョヒは、1年の有給休暇を提示され、カナダへ渡った。モントリオールにいる彼女を、俳優のJung Yu-miが訪ねた。この訪問で映画への思いがよみがえったと、本人は話す。帰国後、監督になると決め、そばに残った俳優とスタッフと始めた作品が『チャンシルさんには福が多いね』だった。"
+      en: "After she said she would resign, Kim was offered a year of paid leave and went to Canada. The actress Jung Yu-mi visited her in Montreal. Kim says the visit rekindled her love of cinema. Back in Korea she decided to become a director. The project she began with the actors and staff who stayed beside her became Lucky Chan-sil."
+    source: https://kbizoom.com/?p=915920
 films:
   - { year: 2019, title: { ja: "チャンシルさんには福が多いね", en: "Lucky Chan-sil" }, representative: true, line: null }

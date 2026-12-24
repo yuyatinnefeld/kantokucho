@@ -12,6 +12,24 @@ artistic_identities: [poetic, minimalism]
 line_en: "Filming the space between life and death through a girl's eyes"
 genres: [drama]
 themes: [family, tradition, death, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 空気のような父, en: A father like the air }
+    body:
+      ja: "父は、監督のガリン・ヌグロホである。アンディニは父の影響を「生まれたときから吸ってきた空気のよう」と話す。キャリアの初めには、父より「違う、もっと成功した」存在になれと周囲に言われ、つらかったという。父は彼女の作品の一部を製作している。第2長編が『見えるもの、見えざるもの』だった。"
+      en: "Her father is the director Garin Nugroho. Andini describes his influence as like the air she has breathed since she was born. Early in her career, people urged her to be different and more successful than him, which she found hard. He has produced some of her films. Her second feature was The Seen and Unseen."
+    source: https://asianmoviepulse.com/2018/08/interview-with-kamila-andini-that-is-why-you-want-to-make-films-just-to-create/
+  - heading: { ja: 雨季の14日間, en: Fourteen days in the rainy season }
+    body:
+      ja: "『見えるもの、見えざるもの』は超低予算の映画だった。ロケ担当がおらず、アンディニが何か月もバリ島を自分で歩いて場所を探した。撮影は雨季の14日間で、夜の場面は昼に撮った。カメラはソニーA7Sである。出演者はすべてバリの人々で、主役のタントリ役が見つかったのは撮影の1か月前だった。"
+      en: "The Seen and Unseen was a microbudget film. With no location manager, Andini scouted Bali herself for months. They shot for 14 days in the rainy season and filmed the night scenes day-for-night on a Sony A7S. The actors were all from Bali, and Tantri, the lead, was found just a month before the shoot."
+    source: https://asianmoviepulse.com/2018/08/interview-with-kamila-andini-that-is-why-you-want-to-make-films-just-to-create/
+  - heading: { ja: 6年かかった企画, en: Six years in the making }
+    body:
+      ja: "この映画は完成まで6年かかった。4年が調査と執筆、2年がポストプロダクションである。物語ではなく、表現と感情から始まった作品だと本人は話す。脚本を書いたあと、創作の自由を守るため自分で製作することにした。いちばん難しかったのは資金集めだった。"
+      en: "The film took six years: four for research and writing and two for post-production. Andini says it is not based on a story but on an expression and a feeling. After writing it, she decided to produce it herself to protect her creative freedom. Financing was the hardest part."
+    source: https://helsinkicineaasia.fi/en/2018/03/haastattelussa-ohjaaja-kamila-andini/
+
 films:
   - { year: 2017, title: { ja: "見えるもの、見えざるもの", en: "The Seen and Unseen" }, representative: true, line: null }
   - { year: 2021, title: { ja: "ユニ", en: "Yuni" }, representative: true, line: null }

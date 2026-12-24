@@ -13,6 +13,23 @@ line_en: "Old America through the lightness of a duo"
 genres: [comedy, drama, crime]
 themes: [fate, honor, relationship, morality, dream]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1921年12月20日、ミネアポリスで生まれた。最初に夢中になったのは音楽で、ピアノを学び、イェール大学で音楽の学位を得た。戦争が始まると海軍で操縦を学び、海兵隊で輸送機を飛ばした。戦後はダブリンのトリニティ・カレッジで文学を学び、1949年に学位を取った。"
+      en: "George Roy Hill was born on 20 December 1921 in Minneapolis. His first passion was music, and he studied piano and earned a music degree at Yale. In the war he trained as a pilot in the Navy and flew transports for the Marines. After the war he studied literature at Trinity College, Dublin, and took his degree in 1949."
+    source: https://encyclopedia.com/arts/educational-magazines/hill-george-roy-1921-2002
+  - heading: { ja: 俳優をやめた日, en: "The day he quit acting" }
+    body:
+      ja: "戦後のヒルはニューヨークで俳優をしていた。そこへ朝鮮戦争で召集がかかり、海兵隊でジェット機を約1年半飛ばした。復員後は俳優をやめ、脚本を書き、「プレイハウス90」などのテレビドラマを演出した。本人はのちに、テレビは映画監督になる最高の教育だったと話している。"
+      en: "After the war Hill worked as an actor in New York. Then the Korean War recalled him, and he flew jets for the Marines for about a year and a half. Afterward he gave up acting, wrote scripts and directed dramas for Playhouse 90 and other series. He later said television was the best education he could have had for directing films."
+    source: https://encyclopedia.com/arts/educational-magazines/hill-george-roy-1921-2002
+  - heading: { ja: 空への熱, en: "Crazy about flying" }
+    body:
+      ja: "「子どものころから飛ぶことに夢中だった」と、ヒルはのちに話している。TCMによれば、その熱は二つの作品に影響した。1953年の My Brother's Keeper と、1975年の The Great Waldo Pepper だ。1972年の「スローターハウス5」では、ドレスデン爆撃を通して、ベトナム戦争との重なりをより明確にした。"
+      en: "“I was crazy about flying from the time I was a kid,” Hill later said. TCM notes that this passion influenced My Brother's Keeper (1953) and The Great Waldo Pepper (1975). In Slaughterhouse-Five (1972), he used the Dresden firebombing to draw a more explicit parallel to the Vietnam War."
+    source: https://www.tcm.com/articles/518227/george-roy-hill-profile
 films:
   - { year: 1967, title: { ja: "モダン・ミリー", en: "Thoroughly Modern Millie" }, line: null }
   - { year: 1969, title: { ja: "明日に向って撃て！", en: "Butch Cassidy and the Sundance Kid" }, representative: true, line: null }

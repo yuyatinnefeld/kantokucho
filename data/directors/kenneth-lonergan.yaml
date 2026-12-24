@@ -14,6 +14,23 @@ genres: [drama]
 themes: [death, family, guilt, memory]
 partial: true   # 全作品ではない
 studios: [amazon-mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ケネス・ロナーガンは、マンハッタンのアッパー・ウェスト・サイドで育った。4、5歳からウォルデン・スクールに通い、高校まで同じ学校にいた。校内で一幕劇を書き、「劇作家になりたかった」と本人は話す。10年生のとき、同級生のマシュー・ブロデリックと出会った。"
+      en: "Kenneth Lonergan grew up on Manhattan's Upper West Side. He attended the Walden School from about age four or five through high school. He wrote one-act plays there, and says he wanted to be a playwright. In 10th grade he met a classmate, Matthew Broderick."
+    source: https://wnycstudios.org/podcasts/helga/episodes/director-kenneth-lonergan
+  - heading: { ja: 売れた1本の脚本, en: The script that sold }
+    body:
+      ja: "劇作家では稼げない、とロナーガンは話す。友人に勧められ、継父の思いつきをもとに「Analyze This」の脚本を書いて売った。この1本で約3年暮らし、その間に戯曲や他人の脚本の直しを書いた。「Gangs of New York」では、撮影の約2週間前にスコセッシに頼まれ、構成の直しを手伝った。"
+      en: "Lonergan says you cannot make money as a playwright. Friends urged him to write screenplays, and he sold Analyze This, based on an idea from his stepfather. He lived off that one script for about three years, writing plays and rewriting other people's scripts. About two weeks before shooting on Gangs of New York, Scorsese asked him to help fix its structure."
+    source: https://www.cbsnews.com/amp/news/extended-transcript-kenneth-lonergan-on-writing-for-stage-and-screen-the-waverly-gallery-manchester-by-the-sea
+  - heading: { ja: 監督を譲られた脚本, en: A script handed back }
+    body:
+      ja: "「マンチェスター・バイ・ザ・シー」は、マット・デイモンとジョン・クラシンスキーが持ち込んだ着想から始まった。ロナーガンは「最初は依頼仕事だったが、自分の企画になった」と話す。デイモンは監督と主演の予定だった。脚本を読んで、ロナーガンが監督するよう勧めた。日程が合わず、主演はケイシー・アフレックになった。"
+      en: "Manchester by the Sea began with an idea brought by Matt Damon and John Krasinski. Lonergan calls it an assignment at first that became his own project. Damon was going to direct and star. After reading the script he suggested Lonergan direct. Scheduling kept Damon away, and Casey Affleck took the lead."
+    source: https://www.cbsnews.com/amp/news/extended-transcript-kenneth-lonergan-on-writing-for-stage-and-screen-the-waverly-gallery-manchester-by-the-sea
 films:
   - { year: 2000, title: { ja: "ユー・キャン・カウント・オン・ミー", en: "You Can Count on Me" }, representative: true, line: null }
   - { year: 2011, title: { ja: "マーガレット", en: "Margaret" }, line: null }

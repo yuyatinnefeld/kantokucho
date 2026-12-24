@@ -13,6 +13,18 @@ line_en: "Turning young women's awkwardness into laughter"
 genres: [comedy, drama]
 themes: [identity, gender, body, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ロフトのある家, en: The family loft }
+    body:
+      ja: "レナ・ダナムは、ニューヨークのトライベッカで育った。母の Laurie Simmons は、ミニチュアを撮る美術家だ。妹の Grace Dunham は、高校で飛び抜けて優秀な生徒だった。ダナムは Oberlin を出たばかりで、「タイニー・ファニチャー」は、この家族のロフトを舞台に撮られた。"
+      en: "Lena Dunham grew up in Tribeca. Her mother, Laurie Simmons, is an artist who photographs miniatures, and her sister Grace Dunham was a prodigious high-school student. Dunham was a recent Oberlin graduate when she made Tiny Furniture, most of it inside the family's loft."
+    source: https://tribecacitizen.com/2010/11/11/making-tiny-furniture/
+  - heading: { ja: 車をどかす金がない, en: No money to clear the cars }
+    body:
+      ja: "「タイニー・ファニチャー」は、2009年10月に構想され、2010年1月までに仕上がった。予算は4万5000ドル。室内の場面の大半は、ダナム家のロフトで撮った。通りの車をどかす金がなく、外の場面は限られた。歩きながらの会話は、ダンボで撮った。階下の隣人が、劇中でも隣人を演じた。"
+      en: "Tiny Furniture was conceived in October 2009 and finished by January 2010, on a budget of $45,000. Most interiors were shot in the family loft. There was no money to clear cars off the streets, so exteriors were limited. Many of the walk-and-talk scenes were shot in Dumbo. The downstairs neighbors were hired to play neighbors."
+    source: https://tribecacitizen.com/2010/11/11/making-tiny-furniture/
 films:
   - { year: 2010, title: { ja: "タイニー・ファニチャー", en: "Tiny Furniture" }, representative: true, line: null }
   - { year: 2022, title: { ja: "キャサリン・コールド・バーディ", en: "Catherine Called Birdy" }, representative: true, line: null }

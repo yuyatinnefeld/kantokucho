@@ -13,5 +13,22 @@ line_en: "Occupied Prague, through a young love"
 genres: [drama, war]
 themes: [death, childhood, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1913年3月29日、イジー・ヴァイスはプラハで生まれた。プラハのカレル大学で法律を学び、そのあとジャーナリストや広告の書き手として働いた。最初の映画は記録映画で、ヴェネツィアで賞を得た。以後、戦争まで記録映画を撮り続けた。"
+      en: "Jiří Weiss was born in Prague on 29 March 1913. He studied law at Charles University in Prague, then worked as a journalist and advertising writer. His first film was a documentary that won a prize at Venice. He went on making documentaries until the war."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/weiss-jiri
+  - heading: { ja: ロンドンへの脱出, en: "Flight to London" }
+    body:
+      ja: "1939年、ナチスの侵攻を受けて、ヴァイスはロンドンへ逃れた。英国の記録映画の作り手たちと組み、クラウン・フィルム・ユニットなどで撮った。1943年の「Before the Raid」もその一つだ。チェコ亡命軍では映画の専門家もつとめた。1945年にプラハへ戻る。"
+      en: "In 1939, after the Nazi invasion, Weiss fled to London. He worked with British documentary makers, including at the Crown Film Unit, and made Before the Raid (1943) among other films. He also served as a film specialist with the Czech exile army. He returned to Prague in 1945."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/weiss-jiri
+  - heading: { ja: 1968年、国外で, en: "1968, abroad" }
+    body:
+      ja: "1963年、ヴァイスは西ベルリンの映画学校で教えた。1968年、ヴェネツィア映画祭に出ていた間にソ連軍がチェコスロバキアに侵攻し、彼はイタリアに政治亡命を求めた。のちにテレビ向けの映画を時おり撮り、「Martha und Ich」（1990）は最後期の作品の一つだ。"
+      en: "In 1963 Weiss taught at a film school in West Berlin. In 1968, while he was at the Venice Festival, the Soviet invasion of Czechoslovakia began, and he sought political asylum in Italy. Later he made occasional films for television, and Martha und Ich (1990) was among his last."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/weiss-jiri
 films:
   - { year: 1960, title: { ja: "ロミオとジュリエットと闇", en: "Romeo, Juliet and Darkness" }, representative: true, line: null }

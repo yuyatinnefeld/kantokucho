@@ -13,6 +13,18 @@ line_en: "India and immigrant families, in vivid colour"
 genres: [drama, romance]
 themes: [migration, family, class, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1957年、東インドのルールケラで生まれたとされる。父は公務員、母はソーシャルワーカーだった。シムラのカトリック系の学校で演劇に夢中になる。16歳でカルカッタの抗議演劇に加わった。デリー大学では社会学を専攻し、Barry John の劇団に入った。"
+      en: "Born in Rourkela in eastern India, reportedly in 1957. Her father was a civil servant and her mother a social worker. At a Catholic missionary school in Simla she fell for drama. At sixteen she joined protest theater in Calcutta. At Delhi University she majored in sociology and joined Barry John's amateur troupe."
+    source: https://www.ebsco.com/research-starters/womens-studies-and-feminism/mira-nair
+  - heading: { ja: ハーバードで記録映画へ, en: Harvard and documentaries }
+    body:
+      ja: "1976年、デリー大学を離れ、全額奨学金でハーバード大学へ渡った。関心は演劇から写真、そして記録映画へ移る。卒業制作は、デリーのイスラム教徒を撮った Jama Masjid Street Journal（1979年）だった。のちにより大きな創作の自由を求め、初の劇映画『サラーム・ボンベイ！』（1988年）を撮る。"
+      en: "In 1976 she left Delhi University for Harvard on a full scholarship. Her interest moved from theater to photography and then to documentary. Her senior thesis project was Jama Masjid Street Journal (1979), about traditional Delhi Muslims. Wanting more creative control than documentaries gave her, she then made her first fiction feature, Salaam Bombay! (1988)."
+    source: https://www.ebsco.com/research-starters/womens-studies-and-feminism/mira-nair
 films:
   - { year: 1988, title: { ja: "サラーム・ボンベイ！", en: "Salaam Bombay!" }, representative: true, line: null }
   - { year: 1991, title: { ja: "ミシシッピー・マサラ", en: "Mississippi Masala" }, line: null }

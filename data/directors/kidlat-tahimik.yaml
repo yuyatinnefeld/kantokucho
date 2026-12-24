@@ -12,5 +12,17 @@ artistic_identities: [absurdism, social-critical, poetic]
 line_en: "Laughing at the Western dream with handmade films"
 genres: [drama]
 themes: [identity, colonialism, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "キドラット・タヒミックは1942年にバギオで生まれた。本名はエリック・デ・グイア。ウォートン校でビジネスの修士を得て、1968年にパリのOECDで働いたが、研究に面白みを感じず辞めた。1972年のミュンヘン五輪では記念品を売り、そのあとミュンヘンの芸術家のコミューンに入った。ここで、ヴェルナー・ヘルツォークが彼を「The Enigma of Kaspar Hauser」(1974)に起用した。"
+      en: "Kidlat Tahimik was born Eric de Guia in Baguio in 1942. He earned a business master's at Wharton, then worked at the OECD in Paris in 1968 but left, finding the research uninspiring. He sold memorabilia at the 1972 Munich Olympics and joined an artists' commune in Munich. There Werner Herzog cast him in The Enigma of Kaspar Hauser (1974)."
+    source: https://harvardfilmarchive.org/programs/behind-the-bamboo-camera-with-kidlat-tahimik
+  - heading: { ja: 1975年の帰国, en: Home in 1975 }
+    body:
+      ja: "1975年、タヒミックはフィリピンに戻り、最初の映画を撮った。「悪夢の香り」は1977年の作品で、脚本と監督、編集を自分で務めた。撮影はHartmut Lerchと共同で、Lerchは出演もしている。ベルリン映画祭のフォーラム部門で初上映され、フィリピン映画として初めてドイツの映画館で公開された。主人公は、パリで移民労働者になるジープニーの運転手だ。"
+      en: "In 1975 Tahimik returned to the Philippines to make his first film. Perfumed Nightmare (1977) was written, directed and edited by him. He co-shot it with Hartmut Lerch, who also acts in it. It premiered in the Berlinale Forum and was the first Philippine film shown in German cinemas. Its hero is a jeepney driver who becomes a migrant worker in Paris."
+    source: https://www.berlinale.de/en/2019/programme/201902339.html
 films:
   - { year: 1977, title: { ja: "悪夢の香り", en: "Perfumed Nightmare" }, representative: true, line: null }

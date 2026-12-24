@@ -12,6 +12,18 @@ artistic_identities: [poetic, humanism, realism]
 line_en: "Boys' bodies crushed by masculinity"
 genres: [drama]
 themes: [body, youth, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and film school }
+    body:
+      ja: "12歳のとき、学校旅行の最後にソロで踊った。曲はChristina Aguileraの「Fighter」だった。のちに本人は、周りの反応が恥ずかしく、長く踊らなくなったと話す。16歳で初めて撮影現場に入り、17歳で脚本の講座を受けた。18歳で映画学校に入り、1年目にChantal Akermanの「Jeanne Dielman」を観た。"
+      en: "At 12, Lukas Dhont danced a solo at the end of a school trip, to Christina Aguilera's “Fighter.” He later said he felt embarrassed by the reactions and stopped dancing for a long time. He first worked on a film set at 16 and took a screenwriting course at 17. At 18 he entered film school, where he watched Chantal Akerman's Jeanne Dielman in his first year."
+    source: https://ca.news.yahoo.com/close-director-lukas-dhont-reveals-170200378.html
+  - heading: { ja: 七年の準備, en: Seven years of preparation }
+    body:
+      ja: "『Girl／ガール』のもとになったのは、ベルギーのダンサーNora Monsecourの実話だ。2009年、彼女にドキュメンタリーの話が持ちかけられたが、断った。代わりに彼女はDhont監督と脚本づくりに加わった。監督は7年間、ベルギーのトランスジェンダーの団体やヘントの病院と協力し、当事者の10代に会ったという。主人公のララは、シスジェンダーの俳優Victor Polsterが演じた。"
+      en: "Girl is based on the real story of Belgian dancer Nora Monsecour. In 2009 she was approached about a documentary on her life and declined. Instead she worked with Dhont on the screenplay. He says the team spent seven years working with transgender organisations in Belgium, including a hospital in Ghent, and met trans teenagers. Lara, the lead, was played by Victor Polster, a cisgender actor."
+    source: https://attitude.co.uk/culture/film-tv/interview-girl-director-lukas-dhont-responds-to-trans-film-criticism-sometimes-art-and-activism-are-too-connected-298461
 films:
   - { year: 2018, title: { ja: "Girl／ガール", en: "Girl" }, representative: true, line: null }
   - { year: 2022, title: { ja: "CLOSE／クロース", en: "Close" }, representative: true, line: null }

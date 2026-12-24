@@ -12,6 +12,24 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "The loneliness and freedom of women, filmed straight"
 genres: [drama]
 themes: [gender, family, memory, power]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1931年9月19日、Márta Mészárosはブダペストで生まれた。父は彫刻家の László Mészáros。1936年、父の社会主義の信念のため、一家はソ連へ移った。母は幼いころに亡くなった。1946年にハンガリーへ戻った。映画はモスクワの国立映画大学（VGIK）などで学んだ。"
+      en: "Márta Mészáros was born in Budapest on September 19, 1931, to the sculptor László Mészáros. In 1936 the family moved to the Soviet Union because of her father's socialist convictions. Her mother died while she was young. She returned to Hungary in 1946. She trained in film in Russia, including at VGIK in Moscow."
+    source: https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/meszaros-marta-1931
+  - heading: { ja: ニュース映画から国営スタジオへ, en: From newsreels to the state studio }
+    body:
+      ja: "帰国後はブダペストのニュース映画スタジオで働いた。1954年の Smiling Again から、短編を4本撮った。1959年にハンガリーへ戻ってからは、科学や歴史を扱う短い記録映画を作った。1960年代半ばに国営の Mafilm 第4グループに入り、監督のMiklós Jancsóと出会った。1968年に長編第1作 The Girl を撮った。"
+      en: "Back in Hungary, she worked at the Newsreel Studios in Budapest. Starting with Smiling Again in 1954, she made four short films. After returning to Hungary in 1959, she made short documentaries on science and history. In the mid-1960s she joined the state studio Mafilm Group 4, where she met the director Miklós Jancsó. Her feature debut, The Girl, came in 1968."
+    source: https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/meszaros-marta-1931
+  - heading: { ja: 自分の子ども時代を撮る, en: Filming her own childhood }
+    body:
+      ja: "1976年の Nine Months は、初めてのカラー作品だった。1984年の Diary for My Children は、ハンガリーを離れた少女がスターリン時代のソ連で育つ話である。彼女の作品のなかで最も自伝的だとされる。続けて Diary for My Loves（1987）、Diary for My Father and Mother（1990）を撮り、三部作にした。"
+      en: "Nine Months, in 1976, was her first color film. Diary for My Children, in 1984, follows a girl who leaves Hungary and grows up in Stalinist Russia. It is described as her most autobiographical work. She followed it with Diary for My Loves in 1987 and Diary for My Father and Mother in 1990, completing a trilogy."
+    source: https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/meszaros-marta-1931
+
 films:
   - { year: 1975, title: { ja: "Adoption", en: "Adoption" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Diary for My Children", en: "Diary for My Children" }, representative: true, line: null }

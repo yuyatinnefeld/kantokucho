@@ -13,6 +13,24 @@ line_en: "Telling an Iranian girlhood in black and white lines"
 forms: [animation]
 genres: [drama]
 themes: [identity, memory, gender, migration, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1969年、サトラピはイランのラシュトで生まれ、テヘランで育った。一人っ子で、両親は世俗的なマルクス主義者だったとされる。10歳の1979年にイスラム革命が起きた。先生に公然と疑問を向けるようになると、親は彼女をオーストリアへ送った。18歳でテヘランに戻って大学に通い、そのあとフランスのストラスブールで美術を学んだ。次に移った先がパリだった。"
+      en: "Satrapi was born in 1969 in Rasht, Iran, and grew up in Tehran as an only child of secular, Marxist parents. She was ten when the Islamic Revolution came in 1979. After she began openly questioning her teachers, her parents sent her to Austria. At 18 she returned to Tehran for college, then studied art in Strasbourg, France. Her next move was to Paris."
+    source: https://www.encyclopedia.com/arts/culture-magazines/satrapi-marjane
+  - heading: { ja: 友人が渡した一冊, en: A book from friends }
+    body:
+      ja: "パリでは、アトリエ・デ・ヴォージュにつながる友人たちがグラフィックノベルを教えてくれた。最初の一冊はArt Spiegelmanの Maus だった。のちに自分の子ども時代を描いた Persepolis を、2000年から2001年にかけて、フランスで L'Association から2巻で出した。この物語は、あとで本人の手でアニメ映画になる。"
+      en: "In Paris, friends linked to the Atelier des Vosges introduced her to graphic novels. The first was Art Spiegelman's Maus. She then drew on her own childhood for Persepolis, which L'Association published in France in two volumes in 2000 and 2001. She would later turn the story into an animated film herself."
+    source: https://www.encyclopedia.com/arts/culture-magazines/satrapi-marjane
+  - heading: { ja: 白黒の手描きアニメ, en: Hand-drawn in black and white }
+    body:
+      ja: "映画化の話は、プロデューサーの友人から始まった。サトラピが出した条件は、アニメ、白黒、手描き、パリ制作、そして親友との共同作業だった。その親友が共同監督の Vincent Paronnaud である。二人ともアンダーグラウンド・コミックの出身で、白黒は印刷費の安い選択だった。ただ、全編が白と黒だけでは強すぎるため、灰色の階調を足した。"
+      en: "The film began with a producer friend. Satrapi's conditions were animation, black and white, hand-drawn, made in Paris, and made with her best friend, co-director Vincent Paronnaud. Both came out of underground comics, where black and white was the economical choice. Pure black and white would be too harsh over a full feature, so they added levels of gray."
+    source: https://www.thestranger.com/film/2008/01/24/494623/in-praise-of-bad-taste
+
 films:
   - { year: 2007, title: { ja: "ペルセポリス", en: "Persepolis" }, co_directors: ["Vincent Paronnaud"], representative: true, line: null }
   - { year: 2011, title: { ja: "チキンとプラム あるバイオリン弾き、最後の夢", en: "Chicken with Plums" }, co_directors: ["Vincent Paronnaud"], representative: true, line: null }

@@ -13,6 +13,23 @@ line_en: "Throwing men into the wilderness and turning them into myth"
 genres: [drama]
 themes: [nature, fate, body, human-nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "ジョン・ブアマンはロンドンで生まれ育った。第二次世界大戦で、一家は田舎へ移ることになる。18歳でBBCラジオの仕事に就き、そのあと2年間の兵役を務めた。除隊後は、独立系テレビニュースの見習い編集者になった。"
+      en: "John Boorman was born and raised in London until the Second World War displaced his family to the countryside. At 18 he started at BBC Radio, then served two years in the army. After that he became an apprentice film editor at Independent Television News."
+    source: https://www.dga.org/craft/visualhistory/interviews/john-boorman
+  - heading: { ja: ポーリン・ケイルの批評, en: "Pauline Kael's review" }
+    body:
+      ja: "ブアマンはサザン・テレビジョンで、編集者から監督になった。1961年にBBCへ移り、1962年にはブリストルの記録映画班の責任者になる。1965年には、デイヴ・クラーク・ファイヴの映画「Catch Us If You Can」を撮った。批評家ポーリン・ケイルの好意的な批評が、最初のハリウッド作品につながった。"
+      en: "At Southern Television Boorman moved from editor to director. He joined the BBC in 1961 and in 1962 became head of its Bristol documentary unit. In 1965 he directed Catch Us If You Can, a vehicle for the Dave Clark Five. A favorable review by the critic Pauline Kael led to his first Hollywood film."
+    source: https://www.dga.org/craft/visualhistory/interviews/john-boorman
+  - heading: { ja: 自分の少年期を映す, en: "A boyhood put on screen" }
+    body:
+      ja: "1987年の「戦場の小さな天使たち」は、ブアマン自身の少年期を映した作品だ。分身の少年ビル・ローハンは、ロンドン大空襲を生き延び、のちにテムズ川の島で少年時代を過ごす。母グレースを演じたのはサラ・マイルズだ。ブアマンは今では当時のことをあまり思い出せず、映画のほうを覚えていると話す。"
+      en: "Hope and Glory (1987) put Boorman's own boyhood on screen. His alter ego, Bill Rohan, survives the Blitz and then spends his boyhood on an island on the Thames. Sarah Miles played his mother, Grace. Boorman says he can no longer remember what happened to him and mostly remembers the film."
+    source: https://www.straight.com/node/419276
 films:
   - { year: 1967, title: { ja: "殺しの分け前／ポイント・ブランク", en: "Point Blank" }, representative: true, line: null }
   - { year: 1972, title: { ja: "脱出", en: "Deliverance" }, representative: true, line: null }

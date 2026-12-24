@@ -12,6 +12,14 @@ artistic_identities: [humanism, realism, social-critical]
 line_en: "Staying close to the women and children of Beirut"
 genres: [drama]
 themes: [gender, class, family]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 4年の下調べ, en: Four years of research }
+    body:
+      ja: "『存在のない子供たち』の前に、4年をかけて調べた。子どもや家族に会い、家や建物、スラムを訪ね、ソーシャルワーカーに同行してもらうこともあった。人づてに自分の連絡網もつくった。出演者は、あえて演技経験のない人を選んだ。苦しむ子を、楽な暮らしの子に演じさせるのは酷だと考えたという。"
+      en: "Before Capernaum, she spent four years on research. She met children and families and visited homes, buildings and slums, often with social workers. She built her own network of contacts. She chose non-professional actors on purpose. She felt it would be hard to ask a child with an easy life to portray suffering."
+    source: https://www.awardsdaily.com/2018/10/25/interview-nadine-labaki-talks-about-casting-non-professional-actors-and-shedding-light-on-global-poverty-in-capernaum
+
 films:
   - { year: 2007, title: { ja: "キャラメル", en: "Caramel" }, representative: true, line: null }
   - { year: 2018, title: { ja: "存在のない子供たち", en: "Capernaum" }, representative: true, line: null }

@@ -13,6 +13,29 @@ line_en: "Today's Dakar, through the sea and ghosts"
 genres: [drama, fantasy]
 themes: [migration, memory, identity, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "Mati Diopはパリで育った。父はセネガルの音楽家Wasis Diopだ。父方の叔父は『Touki Bouki』を撮ったDjibril Diop Mambétyである。Le Fresnoy国立現代美術スタジオで学び、のちにハーバード大学のRadcliffe研究所の特別研究員になった。Claire Denisの映画にも俳優として出ている。"
+      en: "Mati Diop grew up in Paris. Her father is the Senegalese musician Wasis Diop, and her paternal uncle, Djibril Diop Mambéty, directed Touki Bouki. She studied at Le Fresnoy National Studio of Contemporary Art and later became a fellow at Harvard's Radcliffe Institute. She has also acted in films by Claire Denis."
+    source: https://www.irishtimes.com/culture/film/2024/10/25/dahomey-director-mati-diop-i-felt-i-had-the-responsibility-to-make-sure-a-new-wave-of-african-cinema-exists
+  - heading: { ja: "短編『Atlantiques』", en: "The short Atlantiques" }
+    body:
+      ja: "2009年、Diopは短編『Atlantiques』を撮った。セネガルからスペインへ船で渡る移民の幽霊譚だ。Serigneという青年が友人2人との旅を語ったことが土台になった。2013年の『Mille soleils』は、叔父の『Touki Bouki』の主演俳優を、いまの暮らしを演じる役に呼び戻した。長編は、2012年のダカールの街頭デモもきっかけになったと話す。"
+      en: "In 2009 Diop made the short Atlantiques, a ghost story about economic migrants sailing from Senegal to Spain. It rested on a young man named Serigne telling her about his journey with two friends. Her 2013 film Mille soleils recast the lead actor of her uncle's Touki Bouki in a dramatization of his current life. She says the feature also grew out of the 2012 street protests in Dakar."
+    source: https://filmcomment.com/blog/cannes-interview-mati-diop
+  - heading: { ja: "7か月かけた主役探し", en: "Seven months to find Ada" }
+    body:
+      ja: "『アトランティックス』の主人公Adaを演じる人を見つけるまで、7か月かかった。当時18歳で、学校には通わず、家で家事をしていた。バーの店員Diorはディスコで、恋人Souleimanは建設現場で見つけた。Diopは、現場での演出より配役が大事だと話す。この考えはClaire Denisと働いて得たという。"
+      en: "It took seven months to find the actress who plays Ada in Atlantics. At 18, she had not been in school and was doing housework at home. Dior, the barmaid, was found working in a discotheque, and Souleiman, Ada's lover, on a construction site. Diop says the right casting matters more than direction on set, an idea she took from working with Claire Denis."
+    source: https://filmcomment.com/blog/cannes-interview-mati-diop
+  - heading: { ja: "仮面の物語から返還の記録へ", en: "From a mask's story to a real return" }
+    body:
+      ja: "『ダホメ』は、盗まれ、国を離れ、戻る仮面が自分の物語を語る、というフィクションの案から始まった。フランスがベナンの美術品を返すと知り、案と現実を合わせた。パリのケ・ブランリ美術館の約7000点から26点が返される話である。像は19世紀のGhézo王で、声はMakenzy Orcelが加工して担った。"
+      en: "Dahomey began as a fiction idea about an African mask telling its own story of theft, exile and repatriation. When Diop learned that French authorities planned to return Beninese artefacts, she merged the idea with the real event. The film concerns the return of 26 of about 7,000 artefacts from the Musée du Quai Branly in Paris. The statue represents the 19th-century ruler Ghézo, and the writer Makenzy Orcel speaks its words in a distorted voice."
+    source: https://www.irishtimes.com/culture/film/2024/10/25/dahomey-director-mati-diop-i-felt-i-had-the-responsibility-to-make-sure-a-new-wave-of-african-cinema-exists
+
 films:
   - { year: 2013, title: { ja: "Mille Soleils", en: "A Thousand Suns" }, representative: true, line: null }
   - { year: 2019, title: { ja: "アトランティックス", en: "Atlantics" }, representative: true, line: null }

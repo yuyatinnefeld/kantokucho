@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "The wounds of war, through the eyes of mothers and daughters"
 genres: [drama, war]
 themes: [memory, death, gender, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 包囲されたサラエボの十代, en: A teenager in besieged Sarajevo }
+    body:
+      ja: "ジュバニッチはボスニア戦争のとき、サラエボで十代を送った。包囲のなかで学校に通った。若いころは人形劇と道化を学んだ。2000年には18分のドキュメンタリー『Red Rubber Boots』を撮る。子どもの遺骨を探す母親たちを追った作品だ。"
+      en: "Žbanić was a teenager in Sarajevo during the Bosnian War and went to school during the siege. In her youth she studied puppeteering and clowning. In 2000 she made Red Rubber Boots, an 18-minute documentary. It follows mothers searching for their children's remains."
+    source: https://www.dazeddigital.com/film-tv/article/52475/1/quo-vadis-aida-bosnia-srebrenica-massacre-jasmila-zbanic-oscars-interview
+  - heading: { ja: ベルリンの壇上で, en: On the Berlin stage }
+    body:
+      ja: "2006年、初の長編『サラエボの花』で金熊賞を受けた。本人は壇上で、戦犯が自由なヨーロッパに住むのは悲しいと話した。セルビアで大きな反応が起き、新聞の一面に載った。本人は、報じられたのは映画ではなく自分のことだったと感じた。『アイダよ、何処へ？』と同じく、この映画も母が中心にいる。"
+      en: "In 2006 her first feature, Grbavica, won the Golden Bear. On stage she said she was sad to live in a Europe where war criminals are free. The remark set off a strong reaction in Serbia, and she appeared on front pages. She felt the coverage was about her rather than the film. Like Quo Vadis, Aida?, the film centers on a mother."
+    source: https://www.the-berliner.com/berlin/jasmila-zbanic-interview/
+  - heading: { ja: 5年の調べもの, en: Five years of research }
+    body:
+      ja: "『アイダよ、何処へ？』のために、ジュバニッチは5年かけて調べた。主人公は、国連の通訳だったHasan Nuhanovićをもとにしている。両親と兄を失った人物で、手記『Under the UN Flag』の映画化権を買った。スレブレニツァでの撮影も考えたが、市長が虐殺の否定論者のため、できなかった。撮影前に、将軍がバスの女性たちに話しかける映像を、ほぼ言葉どおりに再現した。"
+      en: "For Quo Vadis, Aida?, Žbanić researched for five years. She based Aida loosely on Hasan Nuhanović, a UN translator who lost his parents and brother. She bought the rights to his memoir, Under the UN Flag. She considered shooting in Srebrenica, but the mayor is a genocide denier, so it was impossible. She recreated camcorder footage of General Mladić addressing a coach of women almost word for word."
+    source: https://www.dazeddigital.com/film-tv/article/52475/1/quo-vadis-aida-bosnia-srebrenica-massacre-jasmila-zbanic-oscars-interview
 films:
   - { year: 2006, title: { ja: "サラエボの花", en: "Grbavica" }, representative: true, line: null }
   - { year: 2020, title: { ja: "アイダよ、何処へ？", en: "Quo Vadis, Aida?" }, representative: true, line: null }

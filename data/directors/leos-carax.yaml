@@ -12,6 +12,23 @@ artistic_identities: [expressionism, poetic, surrealism]
 line_en: "Lovers racing through Paris at night"
 genres: [drama, romance, fantasy]
 themes: [love, desire, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "カラックスが映画に出会ったのは16歳ごろだった。24歳までに、サイレント、ハリウッドの古典、ヌーヴェルヴァーグを多く見た。17歳でパリに出たが、知り合いはいなかった。映画学校にも現場にも行かないまま、資金集めでは虚勢を張ったと本人は話す。"
+      en: "Carax discovered cinema at about 16. Between 16 and 24 he watched many silents, Hollywood classics and New Wave films. He moved to Paris at 17, knowing no one. He had neither studied film nor worked on a set, and says he bluffed when asking for funding."
+    source: https://screenanarchy.com/2012/10/i-live-on-an-island-called-cinema-leos-carax-interview-holy-motors.html
+  - heading: { ja: 橋を南仏に建てる, en: Rebuilding a bridge in the south }
+    body:
+      ja: "1991年の「ポンヌフの恋人」で、Denis Lavant と Juliette Binoche は、パリの橋に暮らす浮浪者の恋人を演じた。予算が膨らみ、橋の複製が南仏に建てられた。当時のフランス映画で最も高額だった。興行は失敗した。カラックスは8年の空白を置き、1999年の「ポーラX」を撮る。"
+      en: "In 1991's Les Amants du Pont-Neuf, Denis Lavant and Juliette Binoche played vagrant lovers living on a Paris bridge. Costs overran and a replica of the bridge was built in southern France. It was then the most expensive French film ever made. It failed commercially, and Carax took an eight-year break before Pola X in 1999."
+    source: https://www.sbs.com.au/whats-on/article/holy-motors-denis-lavant-interview/9spgq1fws
+  - heading: { ja: できなかった企画の怒り, en: Anger at unmade projects }
+    body:
+      ja: "2012年の「ホーリー・モーターズ」は、他の企画が作れない苛立ちから生まれた。核になる発想は約2週間でまとまり、資金集めに約1年かかった。パリでデジタル撮影し、予算は小さかった。カラックスは撮影中、ラッシュを見なかった。"
+      en: "Holy Motors (2012) was born of frustration at being unable to make other projects. The core idea took about two weeks to form, and funding about a year. It was shot in Paris on digital with a small budget. Carax did not watch dailies during filming."
+    source: https://screenanarchy.com/2012/10/i-live-on-an-island-called-cinema-leos-carax-interview-holy-motors.html
 films:
   - { year: 1984, title: { ja: "ボーイ・ミーツ・ガール", en: "Boy Meets Girl" }, line: null }
   - { year: 1986, title: { ja: "汚れた血", en: "Mauvais Sang" }, line: null }

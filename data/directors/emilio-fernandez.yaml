@@ -13,6 +13,24 @@ line_en: "Filming the face of Mexico through sky and clouds"
 genres: [drama, history]
 themes: [tradition, class, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1904年、エミリオ・フェルナンデスはメキシコで生まれた。メキシコ人とインディオの血を引くことから、「エル・インディオ」と呼ばれた。1923年、フエルタの反乱に加わり、20年の刑を受けた。脱走してアメリカへ渡り、ハリウッドで溝掘りや端役をした。のちに「魂の半分を失った気がした」と語っている。恩赦を受け、メキシコへ戻った。"
+      en: "Emilio Fernández was born in 1904 in Mexico, of mixed Mexican and Indian parentage, which gave him the nickname El Indio. In 1923 he took part in the Huerta rebellion and received a 20-year sentence. He escaped to the United States and dug ditches and played bit parts in Hollywood. He later said he felt he was missing half his soul. After an amnesty, he returned to Mexico."
+    source: https://encyclopedia.com/education/news-wires-white-papers-and-books/fernandez-emilio-el-indio-1904-1986-film-director
+  - heading: { ja: 雲に光を当てる, en: Lighting the clouds }
+    body:
+      ja: "フェルナンデスの初監督作は、1941年の『La isla de la pasión』だ。本人は、自分たちの俳優と物語でメキシコ映画を作れると悟ったと話す。撮影監督ガブリエル・フィゲロアと組み、メキシコ映画の古典的な映像をつくった。手本の一つは、エイゼンシュテインの未完の『メキシコ万歳』だった。画面では、フィルターで雲を光らせた。"
+      en: "Fernández's first film as director was La isla de la pasión in 1941. He said he understood that Mexican cinema could be made with Mexico's own actors and stories. With cinematographer Gabriel Figueroa he built the classic visual style of Mexican cinema. One model was Eisenstein's unfinished ¡Que viva México!. On screen, filters made the clouds luminous."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/fernandez-emilio
+  - heading: { ja: ふたりの主演, en: A favourite couple }
+    body:
+      ja: "『マリア・カンデラリア』（1943年）の主演は、ドロレス・デル・リオとペドロ・アルメンダリスだった。2人はフェルナンデスの好きな組み合わせだった。この映画は1946年にカンヌで上映され、メキシコ映画を海外へ知らせた。批評家は社会の肖像と読むことが多い。出典の百科事典は、脅かされる愛と自然への賛歌を描いた詩的な作品と見る。"
+      en: "María Candelaria (1943) starred Dolores del Río and Pedro Armendáriz, Fernández's favourite couple. It was shown at Cannes in 1946 and introduced Mexican cinema to international audiences. Critics often read it as a social portrait. The Universalis entry describes it instead as a poetic work about a threatened love and a hymn to nature."
+    source: https://www.universalis.fr/encyclopedie/emilio-fernandez/
+
 films:
   - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, representative: true, line: null }
   - { year: 1946, title: { ja: "Enamorada", en: "Enamorada" }, line: null }

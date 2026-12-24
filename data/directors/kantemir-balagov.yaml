@@ -12,6 +12,24 @@ artistic_identities: [existentialism, expressionism, formalism]
 line_en: "The wounds of postwar women, in green and red"
 genres: [drama]
 themes: [memory, power, gender, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 結婚式の撮影とソクーロフ, en: Weddings and Sokurov }
+    body:
+      ja: "バラーゴフは北コーカサスのナリチクで育った。父が動画も撮れるスチールカメラを買い与え、結婚式を撮ってはYouTubeに載せていた。友人に勧められてソクーロフに手紙を書くと、ソクーロフのスタジオで学ぶよう招かれた。ソクーロフは、監督は映画を見るより本を読めと教えたという。"
+      en: "Balagov grew up in Nalchik in the North Caucasus. His father bought him a still camera that could shoot video, and he filmed weddings and posted videos on YouTube. A friend urged him to write to Sokurov, who invited him to study at his studio. Sokurov taught that a director should read more books and watch fewer films."
+    source: https://moveablefest.com/kantemir-balagov-beanpole/
+  - heading: { ja: 4:3の窮屈さ, en: The tight 4:3 frame }
+    body:
+      ja: "『Closeness』の舞台は1998年のナリチクで、兄とその婚約者が身代金目的で誘拐される。画面は狭い4:3で撮られた。ロシア語の題 Tesnota は「窮屈さ」を意味する。14歳のころに見たダゲスタンの処刑映像を、背景を示すため作中に入れた。最初の編集案を見たソクーロフは、その場面の削除を求めなかった。"
+      en: "Closeness is set in Nalchik in 1998, where a brother and his fiancee are kidnapped for ransom. It is shot in a tight 4:3 frame, and its Russian title, Tesnota, means tightness. Balagov had seen the Dagestan execution video at about 14 and included it for geographical and political context. After seeing the first montage draft, Sokurov did not ask him to cut that scene."
+    source: https://www.filmcomment.com/interview-kantemir-balagov/
+  - heading: { ja: 人物ごとの色, en: A color for each character }
+    body:
+      ja: "『Closeness』がカンヌで上映されたあと、バラーゴフは短い企画書を製作者のAlexander Rodnyanskyに送り、すぐ了承を得た。時代の日記から、人々が鮮やかな色に逃げ場を求めたと知り、登場人物ごとに色を割り当てた。撮影はサンクトペテルブルクの実在の建物で行い、音も現場で録ったものを使った。"
+      en: "After Closeness premiered at Cannes, Balagov sent a short synopsis to the producer Alexander Rodnyansky, who quickly agreed to back the next film. Diaries from the era suggested people sought escape through vibrant colors, so he assigned each character a color. He shot in real St. Petersburg buildings and kept the on-set sound instead of re-recording it."
+    source: https://moveablefest.com/kantemir-balagov-beanpole/
+
 films:
   - { year: 2017, title: { ja: "Closeness", en: "Closeness" }, representative: true, line: null }
   - { year: 2019, title: { ja: "戦争と女の顔", en: "Beanpole" }, representative: true, line: null }

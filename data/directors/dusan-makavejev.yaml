@@ -13,6 +13,28 @@ line_en: "Colliding politics and sex through collage"
 genres: [drama, satire]
 themes: [desire, power, body, gender]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1932年、ベオグラードに生まれた。ベオグラード大学で心理学を学び、1955年に卒業した。そのあと同じ街の演劇・ラジオ・映画・テレビ学院で演出を学んだ。1953年から実験的な短編やドキュメンタリーを撮り、1955年から58年はキノ・クラブで働いた。1958年からはザグレブ・フィルムの仕事に移った。"
+      en: "Dušan Makavejev was born in Belgrade in 1932. He studied psychology at Belgrade University, graduating in 1955, then studied direction at the Academy for Theatre, Radio, Film and Television in the same city. From 1953 he made experimental shorts and documentaries, and he worked for Kino-Club from 1955 to 1958. In 1958 he moved on to Zagreb Films."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/dusan-makavejev
+  - heading: { ja: 筋の枠とコラージュ, en: "Plot as a frame for collage" }
+    body:
+      ja: "長編デビューは1966年の「Man Is Not a Bird」。翌1967年の「Love Affair」は、電話交換手と技師の筋を枠にした。そこに脱線とコラージュを重ねた。1968年の「Innocence Unprotected」は1940年代のセルビア映画を使い直し、インタビューと手彩色を足した。撮影が進むなかで作り足す作り方だった。"
+      en: "His feature debut was Man Is Not a Bird in 1966. Love Affair (1967) used the story of a switchboard operator and an engineer as a frame for digressions and collage. Innocence Unprotected (1968) reworked a 1940s Serbian film, adding interviews and hand-tinting. He often built the films up as shooting went along."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/dusan-makavejev
+  - heading: { ja: 母国で公開されなかった映画, en: "The film Yugoslavia never released" }
+    body:
+      ja: "1971年の『WR：オルガニズムの神秘』は、Wilhelm Reich の米国での生涯を扱う記録を使った。そこにベオグラードの虚構の物語を組み合わせた。評論家は称賛したが、ユーゴスラビアでは公開されなかった。当局は彼を国家の敵として扱った。本人は、1973年に車輪のボルトが緩んでいた事故のあと国を出たと話す。"
+      en: "W.R.: Mysteries of the Organism (1971) combined a documentary on Wilhelm Reich's life in the U.S. with a fictional story set in Belgrade. Critics admired it, but it was never released in Yugoslavia. The authorities treated him as an enemy of the state. He later said he left after a 1973 incident involving loosened wheel bolts on his car."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/dusan-makavejev
+  - heading: { ja: 国外で撮った二本, en: "Two films made abroad" }
+    body:
+      ja: "国外で撮った1974年の『スウィート・ムービー』は、美女コンテストの女王が虐げられ、のちに過激な共同体に加わる寓話だ。多くの国で上映が禁じられた。1981年の「Montenegro」の舞台はスウェーデンのバルカン移民の世界で、筋は以前より直線的になった。"
+      en: "Sweet Movie (1974), made outside Yugoslavia, is an allegory about a beauty queen who is abused and then joins a radical commune. It was banned in many countries. Montenegro (1981) is set among Balkan immigrants in Sweden, and its plot is more linear than his earlier work."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/dusan-makavejev
 films:
   - { year: 1967, title: { ja: "Love Affair", en: "Love Affair, or the Case of the Missing Switchboard Operator" }, line: null }
   - { year: 1968, title: { ja: "Innocence Unprotected", en: "Innocence Unprotected" }, line: null }

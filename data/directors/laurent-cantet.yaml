@@ -13,6 +13,28 @@ line_en: "Power relations in classrooms and workplaces, with amateur actors"
 genres: [drama, social]
 themes: [class, youth, labor, childhood, communication]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ローラン・カンテは、フランス西部ドゥー＝セーヴル県で、教師の両親のもとに生まれた。幼いころから写真に夢中だった。1984年に映画学校IDHECへ入る。そこでDominik Moll、Robin Campillo、Gilles Marchand、Vincent Dietschyらと親しくなる。のちに映画を撮る友人たちだ。このうちCampilloとは、長く組むことになる。"
+      en: "Laurent Cantet was born in the Deux-Sèvres in western France to two teachers. He developed a passion for photography at a young age. In 1984 he entered the film school IDHEC, where he made close friends who became filmmakers, including Dominik Moll, Robin Campillo, Gilles Marchand and Vincent Dietschy. He would work with Campillo for many years."
+    source: https://www.culture.gouv.fr/presse/communiques-de-presse/hommage-de-mme-rachida-dati-ministre-de-la-culture-a-m.-laurent-cantet
+  - heading: { ja: 浜辺の短編から工場へ, en: From a beach short to a factory }
+    body:
+      ja: "カンテは記録映画から出発した。1994年、Marcel Ophulsのサラエボ包囲を扱った「Veillées d'armes」で助手を務める。翌1995年の短編「Jeux de plage」はPrix Jean Vigoを受けた。この短編は、のちの「ヒューマンリソース」の下敷きになる。経営学校を出た青年が、年老いた父の働く工場で解雇を見届ける話だ。"
+      en: "Cantet began in non-fiction, assisting Marcel Ophuls on Veillées d'armes (1994), about the siege of Sarajevo. His 1995 short Jeux de plage won the Prix Jean Vigo. It served as a blueprint for Human Resources. That film follows a business-school graduate sent to oversee lay-offs at the factory where his aging father works."
+    source: https://uk.news.yahoo.com/laurent-cantet-french-film-director-121321635.html
+  - heading: { ja: 車で走る男, en: A man in a car }
+    body:
+      ja: "2001年の「Time Out」には、Campilloが脚本で加わった。職があるふりをして、勤務時間中ずっと車で走り回る男の話だ。2人は2005年の「Heading South」、2017年の「The Workshop」でも組んだ。「Heading South」はDany Laferrièreの短編をもとにしている。「The Workshop」の舞台はマルセイユだ。"
+      en: "Screenwriter Robin Campillo worked with Cantet on Time Out (2001), about a man who pretends to be employed by driving around during office hours. They reunited for Heading South (2005), adapted from Dany Laferrière's short stories, and for The Workshop (2017), set in Marseille."
+    source: https://uk.news.yahoo.com/laurent-cantet-french-film-director-121321635.html
+  - heading: { ja: 先生が自分を演じる, en: A teacher plays himself }
+    body:
+      ja: "「パリ20区、僕たちのクラス」は、教師で作家のFrançois Bégaudeauの手記が原作だ。カンテはBégaudeau本人に、自分に近い教師を演じさせた。相手は本物の生徒たちだった。撮影した学校の教師からは、生徒が本物の授業より劇中の授業に熱心だと苦情が出た。作品はカンヌにぎりぎりで間に合って出品された。"
+      en: "The Class is based on a memoir by the essayist François Bégaudeau about his disillusionment while teaching. Cantet cast Bégaudeau to play a version of himself opposite real pupils. Teachers at the school where it was filmed complained that pupils were more eager for the fictional lessons than their real ones. The film was entered at Cannes at the last minute."
+    source: https://uk.news.yahoo.com/laurent-cantet-french-film-director-121321635.html
 films:
   - { year: 1999, title: { ja: "ヒューマンリソース", en: "Human Resources" }, representative: true, line: null }
   - { year: 2008, title: { ja: "パリ20区、僕たちのクラス", en: "The Class" }, representative: true, line: null }

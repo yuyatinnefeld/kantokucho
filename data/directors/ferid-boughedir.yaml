@@ -12,6 +12,18 @@ artistic_identities: [realism, humanism]
 line_en: "A boy becomes a man in the alleys of Tunis"
 genres: [drama, social]
 themes: [tradition, desire, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 見て回ったアフリカ映画, en: "African films seen along the way" }
+    body:
+      ja: "ブーゲディールは、はじめ映画クラブで西洋の映画ばかり見ていた。チュニジアで始まったカルタゴ映画祭で、サハラ以南で初の長編を見た。続いてワガドゥグーのFESPACOで、初期のアフリカ映画を多く見た。のちに彼は、その最初の20年をたどる記録映画を撮る。"
+      en: "Férid Boughedir had mostly watched Western films in film clubs. At the Carthage Film Festival in Tunisia he saw the first Sub-Saharan African feature. He then attended FESPACO in Ouagadougou, where he saw many of the first African films. He later made a documentary tracing their first twenty years."
+    source: https://www.festival-cannes.com/en/films/camera-dafrique
+  - heading: { ja: 自費で撮った「Caméra d'Afrique」, en: "Self-funding Caméra d'Afrique" }
+    body:
+      ja: "「Caméra d'Afrique」は、映像の抜粋、貴重な記録、監督たちへのインタビューで構成する。1983年に「ある視点」部門で初上映された。監督たちは彼を兄弟のように迎え、現像所への連絡も任せた。資金はなく、自費で撮った。費用を集めるのに約10年かかったと本人は話す。"
+      en: "Caméra d'Afrique is built from film clips, rare documentaries and interviews with directors. It premiered in Un Certain Regard in 1983. The filmmakers treated him as a brother and let him contact the laboratories directly. He had no money and self-funded the film, and he says finding funding took about ten years."
+    source: https://www.festival-cannes.com/en/films/camera-dafrique
 films:
   - { year: 1990, title: { ja: "Halfaouine", en: "Halfaouine: Child of the Terraces" }, representative: true, line: null }
   - { year: 1996, title: { ja: "Un été à La Goulette", en: "A Summer in La Goulette" }, representative: true, line: null }

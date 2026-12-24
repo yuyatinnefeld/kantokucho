@@ -13,6 +13,18 @@ line_en: "Time in classrooms and on boats where people care for people"
 forms: [documentary]
 genres: [social]
 themes: [everyday-life, childhood, labor, communication]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1951年にナンシーで生まれ、グルノーブルで育った。大学では哲学を学んだ。20歳からはパリに住んでいる。映画の仕事は、実習生として入るところから始まった。そのあと助監督になり、René Allio や Alain Tanner の現場に付いた。最初に任された大きな仕事は、出演者を探すことだった。"
+      en: "He was born in Nancy in 1951 and grew up in Grenoble. He studied philosophy, and has lived in Paris since he was 20. His film career began as an intern. He then became an assistant director, working with René Allio and Alain Tanner. One of his first big jobs was finding the cast."
+    source: https://www.nicolasphilibert.fr/en/bio/
+  - heading: { ja: 農家を一軒ずつ訪ねた3か月, en: Three months visiting farms }
+    body:
+      ja: "若い助監督だったころ、Allio の「I, Pierre Rivière」の出演者を探した。素人の俳優、ほとんどは農民が必要だった。フィリベールは3か月かけて、農家を一軒ずつ訪ね歩いた。1976年には Gérard Mordillat と最初の長編ドキュメンタリーを撮りはじめた。大企業の経営者たちが、権力や序列や組合を語る映画で、1978年に完成した。"
+      en: "As a young assistant director, he was tasked with casting Allio's I, Pierre Rivière, which needed non-professional actors, mostly farmers. He spent three months visiting farms one by one. In 1976 he began his first feature-length documentary with Gérard Mordillat. It features bosses of large industrial companies talking about power, hierarchy and unions, and was completed in 1978."
+    source: https://www.nicolasphilibert.fr/en/bio/
 films:
   - { year: 2002, title: { ja: "ぼくの好きな先生", en: "To Be and to Have" }, representative: true, line: null }
   - { year: 2023, title: { ja: "アダマン号に乗って", en: "On the Adamant" }, representative: true, line: null }

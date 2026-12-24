@@ -13,6 +13,29 @@ died: null
 line: "団地の若者の怒りを、白黒の一日に閉じ込める"
 line_en: "Locks the rage of the estates into one black-and-white day"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1967年、パリで生まれた。父は監督のPeter Kassovitz、母は編集者のChantal Remyである。1978年に初めて映画に出た。1989年に助監督をつとめ、広告の監督もした。1990年と1991年に短編を撮り、1993年には初の長編『カフェ・オ・レ』を監督・脚本し、役でも出た。"
+      en: "Kassovitz was born in Paris in 1967. His father was the director Peter Kassovitz and his mother the editor Chantal Remy. He had his first film role in 1978. In 1989 he worked as a second assistant director and also directed commercials. He made shorts in 1990 and 1991, then in 1993 directed and wrote his first feature, Métisse, and acted in it."
+    source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/kassovitz-mathieu-1967
+  - heading: { ja: "ラジオで聞いた死", en: "A death heard on the radio" }
+    body:
+      ja: "1993年4月、パリ18区で、Makomé M'Bowoléという若者が警官に撃たれた。Kassovitzはそれをラジオで知った。その夜、製作者に電話をかけ、次に撮るはずだった『アサシン』を延期した。近所へ行き、悲しむ両親の姿を見たという。脚本は3、4か月で書き、物語を24時間に収めた。"
+      en: "In April 1993 a young man, Makomé M'Bowolé, was shot by police in Paris's 18th arrondissement. Kassovitz heard about it on the radio. That night he phoned his producer and postponed his next film, Assassin(s). He went to the neighbourhood and saw the victim's parents mourning. He wrote the script in three to four months and built the story to cover 24 hours."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/mathieu-kassovitz-la-haine-legacy
+  - heading: { ja: "「Droit de cité」という仮の題", en: "A working title, Droit de cité" }
+    body:
+      ja: "撮影地は、パリ郊外Chanteloup-les-Vignesの団地だった。市長たちは最初、撮影を断った。そこで映画は『Droit de cité』という題で紹介され、脚本の一部も変えた。撮影の2か月前、団地に部屋を借り、住民に会った。「grands frères」と呼ばれる人たちが仲介した。現地の撮影は1か月だった。"
+      en: "The location was a housing estate in Chanteloup-les-Vignes, outside Paris. The mayors at first refused. So the film was presented under the title Droit de cité, and parts of the script were changed. Two months before the shoot, the crew rented an apartment in the estate to meet residents. People called the grands frères acted as go-betweens. The shoot there lasted one month."
+    source: https://www.cnc.fr/cinema/actualites/la-haine--la-genese-dun-succes_1261024
+  - heading: { ja: "前半と後半で変えた撮り方", en: "Two ways of shooting" }
+    body:
+      ja: "『憎しみ』は、前半と後半で撮り方が違う。郊外ではクレーンとステディカムを使い、広い構図で人物を小さく見せた。パリでは、予算が足りないと製作者に言われた。長いレンズ、半分のスタッフ、カメラ1台で、許可なしに撮った。白黒にしたのは、費用の理由と効果の両方からだという。"
+      en: "La Haine was shot in two different ways. In the banlieue, Kassovitz used a crane and a Steadicam, with wide framing that makes the characters look small. In Paris, the producer said the budget could not cover that. He used a long lens, half the crew and one camera, with no permits. He chose black and white partly for cost and partly for its effect."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/mathieu-kassovitz-la-haine-legacy
+
 films:
   - { year: 1993, title: { ja: カフェ・オ・レ, en: Métisse }, line: null }
   - { year: 1995, title: { ja: 憎しみ, en: La Haine }, representative: true, line: null }

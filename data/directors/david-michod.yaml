@@ -12,6 +12,28 @@ artistic_identities: [realism, existentialism]
 line_en: "Filming the pack of beasts called family"
 genres: [crime, drama]
 themes: [power, human-nature, body, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "1988年、メルボルンで警官2人が殺された。ミショッドは当時15歳で、シドニーに住んでいた。その約2年後にメルボルンへ移り、映画を学ぶ。のちに業界誌「Inside Film」の編集に約6年かかわった。本人によれば、編集機材は高く、編集者の道には進まなかった。"
+      en: "In 1988 two police officers were killed in Melbourne. Michôd was 15 and living in Sydney. About two years later he moved to Melbourne and studied film. He then spent about six years editing the trade magazine Inside Film. He says editing gear was costly, so he never became an editor."
+    source: https://screenanarchy.com/2010/08/animal-kingdom-interview-with-david-michod.html
+  - heading: { ja: 監督できると示す短編, en: Shorts to prove he could direct }
+    body:
+      ja: "初稿を書いたとき、自分で撮るとは思っていなかった。だが脚本を手放せなくなる。そこで短編を撮り、監督できると示そうとした。2006年の「Ezra White」は失敗したと本人は言う。2007年の「Crossbow」で、長編が「避けられない」ものに思えてきたという。"
+      en: "When he wrote the first draft he did not expect to direct it. Then he could not let the script go. So he made shorts to show he could direct. He says Ezra White (2006) failed. He says Crossbow (2007) made the feature feel inevitable."
+    source: https://screenanarchy.com/2010/08/animal-kingdom-interview-with-david-michod.html
+  - heading: { ja: ウォルシュ街の資料, en: The Walsh Street tapes }
+    body:
+      ja: "映画の核は、1988年のウォルシュ街での警官殺しだった。ミショッドはトム・ノーブルの本「Walsh Street」を読んだ。ノーブルは元の警察担当記者で、のちに脚本と調査の相談役になる。ミショッドは何日もノーブルの家に通い、ビデオ、写真、警察の聞き取りを見た。"
+      en: "The film's central event was the 1988 Walsh Street killing of two officers. Michôd read Tom Noble's book Walsh Street. Noble, a former chief police reporter, later became a script and research consultant. Michôd spent many days at Noble's home going through videotapes, photographs and police interviews."
+    source: https://screenanarchy.com/2010/08/animal-kingdom-interview-with-david-michod.html
+  - heading: { ja: 檻の中のライオン, en: A cage with lions }
+    body:
+      ja: "主人公Jの役には、約500人の若者が検討された。選ばれたのは新人のジェームズ・フレッシェヴィル。撮影はメルボルンの現地で7週間。ミショッドは彼に、Jをライオンと檻に閉じ込められた人だと考えるよう伝えた。抑えた演技は、その一言から形づくられたという。"
+      en: "About 500 young men were considered for the role of J. The part went to newcomer James Frecheville. The film was shot on location in Melbourne over seven weeks. Michôd told him to think of J as someone trapped in a cage with lions. The restrained performance took shape from that one line."
+    source: https://www.sbs.com.au/whats-on/article/king-of-the-jungle/wadwg3cvm
 films:
   - { year: 2010, title: { ja: "アニマル・キングダム", en: "Animal Kingdom" }, representative: true, line: null }
   - { year: 2014, title: { ja: "奪還者", en: "The Rover" }, representative: true, line: null }

@@ -12,6 +12,19 @@ artistic_identities: [formalism, existentialism]
 line_en: "With her sister, asking whether this world is fake"
 genres: [scifi, action]
 themes: [identity, control, dream]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: コミック画家が描いた映画, en: A film drawn by comic artists }
+    body:
+      ja: "『マトリックス』は、全編をコミック画家が手で描いたストーリーボードにしてから撮られた。Geof Darrow らが、アクションの一つひとつとすべてのショットを描いた。監督たちは数か月その絵を見て、各ショットの段取りと、予算や視覚効果の必要を決めた。ふつうのストーリーボードのやり方が好きでなかったと、Lana は話す。"
+      en: "The Matrix was drawn in full as a hand-drawn graphic storyboard by comic-book artists before shooting. Geof Darrow and others drew every action beat and shot. The directors spent months studying the frames to plan each shot and to set budget and visual-effects needs. Lana Wachowski said they did not like how conventional storyboards were done."
+    source: https://theasc.com/articles/flashback-the-matrix
+  - heading: { ja: シドニーの118日, en: 118 days in Sydney }
+    body:
+      ja: "撮影はすべてオーストラリアのシドニーで行われ、市内のほぼすべてのステージが使われた。第1班は118日、第2班は90日撮った。最初の40日は、シドニー中心部の屋上だった。西洋人の主演4人は、撮影前に4か月カンフーを訓練し、Yuen Wo Ping が殺陣を付けた。"
+      en: "The whole film was shot in Sydney, Australia, using nearly every stage in the city. The first unit shot for 118 days and the second unit for 90. The first 40 days were spent on downtown Sydney rooftops. Four Western principal actors trained in kung fu for four months before shooting, with fights choreographed by Yuen Wo Ping."
+    source: https://theasc.com/articles/flashback-the-matrix
+
 films:
   - { year: 1996, title: { ja: "バウンド", en: "Bound" }, co_directors: ["Lana Wachowski"], representative: true, line: null }
   - { year: 1999, title: { ja: "マトリックス", en: "The Matrix" }, co_directors: ["Lana Wachowski"], representative: true, line: null }

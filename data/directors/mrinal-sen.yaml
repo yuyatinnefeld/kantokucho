@@ -12,6 +12,28 @@ artistic_identities: [social-critical, realism, humanism]
 line_en: "Calcutta's anger and poverty, through a political eye"
 genres: [drama]
 themes: [labor, class, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1923年、いまのバングラデシュにあるファリドプルで生まれた。カルカッタで理科を学び、インド共産党に入った。そのころ、映画と美学の本を幅広く読み、映画評も書いた。最初の映画を撮る前の話である。のちの作品は、マルクス主義の考えに強く影響されている。"
+      en: "He was born in 1923 in Faridpur, in what is now Bangladesh. He studied science in Calcutta and joined the Communist Party of India. During those years he read widely on film and aesthetics and reviewed films. All of this came before he made his first film. His early films were heavily influenced by Marxist ideals."
+    source: https://southasia.ucla.edu/culture/cinema/directors/mrinal-sen
+  - heading: { ja: 政府に差し止められた二本目, en: A second film held back }
+    body:
+      ja: "二本目の Neel Akasher Neechay は、政府に2か月のあいだ上映を禁じられた。初期の作品は、階級の上下と、暮らしが運命を決めるさまを描いた。のちに都市の中流家庭の結婚を撮った。Baishey Shravana（1960年）や Punascha（1962年）がある。"
+      en: "His second film, Neel Akasher Neechay, was banned by the government for two months. His early work looked at class hierarchy and how economic conditions shape fates. He then made films about urban middle-class marriage, including Baishey Shravana (1960) and Punascha (1962)."
+    source: https://southasia.ucla.edu/culture/cinema/directors/mrinal-sen
+  - heading: { ja: 融資で撮った Bhuvan Shome, en: Bhuvan Shome and the loan }
+    body:
+      ja: "1969年、セーンは発足したばかりの Film Finance Corporation に融資を申し込んだ。資金が出て、次の作品を撮った。それが Bhuvan Shome である。それまでの自作とも、当時のインド映画とも大きく違っていた。この作品で彼は大きな監督として知られ、インドのニュー・シネマの始まりとされる。"
+      en: "In 1969 Sen applied for a loan from the newly formed Film Finance Corporation and received funds for his next film. The result was Bhuvan Shome. It marked a sharp break from his earlier work and from the Indian cinema of the period. It launched him as a major filmmaker and is credited with initiating the Indian New Wave."
+    source: https://www.bfi.org.uk/features/where-begin-with-mrinal-sen
+  - heading: { ja: 政情不安のなかのカルカッタ・トリロジー, en: The Calcutta trilogy }
+    body:
+      ja: "1970年代、政治の混乱のなかで、セーンの主人公は革命の気持ちを持つようになった。カメラの動きは乱れ、編集は新しい形を試した。この時期のカルカッタ・トリロジーには、フランスのヌーヴェルヴァーグやイタリアのネオレアリズモなどの影響が見える。のちにナクサライト運動が挫折すると、個人の問題へ向かった。"
+      en: "In the 1970s, amid political unrest, Sen's protagonists took on a revolutionary spirit. His camerawork became disruptive and his editing tried new patterns. The Calcutta trilogy of this period shows influences from the French New Wave and Italian neorealism, among others. After the Naxalite movement failed, he turned toward individual concerns."
+    source: https://www.bfi.org.uk/features/where-begin-with-mrinal-sen
 films:
   - { year: 1969, title: { ja: "Bhuvan Shome", en: "Bhuvan Shome" }, representative: true, line: null }
   - { year: 1972, title: { ja: "Calcutta 71", en: "Calcutta 71" }, representative: true, line: null }

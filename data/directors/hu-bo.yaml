@@ -13,5 +13,22 @@ line_en: "One day in a grey town, filmed over a very long time"
 genres: [drama]
 themes: [loneliness, death, time, everyday-life, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1988年、山東省の済南に生まれた。7歳で小学校に入り、武術を4年習った。高校の入試に失敗し、学費を払う地元の学校へ進む。小説と映画に惹かれ、借りたカメラで短編を撮った。2006年、18歳ごろに北京へ出て、授業にもぐり込み、DVDを見て過ごした。北京電影学院の入試には2度落ちた。"
+      en: "Hu Bo was born in 1988 in Jinan, Shandong. He started primary school at seven and practised martial arts for four years. After failing the senior high school entrance exam, he went to a local school that charged fees. Drawn to novels and films, he shot a short with a borrowed camera. Around 2006, at about eighteen, he moved to Beijing, sat in on classes and watched DVDs. He failed the Beijing Film Academy entrance exam twice."
+    source: https://newleftreview.org/issues/ii131/articles/j-x-zhang-the-roar-of-the-elephant
+  - heading: { ja: 二度の不合格のあと, en: After two rejections }
+    body:
+      ja: "受験に2度落ちたあと、絵を描いた。2008年に山東の学校へ入ったが、4か月でやめている。2010年、22歳で北京電影学院の監督科に入った。商業色が強い学校だと感じ、リメイクを軸にした教え方には背を向けた。在学中は短編を撮り、卒業作は26分の「Night Runner」だった。卒業後は、小説へ向かった。"
+      en: "After the two failures he took up painting. He enrolled at a college in Shandong in 2008 but quit after four months. In 2010, at 22, he entered the directing department of the Beijing Film Academy. He found the school commercially oriented and rejected its remake-based approach. He made short films there, and his graduation film was the 26-minute Night Runner. After graduating, he turned to fiction."
+    source: https://newleftreview.org/issues/ii131/articles/j-x-zhang-the-roar-of-the-elephant
+  - heading: { ja: 四時間の版, en: The four-hour cut }
+    body:
+      ja: "2014年の卒業後は小説を書き、筆名はHu Qianだった。初の長編「象は静かに座っている」は230分で、長回しが中心だ。製作会社のDongchun Filmsは4時間の版を認めず、半分にするよう求めた。会社は提訴し、監督クレジットの削除か350万元の支払いのどちらかを示した。2017年10月、監督は29歳で亡くなった。"
+      en: "After graduating in 2014 he wrote fiction under the pen name Hu Qian. His first feature, An Elephant Sitting Still, runs 230 minutes and is built mostly from long takes. The producer, Dongchun Films, rejected his four-hour cut and demanded it be halved. The company sued and offered him a choice: lose the director credit or pay 3.5 million yuan. He died in October 2017, aged 29."
+    source: https://newleftreview.org/issues/ii131/articles/j-x-zhang-the-roar-of-the-elephant
 films:
   - { year: 2018, title: { ja: "象は静かに座っている", en: "An Elephant Sitting Still" }, representative: true, line: null }

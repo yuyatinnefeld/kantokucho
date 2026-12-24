@@ -13,6 +13,28 @@ line_en: "A great actor who turned Shakespeare into film"
 genres: [drama, history]
 themes: [power, desire, guilt, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1907年、サリー州ドーキングで生まれる。父は牧師で、幼いオリヴィエは父の説教をまねて遊んだ。母は劇の台詞を暗唱するよう勧めた。1922年、通う学校がシェイクスピア記念劇場で上演した。演目は「The Taming of the Shrew」だ。カタリーナ役が注目を集める。のちにロンドンのセントラル校で学び、1926年にバーミンガム・レパートリー劇団に入った。"
+      en: "Laurence Olivier was born in Dorking, Surrey, in 1907. His father was a minister, and as a child he imitated his sermons, while his mother encouraged him to recite speeches from plays. In 1922 his school staged The Taming of the Shrew at the Shakespeare Memorial Theatre, and his Katharina drew attention. He then studied at the Central School in London and joined the Birmingham Repertory Company in 1926."
+    source: https://www.notablebiographies.com/Ni-Pe/Olivier-Laurence.html
+  - heading: { ja: 監督は自分で, en: Directing it himself }
+    body:
+      ja: "「ヘンリィ五世」の監督に、オリヴィエが最初に望んだのはウィリアム・ワイラーだった。ワイラーは「Wuthering Heights」でオリヴィエを撮った人だ。だが別の仕事で手がふさがり、本人が監督するよう勧めた。こうしてオリヴィエは主演に加え、製作と監督も引き受ける。撮影は1943年6月9日に始まった。予算は当初30万ポンドで、のちに10万ポンド以上ふくらんだ。"
+      en: "For Henry V, Olivier first wanted William Wyler, who had directed him in Wuthering Heights. But Wyler was busy with another project and suggested that Olivier direct it himself. So Olivier took on directing and producing as well as the lead role. Shooting began on 9 June 1943. The working budget was 300,000 pounds, and it was later pushed up by more than 100,000 pounds."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/henry-v
+  - heading: { ja: 模型のロンドン, en: A model of London }
+    body:
+      ja: "「ヘンリィ五世」の冒頭では、エリザベス朝のロンドンの模型の上をカメラが進む。模型は約50×70フィートで、組み上げに2か月以上かかった。17世紀初めのJ.C. Visscherの地図をもとにしている。ほかの場面では、中世の彩色写本のように遠近を平らにした背景を使った。戦いの場面は、アイルランドで撮影している。"
+      en: "Henry V opens with the camera moving over a model of Elizabethan London. The model measured about 50 by 70 feet and took more than two months to build. It was based on J.C. Visscher's map from the early 17th century. Other scenes used flattened perspective and stylised backdrops, like medieval illuminated manuscripts. The battle scenes were shot on location in Ireland."
+    source: https://bfi.org.uk/features/designs-laurence-olivier-henry-v-hamlet
+  - heading: { ja: 水の中のオフィーリア, en: Ophelia in the water }
+    body:
+      ja: "1948年の「ハムレット」は、深い焦点の白黒で撮られた。オリヴィエが求めたのは、版画のような質感だった。城の舞台エルシノアは、ロマネスク風の高い円柱と丸いアーチで、ほとんど物を置かない造りにした。オフィーリアが溺れる場面では、撮影用のレールを水草と葦の間に隠した。Jean Simmonsは冷たい水の中で何度も撮り直した。"
+      en: "Hamlet (1948) was shot in deep-focus black and white. Olivier wanted the film to have the quality of an engraving. Elsinore Castle was built with Romanesque arches and tall columns, kept spacious and nearly bare of props. For Ophelia's drowning, the camera track was hidden among weeds and rushes. Jean Simmons endured many retakes in freezing water."
+    source: https://bfi.org.uk/features/designs-laurence-olivier-henry-v-hamlet
 films:
   - { year: 1944, title: { ja: "ヘンリィ五世", en: "Henry V" }, representative: true, line: null }
   - { year: 1948, title: { ja: "ハムレット", en: "Hamlet" }, representative: true, line: null }

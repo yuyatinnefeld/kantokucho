@@ -13,6 +13,19 @@ settings: [urban]
 artistic_identities: [poetic, realism]
 forms: [experimental, documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1922年、リトアニアのSemeniškiaiに生まれた。10代で、すでに詩人として作品が活字になっていた。ドイツ軍の占領下で軍の行進を撮ると、将校にカメラを取り上げられた。ウィーンの大学を目指して弟Adolfasと逃れたが、二人は捕まり、ドイツの強制労働収容所へ送られた。"
+      en: "He was born in 1922 in Semeniškiai, Lithuania, and was a published poet as a teenager. Under German occupation he photographed a military parade, and an officer took his camera. He and his brother Adolfas fled toward university in Vienna, but they were arrested and sent to a German forced labor camp."
+    source: https://www.documenta14.de/en/artists/5572/jonas-mekas
+  - heading: { ja: 戻れない故郷, en: A homeland he could not return to }
+    body:
+      ja: "戦後は4年間、ドイツの避難民収容所で暮らし、Kasselでは人々を撮った。この時期の日記は、のちに『I Had Nowhere to Go』（1991年）として出た。リトアニアはソ連に割り当てられ、帰れなかった。ニューヨークに落ち着くと、すぐ最初のBolexを買った。お金が少なく、短い断片ずつ撮った。"
+      en: "After the war he spent four years in displaced persons camps, including one in Kassel, where he photographed the people. His diary from this period was later published as I Had Nowhere to Go (1991). Lithuania had been awarded to the Soviet Union, so he could not return. In New York he soon bought his first Bolex. With little money for film, he shot in short bursts."
+    source: https://www.documenta14.de/en/artists/5572/jonas-mekas
+
 films:
   - { year: 1961, title: { ja: "Guns of the Trees", en: "Guns of the Trees" }, line: null }
   - { year: 1964, title: { ja: "The Brig", en: "The Brig" }, line: null }

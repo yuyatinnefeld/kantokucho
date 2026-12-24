@@ -12,5 +12,32 @@ artistic_identities: [realism, social-critical]
 line_en: "The violence and pride of a Māori family"
 genres: [drama]
 themes: [family, colonialism, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1950年、リー・タマホリはウェリントンで生まれた。母はヨーロッパ系、父はマオリで、記事は「ハイブリッド」の子と呼ぶ。タワ・カレッジに通い、卒業後は商業アーティストとカメラマンとして働いた。映画の現場に入ったのは、1970年代の終わりだった。"
+      en: "Lee Tamahori was born in Wellington in 1950 to a European mother and a Maori father. An obituary calls him a hybrid child. He attended Tawa College and afterward worked as a commercial artist and photographer. He entered the film industry in the late 1970s."
+    source: https://www.odt.co.nz/entertainment/film/obituary-tawa-hollywood-%E2%80%98warriors%E2%80%99-director%E2%80%99s-epic-journey
+  - heading: { ja: 無給で入った現場, en: Working for nothing }
+    body:
+      ja: "1970年代の終わり、最初は無給で映画の仕事に入った。TVNZ と、1978年の長編 Skin Deep で、ブームを持つ係を務めた。Goodbye Pork Pie と Bad Blood でも同じ仕事をした。やがて Geoff Murphy が、Utu で第一助監督に引き上げた。"
+      en: "He joined the industry in the late 1970s, at first working for nothing. He was a boom operator for Television New Zealand and on the 1978 feature Skin Deep, and later on Goodbye Pork Pie and Bad Blood. Then Geoff Murphy made him first assistant director on Utu."
+    source: https://www.odt.co.nz/entertainment/film/obituary-tawa-hollywood-%E2%80%98warriors%E2%80%99-director%E2%80%99s-epic-journey
+  - heading: { ja: Flying Fish とCM, en: Flying Fish and the commercials }
+    body:
+      ja: "1986年、商業映像の制作会社 Flying Fish を共同で立ち上げた。ここで100本を超えるCMを監督した。Fernleaf のバターや Instant Kiwi、コモンウェルス大会のCMも、その中にある。1988年には、バンド Herbs がルアトリアを訪れる記録映画を、John Day と共同で撮った。長編の最初の1本は、1994年に来る。"
+      en: "In 1986 he co-founded the commercial production company Flying Fish. He directed more than 100 commercials, including spots for Fernleaf butter, Instant Kiwi and the Commonwealth Games. In 1988 he co-directed a documentary with John Day about the band Herbs visiting Ruatoria. His first feature was still six years away."
+    source: https://www.odt.co.nz/entertainment/film/obituary-tawa-hollywood-%E2%80%98warriors%E2%80%99-director%E2%80%99s-epic-journey
+  - heading: { ja: ワンス・ウォリアーズ, en: Once Were Warriors }
+    body:
+      ja: "1994年の「ワンス・ウォリアーズ」は、Alan Duff の小説を映画にした、最初の長編だった。都市に暮らすマオリの家族の、家庭内暴力とギャングを描く。ざらついた写実と、大胆な色が混ざる画面だった。ニュージーランドの公開では「ジュラシック・パーク」より多く稼いだ。主演の Temuera Morrison と Rena Owen の演技が高く評価された。"
+      en: "Once Were Warriors (1994), his first feature, was adapted from Alan Duff's novel. It depicts domestic violence and gangs in an urban Maori family, in a style mixing gritty realism with bold colour. On its New Zealand release it outgrossed Jurassic Park. Temuera Morrison and Rena Owen were strongly praised for their performances."
+    source: https://www.odt.co.nz/entertainment/film/obituary-tawa-hollywood-%E2%80%98warriors%E2%80%99-director%E2%80%99s-epic-journey
+  - heading: { ja: ハリウッドの編集室, en: The Hollywood cut }
+    body:
+      ja: "1996年、米国での最初の長編 Mulholland Falls を撮った。出演は Nick Nolte、John Malkovich ら。のちに本人は、スタジオが求めた短縮が映画を傷めたと話した。翌1997年には、David Mamet が脚本の The Edge を撮り、Anthony Hopkins が主演した。2002年の Die Another Day は、当時2番目に成功したボンド映画だった。"
+      en: "In 1996 he made his US debut, Mulholland Falls, with Nick Nolte and John Malkovich. He later said the studio's demand for cuts damaged the film. In 1997 he directed The Edge, a thriller scripted by David Mamet and starring Anthony Hopkins. Die Another Day (2002) was then the second-most successful James Bond film."
+    source: https://www.odt.co.nz/entertainment/film/obituary-tawa-hollywood-%E2%80%98warriors%E2%80%99-director%E2%80%99s-epic-journey
 films:
   - { year: 1994, title: { ja: "ワンス・ウォリアーズ", en: "Once Were Warriors" }, representative: true, line: null }

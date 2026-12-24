@@ -13,6 +13,23 @@ line_en: "Women swept up in politics"
 genres: [drama, history]
 themes: [gender, memory, power, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "ポスターから消えた名前", en: "A name dropped from the poster" }
+    body:
+      ja: "1960年代の末、彼女はまず俳優として、ときに脚本家として映画に関わった。組んだ相手に Volker Schlöndorff、Rainer Werner Fassbinder、Reinhard Hauff がいる。1975年の The Lost Honour of Katharina Blum では共同監督になった。ところがポスターから、その名は外された。"
+      en: "In the late 1960s she came to film first as an actor and occasional screenwriter. She worked with Volker Schlöndorff, Rainer Werner Fassbinder and Reinhard Hauff. In 1975 she co-directed The Lost Honour of Katharina Blum. At the poster stage, her name was dropped."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/margarethe-von-trotta-becoming-director-was-always-real-goal
+  - heading: { ja: "演じるのをやめた日", en: "The day she stopped acting" }
+    body:
+      ja: "1978年の The Second Awakening of Christa Klages は、彼女が自分で撮った作品だった。以後、彼女は演じるのをやめた。本人は「監督になった瞬間に演じるのをやめた」と話す。監督になることが、ずっと本当の目標だったという。"
+      en: "The Second Awakening of Christa Klages (1978) was a film she directed on her own. After it she stopped acting. \"I stopped acting the moment I became a director,\" she says. She says becoming a director was always the real goal."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/margarethe-von-trotta-becoming-director-was-always-real-goal
+  - heading: { ja: "引き継いだ企画", en: "A project passed on" }
+    body:
+      ja: "『ローザ・ルクセンブルク』（1986）は、もとは Fassbinder が撮るはずの企画だった。彼の死後、プロデューサーが彼女に引き受けるよう頼んだ。主演は Barbara Sukowa だった。Sukowa は彼女の作品に繰り返し出る俳優で、The German Sisters にも出ている。"
+      en: "Rosa Luxemburg (1986) was one of Fassbinder's planned projects. After his death, his producer asked her to take it on. Barbara Sukowa starred. Sukowa is a recurring presence in her films and also appears in The German Sisters."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/margarethe-von-trotta-becoming-director-was-always-real-goal
 films:
   - { year: 1981, title: { ja: "鉛の時代", en: "Marianne and Juliane" }, representative: true, line: null }
   - { year: 1986, title: { ja: "ローザ・ルクセンブルク", en: "Rosa Luxemburg" }, representative: true, line: null }

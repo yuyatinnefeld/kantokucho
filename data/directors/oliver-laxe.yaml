@@ -12,6 +12,28 @@ artistic_identities: [poetic, minimalism, existentialism]
 line_en: "Making prayer-like films at the end of the desert and the mountains"
 genres: [drama]
 themes: [tradition, nature, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ラシェは1982年にパリで生まれた。ガリシアの家系の生まれで、家族はルノー9でパリからスペインへ車を走らせた。祖父母の村には道がなかった。スーツケースは祖父のロバで運んだ。のちにバルセロナのポンペウ・ファブラ大学で視聴覚コミュニケーションを学ぶ。"
+      en: "Laxe was born in Paris in 1982, of a Galician family. They drove from Paris to Spain in a Renault 9. No track led to his grandparents' village, so the suitcases went by his grandfather's donkey. He later studied audiovisual communication at Pompeu Fabra University in Barcelona."
+    source: https://en.ara.cat/culture/learned-catalan-because-the-film-library-subtitles-all-films-in-catalan_128_5400895.html
+  - heading: { ja: バルセロナの映画館, en: Catalan at the Filmoteca }
+    body:
+      ja: "バルセロナへ出たのは、ガリシアより多くの文化の刺激が必要だったからだと、ラシェは話す。フィルモテカでは映画がカタルーニャ語の字幕で上映される。本人は「フィルモテカが全部の映画にカタルーニャ語の字幕をつけるから覚えた」と話す。CCCB の上映シリーズ Xcèntric にも通った。"
+      en: "In Barcelona, Laxe says he needed more cultural stimulation than Galicia offered. The Filmoteca subtitles all its films in Catalan. He says he learned Catalan because of those subtitles. He also went to the CCCB's Xcèntric screenings."
+    source: https://en.ara.cat/culture/learned-catalan-because-the-film-library-subtitles-all-films-in-catalan_128_5400895.html
+  - heading: { ja: タンジェで過ごした四年, en: Four years in Tangier }
+    body:
+      ja: "23歳のとき、ラシェはロンドンでタンジェ出身の人々と出会い、モロッコへ向かった。本人はこの決断を「直感的」だったと話す。彼はタンジェに4年住み、2010年の「Todos vós sodes capitáns」を撮った。そのあとスペインへ戻らず、モロッコとの仕事を続けて「Mimosas」に至る。"
+      en: "At 23, Laxe met people from Tangier in London and travelled to Morocco. He calls the decision intuitive. He lived in Tangier for four years and made You All Are Captains (2010) there. He chose not to return to Spain and kept working with Morocco, which led to Mimosas."
+    source: https://metrograph.com/oliver-laxe-interview/
+  - heading: { ja: 山火事を待つ, en: Waiting for the fires }
+    body:
+      ja: "「ファイアー・ウィル・カム」は、ガリシアの山地で撮られた。ラシェとスタッフは消防の訓練を受けた。そのうえで本物の山火事が起きるのを待った。火の中に入って撮影している。劇中にはヴィヴァルディの「Cum Dederit」と、レナード・コーエンの「Suzanne」が流れる。主人公は刑務所から出た放火犯である。"
+      en: "Fire Will Come was shot in the Galician massif. Laxe and his team completed firefighter training. They then waited for real forest fires to break out. They filmed from inside the blaze. The music includes Vivaldi's Cum Dederit and Leonard Cohen's Suzanne. The hero is an arsonist released from prison."
+    source: https://metrograph.com/oliver-laxe-interview/
 films:
   - { year: 2010, title: { ja: "Todos vós sodes capitáns", en: "You All Are Captains" }, line: null }
   - { year: 2016, title: { ja: "Mimosas", en: "Mimosas" }, representative: true, line: null }

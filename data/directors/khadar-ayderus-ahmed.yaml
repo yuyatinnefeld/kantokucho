@@ -12,5 +12,22 @@ artistic_identities: [humanism, realism]
 line_en: "A gravedigger runs for his sick wife"
 genres: [drama]
 themes: [family, love, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと仕事, en: Early life }
+    body:
+      ja: "ハダル・アイデルス・アハメドはモガディシュで生まれ、10代からフィンランドを拠点にしている。監督になる前は脚本家として働き、ユホ・クオスマネンとも組んだ。アフリカの物語を、あまり語られない形で語りたいと考えてきた。「私たちは物語と詩の国だ」と本人は話す。"
+      en: "Khadar Ayderus Ahmed was born in Mogadishu and has been based in Finland since his teens. Before directing he worked as a screenwriter, including with Juho Kuosmanen. He wanted to tell African stories in a way they are rarely told. We are a nation of stories and poems, he says."
+    source: https://seventh-row.com/2021/09/18/khadar-ayderus-ahmed-the-gravediggers-wife-tiff-interview/
+  - heading: { ja: 兄の言葉, en: His brother's words }
+    body:
+      ja: "親族が亡くなり、アハメドはフィンランドで葬儀を手配した。手続きは長かった。兄は、故郷では病院の近くに墓掘り人が待っていて、すぐ埋葬できたと話した。この実話が「The Gravedigger’s Wife」の出発点になる。初稿はインタビューの約10年前に書き、監督の経験を積むため置いた。2015年ごろ、また取り組んだ。"
+      en: "After a relative died, Ahmed arranged the funeral in Finland, where the process was long. His brother recalled how easily people were buried back home, with gravediggers waiting near the hospitals. That true incident started The Gravedigger’s Wife. He wrote a first draft about ten years before the interview and set it aside to gain directing experience. He returned to it around 2015."
+    source: https://seventh-row.com/2021/09/18/khadar-ayderus-ahmed-the-gravediggers-wife-tiff-interview/
+  - heading: { ja: ジブチの21日間, en: Twenty-one days in Djibouti }
+    body:
+      ja: "撮影はジブチ市の郊外で、21日間だった。ジブチには映画産業がなく、スタッフも機材もフィンランドから運び込んだ。酷暑と、出演者の下痢に悩まされた。資金集めにも時間がかかった。フィンランドの出資側が、アフリカだけで撮る映画に懐疑的だったという。"
+      en: "The shoot took 21 days on the outskirts of Djibouti City. Djibouti had no film industry, so the entire crew and equipment came from Finland. The team struggled with searing heat and an outbreak of diarrhea among the cast. Funding also took a long time, as Finnish backers were skeptical of a film shot entirely in Africa."
+    source: https://www.okayafrica.com/khadar-ayderus-ahmed-on-oscar-snubs-filming-the-gravediggers-wife-in-djibouti/243460
 films:
   - { year: 2021, title: { ja: "The Gravedigger’s Wife", en: "The Gravedigger’s Wife" }, representative: true, line: null }

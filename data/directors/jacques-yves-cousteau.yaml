@@ -13,5 +13,28 @@ line_en: "Taking the camera to the ocean floor for the first time"
 forms: [documentary]
 genres: [social]
 themes: [nature, death, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and schooling" }
+    body:
+      ja: "1910年6月11日、フランスのサン＝タンドレ＝ド＝キュブザックに生まれた。最初の7年は慢性の腸炎に苦しんだ。1920年、アメリカのバーモントの湖で初めて潜った。13歳でパテの映画カメラを買い、短編を撮りはじめた。1929年に海軍兵学校へ入った。"
+      en: "He was born on 11 June 1910 in Saint-André-de-Cubzac, France. He suffered from chronic enteritis for his first seven years. In 1920 he made his first dive, in a lake in Vermont. At thirteen he bought a Pathé movie camera and began making short films. In 1929 he entered the French naval academy."
+    source: https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/jacques-cousteau
+  - heading: { ja: "折れた腕と泳ぎ", en: "An injured arm and swimming" }
+    body:
+      ja: "海軍兵学校を2番の成績で出て、1933年に上海へ配属された。航空学校に進んだ1936年、自動車事故で左の前腕を大けがした。切断を断り、泳いで回復するうちに、ゴーグルを着けた潜水へ向かった。1937年には技師の Émile Gagnan と組みはじめた。"
+      en: "He graduated second in his class and was posted to Shanghai in 1933. In 1936, at aviation school, a car accident badly injured his left forearm. He rejected amputation and rehabilitated by swimming, which led him to goggle diving. In 1937 he began working with the engineer Émile Gagnan."
+    source: https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/jacques-cousteau
+  - heading: { ja: "3週間でできたレギュレーター", en: "A regulator in three weeks" }
+    body:
+      ja: "1942年、2人は約3週間で、必要なときに圧縮空気を送る自動レギュレーターを作った。これがアクアラングの原型になった。その夏、リビエラ沖で最大500回潜って試した。1943年に特許を取り、1950年には掃海艇を改造した船カリプソ号を買った。"
+      en: "In 1942 the two built, in about three weeks, an automatic regulator that supplied compressed air on demand. It became the prototype Aqualung. That summer he tested it with up to 500 dives off the Riviera. They patented it in 1943, and in 1950 he bought Calypso, a converted minesweeper."
+    source: https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/jacques-cousteau
+  - heading: { ja: "カリプソ号の一万三千マイル", en: "Calypso's 13,800 miles" }
+    body:
+      ja: "1953年、航海日誌をもとに本『沈黙の世界』を書いた。ジャーナリストのジェームズ・ダガンと英語で書き、のちにフランス語へ訳された。1955年、カリプソ号は1万3800マイルを航海し、本人がそれを映画に記録した。約90分の映画は、1956年にカンヌで初上映された。"
+      en: "In 1953 he wrote the book The Silent World from his daily logs. It was written in English with the journalist James Dugan and later translated into French. In 1955 Calypso made a 13,800-mile voyage that he recorded for the film. The roughly 90-minute film premiered at Cannes in 1956."
+    source: https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/jacques-cousteau
+
 films:
   - { year: 1956, title: { ja: "沈黙の世界", en: "The Silent World" }, representative: true, line: null }

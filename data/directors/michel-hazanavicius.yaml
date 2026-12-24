@@ -13,6 +13,24 @@ line_en: "Laughing at cinema in cinema's old forms"
 genres: [comedy, drama]
 themes: [cinema, love, dream, time]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "資金の出ない白黒サイレント", en: "A black-and-white silent film nobody would fund" }
+    body:
+      ja: "2011年の「アーティスト」は白黒のサイレント映画だった。フランスのテレビ局は、こうした映画への出資に消極的だったという。製作のThomas Langmannが自分の資金で支えた。撮影はすべてハリウッドとその周辺で行われた。主演はJean Dujardinで、Bérénice Bejoが共演した。音のない撮影は最大の課題の一つで、楽しんだと本人は話す。"
+      en: "The Artist (2011) was a silent, black-and-white film. French TV channels, which usually fund films there, were reluctant to back it. The producer Thomas Langmann financed it with his own money. It was filmed entirely in and around Hollywood, with Jean Dujardin and Bérénice Bejo. Hazanavicius says filming without sound was one of his biggest challenges, and he enjoyed it."
+    source: https://www.sbs.com.au/whats-on/article/the-artist-michel-hazanavicius-interview/j2wgxwv7e
+  - heading: { ja: "七分間のVertigo", en: "Seven minutes of Vertigo" }
+    body:
+      ja: "アザナヴィシウスは、サイレント映画がいつも好きだったと話す。ハリウッド映画を多く見て育ったという。「アーティスト」で最も難しかったのは脚本だった。映像だけで物語と感情を伝える必要があった。主人公George Valentinは、Rudolph Valentinoを下敷きにしている。現場ではメロドラマの曲を流し、終盤ではBernard Herrmannの「Vertigo」の曲を約7分使った。"
+      en: "Hazanavicius says he always loved silent movies and grew up watching Hollywood films. Writing was the hardest part of The Artist, because the story and emotions had to read through images alone. The lead, George Valentin, is partly based on Rudolph Valentino. He played melodrama music on set, and the finale uses about seven minutes of Bernard Herrmann's Vertigo score."
+    source: https://www.timeout.com/film/michel-hazanavicius-interview
+  - heading: { ja: "一冊の回想録", en: "One memoir" }
+    body:
+      ja: "2017年の「グッバイ・ゴダール！」の元は、Anne Wiazemskyの2015年の回想録「Un an après」だった。この本を見つけるまで、Godardの映画を撮る予定はなかった。舞台は1967年ごろ。Godardが政治的な映画へ移る時期だ。主演はLouis Garrelが務めた。アザナヴィシウスはGodardを普通の登場人物として扱い、暗い面も描けたと話す。"
+      en: "Redoubtable (2017) is adapted from Anne Wiazemsky's 2015 memoir Un an après. Hazanavicius had no plans for a Godard film until he found the book. It is centred on around 1967, when Godard was moving from narrative films toward political filmmaking. Louis Garrel plays Godard. Hazanavicius says he treated Godard as an ordinary character, which let him show his darker side."
+    source: https://www.bfi.org.uk/interviews/playing-godard-michel-hazanavicius-louis-garrel-redoubtable
+
 films:
   - { year: 2006, title: { ja: "OSS 117 私を愛したカフェオーレ", en: "OSS 117: Cairo, Nest of Spies" }, representative: true, line: null }
   - { year: 2011, title: { ja: "アーティスト", en: "The Artist" }, representative: true, line: null }

@@ -14,6 +14,24 @@ forms: [documentary]
 genres: [social]
 themes: [power, inequality, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1954年、ミシガン州フリント郊外のデイヴィソンに生まれた。父はゼネラル・モーターズの組立ラインで働いた。14歳まではカトリック系の学校に通い、サギノーの神学校でも過ごした。1972年、18歳で学区の教育委員に当選する。その後ミシガン大学フリント校に通い、中退した。"
+      en: "He was born in 1954 in Davison, Michigan, a suburb of Flint. His father worked on a General Motors assembly line. He attended Catholic schools until age 14 and spent time in a seminary in Saginaw. In 1972, at 18, he won a seat on the school board. He later briefly attended the University of Michigan-Flint and dropped out."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/moore-michael
+  - heading: { ja: 新聞から映画の資金へ, en: From newspaper to film money }
+    body:
+      ja: "大学を離れたあと、地元の「Flint Voice」に書いた。のちに「Michigan Voice」となる新聞で、編集者も務めた。それが縁で、サンフランシスコの雑誌「Mother Jones」で働く。約4カ月で辞めたあと、GMがさらに人員削減を発表するフリントへ戻る。"
+      en: "He wrote for the alternative paper Flint Voice, which became the Michigan Voice, and served as its editor. That led to a job at Mother Jones magazine in San Francisco. He left after about four months. After working briefly for Ralph Nader, he returned to Flint as GM announced more layoffs."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/moore-michael
+  - heading: { ja: 「ロジャー&ミー」の資金, en: Paying for Roger & Me }
+    body:
+      ja: "1989年の「ロジャー&ミー」の資金は、Mother Jones からの不当解雇の和解金と、家の売却代だった。自分で開いたビンゴの収益も使った。製作費は25万ドルになる。ワーナーが300万ドルで買い取り、映画に出た失業中の元自動車工4人の新居の費用も払った。"
+      en: "The money for Roger & Me (1989) came from a wrongful-termination settlement from Mother Jones, the sale of his house, and bingo games he organized. The film cost $250,000 to make. Warner Brothers bought it for $3 million. As part of the deal, Warner paid for new homes for four evicted unemployed autoworkers featured in the film."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/moore-michael
+
 films:
   - { year: 1989, title: { ja: "ロジャー&ミー", en: "Roger & Me" }, line: null }
   - { year: 2002, title: { ja: "ボウリング・フォー・コロンバイン", en: "Bowling for Columbine" }, representative: true, line: null }

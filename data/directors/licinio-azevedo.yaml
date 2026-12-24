@@ -12,5 +12,23 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "The salt-and-sugar train running through civil-war Mozambique"
 genres: [drama, social]
 themes: [memory, power, colonialism, labor, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アゼヴェドはブラジルのリオグランデ・ド・スル州の生まれだ。父方は農家、母方は軍人の家だった。9歳で、ポルト・アレグレの軍の学校に3年入れられた。のちにギニアビサウでジャーナリズムを教えた。独立後のモザンビークでは、Ruy Guerra に誘われて国立映画院の立ち上げに加わり、そのまま国にとどまった。"
+      en: "Azevedo was born in Rio Grande do Sul, Brazil. His father's side were farmers and his mother's family were military. At nine he was sent to a military college in Porto Alegre for three years. Later he taught journalism in Guinea-Bissau. After Mozambique's independence, Ruy Guerra invited him to help set up the National Cinema Institute, and he stayed."
+    source: https://www.dn.pt/artes/licinio-azevedo-eu-nao-faco-filmes-politicos-nao-tenho-culpa-se-tudo-e-politico-8805807.html
+  - heading: { ja: 内戦の列車に乗る, en: Riding the civil-war train }
+    body:
+      ja: "1980年代の内戦中、アゼヴェドは、海岸からマラウイ国境へ走る列車の話を耳にした。距離は700〜800kmで、当時は最長3か月かかることもあった。記録映画にしたかったが、危険が大きく資金が出なかった。1992年の和平のあと、自分で列車に乗り、鉄道員や乗客に話を聞いた。その取材から小説を書き、約20年後に映画にした。"
+      en: "During the civil war in the 1980s, Azevedo heard about the train running from the coast to the Malawi border. The line was 700 to 800 km, and a trip could take up to three months. He wanted a documentary but could not get funding because of the risk. After the 1992 peace he rode the train himself and talked with railway workers and passengers. He wrote a novel from that, then adapted it for film about 20 years later."
+    source: https://www.dn.pt/artes/licinio-azevedo-eu-nao-faco-filmes-politicos-nao-tenho-culpa-se-tudo-e-politico-8805807.html
+  - heading: { ja: 1発だけの弾, en: One bullet each }
+    body:
+      ja: "映画は2016年、Renamo との衝突が再び起きるなかで撮られた。舞台は北部だが、撮影には南部の使われない線路を使い、30〜40kmの線路と古い列車をほぼスタジオのように扱った。駅によっては200〜300人のエキストラがいて、自分の体験を思い出して泣く人もいた。最後の決闘では、役者ごとに弾は1発で、撮り直しはできなかった。"
+      en: "The film was shot in 2016, during renewed conflict with Renamo. The story is set in the north, but he filmed on disused southern lines, treating 30 to 40 km of track and old trains almost like a studio. Some stations had 200 to 300 extras, and some wept, recognising events they had lived through. In the final duel each actor had one bullet, so there were no retakes."
+    source: https://www.dn.pt/artes/licinio-azevedo-eu-nao-faco-filmes-politicos-nao-tenho-culpa-se-tudo-e-politico-8805807.html
+
 films:
   - { year: 2016, title: { ja: "The Train of Salt and Sugar", en: "The Train of Salt and Sugar" }, representative: true, line: null }

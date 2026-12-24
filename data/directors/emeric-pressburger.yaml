@@ -13,6 +13,29 @@ line_en: "Writing Britain's dreams and colours through an exile's eyes"
 genres: [drama, war, fantasy]
 themes: [love, fate, migration, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1902年、プレスバーガーはハンガリーで生まれた。家は土地管理人の家で、音楽や文学に親しんでいた。若いころ、ラジオ受信機を作る商売を始めたが、うまくいかなかった。そのあとベルリンへ移る。ここでUFAの脚本家になった。1933年、ヒトラーが政権を取ると、パリへ向かう。"
+      en: "Emeric Pressburger was born in Hungary in 1902, into a family of land managers with musical and literary interests. He tried a business making radio sets, and it failed. He then moved to Berlin and became a screenwriter at UFA. When Hitler took power in 1933, he left for Paris."
+    source: https://www.bfi.org.uk/sight-and-sound/features/emeric-pressburger-the-archers-michael-powell-england-exile
+  - heading: { ja: 辞書で覚えた英語, en: Teaching himself English }
+    body:
+      ja: "プレスバーガーは1935年ごろ、イギリスに着いた。英語は、教科書と辞書で独学した。目指したのは、旅行用の言い回しではなく、言葉を深く使いこなすことだった。ここで彼は、グンター・シュターペンホルスト、次にアレクサンダー・コルダの下で働く。コルダは、彼をある監督に引き合わせた。"
+      en: "Pressburger reached England around 1935. He taught himself English from a course book and a dictionary. He aimed at a close command of the language, not tourist phrases. He worked for Gunther Stapenhorst and then for Alexander Korda. Korda would introduce him to a director."
+    source: https://www.bfi.org.uk/sight-and-sound/features/emeric-pressburger-the-archers-michael-powell-england-exile
+  - heading: { ja: コルダの紹介, en: Korda's introduction }
+    body:
+      ja: "1937年、マイケル・パウエルは、ヘブリディーズ諸島の島を描く『The Edge of the World』を撮った。この映画がコルダの目にとまる。コルダはパウエルを、プレスバーガーに引き合わせた。2人が最初に一緒に脚本を書いたのは、スパイ映画『The Spy in Black』だった。ここから2人の共作が始まる。"
+      en: "In 1937 Michael Powell wrote and directed The Edge of the World, set on an island in the Hebrides. The film caught Alexander Korda's attention. Korda introduced Powell to Pressburger. Their first script together was the spy film The Spy in Black. That was the start of their partnership."
+    source: https://www.universalis.fr/encyclopedie/michael-powell/2-la-periode-korda/
+  - heading: { ja: 撮影所に立たない共作者, en: The writer who stayed off the floor }
+    body:
+      ja: "『老兵は死なず』（1943年）は、デボラ・カーが一人二役を演じた。プレスバーガーはその脚本を、最もよくできた仕事の一つと見られている。彼は2人の物語の多くを作り、製作もほとんど担った。撮影現場には立たず、編集室で密に働いた。唯一の監督作は『Twice Upon a Time』（1953年）だ。"
+      en: "The Life and Death of Colonel Blimp (1943) featured Deborah Kerr in a dual role, and its script is regarded as his finest. Pressburger created most of the stories and handled most of the producing. He did not work on the floor but worked closely in the editing room. His only film as director was Twice Upon a Time (1953)."
+    source: https://www.bfi.org.uk/sight-and-sound/features/emeric-pressburger-the-archers-michael-powell-england-exile
+
 films:
   - { year: 1943, title: { ja: "老兵は死なず", en: "The Life and Death of Colonel Blimp" }, co_directors: ["Michael Powell"], line: null }
   - { year: 1944, title: { ja: "カンタベリー物語", en: "A Canterbury Tale" }, co_directors: ["Michael Powell"], line: null }

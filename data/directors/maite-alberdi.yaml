@@ -12,6 +12,23 @@ themes: [memory, family, loneliness, death, generational-change]
 settings: [interior, urban]
 artistic_identities: [humanism, realism]
 forms: [documentary]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アルベルディは1990年代にサンティアゴで育った。10代のころ、公共テレビでアウグスト・ゴンゴラ（Augusto Góngora）の文化番組を見ていた。それが映画とドキュメンタリーに触れた最初だったという。この番組の撮影監督が、のちに彼女のチームに加わるパブロ・バルデス（Pablo Valdes）だった。"
+      en: "Alberdi grew up in Santiago in the 1990s. As a teenager she watched Augusto Góngora's cultural programmes on public television. They were her first exposure to cinema and documentaries. The director of photography on those programmes was Pablo Valdes, who would later join her own team."
+    source: https://screendaily.com/features/maite-alberdi-on-the-eternal-memory-alzheimers-is-a-context-but-this-is-a-love-story/5189247.article
+  - heading: { ja: 新聞広告で選んだスパイ, en: The spy chosen by a newspaper ad }
+    body:
+      ja: "最初は私立探偵を撮りたいと考えていた。老人ホームの調査を知り、潜入しながら別の主題も描けると気づいた。探偵の長が新聞に広告を出したのは、いつもの調査員が股関節を折ったからだ。応募した80代のセルヒオ・チャミー（Sergio Chamy）を、監督は最初の面接で「一目ぼれ」と話す。撮影は3か月半、1か所の老人ホームで行った。"
+      en: "Alberdi first wanted to film a private detective. When she learned of a nursing-home case, she saw she could explore other subjects while infiltrating the home. The chief detective placed a newspaper ad after his usual agent broke his hip. Alberdi calls her first interview with the octogenarian Sergio Chamy \"love at first sight\". The shoot lasted three and a half months at one nursing home."
+    source: https://www.shootonline.com/article/director-maite-alberdis-mole-agent-infiltrates-nursing-home-and-hollywood/
+  - heading: { ja: 週に1日の撮影, en: One day a week }
+    body:
+      ja: "2017年、ゴンゴラがアルツハイマーの診断を公表してテレビの仕事を辞めた直後に、アルベルディは夫婦と出会った。撮影は撮影監督のバルデスと、週に1日、主に夫婦の家で行った。バルデスとは13年来のチームだった。コロナ下の18か月は、妻のパウリナ・ウルティア（Paulina Urrutia）自身がカメラを回した。"
+      en: "Alberdi met the couple in 2017, shortly after Góngora publicly revealed his Alzheimer's diagnosis and left his TV role. She and cinematographer Valdes filmed one day a week, mostly at the couple's home. They had worked together as a team for 13 years. For 18 months during the Covid pandemic, Paulina Urrutia herself operated the camera."
+    source: https://screendaily.com/features/maite-alberdi-on-the-eternal-memory-alzheimers-is-a-context-but-this-is-a-love-story/5189247.article
 films:
   - { year: 2011, title: { ja: "The Lifeguard", en: "The Lifeguard" }, line: null }
   - { year: 2014, title: { ja: "Tea Time", en: "Tea Time" }, representative: true, line: null }

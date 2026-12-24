@@ -14,6 +14,24 @@ genres: [drama, war, romance]
 themes: [love, honor, migration, cinema]
 partial: true   # 全作品ではない
 studios: [warner]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 舞台から最初の長編へ, en: Stage to first feature }
+    body:
+      ja: "1906年から1912年まで、ブダペストで舞台俳優として働いた。生年は1886年とも1888年とも伝わる。1912年に「Az utolsó bohém」を監督し、ハンガリー初の長編とされる。1912年から1914年はデンマークのNordisk社で学んだ。1917年にはハンガリーのPhoenix社の責任者になる。"
+      en: "He worked as a stage actor in Budapest from 1906 to 1912, and sources give his birth year as either 1886 or 1888. In 1912 he directed Az utolso bohem, usually credited as Hungary's first feature film. From 1912 to 1914 he trained at Nordisk Studios in Denmark. In 1917 he became managing director of Phoenix Studios in Hungary."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/curtiz-michael
+  - heading: { ja: ハンガリーを出てから, en: Leaving Hungary }
+    body:
+      ja: "1918年にハンガリーを離れ、スウェーデン、フランス、ドイツの映画界で働いた。1919年からオーストリアで撮り、1922年に大作「Sodom and Gomorrah」を監督した。この時期の資料は少なく、確かな作品リストはない。1926年、Jack Warnerと契約し、ハリウッドで最初の作品「The Third Degree」を撮る。"
+      en: "He left Hungary in 1918 and worked in the Swedish, French and German film industries. From 1919 he directed in Austria, including the epic Sodom and Gomorrah in 1922. Historians know little about this period, and no fully reliable list of his credits exists. In 1926 Jack Warner signed him, and his first Hollywood film was The Third Degree."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/curtiz-michael
+  - heading: { ja: ワーナーの契約監督, en: A Warner contract director }
+    body:
+      ja: "ワーナーでは、1930年だけでトーキー6本を監督した。1938年には「ロビン・フッドの冒険」を共同で監督する。Errol Flynnとは「Captain Blood」などの冒険活劇を撮った。1942年の「ヤンキー・ドゥードゥル・ダンディ」と「カサブランカ」が続く。"
+      en: "At Warner he directed six talkies in 1930 alone. In 1938 he co-directed The Adventures of Robin Hood. With Errol Flynn he made swashbucklers such as Captain Blood. Yankee Doodle Dandy and Casablanca followed in 1942."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/curtiz-michael
+
 films:
   - { year: 1938, title: { ja: "ロビン・フッドの冒険", en: "The Adventures of Robin Hood" }, representative: true, line: null }
   - { year: 1938, title: { ja: "汚れた顔の天使", en: "Angels with Dirty Faces" }, line: null }

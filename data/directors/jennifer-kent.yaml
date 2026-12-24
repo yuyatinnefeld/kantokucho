@@ -12,6 +12,23 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Giving grief and anger the shape of fear"
 genres: [horror]
 themes: [family, death, gender, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 俳優学校とフォン・トリアー, en: Acting school and von Trier }
+    body:
+      ja: "ジェニファー・ケントは、NIDA（国立演劇学院）で俳優として学んだ。そこで、のちに『ババドック 暗闇の魔物』で母親役を演じるエッシー・デイヴィスと出会い、親友になった。その後、ラース・フォン・トリアーの『Dogville』で監督実習を受ける。トリアーの組は、約20年ともに働く人々で固められていた。"
+      en: "Jennifer Kent trained as an actor at NIDA, the National Institute of Dramatic Art. There she met Essie Davis, who would play the mother in The Babadook, and the two became close friends. Kent later did a directing attachment on Lars von Trier's Dogville. Von Trier's crew had worked with him for about 20 years."
+    source: https://www.sbs.com.au/whats-on/article/how-jennifer-kent-made-the-babadook/qff3yh06v
+  - heading: { ja: 10分の短編『Monster』, en: The ten-minute short Monster }
+    body:
+      ja: "長編の前に、ケントは短編『Monster』を撮っている。約10分の作品だ。本人は、この短編に『ババドック』の種があると話す。『Monster』は、聞いた意見に飲まれず、粘り強くなることを教えたという。ケントは、長期のチームの価値もトリアーの現場で知った。"
+      en: "Before her feature, Kent made the short film Monster, which runs about ten minutes. She says it contains the seed of The Babadook. She says it taught her to be stubborn in a productive way, listening to feedback without letting it overwhelm the film. On von Trier's set she had also seen the value of long creative partnerships."
+    source: https://www.sbs.com.au/whats-on/article/how-jennifer-kent-made-the-babadook/qff3yh06v
+  - heading: { ja: 青とえんじ色の家, en: A house in blue and burgundy }
+    body:
+      ja: "ケントは最初、白黒も考えた。最終的に選んだのは、青とえんじ色を中心にした限られた色だった。サウスオーストラリア映画公社のスタジオで、息苦しい家の中を組んだ。撮影はポーランド出身のラデク・ラドチュクで、初の英語作品である。息子サミュエルは、当時6歳のノア・ワイズマンが演じた。"
+      en: "Kent first considered black and white. She then chose a limited palette of blue and burgundy. At the South Australian Film Corporation studios she built a claustrophobic interior world. The cinematographer, Radek Ladczuk of Poland, was shooting his first English-language film. Samuel was played by Noah Wiseman, who was six."
+    source: https://www.sbs.com.au/whats-on/article/how-jennifer-kent-made-the-babadook/qff3yh06v
 films:
   - { year: 2014, title: { ja: "ババドック 暗闇の魔物", en: "The Babadook" }, representative: true, line: null }
   - { year: 2018, title: { ja: "ナイチンゲール", en: "The Nightingale" }, representative: true, line: null }

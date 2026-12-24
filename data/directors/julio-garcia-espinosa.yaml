@@ -12,5 +12,23 @@ artistic_identities: [social-critical, formalism]
 line_en: "A pillar of Cuban cinema who called for an \"imperfect cinema\""
 genres: [drama]
 themes: [class, cinema, colonialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年9月5日、ガルシア・エスピノサはハバナに生まれた。若いころは舞台で俳優や演出家として働き、ラジオ番組の脚本も書いた。のちにイタリアのローマへ渡り、映画実験センターで映画制作を学んだ。学んだ年は出典によって割れる。その後、1955年に最初の短編を撮る。"
+      en: "Garcia Espinosa was born in Havana on September 5, 1926. In his youth he worked in the theater as an actor and director and wrote radio shows. He later went to Rome and studied filmmaking at the Centro Sperimentale di Cinematografia. Sources differ on the years of his study. In 1955 he made his first short."
+    source: https://www.cinematropical.com/cinema-tropical/2016-04-15-13-04-13
+  - heading: { ja: El Mégano と革命, en: El Mégano and the Revolution }
+    body:
+      ja: "1955年、最初の短編『El Mégano』をトマス・グティエレス・アレアと撮った。のちにキューバ新映画の礎とされる作品である。革命後は、反乱軍の文化部で映画部門の長になり、記録映画『Esta tierra nuestra』と『La vivienda』を撮った。やがてキューバ映画芸術産業庁（ICAIC）の創設に加わる。"
+      en: "In 1955 he directed his first short, El Mégano, with Tomás Gutiérrez Alea. It is regarded as a founding work of New Cuban Cinema. After the Revolution he became chief of cinema in the rebel army's culture office and made the documentaries Esta tierra nuestra and La vivienda. He then helped found the Cuban Film Institute, ICAIC."
+    source: https://www.cinematropical.com/cinema-tropical/2016-04-15-13-04-13
+  - heading: { ja: 映画クラブの広がり, en: The spread of cine clubs }
+    body:
+      ja: "1976年にICAICが解体され、映画の仕事は文化省の下に移った。1982年、ガルシア・エスピノサはAlfredo Guevaraに代わって文化次官となり、映画活動を預かる。1983年から映画クラブが急に増え、アマチュア映画も40を超える団体に広がった。1984年には全国映画クラブ連盟ができた。"
+      en: "After ICAIC was dissolved in 1976, film activity moved under the Ministry of Culture. In 1982 Garcia Espinosa replaced Alfredo Guevara as vice-minister of Culture and took charge of film activity. From 1983 cinema clubs grew rapidly, and amateur cinema flourished in more than 40 groups. In 1984 the National Federation of Cinema Clubs was founded."
+    source: https://cuba50.org/2016/05/13/the-debt-of-cuban-cinema-clubs-to-julio-garc-a-espinosa/
+
 films:
   - { year: 1967, title: { ja: "Aventuras de Juan Quin Quin", en: "The Adventures of Juan Quin Quin" }, representative: true, line: null }

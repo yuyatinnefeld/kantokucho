@@ -13,6 +13,23 @@ line_en: "Slowly filming the legends of a Mossi village"
 genres: [drama]
 themes: [colonialism, tradition, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1951年4月23日、ブルキナファソのボボ・ジュラソで生まれた。小学校はワガドゥグーで過ごし、中等教育は寄宿学校で受けた。1970年から2年、ワガドゥグーで歴史学を学んだ。1974年にソルボンヌで歴史学の修士号を得た。同じ年、パリの映画学校ESECに入った。"
+      en: "Gaston Kabore was born on 23 April 1951 in Bobo-Dioulasso, Burkina Faso. He attended primary school in Ouagadougou and secondary school as a boarder. From 1970 he studied history in Ouagadougou for two years. In 1974 he earned a master's degree in history at the Sorbonne. That same year he entered the film school ESEC in Paris."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/kabore-jean-marie-gaston
+  - heading: { ja: 映画センターと教壇, en: "Film centre and classroom" }
+    body:
+      ja: "ESECでの学びは1976年まで続いた。1977年から81年まで国立映画センターを率いた。同じ1977年から88年まで、アフリカ映画教育機関でも教えた。1985年には、汎アフリカ映画人連盟の事務局長になり、97年まで務めた。"
+      en: "His studies at ESEC ran until 1976. From 1977 to 1981 he directed the national film centre. From 1977 to 1988 he also taught at the African institute for film education. In 1985 he became General Secretary of the Pan-African Federation of Filmmakers, a post he held until 1997."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/kabore-jean-marie-gaston
+  - heading: { ja: 夫を失った女と息子, en: "A mother and her son" }
+    body:
+      ja: "1982年の「ウェンド・クーニ」の舞台は、植民地化の前のモシ王国だ。狩人の夫が行方不明になり、妻は再婚の掟に逆らって息子と村を出る。母の死を見て声を失った息子が口を開くとき、母の運命が明かされる。言葉より映像で村の暮らしを見せる作りだった。"
+      en: "Wend Kuuni (1982) is set in the pre-colonial Mossi Empire. A hunter goes missing, and his wife defies the custom of remarriage and flees with her son. The boy lost his speech after seeing his mother's death, and the story is revealed when he speaks again. The film shows village life through images more than words."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/kabore-jean-marie-gaston
 films:
   - { year: 1982, title: { ja: "ウェンド・クーニ", en: "Wend Kuuni" }, representative: true, line: null }
   - { year: 1997, title: { ja: "ブード・ヤム", en: "Buud Yam" }, representative: true, line: null }

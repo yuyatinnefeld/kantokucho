@@ -13,6 +13,23 @@ line_en: "Filming the Western plains long, once more"
 genres: [drama, history]
 themes: [honor, tradition, nature, colonialism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ケヴィン・コスナーは1978年、カリフォルニア州立大学フラトン校で経営学の学位を得た。のちに母校での講演で、俳優になると決めたときのことを振り返っている。そう決めたとき、気持ちは「最高」だったという。ただし、成功が訪れるまでには何年もかかった。"
+      en: "Kevin Costner earned a business administration degree at Cal State Fullerton in 1978. In a later talk at his alma mater he looked back on deciding to become an actor. The choice made him feel great, he said. Success, however, took years to arrive."
+    source: https://calstate.fullerton.edu/news/inside/gallery/Kostner/2.html
+  - heading: { ja: 小説から始まった企画, en: A pitch at his house }
+    body:
+      ja: "脚本家マイケル・ブレイクは、コスナーの家で企画を持ちかけた。コスナーは、先に小説にするよう勧めた。のちに「ダンス・ウィズ・ウルブズ」で、コスナーは主演、初監督、共同製作を務めた。3時間の上映時間と、字幕の多用にこだわった。ラコタ語の台詞を本物の言葉で入れた。"
+      en: "Writer Michael Blake first pitched the idea at Costner's house. Costner urged him to write a novel first. On Dances with Wolves, Costner then starred, made his directorial debut and co-produced. He insisted on a three-hour running time and heavy use of subtitles. The dialogue used the real Lakota language."
+    source: https://www.tcm.com/articles/103629/dances-with-wolves
+  - heading: { ja: 順撮りの5か月, en: Five months in sequence }
+    body:
+      ja: "撮影は南ダコタで約5か月続き、出演者とエキストラは700人を超えた。冒頭の南北戦争の場面を除き、ほぼ順撮りだった。バッファロー狩りの場面は約3500頭を使い、友人のケヴィン・レイノルズが撮影を手伝った。米国内で資金が集まらず、英国の投資家と自分の金に頼った。"
+      en: "The shoot ran about five months on location in South Dakota, with over 700 cast and extras. Apart from the opening Civil War scenes, nearly everything was filmed in sequence. The buffalo hunt used about 3,500 buffalo, and his friend Kevin Reynolds helped film it. Unable to get US funding, Costner relied on a British investor and his own money."
+    source: https://www.tcm.com/articles/103629/dances-with-wolves
 films:
   - { year: 1990, title: { ja: "ダンス・ウィズ・ウルブズ", en: "Dances with Wolves" }, representative: true, line: null }
   - { year: 1997, title: { ja: "ポストマン", en: "The Postman" }, representative: true, line: null }

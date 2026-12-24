@@ -13,6 +13,19 @@ line_en: "Cornered young people and their families, in hard light"
 genres: [drama]
 themes: [youth, family, gender, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 政権が倒れた年, en: The year the regime fell }
+    body:
+      ja: "1989年、チャウシェスク政権が倒れたとき、シェルバンは十代なかばだった。本人は、あの時代に育ったことが世界の見方をつくったと話す。ただし政権を懐かしむことはないという。学校の成績はよく、少年団の団長になった。のちに演技学校を開き、刑務所や孤児院にいた人も通う。"
+      en: "In 1989, when Ceausescu's regime fell, Șerban was in his mid-teens. He says growing up in that era shaped his worldview, though he is not nostalgic for the regime. He was a good student and was made head of the young pioneers. He later ran an acting school whose students include people who have been in prison or orphanages."
+    source: https://www.rferl.org/a/interview_romania_film_director_serban/2278724.html
+  - heading: { ja: 少年刑務所の2か月, en: Two months in a youth prison }
+    body:
+      ja: "「俺の笛を聞け」の脚本は戯曲が元で、数年前から稿が重ねられていた。シェルバンは本物の少年刑務所で2か月を過ごし、脚本を大きく書き直した。母と息子の関係は戯曲になかった。囚人たちの話に、母がいるかどうかが何度も出てくると気づき、足したという。撮影には、そこで出会った囚人の一部が出演した。"
+      en: "The script of If I Want to Whistle, I Whistle came from a play and had existed in drafts for a few years. Șerban spent two months at a real youth prison and then rewrote it extensively. The mother-son relationship was not in the play. He added it after realizing that a mother's presence or absence ran through the prisoners' stories. Some of the prisoners acted in the film."
+    source: https://filmthreat.com/uncategorized/im-just-trying-to-break-some-hearts-an-interview-with-florin-serban/
+
 films:
   - { year: 2010, title: { ja: "俺の笛を聞け", en: "If I Want to Whistle, I Whistle" }, representative: true, line: null }
   - { year: 2026, title: { ja: "You Don't Belong Here", en: "You Don't Belong Here" }, representative: true, line: null }

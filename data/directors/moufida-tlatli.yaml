@@ -12,6 +12,23 @@ artistic_identities: [poetic, realism, humanism]
 line_en: "Women's silence, from the kitchen of a palace"
 genres: [drama]
 themes: [desire, class, tradition, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1947年、チュニジア北部のシディ・ブ・サイドに生まれた。6人きょうだいの長女とされる。高校には哲学の先生が開く映画クラブがあり、ベルイマンやフェリーニの映画を見た。1965年にパリへ渡り、映画学校IDHECで学んだ。1968年に編集の学位を終えた。"
+      en: "She was born in 1947 in Sidi Bou Said, in northern Tunisia, the eldest of six children. At her high school, a philosophy teacher ran a ciné-club, where she saw films by Ingmar Bergman and Federico Fellini. In 1965 she left for Paris to study at the film school IDHEC. She finished her degree in film editing in 1968."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/tlatli-moufida-1947
+  - heading: { ja: 二十年あまりの編集室, en: Years in the editing room }
+    body:
+      ja: "卒業後はパリに残り、1972年までフランスの放送局ORTFで記録係などを務めた。1972年にチュニジアへ戻り、編集者になった。その仕事は約22年続いた。メルザク・アルアーシュ監督の Omar Gatlato（1976年）など、アラブ映画20本以上を編集した。"
+      en: "After graduating she stayed in Paris until 1972, working at the French broadcaster ORTF as a script supervisor and production director. In 1972 she returned to Tunisia and became a film editor. That career lasted about twenty-two years. She edited more than twenty Arab productions, including Merzak Allouache's Omar Gatlato (1976)."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/tlatli-moufida-1947
+  - heading: { ja: 母の沈黙から撮った一本目, en: A first film from her mother's silence }
+    body:
+      ja: "母が口を閉ざしていくのを見て、彼女は母の人生と、世代の隔たりを考えた。それが初の長編のもとになった。「The Silences of the Palace」（1994年）は、母の人生に着想を得た。自伝そのものではないという。舞台は、フランス保護領下の宮殿。王に仕える4世代の女の使用人を、回想でたどる。"
+      en: "Watching her mother fall silent, she began to question her mother's life and the gap between their generations. That became the basis of her first feature. The Silences of the Palace (1994) was inspired by her mother's life but is not strictly autobiographical. It is set in the palace of the ruling Bey under the French protectorate. Through flashbacks it follows four generations of women servants."
+    source: https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/tlatli-moufida-1947
 films:
   - { year: 1994, title: { ja: "The Silences of the Palace", en: "The Silences of the Palace" }, representative: true, line: null }
   - { year: 2000, title: { ja: "The Season of Men", en: "The Season of Men" }, representative: true, line: null }

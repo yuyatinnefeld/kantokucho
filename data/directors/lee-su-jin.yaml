@@ -12,6 +12,18 @@ artistic_identities: [minimalism, humanism]
 line_en: "A wounded girl's quiet new start"
 genres: [drama]
 themes: [loneliness, childhood, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 特定の事件ではない, en: Not one particular incident }
+    body:
+      ja: "イ・スジンは、集団暴行、10代の自殺、学校でのいじめが頭から離れなかった。「ハン・ゴンジュ　17歳の涙」は、特定の事件にもとづく話ではないと本人は話す。ゴンジュのような少女たちを支える気持ちで撮った。主役は、別の映画のオーディション映像で見た Chun Woohee に頼んだ。"
+      en: "Lee Su-jin says he was haunted for a long time by cases of gang rape, teenage suicide and school bullying. He says Han Gong-ju was not based on one particular incident, and that he made it as a gesture of support for girls like her. He had seen Chun Woohee in audition clips for another film, and he asked her to read for the lead."
+    source: https://www.screendaily.com/features/tiger-directors-lee-su-jin-han-gong-ju/5065918.article
+  - heading: { ja: 最初に撮った場面, en: The first scene shot }
+    body:
+      ja: "撮影で最初に撮ったのは、いちばん重い場面だった。暴行の場面を、1日で撮り切った。イ・スジンは出演者とスタッフに、いちばん負担が重く、苦しい部分を受け止めたいと説明した。撮影の日ごとに、その日の気持ちや前の場面、次の場面とのつながりを、俳優と話し合った。"
+      en: "The rape scene was the first one shot, in a single day. Lee explained to the cast and crew that the aim was to embrace the most burdensome and painful parts. Before each shooting day he held discussions with the actors about that day's feelings, the previous scene and how the next scene connected."
+    source: https://screenanarchy.com/2014/07/nyaff-2014-director-lee-su-jin-talks-rape-the-pressures-of-blame-and-han-gong-ju.html
 films:
   - { year: 2013, title: { ja: "ハン・ゴンジュ　17歳の涙", en: "Han Gong-ju" }, representative: true, line: null }
   - { year: 2019, title: { ja: "Idol", en: "Idol" }, representative: true, line: null }

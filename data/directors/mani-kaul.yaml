@@ -12,6 +12,18 @@ artistic_identities: [poetic, minimalism, formalism]
 line_en: "Telling through time and form rather than story"
 genres: [drama]
 themes: [time, nature, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "カウルはジョードプルで生まれたとされる。プネーの映画学校（FTII）で学び、リトウィック・ガタクの「お気に入りの教え子」と呼ばれた。のちに本人は、今もガタクから多くを学んだと語る。ガタクは「自分をネオリアリズムの流れから連れ出した」と言う。"
+      en: "Kaul is said to have been born in Jodhpur. He studied at the Film Institute in Pune (FTII) and was called Ritwik Ghatak's favourite pupil. He says he still learned a lot from Ghatak. Of him, Kaul says Ghatak \"took me out of the neorealist stream\"."
+    source: https://www.outlookindia.com/art-entertainment/celebrating-a-classic-mani-kaul-s-duvidha-weekender_story-323636
+  - heading: { ja: ボルンダ村の撮影, en: Shooting in Borunda }
+    body:
+      ja: "1969年から72年まで、カウルはクマール・シャハニとともに、画家アクバル・パダムシーがボンベイで開いた「インター・アート・ビジョン・エクスチェンジ」の工房に参加した。『Duvidha』（1973年）は初のカラー長編で、作家ヴィジャイダン・デタの民話が原作だ。撮影はデタの故郷、ラジャスタンのボルンダ村で行った。カウルは、その風景を知っていた。"
+      en: "From 1969 to 1972, Kaul and Kumar Shahani were part of the Inter Art Vision Exchange Workshop run by the painter Akbar Padamsee in Bombay. Duvidha (1973) was Kaul's first colour feature, adapted from a folk tale by Vijaydan Detha. It was shot in Detha's village, Borunda, in Rajasthan. Kaul knew the landscape."
+    source: https://www.outlookindia.com/art-entertainment/celebrating-a-classic-mani-kaul-s-duvidha-weekender_story-323636
 films:
   - { year: 1969, title: { ja: "Uski Roti", en: "Uski Roti" }, representative: true, line: null }
   - { year: 1973, title: { ja: "Duvidha", en: "Duvidha" }, representative: true, line: null }

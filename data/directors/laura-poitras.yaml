@@ -13,6 +13,28 @@ line_en: "Exposing the secrets of power with documentation"
 forms: [documentary]
 genres: [social]
 themes: [surveillance, power, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 内気な観客, en: A shy viewer }
+    body:
+      ja: "ローラ・ポイトラスはドキュメンタリーをよく観たが、自分で撮るとは思っていなかった。好きだったのは、D. A. Pennebakerとメイズルス兄弟の作品だ。本人は自分を「とても内気」と呼び、カメラがそれを乗り越える助けになったと話す。彼女は、この観察のドキュメンタリーの流れから始めた。"
+      en: "Laura Poitras was an avid documentary viewer but did not expect to make them herself. She admired the work of D. A. Pennebaker and the Maysles brothers. She calls herself super shy, and says the camera helped her get past it. She began in this observational tradition."
+    source: https://newsletter.oscars.org/features/laura-poitras-all-the-beauty-and-the-bloodshed-interview
+  - heading: { ja: 夏の撮影が何年にも, en: A summer shoot that took years }
+    body:
+      ja: "「Flag Wars」は、オハイオ州コロンバスの黒人労働者階級の地区で進むジェントリフィケーションを追った。短い夏の撮影のつもりが、実際は何年もかかった。粗つなぎの試写では、D. A. PennebakerとChris Hegedusがノートを寄せた。現場ではSteve BognarとJulia Reichertが助けてくれたと、ポイトラスは振り返る。"
+      en: "Flag Wars follows gentrification in a Black working-class neighborhood of Columbus, Ohio. What was planned as a quick summer shoot took years. D. A. Pennebaker and Chris Hegedus later gave notes on a rough cut. Poitras credits Steve Bognar and Julia Reichert with helping her in the field early on."
+    source: https://newsletter.oscars.org/features/laura-poitras-all-the-beauty-and-the-bloodshed-interview
+  - heading: { ja: 一人で撮ったイラク, en: Alone in Iraq }
+    body:
+      ja: "「My Country, My Country」(2006年)は、イラクでポイトラスが一人で撮った。主人公は、イラク初の民主的な選挙に立候補するスンニ派の医師だ。続く「The Oath」(2010年)は、イエメンとグアンタナモで撮られた。被写体とは、数か月から数年かけて関係をつくる。「The Oath」には、ビンラディンの元護衛Abu Jandalが登場する。"
+      en: "My Country, My Country (2006) was filmed by Poitras alone in Iraq. It follows a Sunni physician running for office in Iraq's first democratic election. The Oath (2010) was filmed in Yemen and Guantanamo Bay. She builds relationships with her subjects over months and years. The Oath features Abu Jandal, a former bodyguard to Osama bin Laden."
+    source: https://www.macfound.org/fellows/class-of-2012/laura-poitras
+  - heading: { ja: 香港のスノーデン, en: Snowden in Hong Kong }
+    body:
+      ja: "「シチズンフォー」(2014年、114分)は、ポイトラスが香港でエドワード・スノーデンと会う記録だ。スノーデンは、彼女の前の作品と、危険を引き受けられる力を知って連絡してきた。ポイトラスは、観察する側から物語の当事者にもなったと語る。仕事を選ぶのは「断れないとき」だと話す。"
+      en: "Citizenfour (2014, 114 minutes) follows Poitras's meetings with Edward Snowden in Hong Kong. Snowden contacted her because he knew her previous work and her capacity to handle risk. She says she has become more personally involved in her films, as a participant in the story. On choosing projects, she says: usually it is when you cannot say no."
+    source: https://newsletter.oscars.org/features/laura-poitras-all-the-beauty-and-the-bloodshed-interview
 films:
   - { year: 2014, title: { ja: "シチズンフォー　スノーデンの暴露", en: "Citizenfour" }, representative: true, line: null }
   - { year: 2022, title: { ja: "美と殺戮のすべて", en: "All the Beauty and the Bloodshed" }, representative: true, line: null }

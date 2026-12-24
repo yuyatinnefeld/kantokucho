@@ -12,5 +12,23 @@ artistic_identities: [expressionism, surrealism, social-critical]
 line_en: "West African myth creeping toward a nanny"
 genres: [horror, drama]
 themes: [identity, family, migration, gender, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "両親はシエラレオネからの移民である。大学で最初に学んだのは生物医工学だった。だが脚本の授業が進路を変えた。映画の学位を取り、そのあとNYUティッシュ芸術学部の大学院映画科に進んだ。大学院でのある経験が、のちの長編につながる。"
+      en: "Her parents were immigrants from Sierra Leone. As an undergraduate she first studied biomedical engineering. A screenwriting course changed her path. She earned a film degree, then entered the graduate film program at NYU Tisch. What she saw in New York during those years later shaped her first feature."
+    source: https://newsletter.oscars.org/what-to-watch/post/nikyatu-jusu-my-favorite-filmmakers-right-now
+  - heading: { ja: ニューヨークの子守りたち, en: The nannies of New York }
+    body:
+      ja: "アトランタで育ち、本人は第一世代のアメリカ人だと話す。母のHannah Khouryは高い教育を受けながら、家事労働の仕事に就いた。NYUの大学院にいたころ、ニューヨークで多くの子守りを見かけた。その姿と母の苦労が、『Nanny』の着想になった。作中には西アフリカの民話の水の精も出てくる。"
+      en: "She grew up in Atlanta and describes herself as a first-generation American. Her mother, Hannah Khoury, was highly educated but worked as a domestic worker. At NYU's graduate film school, Jusu saw many nannies in New York. Their lives and her mother's struggles inspired Nanny. The film also draws on a water spirit from West African folklore."
+    source: https://www.pulse.ng/story/nikyatu-jusu-on-making-her-directorial-debut-with-nanny-and-exploring-west-african-2024072602141404342
+  - heading: { ja: 初めての長編, en: A risky first feature }
+    body:
+      ja: "『Nanny』は、Ousmane Sembeneの『Black Girl』の影響を受けた。Sundance Labsでは、Kasi Lemmonsが指導にあたった。最初の長編に動物と子どもとVFXを入れたのは危ない選択だったと、本人は話す。「集めたお金は全部画面に出ている」とも語る。"
+      en: "Nanny was influenced by Ousmane Sembene's Black Girl. At the Sundance Labs she was mentored by Kasi Lemmons. Jusu says that putting animals, children and VFX into a first feature was a risky choice. She also says, 「Every penny that we got is on the screen.」"
+    source: https://newsletter.oscars.org/what-to-watch/post/nikyatu-jusu-my-favorite-filmmakers-right-now
+
 films:
   - { year: 2022, title: { ja: "Nanny", en: "Nanny" }, representative: true, line: null }

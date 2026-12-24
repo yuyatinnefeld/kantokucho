@@ -14,6 +14,23 @@ settings: [urban]
 artistic_identities: [formalism, social-critical]
 forms: [documentary, experimental]
 partial: true   # 全作品ではない。映像エッセイ・短編が中心の作家（約90本）
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1944年1月9日、ノヴィ・イチーン（ドイツ語名ノイティチャイン）で生まれた。当時はズデーテン地方に属した町で、いまはチェコにある。1966年、開校したばかりのベルリン映画アカデミー（DFFB）に入った。在籍は1968年までで、翌1969年に「Inextinguishable Fire」を撮った。"
+      en: "Harun Farocki was born on 9 January 1944 in Neutitschein, now Nový Jičín in the Czech Republic, then part of the Sudetengau. In 1966 he entered the Berlin Film Academy (DFFB), which had just opened. His enrollment ran to 1968. In 1969 he made Inextinguishable Fire."
+    source: https://harunfarocki.de/biography.html
+  - heading: { ja: 雑誌「フィルムクリティーク」, en: "The magazine Filmkritik" }
+    body:
+      ja: "1974年から84年まで、ミュンヘンの映画誌「フィルムクリティーク」で書き手兼編集者を務めた。1993年から99年までは、カリフォルニア大学バークレー校の客員教授だった。1998年から99年には、カヤ・シルヴァーマンと「Speaking about Godard」に取り組んだ。場所はニューヨークとベルリンだった。"
+      en: "From 1974 to 1984 Farocki was an author and editor of the Munich magazine Filmkritik. From 1993 to 1999 he was a visiting professor at the University of California, Berkeley. In 1998 and 1999 he worked with Kaja Silverman in New York and Berlin on Speaking about Godard."
+    source: https://harunfarocki.de/biography.html
+  - heading: { ja: 美術館へ, en: "Into the museum" }
+    body:
+      ja: "2007年、ドクメンタ12でインスタレーション「Deep Play」を発表した。映画館だけでなく、展示空間にも作品を置くようになっていた。2011年から14年には、アンチェ・エーマンと「Labour in a Single Shot」という長期の企画を進めた。2006年から11年にはウィーン美術アカデミーの正教授も務めた。"
+      en: "In 2007 Farocki showed the installation Deep Play at documenta 12. His work now lived in exhibition spaces as well as cinemas. From 2011 to 2014 he ran the long-term project Labour in a Single Shot with Antje Ehmann. From 2006 to 2011 he was also a full professor at the Academy of Fine Arts Vienna."
+    source: https://harunfarocki.de/biography.html
 films:
   - { year: 1969, title: { ja: "Inextinguishable Fire", en: "Inextinguishable Fire" }, line: null }
   - { year: 1982, title: { ja: "Before Your Eyes: Vietnam", en: "Before Your Eyes: Vietnam" }, line: null }

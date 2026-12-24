@@ -12,6 +12,23 @@ artistic_identities: [humanism, realism]
 line_en: "Turning heartbreak and not belonging into laughter"
 genres: [drama, comedy]
 themes: [identity, desire, relationship]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 人気のない子ども, en: An unpopular kid }
+    body:
+      ja: "アカヴァンはイラン系アメリカ人で、ニューヨークの名門私立高校に通った。子どものころは友だちが少なく、人気もなかったという。それが自分のユーモアの形をつくったと本人は話す。育ちは「フルハウス」や「ブレディ家」などのアメリカのテレビだった。のちに高校の記憶をアニメのウェブシリーズにする。"
+      en: "Akhavan is Iranian-American and attended an elite private high school in New York City. She says she was an unpopular child with few friends, and that shaped her sense of humor. She grew up on American TV such as Full House and The Brady Bunch. She later turned her high school memories into an animated web series."
+    source: https://www.filmindependent.org/blog/im-tired-of-playing-that-sad-fiddle-appropriate-behavior-director-desiree-akhavan/
+  - heading: { ja: ウェブシリーズの合間に, en: Between web series episodes }
+    body:
+      ja: "ウェブシリーズ「The Slope」に取り組むあいだに、彼女は「Appropriate Behavior」を書き始めた。「The Slope」は誇張したコメディで、映画はもっと地に足のついた調子を狙った。主人公シリンのもとになった経験をしたのは25歳のとき。ただし出来事は実際には起きていないと本人は言う。"
+      en: "While working on her web series The Slope, she began writing Appropriate Behavior. The Slope is a heightened comedy, while the film aims for a more grounded tone. She was 25 when she lived through the experiences that Shirin is based on. She says, though, that the events never actually happened."
+    source: https://www.filmindependent.org/blog/im-tired-of-playing-that-sad-fiddle-appropriate-behavior-director-desiree-akhavan/
+  - heading: { ja: ゴワナス運河の抗議, en: Trouble at the Gowanus Canal }
+    body:
+      ja: "撮影初日は気後れしたと彼女は言う。ブルックリンのゴワナス運河での撮影では、トラックの運転手たちが抗議した。ヤマカをつけた人もいて、ポルノを撮っていると決めつけられた。クルーは急いで撮って引き上げる。初日を越えると、撮影は順調に進んだという。"
+      en: "She says the first day of shooting was intimidating. During a scene at the Gowanus Canal in Brooklyn, truck drivers objected to the filming. Some wore yarmulkes, and they accused the crew of making pornography. The crew shot quickly and left. After that first day, she says, the shoot went smoothly."
+    source: https://www.filmindependent.org/blog/im-tired-of-playing-that-sad-fiddle-appropriate-behavior-director-desiree-akhavan/
 films:
   - { year: 2014, title: { ja: "Appropriate Behavior", en: "Appropriate Behavior" }, representative: true, line: null }
   - { year: 2018, title: { ja: "ミスエデュケーション", en: "The Miseducation of Cameron Post" }, representative: true, line: null }

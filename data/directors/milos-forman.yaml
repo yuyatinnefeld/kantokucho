@@ -13,6 +13,24 @@ themes: [power, control, youth, morality]
 settings: [urban, historical]
 artistic_identities: [humanism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1932年、フォアマンはチェコスロバキアのチャースラフに生まれた。1944年、父がブッヘンヴァルトで亡くなる。兄弟は地下の劇団に関わっていた。本人は、そこで「演劇が自分の人生になる」と決めたと話す。1950年には中等学校で演劇クラブを作り、François Villon を題材にしたミュージカルを上演した。その後、プラハの映画学校に進み、1954年に卒業した。"
+      en: "Forman was born in Čáslav, Czechoslovakia, in 1932. His father died in Buchenwald in 1944. A brother of his was working with an underground theater group, and Forman later said that this showed him that theater would be his life. In 1950, still in secondary school, he started a drama club and staged a musical about François Villon. He then entered the Prague film school and took his diploma in 1954."
+    source: https://www.encyclopedia.com/arts/culture-magazines/forman-milos
+  - heading: { ja: 消防士たちの抗議, en: The firemen walk out }
+    body:
+      ja: "卒業後のフォアマンは、チェコのテレビで働き、1958年から62年まで Laterna Magika で演出した。脚本は Ivan Passer や Jaroslav Papousek と共同で書いた。1967年の『火事だよ！カワイ子ちゃん』も三人の共作だ。消防署長の退職式が、美人コンテストやくじ引きで何度も中断される話である。公開後、約4万人の消防士が職場を離れたとされ、監督は政治的寓話だと公に釈明した。"
+      en: "After film school Forman worked for Czech television, and from 1958 to 1962 he directed at Laterna Magika. He wrote with Ivan Passer and Jaroslav Papousek, and the three co-wrote The Firemen's Ball in 1967. A retirement ceremony for a fire chief is derailed again and again by a beauty contest and a raffle. After its release, some 40,000 firemen reportedly walked off their jobs, and Forman had to apologize publicly and insist it was a political allegory."
+    source: https://www.encyclopedia.com/arts/culture-magazines/forman-milos
+  - heading: { ja: パリで聞いた侵攻の知らせ, en: Paris, 1968 }
+    body:
+      ja: "1968年にソ連軍が侵攻したとき、フォアマンはパリにいた。共産党政権下の祖国には戻らず、米国へ移った。カフカ『アメリカ』の企画などは流れ、パラマウントに雇われて Taking Off（1971）を撮った。1973年の Visions of Eight のあとは、約2年企画がなかった。そこへ Saul Zaentz と Michael Douglas が、ケン・キージー原作の映画化を持ちかけた。"
+      en: "In 1968, when Soviet troops invaded, Forman was in Paris. He chose not to return under communist rule and moved to the United States. A planned Kafka adaptation of Amerika and another project fell through, and Paramount hired him to direct Taking Off in 1971. After Visions of Eight in 1973, he had no projects for about two years. Then producers Saul Zaentz and Michael Douglas offered him an adaptation of Ken Kesey's novel."
+    source: https://www.encyclopedia.com/arts/culture-magazines/forman-milos
+
 films:
   - { year: 1964, title: { ja: "ブラック・ピーター", en: "Black Peter" }, line: null }
   - { year: 1965, title: { ja: "ブロンドの恋", en: "Loves of a Blonde" }, line: null }

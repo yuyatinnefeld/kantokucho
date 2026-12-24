@@ -13,5 +13,27 @@ line_en: "Filming young activists, with himself in the frame"
 genres: [drama]
 themes: [family, labor, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "傅榆は、父がマレーシア系華人、母がインドネシア系華人の家に生まれた。自身は東南アジア系華人の二世だと語る。自分は何者かを探すうちに、台湾人だと考えるようになったという。2011年、彼女は台湾の社会運動にカメラを向け始めた。国光石化の抗議や華隆の労働争議などを追った。"
+      en: "Fu Yue was born to a Malaysian-Chinese father and an Indonesian-Chinese mother. She describes herself as a second-generation Southeast Asian-Chinese. After searching for her identity, she came to see herself as Taiwanese. In 2011 she began pointing her camera at Taiwan's social movements, including the Kuokuang Petrochemical protests and the Hualon strike."
+    source: https://taipeitimes.com/News/taiwan/archives/2019/03/11/2003711275
+  - heading: { ja: フェイスブックの一通, en: "A message on Facebook" }
+    body:
+      ja: "前作の準備で、傅榆は社会問題に関わる若者を探していた。香港でのジャスミン革命支持の小さな抗議の動画を見て、陳為廷にフェイスブックで連絡した。彼は参加を引き受けた。やがて二人を長く撮ることになる。蔡博藝は最初の返信で「興味がありません」と書いたが、のちに撮影を受け入れた。"
+      en: "While making Dialogue Between Green and Blue, Fu Yue was looking for a young person involved in social issues. She had seen a video of Chen Wei-ting at a small Hong Kong protest backing the Jasmine Revolution, and she messaged him on Facebook. He agreed to take part, and she would go on filming him for years. Cai Bo-yi first replied, “Sorry, I'm not interested,” but later allowed filming."
+    source: https://daybreak.newbloommag.net/2019/04/18/interview-fu-yue/
+  - heading: { ja: 12回の編集, en: "Twelve cuts" }
+    body:
+      ja: "撮影は2011年に始まった。傅榆は編集を12回重ね、最初の版は200分だった。第2版は約100分で、二人が過去の自分を振り返る形にした。第3版には、撮影中の自分の涙を入れた。タイトルには、海外の観客に伝わるよう「台湾」を入れると決めていた。"
+      en: "Filming began in 2011. Fu Yue made twelve versions of the edit, and the first ran 200 minutes. The second, about 100 minutes, had the two subjects look back on their past selves. The third included her own tears during filming. She insisted that the title contain “Taiwan” so overseas viewers would understand."
+    source: https://taipeitimes.com/News/taiwan/archives/2019/03/11/2003711275
+  - heading: { ja: 人質にとった, en: "Taking them hostage" }
+    body:
+      ja: "傅榆は当初、台湾の将来の答えを二人の活動に探そうとしていた。完成前の版を二人に見せると、「人質にされている」と言われた。彼女はそこに自分の盲点があると気づいた。映画は、彼女自身の成長を描く方向へ寄っていった。彼女は作中の登場人物として画面に出ることにした。"
+      en: "Fu Yue had hoped to find answers about Taiwan's future in the two subjects' activism. After she showed them a cut, they told her she was “taking them hostage.” She recognized a blind spot in herself. The film shifted toward her own growth, and she decided to appear in it as a character."
+    source: https://daybreak.newbloommag.net/2019/04/18/interview-fu-yue/
 films:
   - { year: 2018, title: { ja: "私たちの青春、台湾", en: "Our Youth in Taiwan" }, representative: true, line: null }

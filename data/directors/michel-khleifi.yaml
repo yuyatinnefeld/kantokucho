@@ -13,6 +13,19 @@ line_en: "Filming Palestinian village life from the inside"
 genres: [drama, social]
 themes: [migration, identity, memory, tradition]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "クレイフィは1950年、ナザレのアラブ人の家に生まれた。ギリシャ正教の家庭とも書かれる。1970年、19歳でベルギーのWavreに着いた。家族には、フォルクスワーゲンの整備士になるためと話していた。のちブリュッセルのINSASで演劇・ラジオ・テレビを学び、1977年に卒業した。最初に打ち込んだのは、ナザレでの演劇だった。"
+      en: "Khleifi was born in Nazareth in 1950 into an Arab family, described as Greek Orthodox Christian. In 1970, aged 19, he arrived in Wavre, Belgium. He had told his family he was going to become a Volkswagen mechanic. He later studied theatre, radio and television at INSAS in Brussels and graduated in 1977. His first passion was theatre, which he practised in Nazareth."
+    source: https://www.lalibre.be/culture/cinema/2024/10/10/michel-khleifi-la-belgique-occupe-une-place-centrale-dans-le-cinema-palestinien-IXH375QGVJBULPUYXIEMTZTWHE/
+  - heading: { ja: "西岸で撮った記憶", en: "Filming in the West Bank" }
+    body:
+      ja: "最初の長編「豊饒な記憶」は西岸で撮ったドキュメンタリーで、同地で撮られた初のパレスチナ人監督の映画とされる。作家のSahar Khalifehが登場する。上映はカンヌの監督週間だった。1985年には、村の跡に戻るパレスチナ人を追った短編「Ma'loul fête sa destruction」を撮った。1987年に最初の劇映画「ガリレアの婚礼」が続いた。"
+      en: "His first feature, Fertile Memory, is a documentary shot in the West Bank, described as the first film by a Palestinian filmmaker made there. The writer Sahar Khalifeh appears in it. It was shown in the Quinzaine des Réalisateurs at Cannes. In 1985 he made the short Ma'loul fête sa destruction, about Palestinians returning to the site of their village. His first fiction feature, Wedding in Galilee, followed in 1987."
+    source: https://www.lalibre.be/culture/cinema/2024/10/10/michel-khleifi-la-belgique-occupe-une-place-centrale-dans-le-cinema-palestinien-IXH375QGVJBULPUYXIEMTZTWHE/
+
 films:
   - { year: 1980, title: { ja: "豊饒な記憶", en: "Fertile Memory" }, representative: true, line: null }
   - { year: 1987, title: { ja: "ガリレアの婚礼", en: "Wedding in Galilee" }, representative: true, line: null }

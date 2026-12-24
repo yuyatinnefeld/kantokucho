@@ -12,6 +12,23 @@ artistic_identities: [expressionism, surrealism, social-critical]
 line_en: "A girl's awakening in a closed mansion"
 genres: [drama]
 themes: [class, gender, religion]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1924年、ブエノスアイレスに生まれた。父 Leopoldo Torre Ríos は、アルゼンチン映画の初期から活動した監督だった。1940年代、息子は父の助手を務め、脚本も共同で書いた。1950年代にはヨーロッパで映画を学んでいる。"
+      en: "He was born in Buenos Aires in 1924. His father, Leopoldo Torre Ríos, was a director active from Argentine cinema's classical period. In the 1940s the son assisted his father and co-wrote some scripts. In the 1950s he studied filmmaking in Europe."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/torre-nilsson-leopoldo-1924-1978
+  - heading: { ja: 作家ベアトリス・グイドとの仕事, en: Working with Beatriz Guido }
+    body:
+      ja: "1957年の「天使の家」は、彼の9本目の長編だった。原作は、のちに妻となる作家 Beatriz Guido の小説である。2人が組んだ最初の作品になった。グイドの物語は、特権階級の失われる無垢と道徳の崩れを描くことが多い。以後も彼の多くの映画が、彼女の小説や短編をもとにした。"
+      en: "The House of the Angel (1957) was his ninth feature. It was based on a novel by the writer Beatriz Guido, who became his wife. It was the first of their collaborations. Guido's stories often center on lost innocence and moral decay among the privileged. Many of his later films drew on her novels and stories."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/torre-nilsson-leopoldo-1924-1978
+  - heading: { ja: 文学と歴史へ, en: Toward literature and history }
+    body:
+      ja: "1960年代後半から、彼は文学や歴史を題材にすることが増えた。1968年に Martín Fierro、1970年に El Santo de la espada を撮った。1973年には Los siete locos、1974年には Boquitas pintadas が続く。1972年の La maffia のように、1920〜30年代を舞台にしたギャングものも撮っている。"
+      en: "From the late 1960s he increasingly adapted literature and historical material. He made Martín Fierro in 1968 and El Santo de la espada in 1970. Los siete locos followed in 1973 and Boquitas pintadas in 1974. He also made gangster films set in the 1920s and 1930s, such as La maffia in 1972."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/torre-nilsson-leopoldo-1924-1978
 films:
   - { year: 1957, title: { ja: "天使の家", en: "The House of the Angel" }, representative: true, line: null }
   - { year: 1961, title: { ja: "La mano en la trampa", en: "The Hand in the Trap" }, representative: true, line: null }

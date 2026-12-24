@@ -13,6 +13,18 @@ line_en: "Laughing at the end of civilization through appetite and lust"
 genres: [drama, satire]
 themes: [desire, death, control, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1928年5月11日、ミラノに生まれた。獣医学を学び、蒸留酒の販売員として働いた。やがて短い宣伝映画を撮るようになった。ローマに移ったのは1940年代の末とされる。1951年には、ローマでニュース映画誌の創刊に動く。"
+      en: "Marco Ferreri was born in Milan on 11 May 1928. He studied veterinary medicine and worked as a spirits sales representative. He then began making short advertising films. He settled in Rome in the late 1940s. In 1951 he launched a newsreel magazine there."
+    source: https://www.universalis.fr/encyclopedie/marco-ferreri/
+  - heading: { ja: "月刊ニュース映画と助監督の仕事", en: "A newsreel and a production job" }
+    body:
+      ja: "1951年、ニュース映画誌 Documento mensile を立ち上げた。Antonioni、De Sica、Visconti らが寄稿した。資金が尽きて、2、3号で終わった。その後、製作主任として4本に就き、うち2本は Alberto Lattuada の作品だった。1956年、彼は映画を一時離れ、スペインへ向かう。"
+      en: "In 1951 he launched Documento mensile, a newsreel with contributions from Antonioni, De Sica and Visconti. It ended after two or three issues for lack of funds. He then worked as production director on four films, two of them by Alberto Lattuada. In 1956 he temporarily left cinema and went to Spain."
+    source: https://www.universalis.fr/encyclopedie/marco-ferreri/
 films:
   - { year: 1960, title: { ja: "El pisito", en: "El pisito" }, line: null }
   - { year: 1963, title: { ja: "女王蜂", en: "The Conjugal Bed" }, representative: true, line: null }

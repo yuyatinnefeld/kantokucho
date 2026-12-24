@@ -13,6 +13,19 @@ line_en: "The lonely journeys of men without words"
 genres: [drama]
 themes: [loneliness, time, nature, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アロンソは1975年、ブエノスアイレスに生まれた。映画大学（Universidad del Cine）で3年学んだ。1995年に短編『Dos En La Vereda』を共同で撮り、2000年まで助監督と音響の仕事をした。2001年に初の長編『La libertad』を発表し、カンヌの「ある視点」部門で上映された。のちに制作会社 4L を立ち上げた。"
+      en: "Alonso was born in Buenos Aires in 1975 and studied for three years at the Universidad del Cine. He co-directed the short Dos En La Vereda in 1995 and worked as an assistant director and sound designer until 2000. His first feature, La libertad, came in 2001 and played in Un Certain Regard at Cannes. He later founded the production company 4L."
+    source: https://www.festival-cannes.com/en/p/lisandro-alonso-2/
+  - heading: { ja: 35ミリの重さ, en: The weight of 35mm }
+    body:
+      ja: "アロンソは、できるだけ35ミリフィルムで撮る。カメラの重さが感じられ、一つひとつのショットを慎重に計画せざるをえず、決めたことの結果が見えるからだと話す。2008年の『Liverpool』は、アルゼンチン南端のウシュアイアで撮影した。"
+      en: "Alonso prefers to shoot on 35 mm film. He says it makes the camera's weight felt, forces careful planning of each shot, and makes the consequences of decisions visible. He shot Liverpool (2008) in Ushuaia, at the southern tip of Argentina."
+    source: https://www.cccb.org/en/participants/file/lisandro-alonso/16998
+
 films:
   - { year: 2001, title: { ja: "La libertad", en: "Freedom" }, representative: true, line: null }
   - { year: 2004, title: { ja: "Los muertos", en: "Los muertos" }, line: null }

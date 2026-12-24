@@ -12,6 +12,23 @@ artistic_identities: [existentialism, humanism]
 line_en: "Questioning conscience between science and faith"
 genres: [drama]
 themes: [morality, religion, identity]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1939年にワルシャワで生まれた。ワルシャワ大学で物理学を学び、次にクラクフの大学で哲学を学んだ。1958年にはWincenty Roniszと、アマチュア映画『The Way to the Skies』を作っている。そのあとウッチの国立映画学校で演出を学び、1966年に卒業した。卒業制作の短編は『The Death of a Provincial』。"
+      en: "He was born in Warsaw in 1939. He studied physics at Warsaw University, then philosophy at the University of Cracow. In 1958 he made the amateur film The Way to the Skies with Wincenty Ronisz. He then studied directing at the State Film School in Lodz, graduating in 1966. His diploma short was The Death of a Provincial."
+    source: https://www.encyclopedia.com/arts/culture-magazines/zanussi-krzysztof
+  - heading: { ja: 国の助成のもとで, en: Working under state subsidy }
+    body:
+      ja: "ザヌーシは主にポーランド政府の助成で映画を撮った。国内に3つあった映画ユニットの1つを率いた。西ドイツのテレビが資金を出す作品でも、ポーランド政府の承認が要った。議論を長回しで撮り、手持ち、ズーム、パンを使う。Krzysztof Kieslowski 監督の『Camera Buff』には本人役で出ている。"
+      en: "Zanussi worked mainly under Polish government subsidy and headed one of Poland's three film units. Even films financed by West German television needed Polish government approval. He shot intellectual debate in long takes, using handheld shots, zooms and pans. He appears as himself in Krzysztof Kieslowski's Camera Buff."
+    source: https://www.encyclopedia.com/arts/culture-magazines/zanussi-krzysztof
+  - heading: { ja: 言葉の通じない恋, en: A love story without a shared language }
+    body:
+      ja: "教皇ヨハネ・パウロ2世は、自分の伝記映画『From a Far Country』の監督にザヌーシを望んだ。1980年の作品だ。1984年の『A Year of the Quiet Sun』は、終戦直後の町が舞台になる。アメリカ兵とポーランド人の避難民が恋に落ちる。2人は言葉が通じず、身振りと表情で通じ合う。"
+      en: "Pope John Paul II asked Zanussi to direct his biography, From a Far Country, in 1980. A Year of the Quiet Sun, from 1984, is set in a town just after World War II. An American soldier and a Polish refugee fall in love. They share no language and communicate through gesture and expression."
+    source: https://www.encyclopedia.com/arts/culture-magazines/zanussi-krzysztof
 films:
   - { year: 1973, title: { ja: "イルミネーション", en: "Illumination" }, representative: true, line: null }
   - { year: 1977, title: { ja: "保護色", en: "Camouflage" }, representative: true, line: null }

@@ -13,6 +13,24 @@ line_en: "Hong Kong noir, coldly beautiful"
 genres: [crime, action]
 themes: [honor, fate, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "17歳のとき、香港のテレビ局TVBに使い走りとして雇われた。俳優の訓練を受け、助監督に昇り、Wong Tin-lumに師事した。1980年に初の長編『The Enigmatic Case』を撮る。そのあと、映画を撮る腕も経験もまだ足りないと感じ、約6年テレビへ戻ったという。"
+      en: "At 17 he was hired as a messenger boy at Hong Kong's TVB. He trained as an actor, rose to assistant director and apprenticed under Wong Tin-lum. In 1980 he directed his first feature, The Enigmatic Case. He then went back to television for about six years, saying he doubted he had enough skill and experience for films."
+    source: https://mubi.com/en/notebook/posts/the-enigmatic-case-of-johnnie-to
+  - heading: { ja: 友人との会社, en: A company with a friend }
+    body:
+      ja: "1996年ごろ、友人のWai Ka-faiとMilkyway Imageを作った。掲げたのは、オリジナルの作品を撮ること。Waiはコメディの脚本が自分より上手いと、本人は話す。二人の初の共同監督作は『Needing You…』（2000年）。Waiは撮影に合わせて場面を書き、細部は電話で詰めた。脚本は日ごとに育っていった。"
+      en: "Around 1996 he founded Milkyway Image with his friend Wai Ka-fai, with the principle of making original work. To calls Wai the stronger comedy writer. Their first shared directing credit was Needing You... (2000). Wai wrote scenes as To shot, and they settled details by phone. The script built up day by day."
+    source: https://mubi.com/en/notebook/posts/the-enigmatic-case-of-johnnie-to
+  - heading: { ja: 脚本のない18日間, en: Eighteen days, no script }
+    body:
+      ja: "1999年の『ザ・ミッション 非情の掟』には、脚本が一切なかった。撮影は18日間で、撮り直しはしなかった。お金とフィルムが限られ、使えたのは約4万フィートだった。本人は「脚本はまったく無かった」と話す。指示は、撮影監督のCheng Siu-keungに口頭で伝えた。"
+      en: "The Mission (1999) had no script at all. It was shot in 18 days with no second takes, because money and film stock were limited to about 40,000 feet. To says he had no script whatsoever. He gave his instructions verbally to cinematographer Cheng Siu-keung."
+    source: https://mubi.com/en/notebook/posts/the-enigmatic-case-of-johnnie-to
+
 films:
   - { year: 1999, title: { ja: "ザ・ミッション 非情の掟", en: "The Mission" }, representative: true, line: null }
   - { year: 2003, title: { ja: "PTU", en: "PTU" }, line: null }

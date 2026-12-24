@@ -12,6 +12,24 @@ artistic_identities: [formalism, surrealism, poetic]
 line_en: "A very, very long film where stories give birth to stories"
 genres: [drama]
 themes: [time, cinema, dream]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 芝居『Neblina』の4人, en: Four actresses in Neblina }
+    body:
+      ja: "2006年、Llinásは Neblina という芝居で4人の女優の演技を見て、強く心を動かされた。この芝居の映画化を試みたが、うまくいかなかった。それでも4人とは毎週集まり、約2年続けた。その末に、ジャンルの違う6つの話をひとつの映画に入れると決めた。これが La flor になった。"
+      en: "In 2006, Llinás saw four actresses perform in a play called Neblina and was struck by their work. They tried to adapt it, but it did not work out. They kept meeting weekly for about two years. Then he decided to make one film built from six stories in different genres. That film became La flor."
+    source: https://cinema-scope.com/?p=14426
+  - heading: { ja: 「週」で動く制作集団, en: A collective that works in weeks }
+    body:
+      ja: "Llinásの El Pampero Cine は、15年以上、自主制作のアルゼンチン映画を考え直してきた集団である。Llinásによれば、業界の外で、ある面では業界に逆らって動く。撮影と予算は「週」という単位で組む。俳優を決まった日程で拘束しないので、撮れるときに撮れる。La flor は、その最大の仕事とされる。"
+      en: "El Pampero Cine, Llinás's collective, has spent over 15 years rethinking independently produced Argentine cinema. Llinás says it works outside the industry and, in some respects, against it. Shooting and budgets are organized in scheduled weeks. Actors are not paid for time on a fixed schedule, so the crew shoots when it can. La flor is considered its biggest achievement."
+    source: https://cinema-scope.com/?p=14426
+  - heading: { ja: 5日で撮った話と6、7年かけた話, en: Five days versus six or seven years }
+    body:
+      ja: "La flor は6話からなり、長さは休憩とクレジットを含めて868分。第5話はサイレントの白黒で、撮影は5日だった。第6話は暗箱を使い、4日で撮った。一方、冷戦スパイものの第3話には6、7年かかり、撮影は2011年から2016年に及んだ。Llinásは、持ち運べるカメラと決まった日程のない撮り方が、この映画を可能にしたと話す。"
+      en: "La flor has six episodes and runs 868 minutes, including intermissions and end credits. Episode 5, a silent black-and-white film, was shot in five days. Episode 6, shot with a camera obscura, took four. The Cold War spy episode, Episode 3, took six or seven years, with shooting from 2011 to 2016. Llinás credits a camera he could carry in a bag, and freedom from schedules, with making the film possible."
+    source: https://cinema-scope.com/?p=14426
+
 films:
   - { year: 2008, title: { ja: "Historias extraordinarias", en: "Extraordinary Stories" }, representative: true, line: null }
   - { year: 2018, title: { ja: "La flor", en: "La flor" }, representative: true, line: null }

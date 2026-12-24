@@ -14,6 +14,29 @@ settings: [urban]
 artistic_identities: [humanism]
 forms: [silent]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "Max Linderは1883年、Gabriel-Maximilien Leuvielleとして生まれた。両親はボルドー地方の裕福なワイン醸造家だった。ボルドー音楽院で学び、地元で古典劇を演じた。そのあとパリへ出て、オランピアなどの喜劇の場に立った。"
+      en: "Max Linder was born Gabriel-Maximilien Leuvielle in 1883, the son of wealthy vintners in the Bordeaux region. He studied at the Bordeaux Conservatory and acted in classic French drama locally. He then moved to Paris and performed in comic venues such as the Olympia."
+    source: https://www.tcm.com/articles/92521/seven-years-bad-luck
+  - heading: { ja: "シルクハットの姿", en: "The silk hat" }
+    body:
+      ja: "1905年から、Linderはパテ社のスタジオで主に喜劇の短編に出た。1907年に、シルクハット、ステッキ、燕尾服、ゲートルという姿を定めた。キートンやチャップリンが台頭する前、世界でいちばん人気のある喜劇役者だった。1916年には、アメリカへ渡る。"
+      en: "From 1905 Linder worked at the Pathé studios, mostly in comedy shorts. In 1907 he adopted his signature look: a silk hat, cane, coat and tails, and spats. Before Keaton and Chaplin rose to prominence, he was the most popular comedian in the world."
+    source: https://www.tcm.com/articles/92521/seven-years-bad-luck
+  - heading: { ja: "チャップリンの「Professor」", en: "Chaplin's Professor" }
+    body:
+      ja: "1916年、LinderはEssanay社に加わった。チャップリンがMutualへ移った直後だった。アメリカでは望んだ成功を得られず、パリへ戻った。チャップリンはLinderの影響を認め、サイン入りの写真で彼を「Professor」と呼んだ。"
+      en: "Linder joined Essanay in 1916, just after Chaplin left for Mutual. He did not find the success he wanted in the U.S. and returned to Paris. Chaplin acknowledged Linder's influence and called him his Professor in an autographed photo."
+    source: https://www.tcm.com/articles/92521/seven-years-bad-luck
+  - heading: { ja: "鏡の場面", en: "The mirror scene" }
+    body:
+      ja: "1921年、Linderはハリウッドに自分の製作会社をつくった。資金は1919年の『The Little Café』の収入である。『Seven Years Bad Luck』は、製作・監督・脚本を兼ねた最初のアメリカ長編になった。鏡の場面では、料理人が空の鏡枠のなかで、Maxの動きをそのままなぞる。"
+      en: "In 1921 Linder set up his own production company in Hollywood, funded by his earnings from The Little Café (1919). Seven Years Bad Luck, which he produced, directed and wrote, was his first American feature. In the mirror scene, a cook poses as Max's reflection in an empty mirror and copies his every movement."
+    source: https://www.tcm.com/articles/92521/seven-years-bad-luck
+
 films:
   - { year: 1921, title: { ja: "Be My Wife", en: "Be My Wife" }, line: null }
   - { year: 1921, title: { ja: "Seven Years Bad Luck", en: "Seven Years Bad Luck" }, representative: true, line: null }

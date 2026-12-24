@@ -13,6 +13,23 @@ died: null
 line: "子どもの目で、イランの暮らしを撮る"
 line_en: "Iranian life, seen through children's eyes"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "マジディが最初の舞台に立ったのは12歳のときだった。演劇と演技が好きで、そのまま続けた。のちに監督をする機会を与えられ、最初の映画を自分で書いて作った。本人はそれを「監督の最初の映画」と呼ぶ。"
+      en: "Majidi acted in his first play at the age of twelve. He enjoyed theatre and acting, so he kept at it. Later he was given the chance to direct, and he wrote and developed his first film himself. He calls it \"a filmmaker's first film\"."
+    source: https://rossanthony.com/interviews/majidi.shtml
+  - heading: { ja: 隠しカメラ, en: Hidden cameras }
+    body:
+      ja: "『運動靴と赤い金魚』（1997年）で、マジディは隠しカメラを使った。カメラもスタッフも、主な出演者から隠したという。そのほうが出演者の力が抜け、自然な感じになったと、本人は話す。撮影は難しくなったが、その方法を選んだ。"
+      en: "On Children of Heaven (1997), Majidi used hidden cameras. The cameras and crew were also hidden from the key actors. He says this relaxed the performers and gave a more natural feel. It made filming harder, but he chose that method."
+    source: https://rossanthony.com/interviews/majidi.shtml
+  - heading: { ja: 盲学校の教師の話, en: A teacher's story at the school for the blind }
+    body:
+      ja: "『運動靴と赤い金魚』の配役を探していたマジディは、テヘランの盲学校を訪ね、サッカーをする盲目の子どもたちを見た。撮り終えて学校に戻ると、教師から、盲目の子を捨てようとした父の話を聞いた。これを脚色したのが『太陽は、ぼくの瞳』（1999年）だ。少年役のモフセン・ラメザニ（Mohsen Ramezani）は、生まれつき全盲の素人だった。"
+      en: "While casting Children of Heaven, Majidi visited a Tehran school for the blind and saw blind children playing soccer. After finishing the film he returned and heard from a teacher about a father who tried to abandon his blind child. He fictionalized that story as The Color of Paradise (1999). The boy was played by Mohsen Ramezani, a non-actor born completely blind."
+    source: https://www.thedailystar.net/news/majid-majidi-the-rising-sultan-of-iran
 films:
   - { year: 1997, title: { ja: "運動靴と赤い金魚", en: "Children of Heaven" }, representative: true, line: null }
   - { year: 1999, title: { ja: "太陽は、ぼくの瞳", en: "The Color of Paradise" }, representative: true, line: null }

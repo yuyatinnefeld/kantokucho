@@ -14,6 +14,28 @@ settings: [historical, urban]
 artistic_identities: [poetic, expressionism, social-critical]
 forms: [experimental]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "ジャーマンは1942年に生まれた。父は英空軍の軍人で、終戦前の最後の1年をイタリアで過ごす。母と彼は1946年に合流した。寄宿学校のキャンフォードで、美術教師がルネサンスから印象派までを教える。のちにロンドン大学キングス・カレッジで歴史を3年学び、スレード美術学校に入った。"
+      en: "Jarman was born in 1942. His father was in the RAF and was posted to Italy for the last year of the war. Jarman and his mother joined him in 1946. At Canford School an art teacher introduced him to everything from the Renaissance to Impressionism. He studied history at King's College London for three years, then entered the Slade School of Fine Art."
+    source: https://theartstory.org/artist/jarman-derek/
+  - heading: { ja: サルデーニャのラテン語, en: Latin on a Sardinian coast }
+    body:
+      ja: "スレードでは、関心が舞台美術と映画に移った。1970年代の初めには、スーパー8で撮り始める。1976年の「Sebastiane」はサルデーニャの海岸で撮影した。予算は3万ポンドで、せりふはラテン語。ポール・ハンフリーズとの共同監督だった。次作「Jubilee」では、ブライアン・イーノが音楽を担った。"
+      en: "At the Slade his interests shifted to stage design and cinema. In the early 1970s he began shooting on Super 8. Sebastiane (1976) was shot on the coast of Sardinia. The budget was 30,000 pounds and the dialogue was in Latin. He co-directed it with Paul Humfress. For his next film, Jubilee, Brian Eno wrote the score."
+    source: https://theartstory.org/artist/jarman-derek/
+  - heading: { ja: ダンジェネスの小屋, en: A cottage at Dungeness }
+    body:
+      ja: "1986年、ジャーマンはHIV陽性と診断された。翌1987年、父の遺産でケント海岸ダンジェネスの漁師小屋を買う。近くには原子力発電所がある。そこに流木の彫刻と植物の庭を作り始めた。庭と小屋は「The Last of England」と「The Garden」の撮影場所になった。"
+      en: "In 1986 Jarman was diagnosed HIV-positive. In 1987 he used money from his father's estate to buy a fisherman's cottage at Dungeness on the Kent coast. A nuclear power station stands nearby. There he began a garden of plants and driftwood sculptures. The garden and cottage served as sets for The Last of England and The Garden."
+    source: https://theartstory.org/artist/jarman-derek/
+  - heading: { ja: 青一色の画面, en: One shot of blue }
+    body:
+      ja: "ジャーマンは1974年に、イヴ・クラインの作品に出会っていた。最後の映画「ブルー」は、青一色の画面を映し続ける。1993年にヴェネチア・ビエンナーレで初上映された。そのころ彼は運動失調を患い、視力も失いつつあった。HIVの治療の影響もあったという。1994年2月に52歳で亡くなる。"
+      en: "Jarman had first encountered the work of Yves Klein in 1974. His last film, Blue, holds on a single screen of blue. It premiered at the Venice Biennale in 1993. By then he had ataxia and was losing his eyesight, partly from HIV treatments. He died in February 1994, aged 52."
+    source: https://theartstory.org/artist/jarman-derek/
 films:
   - { year: 1976, title: { ja: "Sebastiane", en: "Sebastiane" }, line: null }
   - { year: 1978, title: { ja: "Jubilee", en: "Jubilee" }, line: null }

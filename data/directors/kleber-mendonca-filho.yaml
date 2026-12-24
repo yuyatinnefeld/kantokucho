@@ -12,6 +12,28 @@ artistic_identities: [social-critical, realism, formalism]
 line_en: "The fear of class, through Recife's streets and sounds"
 genres: [drama]
 themes: [memory, class, surveillance, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "クレベール・メンドンサ・フィリオは、レシフェで生まれ育った。1982年から1987年まで、母が英国の大学で博士号を取るため、家族でイギリスに住んだ。帰国後は大学でジャーナリズムを学び、記者、映画批評家として働いた。レシフェの映画館の上映も14年間担当している。"
+      en: "Kleber Mendonça Filho was born and raised in Recife. From 1982 to 1987 his family lived in England so his mother could earn a PhD at a British university. After returning he studied journalism and worked as a journalist and film critic. He has also programmed a Recife cinema for 14 years."
+    source: https://www.hammertonail.com/?p=17797
+  - heading: { ja: 母のアパート, en: His mother's apartment }
+    body:
+      ja: "フィリオは、母に育てられたレシフェのアパートで、子どものころから撮影を始めた。80年代末から90年代初めに、大学の課題でドキュメンタリーを2本撮った。40年あまり暮らしたこの家は、のちに『Pictures of Ghosts』に出てくる。アパートと界隈は『Neighbouring Sounds』の土台になった。"
+      en: "Filho began shooting footage as a child in the Recife apartment where his mother raised him. In the late 1980s and early 1990s he made two documentaries as a requirement for his journalism degree. His family lived in the apartment for over forty years, and it appears in Pictures of Ghosts. The apartment and neighborhood are the basis of Neighbouring Sounds."
+    source: https://screenslate.com/articles/pictures-ghosts
+  - heading: { ja: 7日で書いた初稿, en: A first draft in seven days }
+    body:
+      ja: "『Neighbouring Sounds』の初稿は、コンペの締切に合わせ7日で書いた。長年のメモをもとにしている。撮影は約7週間、自分が住む通りで行った。編集に1年4か月かけた。手持ちカメラを使ったのは、プールのある空き家へ行く場面の1回だけだった。"
+      en: "Filho wrote the first draft of Neighbouring Sounds in seven days to meet a competition deadline, drawing on years of notes. The shoot lasted almost seven weeks, on the street where he lives. Editing took one year and four months. He used handheld camera only once, for the visit to the empty old house with a pool."
+    source: https://www.hammertonail.com/?p=17797
+  - heading: { ja: 音に2年, en: Two years on the sound }
+    body:
+      ja: "音の仕上げには、ほぼ2年かかった。パラグアイの映画作家Pablo Lamarと組んだ。フィリオは、自分の短編すべてで音を担当してきた。音響チームは9人に増え、低予算のブラジル映画としては異例だった。伝統的な音楽は使わず、「音は社会の壁を気にしない」と話す。"
+      en: "Completing the sound took almost two years. He worked with Paraguayan filmmaker Pablo Lamar. Filho had done the sound on all his short films. The crew grew to nine people, unusual for a small, low-budget Brazilian film. The film has no traditional score, and he says sound does not respect social barriers."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/high-society-kleber-mendonca-filho-architecture-loathing
 films:
   - { year: 2012, title: { ja: "Neighbouring Sounds", en: "Neighbouring Sounds" }, representative: true, line: null }
   - { year: 2016, title: { ja: "アクエリアス", en: "Aquarius" }, representative: true, line: null }

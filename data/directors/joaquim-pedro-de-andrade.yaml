@@ -12,5 +12,17 @@ artistic_identities: [absurdism, surrealism, social-critical]
 line_en: "Brazilian myth, with poisonous laughter"
 genres: [drama]
 themes: [tradition, colonialism, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 二つの肖像と貧民街の子ども, en: "Two portraits and a shantytown" }
+    body:
+      ja: "ジョアキン・ペドロ・デ・アンドラーデは、1932年にリオデジャネイロで生まれた。1959年に短編「O Mestre de Apipucos」と「O Poeta do Castelo」を撮る。社会学者ジルベルト・フレイレと詩人マヌエル・バンデイラの肖像だ。翌1960年には、貧民街の子どもたちを描く初の劇映画「Couro de gato」を撮った。"
+      en: "Joaquim Pedro de Andrade was born in Rio de Janeiro in 1932. In 1959 he made the shorts O Mestre de Apipucos and O Poeta do Castelo, portraits of the sociologist Gilberto Freyre and the poet Manuel Bandeira. In 1960 came his first fiction film, Couro de gato, about children in a shantytown."
+    source: https://www.universalis.fr/encyclopedie/joaquim-pedro-de-andrade/
+  - heading: { ja: 詩や小説をもとにした長編, en: "Features from books and poems" }
+    body:
+      ja: "1963年にはサッカー選手を追う記録映画「Garrincha, alegria do povo」を撮った。長編劇映画の「O Padre e a moça」(1966) は、カルロス・ドゥルモン・デ・アンドラーデの詩が原作だ。「マクナイーマ」(1969) は、マリオ・デ・アンドラーデの小説の映画化で、シネマ・ノーヴォとトロピカリアに結びつけて語られる。1974年の「Guerra conjugal」は、ダルトン・トレビザンの短編が原作だ。"
+      en: "In 1963 he made Garrincha, alegria do povo, a documentary about the footballer. His feature O Padre e a moça (1966) is based on a poem by Carlos Drummond de Andrade. Macunaíma (1969) adapts Mário de Andrade's novel and is linked to Cinema Novo and tropicalismo. Guerra conjugal (1974) is based on stories by Dalton Trevisan."
+    source: https://www.universalis.fr/encyclopedie/joaquim-pedro-de-andrade/
 films:
   - { year: 1969, title: { ja: "マクナイーマ", en: "Macunaíma" }, representative: true, line: null }

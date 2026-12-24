@@ -12,6 +12,23 @@ artistic_identities: [absurdism, social-critical]
 line_en: "Gouging Korea's wounds with strangeness and anger"
 genres: [scifi, comedy]
 themes: [identity, body, dream]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ポン・ジュノの同級生, en: Classmate of Bong Joon-ho }
+    body:
+      ja: "チャン・ジュナンは韓国映画アカデミーで、ポン・ジュノと同級だった。1994年、ポンの卒業作『Incoherence』で照明を担当した。同じ年、ポンはチャンの『2001 Imagine』で撮影を務めた。のちに助監督を経て、ポンと脚本を共作する。この仕事が、自分の映画を撮る決意につながった。"
+      en: "Jang Joon-hwan was a classmate of Bong Joon-ho at the Korean Academy of Film Arts. In 1994 he worked as a lighting technician on Bong's graduation film Incoherence. That same year Bong shot Jang's 2001 Imagine as cinematographer. Jang later worked as an assistant director and co-wrote a script with Bong. That experience led him to decide to make his own film."
+    source: https://lwlies.com/interviews/save-the-green-planet-jang-joon-hwan/
+  - heading: { ja: 大きすぎた企画, en: The project that was too big }
+    body:
+      ja: "最初に考えたのは、スーパーヒーローを描く大きな企画だった。だが新人の第1作には大きすぎると判断した。場所と登場人物を絞り、「コンパクトで、しかも爆発的な」物語に書き直した。影響元に『2001: A Space Odyssey』や『Blade Runner』を挙げる。炭鉱町の設定は、子どものころに見た1970年代の炭鉱事故やストの映像が元になった。"
+      en: "Jang first imagined a big superhero project but judged it too ambitious for a debut. He cut it down to a limited number of locations and characters and wrote a story that was, in his words, both compact and explosive. He cites 2001: A Space Odyssey and Blade Runner among his influences. The coal-town setting draws on images of 1970s mine collapses and strikes from his childhood."
+    source: https://lwlies.com/interviews/save-the-green-planet-jang-joon-hwan/
+  - heading: { ja: 客席とのずれ, en: A gap with the audience }
+    body:
+      ja: "主演のシン・ハギュンは、出演作を見て選んだ。『地球を守れ！』は2003年に韓国で公開された。批評家は熱く迎えたが、宣伝はコメディとして売り出し、観客の期待とずれた。本人は「興行で失速するのを見ていた」と話す。そのあと海外の映画祭から招待が届いた。"
+      en: "Jang chose Shin Ha-kyun for the lead after seeing his earlier work. Save the Green Planet! opened in Korea in 2003. Critics were enthusiastic, but the marketing sold it as a comedy, which clashed with what audiences expected. Jang says he watched it crash and burn at the box office. International festival invitations followed."
+    source: https://lwlies.com/interviews/save-the-green-planet-jang-joon-hwan/
 films:
   - { year: 2003, title: { ja: "地球を守れ！", en: "Save the Green Planet!" }, representative: true, line: null }
   - { year: 2013, title: { ja: "ファイ　悪魔に育てられた少年", en: "Hwayi: A Monster Boy" }, representative: true, line: null }

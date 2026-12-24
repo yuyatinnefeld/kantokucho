@@ -12,6 +12,18 @@ artistic_identities: [expressionism, realism]
 line_en: "Straightforwardly filming women who carry obsession and lies"
 genres: [drama]
 themes: [youth, gender, obsession]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: Moho Film の1本, en: A Moho Film production }
+    body:
+      ja: "2008年10月16日、「Crush and Blush」が公開された。製作は、パク・チャヌクの会社 Moho Film。パク・チャヌクは脚本と出資でクレジットされ、出演者としても顔を出す。主人公は29歳の教師で、ロシア語の担当から、中学の英語へ移されていた。"
+      en: "Crush and Blush was released on October 16, 2008. It was produced by Moho Film, Park Chan-wook's company. Park is credited as a screenwriter and investor, and he also appears in a cameo. The heroine is a 29-year-old teacher who has been moved from teaching Russian to teaching English at a middle school."
+    source: https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20081391
+  - heading: { ja: ジェリーの色と音, en: The colors and sounds of the jellies }
+    body:
+      ja: "2020年10月、イ・ギョンミは Netflix の全6話「The School Nurse Files」について話した。怪物「ジェリー」の色、大きさ、音は、野生動物の記録映像や、海の生き物、獣、昆虫を参考に決めたという。脇役のオーディションは長引き、ふたりの配役は撮影の3日前に決まった。"
+      en: "In October 2020 Lee Kyoung-mi talked about The School Nurse Files, a six-episode Netflix series. She says she drew on wildlife documentaries and on marine creatures, wild animals and insects to set the colors, sizes and sounds of the jellies. Auditions for supporting roles ran long, and two roles were cast three days before filming began."
+    source: https://www.koreatimes.co.kr/amp/entertainment/shows-dramas/20201006/interview-the-school-nurse-files-is-heros-coming-of-age-story
 films:
   - { year: 2008, title: { ja: "Crush and Blush", en: "Crush and Blush" }, representative: true, line: null }
   - { year: 2016, title: { ja: "The Truth Beneath", en: "The Truth Beneath" }, representative: true, line: null }

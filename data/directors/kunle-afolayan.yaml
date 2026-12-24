@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical]
 line_en: "Tracking a serial killer in Nigeria on the eve of independence"
 genres: [drama]
 themes: [tradition, colonialism, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 父の撮影現場, en: On his father's film sets }
+    body:
+      ja: "子どものころ、きょうだいと父の撮影現場で遊んでいた。父 Adeyemi Afolayan は通称 Ade Love。西アフリカを回る旅芸人の一座から出て、Ola Balogun の『Ajani Ogun』に加わり、自分の映画も撮った。フィルム作品は全部で8本。本人は、映画を志したのは父の死後だったと話す。"
+      en: "As a child he played with his siblings on his father's film sets. His father, Adeyemi Afolayan, known as Ade Love, began in travelling theatre across Nigeria and West Africa. He joined Ola Balogun's Ajani Ogun, then made his own films, eight on celluloid. Kunle says he did not aspire to filmmaking until after his father died."
+    source: https://dailytrust.com/i-left-banking-job-to-direct-movies-kunle-afolayan/
+  - heading: { ja: ケラニの助言, en: Tunde Kelani's advice }
+    body:
+      ja: "1995年ごろから、自分で物語を書いて撮りたいと思っていた。ナイジェリアの映画界は変わるべきだと感じていたからだ。そこでTunde Kelani に相談した。返ってきたのは、まず俳優から始めるようにという助言だった。そのあと『Saworoide』に出演し、本人はこの作品を大ヒットだったと話す。"
+      en: "From around 1995 he wanted to write and make his own stories, feeling the Nigerian film industry needed to change. He went to Tunde Kelani, who advised him to start as an actor. He was then cast in Saworoide, which he calls a blockbuster."
+    source: https://dailytrust.com/i-left-banking-job-to-direct-movies-kunle-afolayan/
+  - heading: { ja: 海に落ちた発電機, en: The generator that fell into the sea }
+    body:
+      ja: "2005年に銀行を辞め、New York Film Academyでデジタル映画を学んだ。帰国後に制作会社Golden Effectsを興す。『The Figurine』の着想は、その2005年、学校を出た直後に生まれた。物語は7年ずつ2つの時期にまたがり、メイクもロケも手間がかかった。移動中に50キロワットの発電機が海に落ちたこともある。"
+      en: "He resigned from his bank job in 2005 and studied digital filmmaking at the New York Film Academy. Back home he set up the production house Golden Effects. The idea for The Figurine came in 2005, just after film school. The story spans two seven-year periods, which complicated make-up and locations. During a move, a 50K generator fell into the sea."
+    source: https://dailytrust.com/i-left-banking-job-to-direct-movies-kunle-afolayan/
 films:
   - { year: 2009, title: { ja: "The Figurine", en: "The Figurine" }, representative: true, line: null }
   - { year: 2014, title: { ja: "October 1", en: "October 1" }, representative: true, line: null }

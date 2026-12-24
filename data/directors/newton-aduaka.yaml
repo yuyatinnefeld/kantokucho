@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical]
 line_en: "Questioning a child soldier's memory in a place of judgement"
 genres: [drama, war]
 themes: [death, childhood, colonialism, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "高校では理系を学び、天体物理学の道に進むよう勧められた。「ニュートン」という名はそこから来たという。14歳で学校のバンドを作り、アルバムも録音した。1980年代半ば、軍政下のナイジェリアを離れ、ロンドンのノース・ペッカムで叔母と暮らした。友人に誘われて映画・映像・写真の基礎コースの説明会に行ったことが、映画への入口になった。"
+      en: "In high school he studied science and was steered toward astrophysics, which is where his first name, Newton, comes from. At 14 he formed a school band and recorded an album. In the mid-1980s he left Nigeria, then under military rule, and lived with his aunt in North Peckham, London. A friend invited him to an open day for a foundation course in film, video and photography, and that became his way into cinema."
+    source: https://www.africasacountry.com/2015/01/5-questions-with-a-filmmaker-newton-i-aduaka
+  - heading: { ja: 2年かけた「Ezra」の準備, en: Two years of preparation for Ezra }
+    body:
+      ja: "「Ezra」の準備には2年かかった。アンゴラ、モザンビーク、ウガンダ、シエラレオネなどの戦争を調べた。元少年兵や精神科医に会い、ハーグの刑事裁判所の関係者にも会った。予算は160万ポンドで、撮影地はルワンダだった。言語は、汎アフリカの言葉として英語を選んだ。本人は「カメラは感情の真実を追っている」と話す。"
+      en: "Preparing Ezra took two years. He studied wars in Angola, Mozambique, Uganda, Sierra Leone and other countries. He met child soldiers and psychiatrists, and people at the criminal court in The Hague. The budget was 1.6 million pounds, and the film was shot in Rwanda. He chose English as a pan-African language. He says, \"My camera is chasing emotional truth.\""
+    source: https://www.thisdaylive.com/2016/06/19/newton-aduaka-apan-african-filmmakers-home-coming/
 films:
   - { year: 2001, title: { ja: "Rage", en: "Rage" }, representative: true, line: null }
   - { year: 2007, title: { ja: "Ezra", en: "Ezra" }, representative: true, line: null }

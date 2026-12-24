@@ -12,6 +12,19 @@ artistic_identities: [poetic, realism, formalism]
 line_en: "Moving back and forth between documentary and fiction"
 genres: [drama, social]
 themes: [memory, family, time, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and studies" }
+    body:
+      ja: "1975年、ジローナに生まれた。バルセロナ自治大学で視聴覚コミュニケーションを学んだ。そのあとポンペウ・ファブラ大学で、記録映画制作の修士課程に進んだ。映画批評の仕事もしていた。今は同じ大学で、記録映画制作を教える側にもいる。カタルーニャの映画学校でも教えている。"
+      en: "He was born in Girona in 1975. He studied audiovisual communication at the Autonomous University of Barcelona. He then took a master's in documentary filmmaking at Pompeu Fabra University. He also worked as a film critic. He now teaches documentary filmmaking there, and at a Catalan film school too."
+    source: https://www.enciclopedia.cat/gran-enciclopedia-catalana/isaki-lacuesta
+  - heading: { ja: "12年後に戻った人々", en: "Back to the same people, 12 years on" }
+    body:
+      ja: "2002年、長編デビュー作 Cravan vs Cravan を撮った。2006年に La leyenda del tiempo を発表した。12年後の2018年、Entre dos aguas でその登場人物たちのもとへ戻った。作品は虚構と記録のあいだに置かれると紹介される。画家や建築家、音楽家との共作も多い。"
+      en: "His first feature, Cravan vs Cravan, came in 2002. La leyenda del tiempo followed in 2006. In 2018, twelve years later, Entre dos aguas returned to its characters. His films are described as set at the limits between fiction and non-fiction. He has also worked with painters, architects and musicians."
+    source: https://www.cccb.org/en/participants/file/isaki-lacuesta/24407
+
 films:
   - { year: 2006, title: { ja: "La leyenda del tiempo", en: "The Legend of Time" }, representative: true, line: null }
   - { year: 2011, title: { ja: "Los pasos dobles", en: "The Double Steps" }, representative: true, line: null }

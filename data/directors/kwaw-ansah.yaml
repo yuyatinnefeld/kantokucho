@@ -13,6 +13,18 @@ line_en: "Ghana's colonial memory, told as a family drama"
 genres: [drama]
 themes: [colonialism, tradition, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "1941年、ガーナのアゴナ・スウェドルに生まれた。ロンドンの工科大学で舞台美術を学び、1963年からニューヨークのアカデミーで演劇を学んだ。1964年には劇団を起こし、自作の戯曲『The Adoption』がオフ・ブロードウェイで上演された。1965年にロサンゼルスへ移ってRKOで働き、その年のうちにガーナへ戻った。"
+      en: "He was born in 1941 in Agona Swedru, Ghana. He studied theater design at the London Polytechnic, then performing arts in New York from 1963. In 1964 he founded the Abibirma Players, and his play The Adoption was produced off-Broadway. He moved to Los Angeles in 1965 and worked at RKO Studios, then returned to Ghana."
+    source: https://africanfilmny.org/directors/kwaw-ansah/
+  - heading: { ja: 植民地ガーナのロミオとジュリエット, en: Romeo and Juliet in colonial Ghana }
+    body:
+      ja: "アンサは1977年に製作会社フィルム・アフリカを設立した。1980年の『アフリカの鍋で煮た愛』は、ロミオとジュリエットを植民地ガーナに移した物語だ。ケープコーストで教育を受けたAba Appiah は、学のない自動車修理工 Joe Quansah と結婚しようとする。Aba の父は2人の仲に反対する。上映時間は125分。"
+      en: "Ansah founded his production company, Film Africa Limited, in 1977. Love Brewed in the African Pot, from 1980, retells Romeo and Juliet in colonial Ghana. Aba Appiah, educated in Cape Coast, marries Joe Quansah, a semi-literate auto mechanic. Her father opposes the match. The film runs 125 minutes."
+    source: https://africanfilmny.org/films/love-brewed-in-an-african-pot/
 films:
   - { year: 1980, title: { ja: "アフリカの鍋で煮た愛", en: "Love Brewed in the African Pot" }, representative: true, line: null }
   - { year: 1988, title: { ja: "ヘリテージ・アフリカ", en: "Heritage Africa" }, representative: true, line: null }

@@ -12,6 +12,23 @@ artistic_identities: [realism, humanism]
 line_en: "Ordinary people who happen to be present where history is made"
 genres: [drama]
 themes: [honor, social-conflict, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 師が書いた初監督作, en: A debut from his mentor's script }
+    body:
+      ja: "2008年、チャン・フンは『映画は映画だ』で監督デビューした。脚本と製作はキム・ギドクで、記事は当時の師と呼ぶ。2作目の『義兄弟 SECRET REUNION』はソン・ガンホとカン・ドンウォンが主演した。2010年の韓国映画で、興行は2位だった。撮影監督は作品ごとに替え、話し合って作風を決めたという。"
+      en: "Jang Hoon made his directing debut with Rough Cut in 2008. Kim Ki-duk wrote and produced it, and the article calls him Jang's mentor at the time. His second film, Secret Reunion, starred Song Kang-ho and Kang Dong-won and was the second-highest-grossing Korean film of 2010. He used a different cinematographer on each film and held many discussions to find the right style."
+    source: https://www.modernkoreancinema.com/2012/03/interview-front-line-director-jang-hoon.html
+  - heading: { ja: 休戦前の丘, en: The hill before the armistice }
+    body:
+      ja: "舞台は1953年7月、休戦が近づく朝鮮戦争の終盤だ。『高地戦』の脚本は、『JSA』を書いたパク・サンヨンとチャンの共作になった。製作費は100億ウォンと伝えられる。主演のシン・ハギュンは、外部の事情で撮影が難しかったと話す。映画は2011年7月21日に公開された。"
+      en: "The film is set in July 1953, as the Korean War nears an armistice. The script for The Front Line was co-written by Jang and Park Sang-yeon, who wrote J.S.A. The project reportedly cost 10 billion won. Lead actor Shin Ha-kyun said outside circumstances made shooting difficult. The film opened in theaters on July 21, 2011."
+    source: https://www.koreatimes.co.kr/entertainment/films/20110616/the-front-line-spotlights-the-forgotten-war
+  - heading: { ja: 運転手の名前を探す, en: Looking for the driver }
+    body:
+      ja: "『タクシー運転手』は、ドイツ人記者ユルゲン・ヒンツペーターの実話が元になる。1980年5月の光州を取材した人物だ。運転手の本名はキム・サボク。ヒンツペーターは運転手を探しに韓国を訪ねたが、撮影の前年に亡くなった。演じたトーマス・クレッチマンは会えず、脚本を何度も読み、チャン監督に光州のドキュメンタリーを見せてほしいと頼んだ。2017年8月2日に公開された。"
+      en: "A Taxi Driver is based on the true story of Jurgen Hinzpeter, a German reporter who covered the May 1980 Gwangju uprising. The real taxi driver was named Kim Sa-bok. Hinzpeter later came to Korea to look for him, but died the year before filming began. Thomas Kretschmann, who plays him, could not meet him. He read the script repeatedly and asked Jang to show him documentaries about the event. The film opened on August 2, 2017."
+    source: https://www.koreatimes.co.kr/entertainment/films/20170727/interview-escaping-from-east-germany-helped-my-acting-in-taxi-driver
 films:
   - { year: 2008, title: { ja: "映画は映画だ", en: "Rough Cut" }, line: null }
   - { year: 2010, title: { ja: "義兄弟 SECRET REUNION", en: "Secret Reunion" }, representative: true, line: null }

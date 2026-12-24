@@ -12,6 +12,18 @@ artistic_identities: [humanism, realism]
 line_en: "The fate of memory and love, in classical storytelling"
 genres: [drama, crime]
 themes: [memory, corruption, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "8歳のころ、土曜になると、ブエノスアイレスのベルグラーノにある映画館リッツへバスで通った。「Chitty Chitty Bang Bang」は約50回見たという。高校を出たのは軍政の時代だった。工学部に4年通い、映画学校にも2校通った。1983年の初めに、ニューヨーク大学へ渡る。"
+      en: "At eight he took the bus almost every Saturday to the Ritz cinema in Belgrano, Buenos Aires. He says he saw Chitty Chitty Bang Bang about 50 times. He finished secondary school while Argentina was still under the dictatorship. He studied engineering for four years and attended two film schools. In early 1983 he arrived at New York University."
+    source: https://www.lanacion.com.ar/la-nacion-revista/juan-jose-campanella-extrano-una-argentina-que-no-esta-mas-nid10022023/
+  - heading: { ja: 路上で会った俳優, en: An actor met in the street }
+    body:
+      ja: "ニューヨークの路上で、リカルド・ダリンと立ち話をしたことがある。初対面だった。のち、カンパネラは「El mismo amor, la misma lluvia」（1999）の脚本をダリンに送った。この役はずっとダリンのものだと思っていたからだ。この映画から4本の連作が始まった。続くのは「El hijo de la novia」（2001）、「Luna de Avellaneda」、「El secreto de sus ojos」だ。"
+      en: "Campanella once met Ricardo Darín on a street in New York and they chatted, though they did not know each other. Years later he sent Darín the script of El mismo amor, la misma lluvia (1999), because he had always thought of the role as Darín's. That film began a tetralogy with El hijo de la novia (2001), Luna de Avellaneda and El secreto de sus ojos."
+    source: https://www.lanacion.com.ar/la-nacion-revista/juan-jose-campanella-extrano-una-argentina-que-no-esta-mas-nid10022023/
 films:
   - { year: 2001, title: { ja: "Son of the Bride", en: "Son of the Bride" }, representative: true, line: null }
   - { year: 2009, title: { ja: "瞳の奥の秘密", en: "The Secret in Their Eyes" }, representative: true, line: null }

@@ -12,6 +12,28 @@ artistic_identities: [realism, humanism, poetic]
 line_en: "Began Sinhala cinema with the truth of the village"
 genres: [drama]
 themes: [tradition, class, colonialism, religion]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ペリースは、西洋風のカトリックの都市の家に育った。シンハラ語より英語に慣れていた。St. Peter's College で学び、ロンドンで記者として働いた。村の暮らしはほとんど知らないまま、のちに村を舞台に映画を撮ることになる。"
+      en: "Peries came from a privileged, Westernised Roman Catholic urban family. He was more comfortable in English than Sinhala. He studied at St. Peter's College and worked as a journalist in London. He knew little of village life before he made films about it."
+    source: https://ft.lk/columns/lester-james-peries-and-the-making-of-path-breaking-rekava/4-321288
+  - heading: { ja: ドイツから来たカメラ, en: A camera from Germany }
+    body:
+      ja: "縁者の実業家 Christopher Peries が、シンハラ語の長編を自由に作ってよいと申し出た。ペリースは政府の映画班を離れた。ドイツから400フィート弾倉の Arriflex を買った。アジアで初めて使われた型とされる。録音機は米国から取り寄せた。"
+      en: "A kinsman, the businessman Christopher Peries, offered him a free hand to make a Sinhala feature. Peries left the Government Film Unit. He bought a 400 ft magazine Arriflex from Germany, reportedly the first of its kind used in Asia. He also bought a sound recorder from the USA."
+    source: https://ft.lk/columns/lester-james-peries-and-the-making-of-path-breaking-rekava/4-321288
+  - heading: { ja: 雨と水疱瘡, en: Rain and chicken pox }
+    body:
+      ja: "「Rekava」の最初のロケ地 Bandarawela では、雨が22日降り続き、20日以上を失った。主なロケ地は Wewala で、一行は8か月以上、村人と暮らした。水疱瘡が広まり、約2か月が消えた。回したフィルムは12万フィートを超えた。"
+      en: "At the first location, Bandarawela, it rained for 22 days and the unit lost more than 20 days. The main location was Wewala, where the unit lived with villagers for over eight months. A chicken pox outbreak cost about two months. They shot more than 120,000 feet of film."
+    source: https://ft.lk/columns/lester-james-peries-and-the-making-of-path-breaking-rekava/4-321288
+  - heading: { ja: カンヌへ, en: On to Cannes }
+    body:
+      ja: "1956年の公開時、「Rekava」は16館にかかったが、最初の興行は赤字だった。女優 Maria Schell が賞賛し、カンヌへの出品を勧めた。教育大臣は、村人の描き方を理由に反対した。作家 Paul Bowles が大臣に抗議の手紙を書き、政府は折れた。"
+      en: "Rekava ran in 16 theatres but lost money in its first run. The actress Maria Schell praised it and suggested it for Cannes. The Education Minister opposed sending it, saying it showed villagers badly. The writer Paul Bowles wrote to protest, and the government relented."
+    source: https://ft.lk/columns/lester-james-peries-and-the-making-of-path-breaking-rekava/4-321288
 films:
   - { year: 1956, title: { ja: "Rekava", en: "Rekava" }, representative: true, line: null }
   - { year: 1963, title: { ja: "Gamperaliya", en: "Gamperaliya" }, representative: true, line: null }

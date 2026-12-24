@@ -14,6 +14,23 @@ genres: [crime, thriller, drama]
 themes: [obsession, fate, family]
 composers: [daniel-lopatin]
 studios: [a24]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ボストン大学の仲間, en: Friends from Boston University }
+    body:
+      ja: "ジョシュは2007年、弟ベニーは2008年に、ボストン大学コミュニケーション学部を卒業した。ふたりの製作会社レッド・バケット・フィルムズは、同大学の卒業生の仲間でつくる集まりだ。ブレット・ジュトキェヴィッツ、サム・リセンコ、ザカリー・トレイツも同じ大学の出身だった。ふたりはこの仲間と、のちの映画を作っていく。"
+      en: "Josh graduated from Boston University's College of Communication in 2007 and his brother Benny in 2008. Their company, Red Bucket Films, is a group of BU alumni. Brett Jutkiewicz, Sam Lisenco and Zachary Treitz also came from the same school. The brothers went on to make their films with this circle."
+    source: https://www.bu.edu/articles/2010/daddy-dearest/
+  - heading: { ja: ノートから生まれた「Daddy Longlegs」, en: Daddy Longlegs from notebooks }
+    body:
+      ja: "「Daddy Longlegs」は、ふたりが4年間ノートに書きためた断片から始まった。ソーホーで普通の脚本を書こうとしたが、うまくいかなかった。そこで郊外の小さな部屋を借り、メモを全部書き写した。12〜13時間ぶんの素材を紙の上で編集し、せりふ入りの40ページの物語にした。父がモデルの映画だった。"
+      en: "Daddy Longlegs began with four years of notes the brothers had kept in notebooks. A first attempt to write a conventional script in Soho failed. They rented a small room upstate and copied out every relevant note. That gave 12 to 13 hours of material, which they edited on the page into a 40-page story with dialogue. The father in the film is based on their own."
+    source: https://www.bu.edu/articles/2010/daddy-dearest/
+  - heading: { ja: 橙色のジャケット, en: The orange jacket }
+    body:
+      ja: "「グッド・タイム」は、35ミリのシネマスコープ（テクニスコープ）で撮った。撮影はショーン・プライス・ウィリアムズで、主なレンズは明るいツァイスのマークIIIだった。主人公コニーの服は、ジョシュが売店で見かけた男の反射素材の橙色のジャケットに決めた。衣装部がそれを複製し、スタントの代役にも着せた。"
+      en: "Good Time was shot on 35mm in CinemaScope, specifically Techniscope, with cinematographer Sean Price Williams. The main lenses were fast Zeiss Mark III lenses. For the hero's look, Josh found a reflective orange jacket on a man in a bodega, and it was chosen for the character Connie. The costume department later replicated it for the stunt doubles."
+    source: https://nofilmschool.com/2017/08/josh-benny-safdie-brothers-good-time
 films:
   - { year: 2008, title: { ja: "The Pleasure of Being Robbed", en: "The Pleasure of Being Robbed" }, line: null }
   - { year: 2009, title: { ja: "Daddy Longlegs", en: "Daddy Longlegs" }, co_directors: ["Benny Safdie"], line: null }

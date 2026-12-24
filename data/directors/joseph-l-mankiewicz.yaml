@@ -13,6 +13,28 @@ line_en: "Painting human ambition in biting dialogue"
 genres: [drama, comedy]
 themes: [power, desire, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1909年、ペンシルベニア州ウィルクス・バリに生まれた。父は高校の教師だった。一家は幼いうちにニューヨークへ移る。兄は後に脚本家になるハーマン。ジョセフはスタイヴェサント高校を15歳で出て、19歳でコロンビア大学の学士号を取った。卒業後は新聞社の海外特派員になる。"
+      en: "Joseph Mankiewicz was born in Wilkes-Barre, Pennsylvania, in 1909. His father taught high school, and the family moved to New York while he was young. His older brother Herman later became a screenwriter. Joseph finished Stuyvesant High School at 15 and earned a Columbia University bachelor's degree at 19. He then became a newspaper correspondent abroad."
+    source: https://ebsco.com/research-starters/history/joseph-l-mankiewicz
+  - heading: { ja: ベルリンのアルバイト翻訳, en: Translating films in Berlin }
+    body:
+      ja: "「シカゴ・トリビューン」のベルリン特派員になった。その傍ら、ドイツ映画を英語に訳す仕事を請けた。これが映画の文章との最初の接点だった。暮らしは派手で、やがて米国へ戻る。そこで兄ハーマンがパラマウントの脚本家として口をきき、若手の書き手の席を得た。1929年にはサイレント映画の字幕を9本分書いた。"
+      en: "He worked in Berlin as a correspondent for the Chicago Tribune. On the side he translated German films into English for Universum Film, his first contact with writing for film. He lived beyond his means and returned to the United States. There his brother Herman, a well-paid Paramount screenwriter, got him a junior writing job. In 1929 he produced nine sets of silent-film titles."
+    source: https://ebsco.com/research-starters/history/joseph-l-mankiewicz
+  - heading: { ja: 兄との溝, en: A rift with his brother }
+    body:
+      ja: "1932年、兄ハーマンが製作した喜劇「Million Dollar Legs」に、弟のジョセフもかかわった。のちに兄は、せりふの多くを自分が無記名で書いたと主張した。この食い違いが、兄弟の間に長く続く溝になった。1933年には「Alice in Wonderland」の脚色を手がけた。脚本は生涯で40本を超える。次は、監督の席を求めて移った会社の話になる。"
+      en: "In 1932 he was involved in the comedy Million Dollar Legs, produced by his brother Herman. Herman later claimed he had written much of the dialogue without credit. The dispute left a lasting rift between the brothers. In 1933 Joseph wrote the screen adaptation of Alice in Wonderland. Over his life he wrote more than forty screenplays."
+    source: https://ebsco.com/research-starters/history/joseph-l-mankiewicz
+  - heading: { ja: 長いせりふと声の語り, en: Long speeches and voice-over }
+    body:
+      ja: "1943年、監督もやりたくて、ダリル・ザナックのいる20世紀フォックスへ移った。フォックス時代の作品はほとんどが原作ものだった。登場人物にカメラの前で長い独白をさせ、ナレーションで物語の大半を語らせるのが彼の型だった。1938年には、フィッツジェラルドの脚本「Of Three Comrades」を書き直している。"
+      en: "In 1943 he moved to Twentieth Century-Fox under Darryl Zanuck, wanting to direct as well as write and produce. Nearly all his Fox films were adaptations. He had characters deliver long monologues on camera and used voice-over to narrate large parts of his films. In 1938 he had rewritten F. Scott Fitzgerald's script for Of Three Comrades."
+    source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mankiewicz-joseph-leo
 films:
   - { year: 1949, title: { ja: "三人の妻への手紙", en: "A Letter to Three Wives" }, representative: true, line: null }
   - { year: 1950, title: { ja: "イヴの総て", en: "All About Eve" }, representative: true, line: null }

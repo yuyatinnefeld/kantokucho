@@ -11,6 +11,23 @@ line_en: "A photographer’s eye turns film into dream and chance"
 themes: [dream, desire, body, cinema]
 artistic_identities: [surrealism, formalism]
 forms: [experimental, silent]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1890年8月27日、マン・レイはフィラデルフィアで生まれ、エマニュエル・ラドニツキーと名づけられた。父は仕立屋、母は縫い子だった。一家はブルックリンのウィリアムズバーグに移り、そこで育った。1908年に高校を出ると、建築の奨学金を断り、美術の道へ進んだ。1921年、デュシャンに勧められてパリへ渡った。"
+      en: "Man Ray was born Emmanuel Radnitzky in Philadelphia on 27 August 1890. His father was a tailor and his mother a seamstress. The family moved to Williamsburg, Brooklyn, where he spent most of his childhood. After finishing high school in 1908 he declined an architecture scholarship and pursued art. In 1921 he moved to Paris, encouraged by Duchamp."
+    source: https://www.theartstory.org/artist/ray-man/
+  - heading: { ja: 前日に決まった映画, en: A film promised the day before }
+    body:
+      ja: "1923年7月5日の木曜、隣人のツァラは、翌日のダダの夜会にまだ映画が決まっていないと打ち明けた。ツァラはすでに、できてもいない映画を監督名つきでポスターに載せていた。マン・レイは、見つけたばかりのレイヨグラフを使い、フィルムに釘やばね、塩、胡椒を直接のせた。『理性への回帰』は3分の作品になった。"
+      en: "On Thursday 5 July 1923, Man Ray's neighbour Tzara admitted he was still looking for a film for the Dada gala the next day. Tzara had already announced the film on the poster, with the director's name, before it existed. Man Ray used the rayograph process he had just developed, laying nails, springs, salt and pepper on the film. Le Retour à la raison runs three minutes."
+    source: https://cineclubdecaen.com/realisateur/manray/retouralaraison.htm
+  - heading: { ja: 別荘の名がついた映画, en: A film named after a rented villa }
+    body:
+      ja: "1926年の『エマク・バキア』の費用を出したのは、引退した株式仲買人アーサー・ウィーラー（Arthur Wheeler）だった。妻ローズ（Rose）を撮ったマン・レイの肖像写真が気に入ったという。題名は、ウィーラーがビアリッツ近くに借りた別荘の名からとった。バスク語で「放っておいてくれ」の意味だ。上映は18分で、傾けた構図や速い編集、スローモーション、多重露光を使った。"
+      en: "Emak-Bakia (1926) was paid for by Arthur Wheeler, a retired stockbroker impressed by Man Ray's portraits of his wife, Rose. The title comes from Wheeler's rented villa near Biarritz. It is Basque for \"leave me alone\". The 18-minute film uses canted angles, rapid cutting, slow motion, distortion and superimposition."
+    source: https://www.bfi.org.uk/lists/10-great-french-avant-garde-films-1920s
 films:
   - { year: 1923, title: { ja: "理性への回帰", en: "Le Retour à la raison" }, representative: true, line: null }
   - { year: 1926, title: { ja: "エマク・バキア", en: "Emak-Bakia" }, representative: true, line: null }

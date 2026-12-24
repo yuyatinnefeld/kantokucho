@@ -12,6 +12,29 @@ artistic_identities: [realism, existentialism]
 line_en: "The dangerous closeness of a relationship that begins with money"
 genres: [drama]
 themes: [desire, family, body, loneliness, class]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "父は名の知られた画家だった。幼いビガスは、夜ふけに父が見る映画の音を聞き、ミステリーやホラーに夢中になった。15歳でVHSカメラを贈られ、高校の友人と映画を撮ったが、趣味のつもりだった。大学では生物学を学び、ボストンで分子生物学の修士に進んだ。それでも満たされなかった。"
+      en: "His father was a well-known painter. As a child, Vigas listened to him watch films late at night and became hooked on mysteries and horror. At 15 he got a VHS camera and made films with school friends, as a hobby. He studied biology and did a master's in molecular biology in Boston. It did not satisfy him."
+    source: https://archive.ica.art/node/52110
+  - heading: { ja: 父の展覧会を撮る, en: Filming his father's show }
+    body:
+      ja: "ビガスは、父のパリでの展覧会を記録したドキュメンタリーを撮った。ベネズエラで上映され、映画で食べていけると考えるようになった。ニューヨークへ渡り、NYUで映画とビデオの講座を受けて、脚本を書き始めた。その後カラカスに移り、企業向けの記録映画やコマーシャルを監督した。"
+      en: "Vigas made a documentary about one of his father's shows in Paris. It screened in Venezuela, and he began to think he could make a living from film. He went to New York, took film and video workshops at NYU, and started a screenplay. He then moved to Caracas and directed institutional documentaries and commercials."
+    source: https://archive.ica.art/node/52110
+  - heading: { ja: 短編から長編へ, en: From a short to a feature }
+    body:
+      ja: "ビガスは、うまく伝えられない部外者の話を撮りたかった。その脚本づくりで、脚本家の Guillermo Arriaga と親しくなった。二人とも友人を同性愛嫌悪の暴力で亡くしており、人物 Armando の形に影響したという。ビガスはメキシコに移り、短編『Elephants Never Forget』を撮った。長編『彼方から』は、この短編と人物から生まれた。"
+      en: "Vigas wanted to tell the story of an outsider unable to communicate. While developing it he grew close to screenwriter Guillermo Arriaga. Each had lost a friend to homophobic violence, which helped shape the character Armando. Vigas moved to Mexico and shot the short Elephants Never Forget. The feature From Afar grew out of that short and its character."
+    source: https://archive.ica.art/node/52110
+  - heading: { ja: 台本を渡さない撮影, en: Lines twenty minutes before the shot }
+    body:
+      ja: "『彼方から』でエルダーを演じた Luis Silva は、演技の経験がなかった。ビガスはベネズエラのキャスティング会社で写真を見て、カメラの前に立たせる前に決めた。Silva は台本の全体を読まず、セリフは各場面の撮影の約20分前に受け取り、すぐに稽古した。相手役は、経験豊かな Alfredo Castro だった。"
+      en: "Luis Silva, who plays Elder in From Afar, had no acting experience. Vigas first saw his photo at a casting agency in Venezuela and cast him without putting him in front of a camera. Silva did not read the full script. He got his lines about twenty minutes before each scene and rehearsed right after. His scene partner was the established actor Alfredo Castro."
+    source: https://remezcla.com/features/film/from-afar-interview-lorenzo-vigas-desde-alla/
+
 films:
   - { year: 2015, title: { ja: "彼方から", en: "From Afar" }, representative: true, line: null }
   - { year: 2021, title: { ja: "The Box", en: "The Box" }, representative: true, line: null }

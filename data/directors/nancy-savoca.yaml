@@ -13,6 +13,24 @@ line_en: "A wedding in an Italian-American town, lively"
 genres: [drama, comedy]
 themes: [family, marriage, love, gender]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1959年、ニューヨークのブロンクスに生まれた。両親はシチリアとアルゼンチンからの移民とされる。ニューヨーク大学のティッシュ芸術学部で短編を撮り、総合優秀賞のハイグ・P・マヌーギアン賞を受けた。卒業後は John Sayles の The Brother from Another Planet (1984) に参加し、続けて Jonathan Demme の現場で働いた。"
+      en: "Nancy Savoca was born in the Bronx in 1959, to immigrant parents from Sicily and Argentina. At NYU's Tisch School of the Arts she made short films and won the Haig P. Manoogian Award. She then worked on John Sayles's The Brother from Another Planet (1984), and after that on Jonathan Demme's sets."
+    source: https://www.tcm.com/articles/021974/directed-by-nancy-savoca
+  - heading: { ja: 最初の上司, en: Her first boss }
+    body:
+      ja: "Jonathan Demme を、彼女は「最初の上司」と呼び、師と仰ぐ。Something Wild (1986) と Married to the Mob (1988) に関わった。1988年、夫の Richard Guay と資金を集め、初の長編を撮った。『トゥルー・ラブ』である。主演は Annabella Sciorra と Ron Eldard だった。"
+      en: "She often calls Jonathan Demme her first boss and a mentor. She contributed to his Something Wild (1986) and Married to the Mob (1988). In 1988 she and her husband, Richard Guay, raised the money for her first feature, True Love. It starred Annabella Sciorra and Ron Eldard."
+    source: https://www.tcm.com/articles/021974/directed-by-nancy-savoca
+  - heading: { ja: 元海兵隊員の脚本, en: A former Marine's script }
+    body:
+      ja: "『恋のドッグファイト』(1991) の脚本は、元海兵隊員の Bob Comfort が書いた。舞台は、ベトナム戦争のころの1960年代のサンフランシスコである。主演は River Phoenix と Lili Taylor で、製作は夫の Richard Guay が務めた。興行収入は40万ドルに届かなかった。のちに新しい観客を得て、Criterion からブルーレイが出た。"
+      en: "Dogfight (1991) was written by Bob Comfort, a former Marine. It is set in 1960s San Francisco during the Vietnam War. It starred River Phoenix and Lili Taylor, and Richard Guay produced it. It grossed a little under 400,000 dollars. It later found a new audience, and Criterion released it on Blu-ray."
+    source: https://www.tcm.com/articles/021974/directed-by-nancy-savoca
+
 films:
   - { year: 1989, title: { ja: "トゥルー・ラブ", en: "True Love" }, representative: true, line: null }
   - { year: 1991, title: { ja: "恋のドッグファイト", en: "Dogfight" }, representative: true, line: null }

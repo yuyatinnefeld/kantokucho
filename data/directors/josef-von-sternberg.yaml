@@ -14,6 +14,28 @@ genres: [drama, romance]
 themes: [desire, power, cinema, gender]
 partial: true   # 全作品ではない
 studios: [ufa]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1894年5月19日、ウィーンでJonas Sternbergとして生まれた。ニューヨークのクイーンズで高校に短く通い、ウィーンに戻って学業を終えた。1911年、ニュージャージー州フォート・リーのワールド・フィルムで、フィルムをつなぐ仕事に就く。1917年には陸軍通信隊で訓練用の映画を作った。1924年、俳優エリオット・デクスターの勧めで、名に「フォン」を足した。"
+      en: "Born Jonas Sternberg in Vienna on 19 May 1894, he briefly attended high school in Queens, New York, then returned to Vienna to finish his education. In 1911 he worked as a film patcher for World Film in Fort Lee, New Jersey. In 1917 he made training films for the US Army Signal Corps. In 1924, at actor Elliot Dexter's suggestion, he added 'von' to his name."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/joseph-von-sternberg
+  - heading: { ja: "チャップリンの公開されなかった一本", en: "The film Chaplin never released" }
+    body:
+      ja: "1925年、初監督作『The Salvation Hunters』を機に、MGMと8本の契約を結んだ。だが2本の企画が流れて、契約は終わった。1926年にはチャップリンのために『The Sea Gull』を撮る。チャップリンはこれを公開しなかった。同じ1926年から、彼はパラマウントで監督を務める。"
+      en: "His first film, The Salvation Hunters (1925), led to an eight-picture MGM contract. It ended after two projects were abandoned. In 1926 he directed The Sea Gull for Charlie Chaplin, who never released it. From that same year he worked as a director for Paramount."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/joseph-von-sternberg
+  - heading: { ja: "ベルリンの『嘆きの天使』", en: "The Blue Angel in Berlin" }
+    body:
+      ja: "1930年、ベルリンのUFAで『嘆きの天使』を撮り、マレーネ・ディートリヒとの仕事が始まった。同じ年に『モロッコ』も監督した。ディートリヒに着せた衣装は、羽根やスパンコール、ゴリラの着ぐるみ、タキシードまで幅広い。ドレスはトラヴィス・バントンが手がけた。セットは自分では設計しなかった。"
+      en: "In 1930 he began working with Marlene Dietrich on The Blue Angel, made for UFA in Berlin. He also directed Morocco that year. He dressed Dietrich in a wide range of costumes, including feathers, sequins, a gorilla suit and a tuxedo, with gowns by Travis Banton. He did not design sets himself but improved them by other means."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/joseph-von-sternberg
+  - heading: { ja: "光で空間を満たす", en: "Filling the space with light" }
+    body:
+      ja: "セットには、小道具やヴェール、網、ポスターを足した。何より使ったのは光だった。当時の監督で、アメリカ撮影監督協会の会員になったのは彼だけだ。カメラと被写体のあいだの「空白」を埋めようとした。台詞より、出演者と光の「劇的な出会い」を軸に組み立てた。1935年の『西班牙狂想曲』は、スペインとの政治的な争いで上映が止められた。"
+      en: "He improved sets with props, veils, nets, posters and above all light. He was the only director of his day to join the American Society of Cinematographers. He sought to fill the 'dead space' between camera and subject. He built films around the performers' 'dramatic encounter with light' rather than dialogue. In 1935, The Devil Is a Woman was suppressed after a political dispute with Spain."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/joseph-von-sternberg
 films:
   - { year: 1927, title: { ja: "暗黒街", en: "Underworld" }, line: null }
   - { year: 1930, title: { ja: "嘆きの天使", en: "The Blue Angel" }, representative: true, line: null }

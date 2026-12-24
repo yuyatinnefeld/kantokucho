@@ -12,6 +12,19 @@ artistic_identities: [expressionism, social-critical]
 line_en: "Turning Indonesian fear into entertainment"
 genres: [horror, thriller]
 themes: [fate, religion, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1976年、スマトラ島北部のメダンに生まれた。育ったのは、本人が「スラム」と呼ぶアムプラス地区。父は輪タクの運転手、母は市場で布を売った。6歳のころ、約45分歩いて地元の映画館へ通った。切符代がないときは、換気口からのぞいたという。映画を見ることで、周りの友人を襲った犯罪や早い結婚から逃れられたと、本人は話す。"
+      en: "He was born in 1976 in Medan, North Sumatra, and grew up in Amplas, which he calls a slum. His father drove a pedicab and his mother sold fabric at a market. From age six he walked about 45 minutes to a community cinema. When he lacked the ticket price, he watched through the ventilation shaft. He says watching films let him escape the crime and early marriage that affected many of his peers."
+    source: https://www.aljazeera.com/features/2024/5/7/slum-to-stardom-indonesian-film-director-joko-anwar-is-riding-high
+  - heading: { ja: 記者から助監督へ, en: From reporter to assistant director }
+    body:
+      ja: "親は映画学校の費用を出せず、バンドンの工科大学で航空工学を学んだ。その後、ジャカルタ・ポストの記者、映画批評家になる。取材した監督Nia Dinataの紹介で、『Biola Tak Berdawai』（2003年）の助監督についた。同年にはDinataと風刺劇『Arisan!』を共同で書き、2005年に『Janji Joni』で監督デビューした。"
+      en: "His parents could not afford film school, so he studied aeronautical engineering at the Institute of Technology in Bandung. He then became a journalist and film critic at The Jakarta Post. Through filmmaker Nia Dinata, whom he interviewed, he became an assistant director on Biola Tak Berdawai (2003). That year he co-wrote the satire Arisan! with her, and in 2005 he made his directing debut with Janji Joni."
+    source: https://www.aljazeera.com/features/2024/5/7/slum-to-stardom-indonesian-film-director-joko-anwar-is-riding-high
+
 films:
   - { year: 2017, title: { ja: "悪魔の奴隷", en: "Satan's Slaves" }, representative: true, line: null }
   - { year: 2019, title: { ja: "Impetigore", en: "Impetigore" }, representative: true, line: null }

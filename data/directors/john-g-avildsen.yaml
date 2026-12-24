@@ -13,6 +13,28 @@ line_en: "Stories of underdogs getting back up"
 genres: [drama]
 themes: [dream, class, labor, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 小さな予算の仕事, en: "Small-budget years" }
+    body:
+      ja: "ジョン・G・アヴィルドセンは、編集、撮影、製作進行、助監督と、現場の仕事を順に経験した。監督としては、1970年の「Joe」、1973年の「セイブ・ザ・タイガー」を小さな予算で撮っている。1975年の「W.W. and the Dixie Dance Kings」では、予算を切り詰めようとして主演のバート・レイノルズと溝ができた。"
+      en: "John G. Avildsen worked his way up through editing, cinematography, production management and assistant directing. As a director he made Joe (1970) and Save the Tiger (1973) on small budgets. On W.W. and the Dixie Dance Kings (1975), his effort to cut costs alienated its star, Burt Reynolds."
+    source: https://www.tcm.com/articles/19519/behind-the-camera-rocky
+  - heading: { ja: マルタの一日, en: "A day in Malta" }
+    body:
+      ja: "ある日、アヴィルドセンはマルタでロケ地を探していた。リチャード・バートン主演の映画の資金が、その日に流れる。同じ日、スタローンの脚本を読むよう勧められた。以前、スタローンの端役の話を2度断っていたが、「Lords of Flatbush」を見て、演技ができると知っていた。"
+      en: "Avildsen was in Malta scouting locations for a Richard Burton film when its financing fell through. The same day, he was pushed to read Sylvester Stallone's script. He had twice turned Stallone down for bit parts, but had seen him in The Lords of Flatbush and knew he could act."
+    source: https://www.inquirer.com/philly/entertainment/movies/20140314__Rocky_director_on_the_film_s_rocky_origins.html
+  - heading: { ja: 許可なしのフィラデルフィア, en: "Shooting without permits" }
+    body:
+      ja: "フィラデルフィアの撮影に、許可も警察の護衛もなかった。アヴィルドセンは「捕まらなかった」と話す。スタローンが走る9番街の市場の場面は、通行人の反応の多くが本物だった。エキストラの金も尽き、混んだリンクのはずのスケートの場面は、ロサンゼルスの空のリンクで撮った。"
+      en: "In Philadelphia the crew had no permits or police escorts. Avildsen says they did not get caught. Most of the bystanders' reactions in the 9th Street market scenes with Stallone were real. The money for extras ran out, so the skating scene, meant for a crowded rink, was shot in an empty rink in Los Angeles."
+    source: https://www.inquirer.com/philly/entertainment/movies/20140314__Rocky_director_on_the_film_s_rocky_origins.html
+  - heading: { ja: 28日間の撮影, en: "Twenty-eight days" }
+    body:
+      ja: "「ロッキー」の撮影は28日で終わった。ロケ地はフィラデルフィアとロサンゼルスだった。アヴィルドセンは給料を約5万ドルに抑え、利益の分配を受ける形で参加した。アドリアン役の出演料は7500ドルだった。"
+      en: "Rocky was shot in 28 days, in Philadelphia and Los Angeles. Avildsen took a reduced salary of about $50,000 plus a share of the profits. The actress playing Adrian was paid $7,500."
+    source: https://www.tcm.com/articles/19519/behind-the-camera-rocky
 films:
   - { year: 1973, title: { ja: "セイブ・ザ・タイガー", en: "Save the Tiger" }, representative: true, line: null }
   - { year: 1976, title: { ja: "ロッキー", en: "Rocky" }, representative: true, line: null }

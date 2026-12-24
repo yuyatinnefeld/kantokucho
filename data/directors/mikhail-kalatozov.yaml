@@ -14,6 +14,24 @@ genres: [drama, war]
 themes: [love, honor, death, fate]
 partial: true   # 全作品ではない
 studios: [mosfilm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1903年、Kalatozishvili はトビリシで生まれた。経済学を学んだあと、映画の世界に入った。1920年代後半のグルジアの撮影所では、運転手、フィルムつなぎ、編集、俳優、カメラマン、助監督と、さまざまな仕事をした。1930年、スヴァネティ地方の人々を描く Salt for Svanetia で監督としてデビューした。しかし2作目は、上映されないまま棚に上げられる。"
+      en: "Kalatozishvili was born in Tbilisi in 1903. He studied economics before turning to cinema. At the Georgian studio in the late 1920s he worked as a chauffeur, film splicer, editor, actor, cameraman and second director. In 1930 he made his directorial debut with Salt for Svanetia, a docufiction about the Svan people. His next film, however, was shelved."
+    source: https://www.atinati.com/news/6605ed31fe5c0700382882d7
+  - heading: { ja: お蔵入りになった一本, en: The shelved film }
+    body:
+      ja: "1932年、Nail in the Boot は上映されなかった。Salt for Svanetia と同じく、形式主義だとして批判されたのである。Kalatozishvili は数年間、監督を禁じられた。1930年代半ばには、Goskinprom の事務の仕事に就き、のちにロシアへ移った。1939年からは Mikhail Kalatozov の名で、ロシアで映画を撮り始めた。"
+      en: "In 1932 Nail in the Boot was shelved. Like Salt for Svanetia, it was criticized for formalism and for its skepticism toward Soviet institutions. Kalatozishvili was barred from directing for several years. In the mid-1930s he took an administrative post at Goskinprom in Tbilisi and then moved to Russia. From 1939 he worked there as Mikhail Kalatozov."
+    source: https://www.atinati.com/news/6605ed31fe5c0700382882d7
+  - heading: { ja: キューバの2年間, en: Two years in Cuba }
+    body:
+      ja: "1962年11月、キューバ危機の数週間後に、『怒りのキューバ』の準備が始まった。ソ連とキューバの共同製作で、予算は60万ドルだった。撮影監督は Sergei Urusevsky で、映画の約9割を9.8mmレンズで撮った。手持ち撮影が多く、長回しの途中でカメラを人から人へ手渡した。各場面は15〜20回撮り直され、撮影には島で約2年かかった。"
+      en: "Preparation for I Am Cuba began in November 1962, weeks after the Cuban missile crisis. It was a Soviet-Cuban co-production with a budget of $600,000. The cinematographer was Sergei Urusevsky, and about 90 percent of the film was shot on a 9.8mm lens. Much of it was handheld, and the camera was passed between operators during long takes. Each scene was shot 15 to 20 times, and the crew spent about two years on the island."
+    source: https://theasc.com/?p=24309
+
 films:
   - { year: 1930, title: { ja: "Salt for Svanetia", en: "Salt for Svanetia" }, line: null }
   - { year: 1932, title: { ja: "Nail in the Boot", en: "Nail in the Boot" }, line: null }

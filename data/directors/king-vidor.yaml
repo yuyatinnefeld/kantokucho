@@ -14,6 +14,28 @@ genres: [drama, war]
 themes: [class, labor, marriage]
 partial: true   # 全作品ではない
 studios: [mgm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "キング・ヴィダーは、ハンガリー系の裕福な家に生まれ、叔父にちなんで「キング」と名づけられた。1900年9月8日、6歳のとき、故郷ガルベストンをハリケーンが襲い、その惨状を見た。家業よりも写真家になりたかった。高校を出て学校をやめ、10代でニュース映画を撮り、地元の映画館の運営を手伝った。"
+      en: "King Vidor came from a well-to-do family of Hungarian descent and was named King after his uncle. On September 8, 1900, when he was six, a hurricane struck his home city of Galveston, Texas, and he saw the devastation. He wanted to be a photographer rather than enter the family business. He left school after high school, shot newsreels as a teenager, and helped run a Galveston movie theater."
+    source: https://www.dga.org/Craft/DGAQ/Issues/1004-Winter-2011/Interview-King-Vidor
+  - heading: { ja: 柵の下をくぐって, en: Under the fence }
+    body:
+      ja: "1915年、ヴィダーは最初の妻フローレンスとロサンゼルスへ向かった。柵の下をくぐり、D・W・グリフィスが『イントレランス』の一部を撮る現場をのぞいた。1919年、自分で書いた『The Turn in the Road』を撮った。9人の医者が1000ドルずつ出資し、作品は当たった。本人はここから経歴が始まったと話す。"
+      en: "In 1915 Vidor went to Los Angeles with his first wife, Florence. He crawled under a fence to watch D.W. Griffith shoot part of Intolerance. In 1919 he made The Turn in the Road, which he wrote himself. Nine doctors each put in $1,000, and the film was a success. He said this began his career."
+    source: https://www.dga.org/Craft/DGAQ/Issues/1004-Winter-2011/Interview-King-Vidor
+  - heading: { ja: 戦争を選んだ会話, en: The conversation that chose war }
+    body:
+      ja: "1925年、ヴィダーはアーヴィング・タルバーグと、鉄、小麦、戦争のどれかで映画を撮る話をした。ヴィダーは戦争を選んだ。『ビッグ・パレード』は上映2時間を超え、費用は約24万5000ドル。トラックや軍隊や飛行機の場面は撮り直しになった。世界で約2000万ドルを稼ぎ、MGMで『Gone with the Wind』まで最高の興行収入だった。"
+      en: "In 1925 Vidor talked with Irving Thalberg about making a film on steel, wheat or war. Vidor chose war. The Big Parade ran over two hours and cost about $245,000. A scene with trucks, armies and aircraft was re-shot. It earned about $20 million worldwide and was MGM's highest-grossing picture until Gone with the Wind."
+    source: https://www.dga.org/Craft/DGAQ/Issues/1004-Winter-2011/Interview-King-Vidor
+  - heading: { ja: エキストラだった主演, en: An extra becomes the lead }
+    body:
+      ja: "『群衆』（1928）も、タルバーグとの別の会話から生まれた。実験的な映画を撮る余裕が会社にある、と二人は考えた。ヴィダーは、撮影所で見かけたエキストラのジェームズ・マレーを主演にした。相手役はエレノア・ボードマン。ヴィダーは『メトロポリス』と『最後の人』から強い影響を受けた。"
+      en: "The Crowd (1928) also came from a talk with Thalberg, who agreed the studio could afford an experimental picture. Vidor cast James Murray, an extra he had spotted on the lot, opposite Eleanor Boardman. He was strongly influenced by Metropolis and The Last Laugh."
+    source: https://www.dga.org/Craft/DGAQ/Issues/1004-Winter-2011/Interview-King-Vidor
 films:
   - { year: 1925, title: { ja: "ビッグ・パレード", en: "The Big Parade" }, representative: true, line: null }
   - { year: 1928, title: { ja: "群衆", en: "The Crowd" }, representative: true, line: null }

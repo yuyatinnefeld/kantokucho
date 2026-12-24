@@ -13,6 +13,14 @@ line_en: "Gently filming the tremors of New York lovers"
 genres: [drama]
 themes: [love, class, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ロゴウスキのために書く, en: Written for Franz Rogowski }
+    body:
+      ja: "「パッセージ」（2023）は、Franz Rogowski を思い描いて書かれた。ハネケの「Happy End」で彼を見たのがきっかけだった。製作は独立系で、プロデューサーは Saïd Ben Saïd。予算が小さいぶん、外からの口出しを避けられたと本人は話す。最後の場面は、道を閉鎖せずにパリで撮られた。撮影は Josée Deshaies で、Rogowski の自転車の腕が場面の書き方を決めた。"
+      en: "Passages (2023) was written with Franz Rogowski in mind, after Sachs saw him in Michael Haneke's Happy End. It was an independent production with one producer, Saïd Ben Saïd. Sachs says the lower budget let him avoid outside involvement. The final scene was shot in Paris without closing the roads, with Josée Deshaies as cinematographer. Rogowski's skill on a bicycle shaped how the scene was written."
+    source: https://newsletter.oscars.org/news/post/ira-sachs-passages-interview
+
 films:
   - { year: 2005, title: { ja: "フォーティ・シェイズ・オブ・ブルー", en: "Forty Shades of Blue" }, representative: true, line: null }
   - { year: 2014, title: { ja: "人生は小説よりも奇なり", en: "Love Is Strange" }, representative: true, line: null }

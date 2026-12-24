@@ -12,6 +12,23 @@ artistic_identities: [minimalism, poetic]
 line_en: "Reflecting young people's wavering in uneasy times, as it is"
 genres: [drama]
 themes: [youth, cinema, loneliness, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アメリカで生まれ育った。中学・高校のころはニューヨークにいて、友人と下校の途中に映画館へ忍び込んだという。大学では最初に言語学を学んだ。師事したかった教授が退職し、哲学と映画に移った。絵、音楽、写真が好きで、映画ならそれらを合わせられると考えたと伝えられる。"
+      en: "He was born and raised in the US. In middle and high school in New York, he and friends would sneak into a cinema on the way home. At university he first studied linguistics. When the professor he wanted to work with retired, he switched to philosophy and film. He loved drawing, music and photography, and found that filmmaking let him combine them."
+    source: https://www.tatlerasia.com/lifestyle/arts/neo-sora-happyend-director-interview
+  - heading: { ja: 2014年に書き始めた友情の話, en: A friendship story begun in 2014 }
+    body:
+      ja: "「HAPPYEND」の物語は2014年に書き始めた。きっかけは友情について考えたことだった。友情には、恋愛や結婚や家族のような決まった手続きがない、と本人は話す。出演者は役に近い十代から探し、五人を選んだ。演技経験があるのは林裕太だけだった。撮影前には長い稽古とワークショップを重ねた。"
+      en: "He began writing the story of Happyend in 2014, prompted by thinking about friendship. Unlike romance, marriage or family, he says, friendship has no prescribed form or paperwork. He cast teenagers who already resembled his characters and found five young performers. Only Yuta Hayashi had acted before. Before shooting, they held long rehearsals and workshops."
+    source: https://faroutmagazine.co.uk/neo-sora-talks-happyend-politically-charged-coming-age-tale-near-future-tokyo/
+  - heading: { ja: 観客のいないスタジオ, en: A studio with no audience }
+    body:
+      ja: "「Ryuichi Sakamoto | Opus」は、NHKの録音スタジオで撮った白黒の映画だ。観客はいない。曲は20曲で、照明は夜明け前から夜へ移っていく。録音技師のZAKはピアノの周りに約40本のマイクを立てる計画だった。カメラの動く余地を作るため、ソラは本数を減らすよう頼んだ。1曲につき最低2回、最大5回撮った。"
+      en: "Ryuichi Sakamoto | Opus is a black-and-white film shot in an NHK recording studio, with no audience. It covers 20 songs, and the lighting moves from predawn to night. Recording engineer ZAK planned about 40 microphones around the piano. Sora asked him to reduce them so the cameras had room to move. Each song was filmed at least twice and at most five times."
+    source: https://documentary.org/index%2ephp/online-feature/more-interesting-keep-mistake-neo-sora-discusses-ryuichi-sakamoto-opus
 films:
   - { year: 2023, title: { ja: "Ryuichi Sakamoto | Opus", en: "Ryuichi Sakamoto | Opus" }, representative: true, line: null }
   - { year: 2024, title: { ja: "HAPPYEND", en: "Happyend" }, representative: true, line: null }

@@ -12,5 +12,27 @@ artistic_identities: [realism, humanism, minimalism]
 line_en: "Seoul in 1994, through a fourteen-year-old's eyes"
 genres: [drama]
 themes: [family, childhood, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "韓国に生まれたキム・ボラは、修士課程のためニューヨークへ渡った。コロンビア大学で映画演出のMFAを取っている。ニューヨークでは気持ちが落ち着かず、中学校に3年間通い直す夢を繰り返し見た。本人は、これが『はちどり』の種だと話す。脚本に向かう前に、セラピーと瞑想を始めた。"
+      en: "Kim Bora was born in Korea and moved to New York for a master's degree. She holds an MFA in film directing from Columbia University. In New York she felt unsettled and kept dreaming of going back to middle school for three years. She says this dream was the seed of House of Hummingbird. Before writing, she began therapy and meditation."
+    source: https://mubi.com/en/notebook/posts/coming-of-age-in-korea-kim-bora-discusses-house-of-hummingbird
+  - heading: { ja: 28分の短編から, en: From a 28-minute short }
+    body:
+      ja: "2011年、キム・ボラは自分の少女期を28分の短編『The Recorder Exam』にした。主人公は小学生のEun-hee。2年後、年上になったEun-heeを主人公に『はちどり』の初稿を書いた。ニューヨークに住んだことで、本人は「健全な距離をもって振り返れた」と話す。"
+      en: "In 2011, Kim Bora turned her own adolescence into a 28-minute short, The Recorder Exam. Its heroine was the elementary-school girl Eun-hee. Two years later she wrote the first draft of House of Hummingbird, about an older Eun-hee. She says living in America let her look back with a healthy distance."
+    source: https://www.koreatimes.co.kr/entertainment/films/20190919/coming-of-age-film-looks-back-on-male-dominated-competitive-korea-in-1990s
+  - heading: { ja: 大邱から来た少女, en: A girl from Daegu }
+    body:
+      ja: "Eun-hee役を探すのに3年かかったとも言われる。本人は、毎日ではなく、機会があるたびにオーディションをしたと話す。Park Ji-huは撮影の年に見つかった。事務所はなく、大邱からソウルに来ていた。監督は成長について何日も話し込み、リハーサルは新鮮さを守るため絞った。"
+      en: "Casting Eun-hee is said to have taken three years. Kim says she did not hold auditions daily, only whenever she could. Park Ji-hu was found in the year of shooting. She had no agent and had come to Seoul from Daegu. Kim talked with her for days about growing up, and limited rehearsals to keep the performances fresh."
+    source: https://mubi.com/en/notebook/posts/coming-of-age-in-korea-kim-bora-discusses-house-of-hummingbird
+  - heading: { ja: 顔を追うカメラ, en: A camera that follows a face }
+    body:
+      ja: "撮影監督のKang Guk-hyunと監督は、Eun-heeの顔、感情、体を追ってカメラを動かすと決めた。ズームや派手な動きは避けた。ひとつひとつの動きに理由があった。音楽は、Matija Strnišaが、クラシックの影響のあるアンビエント電子音楽で書いた。"
+      en: "Kim and cinematographer Kang Guk-hyun chose each camera move by following Eun-hee's face, emotions and body. They avoided zooms and flashy movement. Every move was deliberate. Composer Matija Strniša wrote ambient electronic music with a classical influence."
+    source: https://mubi.com/en/notebook/posts/coming-of-age-in-korea-kim-bora-discusses-house-of-hummingbird
 films:
   - { year: 2018, title: { ja: "はちどり", en: "House of Hummingbird" }, representative: true, line: null }

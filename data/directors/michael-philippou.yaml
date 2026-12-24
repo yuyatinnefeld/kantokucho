@@ -12,6 +12,19 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Twin directors' horror of a child coming apart"
 genres: [horror]
 themes: [death, family, childhood, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "Facebookの控えとして", en: "Backup for Facebook" }
+    body:
+      ja: "アデレードを拠点にする双子のダニーとマイケルは、まずスケッチ動画をFacebookに載せた。YouTubeには、その控えとして2013年にチャンネルを作った。暴力的な動画は「too full on」と削除され、18歳以上の制限をつけて上げた。登録者は260万人超、再生は3億1000万回超だった（2016年の記事）。2015年にはScreen Australiaが3話の「Versus」に出資し、長編の開発資金も付いた。"
+      en: "The twins Danny and Michael are based in Adelaide. They first posted sketch videos on Facebook. In 2013 they opened a YouTube channel as a backup for those videos. Google kept removing the violent ones as 'too full on', so they uploaded them with an 18+ restriction. By a 2016 article the channel had over 2.6 million subscribers and over 310 million views. In 2015 Screen Australia funded the three-part web series Versus, and also gave development funding for a feature."
+    source: https://mediaweek.com.au/features/from-lab-rats-to-online-superstars-the-twins-behind-rackaracka
+  - heading: { ja: "「全部が混乱」の現場", en: "'The whole process is chaos'" }
+    body:
+      ja: "2015年、Tubefilterは二人の制作を「全部が混乱」と紹介した。Facebookの動画が何度も盗まれて再投稿されたため、二人はYouTubeに移った。企画は二人で出し合う。小道具はゴミ置き場やガレージで集める。危ない演技もこなし、撮影後は家の片づけに丸一日かかる。台本ができた動画は約15本で、2週間おきの投稿を目指していた。"
+      en: "In 2015 Tubefilter described the twins' process as 'chaos'. People kept stealing and re-uploading their Facebook videos, so they moved to YouTube. They brainstorm together and scavenge props from bins and garages. They perform risky stunts themselves, and cleaning the house afterward takes about a day. About 15 videos were scripted at the time, and they aimed to upload every two weeks."
+    source: https://tubefilter.com/2015/06/04/racka-racka-youtube-millionaires/
+
 films:
   - { year: 2022, title: { ja: "TALK TO ME トーク・トゥ・ミー", en: "Talk to Me" }, co_directors: ["Danny Philippou"], representative: true, line: null }
   - { year: 2025, title: { ja: "Bring Her Back", en: "Bring Her Back" }, co_directors: ["Danny Philippou"], representative: true, line: null }

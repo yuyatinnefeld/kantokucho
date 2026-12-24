@@ -12,6 +12,23 @@ artistic_identities: [realism, humanism]
 line_en: "Setting the time of a love breaking down beside the time of its beginning"
 genres: [drama, romance]
 themes: [love, family, marriage, youth, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ボルダーのビアホール, en: A beer hall in Boulder }
+    body:
+      ja: "2000年ごろ、シアンフランスはコロラド州ボルダーのビアホールに通った。ジョーイ・カーティスと約1年半、そこで脚本を書き、草稿は12本ほどになる。子どものころ怖かったのは、核戦争と両親の離婚だったと本人は話す。両親は彼が20歳のときに別れた。その恐れが、この物語の出発点になった。"
+      en: "Around 2000, Cianfrance spent his days in a beer hall in Boulder, Colorado. He wrote with Joey Curtis there for about a year and a half, producing around 12 drafts. He says his childhood fears were nuclear war and his parents divorcing. His parents split when he was 20. That fear became the starting point of the story."
+    source: https://tribecafilm.com/news/512c0b161c7d76d9a900047a-bulldogs-and-rainbows-der
+  - heading: { ja: 66の草稿とゴズリング, en: Sixty-six drafts and Gosling }
+    body:
+      ja: "2003年、彼は脚本をミシェル・ウィリアムズに見せた。だが彼女で資金は集まらなかった。2005年にライアン・ゴズリングと会う。ゴズリングは、若いディーンしか演じられないと感じた。そこで過去を先に撮り、現在を5、6年後に撮る案が出た。脚本は最終的に66稿に達した。"
+      en: "In 2003 he showed the script to Michelle Williams, but the film could not be financed with her attached. In 2005 he met Ryan Gosling. Gosling felt he could only play the younger Dean. So the idea arose to shoot the past first and the present five or six years later. The script reached 66 drafts."
+    source: https://tribecafilm.com/news/512c0b161c7d76d9a900047a-bulldogs-and-rainbows-der
+  - heading: { ja: 一か月の同居, en: A month in one house }
+    body:
+      ja: "撮影は引っ越しトラックの場面から始まった。過去の部分は約3週間で撮る。シアンフランスは6年の間を空けたかったが、出資者は週末だけを提案した。折り合って、間は1か月になる。その間、2人の俳優は家具つきの家で、娘役の子役と暮らした。現在の場面に使う共有の記憶を、そこで作った。"
+      en: "Filming began with the moving-truck scene. The past storyline was shot in about three weeks. Cianfrance wanted a six-year gap, but the financier offered a weekend. They compromised on a one-month break. During it the two actors lived in a furnished house with the child actor playing their daughter. They built shared memories there for the present-day scenes."
+    source: https://tribecafilm.com/news/512c0b161c7d76d9a900047a-bulldogs-and-rainbows-der
 films:
   - { year: 2010, title: { ja: "ブルーバレンタイン", en: "Blue Valentine" }, representative: true, line: null }
   - { year: 2012, title: { ja: "プレイス・ビヨンド・ザ・パインズ／宿命", en: "The Place Beyond the Pines" }, representative: true, line: null }

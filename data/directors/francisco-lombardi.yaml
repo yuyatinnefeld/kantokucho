@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical]
 line_en: "Painting the violence and power of Peru with a solid hand"
 genres: [drama]
 themes: [class, social-conflict, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1949年、ペルー南部のタクナに生まれたとされる。父はイタリア人だった。1963年にリマへ移り、学生のうちに映画雑誌「Cine estudio」をガリ版で作った。法学を始めたが、1968年にやめた。アルゼンチンで、Fernando Birri が創った映画学校（サンタフェ）に入った。"
+      en: "Francisco Lombardi is said to have been born in 1949 in Tacna, in southern Peru, to an Italian father. He moved to Lima in 1963 and, while still at school, produced a mimeographed film magazine, Cine estudio. He began a law degree but left in 1968 to study cinematography at the institute founded by Fernando Birri in Santa Fe, Argentina."
+    source: https://newleftreview.org/issues/ii42/articles/efrain-kristal-screening-peru
+  - heading: { ja: 批評から映画へ, en: "From critic to filmmaker" }
+    body:
+      ja: "リマに戻ると、新聞「El Correo」で映画批評を書いた。雑誌「Hablemos de cine」にも、Ricardo Bedoya らと関わった。最初の2本の長編は、大衆紙をにぎわせた事件が題材だった。死刑囚の処刑と、新聞王の殺害である。"
+      en: "Back in Lima he worked as a film critic for El Correo and was involved with the journal Hablemos de cine alongside Ricardo Bedoya. His first two features were based on sensational tabloid stories: the execution of a convict and the murder of a press magnate."
+    source: https://newleftreview.org/issues/ii42/articles/efrain-kristal-screening-peru
+  - heading: { ja: フロントガラス越しのカメラ, en: "The camera behind the windscreen" }
+    body:
+      ja: "ロンバルディのカメラは、よく動く。車のフロントガラス越しの固定ショットも多い。極端な遠景で人物を小さく置き、公共の空間に潜む緊張を見せる。階級は物と場所で語られる。New Left Review の評論は、極端な遠景に小さく置かれた人物が、公共の空間に潜む緊張を示すと書く。ラジオやテレビは、いつも画面の中にある。"
+      en: "Lombardi's camera is often in motion, and he uses steady shots through a car windscreen. He frequently places small figures in extreme long shots, so public spaces carry latent tension. Class is shown through objects and settings. Radio and television are a constant presence in his mise en scène."
+    source: https://newleftreview.org/issues/ii42/articles/efrain-kristal-screening-peru
 films:
   - { year: 1985, title: { ja: "La ciudad y los perros", en: "The City and the Dogs" }, representative: true, line: null }
   - { year: 1988, title: { ja: "La boca del lobo", en: "In the Mouth of the Wolf" }, representative: true, line: null }

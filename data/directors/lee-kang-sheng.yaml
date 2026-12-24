@@ -13,6 +13,23 @@ line_en: "The face of Tsai's films films his own loneliness"
 genres: [drama]
 themes: [loneliness, family, body, relationship]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 西門町のゲームセンター, en: The arcade in Ximending }
+    body:
+      ja: "西門町のゲームセンターの前で、リー・カンションはツァイ・ミンリャンの目に留まった。それが俳優の始まりだった。以前は、兄が放送を専攻していた影響で、放送に関心を持っていた。公務員になるか、放送の仕事をしていただろうと、本人は話す。その後、ツァイの長編デビュー作から出演を続けた。"
+      en: "Lee Kang-sheng was spotted by Tsai Ming-liang in front of a video arcade in Ximending, and his acting career began there. His older brother had majored in broadcasting, and Lee had been interested in the field. He says he would probably have become a civil servant or worked in broadcasting. He has acted in Tsai's films since Tsai's feature debut."
+    source: https://taipeitimes.com/News/feat/archives/2008/01/17/2003397714
+  - heading: { ja: 棚に置かれた脚本, en: The script on the shelf }
+    body:
+      ja: "What Time Is It There? を撮り終えたあと、初めて脚本を書いた。政府の映画製作助成に申し込んだが、締切に間に合わなかった。脚本はそのまま棚に置かれた。やがてツァイに頼まれ、短編「不見」に仕立てた。その後、長編の監督へ進む。"
+      en: "After finishing What Time Is It There?, he wrote his first screenplay and applied to the government's film production subsidy, but missed the deadline. The script sat on a shelf. Eventually Tsai asked him to turn it into a short film, The Missing. He then moved on to directing features."
+    source: https://taipeitimes.com/News/feat/archives/2008/01/17/2003397714
+  - heading: { ja: 9回の書き直し, en: Nine rewrites }
+    body:
+      ja: "「ヘルプ・ミー・エロス」の脚本は、9回書き直された。まずナレーションの骨組みを作り、ロケハンやキャスティングの中で新しい案を足していく。何人かの撮影監督に会ったが、動き続けるカメラは合わなかった。自分の撮り方に近いスタイルを選んだ。ツァイは製作総指揮と美術を務め、現場にほぼ常にいた。"
+      en: "Help Me Eros was revised nine times. Lee starts from a narration framework and adds new ideas during location scouting and casting. He auditioned several cinematographers but found their constantly moving camerawork did not suit him, so he kept to a style closer to his own. Tsai served as executive producer and production designer and was on set most of the time."
+    source: https://taipeitimes.com/News/feat/archives/2008/01/17/2003397714
 films:
   - { year: 2003, title: { ja: "不見", en: "The Missing" }, representative: true, line: null }
   - { year: 2007, title: { ja: "ヘルプ・ミー・エロス", en: "Help Me Eros" }, representative: true, line: null }

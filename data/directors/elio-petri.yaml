@@ -13,6 +13,29 @@ line_en: "Turning the madness of power and labour into ironic fable"
 genres: [crime, drama, satire]
 themes: [power, corruption, control]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1929年1月、エリオ・ペトリはローマで生まれた。出生名はエラクリオだ。ローマ大学で学んだ。1950年代には、共産党系の日刊紙『ウニタ』で映画批評を書いた。批評を書く一方で、脚本家や助監督の仕事も受けた。その仕事で出会ったのが、ジュゼッペ・デ・サンティスだ。"
+      en: "Elio Petri was born Eraclio Petri in Rome in January 1929. He studied at the University of Rome. In the 1950s he wrote film criticism for the communist daily L'Unita. Alongside the criticism, he took work as a scriptwriter and assistant director. That work brought him to Giuseppe De Santis."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/petri-elio
+  - heading: { ja: ただ一人の師, en: His only mentor }
+    body:
+      ja: "ペトリは、デ・サンティスの『Rome Eleven O'Clock』（1952年）から脚本に加わった。『A Husband for Anna』（1953年）、『Days of Love』（1954年）などが続く。1960年の『La Garçonnière』まで共作は7本になる。ペトリはデ・サンティスを、ただ一人の師と呼んだ。1961年、初の長編『L'assassino』を撮る。"
+      en: "Petri joined De Santis as a co-writer on Rome Eleven O'Clock (1952). A Husband for Anna (1953) and Days of Love (1954) followed. The collaboration ran to seven films, up to La Garçonnière in 1960. Petri described De Santis as his only mentor. In 1961 he directed his first feature, L'assassino."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/petri-elio
+  - heading: { ja: シチリアの小説とヴォロンテ, en: Sciascia and Volonté }
+    body:
+      ja: "ペトリは労働者の家に生まれ、共産党に入った。1956年のソ連のハンガリー介入のあと、党を離れた。1960年代には、レオナルド・シャーシャの小説を2本映画にした。1967年の『A ciascuno il suo』と、1976年の『Todo modo』だ。ジャン・マリア・ヴォロンテは彼の好きな俳優で、3本に出た。"
+      en: "Petri was born into a working-class family and joined the Communist Party. He left after the Soviet intervention in Hungary in 1956. He filmed two novels by Leonardo Sciascia: A ciascuno il suo in 1967 and Todo modo in 1976. Gian Maria Volonté became his favourite actor and appeared in three of his films."
+    source: https://www.universalis.fr/encyclopedie/elio-petri/
+  - heading: { ja: 個人の事件から撮る, en: Starting from one person }
+    body:
+      ja: "ペトリは、政治を訴える映画ではなく、物語と道徳の映画を撮ろうとした。広い観客に届くよう、心理も政治と同じだけ描いた。警察の腐敗や労働組合の暮らしは、1人の事件として描く。疎外が生む神経症が、その中心にあった。作風は劇的で、バロック的でもあった。"
+      en: "Petri aimed at narrative and moral cinema rather than militant cinema. He wanted a popular audience, so psychology mattered as much as politics. He approached police corruption and union life through individual cases. At their centre were neuroses produced by alienation. His style was dramatic, flamboyant and somewhat baroque."
+    source: https://www.universalis.fr/encyclopedie/elio-petri/
+
 films:
   - { year: 1965, title: { ja: "第十の犠牲者", en: "The 10th Victim" }, line: null }
   - { year: 1967, title: { ja: "A ciascuno il suo", en: "We Still Kill the Old Way" }, line: null }

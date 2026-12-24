@@ -12,6 +12,24 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Young people starting over at the cremation ghats of the Ganges"
 genres: [drama]
 themes: [class, death, inequality, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 高い給料のあとで, en: After the big paycheck }
+    body:
+      ja: "MBAを修め、クラスで最も高い給与の一つで企業に入った。その後は映画のマーケティングの仕事をした。「高い給料を幸せだと取り違えていた」と本人は話す。映画づくりを決めたのは29歳のときだ。映画学校には通わなかった。1日に2、3本の映画を見て、編集はYouTubeの解説動画で覚えた。"
+      en: "He finished an MBA and took a job with one of the highest pay packages in his class. He later worked in film marketing. He says he had mistaken a good pay package for happiness. He decided to make films at 29. He had no film school. He watched two or three films a day and learned editing from YouTube tutorials."
+    source: https://www.esquireindia.co.in/amp/story/entertainment/the-interview/the-quest-to-tell-stories-still-drives-neeraj-ghaywan
+  - heading: { ja: 口をきかなかった半年, en: Six months of silence }
+    body:
+      ja: "Anurag Kashyap の下で働きながら、ゲリラ式の短編 Shor を撮った。Gangs of Wasseypur では、会社を辞めて Kashyap の助手についた。親は落胆し、6、7か月ほど口をきかなかった。その後、Bombay Velvet の助手を引き受けた。だが1週間で辞めた。自分の映画を撮るためだった。"
+      en: "While working with Anurag Kashyap, he made a guerrilla-style short, Shor. He quit his job to assist Kashyap on Gangs of Wasseypur. His parents were disappointed, and they did not speak for six or seven months. He later agreed to assist on Bombay Velvet but quit within a week to make his own film."
+    source: https://www.esquireindia.co.in/amp/story/entertainment/the-interview/the-quest-to-tell-stories-still-drives-neeraj-ghaywan
+  - heading: { ja: 朝4時の執筆, en: Writing at 4 a.m. }
+    body:
+      ja: "Homebound (2025) の脚本は、会社員のような時間割で書いた。朝4時に起きて調べものと執筆をする。7時には Dharma の事務所に着く。午後1時まで書き続けた。そのとき辞めて撮った自分の映画が、Masaan (2015) である。"
+      en: "He wrote Homebound (2025) on a corporate-style schedule. He woke at 4 a.m. to research and write. He arrived at the Dharma office by 7 a.m. and wrote until 1 p.m. The film he left Bombay Velvet to make was Masaan (2015)."
+    source: https://www.esquireindia.co.in/amp/story/entertainment/the-interview/the-quest-to-tell-stories-still-drives-neeraj-ghaywan
+
 films:
   - { year: 2015, title: { ja: "Masaan", en: "Masaan" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Homebound", en: "Homebound" }, representative: true, line: null }

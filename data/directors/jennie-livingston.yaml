@@ -13,5 +13,17 @@ line_en: "A night at a Harlem ball, becoming whoever you want to be"
 forms: [documentary]
 genres: [social]
 themes: [identity, gender, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 公園で見たヴォーグ, en: Voguing in a park }
+    body:
+      ja: "ジェニー・リヴィングストンは23歳のころ、カメラを持つ若い写真家としてニューヨークを歩いていた。公園で、男たちがヴォーグを踊るのを見かける。彼らは、もっと見たければ舞踏会に来るといいと言った。彼女は約2年、人々と話し、音声のインタビューを録音した。やがて、これを映画にできると考えるようになる。"
+      en: "At 23, Jennie Livingston was a young photographer walking around New York with a camera. In a park she saw men voguing. They told her that to see more, she should come to a ball. She spent about two years talking with people and recording sound interviews. She then began to see the project as a possible film."
+    source: https://www.anothermag.com/design-living/12333/paris-is-burning-director-jennie-livingston-rupauls-drag-race-pose-bell-hooks
+  - heading: { ja: 1986年の予告編, en: The 1986 trailer }
+    body:
+      ja: "1986年、リヴィングストンは予告編を1本つくった。1987年にはニューヨークのテレビ局WNYCから資金が出る。BBCのナイジェル・フィンチも、企画を支えた。残りの費用は、時間をかけて集めた。16ミリ撮影は高くつくため、撮るものを絞り、インタビューと催しを中心にした。"
+      en: "In 1986 Livingston made a trailer. In 1987 funding came from the TV station WNYC, and the BBC's Nigel Finch also backed the project. The rest of the money was raised over time. Shooting on 16mm was expensive, so the production was selective and focused on interviews and events."
+    source: https://www.anothermag.com/design-living/12333/paris-is-burning-director-jennie-livingston-rupauls-drag-race-pose-bell-hooks
 films:
   - { year: 1990, title: { ja: "パリ、夜は眠らない。", en: "Paris Is Burning" }, representative: true, line: null }

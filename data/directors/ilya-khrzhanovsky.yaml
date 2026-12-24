@@ -12,6 +12,19 @@ artistic_identities: [formalism, social-critical]
 line_en: "Built an entire Soviet town for a film"
 genres: [drama, history]
 themes: [power, control, surveillance]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ランダウの伝記映画から, en: From a Landau biopic }
+    body:
+      ja: "2006年、ソ連の物理学者レフ・ランダウ（1908〜1968）の伝記映画の準備を始めた。やがて企画は、数十年にわたる「DAU」に広がった。ウクライナのハリコフ近郊には、研究所「Institute」の巨大な建物が作られた。物語の中で、ダウたちが30年間暮らす場所である。建物は3年間使われ、そこが撮影の現場になった。"
+      en: "In 2006 he began work on a biopic of the Soviet physicist Lev Landau (1908-1968). The plan grew into DAU, a film spanning several decades. Near Kharkov in Ukraine, the production built a huge structure called the Institute. In the story, it is the research center where Dau and his colleagues live for 30 years. The set was in use for three years and became the shooting site."
+    source: https://filmcomment.com/article/interview-ilya-khrzhanovsky
+  - heading: { ja: 撮影所で暮らす人びと, en: Living on the set }
+    body:
+      ja: "Institute には、数百人が住み込みで暮らした。ソ連時代と同じ条件で、生活し、働き、食べた。出演者は、1人の俳優を除いて素人だった。本物のロシアの科学者も加わった。俳優は心理の表面しか演じられないと感じ、予測のつかない反応をする人を選んだと本人は説明している。全編は35mmで撮られた。"
+      en: "Several hundred participants lived full-time inside the Institute. They lived, worked, dressed and ate as in Soviet times. The cast was non-professional apart from one actress, and included real Russian scientists. He has explained that actors could only play at a psychological level, so he chose people whose reactions were less predictable. Everything was shot on 35mm."
+    source: https://filmcomment.com/article/interview-ilya-khrzhanovsky
+
 films:
   - { year: 2004, title: { ja: "4", en: "4" }, representative: true, line: null }
   - { year: 2020, title: { ja: "DAU. Natasha", en: "DAU. Natasha" }, representative: true, line: null }

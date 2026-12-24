@@ -13,6 +13,18 @@ line_en: "Retelling Chinese history with rough laughter"
 genres: [comedy, history, war]
 themes: [memory, power, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "チアン・ウェンは1963年、河北省の軍人の家に生まれた。幼いころから演じることに関心があった。1985年からは主演を重ね、第四・第五世代の監督たちと仕事をした。テレビドラマ『Beijingers in New York』もヒットした。その中で、映画の脚本と監督にも関心を向けていく。"
+      en: "Jiang Wen was born in 1963 into a military family in Hebei province. He was interested in acting from an early age. From 1985 he took lead roles, working with directors of the fourth and fifth generations. The TV series Beijingers in New York was also a hit. He then turned his attention to screenwriting and directing."
+    source: https://www.festival-cannes.com/en/p/wen-jiang/
+  - heading: { ja: 王朔の小説を脚本に, en: A Wang Shuo story as a script }
+    body:
+      ja: "チアン・ウェンは1984年に中央戲劇学院を卒業した。1986年にXie Jinの『Hibiscus Town』、1987年にZhang Yimouの『Red Sorghum』へ出る。1993年、王朔の小説を元に脚本を書く。これを自分で撮ったのが、監督デビュー作『太陽の少年』である。中国国内で大きな成功を収め、国際映画祭でも評価された。"
+      en: "Jiang Wen graduated from the Central Academy of Drama in 1984. He appeared in Xie Jin's Hibiscus Town in 1986 and Zhang Yimou's Red Sorghum in 1987. In 1993 he wrote a script based on a story by Wang Shuo. He directed it himself as his debut, In the Heat of the Sun. It was a major success in China and at international film festivals."
+    source: https://www.cuhk.edu.hk/renditions/authors/jiangw.html
 films:
   - { year: 1994, title: { ja: "太陽の少年", en: "In the Heat of the Sun" }, representative: true, line: null }
   - { year: 2000, title: { ja: "鬼が来た！", en: "Devils on the Doorstep" }, representative: true, line: null }

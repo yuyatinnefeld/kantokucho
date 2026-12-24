@@ -12,6 +12,18 @@ artistic_identities: [poetic, realism, social-critical]
 line_en: "Syria's town memories, filmed like poetry"
 genres: [drama, social]
 themes: [memory, power, loneliness]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 教室からモスクワへ, en: From classroom to Moscow }
+    body:
+      ja: "1945年、ゴラン高原のクネイトラで生まれた。1965年から1968年まで学校の教師を務める。その後モスクワへ渡り、VGIK で映画を学んだ。在学中に短編を撮っている。帰国後はシリア・テレビで働き、短編 Quneitra 74（1974年）を作った。"
+      en: "He was born in 1945 in Quneitra on the Golan Heights. From 1965 to 1968 he worked as a schoolteacher. He then went to Moscow to study film at VGIK, where he directed several shorts. Back in Syria he joined Syrian Television and made the short Quneitra 74 (1974)."
+    source: https://en.mecfilm.org/the-cinema-of-mohamad-malas/director-mohamad-malas
+  - heading: { ja: 上映を禁じられた The Night, en: The Night, banned at home }
+    body:
+      ja: "初の長編 Dreams of the City は、1983年に完成したとされる（1984年とする記事もある）。自伝的な成長物語だ。2作目の The Night（1992年）は、1936年から1948年のクネイトラが舞台になる。シリアでは1996年まで上映が禁じられた。この2作は未完の三部作の前半にあたる。"
+      en: "His first feature, Dreams of the City, is dated 1983, though one article says 1984. It is an autobiographical coming-of-age story. His second, The Night (1992), is set in Quneitra between 1936 and 1948. It was banned in Syria until 1996. The two films are the first parts of an unfinished trilogy."
+    source: https://en.mecfilm.org/the-cinema-of-mohamad-malas/director-mohamad-malas
 films:
   - { year: 1984, title: { ja: "Dreams of the City", en: "Dreams of the City" }, representative: true, line: null }
   - { year: 1992, title: { ja: "The Night", en: "The Night" }, representative: true, line: null }

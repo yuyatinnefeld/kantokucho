@@ -12,6 +12,19 @@ artistic_identities: [realism, social-critical, existentialism]
 line_en: "The unspeakable wounds of Tunisian men"
 genres: [drama, social]
 themes: [tradition, identity, desire]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1945年、チュニジアのスファックスに生まれた。1968年にブリュッセルのINSASに入り、1972年に短編『Duel』で卒業した。帰国後は、テレビで1年ほど働いた。GEASTとのつながりで逮捕され、1979年に釈放された。釈放後は、撮影現場で助監督などの仕事をした。"
+      en: "He was born in Sfax, Tunisia, in 1945. He enrolled at INSAS in Brussels in 1968 and graduated in 1972 with the short film Duel. After returning home he worked in television for about a year. He was arrested for his ties to the group GEAST and released in 1979. After his release he worked on film sets as an assistant director."
+    source: https://kinotuskanac.hr/en/director/bouzid-nouri
+  - heading: { ja: 他の監督の台詞を書く, en: Writing dialogue for others }
+    body:
+      ja: "自作のほかに、他の監督の映画で台詞も書いた。Férid Boughedirの『Halfaouine, l'enfant des terrasses』や『Un été à La Goulette』がある。Moufida Tlatliの『Les Silences du palais』や『La Saison des hommes』もある。1992年の『Bezness』は、男娼を描く作品である。"
+      en: "Besides his own films, he co-wrote dialogue for other directors. These include Férid Boughedir's Halfaouine, l'enfant des terrasses and Un été à La Goulette, and Moufida Tlatli's Les Silences du palais and La Saison des hommes. His own Bezness (1992) explores male prostitution."
+    source: https://www.tuniscope.com/article/691/culture/who/nouri-bouzid
+
 films:
   - { year: 1986, title: { ja: "Man of Ashes", en: "Man of Ashes" }, representative: true, line: null }
   - { year: 1992, title: { ja: "Bezness", en: "Bezness" }, representative: true, line: null }

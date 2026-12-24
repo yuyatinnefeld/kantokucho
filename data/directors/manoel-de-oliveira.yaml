@@ -13,6 +13,23 @@ line_en: "Still making films of words and beauty past a hundred"
 genres: [drama]
 themes: [time, memory, religion, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "オリヴェイラは1908年にポルトで生まれた。1920年から1927年まで、運動選手でありレーシングドライバーでもあった。1930年代にもスポーツに戻っている。"
+      en: "Oliveira was born in Oporto in 1908. From 1920 to 1927 he worked as an athlete and race car driver, and he returned to sports in the 1930s."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/oliveira-manoel-de
+  - heading: { ja: ベルリンを見たあとに, en: After seeing Berlin }
+    body:
+      ja: "1930年代の初め、オリヴェイラは友人ジョゼ・レジオと、雑誌『Presença』のまわりに集まるポルトの文学の輪に出入りした。1931年には、ルットマンの『Berlin, symphonie d'une grande ville』を見たばかりだった。短い俳優の経験のあと、写真家アントニオ・メンデスの助けで『ドウロ河』を撮った。最初の長編『アニキ・ボボ』は、その約10年後にできた。ロドリゲス・デ・フレイタスの物語『Meninos milionários』が原作だ。"
+      en: "In the early 1930s he frequented Porto's literary circles around the journal Presença, with his friend José Régio. In 1931 Oliveira had just seen Walter Ruttmann's Berlin: Symphony of a City. After a brief acting experience, he made Douro, faina fluvial with the help of the photographer António Mendes. His first feature, Aniki-Bóbó, followed about ten years later. It is adapted from Rodrigues de Freitas's tale Meninos milionários."
+    source: https://www.universalis.fr/encyclopedie/manoel-de-oliveira/
+  - heading: { ja: 撮れなかった年月, en: Years of silence }
+    body:
+      ja: "1943年から1971年まで、オリヴェイラは映画を撮れず、農業に携わったとされる。記事は、これをサラザール政権のせいだとする。独裁者の死後も、「自然でない」「エリート主義だ」と非難された。専業の映画監督になったのは1972年である。"
+      en: "From 1943 to 1971 Oliveira could not make films and worked in agriculture. The article links this to the Salazar regime. Even after the dictator's death he was accused of \"not being natural\" and of \"elitism\". He became a full-time filmmaker in 1972."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/oliveira-manoel-de
 films:
   - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, representative: true, line: null }
   - { year: 1942, title: { ja: "アニキ・ボボ", en: "Aniki-Bóbó" }, line: null }

@@ -13,6 +13,23 @@ line_en: "Fighting women, inside genre films"
 genres: [horror, thriller]
 themes: [guilt, revenge, gender, body, death]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "カリン・クサマはニューヨーク大学の映画学科を卒業した。卒業後は、ジョン・セイルズとマギー・レンジの助手として働いた。この2人が、のちに初長編「ガールファイト」のプロデューサーになる。この作品は約5年がかりで完成し、予算は約100万ドルをIFCと分け合った。"
+      en: "Karyn Kusama graduated from NYU film school. Afterward she worked as an assistant to John Sayles and Maggie Renzi. The two later produced her first feature, Girlfight. The film took about five years to make, on a budget of about $1 million shared with IFC."
+    source: https://www.dga.org/craft/dgaq/issues/0802-summer-2008/independent-voice-karyn-kusama
+  - heading: { ja: リングの外から, en: From the gym }
+    body:
+      ja: "「ガールファイト」は、クサマ自身がボクシングを習った経験をもとにしている。主役に白人の若手スターを、という求めを断り、ラテン系の主演にこだわった。オープンキャスティングに来たのが、当時20歳のミシェル・ロドリゲスだった。演技経験はなく、クサマの元トレーナーHector Rocaが厳しい訓練を課した。"
+      en: "Girlfight draws on Kusama's own experience taking boxing lessons. She refused requests to cast a young white starlet and insisted on a Latina lead. Michelle Rodriguez, then 20, answered an open casting call with no acting experience. Hector Roca, the trainer Kusama had boxed with, put her through a strict regimen."
+    source: https://newsletter.oscars.org/news/post/karyn-kusama-girlfight-interview
+  - heading: { ja: 取り上げられた編集権, en: The cut taken away }
+    body:
+      ja: "2005年の「イーオン・フラックス」は、予算約6500万ドルのパラマウント作品だった。制作中にスタジオの経営陣は3度入れ替わった。最初の編集版は長すぎるとされ、スタジオが編集を引き取って約25分を削り、82分にした。クサマはクレジットから自分の名前を外すことも考えたという。"
+      en: "Æon Flux (2005) was a $65 million Paramount project. The studio went through three administrations during production. Her first cut was deemed too long, so the studio took the film from her and removed about 25 minutes, leaving 82. She considered removing her name from it."
+    source: https://www.dga.org/craft/dgaq/issues/0802-summer-2008/independent-voice-karyn-kusama
 films:
   - { year: 2000, title: { ja: "ガールファイト", en: "Girlfight" }, representative: true, line: null }
   - { year: 2005, title: { ja: "イーオン・フラックス", en: "Æon Flux" }, line: null }

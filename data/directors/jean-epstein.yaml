@@ -15,6 +15,23 @@ artistic_identities: [poetic, formalism, surrealism]
 forms: [silent]
 partial: true   # 全作品ではない
 studios: [pathe]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1897年3月25日、ジャン・エプスタンはワルシャワで生まれた。国籍はフランスである。スイスのフリブールの学校に通い、リヨンで1916年に医学の学位を取ったとされる。同じ1916年にオーギュスト・リュミエールと会った。医学のあと、文学・哲学・映画についての本を書くようになる。"
+      en: "Jean Epstein was born in Warsaw on 25 March 1897 and held French nationality. He attended school in Fribourg, Switzerland, and is said to have taken a medical degree in Lyon in 1916. That same year he met Auguste Lumière. After medicine, he began writing books on literature, philosophy and cinema."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/epstein-jean
+  - heading: { ja: 雑誌から最初の映画へ, en: From magazine to first film }
+    body:
+      ja: "1920年、エプスタンは雑誌「Le Promenoir」を創刊した。翌1921年には Éditions de la Sirène の編集者になり、『Bonjour cinéma』を出す。1922年、25歳で最初の映画、記録映画『Pasteur』を監督した。1923年にはパテ社と契約し、『Cœur fidèle』を含む3本の劇映画を撮る。"
+      en: "In 1920 Epstein founded the review Le Promenoir. In 1921 he became an editor at Éditions de la Sirène and published Bonjour cinéma. In 1922, aged 25, he directed his first film, the documentary Pasteur. In 1923 he signed with Pathé and made three fiction features, including Cœur fidèle."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/epstein-jean
+  - heading: { ja: スローモーションとブルターニュ, en: Slow motion and Brittany }
+    body:
+      ja: "エプスタンはスローモーションと多重の重ね焼きを使った。1928年の『La Chute de la maison Usher』は、その代表的な例とされる。翌1929年の『Finis terrae』から、ブルターニュの田園と海を映す半ドキュメンタリーの連作が始まる。連作は1947年の『Le Tempestaire』まで続いた。"
+      en: "Epstein used slow motion and multiple superimposition, most notably in La Chute de la maison Usher (1928). With Finis terrae the next year, 1929, he began a series of semi-documentary works on the Breton countryside and sea. The series ran until Le Tempestaire in 1947."
+    source: https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/epstein-jean
 films:
   - { year: 1923, title: { ja: "Cœur fidèle", en: "Faithful Heart" }, representative: true, line: null }
   - { year: 1924, title: { ja: "La Belle Nivernaise", en: "La Belle Nivernaise" }, line: null }

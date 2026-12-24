@@ -13,6 +13,24 @@ line_en: "Showing the conduct of power in long-take ensembles"
 genres: [drama, history]
 themes: [power, social-conflict, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1921年9月27日、ヤンチョーはブダペスト北のヴァーツに生まれた。父はハンガリー人、母はルーマニア人だった。法律を学んだあと、美術史と民族学も学んでいる。兵役の途中、1945年4月から11月まで捕虜になった。1950年にブダペストの演劇映画アカデミーを卒業し、ニュース映画の監督として働き始めた。"
+      en: "Jancsó was born on 27 September 1921 in Vác, north of Budapest, to a Hungarian father and a Romanian mother. He studied law, then art history and ethnography. His military service was interrupted by about seven months as a prisoner of war, from April to November 1945. He graduated from Budapest's Academy of Theatre and Film Arts in 1950 and began directing newsreels."
+    source: https://www.bfi.org.uk/sight-and-sound/news/high-plains-visionary-miklos-jancso-1921-2014
+  - heading: { ja: 平原と長回し, en: Plains and long takes }
+    body:
+      ja: "その後の10年ほど、ヤンチョーは主にニュース映画と記録映画を撮った。長編第1作は1958年の The Bells Have Gone to Rome で、のちに本人が否定した。1962年の Cantata には、人のいない平原を高い位置から見る画面と、奥行きのある長回しがすでにある。初期の長回しは3分近くに及んだ。1967年の Silence and Cry は、全体で40カット足らずである。"
+      en: "For about a decade Jancsó worked mainly on newsreels and documentaries. His first feature, The Bells Have Gone to Rome (1958), is a film he later disowned. Cantata (1962) already has high-angle views of empty plains and long deep-focus takes. In the early films the long takes often ran close to three minutes. Silence and Cry (1967) has fewer than 40 shots."
+    source: https://www.bfi.org.uk/sight-and-sound/news/high-plains-visionary-miklos-jancso-1921-2014
+  - heading: { ja: しゃべり続ける現場, en: Talking through the take }
+    body:
+      ja: "1959年、ヤンチョーは脚本家の Gyula Hernádi と出会った。以後、Hernádi は最も近い創作のパートナーになる。撮影監督の János Kende は、長回しの中でカメラを円を描くように動かした。現場でのヤンチョーは、撮影中も俳優とスタッフにほぼ絶えず話しかけた。サイレント時代の監督のようだったという。音声は、あとから吹き替えるのが普通だった。"
+      en: "In 1959 Jancsó met the writer Gyula Hernádi, who became his closest creative partner. The cinematographer János Kende circled and moved the camera through the long takes. On set, Jancsó talked almost constantly to cast and crew while the camera ran, in the manner of a silent-era director. The soundtracks were usually dubbed afterward."
+    source: https://www.bfi.org.uk/sight-and-sound/news/high-plains-visionary-miklos-jancso-1921-2014
+
 films:
   - { year: 1965, title: { ja: "密告の砦", en: "The Round-Up" }, representative: true, line: null }
   - { year: 1967, title: { ja: "赤と白", en: "The Red and the White" }, line: null }

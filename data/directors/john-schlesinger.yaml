@@ -13,6 +13,24 @@ line_en: "Filming misfits from northern towns to New York"
 genres: [drama]
 themes: [loneliness, class, desire, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年、ロンドンの中流のユダヤ人家庭に生まれた。11歳のとき、家族から撮影機を贈られる。学校に通う間も映画を撮り続け、ピアノも得意だった。18歳で徴兵され、骨折とリウマチ熱を経て、娯楽部隊で奇術を演じた。戦後はオックスフォード大学に進み、9.5ミリから16ミリの撮影機に持ち替えた。"
+      en: "He was born in London in 1926 into a middle-class Jewish family. At 11 he was given a cine camera. He kept making films through his school years and was also a gifted pianist. Conscripted at 18, he broke a leg and caught rheumatic fever, then performed as a magician in an army entertainment unit. After the war he went to Oxford, where he moved from a 9.5mm to a 16mm camera."
+    source: https://www.wsws.org/en/articles/2003/08/obit-a08.html
+  - heading: { ja: ハイドパークの午後, en: An afternoon in Hyde Park }
+    body:
+      ja: "大学を1950年に出たあと、しばらくは俳優として劇団や映画、テレビに出た。ハイドパークの午後を撮った短編が、BBCの記録映画の部署の目に留まる。そこでまず「Tonight」、続いて「Monitor」を手がけた。カンヌ映画祭やイタリアのオペラ、Benjamin Brittenも撮った。次に任されたのが、ウォータールー駅の30分の記録映画だった。"
+      en: "After graduating from Oxford in 1950, he worked for a time as an actor in repertory, film and television. A short film about an afternoon in Hyde Park drew him to the BBC documentary unit. He worked first on Tonight, then on Monitor, filming the Cannes Film Festival, Italian opera and Benjamin Britten. His next commission was a 30-minute film about Waterloo Station."
+    source: https://www.wsws.org/en/articles/2003/08/obit-a08.html
+  - heading: { ja: 検閲官の警告, en: The censor's warning }
+    body:
+      ja: "ウォータールー駅を撮った「Terminus」は、ヴェネツィアで金獅子賞を受けた。それが初の長編『或る種の愛情』（1962年）につながった。この長編では、登場人物がコンドームを買おうとする場面に、検閲官が異を唱えた。通せば「洪水の門」が開くと警告したという。"
+      en: "Terminus, his Waterloo Station film, won a Golden Lion at Venice and led to his first feature, A Kind of Loving (1962). The censor objected to a scene in which characters try to buy condoms. He warned that it could open the floodgates."
+    source: https://www.wsws.org/en/articles/2003/08/obit-a08.html
+
 films:
   - { year: 1962, title: { ja: "或る種の愛情", en: "A Kind of Loving" }, line: null }
   - { year: 1963, title: { ja: "ビリー・ライアー", en: "Billy Liar" }, line: null }

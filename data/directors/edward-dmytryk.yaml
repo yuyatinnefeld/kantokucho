@@ -13,6 +13,29 @@ line_en: "Postwar anxiety in the shadows of film noir"
 genres: [drama, crime, war]
 themes: [morality, power, guilt, corruption]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1908年、ドミトリクはカナダのブリティッシュコロンビア州グランドフォークスで生まれた。両親は貧しいウクライナ移民だった。一家はワシントン州ノースポートに移り、のちにサンフランシスコ、ロサンゼルスへ移る。15歳のときには、パラマウントのスタジオで使い走りをしていた。そこから編集の仕事へ進む。"
+      en: "Edward Dmytryk was born in 1908 in Grand Forks, British Columbia, to poor Ukrainian immigrants. The family moved to Northport, Washington, and later to San Francisco and Los Angeles. By the age of 15 he was a messenger boy at Paramount Studios. From there he worked his way into editing."
+    source: https://www.thecanadianencyclopedia.ca/en/article/edward-dmytryk
+  - heading: { ja: カット台から監督席へ, en: From the cutting room to the director's chair }
+    body:
+      ja: "ドミトリクは1926年から翌年にかけてカリフォルニア工科大学に通った。1930年代は編集者として働き、『Ruggles of Red Gap』（1935年）なども手がけた。同じ1935年に、初監督作『The Hawk』を撮る。1940年から42年はコロンビア、その後はRKOで撮り続けた。"
+      en: "Dmytryk attended the California Institute of Technology in 1926-27. Through the 1930s he worked as an editor, with credits including Ruggles of Red Gap (1935). In the same year he directed his first film, The Hawk. He made films for Columbia from 1940 to 1942, then for RKO."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/dmytryk-edward
+  - heading: { ja: チャンドラーの原作とRKO, en: Chandler at RKO }
+    body:
+      ja: "1944年の『ブロンドの殺人者』は、レイモンド・チャンドラーの『さらば愛しき女よ』が原作だった。主演はディック・パウエルだ。翌1945年には『Cornered』が続く。1947年の『十字砲火』は人種差別を扱い、ロバート・ヤングとロバート・ミッチャムが出演した。この年、ドミトリクは議会の公聴会に呼ばれる。"
+      en: "Murder, My Sweet (1944) was based on Raymond Chandler's Farewell, My Lovely and starred Dick Powell. Cornered followed in 1945. Crossfire (1947) dealt with racial discrimination and starred Robert Young and Robert Mitchum. That same year, Dmytryk was called before a congressional committee."
+    source: https://www.thecanadianencyclopedia.ca/en/article/edward-dmytryk
+  - heading: { ja: 公聴会と英国での3本, en: The hearing and three films in England }
+    body:
+      ja: "1947年、ドミトリクは下院非米活動委員会に呼ばれた。1945年に短期間、共産党に入っていた。証言を拒み、「ハリウッド・テン」の1人になった。6か月服役し、ブラックリストに載る。英国へ渡り、『Give Us This Day』（1949年）を含む3本を撮った。1951年に米国へ戻り、証言した。"
+      en: "In 1947 Dmytryk was called before the House Un-American Activities Committee. He had briefly joined the Communist Party in 1945. He refused to testify and became one of the Hollywood Ten. He served six months in jail and was blacklisted. In England he directed three films, including Give Us This Day (1949). He returned to the US in 1951 and testified."
+    source: https://www.thecanadianencyclopedia.ca/en/article/edward-dmytryk
+
 films:
   - { year: 1944, title: { ja: "ブロンドの殺人者", en: "Murder, My Sweet" }, representative: true, line: null }
   - { year: 1947, title: { ja: "十字砲火", en: "Crossfire" }, representative: true, line: null }

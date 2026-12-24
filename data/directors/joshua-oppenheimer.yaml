@@ -13,6 +13,23 @@ line_en: "Making the perpetrators of a massacre act out the scenes themselves"
 forms: [documentary]
 genres: [social]
 themes: [power, memory, guilt]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "テキサスで生まれ、ニューメキシコとワシントンD.C.で育った。父は政治学の教授、母は労働運動の活動家だったという。ハーバード大学の学部生のとき、1996年に民兵組織へ身分を隠して入り込んだ映画を撮った。1998年にも別の作品を作った。その後、インドネシアへ向かう。"
+      en: "He was born in Texas and raised in New Mexico and Washington, D.C. His father was a political science professor and his mother a labor activist. As a Harvard undergraduate he made a 1996 film for which he went undercover with American militia groups. He made another film in 1998. After that he went to Indonesia."
+    source: https://www.filmcomment.com/interview-joshua-oppenheimer-the-act-of-killing/
+  - heading: { ja: 組合の映画から加害者へ, en: From a union film to the killers }
+    body:
+      ja: "北スマトラへは、組合を作るパーム農園の労働者と「The Globalization Tapes」（2003）を撮るために入った。次に、1965年の虐殺の生存者の記憶を撮ろうとした。しかし撮影はたびたび逮捕で止められた。人権活動家と生存者は、加害者を撮るよう勧めた。加害者は進んで語ったという。"
+      en: "He went to North Sumatra to make The Globalization Tapes (2003) with unionised plantation workers. Next he set out to film survivors' memories of the 1965 killings. Attempts to film with survivors were repeatedly stopped by arrests. Human rights advocates and survivors suggested filming the killers instead, since they would talk about what they had done."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/interviews/build-my-gallows-high-joshua-oppenheimer-act-killing
+  - heading: { ja: 41人目のアンワル, en: The 41st perpetrator }
+    body:
+      ja: "アンワルは、オッペンハイマーが撮った41人目の加害者だった。監督は、本人たちが場面を選んで演じ直す形を提案した。男たちは山刀を小道具に出し、被害者役の友人も連れてきた。アンワルの最初の場面が、映画の冒頭の屋上のダンスだ。再現は次第に様式化し、シュールになった。撮影は約7年半に及んだ。"
+      en: "Anwar was the 41st perpetrator Oppenheimer filmed. He proposed a hybrid form in which the men chose and re-enacted scenes about the killings. They supplied machetes as props and friends to play victims. Anwar's first scene was the rooftop dance that opens the film. The re-enactments became increasingly stylised and surreal. The project took about seven and a half years."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/interviews/build-my-gallows-high-joshua-oppenheimer-act-killing
 films:
   - { year: 2012, title: { ja: "アクト・オブ・キリング", en: "The Act of Killing" }, co_directors: ["Christine Cynn", "Anonymous"], representative: true, line: null }
   - { year: 2014, title: { ja: "ルック・オブ・サイレンス", en: "The Look of Silence" }, representative: true, line: null }

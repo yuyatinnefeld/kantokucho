@@ -14,6 +14,29 @@ genres: [drama]
 themes: [class, power, body, gender]
 partial: true   # 全作品ではない
 studios: [mubi]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "学校に行かずに", en: "Without film school" }
+    body:
+      ja: "フランコは映画学校に行っていない。夏の講座で基本を学び、すぐ短編を撮って映画祭に送った。本人は「常識と試行錯誤」で進んだと話す。2009年の初の長編「Daniel & Ana」は、セラピストから聞いた実際の事件が元だ。音楽やクローズアップを使わない演出を選んだ。作品はカンヌで上映された。"
+      en: "Franco did not go to film school. He learned the basics at a summer workshop, then started making short films and sending them to festivals. He says he relied on 'common sense and trial and error'. His first feature, Daniel & Ana (2009), was based on a real case a therapist told him about. He avoided music and close-ups. The film premiered at Cannes."
+    source: https://mubi.com/notebook/posts/speaking-with-michel-franco-an-excerpt-from-the-faber-book-of-mexican-cinema
+  - heading: { ja: "祖母と介護士", en: "His grandmother and her caregiver" }
+    body:
+      ja: "2014年、フランコはドキュメンタリーの経歴を持つ姉のVictoriaと「A los ojos」を共同で監督した。台本のない撮影で、編集に1年以上かかった。「CHRONIC クロニック」（2015年）の出発点は、祖母の脳卒中と、そのとき世話をした介護士だった。フランコは数週間から数か月かけて、看護師の役を理解したという。"
+      en: "In 2014 Franco co-directed A los ojos with his sister Victoria, who has a documentary background. The shoot was unscripted, and the editing took more than a year. Chronic (2015) began with his grandmother's stroke and the caregiver who looked after her. Franco says he spent weeks and months understanding the nurse character."
+    source: https://mubi.com/notebook/posts/speaking-with-michel-franco-an-excerpt-from-the-faber-book-of-mexican-cinema
+  - heading: { ja: "家に残された一週間", en: "A week alone in the house" }
+    body:
+      ja: "「April's Daughter」（2017年）のきっかけは、妊娠した十代の少女を見かけたことだった。メキシコではよくある光景だとフランコは話す。撮影前、俳優のEmma Suárez、Valeria、Joannaは、スタッフもフランコもいない家で1週間を過ごした。撮影は物語の順に進め、撮影現場で編集もしたため、撮り直しが多かった。撮影監督はYves Capeだった。"
+      en: "April's Daughter (2017) began when Franco saw a pregnant teenage girl, something he says is very common in Mexico. Before shooting, the actors Emma Suárez, Valeria and Joanna spent a week in the house without the crew or Franco. He shot in chronological order and edited on set, which allowed many re-shoots. The cinematographer was Yves Cape."
+    source: https://www.festival-cannes.com/en/2017/las-hijas-de-abril-april-s-daughter-interview-with-michel-franco/
+  - heading: { ja: "3分の長回し", en: "A three-minute single take" }
+    body:
+      ja: "2020年の「ニューオーダー」の脚本には、複数の視点があった。フランコは、それまでの遅く動かない撮り方を離れ、カメラを動かした。家への押し入りの3分の長回しには、ふだんは避ける稽古を3週間した。祝日にパセオ・デ・ラ・レフォルマ通りを閉鎖して撮り、路上に遺体を並べた。メキシコでは2020年10月に公開され、客席が20%でも50万枚の券が売れた。"
+      en: "The script of New Order (2020) has many points of view. Franco moved away from the slow, static style of his earlier films and used a mobile camera. The three-minute single take of the home invasion needed three weeks of rehearsal, although he usually avoids rehearsing. The production closed Paseo de la Reforma during a holiday and scattered corpses on the street. It opened in Mexico in October 2020 and sold half a million tickets with theatres at 20 per cent capacity."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/michel-franco-new-order-interviewed
+
 films:
   - { year: 2012, title: { ja: "父の秘密", en: "After Lucia" }, representative: true, line: null }
   - { year: 2015, title: { ja: "CHRONIC クロニック", en: "Chronic" }, line: null }

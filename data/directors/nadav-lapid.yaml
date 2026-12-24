@@ -12,6 +12,29 @@ artistic_identities: [expressionism, social-critical, existentialism]
 line_en: "The anger of wanting to leave one's country, filmed with the whole body"
 genres: [drama]
 themes: [power, identity, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "兵役は3年から3年半つとめた。除隊した日、髪を白金色に染めて、テルアビブの雑誌の面接に行った。大学では哲学を学び、小説を書き、新聞社でも働いた。映画には詳しくなく、「映画に監督がいることを知らなかった」と本人は話す。除隊から約1年半後、国を出ると決めた。"
+      en: "He served about three to three and a half years in the army. On the day of his discharge he dyed his hair platinum and went to a job interview at a Tel Aviv magazine. He studied philosophy, wrote novels and worked at a newspaper. He says he did not know that films had directors. About a year and a half later, he decided to leave Israel."
+    source: https://www.filmcomment.com/article/matters-of-life-and-death-nadav-lapid/
+  - heading: { ja: パリの空港に着いた日, en: Landing in Paris }
+    body:
+      ja: "行き先はニューヨークでなくパリだった。ナポレオンへの憧れも理由の一つという。空港に着いたとき、先の予定はなかった。親とは1、2か月だけ英語で話し、そのあとはフランス語だけにした。イスラエル大使館で2週間働いた。友人のEmileから、ショットやカットなど映画の基本の言葉を教わった。"
+      en: "He chose Paris over New York, partly out of admiration for Napoleon. He landed with no practical plans. He spoke English with his parents for a month or two, then used only French. He worked for two weeks at the Israeli embassy. A friend, Emile, taught him basic film terms such as shot and cut."
+    source: https://www.filmcomment.com/article/matters-of-life-and-death-nadav-lapid/
+  - heading: { ja: 一日に12本の映画, en: Twelve films a day }
+    body:
+      ja: "カメラに初めて触れたのは26歳、映画学校でのことだった。準備では、1日に12、13本の映画を見る。気になる場面まで早送りする。撮影の数か月前から、ショットを頭に思い描く。撮った日が丸ごと捨てられることもある。2011年の作品では、いちばん美しく撮れた場面を全部切った。"
+      en: "He first touched a camera at film school, at age 26. To prepare, he watches twelve or thirteen films a day, fast-forwarding to scenes that interest him. He starts visualizing shots months before shooting. Whole days of footage are sometimes discarded. For his 2011 film, he cut the most beautiful sequence he had shot."
+    source: https://www.filmcomment.com/article/matters-of-life-and-death-nadav-lapid/
+  - heading: { ja: 週末の撮影, en: Weekend shoots }
+    body:
+      ja: "『シノニムズ』の最初の編集版は、約5時間あった。大きな脇筋が2、3本、編集で削られた。主演の俳優はオーディションで選ばれ、演技は初めてだった。冒頭の場面が、カメラの前に立つ最初の日だった。歩きながら言葉を並べる場面は週末に撮った。スタッフは2、3人で、別のカメラを使った。"
+      en: "The first rough cut of Synonyms ran about five hours. Two or three large side plots were trimmed in editing. The lead was cast from an audition and had never acted before. The opening scene was his first time facing a camera. The walking-and-wordplay sequences were shot on weekends with two or three crew members and a different camera."
+    source: https://www.filmcomment.com/article/matters-of-life-and-death-nadav-lapid/
+
 films:
   - { year: 2014, title: { ja: "The Kindergarten Teacher", en: "The Kindergarten Teacher" }, representative: true, line: null }
   - { year: 2019, title: { ja: "シノニムズ", en: "Synonyms" }, representative: true, line: null }

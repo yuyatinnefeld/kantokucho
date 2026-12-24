@@ -12,6 +12,28 @@ artistic_identities: [formalism, existentialism]
 line_en: "Making you doubt reality and opening a path to become someone else"
 genres: [scifi, action]
 themes: [identity, control, gender, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1965年にシカゴで生まれた。父は実業家、母は看護師。南シカゴで、映画とコミックに夢中になって育った。親に連れられて、映画を3本続けて見ることもあった。高校はホイットニー・ヤング高校。ニューヨーク州のバード大学に2年通ったが、中退してシカゴへ戻った。"
+      en: "She was born in Chicago in 1965 to a businessman father and a nurse mother. She grew up in South Chicago, loving movies and comic books. Her parents took the children to marathon viewings of three films at once. After Whitney Young High School she attended Bard College in New York state for two years, then dropped out and returned to Chicago."
+    source: https://www.encyclopedia.com/arts/culture-magazines/wachowski-andy-and-larry
+  - heading: { ja: ペンキ塗りとコミック, en: House painting and comic books }
+    body:
+      ja: "シカゴに戻ると、きょうだいと家の塗装と大工の仕事を始めた。同じころ、2人でコミックの原作を書き始める。1990年代にはマーベルの仕事もした。ロジャー・コーマンの自伝を読んで、脚本を書こうと思い立つ。最初の脚本『Carnivore』は売れなかったが、関心を集めた。次に書いた『Assassins』が売れた。"
+      en: "Back in Chicago, she and her sibling ran a house-painting and carpentry business and began writing comic books together. In the 1990s they worked for Marvel. Reading Roger Corman's autobiography inspired them to try screenwriting. Their first script, Carnivore, did not sell but drew interest. They then sold Assassins."
+    source: https://www.encyclopedia.com/arts/culture-magazines/wachowski-andy-and-larry
+  - heading: { ja: 『バウンド』という試験, en: Bound as a test }
+    body:
+      ja: "『Assassins』の仕事で、ワーナーの製作者ジョエル・シルバーと知り合った。2人はSF脚本を見せたが、まず犯罪物語を提案することになる。『バウンド』は約600万ドルで撮った試験だった。脚本と監督を兼ねて、2人が撮れるかを確かめる作品だ。興行収入は400万ドルに届かなかった。"
+      en: "While working on Assassins they met Warner producer Joel Silver and showed him a sci-fi script. With his support, they pitched a crime story instead. Bound, at roughly $6 million, was a test of whether they could write and direct. It earned under $4 million."
+    source: https://www.encyclopedia.com/arts/culture-magazines/wachowski-andy-and-larry
+  - heading: { ja: 600ページの絵コンテ, en: From a 600-page script to storyboards }
+    body:
+      ja: "約600ページの脚本は、そのままでは読みづらかった。そこでGeoff DarrowとSteve Skroceを雇い、絵コンテ付きの撮影台本にした。この売り込みで、製作費は7000万ドルになった。キアヌ・リーヴスがネオ役に決まり、撮影はオーストラリアで行った。"
+      en: "To win over the studio, they hired Geoff Darrow and Steve Skroce to turn their roughly 600-page screenplay into a storyboarded shooting script. The pitch secured a $70 million budget. Keanu Reeves was cast as Neo, and the film was shot on location in Australia."
+    source: https://www.encyclopedia.com/arts/culture-magazines/wachowski-andy-and-larry
 films:
   - { year: 1996, title: { ja: "バウンド", en: "Bound" }, co_directors: ["Lilly Wachowski"], line: null }
   - { year: 1999, title: { ja: "マトリックス", en: "The Matrix" }, co_directors: ["Lilly Wachowski"], representative: true, line: null }

@@ -13,6 +13,29 @@ line_en: "A gliding camera circles a ring of lovers"
 genres: [drama, romance]
 themes: [love, desire, time, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "Max Ophülsは1902年、ドイツのザールブリュッケンでMax Oppenheimerとして生まれた。19歳でOphülsと名乗ったのは、舞台が失敗しても家族が恥をかかないように、という理由もあったとされる。1919年から俳優をし、1924年に演出を始めた。1926年にはウィーンのブルク劇場の創作面を任された。"
+      en: "Max Ophüls was born Max Oppenheimer in Saarbrücken, Germany, in 1902. He took the name Ophüls at 19, partly so his family would not be embarrassed if his theater career failed. He acted from 1919 and began directing in 1924. In 1926 he took creative control of the Burgtheater in Vienna."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/max-ophuls
+  - heading: { ja: "名前を消された『Liebelei』", en: "Liebelei, credits removed" }
+    body:
+      ja: "1929年、OphülsはUFAで、Anatole Litvakの台詞監督をつとめた。監督デビューは1930年。シュニッツラー原作の『Liebelei』は、ナチスによってクレジットから彼の名前を消された。家族とドイツを出てフランスへ向かい、1938年にフランス国籍をとった。"
+      en: "In 1929 Ophüls worked at UFA as dialogue director for Anatole Litvak, and he made his directing debut in 1930. The Nazis removed his name from the credits of Liebelei, based on Arthur Schnitzler. He left Germany with his family for France and became a French citizen in 1938."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/max-ophuls
+  - heading: { ja: "「Max Opuls」と呼ばれた街", en: "Billed as Max Opuls" }
+    body:
+      ja: "1941年、Ophülsはハリウッドへ移った。ここでは「Max Opuls」とクレジットされた。Preston Sturgesが仕事の再開を助けた。1948年に『忘れじの面影』、1949年に『The Reckless Moment』を撮った。1950年、フランスへ戻る。"
+      en: "In 1941 Ophüls moved to Hollywood, where he was credited as Max Opuls. Preston Sturges helped revive his career. He made Letter from an Unknown Woman in 1948 and The Reckless Moment in 1949. In 1950 he returned to France."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/max-ophuls
+  - heading: { ja: "動き続けるカメラ", en: "The moving camera" }
+    body:
+      ja: "フランスに戻ると、1950年の『輪舞』から1955年の『歴史は女で作られる』まで撮った。長回し、流れるような移動撮影とクレーン、鏡やガラスの装飾が特徴とされる。『歴史は女で作られる』には「私にとって、人生は動くことだ」という台詞がある。1957年3月、ハンブルクで亡くなった。"
+      en: "Back in France he made films from La Ronde in 1950 to Lola Montès in 1955. He was known for long takes, fluid tracking and crane shots, and ornate décor with mirrors and glass. Lola Montès has the line For me, life is movement. He died in Hamburg in March 1957."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/max-ophuls
+
 films:
   - { year: 1932, title: { ja: "Liebelei", en: "Liebelei" }, line: null }
   - { year: 1948, title: { ja: "忘れじの面影", en: "Letter from an Unknown Woman" }, representative: true, line: null }

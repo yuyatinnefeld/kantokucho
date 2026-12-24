@@ -13,6 +13,23 @@ themes: [desire, love, identity, memory]
 settings: [urban]
 artistic_identities: [realism, existentialism, poetic]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: カンヌへ持ち出した映画, en: The film he took to Cannes }
+    body:
+      ja: "『天安門、恋人たち』は、1989年の天安門広場の出来事を軸にした映画だ。2006年、Lou Yeは公式の承認がないまま、これをカンヌ映画祭に持っていった。弁護士によれば、当局は技術上の理由で承認を保留していた。海外では、すでに20本のプリントが売れていた。同年9月、彼は検閲当局に呼ばれ、5年間の映画制作禁止を言い渡された。"
+      en: "Summer Palace centres on the events of 1989 in Tiananmen Square. In 2006 Lou Ye took it to the Cannes festival without official approval. His lawyer said the state film administration had withheld approval on technical grounds. Twenty prints had already been sold outside China. In early September 2006 he was summoned before the censors and given a five-year ban on filmmaking."
+    source: https://www.taipeitimes.com/News/feat/archives/2006/09/21/2003328665
+  - heading: { ja: 禁止中の南京, en: Nanjing during the ban }
+    body:
+      ja: "禁止のあいだ、Lou Yeは南京で『スプリング・フィーバー』（2009）を撮った。撮影はZeng Jianが務めた。Zeng Jianは『天安門、恋人たち』の編集も手がけた人だ。この映画は、中国での初上映を第6回中国独立映画祭で迎えた。"
+      en: "During the ban, Lou Ye shot Spring Fever (2009) in Nanjing. Zeng Jian was the cinematographer, and had also edited Summer Palace. The film had its China premiere at the 6th China Independent Film Festival."
+    source: https://www.filmcomment.com/interview-lou-ye/
+  - heading: { ja: 目の見えない俳優との撮影, en: Shooting with blind actors }
+    body:
+      ja: "『ブラインド・マッサージ』（2014）では、目の見える俳優が不透明なコンタクトレンズをつけるか、目を閉じて演じ、助監督が手を引いた。目の見えない俳優は、撮影の前に2、3日、セットの小道具に触れて過ごした。セットにはグリップ用のレールも照明のケーブルも通さず、小道具は置いたら動かせなかった。映像の一部は、見えない人の世界を示すため、わざとぼかしたり暗くしたりした。"
+      en: "On Blind Massage (2014), sighted actors wore opaque contact lenses or closed their eyes, guided by assistant directors. Before each shoot, blind actors spent two or three days touching the set's props. No grip tracks or lighting cables were allowed across the set, and props could not be moved once placed. Some images were deliberately blurred or dimmed to suggest how the blind perceive the world."
+    source: https://www.filmcomment.com/interview-lou-ye/
 films:
   - { year: 2000, title: { ja: "ふたりの人魚", en: "Suzhou River" }, representative: true, line: null }
   - { year: 2006, title: { ja: "天安門、恋人たち", en: "Summer Palace" }, representative: true, line: null }

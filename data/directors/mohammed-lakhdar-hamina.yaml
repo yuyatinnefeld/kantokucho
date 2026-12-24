@@ -12,6 +12,23 @@ artistic_identities: [social-critical, realism]
 line_en: "The years up to Algerian independence, as a great epic"
 genres: [drama, war]
 themes: [colonialism, power, memory, social-conflict]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1934年2月26日、アルジェリアのアウレス地方の M'Sila で生まれた。フランスで農学を学んだあと、チュニスへ移り、アルジェリア共和国臨時政府（GPRA）で働く。チュニジアのニュース機関で実習も受けた。その後プラハの映画学校 FAMU で学び、バランドフ撮影所で撮影を修業した。"
+      en: "He was born on 26 February 1934 in M'Sila, in Algeria's Aures region. After studying agriculture in France, he moved to Tunis and worked for the Provisional Government of the Algerian Republic. He also interned at the Tunisian newsreel service. He then studied at FAMU in Prague and trained in camera work at Barrandov studios."
+    source: https://www.universalis.fr/encyclopedie/mohamed-lakhdar-hamina/
+  - heading: { ja: ニュース映画の現場, en: In the newsreel unit }
+    body:
+      ja: "1961年、撮影係として Djamel Chanderli の作品に参加した。La Voix du peuple と Les Fusils de la liberté だ。1962年のエビアン協定のあとは、独立へ向かう国を撮るニュース映画を数多く手がける。1963年にはアルジェリア・ニュース局の設立に加わり、1974年の解散まで率いた。"
+      en: "In 1961 he worked as camera operator for Djamel Chanderli on La Voix du peuple and Les Fusils de la liberté. After the 1962 Evian Accords he shot many newsreels on Algeria's road to independence. In 1963 he helped create the Office des actualités algériennes and ran it until it was dissolved in 1974."
+    source: https://www.universalis.fr/encyclopedie/mohamed-lakhdar-hamina/
+  - heading: { ja: 狂人を演じた1975年, en: Playing the madman }
+    body:
+      ja: "Chronicle of the Years of Fire（1975年）は二つの物語でできている。1939年から1954年のアルジェリアが舞台だ。ひとつは幻視者のような狂人で、これを本人が演じた。もうひとつは革命に加わる農民の話だ。国の物流を総動員して作られた。巨額の予算が議論を呼び、次の企画は進みにくくなった。"
+      en: "Chronicle of the Years of Fire (1975) covers Algeria from 1939 to 1954 through two intertwined stories. One is a visionary madman, played by Hamina himself. The other is a revolutionary peasant. The film drew on the country's full logistical resources, but controversy over its very large budget slowed his later projects."
+    source: https://www.universalis.fr/encyclopedie/mohamed-lakhdar-hamina/
 films:
   - { year: 1967, title: { ja: "Le Vent des Aurès", en: "The Winds of the Aures" }, representative: true, line: null }
   - { year: 1975, title: { ja: "Chronicle of the Years of Fire", en: "Chronicle of the Years of Fire" }, representative: true, line: null }

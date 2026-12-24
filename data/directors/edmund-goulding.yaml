@@ -13,6 +13,23 @@ line_en: "Gathering great stars in a single hotel"
 genres: [drama, romance]
 themes: [love, class, relationship, desire]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1891年3月20日、ロンドンに生まれたとされる。1903年、12歳ごろにロンドンの舞台に初めて立った。1914年まで、舞台で書き手・俳優・演出家として働いた。1911年と1914年の映画にも俳優として出ている。1915年から18年は、英国陸軍の一員としてフランスにいた。"
+      en: "Edmund Goulding is said to have been born in London on 20 March 1891. He made his London stage debut in 1903, at about the age of twelve. Until 1914 he worked in the theatre as a writer, actor and director, and he also appeared in films in 1911 and 1914. From 1915 to 1918 he served with the British Army in France."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/goulding-edmund
+  - heading: { ja: サイレントの脚本から監督へ, en: "From silent-film writer to director" }
+    body:
+      ja: "1919年に米国へ戻り、脚本家として働いた。1916年から多くのサイレント映画の脚本や原案を書き、その中に1921年の「Tol'able David」がある。1922年には本「Fury」を出した。1925年、MGMが脚本家兼監督として彼を雇った。同じ年に「Sun-up」と「Sally, Irene and Mary」を監督した。"
+      en: "He returned to America in 1919 and worked as a screenwriter. From 1916 he wrote scripts and stories for many silent films, including Tol'able David (1921), and in 1922 he published the book Fury. In 1925 MGM hired him as both director and scriptwriter. That same year he directed Sun-up and Sally, Irene and Mary."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/goulding-edmund
+  - heading: { ja: 二人を収める画面, en: "Staging two people in one shot" }
+    body:
+      ja: "1932年の『グランド・ホテル』では、二人の人物を収めるショットの組み立てが批評家に評価されている。Greta Garbo が考えを見せるのに必要な間にも気を配った。1939年には Bette Davis を『愛の勝利』と「The Old Maid」で撮った。彼女の芝居のリズムはガルボとは違った。最後にクレジットされた長編は、1958年の「Mardi Gras」だ。"
+      en: "Critics praise the way Goulding staged two-shots in Grand Hotel (1932), especially the relation between the actors' faces and bodies. He paid attention to the time Greta Garbo needed to convey thought. In 1939 he directed Bette Davis in Dark Victory and The Old Maid. Her acting rhythm was very different from Garbo's. His last credited feature was Mardi Gras in 1958."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/goulding-edmund
 films:
   - { year: 1932, title: { ja: "グランド・ホテル", en: "Grand Hotel" }, representative: true, line: null }
   - { year: 1939, title: { ja: "愛の勝利", en: "Dark Victory" }, representative: true, line: null }

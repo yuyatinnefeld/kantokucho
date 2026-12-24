@@ -13,6 +13,24 @@ line_en: "From refugees to music, closing in on reality with fast shooting"
 genres: [drama]
 themes: [identity, power, migration, communication]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and education" }
+    body:
+      ja: "ウィンターボトムはイングランドのブラックバーンに生まれ、Balliol College, Oxfordで英文学を学んだ。仕事はテレビから始まった。Jimmy McGovernの警察ドラマ「Cracker」のパイロット版を演出した。テレビ映画4本と、Ingmar Bergmanを扱うドキュメンタリー2本も撮った。Roddy Doyle脚本の4回連続ドラマ「Family」は、のちの家族への関心の始まりとBFIは位置づける。"
+      en: "Winterbottom was born in Blackburn, England, and graduated in English from Balliol College, Oxford. He began in television. He directed the pilot of Jimmy McGovern's police series Cracker. He also made four TV movies and two documentaries on Ingmar Bergman. The BFI sees Family, a four-part drama written by Roddy Doyle, as the start of his interest in family life."
+    source: https://bfi.org.uk/features/five-roads-michael-winterbottom
+  - heading: { ja: "素人とデジタルで", en: "Digital, with non-professionals" }
+    body:
+      ja: "2002年の「イン・ディス・ワールド」は、デジタルで撮り、素人を出演させた。出演者は、描かれる出来事を実際に生きた人たちだ。ウィンターボトムは、フィルムとデジタル、劇映画とドキュメンタリーを行き来し、仕事が速い。カナダ、中国、インド、パキスタン、イタリア、アメリカなど、ロケ先も多い。この作品は2003年のベルリン映画祭で金熊賞を取った。"
+      en: "In This World (2002) was shot on digital with non-professional actors. They were people who had lived through the events portrayed. Winterbottom moves between film and digital, fiction and documentary, and works quickly. He has shot on location in many countries, including Canada, China, India, Pakistan, Italy and the US. The film won the Golden Bear at the 2003 Berlinale."
+    source: https://bfi.org.uk/features/five-roads-michael-winterbottom
+  - heading: { ja: "5年かけた「Everyday」", en: "Five years of 'Everyday'" }
+    body:
+      ja: "2012年の「Everyday」は、5年にわたり、1回に数週間ずつ撮られた。主演はJohn Simm、共同脚本はLaurence Coriatで、放送したのはChannel 4だ。2010年の「The Trip」は即興の6回ドラマで、のちに米国向けに90分の長編へ編集された。Steve Cooganは「24アワー・パーティー・ピープル」から繰り返し主演に起用されている。"
+      en: "Everyday (2012) was shot over five years, a few weeks at a time, with John Simm and a script co-written with Laurence Coriat. Channel 4 broadcast it. The Trip (2010) was an improvised six-part sitcom, later cut into a 90-minute feature for US audiences. Steve Coogan has been a recurring lead since 24 Hour Party People."
+    source: https://bfi.org.uk/features/five-roads-michael-winterbottom
+
 films:
   - { year: 1995, title: { ja: "日陰のふたり", en: "Jude" }, line: null }
   - { year: 1999, title: { ja: "Wonderland", en: "Wonderland" }, line: null }

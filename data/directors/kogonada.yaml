@@ -12,6 +12,28 @@ artistic_identities: [minimalism, poetic, formalism]
 line_en: "A student of Ozu, filming with buildings and silence"
 genres: [drama]
 themes: [loneliness, communication, nature, time, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "コゴナダは韓国で生まれ、子どものころアメリカへ移った。シカゴとインディアナで育った。のちにナッシュビルで、企業向けの映像やドキュメンタリーをフリーで作った。2013年ごろ、巨匠たちの記号や技法を扱うビデオエッセイで注目された。名前は、小津安二郎の脚本家、野田高梧に由来する。"
+      en: "Kogonada was born in Korea and immigrated to the United States as a child. He grew up in Chicago and Indiana. He later worked as a freelancer in Nashville, making videos and documentaries for brands and clients. In 2013 he drew wider attention with video essays on the motifs and techniques of major filmmakers. His pen name comes from Kogo Noda, a screenwriter who worked with Ozu."
+    source: https://melmagazine.com/en-us/story/kogonada-interview-after-yang
+  - heading: { ja: 小津の博士論文, en: A dissertation on Ozu }
+    body:
+      ja: "コゴナダはニューヨーク大学で文化研究と美学理論を学んだ。小津作品の時間の美学を論じる博士論文を書いていたが、指導教員は亡くなった。「大好きなものを深く解剖して殺している気がした」と本人は話す。大学を離れ、ビデオエッセイを作り始めた。反響は早く、クライテリオンなどから依頼が来た。"
+      en: "Kogonada studied cultural studies and aesthetic theory at NYU, writing a dissertation on the aesthetics of time in Ozu's films. His advisor had died during this period. He says he felt he was killing a thing he loved by dissecting it so deeply. He left academia. His video essays gained traction quickly, leading to commissions from Criterion and Sight and Sound."
+    source: https://a24films.com/notes/2022/03/fine-ingredients-with-kogonada-michelle-zauner
+  - heading: { ja: 日帰りで訪ねた町, en: A day trip to Columbus }
+    body:
+      ja: "コゴナダは、モダニズム建築で知られるインディアナ州コロンバスを、日帰りで訪ねた。数か月以内に脚本を書いた。主演がアジア系男性のため、資金集めは難しかった。サンダンスの締切のため、撮影の約3週間後に初回の編集版が必要だった。撮影は18日間で、建築を見せる引きの画を多く撮った。"
+      en: "Kogonada visited Columbus, Indiana, a small city known for modernist architecture, on a day trip. He wrote the script within a few months. Financing was difficult because of the Asian male lead. A first cut was due about three weeks after shooting, to meet a Sundance deadline. The shoot lasted 18 days, with many wide shots to show the architecture."
+    source: https://www.slantmagazine.com/film/interview-kogonada-talks-columbus-formalism-ozu-more/
+  - heading: { ja: 毎日の素材を集める, en: Gathering the day's ingredients }
+    body:
+      ja: "コゴナダは固定した計画よりも、その日の光、芝居、空間に合わせて撮ると話す。その日いちばんよい「素材」を集める、という考えだ。『アフター・ヤン』では、撮影監督と週に2、3回ラーメンを食べ、だしの重なりを制作の比喩として語り合った。"
+      en: "Kogonada says he adapts to each day's light, performance and space rather than following a fixed plan, like a chef buying unexpected ingredients at market. For After Yang, he and his cinematographer ate ramen two or three times a week, discussing the layering of broth as a metaphor for their process."
+    source: https://a24films.com/notes/2022/03/fine-ingredients-with-kogonada-michelle-zauner
 films:
   - { year: 2017, title: { ja: "コロンバス", en: "Columbus" }, representative: true, line: null }
   - { year: 2021, title: { ja: "アフター・ヤン", en: "After Yang" }, representative: true, line: null }

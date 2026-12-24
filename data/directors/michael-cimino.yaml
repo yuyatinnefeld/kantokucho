@@ -14,6 +14,24 @@ genres: [drama, war, crime]
 themes: [honor, death, class]
 partial: true   # 全作品ではない
 studios: [united-artists]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "ニューヨークの生まれとされる。イェール大学で絵画を学び、1963年に美術修士号を得た。同じ年にニューヨークへ移り、演技とバレエも習った。1963年から1971年まで、記録映画、企業の宣伝映画、テレビCMを監督した。1971年には、その仕事をやめてハリウッドへ向かう。"
+      en: "He is believed to have been born in New York. He studied painting at Yale and received an MFA in 1963. That year he moved to New York, where he also studied acting and ballet. From 1963 to 1971 he directed documentaries, industrial films and TV commercials. In 1971 he left that work for Hollywood."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/cimino-michael
+  - heading: { ja: ハリウッドの脚本家から監督へ, en: From screenwriter to director }
+    body:
+      ja: "1971年にハリウッドへ移り、脚本家として働き始めた。「Silent Running」（1972年）と「Magnum Force」（1973年）の脚本に加わった。1974年の「サンダーボルト」で、自分の脚本を自分で監督する。1978年の「ディア・ハンター」では、脚本と製作にも加わった。"
+      en: "In 1971 he moved to Hollywood and began working as a screenwriter. He co-wrote Silent Running (1972) and Magnum Force (1973). In 1974 he directed Thunderbolt and Lightfoot from his own script. For The Deer Hunter (1978) he also co-wrote and co-produced."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/cimino-michael
+  - heading: { ja: 二つの長さの「天国の門」, en: Two lengths of Heaven's Gate }
+    body:
+      ja: "1980年の「天国の門」は、Ciminoの脚本・監督作である。当初の版は約3時間半あった。米国の批評は、この映画を厳しく批判した。大きな財政上の損失も出た。のちにCiminoは、約2時間半の短い版を自ら編集し、一般公開された。この短い版は、原版とは別の映画だと出典は書く。"
+      en: "Heaven's Gate (1980) was written and directed by Cimino. The original version ran about three and a half hours. American critics largely savaged the film. It also caused a major financial loss. Cimino later edited a shorter version of roughly two and a half hours for general release. The source calls the shorter cut a different film from the original."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/cimino-michael
+
 films:
   - { year: 1974, title: { ja: "サンダーボルト", en: "Thunderbolt and Lightfoot" }, line: null }
   - { year: 1978, title: { ja: "ディア・ハンター", en: "The Deer Hunter" }, representative: true, line: null }

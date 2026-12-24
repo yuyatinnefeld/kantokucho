@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "From the lead in Rouch's film to filming for himself"
 genres: [drama]
 themes: [tradition, class, colonialism, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ガンダは1935年、ニジェールの川沿いの地方に生まれた。1951年、16歳でインドシナのフランス遠征軍に入る。1955年にニジェールへ戻り、1年間、統計調査員として働いた。のちに、コートジボワールのアビジャンへ移る。そこで、映画の人と出会うことになる。"
+      en: "Ganda was born in 1935 in Niger's river region. In 1951, at sixteen, he enlisted in the French expeditionary corps in Indochina. He returned to Niger in 1955 and worked for a year as a statistical surveyor. He later moved to Abidjan in Côte d'Ivoire."
+    source: https://www.universalis.fr/encyclopedie/oumarou-ganda/
+  - heading: { ja: アビジャンでルーシュと出会う, en: Meeting Rouch in Abidjan }
+    body:
+      ja: "アビジャンで、ガンダはジャン・ルーシュと出会った。ルーシュは、ガーナやニジェールからの移民を撮る映画を準備していた。ガンダは調査班に加わり、「Moi, un noir」で港湾労働者を演じた。この経験が、映画で人に訴える力を教えたという。ニジェールに戻ると、ニアメで助監督を務めた。"
+      en: "In Abidjan, Ganda met Jean Rouch, who was preparing a film on Ghanaian and Nigerien migrants. Ganda joined his survey team, then played a dock laborer in Moi, un noir. The experience showed him the power of cinema for raising awareness. Back in Niger, he worked as an assistant director in Niamey."
+    source: https://www.universalis.fr/encyclopedie/oumarou-ganda/
+  - heading: { ja: 自分で撮った Cabascabo, en: Cabascabo, made himself }
+    body:
+      ja: "1969年、ガンダは最初の映画「Cabascabo」を撮った。脚本、監督、主演を1人でこなした。描いたのは、インドシナ帰りの元兵士がニアメで単純労働につく姿である。続いて「Le Wazzou polygame」と「Saïtane」を撮る。長い沈黙を経て、死の少し前に「L'Exilé」が公開された。"
+      en: "In 1969 Ganda made his first film, Cabascabo, as author, director and lead actor. It follows an Indochina veteran who ends up doing menial labor in Niamey. He went on to shoot Le Wazzou polygame and Saïtane. After a long silence, L'Exilé was released shortly before his death."
+    source: https://www.universalis.fr/encyclopedie/oumarou-ganda/
 films:
   - { year: 1969, title: { ja: "Cabascabo", en: "Cabascabo" }, representative: true, line: null }
   - { year: 1970, title: { ja: "Le Wazzou polygame", en: "The Polygamist’s Morale" }, representative: true, line: null }

@@ -13,6 +13,28 @@ line_en: "Filming the history of the Philippines at many hours' length"
 genres: [drama, history, social]
 themes: [labor, memory, death, time, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1958年、ラヴ・ディアスはミンダナオ島で生まれた。両親は大学を出て、島を開く政府の計画に志願した。一家は電気のない森の村ダトゥ・パグラスで暮らす。毎週土曜の朝、父は子どもたちをタクーロンへ連れ、二本立てを観せた。1週間に約8本だ。ディアスはこれを「自分の映画学校」と呼ぶ。"
+      en: "Lav Diaz was born in 1958 on Mindanao. His parents, both college graduates, volunteered for a government program to open up the island. The family lived in the forest village of Datu Paglas, without electricity. Each Saturday morning his father took the children to Tacurong for double features, about eight films a week. Diaz calls this his film school."
+    source: https://www.guernicamag.com/slow-burn/
+  - heading: { ja: 戒厳令と音楽, en: Martial law and music }
+    body:
+      ja: "高校2年のとき、戒厳令が出た。ムスリムとキリスト教徒の戦闘で、一家は避難する。その後マニラで1年を過ごし、ミンダナオに戻った。大学では政治運動に加わったが、山での武装闘争ではなく、曲を書きロックを弾くことを選ぶ。Lino Brockaの「Manila in the Claws of Light」(1975年)は、映画が政治の道具になると教えた。"
+      en: "Diaz was in his second year of high school when martial law was declared. Fighting between Muslims and Christians forced the family to evacuate, and they spent a year in Manila before returning to Mindanao. In college he joined the political movement, but chose writing songs and playing rock over armed struggle in the mountains. Lino Brocka's Manila in the Claws of Light (1975) showed him film's potential as a political tool."
+    source: https://www.guernicamag.com/slow-burn/
+  - heading: { ja: 十年かかった家族の映画, en: A family film that took eleven years }
+    body:
+      ja: "1993年、ディアスはアメリカで記者として働いていた。そのころ「ある家族の嘆き」を撮りはじめる。16ミリのフィルムは高く、週末に買い足した。途中で俳優が抜けると、撮った映像を見返して新しいつながりを探した。本人は「糸をたどっただけ」と話す。完成は2004年で、約10時間の作品になった。"
+      en: "In 1993 Diaz was working as a journalist in the US when he began Evolution of a Filipino Family. It was shot on 16mm, using expensive rolls bought on weekends. When actors left, he studied the footage and looked for new connections. He says: just following threads. It took 11 years to finish in 2004, and runs about ten hours."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/lav-diaz-art-commitment-beauty-soul
+  - heading: { ja: 14日間の撮影, en: Fourteen days of shooting }
+    body:
+      ja: "「立ち去った女」は、トルストイの短編と俳優Charo Santos-Concioに着想を得て、2日で筋を書いた。準備に2か月、撮影は14日間で、場所はミンドロ島のカラパンだ。構想から完成まで約7か月だった。ディアスは毎日脚本を書き、午前2時に起きて、その日の4場面を書くこともある。"
+      en: "For The Woman Who Left, Diaz wrote a storyline in two days, inspired by a Tolstoy story and by the actor Charo Santos-Concio. It took two months to prepare and 14 days to shoot, in Calapan, Mindoro. It was conceived and completed in about seven months. He writes scripts daily, sometimes waking at 2am to write four scenes for the day."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/lav-diaz-art-commitment-beauty-soul
 films:
   - { year: 2004, title: { ja: "ある家族の嘆き", en: "Evolution of a Filipino Family" }, representative: true, line: null }
   - { year: 2016, title: { ja: "立ち去った女", en: "The Woman Who Left" }, representative: true, line: null }

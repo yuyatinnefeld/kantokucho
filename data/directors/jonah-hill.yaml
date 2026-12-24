@@ -13,6 +13,24 @@ line_en: "Filming 90s boys on 16mm"
 genres: [comedy, drama]
 themes: [youth, family, childhood]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "10代のころ、ロサンゼルス西部のスケートショップ「Hot Rod」で働いた。西ロサンゼルスの裁判所前のスポットでも、約4年滑っていたという。のちに初監督作『mid90s ミッドナインティーズ』（2018年）で、この場所を作り直した。市の許可を得て、壁の落書きやごみまで映像に合わせた。"
+      en: "As a teenager he worked at the Hot Rod skate shop in West Los Angeles. He also skated at a West L.A. courthouse spot for about four years. For his first film as director, Mid90s (2018), he recreated that spot. With the city's permission, he matched the graffiti and trash to the skate video it came from."
+    source: https://www.theringer.com/movies/2018/10/18/17991628/jonah-hill-mid-90s-skate-video-toy-machine-interview
+  - heading: { ja: 逆のスケートビデオ, en: A reverse skate video }
+    body:
+      ja: "ヒルは、この映画を「逆のスケートビデオ」と呼ぶ。スケートビデオが見せるのは、技と技の合間の3秒の暮らしにすぎない。彼が撮りたかったのは、少年の暮らしと友情のほうだった。手本は1990年代のToy MachineやGirlのビデオ。小道具も、Toy MachineやChocolateのTシャツとデッキでそろえた。"
+      en: "Hill calls the film a reverse skate video. A typical skate video shows only three seconds of life between skate parts, he says, and he wanted to focus on a kid's life and friendships. He drew on 1990s videos from Toy Machine and Girl. The T-shirts and decks came from brands like Toy Machine and Chocolate."
+    source: https://www.theringer.com/movies/2018/10/18/17991628/jonah-hill-mid-90s-skate-video-toy-machine-interview
+  - heading: { ja: 本物のスケーターたち, en: Real skaters on set }
+    body:
+      ja: "主役Stevie役は、13歳のSunny Suljic。最も経験豊かなRay役には、プロのNa-Kel Smithが入った。裁判所から少年たちを追い払う警官役も、プロのRick HowardとChico Brenesが演じた。細部の誤りは、スケーターに確かめてもらった。配給はA24だった。"
+      en: "Stevie is played by 13-year-old Sunny Suljic. Ray, the most experienced skater in the film, is played by pro Na-Kel Smith. Pros Rick Howard and Chico Brenes play the cops who chase the kids from the courthouse. Skaters were consulted to flag inaccurate details. The film was distributed by A24."
+    source: https://www.theringer.com/movies/2018/10/18/17991628/jonah-hill-mid-90s-skate-video-toy-machine-interview
+
 films:
   - { year: 2018, title: { ja: "mid90s ミッドナインティーズ", en: "Mid90s" }, representative: true, line: null }
   - { year: 2022, title: { ja: "スタッツ", en: "Stutz" }, representative: true, line: null }

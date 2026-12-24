@@ -13,6 +13,34 @@ line_en: "Showing race and the air of a town in entertainment form"
 genres: [drama, crime]
 themes: [class, morality, inequality, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年7月、トロントのビーチズ地区に生まれた。父は雑貨店を営んでいた。6歳で初舞台に立ち、王立音楽院でピアノと音楽理論を学んだ。海軍に従軍し、戦後はトロント大学ヴィクトリア・カレッジに通った。在学中に学内の舞台All-Varsity Revueを書き、演出した。"
+      en: "He was born in Toronto's Beaches area in July 1926. His father ran a general store. He made his stage debut at six and studied piano and music theory at the Royal Conservatory of Music. He served in the Royal Canadian Navy, then attended Victoria College at the University of Toronto. There he wrote and directed the first All-Varsity Revue."
+    source: https://thecanadianencyclopedia.ca/en/article/norman-jewison
+  - heading: { ja: タクシーからテレビへ, en: From cab driver to television }
+    body:
+      ja: "卒業後はタクシーを運転し、CBCのラジオにときどき出た。1950年に英国のBBCで2年の実習を受けた。1952年、CBCテレビに呼び戻されて、助監督の訓練生になった。1958年にはCBSに招かれてニューヨークへ移り、『Your Hit Parade』を新しくした。1963年、ユニバーサルと3本の契約を結ぶ。"
+      en: "After graduating he drove a cab and did occasional radio acting for the CBC. In 1950 he spent two years on a work and study stint with the BBC in England. In 1952 CBC-TV called him back as a training assistant director. In 1958 CBS invited him to New York, where he updated Your Hit Parade. In 1963 Universal signed him to a three-picture deal."
+    source: https://thecanadianencyclopedia.ca/en/article/norman-jewison
+  - heading: { ja: 解雇された監督の後任, en: Taking over from a fired director }
+    body:
+      ja: "1965年、『シンシナティ・キッド』の監督Sam Peckinpahが解雇された。ジュイソンが引き継ぎ、脚本の書き直しにも加わった。翌1966年の『The Russians Are Coming, the Russians Are Coming』は、監督と製作を兼ねた最初の作品だった。続く『華麗なる賭け』と『屋根の上のバイオリン弾き』も大きなヒットになった。"
+      en: "In 1965 Sam Peckinpah was fired from The Cincinnati Kid. Jewison took over and helped rewrite the script. The Russians Are Coming, the Russians Are Coming (1966) was his first film as director-producer. The Thomas Crown Affair and Fiddler on the Roof were also major hits."
+    source: https://thecanadianencyclopedia.ca/en/article/norman-jewison
+  - heading: { ja: ロンドンへの転居, en: The move to London }
+    body:
+      ja: "1969年の『Gaily Gaily』のあと、米国の人種暴力に幻滅し、ロンドンへ拠点を移した。この時期の映画は、ユーゴスラビア、イスラエル、ドイツで撮られた。1978年、『F.I.S.T.』のために米国へ戻った。トロント北のカレドン・イーストに農場を買った。"
+      en: "After Gaily Gaily (1969) he grew disillusioned with racial violence in the US and moved to London. Films from this period were shot in Yugoslavia, Israel and Germany. In 1978 he returned to the US for F.I.S.T. He also bought a farm in Caledon East, north of Toronto."
+    source: https://thecanadianencyclopedia.ca/en/article/norman-jewison
+  - heading: { ja: レコードを映画にする, en: A film made from a record }
+    body:
+      ja: "1973年の『ジーザス・クライスト・スーパースター』は、Melvyn Braggと脚本を書いた。撮影はイスラエルのロケで行った。本人は、レコードから映画を作ったことが気に入った理由だと話す。同時に、それは難しかったとも語った。興行収入は約2000万ドルだった。"
+      en: "For Jesus Christ Superstar (1973), Jewison co-wrote the screenplay with Melvyn Bragg and filmed on location in Israel. He said he liked it because he made a film out of a phonograph record, which he called difficult. The film grossed nearly 20 million dollars."
+    source: https://encyclopedia.com/arts/educational-magazines/jewison-norman-1926
+
 films:
   - { year: 1965, title: { ja: "シンシナティ・キッド", en: "The Cincinnati Kid" }, line: null }
   - { year: 1967, title: { ja: "夜の大捜査線", en: "In the Heat of the Night" }, representative: true, line: null }

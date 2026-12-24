@@ -12,6 +12,24 @@ artistic_identities: [absurdism, social-critical, surrealism]
 line_en: "Indonesia's discrimination and violence, filmed with playfulness"
 genres: [drama, social]
 themes: [power, inequality, tradition, desire]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "エドウィンはインドネシアのスラバヤで生まれた。最初に学んだのは、地元のグラフィックデザインだった。そのあとジャカルタの芸術大学で、映画を学ぶ。2005年に撮った短編『Kara, the Daughter of a Tree』は、カンヌの監督週間に選ばれた。インドネシア映画として初めてのことだった。"
+      en: "Edwin was born in Surabaya, Indonesia. He first studied graphic design in his home town. He then studied film at the Jakarta Institute of Art. His 2005 short Kara, the Daughter of a Tree was selected for the Directors' Fortnight at Cannes. It was the first Indonesian film to be chosen."
+    source: https://www.filmportal.de/en/node/1173728
+  - heading: { ja: 12回書き直した脚本, en: Twelve drafts }
+    body:
+      ja: "エドウィンが育ったのは、スハルト政権下の安い娯楽映画を見る環境だった。アクションや復讐の話が多かった。のちに撮った『復讐は私にまかせて』は、エカ・クルニアワンの小説が原作だ。最初の2稿は原作者が書いた。そのあとエドウィンが12稿まで書き直し、俳優との作業やロケ地探しのたびに直した。"
+      en: "Edwin grew up on cheap Indonesian B movies from the Suharto era, full of action and revenge. His later film Vengeance Is Mine, All Others Pay Cash is based on a novel by Eka Kurniawan. Eka wrote the first two drafts of the script. Edwin then wrote twelve drafts, revising after working with actors and scouting locations."
+    source: https://mubi.com/notebook/posts/revenge-is-human-edwin-discusses-vengeance-is-mine-all-others-pay-cash
+  - heading: { ja: 16ミリとレンバンの町, en: 16mm in Rembang }
+    body:
+      ja: "『復讐は私にまかせて』は16ミリフィルムで撮った。撮影の芦澤明子は、35ミリでは「美しすぎる」と考えた。舞台は中部ジャワのレンバンとラセムで、町全体に1980年代の空気があった。撮影は4週間の予定だった。終わる3日前に、半年のコロナ封鎖で中断した。"
+      en: "Vengeance Is Mine, All Others Pay Cash was shot on 16mm. Cinematographer Akiko Ashizawa felt 35mm was too beautiful for this work. Most scenes were filmed in Rembang and Lasem in Central Java, where the whole town had a 1980s atmosphere. The shoot was planned for four weeks. Three days before the end, a six-month COVID-19 lockdown stopped it."
+    source: https://www.kodak.com/en/motion/blog-post/vengeance-is-mine-all-others-pay-cash/
+
 films:
   - { year: 2008, title: { ja: "空を飛びたい盲目のブタ", en: "Blind Pig Who Wants to Fly" }, representative: true, line: null }
   - { year: 2021, title: { ja: "復讐は私にまかせて", en: "Vengeance Is Mine, All Others Pay Cash" }, representative: true, line: null }

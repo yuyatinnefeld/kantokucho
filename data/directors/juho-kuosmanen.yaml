@@ -12,6 +12,18 @@ artistic_identities: [minimalism, humanism]
 line_en: "The small victories of clumsy, shy people"
 genres: [drama, romance]
 themes: [loneliness, love, relationship]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 白黒の16ミリを選ぶまで, en: Choosing black-and-white 16mm }
+    body:
+      ja: "「オリ・マキの人生で最も幸せな日」は、2015年に16ミリのコダック・トライXで撮った。まず色つきのフィルムを8、16、35ミリで試し、あとで色を抜いてみた。次に白黒のフィルムへ移り、1960年代のニュース映像に近づけた。撮影は30日。カメラは主に手持ちで、撮影はヤニ＝ペッテリ・パッシが担当した。"
+      en: "The Happiest Day in the Life of Olli Mäki was shot in 2015 on 16mm Kodak Tri-X. The team first tested colour film in 8mm, 16mm and 35mm and desaturated it in post. They then moved to black-and-white stocks to get closer to 1960s newsreel footage. The shoot lasted 30 days, mostly handheld, with cinematographer Jani-Petteri Passi."
+    source: https://www.kodak.com/en/motion/blog-post/the-happiest-day-in-the-life-of-olli-mäki/
+  - heading: { ja: 俳優に細かく指示しない, en: Few directions for the actors }
+    body:
+      ja: "キャスティングは「監督の仕事の核」だと本人は話す。主要な3役は、企画の初めから頭にあった俳優にした。演技には強い指示を出さず、現場の空気づくりに力を注ぐ。場面は長回しで撮り、始まりから終わりの少し先まで、レンズを替えて何度も繰り返す。この方法で、細部の思いがけない動きが生まれるという。"
+      en: "Kuosmanen calls casting the core of the director's work. For the three main roles he used actors he had in mind from the start of the project. He gives actors no strong directions and focuses on setting the mood on set. Scenes are shot as long takes, from the start to slightly past the end, and repeated several times with different lenses. He says giving up some control produces nice details and surprises."
+    source: https://www.festival-cannes.com/en/2016/hymyileva-mies-interview-with-juho-kuosmanen/
 films:
   - { year: 2016, title: { ja: "オリ・マキの人生で最も幸せな日", en: "The Happiest Day in the Life of Olli Mäki" }, representative: true, line: null }
   - { year: 2021, title: { ja: "コンパートメント No.6", en: "Compartment No. 6" }, representative: true, line: null }

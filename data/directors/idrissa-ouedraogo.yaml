@@ -13,6 +13,19 @@ line_en: "Village law and love on dry earth"
 genres: [drama]
 themes: [colonialism, tradition, family]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1954年にブルキナファソで生まれたとされる。1970年代の終わり、ワガドゥグー大学の学生ストライキを率いたとして退学になった。その後、国内の映画学校INAFECで学び、ウクライナのキーウに1年滞在する。1980年代初めにはフランスのIDHECに進み、1985年に卒業した。INAFECの教師だったガストン・カボレとは、のちに「ブルキナファソ派」と呼ばれる映画づくりを築いた。"
+      en: "He was born in Burkina Faso in 1954. In the late 1970s he was expelled from the University of Ouagadougou for co-leading a student strike. He then studied at the film school INAFEC and spent a year in Kiev. In the early 1980s he went to IDHEC in France and graduated in 1985. With his former INAFEC teacher Gaston Kaboré, he helped build what became known as the Burkinabe school of filmmaking."
+    source: https://www.bfi.org.uk/news-opinion/sight-sound-magazine/comment/obituaries/idrissa-ouedraogo-burkinabe-master-political-poetic
+  - heading: { ja: セリフより画で語る, en: Telling stories in images }
+    body:
+      ja: "初期の作品は、セリフやナレーションに頼らず、画で物語を伝えた。出演者には、専門の俳優ではない人を多く使った。語りの土台にあるのは、アフリカの口承の物語と語り部の伝統だと説明される。1989年の「ヤーバ」は、魔女と疑われた老女と二人の子どもの話だ。口承の物語の語りを、そのまま映画に移した一本である。"
+      en: "His early films told their stories through images, without dialogue or voice-over. He often cast non-professional actors. His storytelling is described as resting on African oral tales and the griot tradition. Yaaba (1989) follows two children and an old woman wrongly accused of witchcraft. It carries the way oral tales are told onto the screen."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/ouedraogo-idrissa
+
 films:
   - { year: 1986, title: { ja: "Yam Daabo", en: "Yam Daabo" }, line: null }
   - { year: 1989, title: { ja: "ヤーバ", en: "Yaaba" }, representative: true, line: null }

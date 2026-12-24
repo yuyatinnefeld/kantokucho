@@ -14,6 +14,28 @@ genres: [thriller, action, horror]
 themes: [revenge, fate, body, obsession]
 partial: true   # 全作品ではない
 studios: [cj-enm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "キム・ジウンは、子どものころ漫画を描いていた。夜遅く、映画好きの父と映画を見て、父から映画や俳優の小話を聞いた。30代半ば、数年さまよったあと、お金をためてパリへの片道切符を買った。5か月で約100本の映画を見た。帰国後に待っていたのは、脚本のコンペだった。"
+      en: "As a child, Kim Jee-woon drew comics. He often watched films late at night with his cinephile father, who told him trivia about movies and actors. In his mid-thirties, after drifting for years, he saved money and bought a one-way ticket to Paris. In five months he watched about 100 films."
+    source: https://www.korean-culture.org/eng/webzine/202407/sub02.html
+  - heading: { ja: 車の修理代, en: Car repair money }
+    body:
+      ja: "帰国後、キム・ジウンは車の修理代を友人から借りた。返すために、脚本コンペに急いで書いた脚本を出すと、それが選ばれた。次に書いた脚本も選ばれた。最初の脚本が『クワイエット・ファミリー』で、これが1998年の監督デビュー作になった。"
+      en: "After returning to Korea, Kim borrowed money from a friend to pay for car repairs. To repay it, he entered a hastily written screenplay in a competition, and it won. His next screenplay won too. The first was The Quiet Family, which became his directorial debut."
+    source: https://www.korean-culture.org/eng/webzine/202407/sub02.html
+  - heading: { ja: 家族が主役の1998年, en: A whole family as the lead, 1998 }
+    body:
+      ja: "『クワイエット・ファミリー』（1998）では、主役が1人や2人ではなく、家族全員だった。コメディでもホラーでもなく、ジャンルが混ざり、結末も開いていた。批評家は「型破りで危険を冒している」と評した。反応は好意的で、興行も好調だった。"
+      en: "In The Quiet Family (1998), the protagonists were a whole family rather than one or two leads. It was neither comedy nor horror, and its ending was open. Critics called it unconventional and risky. Reception was favorable and it did well at the box office."
+    source: https://v.daum.net/v/20230925150757740
+  - heading: { ja: 見たい映画を撮る, en: Making what he wants to see }
+    body:
+      ja: "『反則王』はコメディ、『箪笥（たんす）』はホラー、『甘い人生』はノワール、『密偵』はスパイ映画だった。本人は、好きなジャンルを自分の作風で混ぜたかったと話す。観客が何を望むかは分からないので、見たい映画を撮ったという。台詞、配役、ロケ地、編集、ミックスまで、ほぼ全工程に関わる。"
+      en: "The Foul King was a comedy, A Tale of Two Sisters horror, A Bittersweet Life noir, and The Age of Shadows a spy film. Kim says he wanted to make the genres he loved, mixing their conventions with his own style. He says he has no idea what audiences want, so he made the films he wanted to see. He handles nearly every stage, from dialogue and casting to locations, editing and mixing."
+    source: https://www.korean-culture.org/eng/webzine/202407/sub02.html
 films:
   - { year: 1998, title: { ja: "クワイエット・ファミリー", en: "The Quiet Family" }, line: null }
   - { year: 2000, title: { ja: "反則王", en: "The Foul King" }, line: null }

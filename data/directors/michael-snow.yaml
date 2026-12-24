@@ -12,6 +12,29 @@ themes: [time, cinema, body]
 artistic_identities: [formalism, minimalism]
 forms: [experimental]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "スノウはトロントに生まれた。1948年から52年までオンタリオ美術大学で学んだ。師のJohn Martinに勧められ、抽象画「Polyphony」を出品した。これが初の公開展示になった。卒業後は広告会社で働きながら描き、ジャズを弾いた。1955年、アニメーターのGeorge Dunningが素描展を見て彼を雇った。1956年には最初の独立作品、アニメの短編「A to Z」を作った。"
+      en: "Snow was born in Toronto. From 1948 to 1952 he studied at the Ontario College of Art, where his teacher John Martin urged him to submit the abstract painting Polyphony to a show. It became his first public exhibition. After graduating he worked at an advertising agency while painting and playing jazz. In 1955 the animator George Dunning saw a small show of his drawings and hired him. In 1956 he made his first independent film, the animated short A to Z."
+    source: https://thecanadianencyclopedia.ca/en/article/michael-snow
+  - heading: { ja: "ピアノとジャズ", en: "Piano and jazz" }
+    body:
+      ja: "1940年代の終わり、スノウはシカゴでブギウギのピアニストJimmy Yanceyに励まされた。50年代初めにはトロントの伝統ジャズの楽団でピアノを弾き、トランペットも始めた。1958年から61年はDixielandのトランペット奏者Mike Whiteと組んだ。1958年から62年は自分のビバップの楽団を率いた。62年からはニューヨークに長く滞在することになる。"
+      en: "In the late 1940s Snow visited Chicago, where the boogie-woogie pianist Jimmy Yancey encouraged him. In the early 1950s he played piano in Toronto traditional jazz groups and took up the trumpet. From 1958 to 1961 he played with the Dixieland trumpeter Mike White. From 1958 to 1962 he also led his own bebop groups. From 1962 he began long stays in New York."
+    source: https://thecanadianencyclopedia.ca/en/article/michael-snow
+  - heading: { ja: "歩く女、映画へ", en: "The Walking Woman on film" }
+    body:
+      ja: "1962年から64年、スノウはニューヨークに長く滞在した。1964年には、Dunning時代に知り合ったJoyce Wielandと移り住んだ。同じ64年に、最初の大きな映画「New York Eye and Ear Control」を撮った。音はAlbert Aylerが担当した。1961年から続く「Walking Woman Works」の「歩く女」が、この映画に入った。"
+      en: "Snow made long stays in New York from 1962 to 1964. In 1964 he settled there with Joyce Wieland, whom he had met in his Dunning years. That same year he made his first major film, New York Eye and Ear Control, with a soundtrack by Albert Ayler. The walking woman of his Walking Woman Works series, running since 1961, moved into the film."
+    source: https://thecanadianencyclopedia.ca/en/article/michael-snow
+  - heading: { ja: "ロフトの45分", en: "Forty-five minutes in a loft" }
+    body:
+      ja: "1967年の「波長」は、SoHoのロフトを45分かけてズームで進む。音には正弦波が重なる。この年、ベルギーのKnokkeの実験映画祭で大賞を取った。4年後の「La Région centrale」（1971年）は、ロボットアームでケベック北部の風景を撮った約3時間の映画だ。1974年には4時間半の「Rameau's Nephew」が続く。"
+      en: "Wavelength (1967) is a 45-minute zoom across a SoHo loft, accompanied by a sine wave. That year it won the Grand Prize at the experimental film festival in Knokke, Belgium. Four years later, La Région centrale (1971) used a robotic arm to film the landscape of northern Quebec over about three hours. In 1974 came the 4.5-hour Rameau's Nephew."
+    source: https://thecanadianencyclopedia.ca/en/article/michael-snow
+
 films:
   - { year: 1967, title: { ja: "波長", en: "Wavelength" }, representative: true, line: null }
   - { year: 1969, title: { ja: "Back and Forth", en: "<—> (Back and Forth)" }, line: null }

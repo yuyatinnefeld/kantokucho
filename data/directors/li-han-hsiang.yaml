@@ -14,6 +14,23 @@ settings: [historical]
 artistic_identities: [poetic, humanism]
 partial: true   # 全作品ではない
 studios: [shaw-brothers]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年に遼寧で生まれ、北京で育った。National Peking Art School で西洋画を、上海で演劇を学んだ。1948年に香港へ渡った。監督 Shen Fu の紹介で、Yung Hwa Motion Pictures の俳優養成学校に入る。のちに各社で俳優、吹き替え、美術を務めた。"
+      en: "He was born in Liaoning in 1926 and grew up in Beijing. He studied Western painting at the National Peking Art School and theatre in Shanghai. He moved to Hong Kong in 1948. Director Shen Fu referred him to the Yung Hwa Motion Pictures acting school. He later worked at various studios as an actor, dubbing artist and set designer."
+    source: https://www.avenueofstars.com.hk/en/mr-li-han-hsiang/
+  - heading: { ja: 黄梅調の映画, en: Huangmeidiao on film }
+    body:
+      ja: "1956年の「Red Bloom in the Snow」で監督としてデビューし、Shaw Brothers で働くことになった。黄梅調の歌劇映画と時代劇を切り開いた一人とされる。1959年の「江山美人」と1963年の「梁山伯と祝英台」は、どちらも作品賞と監督賞を得た。1963年には台湾へ渡る。"
+      en: "He made his directing debut with Red Bloom in the Snow in 1956, which led to a career at Shaw Brothers. He pioneered Huangmeidiao opera films and historical costume dramas. The Kingdom and the Beauty (1959) and The Love Eterne (1963) each won Best Film and Best Director. In 1963 he went to Taiwan."
+    source: https://www.avenueofstars.com.hk/en/mr-li-han-hsiang/
+  - heading: { ja: 台湾の撮影所, en: A studio in Taiwan }
+    body:
+      ja: "李翰祥は台湾で、Grand Motion Picture Company と付属の俳優学校を設立した。撮影所は資金難で数年後に閉じた。1972年に Shaw Brothers へ戻る。1983年からは大陸の撮影所でも撮り始めた。"
+      en: "In Taiwan, Li founded the Grand Motion Picture Company and an affiliated acting school. The studio closed several years later because of financial trouble. He rejoined Shaw Brothers in 1972. From 1983 he also began making films for mainland studios."
+    source: https://www.avenueofstars.com.hk/en/mr-li-han-hsiang/
 films:
   - { year: 1959, title: { ja: "江山美人", en: "The Kingdom and the Beauty" }, line: null }
   - { year: 1962, title: { ja: "楊貴妃", en: "The Magnificent Concubine" }, representative: true, line: null }

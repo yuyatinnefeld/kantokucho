@@ -13,6 +13,24 @@ line_en: "Putting faith and violence on screen without mercy"
 genres: [action, drama, history, war]
 themes: [honor, death, religion, revenge]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1956年1月3日、ニューヨーク州ピークスキルに、11人きょうだいの6番目として生まれる。ベトナム戦争の開始後まもなく、父が一家をオーストラリアへ移した。シェフか記者を考えていたが、姉が国立演劇学院（NIDA）に願書を出す。演技経験がないまま入学し、1977年に卒業した。"
+      en: "Mel Gibson was born on January 3, 1956, in Peekskill, New York, the sixth of 11 children. Soon after the Vietnam War began, his father moved the family to Australia. He had considered becoming a chef or a journalist, but his sister applied to the National Institute of Dramatic Art (NIDA) for him. He was accepted with no acting experience and graduated in 1977."
+    source: https://www.biography.com/actors/mel-gibson
+  - heading: { ja: 劇団から Mad Max へ, en: From the stage to Mad Max }
+    body:
+      ja: "卒業後はサウスオーストラリア劇団に入り、オイディプスやヘンリー四世の題名役を演じた。1979年には「Mad Max」と「Tim」に出る。「Mad Max」は当時のオーストラリア映画で最大の興行成績となり、世界で1億ドルを超えた。1993年、初の監督作「The Man Without a Face」を撮る。"
+      en: "After graduating, he joined the Southern Australian Theatre Company and played title roles including Oedipus and Henry IV. In 1979 he appeared in Mad Max and Tim. Mad Max became the most commercially successful Australian film up to that time, grossing more than $100 million worldwide. In 1993 he made his directing debut, The Man Without a Face."
+    source: https://www.biography.com/actors/mel-gibson
+  - heading: { ja: ウォレスを演じた監督, en: Directing and starring as Wallace }
+    body:
+      ja: "1995年の「ブレイブハート」で、13世紀のスコットランドの貴族William Wallaceを自ら演じ、監督も務めた。2006年の「アポカリプト」は、マヤ文明の衰退を描く。せりふはユカテク・マヤ語で、字幕がつく。出演者は、メキシコと北米の先住民の俳優たちだった。"
+      en: "In 1995 he both directed Braveheart and starred as William Wallace, a 13th-century Scottish nobleman. His 2006 film Apocalypto depicts the decline of the Mayan civilization. It was filmed in Yucatec Maya with subtitles. The cast was made up of Mexican and Native American Indigenous actors."
+    source: https://www.biography.com/actors/mel-gibson
+
 films:
   - { year: 1995, title: { ja: "ブレイブハート", en: "Braveheart" }, representative: true, line: null }
   - { year: 2004, title: { ja: "パッション", en: "The Passion of the Christ" }, representative: true, line: null }

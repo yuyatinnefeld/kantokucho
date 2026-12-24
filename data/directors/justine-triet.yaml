@@ -13,6 +13,24 @@ line_en: "Pitting a couple's arguments against each other like a trial"
 genres: [drama]
 themes: [relationship, guilt, power]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 編集から始まった, en: Starting from editing }
+    body:
+      ja: "2000年ごろ、トリエはパリのボザールで美術を学んでいた。映画に入ったのは編集からで、カメラを持つずっと前から編集が好きだったと話す。監督を志すきっかけになったのは、ジャン・ユスターシュの『The Mother and the Whore』と、ジョン・カサヴェテスの『Faces』の2本である。"
+      en: "Around 2000 Triet was a fine arts student at the Beaux-Arts in Paris. She came to cinema through editing, and says she loved editing well before she ever held a camera. Two films pushed her toward directing: Jean Eustache's The Mother and the Whore and John Cassavetes's Faces."
+    source: https://womenandhollywood.com/nyff-2019-women-directors-meet-justine-triet-sibyl/
+  - heading: { ja: ヒロインの仕事から, en: Starting from the heroine's job }
+    body:
+      ja: "『愛欲のセラピー』を書くとき、トリエはまず「ヒロインの仕事は何か」を考える。状況はそこから流れ出すと本人は話す。放っておけば喜劇を書く人間だが、この映画ではあえてメロドラマへ押し出した。撮影ではカメラを回し続け、俳優を普段と違う状態へ押し込むことが多い。"
+      en: "When writing Sibyl, Triet always asks what job her heroine will have, and says the situation flows from there. Left to herself she would write comedies, but she deliberately pushed this film toward melodrama. On set she often lets the camera roll and pushes the actors into an altered state."
+    source: https://mubi.com/en/notebook/posts/filmmakers-find-a-way-justine-triet-discusses-sibyl
+  - heading: { ja: 裁判と夫婦の言葉, en: Marriage under the law }
+    body:
+      ja: "『落下の解剖学』は、Arthur Harari との共同脚本である。当初の案は、司法を通して夫婦を描くことだった。主人公は何度も自分を弁明し、自分の語る出来事と他人の組み立てる出来事を切り離さねばならない。トリエは、編集の経験から切ることを恐れなくなったと話す。"
+      en: "Anatomy of a Fall was co-written with Arthur Harari. The original plan was to portray a marriage through the judiciary. The main character must constantly justify herself and separate her own version of events from the one others construct. Triet says her editing background taught her not to be afraid of cutting."
+    source: https://scriptmag.com/interviews-features/examining-the-alien-nature-of-the-family-unit-justine-triet-discusses-anatomy-of-a-fall
+
 films:
   - { year: 2016, title: { ja: "Victoria", en: "In Bed with Victoria" }, line: null }
   - { year: 2019, title: { ja: "愛欲のセラピー", en: "Sibyl" }, representative: true, line: null }

@@ -14,6 +14,18 @@ genres: [drama, scifi]
 themes: [identity, control, death, body]
 composers: [mica-levi]
 studios: [a24, film4]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "「君の声は何か」", en: "Whose voice is it?" }
+    body:
+      ja: "1990年代なかば、グレイザーはショーリールを持ってアカデミー・フィルムズを訪ねた。プロデューサーのニック・モリスは「君の声は何か」と問うた。最初のミュージックビデオはマッシヴ・アタックの「Karmacoma」で、1994年か95年とされる。96年にはジャミロクワイの「Virtual Insanity」を撮った。ワンカットで広い動きと歌手への接写を両立させた。2000年、初の長編『セクシー・ビースト』に進む。"
+      en: "In the mid-1990s Glazer brought a showreel to Academy Films. Producer Nick Morris asked him, 'What's your voice?' His first music video was Massive Attack's 'Karmacoma', dated 1994 or 1995. In 1996 he shot Jamiroquai's 'Virtual Insanity', which combines wide movement and a close focus on the singer in one take. In 2000 he moved on to his first feature, Sexy Beast."
+    source: https://apollo-magazine.com/?p=1037225
+  - heading: { ja: "家じゅうに仕込んだマイク", en: "Microphones hidden through the house" }
+    body:
+      ja: "『関心領域』の撮影の約1年前、グレイザーは音の準備をジョニー・バーン（Johnnie Burn）に任せた。『アンダー・ザ・スキン』（2013年）からの協力者だ。バーンは調べたことを600ページの資料にまとめ、収容所の音が距離でどう伝わるかを地図にした。撮影中、家ではマイクとカメラが回り続け、1テイクが1時間に及ぶこともあった。各部屋のスピーカーから、グレイザーが指示を出した。"
+      en: "About a year before shooting The Zone of Interest, Glazer gave Johnnie Burn time to prepare the sound. Burn had worked with him since Under the Skin (2013). He gathered his research into a 600-page document and mapped how sound would travel across the camp. During filming, hidden microphones and cameras ran continuously in the house, and a take could last an hour. Glazer gave directions through a speaker in each room."
+    source: https://www.motionpictures.org/2024/01/the-zone-of-interest-sound-designer-johnnie-burn-on-creating-the-soundscape-from-hell/
 films:
   - { year: 2000, title: { ja: "セクシー・ビースト", en: "Sexy Beast" }, representative: true, line: null }
   - { year: 2004, title: { ja: "記憶の棘", en: "Birth" }, line: null }

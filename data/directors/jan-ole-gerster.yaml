@@ -12,6 +12,23 @@ artistic_identities: [minimalism, existentialism]
 line_en: "Drifting through a day in Berlin in black and white"
 genres: [drama, comedy]
 themes: [loneliness, everyday-life, relationship]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ゲルスターは西ドイツの田舎で育った。本人は、とても地方的で退屈な土地だったと振り返る。壁が崩れたあとの夏、両親は家族を連れて東ベルリンを訪ねた。2000年にベルリンへ移り、のちに映画学校へ進む。本人は、学校の学び方が自分に合わなかったと話す。最初の長編の舞台は、そのベルリンになる。"
+      en: "Gerster grew up in the West German countryside, a place he remembers as very provincial and boring. The summer after the Berlin Wall fell, his parents took the family to East Berlin. He moved to Berlin in 2000 and later went to film school, which he says did not suit the way he learns. His first feature would be set in that city."
+    source: https://hamptonsfilmfest.org/?p=5968
+  - heading: { ja: 白黒にした最初のページ, en: Black and white from page one }
+    body:
+      ja: "『コーヒーをめぐる冒険』の脚本は、自分の暮らしと身の回りから書き起こした。迷子のような感覚を、皮肉を混ぜて描くのが狙いだった。白黒にすると決めたのは、脚本の最初のページを書いたときだ。本人は、時代を感じさせず、日常に合う別の真実が出ると話す。作品は30を超える国で公開され、いくつかの地域で題名にベルリンが入った。"
+      en: "Gerster wrote the first draft of A Coffee in Berlin from his own life and surroundings. He wanted to capture a feeling of being lost, with irony mixed in. He chose black and white on the first page of the screenplay. He says it gives the film a timeless feel and a different kind of truth that suits everyday life. The film was released in more than 30 countries, and several territories put Berlin in the title."
+    source: https://hamptonsfilmfest.org/?p=5968
+  - heading: { ja: 2作目まで7年, en: Seven years to the next film }
+    body:
+      ja: "最初の長編は、ベルリンの映画テレビアカデミー（DFFB）の卒業制作だった。公開後の映画祭まわりに、ほぼ2年を費やした。ハリウッドの代理人から脚本が届いたが、これだという作品に出会えなかった。2016年、トリノフィルムラボで脚本家Blaz Kutinと知り合う。12年前に書かれた未製作の脚本を読み、『Lara』が始まった。夏の物語だった脚本を、ゲルスターは秋に移した。"
+      en: "His first feature was his thesis film at the German Film and Television Academy Berlin (DFFB). Its festival run and releases kept him busy for almost two years. Hollywood agents approached him, but he found no script that felt right. In 2016 he met screenwriter Blaz Kutin at the TorinoFilmLab. Gerster asked to read a script Kutin had written 12 years earlier and never produced, and that became Lara. The script was set in summer, and Gerster moved it to autumn."
+    source: https://www.screendaily.com/features/why-it-took-oh-boy-director-jan-ole-gerster-seven-years-to-make-his-film-lara/5140856.article
 films:
   - { year: 2012, title: { ja: "コーヒーをめぐる冒険", en: "A Coffee in Berlin" }, representative: true, line: null }
   - { year: 2019, title: { ja: "Lara", en: "Lara" }, representative: true, line: null }

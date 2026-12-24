@@ -13,6 +13,28 @@ line_en: "Making films together with the Indigenous peoples of the Andes"
 genres: [drama]
 themes: [colonialism, power, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "1936年7月31日、サンヒネスはラパスで生まれた。1950年代の終わりにはチリのサンティアゴのカトリック大学で、映画と哲学を学んだ。1961年、オスカル・ソリアと最初の作品『Sueños y realidades』を撮る。1965年にはボリビア映画院（ICB）の長になった。翌1966年、彼らは『ウカマウ』を撮る。"
+      en: "Sanjinés was born in La Paz on 31 July 1936. In the late 1950s he studied filmmaking and philosophy at the Catholic University in Santiago, Chile. In 1961 he made his first film, Sueños y realidades, with Oscar Soria. In 1965 he became head of the Bolivian Film Institute (ICB). The next year, they made Ukamau."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/sanjines-jorge
+  - heading: { ja: "「ウカマウ」という名前", en: "The name Ukamau" }
+    body:
+      ja: "1966年、サンヒネスはソリアと制作者リカルド・ラダの3人で『ウカマウ』を撮った。機材は勤め先のボリビア映画院のものを使った。カンヌの批評家週間で上映されると、観客は作り手を「ウカマウたち」と呼び始めた。それがそのまま集団の名になる。アイマラ語で「そういうものだ」の意味だ。カンヌで若手の賞を受けた日、サンヒネスとソリアは映画院を解雇された。"
+      en: "In 1966 Sanjinés, Soria and producer Ricardo Rada made Ukamau, using equipment from their jobs at the Bolivian Film Institute. After it screened at Cannes Critics' Week, audiences began calling the makers the 'Ukamaus', and the group kept the name. It means 'that's how it is' in Aymara. On the day they won a young filmmakers' award at Cannes, Sanjinés and Soria were fired from the Institute."
+    source: https://mubi.com/en/notebook/posts/notebook-primer-the-grupo-ukamau
+  - heading: { ja: "白い布の映画館", en: "A white sheet for a screen" }
+    body:
+      ja: "1969年の『コンドルの血』は、ケチュア語の村で米国平和部隊が進める不妊手術を描いた。配給の当てはなく、一行は映写機とスピーカー、発電機を持って高地や西部の村を回った。映す場所は白い布だった。サンヒネスは25万人のボリビア人が見たと見積もる。映画に触発された抗議のあと、平和部隊は1971年にボリビアを追われた。"
+      en: "Blood of the Condor (1969) dramatizes a US Peace Corps sterilization campaign in a Quechua village. With no distribution plan, the team toured highland and western villages with a projector, speakers and a generator, screening on a white sheet. Sanjinés estimates 250,000 Bolivians saw it. After protests inspired by the film, the Peace Corps was expelled from Bolivia in 1971."
+    source: https://mubi.com/en/notebook/posts/notebook-primer-the-grupo-ukamau
+  - heading: { ja: "観客の声と亡命", en: "Audience feedback and exile" }
+    body:
+      ja: "『コンドルの血』を見た観客の声は、次作に生かされた。1971年の『El coraje del pueblo』は長回しを使い、1967年のサン・フアン鉱山の虐殺を生き延びた人びとを出演させた。主人公は1人ではなく、集団だった。Banzer政権はこの映画を禁じ、サンヒネスは国を離れた。国内での上映は1979年になる。くり返す亡命は、のちの『地下の民』（1989年）へ向かう作風を形づくった。"
+      en: "Audience feedback on Blood of the Condor shaped The Courage of the People (El coraje del pueblo, 1971). It used longer takes, cast people who survived the 1967 San Juan miners' massacre, and focused on a group rather than one protagonist. Hugo Banzer's dictatorship banned it, and Sanjinés went into exile. The film was not shown in Bolivia until 1979. Repeated exiles pushed the group's style toward The Clandestine Nation (1989)."
+    source: https://mubi.com/en/notebook/posts/notebook-primer-the-grupo-ukamau
 films:
   - { year: 1969, title: { ja: "コンドルの血", en: "Blood of the Condor" }, representative: true, line: null }
   - { year: 1989, title: { ja: "地下の民", en: "The Clandestine Nation" }, representative: true, line: null }

@@ -13,5 +13,18 @@ line_en: "Standard-bearer of Cinema Marginal, breaking stories apart"
 forms: [experimental]
 genres: [drama]
 themes: [dream, cinema, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1946年、ブレッサーネはリオデジャネイロに生まれた。映画の仕事は、ウォルテル・リマ・ジュニオルの助監督から始まる。1966年には短編『Lima Barreto: trajetória』と『Bethânia bem de Perto』を撮った。翌1967年の初長編『Cara a Cara』で監督デビューし、のちにブラジルのシネマ・マルジナルの一人に数えられる。"
+      en: "Bressane was born in Rio de Janeiro in 1946. He began as an assistant director to Walter Lima Jr. In 1966 he made two shorts, Lima Barreto: trajetória and Bethânia bem de Perto. His first feature, Cara a Cara, followed in 1967, and he came to be counted among the figures of Brazil's Cinema Marginal."
+    source: https://iffr.com/en/person/j%C3%BAlio-bressane
+  - heading: { ja: ベレアの旗揚げ, en: Founding Belair }
+    body:
+      ja: "1970年とされる年に、ブレッサーネはホジェリオ・スガンゼルラとベレアを立ち上げた。同じ年に『A Família do Barulho』、翌1971年に『Amor Louco』と『Memórias de um Estrangulador de Loiras』、1972年に『Lágrima Pantera』が続く。そのあと、国を離れてロンドンへ亡命した。"
+      en: "Bressane co-founded the production company Belair with Rogério Sganzerla in 1970, by most accounts. A Família do Barulho came out that year, Amor Louco and Memórias de um Estrangulador de Loiras in 1971, and Lágrima Pantera in 1972. He then left Brazil and went into exile in London."
+    source: https://dafilms.com/director/12011-julio-bressane
+
 films:
   - { year: 1969, title: { ja: "Matou a Família e Foi ao Cinema", en: "Killed the Family and Went to the Movies" }, representative: true, line: null }

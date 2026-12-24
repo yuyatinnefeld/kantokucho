@@ -12,6 +12,24 @@ artistic_identities: [surrealism, poetic, humanism]
 line_en: "Living many what-if lives at the same time"
 genres: [drama, fantasy]
 themes: [dream, childhood, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "12分の短編から", en: "From a twelve-minute short" }
+    body:
+      ja: "『ミスター・ノーバディ』の出発点は、12分の短編 È pericoloso sporgersi だった。少年が母について列車に乗るか、父と残るかで、人生が二つに分かれる話だ。これが長編の種になった。脚本は6年かけ、1日3時間、週5日書いたと本人は話す。"
+      en: "Mr. Nobody grew out of a twelve-minute short, È pericoloso sporgersi. A boy either follows his mother onto a train or stays with his father, and two lives split apart. That became the seed of the feature. He says he wrote the script for six years, three hours a day, five days a week."
+    source: https://www.pastemagazine.com/movies/catching-up-with-jaco-van-dormael
+  - heading: { ja: "十年がかりの木", en: "A ten-year tree" }
+    body:
+      ja: "脚本のあと、資金集めに4年かかった。撮影は6か月、編集は1年半だった。書きはじめから音のミックスの終わりまで、約10年になる。この物語は結末へ絞るのではなく、木の枝のように広がるのだと本人は話す。書き方も、それまでとは変える必要があったという。"
+      en: "After the script, financing took four years. Shooting took six months and editing a year and a half. From first writing to the end of the sound mix, it came to about ten years. He says the story does not narrow toward an ending but expands like the branches of a tree, and that he had to learn to write differently for it."
+    source: https://www.pastemagazine.com/movies/catching-up-with-jaco-van-dormael
+  - heading: { ja: "稽古と弟の音楽", en: "Rehearsals and his brother's score" }
+    body:
+      ja: "俳優とは稽古で、見た目や衣装、歩き方、声を試した。友人と組むほうが好きだと本人は話す。音楽は弟のピエールが書いた。これが弟の最後の仕事になった。弟はこの音楽で、マグリット賞の作曲賞を死後に受けた。観客に見られる時間を、本人は脚本、撮影、編集に続く第4の創作の段階と呼ぶ。"
+      en: "With the actors he rehearsed looks, costumes, walks and voices. He says he prefers working with friends. The score was composed by his brother Pierre, his last work, and it won him a posthumous Magritte Award for best score. He calls the audience's viewing the fourth creative stage, after script, shooting and editing."
+    source: https://www.pastemagazine.com/movies/catching-up-with-jaco-van-dormael
+
 films:
   - { year: 1991, title: { ja: "トト・ザ・ヒーロー", en: "Toto the Hero" }, representative: true, line: null }
   - { year: 1996, title: { ja: "八日目", en: "The Eighth Day" }, representative: true, line: null }

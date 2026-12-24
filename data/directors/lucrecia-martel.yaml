@@ -12,6 +12,28 @@ born: 1966
 died: null
 line: "音と気配で、上流階級のよどみを映す"
 line_en: "Reflecting the stagnation of the upper class in sound and presence"
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: カルチャキ渓谷の旅, en: A trip through the Calchaquí valleys }
+    body:
+      ja: "11歳か12歳のころ、Lucrecia Martelは家族とサルタ州のValles Calchaquíesを旅した。母は、道ばたに残るインカの道の跡を指さして教えた。家は裕福ではなく、中流の家庭だったという。このころ彼女は社会奉仕をしたいと言い、母は教区に行くよう勧めた。"
+      en: "At about 11 or 12, Lucrecia Martel travelled with her family through the Valles Calchaquíes in Salta province. Her mother pointed out the remains of an Inca path. The family was middle class, not wealthy. Around the same age she said she wanted to do social work, and her mother suggested the parish."
+    source: https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/
+  - heading: { ja: 音楽をほとんど使わない, en: Almost no score }
+    body:
+      ja: "Martelは、物語の外から流れる音楽をほとんど使わない。本人はそれを、観客に感じ方を教える「安全網」だと話す。画面の外の音を好み、聞く人の注意を引くと言う。『Nuestra tierra』（2025）では、音の多くを共同体の人々から集めた。住民がSIMカードを貸し、録音をコピーさせてくれた。環境音、歌、子どもの遊ぶ声が使われている。"
+      en: "Martel almost never uses non-diegetic music, which she calls a “safety net” that tells viewers how to feel. She prefers off-screen sound, saying it draws attention to the listener. For Our Land (2025), much of the sound came from the community. Residents lent her their SIM cards so the recordings could be copied. She used ambient sound, singing and children's play."
+    source: https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/
+  - heading: { ja: 法廷のノート, en: Notes from the courtroom }
+    body:
+      ja: "2009年、先住民の活動家Javier Chocobarが、警察や地主による立ち退きの動きの中で殺された。Chuschagastaの共同体での出来事だ。Martelは裁判を傍聴し、ノートを取った。カメラは、裁判官が許した位置に置いた。脚本にはMaría Alchéが加わった。"
+      en: "In 2009, Indigenous activist Javier Chocobar was killed during an attempt by police and landowners to evict the Chuschagasta community. Martel followed the trial and took notes. Cameras were placed where the judges allowed. María Alché worked with her on the script."
+    source: https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/
+  - heading: { ja: 絶えたと書かれた人々, en: The people declared extinct }
+    body:
+      ja: "Tucumánの歴史家が、Chuschagastaの人々は1800年代に絶えたと書いていた。Martelはその歴史家を探し当てた。共同体の長老Demetrioは、彼女に本の1章を見せた。その章は、同じ歴史家の研究を、共同体が存在する証拠として引いていた。"
+      en: "A Tucumán historian had written that the Chuschagasta people were extinct by the 1800s. Martel tracked him down. Community elder Demetrio showed her a book chapter that cited the historian's work as proof that the community existed."
+    source: https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/
 films:
   - { year: 2001, title: { ja: "沼地という名の町", en: "La Ciénaga" }, representative: true, line: null }
   - { year: 2004, title: { ja: "La niña santa", en: "The Holy Girl" }, representative: true, line: null }
