@@ -15,6 +15,11 @@ themes: [love, dream, class, tradition]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 記者から俳優へ, en: From journalist to actor }
+    body:
+      ja: "ルネ・クレールは、1898年11月11日にパリで生まれた。本名はルネ＝リュシアン・ショメット。1913年から17年まで、リセ・モンテーニュとリセ・ルイ＝ル＝グランに通った。1917年に救急隊で働き、戦後は短期間、ドミニコ会の修道院に入った。その後、記者になり、1920年からはフイヤードの連続活劇に俳優で出た。初監督作は『Paris qui dort』（1923）。"
+      en: "René Clair was born René-Lucien Chomette in Paris on 11 November 1898. He attended the Lycée Montaigne and the Lycée Louis-le-Grand from 1913 to 1917. In 1917 he served in the ambulance corps, and after the war he spent a short time in a Dominican monastery. He then worked as a journalist, and from 1920 acted in Louis Feuillade serials. His first film as director was Paris qui dort (1923)."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/clair-rene
   - heading: { ja: 『幕間』, en: Entracte }
     body:
       ja: "クレールは、画家で詩人のフランシス・ピカビアと、作曲家のエリック・サティに、ダダのバレエ『本日休演』の序曲と幕間に映す映像を頼まれた。『幕間』（1924）は、ダダの映画とよく呼ばれ、マルセル・デュシャンとマン・レイが、ちょい役で出る。ピカビアが、脚本を書き、夜のあいだ、プロローグと幕間として、2部に分けて上映された。"

@@ -14,6 +14,11 @@ forms: [experimental]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 少年ソプラノからダートマスへ, en: From boy soprano to Dartmouth }
+    body:
+      ja: "1933年1月14日、ミズーリ州カンザスシティに生まれた。1937年から46年まで、少年ソプラノとして生放送のラジオや録音で歌った。1951年にダートマス・カレッジに入ったが、1学期ほどで辞めて、映画を撮り始めた。コロラド州セントラルシティで、小さな劇場も運営した。最初の作品は、1952年の『Interim』とされる。"
+      en: "Stan Brakhage was born on 14 January 1933 in Kansas City, Missouri. From 1937 to 1946 he sang as a boy soprano on live radio and in recordings. He entered Dartmouth College in 1951 but left after about a semester to make films. He also ran a small theatre in Central City, Colorado. His first film is listed as Interim (1952)."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/brakhage-stan
   - heading: { ja: カメラのない映画, en: Films without a camera }
     body:
       ja: "クライテリオンは、ブラケージの映画の一部、なかでも伝説的な『Mothlight』は、カメラなしで作られ、フィルムに直接、描き、塗り、削って、画像を作ったと書く。『Mothlight』は、蛾の羽と虫の部分を、2枚の透明なフィルムの間に挟み、焼きつけ、映写したと書く資料がある。別の資料は、死んだ虫と葉を、フィルムに貼ったと書き、『Dog Star Man』（1961〜64）の長い製作のあいだに組み立てられた。"

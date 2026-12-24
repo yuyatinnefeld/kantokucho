@@ -15,6 +15,11 @@ artistic_identities: [realism, humanism]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 城館の少年時代, en: Boyhood in a chateau }
+    body:
+      ja: "1932年、北フランスのチュメリーの、裕福な家に生まれた。母方の家は製糖会社を営み、父は元海軍士官で、きょうだいは8人。城館では家庭教師につき、夏はアイルランドで過ごして英語が身についた。戦争で一家はパリへ移った。のち政治学から映画学校IDHECへ移り、家族は反対した。"
+      en: "Louis Malle was born in 1932 into a wealthy family in Thumeries, northern France. His mother's family owned a sugar company, his father was a former naval officer, and he was one of eight children. He had private tutors at the chateau and spent summers in Ireland, where he learned English. The war moved the family to Paris. He went from political science to the film school IDHEC against his family's wishes."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/louis-malle
   - heading: { ja: ブレッソンの助手とマイルス・デイヴィス, en: Bresson’s assistant and Miles Davis }
     body:
       ja: "マルは、ブレッソンの『抵抗』（1956）の助監督についた。『死刑台のエレベーター』（1958）では、マイルス・デイヴィスが、脚本なしで音楽を書き、マルが選んだ場面を、画面を見ながら即興で演奏した。カンヌの記事は、映像をもとに即興された、最初のオリジナルのジャズの音楽だったと書く。"

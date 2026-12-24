@@ -16,6 +16,11 @@ artistic_identities: [formalism, minimalism, social-critical, existentialism, re
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 映画クラブから国外へ, en: From the film club to exile }
+    body:
+      ja: "1933年1月8日、メスで生まれた。学校ではドイツ占領を経験した。学生のころは映画を上映し、批評も書いて、フランソワ・トリュフォーと友だちになった。1950年代末、バッハの映画の脚本をロベール・ブレッソンに見せたが、断られ、自分で撮れと言われた。1958年にアルジェリア戦争を避けてフランスを離れ、最初の短編『Machorka-Muff』（1962）を撮った。"
+      en: "Jean-Marie Straub was born in Metz on 8 January 1933 and went through the German occupation at school. As a student he screened films, wrote some criticism and became friends with François Truffaut. In the late 1950s he showed Robert Bresson a script for a film about Bach. Bresson declined and told him to make it himself. In 1958 he left France to avoid the Algerian war, and his first short was Machorka-Muff (1962)."
+    source: https://bfi.org.uk/news/jean-marie-straub-obituary-french-filmmaker-who-reshaped-political-cinema
   - heading: { ja: 『Not Reconciled』, en: Not Reconciled }
     body:
       ja: "ストローブ＝ユイレの『Not Reconciled』（1964〜65）は、ハインリヒ・ベルの『9時半の玉突き』が原作で、52分。批評は、これを、すき間で隔てられた断片からなる「欠落の映画」と呼ぶ。1965年のベルリンでの初上映は、左派の知識人から、敵意のある反応を受けた。"

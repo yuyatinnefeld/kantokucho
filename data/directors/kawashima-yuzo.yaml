@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [nikkatsu]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 商家の子から大船へ, en: From a shopkeepers' home to Ofuna }
+    body:
+      ja: "1918年、田名部（現在のむつ市）に、商店の子として生まれたとされる。映画と文学が好きで、松竹大船撮影所の入社試験を受けた。入社後は、渋谷実や木下惠介の助監督についた。1944年に、初めて自分の映画を監督した。戦後の喜劇は時流に合わないとされ、松竹で数年、助監督に戻された。"
+      en: "Yuzo Kawashima is said to have been born in 1918 in Tanabu, now part of Mutsu, the son of shopkeepers. Fond of cinema and literature, he took the entrance exam for Shochiku's Ofuna studios. He then worked as an assistant to Minoru Shibuya and Keisuke Kinoshita. He directed his first film in 1944. His postwar comedies were judged out of step, and Shochiku put him back to assistant director for several years."
+    source: https://www.etrangefestival.com/2021/en/thema/yuzo_kawashima
   - heading: { ja: 松竹から日活へ, en: From Shochiku to Nikkatsu }
     body:
       ja: "川島雄三は、松竹から、日活の、より魅力的な職場環境に引き抜かれた。日活での最初の作品は、『愛のお荷物』（1955）。今村昌平は、松竹で小津の助監督から始め、川島が日活に移ったあと、日活で川島の助監督になり、脚本も書いた。"

@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 composers: [georges-auric]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 優等生ではなかった, en: Hardly a model pupil }
+    body:
+      ja: "コクトーは1889年7月5日、パリ近郊のメゾン＝ラフィットに生まれた。芸術家がよく出入りする裕福な家だった。リセ・コンドルセでは優等生どころではなかったが、先生たちを魅了した。18歳のとき、俳優エドゥアール・ド・マックスが彼の詩についての講演を開いた。1912年にはバレエ『Blue God』をディアギレフに提案した。"
+      en: "Cocteau was born on 5 July 1889 in Maisons-Laffitte, near Paris. His well-off family home was often visited by notable artists. At the Lycée Condorcet he was anything but a model pupil, yet he charmed his teachers. At eighteen the actor Édouard de Max gave a lecture on his poetry. In 1912 he proposed the ballet Blue God to Diaghilev."
+    source: https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/cocteau-jean
   - heading: { ja: 詩人、画家、劇作家, en: Poet painter dramatist }
     body:
       ja: "コクトーは、劇作家、小説家、詩人、画家、装飾家、ボクシングの興行主、エッセイスト、台本作家、ジャーナリスト、そして一日中の名士と、いくつもの名で呼ばれた。1909年に、ロシアの興行師セルゲイ・ディアギレフに会い、バレエ・リュスの舞台が、『詩人の血』にも影響した。"

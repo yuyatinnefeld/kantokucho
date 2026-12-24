@@ -16,6 +16,11 @@ artistic_identities: [formalism, humanism]
 studios: [paramount, mgm, united-artists]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 仕立屋の息子, en: A tailor's son }
+    body:
+      ja: "1892年1月28日、ベルリンで、仕立屋の家に生まれた。中等学校を出て、1908年に布地店で見習いをし、父の店の帳簿もつけた。1910年にラインハルトのドイツ座で演技を習い、キャバレーで喜劇を演じた。1913年に映画に出て、仲間と一幕物を書き、自分で撮って主演した。"
+      en: "Lubitsch was born in Berlin on 28 January 1892 to a tailor and his wife. After secondary school he apprenticed at a fabric shop in 1908 and kept the books in his father's business. In 1910 he took acting lessons at Max Reinhardt's Deutsches Theater and performed slapstick in cabarets. He entered film in 1913 and, with friends, wrote one-act comedies that he directed and starred in himself."
+    source: https://www.dhm.de/lemo/biografie/ernst-lubitsch
   - heading: { ja: ベルリンの舞台から, en: From the Berlin stage }
     body:
       ja: "1911年に、マックス・ラインハルトの劇団に入り、1913年に映画に初めて出て、1914年に監督になった。ベルリンのビオスコープ社の喜劇で、「マイヤー」という喜劇の人物で人気になった。『デュバリイ夫人』のあと、ラインハルトは、「弟子が師を超えた」と言ったとされる。"

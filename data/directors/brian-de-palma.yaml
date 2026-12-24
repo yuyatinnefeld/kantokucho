@@ -16,6 +16,11 @@ composers: [pino-donaggio, ennio-morricone]
 studios: [universal, paramount, united-artists]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 物理少年と Vertigo, en: A physics boy and Vertigo }
+    body:
+      ja: "1940年9月11日、ブライアン・デ・パルマはニュージャージー州ニューアークで、イタリア系カトリックの家の3人兄弟の末っ子として生まれた。父は整形外科医で、5歳のとき一家はフィラデルフィアへ移る。少年のころは映画より物理に夢中で、科学コンクールで勝ち、コンピューターまで自作した。物理を学ぶためにコロンビア大学に入ったあと、ヒッチコックの『Vertigo』を見て映画に目覚め、電子機器を売って撮影機材を買った。"
+      en: "Brian De Palma was born on September 11, 1940, in Newark, New Jersey, the youngest of three boys in an Italian-Catholic family. His father was an orthopedic surgeon, and when Brian was five the family moved to Philadelphia. As a boy he had little interest in movies; he was absorbed in physics, won science fairs and designed his own computers. After enrolling at Columbia University to study physics, he watched Hitchcock's Vertigo, discovered movies, and sold his electronic equipment to buy film equipment."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/brian-de-palma
   - heading: { ja: ヒッチコックへの傾倒, en: The Hitchcock homages }
     body:
       ja: "『悪魔のシスター』（1973）は、デ・パルマの初期で、いちばんヒッチコック的な作品とされる。クライテリオンは、『ロープ』『裏窓』『めまい』『サイコ』の要素を言い換えていると書く。『愛のメモリー』（1976）は『めまい』をもとにし、ポール・シュレイダーが共同で脚本を書いた。『殺しのドレス』（1980）、『ボディ・ダブル』（1984）へと続き、批評は割れ、盗作と見る人もいた。"

@@ -15,6 +15,11 @@ themes: [cinema, class, love]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 化粧品会社の支店長, en: Running the cosmetics branch }
+    body:
+      ja: "プレストン・スタージェスは、1898年にシカゴで生まれた。母メアリー・デスティは、パリでイサドラ・ダンカンと親しくなり、息子を人に預けて巡業した。16歳のとき、母がパリで始めた化粧品会社のアメリカ支店を任された。第1次大戦では陸軍に入った。1927年に離婚してシカゴへ移り、戯曲を書き始めた。2作目の『Strictly Dishonorable』が当たった。"
+      en: "Preston Sturges was born in Chicago in 1898. His mother, Mary Desti, became close to Isadora Duncan in Paris and toured, leaving her son with others. At 16 he was put in charge of the American branch of the cosmetics company she had started in Paris. He joined the US Army in World War I. After a divorce in 1927 he moved to Chicago and began writing plays. His second, Strictly Dishonorable, was a hit."
+    source: https://www.pbs.org/wnet/americanmasters/preston-sturges-about-preston-sturges/713/
   - heading: { ja: 早口のセリフ, en: Rapid-fire dialogue }
     body:
       ja: "批評家は、『パームビーチ・ストーリー』（1942）の早口のセリフを、ホークスの『赤ちゃん教育』や『ヒズ・ガール・フライデー』と結びつけ、スタージェスは、ホークス、キャプラ、マッケリー、ラ・カーヴァの、30年代の、ぱりぱりした言葉のリズムに、影響されたと書く。『パームビーチ・ストーリー』の、冒頭のクレジットの前の場面と、息つく間もないテンポも、称賛された。"

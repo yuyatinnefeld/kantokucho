@@ -16,6 +16,11 @@ themes: [fate, nature, death]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ブルックリンの6年, en: The Brooklyn years }
+    body:
+      ja: "1879年9月20日、スウェーデンのシルボダルで生まれた。1880年から6年ほど、ニューヨークのブルックリンで育った。1887年にスウェーデンへ戻り、伯母のもとで暮らして、ウプサラの高校に通った。1896年から、スウェーデンとフィンランドで舞台俳優・演出家として働いた。1912年、スヴェンスカ・ビオグラフ社で『庭師』など最初の監督作を撮った。"
+      en: "Victor Sjöström was born on 20 September 1879 in Silbodal, Sweden. From 1880 he spent about six years growing up in Brooklyn, New York. He returned to Sweden in 1887, lived with an aunt, and attended high school in Uppsala. From 1896 he worked as a stage actor and director in Sweden and Finland. In 1912 he made his first films as a director, including The Gardener, at Svenska Biograf."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/sjostrom-victor
   - heading: { ja: ハリウッドのヴィクター・シーストロム, en: Victor Seastrom in Hollywood }
     body:
       ja: "1923年に、ハリウッドに来て、名前を「ヴィクター・シーストロム」に変え、MGMで栄えた経歴を築いた。リリアン・ギッシュを、『緋文字』（1926）と『風』（1928）で演出した。風景への関心は、スウェーデンに置いてきたが、『風』だけは、壮大で、唯一の例外だった。"

@@ -15,6 +15,11 @@ themes: [loneliness, power, identity]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ウッチとプラハで, en: Łódź and Prague }
+    body:
+      ja: "ウッチとプラハで育った。母はポーランドの文化担当官で、プラハの学校には、のちのチェコの映画人ミロス・フォアマンとイヴァン・パッサーがいた。映画の前は、詩人、劇作家、ボクサーだった。20代はじめにアンジェイ・ワイダとロマン・ポランスキーに目をかけられ、ウッチ映画学校に入った。学生の課題はつなげると1本になるよう組み、長編第1作『Identification Marks: None』（1964）を仕上げた。"
+      en: "Jerzy Skolimowski grew up in Łódź and Prague. His mother was Poland's cultural attaché, and his schoolmates in Prague included the future Czech filmmakers Miloš Forman and Ivan Passer. Before film he worked as a poet, playwright and boxer. In his early twenties he became a protégé of Andrzej Wajda and Roman Polanski, then enrolled at the Łódź Film School. He planned his student exercises to edit together into one film, and so completed his debut feature, Identification Marks: None (1964)."
+    source: https://bfi.org.uk/features/where-begin-jerzy-skolimowski
   - heading: { ja: 詩人、ボクサー、ジャズ奏者, en: Poet boxer jazz musician }
     body:
       ja: "スコリモフスキは、ワルシャワ大学で、民族学、歴史、文学を学び、短編小説と2冊の詩集を出し、ジャズ奏者でもあった。兵役を避けるために大学に入り、ボクシングを始め、ボクシングの長編ドキュメンタリーが、最初の注目作になった。"

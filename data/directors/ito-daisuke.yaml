@@ -16,6 +16,11 @@ artistic_identities: [realism]
 forms: [silent]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 松竹の俳優学校から, en: From Shochiku’s actors’ school }
+    body:
+      ja: "1898年10月12日、愛媛県の宇和島に生まれた。1920年、松竹の俳優学校に入った。まもなく、小山内薫の勧めで脚本を書き始める。1924年、帝国キネマで『Shuchū nikki』を撮り、監督としてデビューした。"
+      en: "Itō was born on 12 October 1898 in Uwajima, Ehime Prefecture. In 1920 he entered the actors’ school at Shochiku. Soon, on the recommendation of Kaoru Osanai, he began writing screenplays. In 1924 he made his directorial debut at Teikoku Kinema with Shuchū nikki."
+    source: https://en.wikipedia.org/wiki/Daisuke_It%C5%8D_(film_director)
   - heading: { ja: 「移動大好き」, en: "“Ido daisuki”" }
     body:
       ja: "「時代劇の父」と呼ばれ、カメラの移動を好んだことから、「Ido daisuki（移動大好き）」とあだ名された。"

@@ -15,6 +15,11 @@ themes: [cinema, love, fate]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 銀行員から撮影所へ, en: From bank clerk to film studio }
+    body:
+      ja: "1905年9月30日、ケント州ベケスボーンで生まれた。カンタベリーのキングズ・スクールに通い、ダリッジ・カレッジで銀行業を学ぶ。1922年にナショナル・プロヴィンシャル銀行に入った。1920年代半ばには、アイルランド出身の監督レックス・イングラムの助手になる。初の監督作は1931年の『Rynox』だった。"
+      en: "Michael Powell was born on 30 September 1905 at Bekesbourne, Kent. He attended The King's School, Canterbury, and studied banking at Dulwich College. He joined the National Provincial Bank in 1922. By the mid-1920s he was working as an assistant to the Irish director Rex Ingram. His first film as director was Rynox in 1931."
+    source: https://powell-pressburger.org/Reviews/Micky/ContemporaryAuthors.html
   - heading: { ja: プレスバーガーとの二人組, en: The partnership with Pressburger }
     body:
       ja: "1939年の『The Spy in Black』は、エメリック・プレスバーガーがパウエルの監督作のために初めて書いた映画だった。のち「アーチャーズ」として組む2人のうち、プレスバーガーは、ほとんどの物語を作り、製作の大半を受け持ち、監督にも関わった。ただし撮影現場には立たなかった。"

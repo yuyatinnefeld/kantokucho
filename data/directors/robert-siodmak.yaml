@@ -15,6 +15,11 @@ themes: [fate, guilt, desire, corruption]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 舞台から字幕翻訳へ, en: From the stage to intertitles }
+    body:
+      ja: "シオドマクは、1900年8月8日にドレスデンで生まれた。父はアメリカ国籍のポーランド系ユダヤ人で、1899年に結婚のためドイツへ来た。中等学校のころ、ドレスデンの国立劇場で端役を演じた。1918年に家を出て、巡業劇団とドイツを回った。1925年に字幕の翻訳者として映画に入り、やがて編集者になった。"
+      en: "Siodmak was born in Dresden on 8 August 1900. His father, a Polish Jew with American citizenship, had come to Germany from the US in 1899 to marry. At secondary school he played small roles at the Dresden state theatre. In 1918 he left home to tour Germany with a travelling company. He entered film in 1925 as a translator of intertitles and soon became an editor."
+    source: https://www.filmportal.de/en/person/robert-siodmak_efc121b070426c3fe03053d50b3736f2
   - heading: { ja: 『日曜日の人々』, en: People on Sunday }
     body:
       ja: "シオドマクは、『日曜日の人々』を、エドガー・G・ウルマーと共同で監督し、弟のクルト・シオドマクと、ビリー・ワイルダーが、共同脚本家だった。1929年とも、1930年とも書かれる。"

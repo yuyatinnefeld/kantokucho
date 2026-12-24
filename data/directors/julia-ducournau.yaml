@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [neon]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 医者の家と脚本科, en: A doctors' home and the screenwriting course }
+    body:
+      ja: "パリに生まれた。父は皮膚科医、母は婦人科医で、家では夜ごと患者や仕事の話が出た。文学系の準備学級に通い、現代文学と英語の二重の学位を取った。2004年、国立映画学校ラ・フェミスの脚本科に入った。短編『Junior』（2011）は、カンヌの批評家週間で上映された。"
+      en: "Julia Ducournau was born in Paris. Her father was a dermatologist and her mother a gynecologist, and patients and work came up at home every night. She took a literary preparatory class and earned a double degree in modern literature and English. In 2004 she entered the screenwriting department of La Femis, the national film school. Her short Junior (2011) was shown at Cannes' Critics' Week."
+    source: https://www.rts.ch/info/culture/cinema/12354051-qui-est-julia-ducournau-la-laureate-de-la-palme-dor-2021.html
   - heading: { ja: 『RAW』, en: Raw }
     body:
       ja: "『RAW 少女のめざめ』（2016）は、ドゥクルノーの長編デビューで、肉への渇望に目覚める、ベジタリアンの獣医学生の話。批評は、暗いユーモアの辛辣さを交え、『キャリー』や『ジンジャー・スナップス』『ザ・クラフト』など、数々の映画への言及を、脚本に見る。ドゥクルノーは、短編『Junior』の、ジュスティーヌ（十代のコメディ）に、深く自分を重ねると話している。"

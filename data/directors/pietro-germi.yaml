@@ -15,6 +15,11 @@ themes: [tradition, honor, family, corruption, desire]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ジェノヴァの航海学校から, en: From a nautical school in Genoa }
+    body:
+      ja: "1914年9月14日、ジェノヴァに生まれた。航海学校（イスティトゥト・ノーティコ）に通ったあと、ローマの実験映画センターで演技と演出を学んだ。1939年、ブラゼッティの『Retroscena』で助監督についた。1946年に、共同で脚本も書いた初監督作『Il testimone』を撮った。"
+      en: "Germi was born in Genoa on 14 September 1914. After attending a nautical institute, he studied acting and directing at the Centro Sperimentale di Cinematografia in Rome. In 1939 he worked as assistant director on Blasetti's Retroscena. In 1946 he directed his first film, Il testimone, which he also co-wrote."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/germi-pietro
   - heading: { ja: 『イタリア式離婚狂想曲』, en: Divorce Italian Style }
     body:
       ja: "『イタリア式離婚狂想曲』（1961）は、マルチェロ・マストロヤンニが、離婚が違法なので、妻と別れたいシチリアの男爵を演じる。若い従妹（ステファニア・サンドレッリ）に思いを寄せる。ジェルミは、共同で脚本を書き、監督した。批評は、この映画が、イタリア式喜劇という、1つのジャンルを火つけた、と書く。"

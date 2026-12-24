@@ -15,6 +15,11 @@ themes: [corruption, power, morality, social-conflict, death]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 父のペンと絵, en: His father's pen and drawings }
+    body:
+      ja: "1922年、ナポリで生まれた。父は海運の仕事をする人で、風刺画も描いた。ムッソリーニや国王の絵で、当局に罰せられたという。ロージも父にならって絵を描き、戦争が終わるころには児童書の挿絵を描いた。1946年末にローマで舞台の助手をし、友人の紹介でヴィスコンティと出会った。"
+      en: "Rosi was born in Naples in 1922. His father worked in shipping and also drew cartoons, and was reportedly punished by the authorities for satirical drawings of Mussolini and the King. Rosi followed him into illustration and was illustrating children's books by the end of the war. In late 1946, while assisting on a stage production in Rome, he was introduced through a friend to Luchino Visconti."
+    source: https://www.bfi.org.uk/sight-and-sound/news/francesco-rosi-1922-2015
   - heading: { ja: 実際の場所と土地の人, en: Real places and local people }
     body:
       ja: "ロージは、『Salvatore Giuliano』（1962年。センス・オブ・シネマは1961年）で、実際の場所で撮り、本物のジュリアーノに影響を受けた、シチリアの土地の人を出演させて、マフィアと政府の関係を調べた、とクライテリオンは書く。"

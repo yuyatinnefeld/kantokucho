@@ -16,6 +16,11 @@ composers: [howard-shore]
 studios: [new-line]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 科学から英文学へ, en: From science to English }
+    body:
+      ja: "1943年3月15日、デヴィッド・クローネンバーグはトロントで生まれた。母はナショナル・バレエのピアノ伴奏者で、父は書店を営み、ときどき新聞に寄稿した。子どものころは科学と小説の両方に興味があり、トロント大学でも、最初は科学を専攻と届けたが、まもなく英文学に変えた。友人が見せてくれた自作の短編映画が、映画監督になる決心のきっかけになる。1974年に撮った『Shivers』（1975年公開）の製作費は、18万5000ドルだった。"
+      en: "David Cronenberg was born in Toronto on March 15, 1943. His mother worked for the National Ballet as a piano accompanist, and his father owned a bookstore and occasionally wrote for a newspaper. As a child he was interested in both science and fiction; at the University of Toronto he declared science as his major but soon changed to English. After a friend shared an original short film with him, he decided to become a filmmaker. Shivers, which he shot in 1974 and which was released in 1975, cost only $185,000 to produce."
+    source: https://www.ebsco.com/research-starters/biography/david-cronenberg/
   - heading: { ja: カナダの低予算から, en: Low-budget Canadian features }
     body:
       ja: "クローネンバーグの突破口は、予算の小さいカナダの長編、1975年の『シヴァーズ』と1977年の『ラビッド』だった。『シヴァーズ』は、近代的な高層マンションの無菌の暮らしをからかい、『ラビッド』の伝染病は、のちのエイズ危機の不安を先取りしていた、と評される。"

@@ -17,6 +17,11 @@ partial: true   # 全作品ではない
 studios: [gaumont]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: リュネルから神学校へ, en: From Lunel to the seminary }
+    body:
+      ja: "1873年、南仏エロー県のリュネルに生まれた。父バルテルミは、ささやかなワイン商だった。12歳のとき、親にカルカッソンヌの神学校へ入れられた。1891年から95年まで兵役につき、のちパリへ出て、詩や新聞記事を書いて暮らした。1905年のはじめ、ゴーモン社へ脚本を送りはじめた。"
+      en: "Louis Feuillade was born in 1873 in Lunel, in southern France. His father Barthélémy was a modest wine merchant. At twelve his parents sent him to a Catholic seminary in Carcassonne. After military service from 1891 to 1895 he went to Paris and lived by writing poems and journalism. In early 1905 he began sending scenarios to Gaumont."
+    source: https://en.wikipedia.org/wiki/Louis_Feuillade
   - heading: { ja: シュルレアリストと『ジュデックス』, en: Surrealists and Judex }
     body:
       ja: "ブルトンとアラゴンは、「この世紀の大きな現実は、『ポーリンの危難』や『吸血ギャング団』のなかにある」と書き、ブニュエルは、『ファントマ』と『吸血ギャング団』を手本に挙げた、とFilm Commentは書く。『ジュデックス』の主人公は、正義の側に立ち、これは、以前の連続活劇が犯罪を美化するという苦情への、フイヤード（とゴーモン）の譲歩だった。12章で、5時間ある。"

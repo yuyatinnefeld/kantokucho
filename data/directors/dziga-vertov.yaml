@@ -16,6 +16,11 @@ themes: [labor, time, cinema, surveillance]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 回る独楽の名前, en: The name of a spinning top }
+    body:
+      ja: "ジガ・ヴェルトフは本名をデニス・カウフマンといい、1896年1月2日にビャウィストクで生まれた。父は司書とも書店主とも伝わり、弟のミハイルとボリスもあとに映画の撮影を手がけた。第一次大戦で一家はペトログラードへ移り、彼は学生のころに音を研究する実験室を作る。1917年にモスクワの映画委員会のニュース映画部門で編集と執筆の仕事に就き、「回る独楽」を意味する筆名ジガ・ヴェルトフを名乗った。1919年にはキノックスの宣言を出し、1922年5月に『Kino-Pravda』を始める。"
+      en: "Dziga Vertov was born Denis Kaufman on January 2, 1896, in Białystok. His father is described as a librarian or a bookstore owner, and his younger brothers Mikhail and Boris also worked behind the camera. When World War I broke out the family moved to Petrograd, and as a student he set up a laboratory for the study of sound. In 1917 he became editor and writer for the newsreel section of the Moscow Cinema Committee and adopted the pseudonym Dziga Vertov, which translates as spinning top. He published the Kinoks manifesto in 1919 and launched Kino-Pravda in May 1922."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/dziga-vertov
   - heading: { ja: キノ・グラースとキノ・プラウダ, en: Kino-Eye and Kino-Pravda }
     body:
       ja: "ヴェルトフは、1919年に、エリザヴェータ・スヴィロヴァらと、「キノキ」を作り、1922年には、内戦から戻ったミハイル・カウフマンが加わった。カメラ（キノ・グラース、映画の目）が、人間の目に勝る、というのが、その主張だった。1922〜25年に、23本のニュース映画『キノ・プラウダ』を作った。「プラウダ」は、真実と、党の新聞の題を、ともに指す。生まれた名前は、資料によって、ダヴィド・アベレヴィチ・カウフマンとも、デニス・アブラモヴィチ・カウフマンとも書かれる。"

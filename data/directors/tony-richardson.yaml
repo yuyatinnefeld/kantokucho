@@ -15,6 +15,11 @@ themes: [class, youth, social-conflict, power]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1928年6月5日、ウェスト・ヨークシャーのシプリーで生まれた。オックスフォード大学ウォダム・カレッジで英文学を学び、1952年に卒業した。在学中の1949年から51年は、大学演劇協会の会長を務めた。卒業後はBBCの監督養成課程に入り、1953年にテレビの制作と演出を始めた。"
+      en: "Richardson was born in Shipley, West Yorkshire, on 5 June 1928. He read English at Wadham College, Oxford, graduating in 1952, and was president of the Oxford University Drama Society from 1949 to 1951. After Oxford he joined the BBC's directors' training program, and in 1953 he began producing and directing for BBC television."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/tony-richardson
   - heading: { ja: ロイヤル・コートの演出家, en: A Royal Court director }
     body:
       ja: "イングリッシュ・ステージ・カンパニーは、ロイヤル・コート劇場を拠点に選び、3作目の、ジョン・オズボーン作、リチャードソン演出の『怒りをこめて振り返れ』（1956）で、野心を果たした。映画では、リチャードソンとオズボーンが、ウッドフォール・フィルムズを作り（1958年とも1959年とも）、最初の企画は、『怒りをこめて振り返れ』（1959）と『エンターテイナー』（1960）の映画化だったが、舞台ほどの成功は収めなかった。"

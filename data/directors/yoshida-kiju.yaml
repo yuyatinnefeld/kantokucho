@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [shochiku]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: フランス文学から松竹へ, en: From French literature to Shochiku }
+    body:
+      ja: "1933年2月16日に生まれた。東京大学でフランス文学を学び、1955年に松竹に入った。最初は助監督で、小津安二郎と木下惠介のもとについた。1960年に『ろくでなし』で監督デビューした。"
+      en: "Yoshishige Yoshida was born on 16 February 1933. He studied French literature at the University of Tokyo and joined Shochiku in 1955. He started as an assistant to Yasujiro Ozu and Keisuke Kinoshita. He made his directing debut with Good-for-Nothing in 1960."
+    source: https://www.bfi.org.uk/news/yoshishige-yoshida-obituary-leading-light-japanese-new-wave
   - heading: { ja: 松竹のヌーヴェル・ヴァーグ, en: Shochikus New Wave }
     body:
       ja: "吉田喜重は、大島渚、篠田正浩とともに、松竹が「ヌーヴェル・ヴァーグ」として売りだした、3人の若手の1人だった。20代で、スタジオに選ばれて、監督デビューした。『秋津温泉』（1962）は、初期のスタジオ時代の傑作とされ、結核を療養する兵士と、旅館の娘の、叶わぬ恋の話。"

@@ -16,6 +16,11 @@ themes: [identity, tradition, colonialism, cinema]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 技師から民族誌へ, en: From engineer to ethnography }
+    body:
+      ja: "1917年5月31日、パリで生まれた。アンリ4世校で文学を修め、国立土木学校で土木技師の資格を得た。ドイツ占領下は技師として西アフリカで働き、ソンガイの儀礼を目にして人類学へ向かった。解放後はマルセル・モースとマルセル・グリオールに学んだ。1946年、グリオールに勧められ、16ミリカメラを持ってニジェール川を丸木舟で下った。この旅から、最初の民族誌映画『Au pays des mages noirs』（1947）が生まれた。"
+      en: "Jean Rouch was born in Paris on 31 May 1917. He studied literature at the Lycée Henri IV and civil engineering at the École nationale des ponts et chaussées. During the German occupation he worked as an engineer in West Africa, where watching Songhay rituals drew him to anthropology. After the liberation he studied under Marcel Mauss and Marcel Griaule. In 1946, at Griaule's urging, he went down the Niger River by dugout canoe with a 16mm camera. The trip led to his first ethnographic film, Au pays des mages noirs (1947)."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/rouch-jean
   - heading: { ja: 『ある夏の記録』の軽いカメラ, en: The light camera of Chronicle of a Summer }
     body:
       ja: "ルーシュと社会学者エドガール・モランは、1960年に、パリで、『ある夏の記録』を撮った。ルーシュと技師のアンドレ・クータンが、フランスで使われた最初の、手持ちの、同時録音の16ミリカメラの試作機を作った。軽いKMTクータン＝マトー＝エクレールは、ナグラの録音機とつなげ、音と映像を同時に取れた。初期の共同作業がうまくいかず、ミシェル・ブローが、撮影に加わった。この映画で、「シネマ・ヴェリテ」の語が広まったが、観客が、「画面の真実」と読むので、2人はのちに使わなくなった。"

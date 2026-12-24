@@ -15,6 +15,11 @@ themes: [power, religion, honor, fate, love]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1881年、セシル・B・デミルはマサチューセッツ州アッシュフィールドで生まれた。父ヘンリーは劇作家で、デミルが12歳のときに亡くなる。母マチルダは女子校の経営に失敗し、ニューヨークで劇場の代理人になった。デミルはペンシルベニア軍事大学のあと、アメリカ演劇アカデミーを1900年に卒業して俳優になる。1913年、友人のジェシー・ラスキーと『The Great Train Robbery』（1903）を見たのが、映画の仕事のはじまりだった。翌1914年、会社の最初の作品『The Squaw Man』を手がける。"
+      en: "Cecil B. DeMille was born in Ashfield, Massachusetts, in 1881. His father Henry became a successful playwright and died when DeMille was twelve; his mother, Matilde Beatrice Samuel, failed at running a school for girls and became a theatrical agent in New York. DeMille attended the Pennsylvania Military College and then the American Academy of Dramatic Arts, graduating in 1900 and taking an acting job. In 1913 he and his friend Jesse L. Lasky saw The Great Train Robbery (1903), and his real career began; the next year he was in charge of The Squaw Man, the company's first production."
+    source: https://www.ebsco.com/research-starters/history/cecil-b-demille
   - heading: { ja: ハリウッドの納屋で, en: In a Hollywood barn }
     body:
       ja: "デミルは、ハリウッドの、ヴァインとセルマの角の納屋を借りて、最初の長編、西部劇の『スコーマン』（1914）を撮った。のちに、1918年と1931年に、リメイクした。"

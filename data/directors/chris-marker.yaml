@@ -15,6 +15,11 @@ settings: [urban, historical, dystopian, war-torn]
 artistic_identities: [poetic, formalism, existentialism, social-critical, surrealism]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 名前をいくつも持つ人, en: A man of many names }
+    body:
+      ja: "クリス・マルケルは、本人の名ではなく、半ダースほどある偽名のひとつである。本名はクリスチャン・フランソワ・ブーシュ＝ヴィルヌーヴとされ、1921年7月29日にパリ郊外のヌイイ＝シュル＝セーヌで生まれた（ウランバートルとする出典もある）。本人は「遠い国」で生まれたという伝説を育てた。第二次大戦ではレジスタンスで戦い、のちにアメリカ軍に入る。戦後は詩人、小説家、ジャーナリストとして世界を旅し、1952年に『Olympia 52』を、翌年に『Les Statues meurent aussi』を共同で撮った。"
+      en: "Marker is not his name but one of half a dozen aliases. He was born Christian François Bouche-Villeneuve, usually said to be on July 29, 1921, in Neuilly-sur-Seine (one source says Ulan Bator, Mongolia), and he allowed a legend to grow up about his birth in a far-off country. During World War II he was a resistance fighter and then joined the American army. After the war he worked as a poet, novelist and journalist whose travels took him all over the world, and in 1952 he made Olympia 52, followed in 1953 by Les Statues meurent aussi, which he co-directed."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/marker-chris
   - heading: { ja: 『彫像もまた死す』, en: Statues Also Die }
     body:
       ja: "アラン・レネとの共同の『彫像もまた死す』（1953）は、植民地主義への批判のため、フランスで、1953年から63年まで、国立映画センターに上映を禁じられた。完全版が観客に届いたのは、1968年だった。"

@@ -15,6 +15,11 @@ themes: [childhood, morality, guilt]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 建築から短編へ, en: From architecture to shorts }
+    body:
+      ja: "ルネ・クレマンは、1913年3月18日にボルドーで生まれた。エコール・デ・ボザールで建築を学んだ。学生だった1930年代の初めに、アニメ『Cesar chez les Gaulois』を作った。1936年には、ジャック・タチと短編『Soigne ton gauche』を撮った。1936年から39年は、アラビアや北アフリカで記録映画を撮った。"
+      en: "René Clément was born in Bordeaux on 18 March 1913. He studied architecture at the École des Beaux-Arts. As a student in the early 1930s he made the animated film Cesar chez les Gaulois. In 1936 he directed the short Soigne ton gauche with Jacques Tati. From 1936 to 1939 he made documentaries in Arabia and North Africa."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/clement-rene
   - heading: { ja: 『鉄路の闘い』, en: Battle of the Rails }
     body:
       ja: "クレマンは、記録短編を撮ったあとで、『鉄路の闘い』（1946）を撮った。ナチスの占領に抵抗した、フランスの鉄道労働者（「シュミノ」）への敬意で、記録映画のような様式を使う。出演者は、おもに素人で、実際の抵抗活動を再現した人もいる。"

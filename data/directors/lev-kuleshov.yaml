@@ -16,6 +16,11 @@ themes: [power, social-conflict, cinema, labor]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: バウエルの美術助手, en: Assistant to Bauer }
+    body:
+      ja: "クレショフは、1899年、ロシアのタンボフで生まれた。1914年から16年まで、モスクワの美術学校で絵を学んだ。1916年には、監督エフゲニー・バウエルの美術助手として、映画の仕事に就いた。同じころ、編集の実験を始めた。1918年の『プライト技師の計画』が、監督として最初にクレジットされた作品になった。"
+      en: "Kuleshov was born in Tambov, Russia, in 1899. He studied painting at the Fine Arts School in Moscow from 1914 to 1916. In 1916 he began working in film as a set designer for director Evgeni Bauer, and around then started experimenting with editing. Engineer Prite's Project (1918) was his first credited film as director."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/kuleshov-lev
   - heading: { ja: モンタージュの父, en: The father of montage }
     body:
       ja: "BFIは、クレショフを、モンタージュの父として、歴史書に書かれる人と呼ぶ。好みが、クレムリンの検閲者と、いつも合ったわけではなかった。プドフキンは、映像の衝突でなく、連結に基づく編集の様式を作り、モンタージュで人物を作ろうとした。エイゼンシュテインは、クレショフの弟子で、弁証法的モンタージュを加えたとされる。"

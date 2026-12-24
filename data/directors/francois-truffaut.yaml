@@ -15,6 +15,11 @@ artistic_identities: [humanism, poetic, realism, formalism]
 composers: [georges-delerue, bernard-herrmann]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 映画クラブと少年観察所, en: Film clubs and a juvenile center }
+    body:
+      ja: "1932年2月6日、パリで、未婚の母ジャニーヌのもとに生まれた。1933年に母が結婚し、ロラン・トリュフォーの養子になった。両親の家に入ったのは、祖母が死んだ1942年だった。十代で映画クラブを始めて借金を重ね、少年観察所に送られた。批評家アンドレ・バザンが引き受け、1948年に助手に雇った。"
+      en: "Truffaut was born in Paris on 6 February 1932 to an unmarried mother, Janine de Monferrand. After she married in 1933, Roland Truffaut adopted him. He joined his parents' household only in 1942, after his grandmother died. As a teenager he tried to run a film club, piled up debts and was sent to a juvenile observation center. The critic André Bazin took him in and hired him as an assistant in 1948."
+    source: https://www.tcm.com/articles/236430/francois-truffaut-profile
   - heading: { ja: 「鬼のような」批評家, en: A merciless critic }
     body:
       ja: "『カイエ・デュ・シネマ』の批評家になり、のちに編集者にもなった。批評は容赦なく、厳しいことで知られた。同誌は、アンドレ・バザンらが1951年4月に創刊した。"

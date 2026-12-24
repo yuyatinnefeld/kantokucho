@@ -14,6 +14,11 @@ genres: [drama, romance]
 themes: [love, death, fate, tradition]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 美術教師をめざして, en: Aiming to teach art }
+    body:
+      ja: "1912年4月21日、フランス北東部アルデンヌ県のシャップに生まれた。叔父は作家ロラン・ドルジュレスで、のちに映画人を紹介してくれた。美術を学び、美術教師をめざしたが、戦争で道が変わった。捕虜収容所にも入った。帰還後、ジャック・フェデー、ブニュエル、ジャック・ベッケルの助手についた。"
+      en: "Marcel Camus was born on 21 April 1912 in Chappes, in the Ardennes. His uncle was the novelist Roland Dorgelès, who later introduced him to filmmakers. He studied art, meaning to teach it, but the Second World War changed his course, and he spent time in a prisoner-of-war camp. Afterward he assisted Jacques Feyder, Luis Buñuel and Jacques Becker."
+    source: https://en.wikipedia.org/wiki/Marcel_Camus
   - heading: { ja: リオのカーニバルで撮った『黒いオルフェ』, en: Black Orpheus shot in Rio }
     body:
       ja: "『黒いオルフェ』（1959）は、オルフェウスとエウリュディケの神話を、カーニバルの、リオのファヴェーラに移した。カミュは、1957年のリオのカーニバルのパレードの映像を、撮影のジャン・ブルゴワンの、磨かれた撮影と混ぜた。3年の仕事の頂点だった。"

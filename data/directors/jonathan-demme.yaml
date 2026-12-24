@@ -15,6 +15,11 @@ themes: [identity, obsession, morality]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1944年2月22日、ニューヨーク州ボールドウィンに生まれた。父ロバートは広報の仕事をしていた。育ったのはロックビルセンターと、フロリダ州マイアミ。マイアミのサウスウェスト高校を出て、フロリダ大学に進んだ。1971年、『Angels Hard as They Come』の脚本と製作を手がけた。"
+      en: "Jonathan Demme was born on February 22, 1944, in Baldwin, New York. His father, Robert, worked in public relations. He grew up in Rockville Centre and in Miami, Florida. After Southwest Miami High School he attended the University of Florida. In 1971 he co-wrote and produced Angels Hard as They Come."
+    source: https://en.wikipedia.org/wiki/Jonathan_Demme
   - heading: { ja: コーマンの下で, en: Under Corman }
     body:
       ja: "デミは、ロジャー・コーマンのニュー・ワールド・ピクチャーズで、始めた。女性刑務所もののパロディ『Caged Heat』（1974）が、本格的な監督デビューで、撮影はタク・フジモト。続けて、コーマンの下で、犯罪コメディ『Crazy Mama』（1975）と『Fighting Mad』（1976）を撮った。"

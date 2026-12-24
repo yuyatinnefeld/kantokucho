@@ -16,6 +16,11 @@ themes: [labor, power, control]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 法学の教室から, en: From the law classroom }
+    body:
+      ja: "ワイズマンは、ボストンの郊外で生まれ育った。ウィリアムズ大学で英語と政治学を学び、イェール大学で法学位を得た。陸軍に2年いて、そのあとパリで2年を過ごした。帰国後はボストン大学のロースクールで教えた。学生を連れて行ったブリッジウォーターへの見学が、最初の映画につながった。"
+      en: "Wiseman was born and raised in a Boston suburb. He studied English and political science at Williams College and took a law degree at Yale. After two years in the Army he spent two years in Paris. Back in Boston he taught at Boston University Law School. Field trips with his students to Bridgewater led to his first documentary."
+    source: https://www.documentary.org/node/35296
   - heading: { ja: 『Titicut Follies』, en: Titicut Follies }
     body:
       ja: "ワイズマンは、刑法の授業を教えているときに、最初のドキュメンタリーを撮る着想を得た、とTCMは書く。イェール大学で法律を学んでいる。『Titicut Follies』は、ブリッジウォーター州立病院で撮り、80時間の16ミリのフィルムを、6か月かけて、87分に編集した。"

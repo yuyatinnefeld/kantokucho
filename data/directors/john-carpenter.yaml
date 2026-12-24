@@ -15,6 +15,11 @@ themes: [paranoia, fate, control]
 studios: [universal, columbia]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 大学の父とケンタッキー, en: A professor's son in Kentucky }
+    body:
+      ja: "1948年1月16日、ニューヨーク州カーセージに生まれた。5歳のとき、父が音楽史と音楽理論を教えるため、一家はケンタッキー州ボウリンググリーンへ移った。西部劇とホラーに夢中になり、自分でも映画を撮りたいと願った。1966年から68年までウェスタン・ケンタッキー大学に通い、南カリフォルニア大学の映画科へ移った。在学中に『Dark Star』を撮りはじめ、学校を離れて仕上げた。"
+      en: "John Carpenter was born on January 16, 1948, in Carthage, New York. When he was five, his father took a job teaching music history and theory at Western Kentucky University, and the family moved to Bowling Green. He loved westerns and horror films and hoped to make movies himself. After attending Western Kentucky from 1966 to 1968, he transferred to USC's cinema program. He began Dark Star as a student and left school to finish it."
+    source: https://www.nfi.edu/john-carpenter/
   - heading: { ja: ホークスへの敬意, en: A debt to Hawks }
     body:
       ja: "カーペンターは、ハワード・ホークスを敬い、初期の『要塞警察』（1976）は、ホークスの『リオ・ブラボー』（1959）の、非公式なリメイクだと書く資料がある。"

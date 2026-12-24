@@ -15,6 +15,11 @@ themes: [guilt, communication, morality]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 俳優から監督へ, en: From actor to director }
+    body:
+      ja: "マッカーシーの故郷は、ニュージャージー州のニュー・プロビデンスである。イェール大学の演劇学部で、演技の学位を取った。そのあとボストン、ミネアポリス、シカゴで、即興劇とスケッチコメディに出た。ニューヨークでは、舞台やテレビや独立系映画の俳優として働いた。映画を本気で学んだのは、イェールを出た20代の終わりである。ヌーヴェルヴァーグ、ベルイマン、小津に出会った。"
+      en: "McCarthy's hometown is New Providence, New Jersey. He earned a degree in acting from the Yale School of Drama, then did improv and sketch comedy in Boston, Minneapolis and Chicago. In New York he worked as an actor in theater, television and independent films. He only began studying cinema seriously in his late twenties, after Yale, discovering the French New Wave, Bergman and Ozu."
+    source: https://www.dga.org/craft/dgaq/issues/1202-spring-2012/indie-voice-tom-mccarthy
   - heading: { ja: 『The Station Agent』, en: The Station Agent }
     body:
       ja: "『The Station Agent』（2003）は、列車が好きな男を、ピーター・ディンクレイジが演じ、孤独が、孤独な女性と、ホットドッグ屋の男に破られる。サンダンスで初上映され、3つの賞を受け、BAFTAの脚本賞も受けた。"

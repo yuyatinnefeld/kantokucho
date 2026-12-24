@@ -15,6 +15,11 @@ themes: [labor, class, power, corruption]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 町の映画館から劇団へ, en: From a small-town cinema to the stage }
+    body:
+      ja: "ブロッカは、1939年、ソルソゴン州ピラールで生まれた。大工や舟大工をした父は、政治的な復讐とみられる事件で殺された。母は、ヌエバ・エシハ州サンホセの実家に移り、2人の息子を育てた。ブロッカは、町の映画館でハリウッド映画に通い、奨学金でフィリピン大学に進んだが、1年で失った。のちにPETAに加わり、1970年に最初の長編を撮った。"
+      en: "Brocka was born in 1939 in Pilar, Sorsogon. His father, an itinerant carpenter and boat-builder, was killed in what looked like a political vendetta. His mother moved to her hometown of San Jose, Nueva Ecija, and raised two sons. Brocka watched Hollywood films at a small-town cinema and won a scholarship to the University of the Philippines, but lost it after a year. He later joined PETA and directed his first feature in 1970."
+    source: https://bantayogngmgabayani.org/?p=887
   - heading: { ja: 劇団PETAと戒厳令下の3週間, en: The PETA troupe and three weeks under martial law }
     body:
       ja: "ブロッカは、自分の劇団、PETAカリナンガン・アンサンブルの俳優を、よく映画に使った。舞台では、『欲望という名の電車』と『ゴドーを待ちながら』も演出した。『Insiang』（1976）は、マルコスの戒厳令による夜間外出禁止令のもと、わずか3週間で撮られた。"

@@ -15,6 +15,11 @@ themes: [death, body, surveillance]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 岡山の田舎から東大へ, en: From rural Okayama to Tokyo }
+    body:
+      ja: "岡山の田舎で育ち、友人と映画館に通った。東京大学に入ったが、数学と物理に飽きて文系に移り、アジア研究の学科に進んだ。蓮實重彦の映画ゼミに出て、フィリピン映画の論文を書いた。名画座で年に約300本を観て、『Letter from an Unknown Woman』でスクリーンの向こう側に行きたいと思った。卒業後は日活に入り、助監督を務めて、1992年に監督デビューした。"
+      en: "He grew up in rural Okayama, going to the movies with friends. He entered the University of Tokyo but, tired of math and physics, moved to the humanities and the Asian studies department. In Shigehiko Hasumi's film seminar he wrote a thesis on Philippine cinema. He saw about 300 films a year in repertory cinemas, and Letter from an Unknown Woman made him want to go to the other side of the screen. After graduating he joined Nikkatsu, worked as an assistant director, and made his directing debut in 1992."
+    source: https://www.u-tokyo.ac.jp/focus/en/features/z1304_00197.html
   - heading: { ja: 師を撮る, en: Filming his mentor }
     body:
       ja: "2000年に、長編の合間に、中田は、師の小沼勝についてのドキュメンタリー『Sadistic and Masochistic』を監督した。"

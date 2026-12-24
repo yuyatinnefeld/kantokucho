@@ -15,6 +15,11 @@ themes: [family, relationship, memory]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: サンタバーバラからクーパー・ユニオンへ, en: From Santa Barbara to Cooper Union }
+    body:
+      ja: "1970年、4歳のとき、一家はベイエリアからサンタバーバラへ移った。父が美術館の館長になったからだ。ミルズはパンクに夢中になり、高校では染めた髪をからかわれた。ニューヨークのクーパー・ユニオンに進み、1989年に卒業する。映画学校には行かず、グラフィックデザイナーとして働きはじめた。"
+      en: "In 1970, when Mills was four, his family moved from the Bay Area to Santa Barbara, where his father became director of the art museum. Mills got into punk, and was teased in high school for his dyed hair. He went to Cooper Union in New York and graduated in 1989. He never attended film school, and began work as a graphic designer."
+    source: https://www.theringer.com/2016/12/27/movies/mike-mills-20th-century-women-ca3af3be4181
   - heading: { ja: グラフィックデザイナーから, en: From graphic design }
     body:
       ja: "ミルズは、映画の前に、グラフィックデザイナーとして、ビースティ・ボーイズ、ソニック・ユース、X-Girlなどの仕事をし、のちに、エールやヨーコ・オノのミュージックビデオを撮った。"

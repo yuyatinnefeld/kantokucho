@@ -15,6 +15,11 @@ themes: [fate, morality, obsession, nature]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 病弱の少年とボクシング, en: A sickly boy and the ring }
+    body:
+      ja: "1906年8月5日、ミズーリ州ネバダに生まれた。父は俳優ウォルター・ヒューストンで、両親は1912年に離婚した。1916年、心臓肥大と腎臓の病と診断され、病弱な少年期を送った。のちにロサンゼルスで高校に通い、軽量級のボクサーになった。1924年にニューヨークへ出て舞台に立ち、記者や脚本家を経て、1941年に『マルタの鷹』で監督になった。"
+      en: "John Huston was born on August 5, 1906, in Nevada, Missouri. His father was the actor Walter Huston, and his parents divorced in 1912. In 1916 he was diagnosed with an enlarged heart and a kidney disease, and was a sickly child. He later attended high school in Los Angeles and boxed as a lightweight. He moved to New York in 1924 to act on stage, worked as a journalist and screenwriter, and became a director with The Maltese Falcon in 1941."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/john-huston
   - heading: { ja: 絵コンテつきの『マルタの鷹』, en: A sketched-out Maltese Falcon }
     body:
       ja: "『マルタの鷹』は、原作に忠実に、場面ごとの視覚と文章の指示を細かく書いた脚本で撮った。製作用のスケッチも多く描き、ウィリアム・ワイラーに見せている。撮影も、いくつかの外景を除き、多くを物語の順に進めた。一場面ずつ指示を書き込むこの方法を使ったのは、ヒューストンではこの1本だけだった。"

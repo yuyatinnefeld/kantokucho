@@ -15,6 +15,11 @@ themes: [love, dream, family, desire]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: テント興行の家, en: A family of the tent show }
+    body:
+      ja: "1903年2月28日、シカゴの芝居一家に生まれた。両親と叔父は、中西部を巡業するテント興行を営んでいた。若いころは、シカゴの劇場チェーン、バラバン・アンド・カッツで衣装とセットを手がけた。1931年にニューヨークへ移り、1935年にはブロードウェイのミュージカルを演出していた。1940年、プロデューサーのアーサー・フリードに呼ばれて、ハリウッドへ行った。"
+      en: "Vincente Minnelli was born in Chicago on 28 February 1903 into a theatrical family. His parents and uncle ran a tent show that toured the Midwest. As a young man he designed costumes and sets for the Chicago theater chain Balaban and Katz. He moved to New York in 1931 and by 1935 was directing Broadway musicals. In 1940 producer Arthur Freed brought him to Hollywood."
+    source: https://www.tcm.com/articles/featured-directors/37752/vincente-minnelli-profile
   - heading: { ja: イーキンズの絵のような, en: Like paintings by Thomas Eakins }
     body:
       ja: "『若草の頃』（1944）は、ミネリの最初のテクニカラーの映画で、絵画の世界から、見た目を引き出した。ミネリは、「映画全体が、トマス・イーキンズの絵の見た目であるべきだと思った。ただし、まねるほどではなく」と話している。"

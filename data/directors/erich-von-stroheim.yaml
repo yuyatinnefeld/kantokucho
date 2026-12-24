@@ -17,6 +17,11 @@ partial: true   # 全作品ではない
 studios: [mgm]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 帽子屋の息子, en: A hatmaker's son }
+    body:
+      ja: "1885年9月22日、エーリッヒ・シュトロハイムはウィーンで生まれた。本人は貴族の家の話をいくつも語ったが、実際の父ベンノは麦わら帽子を売る商人で、彼は父の帽子工場で監督をしていた。1909年に新しい生活を求めてアメリカへ渡り、エリス島では一文無しだったのに、名を「フォン・シュトロハイム」と書いた。1914年から15年はD・W・グリフィスの下で俳優、助手、軍事顧問を務め、1918年（1919年とも）に『Blind Husbands』で初めて監督をした。"
+      en: "Erich von Stroheim was born in Vienna on September 22, 1885. He enjoyed telling elaborate tales of a noble family, but his father, Benno Stroheim, sold straw hats for a living, and Erich worked as a supervisor in his father's hat factory. In 1909 he decided to start a new life in the United States; he landed at Ellis Island penniless but listed himself as von Stroheim. In 1914 and 1915 he was an actor, assistant and military adviser for D. W. Griffith, and in 1918 (1919 in another entry) he directed Blind Husbands."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/erich-von-stroheim
   - heading: { ja: ウィーンの貴族の偽り, en: The Viennese aristocrat persona }
     body:
       ja: "BFIは、シュトロハイムが、オーストリアの伯爵とドイツの男爵夫人の息子で、広い軍事訓練を受けた、と自分を紹介した、と書く。D・W・グリフィスの内輪に、「技術顧問」として入りこんだ、とも書く。"

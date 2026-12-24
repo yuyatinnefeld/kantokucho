@@ -15,6 +15,11 @@ artistic_identities: [realism, humanism, social-critical]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: エンジの村とガッティ, en: The village of Engis and Gatti }
+    body:
+      ja: "1954年3月10日、リエージュ近郊のアウィルに生まれた。兄ジャン＝ピエールは1951年生まれ。2人は鉄鋼の町セランに近いエンジで育った。父は工業製図工で、家はカトリックだった。中等学校を出て劇作家アルマン・ガッティに会い、リュックはリエージュ大学をやめて合流した。ガッティのもとでビデオを手にした。"
+      en: "Luc Dardenne was born on 10 March 1954 in Les Awirs, near Liège; his brother Jean-Pierre was born in 1951. They grew up in Engis, near the steel town of Seraing. Their father was an industrial draftsman and the household was Catholic. After secondary school they met the playwright Armand Gatti, and Luc left the University of Liège to join him. With Gatti he first took up video."
+    source: https://www.universalis.fr/encyclopedie/dardenne-jean-pierre-et-luc/
   - heading: { ja: 記録映画から, en: From documentaries }
     body:
       ja: "兄弟は、1974年から、社会的な映像や報告を撮りはじめ、制作の場「デリーヴ」から記録映画を作った。1970〜80年代には、セランで何本も撮り、2本目の劇映画『Je pense à vous』（1992）からは、セランが、ほぼ、虚構の世界の全部になった。"

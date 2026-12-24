@@ -17,6 +17,11 @@ composers: [alan-silvestri]
 studios: [amblin, universal, dreamworks]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 学生映画から, en: From student films }
+    body:
+      ja: "ロバート・ゼメキスは、1951年5月14日にシカゴで生まれた。ノーザンイリノイ大学に進んだあと、南カリフォルニア大学の映画学科を1973年に卒業した。学生映画『Field of Honor』（1973）は、学生アカデミー賞の審査員特別賞を受けた。1970年代には、広告の編集もした。初の長編は『I Wanna Hold Your Hand』（1978）。"
+      en: "Robert Zemeckis was born in Chicago on 14 May 1951. He attended Northern Illinois University, then graduated from the University of Southern California film school in 1973. His student film Field of Honor (1973) won a Special Jury Award at the Student Academy Awards. In the 1970s he also worked as a cutter of advertisements. His first feature was I Wanna Hold Your Hand (1978)."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/zemeckis-robert
   - heading: { ja: 『ポーラー・エクスプレス』のパフォーマンス・キャプチャー, en: Performance capture in The Polar Express }
     body:
       ja: "『ポーラー・エクスプレス』（2004）は、完全にデジタルの、パフォーマンス・キャプチャーの最初の長編とされ、トム・ハンクスが、5つの役を演じる。人間の俳優が動きを演じ、それが、本物そっくりのアニメーションに変換される。『フォレスト・ガンプ』の冒頭の、舞う羽根は、その自由さが、『ポーラー・エクスプレス』の、舞う切符に比べられる。"

@@ -15,6 +15,11 @@ artistic_identities: [realism, existentialism]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 海軍学校から新聞記者へ, en: From naval school to the newsroom }
+    body:
+      ja: "1907年、フランスのニオールに生まれた。ブレストの海軍学校に通い、のちにパリの「パリ・ミディ」紙の記者になる。1930年、取材したアドルフ・オッソから映画の仕事に誘われた。カルミネ・ガローネやアナトール・リトヴァクの助手を務めたが、胸膜炎で1934年から4年間、療養所で過ごした。"
+      en: "Clouzot was born in 1907 in Niort, France. He attended the naval school in Brest, then became a reporter for Paris-Midi. In 1930, while interviewing Adolphe Osso, he was offered a job in the film industry. He assisted Carmine Gallone, Anatole Litvak and others, until pleurisy sent him to sanatoriums from 1934 to 1938."
+    source: https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/clouzot-henri-georges
   - heading: { ja: 厳しい現場, en: A demanding set }
     body:
       ja: "クルーゾーは、必要な感情を引き出すために、俳優の頭をたたくのが好きだった、とセンス・オブ・シネマは書く。セシル・オーブリーをなぐるのを見た人がいた、とも伝える。『悪魔のような女』では、吐き気をもよおした出演者に、腐った魚を食べさせた、という極端な方法を使ったとも書かれる。"

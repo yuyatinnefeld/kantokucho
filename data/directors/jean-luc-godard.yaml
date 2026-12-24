@@ -16,6 +16,11 @@ artistic_identities: [formalism, existentialism, expressionism, social-critical,
 composers: [georges-delerue]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1930年12月3日、パリで生まれた。父はスイス人の医師ポール、母はパリバ銀行の創設者の娘オディル。4歳のとき一家はスイスへ移り、戦争中の大半をそこで過ごした。1949年にパリへ戻り、ソルボンヌで人類学の履修登録をしたが、授業には出なかった。かわりにシネマテーク・フランセーズに通い、1952年から『カイエ・デュ・シネマ』に批評を書いた。1954年には、ダム工事の現場で働きながら記録映画『Opération béton』を撮った。"
+      en: "Jean-Luc Godard was born in Paris on 3 December 1930. His father Paul was a Swiss physician, and his mother Odile was the daughter of a founder of Banque Paribas. When he was four the family moved to Switzerland, where he spent most of the war. He returned to Paris in 1949 and registered for an anthropology certificate at the Sorbonne, but did not attend classes. Instead he went to the Cinémathèque Française and wrote for Cahiers du Cinéma from 1952. In 1954, while working at a dam construction site, he shot the documentary Opération béton."
+    source: https://en.wikipedia.org/wiki/Jean-Luc_Godard
   - heading: { ja: 批評家から監督へ, en: From critic to director }
     body:
       ja: "『カイエ・デュ・シネマ』の批評家として知られた。同誌の仲間の批評家5人のうち、長編を撮りはじめたのは最後だった。フランスの映画人がハリウッド規模の映画を少ない予算で作ろうとしている、と彼らは感じていた。"

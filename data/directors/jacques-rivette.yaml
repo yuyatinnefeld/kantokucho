@@ -15,6 +15,11 @@ themes: [cinema, obsession, time, desire, dream]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: コクトーの撮影日記, en: Cocteau’s production diary }
+    body:
+      ja: "リヴェットは1928年、ルーアンに生まれた。コクトーが書いた『美女と野獣』の撮影日記を読み、映画を志した。1949年に16ミリの無声短編『Aux Quatre Coins』を撮った。のちパリへ出て映画学校IDHECの試験を受けたが、口述で落ちた。以後は映画を見続ける日々が始まった。"
+      en: "Rivette was born in Rouen in 1928. Reading Jean Cocteau’s diary of making La Belle et la Bête set him on filmmaking. In 1949 he shot a 16mm silent short, Aux Quatre Coins. He then moved to Paris hoping to study cinema, but failed the oral exam for the film school IDHEC. A life of constant film-going followed."
+    source: https://www.bfi.org.uk/sight-and-sound/news/jacques-rivette-1928-2016
   - heading: { ja: 『カイエ』の批評家から, en: From Cahiers critic to director }
     body:
       ja: "リヴェットも、ヌーヴェルヴァーグの仲間の多くと同じく、『カイエ・デュ・シネマ』の批評家から始めた。長編の初作は『パリはわれらのもの』で、1961年（1960年とも）に公開されたが、撮影は1957〜59年だった。『カイエ』の編集長は、1963年から65年だった。"

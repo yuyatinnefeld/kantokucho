@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [toho]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 新派俳優の息子, en: A shinpa actor’s son }
+    body:
+      ja: "1905年12月30日、東京で生まれた。父は新派の俳優で、稲垣も子どものころから舞台に立った。1922年、日活に俳優として入る。やがて監督になりたいと考え、片岡千恵蔵の千恵プロダクションに加わった。"
+      en: "Inagaki was born in Tokyo on 30 December 1905, the son of a shinpa actor, and appeared on stage as a child. In 1922 he joined Nikkatsu as an actor. Wanting to direct, he then joined Chiezo Kataoka’s Chiezo Productions."
+    source: https://en.wikipedia.org/wiki/Hiroshi_Inagaki
   - heading: { ja: サイレントの俳優から, en: From a silent-era actor }
     body:
       ja: "稲垣浩は、サイレント期に、俳優として始め、伊藤大輔の助監督を務め、1927年に、監督を始めた。1950〜51年に、『佐々木小次郎』の3部作を、1967年に、4本目を撮った。"

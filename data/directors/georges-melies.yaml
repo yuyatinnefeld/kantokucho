@@ -15,6 +15,11 @@ forms: [silent]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 靴屋の息子の人形劇, en: A shoemaker's son and his puppet shows }
+    body:
+      ja: "メリエスは、1861年12月8日にパリで生まれた。父は靴の製造で成功した人で、本人は画家を望んだが、父は靴の商売に入れと言った。10歳ごろから人形劇の舞台を作り、ロベール＝ウーダンの奇術も見ている。ロンドンでは、マスケリンとクックの奇術に強く影響された。1895年にリュミエールの上映を見て機材を買い、翌春から自分で映画を撮り始めた。"
+      en: "Méliès was born in Paris on 8 December 1861; his father was a prosperous shoe manufacturer, and although he wanted to be a painter, his father insisted he enter the shoe business. From around age ten he built sets for marionette shows and saw Robert-Houdin perform. In London he was strongly influenced by the illusions of Maskelyne and Cooke. After seeing a Lumière demonstration in 1895 he bought equipment and began making his own films in the spring of 1896."
+    source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/melies-georges-0
   - heading: { ja: ロベール＝ウーダン劇場, en: The Robert-Houdin Theatre }
     body:
       ja: "1888年に、父が引退したとき、メリエスは、事業の取り分で、ロベール＝ウーダン劇場を買った。ここで、演者、デザイナー、製作者としての腕を磨いた。この劇場が、最初の屋内の映画館を開き、メリエスは、映画づくりと並行して、長年運営した。"

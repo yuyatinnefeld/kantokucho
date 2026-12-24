@@ -16,6 +16,11 @@ forms: [silent, experimental, documentary]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 建築から絵画へ, en: From architecture to painting }
+    body:
+      ja: "1887年12月28日、ドイツのフランクフルト・アム・マインで生まれた。1905年にゲーテ・ギムナジウムを卒業し、1907年にチューリヒで建築を学びはじめた。1909年には、ミュンヘンで絵を学んだ。大戦では砲兵の中尉として東部戦線に出て、1917年まで療養所にいた。映画づくりは1919年に始め、最初の作品が「オープス」の連作になった。"
+      en: "Walter Ruttmann was born on 28 December 1887 in Frankfurt am Main, Germany. He finished the Goethe-Gymnasium in 1905 and began studying architecture in Zurich in 1907. In 1909 he studied painting in Munich. In the war he served as an artillery lieutenant on the Eastern Front and was in a sanatorium until 1917. He began making films in 1919, and his first works became the Opus series."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/ruttmann-walter
   - heading: { ja: 音だけの映画, en: Film made only of sound }
     body:
       ja: "『Weekend』（1930）は、言葉、音楽の断片、音を重ねた、画像のない作品で、フィルムの音声トラックだけで、ベルリンの週末の「音の絵」を作る。ルットマンは、ロッテ・ライニガーと、『アクメッド王子の冒険』（1926）でも組んだが、具体的に何を担当したかは、検索では分からなかった。"

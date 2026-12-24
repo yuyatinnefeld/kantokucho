@@ -15,6 +15,11 @@ themes: [youth, morality, family, relationship]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ライトの共同体から映画へ, en: From Wright's fellowship to film }
+    body:
+      ja: "1911年にウィスコンシン州で生まれ、本名はレイモンド・ニコラス・カインツルという。高校は、のちの監督ジョセフ・ロージーと同じだった。10代からラジオ番組を書いて作り、建築を学んだ。1931年にフランク・ロイド・ライトのタリアセンに招かれたが、数か月で終わった。ニューヨークでエリア・カザンと出会い、『A Tree Grows in Brooklyn』（1945）の製作についてまわって、映画を学んだ。"
+      en: "He was born in Wisconsin in 1911 as Raymond Nicholas Kienzle. He attended the same high school as the future director Joseph Losey. From his teens he wrote and produced radio programs, and he studied architecture. In 1931 Frank Lloyd Wright invited him to Taliesin, but the stay lasted only a few months. In New York he met Elia Kazan and learned filmmaking by following the production of A Tree Grows in Brooklyn (1945)."
+    source: https://www.tcm.com/articles/139352/nicholas-ray-profile
   - heading: { ja: 脚本家が替わった『理由なき反抗』, en: Rewriting Rebel Without a Cause }
     body:
       ja: "『理由なき反抗』の脚本は、すぐには決まらなかった。最初に書いたリーオン・ユーリスは、レイの考えと合わず去った。次のアーヴィング・シュルマンもうまくいかず、スチュワート・スターンに替わった。スターンは1955年3月までに最終稿を仕上げた。"

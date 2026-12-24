@@ -15,6 +15,11 @@ settings: [urban, rural, historical]
 artistic_identities: [surrealism, absurdism, social-critical, formalism]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: カランダの太鼓, en: The drums of Calanda }
+    body:
+      ja: "1900年、スペインのカランダに生まれた。7人きょうだいの長男で、父レオナルドは地主だった。一家はサラゴサへ移ったが、毎年の復活祭にはカランダへ帰り、太鼓の行列を見た。父のすすめでマドリードの学生寮へ入り、哲学文学部を1924年に卒業した。1926年にパリへ出て、ジャン・エプスタンの助手についた。"
+      en: "Luis Buñuel was born in 1900 in Calanda, Spain, the eldest of seven children; his father Leonardo was a landowner. The family moved to Zaragoza, but he returned to Calanda each Easter for the Procession of the Drums. At his father's urging he entered the Students' Residence in Madrid and took his degree in philosophy and letters in 1924. In 1926 he went to Paris and became Jean Epstein's assistant."
+    source: https://ebsco.com/research-starters/history/luis-bunuel
   - heading: { ja: ダリと『アンダルシアの犬』, en: Dalí and Un Chien Andalou }
     body:
       ja: "1928年のクリスマス、カダケスで、2人はそれぞれ夢の話をした。ダリは、手の中でアリが群がる夢。ブニュエルは、人の目を切り開く夢。これが『アンダルシアの犬』（1929）の核になった。脚本は6日間で書いたと、ブニュエルは話し、2人はそれを「完全な共生」と呼んだ。ダリはのちに自分の役割を大きく語ったが、当時の記録からは、そうは見えないとされる。続く『黄金時代』（1930）は、パリで右翼に襲撃され、映画館は荒らされた。1週間後に当局が上映を禁じ、フランスでは、1981年まで公に上映されなかった。"

@@ -15,6 +15,11 @@ themes: [power, identity, morality]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 隠れ家と、映画の道, en: Hiding, then a path to film }
+    body:
+      ja: "1938年2月18日、ブダペストの医者の家に生まれた。ユダヤ系から改宗した一家は、1944年10月から翌年2月にかけて離れ離れに隠れた。ザボーは孤児院にかくまわれ、父は敗戦の直後にジフテリアで亡くなった。16歳のとき、ベーラ・バラージュの本に出会い、映画監督を志す。のちにブダペストの映画演劇アカデミー（Academy of Drama and Film）に、約800人の志願者のうち11人として入った。"
+      en: "Szabó was born in Budapest on 18 February 1938, the son of a doctor from a long line of doctors. His family, Jews who had converted to Catholicism, was forced to separate and hide between October 1944 and February 1945. He survived in an orphanage, and his father died of diphtheria soon after the German defeat. At 16 a book by Béla Balázs inspired him to become a director, and he later entered the Academy of Drama and Film in Budapest as one of 11 admitted from about 800 applicants."
+    source: https://en.wikipedia.org/wiki/Istv%C3%A1n_Szab%C3%B3
   - heading: { ja: 『メフィスト』, en: Mephisto }
     body:
       ja: "『メフィスト』（1981）は、ザボーが監督し、共同で脚本を書いた作品で、クラウス・マンの小説が原作。ハンガリーの作品として、初めて、アカデミー外国語映画賞を受けた。クラウス・マリア・ブランダウアーが、ナチスの下で、長く求めた成功と喝采を手にする俳優ヘンドリック・ヘーフゲンを演じ、物語は、グスタフ・グリュンドゲンスの人生にゆるやかにもとづく。"

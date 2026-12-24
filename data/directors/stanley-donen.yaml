@@ -15,6 +15,11 @@ themes: [love, relationship, dream, desire]
 studios: [mgm]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: コロンビアのダンス教室, en: Dance lessons in Columbia }
+    body:
+      ja: "1924年4月13日、サウスカロライナ州コロンビアに生まれた。地元のタウン・シアターでダンスを習い、1940年までサウスカロライナ大学に通った。同じ1940年に、ミュージカル『パル・ジョーイ』でブロードウェイにデビューした。その舞台に出ていたジーン・ケリーが、ハリウッドでの出発を助けたとされる。"
+      en: "Stanley Donen was born on 13 April 1924 in Columbia, South Carolina. He studied dance at the Town Theater there and attended the University of South Carolina until 1940. That same year he made his Broadway debut in the musical Pal Joey. Gene Kelly, who starred in it, is said to have given him his start in Hollywood."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/donen-stanley
   - heading: { ja: ケリーの助手から, en: Gene Kellys assistant }
     body:
       ja: "ドーネンは、ジーン・ケリーの助手として始めた。『カバー・ガール』（1944）と『錨を上げて』（1945）で、ケリーの振りつけを手伝った。"

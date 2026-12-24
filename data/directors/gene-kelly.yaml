@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [mgm]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 母のダンス教室, en: His mother's dance school }
+    body:
+      ja: "1912年8月23日、ピッツバーグのイースト・リバティで生まれた。5人きょうだいの3番目で、父は出張の多い販売員だった。8歳のとき、母が働くダンス教室に入ったが、ダンスは好きでなかった。1931年から母の教室をジョンズタウンで手伝い、1932年に自分の教室を開いた。"
+      en: "Kelly was born on 23 August 1912 in East Liberty, Pittsburgh, the third of five children of a traveling salesman and his wife. At eight he enrolled in the dance school where his mother worked, though he disliked dancing at first. From 1931 he helped his mother run a school in Johnstown, and in 1932 he opened his own studio there."
+    source: https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kelly-eugene-curran-gene
   - heading: { ja: ダンス指導から, en: From dance instruction }
     body:
       ja: "ケリーは、ダンスの指導者として経歴を始めたとする資料がある。TCMの年表は、1938年に、ピッツバーグ・プレイハウスの『Hold Your Hats』で、舞台のダンス・ディレクター兼振付師としてデビューしたと書く。"

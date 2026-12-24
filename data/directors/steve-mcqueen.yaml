@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [film4, plan-b, searchlight]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: イーリングの少年, en: A boy in Ealing }
+    body:
+      ja: "1969年10月9日、ロンドン西部のイーリングに生まれた。両親はトリニダードとグレナダからの移民だった。学校では読字障害に苦しみ、弱視で眼帯をつけたため、遅れた学級に入れられたと本人は考えた。父は電気技師を望んだが、美術に惹かれた。チェルシー美術学校で絵画を学び、ゴールドスミスでスーパー8を初めて使った。1993年に卒業し、同じ年に白黒の無声短編『Bear』を撮った。"
+      en: "Steve McQueen was born on 9 October 1969 in Ealing, west London, to parents who had immigrated from Trinidad and Grenada. He struggled at school with dyslexia, and he believed that his eye patch for a lazy eye put him in slower classes. His father wanted him to become an electrical engineer, but he was drawn to art. He studied painting at Chelsea School of Art, then used a Super 8 camera for the first time at Goldsmiths. He graduated in 1993 and made the silent black-and-white short Bear that year."
+    source: https://ebsco.com/research-starters/film/steve-mcqueen-director
   - heading: { ja: 『ハンガー』, en: Hunger }
     body:
       ja: "最初の長編『ハンガー』（2008）は、カンヌで、カメラ・ドールを受け、イギリス人として初めての受賞だった。ハンガー・ストライキのボビー・サンズの最後の日々を、マイケル・ファスベンダーが演じ、後半の場面のため、医師の管理のもとで減量した。"

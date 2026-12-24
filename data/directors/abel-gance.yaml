@@ -17,6 +17,11 @@ partial: true   # 全作品ではない
 studios: [pathe]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1889年、アベル・ガンスはパリに生まれた。パリのコレージュ・シャプタルで学んだのち、18歳でブリュッセルのパルク劇場の俳優になり、劇作にも手を出す。1909年にはレオンス・ペレの『Molière』で映画に初出演し、ゴーモンにシナリオを売った。1911年に製作会社を作り、初めて監督した『La Digue』を撮る。"
+      en: "Abel Gance was born in Paris in 1889. He was educated at the Collège Chaptal in Paris, and at 18 became an actor at the Théâtre du Parc in Brussels, then a playwright. By 1909 he had made his debut as a film actor in Léonce Perret's Molière and was selling scenarios to Gaumont. In 1911 he formed a production company and directed his first film, La Digue."
+    source: https://ebsco.com/research-starters/history/abel-gance
   - heading: { ja: 3台のカメラ, en: Three cameras }
     body:
       ja: "ガンスは、3台のカメラを、並べて置き、それぞれが、広大なパノラマの3分の1を撮るようにした。結果として、通常の3倍の幅のスクリーンと、同期した3台の映写機が必要になった。『ナポレオン』（1927）の画面比は、1.33:1と4:1の三連画面とされる。複数の像のショットでは、フィルムを、複雑な計算で、カメラの中で、露光と再露光した。"

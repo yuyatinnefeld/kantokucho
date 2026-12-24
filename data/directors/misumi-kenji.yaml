@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 studios: [daiei]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 京都の花街に生まれて, en: Born in Kyoto's pleasure quarter }
+    body:
+      ja: "1921年3月2日、京都で生まれた。母は花街の芸者、父は神戸の実業家で、育てたのは伯母だった。立命館に入ったが、映画の道に進むと父に告げて仕送りを絶たれる。1941年、菊池寛の紹介で日活の助監督見習いになった。戦後、シベリアでの抑留は約2年半とされ、1948年に帰国して大映の助監督に就く。"
+      en: "Misumi was born in Kyoto on 2 March 1921. His mother was a geisha from the pleasure quarter and his father a Kobe businessman, and his aunt raised him. He enrolled at Ritsumeikan, but his father cut off his allowance when he said he wanted to work in film. In 1941 he became a trainee assistant director at Nikkatsu on Kan Kikuchi's recommendation. His time as a prisoner in Siberia is put at about two and a half years; he returned in 1948 and became an assistant director at Daiei."
+    source: https://en.wikipedia.org/wiki/Kenji_Misumi
   - heading: { ja: 大映のチャンバラ, en: Daiei swordplay }
     body:
       ja: "三隅研次は、1954年から、大映の専属監督で、チャンバラの時代劇を専門にした。市川雷蔵の『眠狂四郎』シリーズなど、いくつもの、成功したシリーズを撮った。"

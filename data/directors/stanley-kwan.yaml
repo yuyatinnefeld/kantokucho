@@ -15,6 +15,11 @@ themes: [love, desire, identity]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: バプテスト大学とTVB, en: Baptist College and TVB }
+    body:
+      ja: "関錦鵬は、香港のバプテスト大学でコミュニケーションを学んだ。テレビ局TVBに見習い俳優として入り、まもなく制作部に移った。1980年代の初め、香港ニューウェーブを興した許鞍華、嚴浩、譚家明らの助監督についた。そして1985年に、初の長編『Women』で監督デビューした。"
+      en: "Stanley Kwan studied communications at Baptist College in Hong Kong. He joined the TV station TVB as an acting trainee and soon moved to its production department. In the early 1980s he assisted directors who launched Hong Kong's first New Wave, including Ann Hui, Yim Ho and Patrick Tam. In 1985 he made his directing debut with the feature Women."
+    source: https://www.scm.cityu.edu.hk/people/kwan-kam-pang-stanley
   - heading: { ja: 『ルージュ』, en: Rouge }
     body:
       ja: "『ルージュ』（1987）は、関錦鵬の3本目の長編とされ、クライテリオン・チャンネルは、アニタ・ムイと、マギー・チャンに、見せ場の役を与えた、贅沢な幽霊の物語と書く。"

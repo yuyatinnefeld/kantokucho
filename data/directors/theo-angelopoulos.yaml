@@ -16,6 +16,11 @@ partial: true   # 全作品ではない
 composers: [eleni-karaindrou]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "1935年4月27日、アテネに生まれた。1953年から59年までアテネで学び、そのあと兵役に就いた。1961年にパリへ渡り、ソルボンヌ大学と映画学校IDHECで学んだ。帰国後は左派の雑誌で映画批評を書いた。1967年のクーデターでその雑誌は止められ、1970年に『再現』を撮った。"
+      en: "Angelopoulos was born in Athens on 27 April 1935. He studied in Athens from 1953 to 1959, then did military service. From 1961 he studied in Paris, at the Sorbonne and the film school IDHEC. Back in Greece he wrote film criticism for a left-wing journal, which the 1967 coup shut down. In 1970 he made Reconstruction."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/angelopoulos-theodoros
   - heading: { ja: 最後の撮影, en: The last shoot }
     body:
       ja: "2012年1月24日、未完の『The Other Sea』の撮影現場の近くで、ピレウスで、オートバイにはねられて亡くなった。76歳だった（早い報道には77歳とするものもある）。"

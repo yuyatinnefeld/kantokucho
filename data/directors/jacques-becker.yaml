@@ -15,6 +15,11 @@ themes: [honor, love, relationship, morality, everyday-life]
 partial: true   # 全作品ではない
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life and schooling }
+    body:
+      ja: "ベッケルは1906年9月15日、パリに生まれた。コンドルセ高校とスコラ・カントルムで学んだ。ルノワールとは若いころからの友人で、1932年にその助手となり、約8年ついた。1935年にはピエール・プレヴェールと短編を共同で撮った。最初の長編は『Le Dernier Atout』（1942）である。"
+      en: "Becker was born in Paris on 15 September 1906. He studied at the Lycée Condorcet and the Schola Cantorum. A friend of Jean Renoir from youth, he became Renoir’s assistant in 1932 and stayed about eight years. In 1935 he co-directed a short with Pierre Prévert. His first feature was Le Dernier Atout (1942)."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/becker-jacques
   - heading: { ja: ルノワールの助手, en: Renoirs assistant }
     body:
       ja: "ベッケルは、ジャン・ルノワールの助手として、『ピクニック』（1936年の『Partie de campagne』）や、『大いなる幻影』（1937）などで、働いた。"

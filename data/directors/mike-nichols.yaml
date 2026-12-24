@@ -14,6 +14,11 @@ settings: [urban]
 artistic_identities: [humanism, realism, social-critical]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: ベルリンからシカゴへ, en: From Berlin to Chicago }
+    body:
+      ja: "1931年11月6日、ベルリンで生まれた。本名はミハイル・イゴール・ペシュコフスキー。父は医師で、母は無政府主義者グスタフ・ランダウアーの娘だった。1939年、ナチスを逃れて弟と米国へ送られる。1950年にシカゴ大学の医学進学課程に入り、2年通った。1952年、学内劇で彼を見たエレイン・メイと出会う。"
+      en: "Nichols was born in Berlin on 6 November 1931 as Mikhail Igor Peschkowsky. His father was a doctor, and his mother was the daughter of the anarchist Gustav Landauer. In 1939 he and his younger brother were sent to the United States to escape the Nazis. In 1950 he entered the pre-med program at the University of Chicago and stayed two years. In 1952 he met Elaine May, who had seen him in a campus play."
+    source: https://www.pbs.org/wnet/americanmasters/mike-nichols-mike-nichols-biography-and-career-timeline
   - heading: { ja: ニコルズ＆メイ, en: Nichols and May }
     body:
       ja: "エレイン・メイとの組は、1950年代はじめの、シカゴのコンパス劇場で始まった。コンパスは、セカンド・シティの前身だった。1956年から1961年の舞台で、広く成功した。のちに、『バードケージ』で再び組んだ。"
