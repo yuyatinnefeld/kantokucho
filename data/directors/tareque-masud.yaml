@@ -12,5 +12,22 @@ artistic_identities: [poetic, humanism, social-critical]
 line_en: "A village and a boy on the eve of independence, gently filmed"
 genres: [drama, history]
 themes: [memory, colonialism, religion]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1956年、Faridpur 県 Bhanga の Nurpur 村に生まれた。学校は madrasa から始まったが、1971年の解放戦争で学びが止まった。独立のあと、ダッカ大学で歴史の学位と修士を取った。そこで映画運動に関わるようになった。"
+      en: "He was born in 1956 in Nurpur village, Bhanga upazila, Faridpur. He began school at a madrasa, but the 1971 Liberation War ended his education. After independence he earned honours and master's degrees in history at the University of Dhaka. There he became involved in the film movement."
+    source: https://www.thedailystar.net/tareque-masud-filmmaker-extraordinaire-36845
+  - heading: { ja: ニューヨークの地下室のフィルム, en: Film in a New York basement }
+    body:
+      ja: "1995年の『Muktir Gaan』は、アメリカの映画人 Lear Levin のフィルムから生まれた。Masud は、それを Levin のニューヨークの地下室で見つけた。妻の Catherine と一緒に作った。続く1999年には『Muktir Kotha』も作った。"
+      en: "Muktir Gaan (1995) grew out of footage shot by the American filmmaker Lear Levin. Masud found it in Levin's basement in New York. He made the film with his wife Catherine. In 1999 came the next film in the series, Muktir Kotha."
+    source: https://www.thedailystar.net/tareque-masud-filmmaker-extraordinaire-36845
+  - heading: { ja: 貯金を注いだ初の長編, en: Their savings, one feature }
+    body:
+      ja: "2002年の『The Clay Bird』は、Masud の初の長編だった。自分の子どものころに基づいている。厳格で保守的な父が、母のためらいをよそに、少年を madrasa に入れる。Catherine が共同脚本・共同編集・製作を担い、二人は貯金をすべて注ぎ込んだ。"
+      en: "The Clay Bird (2002) was Masud's first feature. It draws on his own childhood. A rigid, conservative father sends a boy to a madrasa despite his mother's doubts. Catherine co-wrote, co-edited and produced it, and the couple invested all their savings in it."
+    source: https://www.thedailystar.net/tareque-masud-filmmaker-extraordinaire-36845
 films:
   - { year: 2002, title: { ja: "The Clay Bird", en: "The Clay Bird" }, representative: true, line: null }

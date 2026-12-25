@@ -13,6 +13,18 @@ line_en: "Adult love and distrust, through the faces of stars"
 genres: [drama, romance]
 themes: [love, power, morality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1934年7月1日、インディアナ州ラファイエットに生まれた。父は薬剤師で、プロのボクサーでもあったとされる。1954年にニューヨークの Neighborhood Playhouse の学校を出た。同じ年、師の Sanford Meisner の助手になった。そのまま1960年まで、演技を教えた。"
+      en: "He was born on July 1, 1934, in Lafayette, Indiana. His father is said to have been a pharmacist and a boxer. He graduated from the Neighborhood Playhouse school in New York in 1954. That year he became assistant to Sanford Meisner, and he taught acting there until 1960."
+    source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/pollack-sydney-1934
+  - heading: { ja: テレビの演出から映画へ, en: From television to film }
+    body:
+      ja: "1962年、ABC の『Ben Casey』の演出を始めた。『The Fugitive』『The Defenders』の回も撮った。1965年、『The Slender Thread』で映画の監督になった。1969年の『ひとりぼっちの青春』では、製作も兼ねた。"
+      en: "In 1962 he began directing the ABC series Ben Casey. He also directed episodes of The Fugitive and The Defenders. In 1965 he made his first film as director, The Slender Thread. For They Shoot Horses, Don't They? in 1969, he also served as producer."
+    source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/pollack-sydney-1934
 films:
   - { year: 1969, title: { ja: "ひとりぼっちの青春", en: "They Shoot Horses, Don't They?" }, representative: true, line: null }
   - { year: 1972, title: { ja: "大いなる勇者", en: "Jeremiah Johnson" }, line: null }

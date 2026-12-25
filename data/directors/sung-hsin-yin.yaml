@@ -12,5 +12,22 @@ artistic_identities: [poetic, realism, humanism]
 line_en: "Thirty years of Taiwan, traced through one girl's memory"
 genres: [drama]
 themes: [family, memory, childhood, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and studies" }
+    body:
+      ja: "宋欣穎は台湾で、貧しい家に育った。国立台湾大学で政治学を学び、映画とテレビを担当する新聞記者になった。監督や俳優に話を聞くうちに、自分も映画を撮りたいと思うようになった。新聞社の仕事は、給料もよかった。高給の仕事を辞めて日本へ渡り、映画理論の修士課程に進んだ。"
+      en: "Sung Hsin-yin grew up in a poor family in Taiwan. She graduated from National Taiwan University with a political science degree and became a film and television reporter for a leading newspaper. Conversations with directors and actors made her want to become a filmmaker. She quit her well-paying job and went to Japan for a master's degree in film theory."
+    source: https://www.theepochtimes.com/entertainment/filmmaker-hsin-yin-sung-on-where-do-we-find-happiness-2746355
+  - heading: { ja: 「私は誰か」という問い, en: "Who am I?" }
+    body:
+      ja: "日本のあと、宋欣穎はアメリカで映画の勉強を続けた。ある教授は学生に「私は誰か」「私はどこから来たのか」と問うた。この問いから、台湾で過ごした子ども時代を思い返したという。教授はのちに、その背景は彼女にしか書けないが、普遍的でもあると話した。"
+      en: "After Japan, Sung continued her film studies in the United States. A professor asked students to answer Who am I? and Where am I from? This led her to reflect on her childhood in Taiwan. The professor later told her that the cultural background of her stories was something only she could write, yet still universal."
+    source: https://www.theepochtimes.com/entertainment/filmmaker-hsin-yin-sung-on-where-do-we-find-happiness-2746355
+  - heading: { ja: 実写ではなくアニメに, en: "Animation instead of live action" }
+    body:
+      ja: "『幸福路のチー』の脚本は、2018年の取材のおよそ10年前に書かれた。最初は実写で撮るつもりだったが、友人と話し、空想の場面が多いのでアニメに決めた。離婚のような暗い題材に、軽さとユーモアを加えるためにも使った。『Persepolis』が、個人の物語のアニメでもオスカー候補になれると示したと話す。"
+      en: "She wrote the script of On Happiness Road nearly ten years before a 2018 interview. She first planned it as live action, but after talking with a friend she chose animation for its imaginative, fantastical elements. She also used animation to bring lightness and comedy to dark topics like divorce. She says Persepolis showed that a personal animated story could earn an Oscar nomination."
+    source: https://thewrap.com/on-happiness-road-director-on-defining-happiness
 films:
   - { year: 2017, title: { ja: "幸福路のチー", en: "On Happiness Road" }, representative: true, line: null }

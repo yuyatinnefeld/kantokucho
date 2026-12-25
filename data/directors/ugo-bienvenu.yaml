@@ -12,5 +12,28 @@ themes: [childhood, nature, time, loneliness]
 settings: [dystopian]
 artistic_identities: [humanism, poetic]
 forms: [animation]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: いくつもの国と、二つの衝撃, en: Early life }
+    body:
+      ja: "ウーゴ・ビアンヴニュは、子どものころ複数の国で育ったと話す。チャド、メキシコ、グアテマラ、中国、米国である。それが自分の絵の描き方をかたちづくったという。7歳で Dragon Ball Z、14歳で Miyazaki に出会い、「大地を揺らすような二つの衝撃」と呼ぶ。のちにパリの Gobelins と California Institute of the Arts で学んだ。"
+      en: "Ugo Bienvenu says he grew up in several countries: Chad, Mexico, Guatemala, China and the United States. He credits them with shaping his drawing style. He met Dragon Ball Z at seven and Miyazaki at fourteen, and calls them “two major seismic shocks.” He later studied at the Gobelins school in Paris and at the California Institute of the Arts."
+    source: https://www.lalibre.be/culture/cinema/films/2025/10/29/ugo-bienvenu-il-y-a-eu-deux-chocs-telluriques-majeurs-dans-ma-vie-dragon-ball-z-et-miyazaki-NLPFSEEIUFHKZPHUABRGTGXSDI/
+  - heading: { ja: Eden の現場, en: On the set of Eden }
+    body:
+      ja: "2014年の映画 Eden の現場で、ビアンヴニュは Félix de Givry の役の手の代役を務めた。そこで二人は出会い、のちに Arco を共同で書いた。そのころビアンヴニュは15年ほどグラフィックノベルを描いていた。絵について「無意識への直接のつながり」と話す。"
+      en: "On the set of Eden (2014), Bienvenu was the hand double for Félix de Givry's character. That is where the two met, and they later wrote Arco together. Bienvenu had been writing graphic novels for about 15 years. He says, “Drawing is the direct link with the unconscious.”"
+    source: https://www.dazeddigital.com/film-tv/article/69952/1/arco-a-visually-striking-soul-stirring-science-fantasy-ugo-bienvenu-interview
+  - heading: { ja: 空から落ちてくる顔, en: A face falling from the sky }
+    body:
+      ja: "「ARCO アルコ」は、空から顔が落ちてくる一枚の絵から始まった。背後には色が広がっていた。物語はそのすぐあとに来たと本人は話す。続けて10〜20枚の絵を描き、冒頭と結末と核を押さえた。ビアンヴニュは約3年、絵コンテを描き、de Givry がそれを脚本にした。"
+      en: "Arco began with a drawing of a face falling out of the sky, with colors behind it. Bienvenu says the story arrived right after. He then sketched 10 to 20 more drawings covering the beginning, the end and the core. He storyboarded for about three years while de Givry turned the images into a script."
+    source: https://www.cartoonbrew.com/interviews/ugo-bienveu-arco-gints-zilbalodis-interview-257563.html
+  - heading: { ja: 自己資金のアニマティック, en: A self-financed animatic }
+    body:
+      ja: "制作チームは自己資金で、長編1本ぶんのアニマティックを作った。「持ち金を全部出して、3人ほど雇った」と本人は話す。詳細なアニマティックのおかげで、本制作は1年ちょっとで終わった。制作は約130人になったが、工業化しない道を選び、毎日顔を合わせて意見を交わしたという。"
+      en: "The team self-financed a feature-length animatic. Bienvenu says, “We put out all our money and hired like three people.” The detailed animatic let full production finish in just over a year. The production grew to about 130 people, but he chose not to go industrial and stressed daily in-person feedback."
+    source: https://www.cartoonbrew.com/interviews/ugo-bienveu-arco-gints-zilbalodis-interview-257563.html
+
 films:
   - { year: 2025, title: { ja: "ARCO アルコ", en: "Arco" }, representative: true, line: null }

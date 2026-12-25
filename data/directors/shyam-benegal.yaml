@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Quietly watching how villages and power work"
 genres: [drama]
 themes: [class, gender, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "育ったのはハイデラバードだった。写真家の父がカメラをくれて、12歳で初めての映画を撮る。Osmania University を出て、1958年、24歳でボンベイ（現ムンバイ）へ出た。映画をつくるためだった。最初に就いたのは、映画ではなく広告の仕事だった。"
+      en: "He grew up in Hyderabad. His father, a photographer, gave him a camera, and at 12 he made his first film. After graduating from Osmania University, he moved to Bombay (now Mumbai) in 1958, aged 24, to make films. His first work there was in advertising."
+    source: https://openthemagazine.com/cinema/he-had-a-smile-for-everyone
+  - heading: { ja: 映画館のCMと13年, en: Cinema ads and thirteen years }
+    body:
+      ja: "広告代理店 Lintas でコピーライターになり、石けんや食用油のCMを作った。テレビがまだ無かったインドでは、CMは本編の前に映画館で流れた。のちに社のクリエイティブ部門の長になる。一方で長編の脚本は13年間、プロデューサーに売り込み続けた。その脚本が『Ankur』になった。"
+      en: "At the ad agency Lintas he worked as a copywriter, making commercials for soap and cooking oil brands. With no television in India yet, the ads ran in cinemas before the feature. He rose to the agency's creative head. For 13 years he also kept pitching a feature script to producers. That script became Ankur."
+    source: https://openthemagazine.com/cinema/he-had-a-smile-for-everyone
+  - heading: { ja: 2ルピーの製作者たち, en: Two rupees each }
+    body:
+      ja: "『Manthan』（1976）は、Verghese Kurien が率いたグジャラート州アーナンドの牛乳協同組合の動きに着想を得た。製作費は、約50万人の酪農家が2ルピーずつ出して集めた。出資者は、そのまま映画の製作者になった。公開されると、多くが劇場まで足を運んだ。映画は興行でも成功した。"
+      en: "Manthan (1976) was inspired by the milk cooperative movement in Anand, Gujarat, led by Verghese Kurien. Its budget was crowd-funded: about half a million dairy farmers gave two rupees each and became the film's producers. Many travelled to see it on release. It was a box office success."
+    source: https://openthemagazine.com/cinema/he-had-a-smile-for-everyone
 films:
   - { year: 1973, title: { ja: "Ankur", en: "Ankur" }, representative: true, line: null }
   - { year: 1976, title: { ja: "Manthan", en: "Manthan" }, representative: true, line: null }

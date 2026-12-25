@@ -12,6 +12,24 @@ artistic_identities: [realism, existentialism, formalism]
 line_en: "After long silence, staring at how a person collapses"
 genres: [drama]
 themes: [power, morality, gender, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 高校の二番館, en: Early life }
+    body:
+      ja: "高校生のころ、トッド・フィールドは二番館で働いていた。そこで Raiders of the Lost Ark を、本人の言葉で「文字どおり350回ほど」映写した。約5年俳優を続けたのち、AFIに進んだ。在学中に、出演作 Ruby in Paradise がサンダンスの審査員大賞を受けた。その後も約10年、出演の依頼は続いた。"
+      en: "As a high-school student, Todd Field worked at a second-run cinema. There he projected Raiders of the Lost Ark, in his words, “literally, like, 350 times”. After about five years as an actor, he left acting for the AFI. While he was there, Ruby in Paradise, in which he had acted, won the Grand Jury Prize at Sundance. Acting offers kept coming for about another decade."
+    source: https://ca.news.yahoo.com/todd-field-decided-direct-movies-221503973.html
+  - heading: { ja: クルーズの一言, en: Cruise's push }
+    body:
+      ja: "Eyes Wide Shut の撮影が数か月たったころ、Tom Cruise がフィールドに声をかけた。「君は長編を撮ることになる」という言葉だった。映画学校に行ったと返すと、Cruise は、それでも撮るから脚本を書くようにと勧めた。フィールドはのちに「イン・ザ・ベッドルーム」になる着想を育て、Stanley Kubrick に持ち込んだ。"
+      en: "A few months into the shoot of Eyes Wide Shut, Tom Cruise took Field aside. He told him, “You're gonna make a feature film.” When Field answered that he had gone to film school, Cruise said he would make one anyway and suggested he write a script. Field developed the idea that became In the Bedroom and brought it to Stanley Kubrick."
+    source: https://looper.com/1152491/stanley-kubrick-and-tom-cruise-pushed-tars-todd-field-to-start-directing-his-own-movies
+  - heading: { ja: キューブリックの脚本メモ, en: Kubrick's script notes }
+    body:
+      ja: "Eyes Wide Shut で、フィールドはピアニストの Nick Nightingale を演じた。この役に彼を選んだのは Kubrick だった。のちに Kubrick は、フィールドの初監督作の脚本にメモを寄せた。第2稿を送るようにと言われたが、フィールドは送らなかったという。"
+      en: "In Eyes Wide Shut, Field played the pianist Nick Nightingale. It was Kubrick who hired him for the part. Later, Kubrick gave notes on the script of Field's directorial debut. He asked Field to send a second draft, but Field never did."
+    source: https://www.avclub.com/todd-field-eyes-wide-shut-stanley-kubrick-first-cut
+
 films:
   - { year: 2001, title: { ja: "イン・ザ・ベッドルーム", en: "In the Bedroom" }, representative: true, line: null }
   - { year: 2006, title: { ja: "リトル・チルドレン", en: "Little Children" }, representative: true, line: null }

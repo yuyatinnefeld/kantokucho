@@ -13,6 +13,28 @@ line_en: "Warmly filming a daughter torn between family"
 genres: [drama, comedy]
 themes: [family, youth, love]
 studios: [apple]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "家族は視覚芸術家の一家だった。幼いころから物語が好きで、マサチューセッツ州のグロスターで多くの時間を過ごした。地元の漁業が苦しいことも知っていた。最初は俳優として始めたが、書くことが自分の出口だった。American Film Institute の女性向け監督ワークショップで、初めて演出に挑んだ。"
+      en: "She comes from a family of visual artists and has loved storytelling for as long as she can remember. She spent a lot of time in Gloucester, Massachusetts, and knew the local fishing industry's struggles. She started out as an actor, but writing was always her outlet. In the American Film Institute's Directing Workshop for Women, she first tried directing."
+    source: https://womenandhollywood.com/sundance-2021-women-directors-meet-sian-heder-coda/
+  - heading: { ja: 断られ続けた最初の短編, en: A first short that kept being turned down }
+    body:
+      ja: "最初の短編『Mother』は、11の映画祭に落とされた。そのあとカンヌのコンペに入り、Cinéfondation の審査員賞を取った。テレビの最初の仕事は、長編の脚本見本をメールで送って決まった。代理人は送るなと止めたという。受け取った Mike Royce が、『Men of a Certain Age』に彼女を雇った。"
+      en: "Her first short, Mother, was rejected by 11 film festivals. It then entered competition at Cannes and won the Cinéfondation Jury Award. Her first TV staffing job came from emailing a feature writing sample to Mike Royce, though her agent had advised against it. He hired her for Men of a Certain Age."
+    source: https://womenandhollywood.com/sundance-2021-women-directors-meet-sian-heder-coda/
+  - heading: { ja: 9年目のシャンパン, en: Champagne after nine years }
+    body:
+      ja: "初の長編『タルーラ 〜彼女たちの事情〜』は、完成まで9年かかった。撮影初日、代理人がシャンパンを1本くれた。2人は9年後の撮影現場で、それを一緒に飲んだ。主演は Elliot Page と Alison Janney だった。作品は2016年の Sundance で初上映され、Netflix 配信作として公開された。"
+      en: "Her debut feature, Tallulah, took nine years to make. On the first day of shooting her agent gave her a bottle of champagne. They drank it together on set nine years later. It starred Elliot Page and Alison Janney. It premiered at the 2016 Sundance Film Festival and was released as a Netflix original."
+    source: https://womenandhollywood.com/sundance-2021-women-directors-meet-sian-heder-coda/
+  - heading: { ja: 漁船の上の稽古, en: Rehearsing at sea }
+    body:
+      ja: "『コーダ あいのうた』では、ろう者の俳優を起用し、ASL をそのまま使った。ASL の専門家 Alexandria Wailes と Anne Tomasetti が、台本の通訳と撮影現場を支えた。Troy Kotsur、Daniel Durant、Emilia Jones は、地元の漁師と何日も海上で稽古した。グロスターの海の撮影は、100人のスタッフが船団に乗って行った。"
+      en: "On CODA, Heder cast Deaf actors and used pure ASL. Her two ASL masters, Alexandria Wailes and Anne Tomasetti, helped interpret the script and worked on set. Troy Kotsur, Daniel Durant and Emilia Jones spent many rehearsal days at sea with local fishermen. The sea shoot in Gloucester used a hundred-person crew in a flotilla of boats."
+    source: https://womenandhollywood.com/sundance-2021-women-directors-meet-sian-heder-coda/
 films:
   - { year: 2016, title: { ja: "タルーラ 〜彼女たちの事情〜", en: "Tallulah" }, representative: true, line: null }
   - { year: 2021, title: { ja: "コーダ あいのうた", en: "CODA" }, representative: true, line: null }

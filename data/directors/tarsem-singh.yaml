@@ -13,6 +13,19 @@ line_en: "Filming landscapes from around the world like single paintings"
 genres: [fantasy, drama]
 themes: [dream, body, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "パンジャーブで生まれ、10年間をヒマラヤの寄宿学校で過ごした。両親はイランに住んでいた。土曜日には、同級生に物語を話して聞かせた。のちにアメリカへ渡る。名目は経営学の勉強だった。父の意向に背き、カメラを持ったこともないまま、Los Angeles City College の映画科に入った。その後、奨学金で Art Center College of Design に移った。"
+      en: "Tarsem was born in Punjab and spent ten years at a boarding school in the Himalayas while his parents lived in Iran. On Saturdays he told stories to his classmates. He later went to the United States, ostensibly to study business administration. Against his father's wishes, and having never held a camera, he enrolled in the film program at Los Angeles City College. He then won a scholarship to the Art Center College of Design."
+    source: https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall
+  - heading: { ja: "姪と三輪車の予行演習", en: "A dry run with a niece and a tricycle" }
+    body:
+      ja: "1993年、Deep Forest の「Sweet Lullaby」のビデオを7、8か国で撮った。姪と三輪車を使った、『落下の王国』の予行演習だった。本人によれば、ロケ地の下見は約16年に及んだ。その間も広告を撮り続け、ペプシのCMの出張で現地へ行き、映画の場面はそのあとに撮った。撮影は28か国に及んだ。完成後は買い手がつかず、約2年かけて自分で公開した。"
+      en: "In 1993 he shot the video for Deep Forest's Sweet Lullaby in seven or eight countries, with his niece and a tricycle. It was a dry run for The Fall. By his account, location scouting took about sixteen years. He kept shooting commercials, used Pepsi shoots to reach locations, and filmed the movie's scenes afterward. The production ended up shooting in 28 countries. When no buyer came, he spent about two years releasing the film himself."
+    source: https://mubi.com/en/notebook/posts/magical-mystery-tour-tarsem-on-the-fall
+
 films:
   - { year: 2000, title: { ja: "ザ・セル", en: "The Cell" }, representative: true, line: null }
   - { year: 2006, title: { ja: "落下の王国", en: "The Fall" }, representative: true, line: null }

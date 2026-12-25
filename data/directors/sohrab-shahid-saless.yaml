@@ -12,6 +12,23 @@ artistic_identities: [minimalism, realism, existentialism]
 line_en: "The quiet time of those left behind"
 genres: [drama]
 themes: [loneliness, labor, everyday-life]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1944年6月28日生まれとされる。1962年にテヘランからウィーンへ移った。クラウス演劇学校で演出と演劇論を学び、音楽・演劇アカデミーの映画・テレビ科にも通った。1967年に結核で学業を中断する。治療のあいだ、パリの Conservatoire libre du cinéma français で学び続けた。"
+      en: "He was born on 28 June 1944, according to this source. In 1962 he moved from Tehran to Vienna. He studied directing and theater dramaturgy at the Krauss School of Drama and attended the film and television school at the Vienna Academy of Music and Performing Arts. In 1967 tuberculosis interrupted his studies. During therapy he continued them at the Conservatoire libre du cinéma français in Paris."
+    source: https://www.filmportal.de/en/person/sohrab-shahid-saless_f302973c8baa170be03053d50b374978
+  - heading: { ja: 文化省の短編と記録映画, en: Shorts for the Ministry of Culture }
+    body:
+      ja: "1968年にイランへ戻り、文化省のために約20本の短編とドキュメンタリーを撮った。社会に批判的な記録映画は、政府に好まれなかった。そのあいだに長編を2本作り、どちらもベルリン映画祭で上映された。1974年、シャー体制に反対する者としてイランを離れた。"
+      en: "He returned to Iran in 1968 and made about 20 short films and documentaries for the Ministry of Culture. The government disliked his socially critical documentaries. In the same years he made two features, both shown at the Berlinale. In 1974 he left Iran as an opponent of the Shah's regime."
+    source: https://www.filmportal.de/en/person/sohrab-shahid-saless_f302973c8baa170be03053d50b374978
+  - heading: { ja: 不安定な滞在許可, en: An uncertain residence status }
+    body:
+      ja: "西ドイツに落ち着き、映画とテレビの作品を作った。1975年には In der Fremde と Reifezeit がある。資金の問題が何度も起き、滞在の身分も安定しなかった。1984年に芸術アカデミーに迎えられる。チェコスロバキアでも一時働き、Hans や Der Weidenbaum を作った。"
+      en: "He settled in West Germany and made films for cinema and television, including In der Fremde and Reifezeit in 1975. He faced repeated difficulties with funding, and his residence status was precarious. In 1984 he was accepted into the Academy of Arts. He also worked for a time in Czechoslovakia, making Hans and Der Weidenbaum."
+    source: https://www.filmportal.de/en/person/sohrab-shahid-saless_f302973c8baa170be03053d50b374978
 films:
   - { year: 1973, title: { ja: "A Simple Event", en: "A Simple Event" }, representative: true, line: null }
   - { year: 1974, title: { ja: "Still Life", en: "Still Life" }, representative: true, line: null }

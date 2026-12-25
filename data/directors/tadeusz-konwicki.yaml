@@ -12,6 +12,18 @@ genres: [drama]
 themes: [memory, time, identity]
 settings: [rural, historical]
 artistic_identities: [poetic, surrealism, existentialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年6月22日、Vilnius 近郊の Nowa Wilejka に生まれた。Vilnius のギムナジウムに通った。1939年以降、町はソ連、ついでドイツに占領され、ポーランド人の学校は閉じた。彼は地下で学びを続けた。1944年に国内軍のパルチザン部隊に加わり、戦後は町を離れることになった。"
+      en: "He was born on June 22, 1926, in Nowa Wilejka, near Vilnius, and attended a gymnasium in the city. From 1939 Vilnius was occupied first by the Soviet Union and then by Germany, and schooling for Poles ended. He continued his studies underground. In 1944 he joined a Home Army partisan unit, and after the war he had to leave the city."
+    source: https://www.visegradliterature.net/works/pl-cz/Konwicki%2C_Tadeusz-1926/biography
+  - heading: { ja: お蔵入りの回想録, en: A memoir kept in a drawer }
+    body:
+      ja: "1945年春、Kraków に移って Jagiellonian University に入った。週刊誌 Odrodzenie の記者としても働いた。1948年にパルチザン時代の回想録 Rojsty を書き上げたが、出版は1956年だった。1958年には映画『夏の終りの日』を撮り、のちに Kadr 映画スタジオの所長にもなった。"
+      en: "In spring 1945 he moved to Kraków and enrolled at Jagiellonian University. He also worked as a journalist for the weekly Odrodzenie. In 1948 he finished Rojsty, a memoir of his partisan years, but it was not published until 1956. In 1958 he made the film The Last Day of Summer, and he later became head of the Kadr Film Studio."
+    source: https://www.visegradliterature.net/works/pl-cz/Konwicki%2C_Tadeusz-1926/biography
 films:
   - { year: 1958, title: { ja: "夏の終りの日", en: "The Last Day of Summer" }, representative: true, line: null }   # Q1199393
   - { year: 1958, title: { ja: "The Last Day of Summer", en: "The Last Day of Summer" }, line: null }   # Q106725759

@@ -13,6 +13,23 @@ line_en: "Made Korean cinema's golden age by filming it"
 genres: [drama]
 themes: [class, gender, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年に生まれた。朝鮮が日本から解放された1940年代後半、Choi In-kyu のもとで映画づくりを学んだ。1952年に16ミリで初の監督作『悪夜』を撮る。1957年までは小さな作品が中心だった。1958年の2本で、大きな監督として知られるようになる。"
+      en: "He was born in 1926. In the late 1940s, after Korea's liberation from Japan, he learned filmmaking from Choi In-kyu. His debut, The Evil Night, was shot on 16mm in 1952. Through 1957 his work was mostly minor. Two films in 1958 made him a major director."
+    source: https://artsandculture.google.com/story/a-life-more-movie-like-than-a-movie-film-director-shin-sang-ok-korean-film-archive/HwUxg6trdAUA8A?hl=en
+  - heading: { ja: 香港で消えた, en: Lost in Hong Kong }
+    body:
+      ja: "Shin Films は1950年代から70年代に200本を超える映画を作った。1967年には、当時韓国で最大のアンヤン撮影所を引き継ぐ。費用が会社を圧迫し、免許は1975年に取り消された。1978年7月、Shin は Choi Eun-hee を探して香港にいた。そこで連れ去られ、北朝鮮へ送られた。"
+      en: "Shin Films produced more than 200 films from the 1950s through the 1970s. In 1967 it took over the Anyang Studio, then the largest in Korea. The costs strained the company, and its license was revoked in 1975. In July 1978 Shin was in Hong Kong searching for Choi Eun-hee. He was abducted there and taken to North Korea."
+    source: https://artsandculture.google.com/story/a-life-more-movie-like-than-a-movie-film-director-shin-sang-ok-korean-film-archive/HwUxg6trdAUA8A?hl=en
+  - heading: { ja: プルガサリの特撮班, en: The Pulgasari effects crew }
+    body:
+      ja: "1983年、Shin は Kim Jong-il の支援のもとで Choi Eun-hee と再会した。1985年の『プルガサリ』は、北朝鮮で最初の怪獣映画になる。特撮は日本の Doho Pictures の班が担当した。1986年3月、2人はウィーンの米国大使館に逃れた。映画は北朝鮮で上映禁止になり、東京での初公開は1998年だった。"
+      en: "In 1983 Shin was reunited with Choi Eun-hee under Kim Jong-il's support. Pulgasari (1985) was North Korea's first monster film. A Japanese special effects crew from Doho Pictures worked on it. In March 1986 the couple sought refuge at the U.S. Embassy in Vienna. The film was banned, and its first public showing was in Tokyo in 1998."
+    source: https://artsandculture.google.com/story/a-life-more-movie-like-than-a-movie-film-director-shin-sang-ok-korean-film-archive/HwUxg6trdAUA8A?hl=en
 films:
   - { year: 1961, title: { ja: "成春香", en: "Seong Chunhyang" }, representative: true, line: null }
   - { year: 1961, title: { ja: "Prince Yeonsan", en: "Prince Yeonsan" }, line: null }

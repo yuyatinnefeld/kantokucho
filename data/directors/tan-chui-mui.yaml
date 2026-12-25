@@ -12,5 +12,17 @@ artistic_identities: [poetic, realism, minimalism]
 line_en: "A girl's dangerous love after moving to the city"
 genres: [drama]
 themes: [loneliness, migration, love, youth]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: カメラのなかった姉妹, en: Sisters without a camera }
+    body:
+      ja: "マレーシアのクアンタンにある、Sungai Ular という小さな漁村で育った。家はカンポンの家で、トイレは川の近くの外にあった。姉妹で子ども向けの雑誌を作り、映画も撮りたかったが、「カメラがなかった」。Form Five のあと、Multimedia University で映画アニメーションの課程に進んだ。"
+      en: "She grew up in Sungai Ular, a small fishing village in Kuantan, Malaysia. Her family lived in a kampung house with an outdoor toilet near the river. She and her sisters made their own children's magazine and wanted to make a movie, but, in her words, they had no camera. After Form Five she took a film animation course at Multimedia University."
+    source: https://freemalaysiatoday.com/category/leisure/entertainment/2021/11/07/through-the-lens-of-award-winning-filmmaker-tan-chui-mui
+  - heading: { ja: 武術と母になること, en: Martial arts and motherhood }
+    body:
+      ja: "父は武術が好きで、彼女は1980年代に武侠映画を見て育った。2021年の第3作 Barbarian Invasion で、監督・脚本・主演を務めた。主人公 Moon は、母になることと破れかけた結婚に向き合う。物語は、母になる道のりと武術の稽古から生まれた。"
+      en: "Her father loved martial arts, and she grew up watching wuxia films in the 1980s. For her third feature, Barbarian Invasion (2021), she directed, wrote and starred. Its heroine, Moon, deals with motherhood and a failing marriage. The story draws on her own journey into motherhood and her martial-arts training."
+    source: https://freemalaysiatoday.com/category/leisure/entertainment/2021/11/07/through-the-lens-of-award-winning-filmmaker-tan-chui-mui
 films:
   - { year: 2006, title: { ja: "Love Conquers All", en: "Love Conquers All" }, representative: true, line: null }

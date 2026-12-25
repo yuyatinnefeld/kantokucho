@@ -13,6 +13,23 @@ line_en: "One conscience within the sweep of history"
 genres: [drama, history, war]
 themes: [morality, power, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1945年11月17日、ロンドンに生まれた。大学はマンチェスター大学へ進んだ。のちにYoung Vicの共同創設者となり、National Theatreでは Laurence Olivier のもとにいた。そのあとテレビへ移り、ドキュメンタリーとドラマを作った。1984年の『キリング・フィールド』が長編の1作目になる。"
+      en: "Born in London on 17 November 1945, he attended Manchester University. He later co-founded the Young Vic and was a member of the National Theatre under Laurence Olivier. He then moved into television, making documentaries and dramas. The Killing Fields in 1984 was his first feature."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/joffe-roland
+  - heading: { ja: 300ページの脚本, en: A script of over 300 pages }
+    body:
+      ja: "プロデューサーの David Puttnam が、300ページを超える脚本を監督に渡した。ニューヨーク・タイムズの Sydney Schanberg の報道をもとにした脚本だった。監督は読んで驚き、これは愛と男の友情の話だと Puttnam に書き送った。『キリング・フィールド』の撮影は、タイで行われた。"
+      en: "Producer David Puttnam gave him a screenplay of over 300 pages, adapted from Sydney Schanberg's reporting for The New York Times. He found it eye-opening and wrote to Puttnam that it was about love and male friendship. The Killing Fields was shot in Thailand."
+    source: https://www.dga.org/craft/dgaq/issues/1802-spring-2018/shot-to-remember-killing-fields
+  - heading: { ja: 線路を歩く3000人, en: Three thousand extras on the tracks }
+    body:
+      ja: "避難の場面は踏切で撮った。準備とやり直しに15分かかり、列車が来るまでの余裕は7分だった。約3000人のエキストラが荷物を持って線路を歩いた。侵攻の場面では、方向を見失う感覚を出すため、カメラを動かし続けた。衣装は砂の上を引きずり、トラックで踏み、何百回も洗って傷ませた。"
+      en: "The evacuation shot was filmed at a level crossing. Setup and reset took 15 minutes, leaving seven minutes before the trains arrived. Roughly 3,000 extras carried bags down the tracks. For the invasion sequence he kept the camera in constant motion to convey disorientation. Costumes were dragged through sand, driven over by trucks and washed hundreds of times."
+    source: https://www.dga.org/craft/dgaq/issues/1802-spring-2018/shot-to-remember-killing-fields
 films:
   - { year: 1984, title: { ja: "キリング・フィールド", en: "The Killing Fields" }, representative: true, line: null }
   - { year: 1986, title: { ja: "ミッション", en: "The Mission" }, representative: true, line: null }

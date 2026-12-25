@@ -13,6 +13,23 @@ died: 2025
 line: "マリの大地と神話を、光の映画にした"
 line_en: "Made Mali's land and myth into a cinema of light"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and training" }
+    body:
+      ja: "1940年、スレイマン・シセはマリのバマコで生まれた。中等教育はダカールで終えた。のちにバマコで映写技師として働き、Patrice Lumumba をめぐるニュース映画に強い衝撃を受けた。ソ連の奨学金を得てモスクワの映画大学VGIKに学び、1969年に卒業した。"
+      en: "Souleymane Cissé was born in Bamako, Mali, in 1940 and finished secondary school in Dakar. He later worked as a projectionist in Bamako and was deeply affected by newsreels about Patrice Lumumba. With a Soviet scholarship he studied at the VGIK film institute in Moscow and graduated in 1969."
+    source: https://www.universalis.fr/encyclopedie/souleymane-cisse/
+  - heading: { ja: 帰国後の最初の長編, en: "The first feature after returning" }
+    body:
+      ja: "帰国したシセは、マリ情報省の映画組織Scinfomaに入った。1971年に最初の中編『Cinq Jours d'une vie』を撮った。1975年には最初の長編『Den Muso』を発表したが、ほとんど注目されなかった。続く『Baara』と『Finyè』は、1979年から1983年に、チュニスやOuagadougouで大きな賞を得た。"
+      en: "Back in Mali, Cissé joined Scinfoma, the film organization of the Ministry of Information. He made his first medium-length film, Cinq Jours d'une vie, in 1971. His first feature, Den Muso, came in 1975 and went largely unnoticed. The next two, Baara and Finyè, won major African prizes in Tunis and Ouagadougou between 1979 and 1983."
+    source: https://www.universalis.fr/encyclopedie/souleymane-cisse/
+  - heading: { ja: 風と資金と『ひかり』, en: "Wind, money and Yeelen" }
+    body:
+      ja: "1987年の『ひかり』は、資金の問題、撮影中の強い風、主演俳優の死に見舞われた。シセは「この映画が完成するか、映画が私を終わらせるか」と思ったと話す。題材は、Komo という秘密結社と、父と息子の争いである。シセは多くの場面をバンバラ語で撮っている。"
+      en: "Yeelen, in 1987, ran into funding problems, high winds during shooting and the death of its lead actor. Cissé recalls thinking that either the film would be finished or it would finish him. It tells of the Komo secret society and a clash between a father and son. He mostly films in Bambara."
+    source: https://mubi.com/notebook/posts/souleymane-cisse-the-work-the-wind-and-the-light
 films:
   - { year: 1975, title: { ja: "Den Muso", en: "Den Muso" }, line: null }
   - { year: 1978, title: { ja: "Baara", en: "Baara" }, line: null }

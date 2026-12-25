@@ -12,6 +12,24 @@ artistic_identities: [poetic, minimalism]
 line_en: "Two young men huddle together in a mine underground"
 genres: [drama]
 themes: [memory, labor, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: コーヒー農園の町と映画学校, en: Early life }
+    body:
+      ja: "チュオン・ミン・クイは、ベトナム中部高原の小さな町 Buôn Ma Thuột で育った。コーヒー農園の多い土地だという。2008年、親の意向に反して映画学校をやめ、独立制作の道に入った。学校は「安全すぎて、機械のようだった」と本人は話す。2013年には Buôn Ma Thuột に戻った。"
+      en: "Trương Minh Quý grew up in Buôn Ma Thuột, a small city in Vietnam's Central Highlands with many coffee plantations. In 2008, against his parents' wishes, he quit film school to make independent films. He says the school “was too safe—it was a machine.” In 2013 he returned to Buôn Ma Thuột."
+    source: https://filmcomment.com/blog/interview-minh-quy-truong
+  - heading: { ja: 手元にあるもので撮る, en: Available cinema }
+    body:
+      ja: "クイは自分の撮り方を「available cinema」と呼ぶ。手元にある資源を使う、という意味だ。The Tree House は、山にぽつんと立つ一軒家のイメージから生まれた。素材には、archive.org で見つけた米軍の映像や BBC のニュース映画を使った。音響は米国の Ernst Karel がメールで受け渡しながら遠隔で仕上げた。"
+      en: "Quý calls his style “available cinema”: using whatever resources he has. The Tree House grew from an image of a lone house on a mountain. He used archival material, including U.S. military footage found on archive.org and BBC newsreels. The sound design was finished remotely by Ernst Karel in the U.S., with cuts and notes exchanged by email."
+    source: https://filmcomment.com/blog/interview-minh-quy-truong
+  - heading: { ja: 役と同じ話をもつ俳優, en: Casting real stories }
+    body:
+      ja: "Viet and Nam の舞台は炭鉱で、秘密の恋人どうしの鉱夫 Viet と Nam を描く。クイは、役と実際の話が重なる人を選び、その話から人物をつくる。終盤の Ba の告白は、演じた俳優自身の話にもとづく。感情ではなく動作を演出し、Bresson を深い影響と呼ぶ。"
+      en: "Viet and Nam is set in coal mines and follows two miners, Viet and Nam, who are secret lovers. Quý casts people whose real stories match their characters and builds the characters from those stories. Ba's confession at the end is based on the actor's real story. He directs actions rather than emotions and calls Bresson a deep influence."
+    source: https://reverseshot.org/interviews/entry/3256/viet_and_nam
+
 films:
   - { year: 2019, title: { ja: "The Tree House", en: "The Tree House" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Viet and Nam", en: "Viet and Nam" }, representative: true, line: null }

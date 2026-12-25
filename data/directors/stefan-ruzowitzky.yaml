@@ -13,6 +13,18 @@ line_en: "War and village violence, in entertainment form"
 genres: [drama, crime]
 themes: [guilt, morality, memory, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 『贋札』の細部, en: "The details of The Counterfeiters" }
+    body:
+      ja: "2007年の『ヒトラーの贋札』は、Adolf Burger の自伝『The Devil's Workshop』が原作だ。収容所では、作業を促すために一日中音楽が流れ、卓球台もあった。ルツォヴィツキーは、現実がすでに十分に不条理で、付け足す必要はなかったと話す。ホロコーストの物語は今も語る意味があると考えたという。"
+      en: "The Counterfeiters (2007) is based on Adolf Burger's autobiography The Devil's Workshop. In the camp, music played all day to motivate the workers, and there was a ping-pong table. Ruzowitzky says they did not need to invent anything, because reality was absurd enough. He felt it was still important to tell stories about the Nazis and the Holocaust."
+    source: https://www.theskinny.co.uk/festivals/edinburgh-fringe/fest-magazine/interview-with-stefan-ruzowitzky
+  - heading: { ja: 青い箱の中の撮影, en: "Shooting inside a blue box" }
+    body:
+      ja: "2021年7月の取材で、ルツォヴィツキーは映画『Hinterland』の撮り方を語った。俳優は青い箱の中で撮り、ウィーンの街や室内はあとからデジタルで作った。先に俳優を自由に演じさせ、その映像に歪んだセットを合わせた。ポストプロダクションでは、VFXチームと約1年、カットごとに打ち合わせを重ねた。"
+      en: "In a July 2021 interview, Ruzowitzky described how Hinterland was made. Actors were filmed in a blue box, and Vienna's streets and interiors were built digitally afterward. The cast was filmed first with full acting freedom, and the distorted sets were fitted to that footage. In post-production he held meetings with the VFX team about every shot over about a year."
+    source: https://www.austrianfilms.com/interview/stefan_ruzowitzky/hinterland_ENG
 films:
   - { year: 1998, title: { ja: "相続人たち", en: "The Inheritors" }, representative: true, line: null }
   - { year: 2000, title: { ja: "アナトミー", en: "Anatomy" }, line: null }

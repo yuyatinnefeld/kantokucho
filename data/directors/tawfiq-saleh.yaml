@@ -12,5 +12,23 @@ artistic_identities: [realism, social-critical, poetic]
 line_en: "The silence of refugees dying in a tank"
 genres: [drama]
 themes: [power, migration, social-conflict]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "アレクサンドリアの少年時代", en: "Boyhood in Alexandria" }
+    body:
+      ja: "サーレフはアレクサンドリアの出身で、3つの言語を話した。通ったのは Victoria College だ。そこで、のちに同じ映画の道に進む Youssef Chahine と、少年時代から友人になった。映画は国外で学んだ。やがて社会主義の考えを持つようになった。のちに Nasser 政権の独裁と腐敗を批判する映画を撮る。"
+      en: "Saleh was a trilingual Alexandrian. He attended Victoria College, where Youssef Chahine was a friend from boyhood and later a fellow filmmaker. He studied cinema abroad. He came to hold socialist ideas. He would later make a film criticizing the autocracy and corruption of Nasser's regime."
+    source: https://www.walkerart.org/reader/twefik-saleh-dupes-mohannad-ghawanmeh/
+  - heading: { ja: "The Rebels と大臣", en: "The Rebels and the minister" }
+    body:
+      ja: "1965年、サーレフは『The Rebels』の脚本を書いた。撮影は1966年で、同年12月30日に完成した。当局は公開を約1か月止めた。本人によれば、大臣は「ナセル賞を受ける」と告げたあと、ナセルに反する映画だと責めた。1967年7月の戦争のあと、大臣は25分の削除を求めた。サーレフは抗議したうえで、これに応じた。"
+      en: "In 1965 Saleh wrote The Rebels. He shot it in 1966 and finished it on December 30 of that year. Officials delayed it for about a month. By his account, the minister told him he had won the Gamal Abdel Nasser award, then accused him of making a film against Nasser. After the July 1967 war, the minister asked him to cut twenty-five minutes. He agreed under protest."
+    source: https://sabzian.be/text/a-cinema-of-unveiling-a-cinema-of-awareness
+  - heading: { ja: "水のタンクの結末", en: "The ending in the water tank" }
+    body:
+      ja: "サーレフは Ghassan Kanafani の中編 Men in the Sun を読み、映画化を決めた。エジプトの General Organization of Cinema に企画を出したが、通らなかった。舞台はバスラ。難民キャンプ出身の3人のパレスチナ人が、密輸業者の給水トラックの空のタンクに隠れ、クウェートを目指す。原作では男たちは黙って死ぬ。映画ではその結末を変え、自分たちを救おうとする。この改変は論争を呼んだ。"
+      en: "Saleh read Ghassan Kanafani's novella Men in the Sun and resolved to adapt it. He proposed it to Egypt's General Organization of Cinema, which did not approve it. The story is set in Basra. Three Palestinian men from refugee camps hide in the empty tank of a smuggler's water truck, heading for Kuwait. In the novella the men die silently. In the film, Saleh changed the ending so that they try to save themselves. This was controversial."
+    source: https://www.walkerart.org/reader/twefik-saleh-dupes-mohannad-ghawanmeh/
+
 films:
   - { year: 1972, title: { ja: "The Dupes", en: "The Dupes" }, representative: true, line: null }

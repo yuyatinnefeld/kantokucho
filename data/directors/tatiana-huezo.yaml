@@ -12,6 +12,19 @@ artistic_identities: [realism, poetic, humanism]
 line_en: "Quietly filming people who live beside violence"
 genres: [drama]
 themes: [memory, childhood, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "エルサルバドル生まれで、メキシコを拠点にしている。メキシコシティの CCC 映画学校で学んだ。最初の仕事は撮影監督だった。本人は、メキシコでは特に「男の世界の男の仕事」だったと話す。卒業制作は、SF短編 El Ombligo del Mundo。2005年の初のドキュメンタリー短編では、被写体と数週間いっしょに暮らした。2011年には、初の長編『El lugar más pequeño』を発表した。"
+      en: "Huezo was born in El Salvador and is based in Mexico. She trained at the CCC film school in Mexico City and first worked as a cinematographer. She has called it a male job in a male world, especially in Mexico. Her graduate film was a sci-fi short, El Ombligo del Mundo. For her first documentary short in 2005, she lived with her subjects for weeks. In 2011 she released her first documentary feature, The Tiniest Place."
+    source: https://www.yahoo.com/entertainment/tempest-director-tatiana-huezo-talks-103851983.html
+  - heading: { ja: "六人の少女を探す", en: "Finding six girls" }
+    body:
+      ja: "『Noche de fuego』は、Jennifer Clement の小説が原作の、初の劇映画だった。物語は幼年期と思春期の二段で進む。9歳の少女3人と、その10代の姿を演じる3人が要った。計6人を探すのに約1年かかった。それまで本人は15年、約10人のチームでドキュメンタリーを撮ってきた。撮影の1週間前、子どもたちは寝台や家具のあるセットに慣れた。撮影は9週間続いた。"
+      en: "Prayers for the Stolen was her first fiction film, adapted from Jennifer Clement's novel. The story unfolds in childhood and adolescence, so it needed three 9-year-old girls and three teenage counterparts. Finding the six took about a year. Until then she had made documentaries for 15 years with a crew of about ten. A week before filming, the children got used to sets with beds and furniture. The shoot lasted nine weeks."
+    source: https://www.festival-cannes.com/en/festival/actualites/articles/noche-de-fuego-prayers-for-the-stolen-as-seen-by-tatiana-huezo
+
 films:
   - { year: 2011, title: { ja: "El lugar más pequeño", en: "The Tiniest Place" }, representative: true, line: null }
   - { year: 2021, title: { ja: "Noche de fuego", en: "Prayers for the Stolen" }, representative: true, line: null }

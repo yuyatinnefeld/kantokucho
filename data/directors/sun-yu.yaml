@@ -13,5 +13,22 @@ line_en: "Filmed the youth and ideals of Shanghai cinema"
 forms: [silent]
 genres: [drama]
 themes: [class, gender, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life and training" }
+    body:
+      ja: "1900年、スン・ユーは四川省自貢の塩商の家に生まれた。本名は Sun Chengyu とされる。1914年に天津の Nankai High School に入り、Zhou Enlai と同級になった。1920年には北京の Tsinghua College に進み、その後アメリカへ渡った。"
+      en: "Sun Yu was born in 1900 into a salt merchant family in Zigong, Sichuan. His original name is given as Sun Chengyu. He entered Nankai High School in Tianjin in 1914, where Zhou Enlai was a classmate. In 1920 he entered Tsinghua College in Beijing, and later went to the United States."
+    source: https://china.wisc.edu/2023/11/06/the-film-poet-sun-yu/
+  - heading: { ja: ウィスコンシンの教室, en: "A classroom in Wisconsin" }
+    body:
+      ja: "1923年9月、スン・ユーはウィスコンシン大学マディソン校に3年生として編入し、文学を学んだ。1925年の卒業論文は、英訳された中国の詩を扱い、Li Po を中心にした。最も影響を受けた教師は William Ellery Leonard だった。1925年の夏に卒業し、大学院には進まなかった。"
+      en: "In September 1923 Sun Yu transferred to the University of Wisconsin-Madison as a junior and studied literature. His 1925 thesis dealt with English translations of Chinese poetry, focusing on Li Po. His most influential teacher was William Ellery Leonard. He graduated in the summer of 1925 and declined a master's program."
+    source: https://china.wisc.edu/2023/11/06/the-film-poet-sun-yu/
+  - heading: { ja: ニューヨークから上海へ, en: "From New York back to China" }
+    body:
+      ja: "1925年、スン・ユーはニューヨークへ行った。New York Institute of Photography で写真を学んだ。新設の Columbia 大学の脚本講座にも加わった。1926年8月に中国へ戻った。1930年には Lianhua で、最初の映画『故都春梦』を監督した。1934年には『大路』を公開した。"
+      en: "In 1925 Sun Yu went to New York, studied photography at the New York Institute of Photography and joined the newly opened screenwriting course at Columbia University. He returned to China in August 1926. In 1930 he directed his first film at Lianhua, Spring Dream of an Old Capital. In 1934 he released The Big Road."
+    source: https://china.wisc.edu/2023/11/06/the-film-poet-sun-yu/
 films:
   - { year: 1934, title: { ja: "大路", en: "The Big Road" }, representative: true, line: null }

@@ -12,5 +12,27 @@ artistic_identities: [humanism, realism]
 line_en: "Lightly filming families of misfits"
 genres: [drama]
 themes: [family, childhood, love]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1947年にデンマークで生まれた。作曲家、シンガーソングライターとして知られ、映画監督との二足のわらじで通っている。映画はプラハの映画学校で学んだ。最初の長編は1978年で、手持ちカメラの場面が多かった。音楽の仕事は、のちの映画にも深く入り込んでいる。"
+      en: "He was born in 1947 in Denmark. He is a composer and songwriter as well as a film director, and is called a director-slash-musician. He attended film school in Prague. His first feature came in 1978 and already used a lot of handheld camerawork. He remains deeply involved in the musical side of his films."
+    source: https://www.dfi.dk/en/english/strong-thread-humanism
+  - heading: { ja: 脚本3ページ目の訃報, en: News of a death on page three }
+    body:
+      ja: "1997年12月、Toshiro Mifune が亡くなった。監督はそのとき、脚本を3ページ書いたところだった。『ミフネ』という題は、この俳優への敬意から来ている。ロケ地には、21の空き農場を見て回った。選んだ農場は片側の屋根が無く、雨が天井から漏れたが、光と1960年代の家具が気に入ったという。"
+      en: "Toshiro Mifune died in December 1997. The director heard the news when he was three pages into the script. The title Mifune honors the actor. He scouted 21 empty farms for the film. The one he chose had no roof on one side and rain came through the ceiling, but he liked its light and its 1960s furniture."
+    source: https://splicedwire.com/00features/sorenkj.html
+  - heading: { ja: ドグマ95への誘い, en: An invitation to Dogme 95 }
+    body:
+      ja: "Lars von Trier と Thomas Vinterberg に誘われて、監督はドグマ95に加わった。4人の監督が挑戦を求めて始めた、デンマークのための4本の企画だった。「Vow of Chastity」は10の規則からなる。ロケ撮影、手持ちカメラ、自然音を使い、持ち込みの小道具や装置は使わない。のちに本人は、この経験で映画への愛が生き返ったと話している。"
+      en: "Lars von Trier and Thomas Vinterberg invited him to join Dogme 95, whose four originating directors wanted a challenge. It began as a four-film project for Denmark, for fun. The Vow of Chastity has ten rules, including location shooting, handheld cameras and natural sound, with no imported props or sets. He later said the experience revitalized his love of filmmaking."
+    source: https://splicedwire.com/00features/sorenkj.html
+  - heading: { ja: 閉鎖施設を6か月歩く, en: Six months in locked institutions }
+    body:
+      ja: "2013年の The Hour of the Lynx は、P.O. Enquist の戯曲をもとにした室内劇だった。準備のあいだ、監督は閉鎖施設を6か月かけて訪ね歩いた。主演は Sofie Gråbøl と Søren Malling。制作は Nimbus Film で、プロデューサーは Lars Bredo Rahbek だった。"
+      en: "The Hour of the Lynx (2013) is a chamber drama based on a play by P.O. Enquist, starring Sofie Gråbøl and Søren Malling. It was produced by Lars Bredo Rahbek for Nimbus Film. To prepare, the director spent six months visiting locked institutions."
+    source: https://www.dfi.dk/en/english/strong-thread-humanism
 films:
   - { year: 1999, title: { ja: "ミフネ", en: "Mifune" }, representative: true, line: null }

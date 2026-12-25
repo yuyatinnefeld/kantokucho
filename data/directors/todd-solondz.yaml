@@ -13,6 +13,24 @@ line_en: "Meanly filming the awkwardness of suburban families"
 genres: [comedy, drama, satire]
 themes: [desire, family, loneliness, youth, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ニュージャージーの郊外, en: Early life }
+    body:
+      ja: "トッド・ソロンズは、ニュージャージー州の郊外で育った。家族の友人は会計士や歯科医、弁護士ばかりで、芸術家はいなかったと本人は話す。子どものころ強く覚えている映画は Mary Poppins と The Sound of Music だった。映画を撮りたいと思ったのは大学に入ってからで、NYUで映画を学んだ。"
+      en: "Todd Solondz grew up in the suburbs of New Jersey. He says his family's friends were mostly accountants, dentists and lawyers, not artists. The films he remembers from childhood are Mary Poppins and The Sound of Music. He did not want to be a filmmaker until college, where he studied film at NYU."
+    source: https://www.vice.com/en/article/an-interview-with-todd-solondz-director-welcome-to-the-dollhouse
+  - heading: { ja: 撮らなかった数年, en: Years away }
+    body:
+      ja: "1989年、ソロンズは初の長編 Fear, Anxiety, and Depression を撮った。この制作のあと、数年のあいだ映画から離れた。友人には「借りないで、見ないで」と言うほどだと本人は話す。約5年後、弁護士の友人が次作を撮るよう勧め、資金の一部も出すと申し出た。そうして撮られたのが「ウェルカム・ドールハウス」だった。"
+      en: "In 1989, Solondz made his first feature, Fear, Anxiety, and Depression. After making it, he stayed away from filmmaking for years. He says he tells friends, “don't rent it, don't try to see it.” About five years later, a lawyer friend urged him to make another film and offered to back it in part. The result was Welcome to the Dollhouse."
+    source: https://www.vice.com/en/article/an-interview-with-todd-solondz-director-welcome-to-the-dollhouse
+  - heading: { ja: 眼鏡を替えたオーディション, en: The audition glasses }
+    body:
+      ja: "「ウェルカム・ドールハウス」の子役オーディションで、ソロンズは眼鏡をできるだけ普通のものに替えた。子どもたちを不安にさせないためだったという。Palindromes では、主人公 Aviva を8人が演じた。6歳の子、10代の少女4人、少年1人、成人女性2人である。どの俳優にも同じ無垢さと壊れやすさを求めたと本人は話す。"
+      en: "For the child auditions on Welcome to the Dollhouse, Solondz changed his glasses to look as normal as possible, so the children would not feel uneasy. In Palindromes, eight actors played the lead, Aviva: a six-year-old, four adolescent girls, an adolescent boy and two adult women. He says he wanted the same innocence and fragility from each of them."
+    source: https://www.thebeliever.net/an-interview-with-todd-solondz
+
 films:
   - { year: 1995, title: { ja: "ウェルカム・ドールハウス", en: "Welcome to the Dollhouse" }, representative: true, line: null }
   - { year: 1998, title: { ja: "ハピネス", en: "Happiness" }, representative: true, line: null }

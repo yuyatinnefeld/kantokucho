@@ -13,6 +13,19 @@ line_en: "Turkish-German youth and the streets of Berlin"
 genres: [drama]
 themes: [identity, migration, youth]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "アルスランは1962年、ドイツの Braunschweig で生まれた。1967年までエッセンで暮らし、その後アンカラの小学校に通った。1971年にエッセンへ戻り、1982年に学校を終えた。兵役の代わりに、ハンブルクで社会奉仕をした。映画の実習を重ねたのち、1986年から1992年までベルリンの DFFB で映画を学んだ。在学中の1989年には、中編 Risse を撮った。"
+      en: "Arslan was born in Braunschweig, Germany, in 1962. He lived in Essen until 1967, then attended primary school in Ankara. He moved back to Essen in 1971 and finished school in 1982. In place of military service he did community service in Hamburg. After several film internships, he studied film at the DFFB in Berlin from 1986 to 1992. In 1989, during his studies, he made the medium-length film Risse."
+    source: https://www.berlinale.de/en/2022/programme/202213943.html
+  - heading: { ja: "山火事の谷", en: "The valley and the wildfire" }
+    body:
+      ja: "『Gold』は、ドイツからの移民の物語だ。撮影は、カナダの Fraser River Valley で行われた。谷から出る道は、砂利道が1本だけだった。低予算で、10頭の馬に世話係は2人。休憩中は俳優が馬のそばに立った。ある日、ヘリコプターの音で撮影が止まった。制作者は退去を命じ、隊は馬を引いて、山火事の中を谷から出た。この火事で、撮影は数日遅れた。"
+      en: "Gold tells the story of German emigrants and was shot in the Fraser River Valley in Canada, where only one gravel road led out. On a low budget, ten horses had only two wranglers, so actors stood with the horses between takes. One day helicopter noise stopped filming, and the producer ordered the crew to leave at once. They led the horses out of the valley through a wildfire. The fire cost the production a couple of days."
+    source: https://www.electricsheepmagazine.co.uk/2013/05/10/gold-interview-with-nina-hoss/
+
 films:
   - { year: 1997, title: { ja: "Brothers and Sisters", en: "Brothers and Sisters" }, line: null }
   - { year: 1999, title: { ja: "Dealer", en: "Dealer" }, representative: true, line: null }

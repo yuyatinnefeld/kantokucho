@@ -14,21 +14,42 @@ genres: [drama, fantasy]
 themes: [memory, dream, time]
 # 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
 story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ビー・ガンは、中国南部・貴州省の田舎町、凱里（カイリ）で育った。大学では放送を学び、在学中に短編『Tiger』（2011）と『The Poet and the Singer』（2012）を撮る。どちらも南京の中国独立影像展で評価された。のちの『Kaili Blues』の要素は、この2本にすべて入っていると、台北タイムズは書く。卒業後は、故郷の凱里へ戻った。"
+      en: "Bi Gan grew up in the rural town of Kaili in Guizhou Province, southern China. He studied broadcasting at college, and while still a student he made the shorts Tiger (2011) and The Poet and the Singer (2012). Both earned recognition at the China Independent Film Festival in Nanjing, and the Taipei Times writes that all the elements later developed in Kaili Blues are already in these two works. After graduating he returned home to Kaili."
+    source: https://www.taipeitimes.com/News/feat/archives/2016/05/16/2003646360
   - heading: { ja: 映画学校に行かず, en: Without film school }
     body:
       ja: "映画学校には行かず、中国のコミュニティカレッジのような授業を受けた。図書館と資料館で映画を観て、映画人の講演やワークショップに参加し、オンラインの掲示板で仲間と議論し、海賊版DVDを観ては議論した。「ノートは取らない。よく見て、繰り返し見て、身体に入れる」と話す。"
       en: "He did not go to film school but took community-college-style classes in China. He watched films in a library and an archive, attended talks and workshops by filmmakers, argued with peers on online forums, and watched and debated pirated DVDs. He says he does not take notes; he watches closely, watches again and again, and takes it into his body."
     source: https://nofilmschool.com/2018/10/long-days-journey-night
-  - heading: { ja: 1時間半のワンカット, en: The hour-and-a-half take }
+  - heading: { ja: 詩でつなぐ映画, en: Joining a film with poems }
     body:
-      ja: "『Long Day’s Journey into Night』には、約1時間半のワンカット（3Dメガネで観る場面）がある。本人は「私はうまくやれなかった。だから予算オーバーになり、予定より長く撮影した」と話す。「基礎がしっかりしていれば、他人の助言はいらない」とも語っている。"
-      en: "Long Day’s Journey into Night contains a take of about an hour and a half, which is watched with 3D glasses. He says he did not do it well, so it went over budget and the shoot ran longer than planned. He also says that with solid fundamentals you do not need other people’s advice."
-    source: https://nofilmschool.com/2018/10/long-days-journey-night
+      ja: "ビー・ガンは、映画監督である前に詩人だと、ザ・フィルム・ステージは書く。短編『Tiger』では、編集で映画をつなげられなかったと、本人は話す。そこで、詩を使ってつないだ。映画をつくりながら、同時に詩を書いたという。「詩は音楽のようで、同じリズムがあり、それが映画をつなぐ」と話している。"
+      en: "The Film Stage writes that Bi Gan is primarily a poet before a filmmaker. On the short Tiger, he says, he could not edit the film together, so he used poems to join it. He says he made the film and wrote the poem at the same time. He says that poems are like music, with the same rhythm, and that this rhythm pushes the film together."
+    source: https://thefilmstage.com/features/kaili-blues-director-bi-gan-on-finding-the-truth-in-dreams-and-the-importance-of-crying/
   - heading: { ja: 友人たちの出資, en: Money from friends and teachers }
     body:
       ja: "『Kaili Blues』の資金は、友人、大学の教授、先生からの出資で集めた。"
       en: "The money for Kaili Blues was raised from investments by friends, professors and teachers."
     source: https://nofilmschool.com/2018/10/long-days-journey-night
+  - heading: { ja: 脚本を知らない出演者, en: Actors who do not know the script }
+    body:
+      ja: "『Kaili Blues』の出演者の多くは、脚本を知らない。ビー・ガンは、物語を話さず、やることだけを伝えた。主演のチェン・ヨンジョン（Yongzhong Chen）も、役の意味を知ったのは、ロカルノだったという。いっぽう、森をめぐる長回しは、紙に書いて、空間ごとに準備した。即興ではないと、本人は話す。"
+      en: "Most of the actors in Kaili Blues do not know the script. Bi Gan did not tell them the story, only the tasks to do. He says that even the protagonist, Yongzhong Chen, learned the meaning of his character only at Locarno. The long take through the woods, by contrast, was written down on paper and prepared space by space. He says it was planned, not improvised."
+    source: https://thefilmstage.com/features/kaili-blues-director-bi-gan-on-finding-the-truth-in-dreams-and-the-importance-of-crying/
+  - heading: { ja: 1時間のワンカット, en: The hour-long take }
+    body:
+      ja: "『Long Day’s Journey into Night』には、約1時間のワンカット（3Dメガネで観る場面）がある。本人は「私はうまくやれなかった。だから予算オーバーになり、予定より長く撮影した」と話す。「基礎がしっかりしていれば、他人の助言はいらない」とも語っている。"
+      en: "Long Day’s Journey into Night contains a take of about an hour, which is watched with 3D glasses. He says he did not do it well, so it went over budget and the shoot ran longer than planned. He also says that with solid fundamentals you do not need other people’s advice."
+    source: https://nofilmschool.com/2018/10/long-days-journey-night
+  - heading: { ja: 馬が飛び出したテイク, en: The take with the horse }
+    body:
+      ja: "3Dのワンカットは、約1時間ある。準備と稽古に、1か月ほどをかけた（記事の導入は2か月と書く）。最初の撮影では、3回とも撮りきれなかった。1か月ほど後に、5回撮り、最後の3回で通しに成功した。使ったのは、最後のテイクだ。そのとき、りんごの籠を持った馬が、カメラの前に飛び出した。撮影監督のDavid Chizalletは、それが最高のテイクになったと話す。"
+      en: "The 3D single take runs about an hour. The crew spent about a month on preparation and rehearsal (the article intro says two months). On the first attempt, all three takes failed to get through the whole thing. About a month later they shot five takes and completed the whole sequence in the last three. They used the last one, in which a horse carrying baskets of apples jumped in front of the camera. The cinematographer David Chizallet says it became the best take."
+    source: https://nofilmschool.com/long-days-journey-night-single-take-interview
+
 films:
   - { year: 2015, title: { ja: "凱里ブルース", en: "Kaili Blues" }, representative: true, line: null }
   - { year: 2018, title: { ja: "ロングデイズ・ジャーニー この夜の涯てへ", en: "Long Day's Journey into Night" }, representative: true, line: null }

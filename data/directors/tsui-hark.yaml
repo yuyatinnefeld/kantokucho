@@ -13,6 +13,29 @@ line_en: "Repainting wuxia and special effects with speed"
 genres: [action, fantasy, history]
 themes: [honor, fate, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 米国から香港へ, en: Back from the US }
+    body:
+      ja: "ツイ・ハークは米国で学び、ニューヨークでは New York Films で働いた。ドキュメンタリー向けの機材貸出と制作の会社である。のち香港に戻った。「香港は私の発想の源で、血の中にある」と本人は話す。Film Workshop では、A Better Tomorrow などを製作した。"
+      en: "Tsui Hark studied in the US and worked in New York for New York Films, a documentary rental and production company. He then returned to Hong Kong. He says, “Hong Kong was the source of my inspiration, it was in my blood.” At Film Workshop he produced A Better Tomorrow (1986) and A Chinese Ghost Story (1987)."
+    source: https://mubi.com/en/notebook/posts/times-and-tides-tsui-hark-discusses-his-career
+  - heading: { ja: 子どもの頃の憧れ, en: A childhood idol }
+    body:
+      ja: "Wong Fei-Hung は、ツイ・ハークが子どものころの憧れだった。この人物を「子どもの頃の空想の表現」と呼ぶ。子どもの時に感じた「スクリーンの魔法」を、大人の観客にも届けたかったという。この人物が新しい世代の俳優や監督に受け継がれ、「永遠に生きる」ことも望んだ。"
+      en: "Wong Fei-Hung was Tsui Hark's idol as a child. He calls the character “my expression of childhood fantasy.” He wanted to bring adult audiences the same “screen magic” he felt as a kid. He also hoped the character would be carried on by a new generation of actors and filmmakers so it would “live forever.”"
+    source: https://www.fareastfilms.com/?p=6388
+  - heading: { ja: 屋上の場面から, en: From a rooftop scene }
+    body:
+      ja: "「北京オペラブルース」は、Shanghai Blues の屋上の場面から生まれた。主演の二人が京劇を歌う場面に興味を引かれ、それを軸にコメディを書いたという。1990年の Swordsman は、5人が監督を務めた。King Hu、Ann Hui、Raymond Lee、Ching Siu-Tung、そしてツイ・ハーク本人である。"
+      en: "Peking Opera Blues grew out of a rooftop scene in Shanghai Blues in which the leads sang Peking opera. Intrigued by that scene, he wrote a comedy around it. Swordsman (1990) had five directors: King Hu, Ann Hui, Raymond Lee, Ching Siu-Tung and Tsui Hark himself."
+    source: https://www.fareastfilms.com/?p=6388
+  - heading: { ja: 紙の上のアクション, en: Action on paper }
+    body:
+      ja: "「ディー判事 大唐帝国の鬼才」では、アクションをまず紙の上で計画し、必要な場面はアニマティクスにした。撮影前の稽古も録画した。第二のアクション班が格闘場面の約半分を撮り、設計は Sammo Hung と分け合った。CGIは必要なときだけで、巨大な像は大きすぎてセットを組めないためCGIにした。"
+      en: "On Detective Dee and the Mystery of the Phantom Flame, the action was first planned on paper, with animatics made where needed. Rehearsals were recorded before shooting. A second action team shot about half the fight scenes, and he shared the action design with Sammo Hung. He used CGI only when necessary, as for the statue, since a set that large could not be built."
+    source: https://www.fareastfilms.com/?p=6388
+
 films:
   - { year: 1979, title: { ja: "蝶変", en: "The Butterfly Murders" }, line: null }
   - { year: 1983, title: { ja: "蜀山", en: "Zu: Warriors from the Magic Mountain" }, line: null }

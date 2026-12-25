@@ -13,6 +13,23 @@ line_en: "Pulling off silliness with serious special effects"
 genres: [comedy, action, fantasy]
 themes: [dream, youth, cinema, labor, body]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "チャウ・シンチーは香港で生まれ、公営団地で育った。少年のころは Bruce Lee と Wang Yu のカンフー映画を夢中で見た。Bruce Lee の『Fists of Fury』を見て、俳優になろうと決めたという。高校を出ると、TVBが開く演技講座の試験を受けた。のちに子ども番組『430 Space Shuttle』に出た。"
+      en: "Stephen Chow was born in Hong Kong and grew up in a government housing project. As a boy he watched many kung fu films and idolized Bruce Lee and Wang Yu. After seeing Lee's Fists of Fury, he decided to become an actor. After high school he auditioned for acting classes sponsored by TVB. He later joined the children's show 430 Space Shuttle."
+    source: https://www.encyclopedia.com/books/culture-magazines/chow-stephen
+  - heading: { ja: 脚本が先、配役はあと, en: "Script first, cast second" }
+    body:
+      ja: "チャウは先に脚本を書き、そのあとで俳優を選んだ。『カンフーハッスル』の大家役のように、頭の中の姿がはっきりしていて、配役に時間がかかった役もある。1970年代に活躍した引退スターを呼び戻し、アクションはYuen Woo-pingに任せた。『少林サッカー』からCGを大きく使うようになった。"
+      en: "Chow wrote the script first and cast actors afterward. Some roles, like the landlady in Kung Fu Hustle, took a long time to cast because he had a clear image in mind. He brought back retired stars of the 1970s and hired choreographer Yuen Woo-ping for the action. Heavy use of CGI began with Shaolin Soccer."
+    source: https://www.avclub.com/stephen-chow-1798208471
+  - heading: { ja: ソニーからの誘い, en: "An offer from Sony" }
+    body:
+      ja: "2001年の『少林サッカー』は、サッカーとカンフーを組み合わせた作品だった。香港で800万ドル、日本で2100万ドルの興行収入を上げた。その後、Sony Pictures Classics が別の長編の監督を頼み、資金を出した。こうして2004年の『カンフーハッスル』が生まれ、チャウ自身も出演した。"
+      en: "Shaolin Soccer (2001) combined soccer with kung fu. It grossed 8 million dollars in Hong Kong and 21 million dollars in Japan. Sony Pictures Classics then asked Chow to direct a different feature and backed it with funding. The result was Kung Fu Hustle in 2004, in which Chow also starred."
+    source: https://www.encyclopedia.com/books/culture-magazines/chow-stephen
 films:
   - { year: 1996, title: { ja: "食神", en: "The God of Cookery" }, representative: true, line: null }
   - { year: 1999, title: { ja: "喜劇王", en: "King of Comedy" }, line: null }

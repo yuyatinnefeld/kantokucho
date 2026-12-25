@@ -13,6 +13,24 @@ line_en: "Vietnam's humid light and quiet sensuality"
 genres: [drama, romance]
 themes: [family, desire, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ラオスからパリへ, en: Early life }
+    body:
+      ja: "1967年、トラン・アン・ユンは家族とともにベトナムを出てラオスへ移った。1975年のサイゴン陥落のあと、12歳でパリに落ち着いた。「ベトナムへの感性は、国を出る前にもう出来上がっていた」と本人は話す。のちに École nationale supérieure Louis-Lumière で映画を学んだ。最初の作品は短編 La Femme Mariée de Nam Xuong だった。"
+      en: "In 1967, Tran Anh Hung left Vietnam with his family for Laos. After the fall of Saigon in 1975, at age 12, he settled in Paris. He says, “My sensibility towards Vietnam was already fully formed when I left.” He later studied at the École nationale supérieure Louis-Lumière, and his first work was the short La Femme Mariée de Nam Xuong."
+    source: https://www.tatlerasia.com/lifestyle/entertainment/tran-anh-hung-director-interview
+  - heading: { ja: 妻と半日の料理修業, en: His wife and half a day of cooking }
+    body:
+      ja: "妻の Tran Nu Yen Khe は、衣装、美術、アートディレクションでトランの作品に関わってきた。「ポトフ 美食家と料理人」では、料理人のもとでの1週間の訓練を予定していた。実際に俳優が受けられたのは半日だった。トランは、それで足りたと話す。"
+      en: "His wife, Tran Nu Yen Khe, has contributed costumes, production design and art direction to his films. For The Taste of Things, he planned a week of cooking training with a chef. The actors got only half a day. Tran says that was enough."
+    source: https://culturevulture.net/film/interview-with-tran-ahn-hung/
+  - heading: { ja: 小説から「エタニティ」へ, en: From a novel to Eternity }
+    body:
+      ja: "「エタニティ 永遠の花たち」の原作は、Alice Ferney の小説 L'Elegance des veuves だ。深く心を動かされ、映画にしたという。戦時下のフランスで、三人の女性が愛と喪失を生きる。演じたのは Audrey Tautou、Berenice Bejo、Melanie Laurent。台詞は少なく、身ぶりと表情で伝える。自分のためでないものは撮れない、と本人は話す。"
+      en: "Eternity is based on Alice Ferney's novel L'Elegance des veuves, which moved him deeply. The film follows three women through love and loss in wartime France, played by Audrey Tautou, Berenice Bejo and Melanie Laurent. The dialogue is sparse, and the characters communicate through gestures and expressions. He says, “I can't do something which is not for myself.”"
+    source: https://vietnamnet.vn/en/director-investigates-eternity-life-and-love-E163585.html
+
 films:
   - { year: 1993, title: { ja: "青いパパイヤの香り", en: "The Scent of Green Papaya" }, representative: true, line: null }
   - { year: 1995, title: { ja: "シクロ", en: "Cyclo" }, representative: true, line: null }

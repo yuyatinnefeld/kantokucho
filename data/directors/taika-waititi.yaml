@@ -14,6 +14,18 @@ genres: [comedy, drama, fantasy]
 themes: [childhood, family, youth, identity]
 partial: true   # 全作品ではない
 studios: [disney]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1975年8月16日生まれ。本名は Taika David Cohen である。父はマオリの画家、母は教師で、ロシア系ユダヤ人の血を引くとされる。ウェリントンの Onslow College で演じ始め、コメディの才を見せた。大学は Victoria University of Wellington で、演劇を学んだ。Jemaine Clement と二人組 The Humourbeasts を組んだ。"
+      en: "He was born Taika David Cohen on August 16, 1975. His father was a Maori painter, and his mother, a schoolteacher, is said to have been of Russian-Jewish descent. At Onslow College in Wellington he started performing and showed a talent for comedy. He studied theatre at Victoria University of Wellington, and formed the duo The Humourbeasts with Jemaine Clement."
+    source: https://ondemand.nzfilm.co.nz/page/taika-waititi/
+  - heading: { ja: Boy を超えた2016年, en: The year that topped Boy }
+    body:
+      ja: "2016年の『ハント・フォー・ザ・ワイルダーピープル』は、Barry Crump の本が原作だった。ニュージーランド映画の興行記録を『ボーイ』から塗り替えた。2017年の『マイティ・ソー バトルロイヤル』は、世界で8億5千万ドルを超えた。本人は「スタジオ映画を撮って死ななかったインディー監督のような気分」と話す。"
+      en: "Hunt for the Wilderpeople in 2016 was based on a book by Barry Crump. It overtook Boy as New Zealand's highest-grossing local film. Thor: Ragnarok in 2017 earned over US$850 million worldwide. He has said he felt like an indie director who managed to not die making a studio film."
+    source: https://www.eyesonnewzealand.com/stories/taika-waititi-onzm
 films:
   - { year: 2007, title: { ja: "イーグル vs シャーク", en: "Eagle vs Shark" }, line: null }
   - { year: 2010, title: { ja: "ボーイ", en: "Boy" }, representative: true, line: null }

@@ -13,6 +13,23 @@ line_en: "The ambition and doubt of a downtown girl"
 genres: [comedy]
 themes: [identity, gender, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "フィラデルフィア郊外の Oxford Circle と Abington で育った。十代のころは、いたずらでよく問題を起こしたという。授業を抜け出して、Ogontz の Wagner's Ballroom のダンスに通った。そこでは Jerry Blavat がレコードを回していた。のちにニューヨーク大学の映画学校に進んだ。"
+      en: "She grew up in Philadelphia's Oxford Circle and the Abington suburbs, and was often in trouble for teenage mischief. She skipped class to go to the dances at Wagner's Ballroom in Ogontz, where Jerry Blavat spun the records. She later enrolled in New York University's film school."
+    source: https://www.phillyvoice.com/susan-seidelman-book-memoir-philadelphia-director/
+  - heading: { ja: 8万ドルの一作, en: The $80,000 film }
+    body:
+      ja: "1982年、『Smithereens』を約8万ドルで作った。ニューヨークのイースト・ヴィレッジをさまよう、19歳の Wren の話である。アメリカのインディー映画として初めて、カンヌ映画祭の公式コンペティションに入った。次の作品は、マドンナが出る1985年の喜劇だった。"
+      en: "In 1982 she made Smithereens for about $80,000. It follows Wren, a restless 19-year-old drifting through New York's East Village. It was the first American indie film to enter the official competition at Cannes. Her next film, in 1985, was a comedy starring Madonna."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/seidelman-susan
+  - heading: { ja: 男の役者が嫌がった配役, en: The casting problem }
+    body:
+      ja: "『マドンナのスーザンを探して』では、マドンナが Susan Thomas を演じた。配役は難航した。既成の男性スターが、女性2人が主役の映画で脇に回るのを嫌がったという。そこで、バイク映画『Reckless』を撮ったばかりの Aidan Quinn が選ばれた。『Reckless』は当たらなかった。"
+      en: "In Desperately Seeking Susan, Madonna played Susan Thomas. Casting was difficult, because established male stars reportedly did not want to play second fiddle to two female leads. The production chose Aidan Quinn, who had just made the biker film Reckless. Reckless had not been a hit."
+    source: https://www.phillyvoice.com/susan-seidelman-book-memoir-philadelphia-director/
 films:
   - { year: 1982, title: { ja: "Smithereens", en: "Smithereens" }, representative: true, line: null }
   - { year: 1985, title: { ja: "マドンナのスーザンを探して", en: "Desperately Seeking Susan" }, representative: true, line: null }

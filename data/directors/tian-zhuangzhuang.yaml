@@ -13,6 +13,24 @@ line_en: "Quietly filming the frontier and the wounds of an era"
 genres: [drama]
 themes: [tradition, power, nature, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ティエンは1952年生まれ。母は映画スターで、長く Beijing Children's Film Studio を率いた。父は俳優で、中国国家電影局の長を務めたこともある。文化大革命のころは軍に入り、旅をして写真家として働いた。1975年には Beijing Agricultural Film Studio で学んだ。1978年に Beijing Film Academy に入った。1980年には、テレビ向けの最初の長編を監督した。"
+      en: "Tian was born in 1952. His mother was a major film star who headed the Beijing Children's Film Studio for many years. His father, an actor, once headed the Chinese National Film Bureau. During the Cultural Revolution he joined the army, traveled widely and worked as a photographer. He trained at the Beijing Agricultural Film Studio in 1975 and entered the Beijing Film Academy in 1978. In 1980 he directed his first feature, made for television."
+    source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/tian-zhuangzhuang
+  - heading: { ja: "せりふを書けない", en: "Not knowing how to write dialogue" }
+    body:
+      ja: "ティエンが通った Beijing Film Academy では、教師はソビエト映画を中心に教えた。本人は、強い映像と少ないせりふが好きだったと話す。自分はせりふの書き方を知らないので、映画のせりふは少ないとも話す。チベットの物語を選んだのは、漢民族の物語より「語りやすい」からだという。1993年には、国内で上映が禁じられた『青い凧』をカンヌに出した。"
+      en: "At the Beijing Film Academy, Tian says, the teachers mostly taught Soviet films, which he admired for strong imagery and little dialogue. He says he doesn't know how to write dialogue, so his films use little of it. He chose a Tibetan story because it was easier to tell than a Han Chinese one. In 1993 he presented The Blue Kite at Cannes, although it was banned in China."
+    source: https://thecrimson.com/article/2019/5/21/tian-zhuangzhuang-interview
+  - heading: { ja: "撮らない9年", en: "Nine years without a camera" }
+    body:
+      ja: "『青い凧』が検閲に触れたあと、ティエンは9年間、映画を撮らなかった。2002年に『春の惑い』を発表するまで、外国映画を見て、外国の映画を学んだ。若い中国の監督たちのプロデューサーも務めた。2009年の香港大学での講演で、本人は「撮らずに、見て過ごした。大きな喜びだった」と話した。"
+      en: "After The Blue Kite ran afoul of the censors, Tian made no films for nine years, until Springtime in a Small Town in 2002. He spent the years watching foreign films and learning about foreign cinema. He also worked as a producer for young Chinese filmmakers. At the University of Hong Kong in 2009, he said he spent those years watching movies instead of making them, and that it was a great pleasure."
+    source: https://www.cbsnews.com/news/ban-let-chinese-director-watch-more-foreign-movies/
+
 films:
   - { year: 1984, title: { ja: "On the Hunting Ground", en: "On the Hunting Ground" }, line: null }
   - { year: 1986, title: { ja: "盗馬賊", en: "The Horse Thief" }, representative: true, line: null }

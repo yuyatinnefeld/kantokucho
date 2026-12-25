@@ -13,6 +13,24 @@ line_en: "A dictator's corpse dug up again, and repentance"
 genres: [drama]
 themes: [power, memory, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "事故のあとの脚本", en: "A script after the accident" }
+    body:
+      ja: "アブラゼは1950年代に監督を始め、1970年代半ばまでに11本の記録映画、テレビ映画、短編、長編を撮った。自動車事故で数か月入院したこともある。1981年、意味のある脚本を書こうと決めた。脚本は1982年に仕上がった。それをジョージア共産党の責任者だった Eduard Shevardnadze に送ると、気に入られ、助言をもらった。"
+      en: "Abuladze began directing in the 1950s and made 11 documentaries, TV movies, shorts and features by the mid-1970s. A near-fatal car accident also kept him in hospital for months. In 1981 he set out to write a script of real significance. He finished it in 1982 and sent it to Eduard Shevardnadze, then head of the Georgian Communist Party, who liked it and offered suggestions."
+    source: https://www.tcm.com/articles/715170/repentance-1984
+  - heading: { ja: "1通の電報", en: "A single telegram" }
+    body:
+      ja: "当時、ソ連の映画の承認は Goskino が握っていた。アブラゼはジョージアのテレビの規則を使った。文化番組を年に1本作れるが、題材はモスクワが承認する決まりだった。届いた電報1通が許可になり、「道徳的・美的な主題の番組を撮る」と書かれていた。撮影は1984年、5か月でジョージアで行われた。出演は地元の芸術家たちで、友人や家族も多かった。完成した映画は、その年のクリスマスに Goskino へ渡された。"
+      en: "Soviet film approval came through Goskino, so Abuladze used a Georgian television rule that allowed one cultural program a year, pending Moscow's approval of its theme. A single telegram granted permission, describing a program on a moral-esthetic subject. The film was shot in five months in 1984 in Georgia, with local artists, many of them his friends and family. It was delivered to Goskino that Christmas."
+    source: https://www.tcm.com/articles/715170/repentance-1984
+  - heading: { ja: "棚の上の2年", en: "Two years on the shelf" }
+    body:
+      ja: "映画はそのまま、約2年、棚に置かれた。アブラゼは、直すことを拒んだ。のちにゴルバチョフが見て気に入り、文化相がカンヌへ送った。1987年のカンヌで初上映され、ソ連国内での上映も認められた。同じ年の10月、西ドイツのテレビが放送した。東ドイツでは上映が禁じられ、見られない映画を当局と新聞が批判した。"
+      en: "The film was shelved for nearly two years, and Abuladze refused to make changes. Gorbachev eventually watched and liked it, and the culture minister sent it to Cannes. It premiered there in 1987 and was cleared for Soviet exhibition. West German television broadcast it that October. It was banned in East Germany, where authorities and the press campaigned against a film citizens officially could not see."
+    source: https://www.tcm.com/articles/715170/repentance-1984
+
 films:
   - { year: 1976, title: { ja: "The Wishing Tree", en: "The Wishing Tree" }, line: null }
   - { year: 1984, title: { ja: "懺悔", en: "Repentance" }, representative: true, line: null }
