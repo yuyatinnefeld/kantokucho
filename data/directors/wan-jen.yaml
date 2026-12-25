@@ -13,6 +13,18 @@ line_en: "Ironically filming the wounds of Taiwan's cities and politics"
 genres: [drama]
 themes: [tradition, class, labor, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and studies }
+    body:
+      ja: "1950年、ワン・レンは台北に生まれた。台湾電影網には、東呉大学の外国語学部を卒業したと書いてある。米国カリフォルニア州のコロンビア・カレッジでは映画研究科を卒業した。1983年、Hou Hsiao-hsienとTseng Chuang-hsiangとのオムニバス『坊やの人形』に参加した。写実を重んじ、皮肉の手法で社会と政治を批判する作品が多いとも書いてある。"
+      en: "Wan Jen was born in Taipei in 1950. Taiwan Cinema says he graduated from the foreign languages department of Soochow University and from the film graduate program at Columbia College in California. In 1983 he took part in the omnibus The Sandwich Man with Hou Hsiao-hsien and Tseng Chuang-hsiang. The page also says his work is rooted in realism and often criticizes society and politics through irony."
+    source: https://taiwancinema.bamid.gov.tw/Staff/StaffContent/?ContentUrl=12440
+  - heading: { ja: ロンドンの座談会, en: A talk in London }
+    body:
+      ja: "2014年7月、白色テロを描いた『超級大國民』がロンドンで初めて上映された。中時新聞網に、主催はSOASと台湾の文化部と書いてある。ワン・レンも会場に来て、観客との座談に出た。本人は、台湾の歴史と人々の心の深い痛みが癒えることを願うと話す。新作の風刺コメディ『車拼』は、同年11月7日に台湾で公開される予定だった。"
+      en: "In July 2014 Super Citizen Ko, a film about the White Terror, was shown in London for the first time. The China Times page says it was organized by SOAS and Taiwan's Ministry of Culture. Wan Jen attended and took part in a discussion with the audience. He says he hopes the deep pain of Taiwan's history and its people will heal. His new satirical comedy 『車拼』 was due to open in Taiwan on 7 November that year."
+    source: https://www.chinatimes.com/realtimenews/20140730002184-260408
 films:
   - { year: 1983, title: { ja: "坊やの人形", en: "The Sandwich Man" }, co_directors: ["Hou Hsiao-hsien", "Tseng Chuang-hsiang"], representative: true, line: null }
   - { year: 1984, title: { ja: "油麻菜籽", en: "Ah Fei" }, representative: true, line: null }

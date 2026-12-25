@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical, existentialism]
 line_en: "Filming capital punishment and family while under a prison sentence"
 genres: [drama, thriller, social]
 themes: [power, morality, control, corruption]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 現場にいない監督, en: The director away from the set }
+    body:
+      ja: "2024年5月にカンヌで初上映された The Seed of the Sacred Fig は、秘密裏に撮られた。BFI には、当局が撮影現場を急襲しうるので、監督は現場から数キロ、近いときは100〜200メートル離れていたと書いてある。車の場面では、制作車を追う別の車に乗り、助手2人と常に連絡を取った。"
+      en: "The Seed of the Sacred Fig, which premiered at Cannes in May 2024, was shot in secret. The BFI says the authorities could raid the set, so he stayed a few kilometres away, sometimes only 100 to 200 metres. For car scenes he rode in a vehicle trailing the production cars, in constant contact with two assistants."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/director-who-wasnt-there-mohammad-rasoulof-seed-sacred-fig
+  - heading: { ja: エヴィン刑務所の緑のバン, en: The green vans of Evin }
+    body:
+      ja: "2022年、テヘランのエヴィン刑務所に送られた。BFI には、病院へ移されるとき、映画に出るのと同じ緑のバンに乗ったと書いてある。病院の看守が、禁じられた自作 There Is No Evil の海賊版を毎日流したとも書いてある。刑務所側は、Jafar Panahi と2人に、刑務所の中で映画を撮るよう求めたという。"
+      en: "In 2022 he was sent to Evin prison in Tehran. The BFI says he was transported to hospital in the same green vans seen in the film. It also says guards during one hospital stay played a bootleg copy of his banned film There Is No Evil every day. Prison officials asked him and Jafar Panahi to make a film inside the prison."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/director-who-wasnt-there-mohammad-rasoulof-seed-sacred-fig
 films:
   - { year: 2002, title: { ja: "The Twilight", en: "The Twilight" }, line: null }
   - { year: 2005, title: { ja: "Iron Island", en: "Iron Island" }, line: null }

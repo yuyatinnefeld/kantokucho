@@ -12,6 +12,24 @@ artistic_identities: [realism, social-critical]
 line_en: "Basque violence, seen through one man's love"
 genres: [drama, social, history]
 themes: [power, social-conflict, morality, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1950年、サンサルバドルに生まれた。biografiasyvidasには、マドリードのジャーナリズム学校で学び、1972年に修了の証書を得たと書いてある。そのあと国立映画学校に進んだと書いてある。1972年から1974年には、自分のZeppo Filmsで短編を3本作ったと書いてある。題は『Off』『De oca en oca』『Emma Zunz』。"
+      en: "Born in San Salvador in 1950. biografiasyvidas says he studied at the Escuela Oficial de Periodismo in Madrid and earned his diploma in 1972. It says he then attended the Escuela Oficial de Cinematografía. From 1972 to 1974 he made the shorts Off, De oca en oca and Emma Zunz through his own Zeppo Films."
+    source: https://www.biografiasyvidas.com/biografia/u/uribe_imanol.htm
+  - heading: { ja: 最初の長編はドキュメンタリー, en: A documentary as the first feature }
+    body:
+      ja: "1979年、Cobra Filmsを設立し、最初の長編『El proceso de Burgos』を完成させた。biografiasyvidasには、ETAとFRAPの活動家への最後の死刑判決を扱ったと書いてある。ドキュメンタリーで、1980年に公開され論争を呼んだとも書いてある。1983年には、Imanol Ariasが出る『La muerte de Mikel』を作ったと書いてある。"
+      en: "In 1979 he founded Cobra Films and completed his first feature, the documentary El proceso de Burgos. biografiasyvidas says it covered the last death sentences of ETA and FRAP members, and that it was controversial when it premiered in 1980. It says he made La muerte de Mikel, starring Imanol Arias, in 1983."
+    source: https://www.biografiasyvidas.com/biografia/u/uribe_imanol.htm
+  - heading: { ja: スパイ映画をつくる, en: A spy film }
+    body:
+      ja: "『La sospecha de Sofía』は、東西ドイツやパリ、マドリードを舞台にしている。SensaCineには、撮影はマドリードから200キロ圏内で行われたと書いてある。本人は、昔からスパイ映画と文学が好きで、モスクワや東ベルリンを訪れたことがあると話す。"
+      en: "La sospecha de Sofía is set in East and West Germany, Paris and Madrid. SensaCine says it was shot within about 200 kilometres of Madrid. He says he has always liked spy cinema and literature, and that he had been to Moscow before perestroika and to East Berlin."
+    source: https://www.sensacine.com/noticias/cine/noticia-1000167831/
+
 films:
   - { year: 1994, title: { ja: "Días contados", en: "Running Out of Time" }, representative: true, line: null }
   - { year: 1996, title: { ja: "Bwana", en: "Bwana" }, representative: true, line: null }

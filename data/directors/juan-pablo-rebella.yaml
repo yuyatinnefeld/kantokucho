@@ -12,6 +12,24 @@ artistic_identities: [minimalism, absurdism, realism]
 line_en: "The dry humour of men and women of few words"
 genres: [comedy, drama]
 themes: [loneliness, everyday-life, relationship, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 大学の仲間, en: Friends at university }
+    body:
+      ja: "レベージャらは大学で出会った。Cinema Tropicalには、Stollが映画に近づくために大学に入ったと書いてある。映画とオルタナティブ・ロックが仲間の共通の関心だった。レベージャは仲間で最も凝り性だったと書いてある。25 WattsのVHSを写し、タイムコードをノートに書いて編集を計画したという。"
+      en: "Rebella and his friends met at university. Cinema Tropical says Pablo Stoll enrolled in Communication Sciences to get closer to cinema, and that shared interests in film and alternative rock brought the group together. It says Rebella was the most obsessive member. He transferred the VHS copies of 25 Watts and wrote timecodes in a notebook to plan edits."
+    source: https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein
+  - heading: { ja: 48時間の撮影, en: A 48-hour shoot }
+    body:
+      ja: "25 Wattsは、大学の友人たちが書き始めた場面から生まれた。El Observadorには、友人はStoll、Arauco Hernández、レベージャだと書いてある。三人はRaúl Perroneの Labios de churrasco に魅せられた。撮影はその6年後で、モンテビデオの街路で48時間続けて撮ったと書いてある。"
+      en: "25 Watts grew from dialogue and scenes written by friends from the Universidad Católica: Pablo Stoll, Arauco Hernández and Rebella. El Observador says they were fascinated by Raúl Perrone's Labios de churrasco. It was shot six years later. El Observador says the crew filmed for 48 hours straight on Montevideo streets, passing trays of milanesas al pan."
+    source: https://www.elobservador.com.uy/nota/25-watts-milanesas-al-pan-personajes-que-quedaron-afuera-y-un-registro-generacional-unico-2019101351043
+  - heading: { ja: 靴下工場の思いつき, en: The sock factory idea }
+    body:
+      ja: "25 Wattsのあと、Stollとレベージャはどちらも失業中だった。最初に書いた脚本は気に入らなかった。Cinema Tropicalには、レベージャが「Fernandoの父さんの靴下工場を覚えてる?」と言ったと書いてある。10ページの企画書をスペインの脚本コンペに出したが、選ばれなかった。ウィスキーの種はそこにあった。"
+      en: "After 25 Watts, Stoll and Rebella were both unemployed. They wrote a version they did not like. Cinema Tropical says Rebella then asked, \"Remember Fernando's dad's sock factory?\" They wrote a ten-page treatment for a Spanish script competition. It did not win. The idea for Whisky stayed with them."
+    source: https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein
+
 films:
   - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, representative: true, line: null }
   - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, representative: true, line: null }

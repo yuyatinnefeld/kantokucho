@@ -12,6 +12,23 @@ artistic_identities: [poetic, minimalism, existentialism]
 line_en: "A boy's quiet loss, filmed through forest and honey"
 genres: [drama]
 themes: [family, memory, time]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 広告とカメラ助手の日々, en: Years in advertising and as a camera assistant }
+    body:
+      ja: "映画を学んだあと、セミフ・カプランオールはイスタンブールへ出た。taz紙には、すぐには監督になれず、広告代理店、ジャーナリズム、カメラ助手の仕事をしたと書いてある。その後、テレビシリーズを書き、全52話を監督した。そのお金が初の長編の資金になったと書いてある。"
+      en: "After studying film, Semih Kaplanoğlu moved to Istanbul. The taz newspaper says he could not work as a director at first and took jobs in advertising agencies, journalism and as a camera assistant. He then wrote a TV series and directed all 52 episodes. The taz says the money financed his first feature film."
+    source: https://taz.de/Regisseur-ueber-Berlinale-Gewinner-Bal/!5136038/
+  - heading: { ja: 詩とともに育つ, en: Growing up with poetry }
+    body:
+      ja: "カプランオールは、Qantaraのインタビューで「詩とともに育った」と話す。「卵」には、一晩かけて犬を捕まえようとする場面があり、本人の体験から来ているとQantaraに書いてある。この場面を、Rumiのマスナヴィーへの言及と読んだイランの観客もいたと書いてある。"
+      en: "Kaplanoğlu tells Qantara that he grew up with poetry. Qantara says a scene in Egg, in which Yusuf spends a night trying to catch a dog, is drawn from his own experience. It also says some Iranian viewers read that scene as a reference to Rumi's Masnavi."
+    source: https://qantara.de/en/article/interview-semih-kaplanoglu-enigmatic-beauty-reality
+  - heading: { ja: 最後に撮った、いちばん昔, en: Last to be shot, furthest back }
+    body:
+      ja: "三部作は、主人公の人生をさかのぼる。taz紙には、「蜂蜜」は最後に撮られたのに、いちばん幼い時期まで戻ると書いてある。本人は、私たちは「長く延びた現在」に生きていると話す。服や物で時代をはっきり示すことは避けたと書いてある。記憶は瞬間と感情からできていると、本人は話す。"
+      en: "The trilogy goes backward through its protagonist's life. The taz says Honey was the last film made but goes furthest back into his life. Kaplanoğlu says we live in a long, extended present. The taz says he avoided fixing each film in a clear period through clothing or objects. He says memory is built from moments and feelings."
+    source: https://taz.de/Regisseur-ueber-Berlinale-Gewinner-Bal/!5136038/
 films:
   - { year: 2007, title: { ja: "卵", en: "Egg" }, representative: true, line: null }
   - { year: 2008, title: { ja: "ミルク", en: "Milk" }, representative: true, line: null }

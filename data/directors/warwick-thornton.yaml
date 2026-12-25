@@ -12,6 +12,23 @@ artistic_identities: [poetic, realism, social-critical]
 line_en: "Shoots and tells it himself, through Indigenous eyes"
 genres: [drama]
 themes: [tradition, colonialism, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ワーウィック・ソーントンは、アリススプリングスで育った。ACMIの対談に、カイティッチ（Kaytetye）の人で、兄弟2人・姉妹2人と育ったと書いてある。本人は、8年生になる前に学校をやめたと話す。16〜17歳でCAAMAの深夜ラジオ「Green Bush」の仕事を2年し、17〜18歳でCAAMAの映像部門に入った。"
+      en: "Warwick Thornton grew up in Alice Springs. The ACMI conversation says he is a Kaytetye man who grew up with two brothers and two sisters. By his own account, he left school before Year 8. At 16 or 17 he spent two years on the late-night CAAMA radio show Green Bush, and at about 17 or 18 he joined CAAMA's video unit."
+    source: https://www.acmi.net.au/stories-and-ideas/warwick-thornton-margaret-pomeranz-conversation/
+  - heading: { ja: "撮るために書いた短編", en: "Writing shorts to shoot" }
+    body:
+      ja: "ソーントンは3年間、映画学校で撮影を学んだ。ACMIの対談に、そのころは監督に興味がなかったと書いてある。撮るために短編を書き始めると、資金を出す側から監督も求められ、しぶしぶ引き受けたと本人は話す。最初の短編は白黒の「Payback」で、『Down by Law』を大きく借りたと本人は話す。2009年の長編『サムソンとデリラ』では、撮影も自分で担った。"
+      en: "Thornton studied cinematography at film school for three years. The ACMI conversation says he had no interest in directing then. He began writing shorts so he could shoot them, and funding bodies then required him to direct, which he says he took on reluctantly. His first short as director, Payback, is in black and white and borrows heavily from Down by Law, he says. On the 2009 feature Samson and Delilah he was also the cinematographer."
+    source: https://www.acmi.net.au/stories-and-ideas/warwick-thornton-margaret-pomeranz-conversation/
+  - heading: { ja: "22日間の撮影", en: "Twenty-two days" }
+    body:
+      ja: "2017年の『スウィート・カントリー』は、ソーントン自身が撮影も担った。Screen Dailyに、撮影は22日間だったと書いてある。本人は、日程は慌ただしかったが、準備に力を入れたので回ったと話す。アリススプリングスの近くで、土地の持ち主と話をつけて撮ったとも書いてある。"
+      en: "Thornton also shot Sweet Country (2017) himself. Screen Daily says the shoot took 22 days. He says the schedule was fast and furious, and that it worked because he put so much into pre-production. It also says he filmed near Alice Springs, after negotiating with the traditional owners of the land."
+    source: https://screendaily.com/interviews/warwick-thornton-talks-venice-buzz-western-sweet-country-and-a-dark-chapter-in-australias-past/5121995.article
 films:
   - { year: 2009, title: { ja: "サムソンとデリラ", en: "Samson and Delilah" }, representative: true, line: null }
   - { year: 2017, title: { ja: "スウィート・カントリー", en: "Sweet Country" }, representative: true, line: null }

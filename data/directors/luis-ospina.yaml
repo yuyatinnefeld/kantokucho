@@ -12,6 +12,19 @@ artistic_identities: [social-critical, absurdism]
 line_en: "Striking back with irony at films that sell poverty"
 genres: [social, drama]
 themes: [memory, cinema, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: UCLAの3年間, en: Three years at UCLA }
+    body:
+      ja: "オスピナは1969年から1972年まで、UCLA映画学校で学んだ。UCLAのページに、当時は外国人留学生が数人いたと書いてある。そこで3本を撮った。Autoretrato (Dormido)（1971）は実験映画だ。Acto de fe（1972）はサルトルの Erostratus の翻案で、Oiga vea（1972）は卒業制作だ。Oiga veaは、カリで開かれた第6回パンアメリカン競技大会の記録だと書いてある。"
+      en: "Ospina studied at the UCLA Film School from 1969 to 1972. The UCLA page says he was one of several foreign students in the department then. He made three films there. Autoretrato (Dormido) (1971) is experimental. Acto de fe (1972) adapts Sartre's Erostratus, and Oiga vea (1972) was his thesis film. The page says Oiga vea documents the 6th Pan-American Games in Cali."
+    source: https://www.cinema.ucla.edu/blog/luis-ospina
+  - heading: { ja: 貧困の吸血鬼, en: The vampires of poverty }
+    body:
+      ja: "オスピナは、Carlos MayoloとAgarrando puebloを撮った。UCLAのページに、白黒のモキュメンタリーだと書いてある。ボゴタのスラムで、西ドイツのテレビ向けに撮る撮影隊を描く。題の「貧困の吸血鬼」は、助けると言う相手を食い物にする映画人を指すと書いてある。ページには、コロンビアに戻ってから30本以上を撮ったとも書いてある。"
+      en: "Ospina made Agarrando pueblo with Carlos Mayolo. The UCLA page calls it a black-and-white mockumentary. It follows a film crew shooting in Bogotá's slums for West German television. The page says the \"vampires of poverty\" are filmmakers who exploit the people they claim to help. It also says that after returning to Colombia he made more than 30 films."
+    source: https://www.cinema.ucla.edu/blog/luis-ospina
+
 films:
   - { year: 1978, title: { ja: "Agarrando pueblo", en: "The Vampires of Poverty" }, representative: true, line: null }
   - { year: 1982, title: { ja: "Pura sangre", en: "Pure Blood" }, representative: true, line: null }

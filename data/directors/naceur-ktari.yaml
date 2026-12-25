@@ -12,5 +12,12 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Immigrants working in Paris: discrimination and solidarity"
 genres: [drama]
 themes: [migration, tradition, labor, colonialism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "Goutte d'Or の事件から", en: "From a killing in the Goutte d'Or" }
+    body:
+      ja: "1976年の Les Ambassadeurs の舞台は、パリの Goutte d'Or 地区だ。ベルリンの HKW の紹介には、同じ地区で十代の少年が人種差別で殺された事件に応えて撮ったと書いてある。クタリは、広い層に届き、議論を呼ぶ映画を望んだとも書いてある。1977年にフランスのテレビで放送されると、共感の声も人種差別的な反応も多く寄せられたと書いてある。"
+      en: "Les Ambassadeurs (1976) is set in Paris's Goutte d'Or neighborhood. The HKW in Berlin writes that Ktari made it in response to the racist murder of a teenager in that neighborhood. It also says he wanted a film with broad appeal that could spark debate. When it aired on French television in 1977, it drew many reactions, many empathetic and many racist."
+    source: https://www.hkw.de/en/programme/destination-tashkent/les-ambassadeurs
 films:
   - { year: 1976, title: { ja: "Les Ambassadeurs", en: "The Ambassadors" }, representative: true, line: null }

@@ -12,6 +12,28 @@ artistic_identities: [formalism, absurdism]
 line_en: "Lulling you with comic timing, then dropping you into nightmare"
 genres: [horror, thriller, mystery]
 themes: [paranoia, fate, guilt, control]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "コメディの現場から", en: "From sketch comedy" }
+    body:
+      ja: "約20年前、クレッガーは The Whitest Kids U'Know でスケッチ映像を作っていた。そのあとはシットコムの俳優もした。No Film Schoolには、本人がコメディの仕事で間と運びを身につけたと話すと書いてある。その技を、のちにホラーで使っている。"
+      en: "About twenty years ago Cregger was making sketch videos with The Whitest Kids U'Know, and he later worked as a sitcom actor. No Film School writes that he says his comedy work built the timing and the buildup-to-payoff skills he now uses in horror."
+    source: https://nofilmschool.com/zach-cregger-screenwriting-advice
+  - heading: { ja: "Miss March", en: "Miss March" }
+    body:
+      ja: "2009年の Miss March は、クレッガーの初監督作だ。長年の相棒 Trevor Moore と共同で撮った。A.V. Clubには、すでに書かれた脚本が持ち込まれ、二人は書き直したが満足できる形にならなかったと書いてある。2026年の取材で、本人は「悪い映画を作って、苦しんだ」と話した。"
+      en: "Miss March (2009) was Cregger's first film as director, co-directed with his longtime partner Trevor Moore. The A.V. Club writes that the script was brought to them already written, and that they tried to rewrite it but never reached a version they were happy with. In a 2026 interview, Cregger said, \"I made a bad movie and I suffered for it.\""
+    source: https://www.avclub.com/zach-cregger-miss-march-bad-movie-and-i-suffered-for-it
+  - heading: { ja: "書き出しの流儀", en: "How he writes" }
+    body:
+      ja: "クレッガーは、プロットを先に決めない。場面の着想から書き始め、最後まで書いてから直して話をつなぐ。No Film Schoolには、最初の稿を「vomit draft」と呼ぶと書いてある。他人に読ませる前に2稿を書く。30ページ前後で止まった脚本も多いと、本人は話す。"
+      en: "Cregger does not outline. He starts from a scene idea, writes from beginning to end, then revises to make the story connect. No Film School writes that he calls the first draft a vomit draft, and that he writes two drafts before anyone else reads a script. He says he has many scripts that stall around page 30."
+    source: https://nofilmschool.com/zach-cregger-screenwriting-advice
+  - heading: { ja: "ブルガリアの450万ドル", en: "Bulgaria, $4.5 million" }
+    body:
+      ja: "Barbarian は、450万ドルでブルガリアで撮った。No Film Schoolには、Rotten Tomatoesによると、自己啓発書に着想を得た書く練習から始まったと書いてある。当時の本人は、影響力は「まったく無かった」と話す。"
+      en: "Barbarian was made in Bulgaria for $4.5 million. No Film School writes that, according to Rotten Tomatoes, it started as a writing exercise inspired by a self-help book. Cregger says he had no clout whatsoever when he made it."
+    source: https://nofilmschool.com/zach-cregger-screenwriting-advice
 films:
   - { year: 2009, title: { ja: Miss March, en: Miss March }, co_directors: [Trevor Moore], line: null }
   - { year: 2022, title: { ja: バーバリアン, en: Barbarian }, representative: true, line: null }

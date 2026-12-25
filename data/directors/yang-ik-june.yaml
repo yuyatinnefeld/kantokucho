@@ -12,5 +12,27 @@ artistic_identities: [realism, expressionism]
 line_en: "A clumsy family around a man who only knows how to hit"
 genres: [drama]
 themes: [family, body, relationship]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "1975年、忠清道に生まれた。Kongju Communications Arts College で演技を学び、主流の映画で小さな役を演じた。Korea Times には、友人の話として、父は家具店を営み、家業を継ぐのを断ったと書いてある。10年近く地下の部屋で暮らし、年収は1000万ウォンに届かなかったとも書いてある。"
+      en: "Yang Ik-june was born in 1975 in Chungcheong Province. He studied acting at Kongju Communications Arts College and played minor roles in mainstream films. The Korea Times says, citing a friend, that his father runs a furniture store and that he refused to take over the business. It also says he lived in basement flats for almost a decade on under 10 million won a year."
+    source: https://www.koreatimes.co.kr/amp/entertainment/films/20090412/director-yang-shares-life-story-in-breathless
+  - heading: { ja: "売った家", en: "The house he sold" }
+    body:
+      ja: "脚本は、自分の家族や周りの人、怒りから書いたと、本人は話す。主な筋は作り話で、子どものころの記憶も少し入っている。費用は40万ドル近くで、韓国映画の標準予算の1割ほどだった。親や友人から資金を集め、自分の家も売ったと、ScreenAnarchy のインタビューに書いてある。"
+      en: "Yang says he wrote the script from his family, his surroundings and his anger. The main story is fictional, though some childhood memories appear in it. The film cost nearly $400,000, about a tenth of a typical Korean budget. The ScreenAnarchy interview says he raised the money from his parents and friends and by selling his house."
+    source: https://screenanarchy.com/2009/03/iffr-2009-interview-with-breathless-writer-actor-director-yang-ik-june.html
+  - heading: { ja: "リハーサルのない現場", en: "A set without rehearsals" }
+    body:
+      ja: "撮影は2007年から2008年にかけて行われた。リハーサルはせず、場面を整えてそのまま撮ったと書いてある。登場人物の約95%は、10年以上いっしょに働いた撮影スタッフが演じた。本人も主要な役の一人を演じた。スタッフの約9割は7、8か月無給で、それは間違いだったと本人は話す。"
+      en: "Production took place in 2007 and 2008. The interview says he used no rehearsals, setting up each scene and shooting it directly. About 95 percent of the characters were played by crew members he had worked with for over ten years, and he played one of the main roles himself. About 90 percent of the staff went unpaid for seven to eight months, which Yang says was wrong."
+    source: https://screenanarchy.com/2009/03/iffr-2009-interview-with-breathless-writer-actor-director-yang-ik-june.html
+  - heading: { ja: "お祓いだった映画", en: "A film as exorcism" }
+    body:
+      ja: "「息もできない」は、長編の初監督作だ。Korea Times には、資金のために3回引っ越したと書いてある。着想は、忠清道の貧しい町 Namgok-dong の家族や友人から得た。本人は「自分にとってのお祓いだった」と話す。自分の言いたいことを一度に書いた「日記」だとも話す。"
+      en: "Breathless is his feature directorial debut, and the Korea Times says he had to move three times to fund it. It was inspired by his family and friends in Namgok-dong, a poor town in Chungcheong Province. In his words, it was an exorcism for him. He also describes it as a diary in which he wrote everything he wanted to say at once."
+    source: https://www.koreatimes.co.kr/amp/entertainment/films/20090412/director-yang-shares-life-story-in-breathless
 films:
   - { year: 2008, title: { ja: "息もできない", en: "Breathless" }, representative: true, line: null }

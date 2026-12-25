@@ -13,6 +13,23 @@ line_en: "Angry films about those who resist colonialism"
 genres: [drama, social, satire]
 themes: [colonialism, power, inequality, social-conflict]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Harvard Film Archive には、Med Hondo は1936年にモーリタニアで生まれたと書いてある。家族は中学程度を超える学費を出せなかったとも書いてある。モロッコでホテルの料理人の訓練を受け、マルセイユへ渡った。演劇を学ぶ学費のため、さまざまな仕事をしたとされる。パリに移ってからは、女優 Françoise Rosay の指導を受けたと書いてある。"
+      en: "The Harvard Film Archive says Med Hondo was born in Mauritania in 1936, and that his family could not afford schooling beyond the middle grades. It says he trained as a hotel chef in Morocco and then moved to Marseille. He took a range of jobs to pay for drama studies. After moving to Paris, the page says, he was mentored by the actress Françoise Rosay."
+    source: https://harvardfilmarchive.org/collections/med-hondo-collection
+  - heading: { ja: 劇団 Shango の旗揚げ, en: Founding the Shango company }
+    body:
+      ja: "Harvard Film Archive には、1966年に劇団 Shango（のちの Griot-Shango）を共同で立ち上げたと書いてある。アフリカやディアスポラの劇作家の作品を上演し、Aimé Césaire の作品もあったとある。同じ1966年、Godard の Masculin Féminin にエキストラとして出たとも書いてある。長年、アメリカ映画のフランス語版で黒人俳優の吹き替えも務めたとある。"
+      en: "The Harvard Film Archive says that in 1966 he co-founded the theatre company Shango, later Griot-Shango. It says the company staged works by African and diaspora playwrights, including Aimé Césaire. The page also says he appeared as an extra in Godard's Masculin Féminin in 1966. It adds that for decades he dubbed Black actors in the French versions of American films."
+    source: https://harvardfilmarchive.org/collections/med-hondo-collection
+  - heading: { ja: 吹き替えで作ったソレイユ・オー, en: Soleil Ô, paid for by dubbing }
+    body:
+      ja: "africanfilmny.org のページには、ソレイユ・オーの予算は3万ドルだったと書いてある。資金は、アメリカ映画をフランス語に吹き替える仕事でまかなったとも書いてある。映画づくりは、ほかの人の仕事を見て学んだと書いてある。1970年にカンヌの批評家週間で上映され、同じ年にロカルノで Golden Leopard を受けたとある。"
+      en: "The africanfilmny.org page says the budget for Soleil Ô was 30,000 dollars. It says the money came from his work dubbing American films into French. It also says he learned filmmaking by watching others work. The page says the film was shown at Cannes Critics' Week in 1970 and won a Golden Leopard at Locarno the same year."
+    source: https://africanfilmny.org/films/sarraounia/
 films:
   - { year: 1970, title: { ja: "ソレイユ・オー", en: "Soleil Ô" }, representative: true, line: null }
   - { year: 1986, title: { ja: "サラウニア", en: "Sarraounia" }, representative: true, line: null }

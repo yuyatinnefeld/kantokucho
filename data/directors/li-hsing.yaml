@@ -13,6 +13,19 @@ themes: [family, tradition, youth, everyday-life]
 settings: [urban, rural, historical]
 artistic_identities: [realism, humanism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 新聞社の記者, en: A reporter at his father's paper }
+    body:
+      ja: "李行は1930年に上海で生まれ、1948年に台湾へ渡った。台北タイムズに、のちの国立台湾師範大学で学び始めたと書いてある。高校で1年教えたあと、1954年に記者になった。勤め先は父が発行人のIndependence Evening Postで、文化・教育・芸能を担当した。映画には俳優としても出た。"
+      en: "Li Hsing was born in Shanghai in 1930 and moved to Taiwan in 1948. The Taipei Times says he began studying at what is now National Taiwan Normal University. After a year teaching at a high school, he became a reporter in 1954. His father was publisher of the Independence Evening Post, where he covered culture, education and entertainment. He also acted in films."
+    source: https://www.taipeitimes.com/News/taiwan/archives/2021/08/22/2003763032
+  - heading: { ja: 台湾語映画のはじまり, en: The first Hoklo-language films }
+    body:
+      ja: "1958年、李行は Tien Feng、Chang Fang-hsiaと王哥柳哥遊台灣を共同監督した。台北タイムズに、1959年2月に二部で公開されたと書いてある。台湾語の映画が1962年まで続くきっかけになったとある。1963年には Lee Chia と蚵女を共同監督した。台北タイムズには、台湾初のカラー長編と書いてある。"
+      en: "In 1958 Li Hsing co-directed Wang and Liu Tour in Taiwan with Tien Feng and Chang Fang-hsia. The Taipei Times says it was released in two parts in February 1959 and began a series of Hoklo-language films running to 1962. In 1963 he co-directed Oyster Girl with Lee Chia. The Taipei Times says it was Taiwan's first color feature."
+    source: https://www.taipeitimes.com/News/taiwan/archives/2021/08/22/2003763032
+
 films:
   - { year: 1964, title: { ja: "養鴨人家", en: "Beautiful Duckling" }, representative: true, line: null }
   - { year: 1967, title: { ja: "路", en: "The Road" }, representative: true, line: null }

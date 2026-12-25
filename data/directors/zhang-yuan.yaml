@@ -13,6 +13,23 @@ line_en: "Beijing rock and people on the margins, filmed underground"
 genres: [drama]
 themes: [identity, youth, migration, gender]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "卒業の翌年の Mama", en: "Mama, just after graduation" }
+    body:
+      ja: "dGenerate Filmsには、チャン・ユアンが1989年に北京電影学院を卒業したと書いてある。すぐに Mama を撮った。低予算で、多くは監督の北京の自宅アパートで撮った。物語は白黒35mmで撮った。実在の母親たちへのインタビューはビデオで、障害児施設の映像は16mmカラーで加えた。"
+      en: "dGenerate Films writes that Zhang Yuan graduated from the Beijing Film Academy in 1989 and shot Mama almost immediately afterward. It was low-budget and filmed largely in the director's Beijing apartment. The narrative was shot on black-and-white 35mm. Interviews with real mothers were added on video, and footage from facilities for handicapped children on 16mm color."
+    source: https://www.dgeneratefilms.com/post/chinese-reality-3-mama
+  - heading: { ja: "国内で広く配られなかった映画", en: "A film not widely shown at home" }
+    body:
+      ja: "dGenerate Filmsには、Mama は Xi'an Studio に登録されたと書いてある。資金は出なかった。国内では広く配給されなかった。ニューヨークの人権映画祭などで上映され、エディンバラで FIPRESCI 賞を受けた。批評家は、共産党の政権後で初めて本当に独立した中国映画だと書いたという。"
+      en: "dGenerate Films writes that Mama was registered with the Xi'an Studio, which provided no financial support. It was not widely distributed in China. It was screened at the Human Rights Film Festival in New York and elsewhere, and won the FIPRESCI prize in Edinburgh. Critics called it the first genuinely independent movie in China since the communists took power."
+    source: https://www.dgeneratefilms.com/post/chinese-reality-3-mama
+  - heading: { ja: "北京バスターズ以後", en: "After Beijing Bastards" }
+    body:
+      ja: "ChinaFileには、北京バスターズの脚本を Tang Danian が共同で書いたと書いてある。Liu Xiaodong が協力した。筆者が1995年に見たこの映画は、リハーサル場所を探すロック音楽家の姿だったという。Mama 以後の作品は事実と虚構の境を曖昧にし、Miss Jin Xing のダンサーなど、周縁の人を扱うとも書いてある。"
+      en: "ChinaFile writes that Tang Danian co-wrote the script of Beijing Bastards and Liu Xiaodong collaborated on it. The author, recalling a 1995 viewing, describes rock musicians struggling to find rehearsal space in Beijing. ChinaFile also writes that his films since Mama blur the line between fact and fiction and focus on people on the margins of Chinese society, such as the dancer in Miss Jin Xing."
+    source: https://chinafile.com/node/2576
 films:
   - { year: 1990, title: { ja: "Mama", en: "Mama" }, representative: true, line: null }
   - { year: 1993, title: { ja: "北京バスターズ", en: "Beijing Bastards" }, representative: true, line: null }

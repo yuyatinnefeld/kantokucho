@@ -12,5 +12,27 @@ artistic_identities: [realism, existentialism, social-critical]
 line_en: "Straightforwardly filmed the despair of postwar Seoul"
 genres: [drama]
 themes: [class, labor, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and studies" }
+    body:
+      ja: "koreanfilm.orgには、ユ・ヒョンモクは1925年7月2日に黄海道で生まれたと書いてある。1939年にソウルへ移った。大学で国語を専攻し、Yu Chi-jin と Lee Hae-rang の芝居を見て劇作家を志した。1946年に Cho Jung-ho の助監督となり、1949年には Shin Sang-ok の初長編を手伝った。1956年、The Crossroad で監督デビューした。"
+      en: "koreanfilm.org writes that Yu Hyun-mok was born on July 2, 1925, in Hwanghae Province, and moved to Seoul in 1939. He majored in Korean language at university and decided to become a playwright after seeing plays by Yu Chi-jin and Lee Hae-rang. He became Cho Jung-ho's assistant director in 1946 and helped Shin Sang-ok on his first feature in 1949. He made his directorial debut with The Crossroad in 1956."
+    source: https://www.koreanfilm.org/yuhyunmok.html
+  - heading: { ja: "無給の現場", en: "A set without pay" }
+    body:
+      ja: "Google Arts & Cultureには、1959年10月に Lee Jong-gi が原作小説を読んだと書いてある。作者の Lee Beom-seon と脚本を練り始めた。『誤発弾』の撮影は、4月19日の革命の直後、1960年4月に始まった。6月には、出演者とスタッフが無給で働いていると報じられた。資金は乏しく、撮影はたびたび止まった。完成は1961年2月だった。"
+      en: "Google Arts & Culture writes that in October 1959 Lee Jong-gi read the source novel and began planning the script with its author, Lee Beom-seon. Production of Aimless Bullet began in April 1960, right after the April 19 Revolution. In June, reports said the cast and crew were working without pay. Funds were scarce and filming often halted. The film was completed in February 1961."
+    source: https://artsandculture.google.com/story/the-times-of-aimless-bullet-korean-film-archive/VgUx_mXt4JZA7A?hl=en
+  - heading: { ja: "止められた上映", en: "Screenings halted" }
+    body:
+      ja: "『誤発弾』は1961年4月13日に封切られた。Google Arts & Cultureには、そのあと軍事政権の内務部が「破壊的」と名指しし、上映が止まったと書いてある。1963年、プロデューサーの Kim Seong-chun が請願を3度出した。8月23日、一部の台詞と場面を削る条件で解禁された。10月に再公開され、19日間で6万4千人余りが見た。"
+      en: "Aimless Bullet premiered on April 13, 1961. Google Arts & Culture writes that the military government's Home Ministry then blacklisted it as subversive and screenings were suspended indefinitely. In 1963 the producer Kim Seong-chun filed three petitions. On August 23 the ban was lifted on condition that some lines and scenes be deleted. It was re-released in October and drew over 64,000 viewers in 19 days."
+    source: https://artsandculture.google.com/story/the-times-of-aimless-bullet-korean-film-archive/VgUx_mXt4JZA7A?hl=en
+  - heading: { ja: "大学で見直される", en: "Rediscovered on campuses" }
+    body:
+      ja: "Google Arts & Cultureには、1986年11月に外国語大学で Yu Hyun-mok の映画祭が開かれたと書いてある。ここからキャンパス上映が始まった。『誤発弾』は20の大学を巡り、学生運動の重要な作品になった。一般上映は1989年に再開された。2017年には修復版が、第67回ベルリン国際映画祭のフォーラム部門で上映された。"
+      en: "Google Arts & Culture writes that campus screenings began with a Yu Hyun-mok festival at Hankuk University of Foreign Studies in November 1986. Aimless Bullet toured 20 universities and became a key text in the student movement. Public screenings resumed in 1989. In 2017 a restored version was shown in the Forum section of the 67th Berlin International Film Festival."
+    source: https://artsandculture.google.com/story/the-times-of-aimless-bullet-korean-film-archive/VgUx_mXt4JZA7A?hl=en
 films:
   - { year: 1961, title: { ja: "誤発弾", en: "Aimless Bullet" }, representative: true, line: null }

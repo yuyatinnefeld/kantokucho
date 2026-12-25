@@ -13,6 +13,18 @@ line_en: "Turning Taiwan's towns and history into big entertainment"
 genres: [drama, history]
 themes: [honor, tradition, colonialism, nature]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "二十五歳で入った映画の世界", en: "Entering film at 25" }
+    body:
+      ja: "ウェイ・ダーションは25歳で映画の世界に入った。台北タイムズに、「良い物語を語りたい」と思ったからだと書いてある。その後の14年、楊德昌（Edward Yang）と陳國富（Chen Kuo-fu）のもとで働いたとある。台北タイムズには、自費250万台湾ドルで5分のデモ映像を作り、出資者を探したとも書いてある。題材は、1930年にセデック族が起こした日本への抵抗である。"
+      en: "Wei Te-sheng entered the film business at 25, wanting to tell good stories, the Taipei Times says. For the next 14 years he worked with Edward Yang and Chen Kuo-fu. The Taipei Times also says he spent NT$2.5 million of his own money on a five-minute demo to attract investors. It was for an epic about the 1930 anti-Japanese revolt by the Seediq."
+    source: https://www.taipeitimes.com/News/feat/archives/2008/08/22/2003421089
+  - heading: { ja: "借金で撮った長編デビュー", en: "A debut paid for with debt" }
+    body:
+      ja: "『海角七号 君想う、国境の南』は、ウェイの長編デビュー作である。台北タイムズに、ウェイは3000万台湾ドルを借り、借金がさらに増えたと書いてある。台湾での公開は2008年8月22日で、上映時間は133分とある。同じ記事に、『セデック・バレ』はまだ撮られていないと書いてある。"
+      en: "Cape No. 7 is Wei's feature debut. The Taipei Times says he borrowed NT$30 million, deepening his debt. It was released in Taiwan on August 22, 2008, and runs 133 minutes. The same article says Seediq Bale had not yet been made."
+    source: https://www.taipeitimes.com/News/feat/archives/2008/08/22/2003421089
 films:
   - { year: 2008, title: { ja: "海角七号 君想う、国境の南", en: "Cape No. 7" }, representative: true, line: null }
   - { year: 2011, title: { ja: "セデック・バレ", en: "Seediq Bale" }, representative: true, line: null }

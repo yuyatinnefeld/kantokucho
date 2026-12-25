@@ -13,6 +13,13 @@ line_en: "China's wilderness and war, in severe images"
 genres: [war, drama]
 themes: [death, power, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ココシリの撮影隊, en: The Kekexili crew }
+    body:
+      ja: "新浪に載った中新社の取材記事には、本人が「最初の作品はココシリで、2002年に現地で撮り、2004年に公開した」と話したと書いてある。高原に入ると、走る、激しく動く、風呂、酒などの「できないこと」を聞かされたという。記事には、108人の撮影隊が40〜50人に減り、半数以上が倒れ、病院に運ばれた人もいたとも書いてある。"
+      en: "A China News Service interview carried by Sina quotes him saying his first film was Kekexili, shot on location in 2002 and released in 2004. It says that on reaching the plateau they were told of many things they could not do, such as running, strenuous exercise, bathing and drinking. The article also says the crew of 108 shrank to 40 to 50, more than half collapsed, and some were taken to hospital."
+    source: https://k.sina.com.cn/article_1784473157_6a5ce645020038i1c.html
 films:
   - { year: 2004, title: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" }, representative: true, line: null }
   - { year: 2009, title: { ja: "南京！南京！", en: "City of Life and Death" }, representative: true, line: null }

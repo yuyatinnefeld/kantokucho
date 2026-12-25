@@ -12,5 +12,27 @@ artistic_identities: [absurdism, formalism, surrealism]
 line_en: "Two girls play at cutting up the world"
 genres: [comedy, drama]
 themes: [youth, gender, body]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1929年2月2日、オストラヴァに生まれた。建築と哲学を2年学び、製図工、ファッションモデル、写真の修整係として働いた。プラハのバランドフ撮影所で働くうち、映画を志した。encyclopedia.comには、撮影所の推薦は得られなかったが、1957年にFAMUに受かったと書いてある。"
+      en: "She was born in Ostrava on 2 February 1929. She studied architecture and philosophy for two years and worked as a technical draftsperson, a fashion model and a photo retoucher. At Barrandov Film Studios in Prague she decided to pursue filmmaking. Encyclopedia.com writes that Barrandov declined to recommend her, but she was accepted to FAMU in 1957."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chytilova-vera
+  - heading: { ja: 壊された宴会, en: The wrecked banquet }
+    body:
+      ja: "「ひなぎく」は、チェコスロバキアで1967年まで上映が禁じられた。encyclopedia.comには、国民議会の議員が壊された宴会の場面を「働く農民の労働の成果」だと言ったと書いてある。映画はイタリアのベルガモ映画祭でグランプリを受けた。翌1968年、ソ連軍が侵攻した。"
+      en: "Daisies was banned in Czechoslovakia until 1967. Encyclopedia.com writes that a National Assembly deputy objected to the scenes of a destroyed banquet, calling it the fruit of the work of our toiling farmers. The film won the Grand Prix at the Bergamo festival. In 1968 the Soviet invasion followed."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chytilova-vera
+  - heading: { ja: 7年間の仕事停止, en: Seven years without work }
+    body:
+      ja: "ソ連侵攻のあと、映画製作は厳しい管理下に置かれた。encyclopedia.comには、企画は棚上げになったと書いてある。1969年から1976年の7年間、監督も、外国の製作者との仕事もできなかったとある。1975年にGustav Husák大統領へ手紙を書き、自作の説明と社会主義への信念を伝えた。そのあと仕事に戻り、1976年に「Hra o jablko」を撮った。"
+      en: "After the Soviet invasion, film production came under tight control. Encyclopedia.com writes that her projects were shelved and that for seven years, from 1969 to 1976, she could not direct or work with foreign producers. In 1975 she wrote to President Gustav Husák, explaining her films and reaffirming her socialist convictions. She was then allowed to resume work, and Hra o jablko followed in 1976."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chytilova-vera
+  - heading: { ja: 即興とモンタージュ, en: Improvisation and montage }
+    body:
+      ja: "encyclopedia.comには、シネマ・ヴェリテの客観性と形式主義、寓意を混ぜたと書いてある。せりふは即興で、俳優には素人を使い、編集は細かく刻んだ。ほかに、見立ての言葉遊び、色の着色、ふつうでない角度のカメラも使った。結末を開いたままにして、観客に意味づくりを預けた作品も多い。"
+      en: "Encyclopedia.com writes that she blended cinema verite objectivity with formalism and allegory. She used improvised dialogue, amateur actors and choppy editing. She also employed visual puns, tinting and unusual camera angles. She left many endings open, inviting audiences to help create meaning."
+    source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chytilova-vera
 films:
   - { year: 1966, title: { ja: "ひなぎく", en: "Daisies" }, representative: true, line: null }

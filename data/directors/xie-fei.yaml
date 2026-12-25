@@ -12,6 +12,18 @@ artistic_identities: [humanism, realism]
 line_en: "Trained China's directors from the lectern"
 genres: [drama]
 themes: [youth, family, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "1942年8月14日、陝西省の延安に生まれた。北京第四中学では、同級生と脚本を書き、舞台にも立ったとBaidu Baikeに書いてある。姉が映画のあらすじに興味をもったことが、映画に惹かれたきっかけだとも書いてある。1960年に北京電影学院に入り、1965年に監督科を出て、そのまま教員として残った。"
+      en: "Xie Fei was born on 14 August 1942 in Yan'an, Shaanxi. Baidu Baike says that at Beijing No. 4 High School he wrote scripts and acted in stage plays with classmates, and that his sister's interest in film synopses sparked his fascination with cinema. He entered the Beijing Film Academy in 1960, graduated from its Directing Department in 1965 and stayed on as faculty."
+    source: https://baike.baidu.com/en/item/Fei%20Xie/946289
+  - heading: { ja: "教壇に立ちつづけて", en: "Staying at the lectern" }
+    body:
+      ja: "北京電影学院での教員生活は、50年近くになる。China Dailyには、元の教え子として次の名があがっている。Chen Kaige、Tian Zhuangzhuang、Zhang Yimou、Jia Zhangkeだ。本人は自分を「何よりもまず教師」と考えているとも書いてある。生徒の映画に自分でお金を出し、大学院課程の新設にも資金を出したという。"
+      en: "He has spent almost five decades at the Beijing Film Academy. China Daily names Chen Kaige, Tian Zhuangzhuang, Zhang Yimou and Jia Zhangke among his former students. It also says he considers himself first and foremost a teacher. According to the article, he paid for some students' films himself and helped fund a new graduate program."
+    source: https://www.chinadaily.com.cn/a/201806/23/WS5b2dd7d5a3103349141de620.html
 films:
   - { year: 1990, title: { ja: "黒い雪の年", en: "Black Snow" }, representative: true, line: null }
   - { year: 1993, title: { ja: "香魂女", en: "Women from the Lake of Scented Souls" }, representative: true, line: null }

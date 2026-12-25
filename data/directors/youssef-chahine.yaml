@@ -13,6 +13,23 @@ died: 2008
 line: "歌と怒りと愛で、アラブの映画を引っぱった"
 line_en: "Led Arab cinema with song, anger and love"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1926年1月25日、シャヒーンはアレクサンドリアで生まれた。encyclopedia.comに、父はレバノン系の弁護士、母はギリシャ人と書いてある。幼いころから芝居に夢中で、家で上演していたとも書いてある。私立学校のあと、英語で教えるヴィクトリア・カレッジに通った。十代のうちにアレクサンドリア大学で1年を過ごしている。"
+      en: "Chahine was born in Alexandria on 25 January 1926. Encyclopedia.com says his father was a lawyer of Lebanese heritage and his mother was Greek. It says he was drawn to theater early and staged shows at home. After private schools he attended Victoria College, an English-language institute. In his teens he spent a year at Alexandria University."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/youssef-chahine
+  - heading: { ja: 断られた脚本と最初の映画, en: The rejected script and the first film }
+    body:
+      ja: "ヴィクトリア・カレッジ時代の1944年、シャヒーンは学生映画『School Life』を撮った。BibAlexには、カリフォルニアのパサデナ・プレイハウスで演技を学び、1948年に卒業したと書いてある。帰国後、脚本『Son of the Nile』はどの製作者にも断られたとある。1950年、アシスタントについたAlvise Orfanelliの紹介で『Daddy Amin』を撮った。23歳だった。"
+      en: "In 1944, while at Victoria College, Chahine made a student film, School Life. The Bibliotheca Alexandrina says he studied acting at the Pasadena Playhouse in California and received his diploma in 1948. Back in Egypt, his script Son of the Nile was rejected by every producer. In 1950, through Alvise Orfanelli, whose assistant he was, he directed Daddy Amin at the age of 23."
+    source: https://www.bibalex.org/alexcinema/cinematographers/Youssef_Chahine.html
+  - heading: { ja: 人を見て物語を作る, en: Stories from watching people }
+    body:
+      ja: "シャヒーンは人を観察して物語を作った。encyclopedia.comに、本人は「他人を愛せば、どんな話も面白い」と話したと書いてある。最も目立つ作品の脚本は自分で書いたとも書いてある。のちには、時間の約8割を映画の資金集めなどの政治に使い、撮影は2割だったと話した。"
+      en: "Chahine drew his stories from observing people. Encyclopedia.com quotes him as saying, \"If you love other people, every story is interesting.\" It says he wrote the screenplays for his most outstanding works. Later he said he spent about 80 percent of his time on politics, including raising money for films, and 20 percent on filmmaking."
+    source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/youssef-chahine
 films:
   - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, representative: true, line: null }
   - { year: 1969, title: { ja: "大地", en: "The Land" }, representative: true, line: null }

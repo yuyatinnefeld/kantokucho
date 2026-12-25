@@ -12,6 +12,18 @@ artistic_identities: [humanism, poetic, realism]
 line_en: "The quiet pride of a man burning charcoal in the mountains"
 genres: [drama]
 themes: [memory, family, nature, labor, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 炭焼きに会ったドキュメンタリー, en: The documentary that led to Tasio }
+    body:
+      ja: "映画を撮りたかったが、家の経済が許さなかった。カンヌのインタビューによると、その間はポリテクニックの学校で電子工学を教えた。1981年のドキュメンタリー Carboneros de Navarra で、Zúñiga 近くに住む Anastasio Ochoa（Tasio）に会った。本人は、Tasio との出会いで、その物語を劇にする気になったと話す。"
+      en: "He had always wanted to make films, but his family's finances did not allow it. The Cannes interview says he taught electronics at polytechnic institutes in the meantime. In his 1981 documentary Carboneros de Navarra he met Anastasio Ochoa, known as Tasio, who lived near Estella in Zúñiga. He says meeting Tasio encouraged him to turn that story into fiction."
+    source: https://www.festival-cannes.com/2024/restauration-de-tasio-interview-du-realisateur-montxo-armendariz/
+  - heading: { ja: 村人が貸した衣装, en: Costumes lent by villagers }
+    body:
+      ja: "Tasio（1984）は長編の第1作で、ナバーラの Améscoa と Lana の谷、Urbasa 山脈の約12の村で撮られた。カンヌには、村人がエキストラに出て、時代の衣装や小道具を貸したと書いてある。製作は Elías Querejeta で、本人は親しみをこめて思い出すと書いてある。"
+      en: "Tasio (1984), his first feature, was shot in about a dozen villages in the Améscoa and Lana valleys and the Sierra de Urbasa in Navarre. Cannes says local residents appeared as extras and lent period costumes and props. The producer was Elías Querejeta, whom he remembers with affection."
+    source: https://www.festival-cannes.com/2024/restauration-de-tasio-interview-du-realisateur-montxo-armendariz/
 films:
   - { year: 1984, title: { ja: "Tasio", en: "Tasio" }, representative: true, line: null }
   - { year: 1990, title: { ja: "Las cartas de Alou", en: "Letters from Alou" }, representative: true, line: null }

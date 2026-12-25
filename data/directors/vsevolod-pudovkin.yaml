@@ -14,6 +14,23 @@ forms: [silent]
 genres: [drama]
 themes: [power, labor, cinema]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1893年、Penzaに生まれた。encyclopedia.comには、Moscow Universityで物理と化学を学んだと書いてある。1914年に砲兵隊に入り、1915年に負傷して捕虜になった。1918年に脱走し、Moscowへ戻った。1920年にはState Cinema Schoolに入った。映画の道は、そこから始まる。"
+      en: "Vsevolod Pudovkin was born in Penza in 1893. Encyclopedia.com says he studied physics and chemistry at Moscow University. He enlisted in the artillery in 1914 and was wounded and taken prisoner in 1915. He escaped and returned to Moscow in 1918. In 1920 he entered the State Cinema School. His path into film began there."
+    source: https://encyclopedia.com/people/literature-and-arts/film-and-television-biographies/vsevolod-pudovkin
+  - heading: { ja: 師クレショフの実験室, en: "Kuleshov's laboratory" }
+    body:
+      ja: "1922年、Lev Kuleshovの工房の生徒になった。1923年、State Cinema Instituteをやめた。KuleshovのExperimental Laboratoryに加わった。「The Death Ray」（1925年）では、美術、脚本、助手、出演をこなした。encyclopedia.comにそう書いてある。1925年から、撮影のAnatoly Golovniaと脚本のNathan Zarkhiと組んだ。"
+      en: "In 1922 he became a student at Lev Kuleshov's studio. In 1923 he left the State Cinema Institute to join Kuleshov's Experimental Laboratory. Encyclopedia.com says that on Kuleshov's The Death Ray (1925) he designed the production, wrote the scenario, assisted and acted. From 1925 he worked with cinematographer Anatoly Golovnia and scriptwriter Nathan Zarkhi."
+    source: https://encyclopedia.com/people/literature-and-arts/film-and-television-biographies/vsevolod-pudovkin
+  - heading: { ja: 編集で見せる, en: "Showing it through editing" }
+    body:
+      ja: "「聖ペテルブルグの最後」では、株の投機と戦争の死傷者を交互に切り返したと、encyclopedia.comに書いてある。株の仲買人の役には、革命前の本物の仲買人や重役が出た。「チェス狂」では、編集でJosé Raoul Capablancaを画面に入れた。初のトーキー「脱走者」（1933年）では、台詞と群衆の音、サイレン、音楽、沈黙をぶつけ、約3000ショットを使った。"
+      en: "Encyclopedia.com says that in The End of St. Petersburg he cut stock market speculation against war casualties. Real pre-Revolution stockbrokers and executives played the stockbrokers and executives. In Chess Fever he used editing to place José Raoul Capablanca into the film. In Deserter (1933), his first talkie, he set dialogue against crowd noise, sirens, music and silence, using about three thousand shots."
+    source: https://encyclopedia.com/people/literature-and-arts/film-and-television-biographies/vsevolod-pudovkin
 films:
   - { year: 1925, title: { ja: "チェス狂", en: "Chess Fever" }, co_directors: ["Nikolai Shpikovsky"], line: null }
   - { year: 1926, title: { ja: "母", en: "Mother" }, representative: true, line: null }

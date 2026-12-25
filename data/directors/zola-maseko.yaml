@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical]
 line_en: "The jazz and resistance of Sophiatown's journalists"
 genres: [drama]
 themes: [power, identity, colonialism, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "ゾラ・マセコは1967年、亡命先で生まれたと、Mail & Guardianに書いてある。1987年ごろにUmkhonto weSizweに加わり、1992年までには武器を置いていたとも書いてある。映画は英国のNational Film and Television Schoolで、記録映画を学んだ。1994年に南アフリカへ戻り、初の劇映画「The Foreigner」を撮った。"
+      en: "Mail & Guardian says Zola Maseko was born in exile in 1967. It says he joined Umkhonto weSizwe around 1987 and had laid down his arms by 1992. He studied documentary at the National Film and Television School in Britain. In 1994 he returned to South Africa to make his first fiction film, The Foreigner."
+    source: https://mg.co.za/friday/2005-07-22-talking-drum/
+  - heading: { ja: Sophiatownのにおい, en: The smell of Sophiatown }
+    body:
+      ja: "Mail & Guardianには、Masekoは1994年にJim Baileyの資料庫を訪ねたと書いてある。Henry Nxumaloの子どもたちから、写真や遺品も受け取った。「Drum」の予算は4000万ランド強だったとも書いてある。美術を通して、観客にSophiatownを「嗅いで」ほしかったと書いてある。見た目は、貧しさを美化せず、記録映画に近いものにしたかったと書いてある。"
+      en: "Mail & Guardian says that in 1994 Maseko visited Jim Bailey's archive and then received photographs and memorabilia from Henry Nxumalo's children. It says the budget for Drum was just over R40-million. It says he wanted audiences to smell Sophiatown through the production design. It also says he wanted a documentary-like look and wanted to avoid glorifying poverty."
+    source: https://mg.co.za/friday/2005-07-22-talking-drum/
 films:
   - { year: 1998, title: { ja: "The Life and Times of Sara Baartman", en: "The Life and Times of Sara Baartman" }, representative: true, line: null }
   - { year: 2004, title: { ja: "Drum", en: "Drum" }, representative: true, line: null }

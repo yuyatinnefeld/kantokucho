@@ -13,6 +13,23 @@ died: null
 line: "旅する人の顔に、ブラジルの歴史を映す"
 line_en: "Brazil's history in the faces of travellers"
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 緯度から緯度へ, en: "From latitude to latitude" }
+    body:
+      ja: "父は外交官で、一家は引っ越しを重ねた。Remezclaに、本人は「緯度から緯度へ跳んだ」と話したと書いてある。10歳か11歳のころはParisに住み、寒さと霧雨が嫌だったという。逃げ場は映画館と画面だったと、本人は話す。家の近くの小さな映画館では、ネオレアリズモと西部劇を見た。動きのある映画に惹かれたとも話す。"
+      en: "His father was a diplomat, and the family moved often. Remezcla reports that Salles says they 'jumped from latitude to latitude.' At ten or eleven the family lived in Paris, where he disliked the cold and drizzle. He says cinemas and the screen were his shelter. A small cinema near his home showed neorealism and Westerns. He says he was drawn to films with movement."
+    source: https://remezcla.com/features/film/walter-salles-on-how-his-nomadic-childhood-made-him-love-cinema/
+  - heading: { ja: 駅の手紙の机, en: "The letter desk at the station" }
+    body:
+      ja: "「セントラル・ステーション」の発想は、女性の囚人と彫刻家が手紙を交わすドキュメンタリーから来た。Salles自身がBFIに話した内容だ。彫刻家は本人の友人で、「手紙が届かなかったら」と考えたという。撮影では、RioのCentral Stationに手紙代筆の机を置いた。通りかかった俳優ではない人たちが、本当に手紙を頼んだ。小さな隠しカメラで撮ったと、BFIに書いてある。"
+      en: "Salles tells the BFI that the idea for Central Station grew out of his documentary about a woman prisoner and a sculptor who exchanged letters. The sculptor was his friend, and he asked what would happen if letters never reached their destinations. For the shoot, the team set up Dora's letter-writing table at Rio's Central Station. Passers-by who were not actors asked her to write letters for them. The BFI says the team used a small, hidden camera."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/central-station-heartbreak-miracles
+  - heading: { ja: 稽古と巡礼, en: "Rehearsals and the pilgrimage" }
+    body:
+      ja: "Vinícius de Oliveiraは、空港で靴磨きをしていたところを偶然見つかった。キャストは5週間、舞台のように稽古したと、BFIに書いてある。Fernanda Montenegroと若い主役の芝居をそろえるためだ。撮影は9週間で、うち2週間は移動だった。巡礼の場面には、エキストラでなく本物の巡礼者が出た。撮影は一晩、1テイクで行われたと、BFIに書いてある。"
+      en: "Vinícius de Oliveira was a shoe-shine boy at an airport, found by chance. The BFI says the cast rehearsed for five weeks as though it were a play, with Fernanda Montenegro and the young lead needing common ground in their acting. The shoot took nine weeks, two of them spent on transport. For the pilgrimage scene, real pilgrims appeared instead of extras. The BFI says it was shot in a single take over one night."
+    source: https://www.bfi.org.uk/sight-and-sound/interviews/central-station-heartbreak-miracles
 films:
   - { year: 1995, title: { ja: "Foreign Land", en: "Foreign Land" }, co_directors: ["Daniela Thomas"], line: null }
   - { year: 1998, title: { ja: "セントラル・ステーション", en: "Central Station" }, representative: true, line: null }

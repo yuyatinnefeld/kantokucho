@@ -13,6 +13,23 @@ line_en: "Filming fear with a documentary touch"
 genres: [thriller, crime, horror]
 themes: [guilt, corruption, religion, obsession]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "郵便室のはじまり", en: "The mailroom" }
+    body:
+      ja: "ウィリアム・フリードキンは、シカゴで生まれた。DGAに、高校を出てすぐWGN-TVの郵便室で働き始めたと書いてある。2年のうちに、局の生放送番組とドキュメンタリーを監督していたとある。ハリウッドに移ってからは、『The Alfred Hitchcock Hour』の1話を監督した。最初の長編は、1967年の『Good Times』である。"
+      en: "William Friedkin was born in Chicago. The DGA says that right after high school he started in the mailroom of WGN-TV. Within two years he was directing the station's live television shows and documentaries. After moving to Hollywood he directed an episode of The Alfred Hitchcock Hour. His first feature was Good Times (1967)."
+    source: https://www.dga.org/craft/visualhistory/interviews/william-friedkin
+  - heading: { ja: "55ブロック歩いて決めたカーチェイス", en: "Walking 55 blocks" }
+    body:
+      ja: "『フレンチ・コネクション』（1971年）のカーチェイスは、歩きながら考えた。KCURに、フリードキンとプロデューサーのPhil D'Antoniは、Park Avenueを55ブロック歩いたと書いてある。着いたのは交通島だったとある。列車の中で撮ることについて、ニューヨークの交通局の担当者は、とても難しいが不可能ではないと答えた。値段は4万ドルと、ジャマイカ行きの片道切符だったとある。"
+      en: "The car chase in The French Connection (1971) was worked out on foot. KCUR says Friedkin and producer Phil D'Antoni walked 55 blocks down Park Avenue and ended up on a traffic island. A New York transit official called filming on a train very difficult but not impossible. His price was $40,000 and a one-way ticket to Jamaica."
+    source: https://www.kcur.org/2013-04-15/friedkin-who-pushed-film-forward-looks-back
+  - heading: { ja: "悪魔の声の録音", en: "Recording the demon's voice" }
+    body:
+      ja: "『エクソシスト』（1973年）で悪魔の声を担当したのは、Mercedes McCambridge である。KCURに、録音のあいだ、2人の司祭が常にスタジオにいたと書いてある。録音には約1か月かかったとある。McCambridge は『All the King's Men』（1949年）でオスカーを取っている。"
+      en: "Mercedes McCambridge voiced the demon in The Exorcist (1973). KCUR says two priests were in the studio at all times during recording. The recording took about a month. McCambridge had won an Oscar for All the King's Men (1949)."
+    source: https://www.kcur.org/2013-04-15/friedkin-who-pushed-film-forward-looks-back
 films:
   - { year: 1971, title: { ja: "フレンチ・コネクション", en: "The French Connection" }, representative: true, line: null }
   - { year: 1973, title: { ja: "エクソシスト", en: "The Exorcist" }, representative: true, line: null }

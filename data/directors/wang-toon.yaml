@@ -13,6 +13,23 @@ line_en: "War and poor villages, with laughter and tears"
 genres: [drama, romance, comedy]
 themes: [love, youth, family, everyday-life]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ワン・トンは1942年、中国で生まれた。台湾電影網には、共産党が中国を支配した1949年に、家族と台湾へ移ったと書いてある。子どものころ中国で、多くの中国の名作映画を見て、強い印象を受けたとも書いてある。のちに国立芸術学院の美術科を卒業した。"
+      en: "Wang Toon was born in China in 1942. Taiwan Cinema writes that he moved to Taiwan with his family in 1949, when the Communists took over China. It also says he saw many Chinese film classics as a child in China, and they left a strong impression. He later graduated from the Department of Fine Arts at the National Academy of Art."
+    source: https://taiwancinema.bamid.gov.tw/EngStaff/EngStaffContent/?ContentUrl=12443
+  - heading: { ja: "美術監督として働く", en: "Working as an art director" }
+    body:
+      ja: "卒業後、中影（Central Motion Picture Corporation）に美術監督として入った。台湾電影網には、Li Han-hsiang や Li Hsing、King Hu らの下で働いたと書いてある。ほかに Sung Tsun-sou、Pai Ching-zui、Richard Chen の名も挙がっている。"
+      en: "After graduating, he joined Central Motion Picture Corporation (CMPC) as an art director. Taiwan Cinema writes that he worked under veteran directors Li Han-hsiang, Li Hsing, King Hu, Sung Tsun-sou, Pai Ching-zui and Richard Chen. Sung Tsun-sou, Pai Ching-zui and Richard Chen are also named."
+    source: https://taiwancinema.bamid.gov.tw/EngStaff/EngStaffContent/?ContentUrl=12443
+  - heading: { ja: "台湾の歴史を撮る3本", en: "Three films on Taiwan's history" }
+    body:
+      ja: "台湾の歴史を扱う3本は、「かかし」（1987）、「バナナ・パラダイス」（1989）、「無言の丘」（1992）だ。台湾電影網には、批評でも興行でも好評だったと書いてある。1995年の Red Persimmon については、本人の子ども時代にもとづく自伝的な作品だと書いてある。"
+      en: "His three films on Taiwan's history are Strawman (1987), Banana Paradise (1989) and Hill of No Return (1992). Taiwan Cinema writes that they were well accepted both critically and commercially. It describes Red Persimmon (1995) as an autobiographical film about Wang's childhood."
+    source: https://taiwancinema.bamid.gov.tw/EngStaff/EngStaffContent/?ContentUrl=12443
 films:
   - { year: 1987, title: { ja: "かかし", en: "Strawman" }, representative: true, line: null }
   - { year: 1989, title: { ja: "バナナ・パラダイス", en: "Banana Paradise" }, representative: true, line: null }

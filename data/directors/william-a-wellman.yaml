@@ -13,6 +13,18 @@ line_en: "Roughly filming sky, battlefield and gangsters"
 genres: [war, drama, action]
 themes: [honor, death, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ウィリアム・A・ウェルマンは、1896年2月29日にマサチューセッツ州ブルックラインで生まれた。encyclopedia.comにそう書いてあり、本名はWilliam Augustus Wellmanとある。1910年から1914年まで、ニュートン・ハイランズのNewton High Schoolに通った。1914年には、マイナーリーグのプロアイスホッケーでプレーしたとある。"
+      en: "William A. Wellman was born on February 29, 1896, in Brookline, Massachusetts, encyclopedia.com says. His full name was William Augustus Wellman. He attended Newton High School in Newton Highlands from 1910 to 1914. In 1914 he played minor league professional ice hockey."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/wellman-william
+  - heading: { ja: "救急隊から監督へ", en: "From ambulance corps to director" }
+    body:
+      ja: "1917年、ウェルマンはフランスへ向かう志願の救急隊に加わった。encyclopedia.comに、そのあとフランス外人部隊で操縦を覚えたと書いてある。アメリカの参戦後は、Lafayette Flying Corps に入ったとある。1919年から俳優として映画に出た。Goldwyn Pictures の使い走りを経て、1920年に『The Twins from Suffering Creek』を監督した。"
+      en: "In 1917, Wellman joined a volunteer ambulance corps headed for France. Encyclopedia.com says he then served in the French Foreign Legion, where he learned to fly. After the United States entered the war, he joined the Lafayette Flying Corps. He acted in American films from 1919 and was a messenger for Goldwyn Pictures. In 1920 he directed his first film, The Twins from Suffering Creek."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/wellman-william
 films:
   - { year: 1927, title: { ja: "つばさ", en: "Wings" }, representative: true, line: null }
   - { year: 1931, title: { ja: "民衆の敵", en: "The Public Enemy" }, representative: true, line: null }

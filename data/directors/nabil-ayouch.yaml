@@ -13,6 +13,28 @@ line_en: "Straightforwardly filming young people on Morocco's streets"
 genres: [drama]
 themes: [youth, gender, tradition, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "アユーシュはパリで生まれ、父はモロッコ人、母はフランス人だと、アイリッシュ・タイムズに書いてある。育ったのは郊外の Sarcelles。地元のコミュニティセンターで、歌とタップダンスを習った。そこで初めて見た映画に、Sergei Eisenstein の作品、Fritz Lang の Metropolis、Charlie Chaplin の Modern Times があると書いてある。本人は、芸術が俳優になり、のちに監督になる強さをくれたと話す。"
+      en: "The Irish Times writes that Ayouch was born in Paris to a Moroccan father and a French mother. He grew up in Sarcelles, a Paris suburb. At a local community centre he learned to sing and tap-dance. The article also says he first saw films by Sergei Eisenstein, Fritz Lang (Metropolis) and Charlie Chaplin (Modern Times) there. He says the arts gave him the strength to become an actor and later a director."
+    source: https://www.irishtimes.com/culture/film/music-and-dancing-is-like-oxygen-it-s-super-important-1.4856673
+  - heading: { ja: "フェズの路地の子どもたち", en: "Children in the Fès medina" }
+    body:
+      ja: "子どものころ、祖父とフェズのメディナを歩いた。Film Threat には、車のタイヤに座って接着剤を吸う子どもたちを見たと書いてある。本人は、あの光景を忘れなかったと話す。大人になって、その子どもたちの短編を書いたが、資金が集まらなかった。最初の長編が公開されたあと、Ali Zaouaの企画が急にまとまった。"
+      en: "As a child, Ayouch walked through the Fès medina with his grandfather. Film Threat writes that he saw children sniffing glue while sitting on car tires. He says he never forgot those pictures. As an adult he wrote a short film about those children but could not raise the money. After his first feature was released, Ali Zaoua suddenly came together."
+    source: https://filmthreat.com/uncategorized/nabil-ayouch-on-the-road-from-morocco-2/
+  - heading: { ja: "路上で過ごした2年", en: "Two years on the streets" }
+    body:
+      ja: "撮影の前、アユーシュは2年以上、路上で子どもたちを観察した。Film Threat には、出演者は主に子どもで、多くが演技の経験を持たなかったと書いてある。観察した時間が、現場での演出に役立ったと本人は話す。その仕事を、本人は「藪から虎を連れてきて動物園に入れるようなもの」と話す。子どもたちには毎日たくさんの愛情と気づかいが必要だったという。"
+      en: "Before filming, Ayouch spent more than two years on the streets observing the children. Film Threat writes that the cast is mostly children, many of whom had never acted. He says the time spent observing them helped him direct on set. He describes the work as taking a tiger from the bush and putting it in a zoo. He says the children needed a great deal of affection and attention every day."
+    source: https://filmthreat.com/uncategorized/nabil-ayouch-on-the-road-from-morocco-2/
+  - heading: { ja: "シディ・ムーメンの芸術センター", en: "The arts centre in Sidi Moumen" }
+    body:
+      ja: "アユーシュは、Horses of God を撮った郊外シディ・ムーメンに、芸術センターを作った。アイリッシュ・タイムズには、若者が自由に自分の物語を語れる場がなかったからだと書いてある。そこでヒップホップを教える元ラッパーを描いたのが、「カサブランカ・ビーツ」だ。出演者は素人で、撮影・脚本・編集に3年以上かかった。本人は、3、4年は要ると分かっていたと話す。"
+      en: "Ayouch built an arts centre in Sidi Moumen, the suburb where he filmed Horses of God. The Irish Times writes that the neighbourhood lacked a place where young people could freely tell their own stories. Casablanca Beats follows a former rapper who teaches hip-hop there. The young cast are non-professionals, and shooting, writing and editing took more than three years. He says he knew he would need three or four years."
+    source: https://www.irishtimes.com/culture/film/music-and-dancing-is-like-oxygen-it-s-super-important-1.4856673
 films:
-  - { year: 2000, title: { ja: "アリ・ザウア", en: "Ali Zaoua" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "Ali Zaoua", en: "Ali Zaoua" }, representative: true, line: null }
   - { year: 2021, title: { ja: "カサブランカ・ビーツ", en: "Casablanca Beats" }, representative: true, line: null }

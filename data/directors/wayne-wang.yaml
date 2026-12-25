@@ -13,6 +13,23 @@ line_en: "Chinese-American families, slowly filmed"
 genres: [drama]
 themes: [migration, family, identity]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ウェイン・ワンは香港で生まれ、18歳まで香港で暮らした。Salonに、英国式の植民地教育を受け、イエズス会の学校にも通ったと書いてある。そのあと、美術を学ぶためにアメリカのオークランドへ渡った。Salonには、『チャン・イズ・ミッシング』（1982年）はサンフランシスコのチャイナタウンを扱う作品とも書いてある。"
+      en: "Wayne Wang was born in Hong Kong and lived there until he was 18. Salon says he had a British colonial education, including a Jesuit school. He then emigrated to the United States to study art in Oakland. Salon also says Chan Is Missing (1982) looks at San Francisco's Chinatown."
+    source: https://www.salon.com/1998/04/17/17int_3/
+  - heading: { ja: "「Chinese women movies」のあと", en: "After Joy Luck Club" }
+    body:
+      ja: "KQEDに、ワンは『ジョイ・ラック・クラブ』のあと、「Chinese women movies」ばかり依頼されたと話したと書いてある。そのあと、Paul Auster と組んで『スモーク』を撮った。『千年の祈り』は、Yiyun Li の短編が原作で、独立系の仕事への復帰作である。ワンは、ハリウッドの映画は沈黙や間を切ると話す。この作品ではゆっくり進めたとKQEDに書いてある。"
+      en: "KQED says that after The Joy Luck Club, Wang told them he was mostly offered Chinese women movies. He then made Smoke with Paul Auster. A Thousand Years of Good Prayers, adapted from a story by Yiyun Li, was his return to independent filmmaking. KQED says he said Hollywood films cut out silences and pauses, and that he deliberately slowed the pacing here."
+    source: https://www.kqed.org/arts/23435/wayne_wang_a_thousand_years_of_good_prayers
+  - heading: { ja: "返還の週を撮る", en: "Shooting the handover" }
+    body:
+      ja: "1996年10月、ワンは『Chinese Box』の脚本づくりに入った。Salonに、使える脚本は1月中旬にでき、撮影はそのすぐあとに始まったと書いてある。舞台は、香港が中国に返される1997年6月30日までの6か月間である。返還の切り替えの時期にも、1週間から10日ほど撮ったとSalonに書いてある。"
+      en: "In October 1996, Wang began work on the script of Chinese Box. Salon says a usable script existed by mid-January and shooting started soon after. The film is set in the six months before June 30, 1997, when Hong Kong returned to China. Salon also says the crew shot for about a week to ten days during the actual changeover."
+    source: https://www.salon.com/1998/04/17/17int_3/
 films:
   - { year: 1982, title: { ja: "チャン・イズ・ミッシング", en: "Chan Is Missing" }, line: null }
   - { year: 1985, title: { ja: "Dim Sum", en: "Dim Sum: A Little Bit of Heart" }, line: null }

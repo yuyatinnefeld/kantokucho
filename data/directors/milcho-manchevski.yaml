@@ -12,6 +12,13 @@ artistic_identities: [poetic, social-critical, formalism]
 line_en: "Telling Balkan violence through circling time"
 genres: [drama, war]
 themes: [memory, social-conflict, time, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1976年、スコピエで書いた短編小説 Loneliness が2等になった。翌年の Allday は1等だった。本人の公式サイトには、1975年から86年に14のユーゴスラビアの雑誌に200本超の記事を書いたと書いてある。1978/79年に考古学と美術史を学び、1983年に Southern Illinois University Carbondale で映画製作の学士を取った。以来ニューヨークに住む。"
+      en: "In 1976 his short story Loneliness won second prize in Skopje, and Allday won first prize the next year. His own website says he published over 200 magazine articles in fourteen Yugoslav periodicals between 1975 and 1986. He studied archaeology and art history in 1978/79, and earned a BA in film production at Southern Illinois University Carbondale in 1983. He has lived in New York since."
+    source: https://manchevski.com/bio/
 films:
   - { year: 1994, title: { ja: "ビフォア・ザ・レイン", en: "Before the Rain" }, representative: true, line: null }
   - { year: 2001, title: { ja: "Dust", en: "Dust" }, representative: true, line: null }

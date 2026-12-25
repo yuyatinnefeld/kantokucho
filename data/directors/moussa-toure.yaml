@@ -12,5 +12,17 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "A life-risking journey toward Europe in a small boat"
 genres: [drama]
 themes: [migration, tradition, class]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "閉じた部屋", en: "Born in a closed room" }
+    body:
+      ja: "Afrik.com のインタビューには、トゥーレは映画の技術者から監督になり、1987年に短編を撮ったと書いてある。最初の長編 Toubab Bi は1992年。1998年の TGV はバスの中が舞台で、La Pirogue も閉じた空間の話だ。本人は、大家族で育ったことにふれ、「私は閉じた空間で生まれた」と話す。"
+      en: "Afrik.com writes that Touré worked as a film technician before becoming a director, and made a short in 1987. His first feature, Toubab Bi, followed in 1992. TGV (1998) is set on a bus, and La Pirogue is also a story in a closed space. Speaking of his large family, he says he was born in a closed space."
+    source: https://www.afrik.com/moussa-toure-je-reviens-toujours-au-huis-clos
+  - heading: { ja: "1か月の稽古と1か月の航海", en: "A month of rehearsal, a month at sea" }
+    body:
+      ja: "La Pirogue の俳優たちは、1か月稽古をした。そのあと、ピローグを作り、毎日いっしょに航海して、稽古をくり返したと、Afrik.com に書いてある。撮影は川と海が出会う場所で、危険だったが海でも撮った。初日、トゥーレは進め方をすっかり変えた。本人は「みんなが怖がっていて、私はそれが必要だった」と話す。"
+      en: "The actors of La Pirogue rehearsed for a month. Afrik.com writes that they then built the pirogue and sailed together daily for another month, repeating the rehearsals. He shot where river and sea meet, which was dangerous, but he did film at sea. On the first shooting day, Touré changed his approach entirely. He says everyone was afraid and he needed that."
+    source: https://www.afrik.com/moussa-toure-je-reviens-toujours-au-huis-clos
 films:
   - { year: 2012, title: { ja: "La Pirogue", en: "The Pirogue" }, representative: true, line: null }

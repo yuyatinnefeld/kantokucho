@@ -12,5 +12,17 @@ artistic_identities: [poetic, minimalism]
 line_en: "Three sisters in a summer house after losing their grandmother"
 genres: [drama]
 themes: [family, death, childhood, memory]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "アルゼンチンに生まれ、子どものころ家族でジュネーブへ移った。成人するまでそこで暮らした。swissinfo には、16歳で Tous Écrans（いまのジュネーブ国際映画祭）のボランティアをしたと書いてある。本人は、映画に入ったのはそこだと話す。いまはブエノスアイレスに住む。"
+      en: "She was born in Argentina, and her family moved to Geneva when she was a child. She lived there into adulthood. swissinfo says that at 16 she volunteered at Tous Écrans, now the Geneva International Film Festival. She says that is where she first entered cinema. She now lives in Buenos Aires."
+    source: https://www.swissinfo.ch/eng/swiss-cinema/milagros-mumenthaler-a-filmmaker-crossing-currents-between-switzerland-and-argentina/90269510
+  - heading: { ja: 橋から落ちる女性の像, en: An image of a woman on a bridge }
+    body:
+      ja: "2016年、Locarno から帰る途中でジュネーブに寄った。swissinfo には、友人や家族と、市の橋から女性が飛ぶ像の話をしたのが The Currents の着想だと書いてある。本人は、書くことが仕事でいちばん大事で、撮影は「いつも悪夢」だと話す。この映画は前作から9年ぶりである。"
+      en: "In 2016 she stopped in Geneva on her way home from Locarno. swissinfo says she talked with friends and family about an image of a woman jumping from a city bridge, and that this became the idea for The Currents. She says writing is the most important part of her work and shooting is “always a nightmare.” The film came nine years after her previous one."
+    source: https://www.swissinfo.ch/eng/swiss-cinema/milagros-mumenthaler-a-filmmaker-crossing-currents-between-switzerland-and-argentina/90269510
 films:
   - { year: 2011, title: { ja: "Back to Stay", en: "Back to Stay" }, representative: true, line: null }

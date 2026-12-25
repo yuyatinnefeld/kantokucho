@@ -12,6 +12,18 @@ artistic_identities: [poetic, social-critical, realism]
 line_en: "Forgotten people buried in the land of Turkey"
 genres: [drama]
 themes: [family, tradition, gender, memory, nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ウスタオウルは1960年にトラブゾンで生まれたとされる。Turkish Cultureに、カラデニズ工科大学の建築学部を出たと書いてある。そのあとヤルドゥズ工科大学で修士号を取ったとも書いてある。映画の記事をいくつもの雑誌に書いていた。映画づくりは、短編から始まった。"
+      en: "Ustaoğlu is said to have been born in Trabzon in 1960. Turkish Culture says she graduated from the Faculty of Architecture at Karadeniz Technical University. It also says she completed a master's degree at Yıldız Technical University. She published articles on films in several magazines. Her filmmaking began with short films."
+    source: https://www.turkishculture.org/whoiswho/movie-documentary-tv/yesim-ustaoglu-1161.htm
+  - heading: { ja: 短編から『İz』へ, en: From shorts to İz }
+    body:
+      ja: "ウスタオウルは、1984年の短編『Bir Anı Yakalamak』から撮り始めた。Turkish Cultureに、1989年に『Magnafantagna』、1990年に『Düet』、1992年に『Otel』と短編が続いたと書いてある。『Otel』では脚本も書いた。1994年、初の長編『İz』を撮った。モスクワとヨーテボリの映画祭で上映されたと書いてある。"
+      en: "Ustaoğlu began with the 1984 short Bir Anı Yakalamak. Turkish Culture lists more shorts: Magnafantagna in 1989, Düet in 1990 and Otel in 1992. She also wrote the screenplay for Otel. In 1994 she made her first feature, İz. Turkish Culture says it was shown at festivals including Moscow and Gothenburg."
+    source: https://www.turkishculture.org/whoiswho/movie-documentary-tv/yesim-ustaoglu-1161.htm
 films:
   - { year: 1999, title: { ja: "Journey to the Sun", en: "Journey to the Sun" }, representative: true, line: null }
   - { year: 2008, title: { ja: "Pandora's Box", en: "Pandora's Box" }, representative: true, line: null }

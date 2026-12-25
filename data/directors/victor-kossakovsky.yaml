@@ -13,6 +13,23 @@ settings: [wilderness, coastal]
 artistic_identities: [poetic, minimalism, formalism]
 forms: [documentary]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 子ブタの記憶, en: A childhood piglet }
+    body:
+      ja: "子どものころ、愛した動物を記録するために写真を撮り始めたと、本人はBFIに話す。4歳で肉を食べるのをやめた。飼っていた子ブタを親戚に食べられたからだという。のちに16ミリで撮った「Belovy」（1992）で知られた。BFIには、大人のきょうだいの農作業と休息を撮った映画と書いてある。"
+      en: "He tells the BFI that he first took up photography as a child to document the animal life he loved. He says he stopped eating meat at four, after his childhood piglet was eaten by relatives. He later made his name with Belovy (1992), shot on 16mm. The BFI writes that it is about adult siblings at farmwork and rest."
+    source: https://bfi.org.uk/sight-and-sound/interviews/victor-kossakovsky-interviewed-gunda
+  - heading: { ja: 7時間の素材, en: Seven hours of footage }
+    body:
+      ja: "「Gunda」はノルウェーの家畜農場で、白黒で撮られた。母ブタのグンダと子ブタを、生まれたときから追った。リバース・ショットには、撮影は短い区切りで、誕生の1週間後、1か月後に3日、最後に4日だったと書いてある。片脚のニワトリと牛も各2日撮った。素材は約7時間で、編集は1週間だった。"
+      en: "Gunda was filmed in black and white on a Norwegian livestock farm. It follows a sow named Gunda and her piglets from birth. Reverse Shot writes that the crew shot in short blocks: one week after the birth, three days at one month, and four days at the end. They also shot two days each with a one-legged chicken and with cows. The footage totaled about seven hours, and editing took one week."
+    source: https://reverseshot.org/interviews/entry/2783/gunda_vk
+  - heading: { ja: 誰かであって何かではない, en: Someone, not something }
+    body:
+      ja: "「Gunda」は当初、30分の話を3本にする予定だったとBFIに書いてある。ブタの素材だけで約60分になった。ナレーション、音楽、文字はない。カメラは動物の目の高さにある。長回しで、編集で切らない。本人は「動物は何かではなく、誰かだ」と話す。"
+      en: "The BFI writes that Gunda was originally planned as three 30-minute stories, but the pig footage alone ran about 60 minutes. It has no voiceover, music or text, the shots are long and unedited, and the camera stays at the animals' eye level. He says that animals are not something but someone."
+    source: https://bfi.org.uk/sight-and-sound/interviews/victor-kossakovsky-interviewed-gunda
 films:
   - { year: 1997, title: { ja: "Wednesday 19.7.1961", en: "Wednesday 19.7.1961" }, line: null }
   - { year: 2003, title: { ja: "Hush!", en: "Hush!" }, line: null }

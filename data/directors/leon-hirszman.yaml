@@ -12,6 +12,19 @@ artistic_identities: [realism, social-critical]
 line_en: "Straightforwardly filming the struggles of workers and land"
 genres: [drama]
 themes: [labor, class, power]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "イルスマンは1937年にリオデジャネイロで生まれたとされる。USPのページに、14歳でブラジル共産党（PCB）に入ったと書いてある。映画クラブの出身だとも書いてある。1959年には Juventude sem amanhã の助監督についた。そのあと、文化運動のCentro Popular de Culturaに加わった。"
+      en: "Hirszman is said to have been born in Rio de Janeiro in 1937. The USP page says he joined the Brazilian Communist Party (PCB) at fourteen. It also says he came from a cine-club background. In 1959 he was assistant director on Juventude sem amanhã. He then joined the Centro Popular de Cultura."
+    source: https://sites.usp.br/portalatinoamericano/espanol-hirszman-leon
+  - heading: { ja: 記録映画と文学の映画化, en: Documentary and literary adaptation }
+    body:
+      ja: "USPのページに、イルスマンは Cinco vezes favela（1962）の一編を監督したと書いてある。1964年の Maioria absoluta は、非識字を扱う記録映画だ。1965年には、Nelson Rodriguesの戯曲による初の長編 A Falecida を撮った。1986年には、Nise da Silveiraの治療を扱う三部作を発表した。題は Imagens do inconsciente だ。"
+      en: "The USP page says Hirszman directed the episode Pedreira de São Diogo in Cinco vezes favela (1962). It says Maioria absoluta (1964), on illiteracy, was his first step into documentary. In 1965 he made his first feature, A Falecida, from a play by Nelson Rodrigues. In 1986 he presented the trilogy Imagens do inconsciente, on Dr. Nise da Silveira's psychiatric treatment."
+    source: https://sites.usp.br/portalatinoamericano/espanol-hirszman-leon
+
 films:
   - { year: 1965, title: { ja: "A Falecida", en: "A Falecida" }, line: null }
   - { year: 1967, title: { ja: "Girl of Ipanema", en: "Girl of Ipanema" }, line: null }

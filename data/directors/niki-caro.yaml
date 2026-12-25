@@ -13,6 +13,28 @@ line_en: "A girl and women who stand up to tradition"
 genres: [drama]
 themes: [identity, gender, colonialism]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and art school }
+    body:
+      ja: "DGAの記事には、カーロは十代でオークランドの美術学校に入り、彫刻を学んだと書いてある。ドラム缶を溶接して生き物を作り、展覧会を1回開いた。来た人は約100人だった。彫刻では意味のあることが伝わらないと考え、物語のある映画に向かった。ニュージーランド映画委員会の助成で撮った最初の短編が、オーストラリアの映画学校への入学につながった。"
+      en: "The DGA article says Caro entered an art school in Auckland as a teenager and studied sculpture. She welded metal drums into creatures and held one exhibition, which drew about 100 people. She decided her sculpture did not communicate in a meaningful way and turned to narrative film. A first short funded by a New Zealand Film Commission grant got her into a one-year film school in Australia."
+    source: https://www.dga.org/craft/dgaq/issues/1602-spring-2016/profile-niki-caro
+  - heading: { ja: 給仕の十年, en: Ten years of waiting tables }
+    body:
+      ja: "No Film Schoolの記事に、カーロは約10年、給仕の仕事で生計を立てながら映画を学んだと書いてある。客ごと、卓ごとに、人の動きと望みが違った。本人は、その仕事が自分の技を磨く機会だったと話す。人が何を感じ、何を必要としているかを読む力は、俳優と働く今の現場でも使っているという。"
+      en: "The No Film School article says Caro spent about 10 years waiting tables to support herself while she learned filmmaking. Each customer and each table brought different people, dynamics and wants. She says the job was an opportunity to inform her craft. She says she still uses the ability to sense what people feel and need when she works with actors."
+    source: https://nofilmschool.com/2017/03/zookeepers-wife-interview-waiting-tables-directing
+  - heading: { ja: 裸足の主演, en: A barefoot lead }
+    body:
+      ja: "2002年の『クジラの島の少女』は、Witi Ihimaeraの小説の映画化だった。DGAの記事には、カーロは数百人の子どもに会い、11歳のKeisha Castle-Hughesを選んだと書いてある。撮影中、彼女はずっと裸足だった。田舎のおてんば娘らしく見せるためだという。浜のクジラと終盤の大きなクジラは、本物らしく作った模型だった。"
+      en: "Whale Rider (2002) was adapted from a novel by Witi Ihimaera. The DGA article says Caro met hundreds of schoolchildren and cast 11-year-old Keisha Castle-Hughes. The girl went barefoot throughout the shoot, which the article says helped make her seem like a country tomboy. The beached whales and the large whale at the climax were realistic sculpted puppets."
+    source: https://www.dga.org/craft/dgaq/issues/1602-spring-2016/profile-niki-caro
+  - heading: { ja: 300人の男の前で, en: In front of 300 men }
+    body:
+      ja: "2005年の『スタンドアップ』は、カーロの最初のアメリカ映画だった。DGAの記事には、最初に撮ったのは約300人の男たちとの対立の場面で、カメラは3台、見える照明はなかったと書いてある。最初の週に動きのある場面を撮り、映画の構成をスタジオに見せた。今は一日の始めに照明を置かず、俳優が自然に反応できるようにするとも書いてある。"
+      en: "North Country (2005) was Caro's first American film. The DGA article says her first scene was a confrontation with about 300 men, shot with three cameras and no visible lights. She shot dynamic scenes in the first week so the studio could see the film's structure. The article also says that at the start of each day she keeps lights off the set so actors can respond naturally."
+    source: https://www.dga.org/craft/dgaq/issues/1602-spring-2016/profile-niki-caro
 films:
   - { year: 2002, title: { ja: "クジラの島の少女", en: "Whale Rider" }, representative: true, line: null }
   - { year: 2005, title: { ja: "スタンドアップ", en: "North Country" }, representative: true, line: null }

@@ -13,6 +13,18 @@ line_en: "Ran from animation to zombie film"
 genres: [horror, action]
 themes: [death, social-conflict, inequality]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "ソウル駅の路上生活者", en: "The people of Seoul Station" }
+    body:
+      ja: "「新感染 ファイナル・エクスプレス」は、実写では初の作品だ。出発点は、ソウルがゾンビに覆われるアニメ Seoul Station だった。そのアニメは、ソウル駅で暮らす路上生活者に着想を得たと、JoongAng Daily に書いてある。そこで、ゾンビが釜山行きの列車に乗ったらどうなるか、と考えたという。"
+      en: "Train to Busan is his first live-action film. It grew out of his animated film Seoul Station, which depicts Seoul overrun by zombies. The JoongAng Daily says the homeless people who live in Seoul Station inspired that film. He then wondered what would happen if a zombie boarded the train to Busan."
+    source: https://www.koreajoongangdaily.com/entertainment/busan-director-reflects-on-films-wild-ride-yeon-sanghos-first-liveaction-movie-was-a-historic-success-so-why-is-he-still-worrying/11534998
+  - heading: { ja: "アニメから実写へ", en: "From animation to live action" }
+    body:
+      ja: "実写では、United 93 と Captain Phillips を参考にした。閉じた空間を現実的に描くからだ。雰囲気は The Mist と The Road に学んだ。Seok-wu の子どもは最初は男の子だったが、Kim Su-an に会って変えたという。アニメは似た領域を扱ってきて、型にはまる恐れがあったと話す。"
+      en: "For the live-action film he drew on United 93 and Captain Phillips for their realistic handling of confined spaces, and on The Mist and The Road for mood. He first made Seok-wu's child a boy but changed the role after meeting Kim Su-an. He says his animated films covered similar ground, and he felt he risked getting stuck in a rut."
+    source: https://www.koreajoongangdaily.com/entertainment/busan-director-reflects-on-films-wild-ride-yeon-sanghos-first-liveaction-movie-was-a-historic-success-so-why-is-he-still-worrying/11534998
 films:
   - { year: 2011, title: { ja: "豚の王", en: "The King of Pigs" }, representative: true, line: null }
   - { year: 2016, title: { ja: "新感染 ファイナル・エクスプレス", en: "Train to Busan" }, representative: true, line: null }

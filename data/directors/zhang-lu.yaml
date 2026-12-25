@@ -13,6 +13,28 @@ line_en: "A Korean-Chinese director who moves between border towns"
 genres: [drama]
 themes: [labor, identity, loneliness]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "JoongAng Dailyには、チャン・リュルは中国・延辺出身の朝鮮族3世と書いてある。5、6歳のころ、母が一家を、朝鮮族がほとんどいない電気のない農村へ移した。のちに延辺大学で中国文学を教え、筆名で小説も出した。本人は「文学と離婚して、映画と結婚した」と話す。"
+      en: "Korea JoongAng Daily writes that Zhang Lu is a third-generation Korean-Chinese from Yanbian, China. When he was five or six, his mother moved the family to a rural village with almost no ethnic Koreans and no electricity. He later taught Chinese literature at Yanbian University and published a novel under a pen name. He says he got divorced from literature and married the cinema."
+    source: https://www.koreajoongangdaily.com/lifestyle/sacrificing-showers-to-explore-our-mental-desert/10855224
+  - heading: { ja: "使い回した名前", en: "Reused names" }
+    body:
+      ja: "Korea JoongAng Dailyには、チャン・リュルの映画は単身の母を中心に置くと書いてある。本人はそれを自分の子ども時代と結びつける。Hyazgar は、デビュー作『キムチを売る女』の人物名と、父を失った設定を使い回している。本人は「新しい名前を探すストレスが嫌だった」と話す。"
+      en: "Korea JoongAng Daily writes that Zhang Lu's films focus on single mothers, which he links to his own childhood. Hyazgar reuses the names and the father-loss backstory from his debut, Grain in Ear. He says he did not want the stress of finding a new name."
+    source: https://www.koreajoongangdaily.com/lifestyle/sacrificing-showers-to-explore-our-mental-desert/10855224
+  - heading: { ja: "モンゴルの2か月", en: "Two months in Mongolia" }
+    body:
+      ja: "Hyazgar は韓国・モンゴル・フランスの合作で、モンゴルで撮った。Korea JoongAng Dailyには、感情を伝えるために手持ちカメラを意図して使ったと書いてある。『キムチを売る女』との違いだ。撮影は約2か月で、その間に体を洗ったのは1度だけだと、本人は話す。最初は、もうモンゴルでは撮らないと誓ったという。"
+      en: "Hyazgar is a Korea-Mongolia-France co-production shot in Mongolia. Korea JoongAng Daily writes that Zhang deliberately used a handheld camera to convey the characters' emotions, which sets it apart from Grain in Ear. Filming took about two months, and he says he bathed only once in that time. He first vowed never to shoot in Mongolia again."
+    source: https://www.koreajoongangdaily.com/lifestyle/sacrificing-showers-to-explore-our-mental-desert/10855224
+  - heading: { ja: "場所から始まる映画", en: "Starting from a place" }
+    body:
+      ja: "Screen Dailyには、チャン・リュルが「いつも空間の話だ」と話すと書いてある。ある空間に心をつかまれてから、人物と物語が来る。日々通う場所が、撮影場所になることもある。北京語、韓国語、日本語で、その土地の俳優とスタッフと撮ってきた。"
+      en: "Screen Daily writes that Zhang Lu says it is always about space. Characters and stories come only after a specific space captivates him. Places from his daily routine can become film sets. He has made films in Mandarin, Korean and Japanese, working with local casts and crews."
+    source: https://www.screendaily.com/features/korean-chinese-director-zhang-lu-talks-inspirations-financing-and-return-to-busan/5221314.article
 films:
   - { year: 2005, title: { ja: "キムチを売る女", en: "Grain in Ear" }, representative: true, line: null }
   - { year: 2010, title: { ja: "豆満江", en: "Dooman River" }, line: null }

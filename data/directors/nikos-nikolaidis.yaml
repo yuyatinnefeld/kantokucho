@@ -12,6 +12,28 @@ artistic_identities: [expressionism, existentialism]
 line_en: "Decadence and black humour in the corners of Athens"
 genres: [drama]
 themes: [desire, body, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "1939年10月25日、ニコス・ニコライディスはアテネに生まれ、エグザルヒア地区で育った。sansimeraには、Stavrakos校で監督を学んだと書いてある。Vakalo校では舞台美術を学び、一日に2、3本の映画を観たとも書いてある。1960年にVasilis Georgiadisの助手になり、1962年に最初の短編『Lacrimae Rerum』を撮った。"
+      en: "Nikos Nikolaidis was born in Athens on 25 October 1939 and grew up in Exarchia. The sansimera page says he studied directing at the Stavrakos school and set design at the Vakalo school. It also says he watched two or three films a day. In 1960 he became an assistant to Vasilis Georgiadis, and in 1962 he directed his first short, Lacrimae Rerum."
+    source: https://www.sansimera.gr/biographies/299
+  - heading: { ja: 200本のCMと小説, en: Two hundred commercials and novels }
+    body:
+      ja: "timesnewsには、1960年代から70年代に広告の仕事をしたと書いてある。約200本のテレビCMを撮った。1966年に短編小説集を出し、1977年に小説を出した。1975年、最初の長編『Evrydiki BA 2O37』はテッサロニキ映画祭で初上映された。映画の外でも、書く人だった。"
+      en: "The timesnews page says Nikolaidis worked in advertising in the 1960s and 1970s and directed about 200 TV commercials. He published a short story collection in 1966 and a novel in 1977. In 1975 his first feature, Evrydiki BA 2O37, premiered at the Thessaloniki Film Festival. Outside film, he was also a writer."
+    source: https://www.timesnews.gr/nikos-nikola-dis-1939-2007-skinothetis-senariografos-paragogos-tainion-syggrafeas/
+  - heading: { ja: 喜劇のつもりだった, en: Meant as a comedy }
+    body:
+      ja: "1990年、アテネで『Singapore Sling』が撮られた。公式サイトには、35ミリの白黒で、115分、せりふは英語、ギリシャ語、フランス語と書いてある。ニコライディス本人は、古代ギリシャ悲劇の要素を取り入れた喜劇を作っているつもりだったと話す。公式サイトには、英国の検閲で公開が禁じられたとも書いてある。"
+      en: "Singapore Sling was made in Athens in 1990. The official site lists it as 35mm black and white, 115 minutes, with dialogue in English, Greek and French. Nikolaidis says he was under the impression that he was making a comedy with elements taken from Ancient Greek tragedy. The official site also says British censors banned the film's release in England."
+    source: https://nikosnikolaidis.com/singapore-sling/
+  - heading: { ja: 映画から音楽へ, en: From film to music }
+    body:
+      ja: "2005年、ニコライディスは『The Zero Years』を撮り終えた。timesnewsには、そのあと映画をやめ、音楽に専念すると発表したと書いてある。録音スタジオでも働いたことがあるとも書いてある。2007年9月5日にアテネで亡くなり、同じ年、テッサロニキ映画祭が回顧上映を開いた。"
+      en: "In 2005 Nikolaidis finished The Zero Years. The timesnews page says he then announced he would stop making films to focus on music. It also says he had worked in a recording studio. He died in Athens on 5 September 2007, and the Thessaloniki Film Festival held a retrospective in his honor that year."
+    source: https://www.timesnews.gr/nikos-nikola-dis-1939-2007-skinothetis-senariografos-paragogos-tainion-syggrafeas/
 films:
   - { year: 1975, title: { ja: "Evrydiki BA 2O37", en: "Evrydiki BA 2O37" }, line: null }
   - { year: 1979, title: { ja: "The Wretches Are Still Singing", en: "The Wretches Are Still Singing" }, representative: true, line: null }

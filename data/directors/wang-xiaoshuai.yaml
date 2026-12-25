@@ -13,6 +13,18 @@ line_en: "Families left behind and the wounds of an era"
 genres: [drama]
 themes: [labor, family, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1966年に生まれ、幼いころは田舎で暮らした。MUBI Notebookには、文化大革命の影響を受けたと書いてある。故郷はShanghaiで、のちにWuhanへ、さらにBeijingへ移った。Beijingでは絵を学んだ。初恋のような映画として、本人はAntonioniのBlow-upを挙げる。"
+      en: "Wang Xiaoshuai was born in 1966 and spent his early childhood in the countryside. MUBI Notebook says he was affected by the Cultural Revolution. His hometown is Shanghai, and he later moved to Wuhan and then Beijing, where he studied painting. He cites Antonioni's Blow-up as a sort of first love."
+    source: https://mubi.com/notebook/posts/a-real-chinese-story-wang-xiaoshuai-discusses-so-long-my-son
+  - heading: { ja: 時間をほどいた脚本, en: "Unfolding time in the script" }
+    body:
+      ja: "「在りし日の歌」の脚本は、本人がひとりで書いた。最初の草稿は時系列だったと、MUBI Notebookに書いてある。順番に撮ると、中国の変化と場所を毎回作る費用のため難しく、書き直した。Mongoliaの都市で撮る予定だったが、地元から資金が出なかった。そこで脚本を一部書き直し、当時の資料として、フランスとイギリスの写真家が撮った中国の写真を調べたと、本人は話す。"
+      en: "Wang wrote the script of So Long, My Son himself. MUBI Notebook says his first draft was chronological. He rewrote it because shooting in order would have been too hard, given China's changes and the cost of building each location anew. He planned to shoot in a city in Mongolia, but local authorities did not provide the funding. So he partly rewrote the script. He says he studied photos taken by French and English photographers who visited China."
+    source: https://mubi.com/notebook/posts/a-real-chinese-story-wang-xiaoshuai-discusses-so-long-my-son
 films:
   - { year: 1993, title: { ja: "The Days", en: "The Days" }, line: null }
   - { year: 2001, title: { ja: "北京の自転車", en: "Beijing Bicycle" }, representative: true, line: null }

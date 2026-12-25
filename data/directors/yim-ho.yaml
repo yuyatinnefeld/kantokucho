@@ -12,6 +12,18 @@ artistic_identities: [humanism, realism]
 line_en: "Hometown and memory, in the Hong Kong New Wave"
 genres: [drama]
 themes: [tradition, memory, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "イム・ホーは1952年に香港で生まれ、そこで育った。M+には、のちにロンドン・フィルム・スクールを卒業したと書いてある。卒業後は香港のTVBで脚本家と監督として働いた。1978年に映画界へ移り、最初の作品は『The Extras』だった。1980年には『The Happening』を撮っている。"
+      en: "Yim Ho was born in Hong Kong in 1952 and grew up there. M+ says he later graduated from the London Film School. He then worked as a screenwriter and director at the Hong Kong broadcaster TVB. In 1978 he moved into the film industry, and his early films include The Extras (1978). He made The Happening in 1980."
+    source: https://www.mplus.org.hk/en/cinema/mplus-restored-festival-2026/homecoming/
+  - heading: { ja: 本土で撮った『似水流年』, en: Shooting Homecoming on the mainland }
+    body:
+      ja: "『似水流年』は、女優のXia Mengが率いるBluebird Movie Enterprisesが製作した。M+に、同じ会社がAnn Huiの『Boat People』（1982年）も作ったと書いてある。中国本土で撮られた香港ニューウェーブの芸術映画としては、2本目だとも書いてある。公開は1984年、香港の中国返還が正式に決まった年だった。"
+      en: "Homecoming was produced by Bluebird Movie Enterprises, the company run by the actress Xia Meng. M+ says the same company made Ann Hui's Boat People (1982). It also says the film was the second Hong Kong New Wave art-house film shot in mainland China. It was released in 1984, the year Hong Kong's return to China was officially declared."
+    source: https://www.mplus.org.hk/en/cinema/mplus-restored-festival-2026/homecoming/
 films:
   - { year: 1984, title: { ja: "似水流年", en: "Homecoming" }, representative: true, line: null }
   - { year: 1990, title: { ja: "滾滾紅塵", en: "Red Dust" }, representative: true, line: null }

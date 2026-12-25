@@ -11,6 +11,23 @@ genres: [drama]
 themes: [desire, relationship, everyday-life, communication]
 settings: [rural, interior]
 artistic_identities: [realism, minimalism, poetic]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 西ベルリンの西部劇, en: Westerns in West Berlin }
+    body:
+      ja: "西ベルリンのアメリカ地区で育った。リバース・ショットには、父と一緒に西部劇をたくさん見たと書いてある。荒野と社会の境にある舞台に惹かれたとも書いてある。のちにこのジャンルが男の世界だと気づいた。2006年の「Longing」のあとに撮ったのが「Western」だ。"
+      en: "She grew up in the American sector of West Berlin. Reverse Shot writes that she watched many westerns with her father and was drawn to the border between wilderness and society. Later she came to see how male-dominated the genre was. Western followed her 2006 film Longing."
+    source: https://reverseshot.org/interviews/entry/2372/valeska_grisebach
+  - heading: { ja: 道で声をかけた男たち, en: Asking men on the street }
+    body:
+      ja: "「Western」のキャスト探しで、グリゼバッハは街で男たちに声をかけた。BFIには、馬に乗る姿を思い浮かべられる人を探したと書いてある。「個人的な西部劇の体験」を聞くと、「西部劇なら行く」と答えた人もいた。撮影は台本ではなく撮影用の覚え書きで進めた。"
+      en: "For the cast of Western, Grisebach approached men on the street. The BFI writes that she asked whom she could imagine on a horse, then interviewed them about their personal western experiences. One of them answered, It is a western? I am coming. She worked from a shooting treatment rather than a traditional script."
+    source: https://www.bfi.org.uk/interviews/valeska-grisebach-western
+  - heading: { ja: 台本を口で伝える, en: Telling the script aloud }
+    body:
+      ja: "出演者は皆、ほかに仕事を持つ人たちだ。カンヌ公式サイトには、ブルガリアの現場は即興に慣れた地元の人たちと相性がよかったと書いてある。本人は「コントロールを手放す練習」だったと話す。ミロス・フォアマンが俳優から台本を取り上げた逸話に着想を得て、場面とせりふを口頭で伝えた。"
+      en: "All the actors have other jobs. The Festival de Cannes site writes that the Bulgarian shoot suited locals used to improvising. She calls it a very positive exercise in giving up control. Inspired by an anecdote about Miloš Forman confiscating his actors' scripts, she described scenes and dialogue aloud."
+    source: https://www.festival-cannes.com/en/2017/western-an-interview-with-valeska-grisebach/
 films:
   - { year: 2001, title: { ja: "Be My Star", en: "Be My Star" }, line: null }
   - { year: 2006, title: { ja: "Longing", en: "Longing" }, representative: true, line: null }

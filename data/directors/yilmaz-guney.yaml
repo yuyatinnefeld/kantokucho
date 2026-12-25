@@ -13,6 +13,23 @@ line_en: "Filmed Turkey's poor men, even from prison"
 genres: [drama, social, crime]
 themes: [power, class, social-conflict, honor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1937年4月1日、ギュネイはアダナ近くの村で生まれた。OFPRA（フランス難民保護局）に、父はクルド人の農業労働者だと書いてある。水汲み、農場の働き手、綿摘み、肉屋の見習い、代書屋と、若いころの仕事は多かった。OFPRAには、イスタンブールで法律と経済を学び、短編小説を書き始めたとも書いてある。"
+      en: "Güney was born on 1 April 1937 in a village near Adana. OFPRA, the French refugee agency, says his father was a Kurdish agricultural worker. As a young man he worked as a water carrier, farm laborer, cotton picker, apprentice butcher and public letter writer. OFPRA also says he studied law and economics in Istanbul and began writing short stories."
+    source: https://ofpra.gouv.fr/en/images-gallery/famous-refugees/yilmaz-guney-filmmaker-actor-and-writer
+  - heading: { ja: 配給会社から映画の仕事へ, en: From a film distributor to the screen }
+    body:
+      ja: "1952年、ギュネイは映画配給会社で働いていた。encyclopedia.comには、1958年に監督Atif Yilmazと仕事を始めたと書いてある。1961年には小説『Equations with 3 Strangers』で、禁固18か月と流刑6か月を言い渡された。1963年から脚本家兼俳優として商業映画に出て、1968年に自分の制作会社を作った。"
+      en: "In 1952 Güney worked for a film distribution company. Encyclopedia.com says he began working with the director Atif Yilmaz in 1958. In 1961 he was sentenced to 18 months in prison and 6 months in exile over his novel Equations with 3 Strangers. From 1963 he worked in commercial films as a writer and actor, and in 1968 he founded his own production company."
+    source: https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/guney-yilmaz
+  - heading: { ja: 獄中から撮った『路』, en: Directing Yol from a prison cell }
+    body:
+      ja: "1982年、ギュネイは獄中から『路』を監督した。SNLに、助手のŞerif Gören がついたと書いてある。ギュネイは国を出たあと、スイスとフランスで映画を仕上げたとも書いてある。最後の映画は、フランスが出資した『Le Mur』（1983年）だとされる。"
+      en: "In 1982 Güney directed Yol from his prison cell. The Norwegian encyclopedia SNL says his assistant Şerif Gören helped him. It also says he finished the film after going into exile in Switzerland and France. His last film, Le Mur, was French-financed and came out in 1983."
+    source: https://snl.no/Yilmaz_Güney
 films:
   - { year: 1970, title: { ja: "希望", en: "Umut" }, representative: true, line: null }
   - { year: 1982, title: { ja: "路", en: "Yol" }, representative: true, line: null }

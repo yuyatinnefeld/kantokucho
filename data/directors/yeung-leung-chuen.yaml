@@ -13,5 +13,17 @@ line_en: "Good and evil of Hong Kong's little people, with bitter laughter"
 genres: [drama]
 themes: [youth, inequality, labor]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 脚本家として歩く, en: Years as a screenwriter }
+    body:
+      ja: "2018年、ヨン・リョンチュンは香港のFresh Wave国際短編映画祭で、短編『The Bridge』により最優秀監督に選ばれた。Screen Dailyに、それまでは主に脚本家として知られていたと書いてある。2022年のEric Tsang監督『Hong Kong Family』にも脚本で参加し、この作品はプサンに選ばれた。"
+      en: "In 2018 Yeung Leung-chuen was named best director at Hong Kong's Fresh Wave International Short Film Festival for the short The Bridge. Screen Daily says he had been known mainly as a screenwriter. His credits include Eric Tsang's 2022 drama Hong Kong Family, which was selected for Busan."
+    source: https://www.screendaily.com/news/edko-films-boards-toronto-bound-hong-kong-drama-we-are-born-good/5218845.article
+  - heading: { ja: 市場の防犯カメラの映像, en: A clip from a market's CCTV }
+    body:
+      ja: "香港で広く出回った防犯カメラの映像が、『善男信女』のもとになった。Screen Dailyに、市場の女性と店の男性が口論から殴り合いになる映像だと書いてある。本人は、最初はばかばかしく面白かったと話す。そのあと「なぜこの二人は小さなことを大げんかにしたのか」と考えた、と書いてある。"
+      en: "A widely shared CCTV clip from Hong Kong inspired We Are Born Good. Screen Daily says it showed a market woman and a male vendor whose verbal argument turned physical. Yeung says he first found it absurd and amusing. Screen Daily quotes him asking why the two would escalate a trivial matter into a full-blown fight."
+    source: https://www.screendaily.com/news/edko-films-boards-toronto-bound-hong-kong-drama-we-are-born-good/5218845.article
 films:
   - { year: 2026, title: { ja: "善男信女", en: "We Are Born Good" }, representative: true, line: null }

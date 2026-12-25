@@ -12,6 +12,24 @@ artistic_identities: [poetic, social-critical]
 line_en: "Seeing the shadow of dictatorship in a mother and son deep in the forest"
 genres: [drama]
 themes: [power, memory, childhood]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 市電代で映画館へ, en: Tram money for the cinema }
+    body:
+      ja: "1929年生まれ。El Diarioには、子どものころ市電代を使って映画館にもぐり込んだと書いてある。映画はフランコ体制から逃げ、別の人生を思い描く場所だったと書いてある。のちに映画学校の「最も名高い卒業生」になったが、新しいスペイン映画の流れには加わらなかったと書いてある。"
+      en: "Born in 1929. El Diario says that as a boy he used his tram money to slip into a movie theatre. It says cinema let him escape the dictatorship and imagine another life. It says he later became the film school's most prestigious alumnus, yet was one of the few of his generation who did not join the so-called new Spanish cinema."
+    source: https://www.eldiario.es/cultura/cine/jose-luis-borau-genio-infravalorado-cine-espanol-alzo-manos-blancas-terrorismo_1_12419561.amp.html
+  - heading: { ja: 名前を貸した製作, en: Lending his name }
+    body:
+      ja: "El Diarioには、デビューのためにスパゲッティ・ウエスタンを撮らねばならなかったと書いてある。Iván Zuluetaにはフランコ政権下で必要な監督の資格証がなかったと書いてある。そこでBorauは、製作に自分の名前を載せたと書いてある。そのおかげで『Arrebato』が生まれたのかもしれないと、記事は書いている。"
+      en: "El Diario says he had to make a spaghetti western to debut. It says Iván Zulueta lacked the director's card required under Franco, so Borau put his name on the production so Zulueta could make his debut. The article suggests Arrebato might not have existed without this gesture."
+    source: https://www.eldiario.es/cultura/cine/jose-luis-borau-genio-infravalorado-cine-espanol-alzo-manos-blancas-terrorismo_1_12419561.amp.html
+  - heading: { ja: 白く塗った両手, en: Painted white hands }
+    body:
+      ja: "El Diarioには、Borauはスペイン映画アカデミーの会長だったと書いてある。1998年のゴヤ賞の式で、ETAによる市議会議員夫妻の殺害を受け、スピーチを変えたと書いてある。白く塗った両手を上げ、誰にも殺す権利はないと語った。この身ぶりは、作品より記憶されているとも書いてある。"
+      en: "El Diario says Borau was president of the Academy of Spanish Cinema. At the 1998 Goya ceremony he changed his speech after ETA's killing of a councillor and his wife. He raised his painted white hands while saying no one has the right to kill. The article notes the gesture is remembered more than his films."
+    source: https://www.eldiario.es/cultura/cine/jose-luis-borau-genio-infravalorado-cine-espanol-alzo-manos-blancas-terrorismo_1_12419561.amp.html
+
 films:
   - { year: 1975, title: { ja: "Furtivos", en: "Poachers" }, representative: true, line: null }
   - { year: 1986, title: { ja: "Tata mía", en: "Tata mía" }, representative: true, line: null }

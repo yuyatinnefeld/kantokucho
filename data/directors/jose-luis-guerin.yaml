@@ -12,6 +12,24 @@ artistic_identities: [minimalism, poetic, realism]
 line_en: "Just keep watching the presence of a city"
 genres: [drama]
 themes: [time, memory, desire]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and a bus line to the cinema }
+    body:
+      ja: "ゲリンは1960年にバルセロナで生まれた。ara.catには、1970年代はEixample地区で育ったと書いてある。封切り館は料金が高く未成年は入れず、近所の再上映を待ったとも書いてある。Hortaにある Dante座へは、バスを乗り継いで通った。ara.catには、そうして街の中心の外を知ったと書いてある。"
+      en: "Guerín was born in Barcelona in 1960. Ara.cat says he grew up in the Eixample district in the 1970s. First-run cinemas were expensive and closed to minors, so he waited for neighbourhood reruns. He took buses and transfers to the Dante cinema in Horta. Ara.cat says that this is how he came to know the city beyond its centre."
+    source: https://en.ara.cat/culture/the-warmth-of-normal-life-no-longer-exists-in-downtown-barcelona_128_5509000.html
+  - heading: { ja: 最初の劇映画のあと, en: After the first fiction film }
+    body:
+      ja: "ゲリンは、最初の映画は劇映画だったと話す。Film Commentのインタビューに、「22か23歳だった」と書いてある。そのあと行き詰まったと書いてある。劇映画は俳優と類型に頼るものだと考え、ドキュメンタリーの原理から物語を考え直したと書いてある。産業の型や締め切りには収まりたくなかったとも話す。"
+      en: "Guerín says his first film was a fiction film. Film Comment's interview records him saying he was 22 or 23. It says he felt stuck afterwards. It says he saw fiction as relying on actors and archetypes, and used documentary principles to rethink narrative. He also says he did not want to fit into the industrial model with its deadlines."
+    source: https://www.filmcomment.com/interview-jose-luis-guerin/
+  - heading: { ja: 割り当てられた街, en: A neighbourhood he was given }
+    body:
+      ja: "ゲリンの Stories from the Good Valley は、Nou Barrisにある Vallbona地区の記録だ。ara.catには、MACBAの企画でJorge Ribaltaから頼まれたと書いてある。本人は「Vallbonaは与えられた。選んだのではない」と話す。撮影には2年半かかった。撮影と編集を行き来したと書いてある。"
+      en: "Guerín's Stories from the Good Valley is set in the Vallbona neighbourhood of Nou Barris. Ara.cat says it began as a commission from curator Jorge Ribalta for a MACBA project. He says he \"got Vallbona, I didn't choose it.\" Ara.cat says filming took two and a half years, and that he alternated between shooting and editing."
+    source: https://en.ara.cat/culture/the-warmth-of-normal-life-no-longer-exists-in-downtown-barcelona_128_5509000.html
+
 films:
   - { year: 1997, title: { ja: "影の列車", en: "Train of Shadows" }, representative: true, line: null }
   - { year: 2001, title: { ja: "工事中", en: "En construcción" }, representative: true, line: null }

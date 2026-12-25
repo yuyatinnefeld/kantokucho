@@ -13,6 +13,23 @@ line_en: "Gently filmed love that crosses ethnic lines"
 genres: [drama]
 themes: [family, tradition, love]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "1958年に生まれた。英国の Newcastle University で心理学の学位をとった。広告の世界には、Ogilvy & Mather のコピーライターとして入った。The National には、Petronas の広告で知られたと書いてある。亡くなったときは Leo Burnett Kuala Lumpur の executive creative director だったという。"
+      en: "She was born in 1958 and earned a BA in psychology from Newcastle University in England. She entered advertising as a copywriter at Ogilvy & Mather. The National says she became known for her Petronas advertisements and that at her death she was executive creative director at Leo Burnett Kuala Lumpur."
+    source: https://www.thenationalnews.com/uae/the-taboo-breaker-of-malaysian-film-1.601557
+  - heading: { ja: "Petronas の広告", en: "The Petronas commercials" }
+    body:
+      ja: "Petronas のテレビ広告 Tan Hong Ming in Love は、ある言葉で終わる。「Our children are colour-blind. Shouldn't we keep them that way?」だ。The Edge Malaysia には、これがカンヌのゴールド・ライオンを受けたと書いてある。賞のために広告をつくったことはなく、人々の反応のほうが大事だったと、本人は話したという。"
+      en: "Her Petronas commercial Tan Hong Ming in Love closes with the line Our children are colour-blind. Shouldn't we keep them that way? The Edge Malaysia says it won a Cannes gold Lion. It also says she never made ads to win awards, and that public reaction mattered more to her."
+    source: https://theedgemalaysia.com/article/yasmin-ahmad%E2%80%99s-legacy-goes-beyond-advertising
+  - heading: { ja: "ほぼ自己資金の「細い目」", en: "Sepet, largely self-funded" }
+    body:
+      ja: "デビュー作は2003年の Rabun（Blurred Vision）で、都会から村へ移る老夫婦を描いた。2004年の「細い目」は、ほぼ自己資金でつくった。マレー人の少女と、中国系の海賊版ビデオ売りの恋を描く喜劇だ。The National には、女性の服装をめぐって強い批判と検閲の脅しを受けたと書いてある。"
+      en: "Her debut was Rabun (Blurred Vision) in 2003, about an elderly couple who move from the city to a village. Sepet (2004) was largely self-funded, a romantic comedy about a Malay teenage girl who falls for a Chinese video pirate. The National says scenes of women regarded as improperly dressed drew harsh criticism and threats of censorship."
+    source: https://www.thenationalnews.com/uae/the-taboo-breaker-of-malaysian-film-1.601557
 films:
   - { year: 2004, title: { ja: "細い目", en: "Sepet" }, representative: true, line: null }
   - { year: 2006, title: { ja: "ムクシン", en: "Mukhsin" }, representative: true, line: null }

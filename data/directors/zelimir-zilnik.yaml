@@ -12,6 +12,33 @@ artistic_identities: [absurdism, social-critical]
 line_en: "The reality of workers and migrants, half in documentary"
 genres: [drama]
 themes: [social-conflict, power, labor, migration]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "Cineasteのインタビューには、ジルニク(Žilnik)は1942年にニシュで生まれたと書いてある。ノヴィ・サドで叔母と祖父母に育てられ、1960年に高校を終えた。1961年から3年、文化団体 Youth Forum の責任者を務め、映画の上映と批評を手がけた。ノヴィ・サドの映画クラブで、短い実験映画も撮り始めた。"
+      en: "The Cineaste interview says Žilnik was born in Niš in 1942. He was raised by aunts and grandparents in Novi Sad and finished high school in 1960. From 1961 for three years he was managing director of the cultural group Youth Forum, where he ran film programs and wrote film criticism. At the Novi Sad cine-club he also began making short experimental films."
+    source: https://www.cineaste.com/fall2010/old-school-capitalism-an-interview-with-zelimir-zilnik
+  - heading: { ja: "助手から記録映画へ", en: "From assistant to documentaries" }
+    body:
+      ja: "Cineasteには、ジルニクは法律をノヴィ・サド大学で学んだと書いてある。1965年にベオグラードの Avala Film で助手として働き始めた。1967年には Dušan Makavejev の助監督についた。初期の記録映画に、The Unemployed(1968)がある。6月のデモを撮った The June Movements は、Early Works のきっかけになったという。"
+      en: "Cineaste says Žilnik studied law at the University of Novi Sad. In 1965 he started working as an assistant at Avala Film in Belgrade, and in 1967 he was assistant director to Dušan Makavejev. His early documentaries include The Unemployed (1968). The June Movements, shot around the June demonstrations, is said to have inspired Early Works."
+    source: https://www.cineaste.com/fall2010/old-school-capitalism-an-interview-with-zelimir-zilnik
+  - heading: { ja: "1968年10月の撮影", en: "Shooting in October 1968" }
+    body:
+      ja: "Early Works は1968年10月に撮った。ベオグラードの学生デモと、ソ連軍のチェコスロバキア占領のあとだった。Cineasteには、本人がこの映画を「私たちの青春期の世界についてのバラッド」と呼んだと書いてある。1969年2月に公開された。ノヴィ・サドの Neoplanta Film の作品で、ジルニクの初長編だった。"
+      en: "Early Works was shot in October 1968, after the student demonstrations in Belgrade and the Soviet occupation of Czechoslovakia. Cineaste writes that Žilnik called it a ballad about the world we lived in during our youth. It was released in February 1969. It was his debut feature, made for Neoplanta Film in Novi Sad."
+    source: https://www.cineaste.com/fall2010/old-school-capitalism-an-interview-with-zelimir-zilnik
+  - heading: { ja: "法廷と除名", en: "Court and expulsion" }
+    body:
+      ja: "1969年、ベオグラードの検事が Early Works を起訴した。ジルニクは法廷で作品を弁護し、判事は上映の継続を認めた。Cineasteには、党の議論で「無政府自由主義的」と非難されたと書いてある。ジルニクは共産主義者同盟を除名された。同年、Vladimir Jovičić の記事「The Black Wave in Our Cinema」が出た。これが Black Wave という呼び名のもとになった。"
+      en: "In 1969 a Belgrade prosecutor brought charges over Early Works. Žilnik defended the film in court, and the judge allowed it to keep screening. Cineaste writes that party debates denounced it as anarchic-liberal and that he was expelled from the Communist League. Vladimir Jovičić's article The Black Wave in Our Cinema, published that year, coined the term Black Wave."
+    source: https://www.cineaste.com/fall2010/old-school-capitalism-an-interview-with-zelimir-zilnik
+  - heading: { ja: "台詞を覚えない現場", en: "Actors who do not memorize" }
+    body:
+      ja: "Cineasteには、ジルニクは非職業俳優を使うと書いてある。職業俳優の「硬い」話し方が、記録の内容とぶつかるからだ。俳優は台詞を覚えず、ジルニクが内容を読み上げ、場面の前に短く稽古する。2、3台のカメラで俳優と並んで撮り、編集で自分の声を消す。Old School Capitalism は11日で撮った。"
+      en: "Cineaste writes that Žilnik casts nonprofessionals because professional actors' stiffer language clashes with documentary content. The actors do not memorize lines. He reads them what to do, then holds a short rehearsal before each scene. He often uses two or three cameras and films alongside the actors, and removes his own voice in editing. Old School Capitalism was shot in eleven days."
+    source: https://www.cineaste.com/fall2010/old-school-capitalism-an-interview-with-zelimir-zilnik
 films:
   - { year: 1969, title: { ja: "Early Works", en: "Early Works" }, representative: true, line: null }
   - { year: 1995, title: { ja: "Marble Ass", en: "Marble Ass" }, representative: true, line: null }

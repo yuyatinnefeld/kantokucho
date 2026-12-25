@@ -12,6 +12,19 @@ artistic_identities: [expressionism, social-critical]
 line_en: "A tower where leftovers fall from the floors above"
 genres: [scifi, horror]
 themes: [class, inequality, control, human-nature]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: セットと撮り方, en: The set and the shoot }
+    body:
+      ja: "『プラットフォーム』のセットは、壁やくぼみをミリ単位で設計してあった。Colliderには、そのため撮影の99.9%を肩載せの手持ちカメラで撮れたと書いてある。予算を最大限生かす設計が必要だったと、本人は話す。主演のIvan Massaguéは、約6週間の撮影で12キロ痩せたとも書いてある。"
+      en: "The set of The Platform had its walls, nooks and crannies designed to the millimetre. Collider says this let the crew shoot 99.9% of the film with handheld, shoulder-mounted cameras. He says the design had to get the most out of the budget. Collider also says lead actor Ivan Massagué lost 12 kilos over the roughly six-week shoot."
+    source: https://collider.com/the-platform-galder-gaztelu-urrutia-director-interview-netflix/
+  - heading: { ja: 小さな公開から配信へ, en: From a modest release to streaming }
+    body:
+      ja: "『プラットフォーム』は、11月にスペインで公開された。The Worldには、このときの上映は控えめだったと書いてある。Netflixは配信権を得て、3月20日に配信を始めた。The Worldには、スペインなど複数の国で最も見られた映画になったと書いてある。"
+      en: "The Platform opened in Spain in November. The World says its first run was modest. Netflix, which had acquired the distribution rights, posted it on March 20. The World says it then became the most popular film on Netflix in Spain and other countries."
+    source: https://theworld.org/file/2020-04-03/coronavirus-pandemic-has-unofficial-film-spain
+
 films:
   - { year: 2019, title: { ja: "プラットフォーム", en: "The Platform" }, representative: true, line: null }
   - { year: 2024, title: { ja: "プラットフォーム2", en: "The Platform 2" }, representative: true, line: null }

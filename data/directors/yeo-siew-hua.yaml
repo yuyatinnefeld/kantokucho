@@ -12,5 +12,27 @@ artistic_identities: [realism, poetic, social-critical]
 line_en: "The dreams and reality of a worker lost on reclaimed land"
 genres: [drama, thriller]
 themes: [identity, inequality, labor, migration, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "子どものころ、いま Marina Bay Sands が建つ場所は海だったと話す。映画は Ngee Ann Polytechnic で、哲学は National University of Singapore で学んだ。インタビューで、映画学校は技術を教えたが語ることは残らなかったと話す。哲学は、よい問いを立てる助けになったという。最初に撮ったのは、地下音楽シーンの記録映画だ。"
+      en: "He says that as a child the land where Marina Bay Sands now stands was open sea. He studied film at Ngee Ann Polytechnic, then philosophy at the National University of Singapore. In the Singapore Film Society interview he says film school taught him the technical side but left him little to say, and that philosophy helped him ask better questions. His first work was a documentary about Singapore's underground music scene."
+    source: https://www.singaporefilmsociety.com/yeo-siew-hua-seeing-differently
+  - heading: { ja: "週末の労働者たち", en: "Weekends with the workers" }
+    body:
+      ja: "2年間、週末を外国人労働者のそばで過ごした。RICE Media には、筋の要所は実際に聞いた話から取ったと書いてある。それまで哲学で約5年、国民国家の成り立ちを考えていたともある。メディアが「Us versus them」の枠で語ることが問題の核心だと、本人は話す。ノワールを選んだのは、探偵の心理に焦点を置くためだったという。"
+      en: "He spent two years spending weekends with foreign workers. RICE Media says the film's plot points come from real stories he encountered, and that he had spent about five years on philosophy, focusing on what makes up a nation-state. He says media coverage framed migrant workers as Us versus them, which he sees as the core problem. He says he chose noir to keep the focus on the detective's psychology."
+    source: https://www.ricemedia.co/?p=19047
+  - heading: { ja: "本物の寮と作業現場", en: "Real dorms and work sites" }
+    body:
+      ja: "主役以外の出演者は、本物の移民労働者だった。画面に映る寮や作業現場も実際の場所だと、本人は話す。労働者が撮影できるのは週末だけで、日程は彼らに合わせて組まれた。Bak Chor Mee Boy には、きっかけが書いてある。埋め立てと輸入砂、そして Tuas の労働者への関心だ。"
+      en: "Apart from the leads, the cast was made up of actual migrant workers. Yeo says the dorms and work sites onscreen are the actual ones. The workers could only shoot on weekends, so the schedule was built around them. Bak Chor Mee Boy says the film grew from his interest in Singapore's land reclamation, its imported sand, and the migrant workers in Tuas."
+    source: https://bakchormeeboy.com/2020/01/19/film-fanatic-an-interview-with-a-land-imagined-%E5%B9%BB%E5%9C%9F-director-yeo-siew-hua-and-composer-teo-wei-yong/
+  - heading: { ja: "撮影のあとに来た音楽", en: "Music that came after the shoot" }
+    body:
+      ja: "作曲の Teo Wei Yong は、撮影が終わってから加わった。そのため曲を先に作らず、場面ごとに音をつけた。ノワールに多いジャズではなく、シンガポールの深夜のクラブやネットカフェを参考にしたと書いてある。スコアはジャズ風に始まり、電子音が入って映画とともに変わっていく。"
+      en: "Composer Teo Wei Yong joined after filming was complete, so he wrote music for each scene as needed rather than composing tracks in advance. Instead of the jazz typical of film noir, he drew on Singapore's late-night clubs and cybercafes. The score begins almost jazzy, then synthesised electronic sounds enter and evolve with the film."
+    source: https://bakchormeeboy.com/2020/01/19/film-fanatic-an-interview-with-a-land-imagined-%E5%B9%BB%E5%9C%9F-director-yeo-siew-hua-and-composer-teo-wei-yong/
 films:
   - { year: 2018, title: { ja: "幻土", en: "A Land Imagined" }, representative: true, line: null }

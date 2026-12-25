@@ -13,6 +13,18 @@ line_en: "Filming great men's biographies in expressionist shadow"
 genres: [drama, history]
 themes: [power, morality, honor, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life" }
+    body:
+      ja: "ウィリアム・ディターレは、1893年7月15日にドイツのLudwigshafenで生まれた。snl.noに、Wilhelm Dieterleの名で生まれたと書いてある。俳優として、Max Reinhardt のもとで働いた。ドイツの無声映画にも出た。F. W. Murnau の『Faust』（1926年）もその1本である。1930年にはハリウッドへ来たとsnl.noに書いてある。"
+      en: "William Dieterle was born Wilhelm Dieterle on July 15, 1893, in Ludwigshafen, Germany, according to snl.no. He worked as an actor for Max Reinhardt. He appeared in several German silent films, including F. W. Murnau's Faust (1926). Snl.no says he came to Hollywood in 1930."
+    source: https://snl.no/William_Dieterle
+  - heading: { ja: "伝記映画が続いた年々", en: "The biopic years" }
+    body:
+      ja: "snl.noに、1935年にReinhardtと『真夏の夜の夢』を監督したと書いてある。1936年から1939年には、伝記ものが並ぶ。『科学者の道』（1936年）と『ゾラの生涯』（1937年）が挙がっている。The White Angel（1936年）はFlorence Nightingaleの話である。Juarez（1939年）は、メキシコの国民的英雄を描く。"
+      en: "Snl.no says Dieterle directed A Midsummer Night's Dream (1935) with Reinhardt. From 1936 to 1939 it lists a run of biographies. Besides The Story of Louis Pasteur (1936) and The Life of Emile Zola (1937), it names The White Angel (1936, about Florence Nightingale) and Juarez (1939), about the Mexican national hero."
+    source: https://snl.no/William_Dieterle
 films:
   - { year: 1935, title: { ja: "真夏の夜の夢", en: "A Midsummer Night's Dream" }, line: null }
   - { year: 1936, title: { ja: "科学者の道", en: "The Story of Louis Pasteur" }, line: null }

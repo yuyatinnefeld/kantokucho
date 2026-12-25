@@ -13,6 +13,28 @@ line_en: "Loneliness in the mist, filmed like paintings"
 genres: [drama, fantasy]
 themes: [fate, nature, religion]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "ワイララパの農場で育った。父は300エーカー以上の灌木地で農業をしていたと、ザ・リスナーに書いてある。ウォードに妹はいなかったが、映画では妹を創り、主人公トスをやや中性的にした。それが1984年の「Vigil」だ。同じ記事には、学生時代の短編2本が国際的な賞を受けたとある。"
+      en: "He grew up on a farm in the Wairarapa. The Listener writes that his father farmed over 300 acres of scrub. Ward had no younger sister, so for the film he invented one and made the lead, Toss, somewhat androgynous. That film was Vigil (1984). The same article says two of his student shorts won international awards."
+    source: https://www.nzherald.co.nz/the-listener/entertainment/director-vincent-ward-reflects-as-landmark-nz-film-turns-40/C4WK3MFWXBEJLMTNPT6A75IBZ4
+  - heading: { ja: 美術学校のカメラ, en: A camera at art school }
+    body:
+      ja: "クライストチャーチのイラム美術学校で、彫刻と絵を学んでいた。あるアイデアは映画のほうが合うと感じ、学校の機材で撮り始めた。「In Spring One Plants Alone」では、18か月を82歳のマオリの女性と息子のそばで過ごした。art-newzealand.comに、1980年のシカゴ映画祭で受賞したと書いてある。"
+      en: "He was studying sculpture and painting at the Ilam School of Fine Arts in Christchurch. He felt an idea would work better on film and began shooting with the school's equipment. For In Spring One Plants Alone, he spent eighteen months with an 82-year-old Maori woman and her dependent son. Art New Zealand writes that it won a Silver Hugo at the 1980 Chicago festival."
+    source: https://art-newzealand.com/?p=3748
+  - heading: { ja: 顔から転んで覚える, en: Falling on my face }
+    body:
+      ja: "画家として出発し、短いアニメを作ってからドラマに移った。本人は「顔から転んで映画を覚えた」と話す。企画は何年も脚本の形で温める。ほかの書き手と組むこともある。フレームを自分で決め、カメラを自分で回すこともある。フリックスには、できればオーディションをするとある。"
+      en: "He started as a painter, then made short animated films before turning to drama. He says he learnt filmmaking by falling on my face. He usually develops an idea in script form for many years. He often sets the frames himself and sometimes operates the camera. Flicks writes that he prefers auditions where possible."
+    source: https://www.flicks.com.au/features/nz-moviemakers-masterclass-vincent-ward/
+  - heading: { ja: 1万8000マイルの場所探し, en: Eighteen thousand miles }
+    body:
+      ja: "「Vigil」の脚本は4稿を重ねた。art-newzealand.comには、ロケ地探しで約1万8000マイルを回ったと書いてある。建物の一部は自分たちで建てたともある。撮影は10週間だった。撮影監督はAlun Bollinger、音楽はJack Bodyが担当した。作品は1984年のカンヌ映画祭で上映されることになった。"
+      en: "The script for Vigil went through four drafts. Art New Zealand writes that he searched about eighteen thousand miles for the location and had to build some of the buildings. Shooting took ten weeks. Alun Bollinger was director of photography and Jack Body composed the music. The film was set to screen at the 1984 Cannes Film Festival."
+    source: https://art-newzealand.com/?p=3748
 films:
   - { year: 1984, title: { ja: "Vigil", en: "Vigil" }, representative: true, line: null }
   - { year: 1988, title: { ja: "ナビゲーター", en: "The Navigator: A Medieval Odyssey" }, representative: true, line: null }

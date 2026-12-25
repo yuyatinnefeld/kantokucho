@@ -12,6 +12,24 @@ artistic_identities: [realism, social-critical]
 line_en: "Shooting Korean society's taboos with provocation"
 genres: [drama]
 themes: [desire, body, inequality]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 映画を学ばなかった, en: Never studied cinema }
+    body:
+      ja: "大学では芝居に出て、自分で戯曲も書いた。映画は学んだことがないと、本人は話す。1980年に映画を撮ると決めたが、政治的な出来事で投獄された。koreanfilm.orgには、出所後に助監督から始めたと書いてある。1986年に『Seoul Jesus』を共同監督で撮った。"
+      en: "At university he acted in theatre and wrote his own plays. He says he has never actually studied cinema. In 1980 he decided to make a film, but a political incident led to his imprisonment. koreanfilm.org says that after prison he started as an assistant director. In 1986 he co-directed Seoul Jesus."
+    source: https://koreanfilm.org/jangsunwoo.html
+  - heading: { ja: 検閲にかかった『LIES／嘘』, en: Censorship and Lies }
+    body:
+      ja: "koreanfilm.orgには、1999年の『LIES／嘘』に深刻な検閲の問題があったと書いてある。1998年の『Timeless, Bottomless, Bad Movie』も同じだと書いてある。『LIES／嘘』の原作は、ポルノ容疑で投獄された作家の小説だと書いてある。ヴェネツィアで13年ぶりに競った韓国映画だとも書いてある。"
+      en: "koreanfilm.org says Timeless, Bottomless, Bad Movie (1998) and Lies (1999) had serious censorship problems. It says Lies was based on a novel whose author had been imprisoned for alleged pornography. It also says it was the first Korean film in thirteen years to compete at Venice."
+    source: https://koreanfilm.org/jangsunwoo.html
+  - heading: { ja: 詩とゲームから, en: From a poem and video games }
+    body:
+      ja: "『Resurrection of the Little Match Girl』は2002年の作品だ。雑誌の裏で読んだ暗い詩が出発点だったと、本人は話す。現代の韓国を仮想現実で描こうとして、ゲームの文化に結びつけたという。koreanfilm.orgには、アクションが増えて予算がふくらんだと書いてある。興行は大きく振るわなかったとも書いてある。"
+      en: "Resurrection of the Little Match Girl (2002) began with a dark poem he read on the back of a magazine, he says. He first wanted to portray contemporary Korea through virtual reality and linked it to video-game culture. koreanfilm.org says the action grew, the budget rose, and the film was a major box-office flop."
+    source: https://koreanfilm.org/jangsunwoo.html
+
 films:
   - { year: 1993, title: { ja: "華厳経", en: "Hwa-Om-Kyung" }, representative: true, line: null }
   - { year: 1999, title: { ja: "LIES／嘘", en: "Lies" }, representative: true, line: null }

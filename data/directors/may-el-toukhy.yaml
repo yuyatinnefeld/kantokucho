@@ -11,6 +11,23 @@ genres: [drama]
 themes: [desire, power, gender, family]
 settings: [interior, historical]
 artistic_identities: [realism, humanism]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "alt.dk には、May el-Toukhy は Herlev で4人の兄弟と育ったと書いてある。父はエジプト生まれの技術者、母はデンマーク系アメリカ人とある。高校を出て1年半ほどで Den Danske Scenekunstskole の制作コースに入り、2002年に修了した。Den Danske Filmskole の監督コースには2度目の受験で入り、2009年に卒業したと書いてある。"
+      en: "alt.dk says May el-Toukhy grew up in Herlev with four brothers. Her father was an Egyptian-born engineer and her mother is Danish-American. About a year and a half after finishing secondary school she entered the production line at Den Danske Scenekunstskole, and she graduated in 2002. The article says she got into the directing line at Den Danske Filmskole on her second try and graduated in 2009."
+    source: https://www.alt.dk/artikler/may-el-toukhy-interview-dronningen
+  - heading: { ja: 実在の事例を調べる, en: Researching real cases }
+    body:
+      ja: "TheWrap には、チームが教師が生徒を誘惑した実在の事例と、家族内の虐待を調べたと書いてある。女性が若い男性に加えた場合は、継父が継娘に加えた場合より、ロマンチックに語られがちだと気づいたとある。本人は「平等とは、映画の中の女性の良いところを高めることだけではない。悪いところを描く勇気でもある」と話す。"
+      en: "TheWrap says the team researched real cases of teachers seducing students, and family abuse. It says they found that when a woman abused a young man, the story was more often romanticized than when a stepfather abused a stepdaughter. She says, 「Equality is not only enhancing the good in a woman in a film. It's also daring to depict the bad.」"
+    source: https://www.thewrap.com/how-queen-of-hearts-director-made-a-feminist-story-about-a-bad-person/
+  - heading: { ja: 4週間のリハーサル, en: Four weeks of rehearsal }
+    body:
+      ja: "No Film School には、撮影前のリハーサルは約4週間で、そのあと2週間ほどで撮影用の脚本を仕上げたと書いてある。共同脚本の Maren Louise Käehne が稽古場に入る日もあったとある。最初に決まった配役は Trine Dyrholm で、2人は以前に1本いっしょに作っていたと書いてある。35mmで撮り、撮影監督 Jasper Spanning は長回しを好んだとある。"
+      en: "No Film School says rehearsals ran about four weeks, followed by a couple of weeks to finalize the shooting script. It says co-writer Maren Louise Käehne sometimes spent full days in the room. Trine Dyrholm was cast first, and the two had made a previous film together. The page says they shot on 35mm, and that cinematographer Jasper Spanning favored long single takes."
+    source: https://nofilmschool.com/2020/01/queen-hearts-sundance
 films:
   - { year: 2015, title: { ja: "Long Story Short", en: "Long Story Short" }, line: null }
   - { year: 2019, title: { ja: "Queen of Hearts", en: "Queen of Hearts" }, representative: true, line: null }

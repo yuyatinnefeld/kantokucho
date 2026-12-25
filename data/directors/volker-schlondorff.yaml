@@ -13,6 +13,23 @@ line_en: "Turning German novels into film and questioning postwar guilt"
 genres: [drama, war, history]
 themes: [power, guilt, morality, memory]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: "Early life" }
+    body:
+      ja: "1939年、Wiesbadenに生まれ、Schlangenbadで育った。EBSCO Research Startersには、父は耳鼻咽喉科の医師だったと書いてある。1956年、交換留学生としてフランスへ渡った。予定は2か月だったが、10年とどまった。ソルボンヌで政治学を、IDHECで映画を学んだ。Cinémathèque Françaiseにも通い、ヌーヴェルヴァーグの監督たちと出会った。"
+      en: "Volker Schlöndorff was born in Wiesbaden in 1939 and grew up in Schlangenbad. EBSCO Research Starters says his father was an otolaryngologist. In 1956 he went to France as an exchange student. The stay was planned for two months, but he remained for ten years. He studied political science at the Sorbonne and filmmaking at IDHEC. He also frequented the Cinémathèque Française, where he met French New Wave directors."
+    source: https://ebsco.com/research-starters/film/volker-schlondorff
+  - heading: { ja: 助手の4年, en: "Four years as an assistant" }
+    body:
+      ja: "1960年、Zazie dans le Métroで助手の仕事を始めた。助手についた相手は、Louis Malle、Jean-Pierre Melville、Alain Resnais。期間は1960年から1964年と、EBSCO Research Startersに書いてある。同じ1960年には、Volker Lokiの名で短編Wen kümmert'sを撮った。1965年にドイツへ戻り、翌年、最初の長編「テルレスの青春」を撮った。"
+      en: "His first assistant credit was Zazie dans le Métro in 1960. EBSCO Research Starters says he assisted Louis Malle, Jean-Pierre Melville and Alain Resnais from 1960 to 1964. In 1960 he also directed a short, Wen kümmert's, under the name Volker Loki. He returned to Germany in 1965. The next year he made his first feature, Young Törless."
+    source: https://ebsco.com/research-starters/film/volker-schlondorff
+  - heading: { ja: 仲間と作った会社, en: "Companies built with friends" }
+    body:
+      ja: "1969年、Peter Fleischmannと組んでHallelujah-Filmを作った。1973年、Reinhard Hauff、Eberhard Junkersdorfと組み、Bioskop Filmの主要株主になった。EBSCO Research Startersには、のちの作品はここが制作したと書いてある。「ブリキの太鼓」（1979年）では、原作者のGünter Grassが脚色に加わったとも書いてある。"
+      en: "In 1969 he formed Hallelujah-Film with Peter Fleischmann. In 1973 he became principal shareholder of Bioskop Film with Reinhard Hauff and Eberhard Junkersdorf. EBSCO Research Starters says Bioskop produced his later films. It also says Günter Grass, author of the novel, collaborated on the adaptation of The Tin Drum (1979)."
+    source: https://ebsco.com/research-starters/film/volker-schlondorff
 films:
   - { year: 1966, title: { ja: "テルレスの青春", en: "Young Törless" }, representative: true, line: null }
   - { year: 1975, title: { ja: "カタリーナ・ブルームの失われた名誉", en: "The Lost Honour of Katharina Blum" }, co_directors: ["Margarethe von Trotta"], representative: true, line: null }

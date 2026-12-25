@@ -13,5 +13,22 @@ line_en: "His only film as director, a Western of betrayal"
 genres: [drama]
 themes: [revenge, honor, colonialism, guilt]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "キューブリックの降板", en: "The Kubrick split" }
+    body:
+      ja: "キューブリックに声をかけたのは、Pennebaker Productionsだった。TCMには、ブランドが Killer's Kiss（1955）に感心していたと書いてある。キューブリックは、Calder Willinghamの新しい脚本を求めた。人物の描き方をめぐり、二人は衝突した。TCMには、公式発表では Lolita のために辞めたと書いてある。"
+      en: "Pennebaker Productions approached Stanley Kubrick. TCM writes that Brando had been impressed by Killer's Kiss (1955). Kubrick insisted on a new script by Calder Willingham. The two clashed over character development. TCM writes that the official press release said Kubrick resigned to work on Lolita."
+    source: https://www.tcm.com/articles/88922/one-eyed-jacks
+  - heading: { ja: "撮影1か月前の名乗り", en: "A month before shooting" }
+    body:
+      ja: "撮影が1か月後に迫ったとき、ブランドが自分で監督すると言い出した。パラマウントは認めた。TCMには、撮影5日目で予定より2週間遅れていたと書いてある。現像したフィルムは約25万フィートで、平均の15万フィートを大きく超えた。180万ドルの予算は、最終的に600万ドルかかった。"
+      en: "With filming a month away, Brando volunteered to direct, and Paramount agreed. TCM writes that five days into shooting he was two weeks behind schedule. The production printed close to 250,000 feet of film, well above the average of 150,000. The film was budgeted at $1.8 million and ended up costing $6 million."
+    source: https://www.tcm.com/articles/88922/one-eyed-jacks
+  - heading: { ja: "4時間42分の編集版", en: "The 4 hour 42 minute cut" }
+    body:
+      ja: "ブランドの編集版は、4時間42分あった。ブランドが編集を離れたあと、スタジオは141分に縮めた。TCMには、新しい結末が、主要撮影の終わりから約1年後に撮られたと書いてある。ブランドが監督した長編は、「片目のジャック」の1本だけだ。"
+      en: "Brando's cut ran 4 hours 42 minutes. After he left the editing, the studio trimmed the film to 141 minutes. TCM writes that a new ending was filmed almost a year after principal photography ended. One-Eyed Jacks is the only feature Brando directed."
+    source: https://www.tcm.com/articles/88922/one-eyed-jacks
 films:
   - { year: 1961, title: { ja: "片目のジャック", en: "One-Eyed Jacks" }, representative: true, line: null }

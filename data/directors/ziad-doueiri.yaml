@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "The wounds of civil war, in straightforward human drama"
 genres: [drama]
 themes: [power, memory, social-conflict]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "ベイルートで、ジアド・ドゥエイリはフランス系の学校に通った。Salonには、その学校では映画が芸術として学ばれ、授業でKubrickやBergmanを見たと書いてある。1980年代の一部は、サンディエゴとロサンゼルスで過ごしたとも書いてある。のちにQuentin Tarantinoの3本の映画でカメラマンを務めた。"
+      en: "In Beirut, Ziad Doueiri attended a French school. Salon says film was studied there as an art, and the curriculum included Kubrick and Bergman. It also says he spent part of the 1980s in San Diego and Los Angeles. He later worked as a cameraman on three of Quentin Tarantino's films."
+    source: https://www.salon.com/1999/09/09/ziad/
+  - heading: { ja: 弟を主役に, en: Casting his younger brother }
+    body:
+      ja: "1998年の「西ベイルート」は、1975年の分断されたベイルートを描く。Salonには、主役のTarekを弟のRamiを思い浮かべて書いたと書いてある。約1年かけてベイルートで約1,500人を試したという。Ramiは17歳で、演技の経験がなかったとも書いてある。資金集めは難しく、話が「古すぎる」か「まだ新しすぎる」かで投資家の意見は割れたと書いてある。"
+      en: "West Beirut (1998) is set in Beirut in 1975, when the city was divided. Salon says he wrote the lead role, Tarek, with his younger brother Rami in mind, and auditioned about 1,500 candidates in Beirut over a year. It says Rami was 17 and had no acting experience. Financing was difficult, and Salon says investors disagreed about whether the story was too old or still too recent."
+    source: https://www.salon.com/1999/09/09/ziad/
+  - heading: { ja: 書き分けた脚本, en: A script split between two writers }
+    body:
+      ja: "「判決、ふたつの希望」の脚本は、共作のJoelle Toumaと場面を分けて書いた。No Film Schoolには、Doueiriは英語で、Toumaはフランス語で書いたと書いてある。法廷の場面は9つあり、事前にショットを決めず、現場で次を決めたとも書いてある。陪審のないレバノンに合わせ、判事3人の評決は2対1に割れる。"
+      en: "Doueiri and his co-writer Joelle Touma divided the scenes of The Insult between them. No Film School says Doueiri wrote in English and Touma in French. It also says there are nine courtroom scenes, and that he did not plan his shots in advance but let each moment decide the next. Because Lebanon has no jury system, the film uses three judges, and the verdict splits two to one."
+    source: https://nofilmschool.com/2018/01/insult-ziad-doueiri-humanizing-story-politics
 films:
   - { year: 1998, title: { ja: "西ベイルート", en: "West Beirut" }, representative: true, line: null }
   - { year: 2017, title: { ja: "判決、ふたつの希望", en: "The Insult" }, representative: true, line: null }

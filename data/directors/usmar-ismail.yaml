@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Father of Indonesian cinema, who filmed the chaos of independence"
 genres: [drama]
 themes: [class, colonialism, social-conflict]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1921年3月20日、ブキティンギ（西スマトラ）に生まれた。インドネシア・エクスパットには、両親はカイロのアル・アズハル大学でイスラムを学ばせたかったと書いてある。だがジャカルタに移ると、芸術と文化の道を選んだ。同じ記事には、のちにUCLAとハリウッドで映画を学んだとも書いてある。"
+      en: "He was born on 20 March 1921 in Bukittinggi, West Sumatra. Indonesia Expat writes that his parents expected him to study Islam at Al-Azhar University in Cairo. After moving to Jakarta, he chose art and culture instead. The same article says he later studied film at UCLA and in Hollywood."
+    source: https://indonesiaexpat.id/?p=59665
+  - heading: { ja: 少佐として拘束される, en: Held as a major }
+    body:
+      ja: "1945年、インドネシアが独立を宣言した直後から、映画づくりを始めた。タイムには、国軍の少佐だと知ったオランダ軍に一時拘束されたと書いてある。初の独立した作品は「Darah dan Doa」で、撮影開始の3月30日は今も国民映画の日とされている。"
+      en: "He began making films in 1945, shortly after Indonesia declared independence. Time writes that Dutch forces briefly arrested him after discovering he was a major in the Indonesian National Army. His first independent film was Darah dan Doa, and 30 March, the day filming began, is celebrated as National Film Day."
+    source: https://time.com/5206668/google-doodle-usmar-ismail-indonesia
 films:
   - { year: 1950, title: { ja: "Darah dan Doa", en: "The Long March" }, representative: true, line: null }
   - { year: 1954, title: { ja: "Lewat Djam Malam", en: "After the Curfew" }, representative: true, line: null }

@@ -12,6 +12,28 @@ artistic_identities: [social-critical, expressionism]
 line_en: "Chasing the mystery of a burning man in a scorched housing estate"
 genres: [drama, thriller]
 themes: [power, corruption, surveillance]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "母と映画館", en: "Early life" }
+    body:
+      ja: "CNCには、シェビの映画好きは母から始まったと書いてある。母は毎週日曜に彼を映画館へ連れて行った。17歳でパリに来て、Michael Mann や Kiyoshi Kurosawa の映画に出会ったという。その後、アミアン大学で映画を専攻する学士課程に進んだ。"
+      en: "CNC writes that Chebbi's love of film began with his mother, who took him to the cinema every Sunday. He came to Paris at 17 and discovered the films of Michael Mann and Kiyoshi Kurosawa. He then took a bachelor's degree in performing arts, specializing in cinema, at the University of Amiens."
+    source: https://www.cnc.fr/cinema/actualites/ashkal-lenquete-de-tunis-ou-comment-raconter-la-tunisie-par-le-prisme-du-cinema-de-genre_1878611
+  - heading: { ja: "短編2本とBabylon", en: "Two shorts and Babylon" }
+    body:
+      ja: "CNCには、2010年に短編 Vers le nord を撮ったと書いてある。密航を手引きする2人の男の話だ。2011年3月、Ala Eddine Slim、Ismaël Chebbi と Babylon を共同監督した。リビアを逃れた難民がチュニジアへ着くようすを、チュニスと南部で撮った。2012年の短編 Les Profondeurs は、力を失っていく吸血鬼の話だ。"
+      en: "CNC writes that Chebbi made the short Vers le nord in 2010, about two men who smuggle migrants. In March 2011 he co-directed the documentary Babylon with Ala Eddine Slim and Ismaël Chebbi. It shows refugees fleeing Libya and arriving in Tunisia, and was shot in Tunis and in the south. His 2012 short Les Profondeurs is about a vampire who gradually loses his powers."
+    source: https://www.cnc.fr/cinema/actualites/ashkal-lenquete-de-tunis-ou-comment-raconter-la-tunisie-par-le-prisme-du-cinema-de-genre_1878611
+  - heading: { ja: "母の家のそばの団地", en: "The estate near his mother's house" }
+    body:
+      ja: "2018年、シェビはチュニス北部の Gardens of Carthage を初めて訪れた。母がそこに家を建てていたからだ。OkayAfricaには、彼がそこを「街の中の隠れた街」と呼んだと書いてある。ベン・アリ政権下で近代都市として設計され、2011年の革命が始まると放棄された地区だという。"
+      en: "In 2018 Chebbi first visited Gardens of Carthage, in the north of Tunis, because his mother was building a house there. OkayAfrica writes that he called it a hidden city within a city. The district was designed as a modern city under the Ben Ali regime and abandoned when the 2011 revolution began."
+    source: https://okayafrica.com/youssef-chebbi-tunisia-film
+  - heading: { ja: "暗さを残す撮り方", en: "Keeping the dark" }
+    body:
+      ja: "Ashkal の脚本は、フランスに来た頃に知り合った友人 François-Michel Allegrini と書いた。CNCには、撮影監督は Hazem Berrabah だと書いてある。感度の高いカメラでは夜の場面が明るくなりすぎたため、点で照らして暗さを残すことにした。台詞は減らし、俳優を遠くから撮ることが多かった。"
+      en: "Chebbi wrote the script for Ashkal with François-Michel Allegrini, a friend he met after arriving in France. CNC writes that the cinematographer was Hazem Berrabah. Tests showed that a very sensitive camera would overexpose the night scenes, so they chose to light only in spots and keep much of the dark. Chebbi cut the dialogue and often filmed the actors from a distance."
+    source: https://www.cnc.fr/cinema/actualites/ashkal-lenquete-de-tunis-ou-comment-raconter-la-tunisie-par-le-prisme-du-cinema-de-genre_1878611
 films:
   - { year: 2021, title: { ja: "Black Medusa", en: "Black Medusa" }, representative: true, line: null }
   - { year: 2022, title: { ja: "Ashkal", en: "Ashkal" }, representative: true, line: null }

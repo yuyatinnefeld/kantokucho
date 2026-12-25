@@ -12,6 +12,23 @@ artistic_identities: [realism, social-critical, humanism]
 line_en: "Filmed Medellín's youth with the youths themselves"
 genres: [drama]
 themes: [class, childhood, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 盲学校のカメラ, en: A camera at a school for the blind }
+    body:
+      ja: "1955年、メデジンに生まれた。心理学を学んだが、詩や評論、小説、映画の道に進んだ。映画との出会いは偶然だったとレベリオンに書いてある。カメラを渡され、盲学校の子どもたちを撮ったのが、最初のドキュメンタリー「Buscando tréboles」になった。これでメデジンのコンクールに勝った。"
+      en: "He was born in Medellín in 1955. He studied psychology but ended up in poetry, essays, fiction and film. Rebelión writes that he came to the image by chance. He was given a camera and filmed at a school for blind children, which became his first documentary, Buscando tréboles. It won a contest in Medellín."
+    source: https://rebelion.org/?p=431504
+  - heading: { ja: 路上の人を俳優に, en: Casting people from the street }
+    body:
+      ja: "1970年代の終わりにスーパー8で撮り始めた。1980年代は、麻薬取引や武装勢力の時代だった。子ども、社会の周縁、生き延びることを題材にドキュメンタリーを撮った。レベリオンには、プロの俳優ではなく、体験を生きた路上の人を探し、彼らと暮らして日々の生活や家族の話を聞いたと書いてある。"
+      en: "He began with Super 8 in the late 1970s. The 1980s were years marked by drug trafficking, guerrillas and paramilitaries. He filmed documentaries on childhood, marginality and survival. Rebelión writes that he looked for people from the street who lived the experiences he wanted to portray, and lived with them and talked about their daily lives and families."
+    source: https://rebelion.org/?p=431504
+  - heading: { ja: プロと素人を混ぜない, en: Never mixing professionals and non-professionals }
+    body:
+      ja: "シネマ・トロピカルのインタビューで、本人は「プロの俳優と素人をまったく混ぜない」と話す。多様な顔ぶれを集めることで、画面の現実の幅を広げるという。俳優は、案内書のない世界へ通してくれる語り手だとも話す。Rodrigo D. と La vendedora de rosas は、内容と俳優の日常のちがいがほとんどないとある。"
+      en: "In an interview with Cinema Tropical, he says he does not combine non-professional and professional actors at all. He casts a varied group to widen the range of reality on screen. He sees his actors as narrators who give him access to worlds with no guidebook. For Rodrigo D. and La vendedora de rosas, there is little difference between the film and the actors' everyday lives."
+    source: https://www.cinematropical.com/cinema-tropical/exclusive-interview-with-vctor-gaviria-on-the-world-premiere-of-the-animals-wife-at-tiff
 films:
   - { year: 1990, title: { ja: "Rodrigo D: No futuro", en: "Rodrigo D: No Future" }, representative: true, line: null }
   - { year: 1998, title: { ja: "La vendedora de rosas", en: "The Rose Seller" }, representative: true, line: null }

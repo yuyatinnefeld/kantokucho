@@ -12,6 +12,18 @@ artistic_identities: [social-critical, realism]
 line_en: "Sharply filming the dark side of family and power"
 genres: [drama]
 themes: [power, corruption, surveillance]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: LVNの家, en: The LVN household }
+    body:
+      ja: "祖母の Narcisa 「Sisang」 de Leon は、LVN Pictures の女主人だった。Rolling Stone Philippines には、祖母と父の代からの映画の系譜だと書いてある。2022年には二巻の回想録 Last Look Back を出した。同誌には、本人が「映画での人生は LVN のおかげ」と話したと書いてある。"
+      en: "His grandmother Narcisa “Sisang” de Leon was the matriarch of LVN Pictures. Rolling Stone Philippines says his filmmaking lineage runs back through his grandmother and father. In 2022 he published a two-volume memoir, Last Look Back. The magazine says he said, “my life in cinema I owe to LVN.”"
+    source: https://rollingstonephilippines.com/?p=72524
+  - heading: { ja: 短編と製作の仕事, en: Shorts and producing }
+    body:
+      ja: "短編は Sa Bisperas（1972）と Monologo（1975）を撮った。Rolling Stone Philippines には、Cirio Santiago の Happy Days are Here Again（1974）と、Lino Brocka の Maynila sa mga Kuko ng Liwanag（1975）を製作したと書いてある。撮影、編集、脚本も手がけた。長編の第1作が Itim（1976）である。"
+      en: "He made the shorts Sa Bisperas (1972) and Monologo (1975). Rolling Stone Philippines says he produced Cirio Santiago's Happy Days are Here Again (1974) and Lino Brocka's Maynila sa mga Kuko ng Liwanag (1975). He also worked as a cinematographer, editor and writer. His first feature was Itim (1976)."
+    source: https://rollingstonephilippines.com/?p=72524
 films:
   - { year: 1976, title: { ja: "Itim", en: "Itim" }, representative: true, line: null }
   - { year: 1981, title: { ja: "Kisapmata", en: "Kisapmata" }, representative: true, line: null }

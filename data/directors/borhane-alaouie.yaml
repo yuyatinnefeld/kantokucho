@@ -12,5 +12,17 @@ artistic_identities: [realism, social-critical]
 line_en: "A village massacre remembered like a documentary"
 genres: [drama]
 themes: [power, colonialism, memory, death]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "DIA の記事には、Borhane Alaouié は1941年4月1日に南レバノンの Arnoun で生まれたと書いてある。1968年から1973年まで、ブリュッセルの INSAS で学んだとある。そのあと CLT で働いたと書いてある。1971年には短編 Affiche contre affiche を撮ったとある。"
+      en: "The DIA article says Borhane Alaouié was born on 1 April 1941 in Arnoun, southern Lebanon. It says he studied at INSAS in Brussels from 1968 to 1973 and then worked at CLT. The article also lists a short film, Affiche contre affiche, from 1971."
+    source: https://dia-algerie.com/borhane-alaouie-le-doyen-du-cinema-libanais-nest-plus/
+  - heading: { ja: Kafr Kasem が描いた事件, en: The event behind Kafr Kasem }
+    body:
+      ja: "culturedepalestine.org のページには、INSAS で学んだあと帰国して撮った初の長編が Kafr Kasem だと書いてある。1956年10月29日の Kafr-Kassem の虐殺に基づくとある。第二次中東戦争の開戦の数時間前、イスラエルの部隊が住民49人を殺したと書いてある。外出禁止令は30分前に出たばかりで、住民は知らずに破ったとある。"
+      en: "The culturedepalestine.org page says that after studying at INSAS he returned to Lebanon to make Kafr Kasem, his first feature. It says the film is based on the massacre of 29 October 1956 in Kafr-Kassem. Hours before the second Arab-Israeli war began, it says, an Israeli unit killed 49 residents. The curfew had been declared only half an hour earlier, and the residents broke it without knowing."
+    source: https://www.culturedepalestine.org/articles/77587-kafr-kassem
 films:
   - { year: 1974, title: { ja: "Kafr Kasem", en: "Kafr Kasem" }, representative: true, line: null }

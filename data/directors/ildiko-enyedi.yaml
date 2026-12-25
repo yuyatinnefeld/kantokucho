@@ -12,6 +12,24 @@ artistic_identities: [poetic, surrealism]
 line_en: "In a dream they become deer, and meet"
 genres: [drama, romance]
 themes: [love, dream, body, gender]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1955年、ブダペスト生まれ。映画館で最初に覚えているのは『101 Dalmatians』だと、本人は話す。子どものころは本の虫で、先生の背中に隠れて本を読み、自分を「静かなアナーキスト」と呼ぶ。両親は二人とも科学者だったと書いてある。若いころはハンガリー最初のコミューンで暮らし、芸術家グループに加わった。"
+      en: "Born in Budapest in 1955. She says her first cinema memory is 101 Dalmatians. As a child she was a bookworm who read behind her teachers' backs, and she calls herself a quiet anarchist. Both parents were scientists. As a young woman she lived in Hungary's first commune and joined an artist group."
+    source: https://msfilmfestival.fi/en/morning-discussion-with-ildiko-enyedi/
+  - heading: { ja: お金が足りなかった年月, en: The years of almost-financed projects }
+    body:
+      ja: "『心と体と』の前に長い空白があった理由を、本人は「お金」と話す。いくつもの企画が「ほぼ資金が集まった」ところで止まったという。Asia Timesには、ハンガリーの資金の仕組みが崩れ、3年間ハンガリー映画が作られなかったと書いてある。その間にHBO Europeで働き、そのあと企画を動かし直したと書いてある。"
+      en: "She says the long gap before On Body and Soul came down to money. Several projects were, in her words, nearly financed, just nearly. Asia Times says the Hungarian finance scene collapsed and no Hungarian films were made for three years. It says she worked for HBO Europe, then revived the project."
+    source: https://asiatimes.com/2017/09/mythical-mundane-ildiko-enyedi-talks-movies/
+  - heading: { ja: 配役に5か月, en: Five months of casting }
+    body:
+      ja: "『心と体と』の脚本は、ほとんど直さなかったと、本人は話す。Film Commentには、男性主役を演じたのは素人で、ハンガリーの大きな文芸出版社の社長だと書いてある。女性主役を探すのに、少なくとも5か月かかったと書いてある。舞台俳優のAlexandra Borbélyは、約1か月半準備したと書いてある。"
+      en: "She says she barely changed the script of On Body and Soul. Film Comment says the male lead was played by an amateur, the director of a major Hungarian literary publishing house. It says casting the lead actress took at least five months. It says Alexandra Borbély, a theatre actor, spent about a month and a half preparing."
+    source: https://filmcomment.com/blog/interview-ildiko-enyedi/
+
 films:
   - { year: 1989, title: { ja: "私の20世紀", en: "My Twentieth Century" }, representative: true, line: null }
   - { year: 2017, title: { ja: "心と体と", en: "On Body and Soul" }, representative: true, line: null }

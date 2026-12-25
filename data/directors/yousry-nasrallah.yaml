@@ -12,6 +12,18 @@ artistic_identities: [humanism, social-critical, realism]
 line_en: "Filming today's Egypt, from Chahine's side"
 genres: [drama]
 themes: [class, love, religion]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1958年、ナスラッラーは初めて映画を見た。監督週間の公式ページに、ジュール・ヴェルヌの『地底旅行』を見て、映画を撮ると決めたと書いてある。生まれはカイロで、1956年から1975年までカイロのドイツ人学校で学んだ。そのあと、政治学を学ぶ大学で経済学と数学を教えた。"
+      en: "In 1958 Nasrallah saw his first movie. The Directors' Fortnight page says it was Jules Verne's Voyage au centre de la Terre, and that he decided then to make films. He was born in Cairo and studied at the German School of Cairo from 1956 to 1975. He then taught economics and mathematics at the political sciences university."
+    source: https://quinzaine-cineastes.fr/en/director/yousry-nasrallah
+  - heading: { ja: ベイルートの4年と師との仕事, en: Four years in Beirut and work with a mentor }
+    body:
+      ja: "友人に誘われ、ナスラッラーは映画を撮るためレバノンへ行き、西ベイルートで4年を過ごした。監督週間の公式ページに、レバノンの新聞As-Safirに映画の記事を書いたと書いてある。Schloendorffの撮影現場で働き、Omar Amiralayの助手もした。ユーセフ・シャヒーンを師とし、『Adieu Bonaparte』の脚本を共同で書いた。1985年に『Vols d'été』を書き始め、1988年に書き上げた。"
+      en: "Invited by a friend to make a film in Lebanon, Nasrallah spent four years in West Beirut. The Directors' Fortnight page says he wrote on cinema for the Lebanese paper As-Safir. He worked on the shoot of a film by Schloendorff and assisted Omar Amiralay. He treated Youssef Chahine as his mentor and co-wrote the screenplay of Adieu Bonaparte. He began writing Vols d'été in 1985 and completed it in 1988."
+    source: https://quinzaine-cineastes.fr/en/director/yousry-nasrallah
 films:
   - { year: 1993, title: { ja: "Mercedes", en: "Mercedes" }, line: null }
   - { year: 1999, title: { ja: "El Madina", en: "El Madina" }, line: null }

@@ -12,5 +12,22 @@ artistic_identities: [absurdism, social-critical]
 line_en: "Filming bureaucratic absurdity with dry laughter"
 genres: [drama]
 themes: [power, corruption, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "ホアン・チェンシンは、西安の撮影所の出身だ。Film Commentには、Wu Tianmingのもとにいたと書いてある。大学のあと、スクリプター、編集、助監督を務めた。そのあと北京電影学院に通ったと、同じ記事に書いてある。初の監督作は、1985年の「黒砲事件」だ。"
+      en: "Huang Jianxin came from the Xi'an film studio. Film Comment says he was under Wu Tianming there. After university he worked as a script supervisor, an editor and an assistant director. The same article says he then attended the Beijing Film Academy. His first film as director was The Black Cannon Incident in 1985."
+    source: https://www.filmcomment.com/kaiju-shakedown-huang-jianxin/
+  - heading: { ja: 二つの会議にかけられた映画, en: A film put before two conferences }
+    body:
+      ja: "「黒砲事件」は、鉱山会社のドイツ語通訳が、なくなったチェスの駒のせいで職を外される話だ。駒を暗号だと疑うのは地元の役人だ。Film Commentには、1986年1月に2つの会議が開かれたと書いてある。ある批評家は、Huangが「人間の変わらない欠点」を笑っていると語ったという。Huangは政府ではなく人間一般の話に見せようと力を尽くしたとも書いてある。"
+      en: "In The Black Cannon Incident, a German-speaking translator at a mining company loses his post over a missing chess piece. Local officials suspect the piece is a code. Film Comment says two conferences were held in January 1986, and one critic said Huang was mocking timeless foibles of human nature. It also says Huang bent over backwards to present the work as being about humanity in general, not the government."
+    source: https://www.filmcomment.com/kaiju-shakedown-huang-jianxin/
+  - heading: { ja: 現代の都市で撮る, en: Filming in the contemporary city }
+    body:
+      ja: "Film Commentには、Huangは過去や辺境ではなく、上海や西安のような現代の都市を舞台にしたと書いてある。官僚を笑う喜劇で、党を批判したとも書いてある。1992年の「Stand Up, Don't Bend Over」に、1994年の「Back to Back, Face to Face」が続くと書いてある。1995年の「Signal Left, Turn Right」で風刺の三部作になる。"
+      en: "Film Comment says that, unlike many of his peers, Huang set his films in contemporary cities such as Shanghai and Xi'an rather than in the past or in remote regions. It says he used bureaucratic farce and comedy to criticize the Party. Stand Up, Don't Bend Over (1992) was followed by Back to Back, Face to Face (1994) and Signal Left, Turn Right (1995), and Film Comment says the three form a satirical trilogy."
+    source: https://www.filmcomment.com/kaiju-shakedown-huang-jianxin/
 films:
   - { year: 1985, title: { ja: "黒砲事件", en: "The Black Cannon Incident" }, representative: true, line: null }

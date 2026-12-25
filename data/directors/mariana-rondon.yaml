@@ -12,5 +12,22 @@ artistic_identities: [realism, humanism, social-critical]
 line_en: "A boy who wants straight hair, and his mother's anxiety"
 genres: [drama]
 themes: [childhood, identity, family]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "Remezcla には、本人が「両親は1960年代にゲリラの戦士だった」と話したと書いてある。つらい子ども時代は、それを映画だと想像してやり過ごしたという。ベネズエラで高校を出たあと、パリでベビーシッターをしながらアニメーションを学んだとある。学費が続かず帰国し、キューバにある García Márquez が作った映画学校に入ったと書いてある。"
+      en: "Remezcla quotes her saying her parents were guerrilla fighters in the 1960s. She says she got through a rough childhood by imagining it was a movie. After finishing high school in Venezuela, she went to Paris as a nanny and studied animation. She could not afford full-time study there, so she returned home and entered the film school in Cuba that Gabriel García Márquez founded."
+    source: https://remezcla.com/features/film/the-director-of-bad-hair-talks-about-venezuelas-dangerous-obsession-with-beauty-pelo-malo/
+  - heading: { ja: 街を歩いて集めた視線, en: A catalogue of looks }
+    body:
+      ja: "Remezcla には、本人が Pelo malo の出発点を「他者とその違いを尊重することについて、何かを作ること」と話したと書いてある。カラカスの暴力が気がかりで、仕草と視線の暴力に目を向けたという。街を歩いて人々の接し方を観察し、「視線と仕草の恐ろしい目録」を作ったとある。脚本は、俳優たちが登場人物の世界を作ったあとに書いたと書いてある。"
+      en: "Remezcla quotes her describing the starting point of Pelo malo as work on something about respecting others and their differences. Worried about violence in Caracas, she focused on the violence of gestures and looks. She walked the streets watching how people treated each other and created what she calls a terrifying catalogue of looks and gestures. The script came only after the actors had created the universe of the characters."
+    source: https://remezcla.com/features/film/the-director-of-bad-hair-talks-about-venezuelas-dangerous-obsession-with-beauty-pelo-malo/
+  - heading: { ja: 家で聞いた「bad hair」, en: Hearing 「bad hair」 at home }
+    body:
+      ja: "Blavity には、本人が「bad hair は攻撃的な、見下す言葉のつもりではない」と話したと書いてある。家ではこの言葉をずっと聞いて育ち、母も「bad hair」だと話す。親族の大半がそうで、家の日常の言葉になったという。配役では、強い目と視線を持つ俳優を選んだと書いてある。"
+      en: "Blavity quotes her saying that 「bad hair」 is not meant to be an aggressive or pejorative term. She says she grew up hearing the phrase at home, because her mom has 「bad hair」. She adds that the grand majority of her family members do, and that it became part of the family's everyday language. For the cast, she says she chose performers with very powerful and particular eyes and gazes."
+    source: https://blavity.com/tiff-2013-interview-mariana-rondon-talks-meaning-of-her-film-bad-hair-premiering-today
 films:
   - { year: 2013, title: { ja: "Pelo malo", en: "Bad Hair" }, representative: true, line: null }

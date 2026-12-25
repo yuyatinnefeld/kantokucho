@@ -12,6 +12,18 @@ artistic_identities: [realism, social-critical]
 line_en: "Moroccan inequality, seen through a dyer's hands"
 genres: [drama, history]
 themes: [colonialism, power, labor, tradition]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: ローマの撮影現場, en: On a set in Rome }
+    body:
+      ja: "1962年、ローマで学生だったスヘイル・ベン・バルカは、偶然、Federico Felliniの『8½』の撮影に出会った。Africinéには、これが映画との最初の出会いだと書いてある。1966年、Centro Sperimentale di Cinematografiaの演出科の入試に1位で受かった。その後、Pier Paolo Pasoliniの『Œdipe Roi』の助手についた。RAIのために短編も撮った。"
+      en: "In 1962, while a student in Rome, Souheil Ben Barka happened upon the shooting of a scene from Federico Fellini's 8½. Africiné says this was his first encounter with cinema. In 1966 he placed first in the entrance exam for the directing section of the Centro Sperimentale di Cinematografia. He then became an assistant to Pier Paolo Pasolini on Œdipe Roi and made short films for RAI."
+    source: https://www.africine.org/personne/souheil-ben-barka/5527
+  - heading: { ja: モロッコへの帰国, en: Back to Morocco }
+    body:
+      ja: "1970年、ベン・バルカはモロッコに移り住んだ。Africinéには、最初の長編『Les Mille et une mains』は1970年代初めに公開されたと書いてある。115を超える国で配給された。1986年から2003年まで、Centre cinématographique marocainを率いた。ワルザザートにスタジオを持ち、外国映画の撮影を受け入れているとも書いてある。"
+      en: "In 1970 Ben Barka settled in Morocco. Africiné says his first feature, Les Mille et une mains, was released in the early 1970s and distributed in more than 115 countries. From 1986 to 2003 he ran the Centre cinématographique marocain. The page also says he owns studios in Ouarzazate, where he hosts foreign shoots."
+    source: https://www.africine.org/personne/souheil-ben-barka/5527
 films:
   - { year: 1972, title: { ja: "Les Mille et une mains", en: "A Thousand and One Hands" }, representative: true, line: null }
   - { year: 1977, title: { ja: "La Guerre du pétrole n’aura pas lieu", en: "The Oil War Will Not Take Place" }, representative: true, line: null }

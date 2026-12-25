@@ -13,6 +13,18 @@ line_en: "China's loneliness, seen in live streams"
 forms: [documentary]
 genres: [social]
 themes: [everyday-life, loneliness, labor]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 照明のない撮影, en: Filming without lights }
+    body:
+      ja: "山形国際ドキュメンタリー映画祭のページには、ジュー・ションゾーが「Another Year」の家族と出会ったのは2012年だと書いてある。2013年12月に試し撮りをし、2014年1月に本撮影に入った。現場はカメラマンと監督の2人だけで、照明はなく、撮り始めたらカメラは動かさなかった。編集には最大1年かかったと書いてある。"
+      en: "The YIDFF page says Zhu Shengze first met the family of Another Year in 2012. A test shoot took place in December 2013 and principal filming began in January 2014. Only a cameraman and the director were on location, with no lighting equipment, and once filming began the camera did not move. The page says editing took up to a year."
+    source: https://www.yidff.jp/interviews/2017/17i015-e.html
+  - heading: { ja: 800時間の配信, en: 800 hours of live streams }
+    body:
+      ja: "ジュー・ションゾーは、シカゴに住みながら、中国各地のショールームのライブ配信を見始めた。Film Commentには、孤立のなかで配信を使って人とつながる配信者を見つけるのに約6か月かかったと書いてある。配信は保存されないので、その場で何を録るか決めたとも書いてある。約10か月、十数人を追い、素材は約800時間になった。"
+      en: "Zhu Shengze began by watching live streams from showrooms across China while living in Chicago. Film Comment says it took about six months to find anchors who used streaming to connect while isolated. It says streams are not archived, so she had to decide in the moment what to record. She followed about a dozen anchors over ten months and ended up with about 800 hours of footage."
+    source: https://www.filmcomment.com/interview-shengze-zhu/
 films:
   - { year: 2016, title: { ja: "Another Year", en: "Another Year" }, representative: true, line: null }
   - { year: 2019, title: { ja: "Present.Perfect.", en: "Present.Perfect." }, representative: true, line: null }

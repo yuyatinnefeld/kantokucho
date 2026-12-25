@@ -11,6 +11,29 @@ genres: [drama, thriller]
 themes: [morality, power, social-conflict]
 settings: [interior, urban]
 artistic_identities: [realism, social-critical]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life }
+    body:
+      ja: "1984年1月11日、西ベルリンに生まれた。1996年に家族でイスタンブールへ移り、大使館付属の学校に通った。filmportalには、映画演出をベルリンで2010年まで学んだと書いてある。学校名はDekra Hochschule für Medienだ。2012年から2014年は、Hamburg Media Schoolで修士号を取った。"
+      en: "Born in West Berlin on 11 January 1984. In 1996 he moved with his family to Istanbul and attended the embassy school. Filmportal says he studied film direction at the Dekra Hochschule für Medien in Berlin until 2010. From 2012 to 2014 he took his master's degree at the Hamburg Media School."
+    source: https://www.filmportal.de/en/node/470845
+  - heading: { ja: イスタンブールの同級生, en: A school friend from Istanbul }
+    body:
+      ja: "『ありふれた教室』の脚本は、イスタンブールの学校の同級生Johannes Dunckerと書いた。moinには、学校で持ち物検査をされた記憶がもとになったと書いてある。調べると、そうした検査は本人が同意しない限り今はできないと分かり、それが物語を形づくったと書いてある。"
+      en: "He wrote the script of The Teachers' Lounge with Johannes Duncker, a school friend from Istanbul. moin says the idea grew from a memory of pupils being frisked after a theft. It says research showed such searches are no longer possible unless voluntary, and that this shaped the story."
+    source: https://moin-filmfoerderung.de/en/aktuelles/2023/02/17/making-films-means-taking-a-risk
+  - heading: { ja: 27日間のハンブルク, en: Twenty-seven days in Hamburg }
+    body:
+      ja: "『ありふれた教室』は、ハンブルクだけで27日間かけて撮られた。moinには、使われなくなった職業学校を学校のセットに作り替えたと書いてある。一部はAlbert Schweitzer Gymnasiumでも撮ったと書いてある。生徒には背景の物語をつけなかったとも書いてある。Leonie Beneschとは、『白いリボン』を見て以来組みたかったと本人は話す。"
+      en: "The Teachers' Lounge was shot only in Hamburg, over 27 days. moin says most of it was filmed in a disused vocational school turned into a working school set, with some scenes at the Albert Schweitzer Gymnasium. It says he gave no student a background story. He says he has wanted to work with Leonie Benesch since seeing her in The White Ribbon."
+    source: https://moin-filmfoerderung.de/en/aktuelles/2023/02/17/making-films-means-taking-a-risk
+  - heading: { ja: 余計な話を削る, en: Cutting the anecdotal ballast }
+    body:
+      ja: "Midnight Sun Film Festivalのページには、Çatakは物語から気を散らすものを削ると書いてある。書き手のOlaf Möllerの言葉として、「小話のような余計なものを受け入れない」姿勢だと書いてある。どの作品も、色の強い映画や長回しの映画のように、作りが違うとも書いてある。"
+      en: "The Midnight Sun Film Festival page says Çatak removes material that distracts from a story's core. It quotes the writer Olaf Möller describing this as a refusal to accept any kind of anecdotal ballast. It also says each film has a distinct style, from bold colours to long, calm sequence shots."
+    source: https://msfilmfestival.fi/en/guests/ilker-catak/
+
 films:
   - { year: 2023, title: { ja: "ありふれた教室", en: "The Teachers' Lounge" }, representative: true, line: null }
   - { year: 2026, title: { ja: "Yellow Letters", en: "Yellow Letters" }, representative: true, fresh: 2026-12-19, line: null }   # ベルリン2026 金熊賞。邦題未定

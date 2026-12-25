@@ -13,6 +13,28 @@ line_en: "Melodramas of people tossed about by politics"
 genres: [drama]
 themes: [family, gender, class]
 partial: true   # 全作品ではない
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and training" }
+    body:
+      ja: "1923年、紹興に生まれた。日本の侵攻のなかで育ち、十代の終わりに四川の Jiang-an School of Dramatic Arts で学んだ。インタビューには、Cao Yu と Hong Shen のもとで学んだと書いてある。Ibsen、Shakespeare、Chekhov も読んだという。1949年の解放の少し前に、Datong Studio で最初の仕事についた。"
+      en: "Xie Jin was born in Shaoxing in 1923 and grew up during the Japanese invasion of China. In his late teens he attended the Jiang-an School of Dramatic Arts in Szechuan, where, the interview says, he studied under Cao Yu and Hong Shen and read Ibsen, Shakespeare and Chekhov. Shortly before the 1949 Liberation he took his first industry job, at Datong Studio."
+    source: https://www.ejumpcut.org/archive/onlinessays/JC34folder/XieJinInt.html
+  - heading: { ja: "70回見た映画", en: "The film he saw seventy times" }
+    body:
+      ja: "インタビューには、影響として1930年代の中国映画があがっている。Cai Chusheng、Sun Yu、Shen Xiling の作品だ。ソ連の監督では Mikhail Romm の名をあげた。The Bicycle Thief は、中国語版の吹き替えと焼き付けの仕事で70回ほど見たと、本人は話す。1957年の Woman Basketball Player #5 が、最初の大きな人気作になった。"
+      en: "The interview lists 1930s Chinese films by Cai Chusheng, Sun Yu and Shen Xiling among his early influences, and among Soviet filmmakers he names Mikhail Romm. He says he saw The Bicycle Thief about seventy times while working on its Chinese dubbing and printing. Woman Basketball Player #5, in 1957, was his first major popular success."
+    source: https://www.ejumpcut.org/archive/onlinessays/JC34folder/XieJinInt.html
+  - heading: { ja: "撮影中に変わった脚本", en: "A script changed mid-shoot" }
+    body:
+      ja: "1964年の「舞台の姉妹」では、撮影のさなかに脚本を変えることになった。後半は思っていたより弱くなったと、本人は話す。文化大革命では孤立し、Monsters and Ghost Pen と呼ばれる労働の場に送られたという。5年以内に名誉は回復されたという。"
+      en: "He was forced to change the script of Two Stage Sisters (1964) while filming was underway, and he says he felt the second half was weaker than he intended. The interview says that during the Cultural Revolution he was ostracized and sent to a labor punishment site called the Monsters and Ghost Pen. He was rehabilitated within five years."
+    source: https://www.ejumpcut.org/archive/onlinessays/JC34folder/XieJinInt.html
+  - heading: { ja: "1980年の復帰", en: "The 1980 return" }
+    body:
+      ja: "1980年、The Legend of Tianyun Mountain で、彼の仕事は息を吹き返した。1982年に The Herdsman、1987年に「芙蓉鎮」を撮った。Sixth Tone には、1980年代半ばに批評家が「Xie Jin approach」を批判したと書いてある。感傷的で、女性の描き方が保守的だという。同じ記事に、中国の伝統劇の影響が強いとも書いてある。"
+      en: "In 1980 The Legend of Tianyun Mountain revived his career, followed by The Herdsman in 1982 and Hibiscus Town in 1987. Sixth Tone says that by the mid-1980s critics were pushing back against the Xie Jin approach, calling it maudlin and, in its portrayal of women, conservative. The same article says his films were deeply influenced by Chinese opera."
+    source: https://www.sixthtone.com/news/1013127
 films:
   - { year: 1961, title: { ja: "紅色娘子軍", en: "The Red Detachment of Women" }, line: null }
   - { year: 1964, title: { ja: "舞台の姉妹", en: "Two Stage Sisters" }, representative: true, line: null }

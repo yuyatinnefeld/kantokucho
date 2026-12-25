@@ -14,6 +14,23 @@ genres: [drama, history, war]
 themes: [family, honor, memory, tradition]
 partial: true   # 全作品ではない
 studios: [mosfilm]
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: 生い立ちと学び, en: Early life and training }
+    body:
+      ja: "1945年10月21日、ニキータ・ミハルコフはモスクワで生まれた。ナポリ映画祭のページには、父は国歌の歌詞を書いたSergei Mikhalkovと書いてある。母は詩人のNatalya Konchalovskayaだった。兄のAndrei Konchalovskyも映画監督になった。子どものころモスクワ芸術座で演技を学び、1959年に俳優としてデビューした。VGIKではMikhail Rommに学んだ。"
+      en: "Nikita Mikhalkov was born in Moscow on 21 October 1945. The Napoli Film Festival page says his father was Sergei Mikhalkov, who wrote the Russian national anthem, and his mother was the poet Natalya Konchalovskaya. His elder brother, Andrei Konchalovsky, also became a film director. He began studying acting as a child at the Moscow Art Theatre and debuted as an actor in 1959. At VGIK his teacher was Mikhail Romm."
+    source: https://www.napolifilmfestival.com/nff/en/node/3894
+  - heading: { ja: 食卓の客のカメラ, en: A camera like a guest at the table }
+    body:
+      ja: "1977年の『機械じかけのピアノのための未完成の戯曲』で、ミハルコフと撮影監督はカメラを動かさなかった。Seanceの記事には、カメラは食卓の客の一人のようにその場に置かれたと書いてある。人物が画面の外へ出ても、せりふが見えないまま続く場面があるとも書いてある。この静かなカメラは、1978年のロシアの映画誌の批評の題材にもなった。"
+      en: "In An Unfinished Piece for Mechanical Piano (1977), Mikhalkov and his cinematographer left the camera in place. The Seance article says the camera stayed put as if it belonged to one of the guests at the table. It also says there are scenes where characters walk out of frame and their lines continue unseen. This static camera became the subject of a critical article in a Russian film magazine in 1978."
+    source: https://seance.ru/articles/lebeshev/
+  - heading: { ja: 娘と14週間, en: Fourteen weeks with his daughter }
+    body:
+      ja: "『太陽に灼かれて』で、ミハルコフは自らKotov大佐を演じた。Sony Classicsのインタビューで、本人は、娘のNadiaが自然に演じられるようにするためだと話す。感情の細かい場面があったからだという。Nadiaは物語を先に知らされず、次に何が起きるか知らないまま演じた。撮影は14週間かかり、雪が降ったため、ダーチャの周り約50ヤードの森を作り直し、枝に15万枚の葉を貼った。"
+      en: "In Burnt by the Sun, Mikhalkov played Colonel Kotov himself. In the Sony Classics interview he says he did it to help his daughter Nadia, who he felt would be more natural beside him, since some scenes were emotionally delicate. Nadia did not know the story in advance and played each scene without knowing what happened next. Shooting ran 14 weeks, and when snow fell the crew recreated about 50 yards of forest around the dacha, sticking 150,000 leaves onto the branches."
+    source: https://www.sonyclassics.com/burntbysun/misc/interview.html
 films:
   - { year: 1976, title: { ja: "愛の奴隷", en: "A Slave of Love" }, line: null }
   - { year: 1977, title: { ja: "機械じかけのピアノのための未完成の戯曲", en: "An Unfinished Piece for Mechanical Piano" }, representative: true, line: null }
