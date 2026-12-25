@@ -1,4 +1,4 @@
-/* 系譜ページだけの部品。ヘッダー・フッター・色は ichigyo.css を引き継ぐ。 */
+/* 系譜ページだけの部品。ヘッダー・フッター・色は directors.css を引き継ぐ。 */
 :root {
   --edge: #B9B2A5;
   --en-serif: Newsreader, Georgia, serif;
@@ -349,7 +349,7 @@ html.graph-lock { overflow: hidden; }
 .dsearch-pop ul:empty { display: none; }
 @media (max-width: 640px) { .dsearch { position: relative; } .dsearch-pop { flex: 1; width: auto; } .dsearch-pop ul { left: 0; right: 0; width: auto; } }
 
-/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
+/* 手で引いたような線のボタン（directors.css の --hand-* を使う） */
 .lens-tabs button { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--paper); --hl: var(--hair); }
 .lens-tabs button::before, .lens-tabs button::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
 .lens-tabs button::before { z-index: -2; background: var(--hf); }

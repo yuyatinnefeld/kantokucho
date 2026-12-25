@@ -3,7 +3,7 @@ import { rmSync, mkdirSync, writeFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, loadData, limitPages, hasPage } from './lib.mjs';
 import { validate } from './validate.mjs';
-import { buildIchigyo } from '../sites/ichigyo/build.mjs';
+import { buildDirectors } from '../sites/directors/build.mjs';
 import { buildLineage } from '../sites/lineage/build.mjs';
 import { buildThree } from '../sites/three/build.mjs';
 import { buildShelves } from '../sites/shelves/build.mjs';
@@ -36,7 +36,7 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 
 writeFileSync(join(out, 'index.html'), langGate()); // /  どちらの言語かを選ぶ入口（前に選んだ言語があればそちらへ）
-const pages = buildIchigyo(data, out);   // /<lang>/          監督（トップと監督ページ）
+const pages = buildDirectors(data, out);   // /<lang>/          監督（トップと監督ページ）
 buildLineage(data, out);                 // /<lang>/roots/    源流（系譜）
 const three = buildThree(data, out);     // /<lang>/faves/    推し（好きな5人（選べる監督の数を返す）
 const moves = buildMovements(data, out); // /<lang>/m/       仲間（映画運動）

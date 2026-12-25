@@ -145,7 +145,7 @@ ${ogTags({ title, description: description || t.description, path: `${lang}/${pa
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" rel="stylesheet">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${root}assets/apple-touch-icon.png">
-<link rel="stylesheet" href="${root}assets/ichigyo.css">
+<link rel="stylesheet" href="${root}assets/directors.css">
 ${head}
 </head>
 <body class="p-${current || 'none'}">
@@ -201,7 +201,7 @@ ${ogTags({ title: `${SITE} — Kantokuchō`, description: `${T.en.tagline} ${T.e
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>.gate-art{position:fixed;right:-8vw;bottom:0;height:min(70vh,740px);width:auto;max-width:none;z-index:-1;pointer-events:none;opacity:.22}</style>
-<link rel="stylesheet" href="assets/ichigyo.css">
+<link rel="stylesheet" href="assets/directors.css">
 </head>
 <body>
 <img class="gate-art" src="assets/director-photo-3.svg" alt="" width="1085" height="1432">

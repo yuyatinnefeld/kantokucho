@@ -1,4 +1,4 @@
-/* 並べて見せるカードの部品（映画祭ページ・制作会社ページで共有）。色と文字は ichigyo.css を引き継ぐ。 */
+/* 並べて見せるカードの部品（映画祭ページ・制作会社ページで共有）。色と文字は directors.css を引き継ぐ。 */
 
 .entry-group { margin-top: 48px; }
 .entries { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 28px; padding-bottom: 24px; }
@@ -39,7 +39,7 @@
 
 .entry:not(.mini) > .alt, .entry:not(.mini) > h3, .entry:not(.mini) > .place { text-align: center; }
 
-/* 手で引いたような線のボタン（ichigyo.css の --hand-* を使う） */
+/* 手で引いたような線のボタン（directors.css の --hand-* を使う） */
 body .jumps a { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--field); --hl: color-mix(in srgb, var(--muted) 55%, transparent); }
 body .jumps a::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
 body .jumps a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
