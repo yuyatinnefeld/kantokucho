@@ -43,5 +43,5 @@ story:
 films:
   - { year: 2001, title: { ja: "ザ・ウォリアー", en: "The Warrior" }, line: null }
   - { year: 2010, title: { ja: "アイルトン・セナ　～音速の彼方へ", en: "Senna" }, representative: true, line: null }
-  - { year: 2015, title: { ja: "AMY エイミー", en: "Amy" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "AMY エイミー", en: "Amy" }, representative: true, line: null, places: [london] }
   - { year: 2019, title: { ja: "ディエゴ・マラドーナ　二つの顔", en: "Diego Maradona" }, representative: true, line: null }

@@ -65,7 +65,7 @@ films:
   - { year: 1948, title: { ja: "酔いどれ天使", en: "Drunken Angel" }, line: null }
   - { year: 1949, title: { ja: "野良犬", en: "Stray Dog" }, line: null }
   - { year: 1949, title: { ja: "静かなる決闘", en: "The Quiet Duel" }, line: null }
-  - { year: 1950, title: { ja: "羅生門", en: "Rashomon" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "羅生門", en: "Rashomon" }, representative: true, line: null, places: [kyoto] }
   - { year: 1950, title: { ja: "醜聞", en: "Scandal" }, line: null }
   - { year: 1951, title: { ja: "白痴", en: "The Idiot" }, line: null }
   - { year: 1952, title: { ja: "生きる", en: "Ikiru" }, line: null }
@@ -84,5 +84,5 @@ films:
   - { year: 1980, title: { ja: "影武者", en: "Kagemusha" }, line: null }
   - { year: 1985, title: { ja: "乱", en: "Ran" }, line: null }
   - { year: 1990, title: { ja: "夢", en: "Dreams" }, line: null }
-  - { year: 1991, title: { ja: "八月の狂詩曲", en: "Rhapsody in August" }, line: null }
+  - { year: 1991, title: { ja: "八月の狂詩曲", en: "Rhapsody in August" }, line: null, places: [nagasaki] }
   - { year: 1993, title: { ja: "まあだだよ", en: "Madadayo" }, line: null }

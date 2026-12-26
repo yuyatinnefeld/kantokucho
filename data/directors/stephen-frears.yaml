@@ -27,7 +27,7 @@ story:
 films:
   - { year: 1971, title: { ja: "Gumshoe", en: "Gumshoe" }, line: null }   # Q1984419
   - { year: 1984, title: { ja: "殺し屋たちの挽歌", en: "The Hit" }, line: null }   # Q1760278
-  - { year: 1985, title: { ja: "マイ・ビューティフル・ランドレット", en: "My Beautiful Laundrette" }, representative: true, line: null }   # Q735314
+  - { year: 1985, title: { ja: "マイ・ビューティフル・ランドレット", en: "My Beautiful Laundrette" }, representative: true, line: null, places: [london] }   # Q735314
   - { year: 1987, title: { ja: "プリック・アップ", en: "Prick Up Your Ears" }, line: null }   # Q2703859
   - { year: 1987, title: { ja: "サミー＆ロージィ　それぞれの不倫", en: "Sammy and Rosie Get Laid" }, line: null }   # Q1384699
   - { year: 1988, title: { ja: "危険な関係", en: "Dangerous Liaisons" }, representative: true, line: null }   # Q830553
@@ -37,7 +37,7 @@ films:
   - { year: 1996, title: { ja: "ジキル&ハイド", en: "Mary Reilly" }, line: null }   # Q953911
   - { year: 1996, title: { ja: "スティーヴン・フリアーズのザ・ヴァン", en: "The Van" }, line: null }   # Q1419676
   - { year: 1998, title: { ja: "ハイロー・カントリー", en: "ハイロー・カントリー" }, line: null }   # Q220655
-  - { year: 2000, title: { ja: "ハイ・フィデリティ", en: "High Fidelity" }, line: null }   # Q1473804
+  - { year: 2000, title: { ja: "ハイ・フィデリティ", en: "High Fidelity" }, line: null, places: [chicago] }   # Q1473804
   - { year: 2000, title: { ja: "がんばれ、リアム", en: "Liam" }, line: null }   # Q1822645
   - { year: 2002, title: { ja: "堕天使のパスポート", en: "Dirty Pretty Things" }, line: null }   # Q151903
   - { year: 2005, title: { ja: "ヘンダーソン夫人の贈り物", en: "Mrs Henderson Presents" }, line: null }   # Q1423667

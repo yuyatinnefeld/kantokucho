@@ -2,6 +2,7 @@
 id: travel-japan
 order: 34
 cut: travel   # 切り口：映画で旅する
+places: [jp]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "日本の町から町へ", en: "Japan, town to town" }
 about: { ja: "尾道から東京へ、広島から北海道へ、夏の海から雪の宿へ。", en: "Onomichi to Tokyo, Hiroshima to Hokkaido, a summer shore to a snowbound inn." }
 directors:

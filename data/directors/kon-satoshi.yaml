@@ -39,5 +39,5 @@ story:
 films:
   - { year: 1997, title: { ja: "PERFECT BLUE", en: "Perfect Blue" }, representative: true, line: null }
   - { year: 2001, title: { ja: "千年女優", en: "Millennium Actress" }, representative: true, line: null }
-  - { year: 2003, title: { ja: "東京ゴッドファーザーズ", en: "Tokyo Godfathers" }, line: null }
+  - { year: 2003, title: { ja: "東京ゴッドファーザーズ", en: "Tokyo Godfathers" }, line: null, places: [tokyo] }
   - { year: 2006, title: { ja: "パプリカ", en: "Paprika" }, representative: true, line: null }

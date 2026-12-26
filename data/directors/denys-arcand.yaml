@@ -39,8 +39,8 @@ films:
   - { year: 1981, title: { ja: "Le confort et l'indifférence", en: "Le confort et l'indifférence" }, line: null }   # Q3221713
   - { year: 1984, title: { ja: "The Crime of Ovide Plouffe", en: "The Crime of Ovide Plouffe" }, line: null }   # Q23303580
   - { year: 1986, title: { ja: "アメリカ帝国の滅亡", en: "The Decline of the American Empire" }, representative: true, line: null }   # Q1197742
-  - { year: 1989, title: { ja: "モントリオールのジーザス", en: "Jesus of Montreal" }, representative: true, line: null }   # Q1675125
-  - { year: 1991, title: { ja: "Montreal Stories", en: "Montreal Stories" }, line: null }   # Q3323004
+  - { year: 1989, title: { ja: "モントリオールのジーザス", en: "Jesus of Montreal" }, representative: true, line: null, places: [montreal] }   # Q1675125
+  - { year: 1991, title: { ja: "Montreal Stories", en: "Montreal Stories" }, line: null, places: [montreal] }   # Q3323004
   - { year: 1993, title: { ja: "Love and Human Remains", en: "Love and Human Remains" }, line: null }   # Q1759628
   - { year: 1996, title: { ja: "Poverty and Other Delights", en: "Poverty and Other Delights" }, line: null }   # Q3187248
   - { year: 2000, title: { ja: "しあわせの選択　ｓｔａｒｄｏｍ", en: "Stardom" }, line: null }   # Q3497106

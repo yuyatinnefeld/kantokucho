@@ -57,14 +57,14 @@ films:
   - { year: 1954, title: { ja: "道", en: "La Strada" }, line: null }
   - { year: 1955, title: { ja: "崖", en: "Il bidone" }, line: null }
   - { year: 1957, title: { ja: "カビリアの夜", en: "Nights of Cabiria" }, line: null }
-  - { year: 1960, title: { ja: "甘い生活", en: "La Dolce Vita" }, representative: true, line: null }
+  - { year: 1960, title: { ja: "甘い生活", en: "La Dolce Vita" }, representative: true, line: null, places: [rome] }
   - { year: 1963, title: { ja: "8½", en: "8½" }, representative: true, line: null }
   - { year: 1965, title: { ja: "魂のジュリエッタ", en: "Juliet of the Spirits" }, line: null }
   - { year: 1969, title: { ja: "サテリコン", en: "Fellini Satyricon" }, line: null }
   - { year: 1970, title: { ja: "フェリーニの道化師", en: "The Clowns" }, line: null }
-  - { year: 1972, title: { ja: "フェリーニのローマ", en: "Roma" }, line: null }
+  - { year: 1972, title: { ja: "フェリーニのローマ", en: "Roma" }, line: null, places: [rome] }
   - { year: 1973, title: { ja: "フェリーニのアマルコルド", en: "Amarcord" }, line: null }
-  - { year: 1976, title: { ja: "カサノバ", en: "Fellini's Casanova" }, line: null }
+  - { year: 1976, title: { ja: "カサノバ", en: "Fellini's Casanova" }, line: null, places: [venice] }
   - { year: 1979, title: { ja: "オーケストラ・リハーサル", en: "Orchestra Rehearsal" }, line: null }
   - { year: 1980, title: { ja: "女の都", en: "City of Women" }, line: null }
   - { year: 1983, title: { ja: "そして船は行く", en: "And the Ship Sails On" }, line: null }

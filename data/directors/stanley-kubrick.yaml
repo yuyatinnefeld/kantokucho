@@ -54,7 +54,7 @@ films:
   - { year: 1962, title: { ja: "ロリータ", en: "Lolita" }, line: null }
   - { year: 1964, title: { ja: "博士の異常な愛情", en: "Dr. Strangelove" }, line: null }
   - { year: 1968, title: { ja: "2001年宇宙の旅", en: "2001: A Space Odyssey" }, representative: true, line: null }
-  - { year: 1971, title: { ja: "時計じかけのオレンジ", en: "A Clockwork Orange" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "時計じかけのオレンジ", en: "A Clockwork Orange" }, representative: true, line: null, places: [london] }
   - { year: 1975, title: { ja: "バリー・リンドン", en: "Barry Lyndon" }, line: null }
   - { year: 1980, title: { ja: "シャイニング", en: "The Shining" }, representative: true, line: null }
   - { year: 1987, title: { ja: "フルメタル・ジャケット", en: "Full Metal Jacket" }, line: null }

@@ -1,0 +1,26 @@
+# カメン・カレフ
+id: kamen-kalev
+wikidata: Q447999    # 2026-12-26 に Wikidata で確認
+name: { ja: カメン・カレフ, en: "Kamen Kalev" }
+country: BG
+region: europe
+born: 1975
+line: null
+line_en: null
+genres: [drama]
+themes: [youth, loneliness, identity, desire]
+settings: [urban]
+artistic_identities: [realism, humanism]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and study" }
+    body:
+      ja: "1975年6月8日、ブルガスに生まれた。地元の高校を出たあと、ソフィアの国立演劇映画アカデミーに2年通い、最初は写真、のちに撮影へ移った。Wikipedia に、2年目にパリの国立映画学校 La Fémis へ進み、2002年に撮影科を出たと書いてある。2009年の最初の長編『ソフィアの夜明け』は、そのあとの作品になる。"
+      en: "He was born on 8 June 1975 in Burgas. After high school there he spent two years at the National Academy for Theatre and Film Arts in Sofia, first in photography and then in cinematography. Wikipedia says that in his second year he moved on to the French state film school La Fémis in Paris, graduating from its image department in 2002. His first feature, Eastern Plays (2009), came after that."
+    source: https://en.wikipedia.org/wiki/Kamen_Kalev
+films:
+  - { year: 2009, title: { ja: ソフィアの夜明け, en: Eastern Plays }, representative: true, line: null }
+  - { year: 2011, title: { ja: アイランド, en: The Island }, representative: true, line: null }
+  - { year: 2015, title: { ja: フェイス・ダウン, en: Face Down }, line: null }
+  - { year: 2020, title: { ja: February, en: February }, line: null }

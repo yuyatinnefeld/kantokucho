@@ -40,8 +40,8 @@ story:
       en: "His first film, Occident (2002), had too little money. It ran out partway through the shoot, and he took everything he had and finished shooting. He could not find money for post-production either, and finished the film with funds from a film fund after a call from a Directors’ Fortnight selector at Cannes."
     source: https://artsmania.ca/2016/11/13/interview-with-cristian-mungiu/
 films:
-  - { year: 2002, title: { ja: "Occident", en: "Occident" }, line: null }
-  - { year: 2007, title: { ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "Occident", en: "Occident" }, line: null, places: [bucharest] }
+  - { year: 2007, title: { ja: "4ヶ月、3週と2日", en: "4 Months, 3 Weeks and 2 Days" }, representative: true, line: null, places: [bucharest] }
   - { year: 2012, title: { ja: "汚れなき祈り", en: "Beyond the Hills" }, representative: true, line: null }
   - { year: 2016, title: { ja: "エリザのために", en: "Graduation" }, representative: true, line: null }
   - { year: 2022, title: { ja: "ヨーロッパの新たな夜明け", en: "R.M.N." }, line: null }

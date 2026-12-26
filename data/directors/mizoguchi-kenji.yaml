@@ -58,8 +58,8 @@ films:
   - { year: 1933, title: { ja: "滝の白糸", en: "The Water Magician" }, line: null }
   - { year: 1935, title: { ja: "折鶴お千", en: "The Downfall of Osen" }, line: null }
   - { year: 1935, title: { ja: "マリアのお雪", en: "Oyuki the virgin" }, line: null }
-  - { year: 1936, title: { ja: "浪華悲歌", en: "Osaka Elegy" }, line: null }
-  - { year: 1936, title: { ja: "祇園の姉妹", en: "Sisters of the Gion" }, line: null }
+  - { year: 1936, title: { ja: "浪華悲歌", en: "Osaka Elegy" }, line: null, places: [osaka] }
+  - { year: 1936, title: { ja: "祇園の姉妹", en: "Sisters of the Gion" }, line: null, places: [kyoto] }
   - { year: 1937, title: { ja: "愛怨峡", en: "The Straits of Love and Hate" }, line: null }
   - { year: 1939, title: { ja: "残菊物語", en: "The Story of the Last Chrysanthemums" }, representative: true, line: null }
   - { year: 1940, title: { ja: "浪花女", en: "Naniwa Onna" }, line: null }
@@ -75,7 +75,7 @@ films:
   - { year: 1951, title: { ja: "お遊さま", en: "Miss Oyu" }, line: null }
   - { year: 1952, title: { ja: "西鶴一代女", en: "The Life of Oharu" }, line: null }
   - { year: 1953, title: { ja: "雨月物語", en: "Ugetsu" }, representative: true, line: null }
-  - { year: 1953, title: { ja: "祇園囃子", en: "A Geisha" }, line: null }
+  - { year: 1953, title: { ja: "祇園囃子", en: "A Geisha" }, line: null, places: [kyoto] }
   - { year: 1954, title: { ja: "山椒大夫", en: "Sansho the Bailiff" }, representative: true, line: null }
   - { year: 1954, title: { ja: "近松物語", en: "The Crucified Lovers" }, line: null }
   - { year: 1954, title: { ja: "噂の女", en: "The Woman in the Rumor" }, line: null }

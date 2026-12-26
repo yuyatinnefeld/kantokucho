@@ -43,7 +43,7 @@ story:
 films:
   - { year: 1958, title: { ja: "左ききの拳銃", en: "The Left Handed Gun" }, line: null }
   - { year: 1962, title: { ja: "奇跡の人", en: "The Miracle Worker" }, line: null }
-  - { year: 1965, title: { ja: "Mickey One", en: "Mickey One" }, line: null }
+  - { year: 1965, title: { ja: "Mickey One", en: "Mickey One" }, line: null, places: [chicago] }
   - { year: 1966, title: { ja: "逃亡地帯", en: "The Chase" }, line: null }
   - { year: 1967, title: { ja: "俺たちに明日はない", en: "Bonnie and Clyde" }, representative: true, line: null }
   - { year: 1969, title: { ja: "アリスのレストラン", en: "Alice's Restaurant" }, line: null }

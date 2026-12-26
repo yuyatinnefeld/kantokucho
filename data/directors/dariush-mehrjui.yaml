@@ -37,6 +37,6 @@ story:
     source: https://artreview.com/cinema-like-poetry-cannot-take-sides-dariush-mehrjui-obituary/
 films:
   - { year: 1969, title: { ja: "牛", en: "The Cow" }, representative: true, line: null }
-  - { year: 1977, title: { ja: "The Cycle", en: "The Cycle" }, representative: true, line: null }
-  - { year: 1990, title: { ja: "ハームーン", en: "Hamoun" }, representative: true, line: null }
-  - { year: 1998, title: { ja: "レイラ", en: "Leila" }, line: null }
+  - { year: 1977, title: { ja: "The Cycle", en: "The Cycle" }, representative: true, line: null, places: [tehran] }
+  - { year: 1990, title: { ja: "ハームーン", en: "Hamoun" }, representative: true, line: null, places: [tehran] }
+  - { year: 1998, title: { ja: "レイラ", en: "Leila" }, line: null, places: [tehran] }

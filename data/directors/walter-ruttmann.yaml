@@ -38,7 +38,7 @@ story:
     source: https://www.bfi.org.uk/film/80ef5634-f1c4-574a-9977-9fa03fd6bdfa/berlin-symphony-of-a-city
 films:
   - { year: 1921, title: { ja: "Lichtspiel Opus 1", en: "Lichtspiel: Opus 1" }, representative: true, line: null }
-  - { year: 1927, title: { ja: "伯林 大都会交響楽", en: "Berlin: Symphony of a Great City" }, representative: true, line: null }
+  - { year: 1927, title: { ja: "伯林 大都会交響楽", en: "Berlin: Symphony of a Great City" }, representative: true, line: null, places: [berlin] }
   - { year: 1929, title: { ja: "Melodie der Welt", en: "Melody of the World" }, line: null }
   - { year: 1930, title: { ja: "Weekend", en: "Weekend" }, representative: true, line: null }
   - { year: 1933, title: { ja: "Acciaio", en: "Steel" }, line: null }

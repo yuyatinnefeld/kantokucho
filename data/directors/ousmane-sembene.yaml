@@ -35,13 +35,13 @@ story:
       en: "Xala (1975), whose title derives from Senegalese slang for sexual impotence, was the first feature film from Senegal to receive international recognition. Sembène filmed as much as he could in indigenous languages, Wolof and to a lesser extent Diola and Bambara, and organised in-person screenings and discussions in villages despite the frequent banning and censorship of his films. Camp de Thiaroye (1988) is about racism perpetrated by the French army."
     source: https://www.bfi.org.uk/features/where-begin-with-ousmane-sembene
 films:
-  - { year: 1963, title: { ja: "Borom Sarret", en: "Borom Sarret" }, line: null }
-  - { year: 1966, title: { ja: "Black Girl", en: "Black Girl" }, representative: true, line: null }
-  - { year: 1968, title: { ja: "Mandabi", en: "Mandabi" }, line: null }
+  - { year: 1963, title: { ja: "Borom Sarret", en: "Borom Sarret" }, line: null, places: [dakar] }
+  - { year: 1966, title: { ja: "Black Girl", en: "Black Girl" }, representative: true, line: null, places: [dakar] }
+  - { year: 1968, title: { ja: "Mandabi", en: "Mandabi" }, line: null, places: [dakar] }
   - { year: 1971, title: { ja: "Emitaï", en: "Emitaï" }, line: null }
-  - { year: 1975, title: { ja: "Xala", en: "Xala" }, representative: true, line: null }
+  - { year: 1975, title: { ja: "Xala", en: "Xala" }, representative: true, line: null, places: [dakar] }
   - { year: 1977, title: { ja: "Ceddo", en: "Ceddo" }, line: null }
-  - { year: 1987, title: { ja: "Camp de Thiaroye", en: "Camp de Thiaroye" }, line: null }
+  - { year: 1987, title: { ja: "Camp de Thiaroye", en: "Camp de Thiaroye" }, line: null, places: [dakar] }
   - { year: 1992, title: { ja: "Guelwaar", en: "Guelwaar" }, line: null }
-  - { year: 2000, title: { ja: "Faat Kiné", en: "Faat Kiné" }, line: null }
+  - { year: 2000, title: { ja: "Faat Kiné", en: "Faat Kiné" }, line: null, places: [dakar] }
   - { year: 2004, title: { ja: "母たちの村", en: "Moolaadé" }, representative: true, line: null }

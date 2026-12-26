@@ -40,7 +40,7 @@ films:
   - { year: 1946, title: { ja: "大いなる遺産", en: "Great Expectations" }, line: null }
   - { year: 1948, title: { ja: "オリヴァ・ツイスト", en: "Oliver Twist" }, line: null }
   - { year: 1954, title: { ja: "ホブスンの婿選び", en: "Hobson's Choice" }, line: null }
-  - { year: 1955, title: { ja: "旅情", en: "Summertime" }, line: null }
+  - { year: 1955, title: { ja: "旅情", en: "Summertime" }, line: null, places: [venice] }
   - { year: 1957, title: { ja: "戦場にかける橋", en: "The Bridge on the River Kwai" }, representative: true, line: null }
   - { year: 1962, title: { ja: "アラビアのロレンス", en: "Lawrence of Arabia" }, representative: true, line: null }
   - { year: 1965, title: { ja: "ドクトル・ジバゴ", en: "Doctor Zhivago" }, line: null }

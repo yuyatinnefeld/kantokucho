@@ -32,7 +32,7 @@ story:
     source: https://www.bfi.org.uk/features/where-begin-sofia-coppola
 films:
   - { year: 1999, title: { ja: "ヴァージン・スーサイズ", en: "The Virgin Suicides" }, representative: true, line: null }
-  - { year: 2003, title: { ja: "ロスト・イン・トランスレーション", en: "Lost in Translation" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "ロスト・イン・トランスレーション", en: "Lost in Translation" }, representative: true, line: null, places: [tokyo] }
   - { year: 2006, title: { ja: "マリー・アントワネット", en: "Marie Antoinette" }, representative: true, line: null }
   - { year: 2010, title: { ja: "SOMEWHERE", en: "Somewhere" }, line: null }
   - { year: 2013, title: { ja: "ブリングリング", en: "The Bling Ring" }, line: null }

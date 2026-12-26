@@ -51,7 +51,7 @@ films:
   - { year: 1980, title: { ja: "ブロンコ・ビリー", en: "Bronco Billy" }, line: null }
   - { year: 1982, title: { ja: "ファイヤーフォックス", en: "Firefox" }, line: null }
   - { year: 1982, title: { ja: "センチメンタル・アドベンチャー", en: "Honkytonk Man" }, line: null }
-  - { year: 1983, title: { ja: "ダーティハリー4", en: "Sudden Impact" }, line: null }
+  - { year: 1983, title: { ja: "ダーティハリー4", en: "Sudden Impact" }, line: null, places: [san-francisco] }
   - { year: 1985, title: { ja: "ペイルライダー", en: "Pale Rider" }, line: null }
   - { year: 1986, title: { ja: "ハートブレイク・リッジ", en: "Heartbreak Ridge" }, line: null }
   - { year: 1988, title: { ja: "バード", en: "Bird" }, line: null }
@@ -65,12 +65,12 @@ films:
   - { year: 1999, title: { ja: "トゥルー・クライム", en: "True Crime" }, line: null }
   - { year: 2000, title: { ja: "スペース・カウボーイ", en: "Space Cowboys" }, line: null }
   - { year: 2002, title: { ja: "ブラッド・ワーク", en: "Blood Work" }, line: null }
-  - { year: 2003, title: { ja: "ミスティック・リバー", en: "Mystic River" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "ミスティック・リバー", en: "Mystic River" }, representative: true, line: null, places: [boston] }
   - { year: 2004, title: { ja: "ミリオンダラー・ベイビー", en: "Million Dollar Baby" }, line: null }
   - { year: 2006, title: { ja: "硫黄島からの手紙", en: "Letters from Iwo Jima" }, line: null }
   - { year: 2006, title: { ja: "父親たちの星条旗", en: "Flags of Our Fathers" }, line: null }
   - { year: 2008, title: { ja: "チェンジリング", en: "Changeling" }, line: null }
-  - { year: 2008, title: { ja: "グラン・トリノ", en: "Gran Torino" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "グラン・トリノ", en: "Gran Torino" }, representative: true, line: null, places: [detroit] }
   - { year: 2009, title: { ja: "インビクタス/負けざる者たち", en: "Invictus" }, line: null }
   - { year: 2010, title: { ja: "ヒアアフター", en: "Hereafter" }, line: null }
   - { year: 2011, title: { ja: "J・エドガー", en: "J. Edgar" }, line: null }

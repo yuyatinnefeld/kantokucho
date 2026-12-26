@@ -31,5 +31,5 @@ films:
   - { year: 2002, title: { ja: "K-19", en: "K-19: The Widowmaker" }, line: null }
   - { year: 2008, title: { ja: "ハート・ロッカー", en: "The Hurt Locker" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ゼロ・ダーク・サーティ", en: "Zero Dark Thirty" }, representative: true, line: null }
-  - { year: 2017, title: { ja: "デトロイト", en: "Detroit" }, line: null }
+  - { year: 2017, title: { ja: "デトロイト", en: "Detroit" }, line: null, places: [detroit] }
   - { year: 2025, title: { ja: "ハウス・オブ・ダイナマイト", en: "A House of Dynamite" }, line: null }

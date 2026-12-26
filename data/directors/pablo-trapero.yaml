@@ -31,6 +31,6 @@ story:
       en: "In 2007 Trapero decided to make a film about the kidnappings of the early 1980s. Existing books focused on the crime scene. He wanted to portray the family's daily life. His research reached friends, neighbors, lawyers, judges and victims' relatives. He asked Guillermo Francella to play the father before the final draft, and Francella said he was totally ready."
     source: https://interviewmagazine.com/film/pablo-trapero-the-clan
 films:
-  - { year: 1999, title: { ja: "クレーン・ワールド", en: "Crane World" }, representative: true, line: null }
-  - { year: 2010, title: { ja: "Carancho", en: "Carancho" }, line: null }
-  - { year: 2015, title: { ja: "エル・クラン", en: "The Clan" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "クレーン・ワールド", en: "Crane World" }, representative: true, line: null, places: [buenos-aires] }
+  - { year: 2010, title: { ja: "Carancho", en: "Carancho" }, line: null, places: [buenos-aires] }
+  - { year: 2015, title: { ja: "エル・クラン", en: "The Clan" }, representative: true, line: null, places: [buenos-aires] }

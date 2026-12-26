@@ -1,0 +1,37 @@
+# ヴォルフガング・ベッカー
+id: wolfgang-becker
+wikidata: Q60669    # 2026-12-26 に Wikidata で確認
+name: { ja: ヴォルフガング・ベッカー, en: "Wolfgang Becker" }
+country: DE
+region: europe
+born: 1954
+died: 2024
+line: null
+line_en: null
+genres: [comedy, drama, satire]
+themes: [family, memory, identity, social-conflict]
+settings: [urban, historical]
+artistic_identities: [humanism, realism]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and study" }
+    body:
+      ja: "ヴェストファーレンの町ヘーマー（ザウアーラント）で生まれた。Stuttgarter Zeitung の訃報（dpa配信）に書いてある。1974年から79年までベルリン自由大学で学び、1981年にベルリンのドイツ映画テレビアカデミー（dffb）に入った。のちに、制作会社をつくることになる。"
+      en: "He was born in Hemer, in Westphalia (the Sauerland). The Stuttgarter Zeitung obituary, run from dpa, says so. He studied at the Free University of Berlin from 1974 to 1979 and entered the German Film and Television Academy Berlin (dffb) in 1981. Later he would help found a production company."
+    source: https://www.stuttgarter-zeitung.de/kultur/wolfgang-becker-ist-tot-good-bye-lenin-regisseur-stirbt-im-alter-von-70-jahren-79120786.html
+  - heading: { ja: "東か西か", en: "East or West?" }
+    body:
+      ja: "65歳の誕生日に、本人はdpaに、取材で最初の質問はいつも、東の出身か西の出身かだったと話した。続けて「ググればわかることだったのに」と話した。同じ記事に、『グッバイ、レーニン!』をめぐる「オスタルギー」という言葉は、本人には「まったく合わない」と感じられた、と書いてある。"
+      en: "For his 65th birthday he told dpa that the first question in interviews was always whether he was from the East or the West. He added that one could have just googled it. The same piece says he found the word \"Ostalgie\", applied to Good Bye, Lenin!, \"not fitting at all\"."
+    source: https://www.stuttgarter-zeitung.de/kultur/wolfgang-becker-ist-tot-good-bye-lenin-regisseur-stirbt-im-alter-von-70-jahren-79120786.html
+  - heading: { ja: "X Filme を共同で", en: "Founding X Filme" }
+    body:
+      ja: "ベッカーは、トム・ティクヴァ、ダニ・レヴィ、シュテファン・アルントと、制作会社 X Filme を共同でつくった。Stuttgarter Zeitung に書いてある。同じ記事は、ユルゲン・フォーゲルと組んだ『人生は工事現場』と、『僕とカミンスキーの旅』を挙げている。"
+      en: "The Stuttgarter Zeitung says Becker co-founded the production company X Filme with Tom Tykwer, Dani Levy and Stefan Arndt. The same piece names Life Is All You Get, made with Jürgen Vogel, and Me and Kaminski."
+    source: https://www.stuttgarter-zeitung.de/kultur/wolfgang-becker-ist-tot-good-bye-lenin-regisseur-stirbt-im-alter-von-70-jahren-79120786.html
+films:
+  - { year: 1992, title: { ja: Children's Games, en: Children's Games }, line: null }
+  - { year: 1997, title: { ja: Life Is All You Get, en: Life Is All You Get }, line: null }
+  - { year: 2003, title: { ja: グッバイ、レーニン!, en: "Good Bye Lenin!" }, representative: true, line: null, places: [berlin] }
+  - { year: 2015, title: { ja: 僕とカミンスキーの旅, en: Me and Kaminski }, line: null }

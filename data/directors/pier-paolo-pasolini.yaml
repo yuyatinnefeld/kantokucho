@@ -41,7 +41,7 @@ story:
     source: https://mande.net/btl/community/obits/obit-tonino-delli-colli
 films:
   - { year: 1961, title: { ja: "アッカトーネ", en: "Accattone" }, representative: true, line: null }
-  - { year: 1962, title: { ja: "マンマ・ローマ", en: "Mamma Roma" }, line: null }
+  - { year: 1962, title: { ja: "マンマ・ローマ", en: "Mamma Roma" }, line: null, places: [rome] }
   - { year: 1964, title: { ja: "奇跡の丘", en: "The Gospel According to St. Matthew" }, representative: true, line: null }
   - { year: 1966, title: { ja: "大きな鳥と小さな鳥", en: "The Hawks and the Sparrows" }, line: null }
   - { year: 1967, title: { ja: "アポロンの地獄", en: "Oedipus Rex" }, line: null }

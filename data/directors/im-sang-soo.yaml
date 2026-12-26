@@ -36,5 +36,5 @@ films:
   - { year: 2003, title: { ja: "浮気な家族", en: "A Good Lawyer's Wife" }, representative: true, line: null }
   - { year: 2005, title: { ja: "ユゴ 大統領有故", en: "The President's Last Bang" }, representative: true, line: null }
   - { year: 2006, title: { ja: "The Old Garden", en: "The Old Garden" }, line: null }
-  - { year: 2010, title: { ja: "ハウスメイド", en: "The Housemaid" }, representative: true, line: null }
-  - { year: 2012, title: { ja: "蜜の味 テイスト オブ マネー", en: "The Taste of Money" }, line: null }
+  - { year: 2010, title: { ja: "ハウスメイド", en: "The Housemaid" }, representative: true, line: null, places: [seoul] }
+  - { year: 2012, title: { ja: "蜜の味 テイスト オブ マネー", en: "The Taste of Money" }, line: null, places: [seoul] }

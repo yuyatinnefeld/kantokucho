@@ -42,7 +42,7 @@ story:
     source: https://www.bfi.org.uk/sight-and-sound/features/garlands-cobwebs-vincente-minnellis-ecstatic-vision
 films:
   - { year: 1944, title: { ja: "若草の頃", en: "Meet Me in St. Louis" }, representative: true, line: null }
-  - { year: 1951, title: { ja: "巴里のアメリカ人", en: "An American in Paris" }, representative: true, line: null }
+  - { year: 1951, title: { ja: "巴里のアメリカ人", en: "An American in Paris" }, representative: true, line: null, places: [paris] }
   - { year: 1952, title: { ja: "悪人と美女", en: "The Bad and the Beautiful" }, line: null }
   - { year: 1953, title: { ja: "バンド・ワゴン", en: "The Band Wagon" }, line: null }
   - { year: 1956, title: { ja: "炎の人ゴッホ", en: "Lust for Life" }, line: null }

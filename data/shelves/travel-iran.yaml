@@ -2,6 +2,7 @@
 id: travel-iran
 order: 32
 cut: travel   # 切り口：映画で旅する
+places: [ir]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "テヘランとその外れ", en: "Tehran and beyond" }
 about: { ja: "車の窓から、イランの街と丘が流れていく。", en: "Iran's city and hills, passing by a car window." }
 directors:

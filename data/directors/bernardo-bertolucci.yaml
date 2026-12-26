@@ -41,7 +41,7 @@ films:
   - { year: 1968, title: { ja: "ベルトルッチの分身", en: "Partner" }, line: null }
   - { year: 1970, title: { ja: "暗殺のオペラ", en: "The Spider's Stratagem" }, line: null }
   - { year: 1970, title: { ja: "暗殺の森", en: "The Conformist" }, representative: true, line: null }
-  - { year: 1972, title: { ja: "ラストタンゴ・イン・パリ", en: "Last Tango in Paris" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "ラストタンゴ・イン・パリ", en: "Last Tango in Paris" }, representative: true, line: null, places: [paris] }
   - { year: 1976, title: { ja: "1900年", en: "1900" }, line: null }
   - { year: 1979, title: { ja: "ルナ", en: "La Luna" }, line: null }
   - { year: 1981, title: { ja: "ある愚かな男の悲劇", en: "Tragedy of a Ridiculous Man" }, line: null }

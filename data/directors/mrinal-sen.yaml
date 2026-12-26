@@ -36,4 +36,4 @@ story:
     source: https://www.bfi.org.uk/features/where-begin-with-mrinal-sen
 films:
   - { year: 1969, title: { ja: "Bhuvan Shome", en: "Bhuvan Shome" }, representative: true, line: null }
-  - { year: 1972, title: { ja: "Calcutta 71", en: "Calcutta 71" }, representative: true, line: null }
+  - { year: 1972, title: { ja: "Calcutta 71", en: "Calcutta 71" }, representative: true, line: null, places: [kolkata] }

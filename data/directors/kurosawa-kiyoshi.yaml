@@ -59,7 +59,7 @@ films:
   - { year: 2003, title: { ja: ドッペルゲンガー, en: Doppelganger }, line: null }
   - { year: 2005, title: { ja: LOFT ロフト, en: Loft }, line: null }
   - { year: 2006, title: { ja: 叫, en: Retribution }, line: null }
-  - { year: 2008, title: { ja: トウキョウソナタ, en: Tokyo Sonata }, representative: true, line: null }
+  - { year: 2008, title: { ja: トウキョウソナタ, en: Tokyo Sonata }, representative: true, line: null, places: [tokyo] }
   - { year: 2011, title: { ja: "完全なる首長竜の日", en: "Real" }, line: null }
   - { year: 2013, title: { ja: リアル～完全なる首長竜の日～, en: Real }, line: null }   # Wikidata の説明は「2011年」。日本公開の2013年にしている
   - { year: 2013, title: { ja: Seventh Code, en: Seventh Code }, line: null }

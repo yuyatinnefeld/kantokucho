@@ -26,8 +26,8 @@ story:
       en: "On set Mizoguchi would say “react” and “do it psychologically,” and is said to have told an actor, “Do at least what your monthly salary is worth!” Shindo describes what he saw in the rushes as something that looked not like “film” but like “truth,” and later made the documentary Kenji Mizoguchi: The Life of a Film Director."
     source: https://bunshun.jp/bungeishunju/articles/h10929
 films:
-  - { year: 1952, title: { ja: "原爆の子", en: "Children of Hiroshima" }, line: null }
-  - { year: 1960, title: { ja: "裸の島", en: "The Naked Island" }, representative: true, line: null }
+  - { year: 1952, title: { ja: "原爆の子", en: "Children of Hiroshima" }, line: null, places: [hiroshima] }
+  - { year: 1960, title: { ja: "裸の島", en: "The Naked Island" }, representative: true, line: null, places: [hiroshima] }
   - { year: 1964, title: { ja: "鬼婆", en: "Onibaba" }, representative: true, line: null }
   - { year: 1968, title: { ja: "藪の中の黒猫", en: "Kuroneko" }, line: null }
   - { year: 1995, title: { ja: "午後の遺言状", en: "Will to Live" }, line: null }

@@ -38,13 +38,13 @@ films:
   - { year: 1944, title: { ja: "最後の突撃", en: "The Way Ahead" }, line: null }
   - { year: 1947, title: { ja: "邪魔者は殺せ", en: "Odd Man Out" }, representative: true, line: null }
   - { year: 1948, title: { ja: "落ちた偶像", en: "The Fallen Idol" }, line: null }
-  - { year: 1949, title: { ja: "第三の男", en: "The Third Man" }, representative: true, line: null }
+  - { year: 1949, title: { ja: "第三の男", en: "The Third Man" }, representative: true, line: null, places: [vienna] }
   - { year: 1951, title: { ja: "文化果つるところ", en: "Outcast of the Islands" }, line: null }
   - { year: 1953, title: { ja: "二つの世界の男", en: "The Man Between" }, line: null }
   - { year: 1955, title: { ja: "文なし横丁の人々", en: "A Kid for Two Farthings" }, line: null }
   - { year: 1956, title: { ja: "空中ぶらんこ", en: "Trapeze" }, line: null }
   - { year: 1958, title: { ja: "鍵", en: "The Key" }, line: null }
-  - { year: 1959, title: { ja: "ハバナの男", en: "Our Man in Havana" }, line: null }
+  - { year: 1959, title: { ja: "ハバナの男", en: "Our Man in Havana" }, line: null, places: [havana] }
   - { year: 1962, title: { ja: "戦艦バウンティ", en: "Mutiny on the Bounty" }, line: null }
   - { year: 1963, title: { ja: "逃げる男", en: "The Running Man" }, line: null }
   - { year: 1968, title: { ja: "オリバー!", en: "Oliver!" }, representative: true, line: null }

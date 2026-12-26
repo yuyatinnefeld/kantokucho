@@ -1,0 +1,36 @@
+# フローリアン・ヘンケル・フォン・ドナースマルク
+id: florian-henckel-von-donnersmarck
+wikidata: Q57932    # 2026-12-26 に Wikidata で確認
+name: { ja: フローリアン・ヘンケル・フォン・ドナースマルク, en: "Florian Henckel von Donnersmarck" }
+country: DE
+region: europe
+born: 1973
+died: null
+line: null
+line_en: null
+genres: [drama, history, thriller]
+themes: [surveillance, power, morality, memory]
+settings: [urban, historical]
+artistic_identities: [humanism, formalism]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and study" }
+    body:
+      ja: "1973年にケルンで生まれ、子ども時代をニューヨーク、ベルリン、フランクフルト、ブリュッセルで過ごした。filmportal.de にそう書いてある。1991年から93年までレニングラードでロシア語を学び、そのあとオックスフォード大学で哲学・政治・経済を学んで、1996年に修士を取った。同じ1996年には、リチャード・アッテンボロー監督の映画の現場で実習し、翌1997年にミュンヘンの映画テレビ大学（HFF）で演出を学び始めた。"
+      en: "He was born in Cologne in 1973 and spent his childhood in New York, Berlin, Frankfurt and Brussels, according to filmportal.de. From 1991 to 1993 he studied Russian in Leningrad, then philosophy, politics and economics at Oxford, taking his master's in 1996. That same year he trained on the set of a Richard Attenborough film, and in 1997 he began studying directing at the Academy of Television and Film in Munich (HFF)."
+    source: https://www.filmportal.de/en/person/florian-henckel-von-donnersmarck_ef764d2d8a482394e03053d50b371c7c
+  - heading: { ja: "初期の短編", en: "Early shorts" }
+    body:
+      ja: "初期の短編を、続けて撮った。filmportal.de の一覧に、1997年の『Mitternacht』、1998年の『Das Datum』、1999年の『Doberman』が並んでいる。2002年の短編『Der Templer』は、弟のセバスティアンといっしょに撮ったと書いてある。"
+      en: "He made a run of early shorts. filmportal.de lists Mitternacht (1997), Das Datum (1998) and Doberman (1999). It says the 2002 short Der Templer was made with his brother Sebastian."
+    source: https://www.filmportal.de/en/person/florian-henckel-von-donnersmarck_ef764d2d8a482394e03053d50b371c7c
+  - heading: { ja: "トラウマのかさぶた", en: "The scab over a wound" }
+    body:
+      ja: "『ある画家の数奇な運命』（2018）をめぐって、The Skinny に、ドナースマルクがエリア・カザンの自伝にある考えを引いたと書いてある。芸術は、トラウマという傷にできるかさぶただ、という考えだ。記事は書き手の要約で、本人の言葉そのものではない。"
+      en: "On Never Look Away (2018), The Skinny writes that Henckel von Donnersmarck quoted an idea from Elia Kazan's autobiography: that art is the scab that forms over the wound of trauma. The piece is the writer's summary, not his own words verbatim."
+    source: https://www.theskinny.co.uk/film/interviews/florian-henckel-von-donnersmarck-never-look-away
+films:
+  - { year: 2006, title: { ja: 善き人のためのソナタ, en: The Lives of Others }, representative: true, line: null, places: [berlin] }
+  - { year: 2010, title: { ja: ツーリスト, en: The Tourist }, line: null }
+  - { year: 2018, title: { ja: ある画家の数奇な運命, en: Never Look Away }, representative: true, line: null }

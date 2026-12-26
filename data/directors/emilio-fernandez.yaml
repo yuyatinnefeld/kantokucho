@@ -32,7 +32,7 @@ story:
     source: https://www.universalis.fr/encyclopedie/emilio-fernandez/
 
 films:
-  - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, representative: true, line: null }
+  - { year: 1943, title: { ja: "マリア・カンデラリア", en: "María Candelaria" }, representative: true, line: null, places: [mexico-city] }
   - { year: 1946, title: { ja: "Enamorada", en: "Enamorada" }, line: null }
   - { year: 1947, title: { ja: "真珠", en: "The Pearl" }, representative: true, line: null }
   - { year: 1949, title: { ja: "Pueblerina", en: "Pueblerina" }, line: null }

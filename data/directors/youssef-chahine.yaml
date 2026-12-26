@@ -31,7 +31,7 @@ story:
       en: "Chahine drew his stories from observing people. Encyclopedia.com quotes him as saying, \"If you love other people, every story is interesting.\" It says he wrote the screenplays for his most outstanding works. Later he said he spent about 80 percent of his time on politics, including raising money for films, and 20 percent on filmmaking."
     source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/youssef-chahine
 films:
-  - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, representative: true, line: null }
+  - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, representative: true, line: null, places: [cairo] }
   - { year: 1969, title: { ja: "大地", en: "The Land" }, representative: true, line: null }
   - { year: 1979, title: { ja: "Alexandria… Why?", en: "Alexandria… Why?" }, line: null }
   - { year: 1985, title: { ja: "Adieu Bonaparte", en: "Adieu Bonaparte" }, line: null }

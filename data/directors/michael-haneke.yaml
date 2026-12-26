@@ -36,11 +36,11 @@ story:
     source: https://www.criterion.com/current/posts/6347-funny-games-don-t-you-want-to-see-how-it-ends
 films:
   - { year: 1989, title: { ja: "セブンス・コンチネント", en: "The Seventh Continent" }, line: null }
-  - { year: 1992, title: { ja: "ベニーズ・ビデオ", en: "Benny's Video" }, line: null }
-  - { year: 1994, title: { ja: "71フラグメンツ", en: "71 Fragments of a Chronology of Chance" }, line: null }
+  - { year: 1992, title: { ja: "ベニーズ・ビデオ", en: "Benny's Video" }, line: null, places: [vienna] }
+  - { year: 1994, title: { ja: "71フラグメンツ", en: "71 Fragments of a Chronology of Chance" }, line: null, places: [vienna] }
   - { year: 1997, title: { ja: "ファニーゲーム", en: "Funny Games" }, line: null }
   - { year: 2000, title: { ja: "コード・アンノウン", en: "Code Unknown" }, line: null }
-  - { year: 2001, title: { ja: "ピアニスト", en: "The Piano Teacher" }, line: null }
+  - { year: 2001, title: { ja: "ピアニスト", en: "The Piano Teacher" }, line: null, places: [vienna] }
   - { year: 2003, title: { ja: "タイム・オブ・ザ・ウルフ", en: "Time of the Wolf" }, line: null }
   - { year: 2005, title: { ja: "隠された記憶", en: "Caché" }, representative: true, line: null }
   - { year: 2007, title: { ja: "ファニーゲーム U.S.A.", en: "Funny Games" }, line: null }

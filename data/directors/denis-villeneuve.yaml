@@ -42,16 +42,16 @@ story:
       en: "Villeneuve says that when he decided to make Dune, the only cinematographer he thought of was Greig Fraser, whom he calls a friend, a “psychiatrist” and a close ally. Fraser himself says Dune: Part Two was the hardest film he has ever done from a practical standpoint. Part One mixed anamorphic and spherical lenses, while Part Two used spherical lenses only."
     source: https://theasc.com/article/expanding-view-dune-part-two/
 films:
-  - { year: 1998, title: { ja: "Un 32 août sur terre", en: "August 32nd on Earth" }, line: null }
-  - { year: 2000, title: { ja: "Maelström", en: "Maelström" }, line: null }
-  - { year: 2000, title: { ja: "渦", en: "Maelstrom" }, line: null }
-  - { year: 2009, title: { ja: "静かなる叫び", en: "Polytechnique" }, line: null }
+  - { year: 1998, title: { ja: "Un 32 août sur terre", en: "August 32nd on Earth" }, line: null, places: [montreal] }
+  - { year: 2000, title: { ja: "Maelström", en: "Maelström" }, line: null, places: [montreal] }
+  - { year: 2000, title: { ja: "渦", en: "Maelstrom" }, line: null, places: [montreal] }
+  - { year: 2009, title: { ja: "静かなる叫び", en: "Polytechnique" }, line: null, places: [montreal] }
   - { year: 2010, title: { ja: "灼熱の魂", en: "Incendies" }, line: null }
   - { year: 2013, title: { ja: "複製された男", en: "Enemy" }, line: null }
   - { year: 2013, title: { ja: "プリズナーズ", en: "Prisoners" }, line: null }
   - { year: 2015, title: { ja: "ボーダーライン", en: "Sicario" }, line: null }
   - { year: 2016, title: { ja: "メッセージ", en: "Arrival" }, representative: true, line: null }
-  - { year: 2017, title: { ja: "ブレードランナー 2049", en: "Blade Runner 2049" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "ブレードランナー 2049", en: "Blade Runner 2049" }, representative: true, line: null, places: [los-angeles] }
   - { year: 2021, title: { ja: "DUNE/デューン 砂の惑星", en: "Dune" }, representative: true, line: null }
   - { year: 2024, title: { ja: "デューン 砂の惑星PART2", en: "Dune: Part Two" }, line: null }
   - { year: 2026, title: { ja: "デューン 砂の惑星PART3", en: "Dune: Part Three" }, fresh: 2026-12-19, line: null }   # 2026-12-18 日米同時公開

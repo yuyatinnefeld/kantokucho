@@ -28,7 +28,7 @@ story:
 films:
   - { year: 1993, title: { ja: "Deadly Maria", en: "Deadly Maria" }, line: null }
   - { year: 1997, title: { ja: "ウィンタースリーパー", en: "Winter Sleepers" }, line: null }
-  - { year: 1998, title: { ja: "ラン・ローラ・ラン", en: "Run Lola Run" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "ラン・ローラ・ラン", en: "Run Lola Run" }, representative: true, line: null, places: [berlin] }
   - { year: 2000, title: { ja: "プリンセス・アンド・ウォリアー", en: "The Princess and the Warrior" }, representative: true, line: null }
   - { year: 2002, title: { ja: "ヘヴン", en: "Heaven" }, line: null }
   - { year: 2006, title: { ja: "パフューム ある人殺しの物語", en: "Perfume: The Story of a Murderer" }, representative: true, line: null }

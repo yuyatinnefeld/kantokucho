@@ -35,6 +35,6 @@ story:
 films:
   - { year: 2009, title: { ja: "Guy and Madeline on a Park Bench", en: "Guy and Madeline on a Park Bench" }, line: null }
   - { year: 2014, title: { ja: "セッション", en: "Whiplash" }, representative: true, line: null }
-  - { year: 2016, title: { ja: "ラ・ラ・ランド", en: "La La Land" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "ラ・ラ・ランド", en: "La La Land" }, representative: true, line: null, places: [los-angeles] }
   - { year: 2018, title: { ja: "ファースト・マン", en: "First Man" }, representative: true, line: null }
   - { year: 2022, title: { ja: "バビロン", en: "Babylon" }, line: null }

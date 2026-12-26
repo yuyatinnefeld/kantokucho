@@ -37,7 +37,7 @@ story:
 films:
   - { year: 2003, title: { ja: "父、帰る", en: "The Return" }, representative: true, line: null }
   - { year: 2007, title: { ja: "The Banishment", en: "The Banishment" }, line: null }
-  - { year: 2011, title: { ja: "エレナの惑い", en: "Elena" }, line: null }
+  - { year: 2011, title: { ja: "エレナの惑い", en: "Elena" }, line: null, places: [moscow] }
   - { year: 2014, title: { ja: "裁かれるは善人のみ", en: "Leviathan" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ラブレス", en: "Loveless" }, representative: true, line: null }
   - { year: 2026, title: { ja: "Minotaur", en: "Minotaur" }, line: null }

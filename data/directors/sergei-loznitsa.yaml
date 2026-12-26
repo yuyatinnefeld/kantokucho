@@ -37,12 +37,12 @@ story:
     source: https://mubi.com/en/notebook/posts/essence-of-time-the-early-documentaries-of-sergei-loznitsa
 films:
   - { year: 2012, title: { ja: "霧の中", en: "In the Fog" }, line: null }
-  - { year: 2014, title: { ja: "マイダン", en: "Maidan" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "マイダン", en: "Maidan" }, representative: true, line: null, places: [kyiv] }
   - { year: 2015, title: { ja: "新生ロシア1991", en: "The Event" }, line: null }
   - { year: 2016, title: { ja: "アウステルリッツ", en: "Austerlitz" }, line: null }
   - { year: 2018, title: { ja: "粛清裁判", en: "The Trial" }, line: null }
   - { year: 2018, title: { ja: "ドンバス", en: "Donbass" }, line: null }
   - { year: 2019, title: { ja: "国葬", en: "State Funeral" }, representative: true, line: null }
-  - { year: 2021, title: { ja: "バビ・ヤール", en: "Babi Yar. Context" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "バビ・ヤール", en: "Babi Yar. Context" }, representative: true, line: null, places: [kyiv] }
   - { year: 2022, title: { ja: "破壊の自然史", en: "The Natural History of Destruction" }, line: null }
-  - { year: 2023, title: { ja: "キエフ裁判", en: "The Kiev Trial" }, line: null }
+  - { year: 2023, title: { ja: "キエフ裁判", en: "The Kiev Trial" }, line: null, places: [kyiv] }

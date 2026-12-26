@@ -28,7 +28,7 @@ films:
   - { year: 1963, title: { ja: "新婚生活", en: "The Householder" }, line: null }   # Q3633897
   - { year: 1965, title: { ja: "インドのシェイクスピア", en: "Shakespeare Wallah" }, line: null }   # Q3481272
   - { year: 1969, title: { ja: "情熱のシタール", en: "The Guru" }, line: null }   # Q3794370
-  - { year: 1970, title: { ja: "Bombay Talkie", en: "Bombay Talkie" }, line: null }   # Q3795410
+  - { year: 1970, title: { ja: "Bombay Talkie", en: "Bombay Talkie" }, line: null, places: [mumbai] }   # Q3795410
   - { year: 1972, title: { ja: "野蛮人たち", en: "Savages" }, line: null }   # Q3954950
   - { year: 1975, title: { ja: "プリンセスの自叙伝", en: "Autobiography of a Princess" }, line: null }   # Q3282924
   - { year: 1975, title: { ja: "The Wild Party", en: "The Wild Party" }, line: null }   # Q1057634
@@ -37,7 +37,7 @@ films:
   - { year: 1980, title: { ja: "マンハッタンのジェイン・オースティン", en: "Jane Austen in Manhattan" }, line: null }   # Q1405420
   - { year: 1981, title: { ja: "カルテット", en: "Quartet" }, line: null }   # Q2300191
   - { year: 1983, title: { ja: "熱砂の日", en: "Heat and Dust" }, line: null }   # Q2549369
-  - { year: 1984, title: { ja: "ボストニアン", en: "The Bostonians" }, line: null }   # Q2737011
+  - { year: 1984, title: { ja: "ボストニアン", en: "The Bostonians" }, line: null, places: [boston] }   # Q2737011
   - { year: 1986, title: { ja: "眺めのいい部屋", en: "眺めのいい部屋" }, representative: true, line: null }   # Q203574
   - { year: 1987, title: { ja: "モーリス", en: "Maurice" }, representative: true, line: null }   # Q432088
   - { year: 1989, title: { ja: "ニューヨークの奴隷たち", en: "Slaves of New York" }, line: null }   # Q2299481
@@ -49,5 +49,5 @@ films:
   - { year: 1998, title: { ja: "シャンヌのパリ、そしてアメリカ", en: "A Soldier's Daughter Never Cries" }, line: null }   # Q2299961
   - { year: 2000, title: { ja: "金色の嘘", en: "The Golden Bowl" }, line: null }   # Q1774070
   - { year: 2003, title: { ja: "ル・ディヴォース/パリに恋して", en: "Le Divorce" }, line: null }   # Q1306265
-  - { year: 2006, title: { ja: "上海の伯爵夫人", en: "The White Countess" }, line: null }   # Q332086
+  - { year: 2006, title: { ja: "上海の伯爵夫人", en: "The White Countess" }, line: null, places: [shanghai] }   # Q332086
   - { year: 2009, title: { ja: "最終目的地 (映画)", en: "The City of Your Final Destination" }, line: null }   # Q2974599

@@ -35,5 +35,5 @@ story:
       en: "Chebbi wrote the script for Ashkal with François-Michel Allegrini, a friend he met after arriving in France. CNC writes that the cinematographer was Hazem Berrabah. Tests showed that a very sensitive camera would overexpose the night scenes, so they chose to light only in spots and keep much of the dark. Chebbi cut the dialogue and often filmed the actors from a distance."
     source: https://www.cnc.fr/cinema/actualites/ashkal-lenquete-de-tunis-ou-comment-raconter-la-tunisie-par-le-prisme-du-cinema-de-genre_1878611
 films:
-  - { year: 2021, title: { ja: "Black Medusa", en: "Black Medusa" }, representative: true, line: null }
-  - { year: 2022, title: { ja: "Ashkal", en: "Ashkal" }, representative: true, line: null }
+  - { year: 2021, title: { ja: "Black Medusa", en: "Black Medusa" }, representative: true, line: null, places: [tunis] }
+  - { year: 2022, title: { ja: "Ashkal", en: "Ashkal" }, representative: true, line: null, places: [tunis] }

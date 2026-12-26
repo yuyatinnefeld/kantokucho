@@ -25,12 +25,12 @@ story:
       en: "Invited by a friend to make a film in Lebanon, Nasrallah spent four years in West Beirut. The Directors' Fortnight page says he wrote on cinema for the Lebanese paper As-Safir. He worked on the shoot of a film by Schloendorff and assisted Omar Amiralay. He treated Youssef Chahine as his mentor and co-wrote the screenplay of Adieu Bonaparte. He began writing Vols d'été in 1985 and completed it in 1988."
     source: https://quinzaine-cineastes.fr/en/director/yousry-nasrallah
 films:
-  - { year: 1993, title: { ja: "Mercedes", en: "Mercedes" }, line: null }
-  - { year: 1999, title: { ja: "El Madina", en: "El Madina" }, line: null }
+  - { year: 1993, title: { ja: "Mercedes", en: "Mercedes" }, line: null, places: [cairo] }
+  - { year: 1999, title: { ja: "El Madina", en: "El Madina" }, line: null, places: [cairo] }
   - { year: 2004, title: { ja: "Gate of the Sun", en: "Gate of the Sun" }, representative: true, line: null }
   - { year: 2004, title: { ja: "The Gate of Sun", en: "The Gate of Sun" }, line: null }
-  - { year: 2008, title: { ja: "The Aquarium", en: "The Aquarium" }, line: null }
-  - { year: 2009, title: { ja: "Scheherazade, Tell Me a Story", en: "Scheherazade, Tell Me a Story" }, line: null }
-  - { year: 2012, title: { ja: "After the Battle", en: "After the Battle" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "The Aquarium", en: "The Aquarium" }, line: null, places: [cairo] }
+  - { year: 2009, title: { ja: "Scheherazade, Tell Me a Story", en: "Scheherazade, Tell Me a Story" }, line: null, places: [cairo] }
+  - { year: 2012, title: { ja: "After the Battle", en: "After the Battle" }, representative: true, line: null, places: [cairo] }
   - { year: 2016, title: { ja: "Brooks, Meadows and Lovely Faces", en: "Brooks, Meadows and Lovely Faces" }, line: null }
   - { year: 2017, title: { ja: "18 Days", en: "18 Days" }, line: null }

@@ -50,12 +50,12 @@ films:
   - { year: 1982, title: { ja: ハメット, en: Hammett }, line: null }
   - { year: 1982, title: { ja: ことの次第, en: The State of Things }, line: null }
   - { year: 1984, title: { ja: パリ、テキサス, en: "Paris, Texas" }, representative: true, line: null }
-  - { year: 1985, title: { ja: 東京画, en: Tokyo-Ga }, line: null }
-  - { year: 1987, title: { ja: ベルリン・天使の詩, en: Wings of Desire }, representative: true, line: null }
+  - { year: 1985, title: { ja: 東京画, en: Tokyo-Ga }, line: null, places: [tokyo] }
+  - { year: 1987, title: { ja: ベルリン・天使の詩, en: Wings of Desire }, representative: true, line: null, places: [berlin] }
   - { year: 1989, title: { ja: 都市とモードのビデオノート, en: Notebook on Cities and Clothes }, line: null }
   - { year: 1991, title: { ja: 夢の涯てまでも, en: Until the End of the World }, line: null }
-  - { year: 1993, title: { ja: 時の翼にのって/ファラウェイ・ソー・クロース!, en: "Faraway, So Close!" }, line: null }
-  - { year: 1994, title: { ja: リスボン物語, en: Lisbon Story }, line: null }
+  - { year: 1993, title: { ja: 時の翼にのって/ファラウェイ・ソー・クロース!, en: "Faraway, So Close!" }, line: null, places: [berlin] }
+  - { year: 1994, title: { ja: リスボン物語, en: Lisbon Story }, line: null, places: [lisbon] }
   - { year: 1995, title: { ja: 愛のめぐりあい, en: Beyond the Clouds }, co_directors: [Michelangelo Antonioni], line: null }
   - { year: 1997, title: { ja: エンド・オブ・バイオレンス, en: The End of Violence }, line: null }
   - { year: 1999, title: { ja: ブエナ・ビスタ・ソシアル・クラブ, en: Buena Vista Social Club }, line: null }
@@ -71,5 +71,5 @@ films:
   - { year: 2016, title: { ja: アランフエスの麗しき日々, en: The Beautiful Days of Aranjuez }, line: null }
   - { year: 2017, title: { ja: 世界の涯ての鼓動, en: Submergence }, line: null }
   - { year: 2018, title: { ja: "Pope Francis: A Man of His Word", en: "Pope Francis: A Man of His Word" }, line: null }
-  - { year: 2023, title: { ja: PERFECT DAYS, en: Perfect Days }, representative: true, line: null }
+  - { year: 2023, title: { ja: PERFECT DAYS, en: Perfect Days }, representative: true, line: null, places: [tokyo] }
   - { year: 2023, title: { ja: アンゼルム “傷ついた世界”の芸術家, en: Anselm }, line: null }

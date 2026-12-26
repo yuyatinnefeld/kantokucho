@@ -43,12 +43,12 @@ films:
   - { year: 1999, title: { ja: "イギリスから来た男", en: "The Limey" }, line: null }
   - { year: 2000, title: { ja: "エリン・ブロコビッチ", en: "Erin Brockovich" }, line: null }
   - { year: 2000, title: { ja: "トラフィック", en: "Traffic" }, representative: true, line: null }
-  - { year: 2001, title: { ja: "オーシャンズ11", en: "Ocean's Eleven" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "オーシャンズ11", en: "Ocean's Eleven" }, representative: true, line: null, places: [las-vegas] }
   - { year: 2002, title: { ja: "ソラリス", en: "Solaris" }, line: null }
   - { year: 2002, title: { ja: "フル・フロンタル", en: "Full Frontal" }, line: null }
   - { year: 2004, title: { ja: "オーシャンズ12", en: "Ocean's Twelve" }, line: null }
   - { year: 2005, title: { ja: "Bubble/バブル", en: "Bubble" }, line: null }
-  - { year: 2006, title: { ja: "さらば、ベルリン", en: "The Good German" }, line: null }
+  - { year: 2006, title: { ja: "さらば、ベルリン", en: "The Good German" }, line: null, places: [berlin] }
   - { year: 2007, title: { ja: "オーシャンズ13", en: "Ocean's Thirteen" }, line: null }
   - { year: 2008, title: { ja: "チェ 28歳の革命", en: "Che: Part One" }, line: null }
   - { year: 2008, title: { ja: "チェ", en: "Che: The Argentine" }, line: null }

@@ -35,10 +35,10 @@ story:
 films:
   - { year: 1977, title: { ja: "デュエリスト/決闘者", en: "The Duellists" }, line: null }
   - { year: 1979, title: { ja: "エイリアン", en: "Alien" }, representative: true, line: null }
-  - { year: 1982, title: { ja: "ブレードランナー", en: "Blade Runner" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "ブレードランナー", en: "Blade Runner" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1985, title: { ja: "レジェンド/光と闇の伝説", en: "Legend" }, line: null }
   - { year: 1987, title: { ja: "誰かに見られてる", en: "Someone to Watch Over Me" }, line: null }
-  - { year: 1989, title: { ja: "ブラック・レイン", en: "Black Rain" }, line: null }
+  - { year: 1989, title: { ja: "ブラック・レイン", en: "Black Rain" }, line: null, places: [osaka, new-york] }
   - { year: 1991, title: { ja: "テルマ&ルイーズ", en: "Thelma & Louise" }, line: null }
   - { year: 1992, title: { ja: "1492 コロンブス", en: "1492: Conquest of Paradise" }, line: null }
   - { year: 1996, title: { ja: "白い嵐", en: "White Squall" }, line: null }

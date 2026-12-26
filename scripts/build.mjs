@@ -12,6 +12,7 @@ import { buildSearch } from '../sites/search/build.mjs';
 import { buildMovements } from '../sites/movements/build.mjs';
 import { buildAwards } from '../sites/awards/build.mjs';
 import { buildStudios } from '../sites/studios/build.mjs';
+import { buildPlaces } from '../sites/places/build.mjs';
 import { buildAbout } from '../sites/about/build.mjs';
 import { langGate, SITE_URL } from '../sites/layout.mjs';
 import { LANGS } from '../sites/i18n.mjs';
@@ -45,6 +46,7 @@ const yearsN = buildYear(data, out);      // /<lang>/year/     同じ年（作�
 buildSearch(data, out);                  // /<lang>/search/  さがす（タグの掛け合わせ）
 const fests = buildAwards(data, out);    // /<lang>/awards/   映画祭
 buildStudios(data, out);                 // /<lang>/studios/  制作会社（総合ページ）
+const placesN = buildPlaces(data, out);  // /<lang>/map/   舞台（英語は Map）（都市ごとの作品。都市の数を返す）
 buildAbout(out);                         // /<lang>/about/    このサイトについて
 
 writeFileSync(join(out, '.nojekyll'), ''); // GitHub Pages に Jekyll 処理をさせない
@@ -74,4 +76,4 @@ if (SITE_URL) {
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
 }
 
-console.log(`✓ dist/ を書き出しました — ${LANGS.join(' / ')} それぞれに監督ページ ${pages} 枚、系譜、好きな5人（選べる監督 ${three} 人）、仲間 ${moves} 組、棚 ${shelves} 段、同じ年（${yearsN} 年分）、映画祭 ${fests} 件`);
+console.log(`✓ dist/ を書き出しました — ${LANGS.join(' / ')} それぞれに監督ページ ${pages} 枚、系譜、好きな5人（選べる監督 ${three} 人）、仲間 ${moves} 組、棚 ${shelves} 段、同じ年（${yearsN} 年分）、映画祭 ${fests} 件、舞台の都市 ${placesN} 件`);

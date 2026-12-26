@@ -42,7 +42,7 @@ films:
   - { year: 1988, title: { ja: "バロン", en: "The Adventures of Baron Munchausen" }, line: null }
   - { year: 1991, title: { ja: "フィッシャー・キング", en: "The Fisher King" }, line: null }
   - { year: 1995, title: { ja: "12モンキーズ", en: "12 Monkeys" }, representative: true, line: null }
-  - { year: 1998, title: { ja: "ラスベガスをやっつけろ", en: "Fear and Loathing in Las Vegas" }, line: null }
+  - { year: 1998, title: { ja: "ラスベガスをやっつけろ", en: "Fear and Loathing in Las Vegas" }, line: null, places: [las-vegas] }
   - { year: 2005, title: { ja: "ブラザーズ・グリム", en: "The Brothers Grimm" }, line: null }
   - { year: 2005, title: { ja: "ローズ・イン・タイドランド", en: "Tideland" }, line: null }
   - { year: 2009, title: { ja: "Dr.パルナサスの鏡", en: "The Imaginarium of Doctor Parnassus" }, line: null }

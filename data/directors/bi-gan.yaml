@@ -51,6 +51,6 @@ story:
     source: https://nofilmschool.com/long-days-journey-night-single-take-interview
 
 films:
-  - { year: 2015, title: { ja: "凱里ブルース", en: "Kaili Blues" }, representative: true, line: null }
-  - { year: 2018, title: { ja: "ロングデイズ・ジャーニー この夜の涯てへ", en: "Long Day's Journey into Night" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "凱里ブルース", en: "Kaili Blues" }, representative: true, line: null, places: [kaili] }
+  - { year: 2018, title: { ja: "ロングデイズ・ジャーニー この夜の涯てへ", en: "Long Day's Journey into Night" }, representative: true, line: null, places: [kaili] }
   - { year: 2025, title: { ja: "Resurrection", en: "Resurrection" }, representative: true, line: null }

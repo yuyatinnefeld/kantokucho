@@ -38,5 +38,5 @@ story:
 films:
   - { year: 2003, title: { ja: "ステーション・エージェント", en: "The Station Agent" }, representative: true, line: null }
   - { year: 2007, title: { ja: "扉をたたく人", en: "The Visitor" }, representative: true, line: null }
-  - { year: 2015, title: { ja: "スポットライト 世紀のスクープ", en: "Spotlight" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "スポットライト 世紀のスクープ", en: "Spotlight" }, representative: true, line: null, places: [boston] }
   - { year: 2021, title: { ja: "スティルウォーター", en: "Stillwater" }, line: null }

@@ -50,7 +50,7 @@ films:
   - { year: 1961, title: { ja: "夜", en: "La Notte" }, line: null }
   - { year: 1962, title: { ja: "太陽はひとりぼっち", en: "L'Eclisse" }, line: null }
   - { year: 1964, title: { ja: "赤い砂漠", en: "Red Desert" }, representative: true, line: null }
-  - { year: 1966, title: { ja: "欲望", en: "Blow-Up" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "欲望", en: "Blow-Up" }, representative: true, line: null, places: [london] }
   - { year: 1970, title: { ja: "砂丘", en: "Zabriskie Point" }, line: null }
   - { year: 1972, title: { ja: "中国", en: "Chung Kuo, Cina" }, line: null }
   - { year: 1975, title: { ja: "さすらいの二人", en: "The Passenger" }, line: null }

@@ -2,6 +2,7 @@
 id: travel-latin-america
 order: 31
 cut: travel   # 切り口：映画で旅する
+places: [latin-america]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "南米とメキシコ", en: "Latin America" }
 about: { ja: "国境も海岸も、若さのまま越えていく。", en: "Borders and coastlines, crossed while still young." }
 directors:

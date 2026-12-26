@@ -43,7 +43,7 @@ story:
 films:
   - { year: 1980, title: { ja: "パーマネント・バケーション", en: "Permanent Vacation" }, line: null }
   - { year: 1984, title: { ja: "ストレンジャー・ザン・パラダイス", en: "Stranger Than Paradise" }, representative: true, line: null }
-  - { year: 1986, title: { ja: "ダウン・バイ・ロー", en: "Down by Law" }, line: null }
+  - { year: 1986, title: { ja: "ダウン・バイ・ロー", en: "Down by Law" }, line: null, places: [new-orleans] }
   - { year: 1989, title: { ja: "ミステリー・トレイン", en: "Mystery Train" }, line: null }
   - { year: 1991, title: { ja: "ナイト・オン・ザ・プラネット", en: "Night on Earth" }, line: null }
   - { year: 1995, title: { ja: "デッドマン", en: "Dead Man" }, representative: true, line: null }
@@ -52,7 +52,7 @@ films:
   - { year: 2003, title: { ja: "コーヒー&シガレッツ", en: "Coffee and Cigarettes" }, line: null }
   - { year: 2005, title: { ja: "ブロークン・フラワーズ", en: "Broken Flowers" }, line: null }
   - { year: 2009, title: { ja: "リミッツ・オブ・コントロール", en: "The Limits of Control" }, line: null }
-  - { year: 2013, title: { ja: "オンリー・ラヴァーズ・レフト・アライヴ", en: "Only Lovers Left Alive" }, line: null }
+  - { year: 2013, title: { ja: "オンリー・ラヴァーズ・レフト・アライヴ", en: "Only Lovers Left Alive" }, line: null, places: [detroit] }
   - { year: 2016, title: { ja: "パターソン", en: "Paterson" }, representative: true, line: null }
   - { year: 2016, title: { ja: "ギミー・デンジャー", en: "Gimme Danger" }, line: null }
   - { year: 2019, title: { ja: "デッド・ドント・ダイ", en: "The Dead Don't Die" }, line: null }

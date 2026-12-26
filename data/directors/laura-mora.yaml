@@ -34,5 +34,5 @@ story:
       en: "The Kings of the World is set on the road from Medellín through the cordillera to the sea. Much Colombian cinema follows migration from countryside to city, but here the boys travel from city to countryside. Mora says she wanted to film the landscape so viewers would feel its pressure and tension. The story is set in 2016, when the peace process was in crisis. Land restitution is at its centre."
     source: https://www.vozpopuli.com/altavoz/cultura/reyes-mundo.html
 films:
-  - { year: 2017, title: { ja: "Killing Jesus", en: "Killing Jesus" }, representative: true, line: null }
-  - { year: 2022, title: { ja: "Los reyes del mundo", en: "The Kings of the World" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "Killing Jesus", en: "Killing Jesus" }, representative: true, line: null, places: [medellin] }
+  - { year: 2022, title: { ja: "Los reyes del mundo", en: "The Kings of the World" }, representative: true, line: null, places: [medellin] }

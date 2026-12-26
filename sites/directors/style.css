@@ -332,6 +332,8 @@ body > .top, header.top { position: relative; z-index: 5; }
 
 /* 最高賞の印。作品の横と、監督の名前の下に出す。押すと映画祭のページのその映画祭へ */
 .award { display: inline-block; margin-left: 8px; padding: 1px 8px; border: 1px solid #C9A24B; border-radius: 999px; background: var(--gold-soft); color: var(--gold-ink); font-size: 12px; font-weight: 500; line-height: 1.6; white-space: nowrap; vertical-align: 2px; text-decoration: none; }
+.place-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border: 1px solid var(--accent); border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 500; line-height: 18px; text-decoration: none; vertical-align: 2px; }
+body:not(.p-movements) a.place-tag:hover, body:not(.p-movements) a.place-tag:focus-visible { border-color: var(--accent-fill); background: var(--accent-fill); color: #FAF8F2; } /* 緑の面に、白に近い字（暗い画面でも字は明るいまま。純白は使わない）。body:not(.p-movements) a:hover の色（茶）に負けないよう、同じ書き方で1つ強くしてある */
 .award::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: #C9A24B; vertical-align: 1px; }
 .award:hover { background: var(--gold-hover); }
 .awards-of { display: flex; flex-direction: column; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; }
@@ -1218,3 +1220,17 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 :is(.rt-steps, .three-nav) .dir-step:hover { border-color: var(--ink); box-shadow: none; }
 :is(.rt-steps, .three-nav) .dir-step:is([aria-current="step"], [aria-expanded="true"]) { border-color: var(--accent-fill); background: color-mix(in srgb, var(--accent-fill) 12%, transparent); color: var(--ink); }
 .deep-main .style-body > .id-desc + .style-sentence { margin-top: 20px; }
+
+/* 作品のカードの舞台：作品の舞台になった都市のタグと、舞台のページへの入口 */
+.deep-places { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; margin: 10px 0 0; }
+.deep-places .place-tag { margin-left: 0; margin-right: 8px; }
+.deep-places-l { margin-right: 10px; font-size: 12px; color: var(--muted); }
+.deep-places-go { margin-left: 4px; font-size: 13px; }
+.hero-places { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; margin: 14px 0 22px; }
+.hero-places .place-tag { margin-left: 0; margin-right: 8px; }
+
+/* 棚・運動のページから、舞台のページへ */
+.shelf-places { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; margin: 12px 0 4px; }
+.shelf-places .lbl { margin-right: 10px; font-size: 12px; color: var(--muted); }
+.shelf-places .place-tag { margin-left: 0; margin-right: 8px; }
+.mv-hero .settings .place-tag { margin-left: 0; margin-right: 8px; }

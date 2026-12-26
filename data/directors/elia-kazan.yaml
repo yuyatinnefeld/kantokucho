@@ -32,13 +32,13 @@ story:
       en: "In 1947 Kazan directed Tennessee Williams’ A Streetcar Named Desire on Broadway and then Marlon Brando in the 1951 film, and he also directed Arthur Miller’s All My Sons (1947) and Death of a Salesman (1948). On the Waterfront (1954) won eight Academy Awards including Best Picture and Kazan’s second Best Director Oscar. East of Eden (1955) was James Dean’s first major role and Splendor in the Grass (1961) gave Warren Beatty his."
     source: https://www.tcm.com/articles/featured-directors/102762/elia-kazan-profile
 films:
-  - { year: 1945, title: { ja: "ブルックリン横丁", en: "A Tree Grows in Brooklyn" }, line: null }
+  - { year: 1945, title: { ja: "ブルックリン横丁", en: "A Tree Grows in Brooklyn" }, line: null, places: [new-york] }
   - { year: 1947, title: { ja: "紳士協定", en: "Gentleman's Agreement" }, line: null }
   - { year: 1947, title: { ja: "大草原", en: "The Sea of Grass" }, line: null }
   - { year: 1947, title: { ja: "影なき殺人", en: "Boomerang" }, line: null }
   - { year: 1949, title: { ja: "ピンキー", en: "Pinky" }, line: null }
   - { year: 1950, title: { ja: "暗黒の恐怖", en: "Panic in the Streets" }, line: null }
-  - { year: 1951, title: { ja: "欲望という名の電車", en: "A Streetcar Named Desire" }, representative: true, line: null }
+  - { year: 1951, title: { ja: "欲望という名の電車", en: "A Streetcar Named Desire" }, representative: true, line: null, places: [new-orleans] }
   - { year: 1952, title: { ja: "革命児サパタ", en: "Viva Zapata!" }, line: null }
   - { year: 1953, title: { ja: "綱渡りの男", en: "Man on a Tightrope" }, line: null }
   - { year: 1954, title: { ja: "波止場", en: "On the Waterfront" }, representative: true, line: null }

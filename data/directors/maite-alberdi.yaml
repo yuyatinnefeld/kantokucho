@@ -31,8 +31,8 @@ story:
     source: https://screendaily.com/features/maite-alberdi-on-the-eternal-memory-alzheimers-is-a-context-but-this-is-a-love-story/5189247.article
 films:
   - { year: 2011, title: { ja: "The Lifeguard", en: "The Lifeguard" }, line: null }
-  - { year: 2014, title: { ja: "Tea Time", en: "Tea Time" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "Tea Time", en: "Tea Time" }, representative: true, line: null, places: [santiago] }
   - { year: 2016, title: { ja: "The Children", en: "The Children" }, line: null }
-  - { year: 2020, title: { ja: "老人ホームのスパイ", en: "The Mole Agent" }, representative: true, line: null }
-  - { year: 2023, title: { ja: "永遠の記憶", en: "The Eternal Memory" }, representative: true, line: null }
+  - { year: 2020, title: { ja: "老人ホームのスパイ", en: "The Mole Agent" }, representative: true, line: null, places: [santiago] }
+  - { year: 2023, title: { ja: "永遠の記憶", en: "The Eternal Memory" }, representative: true, line: null, places: [santiago] }
   - { year: 2024, title: { ja: "In Her Place", en: "In Her Place" }, line: null }

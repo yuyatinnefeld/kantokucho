@@ -32,7 +32,7 @@ story:
 films:
   - { year: 1984, title: { ja: "ボーイ・ミーツ・ガール", en: "Boy Meets Girl" }, line: null }
   - { year: 1986, title: { ja: "汚れた血", en: "Mauvais Sang" }, line: null }
-  - { year: 1991, title: { ja: "ポンヌフの恋人", en: "Les Amants du Pont-Neuf" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "ポンヌフの恋人", en: "Les Amants du Pont-Neuf" }, representative: true, line: null, places: [paris] }
   - { year: 1999, title: { ja: "ポーラX", en: "Pola X" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ホーリー・モーターズ", en: "Holy Motors" }, representative: true, line: null }
   - { year: 2021, title: { ja: "アネット", en: "Annette" }, line: null }

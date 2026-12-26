@@ -15,8 +15,9 @@ const NAV = [
   ['three', 'faves/'],
   ['movements', 'm/'],
   ['shelves', 'shelves/'],
-  ['awards', 'awards/'],
+  ['places', 'map/'],
   ['year', 'year/'],
+  ['awards', 'awards/'],
   ['quiz', 'quiz/'],
   ['kancho', 'kancho/'],
 ];

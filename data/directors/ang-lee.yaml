@@ -51,7 +51,7 @@ films:
   - { year: 2000, title: { ja: "グリーン・デスティニー", en: "Crouching Tiger, Hidden Dragon" }, representative: true, line: null }
   - { year: 2003, title: { ja: "ハルク", en: "Hulk" }, line: null }
   - { year: 2005, title: { ja: "ブロークバック・マウンテン", en: "Brokeback Mountain" }, representative: true, line: null }
-  - { year: 2007, title: { ja: "ラスト、コーション", en: "Lust, Caution" }, line: null }
+  - { year: 2007, title: { ja: "ラスト、コーション", en: "Lust, Caution" }, line: null, places: [shanghai, hong-kong] }
   - { year: 2009, title: { ja: "ウッドストックがやってくる!", en: "Taking Woodstock" }, line: null }
   - { year: 2012, title: { ja: "ライフ・オブ・パイ/トラと漂流した227日", en: "Life of Pi" }, line: null }
   - { year: 2016, title: { ja: "ビリー・リンの永遠の一日", en: "Billy Lynn's Long Halftime Walk" }, line: null }

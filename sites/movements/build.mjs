@@ -98,6 +98,13 @@ ${bars}
         // 舞台は、その舞台のページ（/<lang>/settings/#id）へのリンクにする
         const settings = (m.settings || []).map((id) => `<a class="setting-tag" href="${up}settings/#${id}">${esc(data.tags?.settings?.[id]?.[lang] ?? id)}</a>`).join('');
 
+        // この運動の仲間の作品の舞台（作品の places）。作品の多い街から。押すと、舞台のページの、その国の街の地図へ
+        const cc = new Map();
+        for (const d of ms) for (const f of d.films || []) for (const p of f._places || []) cc.set(p.id, { p, n: (cc.get(p.id)?.n || 0) + 1 });
+        const cities = [...cc.values()].sort((a, b) => b.n - a.n || pick(a.p, lang).localeCompare(pick(b.p, lang))).slice(0, 6);
+        const cityRow = [...cc.values()].reduce((a, x) => a + x.n, 0) >= 2
+          ? `<p class="settings"><span class="lbl">${t.movesCities}</span>${cities.map(({ p, n }) => `<a class="place-tag" href="${up}map/${p.country.toLowerCase()}/#map:${p.id}" title="${esc(t.placeTagTitle(pick(p, lang)))}">${esc(pick(p, lang))} ${n}</a>`).join('')}</p>` : '';
+
         const body = `
 ${standalone ? `<p class="back"><a href="../">${t.movesBack}</a></p>` : ''}
 <section class="mv-hero" style="--g:${m.color}">
@@ -107,6 +114,7 @@ ${standalone ? `<p class="back"><a href="../">${t.movesBack}</a></p>` : ''}
   ${m.about ? `<p class="about">${esc(m.about[lang])}</p>` : ''}
   <p class="history">${esc(m.history[lang])}</p>
   ${settings ? `<p class="settings"><span class="lbl">${t.movesSettings}</span>${settings}</p>` : ''}
+  ${cityRow}
   ${m.first ? `<p class="first"><span class="lbl">${t.movesFirst}</span>${t.movesFirstFilm(esc(m.first[lang]), name(m.first.director), m.first.year)}</p>` : ''}
 </section>
 <section><h2 class="rule">${t.movesWho}</h2>${core ? `<p class="guide">${t.movesCore(core)}</p>` : ''}<ul class="people">${people}</ul></section>

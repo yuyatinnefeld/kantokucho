@@ -36,5 +36,5 @@ story:
       en: "Ayouch built an arts centre in Sidi Moumen, the suburb where he filmed Horses of God. The Irish Times writes that the neighbourhood lacked a place where young people could freely tell their own stories. Casablanca Beats follows a former rapper who teaches hip-hop there. The young cast are non-professionals, and shooting, writing and editing took more than three years. He says he knew he would need three or four years."
     source: https://www.irishtimes.com/culture/film/music-and-dancing-is-like-oxygen-it-s-super-important-1.4856673
 films:
-  - { year: 2000, title: { ja: "Ali Zaoua", en: "Ali Zaoua" }, representative: true, line: null }
-  - { year: 2021, title: { ja: "カサブランカ・ビーツ", en: "Casablanca Beats" }, representative: true, line: null }
+  - { year: 2000, title: { ja: "Ali Zaoua", en: "Ali Zaoua" }, representative: true, line: null, places: [casablanca] }
+  - { year: 2021, title: { ja: "カサブランカ・ビーツ", en: "Casablanca Beats" }, representative: true, line: null, places: [casablanca] }

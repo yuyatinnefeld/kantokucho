@@ -53,9 +53,9 @@ films:
   - { year: 1978, title: { ja: "フューリー", en: "The Fury" }, line: null }
   - { year: 1980, title: { ja: "殺しのドレス", en: "Dressed to Kill" }, line: null }
   - { year: 1981, title: { ja: "ミッドナイトクロス", en: "Blow Out" }, representative: true, line: null }
-  - { year: 1983, title: { ja: "スカーフェイス", en: "Scarface" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "スカーフェイス", en: "Scarface" }, representative: true, line: null, places: [miami] }
   - { year: 1984, title: { ja: "ボディ・ダブル", en: "Body Double" }, line: null }
-  - { year: 1987, title: { ja: "アンタッチャブル", en: "The Untouchables" }, line: null }
+  - { year: 1987, title: { ja: "アンタッチャブル", en: "The Untouchables" }, line: null, places: [chicago] }
   - { year: 1989, title: { ja: "カジュアリティーズ", en: "Casualties of War" }, line: null }
   - { year: 1990, title: { ja: "虚栄のかがり火", en: "The Bonfire of the Vanities" }, line: null }
   - { year: 1992, title: { ja: "レイジング・ケイン", en: "Raising Cain" }, line: null }

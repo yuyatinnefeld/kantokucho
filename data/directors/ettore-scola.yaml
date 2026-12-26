@@ -62,5 +62,5 @@ films:
   - { year: 2001, title: { ja: "Another World Is Possible", en: "Another World Is Possible" }, line: null }   # Q4003634
   - { year: 2001, title: { ja: "不公平な競争", en: "Unfair Competition" }, line: null }   # Q643827
   - { year: 2002, title: { ja: "Letters from Palestine", en: "Letters from Palestine" }, line: null }   # Q3831150
-  - { year: 2003, title: { ja: "Gente di Roma", en: "Gente di Roma" }, line: null }   # Q1058019
+  - { year: 2003, title: { ja: "Gente di Roma", en: "Gente di Roma" }, line: null, places: [rome] }   # Q1058019
   - { year: 2013, title: { ja: "フェデリコという不思議な存在", en: "How Strange to Be Named Federico" }, line: null }   # Q16539444

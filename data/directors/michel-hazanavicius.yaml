@@ -32,7 +32,7 @@ story:
     source: https://www.bfi.org.uk/interviews/playing-godard-michel-hazanavicius-louis-garrel-redoubtable
 
 films:
-  - { year: 2006, title: { ja: "OSS 117 私を愛したカフェオーレ", en: "OSS 117: Cairo, Nest of Spies" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "OSS 117 私を愛したカフェオーレ", en: "OSS 117: Cairo, Nest of Spies" }, representative: true, line: null, places: [cairo] }
   - { year: 2011, title: { ja: "アーティスト", en: "The Artist" }, representative: true, line: null }
   - { year: 2014, title: { ja: "あの日の声を探して", en: "The Search" }, representative: true, line: null }
   - { year: 2017, title: { ja: "グッバイ・ゴダール！", en: "Redoubtable" }, line: null }

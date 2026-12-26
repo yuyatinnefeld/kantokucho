@@ -32,7 +32,7 @@ story:
       en: "If Beale Street Could Talk (2018) adapts James Baldwin’s novel. The Underground Railroad (2021) is a 10-episode limited series based on Colson Whitehead’s novel, shot by James Laxton and scored by Nicholas Britell, and Mufasa: The Lion King (2024) is Jenkins’s first blockbuster and his fourth feature."
     source: https://www.criterion.com/current/posts/7390-barry-jenkins-s-the-underground-railroad
 films:
-  - { year: 2008, title: { ja: "Medicine for Melancholy", en: "Medicine for Melancholy" }, representative: true, line: null }
-  - { year: 2016, title: { ja: "ムーンライト", en: "Moonlight" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "Medicine for Melancholy", en: "Medicine for Melancholy" }, representative: true, line: null, places: [san-francisco] }
+  - { year: 2016, title: { ja: "ムーンライト", en: "Moonlight" }, representative: true, line: null, places: [miami] }
   - { year: 2018, title: { ja: "ビール・ストリートの恋人たち", en: "If Beale Street Could Talk" }, representative: true, line: null }
   - { year: 2024, title: { ja: "ライオン・キング：ムファサ", en: "Mufasa: The Lion King" }, line: null }

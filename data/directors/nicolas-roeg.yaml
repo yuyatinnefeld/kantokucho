@@ -42,7 +42,7 @@ story:
 films:
   - { year: 1970, title: { ja: "パフォーマンス", en: "Performance" }, co_directors: ["Donald Cammell"], line: null }
   - { year: 1971, title: { ja: "美しき冒険旅行", en: "Walkabout" }, representative: true, line: null }
-  - { year: 1973, title: { ja: "赤い影", en: "Don't Look Now" }, representative: true, line: null }
+  - { year: 1973, title: { ja: "赤い影", en: "Don't Look Now" }, representative: true, line: null, places: [venice] }
   - { year: 1976, title: { ja: "地球に落ちて来た男", en: "The Man Who Fell to Earth" }, representative: true, line: null }
   - { year: 1980, title: { ja: "ジェラシー", en: "Bad Timing" }, line: null }
   - { year: 1983, title: { ja: "ユリーカ", en: "Eureka" }, line: null }

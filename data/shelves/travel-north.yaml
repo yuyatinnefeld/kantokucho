@@ -2,6 +2,7 @@
 id: travel-north
 order: 43
 cut: travel   # 切り口：映画で旅する
+places: [fi, no, se, dk]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "北の国", en: "The North" }
 about: { ja: "雪と白夜と、長い沈黙。", en: "Snow, white nights and long silences." }
 directors:

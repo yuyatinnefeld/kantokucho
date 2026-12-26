@@ -2,6 +2,7 @@
 id: travel-france
 order: 33
 cut: travel   # 切り口：映画で旅する
+places: [fr]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "フランスの道ばた", en: "French roadsides" }
 about: { ja: "パリを出て、南の海辺と冬の畑へ。", en: "Out of Paris, toward southern beaches and winter fields." }
 directors:

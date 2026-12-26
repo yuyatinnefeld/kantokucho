@@ -25,6 +25,6 @@ story:
       en: "A physicist by training, Padilha went through more than 24 hours of footage of the hijacking. He also interviewed police officers, social workers and street kids who knew Sandro. Some officers were filmed masked, since speaking openly could cost them their jobs. A hostage's testimony, gathered months after the event, contradicted the impression the footage gave. The city of Rio partly financed the film."
     source: https://www.salon.com/2003/10/08/padilha/
 films:
-  - { year: 2002, title: { ja: "バス174", en: "Bus 174" }, representative: true, line: null }
-  - { year: 2007, title: { ja: "エリート・スクワッド", en: "Elite Squad" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "バス174", en: "Bus 174" }, representative: true, line: null, places: [rio-de-janeiro] }
+  - { year: 2007, title: { ja: "エリート・スクワッド", en: "Elite Squad" }, representative: true, line: null, places: [rio-de-janeiro] }
   - { year: 2014, title: { ja: "ロボコップ", en: "RoboCop" }, representative: true, line: null }

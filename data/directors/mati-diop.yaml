@@ -37,6 +37,6 @@ story:
     source: https://www.irishtimes.com/culture/film/2024/10/25/dahomey-director-mati-diop-i-felt-i-had-the-responsibility-to-make-sure-a-new-wave-of-african-cinema-exists
 
 films:
-  - { year: 2013, title: { ja: "Mille Soleils", en: "A Thousand Suns" }, representative: true, line: null }
-  - { year: 2019, title: { ja: "アトランティックス", en: "Atlantics" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "Mille Soleils", en: "A Thousand Suns" }, representative: true, line: null, places: [dakar] }
+  - { year: 2019, title: { ja: "アトランティックス", en: "Atlantics" }, representative: true, line: null, places: [dakar] }
   - { year: 2024, title: { ja: "ダホメ", en: "Dahomey" }, representative: true, line: null }

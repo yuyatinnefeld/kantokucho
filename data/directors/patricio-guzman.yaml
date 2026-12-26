@@ -33,7 +33,7 @@ story:
     source: https://www.bfi.org.uk/features/patricio-guzman-obituary-documentary-chronicler-chile-turbulent-political-history
 
 films:
-  - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, representative: true, line: null }
+  - { year: 1975, title: { ja: "チリの闘い", en: "The Battle of Chile" }, representative: true, line: null, places: [santiago] }
   - { year: 2010, title: { ja: "光のノスタルジア", en: "Nostalgia for the Light" }, representative: true, line: null }
   - { year: 2015, title: { ja: "真珠のボタン", en: "The Pearl Button" }, line: null }
   - { year: 2019, title: { ja: "夢のコーディレラ", en: "The Cordillera of Dreams" }, line: null }

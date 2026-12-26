@@ -33,6 +33,6 @@ story:
 films:
   - { year: 2001, title: { ja: "L'Afrance", en: "L'Afrance" }, representative: true, line: null }
   - { year: 2006, title: { ja: "Andalucia", en: "Andalucia" }, line: null }
-  - { year: 2012, title: { ja: "Tey", en: "Tey" }, representative: true, line: null }
+  - { year: 2012, title: { ja: "Tey", en: "Tey" }, representative: true, line: null, places: [dakar] }
   - { year: 2017, title: { ja: "Félicité", en: "Félicité" }, representative: true, line: null }
   - { year: 2026, title: { ja: "Dao", en: "Dao" }, line: null }

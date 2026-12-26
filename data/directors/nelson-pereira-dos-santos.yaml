@@ -32,6 +32,6 @@ story:
     source: https://www.cinematropical.com/cinema-tropical/in-memoriam-nelson-pereira-dos-santos-1928-2018
 
 films:
-  - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "Rio, 40 Graus", en: "Rio, 40 Degrees" }, representative: true, line: null, places: [rio-de-janeiro] }
   - { year: 1963, title: { ja: "乾いた人生", en: "Vidas Secas" }, representative: true, line: null }
   - { year: 1971, title: { ja: "How Tasty Was My Little Frenchman", en: "How Tasty Was My Little Frenchman" }, line: null }

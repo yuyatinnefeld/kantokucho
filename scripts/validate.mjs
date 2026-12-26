@@ -71,6 +71,10 @@ export function validate(data = loadData()) {
       if (!Number.isInteger(f.year)) errors.push(`${fw}: year は整数`);
       if (!f.title?.ja) errors.push(`${fw}: title.ja は必須`);
       checkLine(f.line, `${fw} (${f.title?.ja})`);
+      if (f.places != null) {
+        if (!Array.isArray(f.places) || !f.places.length || f.places.length > 3) errors.push(`${fw}: places は都市 id の配列（1〜3個）`);
+        for (const id of Array.isArray(f.places) ? f.places : []) if (!data.places?.cities?.[id]) errors.push(`${fw}: 未対応のplace「${id}」（data/places.yaml）`);
+      }
       if (f.exec != null) {
         if (!Array.isArray(f.exec) || !f.exec.length) errors.push(`${fw}: exec は監督 id の配列`);
         for (const id of Array.isArray(f.exec) ? f.exec : []) {
@@ -85,6 +89,21 @@ export function validate(data = loadData()) {
     if (representativeCount > 3) errors.push(`${where}: representative は最大3本（現在 ${representativeCount} 本）`);
   }
 
+  // 都市（data/places.yaml）：名前は日英、国と地域は data/codes.yaml
+  for (const [id, p] of Object.entries(data.places?.cities || {})) {
+    if (!p.ja || !p.en) errors.push(`places/${id}: ja と en は必須`);
+    if (!data.codes.countries?.[p.country]) errors.push(`places/${id}: 国「${p.country}」は data/codes.yaml にない`);
+    if (![p.lon, p.lat].every(Number.isFinite) || Math.abs(p.lon) > 180 || Math.abs(p.lat) > 90) errors.push(`places/${id}: lon（-180〜180）と lat（-90〜90）は数字で必須`);
+    if (!data.codes.regions?.[p.region]) errors.push(`places/${id}: 地域「${p.region}」は data/codes.yaml にない`);
+    if (!p.tag?.ja || !p.tag?.en) errors.push(`places/${id}: tag（街を表す短い言葉）は ja と en の両方が必須`);
+    else if ([...p.tag.ja].length > 20) errors.push(`places/${id}: tag.ja は20字まで（短く）`);
+  }
+
+  for (const [code, b] of Object.entries(data.places?.maps || {})) {
+    if (!data.codes.countries?.[code]) errors.push(`places/maps/${code}: 国「${code}」は data/codes.yaml にない`);
+    if (!Array.isArray(b) || b.length !== 4 || !b.every(Number.isFinite) || !(b[0] < b[1]) || !(b[2] > b[3])) errors.push(`places/maps/${code}: [西, 東, 北, 南] の数字4つ（西<東、北>南）`);
+  }
+
   // 棚：ファイル名と id が同じ、名前と説明は日英、並べる監督は実在、理由は日本語25字以内
   const shelfIds = new Set();
   for (const s of data.shelves || []) {
@@ -95,6 +114,15 @@ export function validate(data = loadData()) {
     if (!s.name?.ja || !s.name?.en) errors.push(`${where}: name.ja と name.en は必須`);
     if (!s.about?.ja || !s.about?.en) errors.push(`${where}: about.ja と about.en は必須`);
     if (s.cut != null && !['mood', 'question', 'debut', 'breakout', 'one', 'next', 'last', 'adapt', 'travel', 'style', 'sound'].includes(s.cut)) errors.push(`${where}: cut（切り口）は mood・question・debut・breakout・one・next・last・adapt・travel・style・sound のどれか（書かなければ mood）`);
+    if (s.places != null) {
+      if (!Array.isArray(s.places) || !s.places.length) errors.push(`${where}: places は舞台のページ（国コードの小文字か地域コード）の配列`);
+      for (const p of Array.isArray(s.places) ? s.places : []) {
+        const cities = Object.values(data.places?.cities || {});
+        const isRegion = !!data.codes.regions?.[p], isCountry = !!data.codes.countries?.[String(p).toUpperCase()];
+        if (!isRegion && !isCountry) errors.push(`${where}: places「${p}」は国コード（小文字）でも地域コードでもない`);
+        else if (!(isRegion ? cities.some((c) => c.region === p) : cities.some((c) => c.country === String(p).toUpperCase()))) errors.push(`${where}: places「${p}」の舞台のページがない（data/places.yaml に都市がない）`);
+      }
+    }
     if (!Array.isArray(s.directors) || !s.directors.length) errors.push(`${where}: directors が空`);
     const seenHere = new Set();
     for (const [i, x] of (s.directors || []).entries()) {

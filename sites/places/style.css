@@ -1,0 +1,94 @@
+/* 舞台（/places/）：国の一覧のカードと、国のページの都市ごとの作品。色は directors.css の変数 */
+.pl-filters { margin-top: 28px; display: grid; gap: 10px; }
+.pl-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pl-label { min-width: 3.5em; font-size: 12px; color: var(--muted); }
+.pl-filter a { padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 13px; line-height: 20px; text-decoration: none; }
+.pl-filter a:hover { border-color: var(--accent); color: var(--accent); }
+.pl-filter a[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: var(--card); }
+.pl-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0 28px; margin-top: 12px; }
+.pl-card { padding: 24px 0; border-bottom: 1px solid var(--hair); }
+.pl-card[hidden] { display: none; }
+.pl-card h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; }
+.pl-card h2 a { color: var(--ink); text-decoration: none; }
+.pl-card h2 a:hover { color: var(--accent); }
+.pl-meta { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.pl-cities { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.pl-cities a { display: inline-block; padding: 4px 12px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; line-height: 20px; text-decoration: none; }
+.pl-cities a:hover { border-color: var(--accent); color: var(--accent); }
+.pl-cities small { margin-left: 6px; font-size: 11px; color: var(--muted); }
+.pl-back { margin: 0 0 8px; font-size: 13px; }
+.pl-films { margin: 14px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
+.pl-films li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 0; border-bottom: 1px solid var(--hair); }
+.pl-films .y { min-width: 3em; font-size: 13px; color: var(--sub); }
+.pl-films .tt { font-family: var(--serif); font-size: 17px; }
+.pl-films .who { font-size: 13px; color: var(--sub); }
+.pl-away { padding: 0 8px; border: 1px solid var(--terra); border-radius: 999px; font-size: 11px; color: var(--terra); }
+
+/* 国のページの地図：点の大陸（SVG）の上に、都市の点と名前（HTML）を重ねる */
+.pm { position: relative; width: min(100%, calc(88vh * var(--ar))); min-width: min(100%, 320px); margin: 20px auto 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.pm-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pm-svg circle { fill: var(--edge-ink); opacity: .45; }
+.pm-grid line { stroke: var(--hair); stroke-width: 1px; stroke-dasharray: 2 5; vector-effect: non-scaling-stroke; }
+.pm-pin { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; min-width: var(--s); min-height: var(--s); text-decoration: none; color: var(--ink); }
+.pm-pin[hidden] { display: none; }
+.pm-dot { display: block; width: var(--s); height: var(--s); border-radius: 50%; background: color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 0 0 2px var(--card); transition: transform .15s; }
+.pm-pin:hover .pm-dot, .pm-pin:focus-visible .pm-dot { transform: scale(1.15); background: var(--terra); }
+.pm-pin:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 50%; }
+.pm-name { position: absolute; left: 50%; bottom: calc(50% + var(--s) / 2 + 3px); transform: translateX(-50%); padding: 1px 8px; border-radius: 6px; background: var(--ink); color: var(--card); font-size: 12px; line-height: 18px; white-space: nowrap; pointer-events: none; }
+.pm-pin.below .pm-name { bottom: auto; top: calc(50% + var(--s) / 2 + 3px); }
+.pm-pin.right .pm-name { bottom: auto; top: 50%; left: calc(50% + var(--s) / 2 + 3px); transform: translateY(-50%); }
+.pm-pin.left .pm-name { bottom: auto; top: 50%; left: auto; right: calc(50% + var(--s) / 2 + 3px); transform: translateY(-50%); }
+.pm-pin.hidden .pm-name { opacity: 0; }
+.pm-pin.hidden:hover, .pm-pin.hidden:focus-visible { z-index: 9; }
+.pm-pin.hidden:hover .pm-name, .pm-pin.hidden:focus-visible .pm-name { opacity: 1; }
+.pm-name small { margin-left: 6px; opacity: .7; font-size: 11px; }
+@media (prefers-reduced-motion: reduce) { .pm-dot { transition: none; } }
+
+/* 国のページ：PC は左に地図・右に都市の一覧（＋で開く）。スマホは地図の下に一覧 */
+.pl-split { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 0 32px; align-items: start; margin-top: 8px; }
+.pl-left { position: sticky; top: 16px; }
+.pl-left .pm { margin-top: 12px; }
+.pl-right { margin-top: 12px; border-top: 1px solid var(--hair); }
+.place { border-bottom: 1px solid var(--hair); scroll-margin-top: 16px; }
+.place > summary { display: flex; align-items: baseline; gap: 12px; padding: 18px 4px; cursor: pointer; list-style: none; }
+.place > summary::-webkit-details-marker { display: none; }
+.place > summary::after { content: "＋"; position: absolute; right: 4px; top: 18px; margin-left: auto; color: var(--accent); font-size: 18px; }
+.place[open] > summary::after { content: "－"; }
+.place > summary:hover .pl-city { color: var(--accent); }
+.place > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 6px; }
+.pl-city { font-family: var(--serif); font-size: 24px; line-height: 1.3; }
+.pl-n { font-size: 13px; color: var(--muted); }
+.place > .pl-films { margin: 0 0 12px; border-top: 0; }
+@media (max-width: 800px) { .pl-split { grid-template-columns: minmax(0, 1fr); } .pl-left { position: static; } }
+
+.pl-more { margin: 8px 4px 14px; }
+.pl-more a { display: block; padding: 8px 14px; border: 1px solid var(--accent-hair); border-radius: 999px; color: var(--accent); font-size: 14px; text-align: center; text-decoration: none; transition: background .15s, color .15s, border-color .15s; }
+body:not(.p-movements) .pl-more a:hover, .pl-more a:focus-visible { background: var(--accent-fill); border-color: var(--accent-fill); color: #FAF8F2; }
+.place > .pl-cities { margin: 0 4px 4px; }
+.pl-left { scroll-margin-top: 16px; }
+
+/* 街を撮った監督と本数 */
+.place > summary { position: relative; padding-right: 30px; flex-wrap: wrap; row-gap: 2px; }
+.pl-tag { font-size: 14px; line-height: 1.5; color: var(--sub); }
+.pl-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 4px 12px; font-size: 13px; color: var(--sub); }
+.pl-legend a { color: var(--ink); }
+.pl-legend-more { color: var(--muted); }
+.pl-share-note { margin: 18px 4px 0; font-size: 12px; color: var(--muted); }
+
+/* この街の運動 / 旅の棚 */
+.pl-moves { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 4px 14px; font-size: 13px; }
+.pl-moves-l { margin-right: 2px; color: var(--muted); }
+/* 運動は、その運動の色（--g）の点と縁で見せる。押すとその色の面になる */
+.pl-mv { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px 4px 9px; border: 1px solid color-mix(in srgb, var(--g) 55%, var(--paper)); border-radius: 999px; background: color-mix(in srgb, var(--g) 12%, var(--paper)); color: var(--ink); text-decoration: none; transition: background .15s, color .15s, border-color .15s; }
+.pl-mv .gdot { width: 9px; height: 9px; border-radius: 50%; background: var(--g); flex: none; }
+.pl-mv b { font-weight: 400; font-size: 12px; color: var(--sub); }
+body:not(.p-movements) a.pl-mv:hover, a.pl-mv:focus-visible { background: var(--g); border-color: var(--g); color: #FAF8F2; }
+body:not(.p-movements) a.pl-mv:hover b, a.pl-mv:focus-visible b { color: #FAF8F2; }
+body:not(.p-movements) a.pl-mv:hover .gdot, a.pl-mv:focus-visible .gdot { background: #FAF8F2; }
+.pl-shelves { margin: 28px 4px 0; padding-top: 18px; border-top: 1px solid var(--line); }
+.pl-shelves h2 { margin: 0 0 8px; font-family: var(--serif); font-size: 18px; font-weight: 500; }
+.pl-shelves ul { margin: 0; padding: 0; list-style: none; }
+.pl-shelves li { display: flex; flex-wrap: wrap; gap: 2px 12px; padding: 6px 0; }
+.pl-shelves li a { color: var(--ink); }
+.pl-shelves li span { font-size: 13px; color: var(--muted); }
+

@@ -2,6 +2,7 @@
 id: travel-desert
 order: 47
 cut: travel   # 切り口：映画で旅する
+places: [middle-east]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "砂漠と中東", en: "Desert and Middle East" }
 about: { ja: "乾いた土地を、国境をこえて。", en: "Dry land, borders crossed." }
 directors:

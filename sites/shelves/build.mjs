@@ -21,6 +21,9 @@ export function buildShelves(data, out) {
   for (const lang of LANGS) {
     const t = T[lang];
     const other = otherLang(lang);
+    // 旅する棚から、舞台のページ（国・地域）へ
+    const placeName = (p) => data.codes?.regions?.[p]?.[lang] ?? data.codes?.countries?.[p.toUpperCase()]?.[lang] ?? p;
+    const placeLinks = (s) => (s.places?.length ? `<p class="shelf-places"><span class="lbl">${esc(t.shelfPlaces)}</span>${s.places.map((p) => `<a class="place-tag" href="../map/${p}/">${esc(placeName(p))}</a>`).join('')}</p>` : '');
     const shelfHtml = (s) => {
       const items = s.directors.map((x) => {
         const d = x.id && idx.byId.get(x.id);
@@ -31,6 +34,7 @@ export function buildShelves(data, out) {
       return `<details class="shelf" id="${s.id}">
   <summary><span class="nm">${esc(s.name[lang])}</span><span class="alt" lang="${other}">${esc(s.name[other])}</span><small>${s.directors.length}</small><span class="about">${esc(s.about[lang])}</span></summary>
   <ul>${items}</ul>
+  ${placeLinks(s)}
 </details>`;
     };
     // 自動の棚：撮りたて（週次更新で入れた作品＝作品に fresh: 日付 がある監督。新しい順。古い印は週次更新で外す）

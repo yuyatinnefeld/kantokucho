@@ -1,0 +1,34 @@
+# ランゲル・ヴュルチャノフ
+id: rangel-vulchanov
+wikidata: Q7292726    # 2026-12-26 に Wikidata で確認
+name: { ja: ランゲル・ヴュルチャノフ, en: "Rangel Vulchanov" }
+country: BG
+region: europe
+born: 1928
+died: 2013
+line: null
+line_en: null
+genres: [drama, social]
+themes: [youth, everyday-life, memory, social-conflict, tradition]
+settings: [urban, rural]
+artistic_identities: [poetic, humanism]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "小さな村から", en: "From a small village" }
+    body:
+      ja: "filmneweurope の訃報に、監督のイヴァン・ニチェフが、ヴュルチャノフは「小さなブルガリアの村に生まれて、世界の人になった」と話した、と書いてある。2013年9月30日、がんとの長い闘いのあと、84歳で亡くなった。デビュー作は1958年の『On a Small Island』だ。"
+      en: "The filmneweurope obituary quotes the director Ivan Nichev saying that, \"born in a small Bulgarian village, Valchanov became a man of the world\". He died on 30 September 2013, aged 84, after a long battle with cancer. His debut was On a Small Island (1958)."
+    source: https://filmneweurope.com/news/bulgaria-news/item/106468-rangel-vulchanov-dies-at-84
+  - heading: { ja: "デビュー作が止められた", en: "The debut is banned" }
+    body:
+      ja: "MUBI に、1958年に『On a Small Island』が、ビンカ・ジェリャスコヴァの『Life Flows Slowly By…』などとともに、上映を止められたと書いてある。彼の作品は、まず外国で、のちに国内で、日の目を見たとも書いてある。"
+      en: "MUBI says that in 1958 On a Small Island was banned from distribution, along with Binka Zhelyazkova's Life Flows Slowly By… and several other titles. It adds that his work saw the light of day first abroad and then at home."
+    source: https://mubi.com/notebook/posts/binka-zhelyazkova-the-loneliness-of-being-the-first
+films:
+  - { year: 1958, title: { ja: On the Small Island, en: On the Small Island }, line: null }
+  - { year: 1960, title: { ja: First Lesson, en: First Lesson }, line: null }
+  - { year: 1962, title: { ja: The Sun and the Shadow, en: The Sun and the Shadow }, representative: true, line: null }
+  - { year: 1975, title: { ja: Judge and the Forest, en: Judge and the Forest }, line: null }
+  - { year: 1979, title: { ja: 無名兵士のエナメル靴, en: "The Unknown Soldier's Patent Leather Shoes" }, representative: true, line: null }
+  - { year: 1986, title: { ja: Where Are You Going?, en: Where Are You Going? }, representative: true, line: null }

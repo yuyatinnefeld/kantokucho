@@ -41,5 +41,5 @@ films:
   - { year: 1971, title: { ja: "トマトケチャップ皇帝", en: "Emperor Tomato Ketchup" }, line: null }
   - { year: 1974, title: { ja: "田園に死す", en: "Pastoral: To Die in the Country" }, representative: true, line: null }
   - { year: 1979, title: { ja: "草迷宮", en: "Grass Labyrinth" }, representative: true, line: null }
-  - { year: 1981, title: { ja: "上海異人娼館 チャイナ・ドール", en: "Fruits of Passion" }, line: null }
+  - { year: 1981, title: { ja: "上海異人娼館 チャイナ・ドール", en: "Fruits of Passion" }, line: null, places: [shanghai] }
   - { year: 1984, title: { ja: "さらば箱舟", en: "Farewell to the Ark" }, line: null }

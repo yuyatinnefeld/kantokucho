@@ -34,13 +34,13 @@ films:
   - { year: 1987, title: { ja: "孤独な声", en: "The Lonely Voice of Man" }, line: null }
   - { year: 1987, title: { ja: "痛ましき無関心", en: "Mournful Unconcern" }, line: null }
   - { year: 1988, title: { ja: "日陽はしづかに発酵し…", en: "Days of Eclipse" }, line: null }
-  - { year: 1988, title: { ja: "モスクワ・エレジー", en: "Moscow Elegy" }, line: null }
+  - { year: 1988, title: { ja: "モスクワ・エレジー", en: "Moscow Elegy" }, line: null, places: [moscow] }
   - { year: 1989, title: { ja: "ボヴァリー夫人", en: "Save and Protect" }, line: null }
   - { year: 1990, title: { ja: "セカンド・サークル", en: "The Second Circle" }, line: null }
   - { year: 1997, title: { ja: "マザー、サン", en: "Mother and Son" }, representative: true, line: null }
   - { year: 1999, title: { ja: "モレク神", en: "Moloch" }, line: null }
   - { year: 2001, title: { ja: "牡牛座 レーニンの肖像", en: "Taurus" }, line: null }
-  - { year: 2002, title: { ja: "エルミタージュ幻想", en: "Russian Ark" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "エルミタージュ幻想", en: "Russian Ark" }, representative: true, line: null, places: [st-petersburg] }
   - { year: 2003, title: { ja: "ファザー、サン", en: "Father and Son" }, line: null }
   - { year: 2005, title: { ja: "太陽", en: "The Sun" }, line: null }
   - { year: 2006, title: { ja: "ロストロポーヴィチ　人生の祭典", en: "Elegy of Life: Rostropovich, Vishnevskaya" }, line: null }

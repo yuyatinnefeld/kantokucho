@@ -72,7 +72,7 @@ films:
   - { year: 1982, title: { ja: "E.T.", en: "E.T. the Extra-Terrestrial" }, line: null }
   - { year: 1984, title: { ja: "インディ・ジョーンズ/魔宮の伝説", en: "Indiana Jones and the Temple of Doom" }, line: null }
   - { year: 1985, title: { ja: "カラーパープル", en: "The Color Purple" }, line: null }
-  - { year: 1987, title: { ja: "太陽の帝国", en: "Empire of the Sun" }, line: null }
+  - { year: 1987, title: { ja: "太陽の帝国", en: "Empire of the Sun" }, line: null, places: [shanghai] }
   - { year: 1989, title: { ja: "インディ・ジョーンズ/最後の聖戦", en: "Indiana Jones and the Last Crusade" }, line: null }
   - { year: 1989, title: { ja: "オールウェイズ", en: "Always" }, line: null }
   - { year: 1991, title: { ja: "フック", en: "Hook" }, line: null }
@@ -89,10 +89,10 @@ films:
   - { year: 2005, title: { ja: "宇宙戦争", en: "War of the Worlds" }, line: null }
   - { year: 2008, title: { ja: "インディ・ジョーンズ/クリスタル・スカルの王国", en: "Indiana Jones and the Kingdom of the Crystal Skull" }, line: null }
   - { year: 2011, title: { ja: "戦火の馬", en: "War Horse" }, line: null }
-  - { year: 2012, title: { ja: "リンカーン", en: "Lincoln" }, line: null }
-  - { year: 2015, title: { ja: "ブリッジ・オブ・スパイ", en: "Bridge of Spies" }, line: null }
+  - { year: 2012, title: { ja: "リンカーン", en: "Lincoln" }, line: null, places: [washington-dc] }
+  - { year: 2015, title: { ja: "ブリッジ・オブ・スパイ", en: "Bridge of Spies" }, line: null, places: [new-york, berlin] }
   - { year: 2016, title: { ja: "BFG: ビッグ・フレンドリー・ジャイアント", en: "The BFG" }, line: null }
   - { year: 2017, title: { ja: "ペンタゴン・ペーパーズ/最高機密文書", en: "The Post" }, line: null }
   - { year: 2018, title: { ja: "レディ・プレイヤー1", en: "Ready Player One" }, line: null }
-  - { year: 2021, title: { ja: "ウエスト・サイド・ストーリー", en: "West Side Story" }, line: null }
+  - { year: 2021, title: { ja: "ウエスト・サイド・ストーリー", en: "West Side Story" }, line: null, places: [new-york] }
   - { year: 2022, title: { ja: "フェイブルマンズ", en: "The Fabelmans" }, line: null }

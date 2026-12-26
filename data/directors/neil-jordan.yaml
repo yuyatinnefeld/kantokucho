@@ -30,5 +30,5 @@ films:
   - { year: 1984, title: { ja: "狼の血族", en: "The Company of Wolves" }, line: null }
   - { year: 1986, title: { ja: "モナリザ", en: "Mona Lisa" }, line: null }
   - { year: 1992, title: { ja: "クライング・ゲーム", en: "The Crying Game" }, representative: true, line: null }
-  - { year: 1994, title: { ja: "インタビュー・ウィズ・ヴァンパイア", en: "Interview with the Vampire" }, line: null }
+  - { year: 1994, title: { ja: "インタビュー・ウィズ・ヴァンパイア", en: "Interview with the Vampire" }, line: null, places: [new-orleans, san-francisco] }
   - { year: 1996, title: { ja: "マイケル・コリンズ", en: "Michael Collins" }, representative: true, line: null }

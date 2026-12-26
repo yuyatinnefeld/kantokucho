@@ -31,12 +31,12 @@ story:
       en: "Criterion calls Arsinée Khanjian Egoyan’s supreme collaborator, and she has appeared in twelve of his features. Ararat (2002) is about the estranged members of a contemporary Armenian family facing both Turkey’s denial of their catastrophic past and their own complicated future, which a Festival de Cannes press kit describes as Egoyan’s meditation on the Armenian Genocide of 1915."
     source: https://www.criterion.com/current/posts/7028-carry-that-weight-the-films-of-atom-egoyan
 films:
-  - { year: 1984, title: { ja: "Next of Kin", en: "Next of Kin" }, line: null }
-  - { year: 1987, title: { ja: "Family Viewing", en: "Family Viewing" }, line: null }
-  - { year: 1989, title: { ja: "Speaking Parts", en: "Speaking Parts" }, line: null }
-  - { year: 1991, title: { ja: "損害賠償調停員", en: "The Adjuster" }, line: null }
+  - { year: 1984, title: { ja: "Next of Kin", en: "Next of Kin" }, line: null, places: [toronto] }
+  - { year: 1987, title: { ja: "Family Viewing", en: "Family Viewing" }, line: null, places: [toronto] }
+  - { year: 1989, title: { ja: "Speaking Parts", en: "Speaking Parts" }, line: null, places: [toronto] }
+  - { year: 1991, title: { ja: "損害賠償調停員", en: "The Adjuster" }, line: null, places: [toronto] }
   - { year: 1993, title: { ja: "Calendar", en: "Calendar" }, line: null }
-  - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "エキゾチカ", en: "Exotica" }, representative: true, line: null, places: [toronto] }
   - { year: 1997, title: { ja: "スウィート ヒアアフター", en: "The Sweet Hereafter" }, representative: true, line: null }
   - { year: 1999, title: { ja: "フェリシアの旅", en: "Felicia's Journey" }, line: null }
   - { year: 2002, title: { ja: "アララト", en: "Ararat" }, line: null }

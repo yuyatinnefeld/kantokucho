@@ -38,7 +38,7 @@ story:
     source: https://www.sensesofcinema.com/2017/feature-articles/toshiro-mifune-between-extravagance-and-subtlety/
 films:
   - { year: 1943, title: { ja: "無法松の一生", en: "The Rickshaw Man" }, line: null }
-  - { year: 1944, title: { ja: "狼煙は上海に揚る", en: "Noroshi wa Shanghai ni agaru" }, line: null }
+  - { year: 1944, title: { ja: "狼煙は上海に揚る", en: "Noroshi wa Shanghai ni agaru" }, line: null, places: [shanghai] }
   - { year: 1951, title: { ja: "海賊船", en: "Pirates" }, line: null }
   - { year: 1952, title: { ja: "戦国無頼", en: "Sword for Hire" }, line: null }
   - { year: 1954, title: { ja: "宮本武蔵", en: "Samurai I: Musashi Miyamoto" }, representative: true, line: null }

@@ -42,12 +42,12 @@ story:
     source: https://theasc.com/article/without-limits-robert-richardson-asc/
 films:
   - { year: 1992, title: { ja: "レザボア・ドッグス", en: "Reservoir Dogs" }, representative: true, line: null }
-  - { year: 1994, title: { ja: "パルプ・フィクション", en: "Pulp Fiction" }, representative: true, line: null }
-  - { year: 1997, title: { ja: "ジャッキー・ブラウン", en: "Jackie Brown" }, line: null }
+  - { year: 1994, title: { ja: "パルプ・フィクション", en: "Pulp Fiction" }, representative: true, line: null, places: [los-angeles] }
+  - { year: 1997, title: { ja: "ジャッキー・ブラウン", en: "Jackie Brown" }, line: null, places: [los-angeles] }
   - { year: 2003, title: { ja: "キル・ビル Vol.1", en: "Kill Bill: Volume 1" }, representative: true, line: null }
   - { year: 2004, title: { ja: "キル・ビル Vol.2", en: "Kill Bill: Volume 2" }, line: null }
   - { year: 2007, title: { ja: "デス・プルーフ in グラインドハウス", en: "Death Proof" }, line: null }
   - { year: 2009, title: { ja: "イングロリアス・バスターズ", en: "Inglourious Basterds" }, line: null }
   - { year: 2012, title: { ja: "ジャンゴ 繋がれざる者", en: "Django Unchained" }, line: null }
   - { year: 2015, title: { ja: "ヘイトフル・エイト", en: "The Hateful Eight" }, line: null }
-  - { year: 2019, title: { ja: "ワンス・アポン・ア・タイム・イン・ハリウッド", en: "Once Upon a Time in Hollywood" }, line: null }
+  - { year: 2019, title: { ja: "ワンス・アポン・ア・タイム・イン・ハリウッド", en: "Once Upon a Time in Hollywood" }, line: null, places: [los-angeles] }

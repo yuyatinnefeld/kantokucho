@@ -31,11 +31,11 @@ story:
       en: "Vinícius de Oliveira was a shoe-shine boy at an airport, found by chance. The BFI says the cast rehearsed for five weeks as though it were a play, with Fernanda Montenegro and the young lead needing common ground in their acting. The shoot took nine weeks, two of them spent on transport. For the pilgrimage scene, real pilgrims appeared instead of extras. The BFI says it was shot in a single take over one night."
     source: https://www.bfi.org.uk/sight-and-sound/interviews/central-station-heartbreak-miracles
 films:
-  - { year: 1995, title: { ja: "Foreign Land", en: "Foreign Land" }, co_directors: ["Daniela Thomas"], line: null }
-  - { year: 1998, title: { ja: "セントラル・ステーション", en: "Central Station" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "Foreign Land", en: "Foreign Land" }, co_directors: ["Daniela Thomas"], line: null, places: [sao-paulo, lisbon] }
+  - { year: 1998, title: { ja: "セントラル・ステーション", en: "Central Station" }, representative: true, line: null, places: [rio-de-janeiro] }
   - { year: 2001, title: { ja: "ビハインド・ザ・サン", en: "Behind the Sun" }, line: null }
   - { year: 2004, title: { ja: "モーターサイクル・ダイアリーズ", en: "The Motorcycle Diaries" }, representative: true, line: null }
   - { year: 2005, title: { ja: "ダーク・ウォーター", en: "Dark Water" }, line: null }
-  - { year: 2008, title: { ja: "Linha de Passe", en: "Linha de Passe" }, co_directors: ["Daniela Thomas"], line: null }
+  - { year: 2008, title: { ja: "Linha de Passe", en: "Linha de Passe" }, co_directors: ["Daniela Thomas"], line: null, places: [sao-paulo] }
   - { year: 2012, title: { ja: "オン・ザ・ロード", en: "On the Road" }, representative: true, line: null }
-  - { year: 2024, title: { ja: "アイム・スティル・ヒア", en: "I'm Still Here" }, line: null }
+  - { year: 2024, title: { ja: "アイム・スティル・ヒア", en: "I'm Still Here" }, line: null, places: [rio-de-janeiro] }

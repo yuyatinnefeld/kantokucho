@@ -36,15 +36,15 @@ story:
       en: "In 2006 Still Life won the Golden Lion at Venice, and in 2013 A Touch of Sin won Best Screenplay at Cannes. Unknown Pleasures was the first of his films to compete at Cannes, in 2002, Ash Is Purest White his fifth in competition and Caught by the Tides (2024) his sixth."
     source: https://www.scmp.com/lifestyle/entertainment/article/3263617/cannes-2024-chinese-director-jia-zhangke-film-festival-veteran-capturing-20-years-change-caught
 films:
-  - { year: 1997, title: { ja: "一瞬の夢", en: "Xiao Wu" }, line: null }
-  - { year: 2000, title: { ja: "プラットホーム", en: "Platform" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "一瞬の夢", en: "Xiao Wu" }, line: null, places: [fenyang] }
+  - { year: 2000, title: { ja: "プラットホーム", en: "Platform" }, representative: true, line: null, places: [fenyang] }
   - { year: 2002, title: { ja: "青の稲妻", en: "Unknown Pleasures" }, line: null }
-  - { year: 2004, title: { ja: "世界", en: "The World" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "世界", en: "The World" }, representative: true, line: null, places: [beijing] }
   - { year: 2006, title: { ja: "長江哀歌", en: "Still Life" }, representative: true, line: null }
   - { year: 2008, title: { ja: "四川のうた", en: "24 City" }, line: null }
   - { year: 2010, title: { ja: "海上伝奇", en: "I Wish I Knew" }, line: null }
   - { year: 2013, title: { ja: "罪の手ざわり", en: "A Touch of Sin" }, line: null }
-  - { year: 2015, title: { ja: "山河ノスタルジア", en: "Mountains May Depart" }, line: null }
+  - { year: 2015, title: { ja: "山河ノスタルジア", en: "Mountains May Depart" }, line: null, places: [fenyang] }
   - { year: 2018, title: { ja: "帰れない二人", en: "Ash Is Purest White" }, line: null }
   - { year: 2020, title: { ja: "海が青くなるまで泳ぐ", en: "Swimming Out Till the Sea Turns Blue" }, line: null }
   - { year: 2024, title: { ja: "新世紀ロマンティクス", en: "Caught by the Tides" }, line: null }

@@ -26,5 +26,5 @@ story:
     source: https://www.cinema.ucla.edu/blog/luis-ospina
 
 films:
-  - { year: 1978, title: { ja: "Agarrando pueblo", en: "The Vampires of Poverty" }, representative: true, line: null }
-  - { year: 1982, title: { ja: "Pura sangre", en: "Pure Blood" }, representative: true, line: null }
+  - { year: 1978, title: { ja: "Agarrando pueblo", en: "The Vampires of Poverty" }, representative: true, line: null, places: [cali] }
+  - { year: 1982, title: { ja: "Pura sangre", en: "Pure Blood" }, representative: true, line: null, places: [cali] }

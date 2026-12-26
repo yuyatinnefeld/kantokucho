@@ -35,9 +35,9 @@ films:
   - { year: 1988, title: { ja: "ハイ・ホープス", en: "High Hopes" }, line: null }
   - { year: 1990, title: { ja: "ライフ・イズ・スウィート", en: "Life Is Sweet" }, line: null }
   - { year: 1993, title: { ja: "ネイキッド", en: "Naked" }, representative: true, line: null }
-  - { year: 1996, title: { ja: "秘密と嘘", en: "Secrets & Lies" }, representative: true, line: null }
-  - { year: 2004, title: { ja: "ヴェラ・ドレイク", en: "Vera Drake" }, representative: true, line: null }
+  - { year: 1996, title: { ja: "秘密と嘘", en: "Secrets & Lies" }, representative: true, line: null, places: [london] }
+  - { year: 2004, title: { ja: "ヴェラ・ドレイク", en: "Vera Drake" }, representative: true, line: null, places: [london] }
   - { year: 2008, title: { ja: "しあわせの法則", en: "Happy-Go-Lucky" }, line: null }
   - { year: 2010, title: { ja: "家族の庭", en: "Another Year" }, line: null }
   - { year: 2014, title: { ja: "ターナー、光に愛を求めて", en: "Mr. Turner" }, line: null }
-  - { year: 2018, title: { ja: "ピータールー", en: "Peterloo" }, line: null }
+  - { year: 2018, title: { ja: "ピータールー", en: "Peterloo" }, line: null, places: [manchester] }

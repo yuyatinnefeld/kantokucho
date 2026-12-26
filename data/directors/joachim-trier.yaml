@@ -36,9 +36,9 @@ story:
       en: "Sentimental Value (2025) is set around Nora, a successful stage actress, who reunites with her estranged father, Gustav Borg, a once-renowned film director planning a comeback with a script based on their family; Stellan Skarsgård and Elle Fanning co-star, and it is described as the highest-grossing Norwegian film ever internationally."
     source: https://www.festival-cannes.com/en/2025/affeksjonverdi-sentimental-value-trier-and-reinsve-return-in-competition/
 films:
-  - { year: 2006, title: { ja: "リプライズ", en: "Reprise" }, representative: true, line: null }
-  - { year: 2011, title: { ja: "オスロ、8月31日", en: "Oslo, August 31st" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "リプライズ", en: "Reprise" }, representative: true, line: null, places: [oslo] }
+  - { year: 2011, title: { ja: "オスロ、8月31日", en: "Oslo, August 31st" }, representative: true, line: null, places: [oslo] }
   - { year: 2015, title: { ja: "母の残像", en: "Louder Than Bombs" }, line: null }
   - { year: 2017, title: { ja: "テルマ", en: "Thelma" }, line: null }
-  - { year: 2021, title: { ja: "わたしは最悪。", en: "The Worst Person in the World" }, representative: true, line: null }
-  - { year: 2025, title: { ja: "Sentimental Value", en: "Sentimental Value" }, line: null }
+  - { year: 2021, title: { ja: "わたしは最悪。", en: "The Worst Person in the World" }, representative: true, line: null, places: [oslo] }
+  - { year: 2025, title: { ja: "Sentimental Value", en: "Sentimental Value" }, line: null, places: [oslo] }

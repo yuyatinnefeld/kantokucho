@@ -1,0 +1,29 @@
+# ミルコ・ラザロフ
+id: milko-lazarov
+wikidata: Q60836875    # 2026-12-26 に Wikidata で確認
+name: { ja: ミルコ・ラザロフ, en: "Milko Lazarov" }
+country: BG
+region: europe
+line: null
+line_en: null
+genres: [drama]
+themes: [nature, loneliness, tradition, identity, family]
+settings: [wilderness, rural]
+artistic_identities: [poetic, humanism]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "主人公の名はナヌーク", en: "Naming the hero Nanook" }
+    body:
+      ja: "2018年2月24日のベルリン国際映画祭の記者会見で、本人は、男性の主人公の名について話した。ある記録映画の公開から100年を祝うので、その映画のナヌークにちなんで名づけた、「わざとだ」と話す。この記事は、記者会見の記録で、本人の生い立ちには触れていない。"
+      en: "At the Berlinale press conference on 24 February 2018, Lazarov explained the name of the male lead. He says that, with a documentary now marking its 100th year, he named the protagonist after Nanook, and that it is \"intentional\". The piece is a press-conference report and does not cover his own background."
+    source: https://theupcoming.co.uk/?p=327269
+  - heading: { ja: "同じ階で暮らして撮る", en: "Living on one floor" }
+    body:
+      ja: "撮影は北の地で行った。本人は「美学と直感に集中したかったから、北で撮った」と話す。同じ記者会見で、本人は「みんないっしょに暮らした。同じ建物の同じ階に、いくつも部屋を取った」と話した。"
+      en: "He shot in the north. Lazarov says he did so \"because I wanted to really be focused on aesthetic and intuition\". At the same press conference he said: \"We all lived together, we had a number of rooms on the same floor, same building.\""
+    source: https://theupcoming.co.uk/?p=327269
+films:
+  - { year: 2013, title: { ja: Alienation, en: Alienation }, line: null }
+  - { year: 2018, title: { ja: Ága, en: Ága }, representative: true, line: null }
+  - { year: 2024, title: { ja: Tarika, en: Tarika }, line: null }

@@ -30,11 +30,11 @@ story:
       en: "Heartbeats and Laurence Anyways were presented in Un Certain Regard at Cannes in 2010 and 2012. Tom at the Farm (2013) is a psychological thriller adapted from Michel Marc Bouchard’s play, and in Mommy Anne Dorval plays the mother, Suzanne Clément the neighbor and Antoine Olivier Pilon the teenage son."
     source: https://www.festival-cannes.com/en/p/xavier-dolan/
 films:
-  - { year: 2009, title: { ja: "マイ・マザー", en: "I Killed My Mother" }, line: null }
-  - { year: 2010, title: { ja: "胸騒ぎの恋人", en: "Heartbeats" }, representative: true, line: null }
-  - { year: 2012, title: { ja: "わたしはロランス", en: "Laurence Anyways" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "マイ・マザー", en: "I Killed My Mother" }, line: null, places: [montreal] }
+  - { year: 2010, title: { ja: "胸騒ぎの恋人", en: "Heartbeats" }, representative: true, line: null, places: [montreal] }
+  - { year: 2012, title: { ja: "わたしはロランス", en: "Laurence Anyways" }, representative: true, line: null, places: [montreal] }
   - { year: 2013, title: { ja: "トム・アット・ザ・ファーム", en: "Tom at the Farm" }, line: null }
-  - { year: 2014, title: { ja: "Mommy/マミー", en: "Mommy" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "Mommy/マミー", en: "Mommy" }, representative: true, line: null, places: [montreal] }
   - { year: 2016, title: { ja: "たかが世界の終わり", en: "It's Only the End of the World" }, line: null }
   - { year: 2018, title: { ja: "ジョン・F・ドノヴァンの死と生", en: "The Death and Life of John F. Donovan" }, line: null }
-  - { year: 2019, title: { ja: "マティアス&マキシム", en: "Matthias & Maxime" }, line: null }
+  - { year: 2019, title: { ja: "マティアス&マキシム", en: "Matthias & Maxime" }, line: null, places: [montreal] }

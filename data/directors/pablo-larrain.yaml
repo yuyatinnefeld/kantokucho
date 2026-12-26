@@ -31,9 +31,9 @@ story:
       en: "No was shot on U-matic videotape to match the footage of the 1988 plebiscite. The crew found 20 cameras in Utah and sent them to Hollywood, where four were assembled. One died in flight, and only one survived the shoot. Larraín himself was 12 at the time of the plebiscite."
     source: https://www.sbs.com.au/whats-on/article/no-pablo-larrain-interview/mdry4fb4i
 films:
-  - { year: 2008, title: { ja: "トニー・マネロ", en: "Tony Manero" }, line: null }
-  - { year: 2012, title: { ja: "NO", en: "No" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "トニー・マネロ", en: "Tony Manero" }, line: null, places: [santiago] }
+  - { year: 2012, title: { ja: "NO", en: "No" }, representative: true, line: null, places: [santiago] }
   - { year: 2015, title: { ja: "ザ・クラブ", en: "The Club" }, line: null }
   - { year: 2016, title: { ja: "ジャッキー", en: "Jackie" }, representative: true, line: null }
-  - { year: 2016, title: { ja: "ネルーダ", en: "Neruda" }, line: null }
+  - { year: 2016, title: { ja: "ネルーダ", en: "Neruda" }, line: null, places: [santiago] }
   - { year: 2021, title: { ja: "スペンサー", en: "Spencer" }, line: null }

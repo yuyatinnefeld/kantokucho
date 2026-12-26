@@ -42,7 +42,7 @@ films:
   - { year: 1941, title: { ja: "偽りの花園", en: "The Little Foxes" }, line: null }
   - { year: 1942, title: { ja: "ミニヴァー夫人", en: "Mrs. Miniver" }, line: null }
   - { year: 1946, title: { ja: "我等の生涯の最良の年", en: "The Best Years of Our Lives" }, representative: true, line: null }
-  - { year: 1953, title: { ja: "ローマの休日", en: "Roman Holiday" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "ローマの休日", en: "Roman Holiday" }, representative: true, line: null, places: [rome] }
   - { year: 1958, title: { ja: "大いなる西部", en: "The Big Country" }, line: null }
   - { year: 1959, title: { ja: "ベン・ハー", en: "Ben-Hur" }, representative: true, line: null }
   - { year: 1965, title: { ja: "コレクター", en: "The Collector" }, line: null }

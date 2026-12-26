@@ -94,12 +94,16 @@ export function loadData() {
     }
   }
   for (const d of directors) if (d._execs) d._execs.sort((x, y) => x.film.year - y.film.year);
+  // 作品の舞台になった都市（data/places.yaml）。作品の places が使う。作品には _places（id と名前の配列）を持たせる。なくてもよい
+  const placesDoc = readYaml(join(DATA, 'places.yaml'), {});
+  const places = { cities: placesDoc.places || {}, maps: placesDoc.maps || {} };
+  for (const d of directors) for (const f of d.films || []) if (Array.isArray(f.places)) f._places = f.places.filter((id) => places.cities[id]).map((id) => ({ id, ...places.cities[id] }));
   // 名台詞（data/quotes.yaml）。なくてもよい
   const quotes = readYaml(join(DATA, 'quotes.yaml'), []);
   // クイズに出す監督（data/quiz.yaml）。easy ⊂ pool として扱う。なくてもよい
   const quizDoc = readYaml(join(DATA, 'quiz.yaml'), {});
   const quiz = { easy: quizDoc.easy || [], pool: [...new Set([...(quizDoc.easy || []), ...(quizDoc.pool || [])])] };
-  return { directors, influences, codes, shelves, movements, tags, studios, festivals, awards, excluded, quotes, searched, enriched, quiz };
+  return { directors, influences, codes, shelves, movements, tags, studios, places, festivals, awards, excluded, quotes, searched, enriched, quiz };
 }
 
 // 監督IDで引ける形にして、影響関係を両方向から引けるようにする

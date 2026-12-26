@@ -36,7 +36,7 @@ story:
       en: "Argo is about a fake film the CIA used during the 1979 Iran hostage crisis. The cover-story script was an adaptation of Roger Zelazny's novel Lord of Light, retitled Argo. After the fake production office closed, 26 scripts still arrived at its address, one of them from Steven Spielberg. Shooting began in Los Angeles in August 2011 and also took place in Istanbul. The budget was $44.5 million."
     source: https://en.wikipedia.org/wiki/Argo_(2012_film)
 films:
-  - { year: 2007, title: { ja: "ゴーン・ベイビー・ゴーン", en: "Gone Baby Gone" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "ゴーン・ベイビー・ゴーン", en: "Gone Baby Gone" }, representative: true, line: null, places: [boston] }
   - { year: 2010, title: { ja: "ザ・タウン", en: "The Town" }, representative: true, line: null }
   - { year: 2012, title: { ja: "アルゴ", en: "Argo" }, representative: true, line: null }
   - { year: 2016, title: { ja: "夜に生きる", en: "Live by Night" }, line: null }

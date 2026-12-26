@@ -35,7 +35,7 @@ story:
 films:
   - { year: 1986, title: { ja: "シーズ・ガッタ・ハヴ・イット", en: "She's Gotta Have It" }, line: null }
   - { year: 1988, title: { ja: "スクール・デイズ", en: "School Daze" }, line: null }
-  - { year: 1989, title: { ja: "ドゥ・ザ・ライト・シング", en: "Do the Right Thing" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "ドゥ・ザ・ライト・シング", en: "Do the Right Thing" }, representative: true, line: null, places: [new-york] }
   - { year: 1990, title: { ja: "モ'・ベター・ブルース", en: "Mo' Better Blues" }, line: null }
   - { year: 1991, title: { ja: "ジャングル・フィーバー", en: "Jungle Fever" }, line: null }
   - { year: 1992, title: { ja: "マルコムX", en: "Malcolm X" }, representative: true, line: null }

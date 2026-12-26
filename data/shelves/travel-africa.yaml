@@ -2,6 +2,7 @@
 id: travel-africa
 order: 37
 cut: travel   # 切り口：旅する
+places: [africa]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "アフリカの大地", en: "African land" }
 about: { ja: "砂ぼこりの道を、どこまでも行く。", en: "Down dusty roads, as far as they go." }
 # 別の言い方（いまは使っていない。棚を探す機能を戻すときのために残す）

@@ -37,10 +37,10 @@ story:
     source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/max-ophuls
 
 films:
-  - { year: 1932, title: { ja: "Liebelei", en: "Liebelei" }, line: null }
-  - { year: 1948, title: { ja: "忘れじの面影", en: "Letter from an Unknown Woman" }, representative: true, line: null }
+  - { year: 1932, title: { ja: "Liebelei", en: "Liebelei" }, line: null, places: [vienna] }
+  - { year: 1948, title: { ja: "忘れじの面影", en: "Letter from an Unknown Woman" }, representative: true, line: null, places: [vienna] }
   - { year: 1949, title: { ja: "The Reckless Moment", en: "The Reckless Moment" }, line: null }
-  - { year: 1950, title: { ja: "輪舞", en: "La Ronde" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "輪舞", en: "La Ronde" }, representative: true, line: null, places: [vienna] }
   - { year: 1952, title: { ja: "快楽", en: "Le Plaisir" }, line: null }
   - { year: 1953, title: { ja: "たそがれの女心", en: "The Earrings of Madame de..." }, line: null }
   - { year: 1955, title: { ja: "歴史は女で作られる", en: "Lola Montès" }, representative: true, line: null }

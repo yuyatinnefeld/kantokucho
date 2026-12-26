@@ -36,11 +36,11 @@ story:
     source: https://www.rogerebert.com/reviews/rimini-movie-review-2023
 films:
   - { year: 1982, title: { ja: "The Prom", en: "The Prom" }, line: null }   # Q55110362
-  - { year: 1990, title: { ja: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna", en: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna" }, line: null }   # Q1537487
+  - { year: 1990, title: { ja: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna", en: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna" }, line: null, places: [vienna] }   # Q1537487
   - { year: 1996, title: { ja: "Animal Love", en: "Animal Love" }, representative: true, line: null }   # Q50392746
   - { year: 1996, title: { ja: "Pictures at an Exhibition", en: "Pictures at an Exhibition" }, line: null }   # Q140018858
   - { year: 1997, title: { ja: "The Bosom Friend", en: "The Bosom Friend" }, line: null }   # Q13469573
-  - { year: 2001, title: { ja: "ドッグ・デイズ (映画)", en: "Dog Days" }, representative: true, line: null }   # Q872281
+  - { year: 2001, title: { ja: "ドッグ・デイズ (映画)", en: "Dog Days" }, representative: true, line: null, places: [vienna] }   # Q872281
   - { year: 2003, title: { ja: "Jesus, You Know", en: "Jesus, You Know" }, line: null }   # Q13399143
   - { year: 2007, title: { ja: "インポート、エクスポート", en: "Import/Export" }, line: null }   # Q253921
   - { year: 2012, title: { ja: "パラダイス：神", en: "Paradise: Faith" }, line: null }   # Q7134201

@@ -38,7 +38,7 @@ story:
 films:
   - { year: 1964, title: { ja: "身分証明書", en: "Identification Marks: None" }, line: null }
   - { year: 1965, title: { ja: "Walkover", en: "Walkover" }, line: null }
-  - { year: 1966, title: { ja: "バリエラ", en: "Barrier" }, line: null }
+  - { year: 1966, title: { ja: "バリエラ", en: "Barrier" }, line: null, places: [warsaw] }
   - { year: 1967, title: { ja: "出発", en: "Le Départ" }, representative: true, line: null }
   - { year: 1970, title: { ja: "早春", en: "Deep End" }, representative: true, line: null }
   - { year: 1970, title: { ja: "勇将ジェラールの冒険", en: "The Adventures of Gerard" }, line: null }
@@ -52,5 +52,5 @@ films:
   - { year: 1991, title: { ja: "Ferdydurke", en: "Ferdydurke" }, line: null }
   - { year: 2008, title: { ja: "アンナと過ごした4日間", en: "Four Nights with Anna" }, line: null }
   - { year: 2010, title: { ja: "エッセンシャル・キリング", en: "Essential Killing" }, line: null }
-  - { year: 2015, title: { ja: "イレブン・ミニッツ", en: "11 Minutes" }, line: null }
+  - { year: 2015, title: { ja: "イレブン・ミニッツ", en: "11 Minutes" }, line: null, places: [warsaw] }
   - { year: 2022, title: { ja: "EO イーオー", en: "EO" }, representative: true, line: null }

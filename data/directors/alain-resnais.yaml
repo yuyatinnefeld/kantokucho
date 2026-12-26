@@ -37,7 +37,7 @@ story:
     source: https://www.criterion.com/films/217-hiroshima-mon-amour
 films:
   - { year: 1956, title: { ja: "夜と霧", en: "Night and Fog" }, representative: true, line: null }
-  - { year: 1959, title: { ja: "二十四時間の情事", en: "Hiroshima mon amour" }, representative: true, line: null }
+  - { year: 1959, title: { ja: "二十四時間の情事", en: "Hiroshima mon amour" }, representative: true, line: null, places: [hiroshima] }
   - { year: 1961, title: { ja: "去年マリエンバートで", en: "Last Year at Marienbad" }, representative: true, line: null }
   - { year: 1963, title: { ja: "ミュリエル", en: "Muriel" }, line: null }
   - { year: 1966, title: { ja: "戦争は終った", en: "The War Is Over" }, line: null }

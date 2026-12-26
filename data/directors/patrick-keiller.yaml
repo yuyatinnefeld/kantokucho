@@ -31,6 +31,6 @@ story:
       en: "Filming took place in 1992. Keiller bought a 35mm cine camera that could be hand-held, and a tripod with a fluid head. The camera rarely moves in the finished film. Most of the shooting was improvised and done in a hurry. The narrator is Paul Scofield. The hero is a fictional flaneur named Robinson, a name that alludes to Defoe's castaway."
     source: https://www.bfi.org.uk/interviews/patrick-keiller-london-robinson-trilogy
 films:
-  - { year: 1994, title: { ja: "London", en: "London" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "London", en: "London" }, representative: true, line: null, places: [london] }
   - { year: 1997, title: { ja: "Robinson in Space", en: "Robinson in Space" }, representative: true, line: null }
   - { year: 2010, title: { ja: "Robinson in Ruins", en: "Robinson in Ruins" }, representative: true, line: null }

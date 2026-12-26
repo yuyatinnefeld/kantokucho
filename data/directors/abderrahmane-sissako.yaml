@@ -38,6 +38,6 @@ story:
 films:
   - { year: 1998, title: { ja: "Life on Earth", en: "Life on Earth" }, line: null }
   - { year: 2002, title: { ja: "Heremakono", en: "Waiting for Happiness" }, representative: true, line: null }
-  - { year: 2006, title: { ja: "Bamako", en: "Bamako" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "Bamako", en: "Bamako" }, representative: true, line: null, places: [bamako] }
   - { year: 2014, title: { ja: "禁じられた歌声", en: "Timbuktu" }, representative: true, line: null }
   - { year: 2024, title: { ja: "Black Tea", en: "Black Tea" }, line: null }

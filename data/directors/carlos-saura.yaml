@@ -40,7 +40,7 @@ films:
   - { year: 1970, title: { ja: "The Garden of Delights", en: "The Garden of Delights" }, line: null }
   - { year: 1973, title: { ja: "アナと狼たち", en: "Ana and the Wolves" }, representative: true, line: null }
   - { year: 1974, title: { ja: "従妹アンヘリカ", en: "La prima Angélica" }, line: null }
-  - { year: 1976, title: { ja: "カラスの飼育", en: "Cría Cuervos" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "カラスの飼育", en: "Cría Cuervos" }, representative: true, line: null, places: [madrid] }
   - { year: 1977, title: { ja: "Elisa, vida mía", en: "Elisa, vida mía" }, line: null }
   - { year: 1979, title: { ja: "ママは百歳", en: "Mamá cumple cien años" }, line: null }
   - { year: 1981, title: { ja: "急げ、急げ", en: "Deprisa, deprisa" }, line: null }
@@ -53,7 +53,7 @@ films:
   - { year: 1995, title: { ja: "フラメンコ", en: "Flamenco" }, line: null }
   - { year: 1996, title: { ja: "タクシー", en: "Taxi" }, line: null }
   - { year: 1997, title: { ja: "Pajarico", en: "Pajarico" }, line: null }
-  - { year: 1998, title: { ja: "Tango", en: "Tango" }, line: null }
+  - { year: 1998, title: { ja: "Tango", en: "Tango" }, line: null, places: [buenos-aires] }
   - { year: 1999, title: { ja: "ゴヤ", en: "Goya in Bordeaux" }, line: null }
   - { year: 2001, title: { ja: "ブニュエル　ソロモン王の秘宝", en: "Bunuel and King Solomon's Table" }, line: null }
   - { year: 2002, title: { ja: "サロメ", en: "Salomé" }, line: null }

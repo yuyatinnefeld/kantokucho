@@ -31,8 +31,8 @@ story:
       en: "Szabó made Colonel Redl (1985) and Hanussen (1988) with Brandauer, the three films becoming part of Szabó’s trilogy on European history; he was born in 1938 and studied at the Budapest Academy of Film."
     source: https://admin.tcm.com/tcmdb/title/83326/mephisto
 films:
-  - { year: 1966, title: { ja: "Apa", en: "Father" }, line: null }
-  - { year: 1970, title: { ja: "ラヴフィルム", en: "Lovefilm" }, line: null }
+  - { year: 1966, title: { ja: "Apa", en: "Father" }, line: null, places: [budapest] }
+  - { year: 1970, title: { ja: "ラヴフィルム", en: "Lovefilm" }, line: null, places: [budapest] }
   - { year: 1981, title: { ja: "メフィスト", en: "Mephisto" }, representative: true, line: null }
   - { year: 1985, title: { ja: "連隊長レドル", en: "Colonel Redl" }, line: null }
   - { year: 1988, title: { ja: "ハヌッセン", en: "Hanussen" }, line: null }

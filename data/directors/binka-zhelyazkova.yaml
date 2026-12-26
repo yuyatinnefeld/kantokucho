@@ -1,0 +1,38 @@
+# ビンカ・ジェリャスコヴァ
+id: binka-zhelyazkova
+wikidata: Q2903953    # 2026-12-26 に Wikidata で確認
+name: { ja: ビンカ・ジェリャスコヴァ, en: "Binka Zhelyazkova" }
+country: BG
+region: europe
+born: 1923
+died: 2011
+line: null
+line_en: null
+genres: [drama, social]
+themes: [power, morality, gender, social-conflict, generational-change]
+settings: [historical, urban]
+artistic_identities: [social-critical, humanism]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "生い立ちと学び", en: "Early life and study" }
+    body:
+      ja: "MUBI に、当時の国立演劇学院（ソフィア）で学んだと書いてある。そのあと、社会主義初期の映画で助監督をした。最初の長編は1957年の『Life Flows Slowly By…』だ。"
+      en: "MUBI says she studied at the then State Theater Institute in Sofia. She then worked as an assistant director in early socialist cinema. Her first feature was Life Flows Slowly By… in 1957."
+    source: https://mubi.com/notebook/posts/binka-zhelyazkova-the-loneliness-of-being-the-first
+  - heading: { ja: "名前を出せなかった最初の長編", en: "A first feature without her name" }
+    body:
+      ja: "1957年の『Life Flows Slowly By…』は、脚本のフリスト・ガネフが公式には共同監督だったと、MUBI に書いてある。1958年には、この作品と、ランゲル・ヴュルチャノフの『On a Small Island』が、ほかの作品とともに、上映を止められた。ブルガリアの批評家や歴史家は、1989年まで、この作品に触れることを禁じられていた。正式なデビュー作は、1961年の『We Were Young』になる。"
+      en: "MUBI says that on Life Flows Slowly By… (1957), the screenwriter Hristo Ganev was officially the co-director. In 1958 this film and Rangel Vulchanov's On a Small Island were among the titles banned from distribution. Bulgarian critics and historians were forbidden to mention it until 1989. Her formal debut was We Were Young, in 1961."
+    source: https://mubi.com/notebook/posts/binka-zhelyazkova-the-loneliness-of-being-the-first
+  - heading: { ja: "風船が取り上げられた", en: "The balloon is withdrawn" }
+    body:
+      ja: "1967年の『The Tied-Up Balloon』は、ヨルダン・ラディチコフの小説が原作だ。モントリオール万博（1967年）で上映され、すぐに北米とヨーロッパの配給が買われた、と MUBI に書いてある。ところが、トドル・ジフコフの周りの人々が、この作品は権力と党首をあざ笑っていると、ジフコフに信じさせた。彼女はジフコフの部屋に呼ばれ、配給契約は打ち切られ、作品はヴェネチアから取り下げられた。1989年のあと、彼女は沈黙を選んだ、とも書いてある。"
+      en: "The Tied-Up Balloon (1967) is based on a novel by Yordan Radichkov. MUBI says it screened at Montreal's Expo 67 and was immediately bought for distribution in North America and Europe. Then Todor Zhivkov's entourage persuaded him that it ridiculed authority and the Party leader himself. She was summoned to his office, the distribution contract was terminated, and the film was withdrawn from Venice. MUBI adds that after 1989 she chose silence."
+    source: https://mubi.com/notebook/posts/binka-zhelyazkova-the-loneliness-of-being-the-first
+films:
+  - { year: 1961, title: { ja: We Were Young, en: We Were Young }, representative: true, line: null }
+  - { year: 1967, title: { ja: The Attached Balloon, en: The Attached Balloon }, representative: true, line: null }
+  - { year: 1973, title: { ja: The Last Word, en: The Last Word }, line: null }
+  - { year: 1977, title: { ja: The Swimming Pool, en: The Swimming Pool }, line: null }
+  - { year: 1980, title: { ja: The Big Night Bathe, en: The Big Night Bathe }, line: null }

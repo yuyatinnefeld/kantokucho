@@ -2,6 +2,7 @@
 id: travel-hk-taipei
 order: 46
 cut: travel   # 切り口：映画で旅する
+places: [hk, tw]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "香港と台北", en: "Hong Kong and Taipei" }
 about: { ja: "雨に濡れた、ふたつの路地。", en: "Two cities, two rain-wet alleys." }
 directors:

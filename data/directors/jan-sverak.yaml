@@ -30,13 +30,13 @@ story:
       en: "His graduation film Oil Gobblers (Ropáci, 1988) won a student Academy Award, and his debut feature The Elementary School (1991) was written by his father."
     source: https://en.wikipedia.org/wiki/Jan_Sv%C4%9Br%C3%A1k
 films:
-  - { year: 1991, title: { ja: "小学校", en: "The Elementary School" }, representative: true, line: null }   # Q1675338
-  - { year: 1994, title: { ja: "アキュムレーター1", en: "Accumulator 1" }, line: null }   # Q2428688
+  - { year: 1991, title: { ja: "小学校", en: "The Elementary School" }, representative: true, line: null, places: [prague] }   # Q1675338
+  - { year: 1994, title: { ja: "アキュムレーター1", en: "Accumulator 1" }, line: null, places: [prague] }   # Q2428688
   - { year: 1994, title: { ja: "The Ride", en: "The Ride" }, line: null }   # Q1195393
-  - { year: 1996, title: { ja: "コーリャ 愛のプラハ", en: "Kolya" }, representative: true, line: null }   # Q1141186
+  - { year: 1996, title: { ja: "コーリャ 愛のプラハ", en: "Kolya" }, representative: true, line: null, places: [prague] }   # Q1141186
   - { year: 2001, title: { ja: "ダーク・ブルー", en: "Dark Blue World" }, representative: true, line: null }   # Q538516
   - { year: 2004, title: { ja: "Daddy", en: "Daddy" }, line: null }   # Q23473188
-  - { year: 2007, title: { ja: "Empties", en: "Empties" }, line: null }   # Q1812183
+  - { year: 2007, title: { ja: "Empties", en: "Empties" }, line: null, places: [prague] }   # Q1812183
   - { year: 2010, title: { ja: "クーキー", en: "Kooky" }, line: null }   # Q1343567
   - { year: 2014, title: { ja: "Three Brothers", en: "Three Brothers" }, line: null }   # Q14329493
   - { year: 2017, title: { ja: "Barefoot", en: "Barefoot" }, line: null }   # Q26492951

@@ -26,7 +26,7 @@ story:
     source: https://sites.usp.br/portalatinoamericano/espanol-hirszman-leon
 
 films:
-  - { year: 1965, title: { ja: "A Falecida", en: "A Falecida" }, line: null }
-  - { year: 1967, title: { ja: "Girl of Ipanema", en: "Girl of Ipanema" }, line: null }
+  - { year: 1965, title: { ja: "A Falecida", en: "A Falecida" }, line: null, places: [rio-de-janeiro] }
+  - { year: 1967, title: { ja: "Girl of Ipanema", en: "Girl of Ipanema" }, line: null, places: [rio-de-janeiro] }
   - { year: 1972, title: { ja: "São Bernardo", en: "São Bernardo" }, representative: true, line: null }
-  - { year: 1981, title: { ja: "Eles Não Usam Black-Tie", en: "They Don't Wear Black Tie" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "Eles Não Usam Black-Tie", en: "They Don't Wear Black Tie" }, representative: true, line: null, places: [sao-paulo] }

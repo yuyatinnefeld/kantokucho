@@ -32,5 +32,5 @@ story:
 films:
   - { year: 2001, title: { ja: "アリーテ姫", en: "Princess Arete" }, line: null }
   - { year: 2009, title: { ja: "マイマイ新子と千年の魔法", en: "Mai Mai Miracle" }, representative: true, line: null }
-  - { year: 2016, title: { ja: "この世界の片隅に", en: "In This Corner of the World" }, representative: true, line: null }
-  - { year: 2019, title: { ja: "この世界の(さらにいくつもの)片隅に", en: "In This Corner (and Other Corners) of the World" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "この世界の片隅に", en: "In This Corner of the World" }, representative: true, line: null, places: [hiroshima] }
+  - { year: 2019, title: { ja: "この世界の(さらにいくつもの)片隅に", en: "In This Corner (and Other Corners) of the World" }, representative: true, line: null, places: [hiroshima] }

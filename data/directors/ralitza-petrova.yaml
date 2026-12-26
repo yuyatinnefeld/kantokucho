@@ -1,0 +1,28 @@
+# ラリツァ・ペトロヴァ
+id: ralitza-petrova
+wikidata: Q26133495    # 2026-12-26 に Wikidata で確認
+name: { ja: ラリツァ・ペトロヴァ, en: "Ralitza Petrova" }
+country: BG
+region: europe
+born: 1976
+line: null
+line_en: null
+genres: [drama]
+themes: [family, death, loneliness, morality, corruption]
+settings: [rural]
+artistic_identities: [realism, social-critical]
+partial: false
+# 読みもの（監督ページの「監督を知る」に出る）。heading・body は ja・en の両方、source は https の出典（必須）
+story:
+  - heading: { ja: "台本を渡さない", en: "No script for the actors" }
+    body:
+      ja: "『Godless』の出演者は素人で、主演のイレーナ・イヴァノヴァは詩人だと Screen Daily に書いてある。本人は「登場人物の感情を経験した人、あるいはそれに近い人を選ぶことが、とても大事だった」と話す。「俳優には台本を渡さなかった」とも話す。老人の役は、多くが介護施設で暮らす人で、イヴァノヴァを通して演出した、と本人は話す。"
+      en: "Screen Daily says the cast of Godless are non-professionals and that the lead, Irena Ivanova, is a poet. Petrova says it was \"very important to pick people who have experienced the emotion of the characters, or are close to that emotion\". She says she did not give the actors the script. Most of the old people live in care homes, she says, and she directed them through Ivanova."
+    source: https://www.screendaily.com/features/sarajevo-qa-ralitza-petrova-on-godless/5108609.article
+  - heading: { ja: "灰色と低いカメラ", en: "Grey stone, low angles" }
+    body:
+      ja: "fourthreefilm の取材に、本人は、映像のやり方を「とても早い時期に」決めたと話す。動かないハンドヘルドの、誰かが見ているようなカメラだ。登場人物を低い位置から撮って「彫像のように」見せ、色は「灰色と石」に寄せて、俳優の服もそれに合わせたと話す。光は、おもに自然光を使ったという。"
+      en: "In an interview with fourthreefilm, Petrova says the visual approach was decided very early on: a static handheld camera that feels like someone watching. She says she often shot the characters from low angles to make them \"statue-like\", kept the color to \"a shade of grey, and stone\", and chose the actors' clothes to match. She says she mainly works with natural light."
+    source: https://fourthreefilm.com/2016/08/godless-an-interview-with-ralitza-petrova/
+films:
+  - { year: 2016, title: { ja: Godless, en: Godless }, representative: true, line: null }

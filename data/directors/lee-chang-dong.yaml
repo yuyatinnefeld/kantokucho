@@ -38,7 +38,7 @@ story:
 films:
   - { year: 1997, title: { ja: グリーンフィッシュ, en: Green Fish }, line: null }
   - { year: 1999, title: { ja: ペパーミント・キャンディー, en: Peppermint Candy }, line: null }
-  - { year: 2002, title: { ja: オアシス, en: Oasis }, representative: true, line: null }
+  - { year: 2002, title: { ja: オアシス, en: Oasis }, representative: true, line: null, places: [seoul] }
   - { year: 2007, title: { ja: シークレット・サンシャイン, en: Secret Sunshine }, line: null }
   - { year: 2010, title: { ja: ポエトリー アグネスの詩, en: Poetry }, representative: true, line: null }
   - { year: 2018, title: { ja: バーニング 劇場版, en: Burning }, representative: true, line: null }

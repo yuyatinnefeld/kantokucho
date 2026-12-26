@@ -42,9 +42,9 @@ films:
   - { year: 1972, title: { ja: "ウディ・アレンの誰でも知りたがっているくせにちょっと聞きにくいSEXのすべてについて教えましょう", en: "Everything You Always Wanted to Know About Sex*" }, line: null }
   - { year: 1973, title: { ja: "スリーパー", en: "Sleeper" }, line: null }
   - { year: 1975, title: { ja: "ウディ・アレンの愛と死", en: "Love and Death" }, line: null }
-  - { year: 1977, title: { ja: "アニー・ホール", en: "Annie Hall" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "アニー・ホール", en: "Annie Hall" }, representative: true, line: null, places: [new-york] }
   - { year: 1978, title: { ja: "インテリア", en: "Interiors" }, line: null }
-  - { year: 1979, title: { ja: "マンハッタン", en: "Manhattan" }, representative: true, line: null }
+  - { year: 1979, title: { ja: "マンハッタン", en: "Manhattan" }, representative: true, line: null, places: [new-york] }
   - { year: 1980, title: { ja: "スターダスト・メモリー", en: "Stardust Memories" }, line: null }
   - { year: 1982, title: { ja: "サマー・ナイト", en: "A Midsummer Night's Sex Comedy" }, line: null }
   - { year: 1983, title: { ja: "カメレオンマン", en: "Zelig" }, line: null }
@@ -58,7 +58,7 @@ films:
   - { year: 1990, title: { ja: "アリス", en: "Alice" }, line: null }
   - { year: 1991, title: { ja: "ウディ・アレンの影と霧", en: "Shadows and Fog" }, line: null }
   - { year: 1992, title: { ja: "夫たち、妻たち", en: "Husbands and Wives" }, line: null }
-  - { year: 1993, title: { ja: "マンハッタン殺人ミステリー", en: "Manhattan Murder Mystery" }, line: null }
+  - { year: 1993, title: { ja: "マンハッタン殺人ミステリー", en: "Manhattan Murder Mystery" }, line: null, places: [new-york] }
   - { year: 1994, title: { ja: "ブロードウェイと銃弾", en: "Bullets over Broadway" }, line: null }
   - { year: 1995, title: { ja: "誘惑のアフロディーテ", en: "Mighty Aphrodite" }, line: null }
   - { year: 1996, title: { ja: "世界中がアイ・ラヴ・ユー", en: "Everyone Says I Love You" }, line: null }
@@ -73,12 +73,12 @@ films:
   - { year: 2005, title: { ja: "マッチポイント", en: "Match Point" }, line: null }
   - { year: 2006, title: { ja: "タロットカード殺人事件", en: "Scoop" }, line: null }
   - { year: 2007, title: { ja: "ウディ・アレンの夢と犯罪", en: "Cassandra's Dream" }, line: null }
-  - { year: 2008, title: { ja: "それでも恋するバルセロナ", en: "Vicky Cristina Barcelona" }, line: null }
+  - { year: 2008, title: { ja: "それでも恋するバルセロナ", en: "Vicky Cristina Barcelona" }, line: null, places: [barcelona] }
   - { year: 2009, title: { ja: "人生万歳！", en: "Whatever Works" }, line: null }
-  - { year: 2010, title: { ja: "恋のロンドン狂騒曲", en: "You Will Meet a Tall Dark Stranger" }, line: null }
-  - { year: 2011, title: { ja: "ミッドナイト・イン・パリ", en: "Midnight in Paris" }, line: null }
-  - { year: 2012, title: { ja: "ローマでアモーレ", en: "To Rome with Love" }, line: null }
-  - { year: 2013, title: { ja: "ブルージャスミン", en: "Blue Jasmine" }, line: null }
+  - { year: 2010, title: { ja: "恋のロンドン狂騒曲", en: "You Will Meet a Tall Dark Stranger" }, line: null, places: [london] }
+  - { year: 2011, title: { ja: "ミッドナイト・イン・パリ", en: "Midnight in Paris" }, line: null, places: [paris] }
+  - { year: 2012, title: { ja: "ローマでアモーレ", en: "To Rome with Love" }, line: null, places: [rome] }
+  - { year: 2013, title: { ja: "ブルージャスミン", en: "Blue Jasmine" }, line: null, places: [san-francisco, new-york] }
   - { year: 2014, title: { ja: "マジック・イン・ムーンライト", en: "Magic in the Moonlight" }, line: null }
   - { year: 2015, title: { ja: "イラショナル・マン", en: "Irrational Man" }, line: null }
   - { year: 2016, title: { ja: "カフェ・ソサエティ", en: "Café Society" }, line: null }

@@ -36,14 +36,14 @@ story:
       en: "Vive l’amour (1994) won the Golden Lion at the 1994 Venice Film Festival, sharing it with Milcho Manchevski’s Before the Rain, and also won best film and best director at the 1994 Golden Horse Awards."
     source: https://www.sensesofcinema.com/2003/great-directors/tsai/
 films:
-  - { year: 1992, title: { ja: "青春神話", en: "Rebels of the Neon God" }, line: null }
-  - { year: 1994, title: { ja: "愛情萬歳", en: "Vive L'Amour" }, representative: true, line: null }
-  - { year: 1997, title: { ja: "河", en: "The River" }, representative: true, line: null }
-  - { year: 1998, title: { ja: "ホール", en: "The Hole" }, line: null }
-  - { year: 2001, title: { ja: "ふたつの時、ふたりの時間", en: "What Time Is It There?" }, line: null }
-  - { year: 2003, title: { ja: "楽日", en: "Goodbye, Dragon Inn" }, representative: true, line: null }
-  - { year: 2005, title: { ja: "西瓜", en: "The Wayward Cloud" }, line: null }
+  - { year: 1992, title: { ja: "青春神話", en: "Rebels of the Neon God" }, line: null, places: [taipei] }
+  - { year: 1994, title: { ja: "愛情萬歳", en: "Vive L'Amour" }, representative: true, line: null, places: [taipei] }
+  - { year: 1997, title: { ja: "河", en: "The River" }, representative: true, line: null, places: [taipei] }
+  - { year: 1998, title: { ja: "ホール", en: "The Hole" }, line: null, places: [taipei] }
+  - { year: 2001, title: { ja: "ふたつの時、ふたりの時間", en: "What Time Is It There?" }, line: null, places: [taipei, paris] }
+  - { year: 2003, title: { ja: "楽日", en: "Goodbye, Dragon Inn" }, representative: true, line: null, places: [taipei] }
+  - { year: 2005, title: { ja: "西瓜", en: "The Wayward Cloud" }, line: null, places: [taipei] }
   - { year: 2006, title: { ja: "I Don't Want to Sleep Alone", en: "I Don't Want to Sleep Alone" }, line: null }
   - { year: 2009, title: { ja: "ヴィザージュ", en: "Face" }, line: null }
-  - { year: 2013, title: { ja: "郊遊〈ピクニック〉", en: "Stray Dogs" }, line: null }
+  - { year: 2013, title: { ja: "郊遊〈ピクニック〉", en: "Stray Dogs" }, line: null, places: [taipei] }
   - { year: 2020, title: { ja: "日子", en: "Days" }, line: null }

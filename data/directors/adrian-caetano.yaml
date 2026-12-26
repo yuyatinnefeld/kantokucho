@@ -41,5 +41,5 @@ story:
     source: https://www.tiempoar.com.ar/ta_article/adrian-caetano-hay-una-fantasia-con-que-las-historias-oscuras-me-pertenecen/amp/
 
 films:
-  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, representative: true, line: null }
-  - { year: 2001, title: { ja: "Bolivia", en: "Bolivia" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "Pizza, birra, faso", en: "Pizza, Beer, and Cigarettes" }, representative: true, line: null, places: [buenos-aires] }
+  - { year: 2001, title: { ja: "Bolivia", en: "Bolivia" }, representative: true, line: null, places: [buenos-aires] }

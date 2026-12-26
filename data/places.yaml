@@ -1,0 +1,130 @@
+# 作品の舞台になった都市（物語の中の場所。撮影地ではない）。tag は、国のページの都市名の横に出る、その街を表す短い言葉（ja・en の両方）。監督ページの作品の places が、ここの id を使う。
+# lon / lat は、国のページの地図に点を置く位置。1作品に最大3つ。物語が複数の都市にまたがるときだけ複数にする。国（country）と地域（region）は、監督と同じ data/codes.yaml のコード。
+places:
+  tokyo:    { ja: 東京, en: Tokyo, country: JP, region: east-asia, lon: 139.69, lat: 35.69, tag: { ja: "ネオンと静けさが同居する街", en: "Neon and quiet, side by side" } }
+  kyoto:    { ja: 京都, en: Kyoto, country: JP, region: east-asia, lon: 135.77, lat: 35.01, tag: { ja: "古都の、時間がゆるむ路地", en: "Old capital, alleys where time slows" } }
+  osaka:    { ja: 大阪, en: Osaka, country: JP, region: east-asia, lon: 135.5, lat: 34.69, tag: { ja: "笑いと下町の、にぎやかな街", en: "Loud, warm, and funny" } }
+  paris:    { ja: パリ, en: Paris, country: FR, region: europe, lon: 2.35, lat: 48.86, tag: { ja: "路地とカフェと、恋の舞台", en: "Alleys, cafés, and love stories" } }
+  new-york: { ja: ニューヨーク, en: New York, country: US, region: north-america, lon: -74, lat: 40.71, tag: { ja: "高層ビルと、すれ違う人々", en: "Skyscrapers and passing strangers" } }
+  los-angeles: { ja: ロサンゼルス, en: Los Angeles, country: US, region: north-america, lon: -118.24, lat: 34.05, tag: { ja: "映画の都、光と虚構", en: "The dream factory of light and illusion" } }
+  seoul:    { ja: ソウル, en: Seoul, country: KR, region: east-asia, lon: 126.98, lat: 37.57, tag: { ja: "坂と団地と、熱のある街", en: "Hills, high-rises, and heat" } }
+  taipei:   { ja: 台北, en: Taipei, country: TW, region: east-asia, lon: 121.56, lat: 25.04, tag: { ja: "湿った夜と、都市の孤独", en: "Humid nights, urban loneliness" } }
+  hong-kong: { ja: 香港, en: Hong Kong, country: HK, region: east-asia, lon: 114.17, lat: 22.32, tag: { ja: "密集した、ネオンの迷路", en: "A neon maze packed tight" } }
+  rome:     { ja: ローマ, en: Rome, country: IT, region: europe, lon: 12.5, lat: 41.9, tag: { ja: "廃墟の上に生きる、永遠の都", en: "The eternal city living on ruins" } }
+  london:   { ja: ロンドン, en: London, country: GB, region: europe, lon: -0.13, lat: 51.51, tag: { ja: "霧雨と、階級の街", en: "Drizzle and class lines" } }
+  berlin:   { ja: ベルリン, en: Berlin, country: DE, region: europe, lon: 13.4, lat: 52.52, tag: { ja: "壁と、傷あとと、再生", en: "Wall, scars, and rebirth" } }
+  shanghai: { ja: 上海, en: Shanghai, country: CN, region: east-asia, lon: 121.47, lat: 31.23, tag: { ja: "租界の面影と、摩天楼", en: "Concession ghosts and towers" } }
+  tehran:   { ja: テヘラン, en: Tehran, country: IR, region: middle-east, lon: 51.39, lat: 35.69, tag: { ja: "山を背にした、人と車の街", en: "A city of cars beneath the mountains" } }
+  mexico-city: { ja: メキシコシティ, en: Mexico City, country: MX, region: latin-america, lon: -99.13, lat: 19.43, tag: { ja: "巨大な盆地の、混沌と色", en: "Chaos and color in a vast basin" } }
+  moscow:   { ja: モスクワ, en: Moscow, country: RU, region: europe, lon: 37.62, lat: 55.75, tag: { ja: "広場の広さと、冬の影", en: "Vast squares and winter shadows" } }
+  st-petersburg: { ja: サンクトペテルブルク, en: Saint Petersburg, country: RU, region: europe, lon: 30.34, lat: 59.93, tag: { ja: "運河と、白夜の街", en: "Canals and white nights" } }
+  mumbai:   { ja: ムンバイ, en: Mumbai, country: IN, region: south-southeast-asia, lon: 72.88, lat: 19.08, tag: { ja: "夢と貧しさが隣り合う港町", en: "Dreams and poverty side by side" } }
+  buenos-aires: { ja: ブエノスアイレス, en: Buenos Aires, country: AR, region: latin-america, lon: -58.38, lat: -34.6, tag: { ja: "タンゴと、郷愁の街", en: "Tango and nostalgia" } }
+  vienna:   { ja: ウィーン, en: Vienna, country: AT, region: europe, lon: 16.37, lat: 48.21, tag: { ja: "音楽と、ひそかな影", en: "Music with a hidden shadow" } }
+  venice:   { ja: ヴェネツィア, en: Venice, country: IT, region: europe, lon: 12.33, lat: 45.44, tag: { ja: "水に沈む、迷路の街", en: "A labyrinth sinking in water" } }
+  lisbon:   { ja: リスボン, en: Lisbon, country: PT, region: europe, lon: -9.14, lat: 38.72, tag: { ja: "坂道と、サウダージ", en: "Hills and saudade" } }
+  cairo:    { ja: カイロ, en: Cairo, country: EG, region: middle-east, lon: 31.24, lat: 30.04, tag: { ja: "ナイルのほとりの、喧騒", en: "Din on the banks of the Nile" } }
+  istanbul: { ja: イスタンブール, en: Istanbul, country: TR, region: middle-east, lon: 28.98, lat: 41.01, tag: { ja: "二つの大陸をつなぐ街", en: "A city across two continents" } }
+  san-francisco: { ja: サンフランシスコ, en: San Francisco, country: US, region: north-america, lon: -122.42, lat: 37.77, tag: { ja: "霧と坂と、夢の終着点", en: "Fog, hills, the end of the road" } }
+  chicago:  { ja: シカゴ, en: Chicago, country: US, region: north-america, lon: -87.63, lat: 41.88, tag: { ja: "風の強い、鉄と煉瓦の街", en: "A windy city of steel and brick" } }
+  new-orleans: { ja: ニューオーリンズ, en: New Orleans, country: US, region: north-america, lon: -90.07, lat: 29.95, tag: { ja: "ジャズと、湿った南部", en: "Jazz and the humid South" } }
+  las-vegas: { ja: ラスベガス, en: Las Vegas, country: US, region: north-america, lon: -115.14, lat: 36.17, tag: { ja: "砂漠にともる、賭けの光", en: "Gambling lights in the desert" } }
+  washington-dc: { ja: ワシントンD.C., en: Washington D.C., country: US, region: north-america, lon: -77.04, lat: 38.91, tag: { ja: "権力の、白い石の街", en: "Power in white stone" } }
+  boston:   { ja: ボストン, en: Boston, country: US, region: north-america, lon: -71.06, lat: 42.36, tag: { ja: "煉瓦と、アイルランドの影", en: "Brick and Irish shadows" } }
+  montreal: { ja: モントリオール, en: Montreal, country: CA, region: north-america, lon: -73.57, lat: 45.5, tag: { ja: "二つの言語が混ざる北の街", en: "A northern city of two languages" } }
+  toronto:  { ja: トロント, en: Toronto, country: CA, region: north-america, lon: -79.38, lat: 43.65, tag: { ja: "多民族の、涼しい大都会", en: "A cool, many-peopled metropolis" } }
+  madrid:   { ja: マドリード, en: Madrid, country: ES, region: europe, lon: -3.7, lat: 40.42, tag: { ja: "夜更けまで眠らない熱い街", en: "A hot city that stays up till dawn" } }
+  barcelona: { ja: バルセロナ, en: Barcelona, country: ES, region: europe, lon: 2.17, lat: 41.39, tag: { ja: "ガウディと、海辺の街", en: "Gaudí and the seaside" } }
+  helsinki: { ja: ヘルシンキ, en: Helsinki, country: FI, region: europe, lon: 24.94, lat: 60.17, tag: { ja: "北の海辺の、無口な街", en: "A quiet city by the northern sea" } }
+  oslo:     { ja: オスロ, en: Oslo, country: NO, region: europe, lon: 10.75, lat: 59.91, tag: { ja: "フィヨルドと、静かな憂うつ", en: "Fjords and quiet melancholy" } }
+  stockholm: { ja: ストックホルム, en: Stockholm, country: SE, region: europe, lon: 18.07, lat: 59.33, tag: { ja: "水辺の、冷たく整った街", en: "An orderly city on cold water" } }
+  copenhagen: { ja: コペンハーゲン, en: Copenhagen, country: DK, region: europe, lon: 12.57, lat: 55.68, tag: { ja: "自転車と、ほどよい居心地", en: "Bicycles and cozy comfort" } }
+  rio-de-janeiro: { ja: リオデジャネイロ, en: Rio de Janeiro, country: BR, region: latin-america, lon: -43.17, lat: -22.91, tag: { ja: "海と山と、丘の上の格差", en: "Sea, mountain, and hillside divides" } }
+  sao-paulo: { ja: サンパウロ, en: São Paulo, country: BR, region: latin-america, lon: -46.63, lat: -23.55, tag: { ja: "灰色に広がる、巨大都市", en: "A vast grey metropolis" } }
+  recife:   { ja: レシフェ, en: Recife, country: BR, region: latin-america, lon: -34.88, lat: -8.05, tag: { ja: "港と、潮風の北東部", en: "Harbor and sea air of the northeast" } }
+  santiago: { ja: サンティアゴ, en: Santiago, country: CL, region: latin-america, lon: -70.65, lat: -33.45, tag: { ja: "アンデスを背にした、記憶の街", en: "A city of memory beneath the Andes" } }
+  havana:   { ja: ハバナ, en: Havana, country: CU, region: latin-america, lon: -82.37, lat: 23.14, tag: { ja: "色あせた、革命の街", en: "A faded city of revolution" } }
+  medellin: { ja: メデジン, en: Medellín, country: CO, region: latin-america, lon: -75.57, lat: 6.25, tag: { ja: "谷に広がる、再生の街", en: "A valley city rebuilding itself" } }
+  cali:     { ja: カリ, en: Cali, country: CO, region: latin-america, lon: -76.53, lat: 3.45, tag: { ja: "サルサと、暑い夜", en: "Salsa and hot nights" } }
+  lima:     { ja: リマ, en: Lima, country: PE, region: latin-america, lon: -77.04, lat: -12.05, tag: { ja: "霧と海岸の、灰色の首都", en: "A grey capital of fog and coast" } }
+  dakar:    { ja: ダカール, en: Dakar, country: SN, region: africa, lon: -17.47, lat: 14.69, tag: { ja: "大西洋に開く、西アフリカの玄関", en: "West Africa's door on the Atlantic" } }
+  bamako:   { ja: バマコ, en: Bamako, country: ML, region: africa, lon: -8, lat: 12.64, tag: { ja: "ニジェール川の、音楽の街", en: "Music on the Niger" } }
+  tunis:    { ja: チュニス, en: Tunis, country: TN, region: africa, lon: 10.18, lat: 36.81, tag: { ja: "白い壁と、地中海の旧市街", en: "White walls, a Mediterranean medina" } }
+  algiers:  { ja: アルジェ, en: Algiers, country: DZ, region: africa, lon: 3.06, lat: 36.75, tag: { ja: "白い街と、戦いの記憶", en: "The white city and its battles" } }
+  casablanca: { ja: カサブランカ, en: Casablanca, country: MA, region: africa, lon: -7.59, lat: 33.57, tag: { ja: "大西洋の、港の大都会", en: "A great Atlantic port city" } }
+  warsaw:   { ja: ワルシャワ, en: Warsaw, country: PL, region: europe, lon: 21.01, lat: 52.23, tag: { ja: "廃墟から立ち上がった街", en: "A city risen from ruins" } }
+  prague:   { ja: プラハ, en: Prague, country: CZ, region: europe, lon: 14.42, lat: 50.09, tag: { ja: "石畳と、尖塔と、皮肉", en: "Cobbles, spires, and irony" } }
+  budapest: { ja: ブダペスト, en: Budapest, country: HU, region: europe, lon: 19.04, lat: 47.5, tag: { ja: "ドナウ川と、色あせた壮麗", en: "The Danube and faded grandeur" } }
+  bucharest: { ja: ブカレスト, en: Bucharest, country: RO, region: europe, lon: 26.1, lat: 44.43, tag: { ja: "灰色の団地と、旧い面影", en: "Grey blocks and faded elegance" } }
+  belgrade: { ja: ベオグラード, en: Belgrade, country: RS, region: europe, lon: 20.46, lat: 44.79, tag: { ja: "川が出会う、騒がしい街", en: "Where two rivers meet, loudly" } }
+  sarajevo: { ja: サラエボ, en: Sarajevo, country: BA, region: europe, lon: 18.41, lat: 43.86, tag: { ja: "山あいの、傷あとの街", en: "A scarred city in the hills" } }
+  kyiv:     { ja: キーウ, en: Kyiv, country: UA, region: europe, lon: 30.52, lat: 50.45, tag: { ja: "丘と川と、歴史の重み", en: "Hills, river, and the weight of history" } }
+  kolkata:  { ja: コルカタ, en: Kolkata, country: IN, region: south-southeast-asia, lon: 88.36, lat: 22.57, tag: { ja: "路面電車と、文学と、湿気", en: "Trams, letters, and monsoon damp" } }
+  glasgow:  { ja: グラスゴー, en: Glasgow, country: GB, region: europe, lon: -4.25, lat: 55.86, tag: { ja: "灰色の空と、労働者の街", en: "Grey skies and working-class grit" } }
+  edinburgh: { ja: エディンバラ, en: Edinburgh, country: GB, region: europe, lon: -3.19, lat: 55.95, tag: { ja: "石の街並みと、暗い裏通り", en: "Stone streets and dark undersides" } }
+  manchester: { ja: マンチェスター, en: Manchester, country: GB, region: europe, lon: -2.24, lat: 53.48, tag: { ja: "煉瓦と雨の、産業の街", en: "Brick, rain, and industry" } }
+  liverpool: { ja: リヴァプール, en: Liverpool, country: GB, region: europe, lon: -2.98, lat: 53.41, tag: { ja: "港と、戦後の長い影", en: "A port under a long postwar shadow" } }
+  newcastle: { ja: ニューカッスル, en: Newcastle, country: GB, region: europe, lon: -1.61, lat: 54.98, tag: { ja: "北の、静かに怒る街", en: "A northern city, quietly angry" } }
+  beijing:  { ja: 北京, en: Beijing, country: CN, region: east-asia, lon: 116.41, lat: 39.9, tag: { ja: "古い路地と、巨大な首都", en: "Old hutongs, vast capital" } }
+  fenyang:  { ja: 汾陽, en: Fenyang, country: CN, region: east-asia, lon: 111.77, lat: 37.26, tag: { ja: "山西の、小さな県城", en: "A small county town in Shanxi" } }
+  kaili:    { ja: 凱里, en: Kaili, country: CN, region: east-asia, lon: 107.98, lat: 26.57, tag: { ja: "霧の山あいの、貴州の町", en: "A misty mountain town in Guizhou" } }
+  jiufen:   { ja: 九份, en: Jiufen, country: TW, region: east-asia, lon: 121.84, lat: 25.11, tag: { ja: "山の斜面の、古い鉱山町", en: "A hillside mining town" } }
+  kaohsiung: { ja: 高雄, en: Kaohsiung, country: TW, region: east-asia, lon: 120.3, lat: 22.63, tag: { ja: "南の、港と工場の街", en: "A southern port of docks and factories" } }
+  detroit:  { ja: デトロイト, en: Detroit, country: US, region: north-america, lon: -83.05, lat: 42.33, tag: { ja: "車と廃墟と、再生の街", en: "Cars, ruins, and a rebuild" } }
+  baltimore: { ja: ボルチモア, en: Baltimore, country: US, region: north-america, lon: -76.61, lat: 39.29, tag: { ja: "煉瓦の路地と、家族の食卓", en: "Brick rowhouses and family tables" } }
+  philadelphia: { ja: フィラデルフィア, en: Philadelphia, country: US, region: north-america, lon: -75.17, lat: 39.95, tag: { ja: "階段と、まっすぐな根性の街", en: "Stairs and stubborn grit" } }
+  miami:    { ja: マイアミ, en: Miami, country: US, region: north-america, lon: -80.19, lat: 25.76, tag: { ja: "眩しい光と、湿った夜", en: "Blinding light, humid nights" } }
+  portland: { ja: ポートランド, en: Portland, country: US, region: north-america, lon: -122.68, lat: 45.52, tag: { ja: "雨と、居場所のない若者", en: "Rain and drifting youth" } }
+  austin:   { ja: オースティン, en: Austin, country: US, region: north-america, lon: -97.74, lat: 30.27, tag: { ja: "怠けて語る、大学街", en: "A college town of slackers and talk" } }
+  hiroshima: { ja: 広島, en: Hiroshima, country: JP, region: east-asia, lon: 132.46, lat: 34.39, tag: { ja: "川と、記憶と、再建の街", en: "Rivers, memory, and rebuilding" } }
+  kamakura: { ja: 鎌倉, en: Kamakura, country: JP, region: east-asia, lon: 139.55, lat: 35.32, tag: { ja: "海と古寺の、静かな町", en: "A quiet town of sea and old temples" } }
+  nara:     { ja: 奈良, en: Nara, country: JP, region: east-asia, lon: 135.83, lat: 34.69, tag: { ja: "古い森と、神の気配", en: "Old forests and a sense of the sacred" } }
+  nagasaki: { ja: 長崎, en: Nagasaki, country: JP, region: east-asia, lon: 129.88, lat: 32.75, tag: { ja: "坂と祈りの、港町", en: "A hillside harbor of prayer" } }
+  kobe:     { ja: 神戸, en: Kobe, country: JP, region: east-asia, lon: 135.19, lat: 34.69, tag: { ja: "坂と港の、異国の窓", en: "Hills and harbor, a window abroad" } }
+  okinawa:  { ja: 沖縄, en: Okinawa, country: JP, region: east-asia, lon: 127.68, lat: 26.21, tag: { ja: "海と光と、重い歴史", en: "Sea, light, and heavy history" } }
+
+# 国のページの地図の範囲 [西, 東, 北, 南]（経度・緯度）。ない国は、都市の位置から自動で決める
+maps:
+  JP: [125.5, 146.5, 45.8, 24.5]
+  US: [-128, -60, 52, 24]
+  FR: [-7, 13, 52, 41]
+  HK: [107, 121, 27, 18]
+  KR: [122, 133, 40, 32]
+  TW: [117, 125, 28, 20]
+  IT: [6, 19, 48, 36]
+  GB: [-9, 3, 59, 49.5]
+  DE: [5.5, 15.5, 55.5, 47]
+  CN: [73, 135, 54, 18]
+  IR: [43.5, 64, 40, 24.5]
+  MX: [-118, -86, 33, 14]
+  RU: [26, 46, 62, 52]
+  IN: [67, 98, 37, 6]
+  AR: [-74, -52, -21, -55]
+  AT: [9, 18, 49.5, 46]
+  PT: [-10, -6, 42.5, 36.8]
+  EG: [24.5, 37, 32, 21.5]
+  TR: [25.5, 45, 42.5, 35.5]
+  CA: [-90, -60, 50, 41]
+  ES: [-10, 4.5, 44, 35.8]
+  FI: [19, 32, 70.5, 59.5]
+  NO: [4, 32, 71.5, 57.5]
+  SE: [10, 25, 69.5, 55]
+  DK: [7.5, 15.5, 58, 54.5]
+  BR: [-75, -33, 6, -34]
+  CL: [-76, -66, -17, -56]
+  CU: [-86, -73, 24, 19.5]
+  CO: [-79.5, -66.5, 13, -4.5]
+  PE: [-82, -68, 0, -19]
+  SN: [-18, -11, 17, 12]
+  ML: [-13, 5, 25, 10]
+  TN: [7, 12, 38, 30]
+  DZ: [-9, 12, 38, 18]
+  MA: [-14, -1, 36, 27]
+  PL: [14, 24.5, 55, 49]
+  CZ: [12, 19, 51.2, 48.5]
+  HU: [16, 23, 48.7, 45.7]
+  RO: [20, 30, 48.5, 43.5]
+  RS: [18.5, 23, 46.2, 42.2]
+  BA: [15.5, 19.7, 45.3, 42.4]
+  UA: [22, 40.5, 52.5, 44]
+

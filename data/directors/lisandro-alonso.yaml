@@ -29,6 +29,6 @@ story:
 films:
   - { year: 2001, title: { ja: "La libertad", en: "Freedom" }, representative: true, line: null }
   - { year: 2004, title: { ja: "Los muertos", en: "Los muertos" }, line: null }
-  - { year: 2006, title: { ja: "Fantasma", en: "Fantasma" }, line: null }
+  - { year: 2006, title: { ja: "Fantasma", en: "Fantasma" }, line: null, places: [buenos-aires] }
   - { year: 2008, title: { ja: "Liverpool", en: "Liverpool" }, line: null }
   - { year: 2014, title: { ja: "約束の地", en: "Jauja" }, representative: true, line: null }

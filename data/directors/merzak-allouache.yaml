@@ -26,5 +26,5 @@ story:
     source: https://quinzaine-cineastes.fr/en/director/merzak-allouache
 
 films:
-  - { year: 1976, title: { ja: "Omar Gatlato", en: "Omar Gatlato" }, representative: true, line: null }
-  - { year: 1996, title: { ja: "Salut cousin!", en: "Hi Cousin!" }, representative: true, line: null }
+  - { year: 1976, title: { ja: "Omar Gatlato", en: "Omar Gatlato" }, representative: true, line: null, places: [algiers] }
+  - { year: 1996, title: { ja: "Salut cousin!", en: "Hi Cousin!" }, representative: true, line: null, places: [algiers, paris] }

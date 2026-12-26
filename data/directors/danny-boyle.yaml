@@ -36,17 +36,17 @@ story:
       en: "Boyle shot digitally in India, sharing billing with his casting and second-unit director Loveleen Tandan, who is credited as co-director for India in the BFI record; the film features a sequence in which Mumbai’s street kids embark on an illicit train journey set to M.I.A.’s ‘Paper Planes’."
     source: https://www.bfi.org.uk/film/32467eab-ff4e-57d0-b5d4-1461dd4101e5/slumdog-millionaire
 films:
-  - { year: 1994, title: { ja: "シャロウ・グレイブ", en: "Shallow Grave" }, line: null }
-  - { year: 1996, title: { ja: "トレインスポッティング", en: "Trainspotting" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "シャロウ・グレイブ", en: "Shallow Grave" }, line: null, places: [edinburgh] }
+  - { year: 1996, title: { ja: "トレインスポッティング", en: "Trainspotting" }, representative: true, line: null, places: [edinburgh] }
   - { year: 1997, title: { ja: "普通じゃない", en: "A Life Less Ordinary" }, line: null }
   - { year: 2000, title: { ja: "ザ・ビーチ", en: "The Beach" }, line: null }
   - { year: 2002, title: { ja: "28日後...", en: "28 Days Later" }, representative: true, line: null }
   - { year: 2004, title: { ja: "ミリオンズ", en: "Millions" }, line: null }
   - { year: 2007, title: { ja: "サンシャイン 2057", en: "Sunshine" }, line: null }
-  - { year: 2008, title: { ja: "スラムドッグ$ミリオネア", en: "Slumdog Millionaire" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "スラムドッグ$ミリオネア", en: "Slumdog Millionaire" }, representative: true, line: null, places: [mumbai] }
   - { year: 2010, title: { ja: "127時間", en: "127 Hours" }, line: null }
   - { year: 2013, title: { ja: "トランス", en: "Trance" }, line: null }
   - { year: 2015, title: { ja: "スティーブ・ジョブズ", en: "Steve Jobs" }, line: null }
-  - { year: 2017, title: { ja: "T2 トレインスポッティング", en: "T2 Trainspotting" }, line: null }
+  - { year: 2017, title: { ja: "T2 トレインスポッティング", en: "T2 Trainspotting" }, line: null, places: [edinburgh] }
   - { year: 2019, title: { ja: "イエスタデイ", en: "Yesterday" }, line: null }
   - { year: 2025, title: { ja: "28年後...", en: "28 Years Later" }, line: null }

@@ -49,17 +49,17 @@ films:
   - { year: 1980, title: { ja: ステキな彼女, en: Cute Girl }, line: null }
   - { year: 1981, title: { ja: 風が踊る, en: Cheerful Wind }, line: null }
   - { year: 1982, title: { ja: 川の流れに草は青々, en: "The Green, Green Grass of Home" }, line: null }
-  - { year: 1983, title: { ja: 風櫃の少年, en: The Boys from Fengkuei }, line: null }
+  - { year: 1983, title: { ja: 風櫃の少年, en: The Boys from Fengkuei }, line: null, places: [kaohsiung] }
   - { year: 1984, title: { ja: 冬冬の夏休み, en: A Summer at Grandpa's }, line: null }
-  - { year: 1985, title: { ja: 童年往事 時の流れ, en: "A Time to Live, a Time to Die" }, representative: true, line: null }
-  - { year: 1986, title: { ja: 恋恋風塵, en: Dust in the Wind }, line: null }
+  - { year: 1985, title: { ja: 童年往事 時の流れ, en: "A Time to Live, a Time to Die" }, representative: true, line: null, places: [kaohsiung] }
+  - { year: 1986, title: { ja: 恋恋風塵, en: Dust in the Wind }, line: null, places: [jiufen, taipei] }
   - { year: 1987, title: { ja: ナイルの娘, en: Daughter of the Nile }, line: null }
-  - { year: 1989, title: { ja: 悲情城市, en: A City of Sadness }, representative: true, line: null }
+  - { year: 1989, title: { ja: 悲情城市, en: A City of Sadness }, representative: true, line: null, places: [jiufen, taipei] }
   - { year: 1993, title: { ja: 戯夢人生, en: The Puppetmaster }, line: null }
   - { year: 1995, title: { ja: 好男好女, en: "Good Men, Good Women" }, line: null }
-  - { year: 1996, title: { ja: 憂鬱な楽園, en: "Goodbye South, Goodbye" }, line: null }
-  - { year: 1998, title: { ja: フラワーズ・オブ・シャンハイ, en: Flowers of Shanghai }, representative: true, line: null }
-  - { year: 2001, title: { ja: ミレニアム・マンボ, en: Millennium Mambo }, line: null }
+  - { year: 1996, title: { ja: 憂鬱な楽園, en: "Goodbye South, Goodbye" }, line: null, places: [kaohsiung, taipei] }
+  - { year: 1998, title: { ja: フラワーズ・オブ・シャンハイ, en: Flowers of Shanghai }, representative: true, line: null, places: [shanghai] }
+  - { year: 2001, title: { ja: ミレニアム・マンボ, en: Millennium Mambo }, line: null, places: [taipei] }
   - { year: 2003, title: { ja: 珈琲時光, en: Café Lumière }, line: null }   # Wikidata は2004年。小津生誕100年の2003年に初上映
   - { year: 2005, title: { ja: 百年恋歌, en: Three Times }, line: null }
   - { year: 2007, title: { ja: ホウ・シャオシェンのレッド・バルーン, en: Flight of the Red Balloon }, line: null }

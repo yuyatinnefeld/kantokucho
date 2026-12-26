@@ -2,6 +2,7 @@
 id: travel-america
 order: 30
 cut: travel   # 切り口：映画で旅する
+places: [us]   # 舞台のページ（国コードの小文字、または地域コード）。棚から舞台のページへ、舞台のページから棚へ行ける
 name: { ja: "アメリカの荒野", en: "American wide open" }
 about: { ja: "荒野と国道を、行き先より途中で見る。", en: "Deserts and highways, seen on the way rather than at the end." }
 directors:

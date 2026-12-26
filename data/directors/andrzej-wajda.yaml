@@ -41,8 +41,8 @@ story:
       en: "Jerzy Andrzejewski, the author of Ashes and Diamonds, seemed to take Wajda’s side, and at Wajda’s urging and with his help he wrote a new script; they needed to add scenes, not just cut and paste the novel. Wajda says the film would not have been made without Andrzejewski’s acceptance and active involvement. The writer also came to look at the material and strongly supported the casting of Zbigniew Cybulski."
     source: https://www.webofstories.com/play/andrzej.wajda/55
 films:
-  - { year: 1955, title: { ja: "世代", en: "A Generation" }, line: null }
-  - { year: 1957, title: { ja: "地下水道", en: "Kanał" }, line: null }
+  - { year: 1955, title: { ja: "世代", en: "A Generation" }, line: null, places: [warsaw] }
+  - { year: 1957, title: { ja: "地下水道", en: "Kanał" }, line: null, places: [warsaw] }
   - { year: 1958, title: { ja: "灰とダイヤモンド", en: "Ashes and Diamonds" }, representative: true, line: null }
   - { year: 1960, title: { ja: "夜の終りに", en: "Innocent Sorcerers" }, line: null }
   - { year: 1961, title: { ja: "サムソン", en: "Samson" }, line: null }

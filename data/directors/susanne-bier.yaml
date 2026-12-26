@@ -36,9 +36,9 @@ films:
   - { year: 1997, title: { ja: "Sekten", en: "Sekten" }, line: null }   # Q12334869
   - { year: 1999, title: { ja: "The One and Only", en: "The One and Only" }, line: null }   # Q4405533
   - { year: 2000, title: { ja: "Once in a Lifetime", en: "Once in a Lifetime" }, line: null }   # Q4994539
-  - { year: 2002, title: { ja: "しあわせな孤独", en: "Open Hearts" }, representative: true, line: null }   # Q1482548
-  - { year: 2004, title: { ja: "ある愛の風景", en: "Brothers" }, line: null }   # Q990857
-  - { year: 2006, title: { ja: "アフター・ウェディング", en: "After the Wedding" }, representative: true, line: null }   # Q1327845
+  - { year: 2002, title: { ja: "しあわせな孤独", en: "Open Hearts" }, representative: true, line: null, places: [copenhagen] }   # Q1482548
+  - { year: 2004, title: { ja: "ある愛の風景", en: "Brothers" }, line: null, places: [copenhagen] }   # Q990857
+  - { year: 2006, title: { ja: "アフター・ウェディング", en: "After the Wedding" }, representative: true, line: null, places: [copenhagen, mumbai] }   # Q1327845
   - { year: 2007, title: { ja: "悲しみが乾くまで", en: "Things We Lost in the Fire" }, line: null }   # Q1306840
   - { year: 2010, title: { ja: "未来を生きる君たちへ", en: "In a Better World" }, representative: true, line: null }   # Q954182
   - { year: 2012, title: { ja: "愛さえあれば", en: "Love Is All You Need" }, line: null }   # Q196103

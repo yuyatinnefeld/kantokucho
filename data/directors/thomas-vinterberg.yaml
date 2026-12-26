@@ -32,8 +32,8 @@ story:
     source: https://www.bfi.org.uk/london-film-festival/features/what-watch-mads-mikkelsen-another-round
 films:
   - { year: 1998, title: { ja: "セレブレーション", en: "The Celebration" }, representative: true, line: null }
-  - { year: 2010, title: { ja: "サブマリノ", en: "Submarino" }, line: null }
+  - { year: 2010, title: { ja: "サブマリノ", en: "Submarino" }, line: null, places: [copenhagen] }
   - { year: 2012, title: { ja: "偽りなき者", en: "The Hunt" }, representative: true, line: null }
   - { year: 2015, title: { ja: "遥か群衆を離れて", en: "Far from the Madding Crowd" }, line: null }
-  - { year: 2016, title: { ja: "コミューン", en: "The Commune" }, line: null }
-  - { year: 2020, title: { ja: "アナザーラウンド", en: "Another Round" }, representative: true, line: null }
+  - { year: 2016, title: { ja: "コミューン", en: "The Commune" }, line: null, places: [copenhagen] }
+  - { year: 2020, title: { ja: "アナザーラウンド", en: "Another Round" }, representative: true, line: null, places: [copenhagen] }

@@ -36,9 +36,9 @@ story:
       en: "The Turin Horse (2011) fills about two and a half hours with some thirty shots (sources say 30 to 39). At its premiere he announced that his next film would be his last. In 2013 he opened an international program, film.factory, at the Sarajevo Film Academy. He died in January 2026 at the age of 70."
     source: https://www.bfi.org.uk/features/bela-tarr-obituary-hungary-slow-cinema-visionary
 films:
-  - { year: 1979, title: { ja: "ファミリー・ネスト", en: "Family Nest" }, line: null }
-  - { year: 1981, title: { ja: "アウトサイダー", en: "The Outsider" }, line: null }
-  - { year: 1982, title: { ja: "The Prefab People", en: "The Prefab People" }, line: null }
+  - { year: 1979, title: { ja: "ファミリー・ネスト", en: "Family Nest" }, line: null, places: [budapest] }
+  - { year: 1981, title: { ja: "アウトサイダー", en: "The Outsider" }, line: null, places: [budapest] }
+  - { year: 1982, title: { ja: "The Prefab People", en: "The Prefab People" }, line: null, places: [budapest] }
   - { year: 1984, title: { ja: "秋の暦", en: "Almanac of Fall" }, line: null }
   - { year: 1988, title: { ja: "ダムネーション/天罰", en: "Damnation" }, representative: true, line: null }
   - { year: 1994, title: { ja: "サタンタンゴ", en: "Sátántangó" }, representative: true, line: null }

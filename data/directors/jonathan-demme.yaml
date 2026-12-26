@@ -48,7 +48,7 @@ films:
   - { year: 1987, title: { ja: "Swimming to Cambodia", en: "Swimming to Cambodia" }, line: null }
   - { year: 1988, title: { ja: "Married to the Mob", en: "Married to the Mob" }, line: null }
   - { year: 1991, title: { ja: "羊たちの沈黙", en: "The Silence of the Lambs" }, representative: true, line: null }
-  - { year: 1993, title: { ja: "フィラデルフィア", en: "Philadelphia" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "フィラデルフィア", en: "Philadelphia" }, representative: true, line: null, places: [philadelphia] }
   - { year: 1998, title: { ja: "Beloved", en: "Beloved" }, line: null }
   - { year: 2002, title: { ja: "シャレード", en: "The Truth About Charlie" }, line: null }
   - { year: 2004, title: { ja: "クライシス・オブ・アメリカ", en: "The Manchurian Candidate" }, line: null }

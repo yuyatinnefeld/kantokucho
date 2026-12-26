@@ -44,7 +44,7 @@ story:
 films:
   - { year: 1918, title: { ja: "Engineer Prite's Project", en: "Engineer Prite's Project" }, representative: true, line: null }
   - { year: 1920, title: { ja: "On the Red Front", en: "On the Red Front" }, line: null }
-  - { year: 1924, title: { ja: "ボリシェヴィキの国におけるウェスト氏の異常な冒険", en: "The Extraordinary Adventures of Mr. West in the Land of the Bolsheviks" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "ボリシェヴィキの国におけるウェスト氏の異常な冒険", en: "The Extraordinary Adventures of Mr. West in the Land of the Bolsheviks" }, representative: true, line: null, places: [moscow] }
   - { year: 1925, title: { ja: "死の光線", en: "The Death Ray" }, line: null }
   - { year: 1926, title: { ja: "By the Law", en: "By the Law" }, representative: true, line: null }
   - { year: 1926, title: { ja: "掟によって", en: "Po Zakonu" }, line: null }

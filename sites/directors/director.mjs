@@ -44,6 +44,21 @@ const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.tit
 // タグの並べ方（日本語は「・」、英語は「, 」）
 const tagJoin = (lang) => (lang === 'ja' ? '・' : ', ');
 
+// この監督の作品の舞台になった都市（作品の places）。作品の多い都市から
+function placeCities(films) {
+  const m = new Map();
+  for (const f of films || []) for (const p of f._places || []) m.set(p.id, { p, n: (m.get(p.id)?.n || 0) + 1 });
+  return [...m.values()].sort((a, b) => b.n - a.n).map((x) => x.p);
+}
+const placeGo = (cities, home) => (cities.length ? `${home}map/${cities[0].country.toLowerCase()}/#map:${cities[0].id}` : `${home}map/`);
+const placeLink = (p, lang, home, t) => `<a class="place-tag" href="${home}map/${p.country.toLowerCase()}/#map:${p.id}" title="${esc(t.placeTagTitle(pick(p, lang)))}">${esc(pick(p, lang))}</a>`;
+
+// ヒーローの舞台：テーマの一文の下に、舞台の都市のタグ（舞台のページの、その国の都市へ）。作品に舞台がある監督だけ
+function placeHero({ lang, t, d, home }) {
+  const cities = placeCities(d.films);
+  return cities.length ? `<p class="hero-places"><span class="deep-places-l">${esc(t.placesOnDirector)}</span>${cities.map((p) => placeLink(p, lang, home, t)).join('')}<a class="deep-places-go" href="${placeGo(cities, home)}">${esc(t.placesFind)}</a></p>` : '';
+}
+
 // ヒーローの一文：テーマを並べる
 function themeSentence({ lang, t, d, home }) {
   const themes = (d.themes || []).map((theme) => {
@@ -107,7 +122,7 @@ function workCard({ lang, t, d, home, films, idx, link }) {
     const sub = subT && subT !== mainT ? `<span class="orig" lang="${subLang}">${esc(subT)}</span>` : '';
     return `<article class="film" id="f${films.indexOf(f)}">
     <a class="year" href="../../year/#${f.year}" title="${t.sameYear}">${f.year}</a>
-    <div><p class="title${f.line ? '' : ' solo'}">${esc(mainT)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${f.exec ? `<span class="co">${t.execBy}${f.exec.map((id) => `<a href="${link(id)}">${esc(nameOf(id))}</a>`).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
+    <div><p class="title${f.line ? '' : ' solo'}">${esc(mainT)}${sub}${f.co_directors ? `<span class="co">${t.coDirected} ${f.co_directors.map(esc).join(t.listSep)}</span>` : ''}${f.exec ? `<span class="co">${t.execBy}${f.exec.map((id) => `<a href="${link(id)}">${esc(nameOf(id))}</a>`).join(t.listSep)}</span>` : ''}${(f._awards || []).map((a) => `<a class="award" href="${home}awards/#${a.festival}">${esc(awardLabel(a, lang))}</a>`).join('')}${(f._places || []).map((p) => `<a class="place-tag" href="${home}map/${p.country.toLowerCase()}/#map:${p.id}" title="${esc(t.placeTagTitle(pick(p, lang)))}">${esc(pick(p, lang))}</a>`).join('')}${kanBtn(d, f.year, f.title.ja, f.title.en)}</p>${f.line ? line(f.line) : ''}</div>
   </article>`;
   };
   const filmography = byDecade(films).map((g) => `
@@ -126,8 +141,13 @@ function workCard({ lang, t, d, home, films, idx, link }) {
 </section>` : '';
   const shown = [...films.filter((f) => f.representative), ...films.filter((f) => !f.representative && f.line), ...films.filter((f) => !f.representative && !f.line)].slice(0, 3);
   const preview = shown.length ? `<p class="deep-films">${shown.map((f) => `<span>${esc(filmTitle(f, lang))} ${f.year}</span>`).join('')}</p>` : '';
-  return deepBlock({ t, icon: 'work', title: t.careerTitle, lead: `${esc(t.workLead)} · ${esc(t.worksCount(films.length))}${d.partial ? ` · ${esc(t.partialNote)}` : ''}`, preview,
-    more: `${meta}
+  // 舞台：この監督の作品の舞台になった都市。押すと、舞台のページの、その国の都市へ
+  const cities = placeCities(films);
+  const placeRow = cities.length
+    ? `<p class="deep-places"><span class="deep-places-l">${esc(t.placesOnDirector)}</span>${cities.map((p) => placeLink(p, lang, home, t)).join('')}<a class="deep-places-go" href="${placeGo(cities, home)}">${esc(t.placesFind)}</a></p>`
+    : '';
+  return deepBlock({ t, icon: 'work', title: t.careerTitle, lead: `${esc(t.workLead)} · ${esc(t.worksCount(films.length))}${d.partial ? ` · ${esc(t.partialNote)}` : ''}`, preview: preview + placeRow,
+    more: `${placeRow ? '' : `<p class="deep-places"><a class="deep-places-go" href="${placeGo(cities, home)}">${esc(t.placesFind)}</a></p>`}${meta}
         <details class="work-scope"><summary><span>${esc(t.workScopeShort)}</span><i class="work-scope-q" role="img" aria-label="${esc(t.workScopeAbout)}">?</i></summary><p>${esc(t.workScope)}</p></details>
         ${filmography}${execSection}`, bodyClass: 'cinema-work-body' });
 }
@@ -408,6 +428,7 @@ export function directorPage(lang, d, idx, moves = [], next = [], shelves = [], 
   <div class="kan-dir-row"><h1>${esc(pick(d.name, lang))}</h1><button type="button" class="kan-dir" data-d="${esc(d.id)}" data-dja="${esc(d.name.ja || d.name.en)}" data-den="${esc(d.name.en || d.name.ja)}" aria-pressed="false" hidden>＋</button></div>
   ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
   ${themeSentence(c)}
+  ${placeHero(c)}
   <figure class="director-photo"><img src="../../../assets/director-photo-${photo.n}.svg" alt="" width="${photo.w}" height="${photo.h}" loading="lazy" decoding="async"></figure>
 </section>
 <h2 class="dir-journey"><span>${esc(t.dirJourney)}</span></h2>

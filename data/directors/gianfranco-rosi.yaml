@@ -37,6 +37,6 @@ story:
     source: https://en.wikipedia.org/wiki/Gianfranco_Rosi
 
 films:
-  - { year: 2013, title: { ja: "ローマ環状線、めぐりゆく人生たち", en: "Sacro GRA" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "ローマ環状線、めぐりゆく人生たち", en: "Sacro GRA" }, representative: true, line: null, places: [rome] }
   - { year: 2016, title: { ja: "海は燃えている　イタリア最南端の小さな島", en: "Fire at Sea" }, representative: true, line: null }
   - { year: 2020, title: { ja: "国境の夜想曲", en: "Notturno" }, representative: true, line: null }
