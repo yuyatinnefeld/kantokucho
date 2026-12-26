@@ -137,6 +137,6 @@
 .mv-era-nav button:hover { color: var(--accent); border-bottom-color: currentColor; }
 
 /* 仲間（Waves）ページの背景：大きな手描きの絵を、右上にうすく敷く。ナビの後ろまで入ってよい（ページと一緒に流れる） */
-body.p-movements::before { content: ''; position: fixed; z-index: -1; top: 70px; right: 0; width: min(56vw, 640px); aspect-ratio: 1254 / 1100; background: url(../images/pic-5.svg) right top / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+body.p-movements::before { content: ''; position: fixed; z-index: -1; top: 70px; right: 0; width: min(56vw, 640px); aspect-ratio: 1409 / 1089; background: url(../images/pic-6.svg) right top / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
 :root[data-theme="dark"] body.p-movements::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
 @media (max-width: 640px) { body.p-movements::before { width: 78vw; opacity: .14; } }

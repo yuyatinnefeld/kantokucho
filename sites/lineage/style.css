@@ -520,6 +520,6 @@ a.pcard:hover .pcard-cta { color: var(--accent); }
 .lt-more { white-space: nowrap; display: inline-block; }
 
 /* 源流ページの背景：手描きの絵を、画面の右下に、とても薄く敷く（透かし。文字や部品の邪魔にならない） */
-body.p-lineage::before { content: ''; position: fixed; z-index: -1; right: -40px; bottom: -30px; width: min(70vw, 760px); aspect-ratio: 1064 / 898; background: url(../images/pic-4.svg) center / contain no-repeat; opacity: .09; mix-blend-mode: multiply; pointer-events: none; }
+body.p-lineage::before { content: ''; position: fixed; z-index: -1; right: -40px; bottom: -30px; width: min(70vw, 760px); aspect-ratio: 1254 / 1100; background: url(../images/pic-5.svg) center / contain no-repeat; opacity: .09; mix-blend-mode: multiply; pointer-events: none; }
 :root[data-theme="dark"] body.p-lineage::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
 @media (max-width: 640px) { body.p-lineage::before { width: 90vw; right: -20px; bottom: 22vh; opacity: .07; } }

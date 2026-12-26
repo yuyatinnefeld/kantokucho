@@ -1246,3 +1246,8 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 .shelf-places .lbl { margin-right: 10px; font-size: 12px; color: var(--muted); }
 .shelf-places .place-tag { margin-left: 0; margin-right: 8px; }
 .mv-hero .settings .place-tag { margin-left: 0; margin-right: 8px; }
+
+/* About の絵（右下に固定） */
+body.p-about::before { content: ''; position: fixed; z-index: -1; right: 2vw; bottom: 6vh; width: min(54vw, 660px); aspect-ratio: 1254 / 1100; background: url("../assets/images/pic-5.svg") right bottom / contain no-repeat; opacity: .14; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-about::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .12; }
+@media (max-width: 640px) { body.p-about::before, :root[data-theme="dark"] body.p-about::before { width: 100vw; right: 0; bottom: 24vh; will-change: transform; transform: translateZ(0); mix-blend-mode: normal; opacity: .1; } }
