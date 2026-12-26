@@ -39,7 +39,7 @@ films:
   - { year: 1978, title: { ja: "ニュースフロント", en: "Newsfront" }, representative: true, line: null }
   - { year: 1989, title: { ja: "デッド・カーム／戦慄の航海", en: "Dead Calm" }, representative: true, line: null }
   - { year: 1992, title: { ja: "パトリオット・ゲーム", en: "Patriot Games" }, line: null }
-  - { year: 1999, title: { ja: "ボーン・コレクター", en: "The Bone Collector" }, line: null }
+  - { year: 1999, title: { ja: "ボーン・コレクター", en: "The Bone Collector" }, line: null, places: [new-york] }
   - { year: 2002, title: { ja: "裸足の1500マイル", en: "Rabbit-Proof Fence" }, representative: true, line: null }
-  - { year: 2002, title: { ja: "愛の落日", en: "The Quiet American" }, line: null }
+  - { year: 2002, title: { ja: "愛の落日", en: "The Quiet American" }, line: null, places: [ho-chi-minh] }
   - { year: 2010, title: { ja: "ソルト", en: "Salt" }, line: null }

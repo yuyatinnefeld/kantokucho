@@ -35,5 +35,5 @@ films:
   - { year: 1970, title: { ja: "ラヴフィルム", en: "Lovefilm" }, line: null, places: [budapest] }
   - { year: 1981, title: { ja: "メフィスト", en: "Mephisto" }, representative: true, line: null }
   - { year: 1985, title: { ja: "連隊長レドル", en: "Colonel Redl" }, line: null }
-  - { year: 1988, title: { ja: "ハヌッセン", en: "Hanussen" }, line: null }
-  - { year: 1999, title: { ja: "太陽の雫", en: "Sunshine" }, representative: true, line: null }
+  - { year: 1988, title: { ja: "ハヌッセン", en: "Hanussen" }, line: null, places: [berlin] }
+  - { year: 1999, title: { ja: "太陽の雫", en: "Sunshine" }, representative: true, line: null, places: [budapest] }

@@ -38,7 +38,7 @@ story:
     source: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dovzhenko-alexander
 films:
   - { year: 1928, title: { ja: "ズヴェニゴーラ", en: "Zvenigora" }, representative: true, line: null }
-  - { year: 1929, title: { ja: "武器庫", en: "Arsenal" }, representative: true, line: null }
+  - { year: 1929, title: { ja: "武器庫", en: "Arsenal" }, representative: true, line: null, places: [kyiv] }
   - { year: 1930, title: { ja: "大地", en: "Earth" }, representative: true, line: null }
   - { year: 1932, title: { ja: "イワン", en: "Ivan" }, line: null }
   - { year: 1939, title: { ja: "シチョールス", en: "Shchors" }, co_directors: ["Yuliya Solntseva"], line: null }

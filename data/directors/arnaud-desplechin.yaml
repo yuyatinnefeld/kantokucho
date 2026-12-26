@@ -32,14 +32,14 @@ story:
     source: https://www.filmcomment.com/interview-arnaud-desplechin-my-golden-days/
 films:
   - { year: 1992, title: { ja: "魂を救え!", en: "The Sentinel" }, line: null }
-  - { year: 1996, title: { ja: "そして僕は恋をする", en: "My Sex Life... or How I Got into an Argument" }, line: null }
+  - { year: 1996, title: { ja: "そして僕は恋をする", en: "My Sex Life... or How I Got into an Argument" }, line: null, places: [paris] }
   - { year: 2000, title: { ja: "エスター・カーン めざめの時", en: "Esther Kahn" }, line: null }
-  - { year: 2004, title: { ja: "キングス&クイーン", en: "Kings and Queen" }, representative: true, line: null }
-  - { year: 2008, title: { ja: "クリスマス・ストーリー", en: "A Christmas Tale" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "キングス&クイーン", en: "Kings and Queen" }, representative: true, line: null, places: [paris] }
+  - { year: 2008, title: { ja: "クリスマス・ストーリー", en: "A Christmas Tale" }, representative: true, line: null, places: [roubaix] }
   - { year: 2013, title: { ja: "Jimmy P.", en: "Jimmy P: Psychotherapy of a Plains Indian" }, line: null }
   - { year: 2015, title: { ja: "あの頃エッフェル塔の下で", en: "My Golden Days" }, representative: true, line: null }
   - { year: 2017, title: { ja: "イスマエルの亡霊たち", en: "Ismael's Ghosts" }, line: null }
-  - { year: 2019, title: { ja: "ルーベ、嘆きの光", en: "Oh Mercy!" }, line: null }
+  - { year: 2019, title: { ja: "ルーベ、嘆きの光", en: "Oh Mercy!" }, line: null, places: [roubaix] }
   - { year: 2021, title: { ja: "レア・セドゥのいつわり", en: "Deception" }, line: null }
   - { year: 2022, title: { ja: "Brother and Sister", en: "Brother and Sister" }, line: null }
   - { year: 2024, title: { ja: "Filmlovers!", en: "Filmlovers!" }, line: null }

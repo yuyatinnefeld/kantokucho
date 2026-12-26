@@ -37,9 +37,9 @@ story:
     source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/claude-chabrol
 films:
   - { year: 1958, title: { ja: "美しきセルジュ", en: "Le Beau Serge" }, representative: true, line: null }
-  - { year: 1959, title: { ja: "いとこ同志", en: "Les Cousins" }, line: null }
+  - { year: 1959, title: { ja: "いとこ同志", en: "Les Cousins" }, line: null, places: [paris] }
   - { year: 1969, title: { ja: "不貞の女", en: "La Femme infidèle" }, representative: true, line: null }
   - { year: 1970, title: { ja: "肉屋", en: "Le Boucher" }, line: null }
-  - { year: 1978, title: { ja: "ヴィオレット・ノジエール", en: "Violette Nozière" }, line: null }
+  - { year: 1978, title: { ja: "ヴィオレット・ノジエール", en: "Violette Nozière" }, line: null, places: [paris] }
   - { year: 1988, title: { ja: "主婦マリーがしたこと", en: "Story of Women" }, line: null }
   - { year: 1995, title: { ja: "沈黙の女 ロウフィールド館の惨劇", en: "La Cérémonie" }, representative: true, line: null }

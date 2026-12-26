@@ -27,13 +27,13 @@ story:
     source: https://www.filmportal.de/en/node/263489
 films:
   - { year: 2000, title: { ja: "The State I Am In", en: "The State I Am In" }, line: null }
-  - { year: 2003, title: { ja: "Wolfsburg", en: "Wolfsburg" }, line: null }
+  - { year: 2003, title: { ja: "Wolfsburg", en: "Wolfsburg" }, line: null, places: [wolfsburg] }
   - { year: 2005, title: { ja: "Ghosts", en: "Ghosts" }, line: null }
   - { year: 2007, title: { ja: "イェラ", en: "Yella" }, line: null }
   - { year: 2008, title: { ja: "Jerichow", en: "Jerichow" }, line: null }
   - { year: 2012, title: { ja: "東ベルリンから来た女", en: "Barbara" }, representative: true, line: null }
   - { year: 2014, title: { ja: "あの日のように抱きしめて", en: "Phoenix" }, representative: true, line: null, places: [berlin] }
-  - { year: 2018, title: { ja: "未来を乗り換えた男", en: "Transit" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "未来を乗り換えた男", en: "Transit" }, representative: true, line: null, places: [marseille] }
   - { year: 2020, title: { ja: "水を抱く女", en: "Undine" }, line: null, places: [berlin] }
   - { year: 2023, title: { ja: "Afire", en: "Afire" }, line: null }
   - { year: 2025, title: { ja: "Miroirs No. 3", en: "Miroirs No. 3" }, line: null }

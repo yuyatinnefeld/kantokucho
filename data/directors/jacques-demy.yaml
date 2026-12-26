@@ -41,15 +41,15 @@ story:
       en: "After landing a contract with Columbia Pictures in 1967, Demy and Varda left for Hollywood, where Model Shop (1969) failed at the box office. Donkey Skin (1970) is a fairy tale starring Deneuve and an homage to Jean Cocteau. Varda directed Jacquot de Nantes (1991), a film about Demy’s childhood to which he contributed interviews, but he died in October 1990, shortly before its release."
     source: https://www.sensesofcinema.com/2003/great-directors/demy/
 films:
-  - { year: 1961, title: { ja: "ローラ", en: "Lola" }, representative: true, line: null }
-  - { year: 1963, title: { ja: "天使の入江", en: "Bay of Angels" }, line: null }
-  - { year: 1964, title: { ja: "シェルブールの雨傘", en: "The Umbrellas of Cherbourg" }, representative: true, line: null }
-  - { year: 1967, title: { ja: "ロシュフォールの恋人たち", en: "The Young Girls of Rochefort" }, representative: true, line: null }
-  - { year: 1969, title: { ja: "モデル・ショップ", en: "Model Shop" }, line: null }
+  - { year: 1961, title: { ja: "ローラ", en: "Lola" }, representative: true, line: null, places: [nantes] }
+  - { year: 1963, title: { ja: "天使の入江", en: "Bay of Angels" }, line: null, places: [nice] }
+  - { year: 1964, title: { ja: "シェルブールの雨傘", en: "The Umbrellas of Cherbourg" }, representative: true, line: null, places: [cherbourg] }
+  - { year: 1967, title: { ja: "ロシュフォールの恋人たち", en: "The Young Girls of Rochefort" }, representative: true, line: null, places: [rochefort] }
+  - { year: 1969, title: { ja: "モデル・ショップ", en: "Model Shop" }, line: null, places: [los-angeles] }
   - { year: 1970, title: { ja: "ロバと王女", en: "Donkey Skin" }, line: null }
   - { year: 1972, title: { ja: "ハメルンの笛吹き", en: "The Pied Piper" }, line: null }
-  - { year: 1973, title: { ja: "モン・パリ", en: "A Slightly Pregnant Man" }, line: null }
+  - { year: 1973, title: { ja: "モン・パリ", en: "A Slightly Pregnant Man" }, line: null, places: [paris] }
   - { year: 1979, title: { ja: "ベルサイユのばら", en: "Lady Oscar" }, line: null }
-  - { year: 1982, title: { ja: "都会のひと部屋", en: "A Room in Town" }, line: null }
+  - { year: 1982, title: { ja: "都会のひと部屋", en: "A Room in Town" }, line: null, places: [nantes] }
   - { year: 1985, title: { ja: "Parking", en: "Parking" }, line: null }
-  - { year: 1988, title: { ja: "想い出のマルセイユ", en: "Three Seats for the 26th" }, line: null }
+  - { year: 1988, title: { ja: "想い出のマルセイユ", en: "Three Seats for the 26th" }, line: null, places: [marseille] }

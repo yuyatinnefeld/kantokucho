@@ -38,5 +38,5 @@ story:
 
 films:
   - { year: 2005, title: { ja: "I Am Guilty", en: "I Am Guilty" }, representative: true, line: null }
-  - { year: 2010, title: { ja: "The City Below", en: "The City Below" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "The City Below", en: "The City Below" }, representative: true, line: null, places: [frankfurt] }
   - { year: 2023, title: { ja: "Till the End of the Night", en: "Till the End of the Night" }, representative: true, line: null }

@@ -41,8 +41,8 @@ story:
       en: "The narration of Sans soleil (1982; some sources say 1983) is framed around a fictional cameraman, Sandor Krasna, whose letters are read aloud. Marker founded SLON, an on-again, off-again collective devoted to socially and politically conscious works, and worked with Godard and Resnais on the cinétracts tied to the May 1968 revolt. The CD-ROM Immemory (1997 or 1998) is called a synthesis of art, photography, film, literature and multimedia technology. Cats appear throughout his work as statues, paintings, cartoons and synthesised images."
     source: https://www.sensesofcinema.com/2002/great-directors/marker/
 films:
-  - { year: 1962, title: { ja: "ラ・ジュテ", en: "La Jetée" }, representative: true, line: null }
-  - { year: 1963, title: { ja: "美しき五月", en: "Le Joli Mai" }, representative: true, line: null }
+  - { year: 1962, title: { ja: "ラ・ジュテ", en: "La Jetée" }, representative: true, line: null, places: [paris] }
+  - { year: 1963, title: { ja: "美しき五月", en: "Le Joli Mai" }, representative: true, line: null, places: [paris] }
   - { year: 1977, title: { ja: "空気の底は赤い", en: "A Grin Without a Cat" }, line: null }
   - { year: 1983, title: { ja: "サン・ソレイユ", en: "Sans Soleil" }, representative: true, line: null }
   - { year: 1985, title: { ja: "AK", en: "A.K." }, line: null }

@@ -33,4 +33,4 @@ story:
 films:
   - { year: 1997, title: { ja: "影の列車", en: "Train of Shadows" }, representative: true, line: null }
   - { year: 2001, title: { ja: "工事中", en: "En construcción" }, representative: true, line: null }
-  - { year: 2007, title: { ja: "シルビアのいる街で", en: "In the City of Sylvia" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "シルビアのいる街で", en: "In the City of Sylvia" }, representative: true, line: null, places: [strasbourg] }

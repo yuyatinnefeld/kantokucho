@@ -37,4 +37,4 @@ story:
     source: https://uk.news.yahoo.com/laurent-cantet-french-film-director-121321635.html
 films:
   - { year: 1999, title: { ja: "ヒューマンリソース", en: "Human Resources" }, representative: true, line: null }
-  - { year: 2008, title: { ja: "パリ20区、僕たちのクラス", en: "The Class" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "パリ20区、僕たちのクラス", en: "The Class" }, representative: true, line: null, places: [paris] }

@@ -38,7 +38,7 @@ story:
     source: https://www.festival-cannes.com/en/f/il-gattopardo-2/
 films:
   - { year: 1943, title: { ja: "郵便配達は二度ベルを鳴らす", en: "Ossessione" }, line: null }
-  - { year: 1948, title: { ja: "揺れる大地", en: "La Terra Trema" }, representative: true, line: null }
+  - { year: 1948, title: { ja: "揺れる大地", en: "La Terra Trema" }, representative: true, line: null, places: [aci-trezza] }
   - { year: 1951, title: { ja: "ベリッシマ", en: "Bellissima" }, line: null, places: [rome] }
   - { year: 1954, title: { ja: "夏の嵐", en: "Senso" }, line: null, places: [venice] }
   - { year: 1957, title: { ja: "白夜", en: "White Nights" }, line: null }

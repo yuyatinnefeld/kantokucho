@@ -94,3 +94,8 @@ body:not(.p-movements) a.pl-mv:hover .gdot, a.pl-mv:focus-visible .gdot { backgr
 .pl-shelves li a { color: var(--ink); }
 .pl-shelves li span { font-size: 13px; color: var(--muted); }
 
+/* 国ページでは、点に名前を出さず、hover・フォーカスのときだけ出す。携帯は点だけ */
+.pl-country .pm-name { opacity: 0; }
+.pl-country .pm-pin:hover, .pl-country .pm-pin:focus-visible { z-index: 9; }
+.pl-country .pm-pin:hover .pm-name, .pl-country .pm-pin:focus-visible .pm-name { opacity: 1; }
+@media (max-width: 700px) { .pl-country .pm-name { display: none; } }

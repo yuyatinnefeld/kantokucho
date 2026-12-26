@@ -38,12 +38,12 @@ story:
       en: "Film Comment says Les Vampires (1915–16) is a greater work than Fantômas because Feuillade wrote it as he went along; the BFI states that nothing was pre-planned, and TCM says the later serial stories were often improvised on the spot, though Criterion reports that his script for Les Vampires has survived, much of it a chronological list of settings with one- or two-sentence descriptions of each scene. The serial was initially banned by the Paris police, and Musidora’s ‘jobs’ argument won the reversal."
     source: https://www.filmcomment.com/article/louis-feuillade-les-vampires-irma-vep-judex/
 films:
-  - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, representative: true, line: null }
+  - { year: 1913, title: { ja: "ファントマ", en: "Fantômas" }, representative: true, line: null, places: [paris] }
   - { year: 1913, title: { ja: "Juve vs. Fantômas", en: "Juve vs. Fantômas" }, line: null }
-  - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, representative: true, line: null }
+  - { year: 1915, title: { ja: "吸血ギャング団", en: "Les Vampires" }, representative: true, line: null, places: [paris] }
   - { year: 1916, title: { ja: "ジュデックス", en: "Judex" }, line: null }
   - { year: 1917, title: { ja: "The New Mission of Judex", en: "The New Mission of Judex" }, line: null }
   - { year: 1918, title: { ja: "Tih Minh", en: "Tih Minh" }, line: null }
   - { year: 1919, title: { ja: "Barrabas", en: "Barrabas" }, line: null }
   - { year: 1919, title: { ja: "Vendémiaire", en: "Vendémiaire" }, line: null }
-  - { year: 1921, title: { ja: "Parisette", en: "Parisette" }, line: null }
+  - { year: 1921, title: { ja: "Parisette", en: "Parisette" }, line: null, places: [paris] }

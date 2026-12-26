@@ -36,9 +36,9 @@ story:
       en: "Daylight Darkness (1956, Gendai Productions) dealt with a wrongful-conviction case, and under pressure it had to be self-distributed. Later at Toei, Shigeru Okada asked him for an Ooku film; he and Yataro Yagi drafted Ooku Monogatari, but it was rejected over differences of direction and he left Toei."
     source: https://note.com/toei70th/n/ndfebb705c814
 films:
-  - { year: 1950, title: { ja: "また逢う日まで", en: "Until We Meet Again" }, line: null }
-  - { year: 1953, title: { ja: "ひめゆりの塔", en: "Tower of Lilies" }, representative: true, line: null }
-  - { year: 1953, title: { ja: "にごりえ", en: "Muddy Waters" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "また逢う日まで", en: "Until We Meet Again" }, line: null, places: [tokyo] }
+  - { year: 1953, title: { ja: "ひめゆりの塔", en: "Tower of Lilies" }, representative: true, line: null, places: [okinawa] }
+  - { year: 1953, title: { ja: "にごりえ", en: "Muddy Waters" }, representative: true, line: null, places: [tokyo] }
   - { year: 1957, title: { ja: "純愛物語", en: "Story of Pure Love" }, representative: true, line: null }
   - { year: 1959, title: { ja: "キクとイサム", en: "Kiku and Isamu" }, line: null }
   - { year: 1963, title: { ja: "武士道残酷物語", en: "Bushido, Samurai Saga" }, line: null }

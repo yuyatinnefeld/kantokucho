@@ -43,6 +43,6 @@ films:
   - { year: 1993, title: { ja: "ピアノ・レッスン", en: "The Piano" }, representative: true, line: null }
   - { year: 1996, title: { ja: "ある貴婦人の肖像", en: "The Portrait of a Lady" }, line: null }
   - { year: 1999, title: { ja: "ホーリー・スモーク", en: "Holy Smoke!" }, line: null }
-  - { year: 2003, title: { ja: "イン・ザ・カット", en: "In the Cut" }, line: null }
-  - { year: 2009, title: { ja: "ブライト・スター いちばん美しい恋の詩", en: "Bright Star" }, line: null }
-  - { year: 2021, title: { ja: "パワー・オブ・ザ・ドッグ", en: "The Power of the Dog" }, representative: true, line: null }
+  - { year: 2003, title: { ja: "イン・ザ・カット", en: "In the Cut" }, line: null, places: [new-york] }
+  - { year: 2009, title: { ja: "ブライト・スター いちばん美しい恋の詩", en: "Bright Star" }, line: null, places: [london] }
+  - { year: 2021, title: { ja: "パワー・オブ・ザ・ドッグ", en: "The Power of the Dog" }, representative: true, line: null, places: [montana] }

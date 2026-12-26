@@ -42,8 +42,8 @@ story:
     source: https://www.sensesofcinema.com/2005/great-directors/clouzot/
 films:
   - { year: 1943, title: { ja: "密告", en: "Le Corbeau" }, representative: true, line: null }
-  - { year: 1947, title: { ja: "オルフェーヴル河岸", en: "Quai des Orfèvres" }, line: null }
+  - { year: 1947, title: { ja: "オルフェーヴル河岸", en: "Quai des Orfèvres" }, line: null, places: [paris] }
   - { year: 1953, title: { ja: "恐怖の報酬", en: "The Wages of Fear" }, representative: true, line: null }
   - { year: 1955, title: { ja: "悪魔のような女", en: "Les Diaboliques" }, representative: true, line: null }
   - { year: 1956, title: { ja: "ミステリアス・ピカソ", en: "The Mystery of Picasso" }, line: null }
-  - { year: 1960, title: { ja: "真実", en: "La Vérité" }, line: null }
+  - { year: 1960, title: { ja: "真実", en: "La Vérité" }, line: null, places: [paris] }

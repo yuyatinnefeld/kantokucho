@@ -37,14 +37,14 @@ story:
     source: https://www.criterion.com/current/posts/3542-le-silence-de-la-mer-stranger-in-the-house
 films:
   - { year: 1947, title: { ja: "海の沈黙", en: "Le Silence de la mer" }, line: null }
-  - { year: 1950, title: { ja: "恐るべき子供たち", en: "Les Enfants terribles" }, line: null }
+  - { year: 1950, title: { ja: "恐るべき子供たち", en: "Les Enfants terribles" }, line: null, places: [paris] }
   - { year: 1953, title: { ja: "この手紙を読むときは", en: "When You Read This Letter" }, line: null }
-  - { year: 1956, title: { ja: "賭博師ボブ", en: "Bob le flambeur" }, representative: true, line: null }
+  - { year: 1956, title: { ja: "賭博師ボブ", en: "Bob le flambeur" }, representative: true, line: null, places: [paris] }
   - { year: 1959, title: { ja: "マンハッタンの二人の男", en: "Two Men in Manhattan" }, line: null }
   - { year: 1961, title: { ja: "モラン神父", en: "Léon Morin, Priest" }, line: null }
-  - { year: 1962, title: { ja: "いぬ", en: "Le Doulos" }, line: null }
+  - { year: 1962, title: { ja: "いぬ", en: "Le Doulos" }, line: null, places: [paris] }
   - { year: 1966, title: { ja: "ギャング", en: "Le Deuxième Souffle" }, line: null }
-  - { year: 1967, title: { ja: "サムライ", en: "Le Samouraï" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "サムライ", en: "Le Samouraï" }, representative: true, line: null, places: [paris] }
   - { year: 1969, title: { ja: "影の軍隊", en: "Army of Shadows" }, line: null }
   - { year: 1970, title: { ja: "仁義", en: "Le Cercle rouge" }, representative: true, line: null }
   - { year: 1972, title: { ja: "リスボン特急", en: "Un flic" }, line: null }

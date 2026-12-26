@@ -26,22 +26,22 @@ story:
       en: "He worked as a second, third and sometimes fourth assistant director on French films. After he wrote an adaptation as an exercise, a producer read it and offered him his first feature, The Sleeping Car Murders (1965). Sources name different directors he assisted, including René Clément, Jacques Demy and Henri Verneuil."
     source: https://www.dga.org/Craft/VisualHistory/Interviews/Costa-Gavras
 films:
-  - { year: 1965, title: { ja: "七人目に賭ける男", en: "The Sleeping Car Murders" }, line: null }
+  - { year: 1965, title: { ja: "七人目に賭ける男", en: "The Sleeping Car Murders" }, line: null, places: [paris] }
   - { year: 1967, title: { ja: "奇襲戦隊", en: "Shock Troops" }, line: null }
   - { year: 1969, title: { ja: "Z", en: "Z" }, representative: true, line: null }
-  - { year: 1970, title: { ja: "告白", en: "The Confession" }, line: null }
-  - { year: 1973, title: { ja: "戒厳令", en: "State of Siege" }, line: null }
-  - { year: 1975, title: { ja: "特別法廷", en: "Section spéciale" }, line: null }
+  - { year: 1970, title: { ja: "告白", en: "The Confession" }, line: null, places: [prague] }
+  - { year: 1973, title: { ja: "戒厳令", en: "State of Siege" }, line: null, places: [montevideo] }
+  - { year: 1975, title: { ja: "特別法廷", en: "Section spéciale" }, line: null, places: [paris] }
   - { year: 1979, title: { ja: "Womanlight", en: "Womanlight" }, line: null }
-  - { year: 1982, title: { ja: "ミッシング", en: "Missing" }, representative: true, line: null }
-  - { year: 1983, title: { ja: "Hanna K.", en: "Hanna K." }, line: null }
+  - { year: 1982, title: { ja: "ミッシング", en: "Missing" }, representative: true, line: null, places: [santiago] }
+  - { year: 1983, title: { ja: "Hanna K.", en: "Hanna K." }, line: null, places: [jerusalem] }
   - { year: 1986, title: { ja: "Family Business", en: "Family Business" }, line: null }
   - { year: 1988, title: { ja: "背信の日々", en: "Betrayed" }, line: null }
-  - { year: 1989, title: { ja: "ミュージック・ボックス", en: "Music Box" }, representative: true, line: null }
-  - { year: 1993, title: { ja: "The Little Apocalypse", en: "The Little Apocalypse" }, line: null }
+  - { year: 1989, title: { ja: "ミュージック・ボックス", en: "Music Box" }, representative: true, line: null, places: [chicago] }
+  - { year: 1993, title: { ja: "The Little Apocalypse", en: "The Little Apocalypse" }, line: null, places: [paris] }
   - { year: 1997, title: { ja: "マッド・シティ", en: "Mad City" }, line: null }
   - { year: 2002, title: { ja: "Amen.", en: "Amen." }, line: null }
   - { year: 2005, title: { ja: "斧", en: "The Ax" }, line: null }
   - { year: 2009, title: { ja: "Eden Is West", en: "Eden Is West" }, line: null }
-  - { year: 2012, title: { ja: "ザ・キャピタル マネーにとりつかれた男", en: "Le Capital" }, line: null }
-  - { year: 2019, title: { ja: "アダルト イン ザ ルーム", en: "Adults in the Room" }, line: null }
+  - { year: 2012, title: { ja: "ザ・キャピタル マネーにとりつかれた男", en: "Le Capital" }, line: null, places: [paris] }
+  - { year: 2019, title: { ja: "アダルト イン ザ ルーム", en: "Adults in the Room" }, line: null, places: [athens] }

@@ -31,13 +31,13 @@ story:
       en: "In 1976 Tanner said he would be completely incapable of doing what Godard does: what he wanted to do was to use theory to film things."
     source: https://www.bfi.org.uk/news/alain-tanner-obituary
 films:
-  - { year: 1969, title: { ja: "どうなってもシャルル", en: "Charles, Dead or Alive" }, representative: true, line: null }
-  - { year: 1971, title: { ja: "サラマンドル", en: "La Salamandre" }, line: null }
+  - { year: 1969, title: { ja: "どうなってもシャルル", en: "Charles, Dead or Alive" }, representative: true, line: null, places: [geneva] }
+  - { year: 1971, title: { ja: "サラマンドル", en: "La Salamandre" }, line: null, places: [geneva] }
   - { year: 1974, title: { ja: "The Middle of the World", en: "The Middle of the World" }, line: null }
   - { year: 1976, title: { ja: "ジョナスは2000年に25才になる", en: "Jonah Who Will Be 25 in the Year 2000" }, representative: true, line: null }
   - { year: 1979, title: { ja: "Messidor", en: "Messidor" }, line: null }
   - { year: 1981, title: { ja: "Light Years Away", en: "Light Years Away" }, line: null }
-  - { year: 1982, title: { ja: "白い町で", en: "In the White City" }, line: null }
+  - { year: 1982, title: { ja: "白い町で", en: "In the White City" }, line: null, places: [lisbon] }
   - { year: 1985, title: { ja: "No Man's Land", en: "No Man's Land" }, line: null }
   - { year: 1987, title: { ja: "幻の女", en: "La vallée fantôme" }, line: null }
   - { year: 1989, title: { ja: "ローズヒルの女", en: "The Woman from Rose Hill" }, line: null }

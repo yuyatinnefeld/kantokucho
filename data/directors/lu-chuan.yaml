@@ -21,5 +21,5 @@ story:
       en: "A China News Service interview carried by Sina quotes him saying his first film was Kekexili, shot on location in 2002 and released in 2004. It says that on reaching the plateau they were told of many things they could not do, such as running, strenuous exercise, bathing and drinking. The article also says the crew of 108 shrank to 40 to 50, more than half collapsed, and some were taken to hospital."
     source: https://k.sina.com.cn/article_1784473157_6a5ce645020038i1c.html
 films:
-  - { year: 2004, title: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" }, representative: true, line: null, places: [hoh-xil] }
   - { year: 2009, title: { ja: "南京！南京！", en: "City of Life and Death" }, representative: true, line: null, places: [nanjing] }

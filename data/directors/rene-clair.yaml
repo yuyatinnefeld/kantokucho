@@ -36,9 +36,9 @@ story:
       en: "Clair stayed in America through the war, with a five-year contract with Paramount, and Criterion says he later produced charming comic fantasias like The Ghost Goes West, I Married a Witch and It Happened Tomorrow. À nous la liberté (1931) tells of an escaped convict who becomes a wealthy industrialist, and the Criterion release lists a special feature on the Tobis lawsuit against Charlie Chaplin’s Modern Times."
     source: https://www.criterion.com/current/posts/2924-i-married-a-witch-it-s-such-an-ancient-pitch
 films:
-  - { year: 1924, title: { ja: "幕間", en: "Entr'acte" }, line: null }
-  - { year: 1928, title: { ja: "イタリア麦の帽子", en: "An Italian Straw Hat" }, line: null }
-  - { year: 1930, title: { ja: "巴里の屋根の下", en: "Under the Roofs of Paris" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "幕間", en: "Entr'acte" }, line: null, places: [paris] }
+  - { year: 1928, title: { ja: "イタリア麦の帽子", en: "An Italian Straw Hat" }, line: null, places: [paris] }
+  - { year: 1930, title: { ja: "巴里の屋根の下", en: "Under the Roofs of Paris" }, representative: true, line: null, places: [paris] }
   - { year: 1931, title: { ja: "自由を我等に", en: "À nous la liberté" }, representative: true, line: null }
   - { year: 1947, title: { ja: "沈黙は金", en: "Man About Town" }, line: null }
   - { year: 1955, title: { ja: "夜の騎士道", en: "The Grand Maneuver" }, line: null }

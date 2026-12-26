@@ -31,5 +31,5 @@ story:
       en: "The collective first toured in 1972 and stayed in Kaminoyama, Yamagata Prefecture, then relocated to Magino Village and kept producing community-based work there; Magino Story: Raising Silkworms (1977) focuses on silkworm rearing and Magino-Mura Monogatari (1987) runs 3 hours 42 minutes. Ogawa died in 1992."
     source: https://www.sensesofcinema.com/2017/festival-reports/2017-yamagata-international-documentary-film-festival/
 films:
-  - { year: 1968, title: { ja: "日本解放戦線 三里塚の夏", en: "Summer in Narita" }, representative: true, line: null }
-  - { year: 1986, title: { ja: "1000年刻みの日時計 牧野村物語", en: "Magino Village: A Tale" }, representative: true, line: null }
+  - { year: 1968, title: { ja: "日本解放戦線 三里塚の夏", en: "Summer in Narita" }, representative: true, line: null, places: [narita] }
+  - { year: 1986, title: { ja: "1000年刻みの日時計 牧野村物語", en: "Magino Village: A Tale" }, representative: true, line: null, places: [yamagata] }

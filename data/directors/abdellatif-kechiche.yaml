@@ -37,9 +37,9 @@ story:
 films:
   - { year: 2000, title: { ja: "Poetical Refugee", en: "Poetical Refugee" }, line: null }
   - { year: 2003, title: { ja: "身をかわして", en: "Games of Love and Chance" }, representative: true, line: null }
-  - { year: 2007, title: { ja: "クスクス粒の秘密", en: "The Secret of the Grain" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "クスクス粒の秘密", en: "The Secret of the Grain" }, representative: true, line: null, places: [sete] }
   - { year: 2010, title: { ja: "Black Venus", en: "Black Venus" }, line: null }
-  - { year: 2013, title: { ja: "アデル、ブルーは熱い色", en: "Blue Is the Warmest Colour" }, representative: true, line: null }
-  - { year: 2017, title: { ja: "Mektoub, My Love: Canto Uno", en: "Mektoub, My Love: Canto Uno" }, line: null }
-  - { year: 2019, title: { ja: "Mektoub, My Love: Intermezzo", en: "Mektoub, My Love: Intermezzo" }, line: null }
-  - { year: 2025, title: { ja: "Mektoub, My Love: Canto Due", en: "Mektoub, My Love: Canto Due" }, line: null }
+  - { year: 2013, title: { ja: "アデル、ブルーは熱い色", en: "Blue Is the Warmest Colour" }, representative: true, line: null, places: [lille] }
+  - { year: 2017, title: { ja: "Mektoub, My Love: Canto Uno", en: "Mektoub, My Love: Canto Uno" }, line: null, places: [sete] }
+  - { year: 2019, title: { ja: "Mektoub, My Love: Intermezzo", en: "Mektoub, My Love: Intermezzo" }, line: null, places: [sete] }
+  - { year: 2025, title: { ja: "Mektoub, My Love: Canto Due", en: "Mektoub, My Love: Canto Due" }, line: null, places: [sete] }

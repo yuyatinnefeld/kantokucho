@@ -31,8 +31,8 @@ story:
       en: "From 1943 to 1971 Oliveira could not make films and worked in agriculture. The article links this to the Salazar regime. Even after the dictator's death he was accused of \"not being natural\" and of \"elitism\". He became a full-time filmmaker in 1972."
     source: https://encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/oliveira-manoel-de
 films:
-  - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, representative: true, line: null }
-  - { year: 1942, title: { ja: "アニキ・ボボ", en: "Aniki-Bóbó" }, line: null }
+  - { year: 1931, title: { ja: "ドウロ河", en: "Douro, Faina Fluvial" }, representative: true, line: null, places: [porto] }
+  - { year: 1942, title: { ja: "アニキ・ボボ", en: "Aniki-Bóbó" }, line: null, places: [porto] }
   - { year: 1981, title: { ja: "フランシスカ", en: "Francisca" }, line: null }
   - { year: 1985, title: { ja: "繻子の靴", en: "Le Soulier de satin" }, line: null }
   - { year: 1993, title: { ja: "アブラハム渓谷", en: "Abraham’s Valley" }, representative: true, line: null }

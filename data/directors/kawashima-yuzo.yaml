@@ -43,7 +43,7 @@ story:
     source: https://mubi.com/en/us/films/the-sun-legend-of-the-end-of-the-tokugawa-era
 films:
   - { year: 1956, title: { ja: "洲崎パラダイス 赤信号", en: "Suzaki Paradise: Red Light" }, line: null, places: [tokyo] }
-  - { year: 1957, title: { ja: "幕末太陽傳", en: "Sun in the Last Days of the Shogunate" }, representative: true, line: null }
+  - { year: 1957, title: { ja: "幕末太陽傳", en: "Sun in the Last Days of the Shogunate" }, representative: true, line: null, places: [tokyo] }
   - { year: 1959, title: { ja: "貸間あり", en: "Room for Rent" }, line: null }
-  - { year: 1962, title: { ja: "雁の寺", en: "The Temple of Wild Geese" }, representative: true, line: null }
-  - { year: 1962, title: { ja: "しとやかな獣", en: "A Graceful Brute" }, line: null }
+  - { year: 1962, title: { ja: "雁の寺", en: "The Temple of Wild Geese" }, representative: true, line: null, places: [kyoto] }
+  - { year: 1962, title: { ja: "しとやかな獣", en: "A Graceful Brute" }, line: null, places: [tokyo] }

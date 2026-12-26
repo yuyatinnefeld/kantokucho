@@ -35,5 +35,5 @@ story:
       en: "Her second film, The Moon Has Risen (Nikkatsu, 1955), was a script Ozu had been unable to make at Shochiku and entrusted to her. Her third, Forever a Woman (Nikkatsu, 1955), was a project she herself strongly wanted, about the tanka poet Fumiko Nakajo. Her annotated shooting script survives at the Shimonoseki Memorial Hall of Distinguished Persons."
     source: https://wpjc.h.kyoto-u.ac.jp/woman/308/
 films:
-  - { year: 1953, title: { ja: "恋文", en: "Love Letter" }, representative: true, line: null }
-  - { year: 1955, title: { ja: "乳房よ永遠なれ", en: "Forever a Woman" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "恋文", en: "Love Letter" }, representative: true, line: null, places: [tokyo] }
+  - { year: 1955, title: { ja: "乳房よ永遠なれ", en: "Forever a Woman" }, representative: true, line: null, places: [hokkaido] }

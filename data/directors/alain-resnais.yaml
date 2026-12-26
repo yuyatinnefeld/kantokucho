@@ -39,13 +39,13 @@ films:
   - { year: 1956, title: { ja: "夜と霧", en: "Night and Fog" }, representative: true, line: null }
   - { year: 1959, title: { ja: "二十四時間の情事", en: "Hiroshima mon amour" }, representative: true, line: null, places: [hiroshima] }
   - { year: 1961, title: { ja: "去年マリエンバートで", en: "Last Year at Marienbad" }, representative: true, line: null }
-  - { year: 1963, title: { ja: "ミュリエル", en: "Muriel" }, line: null }
-  - { year: 1966, title: { ja: "戦争は終った", en: "The War Is Over" }, line: null }
+  - { year: 1963, title: { ja: "ミュリエル", en: "Muriel" }, line: null, places: [boulogne] }
+  - { year: 1966, title: { ja: "戦争は終った", en: "The War Is Over" }, line: null, places: [paris] }
   - { year: 1968, title: { ja: "ジュ・テーム、ジュ・テーム", en: "Je t'aime, je t'aime" }, line: null }
   - { year: 1974, title: { ja: "薔薇のスタビスキー", en: "Stavisky" }, line: null }
   - { year: 1977, title: { ja: "プロビデンス", en: "Providence" }, line: null }
   - { year: 1980, title: { ja: "アメリカの伯父さん", en: "Mon oncle d'Amérique" }, line: null }
   - { year: 1986, title: { ja: "メロ", en: "Mélo" }, line: null }
   - { year: 1993, title: { ja: "スモーキング/ノースモーキング", en: "Smoking/No Smoking" }, line: null }
-  - { year: 1997, title: { ja: "恋するシャンソン", en: "Same Old Song" }, line: null }
-  - { year: 2009, title: { ja: "風にそよぐ草", en: "Wild Grass" }, line: null }
+  - { year: 1997, title: { ja: "恋するシャンソン", en: "Same Old Song" }, line: null, places: [paris] }
+  - { year: 2009, title: { ja: "風にそよぐ草", en: "Wild Grass" }, line: null, places: [paris] }

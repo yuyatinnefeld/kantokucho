@@ -32,9 +32,9 @@ story:
     source: https://www.bfi.org.uk/features/where-begin-maurice-pialat
 films:
   - { year: 1968, title: { ja: "L'Enfance nue", en: "L'Enfance nue" }, line: null }
-  - { year: 1980, title: { ja: "Loulou", en: "Loulou" }, line: null }
-  - { year: 1983, title: { ja: "愛の記念に", en: "À Nos Amours" }, representative: true, line: null }
-  - { year: 1985, title: { ja: "Police", en: "Police" }, line: null }
+  - { year: 1980, title: { ja: "Loulou", en: "Loulou" }, line: null, places: [paris] }
+  - { year: 1983, title: { ja: "愛の記念に", en: "À Nos Amours" }, representative: true, line: null, places: [paris] }
+  - { year: 1985, title: { ja: "Police", en: "Police" }, line: null, places: [paris] }
   - { year: 1987, title: { ja: "悪魔の陽の下に", en: "Under the Sun of Satan" }, representative: true, line: null }
-  - { year: 1991, title: { ja: "ヴァン・ゴッホ", en: "Van Gogh" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "ヴァン・ゴッホ", en: "Van Gogh" }, representative: true, line: null, places: [auvers] }
   - { year: 1995, title: { ja: "Le Garçu", en: "Le Garçu" }, line: null }

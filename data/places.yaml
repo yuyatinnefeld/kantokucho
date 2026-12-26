@@ -90,6 +90,11 @@ places:
   nouadhibou: { ja: ヌアディブ, en: Nouadhibou, country: MR, region: africa, lon: -17.03, lat: 20.93, tag: { ja: "砂漠と大西洋のあいだの港町", en: "A port town between desert and Atlantic" } }
   zanzibar: { ja: ザンジバル, en: Zanzibar, country: TZ, region: africa, lon: 39.2, lat: -6.16, tag: { ja: "インド洋に浮かぶ、島の古い港", en: "An old island port in the Indian Ocean" } }
   johannesburg: { ja: ヨハネスブルグ, en: Johannesburg, country: ZA, region: africa, lon: 28.05, lat: -26.2, tag: { ja: "金と、分断の記憶の街", en: "A city of gold and the memory of division" } }
+  melbourne: { ja: メルボルン, en: Melbourne, country: AU, region: oceania, lon: 144.96, lat: -37.81, tag: { ja: "路地裏と、カフェと、曇り空", en: "Alleys, cafés, and gray skies" } }
+  alice-springs: { ja: アリススプリングス, en: Alice Springs, country: AU, region: oceania, lon: 133.88, lat: -23.7, tag: { ja: "赤い砂漠の、真ん中の町", en: "A town in the red desert's heart" } }
+  auckland: { ja: オークランド, en: Auckland, country: NZ, region: oceania, lon: 174.76, lat: -36.85, tag: { ja: "海と、火山の港町", en: "A harbor town of sea and volcanoes" } }
+  christchurch: { ja: クライストチャーチ, en: Christchurch, country: NZ, region: oceania, lon: 172.64, lat: -43.53, tag: { ja: "川と、庭の街", en: "A city of river and gardens" } }
+  wellington: { ja: ウェリントン, en: Wellington, country: NZ, region: oceania, lon: 174.78, lat: -41.29, tag: { ja: "坂と、風の首都", en: "A capital of hills and wind" } }
   port-au-prince: { ja: ポルトープランス, en: Port-au-Prince, country: HT, region: latin-america, lon: -72.34, lat: 18.54, tag: { ja: "震災と、粘り強さの街", en: "A city of quakes and stubborn resilience" } }
   tunis:    { ja: チュニス, en: Tunis, country: TN, region: africa, lon: 10.18, lat: 36.81, tag: { ja: "白い壁と、地中海の旧市街", en: "White walls, a Mediterranean medina" } }
   algiers:  { ja: アルジェ, en: Algiers, country: DZ, region: africa, lon: 3.06, lat: 36.75, tag: { ja: "白い街と、戦いの記憶", en: "The white city and its battles" } }
@@ -147,6 +152,157 @@ places:
   hakodate: { ja: 函館, en: Hakodate, country: JP, region: east-asia, lon: 140.73, lat: 41.77, tag: { ja: "港と坂の、北の夜景", en: "Northern night view of port and slopes" } }
   fukuoka: { ja: 福岡, en: Fukuoka, country: JP, region: east-asia, lon: 130.4, lat: 33.59, tag: { ja: "海に開いた、西の玄関口", en: "A western gateway open to the sea" } }
   yanagawa: { ja: 柳川, en: Yanagawa, country: JP, region: east-asia, lon: 130.4, lat: 33.16, tag: { ja: "水路をめぐる、舟の町", en: "A boat town of waterways" } }
+  koker: { ja: コケル村, en: Koker, country: IR, region: middle-east, lon: 49.4, lat: 36.8, tag: { ja: "オリーブの林と、ジグザグの坂道", en: "Olive groves and a zigzag path" } }
+  nazareth: { ja: ナザレ, en: Nazareth, country: PS, region: middle-east, lon: 35.3, lat: 32.7, tag: { ja: "丘の上の、境界の町", en: "A hillside town on the edge" } }
+  quneitra: { ja: クネイトラ, en: Quneitra, country: SY, region: middle-east, lon: 35.82, lat: 33.13, tag: { ja: "国境の、失われた町", en: "A lost town on the border" } }
+  castile: { ja: カスティーリャ, en: Castile, country: ES, region: europe, lon: -4, lat: 41, tag: { ja: "乾いた高原と、小さな村", en: "A dry plateau and small villages" } }
+  nalchik: { ja: ナリチク, en: Nalchik, country: RU, region: europe, lon: 43.62, lat: 43.5, tag: { ja: "山のふもとの、閉じた街", en: "A closed town at the foot of the mountains" } }
+  po-valley: { ja: ポー川流域, en: Po Valley, country: IT, region: europe, lon: 10.5, lat: 45, tag: { ja: "水田と、広い平野", en: "Rice paddies and a wide plain" } }
+  livorno: { ja: リヴォルノ, en: Livorno, country: IT, region: europe, lon: 10.31, lat: 43.55, tag: { ja: "港と、運河の町", en: "A port town of canals" } }
+  atacama: { ja: アタカマ砂漠, en: Atacama Desert, country: CL, region: latin-america, lon: -69, lat: -23.5, tag: { ja: "星に近い、乾いた砂漠", en: "A dry desert close to the stars" } }
+  banco-chinchorro: { ja: バンコ・チンチョーロ, en: Banco Chinchorro, country: MX, region: latin-america, lon: -87.4, lat: 18.6, tag: { ja: "珊瑚礁の、海の上の暮らし", en: "Life on the water over a coral reef" } }
+  java: { ja: ジャワ島, en: Java, country: ID, region: south-southeast-asia, lon: 110, lat: -7.5, tag: { ja: "火山と、水田と、人の島", en: "An island of volcanoes, rice, and people" } }
+  namib-desert: { ja: ナミブ砂漠, en: Namib Desert, country: NA, region: africa, lon: 15.2, lat: -26.7, tag: { ja: "砂に飲まれた、廃れた町", en: "A town swallowed by sand" } }
+  pine-ridge: { ja: パイン・リッジ居留地, en: Pine Ridge Reservation, country: US, region: north-america, lon: -102.55, lat: 43.2, tag: { ja: "広い空の、居留地", en: "A reservation under a wide sky" } }
+  montana: { ja: モンタナ, en: Montana, country: US, region: north-america, lon: -109.5, lat: 46.9, tag: { ja: "荒涼とした、牧場の平原", en: "Bleak ranch plains" } }
+  shodoshima: { ja: 小豆島, en: Shodoshima, country: JP, region: east-asia, lon: 134.25, lat: 34.5, tag: { ja: "瀬戸内の、小さな島", en: "A small island in the Seto Inland Sea" } }
+  yokosuka: { ja: 横須賀, en: Yokosuka, country: JP, region: east-asia, lon: 139.67, lat: 35.28, tag: { ja: "基地と、海の町", en: "A base town by the sea" } }
+  suwa: { ja: 諏訪, en: Suwa, country: JP, region: east-asia, lon: 138.11, lat: 36.04, tag: { ja: "湖と、山あいの町", en: "A lake and a mountain town" } }
+  ueda: { ja: 上田, en: Ueda, country: JP, region: east-asia, lon: 138.25, lat: 36.4, tag: { ja: "城下町と、山のふもと", en: "A castle town at the mountain foot" } }
+  iwaki: { ja: いわき, en: Iwaki, country: JP, region: east-asia, lon: 140.89, lat: 37.05, tag: { ja: "炭鉱と、浜辺の町", en: "A coal town by the shore" } }
+  amami: { ja: 奄美, en: Amami, country: JP, region: east-asia, lon: 129.5, lat: 28.3, tag: { ja: "南の海に浮かぶ、島", en: "An island floating in the southern sea" } }
+  hokkaido: { ja: 北海道, en: Hokkaido, country: JP, region: east-asia, lon: 142.8, lat: 43.4, tag: { ja: "広い空と、雪の大地", en: "Wide skies and snowy land" } }
+  kanazawa: { ja: 金沢, en: Kanazawa, country: JP, region: east-asia, lon: 136.65, lat: 36.56, tag: { ja: "日本海側の、古い城下町", en: "An old castle town on the Sea of Japan" } }
+  kitakyushu: { ja: 北九州, en: Kitakyushu, country: JP, region: east-asia, lon: 130.88, lat: 33.88, tag: { ja: "鉄と港の、働く街", en: "A working city of steel and harbor" } }
+  shimonoseki: { ja: 下関, en: Shimonoseki, country: JP, region: east-asia, lon: 130.94, lat: 33.96, tag: { ja: "海峡に面した、西の端の港", en: "A harbor at the western tip, on the strait" } }
+  sasebo: { ja: 佐世保, en: Sasebo, country: JP, region: east-asia, lon: 129.72, lat: 33.18, tag: { ja: "基地と、坂の港町", en: "A harbor town of slopes and a base" } }
+  ube: { ja: 宇部, en: Ube, country: JP, region: east-asia, lon: 131.25, lat: 33.95, tag: { ja: "工場と海の、瀬戸内の町", en: "An industrial Inland Sea town" } }
+  ushimado: { ja: 牛窓, en: Ushimado, country: JP, region: east-asia, lon: 134.17, lat: 34.61, tag: { ja: "瀬戸内の、小さな港", en: "A small port on the Inland Sea" } }
+  awaji: { ja: 淡路島, en: Awaji Island, country: JP, region: east-asia, lon: 134.9, lat: 34.4, tag: { ja: "海峡に浮かぶ島", en: "An island in the strait" } }
+  kawaguchi: { ja: 川口, en: Kawaguchi, country: JP, region: east-asia, lon: 139.72, lat: 35.81, tag: { ja: "鋳物の煙突が並ぶ町", en: "A town of foundry chimneys" } }
+  kawasaki: { ja: 川崎, en: Kawasaki, country: JP, region: east-asia, lon: 139.72, lat: 35.53, tag: { ja: "工場地帯と、暮らしの街", en: "Factories and everyday life" } }
+  narita: { ja: 成田（三里塚）, en: "Narita (Sanrizuka)", country: JP, region: east-asia, lon: 140.38, lat: 35.78, tag: { ja: "畑と、空港反対の闘い", en: "Farmland and the airport struggle" } }
+  yamagata: { ja: 山形, en: Yamagata, country: JP, region: east-asia, lon: 140.33, lat: 38.24, tag: { ja: "雪と、盆地の村", en: "Snow and basin villages" } }
+  karuizawa: { ja: 軽井沢, en: Karuizawa, country: JP, region: east-asia, lon: 138.57, lat: 36.35, tag: { ja: "高原の、避暑の町", en: "A highland resort town" } }
+  kishiwada: { ja: 岸和田, en: Kishiwada, country: JP, region: east-asia, lon: 135.37, lat: 34.46, tag: { ja: "だんじりと、威勢の町", en: "A town of festival floats and swagger" } }
+  shimotsuma: { ja: 下妻, en: Shimotsuma, country: JP, region: east-asia, lon: 139.97, lat: 36.18, tag: { ja: "田んぼと、ロリータの町", en: "Rice paddies and frills" } }
+  ishinomaki: { ja: 石巻, en: Ishinomaki, country: JP, region: east-asia, lon: 141.3, lat: 38.43, tag: { ja: "川と海の、被災した港町", en: "A storm-struck harbor town" } }
+  leyte: { ja: レイテ島, en: Leyte, country: PH, region: south-southeast-asia, lon: 124.9, lat: 10.9, tag: { ja: "戦場になった、南の島", en: "A southern island that became a battlefield" } }
+  hwaseong: { ja: 華城, en: Hwaseong, country: KR, region: east-asia, lon: 126.83, lat: 37.2, tag: { ja: "田んぼと、事件の町", en: "Rice fields and an unsolved case" } }
+  cheongsong: { ja: 青松, en: Cheongsong, country: KR, region: east-asia, lon: 129.05, lat: 36.43, tag: { ja: "山と湖の、静かな里", en: "A quiet village of mountains and a lake" } }
+  panmunjom: { ja: 板門店, en: Panmunjom, country: KR, region: east-asia, lon: 126.68, lat: 37.96, tag: { ja: "境界線の、共同警備区域", en: "The joint security area on the line" } }
+  gangwon: { ja: 江原道, en: Gangwon, country: KR, region: east-asia, lon: 128.3, lat: 37.8, tag: { ja: "山と海の、東の道", en: "Mountains and sea in the east" } }
+  shaanxi: { ja: 陝西, en: Shaanxi, country: CN, region: east-asia, lon: 109, lat: 36.5, tag: { ja: "黄土の台地", en: "The loess plateau" } }
+  fengjie: { ja: 奉節, en: Fengjie, country: CN, region: east-asia, lon: 109.5, lat: 31.02, tag: { ja: "ダムに沈む、長江の町", en: "A Yangtze town sinking under the dam" } }
+  yanbian: { ja: 延辺, en: Yanbian, country: CN, region: east-asia, lon: 129.5, lat: 42.9, tag: { ja: "国境の川と、朝鮮族の里", en: "A border river and Korean-Chinese villages" } }
+  hoh-xil: { ja: 可可西里, en: Hoh Xil, country: CN, region: east-asia, lon: 92, lat: 35.5, tag: { ja: "高原の、無人の荒野", en: "A high plateau without people" } }
+  foshan: { ja: 仏山, en: Foshan, country: CN, region: east-asia, lon: 113.12, lat: 23.02, tag: { ja: "武術の町", en: "A town of martial arts" } }
+  wushe: { ja: 霧社, en: Wushe, country: TW, region: east-asia, lon: 121.13, lat: 24.03, tag: { ja: "山あいの、歴史の里", en: "A mountain village of history" } }
+  jaisalmer: { ja: ジャイサルメール, en: Jaisalmer, country: IN, region: south-southeast-asia, lon: 70.9, lat: 26.9, tag: { ja: "砂漠に立つ、黄金の城塞", en: "A golden fort in the desert" } }
+  dhanbad: { ja: ダンバード, en: Dhanbad, country: IN, region: south-southeast-asia, lon: 86.43, lat: 23.8, tag: { ja: "炭鉱と、復讐の町", en: "A coal town of vendettas" } }
+  siah-dareh: { ja: シアー・ダレ, en: Siah Dareh, country: IR, region: middle-east, lon: 47, lat: 36, tag: { ja: "丘の上の、クルドの村", en: "A Kurdish village on a hill" } }
+  tuscany: { ja: トスカーナ, en: Tuscany, country: IT, region: europe, lon: 11, lat: 43.4, tag: { ja: "丘と糸杉と、霧のひろがり", en: "Hills, cypress, and drifting mist" } }
+  rimini: { ja: リミニ, en: Rimini, country: IT, region: europe, lon: 12.57, lat: 44.06, tag: { ja: "海辺の、少年期の町", en: "A seaside town of boyhood" } }
+  ravenna: { ja: ラヴェンナ, en: Ravenna, country: IT, region: europe, lon: 12.2, lat: 44.42, tag: { ja: "モザイクと、工場の海辺", en: "Mosaics and a factory shore" } }
+  parma: { ja: パルマ, en: Parma, country: IT, region: europe, lon: 10.33, lat: 44.8, tag: { ja: "静かな、北の古都", en: "A quiet old city in the north" } }
+  bologna: { ja: ボローニャ, en: Bologna, country: IT, region: europe, lon: 11.34, lat: 44.49, tag: { ja: "回廊と、赤い屋根の街", en: "Arcades and red roofs" } }
+  palermo: { ja: パレルモ, en: Palermo, country: IT, region: europe, lon: 13.36, lat: 38.12, tag: { ja: "シチリアの、混ざり合う港", en: "Sicily's mixed-up harbor" } }
+  ferrara: { ja: フェラーラ, en: Ferrara, country: IT, region: europe, lon: 11.62, lat: 44.84, tag: { ja: "城壁に囲まれた、北の街", en: "A walled city in the north" } }
+  ancona: { ja: アンコーナ, en: Ancona, country: IT, region: europe, lon: 13.5, lat: 43.62, tag: { ja: "アドリア海の港町", en: "An Adriatic port town" } }
+  matera: { ja: マテーラ, en: Matera, country: IT, region: europe, lon: 16.6, lat: 40.67, tag: { ja: "洞窟の家が並ぶ、岩の街", en: "A city of cave dwellings" } }
+  stromboli: { ja: ストロンボリ, en: Stromboli, country: IT, region: europe, lon: 15.21, lat: 38.79, tag: { ja: "火山の島", en: "A volcano island" } }
+  aci-trezza: { ja: アチ・トレッツァ, en: Aci Trezza, country: IT, region: europe, lon: 15.16, lat: 37.56, tag: { ja: "シチリアの、漁師の村", en: "A Sicilian fishing village" } }
+  basilicata: { ja: バジリカータ, en: Basilicata, country: IT, region: europe, lon: 16, lat: 40.5, tag: { ja: "乾いた丘と、忘れられた村", en: "Dry hills and forgotten villages" } }
+  hamburg: { ja: ハンブルク, en: Hamburg, country: DE, region: europe, lon: 9.99, lat: 53.55, tag: { ja: "港と、運河の街", en: "A harbor and canals" } }
+  munich: { ja: ミュンヘン, en: Munich, country: DE, region: europe, lon: 11.58, lat: 48.14, tag: { ja: "ビールと、南の大都市", en: "Beer and the southern metropolis" } }
+  wolfsburg: { ja: ヴォルフスブルク, en: Wolfsburg, country: DE, region: europe, lon: 10.79, lat: 52.42, tag: { ja: "自動車の、計画された街", en: "A planned car town" } }
+  dresden: { ja: ドレスデン, en: Dresden, country: DE, region: europe, lon: 13.74, lat: 51.05, tag: { ja: "破壊と再建の街", en: "A city of ruin and rebuilding" } }
+  frankfurt: { ja: フランクフルト, en: Frankfurt, country: DE, region: europe, lon: 8.68, lat: 50.11, tag: { ja: "金融と、ガラスの街", en: "Finance and glass" } }
+  wuppertal: { ja: ヴッパータール, en: Wuppertal, country: DE, region: europe, lon: 7.15, lat: 51.26, tag: { ja: "空中を走る電車の街", en: "A city with a hanging railway" } }
+  marseille: { ja: マルセイユ, en: Marseille, country: FR, region: europe, lon: 5.37, lat: 43.3, tag: { ja: "港と、混ざり合う街", en: "A harbor and a mix of peoples" } }
+  iquitos: { ja: イキトス, en: Iquitos, country: PE, region: latin-america, lon: -73.25, lat: -3.75, tag: { ja: "アマゾンの、道のない街", en: "An Amazon city without roads" } }
+  lviv: { ja: リヴィウ, en: Lviv, country: UA, region: europe, lon: 24.03, lat: 49.84, tag: { ja: "古い石畳と、重い歴史", en: "Old cobblestones and heavy history" } }
+  bialowieza: { ja: ビャウォヴィエジャの森, en: Białowieża Forest, country: PL, region: europe, lon: 23.87, lat: 52.7, tag: { ja: "国境にまたがる、古い森", en: "An old forest across the border" } }
+  uppsala: { ja: ウプサラ, en: Uppsala, country: SE, region: europe, lon: 17.64, lat: 59.86, tag: { ja: "大学と、大聖堂の街", en: "A university and a cathedral" } }
+  faro: { ja: フォーロー島, en: Fårö, country: SE, region: europe, lon: 19.05, lat: 57.9, tag: { ja: "バルト海の、風と石の島", en: "An island of wind and stone in the Baltic" } }
+  adalen: { ja: オーダーレン, en: Ådalen, country: SE, region: europe, lon: 17.9, lat: 63, tag: { ja: "川沿いの、製材の谷", en: "A river valley of sawmills" } }
+  minnesota: { ja: ミネソタ, en: Minnesota, country: US, region: north-america, lon: -94.5, lat: 46, tag: { ja: "移民が開いた、北の大地", en: "Northern land opened by immigrants" } }
+  seville: { ja: セビーリャ, en: Seville, country: ES, region: europe, lon: -5.98, lat: 37.39, tag: { ja: "オレンジと、フラメンコの街", en: "Oranges and flamenco" } }
+  toledo: { ja: トレド, en: Toledo, country: ES, region: europe, lon: -4.02, lat: 39.86, tag: { ja: "城壁に囲まれた、古都", en: "A walled old capital" } }
+  las-hurdes: { ja: ラス・ウルデス, en: Las Hurdes, country: ES, region: europe, lon: -6.2, lat: 40.3, tag: { ja: "山あいの、貧しい谷", en: "A poor valley among the mountains" } }
+  strasbourg: { ja: ストラスブール, en: Strasbourg, country: FR, region: europe, lon: 7.75, lat: 48.58, tag: { ja: "川と、路面電車の街", en: "A river and trams" } }
+  vigo: { ja: ビーゴ, en: Vigo, country: ES, region: europe, lon: -8.72, lat: 42.24, tag: { ja: "造船所と、港の街", en: "Shipyards and a port" } }
+  alcarras: { ja: アルカラス, en: Alcarràs, country: ES, region: europe, lon: 0.52, lat: 41.57, tag: { ja: "桃畑の、小さな村", en: "A small village of peach orchards" } }
+  odesa: { ja: オデーサ, en: Odesa, country: UA, region: europe, lon: 30.72, lat: 46.48, tag: { ja: "黒海に面した階段の街", en: "A stair city on the Black Sea" } }
+  salta: { ja: サルタ, en: Salta, country: AR, region: latin-america, lon: -65.4, lat: -24.8, tag: { ja: "北の山と、暑い昼寝", en: "Northern mountains and a hot siesta" } }
+  la-guajira: { ja: ラ・グアヒラ, en: La Guajira, country: CO, region: latin-america, lon: -72, lat: 11.5, tag: { ja: "砂漠と海のあいだの、先住民の地", en: "An indigenous land between desert and sea" } }
+  timbuktu: { ja: トンブクトゥ, en: Timbuktu, country: ML, region: africa, lon: -3, lat: 16.77, tag: { ja: "砂漠の、古い学問の街", en: "An old desert city of learning" } }
+  djerba: { ja: ジェルバ, en: Djerba, country: TN, region: africa, lon: 10.85, lat: 33.8, tag: { ja: "地中海の、白い島", en: "A white island in the Mediterranean" } }
+  cappadocia: { ja: カッパドキア, en: Cappadocia, country: TR, region: middle-east, lon: 34.83, lat: 38.65, tag: { ja: "奇岩と、冬の高原", en: "Strange rocks and winter highlands" } }
+  khon-kaen: { ja: コーンケン, en: Khon Kaen, country: TH, region: south-southeast-asia, lon: 102.84, lat: 16.43, tag: { ja: "北東部の、静かな地方都市", en: "A quiet provincial city in the northeast" } }
+  bogota: { ja: ボゴタ, en: Bogotá, country: CO, region: latin-america, lon: -74.07, lat: 4.71, tag: { ja: "高地の、雨と音の首都", en: "A highland capital of rain and sound" } }
+  takua-pa: { ja: タクアパー, en: Takua Pa, country: TH, region: south-southeast-asia, lon: 98.25, lat: 8.88, tag: { ja: "津波の跡の、南の町", en: "A southern town after the tsunami" } }
+  gallipoli: { ja: ガリポリ, en: Gallipoli, country: TR, region: middle-east, lon: 26.3, lat: 40.3, tag: { ja: "若者が散った、海峡の半島", en: "A strait peninsula where the young fell" } }
+  sydney: { ja: シドニー, en: Sydney, country: AU, region: oceania, lon: 151.21, lat: -33.87, tag: { ja: "港と、青い海の街", en: "A harbor and blue water" } }
+  hanging-rock: { ja: ハンギング・ロック, en: Hanging Rock, country: AU, region: oceania, lon: 144.58, lat: -37.33, tag: { ja: "岩山と、消えた少女たち", en: "A rock and the vanished girls" } }
+  santa-fe: { ja: サンタ・フェ, en: Santa Fe, country: AR, region: latin-america, lon: -60.7, lat: -31.63, tag: { ja: "川と、洪水の地", en: "River and floods" } }
+  ushuaia: { ja: ウシュアイア, en: Ushuaia, country: AR, region: latin-america, lon: -68.3, lat: -54.8, tag: { ja: "世界の果ての港町", en: "A port town at the end of the world" } }
+  diamantina: { ja: ディアマンティーナ, en: Diamantina, country: BR, region: latin-america, lon: -43.6, lat: -18.24, tag: { ja: "ダイヤの採れた、山の町", en: "A mountain town of diamonds" } }
+  aures: { ja: オーレス山地, en: Aurès Mountains, country: DZ, region: africa, lon: 6.5, lat: 35.3, tag: { ja: "抵抗の記憶を抱く山地", en: "Mountains that hold the memory of resistance" } }
+  casamance: { ja: カザマンス, en: Casamance, country: SN, region: africa, lon: -16.3, lat: 12.55, tag: { ja: "南の、緑ゆたかな地方", en: "A green region in the south" } }
+  brussels: { ja: ブリュッセル, en: Brussels, country: BE, region: europe, lon: 4.35, lat: 50.85, tag: { ja: "二つの言語が混じる、灰色の首都", en: "A gray capital of two tongues" } }
+  seraing: { ja: スラン, en: Seraing, country: BE, region: europe, lon: 5.5, lat: 50.6, tag: { ja: "製鉄の跡の、労働者の町", en: "A working-class town of old steelworks" } }
+  sofia: { ja: ソフィア, en: Sofia, country: BG, region: europe, lon: 23.32, lat: 42.7, tag: { ja: "山を背にした、旧い東欧の首都", en: "An old Eastern capital under the mountains" } }
+  athens: { ja: アテネ, en: Athens, country: GR, region: europe, lon: 23.73, lat: 37.98, tag: { ja: "白い街並みと、古い丘", en: "White streets and old hills" } }
+  thessaloniki: { ja: テッサロニキ, en: Thessaloniki, country: GR, region: europe, lon: 22.94, lat: 40.64, tag: { ja: "港と、霧のかかる北の街", en: "A port city with northern mist" } }
+  dublin: { ja: ダブリン, en: Dublin, country: IE, region: europe, lon: -6.26, lat: 53.35, tag: { ja: "川と、パブと、語りの街", en: "Rivers, pubs, and storytelling" } }
+  monte-carlo: { ja: モンテカルロ, en: Monte Carlo, country: MC, region: europe, lon: 7.42, lat: 43.74, tag: { ja: "カジノと、海の小国", en: "Casino and sea in a tiny state" } }
+  porto: { ja: ポルト, en: Porto, country: PT, region: europe, lon: -8.61, lat: 41.15, tag: { ja: "川沿いの、坂の古い街", en: "An old city of slopes along the river" } }
+  rouen: { ja: ルーアン, en: Rouen, country: FR, region: europe, lon: 1.1, lat: 49.44, tag: { ja: "大聖堂と、ジャンヌの街", en: "Cathedral and the city of Joan" } }
+  lourdes: { ja: ルルド, en: Lourdes, country: FR, region: europe, lon: -0.05, lat: 43.1, tag: { ja: "祈りと、巡礼の町", en: "A town of prayer and pilgrims" } }
+  calais: { ja: カレー, en: Calais, country: FR, region: europe, lon: 1.86, lat: 50.95, tag: { ja: "海峡の、国境の港", en: "A border port on the Channel" } }
+  le-havre: { ja: ル・アーヴル, en: Le Havre, country: FR, region: europe, lon: 0.11, lat: 49.49, tag: { ja: "港と、コンクリートの街", en: "Harbor and concrete" } }
+  sorrento: { ja: ソレント, en: Sorrento, country: IT, region: europe, lon: 14.38, lat: 40.63, tag: { ja: "崖の上の、レモンの町", en: "A cliff-top lemon town" } }
+  bornholm: { ja: ボーンホルム島, en: Bornholm, country: DK, region: europe, lon: 14.9, lat: 55.1, tag: { ja: "バルト海の、ぽつんと浮かぶ島", en: "A lone island in the Baltic" } }
+  srebrenica: { ja: スレブレニツァ, en: Srebrenica, country: BA, region: europe, lon: 19.3, lat: 44.1, tag: { ja: "忘れてはならない谷", en: "A valley that must not be forgotten" } }
+  auschwitz: { ja: アウシュヴィッツ, en: Auschwitz, country: PL, region: europe, lon: 19.2, lat: 50.03, tag: { ja: "記憶を封じた土地", en: "A land that holds a sealed memory" } }
+  vaslui: { ja: ヴァスルイ, en: Vaslui, country: RO, region: europe, lon: 27.73, lat: 46.64, tag: { ja: "東の、小さな地方都市", en: "A small provincial city in the east" } }
+  donbas: { ja: ドンバス, en: Donbas, country: UA, region: europe, lon: 37.8, lat: 48, tag: { ja: "炭鉱と、戦争の地", en: "Coal country and war" } }
+  kyushu: { ja: 九州, en: Kyushu, country: JP, region: east-asia, lon: 131.0, lat: 33.0, tag: { ja: "海と炭鉱と、南の光", en: "Sea, old coal, and southern light" } }
+  mombasa: { ja: モンバサ, en: Mombasa, country: KE, region: africa, lon: 39.67, lat: -4.05, tag: { ja: "インド洋の、暑い海辺の町", en: "A hot seaside town on the Indian Ocean" } }
+  heidelberg: { ja: ハイデルベルク, en: Heidelberg, country: DE, region: europe, lon: 8.69, lat: 49.4, tag: { ja: "大学と、古城の町", en: "A university and an old castle" } }
+  liege: { ja: リエージュ, en: Liège, country: BE, region: europe, lon: 5.57, lat: 50.63, tag: { ja: "川沿いの、工業の街", en: "An industrial city along the river" } }
+  jasper: { ja: ジャスパー, en: Jasper, country: US, region: north-america, lon: -94, lat: 30.92, tag: { ja: "南部の、小さな町", en: "A small town in the South" } }
+  hydra: { ja: ヒドラ島, en: Hydra, country: GR, region: europe, lon: 23.46, lat: 37.35, tag: { ja: "車のない、白い島", en: "A white island without cars" } }
+  crete: { ja: クレタ島, en: Crete, country: GR, region: europe, lon: 24.9, lat: 35.2, tag: { ja: "山と海の、大きな島", en: "A big island of mountains and sea" } }
+  cincinnati: { ja: シンシナティ, en: Cincinnati, country: US, region: north-america, lon: -84.51, lat: 39.1, tag: { ja: "川沿いの、中西部の街", en: "A Midwestern river city" } }
+  jutland: { ja: ユトランド, en: Jutland, country: DK, region: europe, lon: 9.2, lat: 56.2, tag: { ja: "風の吹く、平らな農地", en: "Windswept flat farmland" } }
+  bastia: { ja: バスティア, en: Bastia, country: FR, region: europe, lon: 9.45, lat: 42.7, tag: { ja: "コルシカの港町", en: "A Corsican port town" } }
+  sete: { ja: セート, en: "Sète", country: FR, region: europe, lon: 3.7, lat: 43.4, tag: { ja: "運河と、海辺の漁師町", en: "A fishing town of canals and sea" } }
+  lille: { ja: リール, en: "Lille", country: FR, region: europe, lon: 3.06, lat: 50.63, tag: { ja: "北の、煉瓦の街", en: "A brick city of the north" } }
+  roubaix: { ja: ルーベ, en: "Roubaix", country: FR, region: europe, lon: 3.17, lat: 50.69, tag: { ja: "工場の跡と、北の町", en: "A northern town of old mills" } }
+  nantes: { ja: ナント, en: "Nantes", country: FR, region: europe, lon: -1.55, lat: 47.22, tag: { ja: "運河と港の、西の街", en: "A western city of canals and docks" } }
+  cherbourg: { ja: シェルブール, en: "Cherbourg", country: FR, region: europe, lon: -1.62, lat: 49.63, tag: { ja: "雨傘と、港の町", en: "Umbrellas and a harbor town" } }
+  rochefort: { ja: ロシュフォール, en: "Rochefort", country: FR, region: europe, lon: -0.96, lat: 45.94, tag: { ja: "パステルの、広場の町", en: "A pastel town of squares" } }
+  nice: { ja: ニース, en: "Nice", country: FR, region: europe, lon: 7.26, lat: 43.7, tag: { ja: "海と光の、南の街", en: "A southern city of sea and light" } }
+  lyon: { ja: リヨン, en: "Lyon", country: FR, region: europe, lon: 4.84, lat: 45.76, tag: { ja: "二つの川の、美食の街", en: "A city of two rivers and good food" } }
+  boulogne: { ja: ブーローニュ＝シュル＝メール, en: "Boulogne-sur-Mer", country: FR, region: europe, lon: 1.61, lat: 50.73, tag: { ja: "再建された、海峡の港", en: "A rebuilt harbor on the Channel" } }
+  saint-tropez: { ja: サン＝トロペ, en: "Saint-Tropez", country: FR, region: europe, lon: 6.64, lat: 43.27, tag: { ja: "夏の、地中海の村", en: "A Mediterranean village in summer" } }
+  clermont-ferrand: { ja: クレルモン＝フェラン, en: "Clermont-Ferrand", country: FR, region: europe, lon: 3.09, lat: 45.78, tag: { ja: "火山のふもとの街", en: "A city at a volcano's foot" } }
+  annecy: { ja: アヌシー, en: "Annecy", country: FR, region: europe, lon: 6.13, lat: 45.9, tag: { ja: "湖と、アルプスの町", en: "A town of lake and Alps" } }
+  cergy: { ja: セルジー＝ポントワーズ, en: "Cergy-Pontoise", country: FR, region: europe, lon: 2.07, lat: 49.04, tag: { ja: "新都市と、郊外の暮らし", en: "A new town and suburban life" } }
+  dinard: { ja: ディナール, en: "Dinard", country: FR, region: europe, lon: -2.07, lat: 48.63, tag: { ja: "ブルターニュの、夏の浜辺", en: "A Breton beach in summer" } }
+  deauville: { ja: ドーヴィル, en: "Deauville", country: FR, region: europe, lon: 0.07, lat: 49.36, tag: { ja: "浜辺と、板張りの道", en: "A beach and a boardwalk" } }
+  le-treport: { ja: ル・トレポール, en: "Le Tréport", country: FR, region: europe, lon: 1.37, lat: 50.06, tag: { ja: "断崖の下の、港町", en: "A harbor town under the cliffs" } }
+  antibes: { ja: アンティーブ, en: "Antibes", country: FR, region: europe, lon: 7.12, lat: 43.58, tag: { ja: "城壁と、青い海", en: "Ramparts and a blue sea" } }
+  montpellier: { ja: モンペリエ, en: "Montpellier", country: FR, region: europe, lon: 3.88, lat: 43.61, tag: { ja: "南の、学生の街", en: "A southern student city" } }
+  grenoble: { ja: グルノーブル, en: "Grenoble", country: FR, region: europe, lon: 5.72, lat: 45.19, tag: { ja: "山に囲まれた街", en: "A city ringed by mountains" } }
+  martigues: { ja: マルティーグ, en: "Martigues", country: FR, region: europe, lon: 5.05, lat: 43.4, tag: { ja: "運河の、南の漁港", en: "A southern fishing port on canals" } }
+  dijon: { ja: ディジョン, en: "Dijon", country: FR, region: europe, lon: 5.04, lat: 47.32, tag: { ja: "古い館の、ブルゴーニュの街", en: "A Burgundy city of old mansions" } }
+  fontainebleau: { ja: フォンテーヌブロー, en: "Fontainebleau", country: FR, region: europe, lon: 2.7, lat: 48.4, tag: { ja: "森と、王の城", en: "Forest and a royal château" } }
+  noirmoutier: { ja: ノワールムティエ島, en: "Noirmoutier", country: FR, region: europe, lon: -2.25, lat: 46.99, tag: { ja: "潮の満ち引きの、島", en: "An island of tides" } }
+  auvers: { ja: オーヴェル＝シュル＝オワーズ, en: "Auvers-sur-Oise", country: FR, region: europe, lon: 2.17, lat: 49.07, tag: { ja: "ゴッホ最後の、麦畑の村", en: "The village of Van Gogh's last fields" } }
+  cluj: { ja: クルージュ, en: Cluj, country: RO, region: europe, lon: 23.59, lat: 46.77, tag: { ja: "大学の、トランシルヴァニアの街", en: "A university city of Transylvania" } }
 
 # 国のページの地図の範囲 [西, 東, 北, 南]（経度・緯度）。ない国は、都市の位置から自動で決める
 maps:

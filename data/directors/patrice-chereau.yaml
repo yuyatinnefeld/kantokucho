@@ -36,8 +36,8 @@ story:
       en: "Queen Margot (1994) was an epic about the 16th-century conflict between Catholics and Protestants. It got a frosty reception at Cannes, and Chéreau recut parts to tighten the narrative. Intimacy (2001), his only English-language film, was written by Hanif Kureishi."
     source: https://www.eyeforfilm.co.uk/feature/2013-10-08-obituary-tribute-to-patrice-chereau-feature-story-by-richard-mowe
 films:
-  - { year: 1983, title: { ja: "L'Homme blessé", en: "The Wounded Man" }, line: null }
-  - { year: 1994, title: { ja: "王妃マルゴ", en: "Queen Margot" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "L'Homme blessé", en: "The Wounded Man" }, line: null, places: [paris] }
+  - { year: 1994, title: { ja: "王妃マルゴ", en: "Queen Margot" }, representative: true, line: null, places: [paris] }
   - { year: 1998, title: { ja: "愛する者よ、列車に乗れ", en: "Those Who Love Me Can Take the Train" }, representative: true, line: null }
-  - { year: 2001, title: { ja: "インティマシー／親密", en: "Intimacy" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "インティマシー／親密", en: "Intimacy" }, representative: true, line: null, places: [london] }
   - { year: 2003, title: { ja: "Son frère", en: "His Brother" }, line: null }

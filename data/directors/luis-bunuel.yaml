@@ -43,7 +43,7 @@ story:
 films:
   - { year: 1929, title: { ja: "アンダルシアの犬", en: "Un Chien Andalou" }, representative: true, line: null }
   - { year: 1930, title: { ja: "黄金時代", en: "L'Âge d'Or" }, line: null }
-  - { year: 1933, title: { ja: "糧なき土地", en: "Land Without Bread" }, line: null }
+  - { year: 1933, title: { ja: "糧なき土地", en: "Land Without Bread" }, line: null, places: [las-hurdes] }
   - { year: 1947, title: { ja: "グラン・カジノ", en: "Gran Casino" }, line: null }
   - { year: 1949, title: { ja: "のんき大将", en: "The Great Madcap" }, line: null }
   - { year: 1950, title: { ja: "忘れられた人々", en: "Los Olvidados" }, line: null, places: [mexico-city] }
@@ -69,7 +69,7 @@ films:
   - { year: 1965, title: { ja: "砂漠のシモン", en: "Simon of the Desert" }, line: null }
   - { year: 1967, title: { ja: "昼顔", en: "Belle de Jour" }, representative: true, line: null, places: [paris] }
   - { year: 1969, title: { ja: "銀河", en: "The Milky Way" }, line: null }
-  - { year: 1970, title: { ja: "哀しみのトリスターナ", en: "Tristana" }, line: null }
+  - { year: 1970, title: { ja: "哀しみのトリスターナ", en: "Tristana" }, line: null, places: [toledo] }
   - { year: 1972, title: { ja: "ブルジョワジーの秘かな愉しみ", en: "The Discreet Charm of the Bourgeoisie" }, line: null }
   - { year: 1974, title: { ja: "自由の幻想", en: "The Phantom of Liberty" }, line: null }
   - { year: 1977, title: { ja: "欲望のあいまいな対象", en: "That Obscure Object of Desire" }, line: null }

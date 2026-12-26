@@ -37,7 +37,7 @@ story:
     source: https://www.bfi.org.uk/sight-and-sound/interviews/mathieu-kassovitz-la-haine-legacy
 
 films:
-  - { year: 1993, title: { ja: カフェ・オ・レ, en: Métisse }, line: null }
+  - { year: 1993, title: { ja: カフェ・オ・レ, en: Métisse }, line: null, places: [paris] }
   - { year: 1995, title: { ja: 憎しみ, en: La Haine }, representative: true, line: null, places: [paris] }
   - { year: 1997, title: { ja: アサシン, en: Assassin(s) }, line: null }
   - { year: 2000, title: { ja: クリムゾン・リバー, en: The Crimson Rivers }, line: null }

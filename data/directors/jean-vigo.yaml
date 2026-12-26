@@ -31,7 +31,7 @@ story:
       en: "In L’Atalante (1934), a barge captain marries Juliette (Dita Parlo) and the two climb aboard a barge populated by an earthy first mate (Michel Simon). The distributors wedged a popular song, Le chaland qui passe, into the film and retitled it after it; its last missing piece was unearthed in 1990 in the vaults of Italy’s state broadcast archive. Vigo died at 29 within days of the end of its commercially dismal first run, of tuberculosis by one account and blood poisoning by another."
     source: https://www.criterion.com/films/27758-l-atalante
 films:
-  - { year: 1930, title: { ja: "ニースについて", en: "À propos de Nice" }, representative: true, line: null }
+  - { year: 1930, title: { ja: "ニースについて", en: "À propos de Nice" }, representative: true, line: null, places: [nice] }
   - { year: 1931, title: { ja: "競泳選手ジャン・タリス", en: "Taris" }, line: null }
   - { year: 1933, title: { ja: "新学期・操行ゼロ", en: "Zero for Conduct" }, representative: true, line: null }
   - { year: 1934, title: { ja: "アタラント号", en: "L'Atalante" }, representative: true, line: null }

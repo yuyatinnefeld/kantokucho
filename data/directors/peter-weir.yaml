@@ -32,10 +32,10 @@ story:
       en: "On The Year of Living Dangerously (1982), threats of violence forced the production out of Manila. The crew rebuilt Djakarta in a Sydney suburb. The role of Billy Kwan was recast with Linda Hunt. His next film, Witness (1985), was his first made in Hollywood."
     source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/peter-weir
 films:
-  - { year: 1975, title: { ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }, representative: true, line: null }
-  - { year: 1977, title: { ja: "ザ・ラスト・ウェーブ", en: "The Last Wave" }, line: null }
-  - { year: 1981, title: { ja: "誓い", en: "Gallipoli" }, line: null }
-  - { year: 1982, title: { ja: "危険な年", en: "The Year of Living Dangerously" }, line: null }
+  - { year: 1975, title: { ja: "ピクニック at ハンギング・ロック", en: "Picnic at Hanging Rock" }, representative: true, line: null, places: [hanging-rock] }
+  - { year: 1977, title: { ja: "ザ・ラスト・ウェーブ", en: "The Last Wave" }, line: null, places: [sydney] }
+  - { year: 1981, title: { ja: "誓い", en: "Gallipoli" }, line: null, places: [gallipoli] }
+  - { year: 1982, title: { ja: "危険な年", en: "The Year of Living Dangerously" }, line: null, places: [jakarta] }
   - { year: 1985, title: { ja: "刑事ジョン・ブック 目撃者", en: "Witness" }, representative: true, line: null }
   - { year: 1989, title: { ja: "いまを生きる", en: "Dead Poets Society" }, line: null }
   - { year: 1998, title: { ja: "トゥルーマン・ショー", en: "The Truman Show" }, representative: true, line: null }

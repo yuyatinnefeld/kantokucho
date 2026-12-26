@@ -37,7 +37,7 @@ story:
     source: https://theasc.com/news/storaro-remembers-bertolucci
 films:
   - { year: 1962, title: { ja: "殺し", en: "The Grim Reaper" }, line: null }
-  - { year: 1964, title: { ja: "革命前夜", en: "Before the Revolution" }, line: null }
+  - { year: 1964, title: { ja: "革命前夜", en: "Before the Revolution" }, line: null, places: [parma] }
   - { year: 1968, title: { ja: "ベルトルッチの分身", en: "Partner" }, line: null }
   - { year: 1970, title: { ja: "暗殺のオペラ", en: "The Spider's Stratagem" }, line: null }
   - { year: 1970, title: { ja: "暗殺の森", en: "The Conformist" }, representative: true, line: null }

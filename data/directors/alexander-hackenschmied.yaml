@@ -42,9 +42,9 @@ story:
       en: "In 1964 he co-directed To Be Alive! with Francis Thompson for the New York World's Fair. It won the Academy Award for Best Documentary Short Subject in 1965. He worked with Thompson for more than 25 years. Their To Fly! (1976) is listed as the first IMAX-format film."
     source: https://en.wikipedia.org/wiki/Alexandr_Hackenschmied
 films:
-  - { year: 1930, title: { ja: "Aimless Walk", en: "Aimless Walk" }, representative: true, line: null }
+  - { year: 1930, title: { ja: "Aimless Walk", en: "Aimless Walk" }, representative: true, line: null, places: [prague] }
   - { year: 1941, title: { ja: "The Forgotten Village", en: "The Forgotten Village" }, co_directors: ["Herbert Kline"], representative: true, line: null }
-  - { year: 1943, title: { ja: "午後の網目", en: "Meshes of the Afternoon" }, co_directors: ["Maya Deren"], line: null }
+  - { year: 1943, title: { ja: "午後の網目", en: "Meshes of the Afternoon" }, co_directors: ["Maya Deren"], line: null, places: [los-angeles] }
   - { year: 1944, title: { ja: "The Private Life of a Cat", en: "The Private Life of a Cat" }, co_directors: ["Maya Deren"], line: null }
   - { year: 1945, title: { ja: "Library of Congress", en: "Library of Congress" }, line: null }
   - { year: 1964, title: { ja: "To Be Alive!", en: "To Be Alive!" }, co_directors: ["Francis Thompson"], representative: true, line: null }

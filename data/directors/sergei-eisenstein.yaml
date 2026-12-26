@@ -39,7 +39,7 @@ story:
     source: https://www.sensesofcinema.com/2009/feature-articles/knowing-icons-and-transforming-experience-sergei-eisensteins-que-viva-mexico-1932/
 films:
   - { year: 1925, title: { ja: "ストライキ", en: "Strike" }, line: null }
-  - { year: 1925, title: { ja: "戦艦ポチョムキン", en: "Battleship Potemkin" }, representative: true, line: null }
+  - { year: 1925, title: { ja: "戦艦ポチョムキン", en: "Battleship Potemkin" }, representative: true, line: null, places: [odesa] }
   - { year: 1927, title: { ja: "十月", en: "October: Ten Days That Shook the World" }, co_directors: ["Grigori Aleksandrov"], representative: true, line: null, places: [st-petersburg] }
   - { year: 1929, title: { ja: "全線", en: "The General Line" }, co_directors: ["Grigori Aleksandrov"], line: null }
   - { year: 1938, title: { ja: "アレクサンドル・ネフスキー", en: "Alexander Nevsky" }, representative: true, line: null }

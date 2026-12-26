@@ -43,13 +43,13 @@ films:
   - { year: 1919, title: { ja: "ハラキリ", en: "Harakiri" }, line: null }
   - { year: 1921, title: { ja: "死滅の谷", en: "Destiny" }, line: null }
   - { year: 1921, title: { ja: "Vier um die Frau", en: "Vier um die Frau" }, line: null }
-  - { year: 1922, title: { ja: "ドクトル・マブゼ", en: "Dr. Mabuse the Gambler" }, representative: true, line: null }
+  - { year: 1922, title: { ja: "ドクトル・マブゼ", en: "Dr. Mabuse the Gambler" }, representative: true, line: null, places: [berlin] }
   - { year: 1924, title: { ja: "ニーベルンゲン", en: "Die Nibelungen" }, line: null }
   - { year: 1927, title: { ja: "メトロポリス", en: "Metropolis" }, representative: true, line: null }
   - { year: 1928, title: { ja: "スピオーネ", en: "Spies" }, line: null }
   - { year: 1929, title: { ja: "月世界の女", en: "Woman in the Moon" }, line: null }
-  - { year: 1931, title: { ja: "M", en: "M" }, representative: true, line: null }
-  - { year: 1933, title: { ja: "怪人マブゼ博士", en: "The Testament of Dr. Mabuse" }, line: null }
+  - { year: 1931, title: { ja: "M", en: "M" }, representative: true, line: null, places: [berlin] }
+  - { year: 1933, title: { ja: "怪人マブゼ博士", en: "The Testament of Dr. Mabuse" }, line: null, places: [berlin] }
   - { year: 1934, title: { ja: "リリオム", en: "Liliom" }, line: null }
   - { year: 1936, title: { ja: "激怒", en: "Fury" }, line: null }
   - { year: 1937, title: { ja: "暗黒街の弾痕", en: "You Only Live Once" }, line: null }
@@ -57,10 +57,10 @@ films:
   - { year: 1940, title: { ja: "地獄への逆襲", en: "The Return of Frank James" }, line: null }
   - { year: 1941, title: { ja: "Man Hunt", en: "Man Hunt" }, line: null }
   - { year: 1941, title: { ja: "西部魂", en: "Western Union" }, line: null }
-  - { year: 1943, title: { ja: "死刑執行人もまた死す", en: "Hangmen Also Die!" }, line: null }
-  - { year: 1944, title: { ja: "飾窓の女", en: "The Woman in the Window" }, line: null }
-  - { year: 1944, title: { ja: "恐怖省", en: "Ministry of Fear" }, line: null }
-  - { year: 1945, title: { ja: "スカーレット・ストリート", en: "Scarlet Street" }, line: null }
+  - { year: 1943, title: { ja: "死刑執行人もまた死す", en: "Hangmen Also Die!" }, line: null, places: [prague] }
+  - { year: 1944, title: { ja: "飾窓の女", en: "The Woman in the Window" }, line: null, places: [new-york] }
+  - { year: 1944, title: { ja: "恐怖省", en: "Ministry of Fear" }, line: null, places: [london] }
+  - { year: 1945, title: { ja: "スカーレット・ストリート", en: "Scarlet Street" }, line: null, places: [new-york] }
   - { year: 1946, title: { ja: "外套と短剣", en: "Cloak and Dagger" }, line: null }
   - { year: 1947, title: { ja: "扉の陰の秘密", en: "Secret Beyond the Door" }, line: null }
   - { year: 1950, title: { ja: "ハウス・バイ・ザ・リバー", en: "House by the River" }, line: null }
@@ -68,11 +68,11 @@ films:
   - { year: 1952, title: { ja: "熱い夜", en: "Clash by Night" }, line: null }
   - { year: 1952, title: { ja: "無頼の谷", en: "Rancho Notorious" }, line: null }
   - { year: 1953, title: { ja: "復讐は俺に任せろ", en: "The Big Heat" }, line: null }
-  - { year: 1953, title: { ja: "ブルー・ガーディニア", en: "The Blue Gardenia" }, line: null }
+  - { year: 1953, title: { ja: "ブルー・ガーディニア", en: "The Blue Gardenia" }, line: null, places: [los-angeles] }
   - { year: 1954, title: { ja: "仕組まれた罠", en: "Human Desire" }, line: null }
   - { year: 1955, title: { ja: "ムーンフリート", en: "Moonfleet" }, line: null }
   - { year: 1956, title: { ja: "条理ある疑いの彼方に", en: "Beyond a Reasonable Doubt" }, line: null }
-  - { year: 1956, title: { ja: "口紅殺人事件", en: "While the City Sleeps" }, line: null }
+  - { year: 1956, title: { ja: "口紅殺人事件", en: "While the City Sleeps" }, line: null, places: [new-york] }
   - { year: 1959, title: { ja: "大いなる神秘 王城の掟", en: "The Tiger of Eschnapur" }, line: null }
   - { year: 1959, title: { ja: "大いなる神秘　情炎の砂漠", en: "The Indian Tomb" }, line: null }
-  - { year: 1960, title: { ja: "怪人マブゼ博士", en: "The Thousand Eyes of Dr. Mabuse" }, line: null }
+  - { year: 1960, title: { ja: "怪人マブゼ博士", en: "The Thousand Eyes of Dr. Mabuse" }, line: null, places: [berlin] }

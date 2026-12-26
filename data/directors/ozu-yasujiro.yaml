@@ -68,8 +68,8 @@ films:
   - { year: 1929, title: { ja: 宝の山, en: null }, line: null }
   - { year: 1929, title: { ja: 学生ロマンス 若き日, en: Days of Youth }, line: null }
   - { year: 1929, title: { ja: 和製喧嘩友達, en: Fighting Friends Japanese Style }, line: null }
-  - { year: 1929, title: { ja: 大学は出たけれど, en: "I Graduated, But..." }, line: null }
-  - { year: 1929, title: { ja: 会社員生活, en: null }, line: null }
+  - { year: 1929, title: { ja: 大学は出たけれど, en: "I Graduated, But..." }, line: null, places: [tokyo] }
+  - { year: 1929, title: { ja: 会社員生活, en: null }, line: null, places: [tokyo] }
   - { year: 1929, title: { ja: 突貫小僧, en: A Straightforward Boy }, line: null }
   - { year: 1930, title: { ja: 結婚学入門, en: null }, line: null }
   - { year: 1930, title: { ja: 朗かに歩め, en: Walk Cheerfully }, line: null }
@@ -78,7 +78,7 @@ films:
   - { year: 1930, title: { ja: エロ神の怨霊, en: null }, line: null }
   - { year: 1930, title: { ja: 足に触った幸運, en: null }, line: null }
   - { year: 1930, title: { ja: お嬢さん, en: null }, line: null }
-  - { year: 1931, title: { ja: 淑女と髯, en: The Lady and the Beard }, line: null }
+  - { year: 1931, title: { ja: 淑女と髯, en: The Lady and the Beard }, line: null, places: [tokyo] }
   - { year: 1931, title: { ja: 美人哀愁, en: null }, line: null }
   - { year: 1931, title: { ja: 東京の合唱, en: Tokyo Chorus }, line: null, places: [tokyo] }
   - { year: 1932, title: { ja: 春は御婦人から, en: null }, line: null }
@@ -94,13 +94,13 @@ films:
   - { year: 1935, title: { ja: 東京の宿, en: An Inn in Tokyo }, line: null, places: [tokyo] }
   - { year: 1936, title: { ja: 大学よいとこ, en: null }, line: null }
   - { year: 1936, title: { ja: 一人息子, en: The Only Son }, line: null, places: [tokyo] }
-  - { year: 1937, title: { ja: 淑女は何を忘れたか, en: What Did the Lady Forget? }, line: null }
+  - { year: 1937, title: { ja: 淑女は何を忘れたか, en: What Did the Lady Forget? }, line: null, places: [tokyo] }
   - { year: 1941, title: { ja: 戸田家の兄妹, en: Brothers and Sisters of the Toda Family }, line: null, places: [tokyo] }
-  - { year: 1942, title: { ja: 父ありき, en: There Was a Father }, line: null }
+  - { year: 1942, title: { ja: 父ありき, en: There Was a Father }, line: null, places: [ueda, tokyo] }
   - { year: 1947, title: { ja: 長屋紳士録, en: Record of a Tenement Gentleman }, line: null, places: [tokyo] }
   - { year: 1948, title: { ja: 風の中の牝鶏, en: A Hen in the Wind }, line: null, places: [tokyo] }
   - { year: 1949, title: { ja: 晩春, en: Late Spring }, representative: true, line: null, places: [kamakura] }
-  - { year: 1950, title: { ja: 宗方姉妹, en: The Munekata Sisters }, line: null }
+  - { year: 1950, title: { ja: 宗方姉妹, en: The Munekata Sisters }, line: null, places: [kyoto, tokyo] }
   - { year: 1951, title: { ja: 麦秋, en: Early Summer }, line: null, places: [kamakura] }
   - { year: 1952, title: { ja: お茶漬の味, en: The Flavor of Green Tea over Rice }, line: null, places: [tokyo] }
   - { year: 1953, title: { ja: 東京物語, en: Tokyo Story }, representative: true, line: null, places: [tokyo] }

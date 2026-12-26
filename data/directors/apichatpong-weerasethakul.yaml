@@ -41,5 +41,5 @@ films:
   - { year: 2004, title: { ja: "トロピカル・マラディ", en: "Tropical Malady" }, representative: true, line: null }
   - { year: 2006, title: { ja: "世紀の光", en: "Syndromes and a Century" }, line: null }
   - { year: 2010, title: { ja: "ブンミおじさんの森", en: "Uncle Boonmee Who Can Recall His Past Lives" }, representative: true, line: null }
-  - { year: 2015, title: { ja: "光りの墓", en: "Cemetery of Splendour" }, line: null }
-  - { year: 2021, title: { ja: "MEMORIA メモリア", en: "Memoria" }, representative: true, line: null }
+  - { year: 2015, title: { ja: "光りの墓", en: "Cemetery of Splendour" }, line: null, places: [khon-kaen] }
+  - { year: 2021, title: { ja: "MEMORIA メモリア", en: "Memoria" }, representative: true, line: null, places: [bogota] }

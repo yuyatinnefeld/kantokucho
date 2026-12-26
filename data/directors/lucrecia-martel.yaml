@@ -35,8 +35,8 @@ story:
       en: "A Tucumán historian had written that the Chuschagasta people were extinct by the 1800s. Martel tracked him down. Community elder Demetrio showed her a book chapter that cited the historian's work as proof that the community existed."
     source: https://www.filmcomment.com/article/lucrecia-martel-on-our-land-interview/
 films:
-  - { year: 2001, title: { ja: "沼地という名の町", en: "La Ciénaga" }, representative: true, line: null }
-  - { year: 2004, title: { ja: "La niña santa", en: "The Holy Girl" }, representative: true, line: null }
-  - { year: 2008, title: { ja: "頭のない女", en: "The Headless Woman" }, line: null }
+  - { year: 2001, title: { ja: "沼地という名の町", en: "La Ciénaga" }, representative: true, line: null, places: [salta] }
+  - { year: 2004, title: { ja: "La niña santa", en: "The Holy Girl" }, representative: true, line: null, places: [salta] }
+  - { year: 2008, title: { ja: "頭のない女", en: "The Headless Woman" }, line: null, places: [salta] }
   - { year: 2017, title: { ja: "サマ", en: "Zama" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Nuestra tierra", en: "Our Land" }, line: null }

@@ -28,7 +28,7 @@ story:
 films:
   - { year: 1992, title: { ja: "ダンシング・ヒーロー", en: "Strictly Ballroom" }, representative: true, line: null }
   - { year: 1996, title: { ja: "ロミオ＋ジュリエット", en: "Romeo + Juliet" }, line: null }
-  - { year: 2001, title: { ja: "ムーラン・ルージュ", en: "Moulin Rouge!" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "ムーラン・ルージュ", en: "Moulin Rouge!" }, representative: true, line: null, places: [paris] }
   - { year: 2008, title: { ja: "オーストラリア", en: "Australia" }, line: null }
-  - { year: 2013, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, line: null }
+  - { year: 2013, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, line: null, places: [new-york] }
   - { year: 2022, title: { ja: "エルヴィス", en: "Elvis" }, representative: true, line: null }

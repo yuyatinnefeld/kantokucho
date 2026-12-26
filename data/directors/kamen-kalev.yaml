@@ -20,7 +20,7 @@ story:
       en: "He was born on 8 June 1975 in Burgas. After high school there he spent two years at the National Academy for Theatre and Film Arts in Sofia, first in photography and then in cinematography. Wikipedia says that in his second year he moved on to the French state film school La Fémis in Paris, graduating from its image department in 2002. His first feature, Eastern Plays (2009), came after that."
     source: https://en.wikipedia.org/wiki/Kamen_Kalev
 films:
-  - { year: 2009, title: { ja: ソフィアの夜明け, en: Eastern Plays }, representative: true, line: null }
+  - { year: 2009, title: { ja: ソフィアの夜明け, en: Eastern Plays }, representative: true, line: null, places: [sofia] }
   - { year: 2011, title: { ja: アイランド, en: The Island }, representative: true, line: null }
   - { year: 2015, title: { ja: フェイス・ダウン, en: Face Down }, line: null }
   - { year: 2020, title: { ja: February, en: February }, line: null }

@@ -37,16 +37,16 @@ story:
 films:
   - { year: 1982, title: { ja: "The Prom", en: "The Prom" }, line: null }   # Q55110362
   - { year: 1990, title: { ja: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna", en: "Good News: Newspaper Salesmen, Dead Dogs and Other People from Wienna" }, line: null, places: [vienna] }   # Q1537487
-  - { year: 1996, title: { ja: "Animal Love", en: "Animal Love" }, representative: true, line: null }   # Q50392746
+  - { year: 1996, title: { ja: "Animal Love", en: "Animal Love" }, representative: true, line: null, places: [vienna] }   # Q50392746
   - { year: 1996, title: { ja: "Pictures at an Exhibition", en: "Pictures at an Exhibition" }, line: null }   # Q140018858
   - { year: 1997, title: { ja: "The Bosom Friend", en: "The Bosom Friend" }, line: null }   # Q13469573
   - { year: 2001, title: { ja: "ドッグ・デイズ (映画)", en: "Dog Days" }, representative: true, line: null, places: [vienna] }   # Q872281
-  - { year: 2003, title: { ja: "Jesus, You Know", en: "Jesus, You Know" }, line: null }   # Q13399143
+  - { year: 2003, title: { ja: "Jesus, You Know", en: "Jesus, You Know" }, line: null, places: [vienna] }   # Q13399143
   - { year: 2007, title: { ja: "インポート、エクスポート", en: "Import/Export" }, line: null }   # Q253921
-  - { year: 2012, title: { ja: "パラダイス：神", en: "Paradise: Faith" }, line: null }   # Q7134201
-  - { year: 2012, title: { ja: "パラダイス：愛", en: "Paradise: Love" }, representative: true, line: null }   # Q1033185
+  - { year: 2012, title: { ja: "パラダイス：神", en: "Paradise: Faith" }, line: null, places: [vienna] }   # Q7134201
+  - { year: 2012, title: { ja: "パラダイス：愛", en: "Paradise: Love" }, representative: true, line: null, places: [mombasa] }   # Q1033185
   - { year: 2013, title: { ja: "パラダイス：希望", en: "Paradise: Hope" }, line: null }   # Q4411720
   - { year: 2014, title: { ja: "In the Basement", en: "In the Basement" }, line: null }   # Q18170085
   - { year: 2016, title: { ja: "サファリ", en: "Safari" }, line: null }   # Q26864387
-  - { year: 2022, title: { ja: "Rimini", en: "Rimini" }, line: null }   # Q110620683
+  - { year: 2022, title: { ja: "Rimini", en: "Rimini" }, line: null, places: [rimini] }   # Q110620683
   - { year: 2022, title: { ja: "Sparta", en: "Sparta" }, line: null }   # Q113382725

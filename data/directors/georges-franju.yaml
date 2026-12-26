@@ -31,6 +31,6 @@ story:
     source: https://en.wikipedia.org/wiki/Georges_Franju
 
 films:
-  - { year: 1949, title: { ja: "獣の血", en: "Blood of the Beasts" }, representative: true, line: null }
+  - { year: 1949, title: { ja: "獣の血", en: "Blood of the Beasts" }, representative: true, line: null, places: [paris] }
   - { year: 1960, title: { ja: "顔のない眼", en: "Eyes Without a Face" }, representative: true, line: null }
   - { year: 1963, title: { ja: "ジュデックス", en: "Judex" }, representative: true, line: null }

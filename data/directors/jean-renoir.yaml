@@ -38,18 +38,18 @@ story:
 films:
   - { year: 1926, title: { ja: "女優ナナ", en: "Nana" }, line: null }
   - { year: 1928, title: { ja: "のらくら兵", en: "Tire au flanc" }, line: null }
-  - { year: 1931, title: { ja: "牝犬", en: "La Chienne" }, line: null }
-  - { year: 1932, title: { ja: "素晴らしき放浪者", en: "Boudu Saved from Drowning" }, line: null }
+  - { year: 1931, title: { ja: "牝犬", en: "La Chienne" }, line: null, places: [paris] }
+  - { year: 1932, title: { ja: "素晴らしき放浪者", en: "Boudu Saved from Drowning" }, line: null, places: [paris] }
   - { year: 1932, title: { ja: "十字路の夜", en: "Night at the Crossroads" }, line: null }
   - { year: 1933, title: { ja: "ショタール商会", en: "Chotard and Company" }, line: null }
   - { year: 1934, title: { ja: "ボヴァリィ夫人", en: "Madame Bovary" }, line: null }
-  - { year: 1935, title: { ja: "トニ", en: "Toni" }, line: null }
-  - { year: 1936, title: { ja: "ランジュ氏の犯罪", en: "The Crime of Monsieur Lange" }, line: null }
+  - { year: 1935, title: { ja: "トニ", en: "Toni" }, line: null, places: [martigues] }
+  - { year: 1936, title: { ja: "ランジュ氏の犯罪", en: "The Crime of Monsieur Lange" }, line: null, places: [paris] }
   - { year: 1936, title: { ja: "ピクニック", en: "A Day in the Country" }, line: null }
   - { year: 1936, title: { ja: "どん底", en: "The Lower Depths" }, line: null }
   - { year: 1936, title: { ja: "Life Belongs to Us", en: "Life Belongs to Us" }, line: null }
   - { year: 1937, title: { ja: "大いなる幻影", en: "La Grande Illusion" }, representative: true, line: null }
-  - { year: 1938, title: { ja: "獣人", en: "La Bête Humaine" }, line: null }
+  - { year: 1938, title: { ja: "獣人", en: "La Bête Humaine" }, line: null, places: [le-havre, paris] }
   - { year: 1938, title: { ja: "ラ・マルセイエーズ", en: "La Marseillaise" }, line: null }
   - { year: 1939, title: { ja: "ゲームの規則", en: "The Rules of the Game" }, representative: true, line: null }
   - { year: 1941, title: { ja: "スワンプ・ウォーター", en: "Swamp Water" }, line: null }
@@ -59,7 +59,7 @@ films:
   - { year: 1947, title: { ja: "浜辺の女", en: "The Woman on the Beach" }, line: null }
   - { year: 1951, title: { ja: "河", en: "The River" }, representative: true, line: null }
   - { year: 1952, title: { ja: "黄金の馬車", en: "The Golden Coach" }, line: null }
-  - { year: 1955, title: { ja: "フレンチ・カンカン", en: "French Cancan" }, line: null }
-  - { year: 1956, title: { ja: "恋多き女", en: "Elena and Her Men" }, line: null }
+  - { year: 1955, title: { ja: "フレンチ・カンカン", en: "French Cancan" }, line: null, places: [paris] }
+  - { year: 1956, title: { ja: "恋多き女", en: "Elena and Her Men" }, line: null, places: [paris] }
   - { year: 1959, title: { ja: "草の上の昼食", en: "Picnic on the Grass" }, line: null }
   - { year: 1962, title: { ja: "捕えられた伍長", en: "The Elusive Corporal" }, line: null }

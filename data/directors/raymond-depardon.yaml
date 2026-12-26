@@ -27,9 +27,9 @@ story:
     source: https://www.magnumphotos.com/photographer/raymond-depardon
 films:
   - { year: 1981, title: { ja: "Reporters", en: "Reporters" }, line: null }
-  - { year: 1983, title: { ja: "Faits divers", en: "Faits divers" }, representative: true, line: null }
-  - { year: 1988, title: { ja: "Urgences", en: "Urgences" }, line: null }
-  - { year: 1994, title: { ja: "Délits flagrants", en: "Caught in the Act" }, line: null }
-  - { year: 2004, title: { ja: "10e chambre, instants d'audience", en: "10th District Court: Moments of Trials" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "Faits divers", en: "Faits divers" }, representative: true, line: null, places: [paris] }
+  - { year: 1988, title: { ja: "Urgences", en: "Urgences" }, line: null, places: [paris] }
+  - { year: 1994, title: { ja: "Délits flagrants", en: "Caught in the Act" }, line: null, places: [paris] }
+  - { year: 2004, title: { ja: "10e chambre, instants d'audience", en: "10th District Court: Moments of Trials" }, representative: true, line: null, places: [paris] }
   - { year: 2008, title: { ja: "La Vie moderne", en: "Modern Life" }, representative: true, line: null }
   - { year: 2017, title: { ja: "12 jours", en: "12 Days" }, line: null }

@@ -31,10 +31,10 @@ story:
       en: "He says he leaves interpretation to the audience but shows a viewpoint through editing. After a comment from head coach Jim Harbaugh (salary about 990 million yen), for example, he cut to dishwashing in the kitchen for irony. A proposed epilogue of anti-Trump protest footage shot right after the election was voted down after discussion among all 17."
     source: https://bunshun.jp/articles/-/7670
 films:
-  - { year: 2007, title: { ja: "選挙", en: "Campaign" }, representative: true, line: null }
+  - { year: 2007, title: { ja: "選挙", en: "Campaign" }, representative: true, line: null, places: [kawasaki] }
   - { year: 2008, title: { ja: "精神", en: "Mental" }, representative: true, line: null }
   - { year: 2010, title: { ja: "Peace", en: "Peace" }, line: null }
-  - { year: 2013, title: { ja: "選挙2", en: "Campaign 2" }, line: null }
-  - { year: 2015, title: { ja: "牡蠣工場", en: "Oyster Factory" }, line: null }
-  - { year: 2018, title: { ja: "港町", en: "Inland Sea" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "選挙2", en: "Campaign 2" }, line: null, places: [kawasaki] }
+  - { year: 2015, title: { ja: "牡蠣工場", en: "Oyster Factory" }, line: null, places: [ushimado] }
+  - { year: 2018, title: { ja: "港町", en: "Inland Sea" }, representative: true, line: null, places: [ushimado] }
   - { year: 2020, title: { ja: "精神0", en: "Zero" }, line: null }

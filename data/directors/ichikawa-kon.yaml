@@ -43,9 +43,9 @@ story:
     source: https://tcm.com/tcmdb/person/91706%7C94488/Kon-Ichikawa
 films:
   - { year: 1956, title: { ja: "ビルマの竪琴", en: "The Burmese Harp" }, representative: true, line: null }
-  - { year: 1959, title: { ja: "野火", en: "Fires on the Plain" }, representative: true, line: null }
-  - { year: 1959, title: { ja: "鍵", en: "Odd Obsession" }, line: null }
-  - { year: 1960, title: { ja: "おとうと", en: "Her Brother" }, line: null }
+  - { year: 1959, title: { ja: "野火", en: "Fires on the Plain" }, representative: true, line: null, places: [leyte] }
+  - { year: 1959, title: { ja: "鍵", en: "Odd Obsession" }, line: null, places: [kyoto] }
+  - { year: 1960, title: { ja: "おとうと", en: "Her Brother" }, line: null, places: [tokyo] }
   - { year: 1965, title: { ja: "東京オリンピック", en: "Tokyo Olympiad" }, representative: true, line: null, places: [tokyo] }
-  - { year: 1976, title: { ja: "犬神家の一族", en: "The Inugami Family" }, line: null }
-  - { year: 1983, title: { ja: "細雪", en: "The Makioka Sisters" }, line: null }
+  - { year: 1976, title: { ja: "犬神家の一族", en: "The Inugami Family" }, line: null, places: [suwa] }
+  - { year: 1983, title: { ja: "細雪", en: "The Makioka Sisters" }, line: null, places: [osaka] }

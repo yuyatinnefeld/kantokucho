@@ -32,7 +32,7 @@ story:
     source: https://mubi.com/en/cast/susumu-hani
 films:
   - { year: 1954, title: { ja: "教室の子供たち", en: "Children of the Classroom" }, line: null }
-  - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, representative: true, line: null }
-  - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "不良少年", en: "Bad Boys" }, representative: true, line: null, places: [tokyo] }
+  - { year: 1963, title: { ja: "彼女と彼", en: "She and He" }, representative: true, line: null, places: [tokyo] }
   - { year: 1965, title: { ja: "ブワナ・トシの歌", en: "Bwana Toshi" }, line: null }
   - { year: 1968, title: { ja: "初恋・地獄篇", en: "Nanami: Inferno of First Love" }, line: null }

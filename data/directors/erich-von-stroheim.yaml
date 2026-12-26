@@ -39,12 +39,12 @@ story:
     source: https://www.sensesofcinema.com/2016/cteq/greed-erich-von-stroheim-1924/
 films:
   - { year: 1919, title: { ja: "アルプス颪", en: "Blind Husbands" }, line: null }
-  - { year: 1920, title: { ja: "悪魔の合鍵", en: "The Devil's Pass Key" }, line: null }
-  - { year: 1922, title: { ja: "愚なる妻", en: "Foolish Wives" }, representative: true, line: null }
+  - { year: 1920, title: { ja: "悪魔の合鍵", en: "The Devil's Pass Key" }, line: null, places: [paris] }
+  - { year: 1922, title: { ja: "愚なる妻", en: "Foolish Wives" }, representative: true, line: null, places: [monte-carlo] }
   - { year: 1923, title: { ja: "メリー・ゴー・ラウンド", en: "Merry-Go-Round" }, line: null, places: [vienna] }
-  - { year: 1924, title: { ja: "グリード", en: "Greed" }, representative: true, line: null }
+  - { year: 1924, title: { ja: "グリード", en: "Greed" }, representative: true, line: null, places: [san-francisco] }
   - { year: 1925, title: { ja: "メリー・ウイドー", en: "The Merry Widow" }, line: null }
-  - { year: 1928, title: { ja: "結婚行進曲", en: "The Wedding March" }, line: null }
+  - { year: 1928, title: { ja: "結婚行進曲", en: "The Wedding March" }, line: null, places: [vienna] }
   - { year: 1928, title: { ja: "The Honeymoon", en: "The Honeymoon" }, line: null }
   - { year: 1929, title: { ja: "女王ケリー", en: "Queen Kelly" }, line: null }
   - { year: 1929, title: { ja: "グレイト・ガッボ", en: "The Great Gabbo" }, line: null }

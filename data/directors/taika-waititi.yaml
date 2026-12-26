@@ -29,7 +29,7 @@ story:
 films:
   - { year: 2007, title: { ja: "イーグル vs シャーク", en: "Eagle vs Shark" }, line: null }
   - { year: 2010, title: { ja: "ボーイ", en: "Boy" }, representative: true, line: null }
-  - { year: 2014, title: { ja: "シェアハウス・ウィズ・ヴァンパイア", en: "What We Do in the Shadows" }, line: null }
+  - { year: 2014, title: { ja: "シェアハウス・ウィズ・ヴァンパイア", en: "What We Do in the Shadows" }, line: null, places: [wellington] }
   - { year: 2016, title: { ja: "ハント・フォー・ザ・ワイルダーピープル", en: "Hunt for the Wilderpeople" }, representative: true, line: null }
   - { year: 2017, title: { ja: "マイティ・ソー バトルロイヤル", en: "Thor: Ragnarok" }, line: null }
   - { year: 2019, title: { ja: "ジョジョ・ラビット", en: "Jojo Rabbit" }, representative: true, line: null }

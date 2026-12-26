@@ -45,17 +45,17 @@ story:
       en: "Vagabond (1985) follows the last days of Mona, a young drifter found frozen to death in a ditch in the south of France in winter; it won the Golden Lion at the Venice Film Festival."
     source: https://www.criterion.com/current/posts/501-vagabond-freedom-and-dirt
 films:
-  - { year: 1955, title: { ja: "ラ・ポワント・クールト", en: "La Pointe Courte" }, representative: true, line: null }
+  - { year: 1955, title: { ja: "ラ・ポワント・クールト", en: "La Pointe Courte" }, representative: true, line: null, places: [sete] }
   - { year: 1962, title: { ja: "5時から7時までのクレオ", en: "Cléo from 5 to 7" }, representative: true, line: null, places: [paris] }
   - { year: 1965, title: { ja: "幸福", en: "Le Bonheur" }, line: null }
-  - { year: 1966, title: { ja: "創造物", en: "Les Créatures" }, line: null }
-  - { year: 1969, title: { ja: "ライオンズ・ラブ", en: "Lions Love" }, line: null }
-  - { year: 1975, title: { ja: "ダゲール街の人々", en: "Daguerréotypes" }, line: null }
+  - { year: 1966, title: { ja: "創造物", en: "Les Créatures" }, line: null, places: [noirmoutier] }
+  - { year: 1969, title: { ja: "ライオンズ・ラブ", en: "Lions Love" }, line: null, places: [los-angeles] }
+  - { year: 1975, title: { ja: "ダゲール街の人々", en: "Daguerréotypes" }, line: null, places: [paris] }
   - { year: 1977, title: { ja: "歌う女・歌わない女", en: "One Sings, the Other Doesn't" }, line: null }
   - { year: 1985, title: { ja: "冬の旅", en: "Vagabond" }, representative: true, line: null }
-  - { year: 1988, title: { ja: "カンフー・マスター!", en: "Kung-Fu Master" }, line: null }
+  - { year: 1988, title: { ja: "カンフー・マスター!", en: "Kung-Fu Master" }, line: null, places: [paris] }
   - { year: 1988, title: { ja: "アニエスv.によるジェーンb.", en: "Jane B. par Agnès V." }, line: null }
-  - { year: 1991, title: { ja: "ジャック・ドゥミの少年期", en: "Jacquot de Nantes" }, line: null }
+  - { year: 1991, title: { ja: "ジャック・ドゥミの少年期", en: "Jacquot de Nantes" }, line: null, places: [nantes] }
   - { year: 1995, title: { ja: "百一夜", en: "One Hundred and One Nights" }, line: null }
   - { year: 2000, title: { ja: "落穂拾い", en: "The Gleaners and I" }, line: null }
   - { year: 2008, title: { ja: "アニエスの浜辺", en: "The Beaches of Agnès" }, line: null }

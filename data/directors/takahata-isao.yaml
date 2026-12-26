@@ -38,9 +38,9 @@ story:
     source: https://www.bfi.org.uk/sight-and-sound/news/takahata-isao-obituary-studio-ghiblis-quiet-visionary-real
 films:
   - { year: 1968, title: { ja: "太陽の王子 ホルスの大冒険", en: "The Little Norse Prince" }, line: null }
-  - { year: 1987, title: { ja: "柳川堀割物語", en: "The Story of Yanagawa's Canals" }, line: null }
+  - { year: 1987, title: { ja: "柳川堀割物語", en: "The Story of Yanagawa's Canals" }, line: null, places: [yanagawa] }
   - { year: 1988, title: { ja: "火垂るの墓", en: "Grave of the Fireflies" }, representative: true, line: null, places: [kobe] }
   - { year: 1991, title: { ja: "おもひでぽろぽろ", en: "Only Yesterday" }, representative: true, line: null }
-  - { year: 1994, title: { ja: "平成狸合戦ぽんぽこ", en: "Pom Poko" }, line: null }
+  - { year: 1994, title: { ja: "平成狸合戦ぽんぽこ", en: "Pom Poko" }, line: null, places: [tokyo] }
   - { year: 1999, title: { ja: "ホーホケキョ となりの山田くん", en: "My Neighbors the Yamadas" }, line: null }
   - { year: 2013, title: { ja: "かぐや姫の物語", en: "The Tale of the Princess Kaguya" }, representative: true, line: null }

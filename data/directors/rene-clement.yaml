@@ -39,6 +39,6 @@ films:
   - { year: 1946, title: { ja: "鉄路の闘い", en: "The Battle of the Rails" }, line: null }
   - { year: 1949, title: { ja: "鉄格子の彼方", en: "Beyond the Bars" }, line: null }
   - { year: 1952, title: { ja: "禁じられた遊び", en: "Forbidden Games" }, representative: true, line: null }
-  - { year: 1956, title: { ja: "居酒屋", en: "Gervaise" }, line: null }
+  - { year: 1956, title: { ja: "居酒屋", en: "Gervaise" }, line: null, places: [paris] }
   - { year: 1960, title: { ja: "太陽がいっぱい", en: "Purple Noon" }, representative: true, line: null }
-  - { year: 1966, title: { ja: "パリは燃えているか", en: "Is Paris Burning?" }, line: null }
+  - { year: 1966, title: { ja: "パリは燃えているか", en: "Is Paris Burning?" }, line: null, places: [paris] }

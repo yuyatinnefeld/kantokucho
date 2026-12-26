@@ -37,9 +37,9 @@ story:
       en: "Over the poster for The Yellow Handkerchief (1977), the publicity department argued that showing the ending would be a spoiler. Yamada says he replied that “spoiler” is a really awful word."
     source: https://dentsu-ho.com/en/articles/7056
 films:
-  - { year: 1969, title: { ja: "男はつらいよ", en: "It's Tough Being a Man" }, representative: true, line: null }
-  - { year: 1977, title: { ja: "幸福の黄色いハンカチ", en: "The Yellow Handkerchief" }, representative: true, line: null }
-  - { year: 1980, title: { ja: "遙かなる山の呼び声", en: "Far Road to the Mountains" }, line: null }
+  - { year: 1969, title: { ja: "男はつらいよ", en: "It's Tough Being a Man" }, representative: true, line: null, places: [tokyo] }
+  - { year: 1977, title: { ja: "幸福の黄色いハンカチ", en: "The Yellow Handkerchief" }, representative: true, line: null, places: [hokkaido] }
+  - { year: 1980, title: { ja: "遙かなる山の呼び声", en: "Far Road to the Mountains" }, line: null, places: [hokkaido] }
   - { year: 2002, title: { ja: "たそがれ清兵衛", en: "The Twilight Samurai" }, line: null }
   - { year: 2004, title: { ja: "隠し剣 鬼の爪", en: "The Hidden Blade" }, line: null }
   - { year: 2006, title: { ja: "武士の一分", en: "Love and Honor" }, line: null }

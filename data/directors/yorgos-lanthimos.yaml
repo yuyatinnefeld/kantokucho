@@ -40,9 +40,9 @@ films:
   - { year: 2005, title: { ja: "Kinetta", en: "Kinetta" }, line: null }
   - { year: 2005, title: { ja: "キネッタ", en: "Kineta" }, line: null }
   - { year: 2009, title: { ja: "籠の中の乙女", en: "Dogtooth" }, representative: true, line: null }
-  - { year: 2011, title: { ja: "アルプス", en: "Alps" }, line: null }
+  - { year: 2011, title: { ja: "アルプス", en: "Alps" }, line: null, places: [athens] }
   - { year: 2015, title: { ja: "ロブスター", en: "The Lobster" }, representative: true, line: null }
-  - { year: 2017, title: { ja: "聖なる鹿殺し キリング・オブ・ア・セイクリッド・ディア", en: "The Killing of a Sacred Deer" }, line: null }
+  - { year: 2017, title: { ja: "聖なる鹿殺し キリング・オブ・ア・セイクリッド・ディア", en: "The Killing of a Sacred Deer" }, line: null, places: [cincinnati] }
   - { year: 2018, title: { ja: "女王陛下のお気に入り", en: "The Favourite" }, line: null }
   - { year: 2023, title: { ja: "哀れなるものたち", en: "Poor Things" }, representative: true, line: null }
   - { year: 2024, title: { ja: "憐れみの3章", en: "Kinds of Kindness" }, line: null }

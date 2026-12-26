@@ -41,4 +41,4 @@ story:
     source: https://lex.dk/Bo_Widerberg
 films:
   - { year: 1967, title: { ja: "みじかくも美しく燃え", en: "Elvira Madigan" }, representative: true, line: null }
-  - { year: 1969, title: { ja: "Ådalen 31", en: "Ådalen 31" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "Ådalen 31", en: "Ådalen 31" }, representative: true, line: null, places: [adalen] }
