@@ -37,7 +37,7 @@ films:
   - { year: 1979, title: { ja: "エイリアン", en: "Alien" }, representative: true, line: null }
   - { year: 1982, title: { ja: "ブレードランナー", en: "Blade Runner" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1985, title: { ja: "レジェンド/光と闇の伝説", en: "Legend" }, line: null }
-  - { year: 1987, title: { ja: "誰かに見られてる", en: "Someone to Watch Over Me" }, line: null }
+  - { year: 1987, title: { ja: "誰かに見られてる", en: "Someone to Watch Over Me" }, line: null, places: [new-york] }
   - { year: 1989, title: { ja: "ブラック・レイン", en: "Black Rain" }, line: null, places: [osaka, new-york] }
   - { year: 1991, title: { ja: "テルマ&ルイーズ", en: "Thelma & Louise" }, line: null }
   - { year: 1992, title: { ja: "1492 コロンブス", en: "1492: Conquest of Paradise" }, line: null }
@@ -45,11 +45,11 @@ films:
   - { year: 1997, title: { ja: "G.I.ジェーン", en: "G.I. Jane" }, line: null }
   - { year: 2000, title: { ja: "グラディエーター", en: "Gladiator" }, representative: true, line: null }
   - { year: 2001, title: { ja: "ハンニバル", en: "Hannibal" }, line: null }
-  - { year: 2001, title: { ja: "ブラックホーク・ダウン", en: "Black Hawk Down" }, line: null }
-  - { year: 2003, title: { ja: "マッチスティック・メン", en: "Matchstick Men" }, line: null }
-  - { year: 2005, title: { ja: "キングダム・オブ・ヘブン", en: "Kingdom of Heaven" }, line: null }
+  - { year: 2001, title: { ja: "ブラックホーク・ダウン", en: "Black Hawk Down" }, line: null, places: [mogadishu] }
+  - { year: 2003, title: { ja: "マッチスティック・メン", en: "Matchstick Men" }, line: null, places: [los-angeles] }
+  - { year: 2005, title: { ja: "キングダム・オブ・ヘブン", en: "Kingdom of Heaven" }, line: null, places: [jerusalem] }
   - { year: 2006, title: { ja: "プロヴァンスの贈りもの", en: "A Good Year" }, line: null }
-  - { year: 2007, title: { ja: "アメリカン・ギャングスター", en: "American Gangster" }, line: null }
+  - { year: 2007, title: { ja: "アメリカン・ギャングスター", en: "American Gangster" }, line: null, places: [new-york] }
   - { year: 2008, title: { ja: "ワールド・オブ・ライズ", en: "Body of Lies" }, line: null }
   - { year: 2010, title: { ja: "ロビン・フッド", en: "Robin Hood" }, line: null }
   - { year: 2012, title: { ja: "プロメテウス", en: "Prometheus" }, line: null }
@@ -59,6 +59,6 @@ films:
   - { year: 2017, title: { ja: "エイリアン:コヴェナント", en: "Alien: Covenant" }, line: null }
   - { year: 2017, title: { ja: "ゲティ家の身代金", en: "All the Money in the World" }, line: null }
   - { year: 2021, title: { ja: "最後の決闘裁判", en: "The Last Duel" }, line: null }
-  - { year: 2021, title: { ja: "ハウス・オブ・グッチ", en: "House of Gucci" }, line: null }
+  - { year: 2021, title: { ja: "ハウス・オブ・グッチ", en: "House of Gucci" }, line: null, places: [milan] }
   - { year: 2023, title: { ja: "ナポレオン", en: "Napoleon" }, line: null }
   - { year: 2024, title: { ja: "グラディエーターII 英雄を呼ぶ声", en: "Gladiator II" }, line: null }

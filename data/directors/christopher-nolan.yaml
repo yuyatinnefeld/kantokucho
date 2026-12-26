@@ -57,16 +57,16 @@ story:
       en: "Wally Pfister shot seven of Nolan’s features, from Memento (2000) to The Dark Knight Rises (2012), which was his last. From Interstellar (2014) on, Hoyte van Hoytema has shot Dunkirk (2017), Tenet (2020) and Oppenheimer (2023)."
     source: https://en.wikipedia.org/wiki/Hoyte_van_Hoytema
 films:
-  - { year: 1998, title: { ja: "フォロウィング", en: "Following" }, line: null }
+  - { year: 1998, title: { ja: "フォロウィング", en: "Following" }, line: null, places: [london] }
   - { year: 2000, title: { ja: "メメント", en: "Memento" }, representative: true, line: null }
   - { year: 2002, title: { ja: "インソムニア", en: "Insomnia" }, line: null }
   - { year: 2005, title: { ja: "バットマン ビギンズ", en: "Batman Begins" }, line: null }
-  - { year: 2006, title: { ja: "プレステージ", en: "The Prestige" }, line: null }
+  - { year: 2006, title: { ja: "プレステージ", en: "The Prestige" }, line: null, places: [london] }
   - { year: 2008, title: { ja: "ダークナイト", en: "The Dark Knight" }, representative: true, line: null }
   - { year: 2010, title: { ja: "インセプション", en: "Inception" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ダークナイト ライジング", en: "The Dark Knight Rises" }, line: null }
   - { year: 2014, title: { ja: "インターステラー", en: "Interstellar" }, line: null }
-  - { year: 2017, title: { ja: "ダンケルク", en: "Dunkirk" }, line: null }
+  - { year: 2017, title: { ja: "ダンケルク", en: "Dunkirk" }, line: null, places: [dunkirk] }
   - { year: 2020, title: { ja: "TENET テネット", en: "Tenet" }, line: null }
-  - { year: 2023, title: { ja: "オッペンハイマー", en: "Oppenheimer" }, line: null }
+  - { year: 2023, title: { ja: "オッペンハイマー", en: "Oppenheimer" }, line: null, places: [los-alamos] }
   - { year: 2026, title: { ja: "オデュッセイア", en: "The Odyssey" }, line: null }

@@ -34,12 +34,12 @@ story:
     source: https://www.criterion.com/current/posts/2218-when-noel-met-david
 films:
   - { year: 1942, title: { ja: "軍旗の下に", en: "In Which We Serve" }, co_directors: ["Noël Coward"], line: null }
-  - { year: 1944, title: { ja: "幸福なる種族", en: "This Happy Breed" }, line: null }
+  - { year: 1944, title: { ja: "幸福なる種族", en: "This Happy Breed" }, line: null, places: [london] }
   - { year: 1945, title: { ja: "陽気な幽霊", en: "Blithe Spirit" }, line: null }
   - { year: 1945, title: { ja: "逢びき", en: "Brief Encounter" }, representative: true, line: null }
   - { year: 1946, title: { ja: "大いなる遺産", en: "Great Expectations" }, line: null }
-  - { year: 1948, title: { ja: "オリヴァ・ツイスト", en: "Oliver Twist" }, line: null }
-  - { year: 1954, title: { ja: "ホブスンの婿選び", en: "Hobson's Choice" }, line: null }
+  - { year: 1948, title: { ja: "オリヴァ・ツイスト", en: "Oliver Twist" }, line: null, places: [london] }
+  - { year: 1954, title: { ja: "ホブスンの婿選び", en: "Hobson's Choice" }, line: null, places: [manchester] }
   - { year: 1955, title: { ja: "旅情", en: "Summertime" }, line: null, places: [venice] }
   - { year: 1957, title: { ja: "戦場にかける橋", en: "The Bridge on the River Kwai" }, representative: true, line: null }
   - { year: 1962, title: { ja: "アラビアのロレンス", en: "Lawrence of Arabia" }, representative: true, line: null }

@@ -40,13 +40,13 @@ story:
       en: "Roeg photographed Walkabout (1970 or 1971) himself, and shot Don’t Look Now (1972 or 1973) in Venice, with 60 per cent of that film handheld."
     source: https://www.criterion.com/current/posts/1466-walkabout-landscapes-of-memory
 films:
-  - { year: 1970, title: { ja: "パフォーマンス", en: "Performance" }, co_directors: ["Donald Cammell"], line: null }
+  - { year: 1970, title: { ja: "パフォーマンス", en: "Performance" }, co_directors: ["Donald Cammell"], line: null, places: [london] }
   - { year: 1971, title: { ja: "美しき冒険旅行", en: "Walkabout" }, representative: true, line: null }
   - { year: 1973, title: { ja: "赤い影", en: "Don't Look Now" }, representative: true, line: null, places: [venice] }
   - { year: 1976, title: { ja: "地球に落ちて来た男", en: "The Man Who Fell to Earth" }, representative: true, line: null }
-  - { year: 1980, title: { ja: "ジェラシー", en: "Bad Timing" }, line: null }
+  - { year: 1980, title: { ja: "ジェラシー", en: "Bad Timing" }, line: null, places: [vienna] }
   - { year: 1983, title: { ja: "ユリーカ", en: "Eureka" }, line: null }
-  - { year: 1985, title: { ja: "マリリンとアインシュタイン", en: "Insignificance" }, line: null }
+  - { year: 1985, title: { ja: "マリリンとアインシュタイン", en: "Insignificance" }, line: null, places: [new-york] }
   - { year: 1987, title: { ja: "キャスト・アウェイ", en: "Castaway" }, line: null }
   - { year: 1988, title: { ja: "トラック２９", en: "Track 29" }, line: null }
   - { year: 1990, title: { ja: "ジム・ヘンソンのウィッチズ/大魔女をやっつけろ!", en: "The Witches" }, line: null }

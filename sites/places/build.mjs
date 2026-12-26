@@ -16,7 +16,7 @@ const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.tit
 
 // 国のページ：#都市 のリンク（地図の点・作品の都市タグ）で、その都市の一覧を開いて、そこへ移る
 const OTHER_DEFAULT = 2; // 載っていない国の既定：1本だけの都市は「その他」
-const OTHER_COUNTRIES = new Map([['KR', 3], ['TW', 2], ['JP', 3], ['IN', 3], ['CN', 3], ['PL', 3], ['SE', 3], ['DE', 3], ['ES', 3], ['CA', 3], ['RU', 3], ['IT', 3], ['FR', 3]]); // 国 → 独立した枠にする最低本数（これ未満は「その他」）
+const OTHER_COUNTRIES = new Map([['KR', 3], ['TW', 2], ['JP', 3], ['IN', 3], ['CN', 3], ['PL', 3], ['SE', 3], ['DE', 3], ['ES', 3], ['CA', 3], ['RU', 3], ['IT', 3], ['FR', 3], ['GB', 3]]); // 国 → 独立した枠にする最低本数（これ未満は「その他」）
 const OTHER_KEEP = new Set(['busan', 'kuala-lumpur', 'phnom-penh', 'damascus', 'riyadh', 'lagos', 'kinshasa', 'djibouti', 'douala', 'nouadhibou', 'zanzibar', 'johannesburg', 'sydney', 'wellington', 'port-au-prince', 'namib-desert', 'sofia', 'monte-carlo']); // 1本だけでも「その他」に入れない都市（首都など。「その他」しかない国の代表の都市）
 const OPEN_SCRIPT = `<script>
 (function () {

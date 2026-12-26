@@ -27,6 +27,6 @@ story:
 
 films:
   - { year: 2009, title: { ja: "月に囚われた男", en: "Moon" }, representative: true, line: null }
-  - { year: 2011, title: { ja: "ミッション：8ミニッツ", en: "Source Code" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "ミッション：8ミニッツ", en: "Source Code" }, representative: true, line: null, places: [chicago] }
   - { year: 2016, title: { ja: "ウォークラフト", en: "Warcraft" }, representative: true, line: null }
   - { year: 2018, title: { ja: "MUTE ミュート", en: "Mute" }, line: null }

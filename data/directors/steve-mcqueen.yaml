@@ -42,11 +42,11 @@ story:
       en: "McQueen won the Turner Prize in 1999; the BFI ties it to Drumroll, a three-channel, 22-minute video installation shot with a specialised camera of his own invention. Deadpan (1997) restages a Buster Keaton stunt in which a house collapses around the impassive artist, and works like Bear (1993) avoided narrative and were made for the gallery context."
     source: https://www.bfi.org.uk/features/steve-mcqueen-making-history
 films:
-  - { year: 2008, title: { ja: "HUNGER／ハンガー", en: "Hunger" }, representative: true, line: null }
-  - { year: 2011, title: { ja: "SHAME シェイム", en: "Shame" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "HUNGER／ハンガー", en: "Hunger" }, representative: true, line: null, places: [belfast] }
+  - { year: 2011, title: { ja: "SHAME シェイム", en: "Shame" }, representative: true, line: null, places: [new-york] }
   - { year: 2013, title: { ja: "それでも夜は明ける", en: "12 Years a Slave" }, representative: true, line: null }
-  - { year: 2018, title: { ja: "ロスト・マネー 偽りの報酬", en: "Widows" }, line: null }
-  - { year: 2020, title: { ja: "Mangrove", en: "Mangrove" }, line: null }
-  - { year: 2020, title: { ja: "Lovers Rock", en: "Lovers Rock" }, line: null }
-  - { year: 2023, title: { ja: "Occupied City", en: "Occupied City" }, line: null }
+  - { year: 2018, title: { ja: "ロスト・マネー 偽りの報酬", en: "Widows" }, line: null, places: [chicago] }
+  - { year: 2020, title: { ja: "Mangrove", en: "Mangrove" }, line: null, places: [london] }
+  - { year: 2020, title: { ja: "Lovers Rock", en: "Lovers Rock" }, line: null, places: [london] }
+  - { year: 2023, title: { ja: "Occupied City", en: "Occupied City" }, line: null, places: [amsterdam] }
   - { year: 2024, title: { ja: "ブリッツ ロンドン大空襲", en: "Blitz" }, line: null, places: [london] }

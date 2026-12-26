@@ -30,18 +30,18 @@ story:
       en: "After tending bar, laying bricks and digging sewer lines, he started as a runner in 1993 and was soon directing music videos and commercials. On the strength of his short The Hard Case (1995), Trudie Styler invested in his British gangster movie Lock, Stock and Two Smoking Barrels."
     source: https://www.hellomagazine.com/profiles/20091008959/guy-ritchie/
 films:
-  - { year: 1998, title: { ja: "ロック、ストック&トゥー・スモーキング・バレルズ", en: "Lock, Stock and Two Smoking Barrels" }, representative: true, line: null }
-  - { year: 2000, title: { ja: "スナッチ", en: "Snatch" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "ロック、ストック&トゥー・スモーキング・バレルズ", en: "Lock, Stock and Two Smoking Barrels" }, representative: true, line: null, places: [london] }
+  - { year: 2000, title: { ja: "スナッチ", en: "Snatch" }, representative: true, line: null, places: [london] }
   - { year: 2002, title: { ja: "スウェプト・アウェイ", en: "Swept Away" }, line: null }
   - { year: 2005, title: { ja: "リボルバー", en: "Revolver" }, line: null }
-  - { year: 2008, title: { ja: "ロックンローラ", en: "RocknRolla" }, line: null }
+  - { year: 2008, title: { ja: "ロックンローラ", en: "RocknRolla" }, line: null, places: [london] }
   - { year: 2009, title: { ja: "シャーロック・ホームズ", en: "Sherlock Holmes" }, line: null }
   - { year: 2011, title: { ja: "シャーロック・ホームズ シャドウ ゲーム", en: "Sherlock Holmes: A Game of Shadows" }, line: null }
   - { year: 2015, title: { ja: "コードネーム U.N.C.L.E.", en: "The Man from U.N.C.L.E." }, line: null }
   - { year: 2017, title: { ja: "キング・アーサー", en: "King Arthur: Legend of the Sword" }, line: null }
   - { year: 2019, title: { ja: "アラジン", en: "Aladdin" }, line: null }
-  - { year: 2019, title: { ja: "ジェントルメン", en: "The Gentlemen" }, representative: true, line: null }
-  - { year: 2021, title: { ja: "キャッシュトラック", en: "Wrath of Man" }, line: null }
+  - { year: 2019, title: { ja: "ジェントルメン", en: "The Gentlemen" }, representative: true, line: null, places: [london] }
+  - { year: 2021, title: { ja: "キャッシュトラック", en: "Wrath of Man" }, line: null, places: [los-angeles] }
   - { year: 2023, title: { ja: "オペレーション・フォーチュン", en: "Operation Fortune: Ruse de Guerre" }, line: null }
   - { year: 2023, title: { ja: "コヴェナント/約束の救出", en: "The Covenant" }, line: null }
   - { year: 2024, title: { ja: "アンジェントルメン", en: "The Ministry of Ungentlemanly Warfare" }, line: null }

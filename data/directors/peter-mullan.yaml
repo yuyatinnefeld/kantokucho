@@ -31,5 +31,5 @@ story:
       en: "Neds is a film about gangs in Glasgow. Mullan says the title stands for non-educated delinquents. He plays the violent, alcoholic father of the boy at the centre. He says nearly every line the father speaks is one his real father said. The film came nearly a decade after The Magdalene Sisters because he did not want to be away from his family for long."
     source: https://www.irishtimes.com/culture/film/this-is-scotland-1.1277688
 films:
-  - { year: 2002, title: { ja: "マグダレンの祈り", en: "The Magdalene Sisters" }, representative: true, line: null }
-  - { year: 2010, title: { ja: "NEDS ネッズ", en: "Neds" }, representative: true, line: null }
+  - { year: 2002, title: { ja: "マグダレンの祈り", en: "The Magdalene Sisters" }, representative: true, line: null, places: [dublin] }
+  - { year: 2010, title: { ja: "NEDS ネッズ", en: "Neds" }, representative: true, line: null, places: [glasgow] }

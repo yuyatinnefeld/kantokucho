@@ -38,11 +38,11 @@ story:
 films:
   - { year: 1959, title: { ja: "怒りを込めて振り返れ", en: "Look Back in Anger" }, line: null }
   - { year: 1960, title: { ja: "寄席の脚光", en: "The Entertainer" }, line: null }
-  - { year: 1961, title: { ja: "蜜の味", en: "A Taste of Honey" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "蜜の味", en: "A Taste of Honey" }, representative: true, line: null, places: [manchester] }
   - { year: 1961, title: { ja: "Sanctuary", en: "Sanctuary" }, line: null }
   - { year: 1962, title: { ja: "長距離ランナーの孤独", en: "The Loneliness of the Long Distance Runner" }, representative: true, line: null }
   - { year: 1963, title: { ja: "トム・ジョーンズの華麗な冒険", en: "Tom Jones" }, representative: true, line: null }
-  - { year: 1965, title: { ja: "ラブド・ワン", en: "The Loved One" }, line: null }
+  - { year: 1965, title: { ja: "ラブド・ワン", en: "The Loved One" }, line: null, places: [los-angeles] }
   - { year: 1966, title: { ja: "マドモアゼル", en: "Mademoiselle" }, line: null }
   - { year: 1967, title: { ja: "ジブラルタルの追想", en: "The Sailor from Gibraltar" }, line: null }
   - { year: 1968, title: { ja: "遥かなる戦場", en: "The Charge of the Light Brigade" }, line: null }

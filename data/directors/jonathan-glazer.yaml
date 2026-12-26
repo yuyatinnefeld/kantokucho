@@ -28,6 +28,6 @@ story:
     source: https://www.motionpictures.org/2024/01/the-zone-of-interest-sound-designer-johnnie-burn-on-creating-the-soundscape-from-hell/
 films:
   - { year: 2000, title: { ja: "セクシー・ビースト", en: "Sexy Beast" }, representative: true, line: null }
-  - { year: 2004, title: { ja: "記憶の棘", en: "Birth" }, line: null }
-  - { year: 2013, title: { ja: "アンダー・ザ・スキン 種の捕食", en: "Under the Skin" }, representative: true, line: null }
-  - { year: 2023, title: { ja: "関心領域", en: "The Zone of Interest" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "記憶の棘", en: "Birth" }, line: null, places: [new-york] }
+  - { year: 2013, title: { ja: "アンダー・ザ・スキン 種の捕食", en: "Under the Skin" }, representative: true, line: null, places: [glasgow] }
+  - { year: 2023, title: { ja: "関心領域", en: "The Zone of Interest" }, representative: true, line: null, places: [auschwitz] }

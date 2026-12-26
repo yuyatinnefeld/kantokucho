@@ -38,28 +38,28 @@ story:
       en: "Loach won the Palme d’Or twice, for The Wind That Shakes the Barley (2006) and I, Daniel Blake (2016), both written by Paul Laverty, who has worked with Loach and producer Rebecca O’Brien for about 30 years. Loach has more than once announced his likely retirement from features and then changed his mind; The Old Oak (2023) was shown at Cannes."
     source: https://www.festival-cannes.com/en/p/ken-loach/
 films:
-  - { year: 1967, title: { ja: "夜空に星のあるように", en: "Poor Cow" }, line: null }
-  - { year: 1969, title: { ja: "ケス", en: "Kes" }, representative: true, line: null }
-  - { year: 1971, title: { ja: "Family Life", en: "Family Life" }, line: null }
+  - { year: 1967, title: { ja: "夜空に星のあるように", en: "Poor Cow" }, line: null, places: [london] }
+  - { year: 1969, title: { ja: "ケス", en: "Kes" }, representative: true, line: null, places: [barnsley] }
+  - { year: 1971, title: { ja: "Family Life", en: "Family Life" }, line: null, places: [london] }
   - { year: 1979, title: { ja: "Black Jack", en: "Black Jack" }, line: null }
   - { year: 1980, title: { ja: "The Gamekeeper", en: "The Gamekeeper" }, line: null }
-  - { year: 1981, title: { ja: "Looks and Smiles", en: "Looks and Smiles" }, line: null }
+  - { year: 1981, title: { ja: "Looks and Smiles", en: "Looks and Smiles" }, line: null, places: [sheffield] }
   - { year: 1986, title: { ja: "ファザーランド", en: "Fatherland" }, line: null }
-  - { year: 1990, title: { ja: "ブラック・アジェンダ/隠された真相", en: "Hidden Agenda" }, line: null }
-  - { year: 1991, title: { ja: "リフ・ラフ", en: "Riff-Raff" }, line: null }
+  - { year: 1990, title: { ja: "ブラック・アジェンダ/隠された真相", en: "Hidden Agenda" }, line: null, places: [belfast] }
+  - { year: 1991, title: { ja: "リフ・ラフ", en: "Riff-Raff" }, line: null, places: [london] }
   - { year: 1993, title: { ja: "レイニング・ストーンズ", en: "Raining Stones" }, line: null }
-  - { year: 1994, title: { ja: "レディバード・レディバード", en: "Ladybird, Ladybird" }, line: null }
+  - { year: 1994, title: { ja: "レディバード・レディバード", en: "Ladybird, Ladybird" }, line: null, places: [london] }
   - { year: 1995, title: { ja: "大地と自由", en: "Land and Freedom" }, line: null }
   - { year: 1996, title: { ja: "カルラの歌", en: "Carla's Song" }, line: null, places: [glasgow] }
   - { year: 1998, title: { ja: "マイ・ネーム・イズ・ジョー", en: "My Name Is Joe" }, line: null, places: [glasgow] }
-  - { year: 2000, title: { ja: "ブレッド&ローズ", en: "Bread and Roses" }, line: null }
-  - { year: 2001, title: { ja: "ナビゲーター ある鉄道員の物語", en: "The Navigators" }, line: null }
-  - { year: 2002, title: { ja: "SWEET SIXTEEN", en: "Sweet Sixteen" }, line: null }
+  - { year: 2000, title: { ja: "ブレッド&ローズ", en: "Bread and Roses" }, line: null, places: [los-angeles] }
+  - { year: 2001, title: { ja: "ナビゲーター ある鉄道員の物語", en: "The Navigators" }, line: null, places: [sheffield] }
+  - { year: 2002, title: { ja: "SWEET SIXTEEN", en: "Sweet Sixteen" }, line: null, places: [greenock] }
   - { year: 2004, title: { ja: "やさしくキスをして", en: "Ae Fond Kiss..." }, line: null, places: [glasgow] }
-  - { year: 2006, title: { ja: "麦の穂をゆらす風", en: "The Wind That Shakes the Barley" }, representative: true, line: null }
-  - { year: 2007, title: { ja: "この自由な世界で", en: "It's a Free World..." }, line: null }
+  - { year: 2006, title: { ja: "麦の穂をゆらす風", en: "The Wind That Shakes the Barley" }, representative: true, line: null, places: [cork] }
+  - { year: 2007, title: { ja: "この自由な世界で", en: "It's a Free World..." }, line: null, places: [london] }
   - { year: 2009, title: { ja: "エリックを探して", en: "Looking for Eric" }, line: null, places: [manchester] }
-  - { year: 2010, title: { ja: "ルート・アイリッシュ", en: "Route Irish" }, line: null }
+  - { year: 2010, title: { ja: "ルート・アイリッシュ", en: "Route Irish" }, line: null, places: [liverpool] }
   - { year: 2012, title: { ja: "天使の分け前", en: "The Angels' Share" }, line: null, places: [glasgow] }
   - { year: 2013, title: { ja: "The Spirit of '45", en: "The Spirit of '45" }, line: null }
   - { year: 2014, title: { ja: "ジミー、野を駆ける伝説", en: "Jimmy's Hall" }, line: null }

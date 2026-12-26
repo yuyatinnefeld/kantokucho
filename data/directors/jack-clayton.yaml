@@ -34,6 +34,6 @@ story:
 films:
   - { year: 1959, title: { ja: "年上の女", en: "Room at the Top" }, representative: true, line: null }
   - { year: 1961, title: { ja: "回転", en: "The Innocents" }, representative: true, line: null }
-  - { year: 1964, title: { ja: "The Pumpkin Eater", en: "The Pumpkin Eater" }, line: null }
-  - { year: 1974, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, representative: true, line: null }
+  - { year: 1964, title: { ja: "The Pumpkin Eater", en: "The Pumpkin Eater" }, line: null, places: [london] }
+  - { year: 1974, title: { ja: "華麗なるギャツビー", en: "The Great Gatsby" }, representative: true, line: null, places: [new-york] }
   - { year: 1983, title: { ja: "何かが道をやってくる", en: "Something Wicked This Way Comes" }, line: null }

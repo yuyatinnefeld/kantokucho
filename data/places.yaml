@@ -123,6 +123,26 @@ places:
   manchester: { ja: マンチェスター, en: Manchester, country: GB, region: europe, lon: -2.24, lat: 53.48, tag: { ja: "煉瓦と雨の、産業の街", en: "Brick, rain, and industry" } }
   liverpool: { ja: リヴァプール, en: Liverpool, country: GB, region: europe, lon: -2.98, lat: 53.41, tag: { ja: "港と、戦後の長い影", en: "A port under a long postwar shadow" } }
   newcastle: { ja: ニューカッスル, en: Newcastle, country: GB, region: europe, lon: -1.61, lat: 54.98, tag: { ja: "北の、静かに怒る街", en: "A northern city, quietly angry" } }
+  belfast: { ja: ベルファスト, en: "Belfast", country: GB, region: europe, lon: -5.93, lat: 54.6, tag: { ja: "壁画と、分断の街", en: "A city of murals and divides" } }
+  derry: { ja: デリー, en: "Derry", country: GB, region: europe, lon: -7.32, lat: 55.0, tag: { ja: "城壁と、血の日曜日の街", en: "A walled city and Bloody Sunday" } }
+  sheffield: { ja: シェフィールド, en: "Sheffield", country: GB, region: europe, lon: -1.47, lat: 53.38, tag: { ja: "鉄鋼と、丘の街", en: "A steel city of hills" } }
+  nottingham: { ja: ノッティンガム, en: "Nottingham", country: GB, region: europe, lon: -1.15, lat: 52.95, tag: { ja: "工場街と、土曜の夜", en: "A factory town and Saturday night" } }
+  barnsley: { ja: バーンズリー, en: "Barnsley", country: GB, region: europe, lon: -1.48, lat: 53.55, tag: { ja: "炭鉱と、ヨークシャーの町", en: "A Yorkshire mining town" } }
+  greenock: { ja: グリーノック, en: "Greenock", country: GB, region: europe, lon: -4.76, lat: 55.95, tag: { ja: "クライド川の、造船の町", en: "A shipbuilding town on the Clyde" } }
+  swansea: { ja: スウォンジー, en: "Swansea", country: GB, region: europe, lon: -3.94, lat: 51.62, tag: { ja: "ウェールズの、海辺の街", en: "A Welsh seaside city" } }
+  leicester: { ja: レスター, en: "Leicester", country: GB, region: europe, lon: -1.13, lat: 52.64, tag: { ja: "駐車場に眠る、王の街", en: "The city of a king under a car park" } }
+  dungeness: { ja: ダンジネス, en: "Dungeness", country: GB, region: europe, lon: 0.97, lat: 50.91, tag: { ja: "砂利の岬と、原発の風景", en: "A shingle cape beside a power station" } }
+  cork: { ja: コーク, en: "Cork", country: IE, region: europe, lon: -8.47, lat: 51.9, tag: { ja: "反乱の、アイルランド南部", en: "Rebel county in the south of Ireland" } }
+  dunkirk: { ja: ダンケルク, en: "Dunkirk", country: FR, region: europe, lon: 2.38, lat: 51.03, tag: { ja: "撤退の、砂浜", en: "The beaches of the evacuation" } }
+  los-alamos: { ja: ロスアラモス, en: "Los Alamos", country: US, region: north-america, lon: -106.3, lat: 35.88, tag: { ja: "砂漠の、秘密の研究所", en: "A secret lab in the desert" } }
+  santa-rosa: { ja: サンタローザ, en: "Santa Rosa", country: US, region: north-america, lon: -122.71, lat: 38.44, tag: { ja: "陽だまりの、平穏な町", en: "A sunny, seemingly peaceful town" } }
+  bodega-bay: { ja: ボデガ・ベイ, en: "Bodega Bay", country: US, region: north-america, lon: -123.05, lat: 38.33, tag: { ja: "入り江と、鳥の町", en: "A cove town and its birds" } }
+  quebec: { ja: ケベック, en: "Quebec City", country: CA, region: north-america, lon: -71.21, lat: 46.81, tag: { ja: "石畳と、城壁の街", en: "Cobblestones and city walls" } }
+  karachi: { ja: カラチ, en: "Karachi", country: PK, region: south-southeast-asia, lon: 67.0, lat: 24.86, tag: { ja: "港と、巨大な街", en: "A huge port city" } }
+  baghdad: { ja: バグダッド, en: "Baghdad", country: IQ, region: middle-east, lon: 44.37, lat: 33.31, tag: { ja: "川と、占領の街", en: "A river city under occupation" } }
+  mogadishu: { ja: モガディシュ, en: "Mogadishu", country: SO, region: africa, lon: 45.34, lat: 2.05, tag: { ja: "海に面した、内戦の街", en: "A coastal city of civil war" } }
+  amsterdam: { ja: アムステルダム, en: "Amsterdam", country: NL, region: europe, lon: 4.9, lat: 52.37, tag: { ja: "運河と、記憶の街", en: "A city of canals and memory" } }
+  arnhem: { ja: アルンヘム, en: "Arnhem", country: NL, region: europe, lon: 5.9, lat: 51.98, tag: { ja: "ライン川の、橋の町", en: "A bridge town on the Rhine" } }
   beijing:  { ja: 北京, en: Beijing, country: CN, region: east-asia, lon: 116.41, lat: 39.9, tag: { ja: "古い路地と、巨大な首都", en: "Old hutongs, vast capital" } }
   fenyang:  { ja: 汾陽, en: Fenyang, country: CN, region: east-asia, lon: 111.77, lat: 37.26, tag: { ja: "山西の、小さな県城", en: "A small county town in Shanxi" } }
   kaili:    { ja: 凱里, en: Kaili, country: CN, region: east-asia, lon: 107.98, lat: 26.57, tag: { ja: "霧の山あいの、貴州の町", en: "A misty mountain town in Guizhou" } }

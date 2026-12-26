@@ -38,10 +38,10 @@ story:
     source: https://theartstory.org/artist/jarman-derek/
 films:
   - { year: 1976, title: { ja: "Sebastiane", en: "Sebastiane" }, line: null }
-  - { year: 1978, title: { ja: "Jubilee", en: "Jubilee" }, line: null }
+  - { year: 1978, title: { ja: "Jubilee", en: "Jubilee" }, line: null, places: [london] }
   - { year: 1986, title: { ja: "カラヴァッジオ", en: "Caravaggio" }, representative: true, line: null }
-  - { year: 1987, title: { ja: "The Last of England", en: "The Last of England" }, line: null }
-  - { year: 1990, title: { ja: "The Garden", en: "The Garden" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "The Last of England", en: "The Last of England" }, line: null, places: [london] }
+  - { year: 1990, title: { ja: "The Garden", en: "The Garden" }, representative: true, line: null, places: [dungeness] }
   - { year: 1991, title: { ja: "エドワードII", en: "Edward II" }, line: null }
   - { year: 1993, title: { ja: "ウィトゲンシュタイン", en: "Wittgenstein" }, line: null }
   - { year: 1993, title: { ja: "ブルー", en: "Blue" }, representative: true, line: null }

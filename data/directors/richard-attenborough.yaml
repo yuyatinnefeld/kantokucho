@@ -32,7 +32,7 @@ story:
     source: https://www.bfi.org.uk/features/remembering-richard-attenborough
 films:
   - { year: 1969, title: { ja: "素晴らしき戦争", en: "Oh! What a Lovely War" }, line: null }
-  - { year: 1977, title: { ja: "遠すぎた橋", en: "A Bridge Too Far" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "遠すぎた橋", en: "A Bridge Too Far" }, representative: true, line: null, places: [arnhem] }
   - { year: 1982, title: { ja: "ガンジー", en: "Gandhi" }, representative: true, line: null }
   - { year: 1987, title: { ja: "遠い夜明け", en: "Cry Freedom" }, representative: true, line: null }
   - { year: 1992, title: { ja: "チャーリー", en: "Chaplin" }, line: null }

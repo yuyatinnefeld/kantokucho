@@ -37,7 +37,7 @@ story:
     source: https://www.bfi.org.uk/sight-and-sound/features/emeric-pressburger-the-archers-michael-powell-england-exile
 
 films:
-  - { year: 1943, title: { ja: "老兵は死なず", en: "The Life and Death of Colonel Blimp" }, co_directors: ["Michael Powell"], line: null }
+  - { year: 1943, title: { ja: "老兵は死なず", en: "The Life and Death of Colonel Blimp" }, co_directors: ["Michael Powell"], line: null, places: [london] }
   - { year: 1944, title: { ja: "カンタベリー物語", en: "A Canterbury Tale" }, co_directors: ["Michael Powell"], line: null }
   - { year: 1945, title: { ja: "I Know Where I'm Going!", en: "I Know Where I'm Going!" }, co_directors: ["Michael Powell"], line: null }
   - { year: 1946, title: { ja: "天国への階段", en: "A Matter of Life and Death" }, co_directors: ["Michael Powell"], representative: true, line: null }

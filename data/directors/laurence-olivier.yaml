@@ -39,4 +39,4 @@ films:
   - { year: 1944, title: { ja: "ヘンリィ五世", en: "Henry V" }, representative: true, line: null }
   - { year: 1948, title: { ja: "ハムレット", en: "Hamlet" }, representative: true, line: null }
   - { year: 1955, title: { ja: "リチャード三世", en: "Richard III" }, representative: true, line: null }
-  - { year: 1957, title: { ja: "王子と踊子", en: "The Prince and the Showgirl" }, line: null }
+  - { year: 1957, title: { ja: "王子と踊子", en: "The Prince and the Showgirl" }, line: null, places: [london] }
