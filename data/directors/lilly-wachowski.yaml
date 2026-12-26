@@ -26,7 +26,7 @@ story:
     source: https://theasc.com/articles/flashback-the-matrix
 
 films:
-  - { year: 1996, title: { ja: "バウンド", en: "Bound" }, co_directors: ["Lana Wachowski"], representative: true, line: null }
+  - { year: 1996, title: { ja: "バウンド", en: "Bound" }, co_directors: ["Lana Wachowski"], representative: true, line: null, places: [chicago] }
   - { year: 1999, title: { ja: "マトリックス", en: "The Matrix" }, co_directors: ["Lana Wachowski"], representative: true, line: null }
   - { year: 2003, title: { ja: "マトリックス リローデッド", en: "The Matrix Reloaded" }, co_directors: ["Lana Wachowski"], line: null }
   - { year: 2003, title: { ja: "マトリックス レボリューションズ", en: "The Matrix Revolutions" }, co_directors: ["Lana Wachowski"], line: null }

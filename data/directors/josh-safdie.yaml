@@ -33,8 +33,8 @@ story:
     source: https://nofilmschool.com/2017/08/josh-benny-safdie-brothers-good-time
 films:
   - { year: 2008, title: { ja: "The Pleasure of Being Robbed", en: "The Pleasure of Being Robbed" }, line: null }
-  - { year: 2009, title: { ja: "Daddy Longlegs", en: "Daddy Longlegs" }, co_directors: ["Benny Safdie"], line: null }
-  - { year: 2014, title: { ja: "神様なんかくそくらえ", en: "Heaven Knows What" }, co_directors: ["Benny Safdie"], line: null }
-  - { year: 2017, title: { ja: "グッド・タイム", en: "Good Time" }, co_directors: ["Benny Safdie"], representative: true, line: null }
-  - { year: 2019, title: { ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }, co_directors: ["Benny Safdie"], representative: true, line: null }
-  - { year: 2025, title: { ja: "Marty Supreme", en: "Marty Supreme" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "Daddy Longlegs", en: "Daddy Longlegs" }, co_directors: ["Benny Safdie"], line: null, places: [new-york] }
+  - { year: 2014, title: { ja: "神様なんかくそくらえ", en: "Heaven Knows What" }, co_directors: ["Benny Safdie"], line: null, places: [new-york] }
+  - { year: 2017, title: { ja: "グッド・タイム", en: "Good Time" }, co_directors: ["Benny Safdie"], representative: true, line: null, places: [new-york] }
+  - { year: 2019, title: { ja: "アンカット・ダイヤモンド", en: "Uncut Gems" }, co_directors: ["Benny Safdie"], representative: true, line: null, places: [new-york] }
+  - { year: 2025, title: { ja: "Marty Supreme", en: "Marty Supreme" }, representative: true, line: null, places: [new-york] }

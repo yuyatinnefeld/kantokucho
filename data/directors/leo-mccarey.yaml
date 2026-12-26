@@ -32,8 +32,8 @@ story:
     source: https://www.dga.org/craft/dgaq/issues/1201-winter-2012/dvd-classics-leo-mccarey
 films:
   - { year: 1933, title: { ja: "我輩はカモである", en: "Duck Soup" }, line: null }
-  - { year: 1937, title: { ja: "明日は来らず", en: "Make Way for Tomorrow" }, line: null }
-  - { year: 1937, title: { ja: "新婚道中記", en: "The Awful Truth" }, representative: true, line: null }
-  - { year: 1944, title: { ja: "我が道を往く", en: "Going My Way" }, representative: true, line: null }
-  - { year: 1945, title: { ja: "聖メリーの鐘", en: "The Bells of St. Mary's" }, line: null }
+  - { year: 1937, title: { ja: "明日は来らず", en: "Make Way for Tomorrow" }, line: null, places: [new-york] }
+  - { year: 1937, title: { ja: "新婚道中記", en: "The Awful Truth" }, representative: true, line: null, places: [new-york] }
+  - { year: 1944, title: { ja: "我が道を往く", en: "Going My Way" }, representative: true, line: null, places: [new-york] }
+  - { year: 1945, title: { ja: "聖メリーの鐘", en: "The Bells of St. Mary's" }, line: null, places: [new-york] }
   - { year: 1957, title: { ja: "めぐり逢い", en: "An Affair to Remember" }, representative: true, line: null }

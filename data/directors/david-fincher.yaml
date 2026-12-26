@@ -41,11 +41,11 @@ films:
   - { year: 1995, title: { ja: "セブン", en: "Se7en" }, representative: true, line: null }
   - { year: 1997, title: { ja: "ゲーム", en: "The Game" }, line: null }
   - { year: 1999, title: { ja: "ファイト・クラブ", en: "Fight Club" }, representative: true, line: null }
-  - { year: 2002, title: { ja: "パニック・ルーム", en: "Panic Room" }, line: null }
+  - { year: 2002, title: { ja: "パニック・ルーム", en: "Panic Room" }, line: null, places: [new-york] }
   - { year: 2007, title: { ja: "ゾディアック", en: "Zodiac" }, representative: true, line: null, places: [san-francisco] }
   - { year: 2008, title: { ja: "ベンジャミン・バトン 数奇な人生", en: "The Curious Case of Benjamin Button" }, line: null }
   - { year: 2010, title: { ja: "ソーシャル・ネットワーク", en: "The Social Network" }, line: null }
   - { year: 2011, title: { ja: "ドラゴン・タトゥーの女", en: "The Girl with the Dragon Tattoo" }, line: null }
   - { year: 2014, title: { ja: "ゴーン・ガール", en: "Gone Girl" }, line: null }
-  - { year: 2020, title: { ja: "Mank/マンク", en: "Mank" }, line: null }
+  - { year: 2020, title: { ja: "Mank/マンク", en: "Mank" }, line: null, places: [los-angeles] }
   - { year: 2023, title: { ja: "ザ・キラー", en: "The Killer" }, line: null }

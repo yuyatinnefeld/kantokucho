@@ -31,7 +31,7 @@ story:
       en: "To Sleep with Anger (1990) won Independent Spirit Awards in 1991 for Best Director and Best Screenplay for Burnett and Best Actor for Danny Glover."
     source: https://www.rogerebert.com/interviews/connected-to-the-soil-charles-burnett-on-to-sleep-with-anger
 films:
-  - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, representative: true, line: null }
-  - { year: 1983, title: { ja: "My Brother's Wedding", en: "My Brother's Wedding" }, line: null }
-  - { year: 1990, title: { ja: "To Sleep with Anger", en: "To Sleep with Anger" }, representative: true, line: null }
-  - { year: 1994, title: { ja: "The Glass Shield", en: "The Glass Shield" }, line: null }
+  - { year: 1977, title: { ja: "キラー・オブ・シープ", en: "Killer of Sheep" }, representative: true, line: null, places: [los-angeles] }
+  - { year: 1983, title: { ja: "My Brother's Wedding", en: "My Brother's Wedding" }, line: null, places: [los-angeles] }
+  - { year: 1990, title: { ja: "To Sleep with Anger", en: "To Sleep with Anger" }, representative: true, line: null, places: [los-angeles] }
+  - { year: 1994, title: { ja: "The Glass Shield", en: "The Glass Shield" }, line: null, places: [los-angeles] }

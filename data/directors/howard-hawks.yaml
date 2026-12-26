@@ -42,7 +42,7 @@ films:
   - { year: 1928, title: { ja: "港々に女あり", en: "A Girl in Every Port" }, line: null }
   - { year: 1930, title: { ja: "暁の偵察", en: "The Dawn Patrol" }, line: null }
   - { year: 1930, title: { ja: "光に叛く者", en: "The Criminal Code" }, line: null }
-  - { year: 1932, title: { ja: "暗黒街の顔役", en: "Scarface" }, representative: true, line: null }
+  - { year: 1932, title: { ja: "暗黒街の顔役", en: "Scarface" }, representative: true, line: null, places: [chicago] }
   - { year: 1932, title: { ja: "群衆の歓呼", en: "The Crowd Roars" }, line: null }
   - { year: 1932, title: { ja: "虎鮫", en: "Tiger Shark" }, line: null }
   - { year: 1933, title: { ja: "今日限りの命", en: "Today We Live" }, line: null }
@@ -55,10 +55,10 @@ films:
   - { year: 1939, title: { ja: "コンドル", en: "Only Angels Have Wings" }, line: null }
   - { year: 1940, title: { ja: "ヒズ・ガール・フライデー", en: "His Girl Friday" }, line: null }
   - { year: 1941, title: { ja: "ヨーク軍曹", en: "Sergeant York" }, line: null }
-  - { year: 1941, title: { ja: "教授と美女", en: "Ball of Fire" }, line: null }
+  - { year: 1941, title: { ja: "教授と美女", en: "Ball of Fire" }, line: null, places: [new-york] }
   - { year: 1943, title: { ja: "空軍/エア・フォース", en: "Air Force" }, line: null }
   - { year: 1944, title: { ja: "脱出", en: "To Have and Have Not" }, line: null }
-  - { year: 1946, title: { ja: "三つ数えろ", en: "The Big Sleep" }, line: null }
+  - { year: 1946, title: { ja: "三つ数えろ", en: "The Big Sleep" }, line: null, places: [los-angeles] }
   - { year: 1948, title: { ja: "赤い河", en: "Red River" }, line: null }
   - { year: 1948, title: { ja: "ヒットパレード", en: "A Song Is Born" }, line: null }
   - { year: 1949, title: { ja: "僕は戦争花嫁", en: "I Was a Male War Bride" }, line: null }

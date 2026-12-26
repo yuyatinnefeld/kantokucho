@@ -11,7 +11,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = '../../';
 
 export function buildQuiz(data, out) {
-  copyAssets(out, 'quiz', HERE, ['app.js', 'style.css', 'quiz-art.svg']);
+  copyAssets(out, 'quiz', HERE, ['app.js', 'style.css']);
   // 監督と線は assets/data/ から読む（app.js）。ここで作るのは棚の一本と受賞だけ
   // 棚の一本：[監督, 棚の名前, ひとこと, 題名ja, 題名en, 年]。ひとことに監督の名前が出ているものは問題にしない
   const byId = new Map(data.directors.map((d) => [d.id, d]));
@@ -48,7 +48,7 @@ export function buildQuiz(data, out) {
       via[`${e.from}>${e.to}`] = e.via[lang];
     }
     const body = `
-<img class="quiz-art" src="${ROOT}assets/quiz/quiz-art.svg" alt="" width="1064" height="898">
+<img class="quiz-art" src="${ROOT}assets/images/pic-10.svg" alt="" width="873" height="1363">
 <section class="page-intro quiz-intro">
   <h1>${t.quizH1}</h1>
   <p>${t.quizLead}</p>

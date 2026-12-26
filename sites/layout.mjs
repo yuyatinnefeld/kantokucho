@@ -18,7 +18,7 @@ const NAV = [
   ['places', 'map/'],
   ['year', 'year/'],
   ['awards', 'awards/'],
-  ['kancho', 'kancho/'],
+  ['kancho', 'watchlist/'],
 ];
 const ALWAYS = ['directors'];
 // いちばん下のページ一覧は、上のメニューにないページ（クイズなど）も入れる
@@ -210,7 +210,7 @@ ${ogTags({ title: `${SITE} — Kantokuchō`, description: `${T.en.tagline} ${T.e
 <link rel="stylesheet" href="assets/directors.css">
 </head>
 <body>
-<img class="gate-art" src="assets/director-photo-3.svg" alt="" width="1085" height="1432">
+<img class="gate-art" src="assets/images/pic-3.svg" alt="" width="1085" height="1432">
 <div class="wrap gate">
   <div class="gate-head">
     <img class="seal" src="assets/icon.svg" alt="" width="72" height="72">

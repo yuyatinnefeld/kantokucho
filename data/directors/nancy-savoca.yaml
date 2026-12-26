@@ -32,5 +32,5 @@ story:
     source: https://www.tcm.com/articles/021974/directed-by-nancy-savoca
 
 films:
-  - { year: 1989, title: { ja: "トゥルー・ラブ", en: "True Love" }, representative: true, line: null }
-  - { year: 1991, title: { ja: "恋のドッグファイト", en: "Dogfight" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "トゥルー・ラブ", en: "True Love" }, representative: true, line: null, places: [new-york] }
+  - { year: 1991, title: { ja: "恋のドッグファイト", en: "Dogfight" }, representative: true, line: null, places: [san-francisco] }

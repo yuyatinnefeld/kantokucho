@@ -47,7 +47,7 @@ films:
   - { year: 1972, title: { ja: "イメージズ", en: "Images" }, line: null }
   - { year: 1973, title: { ja: "ロング・グッドバイ", en: "The Long Goodbye" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1974, title: { ja: "ボウイ&キーチ", en: "Thieves Like Us" }, line: null }
-  - { year: 1975, title: { ja: "ナッシュビル", en: "Nashville" }, representative: true, line: null }
+  - { year: 1975, title: { ja: "ナッシュビル", en: "Nashville" }, representative: true, line: null, places: [nashville] }
   - { year: 1977, title: { ja: "三人の女", en: "3 Women" }, line: null }
   - { year: 1978, title: { ja: "ウエディング", en: "A Wedding" }, line: null }
   - { year: 1979, title: { ja: "Quintet", en: "Quintet" }, line: null }
@@ -55,8 +55,8 @@ films:
   - { year: 1985, title: { ja: "フール・フォア・ラブ", en: "Fool for Love" }, line: null }
   - { year: 1990, title: { ja: "Vincent & Theo", en: "Vincent & Theo" }, line: null }
   - { year: 1992, title: { ja: "ザ・プレイヤー", en: "The Player" }, line: null, places: [los-angeles] }
-  - { year: 1993, title: { ja: "ショート・カッツ", en: "Short Cuts" }, line: null }
+  - { year: 1993, title: { ja: "ショート・カッツ", en: "Short Cuts" }, line: null, places: [los-angeles] }
   - { year: 1994, title: { ja: "プレタポルテ", en: "Prêt-à-Porter" }, line: null }
   - { year: 2001, title: { ja: "ゴスフォード・パーク", en: "Gosford Park" }, line: null }
-  - { year: 2003, title: { ja: "バレエ・カンパニー", en: "The Company" }, line: null }
+  - { year: 2003, title: { ja: "バレエ・カンパニー", en: "The Company" }, line: null, places: [chicago] }
   - { year: 2006, title: { ja: "今宵、フィッツジェラルド劇場で", en: "A Prairie Home Companion" }, line: null }

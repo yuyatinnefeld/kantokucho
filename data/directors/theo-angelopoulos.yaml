@@ -43,7 +43,7 @@ story:
     source: https://www.festival-cannes.com/en/2012/theo-angelopoulos-has-died/
 films:
   - { year: 1970, title: { ja: "Reconstruction", en: "Reconstruction" }, line: null }
-  - { year: 1972, title: { ja: "1936年の日々", en: "Days of 36" }, line: null }
+  - { year: 1972, title: { ja: "1936年の日々", en: "Days of 36" }, line: null, places: [athens] }
   - { year: 1975, title: { ja: "旅芸人の記録", en: "The Travelling Players" }, representative: true, line: null }
   - { year: 1977, title: { ja: "狩人", en: "The Hunters" }, line: null }
   - { year: 1980, title: { ja: "アレクサンダー大王", en: "Megalexandros" }, line: null }

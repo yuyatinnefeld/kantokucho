@@ -53,9 +53,9 @@ html[lang="en"] .qz-quote::before { content: '“'; } html[lang="en"] .qz-quote:
 .qz-ghost:hover { border-color: var(--accent); }
 
 /* 背景の絵：右に大きく敷く。パネルは地を半分透かす */
-.quiz-art { position: fixed; right: -6vw; bottom: 0; height: min(92vh, 900px); width: auto; max-width: none; z-index: -1; pointer-events: none; opacity: .7; mix-blend-mode: multiply; }
+.quiz-art { position: fixed; left: 68%; right: auto; transform: translateX(-50%); bottom: 0; height: min(92vh, 900px); width: auto; max-width: none; z-index: -1; pointer-events: none; opacity: .7; mix-blend-mode: multiply; }
 :root[data-theme="dark"] .quiz-art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .6; }
-@media (max-width: 700px) { .quiz-art { height: 70vh; right: -22vw; opacity: .3; } :root[data-theme="dark"] .quiz-art { opacity: .28; } }
+@media (max-width: 700px) { .quiz-art { height: 70vh; left: 68%; opacity: .3; } :root[data-theme="dark"] .quiz-art { opacity: .28; } }
 
 /* PC：パネルは今の6割の幅で、左に寄せる */
 @media (min-width: 701px) { .quiz { width: 60%; min-width: 440px; margin-right: auto; } }

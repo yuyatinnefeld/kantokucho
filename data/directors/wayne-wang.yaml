@@ -31,8 +31,8 @@ story:
       en: "In October 1996, Wang began work on the script of Chinese Box. Salon says a usable script existed by mid-January and shooting started soon after. The film is set in the six months before June 30, 1997, when Hong Kong returned to China. Salon also says the crew shot for about a week to ten days during the actual changeover."
     source: https://www.salon.com/1998/04/17/17int_3/
 films:
-  - { year: 1982, title: { ja: "チャン・イズ・ミッシング", en: "Chan Is Missing" }, line: null }
-  - { year: 1985, title: { ja: "Dim Sum", en: "Dim Sum: A Little Bit of Heart" }, line: null }
-  - { year: 1993, title: { ja: "ジョイ・ラック・クラブ", en: "The Joy Luck Club" }, representative: true, line: null }
-  - { year: 1995, title: { ja: "スモーク", en: "Smoke" }, representative: true, line: null }
+  - { year: 1982, title: { ja: "チャン・イズ・ミッシング", en: "Chan Is Missing" }, line: null, places: [san-francisco] }
+  - { year: 1985, title: { ja: "Dim Sum", en: "Dim Sum: A Little Bit of Heart" }, line: null, places: [san-francisco] }
+  - { year: 1993, title: { ja: "ジョイ・ラック・クラブ", en: "The Joy Luck Club" }, representative: true, line: null, places: [san-francisco] }
+  - { year: 1995, title: { ja: "スモーク", en: "Smoke" }, representative: true, line: null, places: [new-york] }
   - { year: 2007, title: { ja: "千年の祈り", en: "A Thousand Years of Good Prayers" }, representative: true, line: null }

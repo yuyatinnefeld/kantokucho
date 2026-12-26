@@ -55,3 +55,8 @@
 #yregions .chip::before { z-index: -2; background: var(--hf); }
 #yregions .chip::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
 #yregions .chip[aria-pressed="true"] { background: transparent; --hf: var(--ink); --hl: var(--ink); }
+
+/* Years の絵（右寄り・固定） */
+body.p-year::before { content: ''; position: fixed; z-index: -1; top: 40px; right: 0; width: min(52vw, 560px); aspect-ratio: 1085 / 1432; background: url(../images/pic-3.svg) right top / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-year::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-year::before { width: 74vw; opacity: .14; } }

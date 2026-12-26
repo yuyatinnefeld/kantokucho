@@ -31,11 +31,11 @@ story:
       en: "Fast Times at Ridgemont High began as a 1981 book in which Crowe, a twenty-two-year-old, spent a year undercover as a high-school student in San Diego; the film, which Crowe scripted, came out in 1982 directed by Amy Heckerling."
     source: https://www.tcm.com/articles/97178/fast-times-at-ridgemont-high
 films:
-  - { year: 1989, title: { ja: "セイ・エニシング", en: "Say Anything..." }, representative: true, line: null }
-  - { year: 1992, title: { ja: "シングルス", en: "Singles" }, line: null }
+  - { year: 1989, title: { ja: "セイ・エニシング", en: "Say Anything..." }, representative: true, line: null, places: [seattle] }
+  - { year: 1992, title: { ja: "シングルス", en: "Singles" }, line: null, places: [seattle] }
   - { year: 1996, title: { ja: "ザ・エージェント", en: "Jerry Maguire" }, representative: true, line: null }
   - { year: 2000, title: { ja: "あの頃ペニー・レインと", en: "Almost Famous" }, representative: true, line: null }
-  - { year: 2001, title: { ja: "バニラ・スカイ", en: "Vanilla Sky" }, line: null }
+  - { year: 2001, title: { ja: "バニラ・スカイ", en: "Vanilla Sky" }, line: null, places: [new-york] }
   - { year: 2005, title: { ja: "エリザベスタウン", en: "Elizabethtown" }, line: null }
   - { year: 2011, title: { ja: "幸せへのキセキ", en: "We Bought a Zoo" }, line: null }
-  - { year: 2015, title: { ja: "アロハ", en: "Aloha" }, line: null }
+  - { year: 2015, title: { ja: "アロハ", en: "Aloha" }, line: null, places: [hawaii] }

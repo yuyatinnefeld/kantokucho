@@ -36,7 +36,7 @@ films:
   - { year: 1989, title: { ja: "バットマン", en: "Batman" }, line: null }
   - { year: 1990, title: { ja: "シザーハンズ", en: "Edward Scissorhands" }, representative: true, line: null }
   - { year: 1992, title: { ja: "バットマン リターンズ", en: "Batman Returns" }, line: null }
-  - { year: 1994, title: { ja: "エド・ウッド", en: "Ed Wood" }, representative: true, line: null }
+  - { year: 1994, title: { ja: "エド・ウッド", en: "Ed Wood" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1996, title: { ja: "マーズ・アタック!", en: "Mars Attacks!" }, line: null }
   - { year: 1999, title: { ja: "スリーピー・ホロウ", en: "Sleepy Hollow" }, line: null }
   - { year: 2001, title: { ja: "PLANET OF THE APES/猿の惑星", en: "Planet of the Apes" }, line: null }
@@ -47,7 +47,7 @@ films:
   - { year: 2010, title: { ja: "アリス・イン・ワンダーランド", en: "Alice in Wonderland" }, line: null }
   - { year: 2012, title: { ja: "ダーク・シャドウ", en: "Dark Shadows" }, line: null }
   - { year: 2012, title: { ja: "フランケンウィニー", en: "Frankenweenie" }, line: null }
-  - { year: 2014, title: { ja: "ビッグ・アイズ", en: "Big Eyes" }, line: null }
+  - { year: 2014, title: { ja: "ビッグ・アイズ", en: "Big Eyes" }, line: null, places: [san-francisco] }
   - { year: 2016, title: { ja: "ミス・ペレグリンと奇妙なこどもたち", en: "Miss Peregrine's Home for Peculiar Children" }, line: null }
   - { year: 2019, title: { ja: "ダンボ", en: "Dumbo" }, line: null }
   - { year: 2024, title: { ja: "ビートルジュース ビートルジュース", en: "Beetlejuice Beetlejuice" }, line: null }

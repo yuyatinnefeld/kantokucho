@@ -46,7 +46,7 @@ story:
       en: "Charade (1963; TCM dates it 1962) lists Donen as sole director and producer, written by Peter Stone and starring Cary Grant and Audrey Hepburn, and it became his biggest box-office hit, dethroning his popular 1954 musical Seven Brides for Seven Brothers."
     source: https://www.bfi.org.uk/film/2a8ee010-4ec0-5eee-aafe-45f18c31ce4e/charade
 films:
-  - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Gene Kelly"], line: null }
+  - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Gene Kelly"], line: null, places: [new-york] }
   - { year: 1951, title: { ja: "恋愛準決勝戦", en: "Royal Wedding" }, line: null }
   - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Gene Kelly"], representative: true, line: null }
   - { year: 1952, title: { ja: "Fearless Fagan", en: "Fearless Fagan" }, line: null }

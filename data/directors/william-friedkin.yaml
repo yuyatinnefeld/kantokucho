@@ -31,10 +31,10 @@ story:
       en: "Mercedes McCambridge voiced the demon in The Exorcist (1973). KCUR says two priests were in the studio at all times during recording. The recording took about a month. McCambridge had won an Oscar for All the King's Men (1949)."
     source: https://www.kcur.org/2013-04-15/friedkin-who-pushed-film-forward-looks-back
 films:
-  - { year: 1971, title: { ja: "フレンチ・コネクション", en: "The French Connection" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "フレンチ・コネクション", en: "The French Connection" }, representative: true, line: null, places: [new-york] }
   - { year: 1973, title: { ja: "エクソシスト", en: "The Exorcist" }, representative: true, line: null, places: [washington-dc] }
   - { year: 1977, title: { ja: "恐怖の報酬", en: "Sorcerer" }, representative: true, line: null }
-  - { year: 1980, title: { ja: "クルージング", en: "Cruising" }, line: null }
-  - { year: 1985, title: { ja: "L.A.大捜査線／狼たちの街", en: "To Live and Die in L.A." }, line: null }
+  - { year: 1980, title: { ja: "クルージング", en: "Cruising" }, line: null, places: [new-york] }
+  - { year: 1985, title: { ja: "L.A.大捜査線／狼たちの街", en: "To Live and Die in L.A." }, line: null, places: [los-angeles] }
   - { year: 2006, title: { ja: "BUG／バグ", en: "Bug" }, line: null }
   - { year: 2011, title: { ja: "キラー・スナイパー", en: "Killer Joe" }, line: null }

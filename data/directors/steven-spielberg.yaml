@@ -84,7 +84,7 @@ films:
   - { year: 2001, title: { ja: "A.I.", en: "A.I. Artificial Intelligence" }, line: null }
   - { year: 2002, title: { ja: "マイノリティ・リポート", en: "Minority Report" }, line: null }
   - { year: 2002, title: { ja: "キャッチ・ミー・イフ・ユー・キャン", en: "Catch Me If You Can" }, line: null }
-  - { year: 2004, title: { ja: "ターミナル", en: "The Terminal" }, line: null }
+  - { year: 2004, title: { ja: "ターミナル", en: "The Terminal" }, line: null, places: [new-york] }
   - { year: 2005, title: { ja: "ミュンヘン", en: "Munich" }, line: null }
   - { year: 2005, title: { ja: "宇宙戦争", en: "War of the Worlds" }, line: null }
   - { year: 2008, title: { ja: "インディ・ジョーンズ/クリスタル・スカルの王国", en: "Indiana Jones and the Kingdom of the Crystal Skull" }, line: null }
@@ -92,7 +92,7 @@ films:
   - { year: 2012, title: { ja: "リンカーン", en: "Lincoln" }, line: null, places: [washington-dc] }
   - { year: 2015, title: { ja: "ブリッジ・オブ・スパイ", en: "Bridge of Spies" }, line: null, places: [new-york, berlin] }
   - { year: 2016, title: { ja: "BFG: ビッグ・フレンドリー・ジャイアント", en: "The BFG" }, line: null }
-  - { year: 2017, title: { ja: "ペンタゴン・ペーパーズ/最高機密文書", en: "The Post" }, line: null }
+  - { year: 2017, title: { ja: "ペンタゴン・ペーパーズ/最高機密文書", en: "The Post" }, line: null, places: [washington-dc] }
   - { year: 2018, title: { ja: "レディ・プレイヤー1", en: "Ready Player One" }, line: null }
   - { year: 2021, title: { ja: "ウエスト・サイド・ストーリー", en: "West Side Story" }, line: null, places: [new-york] }
   - { year: 2022, title: { ja: "フェイブルマンズ", en: "The Fabelmans" }, line: null }

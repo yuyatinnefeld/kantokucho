@@ -38,7 +38,7 @@ story:
     source: https://www.digitaltrends.com/movies/nightmare-alley-dan-laustsen-interview/
 films:
   - { year: 1992, title: { ja: "クロノス", en: "Cronos" }, line: null, places: [mexico-city] }
-  - { year: 1997, title: { ja: "ミミック", en: "Mimic" }, line: null }
+  - { year: 1997, title: { ja: "ミミック", en: "Mimic" }, line: null, places: [new-york] }
   - { year: 2001, title: { ja: "デビルズ・バックボーン", en: "The Devil's Backbone" }, representative: true, line: null }
   - { year: 2002, title: { ja: "ブレイド2", en: "Blade II" }, line: null }
   - { year: 2004, title: { ja: "ヘルボーイ", en: "Hellboy" }, line: null }
@@ -46,7 +46,7 @@ films:
   - { year: 2008, title: { ja: "ヘルボーイ/ゴールデン・アーミー", en: "Hellboy II: The Golden Army" }, line: null }
   - { year: 2013, title: { ja: "パシフィック・リム", en: "Pacific Rim" }, line: null }
   - { year: 2015, title: { ja: "クリムゾン・ピーク", en: "Crimson Peak" }, line: null }
-  - { year: 2017, title: { ja: "シェイプ・オブ・ウォーター", en: "The Shape of Water" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "シェイプ・オブ・ウォーター", en: "The Shape of Water" }, representative: true, line: null, places: [baltimore] }
   - { year: 2021, title: { ja: "ナイトメア・アリー", en: "Nightmare Alley" }, line: null }
   - { year: 2022, title: { ja: "ギレルモ・デル・トロのピノッキオ", en: "Guillermo del Toro's Pinocchio" }, co_directors: ["Mark Gustafson"], line: null }
   - { year: 2025, title: { ja: "フランケンシュタイン", en: "Frankenstein" }, line: null }

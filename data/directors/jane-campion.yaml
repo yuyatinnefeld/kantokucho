@@ -37,8 +37,8 @@ story:
       en: "Gerard Lee met Campion at the Australian Film Television and Radio School in Sydney. He co-wrote her first feature, Sweetie, and later worked with her on the BBC miniseries Top of the Lake. Lee was born in Melbourne in 1951 and died in 2025."
     source: https://www.indailyqld.com.au/inreview/books-poetry/2025/12/08/obituary-remembering-the-highly-talented-gerard-lee
 films:
-  - { year: 1986, title: { ja: "Two Friends", en: "Two Friends" }, line: null }
-  - { year: 1989, title: { ja: "スウィーティー", en: "Sweetie" }, line: null }
+  - { year: 1986, title: { ja: "Two Friends", en: "Two Friends" }, line: null, places: [melbourne] }
+  - { year: 1989, title: { ja: "スウィーティー", en: "Sweetie" }, line: null, places: [sydney] }
   - { year: 1990, title: { ja: "エンジェル・アット・マイ・テーブル", en: "An Angel at My Table" }, representative: true, line: null }
   - { year: 1993, title: { ja: "ピアノ・レッスン", en: "The Piano" }, representative: true, line: null }
   - { year: 1996, title: { ja: "ある貴婦人の肖像", en: "The Portrait of a Lady" }, line: null }

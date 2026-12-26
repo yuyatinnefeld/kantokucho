@@ -42,14 +42,14 @@ story:
     source: https://www.tcm.com/articles/138056/a-woman-under-the-influence
 films:
   - { year: 1959, title: { ja: アメリカの影, en: Shadows }, representative: true, line: null, places: [new-york] }
-  - { year: 1961, title: { ja: よみがえるブルース, en: Too Late Blues }, line: null }
+  - { year: 1961, title: { ja: よみがえるブルース, en: Too Late Blues }, line: null, places: [los-angeles] }
   - { year: 1963, title: { ja: 愛の奇跡, en: A Child Is Waiting }, line: null }
-  - { year: 1968, title: { ja: フェイシズ, en: Faces }, representative: true, line: null }
-  - { year: 1970, title: { ja: ハズバンズ, en: Husbands }, line: null }
-  - { year: 1971, title: { ja: ミニー&モスコウィッツ, en: Minnie and Moskowitz }, line: null }
-  - { year: 1974, title: { ja: こわれゆく女, en: A Woman Under the Influence }, representative: true, line: null }
-  - { year: 1976, title: { ja: チャイニーズ・ブッキーを殺した男, en: The Killing of a Chinese Bookie }, line: null }
+  - { year: 1968, title: { ja: フェイシズ, en: Faces }, representative: true, line: null, places: [los-angeles] }
+  - { year: 1970, title: { ja: ハズバンズ, en: Husbands }, line: null, places: [new-york] }
+  - { year: 1971, title: { ja: ミニー&モスコウィッツ, en: Minnie and Moskowitz }, line: null, places: [los-angeles] }
+  - { year: 1974, title: { ja: こわれゆく女, en: A Woman Under the Influence }, representative: true, line: null, places: [los-angeles] }
+  - { year: 1976, title: { ja: チャイニーズ・ブッキーを殺した男, en: The Killing of a Chinese Bookie }, line: null, places: [los-angeles] }
   - { year: 1977, title: { ja: オープニング・ナイト, en: Opening Night }, line: null }
-  - { year: 1980, title: { ja: グロリア, en: Gloria }, line: null }
+  - { year: 1980, title: { ja: グロリア, en: Gloria }, line: null, places: [new-york] }
   - { year: 1984, title: { ja: ラヴ・ストリームス, en: Love Streams }, line: null }
   - { year: 1986, title: { ja: ピーター・フォークのビッグ・トラブル, en: Big Trouble }, line: null }

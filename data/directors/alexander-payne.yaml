@@ -38,10 +38,10 @@ story:
 
 films:
   - { year: 1996, title: { ja: "Citizen Ruth", en: "Citizen Ruth" }, line: null }
-  - { year: 1999, title: { ja: "ハイスクール白書／優等生ギャルに気をつけろ！", en: "Election" }, line: null }
-  - { year: 2002, title: { ja: "アバウト・シュミット", en: "About Schmidt" }, line: null }
+  - { year: 1999, title: { ja: "ハイスクール白書／優等生ギャルに気をつけろ！", en: "Election" }, line: null, places: [omaha] }
+  - { year: 2002, title: { ja: "アバウト・シュミット", en: "About Schmidt" }, line: null, places: [omaha] }
   - { year: 2004, title: { ja: "サイドウェイ", en: "Sideways" }, representative: true, line: null }
-  - { year: 2011, title: { ja: "ファミリー・ツリー", en: "The Descendants" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "ファミリー・ツリー", en: "The Descendants" }, representative: true, line: null, places: [hawaii] }
   - { year: 2013, title: { ja: "ネブラスカ　ふたつの心をつなぐ旅", en: "Nebraska" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ダウンサイズ", en: "Downsizing" }, line: null }
   - { year: 2023, title: { ja: "ホールドオーバーズ　置いてけぼりのホリディ", en: "The Holdovers" }, line: null }

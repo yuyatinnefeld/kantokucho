@@ -21,7 +21,7 @@ const topFilms = (d, m, n = 3) => {
 export function buildMovements(data, out) {
   const moves = data.movements || [];
   const idx = index(data);
-  copyAssets(out, 'movements', HERE, ['style.css', 'waves-bg.svg']);
+  copyAssets(out, 'movements', HERE, ['style.css']);
 
   for (const lang of LANGS) {
     const t = T[lang];

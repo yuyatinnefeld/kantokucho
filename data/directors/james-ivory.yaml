@@ -41,7 +41,7 @@ films:
   - { year: 1986, title: { ja: "眺めのいい部屋", en: "眺めのいい部屋" }, representative: true, line: null }   # Q203574
   - { year: 1987, title: { ja: "モーリス", en: "Maurice" }, representative: true, line: null }   # Q432088
   - { year: 1989, title: { ja: "ニューヨークの奴隷たち", en: "Slaves of New York" }, line: null }   # Q2299481
-  - { year: 1990, title: { ja: "ミスター&ミセス・ブリッジ", en: "Mr. and Mrs. Bridge" }, line: null }   # Q1951409
+  - { year: 1990, title: { ja: "ミスター&ミセス・ブリッジ", en: "Mr. and Mrs. Bridge" }, line: null, places: [kansas-city] }   # Q1951409
   - { year: 1992, title: { ja: "ハワーズ・エンド (映画)", en: "Howards End" }, representative: true, line: null }   # Q913389
   - { year: 1993, title: { ja: "日の名残り", en: "日の名残り" }, line: null }   # Q1625242
   - { year: 1995, title: { ja: "ある大統領の情事", en: "Jefferson in Paris" }, line: null }   # Q1643330

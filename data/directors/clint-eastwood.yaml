@@ -44,7 +44,7 @@ story:
 films:
   - { year: 1971, title: { ja: "恐怖のメロディ", en: "Play Misty for Me" }, line: null }
   - { year: 1973, title: { ja: "荒野のストレンジャー", en: "High Plains Drifter" }, line: null }
-  - { year: 1973, title: { ja: "愛のそよ風", en: "Breezy" }, line: null }
+  - { year: 1973, title: { ja: "愛のそよ風", en: "Breezy" }, line: null, places: [los-angeles] }
   - { year: 1975, title: { ja: "アイガー・サンクション", en: "The Eiger Sanction" }, line: null }
   - { year: 1976, title: { ja: "アウトロー", en: "The Outlaw Josey Wales" }, line: null }
   - { year: 1977, title: { ja: "ガントレット", en: "The Gauntlet" }, line: null }
@@ -55,13 +55,13 @@ films:
   - { year: 1985, title: { ja: "ペイルライダー", en: "Pale Rider" }, line: null }
   - { year: 1986, title: { ja: "ハートブレイク・リッジ", en: "Heartbreak Ridge" }, line: null }
   - { year: 1988, title: { ja: "バード", en: "Bird" }, line: null }
-  - { year: 1990, title: { ja: "ルーキー", en: "The Rookie" }, line: null }
+  - { year: 1990, title: { ja: "ルーキー", en: "The Rookie" }, line: null, places: [los-angeles] }
   - { year: 1990, title: { ja: "ホワイトハンター ブラックハート", en: "White Hunter Black Heart" }, line: null }
   - { year: 1992, title: { ja: "許されざる者", en: "Unforgiven" }, representative: true, line: null }
   - { year: 1993, title: { ja: "パーフェクト・ワールド", en: "A Perfect World" }, line: null }
   - { year: 1995, title: { ja: "マディソン郡の橋", en: "The Bridges of Madison County" }, line: null }
-  - { year: 1997, title: { ja: "目撃", en: "Absolute Power" }, line: null }
-  - { year: 1997, title: { ja: "真夜中のサバナ", en: "Midnight in the Garden of Good and Evil" }, line: null }
+  - { year: 1997, title: { ja: "目撃", en: "Absolute Power" }, line: null, places: [washington-dc] }
+  - { year: 1997, title: { ja: "真夜中のサバナ", en: "Midnight in the Garden of Good and Evil" }, line: null, places: [savannah] }
   - { year: 1999, title: { ja: "トゥルー・クライム", en: "True Crime" }, line: null }
   - { year: 2000, title: { ja: "スペース・カウボーイ", en: "Space Cowboys" }, line: null }
   - { year: 2002, title: { ja: "ブラッド・ワーク", en: "Blood Work" }, line: null }
@@ -69,7 +69,7 @@ films:
   - { year: 2004, title: { ja: "ミリオンダラー・ベイビー", en: "Million Dollar Baby" }, line: null }
   - { year: 2006, title: { ja: "硫黄島からの手紙", en: "Letters from Iwo Jima" }, line: null }
   - { year: 2006, title: { ja: "父親たちの星条旗", en: "Flags of Our Fathers" }, line: null }
-  - { year: 2008, title: { ja: "チェンジリング", en: "Changeling" }, line: null }
+  - { year: 2008, title: { ja: "チェンジリング", en: "Changeling" }, line: null, places: [los-angeles] }
   - { year: 2008, title: { ja: "グラン・トリノ", en: "Gran Torino" }, representative: true, line: null, places: [detroit] }
   - { year: 2009, title: { ja: "インビクタス/負けざる者たち", en: "Invictus" }, line: null }
   - { year: 2010, title: { ja: "ヒアアフター", en: "Hereafter" }, line: null }
@@ -79,6 +79,6 @@ films:
   - { year: 2016, title: { ja: "ハドソン川の奇跡", en: "Sully" }, line: null }
   - { year: 2018, title: { ja: "運び屋", en: "The Mule" }, line: null }
   - { year: 2018, title: { ja: "15時17分、パリ行き", en: "The 15:17 to Paris" }, line: null }
-  - { year: 2019, title: { ja: "リチャード・ジュエル", en: "Richard Jewell" }, line: null }
+  - { year: 2019, title: { ja: "リチャード・ジュエル", en: "Richard Jewell" }, line: null, places: [atlanta] }
   - { year: 2021, title: { ja: "クライ・マッチョ", en: "Cry Macho" }, line: null }
-  - { year: 2024, title: { ja: "陪審員2番", en: "Juror #2" }, line: null }
+  - { year: 2024, title: { ja: "陪審員2番", en: "Juror #2" }, line: null, places: [savannah] }

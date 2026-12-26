@@ -36,12 +36,12 @@ story:
       en: "Requiem for a Dream (2000) was written by Hubert Selby Jr. and Aronofsky from Selby’s novel. The score is by Clint Mansell, performed by the Kronos Quartet. Mansell’s film debut came with Pi (1998), and one interview notes that he has since scored all of Aronofsky’s subsequent films."
     source: https://www.criterion.com/current/posts/4047-method-scoring-an-interview-with-clint-mansell
 films:
-  - { year: 1998, title: { ja: "π", en: "Pi" }, line: null }
-  - { year: 2000, title: { ja: "レクイエム・フォー・ドリーム", en: "Requiem for a Dream" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "π", en: "Pi" }, line: null, places: [new-york] }
+  - { year: 2000, title: { ja: "レクイエム・フォー・ドリーム", en: "Requiem for a Dream" }, representative: true, line: null, places: [new-york] }
   - { year: 2006, title: { ja: "ファウンテン 永遠につづく愛", en: "The Fountain" }, line: null }
   - { year: 2008, title: { ja: "レスラー", en: "The Wrestler" }, representative: true, line: null }
-  - { year: 2010, title: { ja: "ブラック・スワン", en: "Black Swan" }, representative: true, line: null }
+  - { year: 2010, title: { ja: "ブラック・スワン", en: "Black Swan" }, representative: true, line: null, places: [new-york] }
   - { year: 2014, title: { ja: "ノア 約束の舟", en: "Noah" }, line: null }
   - { year: 2017, title: { ja: "マザー!", en: "Mother!" }, line: null }
   - { year: 2022, title: { ja: "ザ・ホエール", en: "The Whale" }, line: null }
-  - { year: 2025, title: { ja: "コート・スティーリング", en: "Caught Stealing" }, line: null }
+  - { year: 2025, title: { ja: "コート・スティーリング", en: "Caught Stealing" }, line: null, places: [new-york] }

@@ -46,4 +46,4 @@ films:
   - { year: 1958, title: { ja: "大いなる西部", en: "The Big Country" }, line: null }
   - { year: 1959, title: { ja: "ベン・ハー", en: "Ben-Hur" }, representative: true, line: null }
   - { year: 1965, title: { ja: "コレクター", en: "The Collector" }, line: null }
-  - { year: 1968, title: { ja: "ファニー・ガール", en: "Funny Girl" }, line: null }
+  - { year: 1968, title: { ja: "ファニー・ガール", en: "Funny Girl" }, line: null, places: [new-york] }

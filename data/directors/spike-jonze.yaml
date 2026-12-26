@@ -31,7 +31,7 @@ story:
       en: "Jonze wrote and directed Her (2013), his first sole feature screenplay credit, and one critic compared it to any film scripted by his erstwhile partner Charlie Kaufman as talky and complex."
     source: https://www.bfi.org.uk/sight-and-sound/reviews/film-week-her
 films:
-  - { year: 1999, title: { ja: "マルコヴィッチの穴", en: "Being John Malkovich" }, representative: true, line: null }
-  - { year: 2002, title: { ja: "アダプテーション", en: "Adaptation." }, representative: true, line: null }
+  - { year: 1999, title: { ja: "マルコヴィッチの穴", en: "Being John Malkovich" }, representative: true, line: null, places: [new-york] }
+  - { year: 2002, title: { ja: "アダプテーション", en: "Adaptation." }, representative: true, line: null, places: [los-angeles] }
   - { year: 2009, title: { ja: "かいじゅうたちのいるところ", en: "Where the Wild Things Are" }, line: null }
-  - { year: 2013, title: { ja: "her/世界でひとつの彼女", en: "Her" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "her/世界でひとつの彼女", en: "Her" }, representative: true, line: null, places: [los-angeles] }

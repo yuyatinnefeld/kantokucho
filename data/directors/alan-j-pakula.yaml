@@ -38,10 +38,10 @@ story:
 
 films:
   - { year: 1969, title: { ja: "The Sterile Cuckoo", en: "The Sterile Cuckoo" }, line: null }
-  - { year: 1971, title: { ja: "コールガール", en: "Klute" }, representative: true, line: null }
+  - { year: 1971, title: { ja: "コールガール", en: "Klute" }, representative: true, line: null, places: [new-york] }
   - { year: 1974, title: { ja: "パララックス・ビュー", en: "The Parallax View" }, representative: true, line: null }
   - { year: 1976, title: { ja: "大統領の陰謀", en: "All the President's Men" }, representative: true, line: null, places: [washington-dc] }
-  - { year: 1982, title: { ja: "ソフィーの選択", en: "Sophie's Choice" }, line: null }
+  - { year: 1982, title: { ja: "ソフィーの選択", en: "Sophie's Choice" }, line: null, places: [new-york] }
   - { year: 1990, title: { ja: "推定無罪", en: "Presumed Innocent" }, line: null }
-  - { year: 1993, title: { ja: "ペリカン文書", en: "The Pelican Brief" }, line: null }
+  - { year: 1993, title: { ja: "ペリカン文書", en: "The Pelican Brief" }, line: null, places: [washington-dc] }
   - { year: 1997, title: { ja: "デビル", en: "The Devil's Own" }, line: null }

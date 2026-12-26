@@ -38,8 +38,8 @@ story:
     source: https://en.wikipedia.org/wiki/Harold_Lloyd
 films:
   - { year: 1922, title: { ja: "Grandma's Boy", en: "Grandma's Boy" }, line: null }
-  - { year: 1923, title: { ja: "要心無用", en: "Safety Last!" }, representative: true, line: null }
+  - { year: 1923, title: { ja: "要心無用", en: "Safety Last!" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1924, title: { ja: "Girl Shy", en: "Girl Shy" }, line: null }
   - { year: 1925, title: { ja: "The Freshman", en: "The Freshman" }, line: null }
   - { year: 1927, title: { ja: "田吾作ロイド一番槍", en: "The Kid Brother" }, representative: true, line: null }
-  - { year: 1928, title: { ja: "Speedy", en: "Speedy" }, representative: true, line: null }
+  - { year: 1928, title: { ja: "Speedy", en: "Speedy" }, representative: true, line: null, places: [new-york] }

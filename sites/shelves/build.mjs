@@ -16,7 +16,7 @@ const YOUNG_BORN = 1990; // 「若手の作品」：この年以降に生まれ�
 export function buildShelves(data, out) {
   const shelves = data.shelves || [];
   const idx = index(data);
-  copyAssets(out, 'shelves', HERE, ['style.css', 'app.js', 'shelves-bg.svg']);
+  copyAssets(out, 'shelves', HERE, ['style.css', 'app.js']);
 
   for (const lang of LANGS) {
     const t = T[lang];

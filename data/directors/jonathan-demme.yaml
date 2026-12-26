@@ -46,7 +46,7 @@ films:
   - { year: 1984, title: { ja: "スイング・シフト", en: "Swing Shift" }, line: null }
   - { year: 1986, title: { ja: "サムシング・ワイルド", en: "Something Wild" }, line: null }
   - { year: 1987, title: { ja: "Swimming to Cambodia", en: "Swimming to Cambodia" }, line: null }
-  - { year: 1988, title: { ja: "Married to the Mob", en: "Married to the Mob" }, line: null }
+  - { year: 1988, title: { ja: "Married to the Mob", en: "Married to the Mob" }, line: null, places: [new-york] }
   - { year: 1991, title: { ja: "羊たちの沈黙", en: "The Silence of the Lambs" }, representative: true, line: null }
   - { year: 1993, title: { ja: "フィラデルフィア", en: "Philadelphia" }, representative: true, line: null, places: [philadelphia] }
   - { year: 1998, title: { ja: "Beloved", en: "Beloved" }, line: null }

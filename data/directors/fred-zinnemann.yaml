@@ -41,7 +41,7 @@ films:
   - { year: 1951, title: { ja: "テレサ", en: "Teresa" }, line: null }
   - { year: 1952, title: { ja: "真昼の決闘", en: "High Noon" }, representative: true, line: null }
   - { year: 1952, title: { ja: "The Member of the Wedding", en: "The Member of the Wedding" }, line: null }
-  - { year: 1953, title: { ja: "地上より永遠に", en: "From Here to Eternity" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "地上より永遠に", en: "From Here to Eternity" }, representative: true, line: null, places: [hawaii] }
   - { year: 1955, title: { ja: "オクラホマ!", en: "Oklahoma!" }, line: null }
   - { year: 1957, title: { ja: "夜を逃れて", en: "A Hatful of Rain" }, line: null }
   - { year: 1959, title: { ja: "尼僧物語", en: "The Nun's Story" }, line: null }

@@ -33,28 +33,28 @@ story:
       en: "Lee said he wanted one 24-hour period, the hottest day of the summer. Do the Right Thing (1989) is set on one block in Bedford-Stuyvesant, Brooklyn, and was shot in Bed-Stuy with an almost all-black crew, a rarity in the film industry, during a record-breaking heatwave; Lee cleared the block of three crack houses before filming, and sets were reconstructed from gutted buildings."
     source: https://www.filmcomment.com/article/interview-spike-lee/
 films:
-  - { year: 1986, title: { ja: "シーズ・ガッタ・ハヴ・イット", en: "She's Gotta Have It" }, line: null }
+  - { year: 1986, title: { ja: "シーズ・ガッタ・ハヴ・イット", en: "She's Gotta Have It" }, line: null, places: [new-york] }
   - { year: 1988, title: { ja: "スクール・デイズ", en: "School Daze" }, line: null }
   - { year: 1989, title: { ja: "ドゥ・ザ・ライト・シング", en: "Do the Right Thing" }, representative: true, line: null, places: [new-york] }
-  - { year: 1990, title: { ja: "モ'・ベター・ブルース", en: "Mo' Better Blues" }, line: null }
-  - { year: 1991, title: { ja: "ジャングル・フィーバー", en: "Jungle Fever" }, line: null }
+  - { year: 1990, title: { ja: "モ'・ベター・ブルース", en: "Mo' Better Blues" }, line: null, places: [new-york] }
+  - { year: 1991, title: { ja: "ジャングル・フィーバー", en: "Jungle Fever" }, line: null, places: [new-york] }
   - { year: 1992, title: { ja: "マルコムX", en: "Malcolm X" }, representative: true, line: null }
-  - { year: 1994, title: { ja: "クルックリン", en: "Crooklyn" }, line: null }
-  - { year: 1995, title: { ja: "クロッカーズ", en: "Clockers" }, line: null }
+  - { year: 1994, title: { ja: "クルックリン", en: "Crooklyn" }, line: null, places: [new-york] }
+  - { year: 1995, title: { ja: "クロッカーズ", en: "Clockers" }, line: null, places: [new-york] }
   - { year: 1996, title: { ja: "ゲット・オン・ザ・バス", en: "Get on the Bus" }, line: null }
-  - { year: 1996, title: { ja: "ガール6", en: "Girl 6" }, line: null }
-  - { year: 1998, title: { ja: "ラストゲーム", en: "He Got Game" }, line: null }
-  - { year: 1999, title: { ja: "サマー・オブ・サム", en: "Summer of Sam" }, line: null }
-  - { year: 2000, title: { ja: "Bamboozled", en: "Bamboozled" }, line: null }
-  - { year: 2002, title: { ja: "25時", en: "25th Hour" }, line: null }
-  - { year: 2004, title: { ja: "セレブの種", en: "She Hate Me" }, line: null }
-  - { year: 2006, title: { ja: "インサイド・マン", en: "Inside Man" }, line: null }
+  - { year: 1996, title: { ja: "ガール6", en: "Girl 6" }, line: null, places: [new-york] }
+  - { year: 1998, title: { ja: "ラストゲーム", en: "He Got Game" }, line: null, places: [new-york] }
+  - { year: 1999, title: { ja: "サマー・オブ・サム", en: "Summer of Sam" }, line: null, places: [new-york] }
+  - { year: 2000, title: { ja: "Bamboozled", en: "Bamboozled" }, line: null, places: [new-york] }
+  - { year: 2002, title: { ja: "25時", en: "25th Hour" }, line: null, places: [new-york] }
+  - { year: 2004, title: { ja: "セレブの種", en: "She Hate Me" }, line: null, places: [new-york] }
+  - { year: 2006, title: { ja: "インサイド・マン", en: "Inside Man" }, line: null, places: [new-york] }
   - { year: 2008, title: { ja: "セントアンナの奇跡", en: "Miracle at St. Anna" }, line: null }
-  - { year: 2012, title: { ja: "Red Hook Summer", en: "Red Hook Summer" }, line: null }
+  - { year: 2012, title: { ja: "Red Hook Summer", en: "Red Hook Summer" }, line: null, places: [new-york] }
   - { year: 2013, title: { ja: "オールドボーイ", en: "Oldboy" }, line: null }
   - { year: 2014, title: { ja: "ダ・スウィート・ブラッド・オブ・ジーザス", en: "Da Sweet Blood of Jesus" }, line: null }
-  - { year: 2015, title: { ja: "シャイラク", en: "Chiraq" }, line: null }
+  - { year: 2015, title: { ja: "シャイラク", en: "Chiraq" }, line: null, places: [chicago] }
   - { year: 2018, title: { ja: "ブラック・クランズマン", en: "BlacKkKlansman" }, representative: true, line: null }
   - { year: 2020, title: { ja: "ザ・ファイブ・ブラッズ", en: "Da 5 Bloods" }, line: null }
-  - { year: 2020, title: { ja: "アメリカン・ユートピア", en: "American Utopia" }, line: null }
-  - { year: 2025, title: { ja: "天国と地獄 Highest 2 Lowest", en: "Highest 2 Lowest" }, line: null }
+  - { year: 2020, title: { ja: "アメリカン・ユートピア", en: "American Utopia" }, line: null, places: [new-york] }
+  - { year: 2025, title: { ja: "天国と地獄 Highest 2 Lowest", en: "Highest 2 Lowest" }, line: null, places: [new-york] }

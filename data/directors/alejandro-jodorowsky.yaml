@@ -40,8 +40,8 @@ films:
   - { year: 1970, title: { ja: "エル・トポ", en: "El Topo" }, representative: true, line: null }
   - { year: 1973, title: { ja: "ホーリー・マウンテン", en: "The Holy Mountain" }, representative: true, line: null }
   - { year: 1980, title: { ja: "Tusk", en: "Tusk" }, line: null }
-  - { year: 1989, title: { ja: "サンタ・サングレ/聖なる血", en: "Santa Sangre" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "サンタ・サングレ/聖なる血", en: "Santa Sangre" }, representative: true, line: null, places: [mexico-city] }
   - { year: 1990, title: { ja: "The Rainbow Thief", en: "The Rainbow Thief" }, line: null }
-  - { year: 2013, title: { ja: "リアリティのダンス", en: "The Dance of Reality" }, line: null }
-  - { year: 2016, title: { ja: "エンドレス・ポエトリー", en: "Endless Poetry" }, line: null }
+  - { year: 2013, title: { ja: "リアリティのダンス", en: "The Dance of Reality" }, line: null, places: [tocopilla] }
+  - { year: 2016, title: { ja: "エンドレス・ポエトリー", en: "Endless Poetry" }, line: null, places: [santiago] }
   - { year: 2019, title: { ja: "ホドロフスキーのサイコマジック", en: "Psychomagic, a Healing Art" }, line: null }

@@ -36,6 +36,6 @@ films:
   - { year: 1938, title: { ja: "ロビン・フッドの冒険", en: "The Adventures of Robin Hood" }, representative: true, line: null }
   - { year: 1938, title: { ja: "汚れた顔の天使", en: "Angels with Dirty Faces" }, line: null }
   - { year: 1942, title: { ja: "カサブランカ", en: "Casablanca" }, representative: true, line: null }
-  - { year: 1942, title: { ja: "ヤンキー・ドゥードゥル・ダンディ", en: "Yankee Doodle Dandy" }, representative: true, line: null }
-  - { year: 1945, title: { ja: "ミルドレッド・ピアース", en: "Mildred Pierce" }, line: null }
+  - { year: 1942, title: { ja: "ヤンキー・ドゥードゥル・ダンディ", en: "Yankee Doodle Dandy" }, representative: true, line: null, places: [new-york] }
+  - { year: 1945, title: { ja: "ミルドレッド・ピアース", en: "Mildred Pierce" }, line: null, places: [los-angeles] }
   - { year: 1954, title: { ja: "ホワイト・クリスマス", en: "White Christmas" }, line: null }

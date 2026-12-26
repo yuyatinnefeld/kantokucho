@@ -242,5 +242,5 @@ export const ARTISTIC_IDENTITY_DESCRIPTIONS = {
 export const line = (text, cls = 'line', lang = 'ja') =>
   text ? `<p class="${cls}" lang="${lang}">${esc(text)}</p>` : `<p class="${cls} empty">—</p>`;
 
-// 監督ページの写真：3枚から、監督のIDで決める（ビルドのたびに変わらない、ばらばらの割り当て）
-export const PHOTOS = [{ n: 1, w: 1221, h: 1424 }, { n: 2, w: 1334, h: 1613 }, { n: 3, w: 1085, h: 1432 }];
+// 監督ページの写真：7枚から、監督のIDで決める（ビルドのたびに変わらない、ばらばらの割り当て）
+export const PHOTOS = [{ n: 1, file: "pic-1.svg", w: 1221, h: 1424 }, { n: 2, file: "pic-2.svg", w: 1334, h: 1613 }, { n: 3, file: "pic-3.svg", w: 1085, h: 1432 }, { n: 4, file: "pic-4.svg", w: 1064, h: 898 }, { n: 5, file: "pic-5.svg", w: 1254, h: 1100 }, { n: 6, file: "pic-6.svg", w: 1409, h: 1089 }, { n: 7, file: "pic-7.svg", w: 1043, h: 1449 }];

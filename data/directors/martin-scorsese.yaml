@@ -48,30 +48,30 @@ story:
       en: "Casino (1995) was cinematographer Robert Richardson’s first collaboration with Scorsese. Scorsese designed the framework of each shot himself, while Richardson handled the lighting and operating; as time went on, Scorsese became willing to let Richardson rework the shots. They shot for six weeks inside actual casinos, covering more than 289 scenes. Hugo (2011) was the first digital feature for both of them."
     source: https://theasc.com/article/without-limits-robert-richardson-asc/
 films:
-  - { year: 1967, title: { ja: "ドアをノックするのは誰?", en: "Who's That Knocking at My Door" }, line: null }
+  - { year: 1967, title: { ja: "ドアをノックするのは誰?", en: "Who's That Knocking at My Door" }, line: null, places: [new-york] }
   - { year: 1972, title: { ja: "Boxcar Bertha", en: "Boxcar Bertha" }, line: null }
   - { year: 1973, title: { ja: "ミーン・ストリート", en: "Mean Streets" }, line: null, places: [new-york] }
   - { year: 1974, title: { ja: "アリスの恋", en: "Alice Doesn't Live Here Anymore" }, line: null }
   - { year: 1976, title: { ja: "タクシードライバー", en: "Taxi Driver" }, representative: true, line: null, places: [new-york] }
-  - { year: 1977, title: { ja: "ニューヨーク・ニューヨーク", en: "New York, New York" }, line: null }
+  - { year: 1977, title: { ja: "ニューヨーク・ニューヨーク", en: "New York, New York" }, line: null, places: [new-york] }
   - { year: 1978, title: { ja: "ラスト・ワルツ", en: "The Last Waltz" }, line: null }
-  - { year: 1980, title: { ja: "レイジング・ブル", en: "Raging Bull" }, representative: true, line: null }
-  - { year: 1982, title: { ja: "キング・オブ・コメディ", en: "The King of Comedy" }, line: null }
-  - { year: 1985, title: { ja: "アフター・アワーズ", en: "After Hours" }, line: null }
+  - { year: 1980, title: { ja: "レイジング・ブル", en: "Raging Bull" }, representative: true, line: null, places: [new-york] }
+  - { year: 1982, title: { ja: "キング・オブ・コメディ", en: "The King of Comedy" }, line: null, places: [new-york] }
+  - { year: 1985, title: { ja: "アフター・アワーズ", en: "After Hours" }, line: null, places: [new-york] }
   - { year: 1986, title: { ja: "ハスラー2", en: "The Color of the Money" }, line: null }
   - { year: 1988, title: { ja: "最後の誘惑", en: "The Last Temptation of Christ" }, line: null }
   - { year: 1990, title: { ja: "グッドフェローズ", en: "Goodfellas" }, representative: true, line: null, places: [new-york] }
   - { year: 1991, title: { ja: "ケープ・フィアー", en: "Cape Fear" }, line: null }
-  - { year: 1993, title: { ja: "エイジ・オブ・イノセンス", en: "The Age of Innocence" }, line: null }
+  - { year: 1993, title: { ja: "エイジ・オブ・イノセンス", en: "The Age of Innocence" }, line: null, places: [new-york] }
   - { year: 1995, title: { ja: "カジノ", en: "Casino" }, line: null, places: [las-vegas] }
   - { year: 1997, title: { ja: "クンドゥン", en: "Kundun" }, line: null }
-  - { year: 1999, title: { ja: "救命士", en: "Bringing Out the Dead" }, line: null }
+  - { year: 1999, title: { ja: "救命士", en: "Bringing Out the Dead" }, line: null, places: [new-york] }
   - { year: 2002, title: { ja: "ギャング・オブ・ニューヨーク", en: "Gangs of New York" }, line: null, places: [new-york] }
   - { year: 2004, title: { ja: "アビエイター", en: "The Aviator" }, line: null }
   - { year: 2006, title: { ja: "ディパーテッド", en: "The Departed" }, line: null, places: [boston] }
   - { year: 2010, title: { ja: "シャッター アイランド", en: "Shutter Island" }, line: null }
   - { year: 2011, title: { ja: "ヒューゴの不思議な発明", en: "Hugo" }, line: null }
-  - { year: 2013, title: { ja: "ウルフ・オブ・ウォールストリート", en: "The Wolf of Wall Street" }, line: null }
+  - { year: 2013, title: { ja: "ウルフ・オブ・ウォールストリート", en: "The Wolf of Wall Street" }, line: null, places: [new-york] }
   - { year: 2016, title: { ja: "沈黙 -サイレンス-", en: "Silence" }, line: null }
   - { year: 2019, title: { ja: "アイリッシュマン", en: "The Irishman" }, line: null }
   - { year: 2023, title: { ja: "キラーズ・オブ・ザ・フラワームーン", en: "Killers of the Flower Moon" }, line: null }

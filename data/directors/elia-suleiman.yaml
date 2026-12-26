@@ -36,7 +36,7 @@ story:
       en: "Divine Intervention (2002), set in Nazareth during the Second Intifada, has an episodic structure that is purposefully decentred and fragmented; it was the first Palestinian film in Cannes’ official competition and won the Jury Prize. It Must Be Heaven (2019) follows Suleiman from Nazareth to Paris and New York, where something always reminds him of home, a lighter, more globalized work than his earlier films, an interview says."
     source: https://www.sensesofcinema.com/2025/cteq/quiet-resistance-elia-suleimans-divine-intervention/
 films:
-  - { year: 1996, title: { ja: "Chronicle of a Disappearance", en: "Chronicle of a Disappearance" }, line: null }
+  - { year: 1996, title: { ja: "Chronicle of a Disappearance", en: "Chronicle of a Disappearance" }, line: null, places: [nazareth, jerusalem] }
   - { year: 2002, title: { ja: "D.I.", en: "Divine Intervention" }, representative: true, line: null, places: [nazareth] }
   - { year: 2009, title: { ja: "時の彼方へ", en: "The Time That Remains" }, line: null, places: [nazareth] }
   - { year: 2019, title: { ja: "天国にちがいない", en: "It Must Be Heaven" }, representative: true, line: null }

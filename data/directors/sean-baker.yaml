@@ -37,10 +37,10 @@ story:
     source: https://www.festival-cannes.com/en/2024/sean-baker-explores-new-horizons-in-competition/
 films:
   - { year: 2000, title: { ja: "Four Letter Words", en: "Four Letter Words" }, line: null }
-  - { year: 2004, title: { ja: "Take Out", en: "Take Out" }, co_directors: ["Shih-Ching Tsou"], line: null }
-  - { year: 2008, title: { ja: "Prince of Broadway", en: "Prince of Broadway" }, line: null }
-  - { year: 2012, title: { ja: "チワワは見ていた ポルノ女優と未亡人の秘密", en: "Starlet" }, line: null }
-  - { year: 2015, title: { ja: "タンジェリン", en: "Tangerine" }, representative: true, line: null }
+  - { year: 2004, title: { ja: "Take Out", en: "Take Out" }, co_directors: ["Shih-Ching Tsou"], line: null, places: [new-york] }
+  - { year: 2008, title: { ja: "Prince of Broadway", en: "Prince of Broadway" }, line: null, places: [new-york] }
+  - { year: 2012, title: { ja: "チワワは見ていた ポルノ女優と未亡人の秘密", en: "Starlet" }, line: null, places: [los-angeles] }
+  - { year: 2015, title: { ja: "タンジェリン", en: "Tangerine" }, representative: true, line: null, places: [los-angeles] }
   - { year: 2017, title: { ja: "フロリダ・プロジェクト 真夏の魔法", en: "The Florida Project" }, representative: true, line: null }
   - { year: 2021, title: { ja: "レッド・ロケット", en: "Red Rocket" }, line: null }
-  - { year: 2024, title: { ja: "ANORA アノーラ", en: "Anora" }, representative: true, line: null }
+  - { year: 2024, title: { ja: "ANORA アノーラ", en: "Anora" }, representative: true, line: null, places: [new-york] }

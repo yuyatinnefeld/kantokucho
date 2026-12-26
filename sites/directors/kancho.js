@@ -30,7 +30,7 @@
   // メニューの「観帳」に数を出す
   function badge() {
     document.querySelectorAll('.top nav a:not(.lang)').forEach(function (a) {
-      if (!/kancho\/(index\.html)?$/.test(a.getAttribute('href') || '')) return;
+      if (!/watchlist\/(index\.html)?$/.test(a.getAttribute('href') || '')) return;
       var b = a.querySelector('.kan-n');
       if (!b) { b = document.createElement('span'); b.className = 'kan-n'; a.appendChild(b); }
       var n = count(); b.textContent = n ? String(n) : ''; b.hidden = !n;

@@ -47,6 +47,6 @@ films:
   - { year: 1988, title: { ja: "レインマン", en: "Rain Man" }, representative: true, line: null }
   - { year: 1990, title: { ja: "アバロン", en: "Avalon" }, line: null, places: [baltimore] }
   - { year: 1991, title: { ja: "バグジー", en: "Bugsy" }, line: null, places: [los-angeles, las-vegas] }
-  - { year: 1994, title: { ja: "ディスクロージャー", en: "Disclosure" }, line: null }
-  - { year: 1996, title: { ja: "スリーパーズ", en: "Sleepers" }, line: null }
+  - { year: 1994, title: { ja: "ディスクロージャー", en: "Disclosure" }, line: null, places: [seattle] }
+  - { year: 1996, title: { ja: "スリーパーズ", en: "Sleepers" }, line: null, places: [new-york] }
   - { year: 1997, title: { ja: "ウワサの真相／ワグ・ザ・ドッグ", en: "Wag the Dog" }, line: null, places: [washington-dc, los-angeles] }

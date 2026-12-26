@@ -54,7 +54,7 @@ films:
   - { year: 1945, title: { ja: "The Nazi Plan FOX short version", en: "The Nazi Plan FOX short version" }, line: null }   # Q142125271
   - { year: 1946, title: { ja: "Footage of World War II by George Stevens", en: "Footage of World War II by George Stevens" }, line: null }   # Q2249268
   - { year: 1946, title: { ja: "That Justice Be Done", en: "That Justice Be Done" }, line: null }   # Q7711215
-  - { year: 1948, title: { ja: "ママの想い出", en: "I Remember Mama" }, line: null }   # Q1498445
+  - { year: 1948, title: { ja: "ママの想い出", en: "I Remember Mama" }, line: null, places: [san-francisco] }   # Q1498445
   - { year: 1951, title: { ja: "陽のあたる場所", en: "A Place in the Sun" }, representative: true, line: null }   # Q733627
   - { year: 1952, title: { ja: "生きるためのもの", en: "Something to Live For" }, line: null }   # Q1276046
   - { year: 1953, title: { ja: "シェーン", en: "Shane" }, representative: true, line: null }   # Q1045165

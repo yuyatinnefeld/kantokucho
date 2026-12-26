@@ -44,26 +44,26 @@ films:
   - { year: 1934, title: { ja: "ろくでなし", en: "Mauvaise Graine" }, line: null }
   - { year: 1942, title: { ja: "少佐と少女", en: "The Major and the Minor" }, line: null }
   - { year: 1943, title: { ja: "熱砂の秘密", en: "Five Graves to Cairo" }, line: null }
-  - { year: 1944, title: { ja: "深夜の告白", en: "Double Indemnity" }, line: null }
-  - { year: 1945, title: { ja: "失われた週末", en: "The Lost Weekend" }, line: null }
+  - { year: 1944, title: { ja: "深夜の告白", en: "Double Indemnity" }, line: null, places: [los-angeles] }
+  - { year: 1945, title: { ja: "失われた週末", en: "The Lost Weekend" }, line: null, places: [new-york] }
   - { year: 1948, title: { ja: "異国の出来事", en: "A Foreign Affair" }, line: null, places: [berlin] }
   - { year: 1948, title: { ja: "皇帝円舞曲", en: "The Emperor Waltz" }, line: null }
   - { year: 1950, title: { ja: "サンセット大通り", en: "Sunset Boulevard" }, representative: true, line: null, places: [los-angeles] }
-  - { year: 1951, title: { ja: "地獄の英雄", en: "Ace in the Hole" }, line: null }
+  - { year: 1951, title: { ja: "地獄の英雄", en: "Ace in the Hole" }, line: null, places: [albuquerque] }
   - { year: 1953, title: { ja: "第十七捕虜収容所", en: "Stalag 17" }, line: null }
   - { year: 1954, title: { ja: "麗しのサブリナ", en: "Sabrina" }, line: null }
-  - { year: 1955, title: { ja: "七年目の浮気", en: "The Seven Year Itch" }, line: null }
+  - { year: 1955, title: { ja: "七年目の浮気", en: "The Seven Year Itch" }, line: null, places: [new-york] }
   - { year: 1957, title: { ja: "昼下りの情事", en: "Love in the Afternoon" }, line: null }
   - { year: 1957, title: { ja: "情婦", en: "Witness for the Prosecution" }, line: null }
   - { year: 1957, title: { ja: "翼よ！あれが巴里の灯だ", en: "The Spirit of St. Louis" }, line: null }
   - { year: 1959, title: { ja: "お熱いのがお好き", en: "Some Like It Hot" }, representative: true, line: null }
-  - { year: 1960, title: { ja: "アパートの鍵貸します", en: "The Apartment" }, representative: true, line: null }
+  - { year: 1960, title: { ja: "アパートの鍵貸します", en: "The Apartment" }, representative: true, line: null, places: [new-york] }
   - { year: 1961, title: { ja: "ワン・ツー・スリー", en: "One, Two, Three" }, line: null, places: [berlin] }
   - { year: 1963, title: { ja: "あなただけ今晩は", en: "Irma la Douce" }, line: null }
   - { year: 1964, title: { ja: "ねえ！キスしてよ", en: "Kiss Me, Stupid" }, line: null }
   - { year: 1966, title: { ja: "恋人よ帰れ！わが胸に", en: "The Fortune Cookie" }, line: null }
   - { year: 1970, title: { ja: "シャーロック・ホームズの冒険", en: "The Private Life of Sherlock Holmes" }, line: null }
   - { year: 1972, title: { ja: "お熱い夜をあなたに", en: "Avanti!" }, line: null }
-  - { year: 1974, title: { ja: "フロント・ページ", en: "The Front Page" }, line: null }
+  - { year: 1974, title: { ja: "フロント・ページ", en: "The Front Page" }, line: null, places: [chicago] }
   - { year: 1978, title: { ja: "悲愁", en: "Fedora" }, line: null }
   - { year: 1981, title: { ja: "バディ・バディ", en: "Buddy Buddy" }, line: null }

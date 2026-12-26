@@ -37,5 +37,5 @@ story:
     source: https://thefilmstage.com/edward-burns-on-the-family-mcmullen-his-underseen-films-and-getting-tom-petty-to-score-his-second-movie
 
 films:
-  - { year: 1995, title: { ja: "マクマレン兄弟", en: "The Brothers McMullen" }, representative: true, line: null }
-  - { year: 1996, title: { ja: "彼女は最高", en: "She's the One" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "マクマレン兄弟", en: "The Brothers McMullen" }, representative: true, line: null, places: [new-york] }
+  - { year: 1996, title: { ja: "彼女は最高", en: "She's the One" }, representative: true, line: null, places: [new-york] }

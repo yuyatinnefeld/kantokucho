@@ -33,11 +33,11 @@ story:
 films:
   - { year: 1949, title: { ja: "I Shot Jesse James", en: "I Shot Jesse James" }, line: null }
   - { year: 1951, title: { ja: "鬼軍曹ザック", en: "The Steel Helmet" }, line: null }
-  - { year: 1953, title: { ja: "拾った女", en: "Pickup on South Street" }, representative: true, line: null }
+  - { year: 1953, title: { ja: "拾った女", en: "Pickup on South Street" }, representative: true, line: null, places: [new-york] }
   - { year: 1955, title: { ja: "東京暗黒街・竹の家", en: "House of Bamboo" }, line: null }
   - { year: 1957, title: { ja: "四十挺の拳銃", en: "Forty Guns" }, line: null }
-  - { year: 1959, title: { ja: "The Crimson Kimono", en: "The Crimson Kimono" }, line: null }
+  - { year: 1959, title: { ja: "The Crimson Kimono", en: "The Crimson Kimono" }, line: null, places: [los-angeles] }
   - { year: 1963, title: { ja: "ショック集団", en: "Shock Corridor" }, representative: true, line: null }
   - { year: 1964, title: { ja: "裸のキッス", en: "The Naked Kiss" }, line: null }
   - { year: 1980, title: { ja: "最前線物語", en: "The Big Red One" }, representative: true, line: null }
-  - { year: 1982, title: { ja: "ホワイト・ドッグ", en: "White Dog" }, line: null }
+  - { year: 1982, title: { ja: "ホワイト・ドッグ", en: "White Dog" }, line: null, places: [los-angeles] }

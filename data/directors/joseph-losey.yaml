@@ -28,9 +28,9 @@ story:
 films:
   - { year: 1948, title: { ja: "緑色の髪の少年", en: "The Boy with Green Hair" }, line: null }
   - { year: 1950, title: { ja: "暴力の街", en: "The Lawless" }, line: null }
-  - { year: 1951, title: { ja: "M", en: "M" }, line: null }
+  - { year: 1951, title: { ja: "M", en: "M" }, line: null, places: [los-angeles] }
   - { year: 1951, title: { ja: "大いなる夜", en: "The Big Night" }, line: null }
-  - { year: 1951, title: { ja: "不審者", en: "The Prowler" }, line: null }
+  - { year: 1951, title: { ja: "不審者", en: "The Prowler" }, line: null, places: [los-angeles] }
   - { year: 1954, title: { ja: "The Sleeping Tiger", en: "The Sleeping Tiger" }, line: null }
   - { year: 1956, title: { ja: "怪獣ウラン", en: "X the Unknown" }, line: null }
   - { year: 1957, title: { ja: "非情の時", en: "Time Without Pity" }, line: null }

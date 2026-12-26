@@ -36,5 +36,5 @@ films:
   - { year: 1974, title: { ja: "サンダーボルト", en: "Thunderbolt and Lightfoot" }, line: null }
   - { year: 1978, title: { ja: "ディア・ハンター", en: "The Deer Hunter" }, representative: true, line: null }
   - { year: 1980, title: { ja: "天国の門", en: "Heaven's Gate" }, representative: true, line: null }
-  - { year: 1985, title: { ja: "イヤー・オブ・ザ・ドラゴン", en: "Year of the Dragon" }, representative: true, line: null }
+  - { year: 1985, title: { ja: "イヤー・オブ・ザ・ドラゴン", en: "Year of the Dragon" }, representative: true, line: null, places: [new-york] }
   - { year: 1987, title: { ja: "シシリアン", en: "The Sicilian" }, line: null }

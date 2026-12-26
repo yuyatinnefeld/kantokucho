@@ -429,7 +429,7 @@ export function directorPage(lang, d, idx, moves = [], next = [], shelves = [], 
   ${line(dirLine(d, lang), 'director-line', lineLang(d, lang))}
   ${themeSentence(c)}
   ${placeHero(c)}
-  <figure class="director-photo"><img src="../../../assets/director-photo-${photo.n}.svg" alt="" width="${photo.w}" height="${photo.h}" loading="lazy" decoding="async"></figure>
+  <figure class="director-photo p${photo.n}"><img src="../../../assets/images/${photo.file}" alt="" width="${photo.w}" height="${photo.h}" loading="lazy" decoding="async"></figure>
 </section>
 <h2 class="dir-journey"><span>${esc(t.dirJourney)}</span></h2>
 <ol class="dir-steps dir-steps-3" aria-label="${esc(t.dirSteps.join(' → '))}">

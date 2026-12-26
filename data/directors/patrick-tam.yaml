@@ -31,7 +31,7 @@ story:
       en: "Tam edited Wong Kar-wai’s Days of Being Wild and Ashes of Time and Johnnie To’s Election; Wong wrote the script for Tam’s Final Victory (dated 1987 or 1988 in different sources), and one critic calls Tam Wong’s mentor."
     source: https://www.filmcomment.com/article/distributor-wanted-after-this-our-exile/
 films:
-  - { year: 1981, title: { ja: "Love Massacre", en: "Love Massacre" }, representative: true, line: null }
-  - { year: 1982, title: { ja: "烈火青春", en: "Nomad" }, representative: true, line: null }
-  - { year: 1987, title: { ja: "Final Victory", en: "Final Victory" }, line: null }
-  - { year: 2006, title: { ja: "父子", en: "After This Our Exile" }, representative: true, line: null }
+  - { year: 1981, title: { ja: "Love Massacre", en: "Love Massacre" }, representative: true, line: null, places: [hong-kong] }
+  - { year: 1982, title: { ja: "烈火青春", en: "Nomad" }, representative: true, line: null, places: [hong-kong] }
+  - { year: 1987, title: { ja: "Final Victory", en: "Final Victory" }, line: null, places: [hong-kong] }
+  - { year: 2006, title: { ja: "父子", en: "After This Our Exile" }, representative: true, line: null, places: [kuala-lumpur] }

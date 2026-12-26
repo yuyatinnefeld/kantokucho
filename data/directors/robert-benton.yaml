@@ -27,8 +27,8 @@ story:
     source: https://www.dga.org/Craft/VisualHistory/Interviews/Robert-Benton
 
 films:
-  - { year: 1977, title: { ja: "The Late Show", en: "The Late Show" }, line: null }
-  - { year: 1979, title: { ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" }, representative: true, line: null }
+  - { year: 1977, title: { ja: "The Late Show", en: "The Late Show" }, line: null, places: [los-angeles] }
+  - { year: 1979, title: { ja: "クレイマー、クレイマー", en: "Kramer vs. Kramer" }, representative: true, line: null, places: [new-york] }
   - { year: 1984, title: { ja: "プレイス・イン・ザ・ハート", en: "Places in the Heart" }, representative: true, line: null }
   - { year: 1994, title: { ja: "ノーバディーズ・フール", en: "Nobody's Fool" }, representative: true, line: null }
-  - { year: 1998, title: { ja: "トワイライト", en: "Twilight" }, line: null }
+  - { year: 1998, title: { ja: "トワイライト", en: "Twilight" }, line: null, places: [los-angeles] }

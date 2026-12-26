@@ -34,8 +34,8 @@ story:
 films:
   - { year: 1994, title: { ja: "River of Grass", en: "River of Grass" }, line: null }
   - { year: 2006, title: { ja: "オールド・ジョイ", en: "Old Joy" }, representative: true, line: null }
-  - { year: 2008, title: { ja: "ウェンディ＆ルーシー", en: "Wendy and Lucy" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "ウェンディ＆ルーシー", en: "Wendy and Lucy" }, representative: true, line: null, places: [portland] }
   - { year: 2010, title: { ja: "ミークス・カットオフ", en: "Meek's Cutoff" }, line: null }
-  - { year: 2016, title: { ja: "Certain Women", en: "Certain Women" }, line: null }
+  - { year: 2016, title: { ja: "Certain Women", en: "Certain Women" }, line: null, places: [montana] }
   - { year: 2019, title: { ja: "ファースト・カウ", en: "First Cow" }, representative: true, line: null }
   - { year: 2025, title: { ja: "The Mastermind", en: "The Mastermind" }, line: null }

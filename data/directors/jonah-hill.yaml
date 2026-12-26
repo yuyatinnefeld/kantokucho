@@ -32,5 +32,5 @@ story:
     source: https://www.theringer.com/movies/2018/10/18/17991628/jonah-hill-mid-90s-skate-video-toy-machine-interview
 
 films:
-  - { year: 2018, title: { ja: "mid90s ミッドナインティーズ", en: "Mid90s" }, representative: true, line: null }
-  - { year: 2022, title: { ja: "スタッツ", en: "Stutz" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "mid90s ミッドナインティーズ", en: "Mid90s" }, representative: true, line: null, places: [los-angeles] }
+  - { year: 2022, title: { ja: "スタッツ", en: "Stutz" }, representative: true, line: null, places: [los-angeles] }

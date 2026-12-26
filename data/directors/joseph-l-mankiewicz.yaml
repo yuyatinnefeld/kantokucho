@@ -37,7 +37,7 @@ story:
     source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mankiewicz-joseph-leo
 films:
   - { year: 1949, title: { ja: "三人の妻への手紙", en: "A Letter to Three Wives" }, representative: true, line: null }
-  - { year: 1950, title: { ja: "イヴの総て", en: "All About Eve" }, representative: true, line: null }
+  - { year: 1950, title: { ja: "イヴの総て", en: "All About Eve" }, representative: true, line: null, places: [new-york] }
   - { year: 1953, title: { ja: "ジュリアス・シーザー", en: "Julius Caesar" }, line: null }
   - { year: 1954, title: { ja: "裸足の伯爵夫人", en: "The Barefoot Contessa" }, line: null }
   - { year: 1959, title: { ja: "去年の夏　突然に", en: "Suddenly, Last Summer" }, line: null }

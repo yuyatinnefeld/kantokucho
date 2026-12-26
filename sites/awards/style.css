@@ -37,9 +37,9 @@ html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::aft
 .entry:not(.mini) .motif { display: block; width: 56px; height: 56px; margin: 0 auto 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
 /* 映画祭ページの背景：大きな手描きの絵を、右上にうすく敷く（ナビの後ろまで入ってよい。スクロールしても動かない） */
-body.p-awards::before { content: ''; position: fixed; z-index: -1; top: 40px; right: 0; width: min(52vw, 560px); aspect-ratio: 1085 / 1432; background: url(awards-bg.svg) right top / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+body.p-awards::before { content: ''; position: fixed; z-index: -1; top: 38%; left: 50%; transform: translate(-50%, -50%); width: min(82vw, 960px); aspect-ratio: 1753 / 837; background: url(../images/pic-11.svg) center / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
 :root[data-theme="dark"] body.p-awards::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
-@media (max-width: 640px) { body.p-awards::before { width: 74vw; opacity: .14; } }
+@media (max-width: 640px) { body.p-awards::before, :root[data-theme="dark"] body.p-awards::before { top: 8px; transform: translate3d(-50%, 0, 0); will-change: transform; mix-blend-mode: normal; width: 90vw; opacity: .14; } } /* スマホ：ブレンドを外し、独立した層にして、スクロールでも動かないようにする */
 
 /* ページ内ジャンプのボタン：面を50%透明にして、背景の絵を透かす（ホバーは、これまでどおり） */
 :root body.p-awards .jumps a { --hf: color-mix(in srgb, var(--field) 50%, transparent); }

@@ -41,7 +41,7 @@ story:
       en: "Robert Richardson began working with Tarantino in 2002. A 155-day shoot produced the two Kill Bill films, and he went on to shoot Inglourious Basterds, Django Unchained and The Hateful Eight. For The Hateful Eight they revived Ultra Panavision 70 for the first time in about 50 years, since Khartoum in 1966. Panavision refurbished 15 lenses, and the aspect ratio was 2.76:1."
     source: https://theasc.com/article/without-limits-robert-richardson-asc/
 films:
-  - { year: 1992, title: { ja: "レザボア・ドッグス", en: "Reservoir Dogs" }, representative: true, line: null }
+  - { year: 1992, title: { ja: "レザボア・ドッグス", en: "Reservoir Dogs" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1994, title: { ja: "パルプ・フィクション", en: "Pulp Fiction" }, representative: true, line: null, places: [los-angeles] }
   - { year: 1997, title: { ja: "ジャッキー・ブラウン", en: "Jackie Brown" }, line: null, places: [los-angeles] }
   - { year: 2003, title: { ja: "キル・ビル Vol.1", en: "Kill Bill: Volume 1" }, representative: true, line: null }

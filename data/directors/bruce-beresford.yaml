@@ -39,5 +39,5 @@ story:
 films:
   - { year: 1980, title: { ja: "英雄モラント", en: "Breaker Morant" }, representative: true, line: null }
   - { year: 1983, title: { ja: "テンダー・マーシー", en: "Tender Mercies" }, line: null }
-  - { year: 1989, title: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "ドライビング Miss デイジー", en: "Driving Miss Daisy" }, representative: true, line: null, places: [atlanta] }
   - { year: 1991, title: { ja: "ブラック・ローブ", en: "Black Robe" }, line: null }

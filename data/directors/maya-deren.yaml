@@ -26,7 +26,7 @@ story:
       en: "MoMA credits Meshes of the Afternoon (1943) to Deren and her husband, cinematographer Alexander Hammid, and calls it an early step toward establishing the independent avant-garde movement in film in the United States; Hammid, who used the surname Hackenschmied in Europe, fled the German occupation in 1939 and settled in New York, and photographed the film after meeting Deren in 1942. Authorship is disputed: P. Adams Sitney refutes the notion that Deren was the director, arguing Hammid photographed the whole film."
     source: https://www.moma.org/collection/works/299942
 films:
-  - { year: 1943, title: { ja: "午後の網目", en: "Meshes of the Afternoon" }, co_directors: ["Alexander Hammid"], representative: true, line: null }
+  - { year: 1943, title: { ja: "午後の網目", en: "Meshes of the Afternoon" }, co_directors: ["Alexander Hammid"], representative: true, line: null, places: [los-angeles] }
   - { year: 1944, title: { ja: "At Land", en: "At Land" }, representative: true, line: null }
   - { year: 1945, title: { ja: "A Study in Choreography for Camera", en: "A Study in Choreography for Camera" }, representative: true, line: null }
   - { year: 1946, title: { ja: "Ritual in Transfigured Time", en: "Ritual in Transfigured Time" }, line: null }

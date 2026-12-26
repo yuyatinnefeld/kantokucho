@@ -28,8 +28,8 @@ story:
     source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ron-howard
 films:
   - { year: 1977, title: { ja: "バニシングIN TURBO", en: "Grand Theft Auto" }, line: null }
-  - { year: 1984, title: { ja: "スプラッシュ", en: "Splash" }, line: null }
-  - { year: 1991, title: { ja: "バックドラフト", en: "Backdraft" }, line: null }
+  - { year: 1984, title: { ja: "スプラッシュ", en: "Splash" }, line: null, places: [new-york] }
+  - { year: 1991, title: { ja: "バックドラフト", en: "Backdraft" }, line: null, places: [chicago] }
   - { year: 1995, title: { ja: "アポロ13", en: "Apollo 13" }, representative: true, line: null }
   - { year: 2001, title: { ja: "ビューティフル・マインド", en: "A Beautiful Mind" }, representative: true, line: null }
   - { year: 2005, title: { ja: "シンデレラマン", en: "Cinderella Man" }, line: null }

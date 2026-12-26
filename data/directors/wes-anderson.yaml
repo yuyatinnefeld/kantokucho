@@ -54,7 +54,7 @@ story:
 films:
   - { year: 1996, title: { ja: "アンソニーのハッピー・モーテル", en: "Bottle Rocket" }, line: null }
   - { year: 1998, title: { ja: "天才マックスの世界", en: "Rushmore" }, line: null }
-  - { year: 2001, title: { ja: "ザ・ロイヤル・テネンバウムズ", en: "The Royal Tenenbaums" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "ザ・ロイヤル・テネンバウムズ", en: "The Royal Tenenbaums" }, representative: true, line: null, places: [new-york] }
   - { year: 2004, title: { ja: "ライフ・アクアティック", en: "The Life Aquatic with Steve Zissou" }, line: null }
   - { year: 2007, title: { ja: "ダージリン急行", en: "The Darjeeling Limited" }, line: null }
   - { year: 2009, title: { ja: "ファンタスティック Mr.FOX", en: "Fantastic Mr. Fox" }, line: null }

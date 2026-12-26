@@ -99,3 +99,14 @@ body:not(.p-movements) a.pl-mv:hover .gdot, a.pl-mv:focus-visible .gdot { backgr
 .pl-country .pm-pin:hover, .pl-country .pm-pin:focus-visible { z-index: 9; }
 .pl-country .pm-pin:hover .pm-name, .pl-country .pm-pin:focus-visible .pm-name { opacity: 1; }
 @media (max-width: 700px) { .pl-country .pm-name { display: none; } }
+
+/* 舞台ページの絵（右下に固定。目立たないよう薄く） */
+body.p-places::before { content: ''; position: fixed; z-index: -1; right: 0; bottom: 0; height: min(55vh, 500px); aspect-ratio: 1043 / 1449; background: url(../images/pic-7.svg) right bottom / contain no-repeat; opacity: .08; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-places::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .1; }
+.pl-cards, .pl-right { position: relative; isolation: isolate; }
+@media (max-width: 640px) {
+  body.p-places::before { display: none; }
+  /* スマホ：絵は国のリストの背景に敷く（余白は足さない） */
+  .pl-cards::before, .pl-right::before { content: ''; position: absolute; z-index: -1; top: 0; right: 0; width: min(62vw, 240px); height: 100%; max-height: 360px; background: url(../images/pic-7.svg) right top / contain no-repeat; opacity: .1; mix-blend-mode: multiply; pointer-events: none; }
+  :root[data-theme="dark"] .pl-cards::before, :root[data-theme="dark"] .pl-right::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .12; }
+}

@@ -15,6 +15,7 @@ import { directorPage } from './director.mjs';
 import { ARTISTIC_IDENTITIES, ARTISTIC_IDENTITY_DESCRIPTIONS, FORMS, PHOTOS, THEMES, artisticIdentityLabel, formLabel, genreLabel, line, settingLabel, setTagData, themeLabel } from './labels.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
+const IMAGES = join(HERE, '..', 'images');
 
 const GENRE_DESCRIPTIONS = {
   action: {
@@ -360,7 +361,7 @@ ${meigaza(t)}
 <details class="fold kan-fold" id="kanWantBox" open><summary><h2 class="rule">${t.kanWant}<span class="count" id="kanWantN"></span></h2></summary><ul class="kan-list" id="kanWant"></ul><p class="kan-empty" id="kanWantEmpty" hidden>${t.kanEmpty}</p></details>
 <details class="fold kan-fold" id="kanSeenBox"><summary><h2 class="rule">${t.kanSeen}<span class="count" id="kanSeenN"></span></h2></summary><ul class="kan-list" id="kanSeen"></ul></details>
 <section class="kan-tools"><p class="kan-note">${t.kanNote}</p><button type="button" id="kanExport" class="kan-btn">${t.kanExport}</button><span id="kanExportMsg" class="kan-msg" aria-live="polite"></span></section>`;
-  return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'kancho/', body, current: 'kancho', description: t.kanLead });
+  return layout({ lang, title: `${t.kanTitle}｜${SITE}`, root: '../../', path: 'watchlist/', body, current: 'kancho', description: t.kanLead });
 }
 
 function tagGuidePage(lang, { path, title, lead, note, indexLabel, items, grouped = false }) {
@@ -740,15 +741,16 @@ export function buildDirectors(data, out) {
   copyFileSync(join(HERE, 'icon.svg'), join(out, 'assets', 'icon.svg'));
   copyFileSync(join(HERE, 'apple-touch-icon.png'), join(out, 'assets', 'apple-touch-icon.png'));
   copyFileSync(join(HERE, 'og.png'), join(out, 'assets', 'og.png'));
-  copyFileSync(join(HERE, 'home-art.svg'), join(out, 'assets', 'home-art.svg')); // トップの絵
-  for (const { n } of PHOTOS) copyFileSync(join(HERE, `director-photo-${n}.svg`), join(out, 'assets', `director-photo-${n}.svg`)); // 監督ページの写真（3枚）
+  // 画像は sites/images/ にまとめて置く（assets/images/ に出す）
+  mkdirSync(join(out, 'assets', 'images'), { recursive: true });
+  for (const f of Array.from({ length: 11 }, (_, i) => `pic-${i + 1}.svg`)) copyFileSync(join(IMAGES, f), join(out, 'assets', 'images', f));
   copyFileSync(join(HERE, 'kancho.js'), join(out, 'assets', 'kancho.js')); // 観帳（全ページが読む） // 共有したときの画像（全ページ共通）
   // 全ページで分けあうデータ（assets/data/。検索・観帳・系譜・同じ年などが読む）
   buildData(data, out);
   for (const lang of LANGS) {
     const sorted = [...withPages].sort((a, b) => pick(a.name, lang).localeCompare(pick(b.name, lang), lang));
     writePage(out, [lang], homePage(lang, sorted, quoteSection(data, lang)));
-    writePage(out, [lang, 'kancho'], kanchoPage(lang));
+    writePage(out, [lang, 'watchlist'], kanchoPage(lang));
     writePage(out, [lang, 'identity'], artisticIdentityPage(lang, withPages));
     writePage(out, [lang, 'genres'], genrePage(lang, withPages));
     writePage(out, [lang, 'settings'], settingPage(lang, withPages));

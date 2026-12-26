@@ -27,7 +27,7 @@ story:
     source: https://www.tcm.com/articles/376200/lewis-milestone-profile
 films:
   - { year: 1930, title: { ja: "西部戦線異状なし", en: "All Quiet on the Western Front" }, representative: true, line: null }
-  - { year: 1931, title: { ja: "犯罪都市", en: "The Front Page" }, representative: true, line: null }
+  - { year: 1931, title: { ja: "犯罪都市", en: "The Front Page" }, representative: true, line: null, places: [chicago] }
   - { year: 1939, title: { ja: "廿日鼠と人間", en: "Of Mice and Men" }, representative: true, line: null }
   - { year: 1945, title: { ja: "激戦地", en: "A Walk in the Sun" }, line: null }
-  - { year: 1960, title: { ja: "オーシャンと十一人の仲間", en: "Ocean's 11" }, line: null }
+  - { year: 1960, title: { ja: "オーシャンと十一人の仲間", en: "Ocean's 11" }, line: null, places: [las-vegas] }

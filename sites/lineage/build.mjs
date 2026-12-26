@@ -28,7 +28,7 @@ export function lineageData(data) {
 
 
 export function buildLineage(data, out) {
-  copyAssets(out, 'lineage', HERE, ['app.js', 'style.css', 'roots-bg.svg']);
+  copyAssets(out, 'lineage', HERE, ['app.js', 'style.css']);
   const start = data.directors.find((d) => d.id === 'alfred-hitchcock')?.id ?? data.directors.find(hasPage)?.id ?? data.directors[0].id;
 
   const idx = index(data);

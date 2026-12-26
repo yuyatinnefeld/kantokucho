@@ -46,10 +46,10 @@ films:
   - { year: 1983, title: { ja: "シルクウッド", en: "Silkwood" }, line: null }   # Q1412037
   - { year: 1986, title: { ja: "心みだれて", en: "Heartburn" }, line: null }   # Q625429
   - { year: 1988, title: { ja: "ブルースが聞こえる", en: "Biloxi Blues" }, line: null }   # Q863335
-  - { year: 1988, title: { ja: "ワーキング・ガール", en: "Working Girl" }, line: null }   # Q126183
-  - { year: 1990, title: { ja: "ハリウッドにくちづけ", en: "Postcards from the Edge" }, line: null }   # Q1427222
+  - { year: 1988, title: { ja: "ワーキング・ガール", en: "Working Girl" }, line: null, places: [new-york] }   # Q126183
+  - { year: 1990, title: { ja: "ハリウッドにくちづけ", en: "Postcards from the Edge" }, line: null, places: [los-angeles] }   # Q1427222
   - { year: 1991, title: { ja: "心の旅", en: "Regarding Henry" }, line: null }   # Q603865
-  - { year: 1994, title: { ja: "ウルフ", en: "Wolf" }, line: null }   # Q930540
+  - { year: 1994, title: { ja: "ウルフ", en: "Wolf" }, line: null, places: [new-york] }   # Q930540
   - { year: 1996, title: { ja: "バードケージ", en: "バードケージ" }, line: null }   # Q1160005
   - { year: 1998, title: { ja: "パーフェクト・カップル", en: "Primary Colors" }, line: null }   # Q1480617
   - { year: 2000, title: { ja: "2999年異性への旅", en: "What Planet Are You From?" }, line: null }   # Q1431684

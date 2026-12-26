@@ -27,7 +27,7 @@ story:
     source: https://andscape.com/features/black-panther-director-ryan-coogler-prep-college-football-star-sacramento-state/
 
 films:
-  - { year: 2013, title: { ja: "フルートベール駅で", en: "Fruitvale Station" }, representative: true, line: null }
+  - { year: 2013, title: { ja: "フルートベール駅で", en: "Fruitvale Station" }, representative: true, line: null, places: [oakland] }
   - { year: 2015, title: { ja: "クリード チャンプを継ぐ男", en: "Creed" }, line: null, places: [philadelphia] }
   - { year: 2018, title: { ja: "ブラックパンサー", en: "Black Panther" }, representative: true, line: null }
   - { year: 2022, title: { ja: "ブラックパンサー/ワカンダ・フォーエバー", en: "Black Panther: Wakanda Forever" }, line: null }

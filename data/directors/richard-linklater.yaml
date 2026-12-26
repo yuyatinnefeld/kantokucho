@@ -27,7 +27,7 @@ story:
     source: https://www.dga.org/craft/dgaq/issues/1403-summer-2014/richard-linklater
 films:
   - { year: 1990, title: { ja: "スラッカー", en: "Slacker" }, line: null, places: [austin] }
-  - { year: 1993, title: { ja: "バッド・チューニング", en: "Dazed and Confused" }, representative: true, line: null }
+  - { year: 1993, title: { ja: "バッド・チューニング", en: "Dazed and Confused" }, representative: true, line: null, places: [austin] }
   - { year: 1995, title: { ja: "恋人までの距離(ディスタンス)", en: "Before Sunrise" }, representative: true, line: null, places: [vienna] }
   - { year: 1996, title: { ja: "SubUrbia", en: "SubUrbia" }, line: null }
   - { year: 1998, title: { ja: "ニュートン・ボーイズ", en: "The Newton Boys" }, line: null }
@@ -40,6 +40,6 @@ films:
   - { year: 2013, title: { ja: "ビフォア・ミッドナイト", en: "Before Midnight" }, line: null }
   - { year: 2014, title: { ja: "6才のボクが、大人になるまで。", en: "Boyhood" }, representative: true, line: null }
   - { year: 2016, title: { ja: "エブリバディ・ウォンツ・サム!!", en: "Everybody Wants Some!!" }, line: null }
-  - { year: 2023, title: { ja: "ヒットマン", en: "Hit Man" }, line: null }
-  - { year: 2025, title: { ja: "Blue Moon", en: "Blue Moon" }, line: null }
+  - { year: 2023, title: { ja: "ヒットマン", en: "Hit Man" }, line: null, places: [new-orleans] }
+  - { year: 2025, title: { ja: "Blue Moon", en: "Blue Moon" }, line: null, places: [new-york] }
   - { year: 2025, title: { ja: "Nouvelle Vague", en: "Nouvelle Vague" }, line: null }

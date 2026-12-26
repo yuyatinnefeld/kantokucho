@@ -32,7 +32,7 @@ story:
       en: "One of the script sources for My Own Private Idaho was a modern-day adaptation of Shakespeare’s Henry IV."
     source: https://www.criterion.com/current/posts/596-my-own-private-idaho-private-places
 films:
-  - { year: 1985, title: { ja: "マラノーチェ", en: "Mala Noche" }, line: null }
+  - { year: 1985, title: { ja: "マラノーチェ", en: "Mala Noche" }, line: null, places: [portland] }
   - { year: 1989, title: { ja: "ドラッグストア・カウボーイ", en: "Drugstore Cowboy" }, line: null, places: [portland] }
   - { year: 1991, title: { ja: "マイ・プライベート・アイダホ", en: "My Own Private Idaho" }, representative: true, line: null, places: [portland] }
   - { year: 1993, title: { ja: "カウガール・ブルース", en: "Even Cowgirls Get the Blues" }, line: null }
@@ -44,7 +44,7 @@ films:
   - { year: 2003, title: { ja: "エレファント", en: "Elephant" }, representative: true, line: null }
   - { year: 2005, title: { ja: "ラストデイズ", en: "Last Days" }, line: null }
   - { year: 2007, title: { ja: "パラノイドパーク", en: "Paranoid Park" }, line: null, places: [portland] }
-  - { year: 2008, title: { ja: "ミルク", en: "Milk" }, line: null }
+  - { year: 2008, title: { ja: "ミルク", en: "Milk" }, line: null, places: [san-francisco] }
   - { year: 2011, title: { ja: "永遠の僕たち", en: "Restless" }, line: null }
   - { year: 2012, title: { ja: "プロミスト・ランド", en: "Promised Land" }, line: null }
   - { year: 2015, title: { ja: "追憶の森", en: "The Sea of Trees" }, line: null }

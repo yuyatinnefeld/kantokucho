@@ -41,7 +41,7 @@ story:
       en: "Minnelli brought the tormented life of Vincent Van Gogh to the screen in Lust for Life (1956) with Kirk Douglas in the lead, and one critic notes he routinely cited it as his favourite of his films; harkening back to his days as a costume and set designer, he directed The Cobweb (1955), and Gigi (1958) brought him and his crew back to the city of Paris."
     source: https://www.bfi.org.uk/sight-and-sound/features/garlands-cobwebs-vincente-minnellis-ecstatic-vision
 films:
-  - { year: 1944, title: { ja: "若草の頃", en: "Meet Me in St. Louis" }, representative: true, line: null }
+  - { year: 1944, title: { ja: "若草の頃", en: "Meet Me in St. Louis" }, representative: true, line: null, places: [st-louis] }
   - { year: 1951, title: { ja: "巴里のアメリカ人", en: "An American in Paris" }, representative: true, line: null, places: [paris] }
   - { year: 1952, title: { ja: "悪人と美女", en: "The Bad and the Beautiful" }, line: null }
   - { year: 1953, title: { ja: "バンド・ワゴン", en: "The Band Wagon" }, line: null }

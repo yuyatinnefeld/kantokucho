@@ -39,7 +39,7 @@ story:
 films:
   - { year: 1987, title: { ja: "バッド・テイスト", en: "Bad Taste" }, line: null }
   - { year: 1989, title: { ja: "ミート・ザ・フィーブルズ/怒りのヒポポタマス", en: "Meet the Feebles" }, line: null }
-  - { year: 1992, title: { ja: "ブレインデッド", en: "Braindead" }, line: null }
+  - { year: 1992, title: { ja: "ブレインデッド", en: "Braindead" }, line: null, places: [wellington] }
   - { year: 1994, title: { ja: "乙女の祈り", en: "Heavenly Creatures" }, representative: true, line: null, places: [christchurch] }
   - { year: 1996, title: { ja: "さまよう魂たち", en: "The Frighteners" }, line: null }
   - { year: 2001, title: { ja: "ロード・オブ・ザ・リング", en: "The Lord of the Rings: The Fellowship of the Ring" }, representative: true, line: null }

@@ -27,9 +27,9 @@ story:
     source: https://www.documenta14.de/en/artists/5572/jonas-mekas
 
 films:
-  - { year: 1961, title: { ja: "Guns of the Trees", en: "Guns of the Trees" }, line: null }
+  - { year: 1961, title: { ja: "Guns of the Trees", en: "Guns of the Trees" }, line: null, places: [new-york] }
   - { year: 1964, title: { ja: "The Brig", en: "The Brig" }, line: null }
-  - { year: 1969, title: { ja: "Walden", en: "Walden" }, representative: true, line: null }
+  - { year: 1969, title: { ja: "Walden", en: "Walden" }, representative: true, line: null, places: [new-york] }
   - { year: 1972, title: { ja: "Reminiscences of a Journey to Lithuania", en: "Reminiscences of a Journey to Lithuania" }, representative: true, line: null }
   - { year: 1976, title: { ja: "Lost, Lost, Lost", en: "Lost, Lost, Lost" }, representative: true, line: null }
   - { year: 1986, title: { ja: "He Stands in a Desert Counting the Seconds of His Life", en: "He Stands in a Desert Counting the Seconds of His Life" }, line: null }

@@ -323,6 +323,38 @@ places:
   noirmoutier: { ja: ノワールムティエ島, en: "Noirmoutier", country: FR, region: europe, lon: -2.25, lat: 46.99, tag: { ja: "潮の満ち引きの、島", en: "An island of tides" } }
   auvers: { ja: オーヴェル＝シュル＝オワーズ, en: "Auvers-sur-Oise", country: FR, region: europe, lon: 2.17, lat: 49.07, tag: { ja: "ゴッホ最後の、麦畑の村", en: "The village of Van Gogh's last fields" } }
   cluj: { ja: クルージュ, en: Cluj, country: RO, region: europe, lon: 23.59, lat: 46.77, tag: { ja: "大学の、トランシルヴァニアの街", en: "A university city of Transylvania" } }
+  flint: { ja: フリント, en: "Flint", country: US, region: north-america, lon: -83.69, lat: 43.01, tag: { ja: "車の街が、さびれたあと", en: "A car town after the plants closed" } }
+  seattle: { ja: シアトル, en: "Seattle", country: US, region: north-america, lon: -122.33, lat: 47.61, tag: { ja: "雨と、コーヒーと、グランジの街", en: "Rain, coffee, and grunge" } }
+  dallas: { ja: ダラス, en: "Dallas", country: US, region: north-america, lon: -96.8, lat: 32.78, tag: { ja: "油と、テレビと、乾いた街", en: "Oil, television, and dry heat" } }
+  pittsburgh: { ja: ピッツバーグ, en: "Pittsburgh", country: US, region: north-america, lon: -79.99, lat: 40.44, tag: { ja: "橋と、製鉄の街", en: "A city of bridges and steel" } }
+  hawaii: { ja: ハワイ, en: "Hawaii", country: US, region: north-america, lon: -157.9, lat: 21.4, tag: { ja: "島と、基地と、常夏の海", en: "Islands, a naval base, and endless summer" } }
+  tulsa: { ja: タルサ, en: "Tulsa", country: US, region: north-america, lon: -95.99, lat: 36.15, tag: { ja: "油田と、中西部の少年たち", en: "Oil fields and Midwest teenagers" } }
+  savannah: { ja: サバンナ, en: "Savannah", country: US, region: north-america, lon: -81.1, lat: 32.08, tag: { ja: "苔むした広場と、南部の怪しさ", en: "Mossy squares and southern mystery" } }
+  kansas-city: { ja: カンザスシティ, en: "Kansas City", country: US, region: north-america, lon: -94.58, lat: 39.1, tag: { ja: "大平原の、中継点", en: "A waypoint on the plains" } }
+  memphis: { ja: メンフィス, en: "Memphis", country: US, region: north-america, lon: -90.05, lat: 35.15, tag: { ja: "ブルースと、ミシシッピの街", en: "Blues on the Mississippi" } }
+  nashville: { ja: ナッシュビル, en: "Nashville", country: US, region: north-america, lon: -86.78, lat: 36.16, tag: { ja: "カントリーと、夢の街", en: "Country music and dreams" } }
+  st-louis: { ja: セントルイス, en: "St. Louis", country: US, region: north-america, lon: -90.2, lat: 38.63, tag: { ja: "門と、ミシシッピの街", en: "A city of the Gateway Arch and the river" } }
+  albuquerque: { ja: アルバカーキ, en: "Albuquerque", country: US, region: north-america, lon: -106.65, lat: 35.08, tag: { ja: "乾いた砂漠と、空", en: "Dry desert and wide sky" } }
+  sacramento: { ja: サクラメント, en: "Sacramento", country: US, region: north-america, lon: -121.49, lat: 38.58, tag: { ja: "谷の、静かな州都", en: "A quiet state capital in the valley" } }
+  oakland: { ja: オークランド, en: "Oakland", country: US, region: north-america, lon: -122.27, lat: 37.8, tag: { ja: "湾の向こうの、働く街", en: "A working city across the bay" } }
+  omaha: { ja: オマハ, en: "Omaha", country: US, region: north-america, lon: -95.93, lat: 41.26, tag: { ja: "大平原の、ごく普通の街", en: "An ordinary city on the plains" } }
+  kokkola: { ja: コッコラ, en: "Kokkola", country: FI, region: europe, lon: 23.13, lat: 63.84, tag: { ja: "ボスニア湾の、港町", en: "A harbor town on the Gulf of Bothnia" } }
+  acapulco: { ja: アカプルコ, en: "Acapulco", country: MX, region: latin-america, lon: -99.89, lat: 16.85, tag: { ja: "断崖と、湾の保養地", en: "A cliffside resort on the bay" } }
+  tocopilla: { ja: トコピージャ, en: "Tocopilla", country: CL, region: latin-america, lon: -70.2, lat: -22.09, tag: { ja: "砂漠と、太平洋の港", en: "A desert port on the Pacific" } }
+  adana: { ja: アダナ, en: "Adana", country: TR, region: middle-east, lon: 35.32, lat: 37.0, tag: { ja: "綿花と、南の平野の街", en: "A southern city of cotton and plains" } }
+  whangara: { ja: ファンガラ, en: "Whangara", country: NZ, region: oceania, lon: 178.28, lat: -38.6, tag: { ja: "海と、マオリの村", en: "A Māori village by the sea" } }
+  ipoh: { ja: イポー, en: "Ipoh", country: MY, region: south-southeast-asia, lon: 101.08, lat: 4.6, tag: { ja: "石灰岩の丘と、古い街並み", en: "Limestone hills and old streets" } }
+  da-nang: { ja: ダナン, en: "Da Nang", country: VN, region: south-southeast-asia, lon: 108.2, lat: 16.05, tag: { ja: "海辺の、ベトナムの港町", en: "A coastal port city in Vietnam" } }
+  macau: { ja: マカオ, en: "Macau", country: MO, region: east-asia, lon: 113.54, lat: 22.2, tag: { ja: "賭場と、石畳の小さな街", en: "A small city of casinos and cobblestones" } }
+  svaneti: { ja: スヴァネティ, en: "Svaneti", country: GE, region: europe, lon: 42.7, lat: 43.0, tag: { ja: "石の塔と、雪の谷", en: "Stone towers and snowbound valleys" } }
+  monterey: { ja: モントレー, en: "Monterey", country: US, region: north-america, lon: -121.89, lat: 36.6, tag: { ja: "缶詰工場と、漁師の海辺", en: "A cannery coast of fishermen" } }
+  abadan: { ja: アーバーダーン, en: "Abadan", country: IR, region: middle-east, lon: 48.29, lat: 30.34, tag: { ja: "石油と、湾岸の港", en: "Oil and a Gulf port" } }
+  shiraz: { ja: シーラーズ, en: "Shiraz", country: IR, region: middle-east, lon: 52.54, lat: 29.59, tag: { ja: "詩と、庭園の古都", en: "An old city of poetry and gardens" } }
+  tabriz: { ja: タブリーズ, en: "Tabriz", country: IR, region: middle-east, lon: 46.29, lat: 38.08, tag: { ja: "北西の、古い市場の街", en: "An old bazaar city in the northwest" } }
+  kandahar: { ja: カンダハル, en: "Kandahar", country: AF, region: middle-east, lon: 65.71, lat: 31.62, tag: { ja: "砂漠と、国境の街", en: "A desert city near the border" } }
+  ribe: { ja: リーベ, en: "Ribe", country: DK, region: europe, lon: 8.77, lat: 55.33, tag: { ja: "北欧最古の、中世の町", en: "The oldest medieval town in Denmark" } }
+  atlanta: { ja: アトランタ, en: "Atlanta", country: US, region: north-america, lon: -84.39, lat: 33.75, tag: { ja: "南部の、桃の木の街", en: "A southern city of peach trees" } }
+  tasmania: { ja: タスマニア, en: "Tasmania", country: AU, region: oceania, lon: 146.6, lat: -42.0, tag: { ja: "森と、遠い南の島", en: "Forests on a faraway southern island" } }
 
 # 国のページの地図の範囲 [西, 東, 北, 南]（経度・緯度）。ない国は、都市の位置から自動で決める
 maps:

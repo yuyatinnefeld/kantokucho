@@ -31,5 +31,5 @@ story:
     source: https://www.walkerart.org/reader/interview-lizzie-borden-born-in-flames/
 
 films:
-  - { year: 1983, title: { ja: "Born in Flames", en: "Born in Flames" }, representative: true, line: null }
-  - { year: 1986, title: { ja: "Working Girls", en: "Working Girls" }, representative: true, line: null }
+  - { year: 1983, title: { ja: "Born in Flames", en: "Born in Flames" }, representative: true, line: null, places: [new-york] }
+  - { year: 1986, title: { ja: "Working Girls", en: "Working Girls" }, representative: true, line: null, places: [new-york] }

@@ -37,13 +37,13 @@ story:
       en: "One critic says Astaire ‘weightlessly swirled through a polished and heavenly space’ while Kelly’s screen presence carries something desperate, an attention-getting excessiveness; TCM puts it as where Fred tapped, Gene stomped, and Kelly eschewed long-term dance partners along the lines of Astaire’s association with Ginger Rogers. Invitation to the Dance (1956), which Kelly choreographed, directed and danced in, tells three stories only through dance, without dialogue, and was a success overseas but failed domestically."
     source: https://www.tcm.com/articles/154948/invitation-to-the-dance
 films:
-  - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Stanley Donen"], representative: true, line: null }
-  - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Stanley Donen"], representative: true, line: null }
+  - { year: 1949, title: { ja: "踊る大紐育", en: "On the Town" }, co_directors: ["Stanley Donen"], representative: true, line: null, places: [new-york] }
+  - { year: 1952, title: { ja: "雨に唄えば", en: "Singin' in the Rain" }, co_directors: ["Stanley Donen"], representative: true, line: null, places: [los-angeles] }
   - { year: 1955, title: { ja: "いつも上天気", en: "It's Always Fair Weather" }, co_directors: ["Stanley Donen"], representative: true, line: null }
   - { year: 1956, title: { ja: "舞踏への招待", en: "Invitation to the Dance" }, line: null }
   - { year: 1957, title: { ja: "ハッピー・ロード", en: "The Happy Road" }, line: null }
   - { year: 1958, title: { ja: "The Tunnel of Love", en: "The Tunnel of Love" }, line: null }
   - { year: 1962, title: { ja: "ジゴ", en: "Gigot" }, line: null }
   - { year: 1967, title: { ja: "プレイラブ48章", en: "A Guide for the Married Man" }, line: null }
-  - { year: 1969, title: { ja: "ハロー・ドーリー!", en: "Hello, Dolly!" }, line: null }
+  - { year: 1969, title: { ja: "ハロー・ドーリー!", en: "Hello, Dolly!" }, line: null, places: [new-york] }
   - { year: 1970, title: { ja: "テキサスの五人の仲間", en: "The Cheyenne Social Club" }, line: null }

@@ -33,7 +33,7 @@ story:
     source: https://theasc.com/?p=24309
 
 films:
-  - { year: 1930, title: { ja: "Salt for Svanetia", en: "Salt for Svanetia" }, line: null }
+  - { year: 1930, title: { ja: "Salt for Svanetia", en: "Salt for Svanetia" }, line: null, places: [svaneti] }
   - { year: 1932, title: { ja: "Nail in the Boot", en: "Nail in the Boot" }, line: null }
   - { year: 1954, title: { ja: "True Friends", en: "True Friends" }, line: null }
   - { year: 1955, title: { ja: "The First Echelon", en: "The First Echelon" }, line: null }
