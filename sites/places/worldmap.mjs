@@ -73,7 +73,7 @@ export function countryMap({ box, pins, title, countLabel, dotMin = 14, dotK = 0
       side = k; placed.push(r); break;
     }
     const label = esc(p.name + '　' + countLabel(p.count));
-    return '<a class="pm-pin' + (side ? ' ' + side : '') + '" href="' + esc(p.href || '#' + p.id) + '"' + (p.region ? ' data-region="' + esc(p.region) + '"' : '') + ' style="left:' + p.x.toFixed(2) + '%;top:' + p.y.toFixed(2) + '%;--s:' + Math.round(dotPx(p)) + 'px" aria-label="' + label + '"><i class="pm-dot"></i><span class="pm-name">' + esc(p.name) + '<small>' + p.count + '</small></span></a>';
+    return '<a class="pm-pin' + (side ? ' ' + side : '') + '" href="' + esc(p.href || '#' + p.id) + '"' + (p.region ? ' data-region="' + esc(p.region) + '"' : '') + ' style="left:' + p.x.toFixed(2) + '%;top:' + p.y.toFixed(2) + '%;--s:' + Math.round(dotPx(p)) + 'px;--m:' + Math.round(6 + Math.min(p.count, 30) * 0.3) + 'px" aria-label="' + label + '"><i class="pm-dot"></i><span class="pm-name">' + esc(p.name) + '<small>' + p.count + '</small></span></a>';
   }).join('');
   return '<div class="pm" style="aspect-ratio:' + vw.toFixed(2) + ' / ' + vh.toFixed(2) + ';--ar:' + (vw / vh).toFixed(3) + '">' + svg + html + '</div>';
 }

@@ -26,6 +26,6 @@ story:
       en: "For the live-action film he drew on United 93 and Captain Phillips for their realistic handling of confined spaces, and on The Mist and The Road for mood. He first made Seok-wu's child a boy but changed the role after meeting Kim Su-an. He says his animated films covered similar ground, and he felt he risked getting stuck in a rut."
     source: https://www.koreajoongangdaily.com/entertainment/busan-director-reflects-on-films-wild-ride-yeon-sanghos-first-liveaction-movie-was-a-historic-success-so-why-is-he-still-worrying/11534998
 films:
-  - { year: 2011, title: { ja: "豚の王", en: "The King of Pigs" }, representative: true, line: null }
-  - { year: 2016, title: { ja: "新感染 ファイナル・エクスプレス", en: "Train to Busan" }, representative: true, line: null }
-  - { year: 2020, title: { ja: "新感染半島 ファイナル・ステージ", en: "Peninsula" }, line: null }
+  - { year: 2011, title: { ja: "豚の王", en: "The King of Pigs" }, representative: true, line: null, places: [seoul] }
+  - { year: 2016, title: { ja: "新感染 ファイナル・エクスプレス", en: "Train to Busan" }, representative: true, line: null, places: [seoul, busan] }
+  - { year: 2020, title: { ja: "新感染半島 ファイナル・ステージ", en: "Peninsula" }, line: null, places: [incheon] }

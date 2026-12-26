@@ -8,6 +8,16 @@ places:
   new-york: { ja: ニューヨーク, en: New York, country: US, region: north-america, lon: -74, lat: 40.71, tag: { ja: "高層ビルと、すれ違う人々", en: "Skyscrapers and passing strangers" } }
   los-angeles: { ja: ロサンゼルス, en: Los Angeles, country: US, region: north-america, lon: -118.24, lat: 34.05, tag: { ja: "映画の都、光と虚構", en: "The dream factory of light and illusion" } }
   seoul:    { ja: ソウル, en: Seoul, country: KR, region: east-asia, lon: 126.98, lat: 37.57, tag: { ja: "坂と団地と、熱のある街", en: "Hills, high-rises, and heat" } }
+  busan: { ja: 釜山, en: Busan, country: KR, region: east-asia, lon: 129.08, lat: 35.18, tag: { ja: "海と坂と、港町の熱", en: "Sea, slopes, and port-town heat" } }
+  gwangju: { ja: 光州, en: Gwangju, country: KR, region: east-asia, lon: 126.85, lat: 35.16, tag: { ja: "抵抗の記憶を抱く街", en: "A city that carries the memory of resistance" } }
+  suwon: { ja: 水原, en: Suwon, country: KR, region: east-asia, lon: 127.03, lat: 37.26, tag: { ja: "城壁に囲まれた古い街", en: "An old city ringed by fortress walls" } }
+  gangneung: { ja: 江陵, en: Gangneung, country: KR, region: east-asia, lon: 128.88, lat: 37.75, tag: { ja: "東の海と、松林の浜", en: "Eastern sea and pine-lined shore" } }
+  incheon: { ja: 仁川, en: Incheon, country: KR, region: east-asia, lon: 126.71, lat: 37.46, tag: { ja: "港と、海風の街", en: "Harbor and sea wind" } }
+  namwon: { ja: 南原, en: Namwon, country: KR, region: east-asia, lon: 127.39, lat: 35.41, tag: { ja: "春香伝の恋が生まれた町", en: "The town of the Chunhyang love story" } }
+  miryang: { ja: 密陽, en: Miryang, country: KR, region: east-asia, lon: 128.75, lat: 35.5, tag: { ja: "陽ざしの、小さな地方都市", en: "A small provincial city under strong sun" } }
+  paju: { ja: 坡州, en: Paju, country: KR, region: east-asia, lon: 126.78, lat: 37.76, tag: { ja: "北の国境に近い町", en: "A town close to the northern border" } }
+  tongyeong: { ja: 統営, en: Tongyeong, country: KR, region: east-asia, lon: 128.43, lat: 34.85, tag: { ja: "南の海に面した、島影の港町", en: "A southern port town among island silhouettes" } }
+  gokseong: { ja: 谷城, en: Gokseong, country: KR, region: east-asia, lon: 127.29, lat: 35.28, tag: { ja: "山あいの、小さな村", en: "A small village among the mountains" } }
   taipei:   { ja: 台北, en: Taipei, country: TW, region: east-asia, lon: 121.56, lat: 25.04, tag: { ja: "湿った夜と、都市の孤独", en: "Humid nights, urban loneliness" } }
   hong-kong: { ja: 香港, en: Hong Kong, country: HK, region: east-asia, lon: 114.17, lat: 22.32, tag: { ja: "密集した、ネオンの迷路", en: "A neon maze packed tight" } }
   rome:     { ja: ローマ, en: Rome, country: IT, region: europe, lon: 12.5, lat: 41.9, tag: { ja: "廃墟の上に生きる、永遠の都", en: "The eternal city living on ruins" } }

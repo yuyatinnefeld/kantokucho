@@ -33,4 +33,4 @@ films:
   - { year: 2008, title: { ja: "映画は映画だ", en: "Rough Cut" }, line: null }
   - { year: 2010, title: { ja: "義兄弟 SECRET REUNION", en: "Secret Reunion" }, representative: true, line: null }
   - { year: 2011, title: { ja: "高地戦", en: "The Front Line" }, representative: true, line: null }
-  - { year: 2017, title: { ja: "タクシー運転手　～約束は海を越えて～", en: "A Taxi Driver" }, representative: true, line: null }
+  - { year: 2017, title: { ja: "タクシー運転手　～約束は海を越えて～", en: "A Taxi Driver" }, representative: true, line: null, places: [seoul, gwangju] }

@@ -15,6 +15,8 @@ const ROOT = '../../';
 const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja);
 
 // 国のページ：#都市 のリンク（地図の点・作品の都市タグ）で、その都市の一覧を開いて、そこへ移る
+const OTHER_COUNTRIES = new Set(['KR']);
+const OTHER_KEEP = new Set(['busan']); // 2本以下でも「その他」に入れない都市
 const OPEN_SCRIPT = `<script>
 (function () {
   function open(id) {
@@ -24,6 +26,8 @@ const OPEN_SCRIPT = `<script>
     var el = id && document.getElementById(id);
     if (!el || el.tagName !== 'DETAILS') return false;
     el.open = true;
+    var up = el.parentElement && el.parentElement.closest('details');
+    if (up) up.open = true;
     var map = toMap && document.getElementById('map');
     // 地図は画面の真ん中へ。ページの読み込みで高さが変わっても、もう一度合わせる
     var go = function () { (map || el).scrollIntoView({ block: map ? 'center' : 'nearest' }); };
@@ -175,6 +179,14 @@ ${maps}
   <ul class="pl-films">${rows}</ul>
 </details>`;
       };
+      // 2本以下の都市は「その他」にまとめる（OTHER_COUNTRIES の国だけ）
+      const rightCities = (kk) => {
+        if (!OTHER_COUNTRIES.has(kk.code)) return kk.cities.map(section).join('\n');
+        const main = kk.cities.filter((c) => c.films.length > 2 || OTHER_KEEP.has(c.id)), rest = kk.cities.filter((c) => c.films.length <= 2 && !OTHER_KEEP.has(c.id));
+        if (!rest.length) return main.map(section).join('\n');
+        const n = new Set(rest.flatMap((c) => c.films.map((x) => x.f))).size;
+        return main.map(section).join('\n') + `<details class="place pl-other" id="other"><summary><span class="pl-city">${esc(t.placesOther)}</span><span class="pl-n">${esc(t.placesCount(n))}</span></summary>${rest.map(section).join('\n')}</details>`;
+      };
       const map = countryMap({ box: mapBox(k.code, k.cities, data.places.maps), title: t.placesMapLabel(country(k.code)), countLabel: t.placesCount,
         pins: k.cities.map((c) => ({ id: c.id, name: pick(c, lang), lon: c.lon, lat: c.lat, count: c.films.length })) });
       writePage(out, [lang, 'map', slug(k.code)], layout({
@@ -188,7 +200,7 @@ ${maps}
 </section>
 <div class="pl-split">
   <div class="pl-left" id="map">${map}</div>
-  <div class="pl-right">${k.cities.map(section).join('\n')}
+  <div class="pl-right">${rightCities(k)}
   <p class="pl-share-note">${esc(t.placesShareNote)}</p>${shelvesFor([slug(k.code), k.region])}</div>
 </div>`,
         tail: OPEN_SCRIPT,

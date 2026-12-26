@@ -37,7 +37,7 @@ story:
     source: https://www.bfi.org.uk/lists/6-essential-directors-golden-age-south-korean-cinema
 films:
   - { year: 1955, title: { ja: "陽山道", en: "Yangsan Province" }, line: null }
-  - { year: 1960, title: { ja: "下女", en: "The Housemaid" }, representative: true, line: null }
+  - { year: 1960, title: { ja: "下女", en: "The Housemaid" }, representative: true, line: null, places: [seoul] }
   - { year: 1963, title: { ja: "Goryeojang", en: "Goryeojang" }, line: null }
   - { year: 1969, title: { ja: "レンの哀歌", en: "Elegy of Ren" }, line: null }
   - { year: 1971, title: { ja: "火女", en: "Woman of Fire" }, line: null }
