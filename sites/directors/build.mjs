@@ -754,7 +754,7 @@ export function buildDirectors(data, out) {
     writePage(out, [lang, 'settings'], settingPage(lang, withPages));
     writePage(out, [lang, 'forms'], formPage(lang, withPages));
     writePage(out, [lang, 'themes'], themePage(lang, withPages));
-    for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], d.born ? sorted.filter((o) => o.born === d.born && o.id !== d.id) : [], recs.get(d.id) || []));
+    for (const d of withPages) writePage(out, [lang, 'd', d.id], directorPage(lang, d, idx, movesOf.get(d.id) || [], nextOf.get(d.id) || [], shelvesOf.get(d.id) || [], recs.get(d.id) || []));
   }
   return withPages.length;
 }

@@ -688,27 +688,6 @@ article.about h3 { font-size: 14px; }
 p > .year-jump { margin-left: 0; }
 .fold > summary .rule:has(.year-jump) { flex-wrap: wrap; row-gap: 8px; }
 
-/* 同い年の監督：年齢の軸に作品の点を並べる */
-.peers { margin-top: 21px; }
-.prow { display: grid; grid-template-columns: 15em minmax(0, 1fr); gap: 0 28px; align-items: center; padding: 18px 10px; border-bottom: 1px solid var(--hair); border-radius: 8px; }
-a.prow:hover { background: var(--hover); color: var(--ink); }
-.prow.me { background: color-mix(in srgb, var(--accent) 8%, transparent); }
-.prow.axis { border-bottom: 0; padding-bottom: 0; }
-.pwho { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.pwho .nm { font-family: var(--serif); font-weight: 600; font-size: 16px; }
-.prow.me .nm { color: var(--accent); }
-.pmeta { font-size: 11px; color: var(--muted); }
-.pline { font-family: var(--serif); font-size: 12px; line-height: 1.75; color: var(--sub); }
-.ptrack { position: relative; display: block; height: 22px; }
-.ptick { position: absolute; transform: translateX(-50%); font-size: 11px; color: var(--muted); white-space: nowrap; }
-.pgrid { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--hair); }
-.pspan { position: absolute; top: 10px; height: 2px; background: color-mix(in srgb, var(--gen-4) 35%, transparent); }
-.pdot { position: absolute; top: 6px; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; background: var(--gen-4); box-shadow: 0 0 0 1.5px var(--paper); }
-.prow.me .pdot { background: var(--accent); }
-.prow.me .pspan { background: color-mix(in srgb, var(--accent) 40%, transparent); }
-.prow .pdot.gold { background: #E0A81E; width: 14px; height: 14px; margin-left: -7px; top: 4px; }
-@media (max-width: 640px) { .prow { grid-template-columns: 1fr; gap: 8px; } .prow.axis > span:first-child { display: none; } }
-
 /* 同じ仲間：運動の色（--g）の帯に、仲間のカードを並べる */
 .mgroup { margin: 24px 0; padding: 27px 18px; border-top: 4px solid var(--g); border-radius: 4px 4px 12px 12px; background: color-mix(in srgb, var(--g) 7%, transparent); }
 .mgroup h3 { margin: 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; font-family: var(--serif); font-size: 19px; }
@@ -799,11 +778,6 @@ article.about p, .prose p { margin: 1.5em 0; }
 .era-list a { color: var(--ink); }
 .era-list a:hover { color: var(--accent); }
 .era-more { margin: 14px 0 0; font-size: 13px; }
-.era-peers { margin-top: 18px; padding-top: 4px; border-top: 1px dotted var(--hair); }
-.era-peers > summary { padding: 10px 0; font-size: 13px; cursor: pointer; list-style: none; }
-.era-peers > summary::-webkit-details-marker { display: none; }
-.era-peers > summary::before { content: "＋"; display: inline-block; width: 1.4em; color: var(--accent); }
-.era-peers[open] > summary::before { content: "－"; }
 
 
 /* 作風と棚：立ち位置を見出しに、運動の核と並べる */
@@ -820,6 +794,9 @@ a.id-chip { cursor: pointer; }
 a.id-chip:hover, a.id-chip[aria-expanded="true"] { border-style: solid; border-color: var(--accent); color: var(--accent); }
 .id-desc { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--accent-soft); }
 .id-desc[hidden] { display: none; }
+.id-n { margin-left: 6px; font-size: 11px; color: var(--muted); }
+a.id-chip.inherited .id-n { color: inherit; opacity: .7; }
+.id-desc-n { font-size: 12px; color: var(--accent); }
 .id-desc-t { font-family: var(--serif); font-size: 16px; font-weight: 400; }
 .id-desc-p { margin: 4px 0 6px; font-size: 13px; line-height: 1.75; color: var(--sub); }
 .id-desc a { font-size: 12px; color: var(--accent); }
@@ -846,7 +823,6 @@ a.id-chip.fixed:hover { border-color: var(--accent); color: var(--accent); }
 /* その年の世界：見出しを中身（15px）より大きく */
 .era-h { margin: 26px 0 8px; padding-left: 10px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 18px; font-weight: 400; letter-spacing: .02em; text-transform: none; line-height: 1.4; color: var(--ink); }
 .era-body > .era-h:first-child { margin-top: 6px; }
-.era-peers > summary { font-size: 15px; }
 /* カードの中の見出しは、どれも同じ大きさ・形にそろえる（中身の15pxより大きく） */
 .era-h, .filmography-label, .cinema-card-body .profile-label {
   display: block; margin: 26px 0 10px; padding-left: 10px; border-left: 3px solid var(--accent);
@@ -1241,3 +1217,4 @@ body a.meet-btn.main:hover, .meet-btn.main, .meet-btn.main:hover { color: var(--
 :is(.rt-steps, .three-nav) li:nth-child(n) .dir-step::before, :is(.rt-steps, .three-nav) li:nth-child(n) .dir-step::after { content: none; }
 :is(.rt-steps, .three-nav) .dir-step:hover { border-color: var(--ink); box-shadow: none; }
 :is(.rt-steps, .three-nav) .dir-step:is([aria-current="step"], [aria-expanded="true"]) { border-color: var(--accent-fill); background: color-mix(in srgb, var(--accent-fill) 12%, transparent); color: var(--ink); }
+.deep-main .style-body > .id-desc + .style-sentence { margin-top: 20px; }

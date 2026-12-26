@@ -489,6 +489,62 @@
     if (hash.length) { var s = h('a', 'suggest-search', T.suggestSearch); s.href = '../search/#' + hash.join('&'); suggestEl.appendChild(s); }
     suggestEl.hidden = false;
   }
+  // 何歳で撮ったか：選んだ人ごとに、作品を撮った年齢の位置に点を置く。点を押す（触れる）と、題名を下に出す
+  function drawAges(host) {
+    var rows = picks.map(function (id) {
+      var d = byId[id];
+      var fs = (d.films || []).filter(function (f) { return Number.isInteger(f[0]) && Number.isInteger(d.born); });
+      return { id: id, d: d, fs: fs };
+    }).filter(function (r) { return r.fs.length; });
+    if (!rows.length) return;
+    var ages = [];
+    rows.forEach(function (r) { r.fs.forEach(function (f) { ages.push(f[0] - r.d.born); }); });
+    var lo = Math.floor(Math.min.apply(null, ages) / 10) * 10, hi = Math.ceil((Math.max.apply(null, ages) + 1) / 10) * 10;
+    function x(a) { return (((a - lo) / (hi - lo)) * 100).toFixed(2) + '%'; }
+    function ageText(a) { return T.ageUnit.replace('{n}', a); }
+    function ttl(f) { return (LANG === 'ja' ? f[1] || f[2] : f[2] || f[1]) || ''; }
+    var box = h('div', 'ages');
+    box.appendChild(h('h3', 'compare-h2', T.ageHeading));
+    box.appendChild(h('p', 'compare-lead', T.ageLead));
+    var chart = h('div', 'peers');
+    var caption = h('p', 'age-cap'); caption.setAttribute('aria-live', 'polite'); caption.setAttribute('data-hint', T.ageHint);
+    var axis = h('div', 'prow axis'); axis.setAttribute('aria-hidden', 'true'); axis.appendChild(h('span'));
+    var at = h('span', 'ptrack');
+    for (var a = lo; a <= hi; a += 10) { var tk = h('span', 'ptick', ageText(a)); tk.style.left = x(a); at.appendChild(tk); }
+    axis.appendChild(at); chart.appendChild(axis);
+    rows.forEach(function (r) {
+      var row = h('div', 'prow');
+      var who = h('span', 'pwho'); who.appendChild(h('span', 'nm', name(r.id)));
+      row.appendChild(who);
+      var tr = h('span', 'ptrack');
+      for (var g = lo; g <= hi; g += 10) { var gi = h('i', 'pgrid'); gi.style.left = x(g); tr.appendChild(gi); }
+      var ar = r.fs.map(function (f) { return f[0] - r.d.born; });
+      var sp = h('i', 'pspan'); sp.style.left = x(Math.min.apply(null, ar)); sp.style.width = 'calc(' + x(Math.max.apply(null, ar)) + ' - ' + x(Math.min.apply(null, ar)) + ')'; tr.appendChild(sp);
+      var gold = {};
+      (r.d.awards || []).forEach(function (w) { if (w.film) { gold[w.film.ja || ''] = 1; gold[w.film.en || ''] = 1; } });
+      r.fs.forEach(function (f) {
+        var age = f[0] - r.d.born, top = !!(gold[f[1]] || gold[f[2]]);
+        var dot = h('button', 'pdot' + (top ? ' gold' : '')); dot.type = 'button'; dot.style.left = x(age);
+        var txt = name(r.id) + ' · ' + ageText(age) + ' ' + ttl(f);
+        dot.title = ageText(age) + ' ' + ttl(f); dot.setAttribute('aria-label', txt);
+        function show() {
+          var on = chart.querySelector('.pdot.on'); if (on) on.classList.remove('on');
+          dot.classList.add('on');
+          caption.textContent = '';
+          caption.appendChild(h('span', 'age-who', name(r.id)));
+          caption.appendChild(h('span', 'age-at', ageText(age)));
+          caption.appendChild(h('strong', 'age-film', ttl(f)));
+          caption.classList.add('has');
+        }
+        dot.addEventListener('mouseenter', show); dot.addEventListener('focus', show); dot.addEventListener('click', show);
+        tr.appendChild(dot);
+      });
+      row.appendChild(tr); chart.appendChild(row);
+    });
+    box.appendChild(chart); box.appendChild(caption);
+    host.appendChild(box);
+  }
+
   function drawCompare() {
     if (!compareEl) return;
     if (picks.length < 2) { compareEl.hidden = true; compareEl.textContent = ''; if (suggestEl) { suggestEl.hidden = true; suggestEl.textContent = ''; } return; }
@@ -529,6 +585,7 @@
         });
       });
       var wrap = h('div', 'compare-wrap'); wrap.appendChild(table); compareEl.appendChild(wrap);
+      drawAges(compareEl);
       // 同じテーマ × ちがう表現上の個性
       var lines = [];
       for (var i = 0; i < picks.length; i++) for (var j = i + 1; j < picks.length; j++) {

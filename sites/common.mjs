@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { esc } from '../scripts/lib.mjs';
 
 // 系譜・推し・同年の図のページで使う欧文フォント
-export const GRAPH_FONTS = '<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">';
+export const GRAPH_FONTS = '<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter:wght@400;500;700&display=swap" onload="this.onload=null;this.rel=\'stylesheet\'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Inter:wght@400;500;700&display=swap"></noscript>';
 
 // もう一方の言語
 export const otherLang = (lang) => (lang === 'ja' ? 'en' : 'ja');

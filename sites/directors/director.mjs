@@ -44,34 +44,6 @@ const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.tit
 // タグの並べ方（日本語は「・」、英語は「, 」）
 const tagJoin = (lang) => (lang === 'ja' ? '・' : ', ');
 
-// 同い年の監督：本人を含めて、年齢の軸の上に作品を点で置く。最初の1本が早い順
-function peersChart(c) {
-  const { lang, t, d, peers, link } = c;
-  const age = (o, f) => f.year - o.born;
-  const rows = [d, ...peers].map((o) => ({ o, ages: (o.films || []).map((f) => age(o, f)) }))
-    .sort((a, b) => !!a.o.partial - !!b.o.partial || Math.min(...a.ages, 999) - Math.min(...b.ages, 999)); // 一部の作品しかない監督は、最初の1本が分からないので後ろ
-  const all = rows.flatMap((r) => r.ages);
-  if (!all.length) return `<p class="what">${peers.map((o) => `<a href="${link(o.id)}">${esc(pick(o.name, lang))}</a>`).join(t.listSep)}</p>`;
-  const lo = Math.floor(Math.min(...all) / 10) * 10, hi = Math.ceil((Math.max(...all) + 1) / 10) * 10;
-  const x = (a) => `${(((a - lo) / (hi - lo)) * 100).toFixed(2)}%`;
-  const ticks = [];
-  for (let a = lo; a <= hi; a += 10) ticks.push(a);
-  const row = ({ o, ages }) => {
-    const first = ages.length ? Math.min(...ages) : null;
-    const meta = `${esc(o._country[lang])}${first != null && !o.partial ? ` ・ ${t.peersFirst(first)}` : ''}${o.partial ? ` ・ ${t.partialNote}` : ''}`;
-    const oline = dirLine(o, lang) ? `<span class="pline" lang="${lineLang(o, lang)}">${esc(dirLine(o, lang))}</span>` : '';
-    const grid = ticks.map((a) => `<i class="pgrid" style="left:${x(a)}"></i>`).join('');
-    const span = ages.length ? `<i class="pspan" style="left:${x(first)};width:calc(${x(Math.max(...ages))} - ${x(first)})"></i>` : '';
-    const dots = (o.films || []).map((f) => `<i class="pdot${f._awards ? ' gold' : ''}" style="left:${x(age(o, f))}" title="${esc(`${t.peersAge(age(o, f))} ${filmTitle(f, lang)}`)}"></i>`).join('');
-    return `<a class="prow${o.id === d.id ? ' me' : ''}" href="${link(o.id)}"><span class="pwho"><span class="nm">${esc(pick(o.name, lang))}</span><span class="pmeta">${meta}</span>${oline}</span><span class="ptrack">${grid}${span}${dots}</span></a>`;
-  };
-  return `<p class="src">${t.peersLead}</p>
-<div class="peers">
-<div class="prow axis" aria-hidden="true"><span></span><span class="ptrack">${ticks.map((a) => `<span class="ptick" style="left:${x(a)}">${t.peersAge(a)}</span>`).join('')}</span></div>
-${rows.map(row).join('\n')}
-</div>`;
-}
-
 // ヒーローの一文：テーマを並べる
 function themeSentence({ lang, t, d, home }) {
   const themes = (d.themes || []).map((theme) => {
@@ -160,6 +132,20 @@ function workCard({ lang, t, d, home, films, idx, link }) {
         ${filmography}${execSection}`, bodyClass: 'cinema-work-body' });
 }
 
+// 表現上の個性ごとの監督の数（全体で1回だけ数える）。total は、個性を1つ以上持つ監督の数
+function identityCounts(idx) {
+  if (idx._idCounts) return idx._idCounts;
+  const m = new Map(); let total = 0;
+  for (const o of idx.byId.values()) {
+    const ids = o.artistic_identities || [];
+    if (!ids.length) continue;
+    total++;
+    for (const id of new Set(ids)) m.set(id, (m.get(id) || 0) + 1);
+  }
+  m.total = total;
+  return (idx._idCounts = m);
+}
+
 // 作風と棚：立ち位置（見出し）・運動の核との比べ方・世界観・棚。表現上の個性の説明は、チップを押したときだけ出す
 function styleCard({ lang, t, d, idx, home, shelves }) {
   const mine = d.artistic_identities || [];
@@ -169,8 +155,11 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
   };
   const pos = position(d, idx.movements);
   const core = pos?.movement?.artistic_identities || [];
+  // 表現上の個性を持つ監督の数（珍しさを添える）。いちばん珍しい個性の説明は、最初から開いておく
+  const counts = identityCounts(idx);
+  const lead = [...mine].sort((a, b) => (counts.get(a) || 1) - (counts.get(b) || 1))[0];
   // 表現上の個性のチップ。押すと説明が開く（JS が使えないときは主義のページへ移る）
-  const idChip = (identity, cls) => `<a class="id-chip ${cls}" href="${home}identity/#${identity}" aria-expanded="false" data-name="${esc(artisticIdentityLabel(identity, lang))}" data-go="${esc(t.idLink(artisticIdentityLabel(identity, lang)))}" data-desc="${esc(ARTISTIC_IDENTITY_DESCRIPTIONS[identity].focus[lang])}">${esc(artisticIdentityLabel(identity, lang))}</a>`;
+  const idChip = (identity, cls) => `<a class="id-chip ${cls}" href="${home}identity/#${identity}" aria-expanded="${identity === lead ? 'true' : 'false'}" data-n="${esc(t.idCountLong(counts.get(identity) || 1, counts.total))}" data-name="${esc(artisticIdentityLabel(identity, lang))}" data-go="${esc(t.idLink(artisticIdentityLabel(identity, lang)))}" data-desc="${esc(ARTISTIC_IDENTITY_DESCRIPTIONS[identity].focus[lang])}">${esc(artisticIdentityLabel(identity, lang))}<small class="id-n">${esc(t.idCount(counts.get(identity) || 1))}</small></a>`;
   let head = '', identities = '';
   if (pos) {
     // 運動の名前は、文の中でリンクにする
@@ -185,15 +174,15 @@ function styleCard({ lang, t, d, idx, home, shelves }) {
   if (mine.length) {
     identities = `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblIdentity)}</span><div class="id-chips">${mine.map((identity) => idChip(identity, core.includes(identity) ? 'inherited' : 'own')).join('')}</div></div>`;
   }
-  const idPanel = mine.length ? `<div class="id-desc" hidden><strong class="id-desc-t"></strong><p class="id-desc-p"></p><a href="${home}identity/"></a></div>` : '';
+  const idPanel = mine.length ? `<div class="id-desc"><strong class="id-desc-t">${esc(artisticIdentityLabel(lead, lang))}</strong> <span class="id-desc-n">${esc(t.idCountLong(counts.get(lead) || 1, counts.total))}</span><p class="id-desc-p">${esc(ARTISTIC_IDENTITY_DESCRIPTIONS[lead].focus[lang])}</p><a href="${home}identity/#${lead}">${esc(t.idLink(artisticIdentityLabel(lead, lang)))}</a></div>` : '';
   const themes = (d.themes || []).map((theme) => `<a class="setting-tag" href="${home}themes/#${theme}">${esc(themeLabel(theme, lang))}</a>`).join('');
   const themeRow = themes ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblTheme)}</span><div class="profile-tags profile-themes">${themes}</div></div>` : '';
   const settings = (d.settings || []).map((setting) => `<a class="setting-tag" href="${home}settings/#${setting}">${esc(settingLabel(setting, lang))}</a>`).join('');
   const settingRow = settings ? `<div class="profile-tag-group"><span class="profile-label">${esc(t.lblSetting)}</span><div class="profile-tags profile-themes">${settings}</div></div>` : '';
   // 表現上の個性・テーマ・世界観は、スマホでは「すべて見る」で折りたたむ（広い画面では、いつも開いていて、見出しは出さない）
-  const tagRows = [identities, idPanel, themeRow, settingRow].filter(Boolean).join('\n    ');
+  const tagRows = [themeRow, settingRow].filter(Boolean).join('\n    ');
   const fold = tagRows ? `<details class="deep-more style-fold" open><summary>${esc(t.deepAll)}</summary><div class="style-fold-body">${tagRows}</div></details>` : '';
-  const body = [head, fold].filter(Boolean).join('\n    ');
+  const body = [identities, idPanel, head, fold].filter(Boolean).join('\n    ');
   return body ? deepBlock({ t, icon: 'style', title: t.styleTitle, lead: esc(t.styleLead), preview: `<div class="style-body">${body}</div>` }) : '';
 }
 
@@ -242,7 +231,7 @@ function movementCard({ t, d, idx, lang, home, link, moves }) {
 
 // その年の世界：最初の長編の年（なければ生まれた年）に、どの運動が進んでいたか・これから始まるか、どんな作品が撮られたか
 function eraCard(c) {
-  const { lang, t, d, idx, home, link, films, peers } = c;
+  const { lang, t, d, idx, home, link, films } = c;
   const year = (!d.partial && films.map((f) => f.year).filter(Number.isInteger).sort((a, b) => a - b)[0]) || d.born;
   if (!Number.isInteger(year)) return '';
   const spans = idx.movements.filter((m) => Array.isArray(m.span) && Number.isInteger(m.span[0]));
@@ -257,13 +246,11 @@ function eraCard(c) {
     const o = idx.byId.get(f.id);
     return `<li><a href="${link(f.id)}">${esc(filmTitle(f, lang))}</a><span>${esc(pick(o.name, lang))}</span></li>`;
   }).join('');
-  const peersBox = peers.length ? `<details class="era-peers"><summary>${esc(t.peersTitle(d.born))}</summary>${peersChart(c)}</details>` : '';
-  if (!moveRows && !filmRows && !peersBox) return '';
+  if (!moveRows && !filmRows) return '';
   return deepBlock({ t, icon: 'era', title: t.eraYearTitle(year), lead: esc(year !== d.born ? t.eraYearLeadFilm : t.eraYearLeadBorn),
     preview: filmRows ? `<ul class="era-list deep-era">${filmRows}</ul>` : '',
     more: `${moveRows ? `<h4 class="era-h">${esc(t.eraMoves)}</h4><ul class="era-list">${moveRows}</ul>` : ''}
-        <p class="era-more"><a href="${home}year/#${year}">${esc(t.peersYear(year))}</a></p>
-        ${peersBox}`, bodyClass: 'era-body' });
+        <p class="era-more"><a href="${home}year/#${year}">${esc(t.peersYear(year))}</a></p>`, bodyClass: 'era-body' });
 }
 
 // 次の監督へ
@@ -298,6 +285,7 @@ const DIRECTOR_PAGE_SCRIPT = `<script>
       if (wasOpen) { panel.hidden = true; return; }
       chip.setAttribute('aria-expanded', 'true');
       panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
       panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
       var go = panel.querySelector('a');
       go.href = chip.getAttribute('href');
@@ -402,10 +390,10 @@ function directorPhoto(id) {
   return PHOTOS[(h >>> 0) % PHOTOS.length];
 }
 
-export function directorPage(lang, d, idx, moves = [], next = [], shelves = [], peers = [], rec = []) {
+export function directorPage(lang, d, idx, moves = [], next = [], shelves = [], rec = []) {
   const home = `../../../${lang}/`;
   const c = {
-    lang, d, idx, moves, next, shelves, peers, home, name: d.name,
+    lang, d, idx, moves, next, shelves, home, name: d.name,
     t: T[lang],
     films: d.films,
     link: (id) => (hasPage(idx.byId.get(id)) ? `${home}d/${id}/` : `${home}roots/#${id}`),
