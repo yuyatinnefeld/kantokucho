@@ -30,6 +30,12 @@ export const T = {
     aboutName: true, // 英語だけ。Aboutの一番上に、名前の由来（監督 + 帳）を出す
     homeLead: 'The directors you love had directors they loved. Follow the lineage, and the style comes into view.',
     homeJourneyLabel: 'How to explore this site',
+    homeGates: [
+      { key: 'lineage', title: 'From one director to the next.', text: 'Pick two or more favorites and see the one director they all lead back to.', cta: 'Open Roots' },
+      { key: 'places', title: 'Set off to the cities of cinema.', text: 'Paris alleys, Tokyo nights, New York skylines: choose films by where their stories take place.', cta: 'Open Map' },
+      { key: 'shelves', title: 'What mood are you in?', text: 'From the shelf, one film to match how you feel right now.', cta: 'Open Shelf' },
+    ],
+    homeMoreLabel: 'More ways in',
     homeJourney: [
       { title: 'Meet a director', text: 'Start with a name or a film.' },
       { title: 'Look deeper', text: 'Trace their work, style, and lineage.' },
@@ -86,8 +92,9 @@ export const T = {
     directorsHeading: 'Directors',
     verifiedHeading: 'With filmography', bornDecade: (d) => (d == null ? 'Birth year unknown' : `Born in the ${d}s`),
     bornSpan: (y) => (y == null ? 'Birth year unknown' : `Born ${y}–${y + 29}`),
-    findLabel: 'Search by director or country', byCountry: 'By country', homeFindLabel: 'Search by director, country or film', homeFindPlaceholder: 'Name, country or film', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.',
+    findLabel: 'Search by director or country', byCountry: 'By country', homeFindLabel: 'Search by director, country, genre or film', homeFindPlaceholder: 'Name, country, genre or film', filmsHead: 'Films', filmsUnit: '', filmsMore: 'Showing the first 60. Type more to narrow it down.',
     homeResultsUnit: ' results',
+    homeSuggestMore: (n) => `${n} more → see all`, homeSuggestHint: '↑↓ to choose, Enter to open',
     homeMore: (n) => `Show ${n} more`, allDirectors: 'All', homeHint: 'Tap All or a region to see directors.', peopleUnit: ' directors', findPlaceholder: 'Director or country — e.g. Japan, Ozu',
     aboutHeading: 'About',
     about: (max) => `One-liners in Japanese, ${max} characters max — only for films worth a line. No ratings. No images. Occasional spoilers.`,
@@ -253,6 +260,12 @@ export const T = {
     tagline: '監督から、監督へ。',
     homeLead: '好きな監督にも、好きな監督がいた。系譜を知ると、作風が見えてくる。',
     homeJourneyLabel: 'このサイトのたどり方',
+    homeGates: [
+      { key: 'lineage', title: 'だれから、だれへ。', text: '好きな監督を2人以上選ぶと、みんなの源流にいる1人が見えてきます。', cta: '系譜をひらく' },
+      { key: 'places', title: '映画の街へ、旅に出る。', text: 'パリの路地、東京の夜、ニューヨークの摩天楼。物語の舞台から作品を選びます。', cta: '舞台をひらく' },
+      { key: 'shelves', title: 'どんな気分？', text: '棚から、今の気分に合う一本。', cta: '棚をひらく' },
+    ],
+    homeMoreLabel: 'ほかにも',
     homeJourney: [
       { title: '監督を知る', text: '気になる監督に出会う。' },
       { title: '深く知る', text: '作品、作風、系譜をたどる。' },
@@ -307,8 +320,9 @@ export const T = {
     directorsHeading: '監督',
     verifiedHeading: '作品リストあり', bornDecade: (d) => (d == null ? '生年不明' : `${d}年代生まれ`),
     bornSpan: (y) => (y == null ? '生年不明' : `${y}〜${y + 29}年生まれ`),
-    findLabel: '監督・国で探す', byCountry: '国で選ぶ', homeFindLabel: '監督・国・映画で探す', homeFindPlaceholder: '名前・国・作品で探す', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。',
+    findLabel: '監督・国で探す', byCountry: '国で選ぶ', homeFindLabel: '監督・国・ジャンル・映画で探す', homeFindPlaceholder: '名前・国・ジャンル・作品で探す', filmsHead: '映画', filmsUnit: '本', filmsMore: '最初の60本だけ出しています。もう少し文字を足すと絞れます。',
     homeResultsUnit: '件',
+    homeSuggestMore: (n) => `ほか${n}件 → すべて見る`, homeSuggestHint: '↑↓ で選び、Enter で開く',
     homeMore: (n) => `さらに${n}件を表示`, allDirectors: '監督', homeHint: '「監督」か地域を押すと、監督が並びます。', peopleUnit: '人', findPlaceholder: '監督・国（例：日本、小津）',
     aboutHeading: 'このサイトについて',
     about: (max) => `ひとことは${max}字まで。書きたい作品にだけ書く。点数無し。画像無し。ネタバレを含むこと、たまに有り。`,

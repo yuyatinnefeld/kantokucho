@@ -504,6 +504,19 @@ function themePage(lang, directors) {
   });
 }
 
+// トップの入口：Roots・Map・Shelf を大きなカードで、ほかのページは小さなチップで
+const GATE_ART = {
+  lineage: '<svg viewBox="0 0 360 150" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"><path d="M40 75C100 75 100 30 160 30"/><path d="M40 75C100 75 100 120 160 120"/><path d="M160 30C220 30 220 55 280 55"/><path d="M160 120C220 120 220 95 280 95"/></g><g fill="var(--card)" stroke="var(--accent)" stroke-width="2"><circle cx="40" cy="75" r="9"/><circle cx="160" cy="30" r="9"/><circle cx="160" cy="120" r="9"/><circle cx="280" cy="55" r="9"/><circle cx="280" cy="95" r="9"/></g></svg>',
+  places: '<svg viewBox="0 0 360 150" aria-hidden="true" focusable="false"><path d="M20 40C60 20 120 20 160 40C200 24 260 28 300 44C330 56 340 80 320 100C290 124 240 122 200 108C160 124 100 120 70 100C40 84 14 66 20 40Z" fill="none" stroke="currentColor" stroke-width="1" opacity=".4"/><g fill="var(--terra)" opacity=".85"><circle cx="60" cy="60" r="6"/><circle cx="78" cy="52" r="4"/><circle cx="112" cy="48" r="4"/><circle cx="150" cy="56" r="6"/><circle cx="170" cy="70" r="4"/><circle cx="220" cy="58" r="4"/><circle cx="262" cy="62" r="6"/><circle cx="290" cy="76" r="4"/><circle cx="96" cy="92" r="4"/><circle cx="130" cy="104" r="6"/><circle cx="250" cy="96" r="4"/></g></svg>',
+  shelves: '<svg viewBox="0 0 320 100" aria-hidden="true" focusable="false"><rect x="22" y="36" width="14" height="54" rx="2" fill="var(--ink)" opacity=".85"/><rect x="41" y="22" width="20" height="68" rx="2" fill="var(--ink)" opacity=".45"/><rect x="66" y="44" width="12" height="46" rx="2" fill="var(--ink)" opacity=".85"/><rect x="83" y="28" width="18" height="62" rx="2" fill="var(--ink)" opacity=".45"/><g transform="translate(106,-16) rotate(-8 120 90)"><rect x="106" y="16" width="14" height="74" rx="2" fill="var(--mustard)" opacity=".9"/></g><rect x="125" y="38" width="22" height="52" rx="2" fill="var(--ink)" opacity=".45"/><rect x="152" y="24" width="12" height="66" rx="2" fill="var(--ink)" opacity=".85"/><rect x="169" y="42" width="18" height="48" rx="2" fill="var(--ink)" opacity=".45"/><path d="M10 90H200" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+};
+function homeGates(t, lang, quoteHtml = '') {
+  const href = { lineage: 'roots/', places: 'map/', shelves: 'shelves/' };
+  const cards = t.homeGates.map((g) => `<a class="gate-card gate-${g.key}" href="${href[g.key]}"><span class="gate-label">${esc(t.nav[g.key])}</span><strong class="gate-title">${esc(g.title)}</strong><span class="gate-text">${esc(g.text)}</span><span class="gate-art-svg">${GATE_ART[g.key]}</span><span class="gate-cta">${esc(g.cta)} →</span></a>`).join('');
+  const more = [['movements', 'm/'], ['year', 'year/'], ['awards', 'awards/'], ['three', 'faves/'], ['quiz', 'quiz/']].map(([k, h]) => `<a class="cchip" href="${h}">${esc(t.nav[k])}</a>`).join('');
+  return `<section class="home-gates" aria-label="${esc(t.homeMoreLabel)}"><div class="gate-cards home-rest">${cards}${quoteHtml}</div><p class="gate-more"><span class="lab">${esc(t.homeMoreLabel)}</span>${more}</p></section>`;
+}
+
 function homePage(lang, directors, quote) {
   const t = T[lang];
   const root = '../';
@@ -526,10 +539,10 @@ function homePage(lang, directors, quote) {
   <p class="home-lead">${t.homeLead}</p>
   <div class="find">
     <label for="find" class="sr">${t.homeFindLabel}</label>
-    <input id="find" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off">
+    <input id="find" type="search" placeholder="${t.homeFindPlaceholder}" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="suggest">
+    <ul class="suggest" id="suggest" role="listbox" hidden></ul>
   </div>
   <div class="home-filters" id="homeFilters" hidden>
-    ${facetGroup(genreFacet)}
   </div>
   <p class="found" id="found" hidden></p>
   <ul class="slist home-results" id="results"></ul>
@@ -539,9 +552,10 @@ function homePage(lang, directors, quote) {
       genre: d.genres || [],
       identity: d.artistic_identities || []
     };
-    const find = [d.name.ja, d.name.en, d._country?.ja, d._country?.en].filter(Boolean).join(' ');
+    const find = [d.name.ja, d.name.en, d._country?.ja, d._country?.en, ...(d.genres || []).flatMap((g) => [genreLabel(g, 'ja'), genreLabel(g, 'en')])].filter(Boolean).join(' '); // ジャンルも日英どちらでも探せる
     return `<li hidden data-region="${esc(d.region)}" data-find="${esc(find)}" data-genre="${esc(tags.genre.join(' '))}" data-identity="${esc(tags.identity.join(' '))}"><a href="d/${d.id}/">${esc(pick(d.name, lang))}</a><span class="sub">${[years(d), esc(d._country[lang])].filter(Boolean).join(' · ')}</span>${dirLine(d, lang) ? `<span class="dline" lang="${lineLang(d, lang)}">${esc(dirLine(d, lang))}</span>` : ''}</li>`;
   }).join('')}</ul>
+  ${homeGates(t, lang, quote.html)}
   <section class="home-journey" aria-label="${esc(t.homeJourneyLabel)}">
     <svg class="home-journey-route" viewBox="0 0 900 130" aria-hidden="true" focusable="false">
       <path d="M22 52 C95 52 132 28 210 31 C250 33 255 72 300 72 C345 72 347 32 307 30 C275 28 274 52 320 51 C400 50 450 38 500 42 C530 44 546 30 560 18 C580 2 620 2 642 18 C672 40 672 82 642 104 C620 122 580 122 558 100 C536 78 542 48 566 38 C584 31 604 37 608 51 C612 64 600 72 590 64 C580 56 587 45 598 48 C614 52 623 62 638 58 C654 54 662 39 682 38 C712 20 750 24 790 24 C810 24 822 23 836 22"></path>
@@ -551,9 +565,7 @@ function homePage(lang, directors, quote) {
     <ol class="home-journey-steps">${t.homeJourney.map((step) => `<li><strong>${esc(step.title)}</strong><span>${esc(step.text)}</span></li>`).join('')}</ol>
   </section>
 </section>
-<div class="home-rest">
-${quote.html}
-</div>`;
+`;
   // 監督名・国名で検索し、地域とタグの絞り込みを組み合わせる
   const tail = `<script>
 (function () {
@@ -602,7 +614,7 @@ ${quote.html}
       : Array.from(active).some(function (value) { return values.has(value); }));
   }
   function run() {
-    var words = norm(input.value).split(/[\\s　]+/).filter(Boolean), n = 0;
+    var words = norm(input.value).split(/[\\s　,、，]+/).filter(Boolean), n = 0;
     var hasTags = Object.keys(selected).some(function (key) { return selected[key].size > 0; });
     var any = !!(cc || words.length || hasTags);
     rows.forEach(function (r) {
@@ -614,7 +626,6 @@ ${quote.html}
       r.hidden = !hit; if (hit) n++;
     });
     anyNow = any; shown = MAX; syncFilters(words, hasTags);
-    document.body.classList.toggle('home-searching', any); // 探しているあいだは、旅の道すじと台詞を隠す
     films(words);
     // スマホでは、文字を打ち始めたとき一度だけ、検索欄が画面の上に来るまで少し下へ送る（結果をすぐ見せる）
     if (words.length && !hadWords && SMALL.matches) requestAnimationFrame(function () { var r = findBox.getBoundingClientRect(); if (r.top > 24) window.scrollTo({ top: window.pageYOffset + r.top - 12, behavior: 'smooth' }); });
@@ -623,6 +634,7 @@ ${quote.html}
   // 監督と映画は1つのリストにまとめて出す。映画のデータは最初に文字を打ったときに読みこむ（assets/data/films/ の年代ごとのファイル）
   var fdata = null, loading = false, results = document.getElementById('results'), rmore = document.getElementById('rmore');
   var LANG = ${JSON.stringify(lang)}, MAX = 60, shown = MAX, anyNow = false, touched = false;
+  var suggest = document.getElementById('suggest'), dropClosed = false, active = -1, sugItems = [];
   var SMALL = window.matchMedia('(max-width: 800px)'), hadWords = false, findBox = document.querySelector('.home-first .find');
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function films(words) {
@@ -647,22 +659,40 @@ ${quote.html}
     var w0 = words[0] || '';
     items.forEach(function (it) { it.s = w0 && norm(it.name).indexOf(w0) === 0 ? 0 : 1; });
     items.sort(function (a, b) { return a.s - b.s || a.k - b.k; });
-    found.textContent = anyNow ? items.length + ${JSON.stringify(t.homeResultsUnit)} : ''; found.hidden = !anyNow;
-    results.innerHTML = items.slice(0, shown).map(function (it) {
-      return '<li><a href="' + it.href + '"><span class="nm">' + esc(it.name) + '</span><span class="meta">' + esc(it.meta) + '</span></a></li>';
-    }).join('');
-    rmore.hidden = items.length <= shown;
+    // 文字を打っているあいだは、候補を検索欄の下に出す（監督・国・作品。多いときは中でスクロール）。長い結果のリストは出さない
+    var drop = words.length > 0;
+    sugItems = items.slice(0, 30); active = -1;
+    if (drop) {
+      suggest.innerHTML = sugItems.map(function (it, i) {
+        return '<li role="option"><a href="' + it.href + '" data-i="' + i + '"><span class="nm">' + esc(it.name) + '</span><span class="meta">' + esc(it.meta) + '</span></a></li>';
+      }).join('') + '<li class="sg-foot"><span>' + items.length + esc(${JSON.stringify(t.homeResultsUnit)}) + '</span><span class="sg-hint">' + esc(${JSON.stringify(t.homeSuggestHint)}) + '</span></li>';
+    }
+    suggest.hidden = !drop || dropClosed; input.setAttribute('aria-expanded', suggest.hidden ? 'false' : 'true');
+    results.hidden = true; found.hidden = true;
+    rmore.hidden = true;
     rmore.textContent = (${t.homeMore.toString()})(items.length - shown);
   }
   rmore.addEventListener('click', function () { shown += MAX; films(curWords()); });
-  function curWords() { return norm(input.value).split(/[\\s　]+/).filter(Boolean); }
+  function curWords() { return norm(input.value).split(/[\\s　,、，]+/).filter(Boolean); }
   // 絞り込みは、検索の欄に触れたら出す。文字を打っているあいだは、結果がすぐ見えるよう隠す（タグを選んでいるときは残す）
-  function syncFilters(words, hasTags) { filtersBox.hidden = !touched || (words.length > 0 && !hasTags); }
+  function syncFilters() {}
   function showFilters() { touched = true; syncFilters(curWords(), Object.keys(selected).some(function (key) { return selected[key].size > 0; })); }
   var tagQuery = new URLSearchParams(location.search).get('q');
   if (tagQuery) input.value = tagQuery;
   input.addEventListener('focus', showFilters);
-  input.addEventListener('input', run);
+  input.addEventListener('input', function () { dropClosed = false; run(); });
+  // 候補：↑↓で選び、Enterで開く。選んでいなければ Enter で「すべて見る」。Esc で閉じる
+  function sugLinks() { return [].slice.call(suggest.querySelectorAll('a, #sgAll')); }
+  function setActive(n) { var l = sugLinks(); l.forEach(function (e) { e.classList.remove('is-active'); }); active = l.length ? (n + l.length) % l.length : -1; if (l[active]) l[active].classList.add('is-active'); }
+  input.addEventListener('keydown', function (e) {
+    if (suggest.hidden) { if (e.key === 'ArrowDown' && curWords().length && dropClosed) { dropClosed = false; run(); } return; }
+    if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active < 0 ? -1 : active - 1); }
+    else if (e.key === 'Escape') { dropClosed = true; suggest.hidden = true; input.setAttribute('aria-expanded', 'false'); }
+    else if (e.key === 'Enter') { e.preventDefault(); var l = sugLinks(); if (active >= 0 && l[active]) l[active].click(); else if (sugItems.length) { var f = suggest.querySelector('a'); if (f) f.click(); } }
+  });
+  document.addEventListener('click', function (e) { if (!suggest.hidden && !findBox.contains(e.target)) { dropClosed = true; suggest.hidden = true; input.setAttribute('aria-expanded', 'false'); } });
+  input.addEventListener('focus', function () { if (dropClosed && curWords().length) { dropClosed = false; run(); } });
   if (input.value || document.activeElement === input) showFilters();
   if (input.value) run();
 
