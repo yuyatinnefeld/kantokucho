@@ -43,6 +43,8 @@
 .pm-pin.hidden:hover .pm-name, .pm-pin.hidden:focus-visible .pm-name { opacity: 1; }
 .pm-name small { margin-left: 6px; opacity: .7; font-size: 11px; }
 @media (prefers-reduced-motion: reduce) { .pm-dot { transition: none; } }
+/* 携帯では、点を小さく、どれも同じ大きさにする（押せる範囲は44pxのまま） */
+@media (max-width: 700px) { .pm-pin { --s: 9px !important; } }
 
 /* 国のページ：PC は左に地図・右に都市の一覧（＋で開く）。スマホは地図の下に一覧 */
 .pl-split { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: 0 32px; align-items: start; margin-top: 8px; }

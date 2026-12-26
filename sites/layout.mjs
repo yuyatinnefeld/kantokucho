@@ -18,7 +18,6 @@ const NAV = [
   ['places', 'map/'],
   ['year', 'year/'],
   ['awards', 'awards/'],
-  ['quiz', 'quiz/'],
   ['kancho', 'kancho/'],
 ];
 const ALWAYS = ['directors'];
@@ -34,7 +33,9 @@ const SITEMAP = [
   ['forms', 'forms/'],
   ['studios', 'studios/'],
   ['themes', 'themes/'],
-  ...NAV.slice(5),
+  ...NAV.slice(5, 8),
+  ['quiz', 'quiz/'],  // 上のメニューには出さない（携帯で詰まるため）。ページ下の一覧からだけ開く
+  NAV[8],
   ['search', 'search/'],
   ['about', 'about/'],
 ];
