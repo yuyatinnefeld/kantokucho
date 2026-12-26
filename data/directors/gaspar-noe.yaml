@@ -36,8 +36,8 @@ story:
     source: https://remezcla.com/features/film/gasper-noe-climax-interview/
 films:
   - { year: 1998, title: { ja: "カノン", en: "I Stand Alone" }, line: null }
-  - { year: 2002, title: { ja: "アレックス", en: "Irréversible" }, representative: true, line: null }
-  - { year: 2009, title: { ja: "エンター・ザ・ボイド", en: "Enter the Void" }, representative: true, line: null }
-  - { year: 2015, title: { ja: "LOVE 3D", en: "Love" }, line: null }
+  - { year: 2002, title: { ja: "アレックス", en: "Irréversible" }, representative: true, line: null, places: [paris] }
+  - { year: 2009, title: { ja: "エンター・ザ・ボイド", en: "Enter the Void" }, representative: true, line: null, places: [tokyo] }
+  - { year: 2015, title: { ja: "LOVE 3D", en: "Love" }, line: null, places: [paris] }
   - { year: 2018, title: { ja: "CLIMAX クライマックス", en: "Climax" }, representative: true, line: null }
-  - { year: 2021, title: { ja: "VORTEX ヴォルテックス", en: "Vortex" }, line: null }
+  - { year: 2021, title: { ja: "VORTEX ヴォルテックス", en: "Vortex" }, line: null, places: [paris] }

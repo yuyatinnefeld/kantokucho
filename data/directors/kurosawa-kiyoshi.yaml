@@ -48,17 +48,17 @@ films:
   - { year: 1989, title: { ja: スウィートホーム, en: Sweet Home }, line: null }
   - { year: 1992, title: { ja: 地獄の警備員, en: The Guard from Underground }, line: null }
   - { year: 1996, title: { ja: DOOR III, en: Door III }, line: null }
-  - { year: 1997, title: { ja: CURE, en: Cure }, representative: true, line: null }
+  - { year: 1997, title: { ja: CURE, en: Cure }, representative: true, line: null, places: [tokyo] }
   - { year: 1998, title: { ja: 蛇の道, en: Serpent's Path }, line: null }
   - { year: 1998, title: { ja: 蜘蛛の瞳, en: Eyes of the Spider }, line: null }
   - { year: 1998, title: { ja: ニンゲン合格, en: License to Live }, line: null }
   - { year: 1999, title: { ja: カリスマ, en: Charisma }, line: null }
   - { year: 1999, title: { ja: 大いなる幻影, en: Barren Illusion }, line: null }
-  - { year: 2001, title: { ja: 回路, en: Pulse }, representative: true, line: null }
-  - { year: 2003, title: { ja: アカルイミライ, en: Bright Future }, line: null }
-  - { year: 2003, title: { ja: ドッペルゲンガー, en: Doppelganger }, line: null }
+  - { year: 2001, title: { ja: 回路, en: Pulse }, representative: true, line: null, places: [tokyo] }
+  - { year: 2003, title: { ja: アカルイミライ, en: Bright Future }, line: null, places: [tokyo] }
+  - { year: 2003, title: { ja: ドッペルゲンガー, en: Doppelganger }, line: null, places: [tokyo] }
   - { year: 2005, title: { ja: LOFT ロフト, en: Loft }, line: null }
-  - { year: 2006, title: { ja: 叫, en: Retribution }, line: null }
+  - { year: 2006, title: { ja: 叫, en: Retribution }, line: null, places: [tokyo] }
   - { year: 2008, title: { ja: トウキョウソナタ, en: Tokyo Sonata }, representative: true, line: null, places: [tokyo] }
   - { year: 2011, title: { ja: "完全なる首長竜の日", en: "Real" }, line: null }
   - { year: 2013, title: { ja: リアル～完全なる首長竜の日～, en: Real }, line: null }   # Wikidata の説明は「2011年」。日本公開の2013年にしている
@@ -68,7 +68,7 @@ films:
   - { year: 2016, title: { ja: ダゲレオタイプの女, en: Daguerrotype }, line: null }
   - { year: 2017, title: { ja: 散歩する侵略者, en: Before We Vanish }, line: null }
   - { year: 2019, title: { ja: 旅のおわり世界のはじまり, en: To the Ends of the Earth }, line: null }
-  - { year: 2020, title: { ja: スパイの妻, en: Wife of a Spy }, line: null }
+  - { year: 2020, title: { ja: スパイの妻, en: Wife of a Spy }, line: null, places: [kobe] }
   - { year: 2024, title: { ja: 蛇の道（2024）, en: Serpent's Path (2024) }, line: null }
   - { year: 2024, title: { ja: Cloud クラウド, en: Cloud }, line: null }
   - { year: 2024, title: { ja: "蛇の道", en: "Serpent's Path" }, line: null }

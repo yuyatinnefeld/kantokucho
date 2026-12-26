@@ -41,8 +41,8 @@ story:
     source: https://www.criterion.com/films/28880-tampopo
 films:
   - { year: 1984, title: { ja: お葬式, en: The Funeral }, representative: true, line: null }
-  - { year: 1985, title: { ja: タンポポ, en: Tampopo }, representative: true, line: null }
-  - { year: 1987, title: { ja: マルサの女, en: A Taxing Woman }, representative: true, line: null }
+  - { year: 1985, title: { ja: タンポポ, en: Tampopo }, representative: true, line: null, places: [tokyo] }
+  - { year: 1987, title: { ja: マルサの女, en: A Taxing Woman }, representative: true, line: null, places: [tokyo] }
   - { year: 1988, title: { ja: マルサの女2, en: "A Taxing Woman's Return" }, line: null }
   - { year: 1990, title: { ja: あげまん, en: Tales of a Golden Geisha }, line: null }
   - { year: 1992, title: { ja: ミンボーの女, en: Minbo }, line: null }

@@ -31,7 +31,7 @@ story:
       en: "ChinaFile writes that Tang Danian co-wrote the script of Beijing Bastards and Liu Xiaodong collaborated on it. The author, recalling a 1995 viewing, describes rock musicians struggling to find rehearsal space in Beijing. ChinaFile also writes that his films since Mama blur the line between fact and fiction and focus on people on the margins of Chinese society, such as the dancer in Miss Jin Xing."
     source: https://chinafile.com/node/2576
 films:
-  - { year: 1990, title: { ja: "Mama", en: "Mama" }, representative: true, line: null }
-  - { year: 1993, title: { ja: "北京バスターズ", en: "Beijing Bastards" }, representative: true, line: null }
-  - { year: 1996, title: { ja: "インペリアル・パレス", en: "East Palace, West Palace" }, representative: true, line: null }
-  - { year: 2006, title: { ja: "小さな赤い花", en: "Little Red Flowers" }, line: null }
+  - { year: 1990, title: { ja: "Mama", en: "Mama" }, representative: true, line: null, places: [beijing] }
+  - { year: 1993, title: { ja: "北京バスターズ", en: "Beijing Bastards" }, representative: true, line: null, places: [beijing] }
+  - { year: 1996, title: { ja: "インペリアル・パレス", en: "East Palace, West Palace" }, representative: true, line: null, places: [beijing] }
+  - { year: 2006, title: { ja: "小さな赤い花", en: "Little Red Flowers" }, line: null, places: [beijing] }

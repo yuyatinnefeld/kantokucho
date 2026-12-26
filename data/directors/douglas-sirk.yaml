@@ -39,8 +39,8 @@ films:
   - { year: 1937, title: { ja: "La Habanera", en: "La Habanera" }, line: null }
   - { year: 1943, title: { ja: "ヒットラーの狂人", en: "Hitler's Madman" }, line: null }
   - { year: 1944, title: { ja: "夏の嵐", en: "Summer Storm" }, line: null }
-  - { year: 1946, title: { ja: "パリのスキャンダル", en: "A Scandal in Paris" }, line: null }
-  - { year: 1947, title: { ja: "Lured", en: "Lured" }, line: null }
+  - { year: 1946, title: { ja: "パリのスキャンダル", en: "A Scandal in Paris" }, line: null, places: [paris] }
+  - { year: 1947, title: { ja: "Lured", en: "Lured" }, line: null, places: [london] }
   - { year: 1948, title: { ja: "Sleep, My Love", en: "Sleep, My Love" }, line: null }
   - { year: 1949, title: { ja: "Shockproof", en: "Shockproof" }, line: null }
   - { year: 1950, title: { ja: "Mystery Submarine", en: "Mystery Submarine" }, line: null }
@@ -58,8 +58,8 @@ films:
   - { year: 1956, title: { ja: "風と共に散る", en: "Written on the Wind" }, representative: true, line: null }
   - { year: 1956, title: { ja: "いつも明日はある", en: "There's Always Tomorrow" }, line: null }
   - { year: 1956, title: { ja: "ネバー・セイ・グッドバイ", en: "Never Say Goodbye" }, line: null }
-  - { year: 1957, title: { ja: "翼に賭ける命", en: "The Tarnished Angels" }, line: null }
+  - { year: 1957, title: { ja: "翼に賭ける命", en: "The Tarnished Angels" }, line: null, places: [new-orleans] }
   - { year: 1957, title: { ja: "大空の凱歌", en: "Battle Hymn" }, line: null }
   - { year: 1957, title: { ja: "間奏曲", en: "Interlude" }, line: null }
   - { year: 1958, title: { ja: "愛する時と死する時", en: "A Time to Love and a Time to Die" }, line: null }
-  - { year: 1959, title: { ja: "悲しみは空の彼方に", en: "Imitation of Life" }, representative: true, line: null }
+  - { year: 1959, title: { ja: "悲しみは空の彼方に", en: "Imitation of Life" }, representative: true, line: null, places: [new-york] }

@@ -42,7 +42,7 @@ story:
       en: "Sun in the Last Days of the Shogunate (1957) is a 111-minute comedy-drama starring Frankie Sakai and set largely in a brothel, which MUBI calls Kawashima’s most exemplary film; the BFI reports that Kinema Junpo ranked it fifth among the greatest Japanese films. The previous year’s Suzaki Paradise: Red Light District (1956) follows a jobless young couple who wind up on the outskirts of Tokyo’s Suzaki red-light district."
     source: https://mubi.com/en/us/films/the-sun-legend-of-the-end-of-the-tokugawa-era
 films:
-  - { year: 1956, title: { ja: "洲崎パラダイス 赤信号", en: "Suzaki Paradise: Red Light" }, line: null }
+  - { year: 1956, title: { ja: "洲崎パラダイス 赤信号", en: "Suzaki Paradise: Red Light" }, line: null, places: [tokyo] }
   - { year: 1957, title: { ja: "幕末太陽傳", en: "Sun in the Last Days of the Shogunate" }, representative: true, line: null }
   - { year: 1959, title: { ja: "貸間あり", en: "Room for Rent" }, line: null }
   - { year: 1962, title: { ja: "雁の寺", en: "The Temple of Wild Geese" }, representative: true, line: null }

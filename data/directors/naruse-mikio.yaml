@@ -40,7 +40,7 @@ films:
   - { year: 1940, title: { ja: "旅役者", en: "Travelling Actors" }, line: null }
   - { year: 1943, title: { ja: "歌行燈", en: "The Song Lantern" }, line: null }
   - { year: 1951, title: { ja: "めし", en: "Repast" }, representative: true, line: null, places: [osaka] }
-  - { year: 1951, title: { ja: "銀座化粧", en: "Ginza Cosmetics" }, line: null }
+  - { year: 1951, title: { ja: "銀座化粧", en: "Ginza Cosmetics" }, line: null, places: [tokyo] }
   - { year: 1951, title: { ja: "舞姫", en: "Dancing Girl" }, line: null }
   - { year: 1952, title: { ja: "稲妻", en: "Lightning" }, line: null }
   - { year: 1952, title: { ja: "おかあさん", en: "Mother" }, line: null }
@@ -48,14 +48,14 @@ films:
   - { year: 1953, title: { ja: "夫婦", en: "Husband and Wife" }, line: null }
   - { year: 1953, title: { ja: "妻", en: "Wife" }, line: null }
   - { year: 1954, title: { ja: "山の音", en: "Sound of the Mountain" }, line: null, places: [kamakura] }
-  - { year: 1954, title: { ja: "晩菊", en: "Late Chrysanthemums" }, line: null }
-  - { year: 1955, title: { ja: "浮雲", en: "Floating Clouds" }, representative: true, line: null }
-  - { year: 1956, title: { ja: "流れる", en: "Flowing" }, line: null }
+  - { year: 1954, title: { ja: "晩菊", en: "Late Chrysanthemums" }, line: null, places: [tokyo] }
+  - { year: 1955, title: { ja: "浮雲", en: "Floating Clouds" }, representative: true, line: null, places: [tokyo] }
+  - { year: 1956, title: { ja: "流れる", en: "Flowing" }, line: null, places: [tokyo] }
   - { year: 1956, title: { ja: "驟雨", en: "Shūu" }, line: null }
   - { year: 1957, title: { ja: "あらくれ", en: "Untamed" }, line: null }
   - { year: 1958, title: { ja: "杏っ子", en: "Anzukko" }, line: null }
   - { year: 1958, title: { ja: "鰯雲", en: "Summer Clouds" }, line: null }
-  - { year: 1960, title: { ja: "女が階段を上る時", en: "When a Woman Ascends the Stairs" }, representative: true, line: null }
+  - { year: 1960, title: { ja: "女が階段を上る時", en: "When a Woman Ascends the Stairs" }, representative: true, line: null, places: [tokyo] }
   - { year: 1960, title: { ja: "秋立ちぬ", en: "Autumn Has Already Started" }, line: null }
   - { year: 1960, title: { ja: "夜の流れ", en: "Evening Stream" }, line: null }
   - { year: 1960, title: { ja: "娘・妻・母", en: "Daughters, Wives and a Mother" }, line: null }

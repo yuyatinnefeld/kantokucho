@@ -32,7 +32,7 @@ story:
 films:
   - { year: 2004, title: { ja: "The Guitar Mongoloid", en: "The Guitar Mongoloid" }, line: null }
   - { year: 2008, title: { ja: "Involuntary", en: "Involuntary" }, line: null }
-  - { year: 2011, title: { ja: "Play", en: "Play" }, line: null }
+  - { year: 2011, title: { ja: "Play", en: "Play" }, line: null, places: [gothenburg] }
   - { year: 2014, title: { ja: "フレンチアルプスで起きたこと", en: "Force Majeure" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ザ・スクエア 思いやりの聖域", en: "The Square" }, representative: true, line: null, places: [stockholm] }
   - { year: 2022, title: { ja: "逆転のトライアングル", en: "Triangle of Sadness" }, representative: true, line: null }

@@ -33,8 +33,8 @@ story:
 
 films:
   - { year: 1993, title: { ja: "青いパパイヤの香り", en: "The Scent of Green Papaya" }, representative: true, line: null }
-  - { year: 1995, title: { ja: "シクロ", en: "Cyclo" }, representative: true, line: null }
-  - { year: 2000, title: { ja: "夏至", en: "The Vertical Ray of the Sun" }, line: null }
-  - { year: 2009, title: { ja: "ノルウェイの森", en: "Norwegian Wood" }, line: null }
+  - { year: 1995, title: { ja: "シクロ", en: "Cyclo" }, representative: true, line: null, places: [ho-chi-minh] }
+  - { year: 2000, title: { ja: "夏至", en: "The Vertical Ray of the Sun" }, line: null, places: [hanoi] }
+  - { year: 2009, title: { ja: "ノルウェイの森", en: "Norwegian Wood" }, line: null, places: [tokyo] }
   - { year: 2016, title: { ja: "エタニティ 永遠の花たち", en: "Eternity" }, line: null }
   - { year: 2023, title: { ja: "ポトフ 美食家と料理人", en: "The Taste of Things" }, representative: true, line: null }

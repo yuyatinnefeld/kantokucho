@@ -36,5 +36,5 @@ story:
     source: https://en.wikipedia.org/wiki/Fruit_Chan
 
 films:
-  - { year: 1997, title: { ja: "メイド・イン・ホンコン", en: "Made in Hong Kong" }, representative: true, line: null }
+  - { year: 1997, title: { ja: "メイド・イン・ホンコン", en: "Made in Hong Kong" }, representative: true, line: null, places: [hong-kong] }
   - { year: 2000, title: { ja: "ドリアン ドリアン", en: "Durian Durian" }, representative: true, line: null }

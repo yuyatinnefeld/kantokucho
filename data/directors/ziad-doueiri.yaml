@@ -30,5 +30,5 @@ story:
       en: "Doueiri and his co-writer Joelle Touma divided the scenes of The Insult between them. No Film School says Doueiri wrote in English and Touma in French. It also says there are nine courtroom scenes, and that he did not plan his shots in advance but let each moment decide the next. Because Lebanon has no jury system, the film uses three judges, and the verdict splits two to one."
     source: https://nofilmschool.com/2018/01/insult-ziad-doueiri-humanizing-story-politics
 films:
-  - { year: 1998, title: { ja: "西ベイルート", en: "West Beirut" }, representative: true, line: null }
-  - { year: 2017, title: { ja: "判決、ふたつの希望", en: "The Insult" }, representative: true, line: null }
+  - { year: 1998, title: { ja: "西ベイルート", en: "West Beirut" }, representative: true, line: null, places: [beirut] }
+  - { year: 2017, title: { ja: "判決、ふたつの希望", en: "The Insult" }, representative: true, line: null, places: [beirut] }

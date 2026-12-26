@@ -35,7 +35,7 @@ films:
   - { year: 2000, title: { ja: "ルムンバの叫び", en: "Lumumba" }, representative: true, line: null }
   - { year: 2005, title: { ja: "ルワンダ 流血の4月", en: "Sometimes in April" }, line: null }
   - { year: 2009, title: { ja: "Moloch Tropical", en: "Moloch Tropical" }, line: null }
-  - { year: 2014, title: { ja: "Murder in Pacot", en: "Murder in Pacot" }, line: null }
+  - { year: 2014, title: { ja: "Murder in Pacot", en: "Murder in Pacot" }, line: null, places: [port-au-prince] }
   - { year: 2016, title: { ja: "私はあなたのニグロではない", en: "I Am Not Your Negro" }, representative: true, line: null }
   - { year: 2017, title: { ja: "マルクス・エンゲルス", en: "The Young Karl Marx" }, representative: true, line: null }
   - { year: 2025, title: { ja: "Orwell: 2+2=5", en: "Orwell: 2+2=5" }, line: null }

@@ -27,14 +27,14 @@ story:
 films:
   - { year: 2004, title: { ja: 椅子, en: The Chair }, line: null }
   - { year: 2006, title: { ja: ざくろ屋敷 バルザック「人間喜劇」より, en: Zakuro Yashiki }, line: null }
-  - { year: 2008, title: { ja: 東京人間喜劇, en: Human Comedy in Tokyo }, line: null }
-  - { year: 2010, title: { ja: 歓待, en: Hospitalité }, line: null }
+  - { year: 2008, title: { ja: 東京人間喜劇, en: Human Comedy in Tokyo }, line: null, places: [tokyo] }
+  - { year: 2010, title: { ja: 歓待, en: Hospitalité }, line: null, places: [tokyo] }
   - { year: 2013, title: { ja: ほとりの朔子, en: "Au Revoir l'Été" }, line: null }
   - { year: 2015, title: { ja: さようなら, en: Sayonara }, line: null }
   - { year: 2016, title: { ja: 淵に立つ, en: Harmonium }, representative: true, line: null }
   - { year: 2018, title: { ja: 海を駆ける, en: The Man from the Sea }, line: null }
   - { year: 2019, title: { ja: よこがお, en: A Girl Missing }, representative: true, line: null }
   - { year: 2020, title: { ja: 本気のしるし〈劇場版〉, en: The Real Thing }, line: null }
-  - { year: 2022, title: { ja: LOVE LIFE, en: Love Life }, representative: true, line: null }
+  - { year: 2022, title: { ja: LOVE LIFE, en: Love Life }, representative: true, line: null, places: [tokyo] }
   - { year: 2025, title: { ja: 恋愛裁判, en: Love on Trial }, line: null }   # 2025 年カンヌ、2026 年 1 月公開
   - { year: 2026, title: { ja: ナギダイアリー, en: Nagi Notes }, line: null }   # 2026 年カンヌ

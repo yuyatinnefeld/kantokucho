@@ -15,7 +15,7 @@ const ROOT = '../../';
 const filmTitle = (f, lang) => (lang === 'ja' ? f.title.ja || f.title.en : f.title.en || f.title.ja);
 
 // 国のページ：#都市 のリンク（地図の点・作品の都市タグ）で、その都市の一覧を開いて、そこへ移る
-const OTHER_COUNTRIES = new Set(['KR']);
+const OTHER_COUNTRIES = new Map([['KR', 3], ['TW', 2], ['JP', 3], ['IN', 3], ['CN', 3], ['PL', 3], ['SE', 3], ['DE', 3], ['ES', 3], ['CA', 3], ['RU', 3], ['IT', 3]]); // 国 → 独立した枠にする最低本数（これ未満は「その他」）
 const OTHER_KEEP = new Set(['busan']); // 2本以下でも「その他」に入れない都市
 const OPEN_SCRIPT = `<script>
 (function () {
@@ -182,7 +182,7 @@ ${maps}
       // 2本以下の都市は「その他」にまとめる（OTHER_COUNTRIES の国だけ）
       const rightCities = (kk) => {
         if (!OTHER_COUNTRIES.has(kk.code)) return kk.cities.map(section).join('\n');
-        const main = kk.cities.filter((c) => c.films.length > 2 || OTHER_KEEP.has(c.id)), rest = kk.cities.filter((c) => c.films.length <= 2 && !OTHER_KEEP.has(c.id));
+        const main = kk.cities.filter((c) => c.films.length >= OTHER_COUNTRIES.get(kk.code) || OTHER_KEEP.has(c.id)), rest = kk.cities.filter((c) => c.films.length < OTHER_COUNTRIES.get(kk.code) && !OTHER_KEEP.has(c.id));
         if (!rest.length) return main.map(section).join('\n');
         const n = new Set(rest.flatMap((c) => c.films.map((x) => x.f))).size;
         return main.map(section).join('\n') + `<details class="place pl-other" id="other"><summary><span class="pl-city">${esc(t.placesOther)}</span><span class="pl-n">${esc(t.placesCount(n))}</span></summary>${rest.map(section).join('\n')}</details>`;

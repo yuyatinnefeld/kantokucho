@@ -48,7 +48,7 @@ story:
 films:
   - { year: 1974, title: { ja: "トラベラー", en: "The Traveller" }, line: null, places: [tehran] }
   - { year: 1987, title: { ja: "友だちのうちはどこ?", en: "Where Is the Friend's House?" }, representative: true, line: null }
-  - { year: 1989, title: { ja: "宿題", en: "Homework" }, line: null }
+  - { year: 1989, title: { ja: "宿題", en: "Homework" }, line: null, places: [tehran] }
   - { year: 1990, title: { ja: "クローズ・アップ", en: "Close-Up" }, representative: true, line: null, places: [tehran] }
   - { year: 1992, title: { ja: "そして人生はつづく", en: "Life, and Nothing More..." }, line: null }
   - { year: 1994, title: { ja: "オリーブの林をぬけて", en: "Through the Olive Trees" }, line: null }
@@ -59,5 +59,5 @@ films:
   - { year: 2003, title: { ja: "5 five 〜小津安二郎に捧げる〜", en: "Five" }, line: null }
   - { year: 2008, title: { ja: "シーリーン", en: "Shirin" }, line: null }
   - { year: 2010, title: { ja: "トスカーナの贋作", en: "Certified Copy" }, line: null }
-  - { year: 2012, title: { ja: "ライク・サムワン・イン・ラブ", en: "Like Someone in Love" }, line: null }
+  - { year: 2012, title: { ja: "ライク・サムワン・イン・ラブ", en: "Like Someone in Love" }, line: null, places: [tokyo] }
   - { year: 2017, title: { ja: "24フレーム", en: "24 Frames" }, line: null }

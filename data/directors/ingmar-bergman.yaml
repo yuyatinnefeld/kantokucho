@@ -47,19 +47,19 @@ story:
     source: https://www.ingmarbergman.se/en/node/74
 films:
   - { year: 1946, title: { ja: "危機", en: "Crisis" }, line: null }
-  - { year: 1948, title: { ja: "愛欲の港", en: "Port of Call" }, line: null }
+  - { year: 1948, title: { ja: "愛欲の港", en: "Port of Call" }, line: null, places: [gothenburg] }
   - { year: 1948, title: { ja: "牢獄", en: "Prison" }, line: null }
   - { year: 1950, title: { ja: "歓喜に向って", en: "To Joy" }, line: null }
   - { year: 1950, title: { ja: "渇望", en: "Thirst" }, line: null }
   - { year: 1951, title: { ja: "夏の遊び", en: "Summer Interlude" }, line: null }
   - { year: 1952, title: { ja: "シークレット・オブ・ウーマン", en: "Secrets of Women" }, line: null }
-  - { year: 1953, title: { ja: "不良少女モニカ", en: "Summer with Monika" }, line: null }
+  - { year: 1953, title: { ja: "不良少女モニカ", en: "Summer with Monika" }, line: null, places: [stockholm] }
   - { year: 1953, title: { ja: "道化師の夜", en: "Sawdust and Tinsel" }, line: null }
   - { year: 1954, title: { ja: "愛のレッスン", en: "A Lesson in Love" }, line: null }
   - { year: 1955, title: { ja: "夏の夜は三たび微笑む", en: "Smiles of a Summer Night" }, line: null }
   - { year: 1955, title: { ja: "Dreams", en: "Dreams" }, line: null }
   - { year: 1957, title: { ja: "第七の封印", en: "The Seventh Seal" }, representative: true, line: null }
-  - { year: 1957, title: { ja: "野いちご", en: "Wild Strawberries" }, representative: true, line: null }
+  - { year: 1957, title: { ja: "野いちご", en: "Wild Strawberries" }, representative: true, line: null, places: [stockholm, lund] }
   - { year: 1958, title: { ja: "魔術師", en: "The Magician" }, line: null }
   - { year: 1958, title: { ja: "女はそれを待っている", en: "Brink of Life" }, line: null }
   - { year: 1960, title: { ja: "処女の泉", en: "The Virgin Spring" }, line: null }
@@ -77,6 +77,6 @@ films:
   - { year: 1973, title: { ja: "ある結婚の風景", en: "Scenes from a Marriage" }, line: null, places: [stockholm] }
   - { year: 1975, title: { ja: "魔笛", en: "The Magic Flute" }, line: null }
   - { year: 1976, title: { ja: "鏡の中の女", en: "Face to Face" }, line: null, places: [stockholm] }
-  - { year: 1977, title: { ja: "蛇の卵", en: "The Serpent's Egg" }, line: null }
+  - { year: 1977, title: { ja: "蛇の卵", en: "The Serpent's Egg" }, line: null, places: [berlin] }
   - { year: 1978, title: { ja: "秋のソナタ", en: "Autumn Sonata" }, line: null }
   - { year: 1982, title: { ja: "ファニーとアレクサンデル", en: "Fanny and Alexander" }, line: null }

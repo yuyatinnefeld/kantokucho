@@ -27,23 +27,23 @@ story:
       en: "The Bird with the Crystal Plumage (1970) was Argento’s debut, and its cinematographer, Vittorio Storaro, called it ‘the blueprint for all Argento movies’, kicking off the giallo’s boom years. Deep Red (1975) marks the first collaboration between Argento and prog-rock band Goblin, who became his regular musical consorts after his split with Ennio Morricone, and Suspiria (1977) has an experimental score by Goblin, with cinematographer Luciano Tovoli working with Argento in a ‘hyper-color’ style."
     source: https://mubi.com/en/notebook/posts/false-memories-and-fearful-feminism-the-cinema-of-dario-argento
 films:
-  - { year: 1970, title: { ja: "歓びの毒牙", en: "The Bird with the Crystal Plumage" }, line: null }
+  - { year: 1970, title: { ja: "歓びの毒牙", en: "The Bird with the Crystal Plumage" }, line: null, places: [rome] }
   - { year: 1971, title: { ja: "わたしは目撃者", en: "The Cat o' Nine Tails" }, line: null }
   - { year: 1971, title: { ja: "4匹の蝿", en: "Four Flies on Grey Velvet" }, line: null }
   - { year: 1973, title: { ja: "ビッグ・ファイブ・ディ", en: "The Five Days" }, line: null }
-  - { year: 1975, title: { ja: "サスペリア PART2", en: "Deep Red" }, representative: true, line: null }
+  - { year: 1975, title: { ja: "サスペリア PART2", en: "Deep Red" }, representative: true, line: null, places: [turin] }
   - { year: 1977, title: { ja: "サスペリア", en: "Suspiria" }, representative: true, line: null }
-  - { year: 1980, title: { ja: "インフェルノ", en: "Inferno" }, line: null }
-  - { year: 1982, title: { ja: "シャドー", en: "Tenebrae" }, representative: true, line: null }
+  - { year: 1980, title: { ja: "インフェルノ", en: "Inferno" }, line: null, places: [new-york, rome] }
+  - { year: 1982, title: { ja: "シャドー", en: "Tenebrae" }, representative: true, line: null, places: [rome] }
   - { year: 1985, title: { ja: "フェノミナ", en: "Phenomena" }, line: null }
   - { year: 1987, title: { ja: "オペラ座 血の喝采", en: "Opera" }, line: null }
   - { year: 1990, title: { ja: "マスターズ・オブ・ホラー / 悪夢の狂宴", en: "Two Evil Eyes" }, line: null }
   - { year: 1993, title: { ja: "トラウマ/鮮血の叫び", en: "Trauma" }, line: null }
-  - { year: 1996, title: { ja: "スタンダール・シンドローム", en: "The Stendhal Syndrome" }, line: null }
+  - { year: 1996, title: { ja: "スタンダール・シンドローム", en: "The Stendhal Syndrome" }, line: null, places: [florence] }
   - { year: 1998, title: { ja: "オペラ座の怪人", en: "The Phantom of the Opera" }, line: null }
   - { year: 2001, title: { ja: "スリープレス", en: "Sleepless" }, line: null }
-  - { year: 2004, title: { ja: "デス・サイト", en: "The Card Player" }, line: null }
-  - { year: 2007, title: { ja: "サスペリア・テルザ 最後の魔女", en: "The Mother of Tears" }, line: null }
+  - { year: 2004, title: { ja: "デス・サイト", en: "The Card Player" }, line: null, places: [rome] }
+  - { year: 2007, title: { ja: "サスペリア・テルザ 最後の魔女", en: "The Mother of Tears" }, line: null, places: [rome] }
   - { year: 2009, title: { ja: "ジャーロ", en: "Giallo" }, line: null }
   - { year: 2012, title: { ja: "Dracula 3D", en: "Dracula 3D" }, line: null }
-  - { year: 2022, title: { ja: "ダークグラス", en: "Dark Glasses" }, line: null }
+  - { year: 2022, title: { ja: "ダークグラス", en: "Dark Glasses" }, line: null, places: [rome] }

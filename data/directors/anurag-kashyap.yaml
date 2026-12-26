@@ -31,17 +31,17 @@ story:
       en: "In 1998 the actor Manoj Bajpayee suggested him to Ram Gopal Varma, who hired him and Saurabh Shukla to write Satya."
     source: https://en.wikipedia.org/wiki/Anurag_Kashyap
 films:
-  - { year: 2003, title: { ja: "Paanch", en: "Paanch" }, line: null }
+  - { year: 2003, title: { ja: "Paanch", en: "Paanch" }, line: null, places: [mumbai] }
   - { year: 2004, title: { ja: "Black Friday", en: "Black Friday" }, representative: true, line: null, places: [mumbai] }
   - { year: 2007, title: { ja: "No Smoking", en: "No Smoking" }, line: null }
-  - { year: 2009, title: { ja: "Dev.D", en: "Dev.D" }, line: null }
+  - { year: 2009, title: { ja: "Dev.D", en: "Dev.D" }, line: null, places: [delhi] }
   - { year: 2009, title: { ja: "Gulaal", en: "Gulaal" }, line: null }
-  - { year: 2010, title: { ja: "イエローブーツの娘", en: "That Girl in Yellow Boots" }, line: null }
+  - { year: 2010, title: { ja: "イエローブーツの娘", en: "That Girl in Yellow Boots" }, line: null, places: [mumbai] }
   - { year: 2012, title: { ja: "ギャング・オブ・ワッセイプル", en: "Gangs of Wasseypur" }, representative: true, line: null }
   - { year: 2012, title: { ja: "血の抗争 Part1", en: "Gangs of Wasseypur – Part 1" }, line: null }
   - { year: 2012, title: { ja: "血の抗争 Part2", en: "Gangs of Wasseypur – Part 2" }, line: null }
-  - { year: 2013, title: { ja: "壊れた魂", en: "Ugly" }, line: null }
+  - { year: 2013, title: { ja: "壊れた魂", en: "Ugly" }, line: null, places: [mumbai] }
   - { year: 2015, title: { ja: "ボンベイ・ベルベット", en: "Bombay Velvet" }, line: null, places: [mumbai] }
   - { year: 2016, title: { ja: "Raman Raghav 2.0", en: "Raman Raghav 2.0" }, line: null, places: [mumbai] }
   - { year: 2017, title: { ja: "Mukkabaaz", en: "Mukkabaaz" }, line: null }
-  - { year: 2018, title: { ja: "心のままに", en: "Manmarziyaan" }, line: null }
+  - { year: 2018, title: { ja: "心のままに", en: "Manmarziyaan" }, line: null, places: [amritsar] }

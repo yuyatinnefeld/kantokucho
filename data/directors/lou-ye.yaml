@@ -32,7 +32,7 @@ story:
     source: https://www.filmcomment.com/interview-lou-ye/
 films:
   - { year: 2000, title: { ja: "ふたりの人魚", en: "Suzhou River" }, representative: true, line: null, places: [shanghai] }
-  - { year: 2006, title: { ja: "天安門、恋人たち", en: "Summer Palace" }, representative: true, line: null }
-  - { year: 2009, title: { ja: "スプリング・フィーバー", en: "Spring Fever" }, representative: true, line: null }
-  - { year: 2014, title: { ja: "ブラインド・マッサージ", en: "Blind Massage" }, line: null }
+  - { year: 2006, title: { ja: "天安門、恋人たち", en: "Summer Palace" }, representative: true, line: null, places: [beijing] }
+  - { year: 2009, title: { ja: "スプリング・フィーバー", en: "Spring Fever" }, representative: true, line: null, places: [nanjing] }
+  - { year: 2014, title: { ja: "ブラインド・マッサージ", en: "Blind Massage" }, line: null, places: [nanjing] }
   - { year: 2024, title: { ja: "未完成の映画", en: "An Unfinished Film" }, line: null }

@@ -32,11 +32,11 @@ story:
 films:
   - { year: 1999, title: { ja: "The Protagonists", en: "The Protagonists" }, line: null }
   - { year: 2005, title: { ja: "メリッサ・P ～青い蕾～", en: "Melissa P." }, line: null }
-  - { year: 2009, title: { ja: "ミラノ、愛に生きる", en: "I Am Love" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "ミラノ、愛に生きる", en: "I Am Love" }, representative: true, line: null, places: [milan] }
   - { year: 2015, title: { ja: "胸騒ぎのシチリア", en: "A Bigger Splash" }, line: null }
   - { year: 2017, title: { ja: "君の名前で僕を呼んで", en: "Call Me by Your Name" }, representative: true, line: null }
-  - { year: 2018, title: { ja: "サスペリア", en: "Suspiria" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "サスペリア", en: "Suspiria" }, representative: true, line: null, places: [berlin] }
   - { year: 2022, title: { ja: "ボーンズ アンド オール", en: "Bones and All" }, line: null }
   - { year: 2024, title: { ja: "チャレンジャーズ", en: "Challengers" }, line: null }
-  - { year: 2024, title: { ja: "クィア/QUEER", en: "Queer" }, line: null }
+  - { year: 2024, title: { ja: "クィア/QUEER", en: "Queer" }, line: null, places: [mexico-city] }
   - { year: 2025, title: { ja: "アフター・ザ・ハント", en: "After the Hunt" }, line: null }

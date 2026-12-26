@@ -53,7 +53,7 @@ story:
       en: "Cinematographer Kazuo Miyagawa shot six other Mizoguchi films, including the last, Street of Shame (1956); Mizoguchi asked him for a look that would unroll seamlessly like a scroll painting. Street of Shame was written by Masashige Narusawa rather than Yoda and received a Special Mention at Venice."
     source: https://www.bfi.org.uk/lists/kenji-mizoguchi-10-essential-films
 films:
-  - { year: 1929, title: { ja: "日本橋", en: "The Nihon Bridge" }, line: null }
+  - { year: 1929, title: { ja: "日本橋", en: "The Nihon Bridge" }, line: null, places: [tokyo] }
   - { year: 1929, title: { ja: "都会交響楽", en: "Metropolitan Symphony" }, line: null }
   - { year: 1933, title: { ja: "滝の白糸", en: "The Water Magician" }, line: null }
   - { year: 1935, title: { ja: "折鶴お千", en: "The Downfall of Osen" }, line: null }
@@ -62,7 +62,7 @@ films:
   - { year: 1936, title: { ja: "祇園の姉妹", en: "Sisters of the Gion" }, line: null, places: [kyoto] }
   - { year: 1937, title: { ja: "愛怨峡", en: "The Straits of Love and Hate" }, line: null }
   - { year: 1939, title: { ja: "残菊物語", en: "The Story of the Last Chrysanthemums" }, representative: true, line: null }
-  - { year: 1940, title: { ja: "浪花女", en: "Naniwa Onna" }, line: null }
+  - { year: 1940, title: { ja: "浪花女", en: "Naniwa Onna" }, line: null, places: [osaka] }
   - { year: 1941, title: { ja: "元禄忠臣蔵", en: "The 47 Ronin" }, line: null }
   - { year: 1941, title: { ja: "芸道一代男", en: "The Life of an Actor" }, line: null }
   - { year: 1946, title: { ja: "歌麿をめぐる五人の女", en: "Utamaro and His Five Women" }, line: null }
@@ -81,4 +81,4 @@ films:
   - { year: 1954, title: { ja: "噂の女", en: "The Woman in the Rumor" }, line: null }
   - { year: 1955, title: { ja: "新・平家物語", en: "Tales of the Taira Clan" }, line: null }
   - { year: 1955, title: { ja: "楊貴妃", en: "Princess Yang Kwei-Fei" }, line: null }
-  - { year: 1956, title: { ja: "赤線地帯", en: "Street of Shame" }, line: null }
+  - { year: 1956, title: { ja: "赤線地帯", en: "Street of Shame" }, line: null, places: [tokyo] }

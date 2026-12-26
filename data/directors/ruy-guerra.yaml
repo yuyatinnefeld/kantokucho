@@ -26,7 +26,7 @@ story:
       en: "Os Cafajestes (1962) was banned in Brazil and the United States for its violent content. Os Fuzis (1964) deals with violence and religious oppression in the rural backlands of northeastern Brazil. In the late 1970s Guerra returned to newly independent Mozambique and helped create the country's film institute."
     source: https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/guerra-ruy-1931
 films:
-  - { year: 1962, title: { ja: "Os Cafajestes", en: "Os Cafajestes" }, line: null }
+  - { year: 1962, title: { ja: "Os Cafajestes", en: "Os Cafajestes" }, line: null, places: [rio-de-janeiro] }
   - { year: 1964, title: { ja: "Os Fuzis", en: "The Guns" }, representative: true, line: null }
   - { year: 1970, title: { ja: "Os Deuses e os Mortos", en: "Os Deuses e os Mortos" }, line: null }
   - { year: 1978, title: { ja: "A Queda", en: "The Fall" }, line: null }

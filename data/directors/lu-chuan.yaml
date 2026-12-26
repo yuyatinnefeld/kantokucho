@@ -22,4 +22,4 @@ story:
     source: https://k.sina.com.cn/article_1784473157_6a5ce645020038i1c.html
 films:
   - { year: 2004, title: { ja: "ココシリ", en: "Kekexili: Mountain Patrol" }, representative: true, line: null }
-  - { year: 2009, title: { ja: "南京！南京！", en: "City of Life and Death" }, representative: true, line: null }
+  - { year: 2009, title: { ja: "南京！南京！", en: "City of Life and Death" }, representative: true, line: null, places: [nanjing] }

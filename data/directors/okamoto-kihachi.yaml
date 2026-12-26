@@ -30,7 +30,7 @@ films:
   - { year: 1959, title: { ja: "独立愚連隊", en: "Desperado Outpost" }, representative: true, line: null }
   - { year: 1965, title: { ja: "侍", en: "Samurai Assassin" }, line: null }
   - { year: 1966, title: { ja: "大菩薩峠", en: "The Sword of Doom" }, line: null }
-  - { year: 1967, title: { ja: "日本のいちばん長い日", en: "Japan's Longest Day" }, representative: true, line: null }
+  - { year: 1967, title: { ja: "日本のいちばん長い日", en: "Japan's Longest Day" }, representative: true, line: null, places: [tokyo] }
   - { year: 1967, title: { ja: "殺人狂時代", en: "The Living Skeleton" }, line: null }
   - { year: 1968, title: { ja: "肉弾", en: "Human Bullet" }, line: null }
   - { year: 1968, title: { ja: "斬る", en: "Kill!" }, line: null }

@@ -37,7 +37,7 @@ story:
     source: https://mubi.com/en/us/films/lan-yu
 films:
   - { year: 1985, title: { ja: "Women", en: "Women" }, line: null }
-  - { year: 1987, title: { ja: "ルージュ", en: "Rouge" }, representative: true, line: null }
-  - { year: 1989, title: { ja: "フルムーン・イン・ニューヨーク", en: "Full Moon in New York" }, line: null }
-  - { year: 1991, title: { ja: "ロアン・リンユイ／阮玲玉", en: "Center Stage" }, representative: true, line: null }
-  - { year: 2001, title: { ja: "藍宇", en: "Lan Yu" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "ルージュ", en: "Rouge" }, representative: true, line: null, places: [hong-kong] }
+  - { year: 1989, title: { ja: "フルムーン・イン・ニューヨーク", en: "Full Moon in New York" }, line: null, places: [new-york] }
+  - { year: 1991, title: { ja: "ロアン・リンユイ／阮玲玉", en: "Center Stage" }, representative: true, line: null, places: [shanghai] }
+  - { year: 2001, title: { ja: "藍宇", en: "Lan Yu" }, representative: true, line: null, places: [beijing] }

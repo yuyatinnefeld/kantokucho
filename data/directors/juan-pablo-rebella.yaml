@@ -31,5 +31,5 @@ story:
     source: https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein
 
 films:
-  - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, representative: true, line: null }
-  - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, representative: true, line: null }
+  - { year: 2001, title: { ja: "25 Watts", en: "25 Watts" }, representative: true, line: null, places: [montevideo] }
+  - { year: 2004, title: { ja: "ウィスキー", en: "Whisky" }, representative: true, line: null, places: [montevideo] }

@@ -41,4 +41,4 @@ films:
   - { year: 2005, title: { ja: "ナイロビの蜂", en: "The Constant Gardener" }, representative: true, line: null }
   - { year: 2008, title: { ja: "ブラインドネス", en: "Blindness" }, line: null }
   - { year: 2011, title: { ja: "360", en: "360" }, line: null }
-  - { year: 2019, title: { ja: "2人のローマ教皇", en: "The Two Popes" }, line: null }
+  - { year: 2019, title: { ja: "2人のローマ教皇", en: "The Two Popes" }, line: null, places: [rome] }

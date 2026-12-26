@@ -28,4 +28,4 @@ films:
   - { year: 2003, title: { ja: "トレモリノス73", en: "Torremolinos 73" }, representative: true, line: null }
   - { year: 2012, title: { ja: "ブランカニエベス", en: "Blancanieves" }, representative: true, line: null }
   - { year: 2017, title: { ja: "アブラカダブラ", en: "Abracadabra" }, line: null }
-  - { year: 2023, title: { ja: "ロボット・ドリームズ", en: "Robot Dreams" }, representative: true, line: null }
+  - { year: 2023, title: { ja: "ロボット・ドリームズ", en: "Robot Dreams" }, representative: true, line: null, places: [new-york] }

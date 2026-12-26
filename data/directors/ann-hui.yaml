@@ -40,21 +40,21 @@ films:
   - { year: 1980, title: { ja: "The Spooky Bunch", en: "The Spooky Bunch" }, line: null }
   - { year: 1981, title: { ja: "獣たちの熱い夜 ある帰還兵の記録", en: "The Story of Woo Viet" }, line: null }
   - { year: 1982, title: { ja: "望郷 ボートピープル", en: "Boat People" }, representative: true, line: null }
-  - { year: 1984, title: { ja: "傾城之恋", en: "Love in a Fallen City" }, line: null }
+  - { year: 1984, title: { ja: "傾城之恋", en: "Love in a Fallen City" }, line: null, places: [shanghai, hong-kong] }
   - { year: 1987, title: { ja: "清朝皇帝", en: "The Romance of Book and Sword" }, line: null }
   - { year: 1988, title: { ja: "Starry is the Night", en: "Starry is the Night" }, line: null }
   - { year: 1990, title: { ja: "客途秋恨", en: "Song of the Exile" }, line: null }
-  - { year: 1995, title: { ja: "女人、四十。", en: "Summer Snow" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "女人、四十。", en: "Summer Snow" }, representative: true, line: null, places: [hong-kong] }
   - { year: 1996, title: { ja: "スタントウーマン/夢の破片", en: "The Stunt Woman" }, line: null }
-  - { year: 1997, title: { ja: "Eighteen Springs", en: "Eighteen Springs" }, line: null }
-  - { year: 1999, title: { ja: "千言萬語", en: "Ordinary Heroes" }, line: null }
-  - { year: 2001, title: { ja: "スー・チー in ヴィジブル・シークレット", en: "Visible Secret" }, line: null }
-  - { year: 2002, title: { ja: "July Rhapsody", en: "July Rhapsody" }, line: null }
+  - { year: 1997, title: { ja: "Eighteen Springs", en: "Eighteen Springs" }, line: null, places: [shanghai] }
+  - { year: 1999, title: { ja: "千言萬語", en: "Ordinary Heroes" }, line: null, places: [hong-kong] }
+  - { year: 2001, title: { ja: "スー・チー in ヴィジブル・シークレット", en: "Visible Secret" }, line: null, places: [hong-kong] }
+  - { year: 2002, title: { ja: "July Rhapsody", en: "July Rhapsody" }, line: null, places: [hong-kong] }
   - { year: 2003, title: { ja: "デスパレート 愛されてた記憶", en: "Jade Goddess of Mercy" }, line: null }
-  - { year: 2006, title: { ja: "おばさんのポストモダン生活", en: "The Postmodern Life of My Aunt" }, line: null }
-  - { year: 2008, title: { ja: "The Way We Are", en: "The Way We Are" }, line: null }
-  - { year: 2009, title: { ja: "夜と霧", en: "Night and Fog" }, line: null }
-  - { year: 2010, title: { ja: "愛に関するすべてのこと", en: "All About Love" }, line: null }
-  - { year: 2011, title: { ja: "桃さんのしあわせ", en: "A Simple Life" }, representative: true, line: null }
+  - { year: 2006, title: { ja: "おばさんのポストモダン生活", en: "The Postmodern Life of My Aunt" }, line: null, places: [shanghai] }
+  - { year: 2008, title: { ja: "The Way We Are", en: "The Way We Are" }, line: null, places: [hong-kong] }
+  - { year: 2009, title: { ja: "夜と霧", en: "Night and Fog" }, line: null, places: [hong-kong] }
+  - { year: 2010, title: { ja: "愛に関するすべてのこと", en: "All About Love" }, line: null, places: [hong-kong] }
+  - { year: 2011, title: { ja: "桃さんのしあわせ", en: "A Simple Life" }, representative: true, line: null, places: [hong-kong] }
   - { year: 2014, title: { ja: "黄金時代", en: "The Golden Era" }, line: null }
-  - { year: 2017, title: { ja: "明月幾時有 Our Time Will Come", en: "Our Time Will Come" }, line: null }
+  - { year: 2017, title: { ja: "明月幾時有 Our Time Will Come", en: "Our Time Will Come" }, line: null, places: [hong-kong] }

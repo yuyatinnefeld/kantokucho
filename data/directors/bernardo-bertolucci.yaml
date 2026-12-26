@@ -45,10 +45,10 @@ films:
   - { year: 1976, title: { ja: "1900年", en: "1900" }, line: null }
   - { year: 1979, title: { ja: "ルナ", en: "La Luna" }, line: null }
   - { year: 1981, title: { ja: "ある愚かな男の悲劇", en: "Tragedy of a Ridiculous Man" }, line: null }
-  - { year: 1987, title: { ja: "ラストエンペラー", en: "The Last Emperor" }, representative: true, line: null }
+  - { year: 1987, title: { ja: "ラストエンペラー", en: "The Last Emperor" }, representative: true, line: null, places: [beijing] }
   - { year: 1990, title: { ja: "シェルタリング・スカイ", en: "The Sheltering Sky" }, line: null }
   - { year: 1993, title: { ja: "リトル・ブッダ", en: "Little Buddha" }, line: null }
   - { year: 1996, title: { ja: "魅せられて", en: "Stealing Beauty" }, line: null }
-  - { year: 1998, title: { ja: "シャンドライの恋", en: "Besieged" }, line: null }
-  - { year: 2003, title: { ja: "ドリーマーズ", en: "The Dreamers" }, line: null }
-  - { year: 2012, title: { ja: "孤独な天使たち", en: "Me and You" }, line: null }
+  - { year: 1998, title: { ja: "シャンドライの恋", en: "Besieged" }, line: null, places: [rome] }
+  - { year: 2003, title: { ja: "ドリーマーズ", en: "The Dreamers" }, line: null, places: [paris] }
+  - { year: 2012, title: { ja: "孤独な天使たち", en: "Me and You" }, line: null, places: [rome] }

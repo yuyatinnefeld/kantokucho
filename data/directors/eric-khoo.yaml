@@ -35,5 +35,5 @@ story:
       en: "In 1997 he directed and co-wrote his second feature, 12 Storeys. It was the first Singapore film invited to Cannes, where it was nominated in Un Certain Regard. That year he became the first film recipient of the National Arts Council's Young Artist Award."
     source: https://en.wikipedia.org/wiki/Eric_Khoo
 films:
-  - { year: 1995, title: { ja: "Mee Pok Man", en: "Mee Pok Man" }, representative: true, line: null }
-  - { year: 1997, title: { ja: "12 Storeys", en: "12 Storeys" }, representative: true, line: null }
+  - { year: 1995, title: { ja: "Mee Pok Man", en: "Mee Pok Man" }, representative: true, line: null, places: [singapore] }
+  - { year: 1997, title: { ja: "12 Storeys", en: "12 Storeys" }, representative: true, line: null, places: [singapore] }

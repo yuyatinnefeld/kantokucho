@@ -39,6 +39,6 @@ films:
   - { year: 2004, title: { ja: "天下無賊", en: "A World Without Thieves" }, line: null }
   - { year: 2007, title: { ja: "戦場のレクイエム", en: "Assembly" }, representative: true, line: null }
   - { year: 2008, title: { ja: "非誠勿擾", en: "If You Are the One" }, line: null }
-  - { year: 2010, title: { ja: "唐山大地震", en: "Aftershock" }, line: null }
+  - { year: 2010, title: { ja: "唐山大地震", en: "Aftershock" }, line: null, places: [tangshan] }
   - { year: 2016, title: { ja: "わたしは潘金蓮じゃない", en: "I Am Not Madame Bovary" }, representative: true, line: null }
   - { year: 2017, title: { ja: "芳華-Youth-", en: "Youth" }, representative: true, line: null }

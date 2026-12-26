@@ -32,7 +32,7 @@ story:
     source: https://www.criterion.com/current/posts/287-il-posto-handcrafted-cinema
 films:
   - { year: 1959, title: { ja: "Il tempo si è fermato", en: "Time Stood Still" }, line: null }
-  - { year: 1961, title: { ja: "就職", en: "Il Posto" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "就職", en: "Il Posto" }, representative: true, line: null, places: [milan] }
   - { year: 1978, title: { ja: "木靴の樹", en: "The Tree of Wooden Clogs" }, representative: true, line: null }
   - { year: 1983, title: { ja: "Camminacammina", en: "Walking, Walking" }, line: null }
   - { year: 1988, title: { ja: "聖なる酔っぱらいの伝説", en: "The Legend of the Holy Drinker" }, representative: true, line: null }

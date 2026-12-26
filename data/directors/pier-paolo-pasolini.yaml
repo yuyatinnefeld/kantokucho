@@ -40,12 +40,12 @@ story:
       en: "Tonino Delli Colli joined Cinecittà in 1938, at 16, and was largely self-taught. A turning point in his career was teaming up with Pasolini: he worked on 11 of Pasolini’s 13 films, including The Gospel According to St. Matthew. Sources differ on the count, and some say twelve."
     source: https://mande.net/btl/community/obits/obit-tonino-delli-colli
 films:
-  - { year: 1961, title: { ja: "アッカトーネ", en: "Accattone" }, representative: true, line: null }
+  - { year: 1961, title: { ja: "アッカトーネ", en: "Accattone" }, representative: true, line: null, places: [rome] }
   - { year: 1962, title: { ja: "マンマ・ローマ", en: "Mamma Roma" }, line: null, places: [rome] }
   - { year: 1964, title: { ja: "奇跡の丘", en: "The Gospel According to St. Matthew" }, representative: true, line: null }
   - { year: 1966, title: { ja: "大きな鳥と小さな鳥", en: "The Hawks and the Sparrows" }, line: null }
   - { year: 1967, title: { ja: "アポロンの地獄", en: "Oedipus Rex" }, line: null }
-  - { year: 1968, title: { ja: "テオレマ", en: "Teorema" }, line: null }
+  - { year: 1968, title: { ja: "テオレマ", en: "Teorema" }, line: null, places: [milan] }
   - { year: 1969, title: { ja: "豚小屋", en: "Pigsty" }, line: null }
   - { year: 1969, title: { ja: "王女メディア", en: "Medea" }, line: null }
   - { year: 1971, title: { ja: "デカメロン", en: "The Decameron" }, line: null }

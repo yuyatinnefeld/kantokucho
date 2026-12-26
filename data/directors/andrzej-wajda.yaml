@@ -52,16 +52,16 @@ films:
   - { year: 1970, title: { ja: "白樺の林", en: "The Birch Wood" }, line: null }
   - { year: 1970, title: { ja: "戦いのあとの風景", en: "Landscape After the Battle" }, line: null }
   - { year: 1973, title: { ja: "婚礼", en: "The Wedding" }, line: null }
-  - { year: 1975, title: { ja: "約束の土地", en: "The Promised Land" }, line: null }
+  - { year: 1975, title: { ja: "約束の土地", en: "The Promised Land" }, line: null, places: [lodz] }
   - { year: 1976, title: { ja: "The Shadow Line", en: "The Shadow Line" }, line: null }
   - { year: 1977, title: { ja: "大理石の男", en: "Man of Marble" }, representative: true, line: null }
   - { year: 1978, title: { ja: "麻酔なし", en: "Without Anesthesia" }, line: null }
   - { year: 1979, title: { ja: "ヴィルコの娘たち", en: "The Maids of Wilko" }, line: null }
   - { year: 1980, title: { ja: "ザ・コンダクター", en: "The Orchestra Conductor" }, line: null }
-  - { year: 1981, title: { ja: "鉄の男", en: "Man of Iron" }, line: null }
-  - { year: 1983, title: { ja: "ダントン", en: "Danton" }, line: null }
+  - { year: 1981, title: { ja: "鉄の男", en: "Man of Iron" }, line: null, places: [gdansk] }
+  - { year: 1983, title: { ja: "ダントン", en: "Danton" }, line: null, places: [paris] }
   - { year: 1983, title: { ja: "ドイツの恋", en: "A Love in Germany" }, line: null }
   - { year: 1986, title: { ja: "愛の記録", en: "Chronicle of Amorous Accidents" }, line: null }
   - { year: 2007, title: { ja: "カティンの森", en: "Katyń" }, line: null }
-  - { year: 2013, title: { ja: "ワレサ 連帯の男", en: "Wałęsa: Man of Hope" }, line: null }
-  - { year: 2016, title: { ja: "残像", en: "Afterimage" }, line: null }
+  - { year: 2013, title: { ja: "ワレサ 連帯の男", en: "Wałęsa: Man of Hope" }, line: null, places: [gdansk, warsaw] }
+  - { year: 2016, title: { ja: "残像", en: "Afterimage" }, line: null, places: [lodz] }

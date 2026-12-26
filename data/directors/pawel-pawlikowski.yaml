@@ -30,7 +30,7 @@ films:
   - { year: 1998, title: { ja: "The Stringer", en: "The Stringer" }, line: null }
   - { year: 2000, title: { ja: "Last Resort", en: "Last Resort" }, line: null }
   - { year: 2004, title: { ja: "マイ・サマー・オブ・ラブ", en: "My Summer of Love" }, line: null }
-  - { year: 2011, title: { ja: "The Woman in the Fifth", en: "The Woman in the Fifth" }, representative: true, line: null }
+  - { year: 2011, title: { ja: "The Woman in the Fifth", en: "The Woman in the Fifth" }, representative: true, line: null, places: [paris] }
   - { year: 2013, title: { ja: "イーダ", en: "Ida" }, representative: true, line: null }
-  - { year: 2018, title: { ja: "COLD WAR あの歌、2つの心", en: "Cold War" }, representative: true, line: null }
+  - { year: 2018, title: { ja: "COLD WAR あの歌、2つの心", en: "Cold War" }, representative: true, line: null, places: [warsaw, paris] }
   - { year: 2026, title: { ja: "Fatherland", en: "Fatherland" }, line: null }

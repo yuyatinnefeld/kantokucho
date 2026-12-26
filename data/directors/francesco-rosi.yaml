@@ -40,7 +40,7 @@ films:
   - { year: 1958, title: { ja: "挑戦", en: "La sfida" }, line: null }
   - { year: 1959, title: { ja: "メリヤス売り", en: "The Magliari" }, line: null }
   - { year: 1962, title: { ja: "シシリーの黒い霧", en: "Salvatore Giuliano" }, representative: true, line: null }
-  - { year: 1963, title: { ja: "都会を動かす手", en: "Hands over the City" }, representative: true, line: null }
+  - { year: 1963, title: { ja: "都会を動かす手", en: "Hands over the City" }, representative: true, line: null, places: [naples] }
   - { year: 1965, title: { ja: "真実の瞬間", en: "The Moment of Truth" }, line: null }
   - { year: 1967, title: { ja: "イタリヤ式奇跡", en: "More Than a Miracle" }, line: null }
   - { year: 1970, title: { ja: "総進撃", en: "Many Wars Ago" }, line: null }

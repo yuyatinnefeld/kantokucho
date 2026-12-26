@@ -36,6 +36,6 @@ story:
     source: https://www.filmcomment.com/article/matters-of-life-and-death-nadav-lapid/
 
 films:
-  - { year: 2014, title: { ja: "The Kindergarten Teacher", en: "The Kindergarten Teacher" }, representative: true, line: null }
-  - { year: 2019, title: { ja: "シノニムズ", en: "Synonyms" }, representative: true, line: null }
+  - { year: 2014, title: { ja: "The Kindergarten Teacher", en: "The Kindergarten Teacher" }, representative: true, line: null, places: [tel-aviv] }
+  - { year: 2019, title: { ja: "シノニムズ", en: "Synonyms" }, representative: true, line: null, places: [paris] }
   - { year: 2021, title: { ja: "アヘドの膝", en: "Ahed’s Knee" }, representative: true, line: null }

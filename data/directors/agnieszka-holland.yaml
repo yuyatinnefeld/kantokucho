@@ -34,9 +34,9 @@ films:
   - { year: 1992, title: { ja: "オリヴィエ オリヴィエ", en: "Olivier" }, line: null }
   - { year: 1993, title: { ja: "秘密の花園", en: "The Secret Garden" }, line: null }
   - { year: 1995, title: { ja: "太陽と月に背いて", en: "Total Eclipse" }, line: null }
-  - { year: 1997, title: { ja: "Washington Square", en: "Washington Square" }, line: null }
+  - { year: 1997, title: { ja: "Washington Square", en: "Washington Square" }, line: null, places: [new-york] }
   - { year: 1999, title: { ja: "奇蹟の詩 サード・ミラクル", en: "The Third Miracle" }, line: null }
-  - { year: 2006, title: { ja: "敬愛なるベートーヴェン", en: "Copying Beethoven" }, line: null }
+  - { year: 2006, title: { ja: "敬愛なるベートーヴェン", en: "Copying Beethoven" }, line: null, places: [vienna] }
   - { year: 2011, title: { ja: "ソハの地下水道", en: "In Darkness" }, representative: true, line: null }
   - { year: 2017, title: { ja: "ポコット 動物たちの復讐", en: "Spoor" }, line: null }
   - { year: 2019, title: { ja: "赤い闇 スターリンの冷たい大地で", en: "Mr Jones" }, line: null }

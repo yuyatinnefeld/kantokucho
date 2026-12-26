@@ -41,16 +41,16 @@ films:
   - { year: 1972, title: { ja: "The Most Wonderful Evening of My Life", en: "The Most Wonderful Evening of My Life" }, line: null }   # Q1158717
   - { year: 1973, title: { ja: "Trevico-Turin: Voyage in Fiatnam", en: "Trevico-Turin: Voyage in Fiatnam" }, line: null }   # Q3998452
   - { year: 1974, title: { ja: "あんなに愛しあったのに", en: "We All Loved Each Other So Much" }, representative: true, line: null }   # Q991511
-  - { year: 1976, title: { ja: "Down and Dirty", en: "Down and Dirty" }, representative: true, line: null }   # Q535295
+  - { year: 1976, title: { ja: "Down and Dirty", en: "Down and Dirty" }, representative: true, line: null, places: [rome] }   # Q535295
   - { year: 1976, title: { ja: "Goodnight, Ladies and Gentlemen", en: "Goodnight, Ladies and Gentlemen" }, line: null }   # Q3960397
-  - { year: 1977, title: { ja: "特別な一日", en: "A Special Day" }, representative: true, line: null }   # Q249782
+  - { year: 1977, title: { ja: "特別な一日", en: "A Special Day" }, representative: true, line: null, places: [rome] }   # Q249782
   - { year: 1977, title: { ja: "新怪物たち", en: "I nuovi mostri" }, line: null }   # Q1635122
   - { year: 1980, title: { ja: "La terrazza", en: "La terrazza" }, line: null }   # Q647282
   - { year: 1981, title: { ja: "パッション・ダモーレ", en: "Passion of Love" }, line: null }   # Q2666822
   - { year: 1982, title: { ja: "That Night in Varennes", en: "That Night in Varennes" }, line: null }   # Q598994
   - { year: 1983, title: { ja: "ル・バル", en: "Le Bal" }, line: null }   # Q1637024
   - { year: 1984, title: { ja: "Farewell to Enrico Berlinguer", en: "Farewell to Enrico Berlinguer" }, line: null }   # Q19303
-  - { year: 1985, title: { ja: "マカロニ", en: "Macaroni" }, line: null }   # Q2617110
+  - { year: 1985, title: { ja: "マカロニ", en: "Macaroni" }, line: null, places: [naples] }   # Q2617110
   - { year: 1987, title: { ja: "Imago urbis", en: "Imago urbis" }, line: null }   # Q3796569
   - { year: 1987, title: { ja: "ラ・ファミリア", en: "The Family" }, line: null }   # Q1212325
   - { year: 1989, title: { ja: "スプレンドール", en: "Splendor" }, line: null }   # Q1608991

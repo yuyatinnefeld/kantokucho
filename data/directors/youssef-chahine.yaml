@@ -33,7 +33,7 @@ story:
 films:
   - { year: 1958, title: { ja: "カイロ駅", en: "Cairo Station" }, representative: true, line: null, places: [cairo] }
   - { year: 1969, title: { ja: "大地", en: "The Land" }, representative: true, line: null }
-  - { year: 1979, title: { ja: "Alexandria… Why?", en: "Alexandria… Why?" }, line: null }
+  - { year: 1979, title: { ja: "Alexandria… Why?", en: "Alexandria… Why?" }, line: null, places: [alexandria] }
   - { year: 1985, title: { ja: "Adieu Bonaparte", en: "Adieu Bonaparte" }, line: null }
-  - { year: 1990, title: { ja: "Alexandria Again and Forever", en: "Alexandria Again and Forever" }, line: null }
+  - { year: 1990, title: { ja: "Alexandria Again and Forever", en: "Alexandria Again and Forever" }, line: null, places: [alexandria] }
   - { year: 1997, title: { ja: "炎のアンダルシア", en: "Destiny" }, representative: true, line: null }

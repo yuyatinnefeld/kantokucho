@@ -80,35 +80,35 @@ films:
   - { year: 1930, title: { ja: お嬢さん, en: null }, line: null }
   - { year: 1931, title: { ja: 淑女と髯, en: The Lady and the Beard }, line: null }
   - { year: 1931, title: { ja: 美人哀愁, en: null }, line: null }
-  - { year: 1931, title: { ja: 東京の合唱, en: Tokyo Chorus }, line: null }
+  - { year: 1931, title: { ja: 東京の合唱, en: Tokyo Chorus }, line: null, places: [tokyo] }
   - { year: 1932, title: { ja: 春は御婦人から, en: null }, line: null }
-  - { year: 1932, title: { ja: 生れてはみたけれど, en: "I Was Born, But..." }, line: null }
+  - { year: 1932, title: { ja: 生れてはみたけれど, en: "I Was Born, But..." }, line: null, places: [tokyo] }
   - { year: 1932, title: { ja: 青春の夢いまいづこ, en: Where Now Are the Dreams of Youth? }, line: null }
   - { year: 1932, title: { ja: また逢ふ日まで, en: Until the Day We Meet Again }, line: null }
-  - { year: 1933, title: { ja: 東京の女, en: Woman of Tokyo }, line: null }
-  - { year: 1933, title: { ja: 非常線の女, en: Dragnet Girl }, line: null }
-  - { year: 1933, title: { ja: 出来ごころ, en: Passing Fancy }, line: null }
+  - { year: 1933, title: { ja: 東京の女, en: Woman of Tokyo }, line: null, places: [tokyo] }
+  - { year: 1933, title: { ja: 非常線の女, en: Dragnet Girl }, line: null, places: [yokohama] }
+  - { year: 1933, title: { ja: 出来ごころ, en: Passing Fancy }, line: null, places: [tokyo] }
   - { year: 1934, title: { ja: 母を恋はずや, en: A Mother Should Be Loved }, line: null }
   - { year: 1934, title: { ja: 浮草物語, en: A Story of Floating Weeds }, line: null }
   - { year: 1935, title: { ja: 箱入娘, en: null }, line: null }
-  - { year: 1935, title: { ja: 東京の宿, en: An Inn in Tokyo }, line: null }
+  - { year: 1935, title: { ja: 東京の宿, en: An Inn in Tokyo }, line: null, places: [tokyo] }
   - { year: 1936, title: { ja: 大学よいとこ, en: null }, line: null }
-  - { year: 1936, title: { ja: 一人息子, en: The Only Son }, line: null }
+  - { year: 1936, title: { ja: 一人息子, en: The Only Son }, line: null, places: [tokyo] }
   - { year: 1937, title: { ja: 淑女は何を忘れたか, en: What Did the Lady Forget? }, line: null }
-  - { year: 1941, title: { ja: 戸田家の兄妹, en: Brothers and Sisters of the Toda Family }, line: null }
+  - { year: 1941, title: { ja: 戸田家の兄妹, en: Brothers and Sisters of the Toda Family }, line: null, places: [tokyo] }
   - { year: 1942, title: { ja: 父ありき, en: There Was a Father }, line: null }
-  - { year: 1947, title: { ja: 長屋紳士録, en: Record of a Tenement Gentleman }, line: null }
-  - { year: 1948, title: { ja: 風の中の牝鶏, en: A Hen in the Wind }, line: null }
+  - { year: 1947, title: { ja: 長屋紳士録, en: Record of a Tenement Gentleman }, line: null, places: [tokyo] }
+  - { year: 1948, title: { ja: 風の中の牝鶏, en: A Hen in the Wind }, line: null, places: [tokyo] }
   - { year: 1949, title: { ja: 晩春, en: Late Spring }, representative: true, line: null, places: [kamakura] }
   - { year: 1950, title: { ja: 宗方姉妹, en: The Munekata Sisters }, line: null }
   - { year: 1951, title: { ja: 麦秋, en: Early Summer }, line: null, places: [kamakura] }
-  - { year: 1952, title: { ja: お茶漬の味, en: The Flavor of Green Tea over Rice }, line: null }
+  - { year: 1952, title: { ja: お茶漬の味, en: The Flavor of Green Tea over Rice }, line: null, places: [tokyo] }
   - { year: 1953, title: { ja: 東京物語, en: Tokyo Story }, representative: true, line: null, places: [tokyo] }
-  - { year: 1956, title: { ja: 早春, en: Early Spring }, line: null }
+  - { year: 1956, title: { ja: 早春, en: Early Spring }, line: null, places: [tokyo] }
   - { year: 1957, title: { ja: 東京暮色, en: Tokyo Twilight }, line: null, places: [tokyo] }
-  - { year: 1958, title: { ja: 彼岸花, en: Equinox Flower }, line: null }
-  - { year: 1959, title: { ja: お早よう, en: Good Morning }, line: null }
+  - { year: 1958, title: { ja: 彼岸花, en: Equinox Flower }, line: null, places: [tokyo] }
+  - { year: 1959, title: { ja: お早よう, en: Good Morning }, line: null, places: [tokyo] }
   - { year: 1959, title: { ja: 浮草, en: Floating Weeds }, line: null }
-  - { year: 1960, title: { ja: 秋日和, en: Late Autumn }, line: null }
-  - { year: 1961, title: { ja: 小早川家の秋, en: The End of Summer }, line: null }
+  - { year: 1960, title: { ja: 秋日和, en: Late Autumn }, line: null, places: [tokyo] }
+  - { year: 1961, title: { ja: 小早川家の秋, en: The End of Summer }, line: null, places: [osaka] }
   - { year: 1962, title: { ja: 秋刀魚の味, en: An Autumn Afternoon }, representative: true, line: null, places: [tokyo] }

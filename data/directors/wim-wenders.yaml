@@ -39,7 +39,7 @@ story:
       en: "Buena Vista Social Club won the European Film Prize and an Oscar nomination, and Pina is his 3-D dance film. Travel is central to his work, and Paris, Texas is described as his melancholy road movie."
     source: https://www.thedailystar.net/node/56614
 films:
-  - { year: 1970, title: { ja: 都市の夏, en: Summer in the City }, line: null }
+  - { year: 1970, title: { ja: 都市の夏, en: Summer in the City }, line: null, places: [berlin] }
   - { year: 1972, title: { ja: ゴールキーパーの不安, en: The Goalie's Anxiety at the Penalty Kick }, line: null }
   - { year: 1973, title: { ja: 緋文字, en: The Scarlet Letter }, line: null }
   - { year: 1974, title: { ja: 都会のアリス, en: Alice in the Cities }, line: null }
@@ -47,22 +47,22 @@ films:
   - { year: 1976, title: { ja: さすらい, en: Kings of the Road }, line: null }
   - { year: 1977, title: { ja: アメリカの友人, en: The American Friend }, line: null }
   - { year: 1980, title: { ja: ニックス・ムービー/水上の稲妻, en: Lightning Over Water }, co_directors: [Nicholas Ray], line: null }
-  - { year: 1982, title: { ja: ハメット, en: Hammett }, line: null }
-  - { year: 1982, title: { ja: ことの次第, en: The State of Things }, line: null }
+  - { year: 1982, title: { ja: ハメット, en: Hammett }, line: null, places: [san-francisco] }
+  - { year: 1982, title: { ja: ことの次第, en: The State of Things }, line: null, places: [lisbon] }
   - { year: 1984, title: { ja: パリ、テキサス, en: "Paris, Texas" }, representative: true, line: null }
   - { year: 1985, title: { ja: 東京画, en: Tokyo-Ga }, line: null, places: [tokyo] }
   - { year: 1987, title: { ja: ベルリン・天使の詩, en: Wings of Desire }, representative: true, line: null, places: [berlin] }
-  - { year: 1989, title: { ja: 都市とモードのビデオノート, en: Notebook on Cities and Clothes }, line: null }
+  - { year: 1989, title: { ja: 都市とモードのビデオノート, en: Notebook on Cities and Clothes }, line: null, places: [paris] }
   - { year: 1991, title: { ja: 夢の涯てまでも, en: Until the End of the World }, line: null }
   - { year: 1993, title: { ja: 時の翼にのって/ファラウェイ・ソー・クロース!, en: "Faraway, So Close!" }, line: null, places: [berlin] }
   - { year: 1994, title: { ja: リスボン物語, en: Lisbon Story }, line: null, places: [lisbon] }
   - { year: 1995, title: { ja: 愛のめぐりあい, en: Beyond the Clouds }, co_directors: [Michelangelo Antonioni], line: null }
-  - { year: 1997, title: { ja: エンド・オブ・バイオレンス, en: The End of Violence }, line: null }
+  - { year: 1997, title: { ja: エンド・オブ・バイオレンス, en: The End of Violence }, line: null, places: [los-angeles] }
   - { year: 1999, title: { ja: ブエナ・ビスタ・ソシアル・クラブ, en: Buena Vista Social Club }, line: null }
-  - { year: 2000, title: { ja: ミリオンダラー・ホテル, en: The Million Dollar Hotel }, line: null }
+  - { year: 2000, title: { ja: ミリオンダラー・ホテル, en: The Million Dollar Hotel }, line: null, places: [los-angeles] }
   - { year: 2002, title: { ja: Viel passiert - Der BAP-Film, en: Viel passiert – Der BAP-Film }, line: null }
   - { year: 2003, title: { ja: ソウル・オブ・マン, en: The Soul of a Man }, line: null }
-  - { year: 2004, title: { ja: ランド・オブ・プレンティ, en: Land of Plenty }, line: null }
+  - { year: 2004, title: { ja: ランド・オブ・プレンティ, en: Land of Plenty }, line: null, places: [los-angeles] }
   - { year: 2005, title: { ja: アメリカ、家族のいる風景, en: Don't Come Knocking }, line: null }
   - { year: 2008, title: { ja: パレルモ・シューティング, en: Palermo Shooting }, line: null }
   - { year: 2011, title: { ja: Pina/ピナ・バウシュ 踊り続けるいのち, en: Pina }, line: null }

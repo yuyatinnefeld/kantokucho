@@ -37,11 +37,11 @@ story:
     source: https://www.bfi.org.uk/features/where-begin-jafar-panahi
 films:
   - { year: 1995, title: { ja: "白い風船", en: "The White Balloon" }, line: null, places: [tehran] }
-  - { year: 1997, title: { ja: "鏡", en: "The Mirror" }, line: null }
+  - { year: 1997, title: { ja: "鏡", en: "The Mirror" }, line: null, places: [tehran] }
   - { year: 2000, title: { ja: "チャドルと生きる", en: "The Circle" }, representative: true, line: null, places: [tehran] }
   - { year: 2003, title: { ja: "クリムゾン・ゴールド", en: "Crimson Gold" }, line: null, places: [tehran] }
   - { year: 2006, title: { ja: "オフサイド・ガールズ", en: "Offside" }, line: null, places: [tehran] }
-  - { year: 2011, title: { ja: "これは映画ではない", en: "This Is Not a Film" }, co_directors: ["Mojtaba Mirtahmasb"], line: null }
+  - { year: 2011, title: { ja: "これは映画ではない", en: "This Is Not a Film" }, co_directors: ["Mojtaba Mirtahmasb"], line: null, places: [tehran] }
   - { year: 2013, title: { ja: "Closed Curtain", en: "Closed Curtain" }, co_directors: ["Kambuzia Partovi"], line: null }
   - { year: 2015, title: { ja: "人生タクシー", en: "Taxi" }, representative: true, line: null, places: [tehran] }
   - { year: 2018, title: { ja: "ある女優の不在", en: "3 Faces" }, line: null }

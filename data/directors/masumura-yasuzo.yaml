@@ -33,7 +33,7 @@ story:
     source: https://www.bfi.org.uk/features/giant-japanese-cinema-rediscovered-wild-parables-yasuzo-masumura
 films:
   - { year: 1957, title: { ja: "くちづけ", en: "Kisses" }, representative: true, line: null }
-  - { year: 1958, title: { ja: "巨人と玩具", en: "Giants and Toys" }, line: null }
+  - { year: 1958, title: { ja: "巨人と玩具", en: "Giants and Toys" }, line: null, places: [tokyo] }
   - { year: 1961, title: { ja: "妻は告白する", en: "A Wife Confesses" }, line: null }
   - { year: 1964, title: { ja: "卍", en: "Manji" }, line: null }
   - { year: 1965, title: { ja: "兵隊やくざ", en: "Hoodlum Soldier" }, line: null }

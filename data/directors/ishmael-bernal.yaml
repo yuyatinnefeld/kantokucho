@@ -26,5 +26,5 @@ story:
     source: https://www.oocities.org/philmovies/filmmakers/bernal/bernal.html
 
 films:
-  - { year: 1980, title: { ja: "Manila by Night", en: "Manila by Night" }, representative: true, line: null }
+  - { year: 1980, title: { ja: "Manila by Night", en: "Manila by Night" }, representative: true, line: null, places: [manila] }
   - { year: 1982, title: { ja: "Himala", en: "Himala" }, representative: true, line: null }

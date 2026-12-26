@@ -46,4 +46,4 @@ films:
   - { year: 1964, title: { ja: "怪談", en: "Kwaidan" }, representative: true, line: null }
   - { year: 1967, title: { ja: "上意討ち 拝領妻始末", en: "Samurai Rebellion" }, line: null }
   - { year: 1971, title: { ja: "いのちぼうにふろう", en: "Inn of Evil" }, line: null }
-  - { year: 1983, title: { ja: "東京裁判", en: "Tokyo Trial" }, line: null }
+  - { year: 1983, title: { ja: "東京裁判", en: "Tokyo Trial" }, line: null, places: [tokyo] }

@@ -26,12 +26,12 @@ story:
     source: https://cinema.iranicaonline.org/article/farhadi-asghar/
 films:
   - { year: 2003, title: { ja: "Dancing in the Dust", en: "Dancing in the Dust" }, line: null }
-  - { year: 2004, title: { ja: "The Beautiful City", en: "The Beautiful City" }, line: null }
-  - { year: 2006, title: { ja: "Fireworks Wednesday", en: "Fireworks Wednesday" }, line: null }
-  - { year: 2006, title: { ja: "火祭り", en: "The Fireworks Wednesday" }, line: null }
+  - { year: 2004, title: { ja: "The Beautiful City", en: "The Beautiful City" }, line: null, places: [tehran] }
+  - { year: 2006, title: { ja: "Fireworks Wednesday", en: "Fireworks Wednesday" }, line: null, places: [tehran] }
+  - { year: 2006, title: { ja: "火祭り", en: "The Fireworks Wednesday" }, line: null, places: [tehran] }
   - { year: 2009, title: { ja: "彼女が消えた浜辺", en: "About Elly" }, representative: true, line: null }
   - { year: 2011, title: { ja: "別離", en: "A Separation" }, representative: true, line: null, places: [tehran] }
-  - { year: 2013, title: { ja: "ある過去の行方", en: "The Past" }, line: null }
+  - { year: 2013, title: { ja: "ある過去の行方", en: "The Past" }, line: null, places: [paris] }
   - { year: 2016, title: { ja: "セールスマン", en: "The Salesman" }, representative: true, line: null, places: [tehran] }
   - { year: 2018, title: { ja: "誰もがそれを知っている", en: "Everybody Knows" }, line: null }
   - { year: 2021, title: { ja: "英雄の証明", en: "A Hero" }, line: null }

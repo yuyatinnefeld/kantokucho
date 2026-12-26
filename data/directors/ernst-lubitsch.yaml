@@ -57,10 +57,10 @@ films:
   - { year: 1921, title: { ja: "山猫リュシカ", en: "The Wild Cat" }, line: null }
   - { year: 1922, title: { ja: "ファラオの恋", en: "The Loves of Pharaoh" }, line: null }
   - { year: 1923, title: { ja: "ロジタ", en: "Rosita" }, line: null }
-  - { year: 1924, title: { ja: "結婚哲学", en: "The Marriage Circle" }, line: null }
+  - { year: 1924, title: { ja: "結婚哲学", en: "The Marriage Circle" }, line: null, places: [vienna] }
   - { year: 1924, title: { ja: "禁断の楽園", en: "Forbidden Paradise" }, line: null }
   - { year: 1924, title: { ja: "Three Women", en: "Three Women" }, line: null }
-  - { year: 1925, title: { ja: "ウィンダミア夫人の扇", en: "Lady Windermere's Fan" }, line: null }
+  - { year: 1925, title: { ja: "ウィンダミア夫人の扇", en: "Lady Windermere's Fan" }, line: null, places: [london] }
   - { year: 1925, title: { ja: "Kiss Me Again", en: "Kiss Me Again" }, line: null }
   - { year: 1926, title: { ja: "陽気な巴里っ子", en: "So This Is Paris" }, line: null }
   - { year: 1927, title: { ja: "思ひ出", en: "The Student Prince in Old Heidelberg" }, line: null }
@@ -69,17 +69,17 @@ films:
   - { year: 1929, title: { ja: "Eternal Love", en: "Eternal Love" }, line: null }
   - { year: 1930, title: { ja: "モンテ・カルロ", en: "Monte Carlo" }, line: null }
   - { year: 1931, title: { ja: "陽気な中尉さん", en: "The Smiling Lieutenant" }, line: null }
-  - { year: 1932, title: { ja: "極楽特急", en: "Trouble in Paradise" }, representative: true, line: null }
+  - { year: 1932, title: { ja: "極楽特急", en: "Trouble in Paradise" }, representative: true, line: null, places: [venice] }
   - { year: 1932, title: { ja: "君とひととき", en: "One Hour with You" }, line: null }
   - { year: 1932, title: { ja: "私の殺した男", en: "Broken Lullaby" }, line: null }
   - { year: 1933, title: { ja: "生活の設計", en: "Design for Living" }, line: null }
   - { year: 1934, title: { ja: "メリイ・ウィドウ", en: "The Merry Widow" }, line: null }
   - { year: 1937, title: { ja: "天使", en: "Angel" }, line: null }
   - { year: 1938, title: { ja: "青髭八人目の妻", en: "Bluebeard's Eighth Wife" }, line: null }
-  - { year: 1939, title: { ja: "ニノチカ", en: "Ninotchka" }, line: null }
+  - { year: 1939, title: { ja: "ニノチカ", en: "Ninotchka" }, line: null, places: [paris] }
   - { year: 1940, title: { ja: "桃色の店", en: "The Shop Around the Corner" }, representative: true, line: null }
   - { year: 1941, title: { ja: "淑女超特急", en: "That Uncertain Feeling" }, line: null }
-  - { year: 1942, title: { ja: "生きるべきか死ぬべきか", en: "To Be or Not to Be" }, representative: true, line: null }
+  - { year: 1942, title: { ja: "生きるべきか死ぬべきか", en: "To Be or Not to Be" }, representative: true, line: null, places: [warsaw] }
   - { year: 1943, title: { ja: "天国は待ってくれる", en: "Heaven Can Wait" }, line: null }
   - { year: 1946, title: { ja: "小粋な街角", en: "Cluny Brown" }, line: null }
   - { year: 1948, title: { ja: "あのアーミン毛皮の貴婦人", en: "That Lady in Ermine" }, line: null }

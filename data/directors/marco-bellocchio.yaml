@@ -55,14 +55,14 @@ films:
   - { year: 1999, title: { ja: "The Nanny", en: "The Nanny" }, line: null }   # Q3821340
   - { year: 2001, title: { ja: "Another World Is Possible", en: "Another World Is Possible" }, line: null }   # Q4003634
   - { year: 2002, title: { ja: "母の微笑", en: "My Mother's Smile" }, line: null }   # Q2307306
-  - { year: 2003, title: { ja: "夜よ、こんにちは", en: "Good Morning, Night" }, representative: true, line: null }   # Q2260663
+  - { year: 2003, title: { ja: "夜よ、こんにちは", en: "Good Morning, Night" }, representative: true, line: null, places: [rome] }   # Q2260663
   - { year: 2006, title: { ja: "Sisters", en: "Sisters" }, line: null }   # Q3965053
   - { year: 2006, title: { ja: "結婚演出家", en: "The Wedding Director" }, line: null }   # Q3224528
   - { year: 2009, title: { ja: "愛の勝利を ムッソリーニを愛した女", en: "Vincere" }, representative: true, line: null }   # Q1995296
   - { year: 2010, title: { ja: "Sorelle mai", en: "Sorelle mai" }, line: null }   # Q3965057
   - { year: 2012, title: { ja: "眠れる美女", en: "Dormant Beauty" }, line: null }   # Q2716472
   - { year: 2015, title: { ja: "私の血に流れる血", en: "Blood of My Blood" }, line: null }   # Q20751313
-  - { year: 2016, title: { ja: "甘き人生", en: "Sweet Dreams" }, line: null }   # Q23925032
+  - { year: 2016, title: { ja: "甘き人生", en: "Sweet Dreams" }, line: null, places: [turin] }   # Q23925032
   - { year: 2019, title: { ja: "シチリアーノ 裏切りの美学", en: "The Traitor" }, line: null }   # Q63213307
   - { year: 2021, title: { ja: "マルクスは待ってくれる", en: "Marx Can Wait" }, line: null }   # Q107315424
   - { year: 2023, title: { ja: "エドガルド・モルターラ　ある少年の数奇な運命", en: "Kidnapped" }, line: null }   # Q116248133

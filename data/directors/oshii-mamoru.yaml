@@ -39,8 +39,8 @@ story:
     source: https://www.festival-cannes.com/en/p/mamoru-oshii-2/
 films:
   - { year: 1984, title: { ja: "うる星やつら2 ビューティフル・ドリーマー", en: "Urusei Yatsura 2: Beautiful Dreamer" }, line: null }
-  - { year: 1989, title: { ja: "機動警察パトレイバー the Movie", en: "Patlabor: The Movie" }, line: null }
-  - { year: 1993, title: { ja: "機動警察パトレイバー2 the Movie", en: "Patlabor 2: The Movie" }, representative: true, line: null }
+  - { year: 1989, title: { ja: "機動警察パトレイバー the Movie", en: "Patlabor: The Movie" }, line: null, places: [tokyo] }
+  - { year: 1993, title: { ja: "機動警察パトレイバー2 the Movie", en: "Patlabor 2: The Movie" }, representative: true, line: null, places: [tokyo] }
   - { year: 1995, title: { ja: "GHOST IN THE SHELL／攻殻機動隊", en: "Ghost in the Shell" }, representative: true, line: null }
   - { year: 2001, title: { ja: "アヴァロン", en: "Avalon" }, line: null }
   - { year: 2004, title: { ja: "イノセンス", en: "Innocence" }, line: null }

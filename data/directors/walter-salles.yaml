@@ -35,7 +35,7 @@ films:
   - { year: 1998, title: { ja: "セントラル・ステーション", en: "Central Station" }, representative: true, line: null, places: [rio-de-janeiro] }
   - { year: 2001, title: { ja: "ビハインド・ザ・サン", en: "Behind the Sun" }, line: null }
   - { year: 2004, title: { ja: "モーターサイクル・ダイアリーズ", en: "The Motorcycle Diaries" }, representative: true, line: null }
-  - { year: 2005, title: { ja: "ダーク・ウォーター", en: "Dark Water" }, line: null }
+  - { year: 2005, title: { ja: "ダーク・ウォーター", en: "Dark Water" }, line: null, places: [new-york] }
   - { year: 2008, title: { ja: "Linha de Passe", en: "Linha de Passe" }, co_directors: ["Daniela Thomas"], line: null, places: [sao-paulo] }
   - { year: 2012, title: { ja: "オン・ザ・ロード", en: "On the Road" }, representative: true, line: null }
   - { year: 2024, title: { ja: "アイム・スティル・ヒア", en: "I'm Still Here" }, line: null, places: [rio-de-janeiro] }

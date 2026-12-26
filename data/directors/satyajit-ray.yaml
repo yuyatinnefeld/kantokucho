@@ -49,14 +49,14 @@ films:
   - { year: 1959, title: { ja: "大樹のうた", en: "The World of Apu" }, representative: true, line: null, places: [kolkata] }
   - { year: 1960, title: { ja: "女神", en: "Devi" }, line: null }
   - { year: 1961, title: { ja: "三人の娘", en: "Teen Kanya" }, line: null }
-  - { year: 1962, title: { ja: "カンチェンジュンガ", en: "Kanchenjungha" }, line: null }
+  - { year: 1962, title: { ja: "カンチェンジュンガ", en: "Kanchenjungha" }, line: null, places: [darjeeling] }
   - { year: 1962, title: { ja: "遠征", en: "Abhijan" }, line: null }
   - { year: 1963, title: { ja: "大都会", en: "The Big City" }, line: null, places: [kolkata] }
   - { year: 1964, title: { ja: "チャルラータ", en: "Charulata" }, line: null, places: [kolkata] }
   - { year: 1965, title: { ja: "聖者", en: "Mahapurush" }, line: null }
   - { year: 1965, title: { ja: "臆病者", en: "Kapurush" }, line: null }
   - { year: 1966, title: { ja: "ナヤック 主人公", en: "Nayak" }, line: null }
-  - { year: 1967, title: { ja: "Chiriyakhana", en: "Chiriyakhana" }, line: null }
+  - { year: 1967, title: { ja: "Chiriyakhana", en: "Chiriyakhana" }, line: null, places: [kolkata] }
   - { year: 1969, title: { ja: "グピとバガの冒険", en: "Goopy Gyne Bagha Byne" }, line: null }
   - { year: 1970, title: { ja: "森の中の昼と夜", en: "Days and Nights in the Forest" }, line: null }
   - { year: 1970, title: { ja: "対抗者", en: "Pratidwandi" }, line: null, places: [kolkata] }
@@ -64,8 +64,8 @@ films:
   - { year: 1973, title: { ja: "遠い雷鳴", en: "Distant Thunder" }, line: null }
   - { year: 1974, title: { ja: "黄金の砦", en: "Sonar Kella" }, line: null }
   - { year: 1976, title: { ja: "ミドルマン", en: "Jana Aranya" }, line: null, places: [kolkata] }
-  - { year: 1977, title: { ja: "チェスをする人", en: "The Chess Players" }, line: null }
-  - { year: 1979, title: { ja: "消えた象神", en: "Joi Baba Felunath" }, line: null }
+  - { year: 1977, title: { ja: "チェスをする人", en: "The Chess Players" }, line: null, places: [lucknow] }
+  - { year: 1979, title: { ja: "消えた象神", en: "Joi Baba Felunath" }, line: null, places: [varanasi] }
   - { year: 1980, title: { ja: "ダイヤモンドの王国", en: "Hirak Rajar Deshe" }, line: null }
   - { year: 1984, title: { ja: "家と世界", en: "The Home and the World" }, line: null }
   - { year: 1989, title: { ja: "民衆の敵", en: "Ganashatru" }, line: null }

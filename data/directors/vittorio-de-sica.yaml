@@ -40,21 +40,21 @@ films:
   - { year: 1940, title: { ja: "紅バラ", en: "Rose scarlatte" }, line: null }
   - { year: 1941, title: { ja: "金曜日のテレーザ", en: "Teresa Venerdì" }, line: null }
   - { year: 1942, title: { ja: "修道院のガリバルディ部隊兵", en: "Un garibaldino al convento" }, line: null }
-  - { year: 1944, title: { ja: "子供たちは見ている", en: "The Children Are Watching Us" }, line: null }
+  - { year: 1944, title: { ja: "子供たちは見ている", en: "The Children Are Watching Us" }, line: null, places: [rome] }
   - { year: 1945, title: { ja: "La porta del cielo", en: "La porta del cielo" }, line: null }
-  - { year: 1946, title: { ja: "靴みがき", en: "Shoeshine" }, representative: true, line: null }
+  - { year: 1946, title: { ja: "靴みがき", en: "Shoeshine" }, representative: true, line: null, places: [rome] }
   - { year: 1948, title: { ja: "自転車泥棒", en: "Bicycle Thieves" }, representative: true, line: null, places: [rome] }
-  - { year: 1951, title: { ja: "ミラノの奇蹟", en: "Miracle in Milan" }, line: null }
+  - { year: 1951, title: { ja: "ミラノの奇蹟", en: "Miracle in Milan" }, line: null, places: [milan] }
   - { year: 1952, title: { ja: "ウンベルトD", en: "Umberto D." }, representative: true, line: null, places: [rome] }
-  - { year: 1953, title: { ja: "終着駅", en: "Terminal Station" }, line: null }
-  - { year: 1954, title: { ja: "ナポリの黄金", en: "The Gold of Naples" }, line: null }
-  - { year: 1956, title: { ja: "屋根", en: "The Roof" }, line: null }
+  - { year: 1953, title: { ja: "終着駅", en: "Terminal Station" }, line: null, places: [rome] }
+  - { year: 1954, title: { ja: "ナポリの黄金", en: "The Gold of Naples" }, line: null, places: [naples] }
+  - { year: 1956, title: { ja: "屋根", en: "The Roof" }, line: null, places: [rome] }
   - { year: 1960, title: { ja: "ふたりの女", en: "Two Women" }, line: null }
   - { year: 1961, title: { ja: "最後の審判", en: "The Last Judgment" }, line: null }
   - { year: 1962, title: { ja: "アルトナ", en: "The Condemned of Altona" }, line: null }
   - { year: 1963, title: { ja: "昨日・今日・明日", en: "Yesterday, Today and Tomorrow" }, line: null }
-  - { year: 1963, title: { ja: "ブーム", en: "Il Boom" }, line: null }
-  - { year: 1964, title: { ja: "ああ結婚", en: "Marriage Italian Style" }, line: null }
+  - { year: 1963, title: { ja: "ブーム", en: "Il Boom" }, line: null, places: [rome] }
+  - { year: 1964, title: { ja: "ああ結婚", en: "Marriage Italian Style" }, line: null, places: [naples] }
   - { year: 1966, title: { ja: "紳士泥棒/大ゴールデン作戦", en: "After the Fox" }, line: null }
   - { year: 1967, title: { ja: "女と女と女たち", en: "Woman Times Seven" }, line: null }
   - { year: 1968, title: { ja: "恋人たちの場所", en: "A Place for Lovers" }, line: null }

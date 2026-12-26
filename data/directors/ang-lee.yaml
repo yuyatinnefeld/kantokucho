@@ -42,9 +42,9 @@ story:
       en: "In 1991 James Schamus co-founded the New York production company Good Machine. As of 2011, eleven of Lee’s features had been made with Schamus. Schamus co-wrote and produced Pushing Hands (1992), The Wedding Banquet (1993) and Eat Drink Man Woman (1994). Lee has said that James is always part of the movie, that he does not see him as a producer or writer, but as a collaborator."
     source: https://post45.org/2011/12/ang-lee-and-james-schamuss-neo-indies-the-ultimate-movie-machine/
 films:
-  - { year: 1991, title: { ja: "推手", en: "Pushing Hands" }, line: null }
-  - { year: 1993, title: { ja: "ウェディング・バンケット", en: "The Wedding Banquet" }, line: null }
-  - { year: 1994, title: { ja: "恋人たちの食卓", en: "Eat Drink Man Woman" }, representative: true, line: null }
+  - { year: 1991, title: { ja: "推手", en: "Pushing Hands" }, line: null, places: [new-york] }
+  - { year: 1993, title: { ja: "ウェディング・バンケット", en: "The Wedding Banquet" }, line: null, places: [new-york] }
+  - { year: 1994, title: { ja: "恋人たちの食卓", en: "Eat Drink Man Woman" }, representative: true, line: null, places: [taipei] }
   - { year: 1995, title: { ja: "いつか晴れた日に", en: "Sense and Sensibility" }, line: null }
   - { year: 1997, title: { ja: "アイス・ストーム", en: "The Ice Storm" }, line: null }
   - { year: 1999, title: { ja: "楽園をください", en: "Ride with the Devil" }, line: null }

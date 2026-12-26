@@ -43,13 +43,13 @@ films:
   - { year: 1945, title: { ja: "無防備都市", en: "Rome, Open City" }, representative: true, line: null, places: [rome] }
   - { year: 1946, title: { ja: "戦火のかなた", en: "Paisan" }, representative: true, line: null }
   - { year: 1946, title: { ja: "欲望", en: "Desire" }, line: null }
-  - { year: 1948, title: { ja: "ドイツ零年", en: "Germany, Year Zero" }, representative: true, line: null }
+  - { year: 1948, title: { ja: "ドイツ零年", en: "Germany, Year Zero" }, representative: true, line: null, places: [berlin] }
   - { year: 1948, title: { ja: "アモーレ", en: "L'Amore" }, line: null }
   - { year: 1950, title: { ja: "ストロンボリ", en: "Stromboli" }, line: null }
   - { year: 1950, title: { ja: "神の道化師、フランチェスコ", en: "The Flowers of St. Francis" }, line: null }
   - { year: 1952, title: { ja: "ヨーロッパ一九五一年", en: "Europe '51" }, line: null, places: [rome] }
   - { year: 1952, title: { ja: "殺人カメラ", en: "Machine to Kill Bad People" }, line: null }
-  - { year: 1954, title: { ja: "イタリア旅行", en: "Journey to Italy" }, line: null }
+  - { year: 1954, title: { ja: "イタリア旅行", en: "Journey to Italy" }, line: null, places: [naples] }
   - { year: 1954, title: { ja: "不安", en: "Fear" }, line: null }
   - { year: 1954, title: { ja: "火刑台上のジャンヌ・ダルク", en: "Giovanna d'Arco al rogo" }, line: null }
   - { year: 1958, title: { ja: "インディア", en: "India: Matri Bhumi" }, line: null }

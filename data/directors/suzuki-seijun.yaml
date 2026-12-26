@@ -40,7 +40,7 @@ films:
   - { year: 1963, title: { ja: "野獣の青春", en: "Youth of the Beast" }, line: null }
   - { year: 1964, title: { ja: "肉体の門", en: "Gate of Flesh" }, line: null }
   - { year: 1965, title: { ja: "春婦伝", en: "Story of a Prostitute" }, line: null }
-  - { year: 1966, title: { ja: "東京流れ者", en: "Tokyo Drifter" }, representative: true, line: null }
+  - { year: 1966, title: { ja: "東京流れ者", en: "Tokyo Drifter" }, representative: true, line: null, places: [tokyo] }
   - { year: 1966, title: { ja: "けんかえれじい", en: "Fighting Elegy" }, line: null }
   - { year: 1967, title: { ja: "殺しの烙印", en: "Branded to Kill" }, representative: true, line: null }
   - { year: 1977, title: { ja: "悲愁物語", en: "A Tale of Sorrow and Sadness" }, line: null }

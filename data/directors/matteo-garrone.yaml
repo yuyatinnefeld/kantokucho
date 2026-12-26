@@ -34,8 +34,8 @@ films:
   - { year: 2000, title: { ja: "Roman Summer", en: "Roman Summer" }, line: null, places: [rome] }
   - { year: 2002, title: { ja: "剥製師", en: "The Embalmer" }, line: null }
   - { year: 2004, title: { ja: "First Love", en: "First Love" }, line: null }
-  - { year: 2008, title: { ja: "ゴモラ", en: "Gomorrah" }, representative: true, line: null }
-  - { year: 2012, title: { ja: "リアリティー", en: "Reality" }, representative: true, line: null }
+  - { year: 2008, title: { ja: "ゴモラ", en: "Gomorrah" }, representative: true, line: null, places: [naples] }
+  - { year: 2012, title: { ja: "リアリティー", en: "Reality" }, representative: true, line: null, places: [naples] }
   - { year: 2015, title: { ja: "五日物語", en: "Tale of Tales" }, line: null }
   - { year: 2018, title: { ja: "ドッグマン", en: "Dogman" }, representative: true, line: null }
   - { year: 2019, title: { ja: "ほんとうのピノッキオ", en: "Pinocchio" }, line: null }

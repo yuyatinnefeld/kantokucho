@@ -31,4 +31,4 @@ story:
     source: https://www.bfi.org.uk/sight-and-sound/features/nomad-paris-revisiting-films-raoul-ruiz
 films:
   - { year: 1978, title: { ja: "盗まれた絵の仮説", en: "The Hypothesis of the Stolen Painting" }, representative: true, line: null }
-  - { year: 1999, title: { ja: "見出された時", en: "Time Regained" }, representative: true, line: null }
+  - { year: 1999, title: { ja: "見出された時", en: "Time Regained" }, representative: true, line: null, places: [paris] }

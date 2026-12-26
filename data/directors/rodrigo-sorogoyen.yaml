@@ -29,8 +29,8 @@ story:
       en: "The pitch for The Beloved was short: father and daughter, abandonment, the world of cinema. Bardem answered that he was interested, so the team wrote the script first. Sorogoyen had suggested a short about a film shoot to his co-writer Isabel. That led them to make the father a director."
     source: https://www.espinof.com/entrevistas/rodrigo-sorogoyen-director-ser-querido-a-bardem-solo-le-dijimos-padre-e-hija-abandono-mundo-cine-le-intereso
 films:
-  - { year: 2013, title: { ja: "Stockholm", en: "Stockholm" }, line: null }
-  - { year: 2016, title: { ja: "May God Save Us", en: "May God Save Us" }, line: null }
+  - { year: 2013, title: { ja: "Stockholm", en: "Stockholm" }, line: null, places: [madrid] }
+  - { year: 2016, title: { ja: "May God Save Us", en: "May God Save Us" }, line: null, places: [madrid] }
   - { year: 2018, title: { ja: "The Realm", en: "The Realm" }, representative: true, line: null }
   - { year: 2019, title: { ja: "Madre", en: "Madre" }, line: null }
   - { year: 2022, title: { ja: "理想郷", en: "The Beasts" }, representative: true, line: null }

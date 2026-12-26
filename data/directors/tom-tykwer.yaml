@@ -33,7 +33,7 @@ films:
   - { year: 2002, title: { ja: "ヘヴン", en: "Heaven" }, line: null }
   - { year: 2006, title: { ja: "パフューム ある人殺しの物語", en: "Perfume: The Story of a Murderer" }, representative: true, line: null }
   - { year: 2009, title: { ja: "ザ・バンク 堕ちた巨像", en: "The International" }, line: null }
-  - { year: 2010, title: { ja: "Three", en: "Three" }, line: null }
+  - { year: 2010, title: { ja: "Three", en: "Three" }, line: null, places: [berlin] }
   - { year: 2012, title: { ja: "クラウド アトラス", en: "Cloud Atlas" }, co_directors: ["Lana Wachowski", "Lilly Wachowski"], line: null }
   - { year: 2016, title: { ja: "A Hologram for the King", en: "A Hologram for the King" }, line: null }
-  - { year: 2025, title: { ja: "The Light", en: "The Light" }, line: null }
+  - { year: 2025, title: { ja: "The Light", en: "The Light" }, line: null, places: [berlin] }
