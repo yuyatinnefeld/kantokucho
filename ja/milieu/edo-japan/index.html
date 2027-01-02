@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>江戸の日本｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="260年のあいだ、徳川の世がつづいた。刀と、商いと、人情を、映画は、時代劇として撮りつづけてきた。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/edo-japan/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/edo-japan/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/edo-japan/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="江戸の日本｜舞台｜監督帳">
+<meta property="og:description" content="260年のあいだ、徳川の世がつづいた。刀と、商いと、人情を、映画は、時代劇として撮りつづけてきた。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/edo-japan/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/edo-japan/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../jp/">日本</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1603</span><i></i><span>1868</span></div>
+  <h1>江戸の日本</h1>
+  <p class="ch-lead">260年のあいだ、徳川の世がつづいた。刀と、商いと、人情を、映画は、時代劇として撮りつづけてきた。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1603年、徳川家康が征夷大将軍になり、江戸に幕府を開いた。江戸時代は、1868年に幕府が終わるまで、およそ260年つづいた。</p><p>17世紀の前半に、幕府は、外国との行き来をきびしく限る政策をとった。1639年までに、国を閉ざす体制ができあがった（鎖国）。</p><p>1853年、アメリカのペリーが、軍艦をひきいて浦賀にやってきて、開国を求めた。幕府は、これに続く動きのなかで揺れ、1868年に、明治へと時代がかわった。</p><p>江戸の世を舞台にした映画は、時代劇と呼ばれ、日本映画の大きなジャンルになってきた。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1603</span><span class="ch-t">徳川家康が征夷大将軍になり、江戸に幕府を開く <a class="ch-src" href="https://en.wikipedia.org/wiki/Edo_period" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1639</span><span class="ch-t">国を閉ざす体制（鎖国）ができあがる <a class="ch-src" href="https://en.wikipedia.org/wiki/Sakoku" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1853</span><span class="ch-t">ペリーが浦賀に来て、開国を求める <a class="ch-src" href="https://en.wikipedia.org/wiki/Perry_Expedition" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1868</span><span class="ch-t">幕府が終わり、明治へとかわる <a class="ch-src" href="https://en.wikipedia.org/wiki/Meiji_Restoration" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>戦前から、刀で斬り合う「チャンバラ」が人気を集め、戦後は、<a href="../../../ja/d/kurosawa-akira/">黒澤明</a>の<a href="../../../ja/d/kurosawa-akira/#f18">『用心棒』</a>（1961）や<a href="../../../ja/d/kobayashi-masaki/">小林正樹</a>の<a href="../../../ja/d/kobayashi-masaki/#f5">『切腹』</a>（1962）のように、武士の世の矛盾を見つめる作品が生まれた。『座頭市』のような、続きものの人気シリーズも長く続いた。</p><p>人情と町人の暮らしを描く系統、旅の渡世人を描く系統、勧善懲悪の痛快さと、暗く重い描写と、作風の幅は広い。殺陣の見せ方や、様式化された美術は、日本映画の技術の誇りになった。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>40本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1630</span><a class="ch-title" href="../../../ja/d/kobayashi-masaki/#f5">切腹</a><span class="ch-note">江戸時代、浪人が、井伊家の屋敷を訪れ、切腹のために、庭を貸してほしいと申し出る。</span><span class="ch-who"><a href="../../../ja/d/kobayashi-masaki/">小林正樹</a>　1962</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1860</span><a class="ch-title" href="../../../ja/d/kurosawa-akira/#f18">用心棒</a><span class="ch-note">江戸時代の宿場町に、現れた浪人が、対立するヤクザの2つの組を、巧みに、戦わせる。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-akira/">黒澤明</a>　1961</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1844</span><a class="ch-title" href="../../../ja/d/misumi-kenji/#f1">座頭市物語</a><span class="ch-note">盲目の按摩で、居合の名手の座頭市が、宿場町で、やくざの争いに巻き込まれる。</span><span class="ch-who"><a href="../../../ja/d/misumi-kenji/">三隅研次</a>　1962</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1800–1859</span><a class="ch-title" href="../../../ja/d/yamanaka-sadao/#f3">人情紙風船</a><span class="ch-note">江戸の長屋で、貧しい浪人と、髪結いの男が、それぞれの苦しさを抱えて、悲しい結末を迎える。</span><span class="ch-who"><a href="../../../ja/d/yamanaka-sadao/">山中貞雄</a>　1937</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1720</span><a class="ch-title" href="../../../ja/d/shinoda-masahiro/#f6">心中天網島</a><span class="ch-note">江戸時代の大坂で、紙屋の主人と遊女が、許されぬ恋に追いつめられ、心中へ向かう。</span><span class="ch-who"><a href="../../../ja/d/shinoda-masahiro/">篠田正浩</a>　1969</span><span class="ch-where">大阪</span></li><li class="ch-card"><span class="ch-era">物語の年　1844</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f35">十三人の刺客</a><span class="ch-note">江戸時代の末期、13人の侍が、残虐な将軍の弟を、暗殺するために集まる。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　2010</span><span class="ch-where">田舎・地方</span></li></ul>
+  <details class="ch-more"><summary>残りの34本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1630–1649</span><a class="ch-title" href="../../../ja/d/misumi-kenji/#f10">子連れ狼 子を貸し腕貸しつかまつる</a><span class="ch-note">江戸時代、将軍の首切り役だった男が、無実の罪で職を奪われ、幼い息子とともに、復讐の旅に出る。</span><span class="ch-who"><a href="../../../ja/d/misumi-kenji/">三隅研次</a>　1972</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1840–1849</span><a class="ch-title" href="../../../ja/d/ito-daisuke/#f0">忠次旅日記</a><span class="ch-note">江戸時代、博徒の国定忠治が、追手から逃れ、病を抱えながら、故郷の近くをさまよう。</span><span class="ch-who"><a href="../../../ja/d/ito-daisuke/">伊藤大輔</a>　1927</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1840–1849</span><a class="ch-title" href="../../../ja/d/misumi-kenji/#f9">座頭市あばれ火祭り</a><span class="ch-note">盲目の居合の達人・座頭市が、宿場町の祭りの夜に、悪人たちと対決する。</span><span class="ch-who"><a href="../../../ja/d/misumi-kenji/">三隅研次</a>　1970</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1860–1863</span><a class="ch-title" href="../../../ja/d/shinoda-masahiro/#f2">暗殺</a><span class="ch-note">幕末の浪士・清河八郎の生涯と、その暗殺を描く。</span><span class="ch-who"><a href="../../../ja/d/shinoda-masahiro/">篠田正浩</a>　1964</span><span class="ch-where">東京、京都</span></li><li class="ch-card"><span class="ch-era">物語の年　1862</span><a class="ch-title" href="../../../ja/d/kawashima-yuzo/#f1">幕末太陽傳</a><span class="ch-note">幕末の品川の遊郭に、居続けの男が現れ、騒ぎを起こしながら、時代の変わり目を、したたかに生きる。</span><span class="ch-who"><a href="../../../ja/d/kawashima-yuzo/">川島雄三</a>　1957</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/kinugasa-teinosuke/#f1">十字路</a><span class="ch-note">江戸の吉原を舞台に、弟の事件と、彼を救おうとする姉を描く無声映画。</span><span class="ch-who"><a href="../../../ja/d/kinugasa-teinosuke/">衣笠貞之助</a>　1928</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/yamanaka-sadao/#f2">丹下左膳餘話 百萬両の壺</a><span class="ch-note">百万両の宝の地図が入った壺が、そうとは知らない子どもの手に渡り、浪人の丹下左膳が、その子の面倒を見る。</span><span class="ch-who"><a href="../../../ja/d/yamanaka-sadao/">山中貞雄</a>　1935</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1700–1799</span><a class="ch-title" href="../../../ja/d/nakagawa-nobuo/#f6">東海道四谷怪談</a><span class="ch-note">江戸時代、浪人が、妻のお岩を見捨て、顔を変えられたお岩の霊に、たたられる。</span><span class="ch-who"><a href="../../../ja/d/nakagawa-nobuo/">中川信夫</a>　1959</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1800–1899</span><a class="ch-title" href="../../../ja/d/shohei-imamura/#f11">楢山節考</a><span class="ch-note">貧しい山村では、70歳になった者を、山に捨てる掟がある。69歳の母が、その日を静かに待つ。</span><span class="ch-who"><a href="../../../ja/d/shohei-imamura/">今村昌平</a>　1983</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1623–1651</span><a class="ch-title" href="../../../ja/d/misumi-kenji/#f11">子連れ狼 三途の川の乳母車</a><span class="ch-note">江戸時代、拝一刀と息子の大五郎が、公儀の刺客に狙われながら、依頼を引き受けて、旅を続ける。</span><span class="ch-who"><a href="../../../ja/d/misumi-kenji/">三隅研次</a>　1972</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1623–1651</span><a class="ch-title" href="../../../ja/d/misumi-kenji/#f12">子連れ狼 死に風に向う乳母車</a><span class="ch-note">拝一刀が、柳生一族の刺客と対決し、息子とともに、復讐の旅を、さらに続けていく。</span><span class="ch-who"><a href="../../../ja/d/misumi-kenji/">三隅研次</a>　1972</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1630</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f36">一命</a><span class="ch-note">江戸時代、浪人が、井伊家の屋敷を訪れ、切腹を申し出ると、過去の出来事が、明らかになる。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　2011</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1630–1639</span><a class="ch-title" href="../../../ja/d/shinoda-masahiro/#f8">沈黙 SILENCE</a><span class="ch-note">17世紀の日本で、ポルトガル人の宣教師が、キリシタンの弾圧のなか、信仰と、苦しみに向き合う。</span><span class="ch-who"><a href="../../../ja/d/shinoda-masahiro/">篠田正浩</a>　1971</span><span class="ch-where">長崎</span></li><li class="ch-card"><span class="ch-era">物語の年　1680–1699</span><a class="ch-title" href="../../../ja/d/mizoguchi-kenji/#f20">西鶴一代女</a><span class="ch-note">江戸時代、宮仕えの娘お春が、転落を重ねながら、男たちに翻弄され、老いていく。</span><span class="ch-who"><a href="../../../ja/d/mizoguchi-kenji/">溝口健二</a>　1952</span><span class="ch-where">京都</span></li><li class="ch-card"><span class="ch-era">物語の年　1683</span><a class="ch-title" href="../../../ja/d/mizoguchi-kenji/#f24">近松物語</a><span class="ch-note">江戸時代の京都で、大経師の妻と、手代が、無実の不義の疑いをかけられ、逃げ出して、愛を知る。</span><span class="ch-who"><a href="../../../ja/d/mizoguchi-kenji/">溝口健二</a>　1954</span><span class="ch-where">京都</span></li><li class="ch-card"><span class="ch-era">物語の年　1701–1703</span><a class="ch-title" href="../../../ja/d/mizoguchi-kenji/#f10">元禄忠臣蔵</a><span class="ch-note">江戸時代、浅野内匠頭が、切腹させられたあと、家臣の浪士たちが、主君の仇を討つまでを描く。</span><span class="ch-who"><a href="../../../ja/d/mizoguchi-kenji/">溝口健二</a>　1941</span><span class="ch-where">赤穂、東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1701–1703</span><a class="ch-title" href="../../../ja/d/inagaki-hiroshi/#f9">忠臣蔵 花の巻 雪の巻</a><span class="ch-note">江戸時代、浅野内匠頭の切腹のあと、大石内蔵助と、赤穂浪士たちが、主君の仇を討つために、時を待つ。</span><span class="ch-who"><a href="../../../ja/d/inagaki-hiroshi/">稲垣浩</a>　1962</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1701–1703</span><a class="ch-title" href="../../../ja/d/fukasaku-kinji/#f23">赤穂城断絶</a><span class="ch-note">江戸時代、赤穂藩の家老が、主君の仇を討つため、浪士たちとともに、吉良邸への討ち入りを準備する。</span><span class="ch-who"><a href="../../../ja/d/fukasaku-kinji/">深作欣二</a>　1978</span><span class="ch-where">赤穂、東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1701–1703</span><a class="ch-title" href="../../../ja/d/fukasaku-kinji/#f33">忠臣蔵外伝 四谷怪談</a><span class="ch-note">忠臣蔵と、四谷怪談の、2つの有名な伝説を、重ねあわせる。</span><span class="ch-who"><a href="../../../ja/d/fukasaku-kinji/">深作欣二</a>　1994</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1702–1703</span><a class="ch-title" href="../../../ja/d/koreeda-hirokazu/#f4">花よりもなほ</a><span class="ch-note">江戸時代の長屋に、住む若い武士が、仇討ちに出るが、討つ気になれず、長屋の人々と過ごす。</span><span class="ch-who"><a href="../../../ja/d/koreeda-hirokazu/">是枝裕和</a>　2006</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1725</span><a class="ch-title" href="../../../ja/d/kobayashi-masaki/#f7">上意討ち 拝領妻始末</a><span class="ch-note">江戸時代、藩主の命で、妻を差し出すよう迫られた老藩士が、家を守るため、藩に逆らう。</span><span class="ch-who"><a href="../../../ja/d/kobayashi-masaki/">小林正樹</a>　1967</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1790–1799</span><a class="ch-title" href="../../../ja/d/mizoguchi-kenji/#f12">歌麿をめぐる五人の女</a><span class="ch-note">浮世絵師の喜多川歌麿と、彼をめぐる5人の女性を描く、小説の映画化。</span><span class="ch-who"><a href="../../../ja/d/mizoguchi-kenji/">溝口健二</a>　1946</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1794–1795</span><a class="ch-title" href="../../../ja/d/shinoda-masahiro/#f17">写楽</a><span class="ch-note">江戸時代、浮世絵師の東洲斎写楽が、出版人の蔦屋重三郎のもとで、役者絵を描き、人気を得る。</span><span class="ch-who"><a href="../../../ja/d/shinoda-masahiro/">篠田正浩</a>　1995</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1856</span><a class="ch-title" href="../../../ja/d/john-huston/#f15">黒船</a><span class="ch-note">1856年、初代の米国総領事ハリスが、日本の下田に着任し、通商条約を結ぼうとして、日本側と向き合う。</span><span class="ch-who"><a href="../../../ja/d/john-huston/">ジョン・ヒューストン</a>　1958</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1860–1869</span><a class="ch-title" href="../../../ja/d/kurosawa-akira/#f19">椿三十郎</a><span class="ch-note">浪人の椿三十郎が、血気盛んな若侍たちを助け、藩の不正を、正そうとする。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-akira/">黒澤明</a>　1962</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1865</span><a class="ch-title" href="../../../ja/d/oshima-nagisa/#f20">御法度</a><span class="ch-note">幕末の京都で、新選組に入った美しい少年が、周囲の男たちを、狂わせていく。</span><span class="ch-who"><a href="../../../ja/d/oshima-nagisa/">大島渚</a>　1999</span><span class="ch-where">京都</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/inagaki-hiroshi/#f5">宮本武蔵 完結編</a><span class="ch-note">宮本武蔵が、吉岡一門との決闘を重ね、一乗寺で、大人数を相手に闘う。（三部作の第2部）</span><span class="ch-who"><a href="../../../ja/d/inagaki-hiroshi/">稲垣浩</a>　1955</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/inagaki-hiroshi/#f6">宮本武蔵完結編 決闘巌流島</a><span class="ch-note">宮本武蔵が、佐々木小次郎との決闘のため、巌流島へ向かう。（三部作の完結編）</span><span class="ch-who"><a href="../../../ja/d/inagaki-hiroshi/">稲垣浩</a>　1956</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/shinoda-masahiro/#f4">異聞猿飛佐助</a><span class="ch-note">忍者の猿飛佐助が、スパイを追うが、誰が誰の味方なのか、分からなくなっていく。</span><span class="ch-who"><a href="../../../ja/d/shinoda-masahiro/">篠田正浩</a>　1965</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/misumi-kenji/#f13">御用牙</a><span class="ch-note">江戸時代、奉行所の同心が、独自の拷問と、肉体の力で、悪を暴く。</span><span class="ch-who"><a href="../../../ja/d/misumi-kenji/">三隅研次</a>　1972</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f10">座頭市</a><span class="ch-note">江戸時代の宿場町に、現れた盲目の按摩が、居合の腕で、悪党たちを、退治する。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　2003</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1603–1867</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f39">無限の住人</a><span class="ch-note">江戸時代、不死身の体を持つ剣士が、少女の仇討ちを、手伝い、数多くの刺客と、闘う。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　2017</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1800–1859</span><a class="ch-title" href="../../../ja/d/kurosawa-akira/#f15">どん底</a><span class="ch-note">江戸時代の貧しい長屋に、暮らす人々が、それぞれの絶望を抱えて、日々を送っている。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-akira/">黒澤明</a>　1957</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1800–1859</span><a class="ch-title" href="../../../ja/d/kurosawa-akira/#f21">赤ひげ</a><span class="ch-note">江戸時代の小石川養生所に、配属された若い医者が、赤ひげと呼ばれる医長のもとで、成長する。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-akira/">黒澤明</a>　1965</span><span class="ch-where">東京</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosnia and Herzegovina｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="6 films set in Bosnia and Herzegovina, city by city: Sarajevo, Bosnia countryside, Srebrenica.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/ba/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/ba/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/ba/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Bosnia and Herzegovina｜Milieu — Kantokuchō">
+<meta property="og:description" content="6 films set in Bosnia and Herzegovina, city by city: Sarajevo, Bosnia countryside, Srebrenica.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/ba/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/ba/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="pl-top">
+<section class="page-intro awards-intro">
+  <p class="pl-back"><a href="../">← Milieu</a></p>
+  <h1>Bosnia and Herzegovina</h1>
+  <p><a href="../europe/">Europe</a> ・  6 films</p>
+</section>
+<div class="pl-filters"><details class="pl-sel pl-eraf"><summary><span class="pl-sel-l"><span class="lf">Time axis</span><span class="ls">Time</span></span><b class="d">All</b></summary><div class="pl-menu"><div class="pe" data-of="%a of %b films"><span class="pe-label">Time axis</span><div class="pe-side"><span class="pe-now" data-all="All" data-before="≤1899" data-early="1900–29" data-past="Past" data-future="Future">All</span></div><div class="pe-main"><div class="pe-bars" style="--n:6"><button type="button" class="pe-bar" data-d="1950" aria-pressed="false" style="--h:23"><b>1</b><i></i><span>50s</span></button><button type="button" class="pe-bar" data-d="1960" aria-pressed="false" style="--h:23"><b>1</b><i></i><span>60s</span></button><button type="button" class="pe-bar" data-d="1970" aria-pressed="false" style="--h:0"><b>0</b><i></i><span>70s</span></button><button type="button" class="pe-bar" data-d="1980" aria-pressed="false" style="--h:0"><b>0</b><i></i><span>80s</span></button><button type="button" class="pe-bar" data-d="1990" aria-pressed="false" style="--h:52"><b>3</b><i></i><span>90s</span></button><button type="button" class="pe-bar" data-d="2000" aria-pressed="false" style="--h:23"><b>1</b><i></i><span>00s</span></button></div></div></div></div></details><details class="pl-sel pl-chs pl-chs-only"><summary><span class="pl-sel-l">Film Histories</span><b class="d">Choose</b></summary><div class="pl-menu"></div></details></div>
+<div class="pl-stack"><section class="cp"><h2>Film Histories<span class="cp-sub">A few periods films return to — not the whole history.</span></h2><ul class="cp-row"><li><a class="cp-a" href="../yugoslav-wars/" data-f="1991" data-t="1999"><span class="cp-y">1991–1999</span><span class="cp-n">The Yugoslav Wars</span></a></li></ul><ul class="cp-all"><li><a class="cp-a" href="../yugoslav-wars/" data-f="1991" data-t="1999"><span class="cp-y">1991–1999</span><span class="cp-n">The Yugoslav Wars</span></a></li></ul><button type="button" class="cp-more" aria-expanded="false" data-on="Close" data-off="All">All</button></section></div>
+</div>
+<div class="pl-split">
+  <div class="pl-left pl-country" id="map"><div class="pm" style="aspect-ratio:3.03 / 2.90;--ar:1.044"><svg class="pm-svg" viewBox="0 0 3.03 2.90" role="img" aria-label="Map of Bosnia and Herzegovina. Dots mark the cities where films are set." preserveAspectRatio="xMidYMid slice"><defs><pattern id="pm-dots-m" width="0.050" height="0.050" patternUnits="userSpaceOnUse"><circle cx="0.025" cy="0.025" r="0.014"/></pattern></defs><g class="pm-grid"></g><g class="pm-land" fill="url(#pm-dots-m)"><path d="M0.83 2.30 L1.15 2.34 L1.22 2.38 L1.07 2.37 L0.97 2.40 L0.87 2.37 L0.83 2.30 Z"/><path d="M1.22 2.17 L0.85 2.18 L0.63 2.09 L0.74 2.07 L0.84 2.09 L0.87 2.13 L1.22 2.17 Z"/><path d="M0.93 2.03 L0.81 2.03 L0.66 1.98 L0.69 1.91 L0.79 1.92 L0.96 1.95 L1.00 1.99 L0.93 2.03 Z"/><path d="M1.79 -0.73 L1.90 -0.73 L2.00 -0.73 L2.21 -0.73 L2.25 -0.73 L2.10 -0.73 L2.07 -0.73 L2.01 -0.73 L1.41 -0.73 L1.33 -0.73 L1.07 -0.73 L0.59 -0.73 L0.51 -0.73 L0.93 -0.73 L1.02 -0.73 L0.83 -0.73 L0.92 -0.73 L0.87 -0.73 L0.86 -0.73 L0.79 -0.73 L0.76 -0.73 L0.79 -0.73 L0.83 -0.73 L0.81 -0.73 L0.71 -0.73 L0.74 -0.73 L0.61 -0.73 L0.47 -0.73 L0.36 -0.73 L0.24 -0.73 L0.09 -0.73 L-0.12 -0.73 L-0.52 -0.73 L-0.57 -0.73 L-0.54 -0.73 L-0.61 -0.73 L-0.68 -0.73 L-0.76 -0.73 L-0.52 -0.73 L-0.06 -0.73 L-0.05 -0.73 L-0.14 -0.73 L-0.76 -0.73 L-0.54 -0.73 L-0.39 -0.73 L-0.06 -0.73 L0.04 -0.73 L0.06 -0.73 L0.14 -0.73 L0.12 -0.73 L-0.01 -0.73 L-0.18 -0.73 L-0.20 -0.73 L-0.11 -0.73 L-0.14 -0.73 L-0.33 -0.73 L-0.47 -0.73 L-0.52 -0.73 L-0.49 -0.73 L-0.50 -0.73 L-0.32 -0.73 L-0.27 -0.73 L-0.07 -0.73 L0.09 -0.73 L0.08 -0.73 L-0.10 -0.73 L-0.15 -0.73 L-0.13 -0.73 L0.37 -0.73 L0.40 -0.73 L0.45 -0.73 L0.55 -0.73 L0.58 -0.73 L0.55 -0.73 L0.64 -0.73 L0.55 -0.73 L0.48 -0.73 L0.50 -0.73 L0.64 -0.73 L0.81 -0.73 L1.05 -0.73 L1.48 -0.73 L1.49 -0.73 L1.39 -0.73 L0.78 -0.73 L0.74 -0.73 L0.73 -0.73 L0.83 -0.73 L1.00 -0.73 L1.18 -0.73 L1.36 -0.73 L1.44 -0.73 L1.48 -0.73 L1.59 -0.73 L1.88 -0.73 L1.86 -0.73 L1.99 -0.73 L2.27 -0.73 L2.42 -0.73 L2.47 -0.73 L2.25 -0.73 L2.24 -0.73 L2.52 -0.73 L2.55 -0.73 L2.67 -0.73 L3.02 -0.73 L3.04 -0.73 L2.99 -0.73 L3.06 -0.73 L3.14 -0.73 L3.22 -0.73 L3.30 -0.73 L3.48 -0.73 L3.53 -0.73 L3.49 -0.73 L3.27 -0.73 L3.28 -0.73 L3.32 -0.73 L3.60 -0.73 L3.78 -0.73 L3.65 -0.73 L3.63 -0.73 L3.64 -0.73 L3.69 -0.73 L3.79 -0.73 L3.79 -0.52 L3.79 -0.34 L3.79 -0.09 L3.79 0.13 L3.79 0.48 L3.79 0.63 L3.79 0.81 L3.79 0.93 L3.79 1.33 L3.79 1.46 L3.79 1.62 L3.79 1.77 L3.79 2.35 L3.79 2.47 L3.79 2.60 L3.79 2.58 L3.79 2.49 L3.79 2.51 L3.79 2.42 L3.79 2.43 L3.79 2.39 L3.79 2.42 L3.79 2.06 L3.79 1.99 L3.79 2.18 L3.79 2.20 L3.79 2.13 L3.79 2.02 L3.79 2.00 L3.79 2.04 L3.79 2.30 L3.79 2.48 L3.79 2.53 L3.79 2.67 L3.79 2.63 L3.79 2.64 L3.79 2.78 L3.79 2.97 L3.79 3.03 L3.79 3.00 L3.79 3.12 L3.79 3.20 L3.79 3.31 L3.79 3.49 L3.79 3.59 L3.79 3.63 L3.63 3.63 L3.26 3.63 L2.98 3.63 L2.81 3.63 L2.74 3.63 L2.76 3.63 L2.70 3.63 L2.63 3.63 L2.60 3.63 L2.40 3.63 L2.39 3.63 L2.34 3.63 L2.24 3.63 L2.16 3.63 L2.13 3.63 L2.06 3.63 L2.14 3.63 L2.11 3.63 L1.99 3.63 L1.92 3.63 L1.85 3.63 L1.80 3.63 L1.77 3.63 L1.72 3.63 L1.69 3.63 L1.73 3.63 L1.78 3.63 L1.83 3.63 L1.90 3.63 L1.98 3.63 L2.04 3.63 L2.03 3.63 L1.95 3.63 L1.57 3.63 L1.33 3.63 L1.22 3.63 L1.05 3.63 L0.89 3.63 L0.71 3.63 L0.28 3.63 L0.16 3.63 L-0.12 3.63 L-0.27 3.63 L-0.25 3.63 L-0.26 3.63 L-0.29 3.63 L-0.38 3.63 L-0.41 3.63 L-0.47 3.63 L-0.46 3.63 L-0.49 3.63 L-0.48 3.63 L-0.53 3.63 L-0.63 3.63 L-0.72 3.63 L-0.74 3.63 L-0.76 3.63 L-0.72 3.63 L-0.71 3.63 L-0.70 3.63 L-0.75 3.63 L-0.76 3.63 L-0.71 3.63 L-0.23 3.63 L-0.17 3.63 L-0.10 3.63 L0.00 3.63 L0.15 3.63 L0.45 3.63 L0.92 3.63 L1.33 3.63 L1.68 3.63 L1.77 3.63 L1.94 3.63 L2.29 3.63 L2.48 3.63 L2.61 3.63 L2.73 3.63 L2.95 3.63 L3.04 3.63 L3.25 3.63 L3.35 3.63 L3.22 3.63 L3.19 3.63 L3.22 3.63 L3.33 3.63 L3.51 3.63 L3.69 3.63 L3.79 3.63 L3.79 3.57 L3.79 3.28 L3.79 3.34 L3.79 3.24 L3.79 3.27 L3.79 3.34 L3.79 3.41 L3.79 3.57 L3.79 3.63 L3.79 3.59 L3.79 3.62 L3.79 3.63 L3.79 3.59 L3.79 3.48 L3.79 3.33 L3.79 3.15 L3.79 2.64 L3.79 2.56 L3.79 2.47 L3.79 2.37 L3.79 2.24 L3.79 2.15 L3.79 1.83 L3.79 1.40 L3.79 1.01 L3.79 0.88 L3.79 0.60 L3.79 0.64 L3.79 0.60 L3.79 0.51 L3.79 0.33 L3.79 0.15 L3.79 0.11 L3.79 0.01 L3.79 -0.07 L3.79 -0.13 L3.79 0.03 L3.79 -0.01 L3.79 -0.08 L3.79 -0.19 L3.79 -0.20 L3.79 -0.26 L3.79 -0.35 L3.79 -0.50 L3.79 -0.70 L3.79 -0.73 L3.79 -0.72 L3.79 -0.63 L3.79 -0.73 L3.79 -0.69 L3.79 -0.40 L3.79 -0.15 L3.79 -0.02 L3.79 -0.01 L3.79 -0.10 L3.79 -0.07 L3.79 -0.15 L3.79 -0.16 L3.79 -0.09 L3.79 0.07 L3.79 0.23 L3.79 0.27 L3.79 0.29 L3.79 0.20 L3.79 0.32 L3.79 0.40 L3.79 0.50 L3.79 0.49 L3.79 0.58 L3.79 0.76 L3.79 0.88 L3.79 0.91 L3.79 0.87 L3.79 0.75 L3.79 0.39 L3.79 0.20 L3.79 0.11 L3.79 0.13 L3.79 0.11 L3.79 -0.05 L3.79 -0.06 L3.79 -0.03 L3.79 -0.10 L3.79 -0.45 L3.79 -0.47 L3.79 -0.65 L3.79 -0.73 L3.79 -0.57 L3.79 -0.43 L3.79 -0.45 L3.79 -0.42 L3.79 -0.30 L3.79 -0.24 L3.79 -0.04 L3.79 0.32 L3.79 0.46 L3.79 0.54 L3.79 0.50 L3.79 0.37 L3.79 0.32 L3.79 0.31 L3.79 0.33 L3.79 0.38 L3.79 0.49 L3.79 0.58 L3.79 0.73 L3.79 1.00 L3.79 1.32 L3.79 1.50 L3.79 1.80 L3.79 1.91 L3.79 1.87 L3.79 1.90 L3.79 2.11 L3.79 2.55 L3.79 2.59 L3.79 2.83 L3.79 2.95 L3.79 3.25 L3.79 3.33 L3.79 3.45 L3.79 3.57 L3.79 3.63 L3.76 3.63 L3.58 3.63 L3.46 3.63 L3.38 3.63 L3.25 3.63 L3.22 3.63 L3.14 3.63 L2.87 3.63 L2.81 3.63 L2.75 3.63 L2.84 3.63 L2.86 3.63 L2.77 3.63 L2.86 3.63 L2.87 3.63 L2.84 3.63 L2.88 3.63 L2.94 3.63 L2.94 3.51 L2.86 3.44 L2.77 3.43 L2.66 3.35 L2.61 3.24 L2.44 3.05 L2.26 2.92 L2.27 2.86 L2.18 2.87 L1.67 2.50 L1.50 2.46 L1.27 2.33 L1.12 2.29 L1.24 2.27 L1.60 2.45 L1.32 2.19 L1.18 2.09 L1.01 1.91 L0.64 1.76 L0.45 1.79 L0.35 1.78 L0.32 1.73 L0.32 1.64 L0.00 1.39 L-0.22 1.13 L-0.27 1.04 L-0.16 1.01 L-0.02 1.03 L-0.17 0.92 L-0.38 0.70 L-0.43 0.59 L-0.43 0.33 L-0.47 0.22 L-0.69 0.00 L-0.76 -0.04 L-0.76 0.14 L-0.76 0.46 L-0.76 0.19 L-0.76 -0.18 L-0.76 -0.33 L-0.76 -0.47 L-0.76 -0.41 L-0.76 -0.47 L-0.76 -0.34 L-0.76 -0.16 L-0.76 -0.17 L-0.76 -0.24 L-0.76 -0.25 L-0.76 -0.15 L-0.76 0.06 L-0.76 0.09 L-0.76 0.26 L-0.76 0.33 L-0.76 0.45 L-0.76 0.50 L-0.76 0.47 L-0.76 0.58 L-0.76 0.87 L-0.76 1.08 L-0.76 1.31 L-0.76 1.38 L-0.76 1.61 L-0.76 1.73 L-0.76 2.12 L-0.76 2.61 L-0.76 2.79 L-0.69 3.06 L-0.45 3.25 L-0.24 3.37 L-0.07 3.39 L0.33 3.36 L0.48 3.40 L0.50 3.49 L0.47 3.54 L0.30 3.63 L0.29 3.63 L0.37 3.63 L0.76 3.63 L1.15 3.63 L1.42 3.63 L1.77 3.63 L1.83 3.63 L2.04 3.63 L2.13 3.63 L2.16 3.63 L2.05 3.63 L1.96 3.63 L1.86 3.63 L1.71 3.63 L1.37 3.63 L1.27 3.63 L1.21 3.63 L1.10 3.63 L1.03 3.63 L0.84 3.63 L0.74 3.63 L0.79 3.63 L0.95 3.63 L1.16 3.63 L1.17 3.63 L1.20 3.63 L1.15 3.63 L1.05 3.63 L0.91 3.63 L0.81 3.63 L0.76 3.63 L0.77 3.63 L0.76 3.63 L0.56 3.63 L0.40 3.63 L0.16 3.63 L0.11 3.63 L0.10 3.63 L0.14 3.63 L0.23 3.63 L0.29 3.63 L0.27 3.63 L0.34 3.63 L0.50 3.63 L0.51 3.63 L0.44 3.63 L0.38 3.63 L0.25 3.63 L0.14 3.63 L0.06 3.63 L-0.15 3.63 L-0.40 3.63 L-0.41 3.63 L-0.37 3.63 L-0.40 3.63 L-0.48 3.63 L-0.53 3.63 L-0.76 3.63 L-0.75 3.63 L-0.76 3.63 L-0.76 3.36 L-0.76 3.22 L-0.76 3.01 L-0.76 2.88 L-0.76 2.91 L-0.76 2.88 L-0.76 2.84 L-0.76 2.76 L-0.76 2.56 L-0.76 2.50 L-0.76 2.36 L-0.76 2.33 L-0.76 2.10 L-0.76 1.93 L-0.76 1.79 L-0.76 1.45 L-0.76 1.35 L-0.76 1.28 L-0.76 1.20 L-0.76 0.98 L-0.76 0.88 L-0.76 0.95 L-0.76 1.42 L-0.76 1.60 L-0.76 1.93 L-0.76 2.04 L-0.76 2.10 L-0.76 2.23 L-0.76 2.20 L-0.76 2.12 L-0.76 2.07 L-0.76 1.96 L-0.76 1.93 L-0.76 1.86 L-0.76 1.93 L-0.76 1.82 L-0.76 1.71 L-0.76 1.74 L-0.76 1.84 L-0.76 2.11 L-0.76 2.38 L-0.76 2.46 L-0.76 2.71 L-0.76 3.01 L-0.76 3.04 L-0.76 3.14 L-0.76 3.22 L-0.76 3.36 L-0.76 3.53 L-0.76 3.63 L-0.76 3.60 L-0.76 3.59 L-0.76 3.54 L-0.76 3.47 L-0.76 3.36 L-0.76 3.35 L-0.76 3.19 L-0.76 3.03 L-0.76 3.01 L-0.76 2.97 L-0.76 2.89 L-0.76 2.83 L-0.76 2.66 L-0.76 2.71 L-0.76 2.64 L-0.76 2.50 L-0.76 2.49 L-0.76 2.32 L-0.76 2.13 L-0.76 1.97 L-0.76 1.98 L-0.76 1.90 L-0.76 1.86 L-0.76 1.76 L-0.76 1.72 L-0.76 1.61 L-0.76 1.59 L-0.76 1.54 L-0.76 1.57 L-0.76 1.56 L-0.76 1.71 L-0.76 1.75 L-0.76 1.71 L-0.76 1.65 L-0.76 1.72 L-0.76 1.75 L-0.76 1.88 L-0.76 1.89 L-0.76 1.80 L-0.76 1.82 L-0.76 1.78 L-0.76 1.93 L-0.76 1.85 L-0.76 1.89 L-0.76 1.97 L-0.76 1.95 L-0.76 1.86 L-0.76 1.74 L-0.76 1.28 L-0.76 0.74 L-0.76 0.64 L-0.76 0.61 L-0.76 0.54 L-0.76 0.63 L-0.76 0.14 L-0.76 -0.23 L-0.76 -0.08 L-0.76 -0.01 L-0.76 0.21 L-0.76 0.30 L-0.76 0.21 L-0.76 -0.08 L-0.76 -0.17 L-0.76 -0.41 L-0.76 -0.47 L-0.76 -0.44 L-0.76 -0.63 L-0.76 -0.73 L-0.66 -0.73 L-0.69 -0.73 L-0.68 -0.73 L-0.76 -0.73 L-0.15 -0.73 L0.50 -0.73 L0.76 -0.73 L1.00 -0.73 L1.27 -0.73 L1.87 -0.73 L2.03 -0.73 L2.35 -0.73 L2.38 -0.73 L2.12 -0.73 L2.29 -0.73 L2.41 -0.73 L2.51 -0.73 L2.82 -0.73 L2.93 -0.73 L3.14 -0.73 L3.20 -0.73 L3.22 -0.73 L3.32 -0.73 L3.53 -0.73 L3.62 -0.73 L3.74 -0.73 L3.79 -0.73 L3.67 -0.73 L3.79 -0.73 L3.39 -0.73 L3.18 -0.73 L3.09 -0.73 L3.04 -0.73 L2.88 -0.73 L2.78 -0.73 L2.70 -0.73 L2.55 -0.73 L2.39 -0.73 L2.37 -0.73 L2.42 -0.73 L2.24 -0.73 L2.19 -0.73 L2.05 -0.73 L2.03 -0.73 L2.16 -0.73 L2.13 -0.73 L1.98 -0.73 L1.93 -0.73 L1.85 -0.73 L1.87 -0.73 L1.77 -0.73 L1.74 -0.73 L1.72 -0.73 L1.78 -0.73 L1.73 -0.73 L1.83 -0.73 L1.68 -0.73 L1.60 -0.73 L1.55 -0.73 L1.38 -0.73 L1.36 -0.73 L1.39 -0.73 L1.54 -0.73 L1.45 -0.73 L1.35 -0.73 L1.42 -0.73 L1.23 -0.73 L1.24 -0.73 L1.18 -0.73 L1.20 -0.73 L1.18 -0.73 L1.23 -0.73 L1.20 -0.73 L1.23 -0.73 L1.28 -0.73 L1.26 -0.73 L1.34 -0.73 L1.51 -0.73 L1.56 -0.73 L1.77 -0.73 L1.81 -0.73 L1.92 -0.73 L2.09 -0.73 L2.21 -0.73 L2.19 -0.73 L2.37 -0.73 L2.47 -0.73 L2.52 -0.73 L2.50 -0.73 L2.00 -0.73 L1.92 -0.73 L1.77 -0.73 L1.79 -0.73 Z"/></g></svg><a class="pm-pin pm-show" href="#sarajevo" data-e="1960-1969,1950-1956,1992-1992,2000-2009" data-total="4" style="left:69.29%;top:49.66%;--s:18px;--m:7px" aria-label="Sarajevo　4 films"><i class="pm-dot"></i><span class="pm-name">Sarajevo<small data-cn="n">4</small></span></a><a class="pm-pin" href="#bosnia-countryside" data-e="1992-1995" data-total="1" style="left:54.76%;top:37.93%;--s:15px;--m:6px" aria-label="Bosnia countryside　1 films"><i class="pm-dot"></i><span class="pm-name">Bosnia countryside<small data-cn="n">1</small></span></a><a class="pm-pin pm-show" href="#srebrenica" data-e="1995-1995" data-total="1" style="left:90.48%;top:41.38%;--s:15px;--m:6px" aria-label="Srebrenica　1 films"><i class="pm-dot"></i><span class="pm-name">Srebrenica<small data-cn="n">1</small></span></a></div><section class="pl-chs-m"><h2>Film Histories<span class="cp-sub">A few periods films return to — not the whole history.</span></h2><ul><li><a class="cp-a" href="../yugoslav-wars/" data-f="1991" data-t="1999"><span class="cp-y">1991–1999</span><span class="cp-n">The Yugoslav Wars</span></a></li></ul></section></div>
+  <div class="pl-right"><details class="place pl-peek" id="sarajevo" open data-e="1960-1969,1950-1956,1992-1992,2000-2009" data-total="4">
+  <summary><span class="pl-city">Sarajevo</span><span class="pl-tag">A scarred city in the hills</span><span class="pl-n" data-cn="of">4 films</span></summary>
+  <p class="pe-bd" hidden><span class="pe-bd-l">Era breakdown</span><span class="pe-bd-sq"></span></p>
+  <ul class="pl-films"><li data-p="sarajevo" data-e="1960-1969"><span class="pl-eras"><span class="pl-era">1960–1969</span></span><span class="pl-main"><a class="tt" href="../../../en/d/emir-kusturica/#f0">Do You Remember Dolly Bell?</a><span class="who"><a href="../../../en/d/emir-kusturica/">Emir Kusturica</a></span></span><span class="pl-rel gap">Released 1981　12 years later</span></li><li data-p="sarajevo" data-e="1950-1956"><span class="pl-eras"><span class="pl-era">1950–1956</span></span><span class="pl-main"><a class="tt" href="../../../en/d/emir-kusturica/#f1">When Father Was Away on Business</a><span class="who"><a href="../../../en/d/emir-kusturica/">Emir Kusturica</a></span></span><span class="pl-rel gap">Released 1985　29 years later</span></li><li data-p="sarajevo" data-e="1992-1992"><span class="pl-eras"><span class="pl-era">1992</span></span><span class="pl-main"><a class="tt" href="../../../en/d/michael-winterbottom/#f1">Welcome to Sarajevo</a><span class="who"><a href="../../../en/d/michael-winterbottom/">Michael Winterbottom</a></span><span class="pl-away">From another country</span></span><span class="pl-rel">Released 1997</span></li><li data-p="sarajevo" data-e="2000-2009"><span class="pl-eras"><span class="pl-era">2000–2009</span></span><span class="pl-main"><a class="tt" href="../../../en/d/jasmila-zbanic/#f0">Grbavica</a><span class="who"><a href="../../../en/d/jasmila-zbanic/">Jasmila Žbanić</a></span></span><span class="pl-rel">Released 2006</span></li></ul><button type="button" class="pl-peek-more">Show 1 more</button>
+</details><details class="place pl-other" id="other" open data-e="1992-1995,1995-1995" data-total="2"><summary><span class="pl-city">Other</span><span class="pl-n" data-cn="of">2 films</span></summary><details class="place" id="bosnia-countryside" open data-e="1992-1995" data-total="1">
+  <summary><span class="pl-city">Bosnia countryside</span><span class="pl-tag">Front lines and the land between</span><span class="pl-n" data-cn="of">1 films</span></summary>
+  <p class="pe-bd" hidden><span class="pe-bd-l">Era breakdown</span><span class="pe-bd-sq"></span></p>
+  <ul class="pl-films"><li data-p="bosnia-countryside" data-e="1992-1995"><span class="pl-eras"><span class="pl-era">1992–1995</span></span><span class="pl-main"><a class="tt" href="../../../en/d/danis-tanovic/#f0">No Man&#39;s Land</a><span class="who"><a href="../../../en/d/danis-tanovic/">Danis Tanović</a></span></span><span class="pl-rel">Released 2001</span></li></ul>
+</details>
+<details class="place" id="srebrenica" open data-e="1995-1995" data-total="1">
+  <summary><span class="pl-city">Srebrenica</span><span class="pl-tag">A valley that must not be forgotten</span><span class="pl-n" data-cn="of">1 films</span></summary>
+  <p class="pe-bd" hidden><span class="pe-bd-l">Era breakdown</span><span class="pe-bd-sq"></span></p>
+  <ul class="pl-films"><li data-p="srebrenica" data-e="1995-1995"><span class="pl-eras"><span class="pl-era">1995</span></span><span class="pl-main"><a class="tt" href="../../../en/d/jasmila-zbanic/#f1">Quo Vadis, Aida?</a><span class="who"><a href="../../../en/d/jasmila-zbanic/">Jasmila Žbanić</a></span></span><span class="pl-rel gap">Released 2020　25 years later</span></li></ul>
+</details></details></div>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+<script>
+(function () {
+  function open(id) {
+    // #map:taipei … 地図の位置へ飛び、その都市の一覧も開く
+    var toMap = id.indexOf('map:') === 0;
+    if (toMap) id = id.slice(4);
+    // #other:nagoya … 「その他」の枠を開いて、その都市の作品に印をつける
+    var pl = !toMap && id.indexOf(':') > 0 ? id.slice(id.indexOf(':') + 1) : '';
+    if (pl) id = id.slice(0, id.indexOf(':'));
+    var el = id && document.getElementById(id);
+    if (!el || el.tagName !== 'DETAILS') return false;
+    el.open = true;
+    [].forEach.call(document.querySelectorAll('.pl-films li.pl-hit'), function (x) { x.classList.remove('pl-hit'); });
+    if (pl) { var hits = [].filter.call(el.querySelectorAll('.pl-films li'), function (x) { return (' ' + x.getAttribute('data-p') + ' ').indexOf(' ' + pl + ' ') >= 0; }); hits.forEach(function (x) { x.classList.add('pl-hit'); }); if (hits[0]) { hits[0].scrollIntoView({ block: 'center' }); return true; } }
+    var up = el.parentElement && el.parentElement.closest('details');
+    if (up) up.open = true;
+    var map = toMap && document.getElementById('map');
+    // 地図は画面の真ん中へ。ページの読み込みで高さが変わっても、もう一度合わせる
+    var go = function () { (map || el).scrollIntoView({ block: map ? 'center' : 'nearest' }); };
+    go();
+    if (map && document.readyState !== 'complete') window.addEventListener('load', go, { once: true });
+    return true;
+  }
+  open(location.hash.slice(1));
+  window.addEventListener('hashchange', function () { open(location.hash.slice(1)); });
+  // 同じ点をもう一度押したときは hashchange が起きないので、ここで開く
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a && open(a.getAttribute('href').slice(1))) e.preventDefault();
+  });
+})();
+</script><script>
+(function () {
+  var pes = [].slice.call(document.querySelectorAll('.pe')), pe = pes[0]; if (!pe) return; // 時代の棒は、PCのプルダウンと、スマホの左の列の2つ（同じ選択で動く）
+  var lo = null, hi = null;
+  var of = pe.getAttribute('data-of'), now = pe.querySelector('.pe-now'), all = now.getAttribute('data-all');
+  var els = [].slice.call(document.querySelectorAll('[data-total]')), rows = [].slice.call(document.querySelectorAll('.pl-films li'));
+  function bars() { return [].concat.apply([], pes.map(function (q) { return [].slice.call(q.querySelectorAll('.pe-bar')); })); }
+  function has(d) { return bars().some(function (b) { return +b.getAttribute('data-d') === d; }); }
+  function hit(s) {
+    var n = 0; if (!s) return 0;
+    s.split(',').forEach(function (f) { if (f.split('|').some(function (r) { var p = r.split('-'), a = +p[0], b = +p[1]; return lo === 0 ? a === 0 : lo === 9999 ? b >= 2030 : lo === 1890 ? a > 0 && a <= 1899 : lo === 1920 ? a <= 1929 && b >= 1900 : a <= hi + 9 && b >= lo; })) n++; }); // 作品ごとに1回（マークが複数でも）
+    return n;
+  }
+  function apply() {
+    var on = lo !== null, attr = 'data-e';
+    bars().forEach(function (b) { var d = +b.getAttribute('data-d'), s = on && d === lo; b.classList.toggle('on', s); b.setAttribute('aria-pressed', s); });
+    var txt = on ? (lo === 0 ? now.getAttribute('data-past') : lo === 9999 ? now.getAttribute('data-future') : lo === 1890 ? now.getAttribute('data-before') : lo === 1920 ? now.getAttribute('data-early') : String(lo % 100).padStart(2, '0') + 's') : all;
+    pes.forEach(function (q) { var n = q.querySelector('.pe-now'); n.textContent = txt; n.classList.toggle('sel', on); });
+    var sd = document.querySelector('.pl-eraf'); if (sd) { sd.classList.toggle('on', on); var sb = sd.querySelector('summary b'); sb.textContent = txt; sb.classList.toggle('d', !on); }
+    document.querySelectorAll('.cp-a').forEach(function (c) { var f = +c.getAttribute('data-f'), t = +c.getAttribute('data-t'), d = lo === 1890 ? [0, 1899] : lo === 1920 ? [1900, 1929] : [lo, lo + 9], ok = on && lo > 0 && lo < 9999 && f <= d[1] && t >= d[0]; c.classList.toggle('hit', ok); c.classList.toggle('dim', on && !ok); c.parentNode.hidden = on && !ok; });
+    document.querySelectorAll('.cp').forEach(function (p) { p.hidden = !p.querySelector('li:not([hidden])'); }); // 年代を選んだら、合う章だけ出す（合う章がなければパネルごと隠す）
+    rows.forEach(function (li) { li.hidden = on && !hit(li.getAttribute(attr)); });
+    els.forEach(function (el) {
+      var tot = +el.getAttribute('data-total'), n = on ? hit(el.getAttribute(attr)) : tot, c = el.querySelector('[data-cn]');
+      if (c) { if (c.__t === undefined) c.__t = c.textContent; c.textContent = !on ? c.__t : c.getAttribute('data-cn') === 'n' ? n : of.replace('%a', n).replace('%b', tot); }
+      el.classList.toggle('pe-zero', on && n === 0);
+      var bd = el.querySelector(':scope > .pe-bd');
+      if (bd) { bd.hidden = !on; if (on) { var q = Math.min(tot, 20), f = n > 0 ? Math.max(1, Math.round(n / tot * q)) : 0, h = ''; for (var i = 0; i < q; i++) h += '<i' + (i < f ? ' class="on"' : '') + '></i>'; bd.querySelector('.pe-bd-sq').innerHTML = h; } }
+      if (el.classList.contains('pm-pin')) { var z = on && n === 0; if (z) { el.setAttribute('tabindex', '-1'); el.setAttribute('aria-hidden', 'true'); } else { el.removeAttribute('tabindex'); el.removeAttribute('aria-hidden'); } } // 薄い点は押せない・Tabで止まらない
+    });
+  }
+  function save() { try { if (lo === null) sessionStorage.removeItem('pe-decade'); else sessionStorage.setItem('pe-decade', lo); } catch (x) {} }
+  pes.forEach(function (q) { q.addEventListener('click', function (e) {
+    var b = e.target.closest('.pe-bar'); if (!b) return;
+    var d = +b.getAttribute('data-d');
+    if (lo === d) lo = hi = null; else lo = hi = d; // 年代は1つだけ選べる。もう一度押すと外れる
+    save(); apply();
+    var dd = q.closest('details'); if (dd) dd.open = false;
+  }); });
+  // 世界・地域・国のページをまたいで、選んだ年代と軸を引き継ぐ（そのページに同じ年代の棒があるときだけ）
+  // 引き継ぐのは、ほかの舞台のページから来たときだけ。監督ページなど、外から来たときは「すべて」から始め、前の選択は捨てる
+  try {
+    var qe = new URLSearchParams(location.search).get('e'), qk = qe === null ? 0 : +qe;
+    if (qe !== null && qe !== '' && !isNaN(qk)) { if (has(qk)) { lo = hi = qk; apply(); save(); } return; } // 監督ページのタグから来たとき：その作品の年代を選んで開く
+    var ref = document.referrer ? new URL(document.referrer) : null, inside = ref && ref.origin === location.origin && ref.pathname.indexOf('/milieu/') >= 0;
+    if (!inside) sessionStorage.removeItem('pe-decade');
+    else {
+      var k = +sessionStorage.getItem('pe-decade');
+      if (k && has(k)) { lo = hi = k; apply(); }
+    }
+  } catch (x) {}
+})();
+</script><script>
+(function () {
+  var cp = document.querySelector('.cp'), b = cp && cp.querySelector('.cp-more'); if (!b) return;
+  function set(open) { cp.classList.toggle('open', open); b.setAttribute('aria-expanded', open); b.textContent = b.getAttribute(open ? 'data-on' : 'data-off'); }
+  b.addEventListener('click', function () { set(!cp.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (cp.classList.contains('open') && !cp.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && cp.classList.contains('open')) set(false); });
+  // スマホ：絞り込みの「時代背景」を押したら、メニューでなく、下のパネルと同じ一覧（カード）を開く。PCは、これまでのメニュー
+  var chip = document.querySelector('.pl-chs > summary');
+  if (chip) chip.addEventListener('click', function (e) {
+    if (window.innerWidth > 700 || cp.hidden) return;
+    e.preventDefault(); e.stopPropagation();
+    [].forEach.call(document.querySelectorAll('.pl-sel[open]'), function (d) { d.open = false; });
+    set(!cp.classList.contains('open'));
+  });
+})();
+</script><script>
+(function () {
+  var ds = [].slice.call(document.querySelectorAll('.pl-sel'));
+  document.addEventListener('click', function (e) { ds.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; }); });
+  ds.forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) ds.forEach(function (o) { if (o !== d) o.open = false; }); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') ds.forEach(function (d) { d.open = false; }); });
+})();
+</script><script>
+(function () {
+  var pins = [].slice.call(document.querySelectorAll('.pm-pin')); if (!pins.length) return;
+  var openTxt = 'Open', chTitle = 'Film Histories', moreTxt = '+{n} more';
+  var pop = document.createElement('div'); pop.className = 'pm-pop'; pop.hidden = true; pop.setAttribute('role', 'dialog');
+  pop.innerHTML = '<div class="pm-pop-rows"></div><button type="button" class="pm-pop-x" aria-label="Close">×</button>';
+  document.body.appendChild(pop);
+  var rows = pop.querySelector('.pm-pop-rows'), cur = null;
+  function close() { pop.hidden = true; if (cur) cur.classList.remove('pm-cur'); cur = null; }
+  function row(pin) {
+    var nm = pin.querySelector('.pm-name'), sm = nm.querySelector('small'), a = document.createElement('a');
+    a.className = 'pm-pop-go'; a.setAttribute('href', pin.getAttribute('href')); a.setAttribute('aria-label', openTxt);
+    a.innerHTML = '<span class="pm-pop-txt"><b class="pm-pop-name"></b><span class="pm-pop-n"></span></span><span class="pm-pop-btn"></span>';
+    a.querySelector('.pm-pop-name').textContent = nm.firstChild.textContent;
+    a.querySelector('.pm-pop-n').textContent = sm ? sm.textContent : '';
+    a.querySelector('.pm-pop-btn').textContent = openTxt;
+    return a;
+  }
+  // 世界地図の点（地域）なら、その地域の時代背景（4章まで。時代の絞り込みに合うものだけ）を、ポップアップの下に足す。章の一覧は、下のパネルの中身を使う
+  function chapters(pin) {
+    var r = pin.getAttribute('data-region'); if (!r) return null;
+    var lis = [].slice.call(document.querySelectorAll('.cp-row li[data-r="' + r + '"]')).filter(function (li) { return !li.hidden; });
+    if (!lis.length) return null;
+    var box = document.createElement('div'); box.className = 'pm-pop-chs';
+    var h = document.createElement('h4'); h.textContent = chTitle; box.appendChild(h);
+    // 年代順の先頭4つのうち、ソ連は68年5月パリ、戦下の日本は韓国、占領下の日本は台湾に置きかえる
+    var swap = { 'soviet-union': 'paris-1965-72', 'wartime-japan': 'south-korea-military-rule', 'japan-occupation': 'taiwan-martial-law' };
+    var idOf = function (li) { return li.querySelector('a').getAttribute('href').replace(/\/$/, '').split('/').pop(); };
+    var shown = [];
+    lis.slice(0, 4).forEach(function (li) {
+      var x = li;
+      if (swap[idOf(li)]) x = lis.filter(function (l) { return idOf(l) === swap[idOf(li)]; })[0];
+      if (x && shown.indexOf(x) < 0) shown.push(x);
+    });
+    var rn = pin.getAttribute('data-rname');
+    if (rn) { h.textContent = ''; var ra = document.createElement('a'); ra.setAttribute('href', pin.getAttribute('data-rhref')); ra.textContent = rn; h.appendChild(ra); h.appendChild(document.createTextNode('　' + chTitle)); }
+    shown.forEach(function (li) {
+      var s = li.querySelector('a'), a = document.createElement('a');
+      a.className = 'pm-pop-ch'; a.setAttribute('href', s.getAttribute('href'));
+      a.innerHTML = '<span class="pm-pop-cy"></span><span class="pm-pop-cn"></span>';
+      a.querySelector('.pm-pop-cy').textContent = s.querySelector('.cp-y').textContent;
+      a.querySelector('.pm-pop-cn').textContent = s.querySelector('.cp-n').textContent;
+      box.appendChild(a);
+    });
+    if (lis.length > 4) { var m = document.createElement('a'); m.className = 'pm-pop-more'; m.setAttribute('href', pin.getAttribute('data-rhref') || pin.getAttribute('href')); m.textContent = moreTxt.replace('{n}', lis.length - 4); box.appendChild(m); }
+    return box;
+  }
+  // list：近い順の点。重なった点が複数あるときは、その全部を一覧にして選ばせる
+  function show(list) {
+    if (cur) cur.classList.remove('pm-cur');
+    var pin = list[0]; cur = pin; pin.classList.add('pm-cur');
+    rows.textContent = ''; list.forEach(function (p) { rows.appendChild(row(p)); });
+    if (list.length === 1) { var ch = chapters(list[0]); if (ch) rows.appendChild(ch); }
+    pop.hidden = false;
+    var r = pin.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
+    if (window.innerWidth > 700) {
+      var x = Math.min(Math.max(r.left + r.width / 2 - w / 2, 8), window.innerWidth - w - 8);
+      var y = r.top - h - 8 < 8 ? r.bottom + 8 : r.top - h - 8;
+      pop.style.left = x + 'px'; pop.style.top = y + 'px'; pop.style.bottom = '';
+    } else { var below = r.bottom + 8 + h <= window.innerHeight - 8; pop.style.left = ''; pop.style.bottom = ''; pop.style.top = Math.round((below ? r.bottom + 8 : r.top - h - 8) + window.pageYOffset) + 'px'; } // スマホは、押した点のすぐ下（入らなければ上）に出す
+    rows.querySelector('.pm-pop-go').focus({ preventScroll: true });
+  }
+  // 押した位置に近い点を、近い順に集める。点の押せる範囲（44px）は重なるので、DOM の順ではなく距離で決める
+  function near(x, y) {
+    var R = window.matchMedia('(pointer: coarse)').matches ? 30 : 22;
+    return pins.map(function (p) {
+      if (p.hidden || p.classList.contains('pe-zero') || !p.offsetParent) return null;
+      var b = p.getBoundingClientRect(), d = Math.hypot(b.left + b.width / 2 - x, b.top + b.height / 2 - y);
+      return d <= R ? { p: p, d: d } : null;
+    }).filter(Boolean).sort(function (a, b) { return a.d - b.d; });
+  }
+  // 点の移動（href）より先に受けて止める。同じ点をもう一度押すと閉じる
+  document.addEventListener('click', function (e) {
+    var pin = e.target.closest && e.target.closest('.pm-pin');
+    if (pin || (e.target.closest && e.target.closest('.pm'))) {
+      var c = e.detail === 0 && pin ? [{ p: pin, d: 0 }] : near(e.clientX, e.clientY);
+      if (!c.length && pin) c = [{ p: pin, d: 0 }];
+      if (c.length) {
+        e.preventDefault(); e.stopImmediatePropagation();
+        // 点にぴったり重なって押した（ほかの点が10px以上はなれている）ときは1つだけ。そうでなければ、近い点を一覧にする
+        var list = (c[0].d <= 9 && (!c[1] || c[1].d - c[0].d > 10) ? [c[0]] : c.slice(0, 6)).map(function (z) { return z.p; });
+        if (list.length === 1 && list[0] === cur && !pop.hidden) close(); else show(list);
+        return;
+      }
+    }
+    if (e.target.closest('.pm-pop-x')) { close(); return; }
+    if (!pop.hidden && !pop.contains(e.target)) close();
+    else if (e.target.closest('.pm-pop-go, .pm-pop-ch, .pm-pop-more')) setTimeout(close, 0);
+  }, true);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  window.addEventListener('scroll', function () { if (!pop.hidden && window.innerWidth > 700) close(); }, { passive: true });
+})();
+</script><script>
+(function () {
+  function full(el) { el.classList.add('full'); var b = el.querySelector('.pl-peek-more'); if (b) b.remove(); }
+  function all() { [].forEach.call(document.querySelectorAll('.pl-peek'), full); }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('.pl-peek-more'); if (b) full(b.closest('.pl-peek'));
+  });
+  if (location.hash.indexOf(':') > 0) all();
+  window.addEventListener('hashchange', function () { if (location.hash.indexOf(':') > 0) all(); });
+  new MutationObserver(function () { if (document.querySelector('.pl-films li[hidden]')) all(); }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

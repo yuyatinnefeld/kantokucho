@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soviet Montage｜Movements — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Soviet directors who made meaning out of the cut. 1924–1930. 5 directors, including Vsevolod Pudovkin, Alexander Dovzhenko, Dziga Vertov.">
+<link rel="canonical" href="https://kantokucho.com/en/m/soviet-montage/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/soviet-montage/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/soviet-montage/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Soviet Montage｜Movements — Kantokuchō">
+<meta property="og:description" content="Soviet directors who made meaning out of the cut. 1924–1930. 5 directors, including Vsevolod Pudovkin, Alexander Dovzhenko, Dziga Vertov.">
+<meta property="og:url" content="https://kantokucho.com/en/m/soviet-montage/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/" aria-current="page">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/m/soviet-montage/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<p class="back"><a href="../">← All movements</a></p>
+<section class="mv-hero" style="--g:#A23B72">
+  <p class="en" lang="ja">ソビエト・モンタージュ</p>
+  <h1><span class="gdot"></span>Soviet Montage</h1>
+  <p class="meta"><span>1924–1930</span><span>5 directors</span><span>Source: <a href="https://en.wikipedia.org/wiki/Soviet_montage_theory" rel="noopener">Wikipedia</a></span></p>
+  <p class="about">Soviet directors who made meaning out of the cut</p>
+  <p class="history">After the Revolution, filmmakers and theorists explored editing as a way to create a cinema for a new mass audience. Instead of smoothing cuts, filmmakers collided images so viewers would assemble emotion and ideas for themselves.</p>
+  <p class="first"><span class="lbl">Start with</span><i><a href="../../d/sergei-eisenstein/#f1+">Battleship Potemkin</a></i> (<a href="../../d/sergei-eisenstein/">Sergei Eisenstein</a>, 1925)</p>
+  <div class="mv-detail">
+    <section><h3>How it began</h3><p>After the 1917 revolution the Soviet state nationalised the film industry in 1919 and wanted cinema to carry ideas to the people. Film stock was scarce amid civil war and economic chaos.</p><p>In these conditions Kuleshov spent the early 1920s cutting and re-editing old footage. Vertov made the Kino-Pravda newsreels, and Eisenstein brought editing-centred cinema to a peak with Strike and Battleship Potemkin (both 1925). When socialist realism was demanded in the 1930s, the movement was pushed aside.</p></section>
+    <section><h3>What was new</h3><ul><li>Meaning was thought to arise from joining shots together, not from a single shot.</li><li>The protagonist was the crowd or the collective, not a single star, and non-professionals chosen to fit a role&#39;s &quot;type&quot; were used as actors.</li><li>Film was a political instrument that moves viewers&#39; thoughts and feelings, rather than a spectacle that tells a story.</li></ul></section>
+    <section><h3>Techniques</h3><ul><li>The Kuleshov effect: a shot of the same face joined to different images makes viewers feel the expression has changed.</li><li>Eisenstein&#39;s &quot;montage of attractions&quot;: striking images are made to collide, driving emotion hard.</li><li>Editing that builds tension by rhythm and changes of length, as in the Odessa Steps sequence of Battleship Potemkin.</li><li>Vertov&#39;s &quot;kino-eye&quot;: Man with a Movie Camera layers double exposure, split screen, slow motion and fast motion.</li></ul></section>
+  </div>
+  <dl class="mv-facts"><dt>Typical settings</dt><dd><a class="setting-tag" href="../../settings/#urban">Urban</a><a class="setting-tag" href="../../settings/#historical">Historical</a></dd><dt>Cities on screen</dt><dd><a class="place-tag" href="../../milieu/ru/#map:moscow" title="Films set in Moscow">Moscow 3</a><a class="place-tag" href="../../milieu/ua/#map:kyiv" title="Films set in Kyiv">Kyiv 2</a><a class="place-tag" href="../../milieu/ua/#map:odesa" title="Films set in Odesa">Odesa 2</a><a class="place-tag" href="../../milieu/ru/#map:st-petersburg" title="Films set in Saint Petersburg">Saint Petersburg 2</a><a class="place-tag" href="../../milieu/ru/#map:russia-countryside" title="Films set in Countryside">Countryside 1</a><a class="place-tag" href="../../milieu/ua/#map:ukraine-countryside" title="Films set in Countryside">Countryside 1</a></dd></dl>
+  <p class="mv-era-go"><a href="../../milieu/imperial-russia-revolution/"><span class="k">Read the era this grew out of</span><span class="n">Imperial Russia and the Revolution</span><span class="ar" aria-hidden="true">→</span></a><a href="../../milieu/soviet-union/"><span class="k">Read the era this grew out of</span><span class="n">The Soviet Union</span><span class="ar" aria-hidden="true">→</span></a></p>
+</section>
+<section style="--g:#A23B72"><h2 class="rule">Directors</h2><p class="guide">The expressive core of this movement was “<a href="../../identity/#formalism">Formalism</a>, <a href="../../identity/#social-critical">Social Criticism</a>,” and its ideas were carried on by the directors below.</p><ul class="people"><li>
+  <p class="ft"><a href="../../d/vsevolod-pudovkin/#f0+">Chess Fever</a><a class="y" href="../../year/#1925">1925</a></p>
+  <p class="line" lang="en">Turned Kuleshov&#39;s editing theory into the heat of narrative</p>
+  <p class="who"><a href="../../d/vsevolod-pudovkin/">Vsevolod Pudovkin</a><span class="sub">1893–1953 · Soviet Union</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/alexander-dovzhenko/#f0+">Zvenigora</a><a class="y" href="../../year/#1928">1928</a></p>
+  <p class="line" lang="en">Filming Ukraine&#39;s earth and seasons like poetry</p>
+  <p class="who"><a href="../../d/alexander-dovzhenko/">Alexander Dovzhenko</a><span class="sub">1894–1956 · Soviet Union</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/dziga-vertov/#f0+">Kino-Eye</a><a class="y" href="../../year/#1924">1924</a></p>
+  <p class="line" lang="en">As the man with the camera, filming the city itself</p>
+  <p class="who"><a href="../../d/dziga-vertov/">Dziga Vertov</a><span class="sub">1896–1954 · Soviet Union</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/sergei-eisenstein/#f0+">Strike</a><a class="y" href="../../year/#1925">1925</a></p>
+  <p class="line" lang="en">Building revolution out of colliding montage</p>
+  <p class="who"><a href="../../d/sergei-eisenstein/">Sergei Eisenstein</a><span class="sub">1898–1948 · Soviet Union</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/lev-kuleshov/#f2+">The Extraordinary Adventures of Mr. West in the Land of the Bolsheviks</a><a class="y" href="../../year/#1924">1924</a></p>
+  <p class="line" lang="en">Changing meaning by what you cut to after a face</p>
+  <p class="who"><a href="../../d/lev-kuleshov/">Lev Kuleshov</a><span class="sub">1899–1970 · Soviet Union</span></p>
+</li></ul></section>
+<section><h2 class="rule">Lines within the movement</h2><ul class="edges"><li><a href="../../d/lev-kuleshov/">Lev Kuleshov</a><span class="arr">→</span><a href="../../d/sergei-eisenstein/">Sergei Eisenstein</a><span class="kind kind-mentor">Mentor</span><span class="what">Studied in Kuleshov&#39;s workshop</span></li><li><a href="../../d/lev-kuleshov/">Lev Kuleshov</a><span class="arr">→</span><a href="../../d/vsevolod-pudovkin/">Vsevolod Pudovkin</a><span class="kind kind-mentor">Mentor</span><span class="what">Studied in Kuleshov&#39;s workshop as his leading pupil</span></li></ul></section>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

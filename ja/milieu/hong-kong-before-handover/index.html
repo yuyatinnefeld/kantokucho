@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>返還前の香港｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="1984年に返還が決まり、香港は1997年まで、その日を知りながら映画をつくり続けた。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/hong-kong-before-handover/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/hong-kong-before-handover/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/hong-kong-before-handover/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="返還前の香港｜舞台｜監督帳">
+<meta property="og:description" content="1984年に返還が決まり、香港は1997年まで、その日を知りながら映画をつくり続けた。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/hong-kong-before-handover/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/hong-kong-before-handover/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../hk/">香港</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1980</span><i></i><span>1997</span></div>
+  <h1>返還前の香港</h1>
+  <p class="ch-lead">1984年に返還が決まり、香港は1997年まで、その日を知りながら映画をつくり続けた。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>香港は、アヘン戦争のあと、イギリスの植民地になった。1984年12月19日、イギリスと中国は、1997年7月1日に香港を中国へ返すという共同声明に調印した。</p><p>返還後も、香港は「一国二制度」のもとで、それまでの制度を50年間は変えないとされた。1990年には、返還後の香港の憲法にあたる香港基本法が採択された。</p><p>1989年6月、北京で天安門事件が起きた。香港でも、これに抗議して、大きな行進があった。</p><p>この時期の香港映画は、アジアの映画を代表する存在だった。ジョン・ウー、ウォン・カーウァイらが出て、アクションも、恋愛も、返還を前にした街の空気を映した。1997年7月1日、返還の日を迎えた。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1984</span><span class="ch-t">12月19日、英中共同声明に調印する（返還は1997年7月1日） <a class="ch-src" href="https://en.wikipedia.org/wiki/Sino-British_Joint_Declaration" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1986</span><span class="ch-t">ジョン・ウーの『男たちの挽歌』が公開され、香港映画の流れをつくる <a class="ch-src" href="https://en.wikipedia.org/wiki/A_Better_Tomorrow_(1986_film)" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1989</span><span class="ch-t">6月、北京で天安門事件 <a class="ch-src" href="https://en.wikipedia.org/wiki/1989_Tiananmen_Square_protests_and_massacre" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1990</span><span class="ch-t">香港基本法が採択される <a class="ch-src" href="https://en.wikipedia.org/wiki/Basic_Law_of_Hong_Kong" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1997</span><span class="ch-t">7月1日、香港が中国へ返還される <a class="ch-src" href="https://en.wikipedia.org/wiki/Handover_of_Hong_Kong" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>返還までの香港は、世界でも有数の映画の量産地だった。1980年代には、ジャッキー・チェンのアクション喜劇、刀と銃で義理を貫く「英雄片」、徐克（<a href="../../../ja/d/tsui-hark/">ツイ・ハーク</a>）らの幽霊と武侠の幻想ものが、アジアで大きな人気を集めた。</p><p>作風は、スピード感のある編集、体を張ったアクション、義理と友情、スローモーション。香港で磨かれた撮り方は、のちにハリウッドのアクション映画にも取り入れられた。</p></section>
+  <section class="ch-moves"><h2>この時代の映画運動</h2><ul><li><a href="../../../ja/m/hong-kong-new-wave/"><span class="ch-mv-dot" style="--g:#E07A2E"></span><b>香港ニューウェーブ</b><span>1979–1980年代半ば</span><small>テレビ局で育った監督たちが、香港映画を作り変えた</small></a></li></ul></section>
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>28本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1994</span><a class="ch-title" href="../../../ja/d/wong-kar-wai/#f2">恋する惑星</a><span class="ch-note">香港で、恋に破れた2人の警官が、それぞれ、別の女性と、すれ違いと出会いを重ねていく。</span><span class="ch-who"><a href="../../../ja/d/wong-kar-wai/">ウォン・カーウァイ</a>　1994</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/john-woo/#f4">男たちの挽歌</a><span class="ch-note">香港の偽札組織で、兄と弟が、敵と味方に分かれ、出所した仲間とともに、組織に挑む。</span><span class="ch-who"><a href="../../../ja/d/john-woo/">ジョン・ウー</a>　1986</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/john-woo/#f7">狼／男たちの挽歌・最終章</a><span class="ch-note">香港で、引退を決めた殺し屋が、目を傷つけた歌手の手術費のため、最後の仕事を引き受ける。</span><span class="ch-who"><a href="../../../ja/d/john-woo/">ジョン・ウー</a>　1989</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1986–1995</span><a class="ch-title" href="../../../ja/d/peter-chan/#f0">ラヴソング</a><span class="ch-note">1986年、中国本土から香港に来た男女が、鄧麗君の歌を介して、すれ違いと再会を重ねる。</span><span class="ch-who"><a href="../../../ja/d/peter-chan/">ピーター・チャン</a>　1996</span><span class="ch-where">香港、ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/fruit-chan/#f0">メイド・イン・ホンコン</a><span class="ch-note">返還直前の香港の団地で、不良少年が、不治の病の少女と出会い、裏社会の仕事に手を染める。</span><span class="ch-who"><a href="../../../ja/d/fruit-chan/">フルーツ・チャン</a>　1997</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1934 / 1987</span><a class="ch-title" href="../../../ja/d/stanley-kwan/#f1">ルージュ</a><span class="ch-note">1930年代の香港の遊女の幽霊が、現代の香港に現れ、昔の恋人を探して、街をさまよう。</span><span class="ch-who"><a href="../../../ja/d/stanley-kwan/">スタンリー・クワン</a>　1987</span><span class="ch-where">香港</span></li></ul>
+  <details class="ch-more"><summary>残りの22本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/patrick-tam/#f0">Love Massacre</a><span class="ch-note">サンフランシスコに留学中の香港人女性が、兄の友人につきまとわれ、事態が悪化していく。</span><span class="ch-who"><a href="../../../ja/d/patrick-tam/">パトリック・タム</a>　1981</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/patrick-tam/#f1">烈火青春</a><span class="ch-note">人生の意味を探して、道を見失った、若者たちの経験を描く。</span><span class="ch-who"><a href="../../../ja/d/patrick-tam/">パトリック・タム</a>　1982</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/yim-ho/#f0">似水流年</a><span class="ch-note">香港で暮らす女性が、中国本土の故郷の村に帰り、幼なじみと再会する。</span><span class="ch-who"><a href="../../../ja/d/yim-ho/">イム・ホー</a>　1984</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/ringo-lam/#f0">友は風の彼方に</a><span class="ch-note">香港で、潜入捜査官が、宝石店の強盗団に入り、メンバーの1人と、友情を深めていく。</span><span class="ch-who"><a href="../../../ja/d/ringo-lam/">リンゴ・ラム</a>　1987</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/clara-law/#f0">秋月</a><span class="ch-note">返還前の香港で、観光に来た日本人の青年と、カナダへの移住を控えた女子高生が出会う。</span><span class="ch-who"><a href="../../../ja/d/clara-law/">クララ・ロー</a>　1992</span><span class="ch-where">香港、東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/john-woo/#f11">ハード・ボイルド／新・男たちの挽歌</a><span class="ch-note">香港で、銃器密売組織を追う刑事が、潜入捜査官と出会い、病院での銃撃戦に向かう。</span><span class="ch-who"><a href="../../../ja/d/john-woo/">ジョン・ウー</a>　1992</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/ann-hui/#f8">女人、四十。</a><span class="ch-note">香港の40歳の主婦が、認知症の義父の世話を一手に引き受け、自分の暮らしを見つめ直していく。</span><span class="ch-who"><a href="../../../ja/d/ann-hui/">アン・ホイ</a>　1995</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/clara-law/#f1">浮生</a><span class="ch-note">香港返還を前に、オーストラリアへ移住した香港人一家が、新しい土地で根を下ろそうともがく。</span><span class="ch-who"><a href="../../../ja/d/clara-law/">クララ・ロー</a>　1996</span><span class="ch-where">香港、シドニー</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/stephen-chow/#f0">食神</a><span class="ch-note">名声を失った香港の料理人が、屋台の娘に出会い、再起をかけて、料理の勝負に挑む。</span><span class="ch-who"><a href="../../../ja/d/stephen-chow/">チャウ・シンチー</a>　1996</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/johnnie-to/#f0">ザ・ミッション 非情の掟</a><span class="ch-note">香港で、ボスを守る5人のボディガードが、命を狙われたボスのもとに集められ、任務につく。</span><span class="ch-who"><a href="../../../ja/d/johnnie-to/">ジョニー・トー</a>　1999</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1989</span><a class="ch-title" href="../../../ja/d/ann-hui/#f11">千言萬語</a><span class="ch-note">1970〜80年代の香港で、社会運動家たちが、英国の統治に抗い、天安門事件のあとで、絶望を迎える。</span><span class="ch-who"><a href="../../../ja/d/ann-hui/">アン・ホイ</a>　1999</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/ann-hui/#f1">The Spooky Bunch</a><span class="ch-note">広東オペラの一座が、島の劇場に巡業し、死んだ役者たちの霊に取り憑かれる。</span><span class="ch-who"><a href="../../../ja/d/ann-hui/">アン・ホイ</a>　1980</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/john-woo/#f3">アーメン・オーメン・カンフーメン！</a><span class="ch-note">悪魔に魂を売って大スターになった男を、神父とカンフーの達人が救おうとする。</span><span class="ch-who"><a href="../../../ja/d/john-woo/">ジョン・ウー</a>　1981</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/stanley-kwan/#f0">Women</a><span class="ch-note">香港の中流階級の女性が、夫の浮気で離婚し、幼い息子と自立した生活を始める。</span><span class="ch-who"><a href="../../../ja/d/stanley-kwan/">スタンリー・クワン</a>　1985</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/john-woo/#f6">男たちの挽歌II</a><span class="ch-note">『男たちの挽歌』の続編。出所した男が、組織の抗争に巻き込まれ、再び銃を取る。</span><span class="ch-who"><a href="../../../ja/d/john-woo/">ジョン・ウー</a>　1987</span><span class="ch-where">香港、ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/patrick-tam/#f2">Final Victory</a><span class="ch-note">ヤクザの兄が刑務所に入り、気の弱い弟が、兄の愛人たちの世話を任される。</span><span class="ch-who"><a href="../../../ja/d/patrick-tam/">パトリック・タム</a>　1987</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/ann-hui/#f6">Starry is the Night</a><span class="ch-note">香港の大学で教える女性が、過去の恋を引きずりながら、教え子の青年と惹かれあう。</span><span class="ch-who"><a href="../../../ja/d/ann-hui/">アン・ホイ</a>　1988</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/wong-kar-wai/#f0">いますぐ抱きしめたい</a><span class="ch-note">香港で、ギャングの青年が、いとこの娘と、仲間の問題の間で、人生に、行き詰まっていく。</span><span class="ch-who"><a href="../../../ja/d/wong-kar-wai/">ウォン・カーウァイ</a>　1988</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/john-woo/#f10">狼たちの絆</a><span class="ch-note">孤児院育ちの3人の大泥棒が、フランスで名画を盗むが、ボスの裏切りに遭う。</span><span class="ch-who"><a href="../../../ja/d/john-woo/">ジョン・ウー</a>　1991</span><span class="ch-where">パリ、香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/wong-kar-wai/#f4">天使の涙</a><span class="ch-note">香港の夜の街で、殺し屋と、その代理人の女、口のきけない男が、すれ違い、孤独を深める。</span><span class="ch-who"><a href="../../../ja/d/wong-kar-wai/">ウォン・カーウァイ</a>　1995</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/ann-hui/#f9">スタントウーマン/夢の破片</a><span class="ch-note">香港映画の撮影現場で、危険な撮影に身を投じるスタントウーマンの、仕事と暮らしを描く。</span><span class="ch-who"><a href="../../../ja/d/ann-hui/">アン・ホイ</a>　1996</span><span class="ch-where">香港</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/stephen-chow/#f1">喜劇王</a><span class="ch-note">エキストラで食いつなぐ男が、スターを夢見て、キャバクラ嬢に演技を教え、2人は惹かれあう。</span><span class="ch-who"><a href="../../../ja/d/stephen-chow/">チャウ・シンチー</a>　1999</span><span class="ch-where">香港</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

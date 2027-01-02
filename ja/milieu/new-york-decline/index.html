@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>荒廃期のニューヨーク｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="財政が破綻し、街がすさみ、停電の夜に火がついた十数年。映画は、荒れた通りに、カメラを持ちこんだ。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/new-york-decline/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/new-york-decline/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/new-york-decline/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="荒廃期のニューヨーク｜舞台｜監督帳">
+<meta property="og:description" content="財政が破綻し、街がすさみ、停電の夜に火がついた十数年。映画は、荒れた通りに、カメラを持ちこんだ。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/new-york-decline/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/new-york-decline/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../us/">アメリカ</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1970</span><i></i><span>1981</span></div>
+  <h1>荒廃期のニューヨーク</h1>
+  <p class="ch-lead">財政が破綻し、街がすさみ、停電の夜に火がついた十数年。映画は、荒れた通りに、カメラを持ちこんだ。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1970年代のニューヨークは、工場が出ていき、人口が減り、街の財政が行き詰まった。1975年には、市が破産の寸前まで追いこまれた。同じ年の10月、フォード大統領が市への援助を断ると、新聞は「フォードから市へ：くたばれ」と書いた。</p><p>地下鉄や公園は荒れ、犯罪が増えた。サウス・ブロンクスでは、空き家の火事が続き、1977年10月のワールドシリーズの中継では、アナウンサーが「ブロンクスが燃えている」と言った。1976年から77年にかけては、「サムの息子」の連続殺人が、街を怖がらせた。</p><p>1977年7月13日の夜、大規模な停電が起き、略奪と放火が広がった。1978年に、エド・コッホが市長になった。荒れた街から、新しい音楽も生まれた。ブロンクスで、1973年8月に、ヒップホップの始まりとされるパーティーが開かれ、同じ年12月、ロウアー・イースト・サイドにパンクのクラブ「CBGB」ができた。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1973</span><span class="ch-t">8月、ブロンクスのパーティーで、ヒップホップの始まりとされる演奏が行われる。12月、ロウアー・イースト・サイドにCBGBができる <a class="ch-src" href="https://en.wikipedia.org/wiki/Hip_hop" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1975</span><span class="ch-t">市の財政が破産の寸前になる。10月、フォード大統領が援助を断り、新聞が「フォードから市へ：くたばれ」と書く <a class="ch-src" href="https://en.wikipedia.org/wiki/Ford_to_City:_Drop_Dead" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1976</span><span class="ch-t">夏から、「サムの息子」の連続殺人が始まる（1977年8月に逮捕） <a class="ch-src" href="https://en.wikipedia.org/wiki/Son_of_Sam" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1977</span><span class="ch-t">7月13日、大規模な停電が起きて、略奪と放火が広がる。10月、ワールドシリーズの中継で「ブロンクスが燃えている」と言われる <a class="ch-src" href="https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1978</span><span class="ch-t">エド・コッホが市長になる <a class="ch-src" href="https://en.wikipedia.org/wiki/Ed_Koch" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1981</span><span class="ch-t">エイズが、ニューヨークとロサンゼルスで、最初に報告される <a class="ch-src" href="https://en.wikipedia.org/wiki/HIV/AIDS" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>荒れた街は、この時代の映画の舞台になった。<a href="../../../ja/d/martin-scorsese/">マーティン・スコセッシ</a>の<a href="../../../ja/d/martin-scorsese/#f4">『タクシードライバー』</a>（1976）は、夜の街を走る運転手の孤独を描き、<a href="../../../ja/d/martin-scorsese/#f2">『ミーン・ストリート』</a>（1973）は、リトル・イタリーの若者たちを描いた。<a href="../../../ja/d/william-friedkin/">ウィリアム・フリードキン</a>の<a href="../../../ja/d/william-friedkin/#f0">『フレンチ・コネクション』</a>（1971）は、麻薬捜査の刑事の追跡を、実際の街で撮った。</p><p><a href="../../../ja/d/sidney-lumet/">シドニー・ルメット</a>は、この街を何本も撮った。<a href="../../../ja/d/sidney-lumet/#f16">『セルピコ』</a>（1973）は、警察の汚職を告発した刑事の実話で、<a href="../../../ja/d/sidney-lumet/#f20">『狼たちの午後』</a>（1975）は、銀行強盗の1日を描いた。街の役所や病院を、そのまま撮った記録映画もある。<a href="../../../ja/d/frederick-wiseman/">フレデリック・ワイズマン</a>の<a href="../../../ja/d/frederick-wiseman/#f5">『福祉』</a>（1975）は、福祉事務所に集まる人々を、そのまま撮った。</p><p>あとの世代は、この時代を振り返った。<a href="../../../ja/d/spike-lee/">スパイク・リー</a>の<a href="../../../ja/d/spike-lee/#f11">『サマー・オブ・サム』</a>（1999）は、停電とサムの息子の夏を、ブロンクスの若者の目で描く。<a href="../../../ja/d/ridley-scott/">リドリー・スコット</a>の<a href="../../../ja/d/ridley-scott/#f16">『アメリカン・ギャングスター』</a>（2007）は、ハーレムの麻薬王の話だ。<a href="../../../ja/d/todd-phillips/">トッド・フィリップス</a>の<a href="../../../ja/d/todd-phillips/#f9">『ジョーカー』</a>（2019）は、1981年のゴッサム・シティ（ニューヨークがモデルの街）で、孤独な男が、悪へ向かう姿を描いた。</p></section>
+  <section class="ch-moves"><h2>この時代の映画運動</h2><ul><li><a href="../../../ja/m/new-hollywood/"><span class="ch-mv-dot" style="--g:#C08A1E"></span><b>ニュー・ハリウッド</b><span>1967–1980頃</span><small>撮影所の力が弱まり、若い監督が主導権を握った時代</small></a></li></ul></section>
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>31本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/martin-scorsese/#f4">タクシードライバー</a><span class="ch-note">ニューヨークの夜、ベトナム帰りの青年トラヴィスは、不眠のまま、タクシー運転手の仕事につく。</span><span class="ch-who"><a href="../../../ja/d/martin-scorsese/">マーティン・スコセッシ</a>　1976</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/martin-scorsese/#f2">ミーン・ストリート</a><span class="ch-note">リトル・イタリーで、チャーリーは、借金を重ねる友人ジョニー・ボーイを守ろうとし、教会とマフィアの世界の間で悩む。</span><span class="ch-who"><a href="../../../ja/d/martin-scorsese/">マーティン・スコセッシ</a>　1973</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1972</span><a class="ch-title" href="../../../ja/d/sidney-lumet/#f20">狼たちの午後</a><span class="ch-note">1972年の暑い夏の午後、ブルックリンで、銀行に押し入った男たちが、行員を人質にして、警官に囲まれる。</span><span class="ch-who"><a href="../../../ja/d/sidney-lumet/">シドニー・ルメット</a>　1975</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/william-friedkin/#f0">フレンチ・コネクション</a><span class="ch-note">ニューヨークの刑事ポパイ・ドイルは、フランスから大量の麻薬が運びこまれる計画をつかみ、執念深く追う。</span><span class="ch-who"><a href="../../../ja/d/william-friedkin/">ウィリアム・フリードキン</a>　1971</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/sidney-lumet/#f16">セルピコ</a><span class="ch-note">ニューヨーク市警の刑事セルピコが、同僚の汚職に気づき、上層部に訴えるが、周りから孤立していく。</span><span class="ch-who"><a href="../../../ja/d/sidney-lumet/">シドニー・ルメット</a>　1973</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1977</span><a class="ch-title" href="../../../ja/d/spike-lee/#f11">サマー・オブ・サム</a><span class="ch-note">1977年の停電と連続殺人の夏、ブロンクスの若者たちが、近所の人を疑い始め、友人どうしの仲が壊れていく。</span><span class="ch-who"><a href="../../../ja/d/spike-lee/">スパイク・リー</a>　1999</span><span class="ch-where">ニューヨーク</span></li></ul>
+  <details class="ch-more"><summary>残りの25本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1960–1979 / 1980</span><a class="ch-title" href="../../../ja/d/julian-schnabel/#f1">夜になるまえに</a><span class="ch-note">キューバの作家レイナルド・アレナスが、革命後の国で、創作と自由をめぐって生きる。</span><span class="ch-who"><a href="../../../ja/d/julian-schnabel/">ジュリアン・シュナーベル</a>　2000</span><span class="ch-where">ハバナ、ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/alan-j-pakula/#f1">コールガール</a><span class="ch-note">失踪した友人を探すクルートが、ニューヨークのコールガール、ブリーに行き着き、彼女の周りを調べ始める。</span><span class="ch-who"><a href="../../../ja/d/alan-j-pakula/">アラン・J・パクラ</a>　1971</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/dusan-makavejev/#f2">WR：オルガニズムの神秘</a><span class="ch-note">ライヒの性の理論を伝える記録と、ユーゴスラビアの女性がソ連のスケーターを誘う物語を重ねる。</span><span class="ch-who"><a href="../../../ja/d/dusan-makavejev/">ドゥシャン・マカヴェイエフ</a>　1971</span><span class="ch-where">ベオグラード、ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/amos-poe/#f0">Unmade Beds</a><span class="ch-note">パリに憧れる写真家リコが、ニューヨークで女性たちと出会いながら、借金を抱え、あてもなく街をさまよう。</span><span class="ch-who"><a href="../../../ja/d/amos-poe/">エイモス・ポー</a>　1976</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/chantal-akerman/#f3">ニュース・フロム・ホーム</a><span class="ch-note">ニューヨークの街を映した長回しの映像に、ベルギーの母から届いた手紙を、監督が読む声が重なる。</span><span class="ch-who"><a href="../../../ja/d/chantal-akerman/">シャンタル・アケルマン</a>　1976</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/sidney-lumet/#f21">ネットワーク</a><span class="ch-note">ニューヨークのテレビ局で、視聴率が落ちたニュースキャスターが、生放送で自殺を予告し、局が騒ぎになる。</span><span class="ch-who"><a href="../../../ja/d/sidney-lumet/">シドニー・ルメット</a>　1976</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/woody-allen/#f5">アニー・ホール</a><span class="ch-note">コメディアンのアルヴィが、別れた恋人アニーとの関係を、ニューヨークの街と、自分の過去をたどりながら振り返る。</span><span class="ch-who"><a href="../../../ja/d/woody-allen/">ウディ・アレン</a>　1977</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/amos-poe/#f1">The Foreigner</a><span class="ch-note">フランス人のスパイ、マックス・メナスが、ニューヨークに着き、任務を待ちながら、ホテルと街をさまよう。</span><span class="ch-who"><a href="../../../ja/d/amos-poe/">エイモス・ポー</a>　1978</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/bob-fosse/#f3">オール・ザット・ジャズ</a><span class="ch-note">ブロードウェイの演出家が、新作の稽古と映画の編集に追われ、酒とたばこと女性に、のめりこんでいく。</span><span class="ch-who"><a href="../../../ja/d/bob-fosse/">ボブ・フォッシー</a>　1979</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/robert-benton/#f1">クレイマー、クレイマー</a><span class="ch-note">仕事一筋のニューヨークの広告マンが、妻に去られ、幼い息子と2人で暮らし始めるが、やがて親権をめぐる争いになる。</span><span class="ch-who"><a href="../../../ja/d/robert-benton/">ロバート・ベントン</a>　1979</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/woody-allen/#f7">マンハッタン</a><span class="ch-note">ニューヨークのテレビ作家アイザックが、17歳の恋人がいるなかで、友人の愛人メアリーに、ひかれていく。</span><span class="ch-who"><a href="../../../ja/d/woody-allen/">ウディ・アレン</a>　1979</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1971</span><a class="ch-title" href="../../../ja/d/jonas-mekas/#f3">Reminiscences of a Journey to Lithuania</a><span class="ch-note">ニューヨークに住むリトアニア出身の作家が、25年ぶりに、故郷の村と家族を訪ねる。</span><span class="ch-who"><a href="../../../ja/d/jonas-mekas/">ジョナス・メカス</a>　1972</span><span class="ch-where">ニューヨーク、田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1972</span><a class="ch-title" href="../../../ja/d/barry-jenkins/#f2">ビール・ストリートの恋人たち</a><span class="ch-note">1970年代前半のハーレムで、若い女性ティッシュが、恋人ファニーが無実の罪で捕まったとき、妊娠を知る。</span><span class="ch-who"><a href="../../../ja/d/barry-jenkins/">バリー・ジェンキンス</a>　2018</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1981</span><a class="ch-title" href="../../../ja/d/todd-phillips/#f9">ジョーカー</a><span class="ch-note">1981年の荒れたゴッサム・シティで、道化師の仕事をする孤独なアーサーが、社会に見捨てられ、変わっていく。</span><span class="ch-who"><a href="../../../ja/d/todd-phillips/">トッド・フィリップス</a>　2019</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/frederick-wiseman/#f3">ホスピタル</a><span class="ch-note">ニューヨークの病院の救急外来と診察室を、ナレーションなしで撮りつづけた記録映画。</span><span class="ch-who"><a href="../../../ja/d/frederick-wiseman/">フレデリック・ワイズマン</a>　1970</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/sidney-lumet/#f14">ショーン・コネリー/盗聴作戦</a><span class="ch-note">出所した泥棒アンダーソンが、ニューヨークの高級アパートの盗みを計画するが、捜査機関に、電話を盗聴されている。</span><span class="ch-who"><a href="../../../ja/d/sidney-lumet/">シドニー・ルメット</a>　1971</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/brian-de-palma/#f4">悪魔のシスター</a><span class="ch-note">ニューヨークの女性記者が、向かいのアパートで起きた殺人を目撃し、ある双子の姉妹を調べ始める。</span><span class="ch-who"><a href="../../../ja/d/brian-de-palma/">ブライアン・デ・パルマ</a>　1973</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/frederick-wiseman/#f5">福祉</a><span class="ch-note">ニューヨークの福祉事務所に集まる人々と職員のやりとりを、ナレーションなしで撮りつづけた記録映画。</span><span class="ch-who"><a href="../../../ja/d/frederick-wiseman/">フレデリック・ワイズマン</a>　1975</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/sydney-pollack/#f3">コンドル</a><span class="ch-note">CIAの部署で働く読書係ターナーが、昼食から戻ると、同僚が皆殺しにされていて、組織に追われる身になる。</span><span class="ch-who"><a href="../../../ja/d/sydney-pollack/">シドニー・ポラック</a>　1975</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/john-schlesinger/#f7">マラソン マン</a><span class="ch-note">ニューヨークの大学院生ベーブは、兄の死をきっかけに、元ナチスの歯科医が関わる陰謀に巻きこまれる。</span><span class="ch-who"><a href="../../../ja/d/john-schlesinger/">ジョン・シュレシンジャー</a>　1976</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/wim-wenders/#f6">アメリカの友人</a><span class="ch-note">ハンブルクで、余命を宣告された、額縁職人が、アメリカ人の男に、暗殺を、持ちかけられる。</span><span class="ch-who"><a href="../../../ja/d/wim-wenders/">ヴィム・ヴェンダース</a>　1977</span><span class="ch-where">ハンブルク、パリ、ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/sidney-lumet/#f25">プリンス・オブ・シティ</a><span class="ch-note">ニューヨーク市警の麻薬刑事ダニエルが、良心の呵責から、汚職の捜査に協力することにし、仲間を裏切る立場に立つ。</span><span class="ch-who"><a href="../../../ja/d/sidney-lumet/">シドニー・ルメット</a>　1981</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1973</span><a class="ch-title" href="../../../ja/d/spike-lee/#f6">クルックリン</a><span class="ch-note">1973年の夏、ブルックリンに暮らす9歳の少女が、きょうだいと、両親とともに過ごす日々を描く。</span><span class="ch-who"><a href="../../../ja/d/spike-lee/">スパイク・リー</a>　1994</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1975</span><a class="ch-title" href="../../../ja/d/brian-de-palma/#f17">カリートの道</a><span class="ch-note">1975年、出所した元麻薬の売人カーリートは、足を洗おうとしながら、ニューヨークの昔の世界に引き戻されていく。</span><span class="ch-who"><a href="../../../ja/d/brian-de-palma/">ブライアン・デ・パルマ</a>　1993</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1979–1980</span><a class="ch-title" href="../../../ja/d/francis-ford-coppola/#f15">ゴッドファーザー PART III</a><span class="ch-note">晩年のマイケル・コルレオーネが、一家の仕事を、合法にしようとして、ニューヨークとシチリアで、新たな敵と闘う。</span><span class="ch-who"><a href="../../../ja/d/francis-ford-coppola/">フランシス・フォード・コッポラ</a>　1990</span><span class="ch-where">ニューヨーク、シチリア、ローマ</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

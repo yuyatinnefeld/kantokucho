@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ヴィム・ヴェンダース｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="ヴィム・ヴェンダース（1945–）。ドイツの映画監督。代表作：パリ、テキサス、ベルリン・天使の詩、PERFECT DAYS。ポラロイドを撮りながら、道の果てまで走る">
+<link rel="canonical" href="https://kantokucho.com/ja/d/wim-wenders/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/wim-wenders/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/wim-wenders/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ヴィム・ヴェンダース｜監督帳">
+<meta property="og:description" content="ヴィム・ヴェンダース（1945–）。ドイツの映画監督。代表作：パリ、テキサス、ベルリン・天使の詩、PERFECT DAYS。ポラロイドを撮りながら、道の果てまで走る">
+<meta property="og:url" content="https://kantokucho.com/ja/d/wim-wenders/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-6.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ヴィム・ヴェンダース","alternateName":"Wim Wenders","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/wim-wenders/","description":"ヴィム・ヴェンダース（1945–）。ドイツの映画監督。代表作：パリ、テキサス、ベルリン・天使の詩、PERFECT DAYS。ポラロイドを撮りながら、道の果てまで走る","birthDate":"1945","nationality":"ドイツ","sameAs":["https://www.wikidata.org/wiki/Q55411"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"ヴィム・ヴェンダース","item":"https://kantokucho.com/ja/d/wim-wenders/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/wim-wenders/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">WIM WENDERS</p>
+  <div class="kan-dir-row"><h1>ヴィム・ヴェンダース</h1><button type="button" class="kan-dir" data-d="wim-wenders" data-dja="ヴィム・ヴェンダース" data-den="Wim Wenders" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">ポラロイドを撮りながら、道の果てまで走る</p>
+  <p class="director-theme-sentence" lang="ja">アイデンティティ、孤独、記憶、人間関係、コミュニケーションなどを主題に作品を手がけています。</p>
+  <figure class="director-photo p5"><img src="../../../assets/images/pic-5.svg" alt="" width="1254" height="1100" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">ドイツ</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1945–</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約82歳</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#crime">犯罪</a><a class="genre-tag" href="../../../ja/genres/#romance">ロマンス</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f10">パリ、テキサス</a><a href="#f12">ベルリン・天使の詩</a><a href="#f32">PERFECT DAYS</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">最高賞</span><ul class="profile-awards"><li><a class="award" href="../../../ja/awards/#venice">金獅子賞</a><span>1982</span><span>ことの次第</span></li><li><a class="award" href="../../../ja/awards/#cannes">パルム・ドール</a><span>1984</span><span>パリ、テキサス</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>医学、哲学、絵画から映画へ</h3><p>大学では、医学、哲学、社会学を渡り歩いた（順序は資料により違う）。1966年に学校をやめてパリに行き、美術学校と映画学校を受けて落ち、モンパルナスの工房で版画家の見習いになった。この1年で、シネマテークで1000本以上の映画を見たと伝えられている。映画批評を書き、1967年に、新設のミュンヘンのテレビ・映画大学に入った。1970年に、卒業制作の『都会の夏』で卒業した。 <a class="story-src" href="https://www.sensesofcinema.com/2003/great-directors/wenders/" rel="noopener">出典</a></p></section><section><h3>小津と『PERFECT DAYS』</h3><p>1973年にニューヨークで初めて小津の映画を見て、そのあと何度も東京に飛び、1985年にドキュメンタリー『東京画』を撮った。『PERFECT DAYS』（2023）は、小津へのオマージュとされる。『秋刀魚の味』から60年後に撮ったと、カンヌで語った。役所広司が男優賞を受け、日本のアカデミー賞の代表作にもなった。 <a class="story-src" href="https://www.deutschland.de/en/topic/culture/wim-wenders-japanese-oscar-submission-perfect-days" rel="noopener">出典</a></p></section><section><h3>『パリ、テキサス』と『ベルリン・天使の詩』</h3><p>『パリ、テキサス』（1984）は、カンヌ国際映画祭のパルム・ドールと国際批評家連盟賞を受けた。撮影は、ロビー・ミュラー。BFIの紹介では、英国アカデミー賞の監督賞も受けたとある。『ベルリン・天使の詩』（1987）では、カンヌの監督賞を受けた。『さすらい』（1976）は、国際批評家連盟賞を受けた。 <a class="story-src" href="https://www.festival-cannes.com/en/f/paris-texas-2/" rel="noopener">出典</a></p></section><section><h3>音楽と踊りの記録</h3><p>『ブエナ・ビスタ・ソシアル・クラブ』は、ヨーロッパ映画賞を受け、アカデミー賞にもノミネートされた。3Dの舞踊映画に、『Pina／ピナ・バウシュ 踊り続けるいのち』がある。旅は、ヴェンダースの作品の中心にある主題で、『パリ、テキサス』は、哀愁のロードムービーとされる。 <a class="story-src" href="https://www.thedailystar.net/node/56614" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 34本 · 全作品ではありません · 作品の説明 6本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/us/#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a><a class="place-tag" href="../../../ja/milieu/de/#map:berlin" title="ベルリンを舞台にした作品">ベルリン</a><a class="place-tag" href="../../../ja/milieu/de/#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/fr/#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/pt/#map:lisbon" title="リスボンを舞台にした作品">リスボン</a><a class="place-tag" href="../../../ja/milieu/jp/#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag" href="../../../ja/milieu/at/#map:austria-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/us/#map:new-england" title="ニューイングランドを舞台にした作品">ニューイングランド</a><a class="place-tag" href="../../../ja/milieu/de/#map:hamburg" title="ハンブルクを舞台にした作品">ハンブルク</a><a class="place-tag" href="../../../ja/milieu/us/#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク</a><a class="place-tag" href="../../../ja/milieu/us/#map:san-francisco" title="サンフランシスコを舞台にした作品">サンフランシスコ</a><a class="place-tag" href="../../../ja/milieu/us/#map:texas" title="テキサスを舞台にした作品">テキサス</a><a class="place-tag" href="../../../ja/milieu/cu/#map:havana" title="ハバナを舞台にした作品">ハバナ</a><a class="place-tag" href="../../../ja/milieu/it/#map:palermo" title="パレルモを舞台にした作品">パレルモ</a><a class="place-tag" href="../../../ja/milieu/de/#map:wuppertal" title="ヴッパータールを舞台にした作品">ヴッパータール</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/prohibition-jazz-age/">禁酒法とジャズ・エイジ</a><a class="place-tag" href="../../../ja/milieu/cold-war-berlin/">冷戦のベルリン</a><a class="place-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a><a class="place-tag" href="../../../ja/milieu/los-angeles-1970-89/">70〜80年代のLA</a><a class="place-tag" href="../../../ja/milieu/new-york-decline/">荒廃期のニューヨーク</a><a class="place-tag" href="../../../ja/milieu/germany-after-the-wall/">壁のあとのドイツ</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1970" title="同じ年のほかの映画">1970</a>
+    <div><p class="title solo">都市の夏<span class="orig" lang="en">Summer in the City</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">出所したばかりの男が、昔の仲間に命を狙われると怯え、ミュンヘンからベルリンへ逃避行する。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1970#map:berlin" title="ベルリンを舞台にした作品">ベルリン</a><a class="place-tag chapter-tag" href="../../../ja/milieu/cold-war-berlin/">冷戦のベルリン</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1972" title="同じ年のほかの映画">1972</a>
+    <div><p class="title solo">ゴールキーパーの不安<span class="orig" lang="en">The Goalie&#39;s Anxiety at the Penalty Kick</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/at/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/at/?e=1970#map:austria-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1973" title="同じ年のほかの映画">1973</a>
+    <div><p class="title solo">緋文字<span class="orig" lang="en">The Scarlet Letter</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/us/?e=1890#map:new-england" title="ニューイングランドを舞台にした作品">ニューイングランド</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1974" title="同じ年のほかの映画">1974</a>
+    <div><p class="title solo">都会のアリス<span class="orig" lang="en">Alice in the Cities</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1975" title="同じ年のほかの映画">1975</a>
+    <div><p class="title solo">まわり道<span class="orig" lang="en">Wrong Move</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1970#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1976" title="同じ年のほかの映画">1976</a>
+    <div><p class="title solo">さすらい<span class="orig" lang="en">Kings of the Road</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1970#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1977" title="同じ年のほかの映画">1977</a>
+    <div><p class="title solo">アメリカの友人<span class="orig" lang="en">The American Friend</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-note">ハンブルクで、余命を宣告された、額縁職人が、アメリカ人の男に、暗殺を、持ちかけられる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1970#map:hamburg" title="ハンブルクを舞台にした作品">ハンブルク</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1970#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/us/?e=1970#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/new-york-decline/">荒廃期のニューヨーク</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1980" title="同じ年のほかの映画">1980</a>
+    <div><p class="title solo">ニックス・ムービー/水上の稲妻<span class="orig" lang="en">Lightning Over Water</span><span class="co">共同監督： Nicholas Ray</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1982" title="同じ年のほかの映画">1982</a>
+    <div><p class="title solo">ハメット<span class="orig" lang="en">Hammett</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-note">1928年のサンフランシスコ。探偵から作家になったダシール・ハメットが、昔の仲間に誘われて、ある事件に巻き込まれる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=1920" title="物語の年">1920s</a><a class="place-tag" href="../../../ja/milieu/us/?e=1920#map:san-francisco" title="サンフランシスコを舞台にした作品">サンフランシスコ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/prohibition-jazz-age/">禁酒法とジャズ・エイジ</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1982" title="同じ年のほかの映画">1982</a>
+    <div><p class="title solo">ことの次第<span class="orig" lang="en">The State of Things</span><a class="award" href="../../../ja/awards/#venice">金獅子賞</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/pt/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/pt/?e=1980#map:lisbon" title="リスボンを舞台にした作品">リスボン</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1984" title="同じ年のほかの映画">1984</a>
+    <div><p class="title solo">パリ、テキサス<span class="orig" lang="en">Paris, Texas</span><a class="award" href="../../../ja/awards/#cannes">パルム・ドール</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-note">荒野をさまよっていた男が、弟に引き取られ、息子と再会し、行方の分からない妻を探して旅に出る。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/us/?e=1980#map:texas" title="テキサスを舞台にした作品">テキサス</a><a class="place-tag" href="../../../ja/milieu/us/?e=1980#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a><a class="place-tag chapter-tag" href="../../../ja/milieu/los-angeles-1970-89/">70〜80年代のLA</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1985" title="同じ年のほかの映画">1985</a>
+    <div><p class="title solo">東京画<span class="orig" lang="en">Tokyo-Ga</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1980#map:tokyo" title="東京を舞台にした作品">東京</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1987" title="同じ年のほかの映画">1987</a>
+    <div><p class="title solo">ベルリン・天使の詩<span class="orig" lang="en">Wings of Desire</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-note">分断されたベルリンで、天使が、人間の女に恋をし、人間として生きることを、選ぶ。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1980#map:berlin" title="ベルリンを舞台にした作品">ベルリン</a><a class="place-tag chapter-tag" href="../../../ja/milieu/cold-war-berlin/">冷戦のベルリン</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1989" title="同じ年のほかの映画">1989</a>
+    <div><p class="title solo">都市とモードのビデオノート<span class="orig" lang="en">Notebook on Cities and Clothes</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1980#map:paris" title="パリを舞台にした作品">パリ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1991" title="同じ年のほかの映画">1991</a>
+    <div><p class="title solo">夢の涯てまでも<span class="orig" lang="en">Until the End of the World</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1990" title="物語の年">1990s</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1993" title="同じ年のほかの映画">1993</a>
+    <div><p class="title solo">時の翼にのって/ファラウェイ・ソー・クロース!<span class="orig" lang="en">Faraway, So Close!</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-note">天使のカシエルが、人間になることを選び、統一のあとのベルリンで暮らす。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1990#map:berlin" title="ベルリンを舞台にした作品">ベルリン</a><a class="place-tag chapter-tag" href="../../../ja/milieu/germany-after-the-wall/">壁のあとのドイツ</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1994" title="同じ年のほかの映画">1994</a>
+    <div><p class="title solo">リスボン物語<span class="orig" lang="en">Lisbon Story</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/pt/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/pt/?e=1990#map:lisbon" title="リスボンを舞台にした作品">リスボン</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1995" title="同じ年のほかの映画">1995</a>
+    <div><p class="title solo">愛のめぐりあい<span class="orig" lang="en">Beyond the Clouds</span><span class="co">共同監督： Michelangelo Antonioni</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1990" title="物語の年">1990s</a></span></div></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1997" title="同じ年のほかの映画">1997</a>
+    <div><p class="title solo">エンド・オブ・バイオレンス<span class="orig" lang="en">The End of Violence</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/us/?e=1990#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1999" title="同じ年のほかの映画">1999</a>
+    <div><p class="title solo">ブエナ・ビスタ・ソシアル・クラブ<span class="orig" lang="en">Buena Vista Social Club</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/cu/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/cu/?e=1990#map:havana" title="ハバナを舞台にした作品">ハバナ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#2000" title="同じ年のほかの映画">2000</a>
+    <div><p class="title solo">ミリオンダラー・ホテル<span class="orig" lang="en">The Million Dollar Hotel</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/us/?e=2000#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">Viel passiert - Der BAP-Film<span class="orig" lang="en">Viel passiert – Der BAP-Film</span></p></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#2003" title="同じ年のほかの映画">2003</a>
+    <div><p class="title solo">ソウル・オブ・マン<span class="orig" lang="en">The Soul of a Man</span></p></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">ランド・オブ・プレンティ<span class="orig" lang="en">Land of Plenty</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi23" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi23" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/us/?e=2000#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a></span></div></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#2005" title="同じ年のほかの映画">2005</a>
+    <div><p class="title solo">アメリカ、家族のいる風景<span class="orig" lang="en">Don&#39;t Come Knocking</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2000" title="物語の年">2000s</a></span></div></div>
+  </article>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#2008" title="同じ年のほかの映画">2008</a>
+    <div><p class="title solo">パレルモ・シューティング<span class="orig" lang="en">Palermo Shooting</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi25" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi25" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/it/?e=2000#map:palermo" title="パレルモを舞台にした作品">パレルモ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#2011" title="同じ年のほかの映画">2011</a>
+    <div><p class="title solo">Pina/ピナ・バウシュ 踊り続けるいのち<span class="orig" lang="en">Pina</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi26" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi26" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="place-tag" href="../../../ja/milieu/de/#map:wuppertal" title="ヴッパータールを舞台にした作品">ヴッパータール</a></span></div></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#2014" title="同じ年のほかの映画">2014</a>
+    <div><p class="title solo">セバスチャン・サルガド/地球へのラブレター<span class="orig" lang="en">The Salt of the Earth</span></p></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#2015" title="同じ年のほかの映画">2015</a>
+    <div><p class="title solo">誰のせいでもない<span class="orig" lang="en">Every Thing Will Be Fine</span></p></div>
+  </article>
+  <article class="film" id="f29">
+    <a class="year" href="../../year/#2016" title="同じ年のほかの映画">2016</a>
+    <div><p class="title solo">アランフエスの麗しき日々<span class="orig" lang="en">The Beautiful Days of Aranjuez</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi29" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi29" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2010" title="物語の年">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f30">
+    <a class="year" href="../../year/#2017" title="同じ年のほかの映画">2017</a>
+    <div><p class="title solo">世界の涯ての鼓動<span class="orig" lang="en">Submergence</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi30" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi30" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2010" title="物語の年">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f31">
+    <a class="year" href="../../year/#2018" title="同じ年のほかの映画">2018</a>
+    <div><p class="title solo">Pope Francis: A Man of His Word</p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2020s</h4>
+  <article class="film" id="f32">
+    <a class="year" href="../../year/#2023" title="同じ年のほかの映画">2023</a>
+    <div><p class="title solo">PERFECT DAYS<span class="orig" lang="en">Perfect Days</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi32" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi32" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2020" title="物語の年">2020s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2020#map:tokyo" title="東京を舞台にした作品">東京</a></span></div></div>
+  </article>
+  <article class="film" id="f33">
+    <a class="year" href="../../year/#2023" title="同じ年のほかの映画">2023</a>
+    <div><p class="title solo">アンゼルム “傷ついた世界”の芸術家<span class="orig" lang="en">Anselm</span></p></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 4</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/ozu-yasujiro/">小津安二郎</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film to">東京画 <small>1985</small></span></p><p class="lg-text">1973年にニューヨークで初めて小津作品を観て、すべてを観たくなったと書かれている。何度も東京へ通い、1985年に『東京画』を撮った。小津の撮影監督・厚田雄春や俳優の笠智衆に会い、小津のロケ地をたどる。</p></div><a class="lg-srcl" href="https://www.deutschland.de/en/topic/culture/wim-wenders-japanese-oscar-submission-perfect-days" rel="noopener" target="_blank" title="deutschland.de">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/john-ford/">ジョン・フォード</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">捜索者</span></p><p class="lg-text">パリのシネマテークでアメリカ映画、とくにフォードを発見した</p></div><a class="lg-srcl" href="https://world.pulse.rs/?p=894" rel="noopener" target="_blank" title="Pulse (interview)">出典</a></article><details class="lg-rest"><summary>他の1人</summary><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/howard-hawks/">ハワード・ホークス</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">敬愛するアメリカの監督にホークスやフォードを挙げた</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/wim-wenders-10-biggest-directorial-inspirations/" rel="noopener" target="_blank" title="Far Out Magazine">出典</a></article></details></div><div class="lg-self"><strong>ヴィム・ヴェンダース</strong><span class="lg-self-meta">ドイツ ／ 1945–</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/claire-denis/">クレール・ドゥニ</a><span class="lg-sub">フランス ／ 師弟</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">パリ、テキサス <small>1984</small></span></p><p class="lg-text">パリ、テキサスで第一助監督を務め、ベルリン・天使の詩（1987）にも参加した。</p></div><a class="lg-srcl" href="https://www.festival-cannes.com/en/artist/claire-denis" rel="noopener" target="_blank" title="Festival de Cannes">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jim-jarmusch/">ジム・ジャームッシュ</a><span class="lg-sub">アメリカ ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ストレンジャー・ザン・パラダイス</span></p><p class="lg-text">『ことの次第』の余ったフィルムを渡し、それで『ストレンジャー・ザン・パラダイス』が撮られた</p></div><a class="lg-srcl" href="https://catalog.afi.com/Catalog/moviedetails/67292" rel="noopener" target="_blank" title="AFI Catalog">出典</a></article><details class="lg-rest"><summary>他の3人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/walter-salles/">ウォルター・サレス</a><span class="lg-sub">ブラジル</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">パリ、テキサス</span></p><p class="lg-text">好きな映画に『パリ、テキサス』を挙げた</p></div><a class="lg-srcl" href="https://www.ioncinema.com/news/id/5107/53rd-sfiff-alejandro-gonzalez-inarritu-interviews-walter-salles" rel="noopener" target="_blank" title="IONCINEMA">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/sam-mendes/">サム・メンデス</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">パリ、テキサス</span></p><p class="lg-text">『パリ、テキサス』を原点の一本に挙げる</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Sam_Mendes" rel="noopener" target="_blank" title="Wikipedia（Sam Mendes）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/charlotte-wells/">シャーロット・ウェルズ</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">都会のアリス</span></p><p class="lg-text">本人が挙げた影響の一本</p></div><a class="lg-srcl" href="https://nyunews.com/arts/film/2022/10/19/charlotte-wells-interview" rel="noopener" target="_blank" title="NYU Washington Square News">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#wim-wenders"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#poetic" aria-expanded="false" data-n="903人中252人" data-name="詩的映画表現" data-go="「詩的映画表現」のページへ →" data-desc="筋の説明だけに頼らず、映像、音、時間のリズムや反復するイメージから、感覚的な意味を生みます。">詩的映画表現<small class="id-n">252人</small></a><a class="id-chip own" href="../../../ja/identity/#existentialism" aria-expanded="true" data-n="903人中155人" data-name="実存主義" data-go="「実存主義」のページへ →" data-desc="決まった正解のない世界で、人が何を選び、その選択をどう引き受けるかを問います。">実存主義<small class="id-n">155人</small></a><a class="id-chip own" href="../../../ja/identity/#humanism" aria-expanded="false" data-n="903人中379人" data-name="人間主義" data-go="「人間主義」のページへ →" data-desc="人物を社会の型だけで説明せず、一人ひとりの尊厳、弱さ、関係、選択を見つめます。">人間主義<small class="id-n">379人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">実存主義</strong> <span class="id-desc-n">903人中155人</span><p class="id-desc-p">決まった正解のない世界で、人が何を選び、その選択をどう引き受けるかを問います。</p><a href="../../../ja/identity/#existentialism">「実存主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">運動の異端</span> <a class="id-move" href="../../../ja/m/new-german-cinema/">ニュー・ジャーマン・シネマ</a>に身を置きながらも、当時の主流とは異なる詩的映画表現・実存主義・人間主義を貫いた異端の存在</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#identity">アイデンティティ</a><a class="setting-tag" href="../../../ja/themes/#loneliness">孤独</a><a class="setting-tag" href="../../../ja/themes/#memory">記憶</a><a class="setting-tag" href="../../../ja/themes/#relationship">人間関係</a><a class="setting-tag" href="../../../ja/themes/#communication">コミュニケーション</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#rural">農村</a><a class="setting-tag" href="../../../ja/settings/#coastal">沿岸</a><a class="setting-tag" href="../../../ja/settings/#road">道・旅</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>詩的映画表現 × 実存主義 × アイデンティティ</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/krzysztof-kieslowski/"><span class="fp-c">ポーランド</span><strong>クシシュトフ・キェシロフスキ</strong><span class="fp-o">Krzysztof Kieślowski</span><span class="fp-s">詩的映画表現・実存主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/michelangelo-antonioni/"><span class="fp-c">イタリア</span><strong>ミケランジェロ・アントニオーニ</strong><span class="fp-o">Michelangelo Antonioni</span><span class="fp-s">詩的映画表現・実存主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/jim-jarmusch/"><span class="fp-c">アメリカ</span><strong>ジム・ジャームッシュ</strong><span class="fp-o">Jim Jarmusch</span><span class="fp-s">詩的映画表現・実存主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">同じ仲間</h4><p class="deep-lead">同じ運動にいる監督</p><div class="move-group" style="--g:#B5523B"><h5><a href="../../../ja/m/new-german-cinema/">ニュー・ジャーマン・シネマ</a><span>1962–1982</span></h5><p class="move-about">オーバーハウゼン宣言から始まった、戦後西ドイツの作家の映画</p><ul class="move-members"><li><a href="../../../ja/d/alexander-kluge/">アレクサンダー・クルーゲ</a><span lang="ja">法律家から、断片を貼り合わせる映画へ</span></li><li><a href="../../../ja/d/volker-schlondorff/">フォルカー・シュレンドルフ</a><span lang="ja">ドイツの小説を映画にし、戦後の罪を問う</span></li><li><a href="../../../ja/d/werner-herzog/">ヴェルナー・ヘルツォーク</a><span lang="ja">船に山を越えさせ、自然の狂気に挑む</span></li><li><a href="../../../ja/d/rainer-werner-fassbinder/">ライナー・ヴェルナー・ファスビンダー</a><span lang="ja">一年に何本も撮り、愛と搾取の関係を暴く</span></li></ul></div></div></section><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1945年の世界</h4><p class="deep-lead">生まれた年</p><div class="era-card"><span class="era-year" aria-hidden="true">1945</span><ul class="era-list deep-era"><li><a href="../../../ja/d/billy-wilder/">失われた週末</a><span>ビリー・ワイルダー</span></li><li><a href="../../../ja/d/marcel-carne/">天井桟敷の人々</a><span>マルセル・カルネ</span></li><li><a href="../../../ja/d/roberto-rossellini/">無防備都市</a><span>ロベルト・ロッセリーニ</span></li><li><a href="../../../ja/d/david-lean/">逢びき</a><span>デヴィッド・リーン</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">作曲家</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/search/#m=juergen-knieper">ユルゲン・クニーパー</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="wim-wenders" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、ヴィム・ヴェンダースと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">クレール・ドゥニ</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">クレール・ドゥニはヴィム・ヴェンダースから影響を受けた：『パリ、テキサス』『ベルリン・天使の詩』で助監督を務めた</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="claire-denis">比べる</button><a class="cmp-rec-go" href="../claire-denis/">監督ページ</a></div></li><li><span class="cmp-rec-n">ジム・ジャームッシュ</span><span class="cmp-rec-k">同じ棚</span><p class="cmp-rec-why">同じ棚「何も起こらない」に入り、ジャンルも通じる：ドラマ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="jim-jarmusch">比べる</button><a class="cmp-rec-go" href="../jim-jarmusch/">監督ページ</a></div></li><li><span class="cmp-rec-n">ライナー・ヴェルナー・ファスビンダー</span><span class="cmp-rec-k">同世代・ちがう作風</span><p class="cmp-rec-why">同じドイツ、1940年代生まれ。人間関係・ドラマを撮るが、作風のタグは重ならない（詩的映画表現・実存主義／社会批評・表現主義）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="rainer-werner-fassbinder">比べる</button><a class="cmp-rec-go" href="../rainer-werner-fassbinder/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『ヴィム・ヴェンダース』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>ヴィム・ヴェンダース</strong></li><li><a href="../../../ja/d/ozu-yasujiro/"><span class="next-category">影響を受けた監督</span><strong>小津安二郎</strong><span class="nl" lang="ja">低いカメラで、変わらない日々の愛おしさをすくう</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/jim-jarmusch/"><span class="next-category">影響を与えた監督</span><strong>ジム・ジャームッシュ</strong><span class="nl" lang="ja">暇な男たちの会話を、黒い画面で区切る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/alexander-kluge/"><span class="next-category">同じ仲間</span><strong>アレクサンダー・クルーゲ</strong><span class="why-detail">同じ運動：ニュー・ジャーマン・シネマ</span><span class="nl" lang="ja">法律家から、断片を貼り合わせる映画へ</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/werner-herzog/"><span class="next-category">同じ仲間</span><strong>ヴェルナー・ヘルツォーク</strong><span class="why-detail">同じ運動：ニュー・ジャーマン・シネマ</span><span class="nl" lang="ja">船に山を越えさせ、自然の狂気に挑む</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

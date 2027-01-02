@@ -1,0 +1,532 @@
+/* 系譜ページだけの部品。ヘッダー・フッター・色は directors.css を引き継ぐ。 */
+:root {
+  --edge: #B9B2A5;
+  --en-serif: Newsreader, Georgia, serif;
+  --en-sans: Inter, system-ui, sans-serif;
+}
+/* 英語版は欧文書体、日本語版は和文書体 */
+html[lang="en"] { --l-serif: var(--en-serif); --l-sans: var(--en-sans); }
+html[lang="ja"] { --l-serif: var(--serif); --l-sans: var(--sans); }
+button { font: inherit; cursor: pointer; }
+
+.lineage-intro, .trail, .lineage { font-family: var(--l-sans); }
+.trail { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 8px 0 30px; font-size: 13px; color: var(--sub); }
+.trail[hidden] { display: none; }
+.trail button { border: 0; background: none; padding: 4px 0; color: var(--sub); text-decoration: underline; }
+.trail button.cur { color: var(--accent); }
+
+.lineage { padding-bottom: 84px; }
+/* 図は横に長くなるので、この枠の中だけ横にスクロールする */
+.graph-box { touch-action: pan-x pan-y; overflow-x: auto; background: var(--field); border: 1px solid var(--hair); border-radius: 16px; padding: 18px 12px; }
+#graph { height: auto; display: block; }
+#graph .col { font: 500 13px var(--l-sans); letter-spacing: .12em; fill: var(--sub); }
+#graph .lines path { fill: none; stroke: var(--edge); stroke-width: 1.2; }
+#graph .lines path.k-homage { stroke: var(--mustard); stroke-width: 1.4; stroke-dasharray: 10 3 2 3; }
+#graph .lines path.k-crew { stroke: var(--mustard); stroke-width: 1.4; stroke-dasharray: 2 3; }
+#graph .lines path.k-mentor { stroke: var(--terra); stroke-width: 1.6; stroke-dasharray: 6 4; }
+#graph .lines path.k-work { stroke: var(--mustard); stroke-width: 3; stroke-dasharray: 0.5 5; stroke-linecap: round; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 8px; padding: 0; list-style: none; font-size: 13px; color: var(--sub); }
+.legend li { display: flex; align-items: center; gap: 6px; }
+.legend svg { width: 36px; height: 12px; flex: none; overflow: visible; }
+.legend .lg-inf { stroke: var(--edge); stroke-width: 1.6; }
+.legend .lg-mentor { stroke: var(--terra); stroke-width: 1.8; stroke-dasharray: 6 4; }
+.legend .lg-homage { stroke: var(--mustard); stroke-width: 1.8; stroke-dasharray: 10 3 2 3; }
+.legend .lg-crew { stroke: var(--mustard); stroke-width: 1.8; stroke-dasharray: 2 3; }
+.legend .lg-work { stroke: var(--mustard); stroke-width: 3; stroke-dasharray: 0.5 5; stroke-linecap: round; }
+.legend .lg-box { fill: var(--field); stroke: var(--field-line); stroke-width: 1; }
+.legend .lg-move { fill: #3B5BA5; }
+#panel .kind { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; font-size: 12px; border: 1px solid var(--accent); color: var(--accent); }
+#panel .kind-homage, #panel .kind-crew, .line-card .kind-homage, .line-card .kind-crew, .axes-card .kind-homage, .axes-card .kind-crew, .edge-tip .kind-homage, .edge-tip .kind-crew { border-color: var(--mustard); color: var(--gold-ink); }
+#panel .kind-work { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+#panel .kind-mentor { border-color: var(--terra); color: var(--terra); }
+.kind-mentor { border-color: var(--terra); color: var(--terra); }
+#graph .node { cursor: pointer; outline: none; }
+#graph .node rect { fill: var(--field); stroke: var(--field-line); }
+#graph .node text { font-weight: 500; font-family: var(--l-sans); fill: var(--ink); }
+#graph .node:hover rect, #graph .node:focus-visible rect { stroke: var(--accent); stroke-width: 2; }
+#graph .node.focus rect { fill: var(--accent-fill); stroke: var(--accent); }
+#graph .node.focus text { fill: #fff; }
+#graph .node.dup rect { stroke-dasharray: 3 3; }
+#graph .node.dup text { fill: var(--sub); }
+
+#panel { margin-top: 12px; }
+.panel-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+@media (max-width: 640px) { .panel-cols { grid-template-columns: 1fr; gap: 32px 0; } }
+.panel-made { margin-top: 8px; }
+/* 監督の名札（監督ページへの入口）。図の上に置く */
+#card { margin: 36px 0 30px; }
+.pcard { display: flex; align-items: stretch; overflow: hidden; border: 1px solid var(--field-line); border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; }
+.pcard-body { flex: 1; min-width: 0; padding: 14px 26px; }
+.pcard .kicker { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--sub); }
+.pcard h2 { margin: 8px 0 0; font-family: var(--l-serif); font-weight: 600; font-size: 32px; line-height: 1.2; }
+.pcard-go { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; min-width: 190px; padding: 27px 18px; border-left: 1px solid var(--line); background: none; color: var(--gold-ink); }
+.pcard-go b { font-family: var(--l-serif); font-size: 32px; font-weight: 600; line-height: 1; }
+.pcard-unit { font-size: 11px; opacity: .8; }
+.pcard-cta { margin-top: 14px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+a.pcard:hover { border-color: var(--hair); color: var(--ink); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 12%, transparent); }
+@media (max-width: 640px) { .pcard { flex-direction: column; } .pcard-go { flex-direction: row; align-items: baseline; justify-content: center; gap: 6px; min-width: 0; padding: 21px 14px; } .pcard-cta { margin: 0 0 0 10px; } }
+#panel h3 { margin: 48px 0 0; padding-bottom: 8px; font-size: 13px; font-weight: 500; letter-spacing: .12em; color: var(--sub); border-bottom: 1px solid var(--ink); }
+#panel .panel-cols h3 { margin-top: 0; }
+#panel .edge { display: block; padding: 21px 0; border-bottom: 1px solid var(--hair); }
+#panel .who { border: 0; background: none; padding: 0; font-family: var(--l-serif); font-size: 19px; color: var(--ink); text-align: left; }
+#panel .who:hover { color: var(--accent); }
+#panel .what { margin: 4px 0 0; font-size: 10px; line-height: 1.75; }
+#panel .src { margin: 2px 0 0; font-size: 10px; color: var(--sub); }
+#panel .src a { text-decoration: underline; }
+
+/* 仲間（同じ運動）：線ではなく色で見せる */
+.groups { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 15px; font-size: 13px; color: var(--sub); }
+.groups[hidden] { display: none; }
+.gchip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 13px; }
+.gchip .gdot { width: 8px; height: 8px; border-radius: 50%; background: var(--g); }
+.gchip:hover { border-color: var(--g); }
+.gchip.on { background: var(--g); border-color: var(--g); color: #fff; }
+.gchip.on .gdot { background: #fff; }
+#graph .node .mdot { pointer-events: none; }
+#graph.grouped .lines path { opacity: .3; }
+#graph.grouped .node:not(.in-group) { opacity: .3; }
+#graph .node.in-group rect { fill: var(--g); stroke: var(--g); stroke-width: 2; }
+#graph .node.in-group text { fill: #fff; }
+#graph .node.in-group .mdot { fill: #fff; }
+
+/* 監督の外側の端の、開ける（＋）・閉じられる（－）印 */
+#graph .more { cursor: pointer; }
+#graph .more circle { fill: var(--field); stroke: var(--sub); stroke-width: 1; }
+#graph .more circle.hit { fill: transparent; stroke: none; }
+#graph .more:hover circle:not(.hit) { stroke: var(--accent); stroke-width: 1.5; }
+#graph .more text { font: 600 12px var(--l-sans); fill: var(--sub); }
+#graph .more.open circle { stroke: var(--field-line); }
+
+/* 最初の画面：線の見本と「ここから始める」 */
+.start-box[hidden], .lineage[hidden] { display: none; }
+#start { margin-top: 42px; }
+
+
+/* 折りたたみ可能な一覧 */
+.panel-fold > summary { list-style: none; cursor: pointer; }
+.panel-fold > summary::-webkit-details-marker { display: none; }
+.panel-fold > summary h3 { display: flex; align-items: baseline; gap: 8px; }
+.panel-fold > summary h3::before { content: "＋"; color: var(--accent); letter-spacing: 0; }
+.panel-fold[open] > summary h3::before { content: "－"; }
+.panel-list .count, .panel-fold .count { color: var(--sub, #777); font-weight: 400; letter-spacing: 0; }
+
+/* 図の「ほかN人」：点線の枠、緑の字 */
+.node.pmore rect { fill: var(--field); stroke: var(--accent); stroke-dasharray: 4 3; }
+.node.pmore text { fill: var(--accent);font-size: 13px; }
+.node.pmore:hover rect { fill: var(--accent-soft); }
+/* 仲間チップの「ほかN」 */
+.gmore { padding: 4px 10px; border: 1px dashed var(--field-line); border-radius: 999px; background: transparent; color: var(--sub); font-size: 13px; cursor: pointer; }
+.gmore:hover { border-color: var(--ink); color: var(--ink); }
+/* 最初の画面：「監督」と地域のボタン */
+/* 一覧はメインページの .names と同じ形。ボタン風の見た目は外す */
+/* 最初の画面：検索欄の幅は、上の見本の線とそろえる */
+.lineage-intro .sbox { width: min(560px, 100%); }
+
+/* 枠：細い線と紙の色でそろえる */
+.graph-box, .sample { border-color: var(--line); border-radius: 14px; }
+#panel h3 { border-bottom-color: var(--line); }
+#graph .node.focus rect { fill: var(--accent-fill); stroke: var(--accent); }
+.trail button.cur { color: var(--accent); }
+
+/* 同じ仲間の枠の見出しは、パネルの小見出し（h3）の見た目にしない */
+#panel .mgroup { margin-top: 24px; }
+#panel .mgroup h3 { margin: 0; padding: 0; border: 0; font-size: 19px; font-weight: 600; letter-spacing: 0; color: var(--ink); font-family: var(--serif); }
+/* 線がない側の見出し（0） */
+.panel-none h3 { display: flex; align-items: baseline; gap: 8px; }
+
+/* 線の見本のボタン：透明な地に細い縁。マウスを乗せると色が変わる */
+#panel .edge .rel { margin: 6px 0 0; font-family: var(--serif); font-size: 10px; line-height: 1.8; color: var(--sub); }
+
+/* 線にマウスを乗せたときの説明 */
+#graph .lines path.hit { stroke: transparent; stroke-width: 14; pointer-events: stroke; cursor: help; }
+#graph .lines circle.edot { fill: var(--edge); stroke: none; pointer-events: none; }
+#graph .lines circle.edot.k-mentor { fill: var(--terra); }
+#graph .lines circle.edot.k-homage, #graph .lines circle.edot.k-crew { fill: var(--mustard); }
+#graph .lines circle.edot.k-work { fill: var(--mustard); }
+#graph .lines circle.dhit { fill: transparent; stroke: none; pointer-events: all; cursor: help; }
+@media (pointer: coarse) { #graph .lines path.hit { stroke-width: 18; } }
+#graph .lines path.hot { stroke: var(--accent); stroke-width: 2.2; }
+.edge-tip { position: fixed; z-index: 30; max-width: 320px; box-sizing: border-box; padding: 12px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--card); box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 14%, transparent); pointer-events: none; }
+.edge-tip[hidden] { display: none; }
+.edge-tip p { margin: 0; }
+.edge-tip .tip-who { font-size: 12px; color: var(--sub); }
+.edge-tip .tip-what, .edge-tip .tip-rel { margin-top: 6px; font-family: var(--serif); font-size: 10px; line-height: 1.75; color: var(--ink); }
+.edge-tip .tip-rel { margin-top: 8px; padding-top: 8px; border-top: 1px dotted var(--hair); font-size: 10px; color: var(--sub); }
+.edge-tip .kind { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; font-family: var(--sans); font-size: 12px; border: 1px solid var(--accent); color: var(--accent); }
+.edge-tip .kind-work { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+.edge-tip .kind-mentor { border-color: var(--terra); color: var(--terra); }
+
+/* パネルの一覧：最初の2件だけ見せ、残りは「ほかN人」にたたむ */
+.panel-rest > summary { padding: 14px 0; list-style: none; cursor: pointer; font-size: 13px; color: var(--accent); }
+.panel-rest > summary::-webkit-details-marker { display: none; }
+
+/* グラフの拡大 */
+.graph-wrap { position: relative; }
+.graph-full { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px 6px 10px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.graph-full svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.graph-full:hover { border-color: var(--accent); color: var(--accent); }
+.graph-wrap.is-full { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; padding: 16px; background: var(--paper); overflow: auto; }
+.graph-wrap:fullscreen { display: flex; flex-direction: column; padding: 16px; background: var(--paper); overflow: auto; }
+.graph-wrap.is-full .graph-box, .graph-wrap:fullscreen .graph-box { flex: 1 1 auto; min-height: 0; border-radius: 12px; overflow: auto; }
+html.graph-lock { overflow: hidden; }
+
+/* 線ごとの「3つの軸」 */
+#panel .axes { margin-top: 10px; }
+#panel .axes > summary { display: inline-block; padding: 3px 12px; border: 1px solid var(--accent-hair); border-radius: 999px; font-size: 12px; color: var(--accent); cursor: pointer; list-style: none; }
+#panel .axes > summary::-webkit-details-marker { display: none; }
+#panel .axes[open] > summary { background: var(--accent-soft); }
+#panel .axes-body { margin-top: 12px; padding: 4px 14px 8px; border-left: 3px solid var(--accent-hair); }
+#panel .axis { padding: 8px 0; }
+#panel .axis + .axis { border-top: 1px dotted var(--hair); }
+#panel .axis h4 { margin: 0 0 6px; font-family: var(--serif); font-size: 15px; font-weight: 400; color: var(--ink); }
+#panel .axis-line { margin: 4px 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
+#panel .axis-line strong { margin-right: 8px; font-weight: 600; color: var(--ink); }
+#panel .axis-tag { display: inline-block; margin: 0 4px 3px 0; padding: 0 9px; border: 1px solid var(--hair); border-radius: 999px; font-size: 12px; line-height: 20px; color: var(--ink); }
+#panel .axis-tag.both { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+#panel .axis-tag.new { border-style: dashed; border-color: var(--accent); }
+#panel .axis-tag.drop { color: var(--sub); text-decoration: line-through; text-decoration-color: var(--hair); }
+#panel .axis-contrast { margin: 8px 0 0; font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--ink); }
+#panel .axis-none { margin: 0; font-size: 12px; color: var(--sub); }
+
+/* 見方の切り替えと、ズーム */
+.graph-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.lens-tabs { display: inline-flex; gap: 6px; }
+.lens-tabs button, .graph-zoom { padding: 6px 14px; border: 1px solid var(--hair); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.lens-tabs button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-fill); color: #fff; }
+.lens-tabs button:hover, .graph-zoom:hover { border-color: var(--accent); }
+.graph-tools { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.graph-zoom { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 32px; padding: 0 10px; }
+.graph-zoom svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.graph-zoom span { font-size: 12px; font-variant-numeric: tabular-nums; }
+.lens-note { margin: 0 0 12px; font-size: 13px; color: var(--sub); }
+.lens-note:empty { display: none; }
+#graph .lens-line { fill: none; }
+#graph .lens-line.sim { stroke: var(--lens); stroke-opacity: .55; stroke-dasharray: 2 5; stroke-linecap: round; }
+#graph .lens-line.con { stroke: var(--lens); stroke-opacity: .75; stroke-dasharray: 7 5; }
+#graph .lens-cap, #graph .lens-cap.sub { font-family: inherit; font-size: 12px; }
+#graph .lens-cap { fill: var(--ink); }
+#graph .lens-cap.sub { fill: var(--sub); }
+
+/* 線を押したときの「3つの軸」カード、見つけやすいボタン */
+.lens-tip { margin: -6px 0 12px; font-size: 12px; color: var(--accent); }
+#graph .lines path.hit { cursor: pointer; }
+.line-list { margin: 0 0 10px; }
+.line-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 10px; }
+.line-tab { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border: 1px solid var(--hair); border-radius: 999px; background: none; color: var(--sub); font: inherit; font-size: 13px; cursor: pointer; }
+.line-tab .n { font-size: 12px; color: var(--sub); }
+.line-tab[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.line-tab[aria-pressed="true"] .n { color: var(--accent); }
+.line-card { padding: 16px 18px; border: 1px solid var(--accent); border-left-width: 5px; border-radius: 10px; background: var(--card); }
+.line-card.k-mentor { border-color: var(--terra); }
+.line-card.k-work { border-color: var(--mustard); }
+.line-kind { margin: 0 0 8px; text-align: center; }
+.line-card .axes-card { margin: 4px 0 12px; padding: 0; border: 0; border-radius: 0; background: none; }
+.line-names { display: flex; flex-wrap: nowrap; align-items: center; gap: 4px 10px; justify-content: center; margin: 0 0 8px; font-size: 17px; font-weight: 600; color: var(--ink); }
+.line-names .nm, .axes-names .nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.line-names .nm { padding: 0; border: 0; background: none; }
+.line-names .arrow { color: var(--accent); font-weight: 400; }
+.line-card .kind { padding: 0 8px; border-radius: 999px; font-size: 12px; font-weight: 400; line-height: 20px; border: 1px solid var(--accent); color: var(--accent); }
+.line-card .kind-work { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+.line-card .kind-mentor { border-color: var(--terra); color: var(--terra); }
+.line-what { margin: 0 0 12px; font-family: var(--serif); font-size: 15px; line-height: 1.8; color: var(--ink); }
+.line-more { display: block; margin: 0 auto; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.line-more:hover { text-decoration: underline; }
+.line-nav { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 12px 0 0; }
+.line-count { min-width: 56px; text-align: center; font-size: 13px; color: var(--sub); }
+.line-dots { display: inline-flex; align-items: center; gap: 2px; }
+.line-dot { position: relative; width: 22px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; }
+.line-dot::before { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; border: 1.5px solid var(--sub); border-radius: 50%; transform: translate(-50%, -50%); }
+.line-dot.on::before { border-color: var(--accent-fill); background: var(--accent-fill); }
+.line-step { width: 40px; height: 40px; padding: 0 0 3px; border: 1px solid var(--field-line); border-radius: 50%; background: var(--field); color: var(--ink); font: inherit; font-size: 24px; line-height: 1; cursor: pointer; }
+.line-step:hover { border-color: var(--accent); color: var(--accent); }
+.line-next { border-color: var(--accent-fill); background: var(--accent-fill); color: #fff; }
+.line-next:hover { color: #fff; opacity: .9; }
+.line-only { display: block; margin: 12px auto 0; padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font: inherit; font-size: 13px; cursor: pointer; }
+.line-only:hover { border-color: var(--accent); color: var(--accent); }
+/* 03 で読んでいる線を、図の上でも光らせる */
+#graph .lines path.sel { stroke: var(--accent); stroke-width: 3.2; stroke-dasharray: none; opacity: 1; }
+#graph .lines circle.edot.sel { fill: var(--accent); r: 6; }
+.axes-card { margin-top: 14px; padding: 16px 18px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.axes-card[hidden] { display: none; }
+.axes-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.axes-card-head h3 { margin: 0; font-family: var(--serif); font-size: 19px; font-weight: 600; line-height: 1.5; text-wrap: balance; }
+.axes-close { position: relative; flex: none; align-self: flex-start; width: 30px; height: 30px; padding: 0; border: 1px solid var(--hair); border-radius: 50%; background: var(--paper); color: var(--ink); cursor: pointer; }
+.axes-close::before, .axes-close::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; border-radius: 1px; background: currentColor; transform: translate(-50%, -50%) rotate(45deg); }
+.axes-close::after { transform: translate(-50%, -50%) rotate(-45deg); }
+.axes-close:hover { border-color: var(--accent); color: var(--accent); }
+.axes-title { min-width: 0; }
+.axes-names { display: flex; flex-wrap: nowrap; align-items: center; gap: 4px 10px; margin: 8px 0 14px; font-size: 15px; font-weight: 500; color: var(--ink); }
+.axes-names .nm { padding: 3px 10px; border: 1px solid var(--line); border-radius: 2px; background: var(--paper); }
+.axes-names .arrow { color: var(--accent); }
+.axes-names .kind { margin-left: 4px; font-weight: 400; }
+.axes-rel { margin: 6px 0 4px; padding: 0 0 10px; border-bottom: 1px dotted var(--hair); font-family: var(--serif); font-size: 14px; line-height: 1.8; color: var(--sub); }
+.axes-src { margin: 0; font-size: 12px; color: var(--sub); }
+.axes-src a { color: var(--sub); }
+.axes-card .axes-body { margin-top: 10px; padding: 0 0 4px; border-left: 0; }
+.axes-card .axis { padding: 10px 0; }
+.axes-card .axis + .axis { border-top: 1px dotted var(--hair); }
+.axes-card .axis-common { border-top: 1px dotted var(--hair); } /* 歴史的つながりがないときも、芸術的共通点の前に線を引く */
+.axes-card .axis h4 { margin: 0 0 6px; font-family: var(--serif); font-size: 16px; font-weight: 400; }
+.axes-card .axis-line { margin: 4px 0; font-size: 13px; line-height: 1.9; color: var(--sub); }
+.axes-card .axis-line strong { margin-right: 8px; font-weight: 600; color: var(--ink); }
+.axes-card .axis-tag { display: inline-block; margin: 0 4px 3px 0; padding: 0 9px; border: 1px solid var(--hair); border-radius: 999px; font-size: 12px; line-height: 20px; color: var(--ink); }
+.axes-card .axis-tag.both { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.axes-card .axis-tag.new { border-style: dashed; border-color: var(--accent); }
+.axes-card .axis-tag.drop { color: var(--sub); text-decoration: line-through; text-decoration-color: var(--hair); }
+.axes-card .axis-contrast { margin: 8px 0 0; font-family: var(--serif); font-size: 15px; line-height: 1.8; }
+.axes-card .axis-none { margin: 0; font-size: 12px; color: var(--sub); }
+.axes-card .kind { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; font-size: 12px; border: 1px solid var(--accent); color: var(--accent); }
+.axes-card .kind-work { border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+.axes-card .kind-mentor { border-color: var(--terra); color: var(--terra); }
+/* 線の一覧の「3つの軸で見る」ボタンを、はっきりしたボタンに */
+#panel .axes > summary { padding: 5px 14px; border-color: var(--accent); background: var(--accent-soft); font-size: 13px; font-weight: 600; }
+#panel .axes > summary::before { content: "◇ "; }
+#panel .axes[open] > summary { background: var(--accent-fill); color: #fff; }
+/* 名札（pcard）：幅はそのままで、少し細く・小さく */
+.pcard { border-radius: 12px; }
+.pcard-body { padding: 5px 14px; }
+.pcard h2 { margin: 2px 0 0; font-size: 25px; line-height: 1.2; }
+@media (max-width: 640px) { .pcard-body { padding: 5px 14px; } .pcard h2 { font-size: 19px; } }
+.pcard-go { gap: 1px; min-width: 150px; padding: 12px 16px; }
+.pcard-go b { font-size: 20px; }
+.pcard-cta { margin-top: 6px; font-size: 11px; }
+@media (max-width: 640px) { .pcard-go { padding: 0 14px; } }
+
+/* 監督名の検索：虫眼鏡のボタンだけを置き、押したときに小さな欄を開く */
+.dsearch { position: relative; }
+.dsearch-btn { padding: 0 9px; }
+.dsearch-pop { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; width: 260px; padding: 8px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); }
+.dsearch-pop[hidden] { display: none; }
+.dsearch-pop input { box-sizing: border-box; width: 100%; padding: 7px 12px; border: 1px solid var(--hair); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; font-size: 14px; }
+.dsearch-pop input:focus { outline: none; border-color: var(--accent); }
+.dsearch-pop ul { margin: 6px 0 0; padding: 0; list-style: none; max-height: 280px; overflow-y: auto; }
+.dsearch-pop li { display: flex; justify-content: space-between; gap: 10px; padding: 7px 10px; border-radius: 8px; font-size: 14px; cursor: pointer; }
+.dsearch-pop li span { font-size: 12px; color: var(--sub); }
+.dsearch-pop li.on, .dsearch-pop li:hover { background: var(--accent-soft); color: var(--accent); }
+.dsearch-pop li.none { cursor: default; color: var(--sub); }
+.dsearch-pop li.none:hover { background: transparent; color: var(--sub); }
+/* 検索ボタン：大きさとアイコンはそのままで、アクセント色の枠と淡い地で目立たせる */
+.dsearch-btn { border: 1.5px solid var(--accent); background: var(--accent-soft); color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent); }
+.dsearch-btn svg { stroke-width: 2.2; }
+.dsearch-btn:hover, .dsearch-btn[aria-expanded="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+/* 線の一覧の「3つの軸で見る」：赤をやめて、落ち着いたボタンに */
+#panel .axes > summary { border: 1px solid var(--hair); background: var(--paper); color: var(--ink); font-weight: 500; }
+#panel .axes > summary::before { content: "◇ "; color: var(--sub); }
+#panel .axes > summary:hover { border-color: var(--sub); }
+#panel .axes[open] > summary { background: var(--field); border-color: var(--sub); color: var(--ink); }
+
+/* ごちゃつきを減らす：道具をひとつの小さなまとまりに、線の一覧のボタンは文字リンクに */
+.graph-bar { position: relative; gap: 8px; }
+.graph-tools { gap: 8px; }
+.graph-tools .graph-zoom, .graph-tools .graph-full { height: 32px; padding: 0 10px; border-color: var(--hair); background: transparent; font-size: 12px; }
+.graph-tools .graph-zoom:hover, .graph-tools .graph-full:hover { background: var(--field); }
+.graph-tools .dsearch-btn { padding: 0 9px; background: var(--accent-soft); border-color: var(--accent); }
+.graph-tools .dsearch-btn:hover, .graph-tools .dsearch-btn[aria-expanded="true"] { background: var(--accent-fill); }
+.graph-full { padding-left: 10px; }
+.lens-note { margin: 0 0 8px; font-size: 12px; }
+.lens-tabs button { padding: 5px 12px; font-size: 12px; }
+#panel .axes-link { margin-top: 8px; padding: 0; border: 0; background: none; color: var(--sub); font: inherit; font-size: 12px; text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; cursor: pointer; }
+#panel .axes-link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+@media (max-width: 640px) {
+  /* スマホ：文字は省いてアイコンだけに。検索欄は、道具列ぜんたいの幅に広げる */
+  .graph-full span { display: none; }
+  .graph-tools .graph-full { padding: 0 9px; }
+  .dsearch { position: static; }
+  .dsearch-pop { left: 0; right: 0; width: auto; top: calc(100% + 6px); }
+  .lens-tabs { flex: 1 1 100%; }
+  .lens-tabs button { flex: 1 1 0; padding: 7px 8px; }
+  .graph-tools { width: 100%; justify-content: flex-end; }
+}
+.graph-zoom[hidden], .graph-full[hidden] { display: none; }
+
+/* 線の種類の凡例：図の枠の中、グラフの下に置く（横にスクロールしても左端に残る） */
+.graph-box .legend { position: sticky; left: 0; width: max-content; max-width: 100%; margin: 12px 0 0; padding: 8px 4px 0; border-top: 1px dotted var(--hair); font-size: 10px; }
+
+/* 監督検索：虫眼鏡と入力欄を常に出す（位置と大きさは今のまま） */
+.dsearch { display: flex; align-items: center; gap: 6px; }
+.dsearch-pop { position: static; display: block; width: 150px; padding: 0; border: 0; background: none; box-shadow: none; }
+.dsearch-pop[hidden] { display: block; }
+.dsearch-pop ul { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; width: 260px; padding: 4px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); }
+.dsearch-pop ul:empty { display: none; }
+@media (max-width: 640px) { .dsearch { position: relative; } .dsearch-pop { flex: 1; width: auto; } .dsearch-pop ul { left: 0; right: 0; width: auto; } }
+
+/* 手で引いたような線のボタン（directors.css の --hand-* を使う） */
+.lens-tabs button { position: relative; isolation: isolate; border: 0; background: transparent; --hf: var(--paper); --hl: var(--hair); }
+.lens-tabs button::before, .lens-tabs button::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+.lens-tabs button::before { z-index: -2; background: var(--hf); }
+.lens-tabs button::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+.lens-tabs button:hover { --hl: var(--accent); }
+.lens-tabs button[aria-pressed="true"] { background: transparent; --hf: var(--accent-fill); --hl: var(--accent); }
+
+/* 手で引いたような線のボタン */
+
+/* 線について：道具列の「?」。押すと説明の小さな札が開く（検索の札と同じ見た目） */
+.linenote { position: relative; }
+.linenote-btn { padding: 0 9px; }
+.linenote-btn svg { width: 19px; height: 19px; stroke-width: 2.6; }
+.linenote-btn:hover, .linenote-btn[aria-expanded="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.linenote-pop { position: absolute; top: calc(100% + 8px); right: 0; z-index: 20; box-sizing: border-box; width: min(320px, calc(100vw - 32px)); padding: 12px 14px; border: 1px solid var(--accent-hair); border-radius: 12px; background: var(--paper); box-shadow: 0 10px 28px color-mix(in srgb, var(--ink) 14%, transparent); font-size: 13px; line-height: 1.7; color: var(--sub); }
+.linenote-pop[hidden] { display: none; }
+.linenote-pop strong { display: block; margin-bottom: 4px; color: var(--ink); font-size: 14px; }
+.linenote-pop p { margin: 0; }
+@media (max-width: 640px) {
+  /* スマホ：説明の札は、道具列の左右いっぱいに開く（ボタンの位置で左に切れない） */
+  .linenote { position: static; }
+  .linenote-pop { left: 0; right: 0; width: auto; top: calc(100% + 6px); }
+}
+
+/* 監督を探す：見出しの下に、大きな検索欄を置く（図の道具列から移した） */
+.lineage-search { margin: 18px 0 4px; max-width: 560px; }
+.lineage-search .dsearch { width: 100%; }
+.lineage-search .dsearch-btn { height: 44px; min-width: 44px; background: color-mix(in srgb, var(--card) 40%, transparent); }
+.lineage-search .dsearch-pop { flex: 1; width: auto; }
+.lineage-search .dsearch-pop input { padding: 11px 16px; font-size: 16px; background: color-mix(in srgb, var(--card) 40%, transparent); }
+.lineage-search .dsearch-pop ul { left: 0; right: 0; width: auto; }
+
+/* 初回の合図：図の上に1行。「×」で消す */
+.graph-hint { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 10px; padding: 8px 8px 8px 14px; border: 1px solid var(--accent-hair); border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; line-height: 1.5; }
+.graph-hint[hidden] { display: none; }
+.graph-hint button { flex: none; width: 24px; height: 24px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: inherit; font-size: 16px; line-height: 1; cursor: pointer; }
+.graph-hint button:hover { background: var(--accent-fill); color: #fff; }
+
+@media (max-width: 640px) {
+  /* スマホ：図の枠の左右の余白を詰める */
+  .graph-box { padding: 12px 4px; border-radius: 10px; }
+}
+@media (max-width: 640px) {
+  /* スマホ：名札の名前は中央寄せ */
+  .pcard-body { text-align: center; }
+}
+/* 名札：PC では、名前を縦の真ん中に置き、右の帯も詰めて、下に余白が残らないようにする */
+.pcard-body { display: flex; flex-direction: column; justify-content: center; }
+@media (min-width: 641px) {
+  .pcard-body { padding-top: 0; padding-bottom: 0; }
+  .pcard-go { padding: 8px 16px; }
+  .pcard-cta { margin-top: 3px; }
+}
+@media (max-width: 640px) {
+  /* スマホ：作品数と「監督ページへ」の帯を、名前の上に出す */
+  .pcard-go { order: -1; }
+}
+
+/* 源流ランキング */
+.rank { margin: 0 0 24px; font-family: var(--l-sans); }
+.rank-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.rank-tabs button { padding: 7px 14px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font-size: 14px; }
+.rank-tabs button[aria-pressed="true"] { background: var(--accent-fill); border-color: var(--accent); color: #fff; }
+.rank-gens { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.rank-card { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; min-height: 92px; padding: 12px 14px; border: 2px solid var(--hair); border-radius: 10px; background: var(--card); color: var(--ink); text-align: left; }
+.rank-card:hover { background: var(--hover); }
+.rank-no { font-family: var(--l-serif); font-size: 34px; line-height: 1; color: var(--mustard); }
+.rank-name { font-family: var(--l-serif); font-size: 15px; }
+.rank-n { font-size: 12px; color: var(--sub); }
+
+/* 旅の見出しと4つの歩み（監督ページの dir-steps を、4つに） */
+.rt-journey { margin: 28px 0 14px; }
+.rt-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 28px; }
+.rt-h { margin: 0 0 10px; font-family: var(--l-serif); font-size: 20px; font-weight: 700; color: var(--ink); }
+.rt-pick { margin: 0 0 28px; font-family: var(--l-sans); }
+.rt-h3 { margin-top: 28px; }
+.rt-tip { margin: 0 0 12px; font-size: 13px; line-height: 1.7; color: var(--sub); }
+.rt-pick .rank { margin-top: 22px; }
+@media (max-width: 860px) { .rt-steps { grid-template-columns: 1fr; gap: 18px; } .rt-steps li::after { display: none; } }
+.rank-open { display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 0; padding: 9px 16px; border: 1px solid var(--field-line); border-radius: 999px; background: var(--field); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+.rank-open::after { content: "▾"; font-size: 12px; color: var(--sub); }
+.rank-open[aria-expanded="true"]::after { content: "▴"; }
+.rank-open:hover { border-color: var(--accent); color: var(--accent); }
+.rank[hidden] { display: none; }
+
+/* 「この線だけ図に出す」：選んだ線と、その両端の監督以外を薄くする */
+#graph.only .lines path:not(.sel):not(.hit) { opacity: .07; }
+#graph.only .lines circle.edot:not(.sel) { opacity: .1; }
+#graph.only .node:not(.pick):not(.focus) { opacity: .15; }
+@media (max-width: 640px) { .line-names, .axes-names { gap: 4px 6px; font-size: 14px; } .line-names .nm, .axes-names .nm { padding: 3px 7px; } }
+a.pcard:hover .pcard-go { background: var(--gold-soft); }
+.pcard-go b { font-weight: 500; }
+.pcard-cta { font-weight: 500; letter-spacing: .06em; }
+@media (max-width: 640px) { .pcard-go { border-left: 0; border-top: 1px solid var(--line); } }
+/* 名札：枠も面も控えめに。名前を主役にして、右は小さな添え書きだけ */
+.pcard { border-color: var(--hair); border-radius: 8px; background: transparent; }
+.pcard h2 { font-size: 21px; font-weight: 500; letter-spacing: .04em; }
+.pcard-go { min-width: 0; padding: 8px 18px; border-left: 0; background: none; color: var(--sub); flex-direction: row; align-items: baseline; gap: 6px; }
+.pcard-go b { font-size: 15px; font-weight: 400; color: var(--ink); }
+.pcard-unit { font-size: 12px; opacity: 1; }
+.pcard-cta { margin: 0 0 0 10px; font-size: 12px; font-weight: 400; letter-spacing: .08em; color: var(--sub); }
+.pcard-cta::after { content: " ›"; }
+a.pcard:hover .pcard-go { background: none; }
+a.pcard:hover .pcard-cta { color: var(--accent); }
+@media (max-width: 640px) { .pcard-go { border-top: 0; justify-content: flex-start; padding: 0 14px 8px; } .pcard h2 { font-size: 18px; } }
+/* スマホの名札：枠なしの中央寄せの見出し。名前、作品数と案内、細い罫線 */
+@media (max-width: 640px) {
+  .pcard { border: 0; border-bottom: 1px solid var(--hair); border-radius: 0; flex-direction: column; align-items: center; text-align: center; padding-bottom: 10px; }
+  .pcard-body { padding: 0 14px; }
+  .pcard h2 { margin: 0; font-size: 22px; font-weight: 500; }
+  .pcard-go { justify-content: center; padding: 4px 14px 0; }
+  .pcard-cta { margin-left: 4px; }
+  .pcard-cta::before { content: "· "; }
+}
+
+/* 一覧表（系譜ページの最後） */
+.rt-table { margin: 40px 0 0; display: grid; gap: 12px; }
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
+.line-table { border-collapse: collapse; width: 100%; min-width: 640px; }
+.line-table th, .line-table td { text-align: left; padding: 8px 12px; border-top: 1px solid var(--hair); vertical-align: top; font-size: 13px; line-height: 1.7; }
+.line-table thead th { border-top: 0; font-size: 12px; color: var(--muted); }
+.line-table td.n { font-family: var(--serif); white-space: nowrap; }
+.line-table td .kind { margin-left: 0; }
+.line-table td + td .kind:not(:first-child) { margin-left: 8px; }
+
+/* スマホ：表をやめて、1行を1枚のカードに */
+@media (max-width: 640px) {
+  .tbl-wrap { overflow: visible; border: 0; background: none; }
+  .line-table, .line-table tbody { display: block; min-width: 0; }
+  .line-table thead { display: none; }
+  .line-table tr { display: grid; gap: 4px; margin: 0 0 10px; padding: 12px 14px; border: 1px solid var(--hair); border-radius: 12px; background: var(--card); }
+  .line-table td { display: grid; grid-template-columns: 5.5em minmax(0, 1fr); gap: 10px; padding: 0; border: 0; }
+  .line-table td::before { content: attr(data-label); font-size: 12px; color: var(--muted); }
+  .line-table td.n { grid-template-columns: 1fr; font-size: 16px; white-space: normal; }
+  .line-table td.n::before { display: none; }
+}
+
+/* 03：線の表。行を押すと下に詳細が開く */
+.line-table .lt-row { cursor: pointer; }
+.line-table .lt-row:hover td { background: var(--hover, color-mix(in srgb, var(--accent) 6%, transparent)); }
+.line-table .lt-row.is-open td { background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.lt-btn { all: unset; cursor: pointer; font-family: var(--serif); font-size: 14px; color: var(--ink); }
+.lt-btn::before { content: "▸"; display: inline-block; width: 1em; margin-right: 2px; font-size: 11px; color: var(--muted); transition: transform .15s; }
+.lt-row.is-open .lt-btn::before { transform: rotate(90deg); color: var(--terra); }
+.lt-btn:focus-visible { outline: 2px solid var(--terra); outline-offset: 2px; border-radius: 4px; }
+.lt-more { margin-left: 8px; border-color: var(--mustard); color: var(--gold-ink); background: var(--gold-soft); }
+.lt-detail td { padding: 0; background: var(--card); }
+.lt-detail-body { padding: 14px 16px 16px 28px; display: grid; gap: 8px; border-left: 3px solid var(--terra); }
+.lt-detail-body .carried { margin: 0; line-height: 1.9; font-size: 14px; color: var(--ink); }
+.lt-detail-body .vias, .lt-detail-body .through, .lt-detail-body .rel { margin: 0; font-size: 13px; color: var(--sub); }
+.lt-detail-body .axes-card { margin: -4px 0 0; padding: 0; border: 0; border-radius: 0; background: none; }
+.lt-foot { margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; font-size: 13px; }
+.lt-close { font: 12px var(--sans); background: none; border: 1px solid var(--hair); border-radius: 999px; padding: 2px 12px; color: var(--sub); cursor: pointer; }
+@media (max-width: 640px) {
+  .line-table .lt-row { cursor: pointer; }
+  .line-table .lt-row.is-open { border-bottom-left-radius: 0; border-bottom-right-radius: 0; margin-bottom: 0; }
+  .line-table .lt-row.is-open td { background: none; }
+  .line-table .lt-detail { margin: 0 0 10px; padding: 0; border: 1px solid var(--hair); border-top: 0; border-radius: 0 0 12px 12px; }
+  .line-table .lt-detail td { display: block; }
+  .line-table .lt-detail td::before { display: none; }
+  .lt-detail-body { padding: 12px 14px; }
+}
+.line-table td:nth-child(2), .line-table td:nth-child(3), .line-table td:nth-child(4), .line-table td:nth-child(5) { white-space: nowrap; }
+.lt-dir { font-size: 12px; color: var(--accent); }
+.lt-dir-out { color: var(--terra); }
+.lt-dir-mate { color: var(--gold-ink); }
+.lt-dir::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: currentColor; }
+.lt-more { white-space: nowrap; display: inline-block; }
+
+/* 源流ページの背景：手描きの絵を、画面の右下に、とても薄く敷く（透かし。文字や部品の邪魔にならない） */
+body.p-lineage::before { content: ''; position: fixed; z-index: -1; right: -40px; bottom: -30px; width: min(70vw, 760px); aspect-ratio: 1254 / 1100; background: url(../images/pic-5.svg) center / contain no-repeat; opacity: .26; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-lineage::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-lineage::before { width: 90vw; right: -20px; bottom: 22vh; opacity: .22; } }
+
+/* 4：他の監督と比べる（推しのページへ） */
+.rt-compare { margin: 40px 0 0; display: grid; gap: 12px; justify-items: start; }
+.rt-compare-btn { display: inline-flex; align-items: center; padding: 10px 20px; border: 1.5px solid var(--accent-fill); border-radius: 999px; background: color-mix(in srgb, var(--accent-fill) 12%, transparent); color: var(--ink); font-size: 14px; text-decoration: none; }
+body:not(.p-movements) a.rt-compare-btn:hover, body:not(.p-movements) a.rt-compare-btn:focus-visible { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; } /* 全体の body:not(.p-movements) a:hover より強くして、ホバーでも文字を白に */
+.rt-compare-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 40%, transparent); outline-offset: 2px; }

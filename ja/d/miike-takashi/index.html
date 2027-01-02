@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三池崇史｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="三池崇史（1960–）。日本の映画監督。代表作：オーディション、殺し屋1、十三人の刺客。ヤクザも時代劇も子ども映画も、全部撮る">
+<link rel="canonical" href="https://kantokucho.com/ja/d/miike-takashi/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/miike-takashi/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/miike-takashi/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="三池崇史｜監督帳">
+<meta property="og:description" content="三池崇史（1960–）。日本の映画監督。代表作：オーディション、殺し屋1、十三人の刺客。ヤクザも時代劇も子ども映画も、全部撮る">
+<meta property="og:url" content="https://kantokucho.com/ja/d/miike-takashi/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-5.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"三池崇史","alternateName":"Takashi Miike","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/miike-takashi/","description":"三池崇史（1960–）。日本の映画監督。代表作：オーディション、殺し屋1、十三人の刺客。ヤクザも時代劇も子ども映画も、全部撮る","birthDate":"1960","nationality":"日本","sameAs":["https://www.wikidata.org/wiki/Q185421"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"三池崇史","item":"https://kantokucho.com/ja/d/miike-takashi/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/miike-takashi/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">TAKASHI MIIKE</p>
+  <div class="kan-dir-row"><h1>三池崇史</h1><button type="button" class="kan-dir" data-d="miike-takashi" data-dja="三池崇史" data-den="Takashi Miike" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">ヤクザも時代劇も子ども映画も、全部撮る</p>
+  <p class="director-theme-sentence" lang="ja">復讐、死、欲望、名誉などを主題に作品を手がけています。</p>
+  <figure class="director-photo p6"><img src="../../../assets/images/pic-6.svg" alt="" width="1409" height="1089" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">日本</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1960–</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約67歳</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#crime">犯罪</a><a class="genre-tag" href="../../../ja/genres/#horror">ホラー</a><a class="genre-tag" href="../../../ja/genres/#action">アクション</a><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f8">オーディション</a><a href="#f11">殺し屋1</a><a href="#f35">十三人の刺客</a></div></div>
+    
+  </div></div><div class="dir-story"><section><h3>今村昌平のもとで</h3><p>三池は、新しい波の先駆者、今村昌平の学校に通って、映画づくりを学んだ、と書く資料があり、今村の助監督としての、ごく普通で控えめな出発は、あまり語られない、と書く資料もある。『オーディション』の前半は、極端になる前に、古典的な感性が、垣間見える、と、批評家に書いてある。 <a class="story-src" href="https://www.sensesofcinema.com/2003/great-directors/imamura/" rel="noopener">出典</a></p></section><section><h3>Vシネマから</h3><p>『新宿黒社会』は、三池の、最初に劇場公開された長編で、日本の、ビデオ直行の「Vシネマ」で、何年も、ほぼそれだけで働いたあとに作られた。年は、BFIとMUBIが1995年、センス・オブ・シネマが1996年。この映画が、「黒社会三部作」の始まりで、『Rainy Dog』（1997）と『Ley Lines』（1999）が続く。 <a class="story-src" href="https://www.sensesofcinema.com/2001/festival-reports/miike/" rel="noopener">出典</a></p></section><section><h3>年間の本数</h3><p>年間の作品数が多く、映画祭で2、3本が上映されても、年間の半分に過ぎないことが多い、と、批評に書いてある。BFIは、「超多作」と呼び、テレビ、低予算、主流の映画を渡る。『オーディション』は、国際的な飛躍とされる。 <a class="story-src" href="https://www.sensesofcinema.com/2003/festival-reports/2003_vancouver/" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 42本 · 全作品ではありません · 作品の説明 9本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/jp/#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/jp/#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag" href="../../../ja/milieu/jp/#map:kishiwada" title="岸和田を舞台にした作品">岸和田</a><a class="place-tag" href="../../../ja/milieu/tw/#map:taipei" title="台北を舞台にした作品">台北</a><a class="place-tag" href="../../../ja/milieu/cn/#map:china-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/jp/#map:hiroshima" title="広島を舞台にした作品">広島</a><a class="place-tag" href="../../../ja/milieu/jp/#map:yokohama" title="横浜を舞台にした作品">横浜</a><a class="place-tag" href="../../../ja/milieu/jp/#map:nagoya" title="名古屋を舞台にした作品">名古屋</a><a class="place-tag" href="../../../ja/milieu/jp/#map:fukuoka" title="福岡を舞台にした作品">福岡</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/edo-japan/">江戸の日本</a><a class="place-tag" href="../../../ja/milieu/china-reform-opening/">改革開放と変わる中国</a><a class="place-tag" href="../../../ja/milieu/taiwan-after-martial-law/">解厳のあとの台湾</a><a class="place-tag" href="../../../ja/milieu/japan-lost-decade/">失われた10年、バブルのあと</a><a class="place-tag" href="../../../ja/milieu/japan-inequality-disaster/">2000年代の日本</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1995" title="同じ年のほかの映画">1995</a>
+    <div><p class="title solo">新宿黒社会 チャイナ・マフィア戦争<span class="orig" lang="en">Shinjuku Triad Society</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">新宿で、刑事が、中国系の犯罪組織を追う。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag chapter-tag" href="../../../ja/milieu/japan-lost-decade/">失われた10年、バブルのあと</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1996" title="同じ年のほかの映画">1996</a>
+    <div><p class="title solo">極道戦国志 不動<span class="orig" lang="en">Fudoh: The New Generation</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1997" title="同じ年のほかの映画">1997</a>
+    <div><p class="title solo">FULL METAL 極道<span class="orig" lang="en">Full Metal Yakuza</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1997" title="同じ年のほかの映画">1997</a>
+    <div><p class="title solo">岸和田少年愚連隊 血煙り純情篇<span class="orig" lang="en">Young Thugs: Innocent Blood</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:kishiwada" title="岸和田を舞台にした作品">岸和田</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1997" title="同じ年のほかの映画">1997</a>
+    <div><p class="title solo">極道黒社会 RAINY DOG<span class="orig" lang="en">Rainy Dog</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-note">台北に流れてきた日本人の殺し屋のもとに、息子だという少年が、現れる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/tw/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/tw/?e=1990#map:taipei" title="台北を舞台にした作品">台北</a><a class="place-tag chapter-tag" href="../../../ja/milieu/taiwan-after-martial-law/">解厳のあとの台湾</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1998" title="同じ年のほかの映画">1998</a>
+    <div><p class="title solo">中国の鳥人<span class="orig" lang="en">The Bird People in China</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-note">日本の会社員とやくざが、雲南省の山奥へ、翡翠を探しに向かう。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag" href="../../../ja/milieu/cn/?e=1990#map:china-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/china-reform-opening/">改革開放と変わる中国</a><a class="place-tag chapter-tag" href="../../../ja/milieu/japan-lost-decade/">失われた10年、バブルのあと</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1998" title="同じ年のほかの映画">1998</a>
+    <div><p class="title solo">ブルース・ハープ<span class="orig" lang="en">Blues Harp</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:hiroshima" title="広島を舞台にした作品">広島</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1999" title="同じ年のほかの映画">1999</a>
+    <div><p class="title solo">DEAD OR ALIVE 犯罪者<span class="orig" lang="en">Dead or Alive</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-note">新宿で、刑事と、中国系のやくざの男が、対立する。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag chapter-tag" href="../../../ja/milieu/japan-lost-decade/">失われた10年、バブルのあと</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1999" title="同じ年のほかの映画">1999</a>
+    <div><p class="title solo">オーディション<span class="orig" lang="en">Audition</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-note">妻を亡くした男が、映画のオーディションを装って、再婚の相手を探す。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1990#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag chapter-tag" href="../../../ja/milieu/japan-lost-decade/">失われた10年、バブルのあと</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#2000" title="同じ年のほかの映画">2000</a>
+    <div><p class="title solo">DEAD OR ALIVE 2 逃亡者<span class="orig" lang="en">Dead or Alive 2: Birds</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#2000" title="同じ年のほかの映画">2000</a>
+    <div><p class="title solo">漂流街 THE HAZARD CITY<span class="orig" lang="en">The City of Lost Souls</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:yokohama" title="横浜を舞台にした作品">横浜</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">殺し屋1<span class="orig" lang="en">Ichi the Killer</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-note">新宿で、行方不明になったやくざの親分を、組の男が探す。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag chapter-tag" href="../../../ja/milieu/japan-inequality-disaster/">2000年代の日本</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">カタクリ家の幸福<span class="orig" lang="en">The Happiness of the Katakuris</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">ビジターQ<span class="orig" lang="en">Visitor Q</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">荒ぶる魂たち<span class="orig" lang="en">Agitator</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">天国から来た男たち<span class="orig" lang="en">The Guys from Paradise</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2000" title="物語の年">2000s</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">FAMILY<span class="orig" lang="en">Family</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">DEAD OR ALIVE FINAL<span class="orig" lang="en">Dead or Alive: Final</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=9999" title="物語の年">未来</a></span></div></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">新・仁義の墓場<span class="orig" lang="en">Graveyard of Honor</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">実録・安藤昇侠道伝 烈火<span class="orig" lang="en">Deadly Outlaw: Rekka</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">金融破滅ニッポン 桃源郷の人々<span class="orig" lang="en">Shangri-La</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#2003" title="同じ年のほかの映画">2003</a>
+    <div><p class="title solo">極道恐怖大劇場 牛頭<span class="orig" lang="en">Gozu</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi21" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi21" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:nagoya" title="名古屋を舞台にした作品">名古屋</a></span></div></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#2003" title="同じ年のほかの映画">2003</a>
+    <div><p class="title solo">鬼哭<span class="orig" lang="en">Kikoku</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">着信アリ<span class="orig" lang="en">One Missed Call</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi23" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi23" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">ゼブラーマン<span class="orig" lang="en">Zebraman</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2010" title="物語の年">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">IZO<span class="orig" lang="en">Izo</span></p></div>
+  </article>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#2005" title="同じ年のほかの映画">2005</a>
+    <div><p class="title solo">夜叉ヶ池<span class="orig" lang="en">Demon Pond</span></p></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#2005" title="同じ年のほかの映画">2005</a>
+    <div><p class="title solo">妖怪大戦争<span class="orig" lang="en">The Great Yokai War</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi27" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi27" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2000" title="物語の年">2000s</a></span></div></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#2006" title="同じ年のほかの映画">2006</a>
+    <div><p class="title solo">46億年の恋<span class="orig" lang="en">Big Bang Love, Juvenile A</span></p></div>
+  </article>
+  <article class="film" id="f29">
+    <a class="year" href="../../year/#2006" title="同じ年のほかの映画">2006</a>
+    <div><p class="title solo">太陽の傷<span class="orig" lang="en">Sun Scarred</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi29" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi29" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f30">
+    <a class="year" href="../../year/#2007" title="同じ年のほかの映画">2007</a>
+    <div><p class="title solo">スキヤキ・ウエスタン ジャンゴ<span class="orig" lang="en">Sukiyaki Western Django</span></p></div>
+  </article>
+  <article class="film" id="f31">
+    <a class="year" href="../../year/#2007" title="同じ年のほかの映画">2007</a>
+    <div><p class="title solo">龍が如く 劇場版<span class="orig" lang="en">Like a Dragon</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi31" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi31" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:tokyo" title="東京を舞台にした作品">東京</a></span></div></div>
+  </article>
+  <article class="film" id="f32">
+    <a class="year" href="../../year/#2007" title="同じ年のほかの映画">2007</a>
+    <div><p class="title solo">クローズZERO<span class="orig" lang="en">Crows Zero</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi32" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi32" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f33">
+    <a class="year" href="../../year/#2007" title="同じ年のほかの映画">2007</a>
+    <div><p class="title solo">探偵物語<span class="orig" lang="en">Detective Story</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi33" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi33" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2000#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f34">
+    <a class="year" href="../../year/#2008" title="同じ年のほかの映画">2008</a>
+    <div><p class="title solo">神様のパズル<span class="orig" lang="en">God&#39;s Puzzle</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi34" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi34" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2000" title="物語の年">2000s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f35">
+    <a class="year" href="../../year/#2010" title="同じ年のほかの映画">2010</a>
+    <div><p class="title solo">十三人の刺客<span class="orig" lang="en">13 Assassins</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi35" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi35" role="note" hidden><span class="finfo-note">江戸時代の末期、13人の侍が、残虐な将軍の弟を、暗殺するために集まる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1890#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/edo-japan/">江戸の日本</a></span></div></div>
+  </article>
+  <article class="film" id="f36">
+    <a class="year" href="../../year/#2011" title="同じ年のほかの映画">2011</a>
+    <div><p class="title solo">一命<span class="orig" lang="en">Hara-Kiri: Death of a Samurai</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi36" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi36" role="note" hidden><span class="finfo-note">江戸時代、浪人が、井伊家の屋敷を訪れ、切腹を申し出ると、過去の出来事が、明らかになる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1890#map:tokyo" title="東京を舞台にした作品">東京</a><a class="place-tag chapter-tag" href="../../../ja/milieu/edo-japan/">江戸の日本</a></span></div></div>
+  </article>
+  <article class="film" id="f37">
+    <a class="year" href="../../year/#2012" title="同じ年のほかの映画">2012</a>
+    <div><p class="title solo">悪の教典<span class="orig" lang="en">Lesson of the Evil</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi37" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi37" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2010" title="物語の年">2010s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2010#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f38">
+    <a class="year" href="../../year/#2013" title="同じ年のほかの映画">2013</a>
+    <div><p class="title solo">藁の楯<span class="orig" lang="en">Shield of Straw</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi38" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi38" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2010" title="物語の年">2010s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2010#map:fukuoka" title="福岡を舞台にした作品">福岡</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2010#map:tokyo" title="東京を舞台にした作品">東京</a></span></div></div>
+  </article>
+  <article class="film" id="f39">
+    <a class="year" href="../../year/#2017" title="同じ年のほかの映画">2017</a>
+    <div><p class="title solo">無限の住人<span class="orig" lang="en">Blade of the Immortal</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi39" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi39" role="note" hidden><span class="finfo-note">江戸時代、不死身の体を持つ剣士が、少女の仇討ちを、手伝い、数多くの刺客と、闘う。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=1890#map:japan-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/edo-japan/">江戸の日本</a></span></div></div>
+  </article>
+  <article class="film" id="f40">
+    <a class="year" href="../../year/#2019" title="同じ年のほかの映画">2019</a>
+    <div><p class="title solo">初恋<span class="orig" lang="en">First Love</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi40" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi40" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/jp/?e=2010" title="物語の年">2010s</a><a class="place-tag" href="../../../ja/milieu/jp/?e=2010#map:tokyo" title="東京を舞台にした作品">東京</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2020s</h4>
+  <article class="film" id="f41">
+    <a class="year" href="../../year/#2023" title="同じ年のほかの映画">2023</a>
+    <div><p class="title solo">怪物の木こり<span class="orig" lang="en">The Woodcutter Monster</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi41" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi41" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2020" title="物語の年">2020s</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/shohei-imamura/">今村昌平</a><span class="lg-sub">日本 ／ 師弟</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">女衒</span></p><p class="lg-text">今村の学校で学び、『女衒』の助監督として最初のクレジットを得た</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Sh%C5%8Dhei_Imamura" rel="noopener" target="_blank" title="Wikipedia">出典</a></article></div><div class="lg-self"><strong>三池崇史</strong><span class="lg-self-meta">日本 ／ 1960–</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/pen-ek-ratanaruang/">ペンエーグ・ラッタナルアーン</a><span class="lg-sub">タイ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">地球で最後のふたり</span></p><p class="lg-text">影響を受けた三池を、俳優として招いた</p></div><a class="lg-srcl" href="https://www.screendaily.com/last-life-in-the-universe/4014858.article" rel="noopener" target="_blank" title="Screen Daily">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/zach-cregger/">ザック・クレッガー</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">オーディション</span></p><p class="lg-text">バーバリアンの一番の着想源</p></div><a class="lg-srcl" href="https://bloody-disgusting.com/interviews/3730282/barbarian-writer-director-zach-cregger-on-audition-and-other-horror-movies-that-influenced-his-film-interview/" rel="noopener" target="_blank" title="Bloody Disgusting">出典</a></article></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#miike-takashi"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#expressionism" aria-expanded="false" data-n="903人中138人" data-name="表現主義" data-go="「表現主義」のページへ →" data-desc="写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。">表現主義<small class="id-n">138人</small></a><a class="id-chip own" href="../../../ja/identity/#absurdism" aria-expanded="true" data-n="903人中82人" data-name="不条理主義" data-go="「不条理主義」のページへ →" data-desc="不条理な状況、繰り返される行動、かみ合わない会話を通して、世界の不確かさや人間の滑稽さを描きます。">不条理主義<small class="id-n">82人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">不条理主義</strong> <span class="id-desc-n">903人中82人</span><p class="id-desc-p">不条理な状況、繰り返される行動、かみ合わない会話を通して、世界の不確かさや人間の滑稽さを描きます。</p><a href="../../../ja/identity/#absurdism">「不条理主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">孤高の作家</span> 特定の運動（Movement）に属さず、表現主義・不条理主義を軸に独自の美学を築いた孤高の作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#revenge">復讐</a><a class="setting-tag" href="../../../ja/themes/#death">死</a><a class="setting-tag" href="../../../ja/themes/#desire">欲望</a><a class="setting-tag" href="../../../ja/themes/#honor">名誉</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#historical">歴史的</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>表現主義 × 死</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/kitano-takeshi/"><span class="fp-c">日本</span><strong>北野武</strong><span class="fp-o">Takeshi Kitano</span><span class="fp-s">表現主義・不条理主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/sam-peckinpah/"><span class="fp-c">アメリカ</span><strong>サム・ペキンパー</strong><span class="fp-o">Sam Peckinpah</span><span class="fp-s">表現主義・復讐 が重なる →</span></a><a class="fp-card" href="../../../ja/d/curry-barker/"><span class="fp-c">アメリカ</span><strong>カリー・バーカー</strong><span class="fp-o">Curry Barker</span><span class="fp-s">表現主義・不条理主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1960年の世界</h4><p class="deep-lead">生まれた年</p><div class="era-card"><span class="era-year" aria-hidden="true">1960</span><ul class="era-list deep-era"><li><a href="../../../ja/d/jean-luc-godard/">勝手にしやがれ</a><span>ジャン＝リュック・ゴダール</span></li><li><a href="../../../ja/d/alfred-hitchcock/">サイコ</a><span>アルフレッド・ヒッチコック</span></li><li><a href="../../../ja/d/federico-fellini/">甘い生活</a><span>フェデリコ・フェリーニ</span></li><li><a href="../../../ja/d/kim-ki-young/">下女</a><span>キム・ギヨン</span></li></ul></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="miike-takashi" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、三池崇史と並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">今村昌平</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">三池崇史は今村昌平から影響を受けた：今村の学校で学び、『女衒』の助監督として最初のクレジットを得た</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="shohei-imamura">比べる</button><a class="cmp-rec-go" href="../shohei-imamura/">監督ページ</a></div></li><li><span class="cmp-rec-n">青山真治</span><span class="cmp-rec-k">同世代・ちがう作風</span><p class="cmp-rec-why">同じ日本、1960年代生まれ。死・犯罪を撮るが、作風のタグは重ならない（表現主義・不条理主義／詩的映画表現・実存主義）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="aoyama-shinji">比べる</button><a class="cmp-rec-go" href="../aoyama-shinji/">監督ページ</a></div></li><li><span class="cmp-rec-n">三隅研次</span><span class="cmp-rec-k">世代をこえて</span><p class="cmp-rec-why">同じ日本で39年ちがい。どちらも復讐・死・名誉を撮る</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="misumi-kenji">比べる</button><a class="cmp-rec-go" href="../misumi-kenji/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『三池崇史』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>三池崇史</strong></li><li><a href="../../../ja/d/shohei-imamura/"><span class="next-category">影響を受けた監督</span><strong>今村昌平</strong><span class="nl" lang="ja">虫のようにしぶとい人間の欲を、笑って見つめる</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/pen-ek-ratanaruang/"><span class="next-category">影響を与えた監督</span><strong>ペンエーグ・ラッタナルアーン</strong><span class="nl" lang="ja">孤独な男の、とぼけた夢を撮る</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

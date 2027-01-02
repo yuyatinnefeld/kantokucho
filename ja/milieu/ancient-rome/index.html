@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>古代ローマ｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="都市国家が地中海を治める帝国になった700年。奴隷と皇帝と剣闘士の物語を、映画は始まりのころから撮り続けた。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/ancient-rome/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/ancient-rome/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/ancient-rome/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="古代ローマ｜舞台｜監督帳">
+<meta property="og:description" content="都市国家が地中海を治める帝国になった700年。奴隷と皇帝と剣闘士の物語を、映画は始まりのころから撮り続けた。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/ancient-rome/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/ancient-rome/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../it/">イタリア</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>前218</span><i></i><span>476</span></div>
+  <h1>古代ローマ</h1>
+  <p class="ch-lead">都市国家が地中海を治める帝国になった700年。奴隷と皇帝と剣闘士の物語を、映画は始まりのころから撮り続けた。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>ローマは、紀元前3世紀から、地中海の対岸のカルタゴと、ポエニ戦争で争った。前218年に、カルタゴの将軍ハンニバルが、象を連れてアルプスを越え、イタリアに攻め入った。ローマは勝ち、地中海の覇者になった。</p><p>共和政の終わりは、混乱の時代だった。前73年に、剣闘士スパルタクスが反乱を起こし、前44年3月15日には、独裁官カエサルが元老院で暗殺された。前27年、カエサルの養子オクタウィアヌスが「アウグストゥス」の称号を受け、ローマは帝政になった。</p><p>帝政のローマは、広い領土に道と水道を築き、闘技場で剣闘士の試合を開いた。64年7月、ローマで大火が起き、皇帝ネロは、責任をキリスト教徒に負わせたと伝えられる。180年に皇帝マルクス・アウレリウスが亡くなり、国は、長い衰えの時代に入った。</p><p>476年、西ローマ帝国の最後の皇帝が退位させられ、西の帝国が終わった。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">前218</span><span class="ch-t">カルタゴの将軍ハンニバルが、アルプスを越えてイタリアに攻め入る（第二次ポエニ戦争） <a class="ch-src" href="https://en.wikipedia.org/wiki/Second_Punic_War" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">前73</span><span class="ch-t">剣闘士スパルタクスが反乱を起こす（前71年まで） <a class="ch-src" href="https://en.wikipedia.org/wiki/Third_Servile_War" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">前44</span><span class="ch-t">3月15日、カエサルが元老院で暗殺される <a class="ch-src" href="https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">前30</span><span class="ch-t">クレオパトラが亡くなり、エジプトがローマの属州になる <a class="ch-src" href="https://en.wikipedia.org/wiki/Cleopatra" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">前27</span><span class="ch-t">オクタウィアヌスが「アウグストゥス」の称号を受け、帝政が始まる <a class="ch-src" href="https://en.wikipedia.org/wiki/Augustus" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">64</span><span class="ch-t">7月、ローマで大火が起き、ネロがキリスト教徒に責任を負わせたと伝えられる <a class="ch-src" href="https://en.wikipedia.org/wiki/Great_Fire_of_Rome" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">180</span><span class="ch-t">皇帝マルクス・アウレリウスが亡くなる <a class="ch-src" href="https://en.wikipedia.org/wiki/Marcus_Aurelius" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">476</span><span class="ch-t">西ローマ帝国の最後の皇帝が退位させられる <a class="ch-src" href="https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>古代ローマは、映画の始まりのころから、大作の舞台だった。<a href="../../../ja/d/giovanni-pastrone/">ジョヴァンニ・パストローネ</a>の<a href="../../../ja/d/giovanni-pastrone/#f1">『カビリア』</a>（1914）は、ポエニ戦争を背景に、誘拐された少女の運命を描き、移動撮影と巨大なセットで、のちの史劇に影響した。<a href="../../../ja/d/cecil-b-demille/">セシル・B・デミル</a>の<a href="../../../ja/d/cecil-b-demille/#f4">『暴君ネロ』</a>（1932）は、ローマの大火と、キリスト教徒の迫害を描いた。</p><p>1950〜60年代は、ハリウッドの史劇の時代だった。<a href="../../../ja/d/mervyn-leroy/">マーヴィン・ルロイ</a>の<a href="../../../ja/d/mervyn-leroy/#f9">『クォ・ヴァディス』</a>（1951）、<a href="../../../ja/d/william-wyler/">ウィリアム・ワイラー</a>の<a href="../../../ja/d/william-wyler/#f7">『ベン・ハー』</a>（1959）、<a href="../../../ja/d/stanley-kubrick/">スタンリー・キューブリック</a>の<a href="../../../ja/d/stanley-kubrick/#f4">『スパルタカス』</a>（1960）、<a href="../../../ja/d/joseph-l-mankiewicz/">ジョセフ・L・マンキーウィッツ</a>の<a href="../../../ja/d/joseph-l-mankiewicz/#f5">『クレオパトラ』</a>（1963）、<a href="../../../ja/d/anthony-mann/">アンソニー・マン</a>の<a href="../../../ja/d/anthony-mann/#f10">『ローマ帝国の滅亡』</a>（1964）が続いた。同じころ、イタリアでも、英雄ヘラクレスなどの怪力の男が活躍する、ペプラム（剣とサンダルの映画）が量産された。</p><p>のちの世代は、この時代を見直した。<a href="../../../ja/d/federico-fellini/">フェデリコ・フェリーニ</a>の<a href="../../../ja/d/federico-fellini/#f9">『サテリコン』</a>（1969）は、古代ローマの小説をもとに、夢のようなローマを撮った。<a href="../../../ja/d/ridley-scott/">リドリー・スコット</a>の<a href="../../../ja/d/ridley-scott/#f10">『グラディエーター』</a>（2000）は、180年のローマで、裏切られた将軍が剣闘士になる話だ。2024年に、続編の<a href="../../../ja/d/ridley-scott/#f28">『グラディエーターII』</a>が撮られた。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>13本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/stanley-kubrick/#f4">スパルタカス</a><span class="ch-note">紀元前1世紀、剣闘士養成所の奴隷スパルタクスが、仲間とともに反乱を起こし、ローマに挑む。</span><span class="ch-who"><a href="../../../ja/d/stanley-kubrick/">スタンリー・キューブリック</a>　1960</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/william-wyler/#f7">ベン・ハー</a><span class="ch-note">ローマ支配下のエルサレムで、ユダヤの貴族ベン・ハーが、旧友のローマ軍人に裏切られ、奴隷として船をこぐ身になる。</span><span class="ch-who"><a href="../../../ja/d/william-wyler/">ウィリアム・ワイラー</a>　1959</span><span class="ch-where">エルサレム、ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/ridley-scott/#f10">グラディエーター</a><span class="ch-note">180年、裏切られて奴隷の身になったローマの将軍が、剣闘士として闘技場に立ち、復讐を誓う。</span><span class="ch-who"><a href="../../../ja/d/ridley-scott/">リドリー・スコット</a>　2000</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/federico-fellini/#f9">サテリコン</a><span class="ch-note">ネロの時代のローマで、2人の青年が、美少年をめぐって別れ、放縦と夢のような遍歴の旅に出る。</span><span class="ch-who"><a href="../../../ja/d/federico-fellini/">フェデリコ・フェリーニ</a>　1969</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/joseph-l-mankiewicz/#f5">クレオパトラ</a><span class="ch-note">エジプトの女王クレオパトラが、カエサルと、その死後はアントニウスと結び、大国ローマに立ち向かう。</span><span class="ch-who"><a href="../../../ja/d/joseph-l-mankiewicz/">ジョセフ・L・マンキーウィッツ</a>　1963</span><span class="ch-where">アレクサンドリア、ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/giovanni-pastrone/#f1">カビリア</a><span class="ch-note">第二次ポエニ戦争のさなか、シチリアで噴火に巻きこまれた少女カビリアが、さらわれ、カルタゴへ売られていく。</span><span class="ch-who"><a href="../../../ja/d/giovanni-pastrone/">ジョヴァンニ・パストローネ</a>　1914</span><span class="ch-where">シチリア、カルタゴ</span></li></ul>
+  <details class="ch-more"><summary>残りの7本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/mervyn-leroy/#f9">クォ・ヴァディス</a><span class="ch-note">ネロの時代のローマで、将軍ウィニキウスが、キリスト教徒の娘リギアに恋をし、迫害の中に巻きこまれていく。</span><span class="ch-who"><a href="../../../ja/d/mervyn-leroy/">マーヴィン・ルロイ</a>　1951</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/cecil-b-demille/#f4">暴君ネロ</a><span class="ch-note">大火のあとのネロのローマで、皇帝がキリスト教徒に罪を着せ、長官マーカスは、捕らわれた娘に心を寄せる。</span><span class="ch-who"><a href="../../../ja/d/cecil-b-demille/">セシル・B・デミル</a>　1932</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/cecil-b-demille/#f5">クレオパトラ</a><span class="ch-note">ローマの将軍カエサルとの出会いから、エジプトの女王クレオパトラは、恋と政治の渦に入っていく。</span><span class="ch-who"><a href="../../../ja/d/cecil-b-demille/">セシル・B・デミル</a>　1934</span><span class="ch-where">アレクサンドリア、ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/joseph-l-mankiewicz/#f2">ジュリアス・シーザー</a><span class="ch-note">紀元前44年のローマで、カエサルの独裁をおそれる議員たちが、友人ブルータスを引きこんで、暗殺を計画する。</span><span class="ch-who"><a href="../../../ja/d/joseph-l-mankiewicz/">ジョセフ・L・マンキーウィッツ</a>　1953</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/anthony-mann/#f10">ローマ帝国の滅亡</a><span class="ch-note">180年、国境の戦場で、老いた皇帝マルクス・アウレリウスが後継者を決めようとし、権力をめぐる争いが始まる。</span><span class="ch-who"><a href="../../../ja/d/anthony-mann/">アンソニー・マン</a>　1964</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/jerzy-kawalerowicz/#f16">クオ・ヴァディス</a><span class="ch-note">ネロの時代のローマで、貴族ヴィニキウスが、人質の娘リギアに恋をし、迫害されるキリスト教徒の中に踏みこむ。</span><span class="ch-who"><a href="../../../ja/d/jerzy-kawalerowicz/">イェジー・カヴァレロヴィチ</a>　2001</span><span class="ch-where">ローマ</span></li><li class="ch-card"><span class="ch-era">物語の年　0</span><a class="ch-title" href="../../../ja/d/ridley-scott/#f28">グラディエーターII 英雄を呼ぶ声</a><span class="ch-note">『グラディエーター』から十数年後のローマで、囚われた青年が、剣闘士として闘技場に立ち、支配者と向き合う。</span><span class="ch-who"><a href="../../../ja/d/ridley-scott/">リドリー・スコット</a>　2024</span><span class="ch-where">ローマ</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jean-Luc Godard — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Jean-Luc Godard (1930–2022), film director from France. Known for Breathless, Contempt, Pierrot le Fou. Breaking cinema&#39;s grammar with jump cuts, again and a…">
+<link rel="canonical" href="https://kantokucho.com/en/d/jean-luc-godard/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/jean-luc-godard/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/jean-luc-godard/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Jean-Luc Godard — Kantokuchō">
+<meta property="og:description" content="Jean-Luc Godard (1930–2022), film director from France. Known for Breathless, Contempt, Pierrot le Fou. Breaking cinema&#39;s grammar with jump cuts, again and a…">
+<meta property="og:url" content="https://kantokucho.com/en/d/jean-luc-godard/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-2.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jean-Luc Godard","alternateName":"ジャン＝リュック・ゴダール","jobTitle":"Film director","url":"https://kantokucho.com/en/d/jean-luc-godard/","description":"Jean-Luc Godard (1930–2022), film director from France. Known for Breathless, Contempt, Pierrot le Fou. Breaking cinema's grammar with jump cuts, again and a…","birthDate":"1930","deathDate":"2022","nationality":"France","sameAs":["https://www.wikidata.org/wiki/Q53001"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kantokuchō","item":"https://kantokucho.com/en/"},{"@type":"ListItem","position":2,"name":"Jean-Luc Godard","item":"https://kantokucho.com/en/d/jean-luc-godard/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../../en/milieu/">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/d/jean-luc-godard/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en" lang="ja">JEAN-LUC GODARD</p>
+  <div class="kan-dir-row"><h1>Jean-Luc Godard</h1><button type="button" class="kan-dir" data-d="jean-luc-godard" data-dja="ジャン＝リュック・ゴダール" data-den="Jean-Luc Godard" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="en">Breaking cinema&#39;s grammar with jump cuts, again and again</p>
+  <p class="director-theme-sentence" lang="en">Their work explores themes such as cinema itself, relationships, communication, desire, and social conflict.</p>
+  <figure class="director-photo p2"><img src="../../../assets/images/pic-2.svg" alt="" width="1334" height="1613" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>Start your journey.</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="Profile → Filmography → Go deeper → Next Journey">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">Profile</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">Filmography</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">Go deeper</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">Next Journey</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">Born</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">France</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1930–2022</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">About 92 years old†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">Genre</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/genres/#drama">Drama</a><a class="genre-tag" href="../../../en/genres/#romance">Romance</a><a class="genre-tag" href="../../../en/genres/#crime">Crime</a><a class="genre-tag" href="../../../en/genres/#comedy">Comedy</a><a class="genre-tag" href="../../../en/genres/#satire">Satire</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">Essential films</span><div class="profile-representative-list"><a href="#f0">Breathless</a><a href="#f4">Contempt</a><a href="#f9">Pierrot le Fou</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">Top prizes</span><ul class="profile-awards"><li><a class="award" href="../../../en/awards/#berlin">Golden Bear</a><span>1965</span><span>Alphaville</span></li><li><a class="award" href="../../../en/awards/#venice">Golden Lion</a><span>1983</span><span>First Name: Carmen</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>Early life and schooling</h3><p>Jean-Luc Godard was born in Paris on 3 December 1930. His father Paul was a Swiss physician, and his mother Odile was the daughter of a founder of Banque Paribas. When he was four the family moved to Switzerland, where he spent most of the war. He returned to Paris in 1949 and registered for an anthropology certificate at the Sorbonne, but did not attend classes. Instead he went to the Cinémathèque Française and wrote for Cahiers du Cinéma from 1952. In 1954, while working at a dam construction site, he shot the documentary Opération béton. <a class="story-src" href="https://en.wikipedia.org/wiki/Jean-Luc_Godard" rel="noopener">Source</a></p></section><section><h3>From critic to director</h3><p>He was an outspoken critic at Cahiers du Cinéma. Of the five Cahiers critics who went on to direct, he was the last to start a feature. He and his fellow critics felt French filmmakers were trying to make Hollywood-scale films on smaller budgets. <a class="story-src" href="https://www.sensesofcinema.com/2002/cteq/breathless/" rel="noopener">Source</a></p></section><section><h3>Shooting handheld</h3><p>Godard envisaged Breathless (1960) as a reportage, almost a documentary. Cinematographer Raoul Coutard, a former war photographer, shot the whole film handheld with next to no lighting. Coutard worked with Godard many times afterwards, notably on Weekend (1968). <a class="story-src" href="https://www.tcm.com/articles/615686/behind-the-camera-breathless" rel="noopener">Source</a></p></section><section><h3>The jump cut</h3><p>Breathless is credited to editors Cécile Decugis and Lila Herman. The film ran long, and rather than cut whole scenes Godard trimmed within them, which is how the jump cuts came about; the critic Jonathan Dawson wrote that this was a little more accidental than political. Godard was not the first to use the technique, but was likely the first to bring it into commercial features on that scale. <a class="story-src" href="https://www.rogerebert.com/reviews/great-movie-breathless-1960" rel="noopener">Source</a></p></section><section><h3>The Dziga Vertov Group</h3><p>After declaring the end of cinema at the close of Week End (1967), he was radicalised by the May 1968 unrest and, with the student Jean-Pierre Gorin, sought to “make political films politically”, forming a group named after the Soviet filmmaker Dziga Vertov. Their films were mostly credited to the collective rather than to Godard, and it dissolved soon after Letter to Jane (1972). <a class="story-src" href="https://www.bfi.org.uk/features/jean-luc-godard-dziga-vertov-group" rel="noopener">Source</a></p></section><section><h3>Anna Karina and Pierrot le fou</h3><p>Godard and Anna Karina made seven features together: Le petit soldat (shot 1960, released 1963), A Woman Is a Woman, Vivre sa vie, Band of Outsiders, Alphaville, Pierrot le fou (1965) and Made in U.S.A. (1966). Pierrot le fou also stars Jean-Paul Belmondo. <a class="story-src" href="https://www.criterion.com/current/posts/6736-unforgettable-anna-karina" rel="noopener">Source</a></p></section><section><h3>The Image Book and the Special Palme d’Or</h3><p>His 2018 film The Image Book earned him a Special Palme d’Or at Cannes. <a class="story-src" href="https://www.newworldencyclopedia.org/entry/Jean-Luc_Godard" rel="noopener">Source</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">Explore works</h3>
+    <div class="deep-lead"><span>Works and filmography · 33 · Not a complete list · Film notes: 11 ·</span><details class="work-scope"><summary><span>Feature films directed by this director</span><i class="work-scope-q" role="img" aria-label="About this list">?</i></summary><p>Short films, omnibus segments and TV works are not listed (except for directors who mainly make shorts). Films credited only for writing, story, production or as general (supervising) director are not listed either.</p></details></div>
+    
+    <dl class="works-facts"><dt>Set in</dt><dd><a class="place-tag" href="../../../en/milieu/fr/#map:paris" title="Films set in Paris">Paris</a><a class="place-tag" href="../../../en/milieu/ch/#map:geneva" title="Films set in Geneva">Geneva</a><a class="place-tag" href="../../../en/milieu/it/#map:rome" title="Films set in Rome">Rome</a><a class="place-tag" href="../../../en/milieu/fr/#map:france-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/gb/#map:london" title="Films set in London">London</a></dd><dt>Film Histories</dt><dd><a class="place-tag" href="../../../en/milieu/postwar-swinging-britain/">From Postwar Austerity to Swinging London</a><a class="place-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1960" title="Other films from this year">1960</a>
+    <div><p class="title solo">Breathless<button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">In Paris, a young car thief shoots a policeman and tries to escape with his American girlfriend.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1961" title="Other films from this year">1961</a>
+    <div><p class="title solo">A Woman Is a Woman<button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-note">A Paris stripper announces she wants a baby, sparking a commotion between her boyfriend and his friend.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1962" title="Other films from this year">1962</a>
+    <div><p class="title solo">Vivre sa vie<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-note">A young Paris woman who dreamed of acting becomes a prostitute to survive, her fate told in twelve scenes.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1963" title="Other films from this year">1963</a>
+    <div><p class="title solo">Le Petit Soldat<button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/ch/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/ch/?e=1960#map:geneva" title="Films set in Geneva">Geneva</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1963" title="Other films from this year">1963</a>
+    <div><p class="title solo">Contempt<button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/it/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/it/?e=1960#map:rome" title="Films set in Rome">Rome</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1963" title="Other films from this year">1963</a>
+    <div><p class="title solo">Les Carabiniers</p></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1964" title="Other films from this year">1964</a>
+    <div><p class="title solo">Band of Outsiders<button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-note">In the suburbs of Paris, two young men and a girl plan to steal a sum of money she learned about at her English class.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1964" title="Other films from this year">1964</a>
+    <div><p class="title solo">A Married Woman<button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-note">A married woman in Paris moves between her husband and her lover, her day shown in fragments.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1965" title="Other films from this year">1965</a>
+    <div><p class="title solo">Alphaville<a class="award" href="../../../en/awards/#berlin">Golden Bear</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=9999" title="Story year">Future</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1965" title="Other films from this year">1965</a>
+    <div><p class="title solo">Pierrot le Fou<button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-note">A man who abandons his bored life flees from Paris to the south of France with a former lover.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1966" title="Other films from this year">1966</a>
+    <div><p class="title solo">Masculin Féminin<button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-note">In Paris in 1965, a young man meets a woman who wants to be a singer, amid young people’s love and politics.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1966" title="Other films from this year">1966</a>
+    <div><p class="title solo">Made in U.S.A<button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1960" title="Story year">1960s</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1967" title="Other films from this year">1967</a>
+    <div><p class="title solo">La Chinoise<button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-note">In Paris in 1967, students devoted to Mao live together in an apartment and talk about revolution.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1967" title="Other films from this year">1967</a>
+    <div><p class="title solo">Weekend<button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-note">A Paris couple drive to the countryside for an inheritance, in a nightmare journey of traffic jams and violence.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:france-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1967" title="Other films from this year">1967</a>
+    <div><p class="title solo">Two or Three Things I Know About Her<button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-note">A housewife in a Paris suburban housing project turns to prostitution for a day, set against the changing city.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1960#map:paris" title="Films set in Paris">Paris</a><a class="place-tag chapter-tag" href="../../../en/milieu/paris-1965-72/">Paris around May &#39;68</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1968" title="Other films from this year">1968</a>
+    <div><p class="title solo">Sympathy for the Devil<button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-note">Scenes of the Rolling Stones shaping a song in a London studio are cut with political scenes.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1960#map:london" title="Films set in London">London</a><a class="place-tag chapter-tag" href="../../../en/milieu/postwar-swinging-britain/">From Postwar Austerity to Swinging London</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1969" title="Other films from this year">1969</a>
+    <div><p class="title solo">Joy of Learning<button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1960" title="Story year">1960s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1970" title="Other films from this year">1970</a>
+    <div><p class="title solo">Wind from the East<button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1970" title="Story year">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1972" title="Other films from this year">1972</a>
+    <div><p class="title solo">Tout va bien<button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1970" title="Story year">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1975" title="Other films from this year">1975</a>
+    <div><p class="title solo">Number Two<button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1970" title="Story year">1970s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#1980" title="Other films from this year">1980</a>
+    <div><p class="title solo">Every Man for Himself<button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1980" title="Story year">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#1982" title="Other films from this year">1982</a>
+    <div><p class="title solo">Passion<button type="button" class="finfo" aria-expanded="false" aria-controls="fi21" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi21" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1980" title="Story year">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#1983" title="Other films from this year">1983</a>
+    <div><p class="title solo">First Name: Carmen<a class="award" href="../../../en/awards/#venice">Golden Lion</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1980" title="Story year">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#1985" title="Other films from this year">1985</a>
+    <div><p class="title solo">Hail Mary<button type="button" class="finfo" aria-expanded="false" aria-controls="fi23" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi23" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1980" title="Story year">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#1985" title="Other films from this year">1985</a>
+    <div><p class="title solo">Détective<button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1980" title="Story year">1980s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1980#map:paris" title="Films set in Paris">Paris</a></span></div></div>
+  </article>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#1987" title="Other films from this year">1987</a>
+    <div><p class="title solo">King Lear</p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#1990" title="Other films from this year">1990</a>
+    <div><p class="title solo">Nouvelle Vague<button type="button" class="finfo" aria-expanded="false" aria-controls="fi26" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi26" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1990" title="Story year">1990s</a></span></div></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#1991" title="Other films from this year">1991</a>
+    <div><p class="title solo">Allemagne 90 neuf zéro<button type="button" class="finfo" aria-expanded="false" aria-controls="fi27" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi27" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1990" title="Story year">1990s</a></span></div></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#1993" title="Other films from this year">1993</a>
+    <div><p class="title solo">Hélas pour moi<button type="button" class="finfo" aria-expanded="false" aria-controls="fi28" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi28" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1990" title="Story year">1990s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f29">
+    <a class="year" href="../../year/#2001" title="Other films from this year">2001</a>
+    <div><p class="title solo">In Praise of Love<button type="button" class="finfo" aria-expanded="false" aria-controls="fi29" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi29" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=2000" title="Story year">2000s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f30">
+    <a class="year" href="../../year/#2010" title="Other films from this year">2010</a>
+    <div><p class="title solo">Film Socialisme<button type="button" class="finfo" aria-expanded="false" aria-controls="fi30" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi30" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=2010" title="Story year">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f31">
+    <a class="year" href="../../year/#2014" title="Other films from this year">2014</a>
+    <div><p class="title solo">Goodbye to Language<button type="button" class="finfo" aria-expanded="false" aria-controls="fi31" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi31" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=2010" title="Story year">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f32">
+    <a class="year" href="../../year/#2018" title="Other films from this year">2018</a>
+    <div><p class="title solo">The Image Book</p></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="Chapters"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>Ch. 1</span>Lineage</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>Ch. 2</span>Style</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>Ch. 3</span>Peers &amp; era</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>Ch. 4</span>Music &amp; production</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>Lineage</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Inherited from other directors</h4><div id="lineage"><section class="lg-map" aria-label="Inherited from other directors"><div class="lg-col lg-in"><h5 class="lg-col-h">Influenced by</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/dziga-vertov/">Dziga Vertov</a><span class="lg-sub">Soviet Union</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Man with a Movie Camera <small>1929</small></span><span class="arr">→</span><span class="lg-film to">Wind from the East <small>1970</small></span></p><p class="lg-text">Around 1969 Godard and Jean-Pierre Gorin formed a collective named after the Soviet filmmaker Dziga Vertov. Wind from the East (1970) is its best-known film.</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Dziga_Vertov_Group" rel="noopener" target="_blank" title="Wikipedia（Dziga Vertov Group）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/howard-hawks/">Howard Hawks</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Scarface</span></p><p class="lg-text">Called Hawks the greatest American artist</p></div><a class="lg-srcl" href="https://www.irishtimes.com/culture/an-eagle-among-film-makers-1.20553" rel="noopener" target="_blank" title="The Irish Times">Source</a></article><details class="lg-rest"><summary>7 more</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/roberto-rossellini/">Roberto Rossellini</a><span class="lg-sub">Italy</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Journey to Italy</span></p><p class="lg-text">“Once I had seen Journey to Italy, I knew … I could make them”</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/lists/10-great-films-influenced-jean-luc-godard" rel="noopener" target="_blank" title="BFI">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/samuel-fuller/">Samuel Fuller</a><span class="lg-sub">USA ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Pierrot le Fou</span></p><p class="lg-text">Cast him as himself</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/directors-jean-luc-godard-admired/" rel="noopener" target="_blank" title="Far Out">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/jean-rouch/">Jean Rouch</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Moi, un noir</span></p><p class="lg-text">Praised its “unprecedented levels of truth”</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Moi,_un_noir" rel="noopener" target="_blank" title="Wikipedia（Moi, un noir）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/jacques-demy/">Jacques Demy</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Lola</span></p><p class="lg-text">Godard put Lola in his top ten of 1961 and lifted parts of it</p></div><a class="lg-srcl" href="https://www.sensesofcinema.com/2003/great-directors/demy/" rel="noopener" target="_blank" title="Senses of Cinema">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/francois-truffaut/">François Truffaut</a><span class="lg-sub">France ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Breathless</span></p><p class="lg-text">Handed over his treatment and was credited for the story of Breathless</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Breathless_(1960_film)" rel="noopener" target="_blank" title="Wikipedia">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/med-hondo/">Med Hondo</a><span class="lg-sub">Mauritania ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Masculin Féminin</span></p><p class="lg-text">Acted in Masculin Féminin</p></div><a class="lg-srcl" href="https://mubi.com/es/notebook/posts/notebook-primer-med-hondo" rel="noopener" target="_blank" title="MUBI Notebook">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/mizoguchi-kenji/">Kenji Mizoguchi</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-text">Ranked Mizoguchi far above Kurosawa, and laid flowers on his grave in Kyoto</p></div><a class="lg-srcl" href="https://www.nybooks.com/online/2014/05/06/mizoguchi-beauty-sacrifice/" rel="noopener" target="_blank" title="The New York Review of Books">Source</a></article></details></div><div class="lg-self"><strong>Jean-Luc Godard</strong><span class="lg-self-meta">France ／ 1930–2022</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">Influenced</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/hou-hsiao-hsien/">Hou Hsiao-hsien</a><span class="lg-sub">Taiwan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Breathless <small>1960</small></span><span class="arr">→</span><span class="lg-film to">The Boys from Fengkuei <small>1983</small></span></p><p class="lg-text">Hou says Breathless had a large effect on how he assembled The Boys from Fengkuei. He also names Truffaut&#39;s The 400 Blows and the New German Cinema as films he and his peers watched and discussed.</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/3754-hou-hsiao-hsien-on-the-films-that-changed-his-life" rel="noopener" target="_blank" title="The Criterion Collection">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/chantal-akerman/">Chantal Akerman</a><span class="lg-sub">Belgium</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Pierrot le fou <small>1965</small></span><span class="arr">→</span><span class="lg-film to">Saute ma ville <small>1968</small></span></p><p class="lg-text">Akerman has said she decided to become a filmmaker the day she saw Pierrot le fou at 15, realising a film can be as full of experience as a book or painting. Her first short, Saute ma ville (1968), is described as clearly indebted to it.</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/jean-luc-godard-movie-inspired-chantal-akerman/" rel="noopener" target="_blank" title="Far Out Magazine">Source</a></article><details class="lg-rest"><summary>17 more</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/oshima-nagisa/">Nagisa Ōshima</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Cruel Story of Youth</span></p><p class="lg-text">Death by Hanging uses Brecht-or-Godard-style distancing, but the Godard influence is questioned, and Oshima reportedly disliked the frequent comparisons.</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Nagisa_%C5%8Cshima" rel="noopener" target="_blank" title="Wikipedia: Nagisa Oshima">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/aoyama-shinji/">Shinji Aoyama</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Pierrot le Fou <small>1965</small></span></p><p class="lg-text">He says he began to consider making films after seeing Pierrot le Fou, and also named Two or Three Things I Know About Her, which he particularly adored.</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Shinji_Aoyama" rel="noopener" target="_blank" title="Wikipedia: Shinji Aoyama">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/naomi-kawase/">Naomi Kawase</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-text">Asked at Cannes 2013 how the Nouvelle Vague inspired her, Kawase said that Godard&#39;s way of filming life really influenced her style and her way of depicting reality.</p></div><a class="lg-srcl" href="https://www.festival-cannes.com/en/2013/conversation-naomi-kawase-it-is-as-a-human-being-that-i-approach-my-fictions/" rel="noopener" target="_blank" title="Festival de Cannes: Conversation with Naomi Kawase">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/richard-ayoade/">Richard Ayoade</a><span class="lg-sub">UK</span></div><div class="lg-body"><p class="lg-text">He calls the New Wave influence on Submarine fairly overt, naming Truffaut, Godard and Rohmer.</p></div><a class="lg-srcl" href="https://www.tribecafilm.com/news/512bfc891c7d76d9a900003e-submarine-richard-ayoade" rel="noopener" target="_blank" title="Tribeca">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/richard-lester/">Richard Lester</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Breathless</span></p><p class="lg-text">Critics trace his editing to Breathless</p></div><a class="lg-srcl" href="https://collider.com/a-hard-days-night-reinvented-rock-musical/" rel="noopener" target="_blank" title="Collider">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/glauber-rocha/">Glauber Rocha</a><span class="lg-sub">Brazil ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Wind from the East</span></p><p class="lg-text">Appeared as himself in the Dziga Vertov Group film</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Glauber_Rocha" rel="noopener" target="_blank" title="Wikipedia（Glauber Rocha）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/bernardo-bertolucci/">Bernardo Bertolucci</a><span class="lg-sub">Italy</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Breathless</span></p><p class="lg-text">Said he was deeply impacted by the New Wave, Godard above all</p></div><a class="lg-srcl" href="https://www.avclub.com/bernardo-bertolucci-1798208450" rel="noopener" target="_blank" title="The A.V. Club">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/rainer-werner-fassbinder/">Rainer Werner Fassbinder</a><span class="lg-sub">Germany</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Love Is Colder Than Death</span></p><p class="lg-text">His debut subverted the gangster film in a cool style inspired by Godard</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/2880-the-house-un-american-activities-committee-in-film" rel="noopener" target="_blank" title="The Criterion Collection">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/amos-poe/">Amos Poe</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Breathless</span></p><p class="lg-text">Unmade Beds reworks Breathless</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Unmade_Beds_(1976_film)" rel="noopener" target="_blank" title="Wikipedia（Unmade Beds）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/licinio-azevedo/">Licínio Azevedo</a><span class="lg-sub">Mozambique ／ Mentor</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Mozambique’s National Film Institute</span></p><p class="lg-text">Worked with Godard at the film institute</p></div><a class="lg-srcl" href="https://cineuropa.org/en/filmography/24050" rel="noopener" target="_blank" title="Cineuropa">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/leos-carax/">Leos Carax</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Boy Meets Girl</span></p><p class="lg-text">Godard echoes in his debut feature</p></div><a class="lg-srcl" href="https://en.wikipedia.com/wiki/Boy_Meets_Girl_(1984_film)" rel="noopener" target="_blank" title="The New York Times">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/sofia-coppola/">Sofia Coppola</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Breathless</span></p><p class="lg-text">Said Breathless struck her most as a teenager</p></div><a class="lg-srcl" href="https://www.festival-cannes.com/2014/rencontre-sofia-coppola-la-musique-minspire-et-elle-influence-mes-films-elle-leur-insuffle-une-ame/" rel="noopener" target="_blank" title="Festival de Cannes">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/nadav-lapid/">Nadav Lapid</a><span class="lg-sub">Israel</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Masculin féminin</span></p><p class="lg-text">Discovered Godard in Paris; it shaped his irreverent style</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/6660-the-body-talk-in-masculin-feminin" rel="noopener" target="_blank" title="The Criterion Collection">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/harun-farocki/">Harun Farocki</a><span class="lg-sub">Germany</span></div><div class="lg-body"><p class="lg-text">Deeply influenced by Godard</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Harun_Farocki" rel="noopener" target="_blank" title="Wikipedia">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/raoul-peck/">Raoul Peck</a><span class="lg-sub">Haiti</span></div><div class="lg-body"><p class="lg-text">Named among the elders he looked up to, while saying he had to emancipate himself from their influence</p></div><a class="lg-srcl" href="https://www.pbs.org/independentlens/blog/i-am-not-your-negro-filmmakers-reopen-james-baldwins-house/" rel="noopener" target="_blank" title="PBS Independent Lens">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/wong-kar-wai/">Wong Kar-wai</a><span class="lg-sub">Hong Kong</span></div><div class="lg-body"><p class="lg-text">Asked about Godard, said of course — most filmmakers his age are influenced by him</p></div><a class="lg-srcl" href="https://flicker75.blogspot.com/2009/05/wong-kar-wai.html" rel="noopener" target="_blank" title="Interview (Elizabeth Weitzman)">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/steven-soderbergh/">Steven Soderbergh</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-text">Called Godard a constant source of inspiration</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/director-steven-soderbergh-called-constant-source-inspiration/" rel="noopener" target="_blank" title="Far Out Magazine">Source</a></article></details></div></section><a class="lg-go" href="../../../en/roots/?graph=1#jean-luc-godard"><strong>See the family tree</strong><span>Curious? Follow these lines on the Roots map, back and forward.</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>Style</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">Artistic identity</span><div class="id-chips"><a class="id-chip inherited" href="../../../en/identity/#formalism" aria-expanded="false" data-n="287 of 903 directors" data-name="Formalism" data-go="About “Formalism”" data-desc="Foregrounds editing, composition, camera, duration, and narration to show that how a film presents something shapes its meaning.">Formalism<small class="id-n">287</small></a><a class="id-chip inherited" href="../../../en/identity/#existentialism" aria-expanded="false" data-n="155 of 903 directors" data-name="Existentialism" data-go="About “Existentialism”" data-desc="Asks what people choose in a world without ready-made answers, and how they take responsibility for those choices.">Existentialism<small class="id-n">155</small></a><a class="id-chip own" href="../../../en/identity/#expressionism" aria-expanded="false" data-n="138 of 903 directors" data-name="Expressionism" data-go="About “Expressionism”" data-desc="Rather than reproduce appearances, it reshapes color, composition, light, or performance to give inner states a visible form.">Expressionism<small class="id-n">138</small></a><a class="id-chip own" href="../../../en/identity/#social-critical" aria-expanded="false" data-n="365 of 903 directors" data-name="Social Criticism" data-go="About “Social Criticism”" data-desc="Looks behind individual experience to question power, institutions, class, and inequality, making social structures visible.">Social Criticism<small class="id-n">365</small></a><a class="id-chip own" href="../../../en/identity/#absurdism" aria-expanded="true" data-n="82 of 903 directors" data-name="Absurdism" data-go="About “Absurdism”" data-desc="Uses absurd situations, repeated actions, and failed communication to explore uncertainty and the comedy of human behavior.">Absurdism<small class="id-n">82</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">Absurdism</strong> <span class="id-desc-n">82 of 903 directors</span><p class="id-desc-p">Uses absurd situations, repeated actions, and failed communication to explore uncertainty and the comedy of human behavior.</p><a href="../../../en/identity/#absurdism">About “Absurdism”</a></div>
+    <p class="style-sentence"><span class="style-pos">Expander</span> A crossover writer who inherited the foundation of <a class="id-move" href="../../../en/m/nouvelle-vague/">French New Wave (Right Bank)</a> (Formalism, Existentialism) and combined it with a style of their own: Expressionism, Social Criticism, Absurdism</p>
+    <details class="deep-more style-fold" open><summary>See all</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">Themes</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/themes/#cinema">Cinema itself</a><a class="setting-tag" href="../../../en/themes/#relationship">Relationships</a><a class="setting-tag" href="../../../en/themes/#communication">Communication</a><a class="setting-tag" href="../../../en/themes/#desire">Desire</a><a class="setting-tag" href="../../../en/themes/#social-conflict">Social conflict</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">Setting</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/settings/#urban">Urban</a><a class="setting-tag" href="../../../en/settings/#coastal">Coastal</a><a class="setting-tag" href="../../../en/settings/#road">Roads and journeys</a><a class="setting-tag" href="../../../en/settings/#dystopian">Dystopian</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">Directors with the same fingerprint<small>Formalism × Absurdism</small></h4><p class="fp-lead">Not a line of influence: directors who share these tags, across eras and countries.</p><div class="fp-grid"><a class="fp-card" href="../../../en/d/robert-altman/"><span class="fp-c">USA</span><strong>Robert Altman</strong><span class="fp-o">ロバート・アルトマン</span><span class="fp-s">Shares Formalism, Social Criticism →</span></a><a class="fp-card" href="../../../en/d/david-lynch/"><span class="fp-c">USA</span><strong>David Lynch</strong><span class="fp-o">デヴィッド・リンチ</span><span class="fp-s">Shares Formalism, Existentialism →</span></a><a class="fp-card" href="../../../en/d/kitano-takeshi/"><span class="fp-c">Japan</span><strong>Takeshi Kitano</strong><span class="fp-o">北野武</span><span class="fp-s">Shares Formalism, Expressionism →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>Peers &amp; era</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Same movement</h4><p class="deep-lead">Other directors in the same movement</p><div class="move-group" style="--g:#2E6FB7"><h5><a href="../../../en/m/nouvelle-vague/">French New Wave (Right Bank)</a><span>1958–mid 1960s</span></h5><p class="move-about">Critics took cameras into the Paris streets</p><ul class="move-members"><li><a href="../../../en/d/eric-rohmer/">Éric Rohmer</a><span lang="en">Listening to love&#39;s excuses in long summer-holiday talk</span></li><li><a href="../../../en/d/jacques-rivette/">Jacques Rivette</a><span lang="en">Mystery and theatre melt into long playful hours</span></li><li><a href="../../../en/d/francois-truffaut/">François Truffaut</a><span lang="en">Keeps filming the boy who ran to the sea, and his love for cinema</span></li></ul></div></div></section><section class="deep-block"><div class="deep-main"><h4 class="deep-t">The world in 1930</h4><p class="deep-lead">The year they were born</p><div class="era-card"><span class="era-year" aria-hidden="true">1930</span><ul class="era-list deep-era"><li><a href="../../../en/d/lewis-milestone/">All Quiet on the Western Front</a><span>Lewis Milestone</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>Music &amp; production</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Composers · Studios</h4><p class="deep-lead">Who scored and who produced</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">Composer</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/search/#m=georges-delerue">Georges Delerue</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="jean-luc-godard" data-lang="en" data-t="{&quot;heading&quot;:&quot;Compare side by side&quot;,&quot;lead&quot;:&quot;Pick one director to set beside Jean-Luc Godard.&quot;,&quot;find&quot;:&quot;Search a director&quot;,&quot;none&quot;:&quot;No match&quot;,&quot;clear&quot;:&quot;Clear&quot;,&quot;lede&quot;:&quot;Green tags are shared by every pick; yellow tags by some of them.&quot;,&quot;rows&quot;:[&quot;Country · born&quot;,&quot;Genre&quot;,&quot;Form&quot;,&quot;Themes&quot;,&quot;Artistic identity&quot;,&quot;Setting&quot;,&quot;Key films&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">Worth comparing</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">Shinji Aoyama</span><span class="cmp-rec-k">Master and pupil</span><p class="cmp-rec-why">Shinji Aoyama was influenced by Jean-Luc Godard: Pierrot le Fou made him think of making films</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="aoyama-shinji">Compare</button><a class="cmp-rec-go" href="../aoyama-shinji/">Director page</a></div></li><li><span class="cmp-rec-n">Agnès Varda</span><span class="cmp-rec-k">Same shelf</span><p class="cmp-rec-why">On the same shelf, ‘French roadsides’, and both work in Drama</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="agnes-varda">Compare</button><a class="cmp-rec-go" href="../agnes-varda/">Director page</a></div></li><li><span class="cmp-rec-n">Raymond Depardon</span><span class="cmp-rec-k">Same era, different manner</span><p class="cmp-rec-why">Both France, born in the 1930s. They share Communication, but their manners (Formalism, Existentialism / Realism, Minimalism) do not overlap</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="raymond-depardon">Compare</button><a class="cmp-rec-go" href="../raymond-depardon/">Director page</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">Who to meet next</h3>
+      <p class="next-lead">Choose where to go next from Jean-Luc Godard.</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">You are here</span><strong>Jean-Luc Godard</strong></li><li><a href="../../../en/d/dziga-vertov/"><span class="next-category">Influenced by</span><strong>Dziga Vertov</strong><span class="nl" lang="en">As the man with the camera, filming the city itself</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/naomi-kawase/"><span class="next-category">Influenced</span><strong>Naomi Kawase</strong><span class="nl" lang="en">Seeing the cycle of life and death in Nara&#39;s forests and light</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/francois-truffaut/"><span class="next-category">Same movement</span><strong>François Truffaut</strong><span class="why-detail">Movement: French New Wave (Right Bank)</span><span class="nl" lang="en">Keeps filming the boy who ran to the sea, and his love for cinema</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/eric-rohmer/"><span class="next-category">Same movement</span><strong>Éric Rohmer</strong><span class="why-detail">Movement: French New Wave (Right Bank)</span><span class="nl" lang="en">Listening to love&#39;s excuses in long summer-holiday talk</span><span class="next-go">Go to the page</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

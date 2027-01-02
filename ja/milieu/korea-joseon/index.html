@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朝鮮王朝｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="1392年の建国から、1910年の併合の前まで。王宮、画家、流刑の学者、そして春香が、映画に描かれてきた。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/korea-joseon/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/korea-joseon/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/korea-joseon/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="朝鮮王朝｜舞台｜監督帳">
+<meta property="og:description" content="1392年の建国から、1910年の併合の前まで。王宮、画家、流刑の学者、そして春香が、映画に描かれてきた。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/korea-joseon/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/korea-joseon/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../kr/">韓国</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1392</span><i></i><span>1909</span></div>
+  <h1>朝鮮王朝</h1>
+  <p class="ch-lead">1392年の建国から、1910年の併合の前まで。王宮、画家、流刑の学者、そして春香が、映画に描かれてきた。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>朝鮮王朝は、儒教を国の柱にした社会だった。人々は、両班（ヤンバン）、中人、常民、賤民と、身分で分けられ、妓生や奴婢のような、低い身分の人も、数多くいた。映画の恋が、身分の差を越えるたびに、胸を打つのは、この壁が、高かったからだ。</p><p>宮廷では、王の日々の言葉と行いが、史官によって、細かく記録された。これが『朝鮮王朝実録』で、500年近くにわたる。『王の男』は、この記録の、ごく短い一節に出てくる、王のお気に入りの道化から、生まれた話だとされる。</p><p>政争に敗れた学者は、遠い島や辺境に、流された。都を離れた島で、本を書いた学者もいる。村では、パンソリの語り手が、春香の物語を、何度も語った。王宮の政治と、庶民の歌や絵が、同じ時代に、並んで育った。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1392</span><span class="ch-t">李成桂が朝鮮王朝を開く <a class="ch-src" href="https://en.wikipedia.org/wiki/Joseon" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1443</span><span class="ch-t">世宗の下で、ハングルがつくられる <a class="ch-src" href="https://en.wikipedia.org/wiki/Hangul" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1592</span><span class="ch-t">壬辰倭乱が始まる <a class="ch-src" href="https://en.wikipedia.org/wiki/Imjin_War" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1762</span><span class="ch-t">思悼世子が、米びつの中で死ぬ <a class="ch-src" href="https://en.wikipedia.org/wiki/Prince_Sado" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1910</span><span class="ch-t">日本が韓国を併合し、王朝が終わる <a class="ch-src" href="https://en.wikipedia.org/wiki/Korea_under_Japanese_rule" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p><a href="../../../ja/d/lee-joon-ik/">イ・ジュニク</a>は、この王朝を、何度も撮った。<a href="../../../ja/d/lee-joon-ik/#f0">『王の男』</a>（2005）は、燕山君の宮廷に入る旅芸人、<a href="../../../ja/d/lee-joon-ik/#f4">『王の運命-歴史を変えた八日間-』</a>（2015）は、1762年の英祖と思悼世子、<a href="../../../ja/d/lee-joon-ik/#f7">『The Book of Fish』</a>（2021）は、流刑の島の学者の話だ。</p><p><a href="../../../ja/d/im-kwon-taek/">イム・クォンテク</a>の<a href="../../../ja/d/im-kwon-taek/#f6">『酔画仙』</a>（2002）は19世紀の画家、<a href="../../../ja/d/im-kwon-taek/#f5">『春香伝』</a>（2000）は、パンソリでも語られる恋の物語だ。</p><p><a href="../../../ja/d/shin-sang-ok/">シン・サンオク</a>の1961年の2本は、この王朝を、早くから撮っていた。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>7本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1494–1506</span><a class="ch-title" href="../../../ja/d/lee-joon-ik/#f0">王の男</a><span class="ch-note">朝鮮王朝の旅芸人の2人が、王宮に呼ばれ、王の前で、芸を見せることになる。</span><span class="ch-who"><a href="../../../ja/d/lee-joon-ik/">イ・ジュニク</a>　2005</span><span class="ch-where">ソウル</span></li><li class="ch-card"><span class="ch-era">物語の年　1762</span><a class="ch-title" href="../../../ja/d/lee-joon-ik/#f4">王の運命-歴史を変えた八日間-</a><span class="ch-note">1762年。王の英祖が、世子の思悼世子を、米びつに閉じこめる命令を、出す。</span><span class="ch-who"><a href="../../../ja/d/lee-joon-ik/">イ・ジュニク</a>　2015</span><span class="ch-where">ソウル</span></li><li class="ch-card"><span class="ch-era">物語の年　1850–1897</span><a class="ch-title" href="../../../ja/d/im-kwon-taek/#f6">酔画仙</a><span class="ch-note">19世紀の朝鮮。身分の低い生まれの画家、張承業が、宮廷にも知られる画家になっていく。</span><span class="ch-who"><a href="../../../ja/d/im-kwon-taek/">イム・グォンテク</a>　2002</span><span class="ch-where">ソウル</span></li><li class="ch-card"><span class="ch-era">物語の年　1700–1799</span><a class="ch-title" href="../../../ja/d/im-kwon-taek/#f5">春香伝</a><span class="ch-note">南原で、妓生の娘の春香と、地方官の息子の夢龍が恋に落ち、身分の差を越えて結ばれる。</span><span class="ch-who"><a href="../../../ja/d/im-kwon-taek/">イム・グォンテク</a>　2000</span><span class="ch-where">南原</span></li><li class="ch-card"><span class="ch-era">物語の年　1801–1816</span><a class="ch-title" href="../../../ja/d/lee-joon-ik/#f7">The Book of Fish</a><span class="ch-note">1801年。学者の丁若銓が、流刑になった黒山島で、島の海の生き物を、調べはじめる。</span><span class="ch-who"><a href="../../../ja/d/lee-joon-ik/">イ・ジュニク</a>　2021</span><span class="ch-where">黒山島</span></li><li class="ch-card"><span class="ch-era">物語の年　1494–1506</span><a class="ch-title" href="../../../ja/d/shin-sang-ok/#f1">Prince Yeonsan</a><span class="ch-note">朝鮮王朝の王、燕山君の治世を描く。</span><span class="ch-who"><a href="../../../ja/d/shin-sang-ok/">シン・サンオク</a>　1961</span><span class="ch-where">ソウル</span></li></ul>
+  <details class="ch-more"><summary>残りの1本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1700–1799</span><a class="ch-title" href="../../../ja/d/shin-sang-ok/#f0">成春香</a><span class="ch-note">南原で、妓生の娘の春香と、地方官の息子の夢龍が恋に落ちる。朝鮮の古い恋の物語の映画化。</span><span class="ch-who"><a href="../../../ja/d/shin-sang-ok/">シン・サンオク</a>　1961</span><span class="ch-where">南原</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

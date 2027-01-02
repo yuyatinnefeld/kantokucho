@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ルキノ・ヴィスコンティ｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="ルキノ・ヴィスコンティ（1906–1976）。イタリアの映画監督。代表作：揺れる大地、山猫、ベニスに死す。没落する貴族の館を、オペラのように飾る">
+<link rel="canonical" href="https://kantokucho.com/ja/d/luchino-visconti/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/luchino-visconti/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/luchino-visconti/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ルキノ・ヴィスコンティ｜監督帳">
+<meta property="og:description" content="ルキノ・ヴィスコンティ（1906–1976）。イタリアの映画監督。代表作：揺れる大地、山猫、ベニスに死す。没落する貴族の館を、オペラのように飾る">
+<meta property="og:url" content="https://kantokucho.com/ja/d/luchino-visconti/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-7.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ルキノ・ヴィスコンティ","alternateName":"Luchino Visconti","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/luchino-visconti/","description":"ルキノ・ヴィスコンティ（1906–1976）。イタリアの映画監督。代表作：揺れる大地、山猫、ベニスに死す。没落する貴族の館を、オペラのように飾る","birthDate":"1906","deathDate":"1976","nationality":"イタリア","sameAs":["https://www.wikidata.org/wiki/Q13888"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"ルキノ・ヴィスコンティ","item":"https://kantokucho.com/ja/d/luchino-visconti/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/luchino-visconti/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">LUCHINO VISCONTI</p>
+  <div class="kan-dir-row"><h1>ルキノ・ヴィスコンティ</h1><button type="button" class="kan-dir" data-d="luchino-visconti" data-dja="ルキノ・ヴィスコンティ" data-den="Luchino Visconti" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">没落する貴族の館を、オペラのように飾る</p>
+  <p class="director-theme-sentence" lang="ja">階級、家族、欲望、死などを主題に作品を手がけています。</p>
+  <figure class="director-photo p2"><img src="../../../assets/images/pic-2.svg" alt="" width="1334" height="1613" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">イタリア</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1906–1976</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約70歳†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#history">歴史</a><a class="genre-tag" href="../../../ja/genres/#romance">ロマンス</a><a class="genre-tag" href="../../../ja/genres/#war">戦争</a><a class="genre-tag" href="../../../ja/genres/#crime">犯罪</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f1">揺れる大地</a><a href="#f6">山猫</a><a href="#f10">ベニスに死す</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">最高賞</span><ul class="profile-awards"><li><a class="award" href="../../../ja/awards/#cannes">パルム・ドール</a><span>1963</span><span>山猫</span></li><li><a class="award" href="../../../ja/awards/#venice">金獅子賞</a><span>1965</span><span>熊座の淡き星影</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>貴族の生まれ</h3><p>1906年、ミラノの貴族の家に生まれ、モドローネ公爵の4番目の子とされる。1930年代に、ココ・シャネルの紹介で、ジャン・ルノワールの仲間に加わり、『ピクニック』（未完）では、女性の衣装を手がけ、助手もつとめた。第二次大戦では、反ファシズムのレジスタンスに加わった。 <a class="story-src" href="https://www.sensesofcinema.com/2018/great-directors/luchino-visconti/" rel="noopener">出典</a></p></section><section><h3>『郷愁』</h3><p>ルノワールが、ジェームズ・M・ケインの小説（『郵便配達は二度ベルを鳴らす』）を、ヴィスコンティに渡した。映画は、舞台をカリフォルニアから、イタリアのポー川流域に移した。脚本は、ミラノの雑誌『チネマ』の仲間の若い左派の批評家たちと書いた。ヴィットーリオ・ムッソリーニは、試写の途中で出ていき、「これはイタリアではない」と叫んだと書かれている。公開は1942年とも1943年とも書かれ、アメリカでは1975年まで公式に上映されなかった。 <a class="story-src" href="https://www.bfi.org.uk/sight-and-sound/features/roots-neorealism" rel="noopener">出典</a></p></section><section><h3>『揺れる大地』</h3><p>『揺れる大地』（1948）は、シチリア東岸の漁村アチ・トレッツァで、素人の漁師たちとシチリア方言で撮った。方言が、外の人間にはわからないほどだったため、ヴィスコンティは、ナレーションを足した。初めは記録映画の計画で、ヴェルガの小説『マラヴォリア家の人びと』をもとにした劇映画になり、シチリア三部作の最初のはずだった。 <a class="story-src" href="https://www.tcm.com/articles/33780/la-terra-trema" rel="noopener">出典</a></p></section><section><h3>『山猫』</h3><p>『山猫』（1963）は、1958年に刊行されて、国際的なベストセラーになった、ランペドゥーザの小説の映画化。バート・ランカスター、アラン・ドロン、クラウディア・カルディナーレが出た。ガリバルディのパレルモでの勝利の場面を足し、人物が亡くなる、小説の最後の章は省いた。1963年5月のカンヌで、満場一致でパルム・ドールを受けた。 <a class="story-src" href="https://www.festival-cannes.com/en/f/il-gattopardo-2/" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 14本 · 全作品ではありません · 作品の説明 5本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/it/#map:italy-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/it/#map:rome" title="ローマを舞台にした作品">ローマ</a><a class="place-tag" href="../../../ja/milieu/it/#map:venice" title="ヴェネツィアを舞台にした作品">ヴェネツィア</a><a class="place-tag" href="../../../ja/milieu/de/#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/it/#map:aci-trezza" title="アチ・トレッツァを舞台にした作品">アチ・トレッツァ</a><a class="place-tag" href="../../../ja/milieu/it/#map:milan" title="ミラノを舞台にした作品">ミラノ</a><a class="place-tag" href="../../../ja/milieu/it/#map:sicily" title="シチリアを舞台にした作品">シチリア</a><a class="place-tag" href="../../../ja/milieu/dz/#map:algiers" title="アルジェを舞台にした作品">アルジェ</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/weimar-nazi-germany/">ワイマールからナチスへ</a><a class="place-tag" href="../../../ja/milieu/fascist-italy/">ファシズムのイタリア</a><a class="place-tag" href="../../../ja/milieu/colonial-algeria-war/">植民地のアルジェリアと独立戦争</a><a class="place-tag" href="../../../ja/milieu/italy-years-of-lead/">鉛の時代のイタリア</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1940s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1943" title="同じ年のほかの映画">1943</a>
+    <div><p class="title solo">郵便配達は二度ベルを鳴らす<span class="orig" lang="en">Ossessione</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">イタリアのポー川沿いで、流れ者の男と、宿屋の妻が、恋に落ち、夫を殺す計画を立てる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1940" title="物語の年">1940s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1940#map:italy-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/fascist-italy/">ファシズムのイタリア</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1948" title="同じ年のほかの映画">1948</a>
+    <div><p class="title solo">揺れる大地<span class="orig" lang="en">La Terra Trema</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1920" title="物語の年">1910s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1920#map:aci-trezza" title="アチ・トレッツァを舞台にした作品">アチ・トレッツァ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1950s</h4>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1951" title="同じ年のほかの映画">1951</a>
+    <div><p class="title solo">ベリッシマ<span class="orig" lang="en">Bellissima</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1950" title="物語の年">1950s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1950#map:rome" title="ローマを舞台にした作品">ローマ</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1954" title="同じ年のほかの映画">1954</a>
+    <div><p class="title solo">夏の嵐<span class="orig" lang="en">Senso</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1890#map:venice" title="ヴェネツィアを舞台にした作品">ヴェネツィア</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1957" title="同じ年のほかの映画">1957</a>
+    <div><p class="title solo">白夜<span class="orig" lang="en">White Nights</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="place-tag" href="../../../ja/milieu/it/#map:italy-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1960" title="同じ年のほかの映画">1960</a>
+    <div><p class="title solo">若者のすべて<span class="orig" lang="en">Rocco and His Brothers</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1960#map:milan" title="ミラノを舞台にした作品">ミラノ</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1963" title="同じ年のほかの映画">1963</a>
+    <div><p class="title solo">山猫<span class="orig" lang="en">The Leopard</span><a class="award" href="../../../ja/awards/#cannes">パルム・ドール</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1960#map:sicily" title="シチリアを舞台にした作品">シチリア</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1965" title="同じ年のほかの映画">1965</a>
+    <div><p class="title solo">熊座の淡き星影<span class="orig" lang="en">Sandra</span><a class="award" href="../../../ja/awards/#venice">金獅子賞</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="place-tag" href="../../../ja/milieu/it/#map:italy-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1967" title="同じ年のほかの映画">1967</a>
+    <div><p class="title solo">異邦人<span class="orig" lang="en">The Stranger</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-note">1930年代のアルジェで、平凡な男が、突然、殺人を犯し、裁判で、自分の無関心を問われる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/dz/?e=1930" title="物語の年">1930s</a><a class="place-tag" href="../../../ja/milieu/dz/?e=1930#map:algiers" title="アルジェを舞台にした作品">アルジェ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/colonial-algeria-war/">植民地のアルジェリアと独立戦争</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1969" title="同じ年のほかの映画">1969</a>
+    <div><p class="title solo">地獄に堕ちた勇者ども<span class="orig" lang="en">The Damned</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-note">1933年、ナチスの台頭の中で、ドイツの鉄鋼一族が、権力と、後継ぎをめぐり、崩壊していく。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1930" title="物語の年">1930s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1930#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/weimar-nazi-germany/">ワイマールからナチスへ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1971" title="同じ年のほかの映画">1971</a>
+    <div><p class="title solo">ベニスに死す<span class="orig" lang="en">Death in Venice</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-note">ヴェネツィアで療養する老作曲家が、ポーランド人の美少年に、心を奪われる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1970#map:venice" title="ヴェネツィアを舞台にした作品">ヴェネツィア</a><a class="place-tag chapter-tag" href="../../../ja/milieu/italy-years-of-lead/">鉛の時代のイタリア</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1973" title="同じ年のほかの映画">1973</a>
+    <div><p class="title solo">ルードウィヒ<span class="orig" lang="en">Ludwig</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/de/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/de/?e=1890#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1974" title="同じ年のほかの映画">1974</a>
+    <div><p class="title solo">家族の肖像<span class="orig" lang="en">Conversation Piece</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-note">ローマの邸宅に、ひとりで暮らす老教授が、騒がしい、一家の住人たちに、生活を乱される。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1970#map:rome" title="ローマを舞台にした作品">ローマ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/italy-years-of-lead/">鉛の時代のイタリア</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1976" title="同じ年のほかの映画">1976</a>
+    <div><p class="title solo">イノセント<span class="orig" lang="en">The Innocent</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1890#map:italy-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 4</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jean-renoir/">ジャン・ルノワール</a><span class="lg-sub">フランス ／ 師弟</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ピクニック</span></p><p class="lg-text">ルノワールの助監督として映画の現場を学んだ</p></div><a class="lg-srcl" href="https://web.archive.org/web/20240715234944/https://en.unifrance.org/movie/6750/a-day-in-the-country" rel="noopener" target="_blank" title="UniFrance">出典</a></article></div><div class="lg-self"><strong>ルキノ・ヴィスコンティ</strong><span class="lg-self-meta">イタリア ／ 1906–1976</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/john-cassavetes/">ジョン・カサヴェテス</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">揺れる大地 <small>1948</small></span><span class="arr">→</span><span class="lg-film ">ベリッシマ <small>1951</small></span><span class="arr">→</span><span class="lg-film to">アメリカの影 <small>1959</small></span></p><p class="lg-text">カサヴェテスは、『アメリカの影』を撮ったときにとくに心に残っていた作品として、ヴィスコンティの『揺れる大地』と『ベリッシマ』を挙げている。ネオレアリスモの監督たちを「人間への眼差し」で称えている。</p></div><a class="lg-srcl" href="https://people.bu.edu/rcarney/cassoncass/shadowstext.htm" rel="noopener" target="_blank" title="Cassavetes on Cassavetes（Ray Carney 編・抜粋）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/francesco-rosi/">フランチェスコ・ロージ</a><span class="lg-sub">イタリア ／ 師弟</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">揺れる大地 <small>1948</small></span></p><p class="lg-text">ロージは『揺れる大地』でヴィスコンティの助手を務め、吹き替えのイタリア語化も監督した。1979年に「ヴィスコンティと『揺れる大地』で得た経験が、自分の仕事の進め方の根本になった」と話した。</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/sight-and-sound/news/francesco-rosi-1922-2015" rel="noopener" target="_blank" title="BFI Sight and Sound">出典</a></article><details class="lg-rest"><summary>他の8人</summary><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/masumura-yasuzo/">増村保造</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-text">増村保造は1952年にイタリアのチェントロ・スペリメンターレに留学し、ヴィスコンティらに学んだ。日本に個人を描く新しい視点を持ち込んだとされる。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Yasuzo_Masumura" rel="noopener" target="_blank" title="Wikipedia（Yasuzo Masumura）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/giuseppe-de-santis/">ジュゼッペ・デ・サンティス</a><span class="lg-sub">イタリア ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">郵便配達は二度ベルを鳴らす</span></p><p class="lg-text">ヴィスコンティの第1作の脚本に加わった</p></div><a class="lg-srcl" href="https://www.wikidata.org/wiki/Q547226" rel="noopener" target="_blank" title="Wikidata（Ossessione）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/francis-ford-coppola/">フランシス・フォード・コッポラ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">山猫</span></p><p class="lg-text">『ゴッドファーザー』の映画的な名付け親は『山猫』だとされる</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/features/leopard-celebrates-50th-anniversary" rel="noopener" target="_blank" title="BFI">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/humberto-solas/">ウンベルト・ソラス</a><span class="lg-sub">キューバ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ルシア</span></p><p class="lg-text">ヴィスコンティの演出に学んだ</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Humberto_Sol%C3%A1s" rel="noopener" target="_blank" title="Wikipedia（Humberto Solás）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/martin-scorsese/">マーティン・スコセッシ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">山猫</span></p><p class="lg-text">『山猫』を「毎日この映画と生きている」と語った</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/features/leopard-celebrates-50th-anniversary" rel="noopener" target="_blank" title="BFI">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/patrice-chereau/">パトリス・シェロー</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">山猫</span></p><p class="lg-text">自分の舞台の大きな手本に挙げた</p></div><a class="lg-srcl" href="https://web.archive.org/web/20131015105542/http://www.bfi.org.uk/node/13796" rel="noopener" target="_blank" title="BFI">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/todd-solondz/">トッド・ソロンズ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ベリッシマ</span></p><p class="lg-text">『ストーリーテリング』の試写室の場面の下敷き</p></div><a class="lg-srcl" href="https://www.avclub.com/todd-solondz-1798208201" rel="noopener" target="_blank" title="The A.V. Club">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/houda-benyamina/">ウーダ・ベニヤミナ</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-text">「本当に影響を受けた」5人の1人に挙げている</p></div><a class="lg-srcl" href="https://movieplayer.it/articoli/intervista-alla-regista-houda-benyamina-da-oggi-divines-premiato-al-fe_16696/" rel="noopener" target="_blank" title="Movieplayer.it">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#luchino-visconti"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip inherited" href="../../../ja/identity/#realism" aria-expanded="false" data-n="903人中443人" data-name="現実主義" data-go="「現実主義」のページへ →" data-desc="日常の細部、具体的な場所や社会状況、生活の手触りを観察し、理想化しすぎずに描きます。">現実主義<small class="id-n">443人</small></a><a class="id-chip own" href="../../../ja/identity/#expressionism" aria-expanded="true" data-n="903人中138人" data-name="表現主義" data-go="「表現主義」のページへ →" data-desc="写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。">表現主義<small class="id-n">138人</small></a><a class="id-chip own" href="../../../ja/identity/#formalism" aria-expanded="false" data-n="903人中287人" data-name="映画形式" data-go="「映画形式」のページへ →" data-desc="編集、構図、カメラ、時間、語り方を前景化し、「何を描くか」だけでなく「どう見せるか」が意味をつくることを示します。">映画形式<small class="id-n">287人</small></a><a class="id-chip inherited" href="../../../ja/identity/#social-critical" aria-expanded="false" data-n="903人中365人" data-name="社会批評" data-go="「社会批評」のページへ →" data-desc="個人の経験の背後にある権力、制度、階級、格差などを問い、社会の仕組みを見えるようにします。">社会批評<small class="id-n">365人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">表現主義</strong> <span class="id-desc-n">903人中138人</span><p class="id-desc-p">写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。</p><a href="../../../ja/identity/#expressionism">「表現主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">拡張型</span> <a class="id-move" href="../../../ja/m/italian-neorealism/">ネオレアリズモ</a>の基盤（現実主義・社会批評）を受け継ぎつつ、独自の表現主義・映画形式を掛け合わせた越境的作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#class">階級</a><a class="setting-tag" href="../../../ja/themes/#family">家族</a><a class="setting-tag" href="../../../ja/themes/#desire">欲望</a><a class="setting-tag" href="../../../ja/themes/#death">死</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#rural">農村</a><a class="setting-tag" href="../../../ja/settings/#historical">歴史的</a><a class="setting-tag" href="../../../ja/settings/#interior">室内・家庭</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>表現主義 × 欲望</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/douglas-sirk/"><span class="fp-c">ドイツ</span><strong>ダグラス・サーク</strong><span class="fp-o">Douglas Sirk</span><span class="fp-s">表現主義・映画形式 が重なる →</span></a><a class="fp-card" href="../../../ja/d/rainer-werner-fassbinder/"><span class="fp-c">ドイツ</span><strong>ライナー・ヴェルナー・ファスビンダー</strong><span class="fp-o">Rainer Werner Fassbinder</span><span class="fp-s">現実主義・表現主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/john-cassavetes/"><span class="fp-c">アメリカ</span><strong>ジョン・カサヴェテス</strong><span class="fp-o">John Cassavetes</span><span class="fp-s">現実主義・表現主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">同じ仲間</h4><p class="deep-lead">同じ運動にいる監督</p><div class="move-group" style="--g:#6B8E23"><h5><a href="../../../ja/m/italian-neorealism/">ネオレアリズモ</a><span>1943–1952頃</span></h5><p class="move-about">戦後の廃墟で、素人の役者と街そのものを撮った</p><ul class="move-members"><li><a href="../../../ja/d/vittorio-de-sica/">ヴィットリオ・デ・シーカ</a><span lang="ja">自転車一台を失う父子に、戦後を見る</span></li><li><a href="../../../ja/d/roberto-rossellini/">ロベルト・ロッセリーニ</a><span lang="ja">戦後の瓦礫の街に、カメラを持ち出す</span></li><li><a href="../../../ja/d/pietro-germi/">ピエトロ・ジェルミ</a><span lang="ja">シチリアの掟と離婚劇を、苦い笑いで撮る</span></li><li><a href="../../../ja/d/giuseppe-de-santis/">ジュゼッペ・デ・サンティス</a><span lang="ja">田んぼで働く女たちを、熱く大衆的に撮る</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">作曲家</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/search/#m=nino-rota">ニーノ・ロータ</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="luchino-visconti" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、ルキノ・ヴィスコンティと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">フランチェスコ・ロージ</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">フランチェスコ・ロージはルキノ・ヴィスコンティから影響を受けた：『揺れる大地』『夏の嵐』でヴィスコンティの助手を務めた</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="francesco-rosi">比べる</button><a class="cmp-rec-go" href="../francesco-rosi/">監督ページ</a></div></li><li><span class="cmp-rec-n">ピエル・パオロ・パゾリーニ</span><span class="cmp-rec-k">同じ潮流</span><p class="cmp-rec-why">同じイタリアで、世代はちがうが、作風が通じる：表現主義・映画形式・社会批評</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="pier-paolo-pasolini">比べる</button><a class="cmp-rec-go" href="../pier-paolo-pasolini/">監督ページ</a></div></li><li><span class="cmp-rec-n">深作欣二</span><span class="cmp-rec-k">国ちがい・通じる作風</span><p class="cmp-rec-why">国はちがう（イタリアと日本）が、作風が通じる：現実主義・表現主義・映画形式</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="fukasaku-kinji">比べる</button><a class="cmp-rec-go" href="../fukasaku-kinji/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『ルキノ・ヴィスコンティ』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>ルキノ・ヴィスコンティ</strong></li><li><a href="../../../ja/d/jean-renoir/"><span class="next-category">影響を受けた監督</span><strong>ジャン・ルノワール</strong><span class="nl" lang="ja">誰もが言い分をもつ世界を、深い画面で撮る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/francis-ford-coppola/"><span class="next-category">影響を与えた監督</span><strong>フランシス・フォード・コッポラ</strong><span class="nl" lang="ja">壮大なファミリーの物語を破産覚悟で撮りきる</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/pietro-germi/"><span class="next-category">同じ仲間</span><strong>ピエトロ・ジェルミ</strong><span class="why-detail">同じ運動：ネオレアリズモ</span><span class="nl" lang="ja">シチリアの掟と離婚劇を、苦い笑いで撮る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/roberto-rossellini/"><span class="next-category">同じ仲間</span><strong>ロベルト・ロッセリーニ</strong><span class="why-detail">同じ運動：ネオレアリズモ</span><span class="nl" lang="ja">戦後の瓦礫の街に、カメラを持ち出す</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

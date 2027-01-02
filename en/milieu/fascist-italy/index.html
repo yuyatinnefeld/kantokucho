@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fascist Italy｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="From the March on Rome to the regime&#39;s fall. Cinema later filmed those 21 years with laughter and grief.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/fascist-italy/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/fascist-italy/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/fascist-italy/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Fascist Italy｜Milieu — Kantokuchō">
+<meta property="og:description" content="From the March on Rome to the regime&#39;s fall. Cinema later filmed those 21 years with laughter and grief.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/fascist-italy/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/fascist-italy/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../it/">Italy</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1922</span><i></i><span>1943</span></div>
+  <h1>Fascist Italy</h1>
+  <p class="ch-lead">From the March on Rome to the regime&#39;s fall. Cinema later filmed those 21 years with laughter and grief.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>In October 1922 the Fascist Party marched on Rome. On 31 October Mussolini became Prime Minister, and one-party rule hardened in the years that followed.</p><p>In October 1935 Italy invaded Ethiopia. Racial laws discriminating against Jews were issued in 1938. On 10 June 1940 Italy entered the Second World War.</p><p>The state put effort into cinema. In 1937 the Cinecittà film studios opened in Rome.</p><p>On 25 July 1943 Mussolini was dismissed. On 8 September an armistice with the Allies was announced, and the regime ended.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1922</span><span class="ch-t">In October the Fascist Party marches on Rome. On 31 October Mussolini becomes Prime Minister <a class="ch-src" href="https://en.wikipedia.org/wiki/March_on_Rome" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1935</span><span class="ch-t">In October Italy invades Ethiopia <a class="ch-src" href="https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1937</span><span class="ch-t">Cinecittà opens in Rome <a class="ch-src" href="https://en.wikipedia.org/wiki/Cinecitt%C3%A0" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1938</span><span class="ch-t">The racial laws are issued <a class="ch-src" href="https://en.wikipedia.org/wiki/Italian_Racial_Laws" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1940</span><span class="ch-t">On 10 June Italy enters the Second World War <a class="ch-src" href="https://en.wikipedia.org/wiki/Italian_fascism" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1943</span><span class="ch-t">On 25 July Mussolini is dismissed <a class="ch-src" href="https://en.wikipedia.org/wiki/Italian_fascism" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>In the Fascist era the state invested in film, starting the Venice Film Festival in 1932. The mainstream was &quot;white telephone&quot; comedy, set among lavish interiors and white telephones, an entertainment that looked away from reality.</p><p>Ancient-Roman historical epics glorifying national power (Scipio Africanus, 1937) and morale-raising war films were also made. The talent and facilities of this film industry carried straight over into postwar cinema.</p></section>
+  <section class="ch-moves"><h2>Film movements of the time</h2><ul><li><a href="../../../en/m/italian-neorealism/"><span class="ch-mv-dot" style="--g:#6B8E23"></span><b>Italian Neorealism</b><span>c. 1943–1952</span><small>Postwar ruins, non-actors and real streets</small></a></li></ul></section>
+  <div class="ch-head"><h2>Films set in these years</h2><span>22 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1938</span><a class="ch-title" href="../../../en/d/bernardo-bertolucci/#f4">The Conformist</a><span class="ch-note">In 1930s Italy, a man who longs to be normal takes a job with the Fascist regime&#39;s secret police.</span><span class="ch-who"><a href="../../../en/d/bernardo-bertolucci/">Bernardo Bertolucci</a>　1970</span><span class="ch-where">Rome, Paris</span></li><li class="ch-card"><span class="ch-era">Set in　1939–1945</span><a class="ch-title" href="../../../en/d/roberto-benigni/#f1">Life Is Beautiful</a><span class="ch-note">In late-1930s Italy, a Jewish father in a camp tries to make his young son believe it is all a game.</span><span class="ch-who"><a href="../../../en/d/roberto-benigni/">Roberto Benigni</a>　1997</span><span class="ch-where">Tuscany</span></li><li class="ch-card"><span class="ch-era">Set in　1938</span><a class="ch-title" href="../../../en/d/ettore-scola/#f13">A Special Day</a><span class="ch-note">On the day of Hitler&#39;s visit to Rome in 1938, a housewife and a neighbour dismissed from his radio job spend the day together.</span><span class="ch-who"><a href="../../../en/d/ettore-scola/">Ettore Scola</a>　1977</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1959 / 1988</span><a class="ch-title" href="../../../en/d/giuseppe-tornatore/#f0">Cinema Paradiso</a><span class="ch-note">In a small Sicilian village, a film-loving boy befriends the projectionist, and later, as a director, looks back on home.</span><span class="ch-who"><a href="../../../en/d/giuseppe-tornatore/">Giuseppe Tornatore</a>　1988</span><span class="ch-where">Sicily, Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1900–1945</span><a class="ch-title" href="../../../en/d/bernardo-bertolucci/#f6">1900</a><span class="ch-note">A landowner’s son and a peasant’s son, born on the same day, live through Italy’s turbulent decades up to 1945.</span><span class="ch-who"><a href="../../../en/d/bernardo-bertolucci/">Bernardo Bertolucci</a>　1976</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1933–1934</span><a class="ch-title" href="../../../en/d/federico-fellini/#f12">Amarcord</a><span class="ch-note">In an Italian seaside town in the 1930s, with fascism looming, a year in the life of a boy and the townspeople.</span><span class="ch-who"><a href="../../../en/d/federico-fellini/">Federico Fellini</a>　1973</span><span class="ch-where">Rimini</span></li></ul>
+  <details class="ch-more"><summary>Show the other 16</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1930–1939</span><a class="ch-title" href="../../../en/d/ernst-lubitsch/#f22">Trouble in Paradise</a><span class="ch-note">Two thieves who meet in Venice move in on the wealthy owner of a Paris perfume company, planning to rob her.</span><span class="ch-who"><a href="../../../en/d/ernst-lubitsch/">Ernst Lubitsch</a>　1932</span><span class="ch-where">Venice</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/vittorio-de-sica/#f5">Shoeshine</a><span class="ch-note">In postwar Rome, two shoeshine boys dreaming of buying a horse are drawn into black-market dealing and end up in a reform school.</span><span class="ch-who"><a href="../../../en/d/vittorio-de-sica/">Vittorio De Sica</a>　1946</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/vittorio-de-sica/#f6">Bicycle Thieves</a><span class="ch-note">In postwar Rome, a father whose bicycle was stolen, and with it his job, searches the city with his young son.</span><span class="ch-who"><a href="../../../en/d/vittorio-de-sica/">Vittorio De Sica</a>　1948</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/giuseppe-de-santis/#f1">Bitter Rice</a><span class="ch-note">In the rice fields of northern Italy, seasonal women workers meet a pair of fugitives.</span><span class="ch-who"><a href="../../../en/d/giuseppe-de-santis/">Giuseppe De Santis</a>　1949</span><span class="ch-where">Po Valley</span></li><li class="ch-card"><span class="ch-era">Set in　1942–1945</span><a class="ch-title" href="../../../en/d/samuel-fuller/#f9">The Big Red One</a><span class="ch-note">A squad of the US First Infantry Division fights its way through the Second World War, from North Africa to Czechoslovakia.</span><span class="ch-who"><a href="../../../en/d/samuel-fuller/">Samuel Fuller</a>　1980</span><span class="ch-where">Tunis, Sicily, Normandy</span></li><li class="ch-card"><span class="ch-era">Set in　1943–1944</span><a class="ch-title" href="../../../en/d/roberto-rossellini/#f4">Paisan</a><span class="ch-note">As the Allies advance north through Italy in 1943–44, civilians and soldiers meet in six places.</span><span class="ch-who"><a href="../../../en/d/roberto-rossellini/">Roberto Rossellini</a>　1946</span><span class="ch-where">Sicily, Naples, Florence, Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1943–1945</span><a class="ch-title" href="../../../en/d/rachid-bouchareb/#f4">Days of Glory</a><span class="ch-note">North African soldiers fighting for France in the Second World War face unequal treatment on the battlefield.</span><span class="ch-who"><a href="../../../en/d/rachid-bouchareb/">Rachid Bouchareb</a>　2006</span><span class="ch-where">Countryside, Marseille, Countryside, Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1930–1939</span><a class="ch-title" href="../../../en/d/guillermo-del-toro/#f11">Guillermo del Toro&#39;s Pinocchio</a><span class="ch-note">In fascist-era Italy, a wooden puppet comes to life and travels through the age of war.</span><span class="ch-who"><a href="../../../en/d/guillermo-del-toro/">Guillermo del Toro</a>　2022</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1935–1936</span><a class="ch-title" href="../../../en/d/francesco-rosi/#f11">Christ Stopped at Eboli</a><span class="ch-note">In 1935, a doctor and painter banished by the fascist regime lives in a poor southern Italian village.</span><span class="ch-who"><a href="../../../en/d/francesco-rosi/">Francesco Rosi</a>　1979</span><span class="ch-where">Basilicata</span></li><li class="ch-card"><span class="ch-era">Set in　1938 / 1972</span><a class="ch-title" href="../../../en/d/federico-fellini/#f11">Roma</a><span class="ch-note">Seen through a young man who has come to Rome, fragments of a city where ancient and modern overlap.</span><span class="ch-who"><a href="../../../en/d/federico-fellini/">Federico Fellini</a>　1972</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1938–1943</span><a class="ch-title" href="../../../en/d/vittorio-de-sica/#f22">The Garden of the Finzi-Continis</a><span class="ch-note">In Ferrara in 1938, young Jews shut out of public clubs by the racial laws gather in the garden of the wealthy Finzi-Continis.</span><span class="ch-who"><a href="../../../en/d/vittorio-de-sica/">Vittorio De Sica</a>　1970</span><span class="ch-where">Ferrara</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/luchino-visconti/#f0">Ossessione</a><span class="ch-note">On the Po River in Italy, a drifter and an innkeeper’s wife fall in love and plot to kill her husband.</span><span class="ch-who"><a href="../../../en/d/luchino-visconti/">Luchino Visconti</a>　1943</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/vittorio-de-sica/#f3">The Children Are Watching Us</a><span class="ch-note">In Rome, a boy who sees his mother’s affair quietly watches his home fall apart.</span><span class="ch-who"><a href="../../../en/d/vittorio-de-sica/">Vittorio De Sica</a>　1944</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/spike-lee/#f16">Miracle at St. Anna</a><span class="ch-note">In 1944, Black American soldiers in an Italian mountain village help a local boy and confront the reality of war.</span><span class="ch-who"><a href="../../../en/d/spike-lee/">Spike Lee</a>　2008</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1943–1944</span><a class="ch-title" href="../../../en/d/roberto-rossellini/#f16">General Della Rovere</a><span class="ch-note">In Genoa in 1944, a small-time swindler is made by the Germans to pose as a dead general in a prison and draw information from inmates.</span><span class="ch-who"><a href="../../../en/d/roberto-rossellini/">Roberto Rossellini</a>　1959</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1943–1944</span><a class="ch-title" href="../../../en/d/vittorio-de-sica/#f12">Two Women</a><span class="ch-note">Late in the Second World War, a Roman mother and daughter flee to her home village as the Allies near and meet wartime violence.</span><span class="ch-who"><a href="../../../en/d/vittorio-de-sica/">Vittorio De Sica</a>　1960</span><span class="ch-where">Rome, Countryside</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

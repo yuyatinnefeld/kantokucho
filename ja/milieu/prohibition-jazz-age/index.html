@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>禁酒法とジャズ・エイジ｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="酒が禁じられ、ギャングが街を握り、ジャズが鳴った十数年。映画は、サイレントからトーキーへ移った。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/prohibition-jazz-age/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/prohibition-jazz-age/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/prohibition-jazz-age/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="禁酒法とジャズ・エイジ｜舞台｜監督帳">
+<meta property="og:description" content="酒が禁じられ、ギャングが街を握り、ジャズが鳴った十数年。映画は、サイレントからトーキーへ移った。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/prohibition-jazz-age/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/prohibition-jazz-age/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../us/">アメリカ</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1920</span><i></i><span>1933</span></div>
+  <h1>禁酒法とジャズ・エイジ</h1>
+  <p class="ch-lead">酒が禁じられ、ギャングが街を握り、ジャズが鳴った十数年。映画は、サイレントからトーキーへ移った。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1920年1月、憲法修正第18条により、酒の製造・販売・運搬が禁じられた。1933年12月5日、第21修正で禁止が廃止されるまで、13年あまり続いた。</p><p>禁酒法の下で、酒の密造・密売が大きな商売になった。ギャングが力をつけ、シカゴのアル・カポネのような男が、街の裏を握った。</p><p>1920年代は「ジャズ・エイジ」とも呼ばれる。好景気のなか、ジャズ、ラジオ、自動車が広がり、短い髪と短い丈のドレスの若い女性（フラッパー）が目立った。1920年には、女性に選挙権をあたえる憲法修正第19条が成立した。</p><p>映画では、1927年に、セリフの入った長編『ジャズ・シンガー』が公開され、サイレントからトーキーへの変わり目になった。1929年10月のウォール街の株価大暴落で、好景気は終わり、大恐慌が始まった。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1920</span><span class="ch-t">1月、禁酒法が始まる（憲法修正第18条）。8月、女性の選挙権（第19条）が成立する <a class="ch-src" href="https://en.wikipedia.org/wiki/Prohibition_in_the_United_States" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1927</span><span class="ch-t">10月、セリフ入りの長編『ジャズ・シンガー』が公開される <a class="ch-src" href="https://en.wikipedia.org/wiki/The_Jazz_Singer_(1927_film)" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1929</span><span class="ch-t">2月14日、シカゴで聖バレンタインデーの虐殺。10月、ウォール街の株価大暴落 <a class="ch-src" href="https://en.wikipedia.org/wiki/Saint_Valentine%27s_Day_massacre" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1931</span><span class="ch-t">10月、アル・カポネが、脱税の罪で有罪になる <a class="ch-src" href="https://en.wikipedia.org/wiki/Al_Capone" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1933</span><span class="ch-t">12月5日、禁酒法が廃止される（第21修正） <a class="ch-src" href="https://en.wikipedia.org/wiki/Twenty-first_Amendment_to_the_United_States_Constitution" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>禁酒法とギャングは、のちの世代が何度も撮り直した。<a href="../../../ja/d/sergio-leone/">セルジオ・レオーネ</a>の<a href="../../../ja/d/sergio-leone/#f6">『ワンス・アポン・ア・タイム・イン・アメリカ』</a>（1984）、<a href="../../../ja/d/brian-de-palma/">ブライアン・デ・パルマ</a>の<a href="../../../ja/d/brian-de-palma/#f13">『アンタッチャブル』</a>（1987）、<a href="../../../ja/d/sam-mendes/">サム・メンデス</a>の<a href="../../../ja/d/sam-mendes/#f1">『ロード・トゥ・パーディション』</a>（2002）がある。同じ時代を喜劇にしたのが、<a href="../../../ja/d/billy-wilder/">ビリー・ワイルダー</a>の<a href="../../../ja/d/billy-wilder/#f15">『お熱いのがお好き』</a>（1959）で、ギャングの追っ手から逃げる2人の楽士を描く。</p><p>ジャズ・エイジの代表的な小説は、F・スコット・フィッツジェラルドの『グレート・ギャツビー』（1925）だ。映画化には、<a href="../../../ja/d/jack-clayton/">ジャック・クレイトン</a>の<a href="../../../ja/d/jack-clayton/#f3">『華麗なるギャツビー』</a>（1974）や、<a href="../../../ja/d/baz-luhrmann/">バズ・ラーマン</a>の<a href="../../../ja/d/baz-luhrmann/#f4">2013年版</a>がある。</p><p>サイレントからトーキーへの変わり目は、映画自身が描いてきた。<a href="../../../ja/d/michel-hazanavicius/">ミシェル・アザナヴィシウス</a>の<a href="../../../ja/d/michel-hazanavicius/#f1">『アーティスト』</a>（2011）は、サイレント映画のように撮られている。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>36本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1922 / 1933 / 1968</span><a class="ch-title" href="../../../ja/d/sergio-leone/#f6">ワンス・アポン・ア・タイム・イン・アメリカ</a><span class="ch-note">ニューヨークのユダヤ人街で育った男が、禁酒法時代の仲間たちと、犯罪の世界に入り、数十年後に、過去と向き合う。</span><span class="ch-who"><a href="../../../ja/d/sergio-leone/">セルジオ・レオーネ</a>　1984</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1929</span><a class="ch-title" href="../../../ja/d/billy-wilder/#f15">お熱いのがお好き</a><span class="ch-note">1929年のシカゴで、殺人を目撃した楽士の2人が、ギャングから逃れるため、女装して楽団に入る。</span><span class="ch-who"><a href="../../../ja/d/billy-wilder/">ビリー・ワイルダー</a>　1959</span><span class="ch-where">シカゴ、マイアミ</span></li><li class="ch-card"><span class="ch-era">物語の年　1930–1931</span><a class="ch-title" href="../../../ja/d/brian-de-palma/#f13">アンタッチャブル</a><span class="ch-note">禁酒法時代のシカゴで、捜査官エリオット・ネスが、仲間とともに、アル・カポネに挑む。</span><span class="ch-who"><a href="../../../ja/d/brian-de-palma/">ブライアン・デ・パルマ</a>　1987</span><span class="ch-where">シカゴ</span></li><li class="ch-card"><span class="ch-era">物語の年　1927–1932</span><a class="ch-title" href="../../../ja/d/michel-hazanavicius/#f1">アーティスト</a><span class="ch-note">1927年のハリウッドで、サイレントの大スターが、トーキーの登場で落ちぶれ、若い女優が、スターになっていく。</span><span class="ch-who"><a href="../../../ja/d/michel-hazanavicius/">ミシェル・アザナヴィシウス</a>　2011</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1932</span><a class="ch-title" href="../../../ja/d/ryan-coogler/#f4">罪人たち</a><span class="ch-note">1932年のミシシッピで、双子の兄弟が、酒場を開くが、開店の夜に、吸血鬼が現れる。</span><span class="ch-who"><a href="../../../ja/d/ryan-coogler/">ライアン・クーグラー</a>　2025</span><span class="ch-where">ミシシッピ</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/martin-scorsese/#f26">キラーズ・オブ・ザ・フラワームーン</a><span class="ch-note">1920年代のオクラホマ。第一次大戦から戻った青年が、石油で豊かになったオセージ族の土地に住む、叔父のもとへ来る。</span><span class="ch-who"><a href="../../../ja/d/martin-scorsese/">マーティン・スコセッシ</a>　2023</span><span class="ch-where">オセージ郡</span></li></ul>
+  <details class="ch-more"><summary>残りの30本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1896 / 1921 / 1927</span><a class="ch-title" href="../../../ja/d/karel-reisz/#f3">裸足のイサドラ</a><span class="ch-note">ダンサーのイサドラ・ダンカンが、晩年のニースで、自伝を口述しながら、これまでの人生を振り返る。</span><span class="ch-who"><a href="../../../ja/d/karel-reisz/">カレル・ライス</a>　1968</span><span class="ch-where">パリ、モスクワ、ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1919–1933</span><a class="ch-title" href="../../../ja/d/raoul-walsh/#f1">彼奴は顔役だ！</a><span class="ch-note">第1次大戦から帰還した男が、禁酒法のもとで、酒の密売で成り上がり、やがて没落する。</span><span class="ch-who"><a href="../../../ja/d/raoul-walsh/">ラオール・ウォルシュ</a>　1939</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1920</span><a class="ch-title" href="../../../ja/d/john-sayles/#f2">メイトワン 1920</a><span class="ch-note">1920年のウェストバージニア。炭鉱の町に、労働組合の活動家が来て、鉱夫たちをまとめようとする。</span><span class="ch-who"><a href="../../../ja/d/john-sayles/">ジョン・セイルズ</a>　1987</span><span class="ch-where">マテワン</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/harold-lloyd/#f1">要心無用</a><span class="ch-note">田舎から大都会に出た青年が、恋人との結婚のために、デパートの店員として出世を装って働く。</span><span class="ch-who"><a href="../../../ja/d/harold-lloyd/">ハロルド・ロイド</a>　1923</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/harold-lloyd/#f5">Speedy</a><span class="ch-note">ニューヨーク。野球好きの青年が、恋人の祖父が持つ、最後の馬車鉄道を、買収から守ろうとする。</span><span class="ch-who"><a href="../../../ja/d/harold-lloyd/">ハロルド・ロイド</a>　1928</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/king-vidor/#f1">群衆</a><span class="ch-note">ニューヨークに出た青年ジョンは、大物になる夢をいだきながら、会社の事務員として働きはじめる。</span><span class="ch-who"><a href="../../../ja/d/king-vidor/">キング・ヴィダー</a>　1928</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1922</span><a class="ch-title" href="../../../ja/d/jack-clayton/#f3">華麗なるギャツビー</a><span class="ch-note">1920年代のロングアイランド。隣に越してきた青年が、夜ごと宴を開く大富豪ギャツビーの過去に近づく。</span><span class="ch-who"><a href="../../../ja/d/jack-clayton/">ジャック・クレイトン</a>　1974</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1925</span><a class="ch-title" href="../../../ja/d/jane-campion/#f8">パワー・オブ・ザ・ドッグ</a><span class="ch-note">1925年のモンタナ。牧場主のきょうだいのうち、弟が未亡人ローズと結婚して、牧場に迎える。</span><span class="ch-who"><a href="../../../ja/d/jane-campion/">ジェーン・カンピオン</a>　2021</span><span class="ch-where">モンタナ</span></li><li class="ch-card"><span class="ch-era">物語の年　1927–1928</span><a class="ch-title" href="../../../ja/d/gene-kelly/#f1">雨に唄えば</a><span class="ch-note">1927年のハリウッド。サイレントの人気スターのコンビが、トーキーの登場で、撮影所のあわてぶりに巻き込まれる。</span><span class="ch-who"><a href="../../../ja/d/gene-kelly/">ジーン・ケリー</a>、<a href="../../../ja/d/stanley-donen/">スタンリー・ドーネン</a>　1952</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1931</span><a class="ch-title" href="../../../ja/d/sam-mendes/#f1">ロード・トゥ・パーディション</a><span class="ch-note">1931年のイリノイで、ギャングの殺し屋が、息子とともに、復讐の旅に出る。</span><span class="ch-who"><a href="../../../ja/d/sam-mendes/">サム・メンデス</a>　2002</span><span class="ch-where">シカゴ</span></li><li class="ch-card"><span class="ch-era">物語の年　1931–1934</span><a class="ch-title" href="../../../ja/d/arthur-penn/#f4">俺たちに明日はない</a><span class="ch-note">大恐慌の時代のアメリカで、若い男女が、銀行を襲いながら、中西部と南部を逃げ回る。</span><span class="ch-who"><a href="../../../ja/d/arthur-penn/">アーサー・ペン</a>　1967</span><span class="ch-where">ダラス</span></li><li class="ch-card"><span class="ch-era">物語の年　1932</span><a class="ch-title" href="../../../ja/d/sydney-pollack/#f0">ひとりぼっちの青春</a><span class="ch-note">大恐慌の時代、賞金をめざして、若者たちが、何日も踊り続けるダンスマラソンに参加する。</span><span class="ch-who"><a href="../../../ja/d/sydney-pollack/">シドニー・ポラック</a>　1969</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/frank-capra/#f2">力漕一挺身</a><span class="ch-note">ニューヨークの下町で、3人の男が、捨てられた赤ん坊のマイクを一緒に育てる。</span><span class="ch-who"><a href="../../../ja/d/frank-capra/">フランク・キャプラ</a>　1927</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/buster-keaton/#f10">キートンのカメラマン</a><span class="ch-note">ニューヨークの街角の写真屋が、ニュース映画社の女性に恋をして、カメラマンをめざす。</span><span class="ch-who"><a href="../../../ja/d/buster-keaton/">バスター・キートン</a>　1928</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/frank-capra/#f3">That Certain Thing</a><span class="ch-note">ニューヨーク。金持ちとの結婚をねらう娘が、飲食店の跡取り息子と結婚するが、父親が怒って息子を勘当する。</span><span class="ch-who"><a href="../../../ja/d/frank-capra/">フランク・キャプラ</a>　1928</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/frank-capra/#f4">パワー・オブ・ザ・プレス</a><span class="ch-note">新米の新聞記者が、殺人事件の取材で、容疑者の娘が犯人ではないと確かめようとする。</span><span class="ch-who"><a href="../../../ja/d/frank-capra/">フランク・キャプラ</a>　1928</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/king-vidor/#f2">ショウ・ピープル</a><span class="ch-note">ジョージアの娘ペギーが、女優をめざしてハリウッドに来て、喜劇の撮影所で働きはじめる。</span><span class="ch-who"><a href="../../../ja/d/king-vidor/">キング・ヴィダー</a>　1928</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/richard-linklater/#f4">ニュートン・ボーイズ</a><span class="ch-note">1920年代のテキサス。4人のニュートン兄弟が、銀行強盗をはじめる。</span><span class="ch-who"><a href="../../../ja/d/richard-linklater/">リチャード・リンクレイター</a>　1998</span><span class="ch-where">テキサス</span></li><li class="ch-card"><span class="ch-era">物語の年　1922</span><a class="ch-title" href="../../../ja/d/baz-luhrmann/#f4">華麗なるギャツビー</a><span class="ch-note">1922年の夏、ニューヨーク郊外。隣の大邸宅で、毎夜パーティーが開かれる。語り手の青年が、主人のギャツビーに近づく。</span><span class="ch-who"><a href="../../../ja/d/baz-luhrmann/">バズ・ラーマン</a>　2013</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1925</span><a class="ch-title" href="../../../ja/d/otto-preminger/#f13">軍法会議</a><span class="ch-note">1925年。空軍力の重要さを訴えて軍の上層部を批判した、ビリー・ミッチェル将軍が、軍法会議にかけられる。</span><span class="ch-who"><a href="../../../ja/d/otto-preminger/">オットー・プレミンジャー</a>　1955</span><span class="ch-where">ワシントンD.C.</span></li><li class="ch-card"><span class="ch-era">物語の年　1926–1932</span><a class="ch-title" href="../../../ja/d/damien-chazelle/#f4">バビロン</a><span class="ch-note">1920年代のハリウッドで、サイレント映画の時代の人々が、トーキーの登場とともに、栄光と没落を迎える。</span><span class="ch-who"><a href="../../../ja/d/damien-chazelle/">デイミアン・チャゼル</a>　2022</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1928</span><a class="ch-title" href="../../../ja/d/wim-wenders/#f8">ハメット</a><span class="ch-note">1928年のサンフランシスコ。探偵から作家になったダシール・ハメットが、昔の仲間に誘われて、ある事件に巻き込まれる。</span><span class="ch-who"><a href="../../../ja/d/wim-wenders/">ヴィム・ヴェンダース</a>　1982</span><span class="ch-where">サンフランシスコ</span></li><li class="ch-card"><span class="ch-era">物語の年　1928</span><a class="ch-title" href="../../../ja/d/woody-allen/#f22">ブロードウェイと銃弾</a><span class="ch-note">1928年のニューヨーク。若い劇作家の芝居に、出資者のギャングが、愛人を出演させるよう求める。</span><span class="ch-who"><a href="../../../ja/d/woody-allen/">ウディ・アレン</a>　1994</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1928</span><a class="ch-title" href="../../../ja/d/clint-eastwood/#f27">チェンジリング</a><span class="ch-note">1928年のロサンゼルス。息子が行方不明になった母親のもとへ、警察が連れてきた少年は、別の子だった。</span><span class="ch-who"><a href="../../../ja/d/clint-eastwood/">クリント・イーストウッド</a>　2008</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1928–1931</span><a class="ch-title" href="../../../ja/d/francis-ford-coppola/#f11">コットンクラブ</a><span class="ch-note">1920年代のハーレムのナイトクラブで、白人のコルネット奏者と、黒人のダンサーが、ギャングの世界に絡め取られる。</span><span class="ch-who"><a href="../../../ja/d/francis-ford-coppola/">フランシス・フォード・コッポラ</a>　1984</span><span class="ch-where">ニューヨーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1929</span><a class="ch-title" href="../../../ja/d/roger-corman/#f30">聖バレンタインの虐殺/マシンガン・シティ</a><span class="ch-note">禁酒法時代のシカゴで、アル・カポネと、ライバルのギャングの抗争が、虐殺へ向かっていく。</span><span class="ch-who"><a href="../../../ja/d/roger-corman/">ロジャー・コーマン</a>　1967</span><span class="ch-where">シカゴ</span></li><li class="ch-card"><span class="ch-era">物語の年　1929</span><a class="ch-title" href="../../../ja/d/billy-wilder/#f23">フロント・ページ</a><span class="ch-note">1929年のシカゴ。裁判所の記者室で、記者ヒルディは、結婚のために新聞社をやめようとしている。</span><span class="ch-who"><a href="../../../ja/d/billy-wilder/">ビリー・ワイルダー</a>　1974</span><span class="ch-where">シカゴ</span></li><li class="ch-card"><span class="ch-era">物語の年　1930 / 1940</span><a class="ch-title" href="../../../ja/d/david-fincher/#f10">Mank/マンク</a><span class="ch-note">1940年、脚本家のハーマン・マンキーウィッツが、『市民ケーン』の脚本を、病床で書き上げる。</span><span class="ch-who"><a href="../../../ja/d/david-fincher/">デヴィッド・フィンチャー</a>　2020</span><span class="ch-where">ロサンゼルス</span></li><li class="ch-card"><span class="ch-era">物語の年　1933</span><a class="ch-title" href="../../../ja/d/steven-soderbergh/#f2">わが街 セントルイス</a><span class="ch-note">大恐慌期のセントルイスで、12歳の少年が、家族が離れ離れになったホテルで、ひとりで、生き延びる。</span><span class="ch-who"><a href="../../../ja/d/steven-soderbergh/">スティーヴン・ソダーバーグ</a>　1993</span><span class="ch-where">セントルイス</span></li><li class="ch-card"><span class="ch-era">物語の年　1933</span><a class="ch-title" href="../../../ja/d/peter-jackson/#f8">キング・コング</a><span class="ch-note">1933年、ニューヨークの映画の撮影隊が、髑髏島で、巨大なゴリラを見つけ、街へ連れ帰る。</span><span class="ch-who"><a href="../../../ja/d/peter-jackson/">ピーター・ジャクソン</a>　2005</span><span class="ch-where">ニューヨーク</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

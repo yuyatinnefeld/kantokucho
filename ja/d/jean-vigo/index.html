@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ジャン・ヴィゴ｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="ジャン・ヴィゴ（1905–1934）。フランスの映画監督。代表作：ニースについて、新学期・操行ゼロ、アタラント号。短い生涯で、寄宿舎の反抗と艀の恋を撮る">
+<link rel="canonical" href="https://kantokucho.com/ja/d/jean-vigo/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/jean-vigo/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/jean-vigo/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ジャン・ヴィゴ｜監督帳">
+<meta property="og:description" content="ジャン・ヴィゴ（1905–1934）。フランスの映画監督。代表作：ニースについて、新学期・操行ゼロ、アタラント号。短い生涯で、寄宿舎の反抗と艀の恋を撮る">
+<meta property="og:url" content="https://kantokucho.com/ja/d/jean-vigo/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-6.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ジャン・ヴィゴ","alternateName":"Jean Vigo","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/jean-vigo/","description":"ジャン・ヴィゴ（1905–1934）。フランスの映画監督。代表作：ニースについて、新学期・操行ゼロ、アタラント号。短い生涯で、寄宿舎の反抗と艀の恋を撮る","birthDate":"1905","deathDate":"1934","nationality":"フランス","sameAs":["https://www.wikidata.org/wiki/Q55395"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"ジャン・ヴィゴ","item":"https://kantokucho.com/ja/d/jean-vigo/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/jean-vigo/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">JEAN VIGO</p>
+  <div class="kan-dir-row"><h1>ジャン・ヴィゴ</h1><button type="button" class="kan-dir" data-d="jean-vigo" data-dja="ジャン・ヴィゴ" data-den="Jean Vigo" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">短い生涯で、寄宿舎の反抗と艀の恋を撮る</p>
+  <p class="director-theme-sentence" lang="ja">子ども、青春、愛、欲望、社会的対立などを主題に作品を手がけています。</p>
+  <figure class="director-photo p3"><img src="../../../assets/images/pic-3.svg" alt="" width="1085" height="1432" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">フランス</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1905–1934</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約29歳†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#comedy">コメディ</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f0">ニースについて</a><a href="#f2">新学期・操行ゼロ</a><a href="#f3">アタラント号</a></div></div>
+    
+  </div></div><div class="dir-story"><section><h3>父の死と寄宿学校</h3><p>父は、無政府主義者のミゲル・アルメレイダで、1917年に、獄中で不審な状況で亡くなった。ジャンは12歳だった。ヴィゴ自身は、父は「自殺させられた」と言った。9年にわたる寄宿学校の生活は、のちの映画に反映された。 <a class="story-src" href="https://www.sensesofcinema.com/2002/great-directors/vigo/" rel="noopener">出典</a></p></section><section><h3>『ニースについて』と『操行ゼロ』</h3><p>最初の映画『ニースについて』（1930）はサイレントで、撮影のボリス・カウフマン（ジガ・ヴェルトフの弟）との、最初の仕事だった。のちにカウフマンは、ハリウッドで『波止場』を撮った。『操行ゼロ』（1933）は、検閲で上映を禁じられ、1945年まで公開されなかった（1948年とする資料もある）。 <a class="story-src" href="https://www.criterion.com/boxsets/819-the-complete-jean-vigo" rel="noopener">出典</a></p></section><section><h3>『アタラント号』</h3><p>『アタラント号』（1934）は、艀の船長ジャンと、新妻ジュリエット（ディタ・パルロ）、ミシェル・シモンの船員が乗る船の話。配給会社は、流行歌「Le chaland qui passe」を挿入し、題もそれにあらためた。失われた最後の部分は、1990年に、イタリアの国営放送のアーカイブで見つかった。ヴィゴは、興行がふるわなかった最初の上映のすぐあとに、29歳で亡くなった。死因は、結核とも敗血症とも書かれる。 <a class="story-src" href="https://www.criterion.com/films/27758-l-atalante" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 4本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/fr/#map:nice" title="ニースを舞台にした作品">ニース</a><a class="place-tag" href="../../../ja/milieu/fr/#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/fr/#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/fr/#map:le-havre" title="ル・アーヴルを舞台にした作品">ル・アーヴル</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1930s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1930" title="同じ年のほかの映画">1930</a>
+    <div><p class="title solo">ニースについて<span class="orig" lang="en">À propos de Nice</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1930" title="物語の年">1930s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1930#map:nice" title="ニースを舞台にした作品">ニース</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1931" title="同じ年のほかの映画">1931</a>
+    <div><p class="title solo">競泳選手ジャン・タリス<span class="orig" lang="en">Taris</span></p></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1933" title="同じ年のほかの映画">1933</a>
+    <div><p class="title solo">新学期・操行ゼロ<span class="orig" lang="en">Zero for Conduct</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1930" title="物語の年">1930s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1930#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1934" title="同じ年のほかの映画">1934</a>
+    <div><p class="title solo">アタラント号<span class="orig" lang="en">L&#39;Atalante</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1930" title="物語の年">1930s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1930#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1930#map:le-havre" title="ル・アーヴルを舞台にした作品">ル・アーヴル</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 4</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/dziga-vertov/">ジガ・ヴェルトフ</a><span class="lg-sub">ソ連</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">カメラを持った男 <small>1929</small></span><span class="arr">→</span><span class="lg-film to">ニースについて <small>1930</small></span></p><p class="lg-text">MoMAは、『ニースについて』をヴェルトフが『カメラを持った男』で確立した型に沿う作品と評する。社会への批評と、目を引く映像を組み合わせた点である。</p></div><a class="lg-srcl" href="https://www.moma.org/explore/inside_out/2010/10/19/the-films-of-jean-vigo/" rel="noopener" target="_blank" title="MoMA">出典</a></article></div><div class="lg-self"><strong>ジャン・ヴィゴ</strong><span class="lg-self-meta">フランス ／ 1905–1934</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/lindsay-anderson/">リンゼイ・アンダーソン</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">操行ゼロ <small>1933</small></span><span class="arr">→</span><span class="lg-film to">if もしも.... <small>1968</small></span></p><p class="lg-text">企画の早い段階で、脚本家のシャーウィンとハウレットと操行ゼロを一緒に見た。脚本の出版版でもヴィゴの名を挙げている。ただし、if を同作の英国版と見ることに異論を唱える批評もある。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Zero_for_Conduct" rel="noopener" target="_blank" title="Wikipedia（Zero for Conduct）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/francois-truffaut/">フランソワ・トリュフォー</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">新学期・操行ゼロ</span></p><p class="lg-text">『アタラント号』を史上最高の映画の一本と考え、ヴィゴ論も書いた</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/2460-sight-sound-poll-2012-l-atalante" rel="noopener" target="_blank" title="Criterion">出典</a></article><details class="lg-rest"><summary>他の3人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/michel-gondry/">ミシェル・ゴンドリー</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">アタラント号</span></p><p class="lg-text">ヴィゴに捧げるアニメーションのトリビュートを作った</p></div><a class="lg-srcl" href="https://criterionchannel.com/l-atalante/videos/truffaut-and-rohmer-on-l-atalante" rel="noopener" target="_blank" title="Criterion Channel">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/marco-bellocchio/">マルコ・ベロッキオ</a><span class="lg-sub">イタリア</span></div><div class="lg-body"><p class="lg-text">「ブニュエル、そしてそれ以上にヴィゴから、われわれはみな学んだ」と言った</p></div><a class="lg-srcl" href="https://cineuropa.org/en/newsdetail/64689" rel="noopener" target="_blank" title="Cineuropa (Cannes 2006)">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/steve-mcqueen/">スティーヴ・マックィーン</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-text">芸術上の影響としてヴィゴを挙げる</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Steve_McQueen_(director)" rel="noopener" target="_blank" title="Wikipedia（Steve McQueen）">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#jean-vigo"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#poetic" aria-expanded="false" data-n="903人中252人" data-name="詩的映画表現" data-go="「詩的映画表現」のページへ →" data-desc="筋の説明だけに頼らず、映像、音、時間のリズムや反復するイメージから、感覚的な意味を生みます。">詩的映画表現<small class="id-n">252人</small></a><a class="id-chip own" href="../../../ja/identity/#surrealism" aria-expanded="true" data-n="903人中99人" data-name="超現実主義" data-go="「超現実主義」のページへ →" data-desc="夢の論理や意外な連想を使い、現実の見え方や隠れた欲望を揺さぶります。奇妙さそのものより、イメージ同士の結びつきが大切です。">超現実主義<small class="id-n">99人</small></a><a class="id-chip own" href="../../../ja/identity/#social-critical" aria-expanded="false" data-n="903人中365人" data-name="社会批評" data-go="「社会批評」のページへ →" data-desc="個人の経験の背後にある権力、制度、階級、格差などを問い、社会の仕組みを見えるようにします。">社会批評<small class="id-n">365人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">超現実主義</strong> <span class="id-desc-n">903人中99人</span><p class="id-desc-p">夢の論理や意外な連想を使い、現実の見え方や隠れた欲望を揺さぶります。奇妙さそのものより、イメージ同士の結びつきが大切です。</p><a href="../../../ja/identity/#surrealism">「超現実主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">孤高の作家</span> 特定の運動（Movement）に属さず、詩的映画表現・超現実主義・社会批評を軸に独自の美学を築いた孤高の作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#childhood">子ども</a><a class="setting-tag" href="../../../ja/themes/#youth">青春</a><a class="setting-tag" href="../../../ja/themes/#love">愛</a><a class="setting-tag" href="../../../ja/themes/#desire">欲望</a><a class="setting-tag" href="../../../ja/themes/#social-conflict">社会的対立</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#coastal">沿岸</a><a class="setting-tag" href="../../../ja/settings/#interior">室内・家庭</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>超現実主義 × 社会批評 × 愛</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/sono-sion/"><span class="fp-c">日本</span><strong>園子温</strong><span class="fp-o">Sion Sono</span><span class="fp-s">超現実主義・社会批評 が重なる →</span></a><a class="fp-card" href="../../../ja/d/francois-truffaut/"><span class="fp-c">フランス</span><strong>フランソワ・トリュフォー</strong><span class="fp-o">François Truffaut</span><span class="fp-s">詩的映画表現・子ども が重なる →</span></a><a class="fp-card" href="../../../ja/d/miyazaki-hayao/"><span class="fp-c">日本</span><strong>宮崎駿</strong><span class="fp-o">Hayao Miyazaki</span><span class="fp-s">詩的映画表現・超現実主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1930年の世界</h4><p class="deep-lead">最初の長編を撮った年</p><div class="era-card"><span class="era-year" aria-hidden="true">1930</span><ul class="era-list deep-era"><li><a href="../../../ja/d/lewis-milestone/">西部戦線異状なし</a><span>ルイス・マイルストン</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">制作会社</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/studios/#gaumont">ゴーモン</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="jean-vigo" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、ジャン・ヴィゴと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">フランソワ・トリュフォー</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">フランソワ・トリュフォーはジャン・ヴィゴから影響を受けた：『アタラント号』を史上最高の映画の一本と考え、ヴィゴ論も書いた</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="francois-truffaut">比べる</button><a class="cmp-rec-go" href="../francois-truffaut/">監督ページ</a></div></li><li><span class="cmp-rec-n">ジャック・ベッケル</span><span class="cmp-rec-k">同世代・ちがう作風</span><p class="cmp-rec-why">同じフランス、1900年代生まれ。愛・ドラマを撮るが、作風のタグは重ならない（詩的映画表現・超現実主義／現実主義・人間主義）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="jacques-becker">比べる</button><a class="cmp-rec-go" href="../jacques-becker/">監督ページ</a></div></li><li><span class="cmp-rec-n">クリス・マルケル</span><span class="cmp-rec-k">同じ潮流</span><p class="cmp-rec-why">同じフランスで、世代はちがうが、作風が通じる：詩的映画表現・超現実主義・社会批評</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="chris-marker">比べる</button><a class="cmp-rec-go" href="../chris-marker/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『ジャン・ヴィゴ』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>ジャン・ヴィゴ</strong></li><li><a href="../../../ja/d/dziga-vertov/"><span class="next-category">影響を受けた監督</span><strong>ジガ・ヴェルトフ</strong><span class="nl" lang="ja">カメラを持った男として、都市そのものを撮る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/marco-bellocchio/"><span class="next-category">影響を与えた監督</span><strong>マルコ・ベロッキオ</strong><span class="nl" lang="ja">家族と信仰の闇を、怒りをこめて撮る</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

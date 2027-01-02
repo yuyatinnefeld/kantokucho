@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ホロコーストとヨーロッパの戦争｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="1939年から45年まで。戦場だけでなく、ゲットーや収容所、占領された町の暮らしを、映画は、あとから何度も撮りなおした。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/holocaust-wwii-europe/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/holocaust-wwii-europe/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/holocaust-wwii-europe/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ホロコーストとヨーロッパの戦争｜舞台｜監督帳">
+<meta property="og:description" content="1939年から45年まで。戦場だけでなく、ゲットーや収容所、占領された町の暮らしを、映画は、あとから何度も撮りなおした。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/holocaust-wwii-europe/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/holocaust-wwii-europe/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../pl/">ポーランド</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1939</span><i></i><span>1945</span></div>
+  <h1>ホロコーストとヨーロッパの戦争</h1>
+  <p class="ch-lead">1939年から45年まで。戦場だけでなく、ゲットーや収容所、占領された町の暮らしを、映画は、あとから何度も撮りなおした。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1939年9月1日、ドイツ軍がポーランドに攻め入り、第2次世界大戦がはじまった。9月17日にはソ連軍も東から入り、ポーランドは二つの国に分けられた。1941年6月22日、ドイツはソ連にも攻め入った。</p><p>ドイツは、占領した地域で、ユダヤ人をゲットーに閉じこめ、のちに絶滅収容所へ送った。1942年1月のヴァンゼー会議で、「最終解決」の進め方が話し合われた。殺された人は、およそ600万人とされる。ロマや障害のある人、ポーランド人やソ連の捕虜なども、多く殺された。</p><p>抵抗もあった。1943年4月にワルシャワのゲットーで蜂起が起こり、10月にはソビボルの収容所で蜂起があった。1944年8月1日には、ワルシャワ蜂起がはじまった。ベラルーシやウクライナでは、村ごと焼かれる事件が相次いだ。</p><p>1945年1月27日、ソ連軍がアウシュヴィッツを解放した。5月8日にドイツが降伏して、ヨーロッパの戦争は終わった。映画は、戦争の直後から撮られたが、収容所の記憶が広く語られるようになったのは、ずっとあとのことだった。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1939</span><span class="ch-t">9月1日、ドイツ軍がポーランドに攻め入る。9月17日、ソ連軍が東から入る <a class="ch-src" href="https://en.wikipedia.org/wiki/Invasion_of_Poland" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1941</span><span class="ch-t">6月22日、ドイツがソ連に攻め入る。9月末、キーウ郊外のバビ・ヤールで、ユダヤ人が大勢殺される <a class="ch-src" href="https://en.wikipedia.org/wiki/Babi_Yar" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1942</span><span class="ch-t">1月20日、ヴァンゼー会議が開かれ、ユダヤ人の「最終解決」の進め方が話し合われる <a class="ch-src" href="https://en.wikipedia.org/wiki/Wannsee_Conference" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1943</span><span class="ch-t">4月19日、ワルシャワのゲットーで蜂起がはじまる。10月14日、ソビボルの収容所で蜂起が起こる <a class="ch-src" href="https://en.wikipedia.org/wiki/Warsaw_Ghetto_Uprising" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1944</span><span class="ch-t">8月1日、ワルシャワ蜂起がはじまる（10月初めまで） <a class="ch-src" href="https://en.wikipedia.org/wiki/Warsaw_Uprising" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1945</span><span class="ch-t">1月27日、ソ連軍がアウシュヴィッツを解放する。5月8日、ドイツが降伏する <a class="ch-src" href="https://en.wikipedia.org/wiki/Liberation_of_Auschwitz" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>この時代を、映画は、当時と、あとの世代の両方から撮ってきた。<a href="../../../ja/d/ernst-lubitsch/">ルビッチ</a>の<a href="../../../ja/d/ernst-lubitsch/#f32">『生きるべきか死ぬべきか』</a>（1942）は、戦争のさなかに、占領下のワルシャワの劇団を、喜劇として撮った。戦後のポーランドでは、<a href="../../../ja/d/andrzej-wajda/">ワイダ</a>の<a href="../../../ja/d/andrzej-wajda/#f1">『地下水道』</a>（1957）が、ワルシャワ蜂起の最後を撮り、<a href="../../../ja/d/andrzej-wajda/#f2">『灰とダイヤモンド』</a>（1958）が、戦争の終わった日の夜を撮った。東の戦場では、<a href="../../../ja/d/mikhail-kalatozov/">カラトーゾフ</a>の<a href="../../../ja/d/mikhail-kalatozov/#f4">『鶴は翔んでゆく』</a>（1957）や、<a href="../../../ja/d/elem-klimov/">クリモフ</a>の<a href="../../../ja/d/elem-klimov/#f6">『炎628』</a>（1985）が、銃後と、焼かれた村を撮った。</p><p>1990年代からは、加害と被害のそれぞれの側から、ふたたび撮られた。<a href="../../../ja/d/steven-spielberg/">スピルバーグ</a>の<a href="../../../ja/d/steven-spielberg/#f13">『シンドラーのリスト』</a>（1993）、<a href="../../../ja/d/roman-polanski/">ポランスキー</a>の<a href="../../../ja/d/roman-polanski/#f15">『戦場のピアニスト』</a>（2002）、<a href="../../../ja/d/laszlo-nemes/">ネメシュ</a>の<a href="../../../ja/d/laszlo-nemes/#f0">『サウルの息子』</a>（2015）、<a href="../../../ja/d/jonathan-glazer/">グレイザー</a>の<a href="../../../ja/d/jonathan-glazer/#f3">『関心領域』</a>（2023）と、見せ方は、それぞれちがう。<a href="../../../ja/d/agnieszka-holland/">ホランド</a>の<a href="../../../ja/d/agnieszka-holland/#f4">『ヨーロッパ ヨーロッパ』</a>（1990）は、少年が身分を偽って生きのびた話。<a href="../../../ja/d/claude-lanzmann/">ランズマン</a>のように、証言だけで撮る人もいる。作風は、実話の再現、子どもや少数者の目、喜劇や風刺、音や視点を絞った試みにわかれる。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>34本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1939–1945</span><a class="ch-title" href="../../../ja/d/steven-spielberg/#f14">シンドラーのリスト</a><span class="ch-note">1939年、クラクフに来たドイツ人の実業家が、ユダヤ人を工場で雇い、ゲットーの閉鎖に向き合う。</span><span class="ch-who"><a href="../../../ja/d/steven-spielberg/">スティーヴン・スピルバーグ</a>　1993</span><span class="ch-where">クラクフ</span></li><li class="ch-card"><span class="ch-era">物語の年　1943</span><a class="ch-title" href="../../../ja/d/elem-klimov/#f6">炎628</a><span class="ch-note">1943年のベラルーシで、少年が、パルチザンに加わり、ドイツ軍による村々の虐殺を、目の当たりにする。</span><span class="ch-who"><a href="../../../ja/d/elem-klimov/">エレム・クリモフ</a>　1985</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1939–1945</span><a class="ch-title" href="../../../ja/d/roman-polanski/#f15">戦場のピアニスト</a><span class="ch-note">1939年のワルシャワで、ユダヤ人のピアニストが、ゲットーに入れられ、廃墟の街に隠れて生きのびようとする。</span><span class="ch-who"><a href="../../../ja/d/roman-polanski/">ロマン・ポランスキー</a>　2002</span><span class="ch-where">ワルシャワ</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/laszlo-nemes/#f0">サウルの息子</a><span class="ch-note">1944年のアウシュヴィッツで、遺体を処理する班で働くサウルが、ある少年の遺体を見つける。</span><span class="ch-who"><a href="../../../ja/d/laszlo-nemes/">ネメシュ・ラースロー</a>　2015</span><span class="ch-where">アウシュヴィッツ</span></li><li class="ch-card"><span class="ch-era">物語の年　1943–1944</span><a class="ch-title" href="../../../ja/d/jonathan-glazer/#f3">関心領域</a><span class="ch-note">アウシュヴィッツの収容所の塀のすぐ隣の屋敷で、所長の一家が、庭のある暮らしを送る。</span><span class="ch-who"><a href="../../../ja/d/jonathan-glazer/">ジョナサン・グレイザー</a>　2023</span><span class="ch-where">アウシュヴィッツ</span></li><li class="ch-card"><span class="ch-era">物語の年　1938–1945</span><a class="ch-title" href="../../../ja/d/agnieszka-holland/#f4">ヨーロッパ・ヨーロッパ</a><span class="ch-note">ユダヤ人の少年が、第2次大戦中、ドイツ人を装って、ヒトラー・ユーゲントに入り込み、生き延びる。</span><span class="ch-who"><a href="../../../ja/d/agnieszka-holland/">アグニエシュカ・ホランド</a>　1990</span><span class="ch-where">ベルリン、ウッチ、モスクワ</span></li></ul>
+  <details class="ch-more"><summary>残りの28本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1938–1945</span><a class="ch-title" href="../../../ja/d/claude-lanzmann/#f4">不正義の果て</a><span class="ch-note">テレージエンシュタットのユダヤ人の長老だった男が、ナチスとのかかわりを、1975年のローマで語る。</span><span class="ch-who"><a href="../../../ja/d/claude-lanzmann/">クロード・ランズマン</a>　2013</span><span class="ch-where">テレジーン</span></li><li class="ch-card"><span class="ch-era">物語の年　1939</span><a class="ch-title" href="../../../ja/d/ernst-lubitsch/#f32">生きるべきか死ぬべきか</a><span class="ch-note">占領されたワルシャワで、劇団の俳優たちが、ドイツ軍のスパイをだますために、芝居を打つ。</span><span class="ch-who"><a href="../../../ja/d/ernst-lubitsch/">エルンスト・ルビッチ</a>　1942</span><span class="ch-where">ワルシャワ</span></li><li class="ch-card"><span class="ch-era">物語の年　1941</span><a class="ch-title" href="../../../ja/d/sergei-loznitsa/#f7">バビ・ヤール</a><span class="ch-note">1941年、キーウ近郊の渓谷で、ユダヤ人が虐殺された事件の背景を、当時の記録映像で、たどる。</span><span class="ch-who"><a href="../../../ja/d/sergei-loznitsa/">セルゲイ・ロズニツァ</a>　2021</span><span class="ch-where">キーウ</span></li><li class="ch-card"><span class="ch-era">物語の年　1942</span><a class="ch-title" href="../../../ja/d/jiri-weiss/#f0">ロミオとジュリエットと闇</a><span class="ch-note">占領下のプラハで、学生が、ユダヤ人の少女を、自分の住む建物の屋根裏にかくまう。</span><span class="ch-who"><a href="../../../ja/d/jiri-weiss/">イジー・ヴァイス</a>　1960</span><span class="ch-where">プラハ</span></li><li class="ch-card"><span class="ch-era">物語の年　1942</span><a class="ch-title" href="../../../ja/d/larisa-shepitko/#f5">処刑の丘</a><span class="ch-note">第2次大戦中のベラルーシで、パルチザンの2人が、食料を求めて出かけ、ドイツ側に捕らえられる。</span><span class="ch-who"><a href="../../../ja/d/larisa-shepitko/">ラリーサ・シェピチコ</a>　1977</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1943</span><a class="ch-title" href="../../../ja/d/claude-lanzmann/#f3">ソビブル、1943年10月14日午後4時</a><span class="ch-note">ソビボルの収容所で、1943年に蜂起した囚人の1人が、その日のことを語る。</span><span class="ch-who"><a href="../../../ja/d/claude-lanzmann/">クロード・ランズマン</a>　2001</span><span class="ch-where">ソビボル</span></li><li class="ch-card"><span class="ch-era">物語の年　1943–1944</span><a class="ch-title" href="../../../ja/d/agnieszka-holland/#f11">ソハの地下水道</a><span class="ch-note">ナチス占領下のルヴフで、下水道の作業員が、ユダヤ人たちを、地下の水路に、かくまう。</span><span class="ch-who"><a href="../../../ja/d/agnieszka-holland/">アグニエシュカ・ホランド</a>　2011</span><span class="ch-where">リヴィウ</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/richard-attenborough/#f1">遠すぎた橋</a><span class="ch-note">1944年9月、連合軍が、オランダの橋をつないで進む、マーケット・ガーデン作戦に踏みきる。</span><span class="ch-who"><a href="../../../ja/d/richard-attenborough/">リチャード・アッテンボロー</a>　1977</span><span class="ch-where">アルンヘム</span></li><li class="ch-card"><span class="ch-era">物語の年　1944–1945</span><a class="ch-title" href="../../../ja/d/jiri-menzel/#f0">厳重に監視された列車</a><span class="ch-note">ナチス占領下のチェコの田舎駅で、見習い駅員ミロシュが、初めての仕事と恋の悩みを抱える。</span><span class="ch-who"><a href="../../../ja/d/jiri-menzel/">イジー・メンツェル</a>　1966</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1944–1945</span><a class="ch-title" href="../../../ja/d/taika-waititi/#f5">ジョジョ・ラビット</a><span class="ch-note">ナチス・ドイツの少年が、空想の友人のヒトラーと過ごすうち、家にかくまわれたユダヤ人の少女と出会う。</span><span class="ch-who"><a href="../../../ja/d/taika-waititi/">タイカ・ワイティティ</a>　2019</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1945</span><a class="ch-title" href="../../../ja/d/andrzej-wajda/#f2">灰とダイヤモンド</a><span class="ch-note">1945年5月、ドイツが降伏した日、地下組織の青年が、共産党の地方の幹部の暗殺を命じられる。</span><span class="ch-who"><a href="../../../ja/d/andrzej-wajda/">アンジェイ・ワイダ</a>　1958</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1945 / 1967</span><a class="ch-title" href="../../../ja/d/george-roy-hill/#f2">スローターハウス5</a><span class="ch-note">時の順序を超えて、人生を旅する男が、第2次大戦のドレスデン爆撃の記憶に、繰り返し戻っていく。</span><span class="ch-who"><a href="../../../ja/d/george-roy-hill/">ジョージ・ロイ・ヒル</a>　1972</span><span class="ch-where">ドレスデン</span></li><li class="ch-card"><span class="ch-era">物語の年　1945</span><a class="ch-title" href="../../../ja/d/christian-petzold/#f6">あの日のように抱きしめて</a><span class="ch-note">1945年のベルリンに、強制収容所を生き延び、顔を作り直した女性が、夫を探して戻る。</span><span class="ch-who"><a href="../../../ja/d/christian-petzold/">クリスティアン・ペッツォルト</a>　2014</span><span class="ch-where">ベルリン</span></li><li class="ch-card"><span class="ch-era">物語の年　1945–1946</span><a class="ch-title" href="../../../ja/d/jan-sverak/#f0">小学校</a><span class="ch-note">1945年のプラハで、小学校に通う少年たちが、教師や家族とともに、戦争の終わりの日々を過ごす。</span><span class="ch-who"><a href="../../../ja/d/jan-sverak/">ヤン・スヴェラーク</a>　1991</span><span class="ch-where">プラハ</span></li><li class="ch-card"><span class="ch-era">物語の年　1939</span><a class="ch-title" href="../../../ja/d/fritz-lang/#f17">Man Hunt</a><span class="ch-note">英国の狩猟家が、ヒトラーを、ねらった罪で、ナチスに追われ、ロンドンへ逃げ込む。</span><span class="ch-who"><a href="../../../ja/d/fritz-lang/">フリッツ・ラング</a>　1941</span><span class="ch-where">田舎・地方、ロンドン</span></li><li class="ch-card"><span class="ch-era">物語の年　1940</span><a class="ch-title" href="../../../ja/d/andrzej-wajda/#f19">ドイツの恋</a><span class="ch-note">第2次大戦中のドイツの町で、ポーランド人の捕虜の男と、ドイツ人の店の女が、禁じられた恋に落ちる。</span><span class="ch-who"><a href="../../../ja/d/andrzej-wajda/">アンジェイ・ワイダ</a>　1983</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1944</span><a class="ch-title" href="../../../ja/d/andrzej-wajda/#f0">世代</a><span class="ch-note">占領下のワルシャワで、労働者の青年が、地下の抵抗運動に加わっていく。</span><span class="ch-who"><a href="../../../ja/d/andrzej-wajda/">アンジェイ・ワイダ</a>　1955</span><span class="ch-where">ワルシャワ</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1945</span><a class="ch-title" href="../../../ja/d/agnieszka-holland/#f2">Angry Harvest</a><span class="ch-note">戦時中のポーランドの農村で、農夫が、ゲットーから逃げてきたユダヤ人の女性を、地下室にかくまう。</span><span class="ch-who"><a href="../../../ja/d/agnieszka-holland/">アグニエシュカ・ホランド</a>　1985</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1941–1945</span><a class="ch-title" href="../../../ja/d/mikhail-romm/#f6">Girl No. 217</a><span class="ch-note">第2次大戦中に、ドイツに連行されたロシアの少女が、ドイツの家庭で、217番として、働かされる。</span><span class="ch-who"><a href="../../../ja/d/mikhail-romm/">ミハイル・ロンム</a>　1945</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1942</span><a class="ch-title" href="../../../ja/d/fritz-lang/#f19">死刑執行人もまた死す</a><span class="ch-note">1942年のプラハで、ハイドリヒを暗殺した男が、ある娘の家に逃げこみ、ゲシュタポは市民を人質に取る。</span><span class="ch-who"><a href="../../../ja/d/fritz-lang/">フリッツ・ラング</a>　1943</span><span class="ch-where">プラハ</span></li><li class="ch-card"><span class="ch-era">物語の年　1942</span><a class="ch-title" href="../../../ja/d/douglas-sirk/#f5">ヒットラーの狂人</a><span class="ch-note">1942年、ハイドリヒが暗殺されたあと、チェコのリディツェ村に、ナチスが報復に向かう。</span><span class="ch-who"><a href="../../../ja/d/douglas-sirk/">ダグラス・サーク</a>　1943</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1942</span><a class="ch-title" href="../../../ja/d/alexander-sokurov/#f7">モレク神</a><span class="ch-note">1942年、ヒトラーと、愛人エヴァ・ブラウンが、アルプスの別荘で過ごす日々を、描く。</span><span class="ch-who"><a href="../../../ja/d/alexander-sokurov/">アレクサンドル・ソクーロフ</a>　1999</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1942–1944</span><a class="ch-title" href="../../../ja/d/george-stevens/#f29">アンネの日記</a><span class="ch-note">アムステルダムで、ユダヤ人の一家が、ほかの人たちと、建物の隠れ家で息をひそめて暮らす。</span><span class="ch-who"><a href="../../../ja/d/george-stevens/">ジョージ・スティーヴンス</a>　1959</span><span class="ch-where">アムステルダム</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/billy-wilder/#f9">第十七捕虜収容所</a><span class="ch-note">第2次大戦中のドイツの捕虜収容所で、アメリカ兵たちが、仲間の中の密告者を、探しはじめる。</span><span class="ch-who"><a href="../../../ja/d/billy-wilder/">ビリー・ワイルダー</a>　1953</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/andrzej-wajda/#f1">地下水道</a><span class="ch-note">1944年、ワルシャワ蜂起の終わりに、部隊の兵士たちが、地下水道を通って逃れようとする。</span><span class="ch-who"><a href="../../../ja/d/andrzej-wajda/">アンジェイ・ワイダ</a>　1957</span><span class="ch-where">ワルシャワ</span></li><li class="ch-card"><span class="ch-era">物語の年　1945</span><a class="ch-title" href="../../../ja/d/otakar-vavra/#f5">Silent Barricade</a><span class="ch-note">1945年5月、プラハの蜂起で、市民たちが、バリケードを築いて、ドイツ軍と戦う。</span><span class="ch-who"><a href="../../../ja/d/otakar-vavra/">オタカル・ヴァーヴラ</a>　1949</span><span class="ch-where">プラハ</span></li><li class="ch-card"><span class="ch-era">物語の年　1945</span><a class="ch-title" href="../../../ja/d/andrzej-wajda/#f9">戦いのあとの風景</a><span class="ch-note">1945年、解放された収容所で、詩を愛する元囚人の青年が、1人の少女に出会う。</span><span class="ch-who"><a href="../../../ja/d/andrzej-wajda/">アンジェイ・ワイダ</a>　1970</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1945</span><a class="ch-title" href="../../../ja/d/steven-soderbergh/#f15">さらば、ベルリン</a><span class="ch-note">1945年、ポツダム会談を、取材しにベルリンに来た米国の記者が、昔の恋人の行方を、追う。</span><span class="ch-who"><a href="../../../ja/d/steven-soderbergh/">スティーヴン・ソダーバーグ</a>　2006</span><span class="ch-where">ベルリン</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

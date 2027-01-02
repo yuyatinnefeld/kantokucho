@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>失われた10年、バブルのあと｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="景気が冷え、大きな地震と事件がつづいた。90年代の日本を、映画は、静かな不安として撮った。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/japan-lost-decade/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/japan-lost-decade/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/japan-lost-decade/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="失われた10年、バブルのあと｜舞台｜監督帳">
+<meta property="og:description" content="景気が冷え、大きな地震と事件がつづいた。90年代の日本を、映画は、静かな不安として撮った。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/japan-lost-decade/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/japan-lost-decade/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../jp/">日本</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1991</span><i></i><span>2000</span></div>
+  <h1>失われた10年、バブルのあと</h1>
+  <p class="ch-lead">景気が冷え、大きな地震と事件がつづいた。90年代の日本を、映画は、静かな不安として撮った。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1980年代の終わりにふくらんだバブル景気は、1990年代のはじめに終わり、地価や株価が下がっていった。貸したお金が返ってこない銀行が増え、1997年11月には、北海道拓殖銀行と山一證券が破綻した。この長い不況は、のちに「失われた10年」と呼ばれた。</p><p>1995年1月17日、阪神・淡路大震災が起こり、神戸を中心に、6000人をこえる人が亡くなった。3月20日には、東京の地下鉄にサリンがまかれ、オウム真理教の信者による事件として、13人が亡くなった。</p><p>就職が難しくなった若い世代が、増えていった。町の風景は、あまり変わらないまま、先の見えない気分が、暮らしにひろがっていった。</p><p>日本の映画は、この時期に、海外の映画祭で、あらためて注目された。ホラーやアニメも、世界に広がりはじめた。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1991</span><span class="ch-t">バブル景気が終わり、地価が下がりはじめる（「失われた10年」のはじまり） <a class="ch-src" href="https://en.wikipedia.org/wiki/Lost_Decades" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1995</span><span class="ch-t">1月17日、阪神・淡路大震災。3月20日、東京の地下鉄サリン事件 <a class="ch-src" href="https://en.wikipedia.org/wiki/Great_Hanshin_earthquake" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1997</span><span class="ch-t">11月、北海道拓殖銀行と山一證券が破綻する <a class="ch-src" href="https://en.wikipedia.org/wiki/Yamaichi_Securities" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>この十年の映画は、大きな出来事より、そのあとの静けさを撮った。<a href="../../../ja/d/kitano-takeshi/">北野</a>の<a href="../../../ja/d/kitano-takeshi/#f3">『ソナチネ』</a>（1993）と<a href="../../../ja/d/kitano-takeshi/#f6">『HANA-BI』</a>（1997）は、暴力と、死を待つ人の静けさを撮った。<a href="../../../ja/d/iwai-shunji/">岩井</a>の<a href="../../../ja/d/iwai-shunji/#f0">『Love Letter』</a>（1995）は、亡くなった人に宛てた手紙を、神戸と小樽の間で行き来させた。</p><p>ホラーとアニメも、この時代に育った。<a href="../../../ja/d/kurosawa-kiyoshi/">黒沢清</a>の<a href="../../../ja/d/kurosawa-kiyoshi/#f5">『CURE』</a>（1997）、<a href="../../../ja/d/nakata-hideo/">中田</a>の<a href="../../../ja/d/nakata-hideo/#f1">『リング』</a>（1998）、<a href="../../../ja/d/miike-takashi/">三池</a>の<a href="../../../ja/d/miike-takashi/#f7">『オーディション』</a>（1999）、<a href="../../../ja/d/kon-satoshi/">今敏</a>の<a href="../../../ja/d/kon-satoshi/#f0">『PERFECT BLUE』</a>（1997）は、東京の暮らしの中の、見えない不安を撮った。作風は、静かな暴力、都市伝説のホラー、アニメの心理劇にわかれる。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>33本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f6">HANA-BI</a><span class="ch-note">刑事だった男が、病気の妻を連れて、借金と、身近な人の不幸に追われながら、旅に出る。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　1997</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kurosawa-kiyoshi/#f5">CURE</a><span class="ch-note">東京で、被害者に同じ傷のある殺人が続き、刑事が、記憶のない男を追う。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-kiyoshi/">黒沢清</a>　1997</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/nakata-hideo/#f1">リング</a><span class="ch-note">見た人は1週間後に死ぬというビデオの噂を、女性の記者が調べる。</span><span class="ch-who"><a href="../../../ja/d/nakata-hideo/">中田秀夫</a>　1998</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/iwai-shunji/#f0">Love Letter</a><span class="ch-note">亡くなった恋人に宛てた手紙が、同姓同名の女性に届き、2人が文通をはじめる。</span><span class="ch-who"><a href="../../../ja/d/iwai-shunji/">岩井俊二</a>　1995</span><span class="ch-where">神戸</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kon-satoshi/#f0">PERFECT BLUE</a><span class="ch-note">アイドル歌手をやめて女優になった女性が、ファンの視線と、自分の役に追いつめられる。</span><span class="ch-who"><a href="../../../ja/d/kon-satoshi/">今敏</a>　1997</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f3">ソナチネ</a><span class="ch-note">沖縄に送られたやくざの一団が、抗争の合間に、海辺で日々を過ごす。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　1993</span><span class="ch-where">沖縄</span></li></ul>
+  <details class="ch-more"><summary>残りの27本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f2">あの夏、いちばん静かな海。</a><span class="ch-note">耳の聞こえない青年が、拾ったサーフボードをきっかけに、サーフィンに打ちこむ。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　1991</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/clara-law/#f0">秋月</a><span class="ch-note">返還前の香港で、観光に来た日本人の青年と、カナダへの移住を控えた女子高生が出会う。</span><span class="ch-who"><a href="../../../ja/d/clara-law/">クララ・ロー</a>　1992</span><span class="ch-where">香港、東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/shinji-somai/#f9">お引越し</a><span class="ch-note">両親が別居した京都の小学6年生の少女が、家族のかたちに向きあう。</span><span class="ch-who"><a href="../../../ja/d/shinji-somai/">相米慎二</a>　1993</span><span class="ch-where">京都</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/hashiguchi-ryosuke/#f0">渚のシンドバッド</a><span class="ch-note">海辺の町の高校生たちが、友情と恋のあいだで、自分の気持ちにとまどう。</span><span class="ch-who"><a href="../../../ja/d/hashiguchi-ryosuke/">橋口亮輔</a>　1995</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f8">オーディション</a><span class="ch-note">妻を亡くした男が、映画のオーディションを装って、再婚の相手を探す。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　1999</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1993–2001</span><a class="ch-title" href="../../../ja/d/hashiguchi-ryosuke/#f2">ぐるりのこと。</a><span class="ch-note">1990年代の東京で、法廷画家になった夫と、妻が、子を亡くしたあとの暮らしを支えあう。</span><span class="ch-who"><a href="../../../ja/d/hashiguchi-ryosuke/">橋口亮輔</a>　2008</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f1">3-4x10月</a><span class="ch-note">草野球の青年が、やくざと関わり、拳銃を買いに、沖縄へ行く。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　1990</span><span class="ch-where">沖縄</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kurosawa-akira/#f27">八月の狂詩曲</a><span class="ch-note">長崎の祖母が、夏休みに来た孫たちと過ごし、原爆の記憶を語る。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-akira/">黒澤明</a>　1991</span><span class="ch-where">長崎</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kurosawa-kiyoshi/#f3">地獄の警備員</a><span class="ch-note">美術品を扱う会社のビルに、元力士の警備員が雇われ、社員に異変が起こる。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-kiyoshi/">黒沢清</a>　1992</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/itami-juzo/#f5">ミンボーの女</a><span class="ch-note">ホテルが、やくざ対策のために、暴力に強い女性弁護士を雇う。</span><span class="ch-who"><a href="../../../ja/d/itami-juzo/">伊丹十三</a>　1992</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/shinji-somai/#f10">夏の庭 The Friends</a><span class="ch-note">小学生の少年3人が、ひとりで暮らす老人を、見守るようになる。</span><span class="ch-who"><a href="../../../ja/d/shinji-somai/">相米慎二</a>　1994</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f0">新宿黒社会 チャイナ・マフィア戦争</a><span class="ch-note">新宿で、刑事が、中国系の犯罪組織を追う。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　1995</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/tsukamoto-shinya/#f2">東京フィスト</a><span class="ch-note">会社員の男が、旧友のボクサーに婚約者を奪われ、ボクシングをはじめる。</span><span class="ch-who"><a href="../../../ja/d/tsukamoto-shinya/">塚本晋也</a>　1995</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/itami-juzo/#f7">静かな生活</a><span class="ch-note">父が家を空けているあいだ、娘が、知的障害のある兄と暮らす。</span><span class="ch-who"><a href="../../../ja/d/itami-juzo/">伊丹十三</a>　1995</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/koreeda-hirokazu/#f0">幻の光</a><span class="ch-note">前の夫を亡くした女性が、再婚して、能登の海辺の町で暮らす。</span><span class="ch-who"><a href="../../../ja/d/koreeda-hirokazu/">是枝裕和</a>　1995</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/itami-juzo/#f8">スーパーの女</a><span class="ch-note">つぶれかけた町のスーパーを、やり手の女性が立て直そうとする。</span><span class="ch-who"><a href="../../../ja/d/itami-juzo/">伊丹十三</a>　1996</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f5">キッズ・リターン</a><span class="ch-note">高校をやめた2人の青年が、ボクサーと、やくざの道に、それぞれ進む。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　1996</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/itami-juzo/#f9">マルタイの女</a><span class="ch-note">殺人事件の目撃者になった女優を、警察が警護する。</span><span class="ch-who"><a href="../../../ja/d/itami-juzo/">伊丹十三</a>　1997</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/anno-hideaki/#f1">ラブ&amp;ポップ</a><span class="ch-note">指輪がほしい女子高生が、渋谷で、知らない男とのデートに出かける。</span><span class="ch-who"><a href="../../../ja/d/anno-hideaki/">庵野秀明</a>　1998</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/iwai-shunji/#f3">四月物語</a><span class="ch-note">北海道から東京に出てきた女子大生が、春の新しい暮らしをはじめる。</span><span class="ch-who"><a href="../../../ja/d/iwai-shunji/">岩井俊二</a>　1998</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kurosawa-kiyoshi/#f6">蛇の道</a><span class="ch-note">娘を殺された男が、復讐のために、別の男とともに、関係者をさらう。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-kiyoshi/">黒沢清</a>　1998</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f5">中国の鳥人</a><span class="ch-note">日本の会社員とやくざが、雲南省の山奥へ、翡翠を探しに向かう。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　1998</span><span class="ch-where">東京、田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kurosawa-kiyoshi/#f8">ニンゲン合格</a><span class="ch-note">10年間の昏睡から目覚めた男が、家族と、変わった世の中に戻る。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-kiyoshi/">黒沢清</a>　1998</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/miike-takashi/#f7">DEAD OR ALIVE 犯罪者</a><span class="ch-note">新宿で、刑事と、中国系のやくざの男が、対立する。</span><span class="ch-who"><a href="../../../ja/d/miike-takashi/">三池崇史</a>　1999</span><span class="ch-where">東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kitano-takeshi/#f7">菊次郎の夏</a><span class="ch-note">小学生の少年が、夏休みに、母を探して、近所の中年の男と旅に出る。</span><span class="ch-who"><a href="../../../ja/d/kitano-takeshi/">北野武</a>　1999</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1990–1999</span><a class="ch-title" href="../../../ja/d/kurosawa-kiyoshi/#f9">カリスマ</a><span class="ch-note">人質事件のあと、森に逃れた刑事が、一本の奇妙な木をめぐる争いに巻きこまれる。</span><span class="ch-who"><a href="../../../ja/d/kurosawa-kiyoshi/">黒沢清</a>　1999</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1999</span><a class="ch-title" href="../../../ja/d/oshii-mamoru/#f1">機動警察パトレイバー the Movie</a><span class="ch-note">1999年の東京で、作業用ロボットが次々に暴走し、警察の特車隊が原因を追う。</span><span class="ch-who"><a href="../../../ja/d/oshii-mamoru/">押井守</a>　1989</span><span class="ch-where">東京</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

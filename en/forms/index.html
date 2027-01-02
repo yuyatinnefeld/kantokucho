@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forms — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Explore directors through how their films are made: documentary, animation, experimental film and silent cinema.">
+<link rel="canonical" href="https://kantokucho.com/en/forms/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/forms/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/forms/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Forms — Kantokuchō">
+<meta property="og:description" content="Explore directors through how their films are made: documentary, animation, experimental film and silent cinema.">
+<meta property="og:url" content="https://kantokucho.com/en/forms/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/directors.css">
+
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../en/milieu/">Milieu</a><a href="../../en/roots/">Roots</a><a href="../../en/faves/">Faves</a><a href="../../en/m/">Waves</a><a href="../../en/shelves/">Shelf</a><a href="../../en/year/">Year</a><a href="../../en/awards/">Fests</a><a href="../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../ja/forms/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="page-intro tag-guide-intro">
+  <h1>Forms</h1>
+  <p>Explore directors through how their films are made: documentary, animation, experimental film and silent cinema.</p>
+  <p class="tag-guide-note">Genre is the shape of a story; form is the way a film is made. A director can work in both.</p>
+  <nav class="tag-guide-index" aria-label="Browse forms"><a href="#animation">Animation</a><a href="#documentary">Documentary</a><a href="#experimental">Experimental</a><a href="#silent">Silent</a></nav>
+</section>
+<div class="tag-guide-list"><section class="tag-guide-entry" id="animation">
+  <div class="tag-guide-entry-heading"><h2>Animation</h2><span>19 directors</span></div>
+  <div class="tag-guide-explanation">
+    <p>Films made by moving drawings, puppets or computer images frame by frame.</p><p><strong>What to look for</strong>Movement and worlds live action cannot capture, and the feeling carried by line and colour.</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">View directors</span><span class="tag-guide-toggle-hide">Hide directors</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/ari-folman/">Ari Folman</a></li><li><a href="../d/chang-yi/">Chang Yi</a></li><li><a href="../d/miyazaki-hayao/">Hayao Miyazaki</a></li><li><a href="../d/anno-hideaki/">Hideaki Anno</a></li><li><a href="../d/takahata-isao/">Isao Takahata</a></li><li><a href="../d/jonas-poher-rasmussen/">Jonas Poher Rasmussen</a></li><li><a href="../d/otomo-katsuhiro/">Katsuhiro Otomo</a></li><li><a href="../d/kadowaki-kohei/">Kōhei Kadowaki</a></li><li><a href="../d/lotte-reiniger/">Lotte Reiniger</a></li><li><a href="../d/shinkai-makoto/">Makoto Shinkai</a></li><li><a href="../d/hosoda-mamoru/">Mamoru Hosoda</a></li><li><a href="../d/oshii-mamoru/">Mamoru Oshii</a></li><li><a href="../d/marjane-satrapi/">Marjane Satrapi</a></li><li><a href="../d/norman-mclaren/">Norman McLaren</a></li><li><a href="../d/paul-grimault/">Paul Grimault</a></li><li><a href="../d/kon-satoshi/">Satoshi Kon</a></li><li><a href="../d/katabuchi-sunao/">Sunao Katabuchi</a></li><li><a href="../d/ugo-bienvenu/">Ugo Bienvenu</a></li><li><a href="../d/walt-disney/">Walt Disney</a></li></ul>
+</details>
+</section>
+<section class="tag-guide-entry" id="documentary">
+  <div class="tag-guide-entry-heading"><h2>Documentary</h2><span>43 directors</span></div>
+  <div class="tag-guide-explanation">
+    <p>Films that record real people and events and speak through them.</p><p><strong>What to look for</strong>The distance between filmmaker and subject, and how editing and structure shape what is true.</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">View directors</span><span class="tag-guide-toggle-hide">Hide directors</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/asif-kapadia/">Asif Kapadia</a></li><li><a href="../d/chris-marker/">Chris Marker</a></li><li><a href="../d/claude-lanzmann/">Claude Lanzmann</a></li><li><a href="../d/dziga-vertov/">Dziga Vertov</a></li><li><a href="../d/eduardo-coutinho/">Eduardo Coutinho</a></li><li><a href="../d/errol-morris/">Errol Morris</a></li><li><a href="../d/fernando-birri/">Fernando Birri</a></li><li><a href="../d/fernando-solanas/">Fernando Solanas</a></li><li><a href="../d/frederick-wiseman/">Frederick Wiseman</a></li><li><a href="../d/gianfranco-rosi/">Gianfranco Rosi</a></li><li><a href="../d/harun-farocki/">Harun Farocki</a></li><li><a href="../d/jacques-yves-cousteau/">Jacques-Yves Cousteau</a></li><li><a href="../d/jean-rouch/">Jean Rouch</a></li><li><a href="../d/jean-marie-straub/">Jean-Marie Straub</a></li><li><a href="../d/jennie-livingston/">Jennie Livingston</a></li><li><a href="../d/joao-moreira-salles/">João Moreira Salles</a></li><li><a href="../d/jocelyne-saab/">Jocelyne Saab</a></li><li><a href="../d/jonas-mekas/">Jonas Mekas</a></li><li><a href="../d/jonas-poher-rasmussen/">Jonas Poher Rasmussen</a></li><li><a href="../d/joshua-oppenheimer/">Joshua Oppenheimer</a></li><li><a href="../d/soda-kazuhiro/">Kazuhiro Soda</a></li><li><a href="../d/hara-kazuo/">Kazuo Hara</a></li><li><a href="../d/laura-poitras/">Laura Poitras</a></li><li><a href="../d/lionel-rogosin/">Lionel Rogosin</a></li><li><a href="../d/maite-alberdi/">Maite Alberdi</a></li><li><a href="../d/michael-moore/">Michael Moore</a></li><li><a href="../d/mikhail-romm/">Mikhail Romm</a></li><li><a href="../d/nicolas-philibert/">Nicolas Philibert</a></li><li><a href="../d/tsuchimoto-noriaki/">Noriaki Tsuchimoto</a></li><li><a href="../d/omar-amiralay/">Omar Amiralay</a></li><li><a href="../d/patricio-guzman/">Patricio Guzmán</a></li><li><a href="../d/patrick-keiller/">Patrick Keiller</a></li><li><a href="../d/raoul-peck/">Raoul Peck</a></li><li><a href="../d/raymond-depardon/">Raymond Depardon</a></li><li><a href="../d/rithy-panh/">Rithy Panh</a></li><li><a href="../d/robert-j-flaherty/">Robert J. Flaherty</a></li><li><a href="../d/santiago-alvarez/">Santiago Álvarez</a></li><li><a href="../d/sergei-loznitsa/">Sergei Loznitsa</a></li><li><a href="../d/ogawa-shinsuke/">Shinsuke Ogawa</a></li><li><a href="../d/victor-kossakovsky/">Victor Kossakovsky</a></li><li><a href="../d/walter-ruttmann/">Walter Ruttmann</a></li><li><a href="../d/wang-bing/">Wang Bing</a></li><li><a href="../d/zhu-shengze/">Zhu Shengze</a></li></ul>
+</details>
+</section>
+<section class="tag-guide-entry" id="experimental">
+  <div class="tag-guide-entry-heading"><h2>Experimental</h2><span>19 directors</span></div>
+  <div class="tag-guide-explanation">
+    <p>Films that depart from story and convention to explore the image itself.</p><p><strong>What to look for</strong>How familiar ways of joining time and space are broken and rebuilt.</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">View directors</span><span class="tag-guide-toggle-hide">Hide directors</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/alexander-hackenschmied/">Alexander Hackenschmied</a></li><li><a href="../d/amos-poe/">Amos Poe</a></li><li><a href="../d/chris-marker/">Chris Marker</a></li><li><a href="../d/daniele-huillet/">Danièle Huillet</a></li><li><a href="../d/derek-jarman/">Derek Jarman</a></li><li><a href="../d/harun-farocki/">Harun Farocki</a></li><li><a href="../d/jean-marie-straub/">Jean-Marie Straub</a></li><li><a href="../d/jonas-mekas/">Jonas Mekas</a></li><li><a href="../d/julio-bressane/">Júlio Bressane</a></li><li><a href="../d/kenneth-anger/">Kenneth Anger</a></li><li><a href="../d/man-ray/">Man Ray</a></li><li><a href="../d/maya-deren/">Maya Deren</a></li><li><a href="../d/michael-snow/">Michael Snow</a></li><li><a href="../d/norman-mclaren/">Norman McLaren</a></li><li><a href="../d/patrick-keiller/">Patrick Keiller</a></li><li><a href="../d/terayama-shuji/">Shūji Terayama</a></li><li><a href="../d/stan-brakhage/">Stan Brakhage</a></li><li><a href="../d/matsumoto-toshio/">Toshio Matsumoto</a></li><li><a href="../d/walter-ruttmann/">Walter Ruttmann</a></li></ul>
+</details>
+</section>
+<section class="tag-guide-entry" id="silent">
+  <div class="tag-guide-entry-heading"><h2>Silent</h2><span>33 directors</span></div>
+  <div class="tag-guide-explanation">
+    <p>Films made mainly before recorded sound.</p><p><strong>What to look for</strong>The power of faces, gesture and editing without dialogue, in the era when film grammar was formed.</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">View directors</span><span class="tag-guide-toggle-hide">Hide directors</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/abel-gance/">Abel Gance</a></li><li><a href="../d/alexander-dovzhenko/">Alexander Dovzhenko</a></li><li><a href="../d/alice-guy-blache/">Alice Guy-Blaché</a></li><li><a href="../d/buster-keaton/">Buster Keaton</a></li><li><a href="../d/cai-chusheng/">Cai Chusheng</a></li><li><a href="../d/carl-theodor-dreyer/">Carl Theodor Dreyer</a></li><li><a href="../d/charlie-chaplin/">Charlie Chaplin</a></li><li><a href="../d/d-w-griffith/">D. W. Griffith</a></li><li><a href="../d/ito-daisuke/">Daisuke Itō</a></li><li><a href="../d/dziga-vertov/">Dziga Vertov</a></li><li><a href="../d/erich-von-stroheim/">Erich von Stroheim</a></li><li><a href="../d/f-w-murnau/">F. W. Murnau</a></li><li><a href="../d/fritz-lang/">Fritz Lang</a></li><li><a href="../d/georges-melies/">Georges Méliès</a></li><li><a href="../d/giovanni-pastrone/">Giovanni Pastrone</a></li><li><a href="../d/harold-lloyd/">Harold Lloyd</a></li><li><a href="../d/jean-epstein/">Jean Epstein</a></li><li><a href="../d/lev-kuleshov/">Lev Kuleshov</a></li><li><a href="../d/lotte-reiniger/">Lotte Reiniger</a></li><li><a href="../d/louis-feuillade/">Louis Feuillade</a></li><li><a href="../d/man-ray/">Man Ray</a></li><li><a href="../d/mauritz-stiller/">Mauritz Stiller</a></li><li><a href="../d/max-linder/">Max Linder</a></li><li><a href="../d/paul-leni/">Paul Leni</a></li><li><a href="../d/paul-wegener/">Paul Wegener</a></li><li><a href="../d/robert-j-flaherty/">Robert J. Flaherty</a></li><li><a href="../d/robert-wiene/">Robert Wiene</a></li><li><a href="../d/sergei-eisenstein/">Sergei Eisenstein</a></li><li><a href="../d/sun-yu/">Sun Yu</a></li><li><a href="../d/kinugasa-teinosuke/">Teinosuke Kinugasa</a></li><li><a href="../d/victor-sjostrom/">Victor Sjöström</a></li><li><a href="../d/vsevolod-pudovkin/">Vsevolod Pudovkin</a></li><li><a href="../d/walter-ruttmann/">Walter Ruttmann</a></li></ul>
+</details>
+</section></div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../en/">監督帳</a></li><li><a href="../../en/milieu/">Milieu</a></li><li><a href="../../en/roots/">Roots</a></li><li><a href="../../en/faves/">Faves</a></li><li><a href="../../en/m/">Waves</a></li><li><a href="../../en/shelves/">Shelf</a></li><li><a href="../../en/identity/">Artistic identities</a></li><li><a href="../../en/genres/">Genres</a></li><li><a href="../../en/settings/">Settings</a></li><li><a href="../../en/forms/">Forms</a></li><li><a href="../../en/studios/">Studios</a></li><li><a href="../../en/themes/">Themes</a></li><li><a href="../../en/year/">Year</a></li><li><a href="../../en/awards/">Fests</a></li><li><a href="../../en/quiz/">Quiz</a></li><li><a href="../../en/watchlist/">List</a></li><li><a href="../../en/search/">Search</a></li><li><a href="../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../assets/kdata.js"></script>
+<script src="../../assets/kancho.js" data-lang="en" data-home="../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

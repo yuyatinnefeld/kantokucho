@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ニュー・ハリウッド｜仲間｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="撮影所の力が弱まり、若い監督が主導権を握った時代。1967–1980頃。ロバート・アルトマン、フランシス・フォード・コッポラ、ブライアン・デ・パルマほか、7人の監督。">
+<link rel="canonical" href="https://kantokucho.com/ja/m/new-hollywood/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/new-hollywood/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/new-hollywood/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ニュー・ハリウッド｜仲間｜監督帳">
+<meta property="og:description" content="撮影所の力が弱まり、若い監督が主導権を握った時代。1967–1980頃。ロバート・アルトマン、フランシス・フォード・コッポラ、ブライアン・デ・パルマほか、7人の監督。">
+<meta property="og:url" content="https://kantokucho.com/ja/m/new-hollywood/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/" aria-current="page">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/m/new-hollywood/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<p class="back"><a href="../">← 仲間の一覧</a></p>
+<section class="mv-hero" style="--g:#C08A1E">
+  <p class="en" lang="en">New Hollywood</p>
+  <h1><span class="gdot"></span>ニュー・ハリウッド</h1>
+  <p class="meta"><span>1967–1980頃</span><span>7人</span><span>出典: <a href="https://en.wikipedia.org/wiki/New_Hollywood" rel="noopener">Wikipedia</a></span></p>
+  <p class="about">撮影所の力が弱まり、若い監督が主導権を握った時代</p>
+  <p class="history">テレビの普及や大作の不振で旧来の撮影所が揺らぐなか、若い世代が新しい観客と映画文化を持ち込んだ。反英雄や曖昧な結末、ロケ撮影を取り入れ、監督主導の個性的な映画を大手スタジオの枠内で実現した。</p>
+  <p class="first"><span class="lbl">まずはこの一本</span>『<a href="../../d/martin-scorsese/#f4+">タクシードライバー</a>』（<a href="../../d/martin-scorsese/">マーティン・スコセッシ</a>、1976）</p>
+  <div class="mv-detail">
+    <section><h3>生まれた経緯</h3><p>1960年代、テレビの普及と観客の減少で、ハリウッドの撮影所の体制はゆらいでいた。1968年には、映画製作倫理規定にかわって、年齢制限の格付け制度が始まり、表現の幅が広がった。</p><p>『俺たちに明日はない』（1967年）、『卒業』（1967年）、『イージー・ライダー』（1969年）が、若い観客に受けると示した。映画学校で学んだコッポラ、スコセッシ、スピルバーグらが現れ、1970年代の「ニュー・ハリウッド」になった。1975年の『ジョーズ』や1977年の『スター・ウォーズ』で、大作中心の映画づくりに移っていく。</p></section>
+    <section><h3>何が新しかったか</h3><ul><li>監督が最終的な編集権をにぎり、作家として語るようになった。</li><li>正義の英雄ではなく、迷い、傷つき、道徳的にあいまいな主人公を描いた。</li><li>暴力や性を、それまでより率直に描いた。</li></ul></section>
+    <section><h3>撮影・編集の技法</h3><ul><li>撮影所のセットを離れた、現実の街でのロケ撮影。</li><li>手持ちカメラや、ズームレンズ。</li><li>ヨーロッパの新しい波から借りた、フリーズフレームや断片的な編集。</li><li>重なる台詞や、自然な環境音。</li></ul></section>
+  </div>
+  <dl class="mv-facts"><dt>主な舞台</dt><dd><a class="setting-tag" href="../../settings/#urban">都市</a></dd><dt>撮られた街</dt><dd><a class="place-tag" href="../../milieu/us/#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク 27</a><a class="place-tag" href="../../milieu/us/#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス 7</a><a class="place-tag" href="../../milieu/us/#map:texas" title="テキサスを舞台にした作品">テキサス 4</a><a class="place-tag" href="../../milieu/fr/#map:paris" title="パリを舞台にした作品">パリ 4</a><a class="place-tag" href="../../milieu/us/#map:washington-dc" title="ワシントンD.C.を舞台にした作品">ワシントンD.C. 4</a><a class="place-tag" href="../../milieu/galaxy/#map:far-galaxy" title="遠い銀河を舞台にした作品">遠い銀河 4</a></dd></dl>
+  <p class="mv-era-go"><a href="../../milieu/vietnam-war/"><span class="k">この運動が生まれた時代を読む</span><span class="n">ベトナム戦争</span><span class="ar" aria-hidden="true">→</span></a><a href="../../milieu/los-angeles-1970-89/"><span class="k">この運動が生まれた時代を読む</span><span class="n">70〜80年代のLA</span><span class="ar" aria-hidden="true">→</span></a><a href="../../milieu/new-york-decline/"><span class="k">この運動が生まれた時代を読む</span><span class="n">荒廃期のニューヨーク</span><span class="ar" aria-hidden="true">→</span></a></p>
+</section>
+<section style="--g:#C08A1E"><h2 class="rule">監督</h2><p class="guide">この運動の核となった表現上の個性は『<a href="../../identity/#realism">現実主義</a>・<a href="../../identity/#social-critical">社会批評</a>・<a href="../../identity/#existentialism">実存主義</a>』であり、その思想は以下の監督たちへ受け継がれました</p><ul class="people"><li>
+  <p class="ft"><a href="../../d/robert-altman/#f1+">『M★A★S★H マッシュ』</a><a class="y" href="../../year/#1970">1970</a></p>
+  <p class="line" lang="ja">重なる会話と群像で、アメリカを丸ごと撮る</p>
+  <p class="who"><a href="../../d/robert-altman/">ロバート・アルトマン</a><span class="sub">1925–2006 · アメリカ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/francis-ford-coppola/#f1+">『大人になれば…』</a><a class="y" href="../../year/#1966">1966</a></p>
+  <p class="line" lang="ja">壮大なファミリーの物語を破産覚悟で撮りきる</p>
+  <p class="who"><a href="../../d/francis-ford-coppola/">フランシス・フォード・コッポラ</a><span class="sub">1939– · アメリカ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/brian-de-palma/#f0+">『グリーティングス』</a><a class="y" href="../../year/#1968">1968</a></p>
+  <p class="line" lang="ja">画面を二つに割り、ヒッチコックを過剰にする</p>
+  <p class="who"><a href="../../d/brian-de-palma/">ブライアン・デ・パルマ</a><span class="sub">1940– · アメリカ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/martin-scorsese/#f0+">『ドアをノックするのは誰?』</a><a class="y" href="../../year/#1967">1967</a></p>
+  <p class="line" lang="ja">野郎の罪と魂の救済を、ロックに刻む</p>
+  <p class="who"><a href="../../d/martin-scorsese/">マーティン・スコセッシ</a><span class="sub">1942– · アメリカ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/terrence-malick/#f0+">『地獄の逃避行』</a><a class="y" href="../../year/#1973">1973</a></p>
+  <p class="line" lang="ja">夕暮れの草原で、ささやきと祈りを重ねる</p>
+  <p class="who"><a href="../../d/terrence-malick/">テレンス・マリック</a><span class="sub">1943– · アメリカ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/george-lucas/#f0+">『THX 1138』</a><a class="y" href="../../year/#1971">1971</a></p>
+  <p class="line" lang="ja">遠い昔の銀河で、少年の冒険を神話にする</p>
+  <p class="who"><a href="../../d/george-lucas/">ジョージ・ルーカス</a><span class="sub">1944– · アメリカ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/steven-spielberg/#f0+">『激突!』</a><a class="y" href="../../year/#1971">1971</a></p>
+  <p class="line" lang="ja">空を見上げる子どもの顔で、驚きを撮る</p>
+  <p class="who"><a href="../../d/steven-spielberg/">スティーヴン・スピルバーグ</a><span class="sub">1946– · アメリカ</span></p>
+</li></ul></section>
+<section><h2 class="rule">仲間どうしの線</h2><ul class="edges"><li><a href="../../d/francis-ford-coppola/">フランシス・フォード・コッポラ</a><span class="arr">↔</span><a href="../../d/george-lucas/">ジョージ・ルーカス</a><span class="kind kind-work">共作 ↔</span><span class="what">アメリカン・ゾエトロープを共に興し、長編デビュー作『THX 1138』を製作した</span></li><li><a href="../../d/george-lucas/">ジョージ・ルーカス</a><span class="arr">→</span><a href="../../d/steven-spielberg/">スティーヴン・スピルバーグ</a><span class="kind kind-work">参加 →</span><span class="what">原案と製作総指揮で、スピルバーグに『レイダース』を撮らせた</span></li></ul></section>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

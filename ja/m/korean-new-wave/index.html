@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韓国ニューウェーブ｜仲間｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="検閲が緩んだあと、暴力と社会を大胆に撮った。1990年代後半–。イ・チャンドン、ホン・サンス、キム・ギドクほか、6人の監督。">
+<link rel="canonical" href="https://kantokucho.com/ja/m/korean-new-wave/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/korean-new-wave/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/korean-new-wave/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="韓国ニューウェーブ｜仲間｜監督帳">
+<meta property="og:description" content="検閲が緩んだあと、暴力と社会を大胆に撮った。1990年代後半–。イ・チャンドン、ホン・サンス、キム・ギドクほか、6人の監督。">
+<meta property="og:url" content="https://kantokucho.com/ja/m/korean-new-wave/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/" aria-current="page">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/m/korean-new-wave/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<p class="back"><a href="../">← 仲間の一覧</a></p>
+<section class="mv-hero" style="--g:#3D5A98">
+  <p class="en" lang="en">Korean New Wave</p>
+  <h1><span class="gdot"></span>韓国ニューウェーブ</h1>
+  <p class="meta"><span>1990年代後半–</span><span>6人</span><span>出典: <a href="https://en.wikipedia.org/wiki/Cinema_of_South_Korea" rel="noopener">Wikipedia</a></span></p>
+  <p class="about">検閲が緩んだあと、暴力と社会を大胆に撮った</p>
+  <p class="history">民主化と検閲の緩和、映画産業の再編が進むなか、1990年代以降の監督たちが新しい題材を開いた。社会批評と娯楽ジャンルを大胆に交差させ、家族、階級、暴力などの題材を独自の映像表現で描いた。</p>
+  <p class="first"><span class="lbl">まずはこの一本</span>『<a href="../../d/bong-joon-ho/#f1+">殺人の追憶</a>』（<a href="../../d/bong-joon-ho/">ポン・ジュノ</a>、2003）</p>
+  <div class="mv-detail">
+    <section><h3>生まれた経緯</h3><p>1987年の民主化のあと、検閲が少しずつゆるみ、1996年には、憲法裁判所が、上映前の検閲を違憲とした。1990年代には、大企業の資金が映画に入り、映画産業が組み替えられた。</p><p>1999年の『シュリ』や、2000年の『JSA』のヒットで、韓国映画が国内の観客をつかんだ。パク・チャヌク、ポン・ジュノ、イ・チャンドンらが、国際的に知られるようになった。</p></section>
+    <section><h3>何が新しかったか</h3><ul><li>社会批評と、娯楽のジャンルを、大胆に重ねた。</li><li>家族、階級、暴力といった題材を、ジャンル映画の形で描いた。</li><li>検閲のゆるみで、それまで描けなかった歴史や性が、主題になった。</li></ul></section>
+    <section><h3>撮影・編集の技法</h3><ul><li>ジャンルを横断し、笑いと恐怖が、場面の中で急に入れかわる。</li><li>『オールド・ボーイ』の廊下の長回しのような、設計された大きな場面。</li><li>階層を示す、空間の使い方（高い所と低い所、半地下など）。</li><li>細かく作り込んだ映像と、音楽。</li></ul></section>
+  </div>
+  <dl class="mv-facts"><dt>主な舞台</dt><dd><a class="setting-tag" href="../../settings/#urban">都市</a></dd><dt>撮られた街</dt><dd><a class="place-tag" href="../../milieu/kr/#map:seoul" title="ソウルを舞台にした作品">ソウル 34</a><a class="place-tag" href="../../milieu/kr/#map:korea-countryside" title="田舎・地方を舞台にした作品">田舎・地方 16</a><a class="place-tag" href="../../milieu/fr/#map:paris" title="パリを舞台にした作品">パリ 2</a><a class="place-tag" href="../../milieu/kr/#map:gangwon" title="江原道を舞台にした作品">江原道 2</a><a class="place-tag" href="../../milieu/kr/#map:jeju" title="済州島を舞台にした作品">済州島 2</a><a class="place-tag" href="../../milieu/fr/#map:cannes" title="カンヌを舞台にした作品">カンヌ 1</a></dd></dl>
+  <p class="mv-era-go"><a href="../../milieu/south-korea-military-rule/"><span class="k">この運動が生まれた時代を読む</span><span class="n">軍事政権下の韓国</span><span class="ar" aria-hidden="true">→</span></a></p>
+</section>
+<section style="--g:#3D5A98"><h2 class="rule">監督</h2><p class="guide">この運動の核となった表現上の個性は『<a href="../../identity/#social-critical">社会批評</a>・<a href="../../identity/#formalism">映画形式</a>・<a href="../../identity/#absurdism">不条理主義</a>』であり、その思想は以下の監督たちへ受け継がれました</p><ul class="people"><li>
+  <p class="ft"><a href="../../d/lee-chang-dong/#f0+">『グリーンフィッシュ』</a><a class="y" href="../../year/#1997">1997</a></p>
+  <p class="line" lang="ja">救いのない現実に、密かな陽を探す</p>
+  <p class="who"><a href="../../d/lee-chang-dong/">イ・チャンドン</a><span class="sub">1954– · 韓国</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/hong-sang-soo/#f0+">『豚が井戸に落ちた日』</a><a class="y" href="../../year/#1996">1996</a></p>
+  <p class="line" lang="ja">酒と会話をくり返し、少しずつずらす</p>
+  <p class="who"><a href="../../d/hong-sang-soo/">ホン・サンス</a><span class="sub">1960– · 韓国</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/kim-ki-duk/#f0+">『鰐 ワニ』</a><a class="y" href="../../year/#1996">1996</a></p>
+  <p class="line" lang="ja">言葉の少ない暴力で、孤独な男女を撮る</p>
+  <p class="who"><a href="../../d/kim-ki-duk/">キム・ギドク</a><span class="sub">1960–2020 · 韓国</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/im-sang-soo/#f0+">『Girls&#39; Night Out』</a><a class="y" href="../../year/#1998">1998</a></p>
+  <p class="line" lang="ja">上流家庭と権力の裏側を、皮肉をこめて撮る</p>
+  <p class="who"><a href="../../d/im-sang-soo/">イム・サンス</a><span class="sub">1962– · 韓国</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/park-chan-wook/#f0+">『The Moon Is... the Sun&#39;s Dream』</a><a class="y" href="../../year/#1992">1992</a></p>
+  <p class="line" lang="ja">復讐を、いちばん美しい構図で見せる</p>
+  <p class="who"><a href="../../d/park-chan-wook/">パク・チャヌク</a><span class="sub">1963– · 韓国</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/bong-joon-ho/#f0+">『ほえる犬は噛まない』</a><a class="y" href="../../year/#2000">2000</a></p>
+  <p class="line" lang="ja">ジャンルを壊して、階段の上下で格差を描く</p>
+  <p class="who"><a href="../../d/bong-joon-ho/">ポン・ジュノ</a><span class="sub">1969– · 韓国</span></p>
+</li></ul></section>
+<section><h2 class="rule">仲間どうしの線</h2><ul class="edges"><li><a href="../../d/park-chan-wook/">パク・チャヌク</a><span class="arr">→</span><a href="../../d/bong-joon-ho/">ポン・ジュノ</a><span class="kind kind-work">参加 →</span><span class="what">『スノーピアサー』のプロデューサーを務めた</span></li></ul></section>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スペイン内戦とフランコ体制｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="内戦のあと、36年のあいだ、ひとつの体制が続いた。沈黙の時代を、映画は、子どもの目や、おとぎ話にこめて撮った。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/civil-war-franco-spain/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/civil-war-franco-spain/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/civil-war-franco-spain/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="スペイン内戦とフランコ体制｜舞台｜監督帳">
+<meta property="og:description" content="内戦のあと、36年のあいだ、ひとつの体制が続いた。沈黙の時代を、映画は、子どもの目や、おとぎ話にこめて撮った。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/civil-war-franco-spain/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/civil-war-franco-spain/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../es/">スペイン</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1936</span><i></i><span>1975</span></div>
+  <h1>スペイン内戦とフランコ体制</h1>
+  <p class="ch-lead">内戦のあと、36年のあいだ、ひとつの体制が続いた。沈黙の時代を、映画は、子どもの目や、おとぎ話にこめて撮った。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1936年7月17〜18日、軍の一部が、共和国の政府に対して反乱を起こした。スペイン内戦のはじまりである。1937年4月26日には、ゲルニカが空爆された。</p><p>1939年4月1日、フランコ将軍の側が勝って、内戦は終わった。フランコは、1975年に亡くなるまで、国を治めた。内戦で負けた側への弾圧が続き、出版や映画は、国の検閲を受けた。</p><p>そのため、スペインの映画は、直接には語れないことを、子どもの目や、象徴にこめて語ることがあった。内戦と戦後の時代は、フランコの死んだあとの映画が、くりかえし撮りなおした。</p><p>1975年11月20日、フランコが亡くなり、国は、民主主義への移行にむかった。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1936</span><span class="ch-t">7月17〜18日、軍の一部が反乱を起こし、スペイン内戦がはじまる <a class="ch-src" href="https://en.wikipedia.org/wiki/Spanish_Civil_War" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1937</span><span class="ch-t">4月26日、ゲルニカが空爆される <a class="ch-src" href="https://en.wikipedia.org/wiki/Bombing_of_Guernica" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1939</span><span class="ch-t">4月1日、内戦が終わる。フランコの体制がはじまる <a class="ch-src" href="https://en.wikipedia.org/wiki/Francoist_Spain" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1975</span><span class="ch-t">11月20日、フランコが亡くなる <a class="ch-src" href="https://en.wikipedia.org/wiki/Francoist_Spain" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>フランコ体制の検閲のなかで、スペインの映画は、言いたいことを遠回しに語る道をさぐった。ベルランガの『ようこそマーシャルさん』（1953）は喜劇に、<a href="../../../ja/d/victor-erice/">ビクトル・エリセ</a>の<a href="../../../ja/d/victor-erice/#f0">『ミツバチのささやき』</a>（1973）は子どもの目に、内戦の傷を重ねた。<a href="../../../ja/d/luis-bunuel/">ブニュエル</a>の<a href="../../../ja/d/luis-bunuel/#f22">『ビリディアナ』</a>（1961）は、スペインで撮られたが、国内では上映が禁じられた。</p><p>作風は、寓意、ブラックユーモア、子どもの視点、沈黙の多い画面。体制のあとは、内戦と独裁を正面から振り返る映画も増えた。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>25本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/guillermo-del-toro/#f5">パンズ・ラビリンス</a><span class="ch-note">1944年のスペインで、少女が、軍人の義父のもとで暮らし、迷宮で、不思議な存在と出会う。</span><span class="ch-who"><a href="../../../ja/d/guillermo-del-toro/">ギレルモ・デル・トロ</a>　2006</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1940</span><a class="ch-title" href="../../../ja/d/victor-erice/#f0">ミツバチのささやき</a><span class="ch-note">1940年ごろのカスティーリャの村で、少女アナが、映画『フランケンシュタイン』を見て、怪物を探し始める。</span><span class="ch-who"><a href="../../../ja/d/victor-erice/">ビクトル・エリセ</a>　1973</span><span class="ch-where">カスティーリャ</span></li><li class="ch-card"><span class="ch-era">物語の年　1939</span><a class="ch-title" href="../../../ja/d/guillermo-del-toro/#f2">デビルズ・バックボーン</a><span class="ch-note">スペイン内戦の末期、荒野の孤児院に、少年が預けられ、不発弾と、幽霊の謎に向き合う。</span><span class="ch-who"><a href="../../../ja/d/guillermo-del-toro/">ギレルモ・デル・トロ</a>　2001</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1975</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f9">カラスの飼育</a><span class="ch-note">フランコ体制の末期、両親を亡くした8歳の少女が、母の記憶とともに、叔母の家で暮らす。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1976</span><span class="ch-where">マドリード</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/luis-bunuel/#f22">ビリディアナ</a><span class="ch-note">修道女見習いの娘が、叔父を訪ねたあと、その屋敷で、物乞いたちを引き取って暮らし始める。</span><span class="ch-who"><a href="../../../ja/d/luis-bunuel/">ルイス・ブニュエル</a>　1961</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1950–1959</span><a class="ch-title" href="../../../ja/d/victor-erice/#f1">エル・スール</a><span class="ch-note">スペイン北部で育つ少女が、父の過去と、南の町に残された秘密に、思いを巡らせる。</span><span class="ch-who"><a href="../../../ja/d/victor-erice/">ビクトル・エリセ</a>　1983</span><span class="ch-where">田舎・地方</span></li></ul>
+  <details class="ch-more"><summary>残りの19本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1930–1939</span><a class="ch-title" href="../../../ja/d/jose-luis-guerin/#f0">影の列車</a><span class="ch-note">1930年代のフランスの家で撮られた素人のフィルムが、60年後に見つかり、映像だけで、その家族の日々を再構成する。</span><span class="ch-who"><a href="../../../ja/d/jose-luis-guerin/">ホセ・ルイス・ゲリン</a>　1997</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1930–1959</span><a class="ch-title" href="../../../ja/d/montxo-armendariz/#f0">Tasio</a><span class="ch-note">ナバーラの山で、密猟と炭焼きで暮らす男、タシオの、少年時代から晩年までを描く。</span><span class="ch-who"><a href="../../../ja/d/montxo-armendariz/">モンチョ・アルメンダリス</a>　1984</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/manuel-gutierrez-aragon/#f1">Demonios en el jardín</a><span class="ch-note">フランコ独裁の初期、スペインの田舎で、問題を抱えた一家の暮らしを描く。</span><span class="ch-who"><a href="../../../ja/d/manuel-gutierrez-aragon/">マヌエル・グティエレス・アラゴン</a>　1982</span><span class="ch-where">カンタブリア</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/montxo-armendariz/#f2">Secretos del corazón</a><span class="ch-note">1960年代のナバーラで、少年が、亡くなった叔父の秘密を探り、家族の隠してきた過去に近づく。</span><span class="ch-who"><a href="../../../ja/d/montxo-armendariz/">モンチョ・アルメンダリス</a>　1997</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f7">アナと狼たち</a><span class="ch-note">スペインの屋敷に、英国人の家庭教師が来て、3人の兄弟と母の、それぞれの執着に、向き合う。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1973</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/jose-luis-borau/#f0">Furtivos</a><span class="ch-note">スペインの田舎で、母と息子の閉じた関係が、悲劇を招く。</span><span class="ch-who"><a href="../../../ja/d/jose-luis-borau/">ホセ・ルイス・ボラウ</a>　1975</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1973</span><a class="ch-title" href="../../../ja/d/pablo-berger/#f0">トレモリノス73</a><span class="ch-note">1973年のスペインで、百科事典の営業マンの夫婦が、収入のため、ポルノ映画を撮りはじめる。</span><span class="ch-who"><a href="../../../ja/d/pablo-berger/">パブロ・ベルヘル</a>　2003</span><span class="ch-where">バルセロナ</span></li><li class="ch-card"><span class="ch-era">物語の年　1930–1939</span><a class="ch-title" href="../../../ja/d/luis-bunuel/#f2">糧なき土地</a><span class="ch-note">スペイン西部の、山奥の村、ラス・ウルデスの、貧しい暮らしを、記録したドキュメンタリー。</span><span class="ch-who"><a href="../../../ja/d/luis-bunuel/">ルイス・ブニュエル</a>　1933</span><span class="ch-where">ラス・ウルデス</span></li><li class="ch-card"><span class="ch-era">物語の年　1930–1939 / 2000–2009</span><a class="ch-title" href="../../../ja/d/luis-puenzo/#f3">La puta y la ballena</a><span class="ch-note">人生に行き詰まったスペインの作家と、アルゼンチンの写真家の、2つの物語が、からみあう。</span><span class="ch-who"><a href="../../../ja/d/luis-puenzo/">ルイス・プエンソ</a>　2004</span><span class="ch-where">パタゴニア、ブエノスアイレス、マドリード</span></li><li class="ch-card"><span class="ch-era">物語の年　1936 / 1973</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f8">従妹アンヘリカ</a><span class="ch-note">内戦の記憶を持つ中年の男が、セゴビアの親戚の家を訪ね、少年時代の記憶に、引き戻される。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1974</span><span class="ch-where">カスティーリャ</span></li><li class="ch-card"><span class="ch-era">物語の年　1936–1937</span><a class="ch-title" href="../../../ja/d/ken-loach/#f11">大地と自由</a><span class="ch-note">失業中の英国の青年が、スペイン内戦に参加し、民兵組織に加わって、革命と戦争の現実に、直面する。</span><span class="ch-who"><a href="../../../ja/d/ken-loach/">ケン・ローチ</a>　1995</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1938</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f18">¡Ay, Carmela!</a><span class="ch-note">スペイン内戦中、共和国側を回る芸人の夫婦が、フランコ軍に捕まり、舞台に立たされる。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1990</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/francesco-rosi/#f5">真実の瞬間</a><span class="ch-note">スペインの貧しい村の若者が、闘牛士として成功し、栄光と、危うさの間を揺れる。</span><span class="ch-who"><a href="../../../ja/d/francesco-rosi/">フランチェスコ・ロージ</a>　1965</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f2">狩り</a><span class="ch-note">内戦の元兵士の3人が、ウサギ狩りに出かけた荒野で、昔の怨みから、対立を深めていく。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1966</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f3">ペパーミント・フラッペ</a><span class="ch-note">男が、旧友の妻を、かつて恋したドラム奏者だと思い込み、彼女に執着する。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1967</span><span class="ch-where">クエンカ</span></li><li class="ch-card"><span class="ch-era">物語の年　1970 / 1997</span><a class="ch-title" href="../../../ja/d/pedro-almodovar/#f11">ライブ・フレッシュ</a><span class="ch-note">マドリードで、事件に巻き込まれて、刑務所に入った男が、出所後、被害者の関係者たちと、再会する。</span><span class="ch-who"><a href="../../../ja/d/pedro-almodovar/">ペドロ・アルモドバル</a>　1997</span><span class="ch-where">マドリード</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f6">The Garden of Delights</a><span class="ch-note">事故で記憶を失った実業家の男を、家族が、過去を思い出させようと、あの手この手で導く。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1970</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f10">Elisa, vida mía</a><span class="ch-note">カスティーリャの人里離れた農家で、ルイスは20年ぶりに娘エリサと会い、記憶と空想を混ぜた本を書きはじめる。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1977</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/carlos-saura/#f11">ママは百歳</a><span class="ch-note">田舎の屋敷に一族が集まり、女家長の100歳を祝う。元子守のアナ夫妻も訪れ、古い確執が顔を出す。</span><span class="ch-who"><a href="../../../ja/d/carlos-saura/">カルロス・サウラ</a>　1979</span><span class="ch-where">田舎・地方</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

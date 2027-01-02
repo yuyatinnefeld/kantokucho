@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制作会社｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="映画を作った制作会社・スタジオから、監督をたどります。">
+<link rel="canonical" href="https://kantokucho.com/ja/studios/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/studios/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/studios/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="制作会社｜監督帳">
+<meta property="og:description" content="映画を作った制作会社・スタジオから、監督をたどります。">
+<meta property="og:url" content="https://kantokucho.com/ja/studios/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/directors.css">
+<link rel="stylesheet" href="../../assets/entries/style.css">
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../ja/milieu/">舞台</a><a href="../../ja/roots/">源流</a><a href="../../ja/faves/">推し</a><a href="../../ja/m/">仲間</a><a href="../../ja/shelves/">棚</a><a href="../../ja/year/">同年</a><a href="../../ja/awards/">映画祭</a><a href="../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../en/studios/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="page-intro awards-intro">
+  <h1>制作会社</h1>
+  <p>映画を作った制作会社・スタジオから、監督をたどります。</p>
+  <p class="tag-guide-note">監督には、キャリアで2本以上組んだ会社、または代表作を作った会社だけを付けています（最大3社）。</p>
+  <nav class="jumps" aria-label="区分へ移る"><a href="#g-major">大手（メジャー）</a><a href="#g-indie">インディー</a><a href="#g-mid">中堅</a><a href="#g-streamer">配信</a><a href="#g-animation">アニメーション</a></nav>
+</section>
+<section class="entry-group" id="g-major"><h2 class="rule">大手（メジャー）</h2><div class="entries"><article class="entry" id="fox" style="--tint:#d4693f">
+  <p class="alt" lang="en">20th Century Studios</p>
+  <h3>20世紀フォックス</h3>
+  <p class="place">設立 1935・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1935年にフォックス・フィルムと20世紀ピクチャーズが合併して生まれた大手。ジョン・フォードの『怒りの葡萄』などの名作から、『スター・ウォーズ』『エイリアン』『タイタニック』まで、大作を作ってきた。2019年にディズニーが買収し、いまは『20世紀スタジオ』の名で続いている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/20th_Century_Studios" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>8</small></summary><ul class="entry-people"><li><a href="../d/elia-kazan/">エリア・カザン</a></li><li><a href="../d/otto-preminger/">オットー・プレミンジャー</a></li><li><a href="../d/james-cameron/">ジェームズ・キャメロン</a></li><li><a href="../d/george-lucas/">ジョージ・ルーカス</a></li><li><a href="../d/john-woo/">ジョン・ウー</a></li><li><a href="../d/john-ford/">ジョン・フォード</a></li><li><a href="../d/ridley-scott/">リドリー・スコット</a></li><li><a href="../d/robert-wise/">ロバート・ワイズ</a></li></ul></details>
+</article>
+<article class="entry" id="cj-enm" style="--tint:#3a8f9f">
+  
+  <h3>CJ ENM</h3>
+  <p class="place">設立 1995・韓国</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">韓国の財閥CJグループの映像部門。1995年に映画への出資・配給を始め、のちにメディア部門と合併した。ポン・ジュノやパク・チャヌクらの作品を支え、『パラサイト 半地下の家族』への投資でも知られる。韓国映画の世界進出を後押しした。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/CJ_ENM" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/kim-jee-woon/">キム・ジウン</a></li><li><a href="../d/park-chan-wook/">パク・チャヌク</a></li><li><a href="../d/bong-joon-ho/">ポン・ジュノ</a></li></ul></details>
+</article>
+<article class="entry" id="mgm" style="--tint:#c0a030">
+  <p class="alt" lang="en">Metro-Goldwyn-Mayer</p>
+  <h3>MGM</h3>
+  <p class="place">設立 1924・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1924年に3社が合併してできた、ハリウッド黄金期を代表する大手。『天の星よりも多くのスター』を売り文句にし、ミュージカルと大作で知られた。のちにキューブリックの『2001年宇宙の旅』も出した。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Metro-Goldwyn-Mayer" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>10</small></summary><ul class="entry-people"><li><a href="../d/william-wyler/">ウィリアム・ワイラー</a></li><li><a href="../d/erich-von-stroheim/">エリッヒ・フォン・シュトロハイム</a></li><li><a href="../d/ernst-lubitsch/">エルンスト・ルビッチ</a></li><li><a href="../d/king-vidor/">キング・ヴィダー</a></li><li><a href="../d/gene-kelly/">ジーン・ケリー</a></li><li><a href="../d/george-cukor/">ジョージ・キューカー</a></li><li><a href="../d/stanley-kubrick/">スタンリー・キューブリック</a></li><li><a href="../d/stanley-donen/">スタンリー・ドーネン</a></li><li><a href="../d/david-lean/">デヴィッド・リーン</a></li><li><a href="../d/fritz-lang/">フリッツ・ラング</a></li></ul></details>
+</article>
+<article class="entry" id="ufa" style="--tint:#7c7c5c">
+  <p class="alt" lang="en">UFA</p>
+  <h3>ウーファ</h3>
+  <p class="place">設立 1917・ドイツ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1917年に第一次世界大戦中のドイツで、国の後押しのもとに作られた。1920年代にムルナウの『最後の人』、ラングの『メトロポリス』など表現主義の傑作を出し、ドイツ映画の黄金期を支えた。ナチ時代には国家の管理下に入った。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/UFA_GmbH" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/f-w-murnau/">F・W・ムルナウ</a></li><li><a href="../d/josef-von-sternberg/">ジョセフ・フォン・スタンバーグ</a></li><li><a href="../d/fritz-lang/">フリッツ・ラング</a></li></ul></details>
+</article>
+<article class="entry" id="gaumont" style="--tint:#6b8cae">
+  <p class="alt" lang="en">Gaumont</p>
+  <h3>ゴーモン</h3>
+  <p class="place">設立 1895・フランス</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1895年にレオン・ゴーモンが創業した、世界で最も古い映画会社の一つ。初期にはアリス・ギイやルイ・フイヤードらを擁し、のちにヴィゴの『アタラント号』なども出した。いまも映画やテレビを作っている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Gaumont_(company)" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/alice-guy-blache/">アリス・ギイ＝ブラシェ</a></li><li><a href="../d/jean-vigo/">ジャン・ヴィゴ</a></li><li><a href="../d/louis-feuillade/">ルイ・フイヤード</a></li></ul></details>
+</article>
+<article class="entry" id="columbia" style="--tint:#9b6b4a">
+  <p class="alt" lang="en">Columbia Pictures</p>
+  <h3>コロンビア</h3>
+  <p class="place">設立 1918・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1918年に創業した大手。ハリー・コーンが率い、フランク・キャプラの『或る夜の事件』などで台頭した。デヴィッド・リーンの『戦場にかける橋』や『アラビアのロレンス』も作った。1989年からソニー傘下にある。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Columbia_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>8</small></summary><ul class="entry-people"><li><a href="../d/cameron-crowe/">キャメロン・クロウ</a></li><li><a href="../d/greta-gerwig/">グレタ・ガーウィグ</a></li><li><a href="../d/sam-raimi/">サム・ライミ</a></li><li><a href="../d/john-carpenter/">ジョン・カーペンター</a></li><li><a href="../d/david-lean/">デヴィッド・リーン</a></li><li><a href="../d/frank-capra/">フランク・キャプラ</a></li><li><a href="../d/fritz-lang/">フリッツ・ラング</a></li><li><a href="../d/martin-scorsese/">マーティン・スコセッシ</a></li></ul></details>
+</article>
+<article class="entry" id="shaw-brothers" style="--tint:#b03a48">
+  <p class="alt" lang="en">Shaw Brothers Studio</p>
+  <h3>ショウ・ブラザース</h3>
+  <p class="place">設立 1925・香港</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1925年に上海で始まり、のちに香港を拠点にした大手。1960〜70年代に、チャン・チェやキン・フーらの武侠映画とカンフー映画を量産し、アジアから世界へ広めた。自前の撮影所と専属の俳優・スタッフを抱える、スタジオ方式で知られた。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Shaw_Brothers_Studio" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>4</small></summary><ul class="entry-people"><li><a href="../d/king-hu/">キン・フー</a></li><li><a href="../d/chang-cheh/">チャン・チェ</a></li><li><a href="../d/lau-kar-leung/">ラウ・カーリョン</a></li><li><a href="../d/li-han-hsiang/">李翰祥</a></li></ul></details>
+</article>
+<article class="entry" id="disney" style="--tint:#5b8fd9">
+  <p class="alt" lang="en">Walt Disney Studios</p>
+  <h3>ディズニー</h3>
+  <p class="place">設立 1923・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1923年にウォルトとロイのディズニー兄弟が設立。アニメーションから出発し、長編アニメ『白雪姫』（1937）で映画の主流に入った。のちにピクサー、マーベル、ルーカスフィルム、20世紀フォックスを傘下に収め、世界最大級の映画会社になった。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Walt_Disney_Studios_(division)" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>5</small></summary><ul class="entry-people"><li><a href="../d/walt-disney/">ウォルト・ディズニー</a></li><li><a href="../d/chloe-zhao/">クロエ・ジャオ</a></li><li><a href="../d/sam-raimi/">サム・ライミ</a></li><li><a href="../d/taika-waititi/">タイカ・ワイティティ</a></li><li><a href="../d/ryan-coogler/">ライアン・クーグラー</a></li></ul></details>
+</article>
+<article class="entry" id="pathe" style="--tint:#c05a5a">
+  <p class="alt" lang="en">Pathé</p>
+  <h3>パテ</h3>
+  <p class="place">設立 1896・フランス</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1896年にシャルルとエミールのパテ兄弟が創業。サイレント期には世界最大級の映画会社で、ニュース映画やフィルムの製造・配給で市場を広げた。いまも映画の製作・配給を続けている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Path%C3%A9" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/abel-gance/">アベル・ガンス</a></li><li><a href="../d/jean-epstein/">ジャン・エプスタン</a></li></ul></details>
+</article>
+<article class="entry" id="paramount" style="--tint:#7a6bb3">
+  <p class="alt" lang="en">Paramount Pictures</p>
+  <h3>パラマウント</h3>
+  <p class="place">設立 1912・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1912年に創業した、ハリウッドで最も古い大手の一つ。黄金期にはルビッチやヒッチコック（『サイコ』などの配給）、のちに『ゴッドファーザー』のコッポラらの代表作を送り出した。2025年にスカイダンスと合併し、現在はパラマウント・スカイダンスとなっている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Paramount_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>8</small></summary><ul class="entry-people"><li><a href="../d/alfred-hitchcock/">アルフレッド・ヒッチコック</a></li><li><a href="../d/ernst-lubitsch/">エルンスト・ルビッチ</a></li><li><a href="../d/cameron-crowe/">キャメロン・クロウ</a></li><li><a href="../d/john-woo/">ジョン・ウー</a></li><li><a href="../d/billy-wilder/">ビリー・ワイルダー</a></li><li><a href="../d/brian-de-palma/">ブライアン・デ・パルマ</a></li><li><a href="../d/francis-ford-coppola/">フランシス・フォード・コッポラ</a></li><li><a href="../d/roman-polanski/">ロマン・ポランスキー</a></li></ul></details>
+</article>
+<article class="entry" id="mosfilm" style="--tint:#a04a4a">
+  <p class="alt" lang="en">Mosfilm</p>
+  <h3>モスフィルム</h3>
+  <p class="place">設立 1923・ロシア</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">ソ連・ロシア最大級の映画会社で、モスクワに撮影所を持つ。エイゼンシュテインの『アレクサンドル・ネフスキー』のほか、タルコフスキーやカラトーゾフらの作品を作った。ソ連崩壊後も、国営の撮影所として続いている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Mosfilm" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>6</small></summary><ul class="entry-people"><li><a href="../d/andrei-konchalovsky/">アンドレイ・コンチャロフスキー</a></li><li><a href="../d/andrei-tarkovsky/">アンドレイ・タルコフスキー</a></li><li><a href="../d/grigoriy-chukhray/">グリゴーリ・チュフライ</a></li><li><a href="../d/sergei-eisenstein/">セルゲイ・エイゼンシュテイン</a></li><li><a href="../d/nikita-mikhalkov/">ニキータ・ミハルコフ</a></li><li><a href="../d/mikhail-kalatozov/">ミハイル・カラトーゾフ</a></li></ul></details>
+</article>
+<article class="entry" id="united-artists" style="--tint:#4f8f8a">
+  <p class="alt" lang="en">United Artists</p>
+  <h3>ユナイテッド・アーティスツ</h3>
+  <p class="place">設立 1919・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1919年にチャップリン、メアリー・ピックフォード、ダグラス・フェアバンクス、グリフィスが、スタジオに縛られず自分たちの映画を配給するために作った。のちにウディ・アレンやコッポラらの作品を出した。1980年の『天国の門』の失敗で経営が傾き、MGMに吸収された。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/United_Artists" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>9</small></summary><ul class="entry-people"><li><a href="../d/d-w-griffith/">D・W・グリフィス</a></li><li><a href="../d/woody-allen/">ウディ・アレン</a></li><li><a href="../d/ernst-lubitsch/">エルンスト・ルビッチ</a></li><li><a href="../d/charlie-chaplin/">チャールズ・チャップリン</a></li><li><a href="../d/buster-keaton/">バスター・キートン</a></li><li><a href="../d/howard-hawks/">ハワード・ホークス</a></li><li><a href="../d/billy-wilder/">ビリー・ワイルダー</a></li><li><a href="../d/brian-de-palma/">ブライアン・デ・パルマ</a></li><li><a href="../d/michael-cimino/">マイケル・チミノ</a></li></ul></details>
+</article>
+<article class="entry" id="universal" style="--tint:#4a90a4">
+  <p class="alt" lang="en">Universal Pictures</p>
+  <h3>ユニバーサル</h3>
+  <p class="place">設立 1912・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1912年にカール・レムリらが設立した、いまも続く最も古い大手の一つ。1930年代の『フランケンシュタイン』『魔人ドラキュラ』などのモンスター映画で、ホラーの型を作った。のちにヒッチコックやスピルバーグらの代表作を出し、いまはコムキャスト傘下にある。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Universal_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>8</small></summary><ul class="entry-people"><li><a href="../d/jordan-peele/">ジョーダン・ピール</a></li><li><a href="../d/john-woo/">ジョン・ウー</a></li><li><a href="../d/john-carpenter/">ジョン・カーペンター</a></li><li><a href="../d/steven-spielberg/">スティーヴン・スピルバーグ</a></li><li><a href="../d/spike-lee/">スパイク・リー</a></li><li><a href="../d/douglas-sirk/">ダグラス・サーク</a></li><li><a href="../d/brian-de-palma/">ブライアン・デ・パルマ</a></li><li><a href="../d/robert-zemeckis/">ロバート・ゼメキス</a></li></ul></details>
+</article>
+<article class="entry" id="warner" style="--tint:#3e5c8a">
+  <p class="alt" lang="en">Warner Bros.</p>
+  <h3>ワーナー</h3>
+  <p class="place">設立 1923・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1923年にワーナー兄弟が設立。1927年の『ジャズ・シンガー』で、音の入る映画を広めた会社として知られる。ギャング映画やミュージカルから、のちにキューブリックやイーストウッド、ノーランまで、大作と作家の映画の両方を支えてきた。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Warner_Bros." rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>8</small></summary><ul class="entry-people"><li><a href="../d/christopher-nolan/">クリストファー・ノーラン</a></li><li><a href="../d/clint-eastwood/">クリント・イーストウッド</a></li><li><a href="../d/greta-gerwig/">グレタ・ガーウィグ</a></li><li><a href="../d/george-miller/">ジョージ・ミラー</a></li><li><a href="../d/stanley-kubrick/">スタンリー・キューブリック</a></li><li><a href="../d/howard-hawks/">ハワード・ホークス</a></li><li><a href="../d/peter-jackson/">ピーター・ジャクソン</a></li><li><a href="../d/michael-curtiz/">マイケル・カーティス</a></li></ul></details>
+</article>
+<article class="entry" id="shochiku" style="--tint:#b5483a">
+  <p class="alt" lang="en">Shochiku</p>
+  <h3>松竹</h3>
+  <p class="place">設立 1920・日本</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">歌舞伎の興行会社として始まり、1920年に映画を作り始めた日本の大手。東京近郊の大船撮影所で、小津安二郎らの家族や日常を描く『大船調』を育てた。1960年前後には、大島渚らの『松竹ヌーヴェルヴァーグ』も生んだ。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Shochiku" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>6</small></summary><ul class="entry-people"><li><a href="../d/yoshida-kiju/">吉田喜重</a></li><li><a href="../d/yamada-yoji/">山田洋次</a></li><li><a href="../d/ozu-yasujiro/">小津安二郎</a></li><li><a href="../d/oshima-nagisa/">大島渚</a></li><li><a href="../d/shimazu-yasujiro/">島津保次郎</a></li><li><a href="../d/kinoshita-keisuke/">木下惠介</a></li></ul></details>
+</article>
+<article class="entry" id="daiei" style="--tint:#8a5a8c">
+  <p class="alt" lang="en">Daiei</p>
+  <h3>大映</h3>
+  <p class="place">設立 1942・日本</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1942年に戦時の統合で生まれた日本の大手。永田雅一が率い、黒澤明の『羅生門』や溝口健二の『雨月物語』を出した。市川崑らの作品も作った。経営の悪化で1971年に倒産し、のちに徳間書店、さらに角川が引き継いだ。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Daiei_Film" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>5</small></summary><ul class="entry-people"><li><a href="../d/kinugasa-teinosuke/">衣笠貞之助</a></li><li><a href="../d/mizoguchi-kenji/">溝口健二</a></li><li><a href="../d/misumi-kenji/">三隅研次</a></li><li><a href="../d/ichikawa-kon/">市川崑</a></li><li><a href="../d/masumura-yasuzo/">増村保造</a></li></ul></details>
+</article>
+<article class="entry" id="toei" style="--tint:#3f7f5f">
+  <p class="alt" lang="en">Toei</p>
+  <h3>東映</h3>
+  <p class="place">設立 1951・日本</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1951年に創業した日本の大手。時代劇やチャンバラで人気を得たあと、1960年代からやくざ映画（任侠映画）を量産した。深作欣二の『仁義なき戦い』（1973）など、実録路線の作品も出した。アニメーションも長く手がけている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Toei_Company" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/makino-masahiro/">マキノ雅弘</a></li><li><a href="../d/fukasaku-kinji/">深作欣二</a></li></ul></details>
+</article>
+<article class="entry" id="toho" style="--tint:#4a6fa5">
+  <p class="alt" lang="en">Toho</p>
+  <h3>東宝</h3>
+  <p class="place">設立 1932・日本</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1932年に創業し、1937年に現在の体制になった日本の大手。黒澤明や成瀬巳喜男らの名作を出した。1954年の『ゴジラ』から、特撮・怪獣映画のシリーズを築いた。映画館の経営やアニメの配給も持ち、現在も日本の興行の中心にいる。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Toho" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>5</small></summary><ul class="entry-people"><li><a href="../d/inagaki-hiroshi/">稲垣浩</a></li><li><a href="../d/okamoto-kihachi/">岡本喜八</a></li><li><a href="../d/kurosawa-akira/">黒澤明</a></li><li><a href="../d/yamanaka-sadao/">山中貞雄</a></li><li><a href="../d/naruse-mikio/">成瀬巳喜男</a></li></ul></details>
+</article>
+<article class="entry" id="nikkatsu" style="--tint:#c58a3a">
+  <p class="alt" lang="en">Nikkatsu</p>
+  <h3>日活</h3>
+  <p class="place">設立 1912・日本</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1912年に複数の会社が合併してできた、日本で最も古い映画会社の一つ。1950年代後半からの『日活アクション』で若い観客をつかんだ。鈴木清順や今村昌平らの個性的な作品を出し、1970年代にはロマンポルノの路線に転じた。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Nikkatsu" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>4</small></summary><ul class="entry-people"><li><a href="../d/urayama-kiriro/">浦山桐郎</a></li><li><a href="../d/shohei-imamura/">今村昌平</a></li><li><a href="../d/kawashima-yuzo/">川島雄三</a></li><li><a href="../d/suzuki-seijun/">鈴木清順</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-indie"><h2 class="rule">インディー</h2><div class="entries"><article class="entry" id="a24" style="--tint:#8a8f98">
+  
+  <h3>A24</h3>
+  <p class="place">設立 2012・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2012年にニューヨークで、映画業界で働いてきた3人が立ち上げた。低〜中予算の作家映画を、作品だけでなく監督の個性ごと前に出して売り出すのが特徴。ホラーやアートハウス系の作品で若い観客をつかみ、近年は『ムーンライト』と『エブリシング・エブリウェア・オール・アット・ワンス』でアカデミー賞の作品賞も取った。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/A24" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>16</small></summary><ul class="entry-people"><li><a href="../d/ari-aster/">アリ・アスター</a></li><li><a href="../d/alex-garland/">アレックス・ガーランド</a></li><li><a href="../d/greta-gerwig/">グレタ・ガーウィグ</a></li><li><a href="../d/kelly-reichardt/">ケリー・ライカート</a></li><li><a href="../d/sean-baker/">ショーン・ベイカー</a></li><li><a href="../d/josh-safdie/">ジョシュ・サフディ</a></li><li><a href="../d/jonathan-glazer/">ジョナサン・グレイザー</a></li><li><a href="../d/celine-song/">セリーヌ・ソン</a></li><li><a href="../d/sofia-coppola/">ソフィア・コッポラ</a></li><li><a href="../d/daniel-kwan/">ダニエル・クワン</a></li><li><a href="../d/daniel-scheinert/">ダニエル・シャイナート</a></li><li><a href="../d/david-lowery/">デヴィッド・ロウリー</a></li><li><a href="../d/harmony-korine/">ハーモニー・コリン</a></li><li><a href="../d/barry-jenkins/">バリー・ジェンキンス</a></li><li><a href="../d/benny-safdie/">ベニー・サフディ</a></li><li><a href="../d/robert-eggers/">ロバート・エガース</a></li></ul></details>
+</article>
+<article class="entry" id="annapurna" style="--tint:#c46a3b">
+  
+  <h3>Annapurna Pictures</h3>
+  <p class="place">設立 2011・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2011年にミーガン・エリソンが作った独立系の製作会社。ポール・トーマス・アンダーソンやキャスリン・ビグローら、作家性の強い監督の企画に出資してきた。のちに配給やゲームなど、ほかの分野にも広げた。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Annapurna_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>4</small></summary><ul class="entry-people"><li><a href="../d/kathryn-bigelow/">キャスリン・ビグロー</a></li><li><a href="../d/spike-jonze/">スパイク・ジョーンズ</a></li><li><a href="../d/barry-jenkins/">バリー・ジェンキンス</a></li><li><a href="../d/paul-thomas-anderson/">ポール・トーマス・アンダーソン</a></li></ul></details>
+</article>
+<article class="entry" id="blumhouse" style="--tint:#8c3b3b">
+  <p class="alt" lang="en">Blumhouse Productions</p>
+  <h3>Blumhouse</h3>
+  <p class="place">設立 2000・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2000年にジェイソン・ブラムが設立。制作費を抑える代わりに監督に大きな自由を与える方式で、『パラノーマル・アクティビティ』や『ゲット・アウト』など、低予算ホラーのヒットを重ねた。若い監督が初めて撮る場としても知られる。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Blumhouse_Productions" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/m-night-shyamalan/">M・ナイト・シャマラン</a></li><li><a href="../d/jordan-peele/">ジョーダン・ピール</a></li><li><a href="../d/damien-chazelle/">デイミアン・チャゼル</a></li></ul></details>
+</article>
+<article class="entry" id="mubi" style="--tint:#7d5ba6">
+  
+  <h3>MUBI</h3>
+  <p class="place">設立 2007・イギリス</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2007年にエフェ・チャカレルが『ジ・オトゥール』として始めた、作家映画の配信サービス。のちにMUBIと名前を変え、選び抜いた作品を日替わりで公開する形で知られた。近年は自ら配給や製作にも乗り出している。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Mubi" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>7</small></summary><ul class="entry-people"><li><a href="../d/carla-simon/">カルラ・シモン</a></li><li><a href="../d/kelly-reichardt/">ケリー・ライカート</a></li><li><a href="../d/jim-jarmusch/">ジム・ジャームッシュ</a></li><li><a href="../d/charlotte-wells/">シャーロット・ウェルズ</a></li><li><a href="../d/jafar-panahi/">ジャファル・パナヒ</a></li><li><a href="../d/pawel-pawlikowski/">パヴェウ・パヴリコフスキ</a></li><li><a href="../d/michel-franco/">ミシェル・フランコ</a></li></ul></details>
+</article>
+<article class="entry" id="neon" style="--tint:#e0457b">
+  <p class="alt" lang="en">Neon</p>
+  <h3>NEON</h3>
+  <p class="place">設立 2017・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2017年にトム・クインらが立ち上げた配給・製作会社。海外の話題作を買い付け、北米で丁寧に公開して育てるやり方で知られる。『パラサイト 半地下の家族』の北米配給で、外国語映画として初めてアカデミー賞の作品賞を取った。近年は製作にも力を入れ、作家性の強い作品に出資している。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Neon_(company)" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>6</small></summary><ul class="entry-people"><li><a href="../d/julia-ducournau/">ジュリア・デュクルノー</a></li><li><a href="../d/sean-baker/">ショーン・ベイカー</a></li><li><a href="../d/celine-sciamma/">セリーヌ・シアマ</a></li><li><a href="../d/harmony-korine/">ハーモニー・コリン</a></li><li><a href="../d/bong-joon-ho/">ポン・ジュノ</a></li><li><a href="../d/joachim-trier/">ヨアキム・トリアー</a></li></ul></details>
+</article>
+<article class="entry" id="plan-b" style="--tint:#6fa56b">
+  
+  <h3>Plan B Entertainment</h3>
+  <p class="place">設立 2001・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2001年にブラッド・ピットらが作った製作会社。のちにディーディー・ガードナーとジェレミー・クライナーが率い、社会性のある物語や、多様な背景を持つ作り手の作品を支えてきた。『それでも夜は明ける』や『ムーンライト』などで、アカデミー賞の作品賞を取っている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Plan_B_Entertainment" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>4</small></summary><ul class="entry-people"><li><a href="../d/steve-mcqueen/">スティーヴ・マックィーン</a></li><li><a href="../d/barry-jenkins/">バリー・ジェンキンス</a></li><li><a href="../d/bong-joon-ho/">ポン・ジュノ</a></li><li><a href="../d/lee-isaac-chung/">リー・アイザック・チョン</a></li></ul></details>
+</article>
+<article class="entry" id="syncopy" style="--tint:#4b5f75">
+  <p class="alt" lang="en">Syncopy Inc.</p>
+  <h3>Syncopy</h3>
+  <p class="place">設立 2001・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">ノーランと妻のエマ・トーマスが2001年に設立。ノーランの作品を企画の段階から製作する。作品ごとにワーナーやユニバーサルなどの大手と組み、監督が大規模な作品でも主導権を保つ形をとっている。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Syncopy_Inc." rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>1</small></summary><ul class="entry-people"><li><a href="../d/christopher-nolan/">クリストファー・ノーラン</a></li></ul></details>
+</article>
+<article class="entry" id="american-zoetrope" style="--tint:#a08a60">
+  <p class="alt" lang="en">American Zoetrope</p>
+  <h3>アメリカン・ゾートロープ</h3>
+  <p class="place">設立 1969・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1969年にコッポラとルーカスが、ハリウッドの外のサンフランシスコに作った。監督が自分の映画を撮れる場を目指した。ルーカスの『THX 1138』や、コッポラの『カンバセーション…盗聴…』『地獄の黙示録』などにつながった。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/American_Zoetrope" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/george-lucas/">ジョージ・ルーカス</a></li><li><a href="../d/sofia-coppola/">ソフィア・コッポラ</a></li><li><a href="../d/francis-ford-coppola/">フランシス・フォード・コッポラ</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-mid"><h2 class="rule">中堅</h2><div class="entries"><article class="entry" id="amblin" style="--tint:#e08a3c">
+  <p class="alt" lang="en">Amblin Entertainment</p>
+  <h3>Amblin</h3>
+  <p class="place">設立 1981・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1981年にスピルバーグとキャスリーン・ケネディ、フランク・マーシャルが作った製作会社。自分たちが監督しない作品も多く手がけ、若手の娯楽大作を送り出した。のちにスピルバーグは、ドリームワークスも共同で設立している。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Amblin_Entertainment" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/steven-spielberg/">スティーヴン・スピルバーグ</a></li><li><a href="../d/robert-zemeckis/">ロバート・ゼメキス</a></li></ul></details>
+</article>
+<article class="entry" id="film4" style="--tint:#5a6fd6">
+  
+  <h3>Film4</h3>
+  <p class="place">設立 1982・イギリス</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">英国の放送局チャンネル4が、1982年に始めた映画部門。放送局の出資で、英国の作家性のある映画を長く支えてきた。新人の発掘にも熱心で、のちに大きな賞を取る作り手の初期作を多く出している。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Film4_Productions" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>7</small></summary><ul class="entry-people"><li><a href="../d/alex-garland/">アレックス・ガーランド</a></li><li><a href="../d/ken-loach/">ケン・ローチ</a></li><li><a href="../d/jonathan-glazer/">ジョナサン・グレイザー</a></li><li><a href="../d/steve-mcqueen/">スティーヴ・マックィーン</a></li><li><a href="../d/danny-boyle/">ダニー・ボイル</a></li><li><a href="../d/yorgos-lanthimos/">ヨルゴス・ランティモス</a></li><li><a href="../d/lynne-ramsay/">リン・ラムジー</a></li></ul></details>
+</article>
+<article class="entry" id="focus-features" style="--tint:#5b9bd5">
+  
+  <h3>Focus Features</h3>
+  <p class="place">設立 2002・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2002年に、ユニバーサルの傘下でインディー系の会社を合わせて作られた専門部門。作家性のある映画と文芸作品に強く、『ブロークバック・マウンテン』などで知られる。大手の資金と配給網を使いながら、独立系の感覚で作品を選ぶ。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Focus_Features" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>8</small></summary><ul class="entry-people"><li><a href="../d/ang-lee/">アン・リー</a></li><li><a href="../d/wes-anderson/">ウェス・アンダーソン</a></li><li><a href="../d/chloe-zhao/">クロエ・ジャオ</a></li><li><a href="../d/spike-lee/">スパイク・リー</a></li><li><a href="../d/sofia-coppola/">ソフィア・コッポラ</a></li><li><a href="../d/todd-haynes/">トッド・ヘインズ</a></li><li><a href="../d/fernando-meirelles/">フェルナンド・メイレレス</a></li><li><a href="../d/michel-gondry/">ミシェル・ゴンドリー</a></li></ul></details>
+</article>
+<article class="entry" id="legendary" style="--tint:#3f7fb5">
+  <p class="alt" lang="en">Legendary Entertainment</p>
+  <h3>Legendary</h3>
+  <p class="place">設立 2000・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">2000年にトーマス・タルが設立。大作に共同出資する会社として、ワーナーなどと組み、ノーランの『ダークナイト』三部作や『インセプション』、ヴィルヌーヴの『DUNE』などを支えた。2016年に中国の万達グループの傘下に入った。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Legendary_Entertainment" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/guillermo-del-toro/">ギレルモ・デル・トロ</a></li><li><a href="../d/christopher-nolan/">クリストファー・ノーラン</a></li><li><a href="../d/denis-villeneuve/">ドゥニ・ヴィルヌーヴ</a></li></ul></details>
+</article>
+<article class="entry" id="lionsgate" style="--tint:#c9503c">
+  <p class="alt" lang="en">Lionsgate Films</p>
+  <h3>Lionsgate</h3>
+  <p class="place">設立 1997・カナダ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1997年にカナダのバンクーバーで設立された、独立系の配給・製作会社。ホラーやアクションの人気シリーズを持つ。『クラッシュ』（2004）がアカデミー賞の作品賞を取った。のちに活動の中心をアメリカに移した。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Lionsgate_Films" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/paul-haggis/">ポール・ハギス</a></li><li><a href="../d/lee-daniels/">リー・ダニエルズ</a></li></ul></details>
+</article>
+<article class="entry" id="searchlight" style="--tint:#d9a441">
+  
+  <h3>Searchlight Pictures</h3>
+  <p class="place">設立 1994・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1994年に20世紀フォックスの専門部門『フォックス・サーチライト』として生まれた。2019年にディズニーが20世紀フォックスを買収したあと、2020年に現在の名前になった。アカデミー賞に強い、作家性のある中規模の映画を手がける。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Searchlight_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>7</small></summary><ul class="entry-people"><li><a href="../d/alejandro-gonzalez-inarritu/">アレハンドロ・G・イニャリトゥ</a></li><li><a href="../d/wes-anderson/">ウェス・アンダーソン</a></li><li><a href="../d/guillermo-del-toro/">ギレルモ・デル・トロ</a></li><li><a href="../d/chloe-zhao/">クロエ・ジャオ</a></li><li><a href="../d/steve-mcqueen/">スティーヴ・マックィーン</a></li><li><a href="../d/danny-boyle/">ダニー・ボイル</a></li><li><a href="../d/yorgos-lanthimos/">ヨルゴス・ランティモス</a></li></ul></details>
+</article>
+<article class="entry" id="working-title" style="--tint:#6a8f8f">
+  <p class="alt" lang="en">Working Title Films</p>
+  <h3>Working Title</h3>
+  <p class="place">設立 1983・イギリス</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1983年にティム・ビーヴァンらが設立した英国の製作会社。のちにエリック・フェルナーと共同で率いた。『フォー・ウェディング』などのコメディと文芸映画で知られ、コーエン兄弟の作品にも長く関わる。現在はユニバーサル傘下にある。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Working_Title_Films" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/ethan-coen/">イーサン・コーエン</a></li><li><a href="../d/joel-coen/">ジョエル・コーエン</a></li></ul></details>
+</article>
+<article class="entry" id="dreamworks" style="--tint:#5a8fc9">
+  <p class="alt" lang="en">DreamWorks Pictures</p>
+  <h3>ドリームワークス</h3>
+  <p class="place">設立 1994・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1994年にスピルバーグ、ジェフリー・カッツェンバーグ、デヴィッド・ゲフィンの3人が作った。『アメリカン・ビューティー』と『グラディエーター』が続けてアカデミー賞の作品賞を取った。アニメーション部門は『シュレック』で成功し、のちに実写部門と分かれた。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/DreamWorks_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>4</small></summary><ul class="entry-people"><li><a href="../d/clint-eastwood/">クリント・イーストウッド</a></li><li><a href="../d/steven-spielberg/">スティーヴン・スピルバーグ</a></li><li><a href="../d/ridley-scott/">リドリー・スコット</a></li><li><a href="../d/robert-zemeckis/">ロバート・ゼメキス</a></li></ul></details>
+</article>
+<article class="entry" id="new-line" style="--tint:#4a8f6a">
+  <p class="alt" lang="en">New Line Cinema</p>
+  <h3>ニュー・ライン</h3>
+  <p class="place">設立 1967・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1967年にロバート・シェイが作った。『エルム街の悪夢』などのホラーで成長し、のちに『ロード・オブ・ザ・リング』三部作に賭けて大手並みの規模になった。ポール・トーマス・アンダーソンの『ブギーナイツ』も出した。2008年にワーナーに統合された。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/New_Line_Cinema" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>3</small></summary><ul class="entry-people"><li><a href="../d/david-cronenberg/">デヴィッド・クローネンバーグ</a></li><li><a href="../d/peter-jackson/">ピーター・ジャクソン</a></li><li><a href="../d/paul-thomas-anderson/">ポール・トーマス・アンダーソン</a></li></ul></details>
+</article>
+<article class="entry" id="miramax" style="--tint:#c07a3a">
+  <p class="alt" lang="en">Miramax</p>
+  <h3>ミラマックス</h3>
+  <p class="place">設立 1979・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1979年にワインスタイン兄弟が作った。1990年代にインディー映画の流行を作り、『セックスと嘘とビデオテープ』やタランティーノの『パルプ・フィクション』などを世に出した。1993年にディズニーに買われ、2005年に兄弟が去った。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Miramax" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>7</small></summary><ul class="entry-people"><li><a href="../d/anthony-minghella/">アンソニー・ミンゲラ</a></li><li><a href="../d/gus-van-sant/">ガス・ヴァン・サント</a></li><li><a href="../d/quentin-tarantino/">クエンティン・タランティーノ</a></li><li><a href="../d/jane-campion/">ジェーン・カンピオン</a></li><li><a href="../d/steven-soderbergh/">スティーヴン・ソダーバーグ</a></li><li><a href="../d/peter-jackson/">ピーター・ジャクソン</a></li><li><a href="../d/fernando-meirelles/">フェルナンド・メイレレス</a></li></ul></details>
+</article>
+<article class="entry" id="lucasfilm" style="--tint:#8a6aa8">
+  <p class="alt" lang="en">Lucasfilm</p>
+  <h3>ルーカスフィルム</h3>
+  <p class="place">設立 1971・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1971年にジョージ・ルーカスが作った。『スター・ウォーズ』『インディ・ジョーンズ』を送り出し、特殊効果のILMと音響のスカイウォーカー・サウンドも抱えた。2012年にディズニーが買収した。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Lucasfilm" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>1</small></summary><ul class="entry-people"><li><a href="../d/george-lucas/">ジョージ・ルーカス</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-streamer"><h2 class="rule">配信</h2><div class="entries"><article class="entry" id="amazon-mgm" style="--tint:#2f8fc0">
+  
+  <h3>Amazon MGM Studios</h3>
+  <p class="place">設立 2010・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">アマゾンが2010年に始めた映画・ドラマ制作部門。2022年にMGMを買収し、現在の名前になった。『マンチェスター・バイ・ザ・シー』のように、劇場公開を経て賞レースに出る作家映画も手がける。ジェームズ・ボンドの映画も、この会社が持つ。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Amazon_MGM_Studios" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>1</small></summary><ul class="entry-people"><li><a href="../d/kenneth-lonergan/">ケネス・ロナーガン</a></li></ul></details>
+</article>
+<article class="entry" id="apple" style="--tint:#8e8e93">
+  
+  <h3>Apple Original Films</h3>
+  <p class="place">設立 2019・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">アップルが2019年に始めた映画部門。大きな予算で作家映画に出資し、スコセッシの『キラーズ・オブ・ザ・フラワームーン』などを作った。『コーダ あいのうた』は、配信作品として初めてアカデミー賞の作品賞を取った。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Apple_Original_Films" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/sian-heder/">シアン・ヘダー</a></li><li><a href="../d/martin-scorsese/">マーティン・スコセッシ</a></li></ul></details>
+</article>
+<article class="entry" id="netflix" style="--tint:#c0392b">
+  
+  <h3>Netflix Studios</h3>
+  <p class="place">設立 1997・アメリカ</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">配信サービスのネットフリックスが、2010年代から力を入れてきた映画制作部門。劇場公開にこだわらず、スコセッシの『アイリッシュマン』やキュアロンの『ROMA／ローマ』など、巨匠の企画を引き受けてきた。限定的な劇場公開をしてから配信に出す形も取る。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Netflix" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/alfonso-cuaron/">アルフォンソ・キュアロン</a></li><li><a href="../d/david-fincher/">デヴィッド・フィンチャー</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-animation"><h2 class="rule">アニメーション</h2><div class="entries"><article class="entry" id="ghibli" style="--tint:#5aa27a">
+  <p class="alt" lang="en">Studio Ghibli</p>
+  <h3>スタジオジブリ</h3>
+  <p class="place">設立 1985・日本</p>
+  <details class="entry-fold about-fold"><summary>概要と出典</summary>
+  <p class="about">1985年に宮崎駿、高畑勲、鈴木敏夫らが、徳間書店のもとで設立した。手描きを大切にする作り方と、子どもだけでなく大人にも向く物語で知られる。『千と千尋の神隠し』はアカデミー賞の長編アニメーション賞を取った。2014年に制作を休んだあと、再開している。</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Studio_Ghibli" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>関係の深い監督<small>2</small></summary><ul class="entry-people"><li><a href="../d/miyazaki-hayao/">宮崎駿</a></li><li><a href="../d/takahata-isao/">高畑勲</a></li></ul></details>
+</article></div></section>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../ja/">監督帳</a></li><li><a href="../../ja/milieu/">舞台</a></li><li><a href="../../ja/roots/">源流</a></li><li><a href="../../ja/faves/">推し</a></li><li><a href="../../ja/m/">仲間</a></li><li><a href="../../ja/shelves/">棚</a></li><li><a href="../../ja/identity/">表現上の個性</a></li><li><a href="../../ja/genres/">ジャンル</a></li><li><a href="../../ja/settings/">世界観</a></li><li><a href="../../ja/forms/">形式</a></li><li><a href="../../ja/studios/">制作会社</a></li><li><a href="../../ja/themes/">テーマ</a></li><li><a href="../../ja/year/">同年</a></li><li><a href="../../ja/awards/">映画祭</a></li><li><a href="../../ja/quiz/">クイズ</a></li><li><a href="../../ja/watchlist/">観帳</a></li><li><a href="../../ja/search/">さがす</a></li><li><a href="../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../assets/kdata.js"></script>
+<script src="../../assets/kancho.js" data-lang="ja" data-home="../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

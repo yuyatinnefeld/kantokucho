@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>パブロ・ストール｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="パブロ・ストール（1974–）。ウルグアイの映画監督。代表作：25 Watts、ウィスキー、Hiroshima。言葉の少ない男女の、乾いた可笑しみ">
+<link rel="canonical" href="https://kantokucho.com/ja/d/pablo-stoll/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/pablo-stoll/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/pablo-stoll/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="パブロ・ストール｜監督帳">
+<meta property="og:description" content="パブロ・ストール（1974–）。ウルグアイの映画監督。代表作：25 Watts、ウィスキー、Hiroshima。言葉の少ない男女の、乾いた可笑しみ">
+<meta property="og:url" content="https://kantokucho.com/ja/d/pablo-stoll/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-8.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"パブロ・ストール","alternateName":"Pablo Stoll","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/pablo-stoll/","description":"パブロ・ストール（1974–）。ウルグアイの映画監督。代表作：25 Watts、ウィスキー、Hiroshima。言葉の少ない男女の、乾いた可笑しみ","birthDate":"1974","nationality":"ウルグアイ","sameAs":["https://www.wikidata.org/wiki/Q3302146"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"パブロ・ストール","item":"https://kantokucho.com/ja/d/pablo-stoll/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/pablo-stoll/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">PABLO STOLL</p>
+  <div class="kan-dir-row"><h1>パブロ・ストール</h1><button type="button" class="kan-dir" data-d="pablo-stoll" data-dja="パブロ・ストール" data-den="Pablo Stoll" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">言葉の少ない男女の、乾いた可笑しみ</p>
+  <p class="director-theme-sentence" lang="ja">孤独、日常、人間関係、愛などを主題に作品を手がけています。</p>
+  <figure class="director-photo p4"><img src="../../../assets/images/pic-4.svg" alt="" width="1064" height="898" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">ウルグアイ</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1974–</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約53歳</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#comedy">コメディ</a><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f0">25 Watts</a><a href="#f1">ウィスキー</a><a href="#f2">Hiroshima</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">最高賞</span><ul class="profile-awards"><li><a class="award" href="../../../ja/awards/#rotterdam">タイガー・アワード</a><span>2001</span><span>25 Watts</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>大学の仲間たち</h3><p>ストールは、映画に近づくためにコミュニケーション学に入った。大学で Juan Pablo Rebella と Fernando Epstein に出会う。16歳で通ったビデオ講座では Arauco Hernández と知り合った。ストールと Rebella が場面を書き、Hernández が撮り、Epstein が音と編集を担当した。 <a class="story-src" href="https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein" rel="noopener">出典</a></p></section><section><h3>コンテストのミュージックビデオ</h3><p>卒業後、ウルグアイの映画機関のコンテストに応募した。作ったのは Exilio Psíquico の曲「Nico」のミュージックビデオ。製作がストール、監督が Rebella、編集が Epstein だった。費用は賞金でまかなった。2001年の 25 Watts は16ミリで撮り、現像はブエノスアイレスで行った。 <a class="story-src" href="https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein" rel="noopener">出典</a></p></section><section><h3>靴下工場の案</h3><p>ウィスキー の工場という設定は、Epstein の父の靴下工場から来た。ストールと Rebella は最初の10ページの原案をスペインの脚本コンテストに出したが、受賞は逃した。それでも案を育て続けた。のちに Gonzalo Delgado が書き手に加わった。条件は、全力で取り組むことだった。 <a class="story-src" href="https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 3本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/uy/#map:montevideo" title="モンテビデオを舞台にした作品">モンテビデオ</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">25 Watts<a class="award" href="../../../ja/awards/#rotterdam">タイガー・アワード</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/uy/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/uy/?e=2000#map:montevideo" title="モンテビデオを舞台にした作品">モンテビデオ</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">ウィスキー<span class="orig" lang="en">Whisky</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/uy/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/uy/?e=2000#map:montevideo" title="モンテビデオを舞台にした作品">モンテビデオ</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#2009" title="同じ年のほかの映画">2009</a>
+    <div><p class="title solo">Hiroshima<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/uy/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/uy/?e=2000#map:montevideo" title="モンテビデオを舞台にした作品">モンテビデオ</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jim-jarmusch/">ジム・ジャームッシュ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">ストールは、共同監督のレベージャと二人で、ジャームッシュをマルティン・レイトマン、カウリスマキとともに「構造上の手本」だったと語っている（意識して真似たわけではないという）</p></div><a class="lg-srcl" href="https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein" rel="noopener" target="_blank" title="Cinema Tropical（Revisiting WHISKY: Twenty Years Later with Pablo Stoll）">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/aki-kaurismaki/">アキ・カウリスマキ</a><span class="lg-sub">フィンランド</span></div><div class="lg-body"><p class="lg-text">ストールは、共同監督のレベージャと二人で、カウリスマキをマルティン・レイトマン、ジャームッシュとともに「構造上の手本」だったと語っている（意識して真似たわけではないという）</p></div><a class="lg-srcl" href="https://www.cinematropical.com/cinema-tropical/revisiting-whisky-twenty-years-later-with-co-director-pablo-stoll-and-producer-fernando-epstein" rel="noopener" target="_blank" title="Cinema Tropical（Revisiting WHISKY: Twenty Years Later with Pablo Stoll）">出典</a></article></div><div class="lg-self"><strong>パブロ・ストール</strong><span class="lg-self-meta">ウルグアイ ／ 1974–</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><p class="lg-none">まだ出典つきの線はありません</p></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#pablo-stoll"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#minimalism" aria-expanded="false" data-n="903人中104人" data-name="ミニマリズム" data-go="「ミニマリズム」のページへ →" data-desc="説明や演出を抑え、沈黙、反復、長い時間、余白、簡素な構図に意味を担わせます。">ミニマリズム<small class="id-n">104人</small></a><a class="id-chip own" href="../../../ja/identity/#absurdism" aria-expanded="true" data-n="903人中82人" data-name="不条理主義" data-go="「不条理主義」のページへ →" data-desc="不条理な状況、繰り返される行動、かみ合わない会話を通して、世界の不確かさや人間の滑稽さを描きます。">不条理主義<small class="id-n">82人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">不条理主義</strong> <span class="id-desc-n">903人中82人</span><p class="id-desc-p">不条理な状況、繰り返される行動、かみ合わない会話を通して、世界の不確かさや人間の滑稽さを描きます。</p><a href="../../../ja/identity/#absurdism">「不条理主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">孤高の作家</span> 特定の運動（Movement）に属さず、ミニマリズム・不条理主義を軸に独自の美学を築いた孤高の作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#loneliness">孤独</a><a class="setting-tag" href="../../../ja/themes/#everyday-life">日常</a><a class="setting-tag" href="../../../ja/themes/#relationship">人間関係</a><a class="setting-tag" href="../../../ja/themes/#love">愛</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#interior">室内・家庭</a><a class="setting-tag" href="../../../ja/settings/#urban">都市</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>ミニマリズム × 不条理主義 × 孤独</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/aki-kaurismaki/"><span class="fp-c">フィンランド</span><strong>アキ・カウリスマキ</strong><span class="fp-o">Aki Kaurismäki</span><span class="fp-s">ミニマリズム・不条理主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/juan-pablo-rebella/"><span class="fp-c">ウルグアイ</span><strong>フアン・パブロ・レベージャ</strong><span class="fp-o">Juan Pablo Rebella</span><span class="fp-s">ミニマリズム・不条理主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/kitano-takeshi/"><span class="fp-c">日本</span><strong>北野武</strong><span class="fp-o">Takeshi Kitano</span><span class="fp-s">ミニマリズム・不条理主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">2001年の世界</h4><p class="deep-lead">最初の長編を撮った年</p><div class="era-card"><span class="era-year" aria-hidden="true">2001</span><ul class="era-list deep-era"><li><a href="../../../ja/d/miyazaki-hayao/">千と千尋の神隠し</a><span>宮崎駿</span></li><li><a href="../../../ja/d/nanni-moretti/">息子の部屋</a><span>ナンニ・モレッティ</span></li><li><a href="../../../ja/d/david-lynch/">マルホランド・ドライブ</a><span>デヴィッド・リンチ</span></li><li><a href="../../../ja/d/bohdan-slama/">Wild Bees</a><span>ボフダン・スラーマ</span></li></ul></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="pablo-stoll" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、パブロ・ストールと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">アキ・カウリスマキ</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">パブロ・ストールはアキ・カウリスマキから影響を受けた：ストールは、共同監督のレベージャと二人で、カウリスマキをマルティン・レイトマン、ジャームッシュとともに「構造上の手本」だったと語っている（意識して真似たわけではないという）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="aki-kaurismaki">比べる</button><a class="cmp-rec-go" href="../aki-kaurismaki/">監督ページ</a></div></li><li><span class="cmp-rec-n">フアン・パブロ・レベージャ</span><span class="cmp-rec-k">同じ潮流</span><p class="cmp-rec-why">同じウルグアイ、1970年代生まれで、作風が通じる：ミニマリズム・不条理主義</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="juan-pablo-rebella">比べる</button><a class="cmp-rec-go" href="../juan-pablo-rebella/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『パブロ・ストール』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>パブロ・ストール</strong></li><li><a href="../../../ja/d/aki-kaurismaki/"><span class="next-category">影響を受けた監督</span><strong>アキ・カウリスマキ</strong><span class="nl" lang="ja">無表情のまま、ロックと煙草で愛を伝える</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/juan-pablo-rebella/"><span class="next-category">影響を与えた監督</span><strong>フアン・パブロ・レベージャ</strong><span class="nl" lang="ja">言葉の少ない男女の、乾いた可笑しみ</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

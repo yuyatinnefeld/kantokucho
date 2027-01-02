@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>チャールズ・チャップリン｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="チャールズ・チャップリン（1889–1977）。イギリスの映画監督。代表作：街の灯、モダン・タイムス、独裁者。放浪紳士の笑いに、貧しさと怒りを込める">
+<link rel="canonical" href="https://kantokucho.com/ja/d/charlie-chaplin/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/charlie-chaplin/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/charlie-chaplin/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="チャールズ・チャップリン｜監督帳">
+<meta property="og:description" content="チャールズ・チャップリン（1889–1977）。イギリスの映画監督。代表作：街の灯、モダン・タイムス、独裁者。放浪紳士の笑いに、貧しさと怒りを込める">
+<meta property="og:url" content="https://kantokucho.com/ja/d/charlie-chaplin/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-2.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"チャールズ・チャップリン","alternateName":"Charlie Chaplin","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/charlie-chaplin/","description":"チャールズ・チャップリン（1889–1977）。イギリスの映画監督。代表作：街の灯、モダン・タイムス、独裁者。放浪紳士の笑いに、貧しさと怒りを込める","birthDate":"1889","deathDate":"1977","nationality":"イギリス","sameAs":["https://www.wikidata.org/wiki/Q882"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"チャールズ・チャップリン","item":"https://kantokucho.com/ja/d/charlie-chaplin/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/charlie-chaplin/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">CHARLIE CHAPLIN</p>
+  <div class="kan-dir-row"><h1>チャールズ・チャップリン</h1><button type="button" class="kan-dir" data-d="charlie-chaplin" data-dja="チャールズ・チャップリン" data-den="Charlie Chaplin" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">放浪紳士の笑いに、貧しさと怒りを込める</p>
+  <p class="director-theme-sentence" lang="ja">労働、移民・亡命、階級、格差、人間の業などを主題に作品を手がけています。</p>
+  <figure class="director-photo p6"><img src="../../../assets/images/pic-6.svg" alt="" width="1409" height="1089" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">イギリス</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1889–1977</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約88歳†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#comedy">コメディ</a><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#romance">ロマンス</a><a class="genre-tag" href="../../../ja/genres/#social">社会劇</a></div></div>
+    <div><span class="profile-label">形式</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/forms/#silent">サイレント</a></div></div>
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f4">街の灯</a><a href="#f5">モダン・タイムス</a><a href="#f6">独裁者</a></div></div>
+    
+  </div></div><div class="dir-story"><section><h3>ミュージックホールの子</h3><p>1889年にロンドンで、ミュージックホールの芸人の両親のもとに生まれた。父はアルコール依存で、早く家族を捨て、母は精神の病を抱えていた。19歳のころ、フレッド・カーノの劇団と契約し、渡米した（1906年、1908年と、資料によって年が違う）。 <a class="story-src" href="https://ebsco.com/research-starters/history/charles-chaplin" rel="noopener">出典</a></p></section><section><h3>キーストンと「放浪者」</h3><p>1913年9月に、キーストン社から契約を持ちかけられた。マック・セネットは、追いかけと、パイを投げ合うドタバタ喜劇を作る名手だった。「放浪者」の最初の作品は、『ヴェニスの子供自動車競走』（1914年2月7日公開）とも、『メーベルの奇妙な窮地』とも、資料によって異なる。1919年には、ダグラス・フェアバンクス、メアリー・ピックフォード、D・W・グリフィスとユナイテッド・アーティスツを作った。 <a class="story-src" href="https://www.tcm.com/articles/featured-actors/59745/charlie-chaplin" rel="noopener">出典</a></p></section><section><h3>『独裁者』と国外追放</h3><p>『独裁者』（1940）は、ヒトラーを風刺した作品で、主演男優賞と脚本賞にノミネートされた。反応は分かれ、英国政府は上映禁止を発表し、1941年には上院の委員会が、戦争宣伝の調査のために彼を召喚した。1952年9月17日、『ライムライト』のロンドン・プレミアに向かう途中、米国の再入国許可が取り消された。 <a class="story-src" href="https://www.history.com/articles/charlie-chaplin-controversies-exile" rel="noopener">出典</a></p></section><section><h3>20年後のオスカー</h3><p>20年間アメリカに戻らず、1972年4月10日に、映画芸術への貢献でアカデミー名誉賞を受けるまで戻らなかった。『ライムライト』は、1972年までロサンゼルスで公開されず、受賞対象にならなかった。1973年に、この映画の主題曲で、唯一の競争部門のオスカー（作曲賞）を受けた。晩年には、自作のサイレント映画に、自分で作曲した音楽をつけて再公開した。1975年に、エリザベス女王からナイトに叙された。 <a class="story-src" href="https://nofilmschool.com/charlie-chaplin-limelight" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 11本 · 全作品ではありません · 作品の説明 1本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/fr/#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/gb/#map:london" title="ロンドンを舞台にした作品">ロンドン</a><a class="place-tag" href="../../../ja/milieu/us/#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/world-war-one/">第一次世界大戦</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1920s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1921" title="同じ年のほかの映画">1921</a>
+    <div><p class="title solo">キッド<span class="orig" lang="en">The Kid</span></p></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1923" title="同じ年のほかの映画">1923</a>
+    <div><p class="title solo">巴里の女性<span class="orig" lang="en">A Woman of Paris</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1920" title="物語の年">1920s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1920#map:paris" title="パリを舞台にした作品">パリ</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1925" title="同じ年のほかの映画">1925</a>
+    <div><p class="title solo">黄金狂時代<span class="orig" lang="en">The Gold Rush</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1890" title="物語の年">〜1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1928" title="同じ年のほかの映画">1928</a>
+    <div><p class="title solo">サーカス<span class="orig" lang="en">The Circus</span></p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1930s</h4>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1931" title="同じ年のほかの映画">1931</a>
+    <div><p class="title solo">街の灯<span class="orig" lang="en">City Lights</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1930" title="物語の年">1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1936" title="同じ年のほかの映画">1936</a>
+    <div><p class="title solo">モダン・タイムス<span class="orig" lang="en">Modern Times</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1930" title="物語の年">1930s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1940s</h4>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1940" title="同じ年のほかの映画">1940</a>
+    <div><p class="title solo">独裁者<span class="orig" lang="en">The Great Dictator</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1940" title="物語の年">1940s</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1947" title="同じ年のほかの映画">1947</a>
+    <div><p class="title solo">殺人狂時代<span class="orig" lang="en">Monsieur Verdoux</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1930" title="物語の年">1930s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1930#map:paris" title="パリを舞台にした作品">パリ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1950s</h4>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1952" title="同じ年のほかの映画">1952</a>
+    <div><p class="title solo">ライムライト<span class="orig" lang="en">Limelight</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-note">1914年のロンドンで、落ち目の喜劇役者が、自殺をはかったバレリーナを助ける。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/gb/?e=1920" title="物語の年">1910s</a><a class="place-tag" href="../../../ja/milieu/gb/?e=1920#map:london" title="ロンドンを舞台にした作品">ロンドン</a><a class="place-tag chapter-tag" href="../../../ja/milieu/world-war-one/">第一次世界大戦</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1957" title="同じ年のほかの映画">1957</a>
+    <div><p class="title solo">ニューヨークの王様<span class="orig" lang="en">A King in New York</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=1950" title="物語の年">1950s</a><a class="place-tag" href="../../../ja/milieu/us/?e=1950#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1967" title="同じ年のほかの映画">1967</a>
+    <div><p class="title solo">伯爵夫人<span class="orig" lang="en">A Countess from Hong Kong</span></p></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 3</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><p class="lg-none">まだ出典つきの線はありません</p></div><div class="lg-self"><strong>チャールズ・チャップリン</strong><span class="lg-self-meta">イギリス ／ 1889–1977</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/ernst-lubitsch/">エルンスト・ルビッチ</a><span class="lg-sub">ドイツ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">巴里の女性 <small>1923</small></span><span class="arr">→</span><span class="lg-film to">結婚哲学 <small>1924</small></span></p><p class="lg-text">MoMAの文章は、チャップリンの『巴里の女性』（1923）がルビッチに大きな影響を与えたと書く。ルビッチは直後の『結婚哲学』（1924）で、洗練された大人の社会喜劇に進んだと評されている。</p></div><a class="lg-srcl" href="https://www.moma.org/explore/inside_out/2010/02/02/the-lubitsch-touch/" rel="noopener" target="_blank" title="MoMA">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/aki-kaurismaki/">アキ・カウリスマキ</a><span class="lg-sub">フィンランド</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">モダン・タイムス <small>1936</small></span><span class="arr">→</span><span class="lg-film to">枯れ葉 <small>2023</small></span></p><p class="lg-text">枯れ葉の結末は、モダン・タイムスの終わりへのオマージュと評される。犬の名もチャップリンだ。</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/sight-and-sound/reviews/fallen-leaves-second-look-review-return-small-ordinary-beauty-kaurismakiland" rel="noopener" target="_blank" title="BFI Sight and Sound">出典</a></article><details class="lg-rest"><summary>他の10人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/ichikawa-kon/">市川崑</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">黄金狂時代 <small>1925</small></span></p><p class="lg-text">市川崑はドナルド・リチーに、自作への最大の影響はチャップリン（特に『黄金狂時代』）とディズニーだろうと語った。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Kon_Ichikawa" rel="noopener" target="_blank" title="Wikipedia（Kon Ichikawa）、リチーの聞き取りを引用">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/walt-disney/">ウォルト・ディズニー</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">ディズニーは1931年の雑誌インタビューで、小さなネズミにチャップリンのような哀愁を持たせたかったと語っている。ミッキーの人物像の源の一つに、チャップリンの愛される放浪者像があった。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Mickey_Mouse" rel="noopener" target="_blank" title="Wikipedia (Mickey Mouse)">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/vittorio-de-sica/">ヴィットリオ・デ・シーカ</a><span class="lg-sub">イタリア ／ 引用・リメイク</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film to">ミラノの奇蹟 <small>1951</small></span></p><p class="lg-text">『ミラノの奇蹟』は、チャップリンとルネ・クレールの空想の軽みへの敬意が込められている（Criterion の解説）</p></div><a class="lg-srcl" href="https://www.criterion.com/films/28176-miracle-in-milan" rel="noopener" target="_blank" title="The Criterion Collection（Miracle in Milan）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/federico-fellini/">フェデリコ・フェリーニ</a><span class="lg-sub">イタリア</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">街の灯</span></p><p class="lg-text">『カビリアの夜』に影響があるとすれば『街の灯』だと語った</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/57-nights-of-cabiria" rel="noopener" target="_blank" title="The Criterion Collection">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/mrinal-sen/">ムリナール・セーン</a><span class="lg-sub">インド</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">チャップリン論</span></p><p class="lg-text">映画を撮る前に、チャップリンの本を書いた</p></div><a class="lg-srcl" href="https://lithub.com/mrinal-sens-films-rejected-political-apathy-in-india/2/?single=true" rel="noopener" target="_blank" title="Literary Hub">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/raj-kapoor/">ラージ・カプール</a><span class="lg-sub">インド</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">放浪者</span></p><p class="lg-text">チャップリンに倣い、放浪者を演じた</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Raj_Kapoor" rel="noopener" target="_blank" title="Wikipedia（Raj Kapoor）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/stephen-chow/">チャウ・シンチー</a><span class="lg-sub">香港</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">喜劇</span></p><p class="lg-text">いちばん大きな影響はチャップリンだと語る</p></div><a class="lg-srcl" href="https://www.deseret.com/2004/12/20/19867536/chinese-actor-credits-chaplin-as-top-influence" rel="noopener" target="_blank" title="Deseret News">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/harold-lloyd/">ハロルド・ロイド</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">チャップリンの成功に倣った「ロンサム・ルーク」で出発した</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Harold_Lloyd" rel="noopener" target="_blank" title="Wikipedia">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/pier-paolo-pasolini/">ピエル・パオロ・パゾリーニ</a><span class="lg-sub">イタリア</span></div><div class="lg-body"><p class="lg-text">自作の下にはドライヤー、溝口、チャップリンへの愛があると語った</p></div><a class="lg-srcl" href="https://scrapsfromtheloft.com/movies/interview-pier-paolo-pasolini-oswald-stack/" rel="noopener" target="_blank" title="Oswald Stack interview (1968)">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/yasmin-ahmad/">ヤスミン・アフマド</a><span class="lg-sub">マレーシア</span></div><div class="lg-body"><p class="lg-text">いちばんの英雄で影響だと語った</p></div><a class="lg-srcl" href="https://screenanarchy.com/2006/10/going-to-tokyo-interview-with-mukhsin-director-yasmin-ahmad.html" rel="noopener" target="_blank" title="ScreenAnarchy">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#charlie-chaplin"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#humanism" aria-expanded="false" data-n="903人中379人" data-name="人間主義" data-go="「人間主義」のページへ →" data-desc="人物を社会の型だけで説明せず、一人ひとりの尊厳、弱さ、関係、選択を見つめます。">人間主義<small class="id-n">379人</small></a><a class="id-chip own" href="../../../ja/identity/#social-critical" aria-expanded="false" data-n="903人中365人" data-name="社会批評" data-go="「社会批評」のページへ →" data-desc="個人の経験の背後にある権力、制度、階級、格差などを問い、社会の仕組みを見えるようにします。">社会批評<small class="id-n">365人</small></a><a class="id-chip own" href="../../../ja/identity/#poetic" aria-expanded="false" data-n="903人中252人" data-name="詩的映画表現" data-go="「詩的映画表現」のページへ →" data-desc="筋の説明だけに頼らず、映像、音、時間のリズムや反復するイメージから、感覚的な意味を生みます。">詩的映画表現<small class="id-n">252人</small></a><a class="id-chip own" href="../../../ja/identity/#expressionism" aria-expanded="true" data-n="903人中138人" data-name="表現主義" data-go="「表現主義」のページへ →" data-desc="写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。">表現主義<small class="id-n">138人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">表現主義</strong> <span class="id-desc-n">903人中138人</span><p class="id-desc-p">写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。</p><a href="../../../ja/identity/#expressionism">「表現主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">孤高の作家</span> 特定の運動（Movement）に属さず、人間主義・社会批評・詩的映画表現・表現主義を軸に独自の美学を築いた孤高の作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#labor">労働</a><a class="setting-tag" href="../../../ja/themes/#migration">移民・亡命</a><a class="setting-tag" href="../../../ja/themes/#class">階級</a><a class="setting-tag" href="../../../ja/themes/#inequality">格差</a><a class="setting-tag" href="../../../ja/themes/#human-nature">人間の業</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#historical">歴史的</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>社会批評 × 階級</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/vittorio-de-sica/"><span class="fp-c">イタリア</span><strong>ヴィットリオ・デ・シーカ</strong><span class="fp-o">Vittorio De Sica</span><span class="fp-s">人間主義・社会批評 が重なる →</span></a><a class="fp-card" href="../../../ja/d/ken-loach/"><span class="fp-c">イギリス</span><strong>ケン・ローチ</strong><span class="fp-o">Ken Loach</span><span class="fp-s">人間主義・社会批評 が重なる →</span></a><a class="fp-card" href="../../../ja/d/pier-paolo-pasolini/"><span class="fp-c">イタリア</span><strong>ピエル・パオロ・パゾリーニ</strong><span class="fp-o">Pier Paolo Pasolini</span><span class="fp-s">社会批評・詩的映画表現 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">3</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">制作会社</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/studios/#united-artists">ユナイテッド・アーティスツ</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="charlie-chaplin" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、チャールズ・チャップリンと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">ヴィットリオ・デ・シーカ</span><span class="cmp-rec-k">オマージュ</span><p class="cmp-rec-why">ヴィットリオ・デ・シーカはチャールズ・チャップリンから影響を受けた：『ミラノの奇蹟』は、チャップリンとルネ・クレールの空想の軽みへの敬意が込められている（Criterion の解説）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="vittorio-de-sica">比べる</button><a class="cmp-rec-go" href="../vittorio-de-sica/">監督ページ</a></div></li><li><span class="cmp-rec-n">アキ・カウリスマキ</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">アキ・カウリスマキはチャールズ・チャップリンから影響を受けた：いま一番考えている監督はチャップリンだと語った</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="aki-kaurismaki">比べる</button><a class="cmp-rec-go" href="../aki-kaurismaki/">監督ページ</a></div></li><li><span class="cmp-rec-n">ビリー・ワイルダー</span><span class="cmp-rec-k">同じ棚</span><p class="cmp-rec-why">同じ棚「くすっと」に入り、ジャンルも通じる：コメディ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="billy-wilder">比べる</button><a class="cmp-rec-go" href="../billy-wilder/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『チャールズ・チャップリン』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>チャールズ・チャップリン</strong></li><li><a href="../../../ja/d/vittorio-de-sica/"><span class="next-category">影響を与えた監督</span><strong>ヴィットリオ・デ・シーカ</strong><span class="nl" lang="ja">自転車一台を失う父子に、戦後を見る</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

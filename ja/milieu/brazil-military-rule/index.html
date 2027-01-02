@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>軍政のブラジル｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="21年の軍政のもとで、映画は検閲をかいくぐって撮られ、のちに何度も撮り直された。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/brazil-military-rule/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/brazil-military-rule/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/brazil-military-rule/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="軍政のブラジル｜舞台｜監督帳">
+<meta property="og:description" content="21年の軍政のもとで、映画は検閲をかいくぐって撮られ、のちに何度も撮り直された。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/brazil-military-rule/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/brazil-military-rule/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../br/">ブラジル</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1964</span><i></i><span>1985</span></div>
+  <h1>軍政のブラジル</h1>
+  <p class="ch-lead">21年の軍政のもとで、映画は検閲をかいくぐって撮られ、のちに何度も撮り直された。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1964年3月31日から4月1日にかけて、軍がクーデターを起こし、ジョアン・ゴラール大統領を退けた。以後、1985年まで、軍人が大統領をつとめる体制が続いた。</p><p>1968年12月13日、軍政は「制度令第5号（AI-5）」を出した。議会を閉じる権限などを大統領に与え、軍政が、いっそうきびしくなった。</p><p>軍政は、新聞、音楽、映画などに検閲をかけた。シネマ・ノーヴォの映画人たちは、検閲のもとで、表現を変えながら映画を撮った。</p><p>1979年に恩赦法が成立し、1984年には、直接選挙を求める「ジレッタス・ジャー」の運動が広がった。1985年、民政に戻った。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1964</span><span class="ch-t">3月31日〜4月1日、軍のクーデターでゴラール大統領が退けられる <a class="ch-src" href="https://en.wikipedia.org/wiki/1964_Brazilian_coup_d%27%C3%A9tat" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1968</span><span class="ch-t">12月13日、制度令第5号（AI-5）が出される <a class="ch-src" href="https://en.wikipedia.org/wiki/Institutional_Act_Number_Five" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1979</span><span class="ch-t">恩赦法が成立する <a class="ch-src" href="https://en.wikipedia.org/wiki/Amnesty_Law_(Brazil)" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1984</span><span class="ch-t">直接選挙を求める「ジレッタス・ジャー」の運動が広がる <a class="ch-src" href="https://en.wikipedia.org/wiki/Diretas_J%C3%A1" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1985</span><span class="ch-t">民政に戻る。軍人でない大統領が就任する（3月15日） <a class="ch-src" href="https://en.wikipedia.org/wiki/Brazilian_military_government" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>軍政の時代、ブラジルでは、国営の映画公社エンブラフィルメ（1969年）が作られ、映画の本数が増えた。一方で検閲は厳しく、政治を直接語れない作り手たちは、寓意（たとえ話）や歴史劇に思いを託した。音楽のトロピカリアの動きも、映画の色や語りに影響した。</p><p>商業の側では、軽い性喜劇「ポルノシャンシャーダ」が人気を集めた。軍政が終わったあとは、この時代の拷問や失踪を、生き残った人の目から振り返る映画が撮られた。</p></section>
+  <section class="ch-moves"><h2>この時代の映画運動</h2><ul><li><a href="../../../ja/m/cinema-novo/"><span class="ch-mv-dot" style="--g:#65A30D"></span><b>シネマ・ノーヴォ</b><span>1960–1972頃</span><small>「カメラを手に、頭にアイデアを」。ブラジルの飢えと暴力を撮った</small></a></li></ul></section>
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>14本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1960–1981</span><a class="ch-title" href="../../../ja/d/fernando-meirelles/#f0">シティ・オブ・ゴッド</a><span class="ch-note">リオデジャネイロの貧民街で、カメラマンを夢見る少年が、麻薬の抗争が広がる様子を見つめる。</span><span class="ch-who"><a href="../../../ja/d/fernando-meirelles/">フェルナンド・メイレレス</a>　2002</span><span class="ch-where">リオデジャネイロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/hector-babenco/#f1">蜘蛛女のキス</a><span class="ch-note">ブラジルの刑務所で、同性愛者の男と、政治犯の男が、同じ房になり、映画の話を通して、近づいていく。</span><span class="ch-who"><a href="../../../ja/d/hector-babenco/">エクトール・バベンコ</a>　1985</span><span class="ch-where">サンパウロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/hector-babenco/#f0">ピショット</a><span class="ch-note">サンパウロの感化院から脱走した少年たちが、盗みと麻薬の世界に、入っていく。</span><span class="ch-who"><a href="../../../ja/d/hector-babenco/">エクトール・バベンコ</a>　1980</span><span class="ch-where">サンパウロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1980</span><a class="ch-title" href="../../../ja/d/leon-hirszman/#f3">Eles Não Usam Black-Tie</a><span class="ch-note">工場でストライキが起こり、労働者の父と息子が、その参加をめぐって対立する。</span><span class="ch-who"><a href="../../../ja/d/leon-hirszman/">レオン・イルスマン</a>　1981</span><span class="ch-where">サンパウロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1977</span><a class="ch-title" href="../../../ja/d/kleber-mendonca-filho/#f4">The Secret Agent</a><span class="ch-note">ブラジルの軍事独裁の時代に、元教授の男が、迫害から逃れようとする。</span><span class="ch-who"><a href="../../../ja/d/kleber-mendonca-filho/">クレベール・メンドンサ・フィリオ</a>　2025</span><span class="ch-where">レシフェ</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/ruy-guerra/#f1">Os Fuzis</a><span class="ch-note">干ばつに苦しむブラジルの北東部で、兵士たちが、食料を守り、飢えた農民たちと、にらみ合う。</span><span class="ch-who"><a href="../../../ja/d/ruy-guerra/">ルイ・ゲハ</a>　1964</span><span class="ch-where">セルタン</span></li></ul>
+  <details class="ch-more"><summary>残りの8本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/rogerio-sganzerla/#f0">O Bandido da Luz Vermelha</a><span class="ch-note">サンパウロで、「赤信号の盗賊」と呼ばれる犯罪者が、警察と、街を、混乱させる。</span><span class="ch-who"><a href="../../../ja/d/rogerio-sganzerla/">ホジェリオ・スガンゼルラ</a>　1968</span><span class="ch-where">サンパウロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/ruy-guerra/#f0">Os Cafajestes</a><span class="ch-note">リオで退廃的に暮らす2人の青年が、裕福な男を強請ろうと、その愛人を浜辺に連れ出す。</span><span class="ch-who"><a href="../../../ja/d/ruy-guerra/">ルイ・ゲハ</a>　1962</span><span class="ch-where">リオデジャネイロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/leon-hirszman/#f0">A Falecida</a><span class="ch-note">リオの貧しい郊外の主婦が、自分は結核で死ぬと思い込み、夫に盛大な葬儀を頼む。</span><span class="ch-who"><a href="../../../ja/d/leon-hirszman/">レオン・イルスマン</a>　1965</span><span class="ch-where">リオデジャネイロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1960–1969</span><a class="ch-title" href="../../../ja/d/leon-hirszman/#f1">Girl of Ipanema</a><span class="ch-note">リオの美しい少女マルシアが、厳格な父の期待と、自由な海辺の暮らしの間で揺れる。</span><span class="ch-who"><a href="../../../ja/d/leon-hirszman/">レオン・イルスマン</a>　1967</span><span class="ch-where">リオデジャネイロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1970–1979</span><a class="ch-title" href="../../../ja/d/carlos-diegues/#f5">Bye Bye Brasil</a><span class="ch-note">旅芸人の一座が、テレビの普及で客を奪われながら、ボロバスでブラジル各地を巡る。</span><span class="ch-who"><a href="../../../ja/d/carlos-diegues/">カルロス・ジエギス</a>　1979</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1971 / 1996 / 2014</span><a class="ch-title" href="../../../ja/d/walter-salles/#f7">アイム・スティル・ヒア</a><span class="ch-note">1971年、軍事政権下のブラジルで、夫が連行され、行方不明になった妻が、真相を求めて、闘う。</span><span class="ch-who"><a href="../../../ja/d/walter-salles/">ウォルター・サレス</a>　2024</span><span class="ch-where">リオデジャネイロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/stanley-donen/#f26">アバンチュール・イン・リオ</a><span class="ch-note">親友同士の男2人が、娘を連れてリオに休暇で訪れ、一方が親友の娘と恋に落ちる。</span><span class="ch-who"><a href="../../../ja/d/stanley-donen/">スタンリー・ドーネン</a>　1984</span><span class="ch-where">リオデジャネイロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1980–1989</span><a class="ch-title" href="../../../ja/d/carlos-diegues/#f7">Subway to the Stars</a><span class="ch-note">リオでサックス奏者を夢見る青年が、突然姿を消した恋人を捜して、夜の街をさまよう。</span><span class="ch-who"><a href="../../../ja/d/carlos-diegues/">カルロス・ジエギス</a>　1987</span><span class="ch-where">リオデジャネイロ</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

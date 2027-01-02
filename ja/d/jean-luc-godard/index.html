@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ジャン＝リュック・ゴダール｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="ジャン＝リュック・ゴダール（1930–2022）。フランスの映画監督。代表作：勝手にしやがれ、軽蔑、気狂いピエロ。ジャンプカットで、映画の文法を壊し続ける">
+<link rel="canonical" href="https://kantokucho.com/ja/d/jean-luc-godard/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/jean-luc-godard/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/jean-luc-godard/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ジャン＝リュック・ゴダール｜監督帳">
+<meta property="og:description" content="ジャン＝リュック・ゴダール（1930–2022）。フランスの映画監督。代表作：勝手にしやがれ、軽蔑、気狂いピエロ。ジャンプカットで、映画の文法を壊し続ける">
+<meta property="og:url" content="https://kantokucho.com/ja/d/jean-luc-godard/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-2.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ジャン＝リュック・ゴダール","alternateName":"Jean-Luc Godard","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/jean-luc-godard/","description":"ジャン＝リュック・ゴダール（1930–2022）。フランスの映画監督。代表作：勝手にしやがれ、軽蔑、気狂いピエロ。ジャンプカットで、映画の文法を壊し続ける","birthDate":"1930","deathDate":"2022","nationality":"フランス","sameAs":["https://www.wikidata.org/wiki/Q53001"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"ジャン＝リュック・ゴダール","item":"https://kantokucho.com/ja/d/jean-luc-godard/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/jean-luc-godard/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">JEAN-LUC GODARD</p>
+  <div class="kan-dir-row"><h1>ジャン＝リュック・ゴダール</h1><button type="button" class="kan-dir" data-d="jean-luc-godard" data-dja="ジャン＝リュック・ゴダール" data-den="Jean-Luc Godard" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">ジャンプカットで、映画の文法を壊し続ける</p>
+  <p class="director-theme-sentence" lang="ja">映画そのもの、人間関係、コミュニケーション、欲望、社会的対立などを主題に作品を手がけています。</p>
+  <figure class="director-photo p2"><img src="../../../assets/images/pic-2.svg" alt="" width="1334" height="1613" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">フランス</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1930–2022</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約92歳†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#romance">ロマンス</a><a class="genre-tag" href="../../../ja/genres/#crime">犯罪</a><a class="genre-tag" href="../../../ja/genres/#comedy">コメディ</a><a class="genre-tag" href="../../../ja/genres/#satire">風刺</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f0">勝手にしやがれ</a><a href="#f4">軽蔑</a><a href="#f9">気狂いピエロ</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">最高賞</span><ul class="profile-awards"><li><a class="award" href="../../../ja/awards/#berlin">金熊賞</a><span>1965</span><span>アルファヴィル</span></li><li><a class="award" href="../../../ja/awards/#venice">金獅子賞</a><span>1983</span><span>カルメンという名の女</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>生い立ちと学び</h3><p>1930年12月3日、パリで生まれた。父はスイス人の医師ポール、母はパリバ銀行の創設者の娘オディル。4歳のとき一家はスイスへ移り、戦争中の大半をそこで過ごした。1949年にパリへ戻り、ソルボンヌで人類学の履修登録をしたが、授業には出なかった。かわりにシネマテーク・フランセーズに通い、1952年から『カイエ・デュ・シネマ』に批評を書いた。1954年には、ダム工事の現場で働きながら記録映画『Opération béton』を撮った。 <a class="story-src" href="https://en.wikipedia.org/wiki/Jean-Luc_Godard" rel="noopener">出典</a></p></section><section><h3>批評家から監督へ</h3><p>『カイエ・デュ・シネマ』の批評家として知られた。同誌の仲間の批評家5人のうち、長編を撮りはじめたのは最後だった。フランスの映画人がハリウッド規模の映画を少ない予算で作ろうとしている、と彼らは感じていた。 <a class="story-src" href="https://www.sensesofcinema.com/2002/cteq/breathless/" rel="noopener">出典</a></p></section><section><h3>手持ちカメラで撮る</h3><p>『勝手にしやがれ』（1960）は、ドキュメンタリーのようなルポルタージュとして構想された。撮影のラウール・クタールは、戦場の写真家だった人で、ほとんど照明を使わず、全編を手持ちカメラで撮った。クタールは、以後もゴダールと何度も組み、『ウィークエンド』（1968）などを撮っている。 <a class="story-src" href="https://www.tcm.com/articles/615686/behind-the-camera-breathless" rel="noopener">出典</a></p></section><section><h3>ジャンプカット</h3><p>『勝手にしやがれ』は、編集がセシル・ドキュジスとリラ・エルマンとクレジットされている。撮ったものが長くなりすぎたため、場面まるごとを削るかわりに、場面の中を切り詰めたことが、ジャンプカットの始まりだと書かれている。批評家のジョナサン・ドーソンに、政治的というより偶然の産物に近かったと書いてある。ゴダールが最初に使ったわけではないが、商業長編でこの規模は、おそらく初めてだった。 <a class="story-src" href="https://www.rogerebert.com/reviews/great-movie-breathless-1960" rel="noopener">出典</a></p></section><section><h3>ジガ・ヴェルトフ集団</h3><p>『ウィークエンド』（1967）の最後で映画の終わりを宣言したあと、1968年5月の騒乱を経て政治的に急進化した。学生のジャン＝ピエール・ゴランとともに、「政治的に政治映画を作る」ために、ソ連の映画作家ジガ・ヴェルトフにちなんだ「ジガ・ヴェルトフ集団」を作った。この時期の作品は、ゴダール個人ではなく集団の名前で出され、集団は『ジェーンへの手紙』（1972）のあと解散した。 <a class="story-src" href="https://www.bfi.org.uk/features/jean-luc-godard-dziga-vertov-group" rel="noopener">出典</a></p></section><section><h3>アンナ・カリーナと『気狂いピエロ』</h3><p>アンナ・カリーナとは、長編7本で組んだ。『小さな兵隊』（1960年に撮影、1963年に公開）、『女は女である』、『女と男のいる舗道』、『はなればなれに』、『アルファヴィル』、『気狂いピエロ』（1965）、『メイド・イン・USA』（1966）である。『気狂いピエロ』には、ジャン＝ポール・ベルモンドも出ている。 <a class="story-src" href="https://www.criterion.com/current/posts/6736-unforgettable-anna-karina" rel="noopener">出典</a></p></section><section><h3>『イメージの本』とスペシャル・パルム・ドール</h3><p>2018年の『イメージの本』で、カンヌ国際映画祭のスペシャル・パルム・ドールを受けた。 <a class="story-src" href="https://www.newworldencyclopedia.org/entry/Jean-Luc_Godard" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 33本 · 全作品ではありません · 作品の説明 11本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/fr/#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/ch/#map:geneva" title="ジュネーヴを舞台にした作品">ジュネーヴ</a><a class="place-tag" href="../../../ja/milieu/it/#map:rome" title="ローマを舞台にした作品">ローマ</a><a class="place-tag" href="../../../ja/milieu/fr/#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/gb/#map:london" title="ロンドンを舞台にした作品">ロンドン</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/postwar-swinging-britain/">戦後からスウィンギング・ロンドンへ</a><a class="place-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1960" title="同じ年のほかの映画">1960</a>
+    <div><p class="title solo">勝手にしやがれ<span class="orig" lang="en">Breathless</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">パリで、車を盗んだ若い男が、警官を撃ち、アメリカ人の恋人と逃げる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1961" title="同じ年のほかの映画">1961</a>
+    <div><p class="title solo">女は女である<span class="orig" lang="en">A Woman Is a Woman</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-note">パリのストリッパーが、赤ちゃんがほしいと言い出し、恋人と、その友人との間で、騒ぎになる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1962" title="同じ年のほかの映画">1962</a>
+    <div><p class="title solo">女と男のいる舗道<span class="orig" lang="en">Vivre sa vie</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-note">パリで、女優を夢見た若い女が、生活のため、娼婦となり、12の場面を通して、その運命が描かれる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1963" title="同じ年のほかの映画">1963</a>
+    <div><p class="title solo">小さな兵隊<span class="orig" lang="en">Le Petit Soldat</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ch/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/ch/?e=1960#map:geneva" title="ジュネーヴを舞台にした作品">ジュネーヴ</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1963" title="同じ年のほかの映画">1963</a>
+    <div><p class="title solo">軽蔑<span class="orig" lang="en">Contempt</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/it/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/it/?e=1960#map:rome" title="ローマを舞台にした作品">ローマ</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1963" title="同じ年のほかの映画">1963</a>
+    <div><p class="title solo">カラビニエ<span class="orig" lang="en">Les Carabiniers</span></p></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1964" title="同じ年のほかの映画">1964</a>
+    <div><p class="title solo">はなればなれに<span class="orig" lang="en">Band of Outsiders</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-note">パリ郊外で、2人の青年と、少女が、英語教室で知った大金を、盗み出す計画を立てる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1964" title="同じ年のほかの映画">1964</a>
+    <div><p class="title solo">恋人のいる時間<span class="orig" lang="en">A Married Woman</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-note">パリで、結婚している女が、夫と、恋人との間を行き来し、一日の出来事が、断片的に描かれる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1965" title="同じ年のほかの映画">1965</a>
+    <div><p class="title solo">アルファヴィル<span class="orig" lang="en">Alphaville</span><a class="award" href="../../../ja/awards/#berlin">金熊賞</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=9999" title="物語の年">未来</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1965" title="同じ年のほかの映画">1965</a>
+    <div><p class="title solo">気狂いピエロ<span class="orig" lang="en">Pierrot le Fou</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-note">退屈な暮らしを捨てた男が、昔の恋人と、パリから南フランスへ、逃避行をする。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1966" title="同じ年のほかの映画">1966</a>
+    <div><p class="title solo">男性・女性<span class="orig" lang="en">Masculin Féminin</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-note">1965年のパリで、若い男が、歌手を目指す女性に出会い、若者たちの恋と政治が、描かれる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1966" title="同じ年のほかの映画">1966</a>
+    <div><p class="title solo">メイド・イン・USA<span class="orig" lang="en">Made in U.S.A</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1960" title="物語の年">1960s</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1967" title="同じ年のほかの映画">1967</a>
+    <div><p class="title solo">中国女<span class="orig" lang="en">La Chinoise</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-note">1967年のパリで、毛沢東に傾倒した学生たちが、アパートで、共同生活を送り、革命を語る。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1967" title="同じ年のほかの映画">1967</a>
+    <div><p class="title solo">ウイークエンド<span class="orig" lang="en">Weekend</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-note">パリの夫婦が、遺産をめざして、郊外へ車で向かうが、渋滞と、暴力の悪夢のような旅になる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1967" title="同じ年のほかの映画">1967</a>
+    <div><p class="title solo">彼女について私が知っている二、三の事柄<span class="orig" lang="en">Two or Three Things I Know About Her</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-note">パリ郊外の団地に暮らす主婦が、生活のため、売春をする1日を、都市の変化と重ねて描く。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1968" title="同じ年のほかの映画">1968</a>
+    <div><p class="title solo">ワン・プラス・ワン<span class="orig" lang="en">Sympathy for the Devil</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-note">ロンドンのスタジオで、ローリング・ストーンズが曲を作り上げていく場面に、政治的な場面が重ねられる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/gb/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/gb/?e=1960#map:london" title="ロンドンを舞台にした作品">ロンドン</a><a class="place-tag chapter-tag" href="../../../ja/milieu/postwar-swinging-britain/">戦後からスウィンギング・ロンドンへ</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1969" title="同じ年のほかの映画">1969</a>
+    <div><p class="title solo">たのしい知識<span class="orig" lang="en">Joy of Learning</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1960" title="物語の年">1960s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1970" title="同じ年のほかの映画">1970</a>
+    <div><p class="title solo">東風<span class="orig" lang="en">Wind from the East</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1972" title="同じ年のほかの映画">1972</a>
+    <div><p class="title solo">万事快調<span class="orig" lang="en">Tout va bien</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1975" title="同じ年のほかの映画">1975</a>
+    <div><p class="title solo">パート2<span class="orig" lang="en">Number Two</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#1980" title="同じ年のほかの映画">1980</a>
+    <div><p class="title solo">勝手に逃げろ/人生<span class="orig" lang="en">Every Man for Himself</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#1982" title="同じ年のほかの映画">1982</a>
+    <div><p class="title solo">パッション<span class="orig" lang="en">Passion</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi21" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi21" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#1983" title="同じ年のほかの映画">1983</a>
+    <div><p class="title solo">カルメンという名の女<span class="orig" lang="en">First Name: Carmen</span><a class="award" href="../../../ja/awards/#venice">金獅子賞</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#1985" title="同じ年のほかの映画">1985</a>
+    <div><p class="title solo">ゴダールのマリア<span class="orig" lang="en">Hail Mary</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi23" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi23" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#1985" title="同じ年のほかの映画">1985</a>
+    <div><p class="title solo">ゴダールの探偵<span class="orig" lang="en">Détective</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1980#map:paris" title="パリを舞台にした作品">パリ</a></span></div></div>
+  </article>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#1987" title="同じ年のほかの映画">1987</a>
+    <div><p class="title solo">ゴダールのリア王<span class="orig" lang="en">King Lear</span></p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#1990" title="同じ年のほかの映画">1990</a>
+    <div><p class="title solo">ヌーヴェルヴァーグ<span class="orig" lang="en">Nouvelle Vague</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi26" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi26" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1990" title="物語の年">1990s</a></span></div></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#1991" title="同じ年のほかの映画">1991</a>
+    <div><p class="title solo">新ドイツ零年<span class="orig" lang="en">Allemagne 90 neuf zéro</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi27" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi27" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1990" title="物語の年">1990s</a></span></div></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#1993" title="同じ年のほかの映画">1993</a>
+    <div><p class="title solo">ゴダールの決別<span class="orig" lang="en">Hélas pour moi</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi28" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi28" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1990" title="物語の年">1990s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f29">
+    <a class="year" href="../../year/#2001" title="同じ年のほかの映画">2001</a>
+    <div><p class="title solo">愛の世紀<span class="orig" lang="en">In Praise of Love</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi29" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi29" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2000" title="物語の年">2000s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f30">
+    <a class="year" href="../../year/#2010" title="同じ年のほかの映画">2010</a>
+    <div><p class="title solo">ゴダール・ソシアリスム<span class="orig" lang="en">Film Socialisme</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi30" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi30" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2010" title="物語の年">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f31">
+    <a class="year" href="../../year/#2014" title="同じ年のほかの映画">2014</a>
+    <div><p class="title solo">さらば、愛の言葉よ<span class="orig" lang="en">Goodbye to Language</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi31" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi31" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2010" title="物語の年">2010s</a></span></div></div>
+  </article>
+  <article class="film" id="f32">
+    <a class="year" href="../../year/#2018" title="同じ年のほかの映画">2018</a>
+    <div><p class="title solo">イメージの本<span class="orig" lang="en">The Image Book</span></p></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 4</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/dziga-vertov/">ジガ・ヴェルトフ</a><span class="lg-sub">ソ連</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">カメラを持った男 <small>1929</small></span><span class="arr">→</span><span class="lg-film to">東風 <small>1970</small></span></p><p class="lg-text">1969年ごろ、ゴダールがジャン＝ピエール・ゴランらと作った集団は、ソ連のジガ・ヴェルトフの名を掲げた。この名義で作った作品の代表が『東風』（1970）。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Dziga_Vertov_Group" rel="noopener" target="_blank" title="Wikipedia（Dziga Vertov Group）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/howard-hawks/">ハワード・ホークス</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">暗黒街の顔役</span></p><p class="lg-text">ホークスを「最も偉大なアメリカの芸術家」と呼んだ</p></div><a class="lg-srcl" href="https://www.irishtimes.com/culture/an-eagle-among-film-makers-1.20553" rel="noopener" target="_blank" title="The Irish Times">出典</a></article><details class="lg-rest"><summary>他の7人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/roberto-rossellini/">ロベルト・ロッセリーニ</a><span class="lg-sub">イタリア</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">イタリア旅行</span></p><p class="lg-text">『イタリア旅行』を観て「自分にも映画が撮れる」と知った</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/lists/10-great-films-influenced-jean-luc-godard" rel="noopener" target="_blank" title="BFI">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/samuel-fuller/">サミュエル・フラー</a><span class="lg-sub">アメリカ ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">気狂いピエロ</span></p><p class="lg-text">本人役で出演させた</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/directors-jean-luc-godard-admired/" rel="noopener" target="_blank" title="Far Out">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jean-rouch/">ジャン・ルーシュ</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">私は黒人</span></p><p class="lg-text">「前例のない真実」と絶賛した</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Moi,_un_noir" rel="noopener" target="_blank" title="Wikipedia（Moi, un noir）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jacques-demy/">ジャック・ドゥミ</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ローラ</span></p><p class="lg-text">ゴダールは『ローラ』を年間ベストに選び、一部を引用した</p></div><a class="lg-srcl" href="https://www.sensesofcinema.com/2003/great-directors/demy/" rel="noopener" target="_blank" title="Senses of Cinema">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/francois-truffaut/">フランソワ・トリュフォー</a><span class="lg-sub">フランス ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ</span></p><p class="lg-text">自分の原案を譲り、『勝手にしやがれ』の原作者としてクレジットされた</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Breathless_(1960_film)" rel="noopener" target="_blank" title="Wikipedia">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/med-hondo/">メド・オンド</a><span class="lg-sub">モーリタニア ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">男性・女性</span></p><p class="lg-text">『男性・女性』に俳優として出演した</p></div><a class="lg-srcl" href="https://mubi.com/es/notebook/posts/notebook-primer-med-hondo" rel="noopener" target="_blank" title="MUBI Notebook">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/mizoguchi-kenji/">溝口健二</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-text">溝口を黒澤より高く評価し、京都の墓に花を手向けた</p></div><a class="lg-srcl" href="https://www.nybooks.com/online/2014/05/06/mizoguchi-beauty-sacrifice/" rel="noopener" target="_blank" title="The New York Review of Books">出典</a></article></details></div><div class="lg-self"><strong>ジャン＝リュック・ゴダール</strong><span class="lg-self-meta">フランス ／ 1930–2022</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/hou-hsiao-hsien/">ホウ・シャオシェン</a><span class="lg-sub">台湾</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ <small>1960</small></span><span class="arr">→</span><span class="lg-film to">風櫃の少年 <small>1983</small></span></p><p class="lg-text">風櫃の少年の編集で、勝手にしやがれが大きく効いた。本人が語っている。ほかにも作り手仲間と、トリュフォーの大人は判ってくれないや新しいドイツ映画を見て話し合ったと記されている。</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/3754-hou-hsiao-hsien-on-the-films-that-changed-his-life" rel="noopener" target="_blank" title="The Criterion Collection">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/chantal-akerman/">シャンタル・アケルマン</a><span class="lg-sub">ベルギー</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">気狂いピエロ <small>1965</small></span><span class="arr">→</span><span class="lg-film to">私のハチミツ（ソート・マ・ヴィル） <small>1968</small></span></p><p class="lg-text">アケルマンは15歳で『気狂いピエロ』を観たその日に映画監督になると決めたと語っている。初短編『ソート・マ・ヴィル』はこの作品に明らかに負うところがあるとされる。</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/jean-luc-godard-movie-inspired-chantal-akerman/" rel="noopener" target="_blank" title="Far Out Magazine">出典</a></article><details class="lg-rest"><summary>他の17人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/oshima-nagisa/">大島渚</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">青春残酷物語</span></p><p class="lg-text">絞死刑（1968）の距離をとる手法は、ブレヒトやゴダール流と説明される。ただし影響は疑問視され、大島はたびたびゴダールと比べられて不満だったとされる。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Nagisa_%C5%8Cshima" rel="noopener" target="_blank" title="Wikipedia: Nagisa Oshima">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/aoyama-shinji/">青山真治</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">気狂いピエロ <small>1965</small></span></p><p class="lg-text">気狂いピエロを観て映画を撮ろうと考えるようになったと語る。ほかにゴダールの彼女について私が知っている二、三の事柄を挙げ、特に愛したとある。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Shinji_Aoyama" rel="noopener" target="_blank" title="Wikipedia: Shinji Aoyama">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/naomi-kawase/">河瀬直美</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-text">河瀨はカンヌ2013のインタビューで、ヌーヴェルヴァーグがどう刺激になったかと問われ、「ゴダールの人生の撮り方は私のスタイル、現実の描き方に大きく影響した」と答えている。</p></div><a class="lg-srcl" href="https://www.festival-cannes.com/en/2013/conversation-naomi-kawase-it-is-as-a-human-being-that-i-approach-my-fictions/" rel="noopener" target="_blank" title="Festival de Cannes: Conversation with Naomi Kawase">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/richard-ayoade/">リチャード・アヨアデ</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-text">サブマリンへのヌーヴェルヴァーグの影響を「かなりあからさま」と認め、トリュフォー、ゴダール、ロメールの名を挙げた。</p></div><a class="lg-srcl" href="https://www.tribecafilm.com/news/512bfc891c7d76d9a900003e-submarine-richard-ayoade" rel="noopener" target="_blank" title="Tribeca">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/richard-lester/">リチャード・レスター</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ</span></p><p class="lg-text">ジャンプカットなど、ゴダールの手法を取り込んだと評される</p></div><a class="lg-srcl" href="https://collider.com/a-hard-days-night-reinvented-rock-musical/" rel="noopener" target="_blank" title="Collider">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/glauber-rocha/">グラウベル・ローシャ</a><span class="lg-sub">ブラジル ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">東風</span></p><p class="lg-text">ゴダールらの作品に本人として出た</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Glauber_Rocha" rel="noopener" target="_blank" title="Wikipedia（Glauber Rocha）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/bernardo-bertolucci/">ベルナルド・ベルトルッチ</a><span class="lg-sub">イタリア</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ</span></p><p class="lg-text">ヌーヴェルヴァーグ、とくにゴダールに強く衝撃を受けたと語った</p></div><a class="lg-srcl" href="https://www.avclub.com/bernardo-bertolucci-1798208450" rel="noopener" target="_blank" title="The A.V. Club">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/rainer-werner-fassbinder/">ライナー・ヴェルナー・ファスビンダー</a><span class="lg-sub">ドイツ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">愛は死より冷酷</span></p><p class="lg-text">初長編はゴダールの実験に倣った冷たい様式でギャング映画を崩した</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/2880-the-house-un-american-activities-committee-in-film" rel="noopener" target="_blank" title="The Criterion Collection">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/amos-poe/">エイモス・ポー</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ</span></p><p class="lg-text">『Unmade Beds』は『勝手にしやがれ』の焼き直し</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Unmade_Beds_(1976_film)" rel="noopener" target="_blank" title="Wikipedia（Unmade Beds）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/licinio-azevedo/">リシニオ・アゼヴェド</a><span class="lg-sub">モザンビーク ／ 師弟</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">モザンビーク国立映画研究所</span></p><p class="lg-text">ゴダールが研究所で行った試みに加わった</p></div><a class="lg-srcl" href="https://cineuropa.org/en/filmography/24050" rel="noopener" target="_blank" title="Cineuropa">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/leos-carax/">レオス・カラックス</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ボーイ・ミーツ・ガール</span></p><p class="lg-text">初長編にゴダールの影が見える</p></div><a class="lg-srcl" href="https://en.wikipedia.com/wiki/Boy_Meets_Girl_(1984_film)" rel="noopener" target="_blank" title="The New York Times">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/sofia-coppola/">ソフィア・コッポラ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ</span></p><p class="lg-text">10代でいちばん衝撃を受けた映画は『勝手にしやがれ』だと語った</p></div><a class="lg-srcl" href="https://www.festival-cannes.com/2014/rencontre-sofia-coppola-la-musique-minspire-et-elle-influence-mes-films-elle-leur-insuffle-une-ame/" rel="noopener" target="_blank" title="Festival de Cannes">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/nadav-lapid/">ナダヴ・ラピド</a><span class="lg-sub">イスラエル</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">男性・女性</span></p><p class="lg-text">パリでゴダールを知り、その作風に影響を受けた</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/6660-the-body-talk-in-masculin-feminin" rel="noopener" target="_blank" title="The Criterion Collection">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/harun-farocki/">ハルーン・ファロッキ</a><span class="lg-sub">ドイツ</span></div><div class="lg-body"><p class="lg-text">ゴダールに深く影響を受けた</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Harun_Farocki" rel="noopener" target="_blank" title="Wikipedia">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/raoul-peck/">ラウル・ペック</a><span class="lg-sub">ハイチ</span></div><div class="lg-body"><p class="lg-text">仰ぎ見た先達の一人に挙げた（その影響から離れて自分の語りを探したとも語る）</p></div><a class="lg-srcl" href="https://www.pbs.org/independentlens/blog/i-am-not-your-negro-filmmakers-reopen-james-baldwins-house/" rel="noopener" target="_blank" title="PBS Independent Lens">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/wong-kar-wai/">ウォン・カーウァイ</a><span class="lg-sub">香港</span></div><div class="lg-body"><p class="lg-text">ゴダールの影響を問われ「もちろん。同世代の監督はみなそうだ」と答えた</p></div><a class="lg-srcl" href="https://flicker75.blogspot.com/2009/05/wong-kar-wai.html" rel="noopener" target="_blank" title="Interview (Elizabeth Weitzman)">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/steven-soderbergh/">スティーヴン・ソダーバーグ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">ゴダールを「尽きない刺激の源」と呼んだ</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/director-steven-soderbergh-called-constant-source-inspiration/" rel="noopener" target="_blank" title="Far Out Magazine">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#jean-luc-godard"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip inherited" href="../../../ja/identity/#formalism" aria-expanded="false" data-n="903人中287人" data-name="映画形式" data-go="「映画形式」のページへ →" data-desc="編集、構図、カメラ、時間、語り方を前景化し、「何を描くか」だけでなく「どう見せるか」が意味をつくることを示します。">映画形式<small class="id-n">287人</small></a><a class="id-chip inherited" href="../../../ja/identity/#existentialism" aria-expanded="false" data-n="903人中155人" data-name="実存主義" data-go="「実存主義」のページへ →" data-desc="決まった正解のない世界で、人が何を選び、その選択をどう引き受けるかを問います。">実存主義<small class="id-n">155人</small></a><a class="id-chip own" href="../../../ja/identity/#expressionism" aria-expanded="false" data-n="903人中138人" data-name="表現主義" data-go="「表現主義」のページへ →" data-desc="写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。">表現主義<small class="id-n">138人</small></a><a class="id-chip own" href="../../../ja/identity/#social-critical" aria-expanded="false" data-n="903人中365人" data-name="社会批評" data-go="「社会批評」のページへ →" data-desc="個人の経験の背後にある権力、制度、階級、格差などを問い、社会の仕組みを見えるようにします。">社会批評<small class="id-n">365人</small></a><a class="id-chip own" href="../../../ja/identity/#absurdism" aria-expanded="true" data-n="903人中82人" data-name="不条理主義" data-go="「不条理主義」のページへ →" data-desc="不条理な状況、繰り返される行動、かみ合わない会話を通して、世界の不確かさや人間の滑稽さを描きます。">不条理主義<small class="id-n">82人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">不条理主義</strong> <span class="id-desc-n">903人中82人</span><p class="id-desc-p">不条理な状況、繰り返される行動、かみ合わない会話を通して、世界の不確かさや人間の滑稽さを描きます。</p><a href="../../../ja/identity/#absurdism">「不条理主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">拡張型</span> <a class="id-move" href="../../../ja/m/nouvelle-vague/">ヌーヴェルヴァーグ（右岸派）</a>の基盤（映画形式・実存主義）を受け継ぎつつ、独自の表現主義・社会批評・不条理主義を掛け合わせた越境的作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#cinema">映画そのもの</a><a class="setting-tag" href="../../../ja/themes/#relationship">人間関係</a><a class="setting-tag" href="../../../ja/themes/#communication">コミュニケーション</a><a class="setting-tag" href="../../../ja/themes/#desire">欲望</a><a class="setting-tag" href="../../../ja/themes/#social-conflict">社会的対立</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#coastal">沿岸</a><a class="setting-tag" href="../../../ja/settings/#road">道・旅</a><a class="setting-tag" href="../../../ja/settings/#dystopian">ディストピア</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>映画形式 × 不条理主義</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/robert-altman/"><span class="fp-c">アメリカ</span><strong>ロバート・アルトマン</strong><span class="fp-o">Robert Altman</span><span class="fp-s">映画形式・社会批評 が重なる →</span></a><a class="fp-card" href="../../../ja/d/david-lynch/"><span class="fp-c">アメリカ</span><strong>デヴィッド・リンチ</strong><span class="fp-o">David Lynch</span><span class="fp-s">映画形式・実存主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/kitano-takeshi/"><span class="fp-c">日本</span><strong>北野武</strong><span class="fp-o">Takeshi Kitano</span><span class="fp-s">映画形式・表現主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">同じ仲間</h4><p class="deep-lead">同じ運動にいる監督</p><div class="move-group" style="--g:#2E6FB7"><h5><a href="../../../ja/m/nouvelle-vague/">ヌーヴェルヴァーグ（右岸派）</a><span>1958–1960年代半ば</span></h5><p class="move-about">批評家たちがカメラを持って街に出た、パリの若い映画</p><ul class="move-members"><li><a href="../../../ja/d/eric-rohmer/">エリック・ロメール</a><span lang="ja">夏の休暇の長いおしゃべりで、恋の言い訳を聞く</span></li><li><a href="../../../ja/d/jacques-rivette/">ジャック・リヴェット</a><span lang="ja">遊びのような長い時間に、謎と芝居が溶ける</span></li><li><a href="../../../ja/d/francois-truffaut/">フランソワ・トリュフォー</a><span lang="ja">浜辺まで走った少年と、映画への恋を撮り続ける</span></li></ul></div></div></section><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1930年の世界</h4><p class="deep-lead">生まれた年</p><div class="era-card"><span class="era-year" aria-hidden="true">1930</span><ul class="era-list deep-era"><li><a href="../../../ja/d/lewis-milestone/">西部戦線異状なし</a><span>ルイス・マイルストン</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">作曲家</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/search/#m=georges-delerue">ジョルジュ・ドルリュー</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="jean-luc-godard" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、ジャン＝リュック・ゴダールと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">青山真治</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">青山真治はジャン＝リュック・ゴダールから影響を受けた：気狂いピエロが映画を志すきっかけ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="aoyama-shinji">比べる</button><a class="cmp-rec-go" href="../aoyama-shinji/">監督ページ</a></div></li><li><span class="cmp-rec-n">アニエス・ヴァルダ</span><span class="cmp-rec-k">同じ棚</span><p class="cmp-rec-why">同じ棚「フランスの道ばた」に入り、ジャンルも通じる：ドラマ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="agnes-varda">比べる</button><a class="cmp-rec-go" href="../agnes-varda/">監督ページ</a></div></li><li><span class="cmp-rec-n">レイモン・ドゥパルドン</span><span class="cmp-rec-k">同世代・ちがう作風</span><p class="cmp-rec-why">同じフランス、1930年代生まれ。コミュニケーションを撮るが、作風のタグは重ならない（映画形式・実存主義／現実主義・ミニマリズム）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="raymond-depardon">比べる</button><a class="cmp-rec-go" href="../raymond-depardon/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『ジャン＝リュック・ゴダール』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>ジャン＝リュック・ゴダール</strong></li><li><a href="../../../ja/d/dziga-vertov/"><span class="next-category">影響を受けた監督</span><strong>ジガ・ヴェルトフ</strong><span class="nl" lang="ja">カメラを持った男として、都市そのものを撮る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/naomi-kawase/"><span class="next-category">影響を与えた監督</span><strong>河瀬直美</strong><span class="nl" lang="ja">奈良の森と光に、生と死の循環を見る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/francois-truffaut/"><span class="next-category">同じ仲間</span><strong>フランソワ・トリュフォー</strong><span class="why-detail">同じ運動：ヌーヴェルヴァーグ（右岸派）</span><span class="nl" lang="ja">浜辺まで走った少年と、映画への恋を撮り続ける</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/eric-rohmer/"><span class="next-category">同じ仲間</span><strong>エリック・ロメール</strong><span class="why-detail">同じ運動：ヌーヴェルヴァーグ（右岸派）</span><span class="nl" lang="ja">夏の休暇の長いおしゃべりで、恋の言い訳を聞く</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

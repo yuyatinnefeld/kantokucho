@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Ford — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="John Ford (1894–1973), film director from USA. Known for Stagecoach, The Grapes of Wrath, The Searchers. Filming the myth of the West in Monument Valley">
+<link rel="canonical" href="https://kantokucho.com/en/d/john-ford/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/john-ford/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/john-ford/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="John Ford — Kantokuchō">
+<meta property="og:description" content="John Ford (1894–1973), film director from USA. Known for Stagecoach, The Grapes of Wrath, The Searchers. Filming the myth of the West in Monument Valley">
+<meta property="og:url" content="https://kantokucho.com/en/d/john-ford/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-2.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"John Ford","alternateName":"ジョン・フォード","jobTitle":"Film director","url":"https://kantokucho.com/en/d/john-ford/","description":"John Ford (1894–1973), film director from USA. Known for Stagecoach, The Grapes of Wrath, The Searchers. Filming the myth of the West in Monument Valley","birthDate":"1894","deathDate":"1973","nationality":"USA","sameAs":["https://www.wikidata.org/wiki/Q51114"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kantokuchō","item":"https://kantokucho.com/en/"},{"@type":"ListItem","position":2,"name":"John Ford","item":"https://kantokucho.com/en/d/john-ford/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../../en/milieu/">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/d/john-ford/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en" lang="ja">JOHN FORD</p>
+  <div class="kan-dir-row"><h1>John Ford</h1><button type="button" class="kan-dir" data-d="john-ford" data-dja="ジョン・フォード" data-den="John Ford" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="en">Filming the myth of the West in Monument Valley</p>
+  <p class="director-theme-sentence" lang="en">Their work explores themes such as family, honor, fate, tradition, and social conflict.</p>
+  <figure class="director-photo p5"><img src="../../../assets/images/pic-5.svg" alt="" width="1254" height="1100" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>Start your journey.</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="Profile → Filmography → Go deeper → Next Journey">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">Profile</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">Filmography</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">Go deeper</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">Next Journey</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">Born</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">USA</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1894–1973</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">About 79 years old†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">Genre</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/genres/#drama">Drama</a><a class="genre-tag" href="../../../en/genres/#history">History</a><a class="genre-tag" href="../../../en/genres/#war">War</a><a class="genre-tag" href="../../../en/genres/#action">Action</a><a class="genre-tag" href="../../../en/genres/#romance">Romance</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">Essential films</span><div class="profile-representative-list"><a href="#f22">Stagecoach</a><a href="#f25">The Grapes of Wrath</a><a href="#f35">The Searchers</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">Top prizes</span><ul class="profile-awards"><li><a class="award" href="../../../en/awards/#oscars">Oscar for Best Picture</a><span>1942</span><span>How Green Was My Valley</span></li><li><a class="award" href="../../../en/awards/#locarno">Locarno Grand Prize</a><span>1950</span><span>When Willie Comes Marching Home</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>Early life</h3><p>John Ford was born Sean Aloysius O’Fearna (O’Feeney) in Maine, to parents who hailed from Ireland. <a class="story-src" href="https://www.tcm.com/articles/60372/john-ford-bio" rel="noopener">Source</a></p></section><section><h3>Stagecoach and Monument Valley</h3><p>Stagecoach (1939) was the first film Ford shot in Monument Valley, the first of eight pictures he made there. He cast John Wayne as the Ringo Kid, which launched Wayne as a star. It earned seven Academy Award nominations, and Thomas Mitchell won Best Supporting Actor. <a class="story-src" href="https://www.tcm.com/articles/414649/stagecoach" rel="noopener">Source</a></p></section><section><h3>The stock company and The Searchers</h3><p>Ford worked with a company of regular performers and crew. By the end of their careers Wayne and Ford had collaborated on fourteen films, Ward Bond and Ford on fifteen, and the Carey family were members of the company. The Searchers (1956) was shot entirely in Monument Valley, with cast and crew camping out, eating from a chuck wagon and sleeping in tents. <a class="story-src" href="https://www.tcm.com/articles/615707/behind-the-camera-the-searchers" rel="noopener">Source</a></p></section><section><h3>Four directing Oscars</h3><p>Ford won four Academy Awards for Best Director, for The Informer (1935), The Grapes of Wrath (1940), How Green Was My Valley (1941) and The Quiet Man (1952). The BFI counts five, adding the documentary The Battle of Midway, which he shot during World War II. <a class="story-src" href="https://www.bfi.org.uk/lists/10-best-john-ford-films" rel="noopener">Source</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">Explore works</h3>
+    <div class="deep-lead"><span>Works and filmography · 39 · Not a complete list · Film notes: 14 ·</span><details class="work-scope"><summary><span>Feature films directed by this director</span><i class="work-scope-q" role="img" aria-label="About this list">?</i></summary><p>Short films, omnibus segments and TV works are not listed (except for directors who mainly make shorts). Films credited only for writing, story, production or as general (supervising) director are not listed either.</p></details></div>
+    
+    <dl class="works-facts"><dt>Set in</dt><dd><a class="place-tag" href="../../../en/milieu/ie/#map:ireland-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/ie/#map:dublin" title="Films set in Dublin">Dublin</a><a class="place-tag" href="../../../en/milieu/us/#map:arizona" title="Films set in Arizona">Arizona</a><a class="place-tag" href="../../../en/milieu/de/#map:germany-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/us/#map:new-york" title="Films set in New York">New York</a><a class="place-tag" href="../../../en/milieu/us/#map:new-england" title="Films set in New England">New England</a><a class="place-tag" href="../../../en/milieu/iq/#map:mesopotamian-desert" title="Films set in Mesopotamian desert">Mesopotamian desert</a><a class="place-tag" href="../../../en/milieu/us/#map:kentucky" title="Films set in Kentucky">Kentucky</a><a class="place-tag" href="../../../en/milieu/us/#map:washington-dc" title="Films set in Washington D.C.">Washington D.C.</a><a class="place-tag" href="../../../en/milieu/us/#map:dry-tortugas" title="Films set in Dry Tortugas">Dry Tortugas</a><a class="place-tag" href="../../../en/milieu/gb/#map:edinburgh" title="Films set in Edinburgh">Edinburgh</a><a class="place-tag" href="../../../en/milieu/gb/#map:london" title="Films set in London">London</a><a class="place-tag" href="../../../en/milieu/in/#map:india-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/us/#map:springfield-il" title="Films set in Springfield, Illinois">Springfield, Illinois</a><a class="place-tag" href="../../../en/milieu/us/#map:upstate-new-york" title="Films set in Upstate New York">Upstate New York</a><a class="place-tag" href="../../../en/milieu/us/#map:oklahoma" title="Films set in Oklahoma">Oklahoma</a><a class="place-tag" href="../../../en/milieu/us/#map:central-valley" title="Films set in Central Valley">Central Valley</a><a class="place-tag" href="../../../en/milieu/gb/#map:south-wales-valleys" title="Films set in South Wales valleys">South Wales valleys</a><a class="place-tag" href="../../../en/milieu/us/#map:georgia-us" title="Films set in Georgia (US)">Georgia (US)</a><a class="place-tag" href="../../../en/milieu/ph/#map:manila" title="Films set in Manila">Manila</a><a class="place-tag" href="../../../en/milieu/ph/#map:philippines-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/us/#map:tombstone" title="Films set in Tombstone">Tombstone</a><a class="place-tag" href="../../../en/milieu/us/#map:texas" title="Films set in Texas">Texas</a><a class="place-tag" href="../../../en/milieu/cn/#map:china-countryside" title="Films set in Countryside">Countryside</a></dd><dt>Film Histories</dt><dd><a class="place-tag" href="../../../en/milieu/victorian-britain/">Victorian Britain</a><a class="place-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a><a class="place-tag" href="../../../en/milieu/china-late-qing-republic/">China</a><a class="place-tag" href="../../../en/milieu/world-war-one/">The First World War</a><a class="place-tag" href="../../../en/milieu/ireland-independence-civil-war/">The Irish War of Independence and Civil War</a><a class="place-tag" href="../../../en/milieu/depression-america/">Depression-era America</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1920s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1924" title="Other films from this year">1924</a>
+    <div><p class="title solo">The Iron Horse<button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1926" title="Other films from this year">1926</a>
+    <div><p class="title solo">3 Bad Men<button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1928" title="Other films from this year">1928</a>
+    <div><p class="title solo">Four Sons<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-note">In 1914, in a village in southern Germany, a mother and her four sons face the war.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/de/?e=1920" title="Story year">1910s</a><a class="place-tag" href="../../../en/milieu/de/?e=1920#map:germany-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/us/?e=1920#map:new-york" title="Films set in New York">New York</a><a class="place-tag chapter-tag" href="../../../en/milieu/world-war-one/">The First World War</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1928" title="Other films from this year">1928</a>
+    <div><p class="title solo">Hangman&#39;s House<button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/ie/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/ie/?e=1920#map:ireland-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1929" title="Other films from this year">1929</a>
+    <div><p class="title solo">The Black Watch<button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1920" title="Story year">1910s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1930s</h4>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1930" title="Other films from this year">1930</a>
+    <div><p class="title solo">Up the River<button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1930" title="Story year">1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1930" title="Other films from this year">1930</a>
+    <div><p class="title solo">Men Without Women<button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1930" title="Story year">1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1931" title="Other films from this year">1931</a>
+    <div><p class="title solo">Arrowsmith</p></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1932" title="Other films from this year">1932</a>
+    <div><p class="title solo">Air Mail<button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1930" title="Story year">1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1933" title="Other films from this year">1933</a>
+    <div><p class="title solo">Doctor Bull<button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-note">A small-town doctor has to deal with a typhoid outbreak in the community.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/us/?e=1930#map:new-england" title="Films set in New England">New England</a><a class="place-tag chapter-tag" href="../../../en/milieu/depression-america/">Depression-era America</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1934" title="Other films from this year">1934</a>
+    <div><p class="title solo">The Lost Patrol<button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/iq/?e=1920" title="Story year">1910s</a><a class="place-tag" href="../../../en/milieu/iq/?e=1920#map:mesopotamian-desert" title="Films set in Mesopotamian desert">Mesopotamian desert</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1934" title="Other films from this year">1934</a>
+    <div><p class="title solo">Judge Priest<button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-note">In a small Kentucky town in 1890, the easygoing Judge Priest settles the townspeople&#39;s disputes.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:kentucky" title="Films set in Kentucky">Kentucky</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1935" title="Other films from this year">1935</a>
+    <div><p class="title solo">The Informer<button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-note">In Dublin in 1922, the poor Gypo informs on an IRA comrade to the police for a reward.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/ie/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/ie/?e=1920#map:dublin" title="Films set in Dublin">Dublin</a><a class="place-tag chapter-tag" href="../../../en/milieu/ireland-independence-civil-war/">The Irish War of Independence and Civil War</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1935" title="Other films from this year">1935</a>
+    <div><p class="title solo">The Whole Town&#39;s Talking<button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1930" title="Story year">1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1935" title="Other films from this year">1935</a>
+    <div><p class="title solo">Steamboat Round the Bend</p></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1936" title="Other films from this year">1936</a>
+    <div><p class="title solo">The Prisoner of Shark Island<button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-note">After Lincoln&#39;s assassination, Dr Mudd, who set the killer&#39;s leg, is branded an accomplice and sent to a prison on a remote island.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:washington-dc" title="Films set in Washington D.C.">Washington D.C.</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:dry-tortugas" title="Films set in Dry Tortugas">Dry Tortugas</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1936" title="Other films from this year">1936</a>
+    <div><p class="title solo">Mary of Scotland<button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1890#map:edinburgh" title="Films set in Edinburgh">Edinburgh</a><a class="place-tag" href="../../../en/milieu/gb/?e=1890#map:london" title="Films set in London">London</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1937" title="Other films from this year">1937</a>
+    <div><p class="title solo">The Hurricane</p></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1937" title="Other films from this year">1937</a>
+    <div><p class="title solo">Wee Willie Winkie<button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/in/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/in/?e=1890#map:india-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1937" title="Other films from this year">1937</a>
+    <div><p class="title solo">The Plough and the Stars<button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-note">In 1916, in a Dublin tenement, Nora and others try to protect their lives as the husband joins the rising.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/ie/?e=1920" title="Story year">1910s</a><a class="place-tag" href="../../../en/milieu/ie/?e=1920#map:dublin" title="Films set in Dublin">Dublin</a><a class="place-tag chapter-tag" href="../../../en/milieu/ireland-independence-civil-war/">The Irish War of Independence and Civil War</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#1938" title="Other films from this year">1938</a>
+    <div><p class="title solo">Four Men and a Prayer<button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1930" title="Story year">1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#1938" title="Other films from this year">1938</a>
+    <div><p class="title solo">Submarine Patrol<button type="button" class="finfo" aria-expanded="false" aria-controls="fi21" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi21" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1920" title="Story year">1910s</a></span></div></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#1939" title="Other films from this year">1939</a>
+    <div><p class="title solo">Stagecoach<button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-note">Passengers on a stagecoach crossing Apache country include a lawman, a drunk doctor, a prostitute and a young outlaw.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:arizona" title="Films set in Arizona">Arizona</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#1939" title="Other films from this year">1939</a>
+    <div><p class="title solo">Young Mr. Lincoln<button type="button" class="finfo" aria-expanded="false" aria-controls="fi23" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi23" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:springfield-il" title="Films set in Springfield, Illinois">Springfield, Illinois</a></span></div></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#1939" title="Other films from this year">1939</a>
+    <div><p class="title solo">Drums Along the Mohawk<button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:upstate-new-york" title="Films set in Upstate New York">Upstate New York</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1940s</h4>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#1940" title="Other films from this year">1940</a>
+    <div><p class="title solo">The Grapes of Wrath<button type="button" class="finfo" aria-expanded="false" aria-controls="fi25" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi25" role="note" hidden><span class="finfo-note">Dispossessed Oklahoma farmers during the Depression head west to California.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/us/?e=1930#map:oklahoma" title="Films set in Oklahoma">Oklahoma</a><a class="place-tag" href="../../../en/milieu/us/?e=1930#map:central-valley" title="Films set in Central Valley">Central Valley</a><a class="place-tag chapter-tag" href="../../../en/milieu/depression-america/">Depression-era America</a></span></div></div>
+  </article>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#1940" title="Other films from this year">1940</a>
+    <div><p class="title solo">The Long Voyage Home</p></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#1941" title="Other films from this year">1941</a>
+    <div><p class="title solo">How Green Was My Valley<a class="award" href="../../../en/awards/#oscars">Oscar for Best Picture</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi27" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi27" role="note" hidden><span class="finfo-note">A man looks back on his boyhood in a Welsh mining valley, his family&#39;s life and the changes that came to work in the mines.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1890#map:south-wales-valleys" title="Films set in South Wales valleys">South Wales valleys</a><a class="place-tag chapter-tag" href="../../../en/milieu/victorian-britain/">Victorian Britain</a></span></div></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#1941" title="Other films from this year">1941</a>
+    <div><p class="title solo">Tobacco Road<button type="button" class="finfo" aria-expanded="false" aria-controls="fi28" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi28" role="note" hidden><span class="finfo-note">A poor sharecropping family in Depression-era Georgia faces losing its land as it goes on from day to day.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/us/?e=1930#map:georgia-us" title="Films set in Georgia (US)">Georgia (US)</a><a class="place-tag chapter-tag" href="../../../en/milieu/depression-america/">Depression-era America</a></span></div></div>
+  </article>
+  <article class="film" id="f29">
+    <a class="year" href="../../year/#1945" title="Other films from this year">1945</a>
+    <div><p class="title solo">They Were Expendable<button type="button" class="finfo" aria-expanded="false" aria-controls="fi29" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi29" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/ph/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/ph/?e=1940#map:manila" title="Films set in Manila">Manila</a><a class="place-tag" href="../../../en/milieu/ph/?e=1940#map:philippines-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f30">
+    <a class="year" href="../../year/#1946" title="Other films from this year">1946</a>
+    <div><p class="title solo">My Darling Clementine<button type="button" class="finfo" aria-expanded="false" aria-controls="fi30" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi30" role="note" hidden><span class="finfo-note">In Tombstone, Arizona, Wyatt Earp confronts the ranching family who killed his brother.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:tombstone" title="Films set in Tombstone">Tombstone</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+  <article class="film" id="f31">
+    <a class="year" href="../../year/#1948" title="Other films from this year">1948</a>
+    <div><p class="title solo">Fort Apache<button type="button" class="finfo" aria-expanded="false" aria-controls="fi31" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi31" role="note" hidden><span class="finfo-note">A new commander takes over an Arizona frontier fort and clashes with his officers over how to deal with the Apache.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:arizona" title="Films set in Arizona">Arizona</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+  <article class="film" id="f32">
+    <a class="year" href="../../year/#1949" title="Other films from this year">1949</a>
+    <div><p class="title solo">She Wore a Yellow Ribbon<button type="button" class="finfo" aria-expanded="false" aria-controls="fi32" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi32" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1950s</h4>
+  <article class="film" id="f33">
+    <a class="year" href="../../year/#1950" title="Other films from this year">1950</a>
+    <div><p class="title solo">Rio Grande<button type="button" class="finfo" aria-expanded="false" aria-controls="fi33" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi33" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f34">
+    <a class="year" href="../../year/#1952" title="Other films from this year">1952</a>
+    <div><p class="title solo">The Quiet Man<button type="button" class="finfo" aria-expanded="false" aria-controls="fi34" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi34" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/ie/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/ie/?e=1920#map:ireland-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f35">
+    <a class="year" href="../../year/#1956" title="Other films from this year">1956</a>
+    <div><p class="title solo">The Searchers<button type="button" class="finfo" aria-expanded="false" aria-controls="fi35" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi35" role="note" hidden><span class="finfo-note">In Texas, an ex-Confederate whose family was attacked and niece taken searches for her for years with his nephew.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:texas" title="Films set in Texas">Texas</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f36">
+    <a class="year" href="../../year/#1962" title="Other films from this year">1962</a>
+    <div><p class="title solo">The Man Who Shot Liberty Valance</p></div>
+  </article>
+  <article class="film" id="f37">
+    <a class="year" href="../../year/#1964" title="Other films from this year">1964</a>
+    <div><p class="title solo">Cheyenne Autumn<button type="button" class="finfo" aria-expanded="false" aria-controls="fi37" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi37" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f38">
+    <a class="year" href="../../year/#1966" title="Other films from this year">1966</a>
+    <div><p class="title solo">7 Women<button type="button" class="finfo" aria-expanded="false" aria-controls="fi38" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi38" role="note" hidden><span class="finfo-note">In the Chinese interior in 1935, a mission of American women is attacked by bandits.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1930#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="Chapters"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>Ch. 1</span>Lineage</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>Ch. 2</span>Style</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>Ch. 3</span>Music &amp; production</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>Lineage</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Inherited from other directors</h4><div id="lineage"><section class="lg-map" aria-label="Inherited from other directors"><div class="lg-col lg-in"><h5 class="lg-col-h">Influenced by</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/f-w-murnau/">F. W. Murnau</a><span class="lg-sub">Germany ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Sunrise: A Song of Two Humans <small>1927</small></span><span class="arr">→</span><span class="lg-film to">Four Sons <small>1928</small></span></p><p class="lg-text">Murnau gave advice during the making of Four Sons, shot at Fox right after Sunrise</p></div><a class="lg-srcl" href="https://www.tcm.com/articles/310645/four-sons" rel="noopener" target="_blank" title="TCM（Four Sons）">Source</a></article></div><div class="lg-self"><strong>John Ford</strong><span class="lg-self-meta">USA ／ 1894–1973</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">Influenced</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/orson-welles/">Orson Welles</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Stagecoach <small>1939</small></span><span class="arr">→</span><span class="lg-film to">Citizen Kane <small>1941</small></span></p><p class="lg-text">Welles admitted learning filmmaking from Ford, Stagecoach in particular, which he reportedly watched 40 times during Citizen Kane. TCM writes that asked about his influences, he answered: the old masters, by whom I mean John Ford, John Ford, and John Ford.</p></div><a class="lg-srcl" href="https://www.tcm.com/articles/71643/behind-the-camera-citizen-kane-1941" rel="noopener" target="_blank" title="TCM">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/okamoto-kihachi/">Kihachi Okamoto</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Stagecoach <small>1939</small></span><span class="arr">→</span><span class="lg-film to">Desperado Outpost <small>1959</small></span></p><p class="lg-text">Okamoto was inspired to become a filmmaker by Stagecoach, and carried Western elements into war films such as Desperado Outpost and Westward Desperado.</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Kihachi_Okamoto" rel="noopener" target="_blank" title="Wikipedia（Kihachi Okamoto）">Source</a></article><details class="lg-rest"><summary>8 more</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/rachid-bouchareb/">Rachid Bouchareb</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The Grapes of Wrath <small>1940</small></span><span class="arr">→</span><span class="lg-film to">Outside the Law <small>2010</small></span></p><p class="lg-text">Asked which films influenced Outside the Law, Bouchareb names Ford&#39;s The Grapes of Wrath, the film of Steinbeck&#39;s novel.</p></div><a class="lg-srcl" href="https://web.archive.org/web/20101102231513/http://dohafilminstitute.com/blog/interview-with-rachid-bouchareb" rel="noopener" target="_blank" title="Doha Tribeca Film Festival「Interview with Rachid Bouchareb」（2010年10月18日、Wayback Machine の保存版）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Stagecoach <small>1939</small></span></p><p class="lg-text">His brother Heigo introduced him to the films of Lang, Ford, Pudovkin and Eisenstein, and MoMA writes that he admired and tried to emulate Ford&#39;s Westerns made with John Wayne.</p></div><a class="lg-srcl" href="https://www.moma.org/explore/inside_out/2013/09/10/akira-kurosawas-yojimbo/" rel="noopener" target="_blank" title="MoMA">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/aoyama-shinji/">Shinji Aoyama</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The Searchers <small>1956</small></span></p><p class="lg-text">He acknowledges the influence of The Searchers and says he learned from Ford to tell through action and long shots rather than language.</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Shinji_Aoyama" rel="noopener" target="_blank" title="Wikipedia: Shinji Aoyama">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/steven-spielberg/">Steven Spielberg</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-text">At 15 he met Ford in his office, where Ford kept asking where the horizon was in the paintings on the wall. Spielberg says the scene happened as told; the lesson, in essence, was that composition matters.</p></div><a class="lg-srcl" href="https://www.austinfilm.org/2014/12/wheres-the-horizon-when-15-year-old-steven-spielberg-met-john-ford/" rel="noopener" target="_blank" title="Austin Film Society">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/lindsay-anderson/">Lindsay Anderson</a><span class="lg-sub">UK</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">About John Ford</span></p><p class="lg-text">Idolised Ford and wrote a book about him</p></div><a class="lg-srcl" href="https://www.moma.org/explore/inside_out/2013/10/29/lindsay-andersons-this-sporting-life/" rel="noopener" target="_blank" title="MoMA">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/wim-wenders/">Wim Wenders</a><span class="lg-sub">Germany</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The Searchers</span></p><p class="lg-text">Discovered American cinema, especially John Ford, at the Paris Cinémathèque</p></div><a class="lg-srcl" href="https://world.pulse.rs/?p=894" rel="noopener" target="_blank" title="Pulse (interview)">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/jose-luis-guerin/">José Luis Guerín</a><span class="lg-sub">Spain</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Innisfree</span></p><p class="lg-text">Shot a film in Innisfree, the village of The Quiet Man</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Jos%C3%A9_Luis_Guer%C3%ADn" rel="noopener" target="_blank" title="Wikipedia（José Luis Guerín）">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/adolfo-aristarain/">Adolfo Aristarain</a><span class="lg-sub">Argentina</span></div><div class="lg-body"><p class="lg-text">Critic Mike Yates writes that Aristarain consistently name-checked John Ford, alongside Robert Rossen and Howard Hawks, as influences</p></div><a class="lg-srcl" href="https://marqueeheart.substack.com/p/the-professional" rel="noopener" target="_blank" title="Marquee Heart（The Professional）">Source</a></article></details></div></section><a class="lg-go" href="../../../en/roots/?graph=1#john-ford"><strong>See the family tree</strong><span>Curious? Follow these lines on the Roots map, back and forward.</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>Style</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">Artistic identity</span><div class="id-chips"><a class="id-chip own" href="../../../en/identity/#humanism" aria-expanded="false" data-n="379 of 903 directors" data-name="Humanism" data-go="About “Humanism”" data-desc="Rather than reducing people to social types, it attends to individual dignity, vulnerability, relationships, and choices.">Humanism<small class="id-n">379</small></a><a class="id-chip own" href="../../../en/identity/#realism" aria-expanded="false" data-n="443 of 903 directors" data-name="Realism" data-go="About “Realism”" data-desc="Observes everyday detail, specific places, and social conditions, portraying lived experience without over-idealizing it.">Realism<small class="id-n">443</small></a><a class="id-chip own" href="../../../en/identity/#poetic" aria-expanded="true" data-n="252 of 903 directors" data-name="Poetic Cinema" data-go="About “Poetic Cinema”" data-desc="Creates sensory meaning through image, sound, rhythm, and recurring motifs rather than relying on plot explanation alone.">Poetic Cinema<small class="id-n">252</small></a><a class="id-chip own" href="../../../en/identity/#formalism" aria-expanded="false" data-n="287 of 903 directors" data-name="Formalism" data-go="About “Formalism”" data-desc="Foregrounds editing, composition, camera, duration, and narration to show that how a film presents something shapes its meaning.">Formalism<small class="id-n">287</small></a><a class="id-chip own" href="../../../en/identity/#social-critical" aria-expanded="false" data-n="365 of 903 directors" data-name="Social Criticism" data-go="About “Social Criticism”" data-desc="Looks behind individual experience to question power, institutions, class, and inequality, making social structures visible.">Social Criticism<small class="id-n">365</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">Poetic Cinema</strong> <span class="id-desc-n">252 of 903 directors</span><p class="id-desc-p">Creates sensory meaning through image, sound, rhythm, and recurring motifs rather than relying on plot explanation alone.</p><a href="../../../en/identity/#poetic">About “Poetic Cinema”</a></div>
+    <p class="style-sentence"><span class="style-pos">Lone auteur</span> A solitary writer who belonged to no movement and built an aesthetic of their own around Humanism, Realism, Poetic Cinema, Formalism, Social Criticism</p>
+    <details class="deep-more style-fold" open><summary>See all</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">Themes</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/themes/#family">Family</a><a class="setting-tag" href="../../../en/themes/#honor">Honor</a><a class="setting-tag" href="../../../en/themes/#fate">Fate</a><a class="setting-tag" href="../../../en/themes/#tradition">Tradition</a><a class="setting-tag" href="../../../en/themes/#social-conflict">Social conflict</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">Setting</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/settings/#wilderness">Wilderness</a><a class="setting-tag" href="../../../en/settings/#historical">Historical</a><a class="setting-tag" href="../../../en/settings/#rural">Rural</a><a class="setting-tag" href="../../../en/settings/#war-torn">War-torn</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">Directors with the same fingerprint<small>Humanism × Realism × Poetic Cinema</small></h4><p class="fp-lead">Not a line of influence: directors who share these tags, across eras and countries.</p><div class="fp-grid"><a class="fp-card" href="../../../en/d/mizoguchi-kenji/"><span class="fp-c">Japan</span><strong>Kenji Mizoguchi</strong><span class="fp-o">溝口健二</span><span class="fp-s">Shares Humanism, Realism →</span></a><a class="fp-card" href="../../../en/d/roberto-rossellini/"><span class="fp-c">Italy</span><strong>Roberto Rossellini</strong><span class="fp-o">ロベルト・ロッセリーニ</span><span class="fp-s">Shares Humanism, Realism →</span></a><a class="fp-card" href="../../../en/d/hou-hsiao-hsien/"><span class="fp-c">Taiwan</span><strong>Hou Hsiao-hsien</strong><span class="fp-o">ホウ・シャオシェン</span><span class="fp-s">Shares Humanism, Realism →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">3</span><h3>Music &amp; production</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Composers · Studios</h4><p class="deep-lead">Who scored and who produced</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">Studio</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/studios/#fox">20th Century Studios</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="john-ford" data-lang="en" data-t="{&quot;heading&quot;:&quot;Compare side by side&quot;,&quot;lead&quot;:&quot;Pick one director to set beside John Ford.&quot;,&quot;find&quot;:&quot;Search a director&quot;,&quot;none&quot;:&quot;No match&quot;,&quot;clear&quot;:&quot;Clear&quot;,&quot;lede&quot;:&quot;Green tags are shared by every pick; yellow tags by some of them.&quot;,&quot;rows&quot;:[&quot;Country · born&quot;,&quot;Genre&quot;,&quot;Form&quot;,&quot;Themes&quot;,&quot;Artistic identity&quot;,&quot;Setting&quot;,&quot;Key films&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">Worth comparing</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">Shinji Aoyama</span><span class="cmp-rec-k">Master and pupil</span><p class="cmp-rec-why">Shinji Aoyama was influenced by John Ford: Learned from Ford to tell through action and long shots</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="aoyama-shinji">Compare</button><a class="cmp-rec-go" href="../aoyama-shinji/">Director page</a></div></li><li><span class="cmp-rec-n">Clint Eastwood</span><span class="cmp-rec-k">Same shelf</span><p class="cmp-rec-why">On the same shelf, ‘What is the law’, and both work in Drama</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="clint-eastwood">Compare</button><a class="cmp-rec-go" href="../clint-eastwood/">Director page</a></div></li><li><span class="cmp-rec-n">Howard Hawks</span><span class="cmp-rec-k">Same current</span><p class="cmp-rec-why">Both USA, born in the 1890s, with a shared manner: Humanism, Realism, Formalism</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="howard-hawks">Compare</button><a class="cmp-rec-go" href="../howard-hawks/">Director page</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">Who to meet next</h3>
+      <p class="next-lead">Choose where to go next from John Ford.</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">You are here</span><strong>John Ford</strong></li><li><a href="../../../en/d/f-w-murnau/"><span class="next-category">Influenced by</span><strong>F. W. Murnau</strong><span class="nl" lang="en">Filming vampires and dawn with a moving camera</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/steven-spielberg/"><span class="next-category">Influenced</span><strong>Steven Spielberg</strong><span class="nl" lang="en">Filming wonder in the face of a child looking up at the sky</span><span class="next-go">Go to the page</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

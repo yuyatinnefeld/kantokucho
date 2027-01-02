@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アイルランド独立戦争と内戦｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="蜂起から独立戦争、条約、内戦へ。同じ国の人が銃を向けあった7年を、映画は撮りなおした。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/ireland-independence-civil-war/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/ireland-independence-civil-war/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/ireland-independence-civil-war/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="アイルランド独立戦争と内戦｜舞台｜監督帳">
+<meta property="og:description" content="蜂起から独立戦争、条約、内戦へ。同じ国の人が銃を向けあった7年を、映画は撮りなおした。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/ireland-independence-civil-war/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/ireland-independence-civil-war/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../ie/">アイルランド</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1916</span><i></i><span>1923</span></div>
+  <h1>アイルランド独立戦争と内戦</h1>
+  <p class="ch-lead">蜂起から独立戦争、条約、内戦へ。同じ国の人が銃を向けあった7年を、映画は撮りなおした。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1916年4月24日、復活祭の月曜日に、アイルランドの共和主義者たちが、ダブリンの中央郵便局などを占拠し、共和国の成立を宣言した（復活祭蜂起）。反乱は、約1週間で、イギリス軍に鎮圧された。5月には、指導者16人が処刑された。</p><p>1918年12月の選挙で、独立をめざすシン・フェイン党が、アイルランドの議席の大半を取った。1919年1月21日、議員たちは、ダブリンで独立議会（ドイル）を開き、独立を宣言した。同じ日に、警官が襲われる事件が起き、独立戦争がはじまった。</p><p>イギリスは、元兵士の補助警察隊（ブラック・アンド・タンズ）などを送りこんだ。1920年11月21日の「血の日曜日事件」では、ダブリンで、IRAがイギリスの工作員を殺し、その日の午後、警察の補助部隊が、ゲーリックフットボールの試合の観客に発砲した。</p><p>1921年7月に休戦が結ばれ、12月6日に、ロンドンで、英愛条約が調印された。条約は、アイルランドに、自治領の地位（自由国）をあたえたが、北東部の6州は、イギリスに残った。</p><p>条約の受け入れをめぐって、独立の側が割れた。1922年6月に、条約に賛成する側と反対する側のあいだで、内戦がはじまった。8月には、条約の交渉者で、賛成の側の指導者だったマイケル・コリンズが、待ち伏せで亡くなった。内戦は、1923年5月に終わった。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1916</span><span class="ch-t">4月24日、復活祭蜂起。ダブリンで共和国の成立が宣言される <a class="ch-src" href="https://en.wikipedia.org/wiki/Easter_Rising" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1916</span><span class="ch-t">5月、蜂起の指導者16人が処刑される <a class="ch-src" href="https://en.wikipedia.org/wiki/Easter_Rising" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1919</span><span class="ch-t">1月21日、独立議会（ドイル）が開かれ、独立戦争がはじまる <a class="ch-src" href="https://en.wikipedia.org/wiki/Irish_War_of_Independence" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1920</span><span class="ch-t">11月21日、ダブリンで「血の日曜日事件」が起きる <a class="ch-src" href="https://en.wikipedia.org/wiki/Bloody_Sunday_(1920)" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1921</span><span class="ch-t">7月に休戦。12月6日に、英愛条約が調印される <a class="ch-src" href="https://en.wikipedia.org/wiki/Anglo-Irish_Treaty" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1922</span><span class="ch-t">6月、内戦がはじまる <a class="ch-src" href="https://en.wikipedia.org/wiki/Irish_Civil_War" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1922</span><span class="ch-t">8月22日、マイケル・コリンズが待ち伏せで亡くなる <a class="ch-src" href="https://en.wikipedia.org/wiki/Michael_Collins_(Irish_leader)" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1923</span><span class="ch-t">5月、内戦が終わる <a class="ch-src" href="https://en.wikipedia.org/wiki/Irish_Civil_War" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>この時代の映画は、古い時代の舞台劇から、のちの歴史劇まで、何度も撮りなおされてきた。<a href="../../../ja/d/john-ford/">ジョン・フォード</a>の<a href="../../../ja/d/john-ford/#f12">『男の敵』</a>（1935）は、1922年のダブリンで、仲間を密告した男を描いた。同じフォードの<a href="../../../ja/d/john-ford/#f17">『鍬と星』</a>（1937）は、1916年の蜂起のダブリンを、ショーン・オケーシーの戯曲から撮った。<a href="../../../ja/d/alfred-hitchcock/">ヒッチコック</a>の<a href="../../../ja/d/alfred-hitchcock/#f11">『ジュノーと孔雀』</a>（1930）も、同じオケーシーの戯曲をもとにしている。</p><p>のちの映画は、この時代を、人の目の高さで撮りなおした。<a href="../../../ja/d/david-lean/">デヴィッド・リーン</a>の<a href="../../../ja/d/david-lean/#f11">『ライアンの娘』</a>（1970）は、1916年の西の海辺の村の、恋と裏切りを描いた。<a href="../../../ja/d/neil-jordan/">ニール・ジョーダン</a>の<a href="../../../ja/d/neil-jordan/#f4">『マイケル・コリンズ』</a>（1996）は、独立戦争の指導者の生涯を、<a href="../../../ja/d/ken-loach/">ケン・ローチ</a>の<a href="../../../ja/d/ken-loach/#f18">『麦の穂をゆらす風』</a>（2006）は、条約をめぐって引き裂かれる兄弟を描いた。作風は、舞台劇の翻案、歴史上の人物の伝記、そして、同じ国の人が割れる痛み。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>6本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1920–1922</span><a class="ch-title" href="../../../ja/d/ken-loach/#f18">麦の穂をゆらす風</a><span class="ch-note">1920年、ロンドンへ医師として発つはずだったデミアンは、兄が率いる独立の戦いに加わる。</span><span class="ch-who"><a href="../../../ja/d/ken-loach/">ケン・ローチ</a>　2006</span><span class="ch-where">コーク</span></li><li class="ch-card"><span class="ch-era">物語の年　1916–1922</span><a class="ch-title" href="../../../ja/d/neil-jordan/#f4">マイケル・コリンズ</a><span class="ch-note">1916年の蜂起のあと、収容所から戻ったマイケル・コリンズが、独立戦争の指導者になっていく。</span><span class="ch-who"><a href="../../../ja/d/neil-jordan/">ニール・ジョーダン</a>　1996</span><span class="ch-where">ダブリン</span></li><li class="ch-card"><span class="ch-era">物語の年　1916</span><a class="ch-title" href="../../../ja/d/david-lean/#f11">ライアンの娘</a><span class="ch-note">1916年、アイルランド西部の村で、宿屋の娘ローズィーが、教師と結婚したあと、イギリス軍の将校に惹かれる。</span><span class="ch-who"><a href="../../../ja/d/david-lean/">デヴィッド・リーン</a>　1970</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1922</span><a class="ch-title" href="../../../ja/d/john-ford/#f12">男の敵</a><span class="ch-note">1922年のダブリンで、貧しい男ジポが、賞金のために、IRAの仲間を警察に売る。</span><span class="ch-who"><a href="../../../ja/d/john-ford/">ジョン・フォード</a>　1935</span><span class="ch-where">ダブリン</span></li><li class="ch-card"><span class="ch-era">物語の年　1916</span><a class="ch-title" href="../../../ja/d/john-ford/#f19">鍬と星</a><span class="ch-note">1916年、ダブリンの集合住宅で、夫が蜂起に加わるノラらが、暮らしを守ろうとする。</span><span class="ch-who"><a href="../../../ja/d/john-ford/">ジョン・フォード</a>　1937</span><span class="ch-where">ダブリン</span></li><li class="ch-card"><span class="ch-era">物語の年　1922</span><a class="ch-title" href="../../../ja/d/alfred-hitchcock/#f12">ジュノーと孔雀</a><span class="ch-note">1922年のダブリンの集合住宅で、ボイル家の人びとが、遺産の話をきっかけに、暮らしを揺さぶられる。</span><span class="ch-who"><a href="../../../ja/d/alfred-hitchcock/">アルフレッド・ヒッチコック</a>　1930</span><span class="ch-where">ダブリン</span></li></ul>
+  
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

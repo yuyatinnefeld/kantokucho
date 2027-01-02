@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>フランソワ・トリュフォー｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="フランソワ・トリュフォー（1932–1984）。フランスの映画監督。代表作：大人は判ってくれない、突然炎のごとく、アメリカの夜。浜辺まで走った少年と、映画への恋を撮り続ける">
+<link rel="canonical" href="https://kantokucho.com/ja/d/francois-truffaut/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/francois-truffaut/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/francois-truffaut/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="フランソワ・トリュフォー｜監督帳">
+<meta property="og:description" content="フランソワ・トリュフォー（1932–1984）。フランスの映画監督。代表作：大人は判ってくれない、突然炎のごとく、アメリカの夜。浜辺まで走った少年と、映画への恋を撮り続ける">
+<meta property="og:url" content="https://kantokucho.com/ja/d/francois-truffaut/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-9.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"フランソワ・トリュフォー","alternateName":"François Truffaut","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/francois-truffaut/","description":"フランソワ・トリュフォー（1932–1984）。フランスの映画監督。代表作：大人は判ってくれない、突然炎のごとく、アメリカの夜。浜辺まで走った少年と、映画への恋を撮り続ける","birthDate":"1932","deathDate":"1984","nationality":"フランス","sameAs":["https://www.wikidata.org/wiki/Q53002"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"フランソワ・トリュフォー","item":"https://kantokucho.com/ja/d/francois-truffaut/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/francois-truffaut/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">FRANÇOIS TRUFFAUT</p>
+  <div class="kan-dir-row"><h1>フランソワ・トリュフォー</h1><button type="button" class="kan-dir" data-d="francois-truffaut" data-dja="フランソワ・トリュフォー" data-den="François Truffaut" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">浜辺まで走った少年と、映画への恋を撮り続ける</p>
+  <p class="director-theme-sentence" lang="ja">映画そのもの、子ども、青春、愛、人間関係などを主題に作品を手がけています。</p>
+  <figure class="director-photo p7"><img src="../../../assets/images/pic-7.svg" alt="" width="1043" height="1449" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">フランス</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1932–1984</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約52歳†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#romance">ロマンス</a><a class="genre-tag" href="../../../ja/genres/#comedy">コメディ</a><a class="genre-tag" href="../../../ja/genres/#crime">犯罪</a><a class="genre-tag" href="../../../ja/genres/#scifi">SF</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f0">大人は判ってくれない</a><a href="#f2">突然炎のごとく</a><a href="#f12">アメリカの夜</a></div></div>
+    
+  </div></div><div class="dir-story"><section><h3>映画クラブと少年観察所</h3><p>1932年2月6日、パリで、未婚の母ジャニーヌのもとに生まれた。1933年に母が結婚し、ロラン・トリュフォーの養子になった。両親の家に入ったのは、祖母が死んだ1942年だった。十代で映画クラブを始めて借金を重ね、少年観察所に送られた。批評家アンドレ・バザンが引き受け、1948年に助手に雇った。 <a class="story-src" href="https://www.tcm.com/articles/236430/francois-truffaut-profile" rel="noopener">出典</a></p></section><section><h3>「鬼のような」批評家</h3><p>『カイエ・デュ・シネマ』の批評家になり、のちに編集者にもなった。批評は容赦なく、厳しいことで知られた。同誌は、アンドレ・バザンらが1951年4月に創刊した。 <a class="story-src" href="https://www.sensesofcinema.com/2003/great-directors/truffaut/" rel="noopener">出典</a></p></section><section><h3>「フランス映画のある傾向」</h3><p>1954年1月、『カイエ』に評論「フランス映画のある傾向」を発表した。文学的な「良質の伝統」の映画を退け、「作家の映画」を求めた文章で、同誌の作家主義の拠りどころになった。編集部のバザンらは、載せるかどうか長く迷った末に、しぶしぶ掲載したと伝えられている。 <a class="story-src" href="https://www.ejumpcut.org/archive/onlinessays/JC02folder/auteur2.html" rel="noopener">出典</a></p></section><section><h3>ヒッチコックとの対談</h3><p>1962年に、ヒッチコックと、約1週間（6日間とも）にわたって対談した。録音は27時間とも50時間ともされる。トリュフォーがまとめた本は、フランスでは1966年、アメリカでは1967年に出て、1985年に改訂版が出ている。 <a class="story-src" href="https://www.filmcomment.com/film-of-the-week-hitchcocktruffaut/" rel="noopener">出典</a></p></section><section><h3>アントワーヌ・ドワネルと20年</h3><p>ジャン＝ピエール・レオーは、『大人は判ってくれない』（1959）から、アントワーヌ・ドワネルを演じ続けた。トリュフォーはこの人物を、1962年の『アントワーヌとコレット』、1968年の『夜霧の恋人たち』、1970年の『家庭』、1979年の『逃げ去る恋』（1978年とする資料もある）と、約20年にわたって描いた。トリュフォーは、ドワネルを、自分とレオーという2人の実在の人物を混ぜたものと話している。 <a class="story-src" href="https://www.criterion.com/boxsets/346-the-adventures-of-antoine-doinel" rel="noopener">出典</a></p></section><section><h3>グリュオーとアルメンドロス</h3><p>『野性の少年』（原題 The Wild Child）は、トリュフォーとジャン・グリュオーが、イタール博士の2つの報告書をもとに脚本を書いた。博士の日記は、博士の声を映画の中でより直接伝えるため、2人が創作した。撮影のネストール・アルメンドロスは、これが最初のトリュフォー作品で、その後さらに8本で組んだ。1969年の7〜8月にオーヴェルニュ地方でロケし、白黒で撮った。 <a class="story-src" href="https://en.wikipedia.org/wiki/The_Wild_Child" rel="noopener">出典</a></p></section><section><h3>27歳の監督賞</h3><p>1959年5月15日、カンヌ国際映画祭は、初の長編『大人は判ってくれない』にトリュフォーを監督賞として発表した。27歳だった。 <a class="story-src" href="https://www.festival-cannes.com/en/2019/the-day-francois-truffaut-revolutionised-french-film/" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 21本 · 作品の説明 6本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/fr/#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag" href="../../../ja/milieu/fr/#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/fiction/#map:book-burning-city" title="焚書の街を舞台にした作品">焚書の街</a><a class="place-tag" href="../../../ja/milieu/fr/#map:nice" title="ニースを舞台にした作品">ニース</a><a class="place-tag" href="../../../ja/milieu/fr/#map:montpellier" title="モンペリエを舞台にした作品">モンペリエ</a><a class="place-tag" href="../../../ja/milieu/fr/#map:grenoble" title="グルノーブルを舞台にした作品">グルノーブル</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/french-revolution-napoleon/">フランス革命とナポレオン</a><a class="place-tag" href="../../../ja/milieu/occupied-france/">占領下のフランス</a><a class="place-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1950s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1959" title="同じ年のほかの映画">1959</a>
+    <div><p class="title solo">大人は判ってくれない<span class="orig" lang="en">The 400 Blows</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">パリで、少年アントワーヌは、家でも学校でも居場所をなくし、街をさまよいはじめる。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1950" title="物語の年">1950s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1950#map:paris" title="パリを舞台にした作品">パリ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1960" title="同じ年のほかの映画">1960</a>
+    <div><p class="title solo">ピアニストを撃て<span class="orig" lang="en">Shoot the Piano Player</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1960" title="物語の年">1960s</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1962" title="同じ年のほかの映画">1962</a>
+    <div><p class="title solo">突然炎のごとく<span class="orig" lang="en">Jules and Jim</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1920" title="物語の年">1910s–1930s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1920#map:paris" title="パリを舞台にした作品">パリ</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1964" title="同じ年のほかの映画">1964</a>
+    <div><p class="title solo">柔らかい肌<span class="orig" lang="en">The Soft Skin</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1960" title="物語の年">1960s</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1966" title="同じ年のほかの映画">1966</a>
+    <div><p class="title solo">華氏451<span class="orig" lang="en">Fahrenheit 451</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fiction/?e=9999" title="物語の年">未来</a><a class="place-tag" href="../../../ja/milieu/fiction/?e=9999#map:book-burning-city" title="焚書の街を舞台にした作品">焚書の街</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1968" title="同じ年のほかの映画">1968</a>
+    <div><p class="title solo">黒衣の花嫁<span class="orig" lang="en">The Bride Wore Black</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1960" title="物語の年">1960s</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1968" title="同じ年のほかの映画">1968</a>
+    <div><p class="title solo">夜霧の恋人たち<span class="orig" lang="en">Stolen Kisses</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-note">パリで、兵役を終えた青年アントワーヌが、探偵事務所で働き、雇い主の妻に、恋をする。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1960#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1969" title="同じ年のほかの映画">1969</a>
+    <div><p class="title solo">暗くなるまでこの恋を<span class="orig" lang="en">Mississippi Mermaid</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1960" title="物語の年">1960s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1970" title="同じ年のほかの映画">1970</a>
+    <div><p class="title solo">野性の少年<span class="orig" lang="en">The Wild Child</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-note">森で見つかった野生の少年を、医師イタールが引きとり、言葉と暮らしを教えようとする。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1890" title="物語の年">〜1890s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1890#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag chapter-tag" href="../../../ja/milieu/french-revolution-napoleon/">フランス革命とナポレオン</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1970" title="同じ年のほかの映画">1970</a>
+    <div><p class="title solo">家庭<span class="orig" lang="en">Bed and Board</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-note">パリで、結婚したアントワーヌが、新しい生活と家庭のなかで、日常と恋のゆらぎを、経験する。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1970#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1971" title="同じ年のほかの映画">1971</a>
+    <div><p class="title solo">恋のエチュード<span class="orig" lang="en">Two English Girls</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1920" title="物語の年">1900s–1910s</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1972" title="同じ年のほかの映画">1972</a>
+    <div><p class="title solo">私のように美しい娘<span class="orig" lang="en">Such a Gorgeous Kid Like Me</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1973" title="同じ年のほかの映画">1973</a>
+    <div><p class="title solo">アメリカの夜<span class="orig" lang="en">Day for Night</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1970#map:nice" title="ニースを舞台にした作品">ニース</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1975" title="同じ年のほかの映画">1975</a>
+    <div><p class="title solo">アデルの恋の物語<span class="orig" lang="en">The Story of Adele H.</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1890" title="物語の年">〜1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1976" title="同じ年のほかの映画">1976</a>
+    <div><p class="title solo">トリュフォーの思春期<span class="orig" lang="en">Small Change</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1970#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1977" title="同じ年のほかの映画">1977</a>
+    <div><p class="title solo">恋愛日記<span class="orig" lang="en">The Man Who Loved Women</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1970#map:montpellier" title="モンペリエを舞台にした作品">モンペリエ</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1978" title="同じ年のほかの映画">1978</a>
+    <div><p class="title solo">緑色の部屋<span class="orig" lang="en">The Green Room</span></p></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1979" title="同じ年のほかの映画">1979</a>
+    <div><p class="title solo">逃げ去る恋<span class="orig" lang="en">Love on the Run</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-note">離婚を決めた、アントワーヌが、昔の恋人たちと、再会し、自分の人生を、振り返る。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1970#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/paris-1965-72/">68年5月のパリ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1980" title="同じ年のほかの映画">1980</a>
+    <div><p class="title solo">終電車<span class="orig" lang="en">The Last Metro</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-note">ドイツ占領下のパリで、ユダヤ人の劇場主が、地下に隠れて、妻とともに、劇場を続ける。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1940" title="物語の年">1940s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1940#map:paris" title="パリを舞台にした作品">パリ</a><a class="place-tag chapter-tag" href="../../../ja/milieu/occupied-france/">占領下のフランス</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1981" title="同じ年のほかの映画">1981</a>
+    <div><p class="title solo">隣の女<span class="orig" lang="en">The Woman Next Door</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1980#map:grenoble" title="グルノーブルを舞台にした作品">グルノーブル</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#1983" title="同じ年のほかの映画">1983</a>
+    <div><p class="title solo">日曜日が待ち遠しい!<span class="orig" lang="en">Confidentially Yours</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/fr/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/fr/?e=1980#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 4</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/alfred-hitchcock/">アルフレッド・ヒッチコック</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-text">ヒッチコックに50時間以上のインタビューを録音し、1966年に映画術（ヒッチコック/トリュフォー）にまとめた。この本がヒッチコックを作家として米国で定着させた。</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Hitchcock/Truffaut" rel="noopener" target="_blank" title="Wikipedia: Hitchcock/Truffaut">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jean-renoir/">ジャン・ルノワール</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">黄金の馬車</span></p><p class="lg-text">自分の製作会社の名を、ルノワールの『黄金の馬車』からとった</p></div><a class="lg-srcl" href="https://www.tcm.com/articles/236430/francois-truffaut-profile" rel="noopener" target="_blank" title="TCM">出典</a></article><details class="lg-rest"><summary>他の1人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jean-vigo/">ジャン・ヴィゴ</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">新学期・操行ゼロ</span></p><p class="lg-text">『アタラント号』を史上最高の映画の一本と考え、ヴィゴ論も書いた</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/2460-sight-sound-poll-2012-l-atalante" rel="noopener" target="_blank" title="Criterion">出典</a></article></details></div><div class="lg-self"><strong>フランソワ・トリュフォー</strong><span class="lg-self-meta">フランス ／ 1932–1984</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/sean-baker/">ショーン・ベイカー</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">大人は判ってくれない <small>1959</small></span><span class="arr">→</span><span class="lg-film to">フロリダ・プロジェクト <small>2017</small></span></p><p class="lg-text">フロリダ・プロジェクトの影響源に、ケス、大人は判ってくれない、プチ・カンカンを挙げたとされる。</p></div><a class="lg-srcl" href="https://archive.list.co.uk/the-list/2017-11-01/48/" rel="noopener" target="_blank" title="The List">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/richard-ayoade/">リチャード・アヨアデ</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">大人は判ってくれない <small>1959</small></span><span class="arr">→</span><span class="lg-film to">サブマリン <small>2010</small></span></p><p class="lg-text">サブマリンへのヌーヴェルヴァーグの影響を「かなりあからさま」と認め、トリュフォー、ゴダール、ロメールの名を挙げた。大人は判ってくれないが最も強い影響とする記事もある。</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/five-movies-inspired-richard-ayoade-submarine/" rel="noopener" target="_blank" title="Far Out">出典</a></article><details class="lg-rest"><summary>他の11人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/diane-kurys/">ディアーヌ・キュリス</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film to">ペパーミント・ソーダ <small>1977</small></span></p><p class="lg-text">『ペパーミント・ソーダ』で、キュリスは甘くなりがちな素材をカットアウェイで引き締めており、評者はこれをトリュフォーから学んだ手法と指摘している。</p></div><a class="lg-srcl" href="https://chicagoreader.com/film/peppermint-soda/" rel="noopener" target="_blank" title="Chicago Reader">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/arnaud-desplechin/">アルノー・デプレシャン</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-text">トリュフォーの「1分に4つのアイデア」という言葉を、王と王妃の現場で使った。</p></div><a class="lg-srcl" href="https://www.sensesofcinema.com/2010/feature-articles/%E2%80%9Cfilms-are-vulgar-and-this-vulgarity-i-love-it%E2%80%9D-an-interview-with-arnaud-desplechin/" rel="noopener" target="_blank" title="Senses of Cinema">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/george-roy-hill/">ジョージ・ロイ・ヒル</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">突然炎のごとく <small>1962</small></span><span class="arr">→</span><span class="lg-film to">明日に向って撃て！ <small>1969</small></span></p><p class="lg-text">男二人と女一人の三角関係を、「突然炎のごとく」をもじって軽く描いた</p></div><a class="lg-srcl" href="https://www.timeout.com/movies/butch-cassidy-and-the-sundance-kid" rel="noopener" target="_blank" title="Time Out">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jean-luc-godard/">ジャン＝リュック・ゴダール</a><span class="lg-sub">フランス ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">勝手にしやがれ</span></p><p class="lg-text">自分の原案を譲り、『勝手にしやがれ』の原作者としてクレジットされた</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Breathless_(1960_film)" rel="noopener" target="_blank" title="Wikipedia">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/robert-benton/">ロバート・ベントン</a><span class="lg-sub">アメリカ ／ 参加 →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">俺たちに明日はない</span></p><p class="lg-text">脚本をトリュフォーに送り、手を入れてもらった</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Bonnie_and_Clyde_(film)" rel="noopener" target="_blank" title="Wikipedia（Bonnie and Clyde）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/tsai-ming-liang/">ツァイ・ミンリャン</a><span class="lg-sub">台湾</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">大人は判ってくれない</span></p><p class="lg-text">20代で『大人は判ってくれない』に衝撃</p></div><a class="lg-srcl" href="https://www.taipeitimes.com/News/feat/archives/2001/05/12/0000085435" rel="noopener" target="_blank" title="Taipei Times">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/nadine-labaki/">ナディーン・ラバキー</a><span class="lg-sub">レバノン</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">存在のない子供たち</span></p><p class="lg-text">最後の静止画は『大人は判ってくれない』を意識した</p></div><a class="lg-srcl" href="https://www.filmfestivals.com/print/258729" rel="noopener" target="_blank" title="filmfestivals.com">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/istvan-szabo/">サボー・イシュトヴァーン</a><span class="lg-sub">ハンガリー</span></div><div class="lg-body"><p class="lg-text">ブダペストの映画学校時代、トリュフォーとレネの映画から強い刺激を受けた</p></div><a class="lg-srcl" href="https://fresques.ina.fr/europe-des-cultures-en/fiche-media/Europe00059/istvan-szabo-regarding-the-film-father.html" rel="noopener" target="_blank" title="INA（Europe of Cultures）István Szabó regarding the film Father">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/cameron-crowe/">キャメロン・クロウ</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">自分の殿堂の監督にワイルダー、ホークス、トリュフォー、ルノワールらを挙げる</p></div><a class="lg-srcl" href="https://www.pastemagazine.com/movies/cameron-crowe/cameron-crowe" rel="noopener" target="_blank" title="Paste Magazine">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/wes-anderson/">ウェス・アンダーソン</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">トリュフォーを深い影響として挙げることを、アンダーソンはためらわないとAV Clubに書いてある</p></div><a class="lg-srcl" href="https://www.avclub.com/16-films-without-which-wes-anderson-couldnt-have-happen-1798212498" rel="noopener" target="_blank" title="AV Club">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/jan-ole-gerster/">ヤン＝オーレ・ゲルスター</a><span class="lg-sub">ドイツ</span></div><div class="lg-body"><p class="lg-text">コーヒーをめぐる冒険で、念頭にあった</p></div><a class="lg-srcl" href="https://www.electricsheepmagazine.co.uk/tag/truffaut/" rel="noopener" target="_blank" title="Electric Sheep">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#francois-truffaut"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#humanism" aria-expanded="false" data-n="903人中379人" data-name="人間主義" data-go="「人間主義」のページへ →" data-desc="人物を社会の型だけで説明せず、一人ひとりの尊厳、弱さ、関係、選択を見つめます。">人間主義<small class="id-n">379人</small></a><a class="id-chip own" href="../../../ja/identity/#poetic" aria-expanded="true" data-n="903人中252人" data-name="詩的映画表現" data-go="「詩的映画表現」のページへ →" data-desc="筋の説明だけに頼らず、映像、音、時間のリズムや反復するイメージから、感覚的な意味を生みます。">詩的映画表現<small class="id-n">252人</small></a><a class="id-chip inherited" href="../../../ja/identity/#realism" aria-expanded="false" data-n="903人中443人" data-name="現実主義" data-go="「現実主義」のページへ →" data-desc="日常の細部、具体的な場所や社会状況、生活の手触りを観察し、理想化しすぎずに描きます。">現実主義<small class="id-n">443人</small></a><a class="id-chip inherited" href="../../../ja/identity/#formalism" aria-expanded="false" data-n="903人中287人" data-name="映画形式" data-go="「映画形式」のページへ →" data-desc="編集、構図、カメラ、時間、語り方を前景化し、「何を描くか」だけでなく「どう見せるか」が意味をつくることを示します。">映画形式<small class="id-n">287人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">詩的映画表現</strong> <span class="id-desc-n">903人中252人</span><p class="id-desc-p">筋の説明だけに頼らず、映像、音、時間のリズムや反復するイメージから、感覚的な意味を生みます。</p><a href="../../../ja/identity/#poetic">「詩的映画表現」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">拡張型</span> <a class="id-move" href="../../../ja/m/nouvelle-vague/">ヌーヴェルヴァーグ（右岸派）</a>の基盤（現実主義・映画形式）を受け継ぎつつ、独自の人間主義・詩的映画表現を掛け合わせた越境的作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#cinema">映画そのもの</a><a class="setting-tag" href="../../../ja/themes/#childhood">子ども</a><a class="setting-tag" href="../../../ja/themes/#youth">青春</a><a class="setting-tag" href="../../../ja/themes/#love">愛</a><a class="setting-tag" href="../../../ja/themes/#relationship">人間関係</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#coastal">沿岸</a><a class="setting-tag" href="../../../ja/settings/#rural">農村</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>人間主義 × 詩的映画表現 × 現実主義</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/eric-rohmer/"><span class="fp-c">フランス</span><strong>エリック・ロメール</strong><span class="fp-o">Éric Rohmer</span><span class="fp-s">人間主義・詩的映画表現 が重なる →</span></a><a class="fp-card" href="../../../ja/d/abbas-kiarostami/"><span class="fp-c">イラン</span><strong>アッバス・キアロスタミ</strong><span class="fp-o">Abbas Kiarostami</span><span class="fp-s">人間主義・詩的映画表現 が重なる →</span></a><a class="fp-card" href="../../../ja/d/peter-chan/"><span class="fp-c">香港</span><strong>ピーター・チャン</strong><span class="fp-o">Peter Chan</span><span class="fp-s">人間主義・詩的映画表現 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">同じ仲間</h4><p class="deep-lead">同じ運動にいる監督</p><div class="move-group" style="--g:#2E6FB7"><h5><a href="../../../ja/m/nouvelle-vague/">ヌーヴェルヴァーグ（右岸派）</a><span>1958–1960年代半ば</span></h5><p class="move-about">批評家たちがカメラを持って街に出た、パリの若い映画</p><ul class="move-members"><li><a href="../../../ja/d/eric-rohmer/">エリック・ロメール</a><span lang="ja">夏の休暇の長いおしゃべりで、恋の言い訳を聞く</span></li><li><a href="../../../ja/d/jacques-rivette/">ジャック・リヴェット</a><span lang="ja">遊びのような長い時間に、謎と芝居が溶ける</span></li><li><a href="../../../ja/d/jean-luc-godard/">ジャン＝リュック・ゴダール</a><span lang="ja">ジャンプカットで、映画の文法を壊し続ける</span></li></ul></div></div></section><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1959年の世界</h4><p class="deep-lead">最初の長編を撮った年</p><div class="era-card"><span class="era-year" aria-hidden="true">1959</span><ul class="era-list deep-era"><li><a href="../../../ja/d/francois-truffaut/">大人は判ってくれない</a><span>フランソワ・トリュフォー</span></li><li><a href="../../../ja/d/alain-resnais/">二十四時間の情事</a><span>アラン・レネ</span></li><li><a href="../../../ja/d/robert-bresson/">スリ</a><span>ロベール・ブレッソン</span></li><li><a href="../../../ja/d/ichikawa-kon/">野火</a><span>市川崑</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">作曲家</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/search/#m=georges-delerue">ジョルジュ・ドルリュー</a><a class="genre-tag" href="../../../ja/search/#m=bernard-herrmann">バーナード・ハーマン</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="francois-truffaut" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、フランソワ・トリュフォーと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">アルノー・デプレシャン</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">アルノー・デプレシャンはフランソワ・トリュフォーから影響を受けた：いつも立ち返る監督として挙げた</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="arnaud-desplechin">比べる</button><a class="cmp-rec-go" href="../arnaud-desplechin/">監督ページ</a></div></li><li><span class="cmp-rec-n">エリック・ロメール</span><span class="cmp-rec-k">同じ棚</span><p class="cmp-rec-why">同じ棚「愛とは」に入り、ジャンルも通じる：ドラマ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="eric-rohmer">比べる</button><a class="cmp-rec-go" href="../eric-rohmer/">監督ページ</a></div></li><li><span class="cmp-rec-n">パトリス・シェロー</span><span class="cmp-rec-k">同世代・ちがう作風</span><p class="cmp-rec-why">同じフランス、1930年代生まれ。愛・ドラマを撮るが、作風のタグは重ならない（人間主義・詩的映画表現／表現主義・実存主義）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="patrice-chereau">比べる</button><a class="cmp-rec-go" href="../patrice-chereau/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『フランソワ・トリュフォー』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>フランソワ・トリュフォー</strong></li><li><a href="../../../ja/d/jean-vigo/"><span class="next-category">影響を受けた監督</span><strong>ジャン・ヴィゴ</strong><span class="nl" lang="ja">短い生涯で、寄宿舎の反抗と艀の恋を撮る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/jan-ole-gerster/"><span class="next-category">影響を与えた監督</span><strong>ヤン＝オーレ・ゲルスター</strong><span class="nl" lang="ja">ベルリンの一日を、白黒で漂う</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/eric-rohmer/"><span class="next-category">同じ仲間</span><strong>エリック・ロメール</strong><span class="why-detail">同じ運動：ヌーヴェルヴァーグ（右岸派）</span><span class="nl" lang="ja">夏の休暇の長いおしゃべりで、恋の言い訳を聞く</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/jacques-rivette/"><span class="next-category">同じ仲間</span><strong>ジャック・リヴェット</strong><span class="why-detail">同じ運動：ヌーヴェルヴァーグ（右岸派）</span><span class="nl" lang="ja">遊びのような長い時間に、謎と芝居が溶ける</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

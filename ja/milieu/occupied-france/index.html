@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>占領下のフランス｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="敗戦と、ヴィシー政権と、レジスタンス。占領の4年を、映画は、あとから何度もふりかえった。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/occupied-france/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/occupied-france/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/occupied-france/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="占領下のフランス｜舞台｜監督帳">
+<meta property="og:description" content="敗戦と、ヴィシー政権と、レジスタンス。占領の4年を、映画は、あとから何度もふりかえった。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/occupied-france/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/occupied-france/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../fr/">フランス</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1940</span><i></i><span>1944</span></div>
+  <h1>占領下のフランス</h1>
+  <p class="ch-lead">敗戦と、ヴィシー政権と、レジスタンス。占領の4年を、映画は、あとから何度もふりかえった。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1940年6月14日、ドイツ軍がパリに入った。6月22日に休戦協定が結ばれ、フランスの北部と大西洋ぞいは、ドイツの占領地になった。南部には、ペタン元帥を長とする、ヴィシーの政府ができた。</p><p>1942年11月、ドイツ軍は、それまで占領していなかった南部にも入った。占領のもとで、ユダヤ人への迫害がつづき、1942年7月16〜17日には、パリで、フランスの警察が、1万人をこえるユダヤ人を一斉に捕まえた（ヴェル・ディヴ事件）。</p><p>占領のあいだも、フランスでは映画が作られつづけた。ドイツが1940年につくったコンチネンタル社のように、占領者の資本で作られた映画もあった。</p><p>1944年6月6日、連合軍がノルマンディーに上陸した。8月25日にパリが解放され、ヴィシーの政府は終わった。占領の記憶は、戦後の映画の大きな主題になった。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1940</span><span class="ch-t">6月14日、ドイツ軍がパリに入る。6月22日、休戦協定が結ばれる <a class="ch-src" href="https://en.wikipedia.org/wiki/German_occupation_of_France_during_World_War_II" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1940</span><span class="ch-t">7月、ペタンを長とするヴィシーの政府ができる <a class="ch-src" href="https://en.wikipedia.org/wiki/Vichy_France" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1942</span><span class="ch-t">7月16〜17日、パリでヴェル・ディヴ事件。フランスの警察が、1万人をこえるユダヤ人を捕まえる <a class="ch-src" href="https://en.wikipedia.org/wiki/Vel%27_d%27Hiv_Roundup" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1942</span><span class="ch-t">11月、ドイツ軍が南部にも入る <a class="ch-src" href="https://en.wikipedia.org/wiki/German_occupation_of_France_during_World_War_II" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1944</span><span class="ch-t">6月6日、連合軍がノルマンディーに上陸する <a class="ch-src" href="https://en.wikipedia.org/wiki/Operation_Overlord" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1944</span><span class="ch-t">8月25日、パリが解放される <a class="ch-src" href="https://en.wikipedia.org/wiki/Liberation_of_Paris" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>占領の時代の映画人たちは、検閲のなかで、昔の物語に思いを託した。<a href="../../../ja/d/marcel-carne/">マルセル・カルネ</a>の<a href="../../../ja/d/marcel-carne/#f2">『悪魔が夜来る』</a>（1942）や<a href="../../../ja/d/marcel-carne/#f3">『天井桟敷の人々』</a>（撮影1943–44、公開1945）が、その例だ。</p><p>戦後は、レジスタンスを描く映画が現れ、<a href="../../../ja/d/jean-pierre-melville/">メルヴィル</a>の<a href="../../../ja/d/jean-pierre-melville/#f0">『海の沈黙』</a>（1949）などが続いた。作風は、寓意、詩的リアリズム、静かな抵抗。のちには、占領の記憶を問い直す映画が撮られた。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>26本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1943–1944</span><a class="ch-title" href="../../../ja/d/louis-malle/#f15">さよなら子供たち</a><span class="ch-note">1944年、ナチス占領下のフランスの寄宿学校に、ユダヤ人の少年が偽名で転校し、同級生と親しくなる。</span><span class="ch-who"><a href="../../../ja/d/louis-malle/">ルイ・マル</a>　1987</span><span class="ch-where">フォンテーヌブロー</span></li><li class="ch-card"><span class="ch-era">物語の年　1943</span><a class="ch-title" href="../../../ja/d/robert-bresson/#f3">抵抗(レジスタンス) 死刑囚の手記より</a><span class="ch-note">1943年、リヨンの収容所に捕らえられた抵抗運動の男が、死刑を前に、脱獄を準備する。</span><span class="ch-who"><a href="../../../ja/d/robert-bresson/">ロベール・ブレッソン</a>　1956</span><span class="ch-where">リヨン</span></li><li class="ch-card"><span class="ch-era">物語の年　1940</span><a class="ch-title" href="../../../ja/d/rene-clement/#f2">禁じられた遊び</a><span class="ch-note">1940年のフランスの田舎で、爆撃で両親を失った少女が、農家の少年と、動物の墓を作る遊びに没頭する。</span><span class="ch-who"><a href="../../../ja/d/rene-clement/">ルネ・クレマン</a>　1952</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1942–1943</span><a class="ch-title" href="../../../ja/d/jean-pierre-melville/#f9">影の軍隊</a><span class="ch-note">ドイツ占領下のフランスで、レジスタンスの活動家たちが、裏切りと危険のなかで、闘い続ける。</span><span class="ch-who"><a href="../../../ja/d/jean-pierre-melville/">ジャン＝ピエール・メルヴィル</a>　1969</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/louis-malle/#f8">ルシアンの青春</a><span class="ch-note">1944年のフランスの田舎で、レジスタンスに断られた少年が、成り行きから、ゲシュタポの手先になる。</span><span class="ch-who"><a href="../../../ja/d/louis-malle/">ルイ・マル</a>　1974</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1944</span><a class="ch-title" href="../../../ja/d/jean-pierre-melville/#f0">海の沈黙</a><span class="ch-note">ドイツ占領下のフランスの家に、ドイツ人の将校が、泊まり、家の主人たちは、沈黙を守り続ける。</span><span class="ch-who"><a href="../../../ja/d/jean-pierre-melville/">ジャン＝ピエール・メルヴィル</a>　1947</span><span class="ch-where">田舎・地方</span></li></ul>
+  <details class="ch-more"><summary>残りの20本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/emeric-pressburger/#f5">赤い靴</a><span class="ch-note">若いバレリーナが、バレエ団の主宰者と、作曲家のあいだで、踊りと愛のどちらかを選ぶよう迫られる。</span><span class="ch-who"><a href="../../../ja/d/emeric-pressburger/">エメリック・プレスバーガー</a>、<a href="../../../ja/d/michael-powell/">マイケル・パウエル</a>　1948</span><span class="ch-where">ロンドン、パリ、モンテカルロ</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/georges-franju/#f0">獣の血</a><span class="ch-note">パリの郊外の、屠殺場の作業を、静かな映像で記録する。</span><span class="ch-who"><a href="../../../ja/d/georges-franju/">ジョルジュ・フランジュ</a>　1949</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1942–1945</span><a class="ch-title" href="../../../ja/d/samuel-fuller/#f9">最前線物語</a><span class="ch-note">第2次大戦で、アメリカ軍の第1歩兵師団の分隊が、北アフリカからチェコまで、戦場を渡り歩く。</span><span class="ch-who"><a href="../../../ja/d/samuel-fuller/">サミュエル・フラー</a>　1980</span><span class="ch-where">チュニス、シチリア、ノルマンディー</span></li><li class="ch-card"><span class="ch-era">物語の年　1942–1950</span><a class="ch-title" href="../../../ja/d/diane-kurys/#f1">女ともだち</a><span class="ch-note">20世紀半ばのフランスで、2人の女性が出会い、友情を深めていく。</span><span class="ch-who"><a href="../../../ja/d/diane-kurys/">ディアーヌ・キュリス</a>　1983</span><span class="ch-where">リヨン</span></li><li class="ch-card"><span class="ch-era">物語の年　1943–1945</span><a class="ch-title" href="../../../ja/d/rachid-bouchareb/#f4">Days of Glory</a><span class="ch-note">第2次大戦で、フランスのために戦った、北アフリカ出身の兵士たちが、戦場で、不平等な扱いを受ける。</span><span class="ch-who"><a href="../../../ja/d/rachid-bouchareb/">ラシッド・ブシャレブ</a>　2006</span><span class="ch-where">田舎・地方、マルセイユ、田舎・地方、田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1940</span><a class="ch-title" href="../../../ja/d/christopher-nolan/#f9">ダンケルク</a><span class="ch-note">1940年、ダンケルクの海岸に、追いつめられた英仏軍の兵士たちが、陸・海・空から、救出される。</span><span class="ch-who"><a href="../../../ja/d/christopher-nolan/">クリストファー・ノーラン</a>　2017</span><span class="ch-where">ダンケルク</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1945</span><a class="ch-title" href="../../../ja/d/jean-renoir/#f26">捕えられた伍長</a><span class="ch-note">第2次大戦中、ドイツの捕虜になったフランス兵が、何度も、収容所からの脱走を、試みる。</span><span class="ch-who"><a href="../../../ja/d/jean-renoir/">ジャン・ルノワール</a>　1962</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/robert-bresson/#f1">ブローニュの森の貴婦人たち</a><span class="ch-note">男が、だまされて、娼婦だった女と、結婚する。（ディドロの小説が原作）</span><span class="ch-who"><a href="../../../ja/d/robert-bresson/">ロベール・ブレッソン</a>　1945</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/henri-georges-clouzot/#f1">オルフェーヴル河岸</a><span class="ch-note">パリの寄席の歌手の夫が、殺人事件に巻き込まれ、刑事が、事件の裏を探っていく。</span><span class="ch-who"><a href="../../../ja/d/henri-georges-clouzot/">アンリ＝ジョルジュ・クルーゾー</a>　1947</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/jacques-becker/#f3">Antoine et Antoinette</a><span class="ch-note">パリの貧しい夫婦が、宝くじに当たるが、肝心のくじの券を、なくしてしまう。</span><span class="ch-who"><a href="../../../ja/d/jacques-becker/">ジャック・ベッケル</a>　1947</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/jean-cocteau/#f2">恐るべき親たち</a><span class="ch-note">パリの1つのアパートで、息子の恋を、母と父、叔母が、それぞれの思惑で、邪魔しようとする。</span><span class="ch-who"><a href="../../../ja/d/jean-cocteau/">ジャン・コクトー</a>　1948</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1940–1949</span><a class="ch-title" href="../../../ja/d/agnes-varda/#f10">ジャック・ドゥミの少年期</a><span class="ch-note">ナントで育った少年、ジャック・ドゥミが、映画に魅せられていく子ども時代を、描く。</span><span class="ch-who"><a href="../../../ja/d/agnes-varda/">アニエス・ヴァルダ</a>　1991</span><span class="ch-where">ナント</span></li><li class="ch-card"><span class="ch-era">物語の年　1941</span><a class="ch-title" href="../../../ja/d/costa-gavras/#f5">特別法廷</a><span class="ch-note">1941年、ヴィシー政権が、見せしめのため、法を曲げて特別法廷を作り、人々を裁く。</span><span class="ch-who"><a href="../../../ja/d/costa-gavras/">コスタ＝ガヴラス</a>　1975</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1941–1943</span><a class="ch-title" href="../../../ja/d/claude-chabrol/#f5">主婦マリーがしたこと</a><span class="ch-note">ヴィシー政権下のフランスで、貧しい主婦が、堕胎の手助けを始め、やがて、罪に問われる。</span><span class="ch-who"><a href="../../../ja/d/claude-chabrol/">クロード・シャブロル</a>　1988</span><span class="ch-where">シェルブール</span></li><li class="ch-card"><span class="ch-era">物語の年　1941–1944</span><a class="ch-title" href="../../../ja/d/quentin-tarantino/#f6">イングロリアス・バスターズ</a><span class="ch-note">ドイツ占領下のフランスで、ユダヤ系の米兵たちの部隊と、映画館の女主人が、ナチスへの復讐を、計画する。</span><span class="ch-who"><a href="../../../ja/d/quentin-tarantino/">クエンティン・タランティーノ</a>　2009</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1942</span><a class="ch-title" href="../../../ja/d/francois-truffaut/#f18">終電車</a><span class="ch-note">ドイツ占領下のパリで、ユダヤ人の劇場主が、地下に隠れて、妻とともに、劇場を続ける。</span><span class="ch-who"><a href="../../../ja/d/francois-truffaut/">フランソワ・トリュフォー</a>　1980</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1942–1944</span><a class="ch-title" href="../../../ja/d/jean-pierre-melville/#f5">モラン神父</a><span class="ch-note">ドイツ占領下のフランスの田舎で、若い神父が、村の女たちと、信仰をめぐって、語りあう。</span><span class="ch-who"><a href="../../../ja/d/jean-pierre-melville/">ジャン＝ピエール・メルヴィル</a>　1961</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/rene-clement/#f5">パリは燃えているか</a><span class="ch-note">1944年8月、連合軍の接近のなか、ドイツ占領下のパリで、市民が蜂起し、街の破壊を巡る攻防が、起きる。</span><span class="ch-who"><a href="../../../ja/d/rene-clement/">ルネ・クレマン</a>　1966</span><span class="ch-where">パリ</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/steven-spielberg/#f17">プライベート・ライアン</a><span class="ch-note">ノルマンディー上陸作戦のあと、大尉が、率いる分隊が、戦死した兄たちを持つ、一兵士を探しに行く。</span><span class="ch-who"><a href="../../../ja/d/steven-spielberg/">スティーヴン・スピルバーグ</a>　1998</span><span class="ch-where">ノルマンディー</span></li><li class="ch-card"><span class="ch-era">物語の年　1944</span><a class="ch-title" href="../../../ja/d/volker-schlondorff/#f7">パリよ、永遠に</a><span class="ch-note">1944年8月、パリの破壊を命じられたドイツの将軍に、スウェーデンの総領事が、思いとどまるよう、説得する。</span><span class="ch-who"><a href="../../../ja/d/volker-schlondorff/">フォルカー・シュレンドルフ</a>　2014</span><span class="ch-where">パリ</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

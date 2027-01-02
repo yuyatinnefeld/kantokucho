@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studios — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Explore directors through the studios and production companies behind their films.">
+<link rel="canonical" href="https://kantokucho.com/en/studios/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/studios/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/studios/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Studios — Kantokuchō">
+<meta property="og:description" content="Explore directors through the studios and production companies behind their films.">
+<meta property="og:url" content="https://kantokucho.com/en/studios/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/directors.css">
+<link rel="stylesheet" href="../../assets/entries/style.css">
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../en/milieu/">Milieu</a><a href="../../en/roots/">Roots</a><a href="../../en/faves/">Faves</a><a href="../../en/m/">Waves</a><a href="../../en/shelves/">Shelf</a><a href="../../en/year/">Year</a><a href="../../en/awards/">Fests</a><a href="../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../ja/studios/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="page-intro awards-intro">
+  <h1>Studios</h1>
+  <p>Explore directors through the studios and production companies behind their films.</p>
+  <p class="tag-guide-note">A studio is tagged on a director only when they made two or more films together, or the studio made the director’s key work. Up to three per director.</p>
+  <nav class="jumps" aria-label="Jump to a group"><a href="#g-major">Major studios</a><a href="#g-indie">Independent</a><a href="#g-mid">Mid-size</a><a href="#g-streamer">Streaming</a><a href="#g-animation">Animation</a></nav>
+</section>
+<section class="entry-group" id="g-major"><h2 class="rule">Major studios</h2><div class="entries"><article class="entry" id="fox" style="--tint:#d4693f">
+  
+  <h3>20th Century Studios</h3>
+  <p class="place">Founded 1935・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major studio formed in 1935 by the merger of Fox Film and Twentieth Century Pictures. From John Ford’s The Grapes of Wrath to Star Wars, Alien and Titanic, it has made landmark productions. Disney acquired it in 2019, and it now continues as 20th Century Studios.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/20th_Century_Studios" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>8</small></summary><ul class="entry-people"><li><a href="../d/elia-kazan/">Elia Kazan</a></li><li><a href="../d/george-lucas/">George Lucas</a></li><li><a href="../d/james-cameron/">James Cameron</a></li><li><a href="../d/john-ford/">John Ford</a></li><li><a href="../d/john-woo/">John Woo</a></li><li><a href="../d/otto-preminger/">Otto Preminger</a></li><li><a href="../d/ridley-scott/">Ridley Scott</a></li><li><a href="../d/robert-wise/">Robert Wise</a></li></ul></details>
+</article>
+<article class="entry" id="cj-enm" style="--tint:#3a8f9f">
+  
+  <h3>CJ ENM</h3>
+  <p class="place">Founded 1995・South Korea</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">The media arm of South Korea’s CJ Group. It began investing in and distributing films in 1995 and later merged with its media divisions. It has backed works by Bong Joon-ho and Park Chan-wook, is known for its investment in Parasite, and has helped Korean cinema reach a global audience.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/CJ_ENM" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/bong-joon-ho/">Bong Joon-ho</a></li><li><a href="../d/kim-jee-woon/">Kim Jee-woon</a></li><li><a href="../d/park-chan-wook/">Park Chan-wook</a></li></ul></details>
+</article>
+<article class="entry" id="columbia" style="--tint:#9b6b4a">
+  
+  <h3>Columbia Pictures</h3>
+  <p class="place">Founded 1918・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major studio founded in 1918. Led by Harry Cohn, it rose to prominence with Frank Capra’s It Happened One Night and later made David Lean’s The Bridge on the River Kwai and Lawrence of Arabia. It has been owned by Sony since 1989.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Columbia_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>8</small></summary><ul class="entry-people"><li><a href="../d/cameron-crowe/">Cameron Crowe</a></li><li><a href="../d/david-lean/">David Lean</a></li><li><a href="../d/frank-capra/">Frank Capra</a></li><li><a href="../d/fritz-lang/">Fritz Lang</a></li><li><a href="../d/greta-gerwig/">Greta Gerwig</a></li><li><a href="../d/john-carpenter/">John Carpenter</a></li><li><a href="../d/martin-scorsese/">Martin Scorsese</a></li><li><a href="../d/sam-raimi/">Sam Raimi</a></li></ul></details>
+</article>
+<article class="entry" id="daiei" style="--tint:#8a5a8c">
+  
+  <h3>Daiei</h3>
+  <p class="place">Founded 1942・Japan</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major Japanese studio formed in 1942 through wartime consolidation. Led by Masaichi Nagata, it released Kurosawa’s Rashomon and Mizoguchi’s Ugetsu, and works by Kon Ichikawa. It went bankrupt in 1971; the company was later taken over by Tokuma and then Kadokawa.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Daiei_Film" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>5</small></summary><ul class="entry-people"><li><a href="../d/misumi-kenji/">Kenji Misumi</a></li><li><a href="../d/mizoguchi-kenji/">Kenji Mizoguchi</a></li><li><a href="../d/ichikawa-kon/">Kon Ichikawa</a></li><li><a href="../d/kinugasa-teinosuke/">Teinosuke Kinugasa</a></li><li><a href="../d/masumura-yasuzo/">Yasuzo Masumura</a></li></ul></details>
+</article>
+<article class="entry" id="gaumont" style="--tint:#6b8cae">
+  
+  <h3>Gaumont</h3>
+  <p class="place">Founded 1895・France</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1895 by Léon Gaumont, one of the world’s oldest film companies. In its early years it employed Alice Guy and Louis Feuillade, and it later released works such as Vigo’s L’Atalante. It still produces film and television.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Gaumont_(company)" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/alice-guy-blache/">Alice Guy-Blaché</a></li><li><a href="../d/jean-vigo/">Jean Vigo</a></li><li><a href="../d/louis-feuillade/">Louis Feuillade</a></li></ul></details>
+</article>
+<article class="entry" id="mgm" style="--tint:#c0a030">
+  
+  <h3>Metro-Goldwyn-Mayer</h3>
+  <p class="place">Founded 1924・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major studio formed in 1924 by merging three companies, emblematic of Hollywood’s golden age. It advertised “more stars than there are in heaven” and was known for musicals and big productions. It later released Kubrick’s 2001: A Space Odyssey.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Metro-Goldwyn-Mayer" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>10</small></summary><ul class="entry-people"><li><a href="../d/david-lean/">David Lean</a></li><li><a href="../d/erich-von-stroheim/">Erich von Stroheim</a></li><li><a href="../d/ernst-lubitsch/">Ernst Lubitsch</a></li><li><a href="../d/fritz-lang/">Fritz Lang</a></li><li><a href="../d/gene-kelly/">Gene Kelly</a></li><li><a href="../d/george-cukor/">George Cukor</a></li><li><a href="../d/king-vidor/">King Vidor</a></li><li><a href="../d/stanley-donen/">Stanley Donen</a></li><li><a href="../d/stanley-kubrick/">Stanley Kubrick</a></li><li><a href="../d/william-wyler/">William Wyler</a></li></ul></details>
+</article>
+<article class="entry" id="mosfilm" style="--tint:#a04a4a">
+  
+  <h3>Mosfilm</h3>
+  <p class="place">Founded 1923・Russia</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">One of the largest film companies of the Soviet Union and Russia, with its studio lot in Moscow. It made Eisenstein’s Alexander Nevsky as well as works by Tarkovsky and Kalatozov, and it continues as a state-owned studio after the fall of the USSR.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Mosfilm" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>6</small></summary><ul class="entry-people"><li><a href="../d/andrei-konchalovsky/">Andrei Konchalovsky</a></li><li><a href="../d/andrei-tarkovsky/">Andrei Tarkovsky</a></li><li><a href="../d/grigoriy-chukhray/">Grigoriy Chukhray</a></li><li><a href="../d/mikhail-kalatozov/">Mikhail Kalatozov</a></li><li><a href="../d/nikita-mikhalkov/">Nikita Mikhalkov</a></li><li><a href="../d/sergei-eisenstein/">Sergei Eisenstein</a></li></ul></details>
+</article>
+<article class="entry" id="nikkatsu" style="--tint:#c58a3a">
+  
+  <h3>Nikkatsu</h3>
+  <p class="place">Founded 1912・Japan</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">One of Japan’s oldest film companies, formed in 1912 by merging several firms. From the late 1950s its “Nikkatsu Action” films won over young audiences, and it released the idiosyncratic work of Seijun Suzuki and Shohei Imamura before turning to its Roman Porno line in the 1970s.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Nikkatsu" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>4</small></summary><ul class="entry-people"><li><a href="../d/urayama-kiriro/">Kirio Urayama</a></li><li><a href="../d/suzuki-seijun/">Seijun Suzuki</a></li><li><a href="../d/shohei-imamura/">Shōhei Imamura</a></li><li><a href="../d/kawashima-yuzo/">Yuzo Kawashima</a></li></ul></details>
+</article>
+<article class="entry" id="paramount" style="--tint:#7a6bb3">
+  
+  <h3>Paramount Pictures</h3>
+  <p class="place">Founded 1912・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1912, one of Hollywood’s oldest major studios. It released key works by Lubitsch and Hitchcock (distributing Psycho, among others) in the golden age and by Coppola with The Godfather later. It merged with Skydance in 2025 and now operates as Paramount Skydance.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Paramount_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>8</small></summary><ul class="entry-people"><li><a href="../d/alfred-hitchcock/">Alfred Hitchcock</a></li><li><a href="../d/billy-wilder/">Billy Wilder</a></li><li><a href="../d/brian-de-palma/">Brian De Palma</a></li><li><a href="../d/cameron-crowe/">Cameron Crowe</a></li><li><a href="../d/ernst-lubitsch/">Ernst Lubitsch</a></li><li><a href="../d/francis-ford-coppola/">Francis Ford Coppola</a></li><li><a href="../d/john-woo/">John Woo</a></li><li><a href="../d/roman-polanski/">Roman Polanski</a></li></ul></details>
+</article>
+<article class="entry" id="pathe" style="--tint:#c05a5a">
+  
+  <h3>Pathé</h3>
+  <p class="place">Founded 1896・France</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1896 by brothers Charles and Émile Pathé. In the silent era it was among the world’s largest film companies, expanding the market through newsreels and film manufacturing and distribution. It still produces and distributes films.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Path%C3%A9" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/abel-gance/">Abel Gance</a></li><li><a href="../d/jean-epstein/">Jean Epstein</a></li></ul></details>
+</article>
+<article class="entry" id="shaw-brothers" style="--tint:#b03a48">
+  
+  <h3>Shaw Brothers Studio</h3>
+  <p class="place">Founded 1925・Hong Kong</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major company that began in Shanghai in 1925 and later based itself in Hong Kong. In the 1960s and 70s it mass-produced wuxia and kung fu films by Chang Cheh, King Hu and others, spreading them from Asia to the world. It was known for the studio system, with its own lot and contract performers and crew.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Shaw_Brothers_Studio" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>4</small></summary><ul class="entry-people"><li><a href="../d/chang-cheh/">Chang Cheh</a></li><li><a href="../d/king-hu/">King Hu</a></li><li><a href="../d/lau-kar-leung/">Lau Kar-leung</a></li><li><a href="../d/li-han-hsiang/">Li Han-hsiang</a></li></ul></details>
+</article>
+<article class="entry" id="shochiku" style="--tint:#b5483a">
+  
+  <h3>Shochiku</h3>
+  <p class="place">Founded 1920・Japan</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major Japanese company that began as a kabuki producer and started making films in 1920. At its Ofuna studio near Tokyo it nurtured the “Ofuna style” of family and everyday life exemplified by Yasujiro Ozu, and around 1960 it also gave rise to the Shochiku Nouvelle Vague of Nagisa Oshima and others.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Shochiku" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>6</small></summary><ul class="entry-people"><li><a href="../d/kinoshita-keisuke/">Keisuke Kinoshita</a></li><li><a href="../d/yoshida-kiju/">Kijū Yoshida</a></li><li><a href="../d/oshima-nagisa/">Nagisa Ōshima</a></li><li><a href="../d/ozu-yasujiro/">Yasujirō Ozu</a></li><li><a href="../d/shimazu-yasujiro/">Yasujirō Shimazu</a></li><li><a href="../d/yamada-yoji/">Yoji Yamada</a></li></ul></details>
+</article>
+<article class="entry" id="toei" style="--tint:#3f7f5f">
+  
+  <h3>Toei</h3>
+  <p class="place">Founded 1951・Japan</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major Japanese studio founded in 1951. After winning audiences with period dramas and swordplay films, it mass-produced yakuza films from the 1960s and released the documentary-style line exemplified by Kinji Fukasaku’s Battles Without Honor and Humanity (1973). It has also long made animation.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Toei_Company" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/fukasaku-kinji/">Kinji Fukasaku</a></li><li><a href="../d/makino-masahiro/">Masahiro Makino</a></li></ul></details>
+</article>
+<article class="entry" id="toho" style="--tint:#4a6fa5">
+  
+  <h3>Toho</h3>
+  <p class="place">Founded 1932・Japan</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A major Japanese studio founded in 1932 and organized in its present form in 1937. It released classics by Akira Kurosawa and Mikio Naruse, and built its tokusatsu and monster-film tradition from Godzilla in 1954. It also runs theaters and distributes anime, and remains central to the Japanese box office.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Toho" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>5</small></summary><ul class="entry-people"><li><a href="../d/kurosawa-akira/">Akira Kurosawa</a></li><li><a href="../d/inagaki-hiroshi/">Hiroshi Inagaki</a></li><li><a href="../d/okamoto-kihachi/">Kihachi Okamoto</a></li><li><a href="../d/naruse-mikio/">Mikio Naruse</a></li><li><a href="../d/yamanaka-sadao/">Sadao Yamanaka</a></li></ul></details>
+</article>
+<article class="entry" id="ufa" style="--tint:#7c7c5c">
+  
+  <h3>UFA</h3>
+  <p class="place">Founded 1917・Germany</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Created in 1917 in wartime Germany with state backing. In the 1920s it released Expressionist masterpieces such as Murnau’s The Last Laugh and Lang’s Metropolis, underpinning Germany’s golden age of cinema. Under the Nazis it came under state control.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/UFA_GmbH" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/f-w-murnau/">F. W. Murnau</a></li><li><a href="../d/fritz-lang/">Fritz Lang</a></li><li><a href="../d/josef-von-sternberg/">Josef von Sternberg</a></li></ul></details>
+</article>
+<article class="entry" id="united-artists" style="--tint:#4f8f8a">
+  
+  <h3>United Artists</h3>
+  <p class="place">Founded 1919・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1919 by Charlie Chaplin, Mary Pickford, Douglas Fairbanks and D. W. Griffith so that filmmakers could distribute their own work free of the studios. It later released films by Woody Allen and Coppola. The failure of Heaven’s Gate (1980) crippled it, and MGM absorbed it.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/United_Artists" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>9</small></summary><ul class="entry-people"><li><a href="../d/billy-wilder/">Billy Wilder</a></li><li><a href="../d/brian-de-palma/">Brian De Palma</a></li><li><a href="../d/buster-keaton/">Buster Keaton</a></li><li><a href="../d/charlie-chaplin/">Charlie Chaplin</a></li><li><a href="../d/d-w-griffith/">D. W. Griffith</a></li><li><a href="../d/ernst-lubitsch/">Ernst Lubitsch</a></li><li><a href="../d/howard-hawks/">Howard Hawks</a></li><li><a href="../d/michael-cimino/">Michael Cimino</a></li><li><a href="../d/woody-allen/">Woody Allen</a></li></ul></details>
+</article>
+<article class="entry" id="universal" style="--tint:#4a90a4">
+  
+  <h3>Universal Pictures</h3>
+  <p class="place">Founded 1912・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1912 by Carl Laemmle and others, one of the oldest major studios still operating. Its 1930s monster films such as Frankenstein and Dracula set the template for the horror genre. It later released key works by Hitchcock and Spielberg and is now owned by Comcast.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Universal_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>8</small></summary><ul class="entry-people"><li><a href="../d/brian-de-palma/">Brian De Palma</a></li><li><a href="../d/douglas-sirk/">Douglas Sirk</a></li><li><a href="../d/john-carpenter/">John Carpenter</a></li><li><a href="../d/john-woo/">John Woo</a></li><li><a href="../d/jordan-peele/">Jordan Peele</a></li><li><a href="../d/robert-zemeckis/">Robert Zemeckis</a></li><li><a href="../d/spike-lee/">Spike Lee</a></li><li><a href="../d/steven-spielberg/">Steven Spielberg</a></li></ul></details>
+</article>
+<article class="entry" id="disney" style="--tint:#5b8fd9">
+  
+  <h3>Walt Disney Studios</h3>
+  <p class="place">Founded 1923・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1923 by brothers Walt and Roy Disney. Starting from animation, it entered the cinema mainstream with the feature-length Snow White in 1937. It later absorbed Pixar, Marvel, Lucasfilm and 20th Century Fox, becoming one of the world’s largest film companies.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Walt_Disney_Studios_(division)" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>5</small></summary><ul class="entry-people"><li><a href="../d/chloe-zhao/">Chloé Zhao</a></li><li><a href="../d/ryan-coogler/">Ryan Coogler</a></li><li><a href="../d/sam-raimi/">Sam Raimi</a></li><li><a href="../d/taika-waititi/">Taika Waititi</a></li><li><a href="../d/walt-disney/">Walt Disney</a></li></ul></details>
+</article>
+<article class="entry" id="warner" style="--tint:#3e5c8a">
+  
+  <h3>Warner Bros.</h3>
+  <p class="place">Founded 1923・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1923 by the Warner brothers. Known for popularizing sound film with The Jazz Singer in 1927. From gangster films and musicals to the later work of Kubrick, Eastwood and Nolan, it has backed both blockbusters and auteur cinema.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Warner_Bros." rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>8</small></summary><ul class="entry-people"><li><a href="../d/christopher-nolan/">Christopher Nolan</a></li><li><a href="../d/clint-eastwood/">Clint Eastwood</a></li><li><a href="../d/george-miller/">George Miller</a></li><li><a href="../d/greta-gerwig/">Greta Gerwig</a></li><li><a href="../d/howard-hawks/">Howard Hawks</a></li><li><a href="../d/michael-curtiz/">Michael Curtiz</a></li><li><a href="../d/peter-jackson/">Peter Jackson</a></li><li><a href="../d/stanley-kubrick/">Stanley Kubrick</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-indie"><h2 class="rule">Independent</h2><div class="entries"><article class="entry" id="a24" style="--tint:#8a8f98">
+  
+  <h3>A24</h3>
+  <p class="place">Founded 2012・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in New York in 2012 by three film-industry veterans. It backs low- to mid-budget auteur films and sells the filmmaker’s voice as much as the film, winning a young audience through horror and art-house work. In recent years its titles Moonlight and Everything Everywhere All at Once won the Academy Award for Best Picture.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/A24" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>16</small></summary><ul class="entry-people"><li><a href="../d/alex-garland/">Alex Garland</a></li><li><a href="../d/ari-aster/">Ari Aster</a></li><li><a href="../d/barry-jenkins/">Barry Jenkins</a></li><li><a href="../d/benny-safdie/">Benny Safdie</a></li><li><a href="../d/celine-song/">Celine Song</a></li><li><a href="../d/daniel-kwan/">Daniel Kwan</a></li><li><a href="../d/daniel-scheinert/">Daniel Scheinert</a></li><li><a href="../d/david-lowery/">David Lowery</a></li><li><a href="../d/greta-gerwig/">Greta Gerwig</a></li><li><a href="../d/harmony-korine/">Harmony Korine</a></li><li><a href="../d/jonathan-glazer/">Jonathan Glazer</a></li><li><a href="../d/josh-safdie/">Josh Safdie</a></li><li><a href="../d/kelly-reichardt/">Kelly Reichardt</a></li><li><a href="../d/robert-eggers/">Robert Eggers</a></li><li><a href="../d/sean-baker/">Sean Baker</a></li><li><a href="../d/sofia-coppola/">Sofia Coppola</a></li></ul></details>
+</article>
+<article class="entry" id="american-zoetrope" style="--tint:#a08a60">
+  
+  <h3>American Zoetrope</h3>
+  <p class="place">Founded 1969・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1969 by Francis Ford Coppola and George Lucas in San Francisco, outside Hollywood, with the aim of giving directors a place to make their own films. It led to Lucas’s THX 1138 and Coppola’s The Conversation and Apocalypse Now, among others.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/American_Zoetrope" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/francis-ford-coppola/">Francis Ford Coppola</a></li><li><a href="../d/george-lucas/">George Lucas</a></li><li><a href="../d/sofia-coppola/">Sofia Coppola</a></li></ul></details>
+</article>
+<article class="entry" id="annapurna" style="--tint:#c46a3b">
+  
+  <h3>Annapurna Pictures</h3>
+  <p class="place">Founded 2011・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">An independent production company founded in 2011 by Megan Ellison. It has financed projects by strongly authorial directors such as Paul Thomas Anderson and Kathryn Bigelow, and later expanded into distribution and games.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Annapurna_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>4</small></summary><ul class="entry-people"><li><a href="../d/barry-jenkins/">Barry Jenkins</a></li><li><a href="../d/kathryn-bigelow/">Kathryn Bigelow</a></li><li><a href="../d/paul-thomas-anderson/">Paul Thomas Anderson</a></li><li><a href="../d/spike-jonze/">Spike Jonze</a></li></ul></details>
+</article>
+<article class="entry" id="blumhouse" style="--tint:#8c3b3b">
+  
+  <h3>Blumhouse Productions</h3>
+  <p class="place">Founded 2000・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 2000 by Jason Blum. Its model keeps budgets low and gives directors wide creative freedom, producing a string of low-budget horror hits such as Paranormal Activity and Get Out. It is also known as a place where young directors get their first chance.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Blumhouse_Productions" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/damien-chazelle/">Damien Chazelle</a></li><li><a href="../d/jordan-peele/">Jordan Peele</a></li><li><a href="../d/m-night-shyamalan/">M. Night Shyamalan</a></li></ul></details>
+</article>
+<article class="entry" id="mubi" style="--tint:#7d5ba6">
+  
+  <h3>MUBI</h3>
+  <p class="place">Founded 2007・UK</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A streaming service for auteur cinema that Efe Çakarel started in 2007 as The Auteurs. Renamed MUBI, it became known for a hand-picked, rotating selection of films. In recent years it has moved into distribution and production itself.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Mubi" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>7</small></summary><ul class="entry-people"><li><a href="../d/carla-simon/">Carla Simón</a></li><li><a href="../d/charlotte-wells/">Charlotte Wells</a></li><li><a href="../d/jafar-panahi/">Jafar Panahi</a></li><li><a href="../d/jim-jarmusch/">Jim Jarmusch</a></li><li><a href="../d/kelly-reichardt/">Kelly Reichardt</a></li><li><a href="../d/michel-franco/">Michel Franco</a></li><li><a href="../d/pawel-pawlikowski/">Paweł Pawlikowski</a></li></ul></details>
+</article>
+<article class="entry" id="neon" style="--tint:#e0457b">
+  
+  <h3>Neon</h3>
+  <p class="place">Founded 2017・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A distribution and production company launched in 2017 by Tom Quinn and colleagues. It buys acclaimed films from abroad and nurtures them through careful releases in North America. Its release of Parasite made it the first non-English-language film to win the Academy Award for Best Picture, and it now also finances author-driven films.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Neon_(company)" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>6</small></summary><ul class="entry-people"><li><a href="../d/bong-joon-ho/">Bong Joon-ho</a></li><li><a href="../d/celine-sciamma/">Céline Sciamma</a></li><li><a href="../d/harmony-korine/">Harmony Korine</a></li><li><a href="../d/joachim-trier/">Joachim Trier</a></li><li><a href="../d/julia-ducournau/">Julia Ducournau</a></li><li><a href="../d/sean-baker/">Sean Baker</a></li></ul></details>
+</article>
+<article class="entry" id="plan-b" style="--tint:#6fa56b">
+  
+  <h3>Plan B Entertainment</h3>
+  <p class="place">Founded 2001・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A production company founded in 2001 by Brad Pitt and partners, later run by Dede Gardner and Jeremy Kleiner. It supports socially engaged stories and filmmakers from varied backgrounds, and its films 12 Years a Slave and Moonlight won the Academy Award for Best Picture.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Plan_B_Entertainment" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>4</small></summary><ul class="entry-people"><li><a href="../d/barry-jenkins/">Barry Jenkins</a></li><li><a href="../d/bong-joon-ho/">Bong Joon-ho</a></li><li><a href="../d/lee-isaac-chung/">Lee Isaac Chung</a></li><li><a href="../d/steve-mcqueen/">Steve McQueen</a></li></ul></details>
+</article>
+<article class="entry" id="syncopy" style="--tint:#4b5f75">
+  
+  <h3>Syncopy Inc.</h3>
+  <p class="place">Founded 2001・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 2001 by Christopher Nolan and his wife Emma Thomas. It produces Nolan’s films from the development stage, teaming with majors such as Warner Bros. and Universal project by project so the director keeps control even on large-scale work.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Syncopy_Inc." rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>1</small></summary><ul class="entry-people"><li><a href="../d/christopher-nolan/">Christopher Nolan</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-mid"><h2 class="rule">Mid-size</h2><div class="entries"><article class="entry" id="amblin" style="--tint:#e08a3c">
+  
+  <h3>Amblin Entertainment</h3>
+  <p class="place">Founded 1981・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A production company formed in 1981 by Steven Spielberg, Kathleen Kennedy and Frank Marshall. It produced many films it did not direct, launching entertainment blockbusters by younger filmmakers. Spielberg later co-founded DreamWorks as well.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Amblin_Entertainment" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/robert-zemeckis/">Robert Zemeckis</a></li><li><a href="../d/steven-spielberg/">Steven Spielberg</a></li></ul></details>
+</article>
+<article class="entry" id="dreamworks" style="--tint:#5a8fc9">
+  
+  <h3>DreamWorks Pictures</h3>
+  <p class="place">Founded 1994・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1994 by Steven Spielberg, Jeffrey Katzenberg and David Geffen. American Beauty and Gladiator won the Academy Award for Best Picture in consecutive years. Its animation arm succeeded with Shrek and later split from the live-action side.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/DreamWorks_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>4</small></summary><ul class="entry-people"><li><a href="../d/clint-eastwood/">Clint Eastwood</a></li><li><a href="../d/ridley-scott/">Ridley Scott</a></li><li><a href="../d/robert-zemeckis/">Robert Zemeckis</a></li><li><a href="../d/steven-spielberg/">Steven Spielberg</a></li></ul></details>
+</article>
+<article class="entry" id="film4" style="--tint:#5a6fd6">
+  
+  <h3>Film4</h3>
+  <p class="place">Founded 1982・UK</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">The film arm of the British broadcaster Channel 4, started in 1982. Funded by the broadcaster, it has long backed distinctive British cinema. It is also known for spotting new talent, with early works by many filmmakers who later won major prizes.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Film4_Productions" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>7</small></summary><ul class="entry-people"><li><a href="../d/alex-garland/">Alex Garland</a></li><li><a href="../d/danny-boyle/">Danny Boyle</a></li><li><a href="../d/jonathan-glazer/">Jonathan Glazer</a></li><li><a href="../d/ken-loach/">Ken Loach</a></li><li><a href="../d/lynne-ramsay/">Lynne Ramsay</a></li><li><a href="../d/steve-mcqueen/">Steve McQueen</a></li><li><a href="../d/yorgos-lanthimos/">Yorgos Lanthimos</a></li></ul></details>
+</article>
+<article class="entry" id="focus-features" style="--tint:#5b9bd5">
+  
+  <h3>Focus Features</h3>
+  <p class="place">Founded 2002・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A specialty division formed in 2002 under Universal by combining several independent labels. Strong in auteur films and literary adaptations, it is known for titles such as Brokeback Mountain. It uses a major’s money and distribution but picks projects with an independent’s eye.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Focus_Features" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>8</small></summary><ul class="entry-people"><li><a href="../d/ang-lee/">Ang Lee</a></li><li><a href="../d/chloe-zhao/">Chloé Zhao</a></li><li><a href="../d/fernando-meirelles/">Fernando Meirelles</a></li><li><a href="../d/michel-gondry/">Michel Gondry</a></li><li><a href="../d/sofia-coppola/">Sofia Coppola</a></li><li><a href="../d/spike-lee/">Spike Lee</a></li><li><a href="../d/todd-haynes/">Todd Haynes</a></li><li><a href="../d/wes-anderson/">Wes Anderson</a></li></ul></details>
+</article>
+<article class="entry" id="legendary" style="--tint:#3f7fb5">
+  
+  <h3>Legendary Entertainment</h3>
+  <p class="place">Founded 2000・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 2000 by Thomas Tull. As a co-financier of big-budget films it has teamed with studios such as Warner Bros. on Nolan’s Dark Knight trilogy and Inception and Villeneuve’s Dune. It was acquired by China’s Wanda Group in 2016.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Legendary_Entertainment" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/christopher-nolan/">Christopher Nolan</a></li><li><a href="../d/denis-villeneuve/">Denis Villeneuve</a></li><li><a href="../d/guillermo-del-toro/">Guillermo del Toro</a></li></ul></details>
+</article>
+<article class="entry" id="lionsgate" style="--tint:#c9503c">
+  
+  <h3>Lionsgate Films</h3>
+  <p class="place">Founded 1997・Canada</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">An independent distributor and producer founded in Vancouver, Canada, in 1997. It owns popular horror and action franchises, and Crash (2004) won the Academy Award for Best Picture. Its base later shifted to the United States.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Lionsgate_Films" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/lee-daniels/">Lee Daniels</a></li><li><a href="../d/paul-haggis/">Paul Haggis</a></li></ul></details>
+</article>
+<article class="entry" id="lucasfilm" style="--tint:#8a6aa8">
+  
+  <h3>Lucasfilm</h3>
+  <p class="place">Founded 1971・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1971 by George Lucas. It produced Star Wars and Indiana Jones and housed the effects house ILM and Skywalker Sound. Disney acquired it in 2012.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Lucasfilm" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>1</small></summary><ul class="entry-people"><li><a href="../d/george-lucas/">George Lucas</a></li></ul></details>
+</article>
+<article class="entry" id="miramax" style="--tint:#c07a3a">
+  
+  <h3>Miramax</h3>
+  <p class="place">Founded 1979・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1979 by the Weinstein brothers. In the 1990s it drove the independent-film boom, bringing out Sex, Lies, and Videotape and Tarantino’s Pulp Fiction among others. Disney bought it in 1993, and the brothers left in 2005.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Miramax" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>7</small></summary><ul class="entry-people"><li><a href="../d/anthony-minghella/">Anthony Minghella</a></li><li><a href="../d/fernando-meirelles/">Fernando Meirelles</a></li><li><a href="../d/gus-van-sant/">Gus Van Sant</a></li><li><a href="../d/jane-campion/">Jane Campion</a></li><li><a href="../d/peter-jackson/">Peter Jackson</a></li><li><a href="../d/quentin-tarantino/">Quentin Tarantino</a></li><li><a href="../d/steven-soderbergh/">Steven Soderbergh</a></li></ul></details>
+</article>
+<article class="entry" id="new-line" style="--tint:#4a8f6a">
+  
+  <h3>New Line Cinema</h3>
+  <p class="place">Founded 1967・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1967 by Robert Shaye. It grew on horror such as A Nightmare on Elm Street, then bet on The Lord of the Rings trilogy to reach near-major scale, and also released Paul Thomas Anderson’s Boogie Nights. It was folded into Warner Bros. in 2008.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/New_Line_Cinema" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>3</small></summary><ul class="entry-people"><li><a href="../d/david-cronenberg/">David Cronenberg</a></li><li><a href="../d/paul-thomas-anderson/">Paul Thomas Anderson</a></li><li><a href="../d/peter-jackson/">Peter Jackson</a></li></ul></details>
+</article>
+<article class="entry" id="searchlight" style="--tint:#d9a441">
+  
+  <h3>Searchlight Pictures</h3>
+  <p class="place">Founded 1994・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Created in 1994 as Fox Searchlight Pictures, the specialty division of 20th Century Fox. After Disney bought Fox in 2019 it was renamed Searchlight Pictures in 2020. It makes mid-sized, director-driven films that do well at the Academy Awards.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Searchlight_Pictures" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>7</small></summary><ul class="entry-people"><li><a href="../d/alejandro-gonzalez-inarritu/">Alejandro G. Iñárritu</a></li><li><a href="../d/chloe-zhao/">Chloé Zhao</a></li><li><a href="../d/danny-boyle/">Danny Boyle</a></li><li><a href="../d/guillermo-del-toro/">Guillermo del Toro</a></li><li><a href="../d/steve-mcqueen/">Steve McQueen</a></li><li><a href="../d/wes-anderson/">Wes Anderson</a></li><li><a href="../d/yorgos-lanthimos/">Yorgos Lanthimos</a></li></ul></details>
+</article>
+<article class="entry" id="working-title" style="--tint:#6a8f8f">
+  
+  <h3>Working Title Films</h3>
+  <p class="place">Founded 1983・UK</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">A British production company founded in 1983 by Tim Bevan and others, later co-led with Eric Fellner. Known for comedies such as Four Weddings and a Funeral and for literary adaptations, it has also long worked with the Coen brothers. It is now part of Universal.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Working_Title_Films" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/ethan-coen/">Ethan Coen</a></li><li><a href="../d/joel-coen/">Joel Coen</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-streamer"><h2 class="rule">Streaming</h2><div class="entries"><article class="entry" id="amazon-mgm" style="--tint:#2f8fc0">
+  
+  <h3>Amazon MGM Studios</h3>
+  <p class="place">Founded 2010・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Amazon’s film and TV production arm, which began in 2010 and took its current name after acquiring MGM in 2022. It also makes auteur films that go through theatrical release into awards season, such as Manchester by the Sea, and now holds the James Bond franchise.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Amazon_MGM_Studios" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>1</small></summary><ul class="entry-people"><li><a href="../d/kenneth-lonergan/">Kenneth Lonergan</a></li></ul></details>
+</article>
+<article class="entry" id="apple" style="--tint:#8e8e93">
+  
+  <h3>Apple Original Films</h3>
+  <p class="place">Founded 2019・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Apple’s film division, started in 2019. It puts large budgets behind auteur films, including Scorsese’s Killers of the Flower Moon, and its CODA became the first streaming release to win the Academy Award for Best Picture.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Apple_Original_Films" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/martin-scorsese/">Martin Scorsese</a></li><li><a href="../d/sian-heder/">Sian Heder</a></li></ul></details>
+</article>
+<article class="entry" id="netflix" style="--tint:#c0392b">
+  
+  <h3>Netflix Studios</h3>
+  <p class="place">Founded 1997・USA</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">The film-production arm that streaming service Netflix has built up since the 2010s. Unbound by theatrical windows, it has taken on projects by established masters such as Scorsese’s The Irishman and Cuarón’s Roma, often giving them a limited theatrical run before streaming.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Netflix" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/alfonso-cuaron/">Alfonso Cuarón</a></li><li><a href="../d/david-fincher/">David Fincher</a></li></ul></details>
+</article></div></section>
+<section class="entry-group" id="g-animation"><h2 class="rule">Animation</h2><div class="entries"><article class="entry" id="ghibli" style="--tint:#5aa27a">
+  
+  <h3>Studio Ghibli</h3>
+  <p class="place">Founded 1985・Japan</p>
+  <details class="entry-fold about-fold"><summary>About &amp; sources</summary>
+  <p class="about">Founded in 1985 by Hayao Miyazaki, Isao Takahata, Toshio Suzuki and others under Tokuma Shoten. Known for its commitment to hand-drawn animation and stories that work for adults as well as children; Spirited Away won the Academy Award for Best Animated Feature. It paused production in 2014 and has since resumed.</p>
+  <p class="src"><a href="https://en.wikipedia.org/wiki/Studio_Ghibli" rel="noopener">Wikipedia</a></p>
+</details>
+  <details class="entry-fold"><summary>Associated directors<small>2</small></summary><ul class="entry-people"><li><a href="../d/miyazaki-hayao/">Hayao Miyazaki</a></li><li><a href="../d/takahata-isao/">Isao Takahata</a></li></ul></details>
+</article></div></section>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../en/">監督帳</a></li><li><a href="../../en/milieu/">Milieu</a></li><li><a href="../../en/roots/">Roots</a></li><li><a href="../../en/faves/">Faves</a></li><li><a href="../../en/m/">Waves</a></li><li><a href="../../en/shelves/">Shelf</a></li><li><a href="../../en/identity/">Artistic identities</a></li><li><a href="../../en/genres/">Genres</a></li><li><a href="../../en/settings/">Settings</a></li><li><a href="../../en/forms/">Forms</a></li><li><a href="../../en/studios/">Studios</a></li><li><a href="../../en/themes/">Themes</a></li><li><a href="../../en/year/">Year</a></li><li><a href="../../en/awards/">Fests</a></li><li><a href="../../en/quiz/">Quiz</a></li><li><a href="../../en/watchlist/">List</a></li><li><a href="../../en/search/">Search</a></li><li><a href="../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../assets/kdata.js"></script>
+<script src="../../assets/kancho.js" data-lang="en" data-home="../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

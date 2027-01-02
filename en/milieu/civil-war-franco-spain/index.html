@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Civil War and Franco&#39;s Spain｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="One regime lasted 36 years after the civil war. Cinema filmed the years of silence through children&#39;s eyes.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/civil-war-franco-spain/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/civil-war-franco-spain/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/civil-war-franco-spain/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Civil War and Franco&#39;s Spain｜Milieu — Kantokuchō">
+<meta property="og:description" content="One regime lasted 36 years after the civil war. Cinema filmed the years of silence through children&#39;s eyes.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/civil-war-franco-spain/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/civil-war-franco-spain/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../es/">Spain</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1936</span><i></i><span>1975</span></div>
+  <h1>Civil War and Franco&#39;s Spain</h1>
+  <p class="ch-lead">One regime lasted 36 years after the civil war. Cinema filmed the years of silence through children&#39;s eyes.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>On 17–18 July 1936 part of the army rose against the republican government. The Spanish Civil War had begun. On 26 April 1937 Guernica was bombed.</p><p>On 1 April 1939 the war ended with General Franco&#39;s side victorious. Franco ruled the country until his death in 1975. Repression of the losing side continued, and publishing and film were subject to state censorship.</p><p>For that reason, Spanish cinema sometimes said indirectly what could not be said directly, through children&#39;s eyes and through symbols. After Franco&#39;s death, cinema returned again and again to the war and the postwar years.</p><p>Franco died on 20 November 1975, and the country moved toward democracy.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1936</span><span class="ch-t">On 17–18 July part of the army rebels and the Spanish Civil War begins <a class="ch-src" href="https://en.wikipedia.org/wiki/Spanish_Civil_War" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1937</span><span class="ch-t">On 26 April Guernica is bombed <a class="ch-src" href="https://en.wikipedia.org/wiki/Bombing_of_Guernica" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1939</span><span class="ch-t">On 1 April the civil war ends. Franco&#39;s regime begins <a class="ch-src" href="https://en.wikipedia.org/wiki/Francoist_Spain" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1975</span><span class="ch-t">On 20 November Franco dies <a class="ch-src" href="https://en.wikipedia.org/wiki/Francoist_Spain" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>Under Franco&#39;s censorship, Spanish cinema looked for indirect ways of saying things. Berlanga&#39;s Welcome Mr. Marshall (1953) did it through comedy, and <a href="../../../en/d/victor-erice/">Víctor Erice</a>&#39;s <a href="../../../en/d/victor-erice/#f0">The Spirit of the Beehive</a> (1973) through a child&#39;s eyes. <a href="../../../en/d/luis-bunuel/">Buñuel</a>&#39;s <a href="../../../en/d/luis-bunuel/#f22">Viridiana</a> (1961) was shot in Spain but banned there.</p><p>The style leans on allegory, black humour, children&#39;s viewpoints and silence on screen. After the regime, more films faced the civil war and the dictatorship head on.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>25 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1944</span><a class="ch-title" href="../../../en/d/guillermo-del-toro/#f5">Pan&#39;s Labyrinth</a><span class="ch-note">In Spain in 1944, a girl living with her army-officer stepfather finds a labyrinth and the strange creatures inside it.</span><span class="ch-who"><a href="../../../en/d/guillermo-del-toro/">Guillermo del Toro</a>　2006</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1940</span><a class="ch-title" href="../../../en/d/victor-erice/#f0">The Spirit of the Beehive</a><span class="ch-note">In a Castilian village around 1940, a girl named Ana sees Frankenstein at the cinema and begins to search for the monster.</span><span class="ch-who"><a href="../../../en/d/victor-erice/">Víctor Erice</a>　1973</span><span class="ch-where">Castile</span></li><li class="ch-card"><span class="ch-era">Set in　1939</span><a class="ch-title" href="../../../en/d/guillermo-del-toro/#f2">The Devil&#39;s Backbone</a><span class="ch-note">Near the end of the Spanish Civil War, a boy sent to a remote orphanage faces the mystery of an unexploded bomb and a ghost.</span><span class="ch-who"><a href="../../../en/d/guillermo-del-toro/">Guillermo del Toro</a>　2001</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1975</span><a class="ch-title" href="../../../en/d/carlos-saura/#f9">Cría Cuervos</a><span class="ch-note">In the last years of Franco&#39;s regime, an eight-year-old orphan lives in her aunt&#39;s house, haunted by the memory of her mother.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1976</span><span class="ch-where">Madrid</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1969</span><a class="ch-title" href="../../../en/d/luis-bunuel/#f22">Viridiana</a><span class="ch-note">A novice about to take her vows visits her uncle, and afterwards takes a group of beggars into his estate.</span><span class="ch-who"><a href="../../../en/d/luis-bunuel/">Luis Buñuel</a>　1961</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1950–1959</span><a class="ch-title" href="../../../en/d/victor-erice/#f1">The South</a><span class="ch-note">A girl growing up in northern Spain wonders about her father’s past and the secrets left behind in a town in the south.</span><span class="ch-who"><a href="../../../en/d/victor-erice/">Víctor Erice</a>　1983</span><span class="ch-where">Countryside</span></li></ul>
+  <details class="ch-more"><summary>Show the other 19</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1930–1939</span><a class="ch-title" href="../../../en/d/jose-luis-guerin/#f0">Train of Shadows</a><span class="ch-note">Amateur film shot in a 1930s French house turns up 60 years later, and the family’s days are reconstructed from the footage alone.</span><span class="ch-who"><a href="../../../en/d/jose-luis-guerin/">José Luis Guerín</a>　1997</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1930–1959</span><a class="ch-title" href="../../../en/d/montxo-armendariz/#f0">Tasio</a><span class="ch-note">The life of Tasio, a poacher and charcoal burner in the mountains of Navarre, from boyhood to old age.</span><span class="ch-who"><a href="../../../en/d/montxo-armendariz/">Montxo Armendáriz</a>　1984</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1940–1949</span><a class="ch-title" href="../../../en/d/manuel-gutierrez-aragon/#f1">Demons in the Garden</a><span class="ch-note">A dysfunctional family in rural Spain in the first years of Franco&#39;s dictatorship.</span><span class="ch-who"><a href="../../../en/d/manuel-gutierrez-aragon/">Manuel Gutiérrez Aragón</a>　1982</span><span class="ch-where">Cantabria</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1969</span><a class="ch-title" href="../../../en/d/montxo-armendariz/#f2">Secrets of the Heart</a><span class="ch-note">In 1960s Navarre, a boy digs into the secrets of a dead uncle and gets close to his family’s hidden past.</span><span class="ch-who"><a href="../../../en/d/montxo-armendariz/">Montxo Armendáriz</a>　1997</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1970–1979</span><a class="ch-title" href="../../../en/d/carlos-saura/#f7">Ana and the Wolves</a><span class="ch-note">An English governess arrives at a Spanish country house and faces the separate obsessions of three brothers and their mother.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1973</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1970–1979</span><a class="ch-title" href="../../../en/d/jose-luis-borau/#f0">Poachers</a><span class="ch-note">In rural Spain, a closed bond between a mother and her son leads to tragedy.</span><span class="ch-who"><a href="../../../en/d/jose-luis-borau/">José Luis Borau</a>　1975</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1973</span><a class="ch-title" href="../../../en/d/pablo-berger/#f0">Torremolinos 73</a><span class="ch-note">In 1973 Spain, an encyclopedia salesman and his wife start making porn films for the money.</span><span class="ch-who"><a href="../../../en/d/pablo-berger/">Pablo Berger</a>　2003</span><span class="ch-where">Barcelona</span></li><li class="ch-card"><span class="ch-era">Set in　1930–1939</span><a class="ch-title" href="../../../en/d/luis-bunuel/#f2">Land Without Bread</a><span class="ch-note">A documentary on the harsh poverty of Las Hurdes, a remote mountain region of western Spain.</span><span class="ch-who"><a href="../../../en/d/luis-bunuel/">Luis Buñuel</a>　1933</span><span class="ch-where">Las Hurdes</span></li><li class="ch-card"><span class="ch-era">Set in　1930–1939 / 2000–2009</span><a class="ch-title" href="../../../en/d/luis-puenzo/#f3">The Whore and the Whale</a><span class="ch-note">The interwoven stories of a Spanish writer in crisis and an Argentine photographer.</span><span class="ch-who"><a href="../../../en/d/luis-puenzo/">Luis Puenzo</a>　2004</span><span class="ch-where">Patagonia, Buenos Aires, Madrid</span></li><li class="ch-card"><span class="ch-era">Set in　1936 / 1973</span><a class="ch-title" href="../../../en/d/carlos-saura/#f8">La prima Angélica</a><span class="ch-note">A middle-aged man with memories of the Civil War visits relatives in Segovia and is pulled back into his boyhood.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1974</span><span class="ch-where">Castile</span></li><li class="ch-card"><span class="ch-era">Set in　1936–1937</span><a class="ch-title" href="../../../en/d/ken-loach/#f11">Land and Freedom</a><span class="ch-note">An unemployed young Briton joins a militia in the Spanish Civil War and confronts the reality of revolution and war.</span><span class="ch-who"><a href="../../../en/d/ken-loach/">Ken Loach</a>　1995</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1938</span><a class="ch-title" href="../../../en/d/carlos-saura/#f18">¡Ay, Carmela!</a><span class="ch-note">During the Spanish Civil War, a pair of travelling entertainers for the Republic are captured by Franco’s army and forced onstage.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1990</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1969</span><a class="ch-title" href="../../../en/d/francesco-rosi/#f5">The Moment of Truth</a><span class="ch-note">A young man from a poor Spanish village succeeds as a bullfighter and swings between glory and danger.</span><span class="ch-who"><a href="../../../en/d/francesco-rosi/">Francesco Rosi</a>　1965</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1969</span><a class="ch-title" href="../../../en/d/carlos-saura/#f2">The Hunt</a><span class="ch-note">Three veterans of the Civil War go rabbit hunting on a wasteland, and old resentments turn into conflict.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1966</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1969</span><a class="ch-title" href="../../../en/d/carlos-saura/#f3">Peppermint Frappé</a><span class="ch-note">A man becomes obsessed with an old friend’s wife, believing her to be a drummer he once fell in love with.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1967</span><span class="ch-where">Cuenca</span></li><li class="ch-card"><span class="ch-era">Set in　1970 / 1997</span><a class="ch-title" href="../../../en/d/pedro-almodovar/#f11">Live Flesh</a><span class="ch-note">In Madrid, a man jailed after an incident is released and meets again the people connected to his victim.</span><span class="ch-who"><a href="../../../en/d/pedro-almodovar/">Pedro Almodóvar</a>　1997</span><span class="ch-where">Madrid</span></li><li class="ch-card"><span class="ch-era">Set in　1970–1979</span><a class="ch-title" href="../../../en/d/carlos-saura/#f6">The Garden of Delights</a><span class="ch-note">After a car accident leaves a businessman without memory, his family tries one scheme after another to bring his past back.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1970</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1970–1979</span><a class="ch-title" href="../../../en/d/carlos-saura/#f10">Elisa, vida mía</a><span class="ch-note">At a remote farmhouse in Castile, Luis meets his estranged daughter Elisa after 20 years and writes a book mixing memory and fantasy.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1977</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1970–1979</span><a class="ch-title" href="../../../en/d/carlos-saura/#f11">Mamá cumple cien años</a><span class="ch-note">An extended family gathers at its country estate for the matriarch&#39;s 100th birthday, and old tensions surface beneath the politeness.</span><span class="ch-who"><a href="../../../en/d/carlos-saura/">Carlos Saura</a>　1979</span><span class="ch-where">Countryside</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

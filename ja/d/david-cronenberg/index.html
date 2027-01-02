@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>デヴィッド・クローネンバーグ｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="デヴィッド・クローネンバーグ（1943–）。カナダの映画監督。代表作：ヴィデオドローム、ザ・フライ、戦慄の絆。身体が裂けて変わるところに、欲望を見る">
+<link rel="canonical" href="https://kantokucho.com/ja/d/david-cronenberg/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/david-cronenberg/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/david-cronenberg/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="デヴィッド・クローネンバーグ｜監督帳">
+<meta property="og:description" content="デヴィッド・クローネンバーグ（1943–）。カナダの映画監督。代表作：ヴィデオドローム、ザ・フライ、戦慄の絆。身体が裂けて変わるところに、欲望を見る">
+<meta property="og:url" content="https://kantokucho.com/ja/d/david-cronenberg/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-10.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"デヴィッド・クローネンバーグ","alternateName":"David Cronenberg","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/david-cronenberg/","description":"デヴィッド・クローネンバーグ（1943–）。カナダの映画監督。代表作：ヴィデオドローム、ザ・フライ、戦慄の絆。身体が裂けて変わるところに、欲望を見る","birthDate":"1943","nationality":"カナダ","sameAs":["https://www.wikidata.org/wiki/Q55422"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"デヴィッド・クローネンバーグ","item":"https://kantokucho.com/ja/d/david-cronenberg/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/david-cronenberg/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">DAVID CRONENBERG</p>
+  <div class="kan-dir-row"><h1>デヴィッド・クローネンバーグ</h1><button type="button" class="kan-dir" data-d="david-cronenberg" data-dja="デヴィッド・クローネンバーグ" data-den="David Cronenberg" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">身体が裂けて変わるところに、欲望を見る</p>
+  <p class="director-theme-sentence" lang="ja">身体、欲望、支配、被害妄想、監視などを主題に作品を手がけています。</p>
+  <figure class="director-photo p4"><img src="../../../assets/images/pic-4.svg" alt="" width="1064" height="898" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">カナダ</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1943–</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約84歳</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#horror">ホラー</a><a class="genre-tag" href="../../../ja/genres/#scifi">SF</a><a class="genre-tag" href="../../../ja/genres/#thriller">スリラー</a><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#crime">犯罪</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f7">ヴィデオドローム</a><a href="#f9">ザ・フライ</a><a href="#f10">戦慄の絆</a></div></div>
+    
+  </div></div><div class="dir-story"><section><h3>科学から英文学へ</h3><p>1943年3月15日、デヴィッド・クローネンバーグはトロントで生まれた。母はナショナル・バレエのピアノ伴奏者で、父は書店を営み、ときどき新聞に寄稿した。子どものころは科学と小説の両方に興味があり、トロント大学でも、最初は科学を専攻と届けたが、まもなく英文学に変えた。友人が見せてくれた自作の短編映画が、映画監督になる決心のきっかけになる。1974年に撮った『Shivers』（1975年公開）の製作費は、18万5000ドルだった。 <a class="story-src" href="https://www.ebsco.com/research-starters/biography/david-cronenberg/" rel="noopener">出典</a></p></section><section><h3>カナダの低予算から</h3><p>クローネンバーグの突破口は、予算の小さいカナダの長編、1975年の『シヴァーズ』と1977年の『ラビッド』だった。『シヴァーズ』は、近代的な高層マンションの無菌の暮らしをからかい、『ラビッド』の伝染病は、のちのエイズ危機の不安を先取りしていた、と評される。 <a class="story-src" href="https://www.bfi.org.uk/lists/david-cronenberg-10-essential-films" rel="noopener">出典</a></p></section><section><h3>『ザ・ブルード』と『スキャナーズ』</h3><p>『ザ・ブルード』（1979）は、R指定を得るための検閲との争いで注目され、カナダの外で劇場での成功を初めて経験した。映画には、クローネンバーグ自身の離婚と親権争いが反映されている。『スキャナーズ』（1981）は、初めての本格的な興行のヒット。『ヴィデオドローム』（1982年とも1983年とも）は、80年代初めの「ビデオ・ナスティ」騒ぎへの反応で、特殊メイクはリック・ベイカーだった。 <a class="story-src" href="https://www.criterion.com/films/28439-the-brood" rel="noopener">出典</a></p></section><section><h3>『クラッシュ』から『ヒストリー・オブ・バイオレンス』へ</h3><p>『クラッシュ』（1996）は、J・G・バラードの1973年の小説が原作。『ヒストリー・オブ・バイオレンス』（2005）は、カンヌで初上映され、ヴィゴ・モーテンセンが主演した。脚本はジョシュ・オルソンで、原作は、ジョン・ワグナーとヴィンス・ロックの漫画。2022年の『クライムズ・オブ・ザ・フューチャー』は、肉体と技術という、繰り返しの主題を引き継いだ。 <a class="story-src" href="https://www.criterion.com/current/posts/8955-a-history-of-violence-dead-in-the-eye" rel="noopener">出典</a></p></section><section><h3>『ザ・フライ』とハワード・ショア</h3><p>『ザ・フライ』（1986）は、アカデミー賞のメイクアップ賞を受けた。作曲のハワード・ショアは、この作品から、クローネンバーグと切り離せない組み合わせになった。『戦慄の絆』（1988）では、ジェレミー・アイアンズが、双子の婦人科医エリオットとベヴァリーを1人2役で演じる。実在のマントル兄弟を描く犯罪実録の小説『Twins』が原作。 <a class="story-src" href="https://www.bfi.org.uk/features/sounds-future-howard-shores-scores-films-david-cronenberg" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 23本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/ca/#map:toronto" title="トロントを舞台にした作品">トロント</a><a class="place-tag" href="../../../ja/milieu/ca/#map:montreal" title="モントリオールを舞台にした作品">モントリオール</a><a class="place-tag" href="../../../ja/milieu/gb/#map:london" title="ロンドンを舞台にした作品">ロンドン</a><a class="place-tag" href="../../../ja/milieu/us/#map:new-england" title="ニューイングランドを舞台にした作品">ニューイングランド</a><a class="place-tag" href="../../../ja/milieu/ma/#map:tangier" title="タンジェを舞台にした作品">タンジェ</a><a class="place-tag" href="../../../ja/milieu/virtual/#map:existenz-game" title="eXistenZを舞台にした作品">eXistenZ</a><a class="place-tag" href="../../../ja/milieu/us/#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク</a><a class="place-tag" href="../../../ja/milieu/us/#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1969" title="同じ年のほかの映画">1969</a>
+    <div><p class="title solo">ステレオ<span class="orig" lang="en">Stereo</span></p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1970" title="同じ年のほかの映画">1970</a>
+    <div><p class="title solo">クライム・オブ・ザ・フューチャー<span class="orig" lang="en">Crimes of the Future (1970)</span></p></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1975" title="同じ年のほかの映画">1975</a>
+    <div><p class="title solo">シーバース<span class="orig" lang="en">Shivers</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ca/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/ca/?e=1970#map:montreal" title="モントリオールを舞台にした作品">モントリオール</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1977" title="同じ年のほかの映画">1977</a>
+    <div><p class="title solo">ラビッド<span class="orig" lang="en">Rabid</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ca/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/ca/?e=1970#map:montreal" title="モントリオールを舞台にした作品">モントリオール</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1979" title="同じ年のほかの映画">1979</a>
+    <div><p class="title solo">ザ・ブルード 怒りのメタファー<span class="orig" lang="en">The Brood</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1979" title="同じ年のほかの映画">1979</a>
+    <div><p class="title solo">ファイヤーボール<span class="orig" lang="en">Fast Company</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1970" title="物語の年">1970s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1981" title="同じ年のほかの映画">1981</a>
+    <div><p class="title solo">スキャナーズ<span class="orig" lang="en">Scanners</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1983" title="同じ年のほかの映画">1983</a>
+    <div><p class="title solo">ヴィデオドローム<span class="orig" lang="en">Videodrome</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ca/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/ca/?e=1980#map:toronto" title="トロントを舞台にした作品">トロント</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1983" title="同じ年のほかの映画">1983</a>
+    <div><p class="title solo">デッドゾーン<span class="orig" lang="en">The Dead Zone</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/us/?e=1980#map:new-england" title="ニューイングランドを舞台にした作品">ニューイングランド</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1986" title="同じ年のほかの映画">1986</a>
+    <div><p class="title solo">ザ・フライ<span class="orig" lang="en">The Fly</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1980" title="物語の年">1980s</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1988" title="同じ年のほかの映画">1988</a>
+    <div><p class="title solo">戦慄の絆<span class="orig" lang="en">Dead Ringers</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ca/?e=1980" title="物語の年">1980s</a><a class="place-tag" href="../../../ja/milieu/ca/?e=1980#map:toronto" title="トロントを舞台にした作品">トロント</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1991" title="同じ年のほかの映画">1991</a>
+    <div><p class="title solo">裸のランチ<span class="orig" lang="en">Naked Lunch</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ma/?e=1950" title="物語の年">1950s</a><a class="place-tag" href="../../../ja/milieu/ma/?e=1950#map:tangier" title="タンジェを舞台にした作品">タンジェ</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1993" title="同じ年のほかの映画">1993</a>
+    <div><p class="title solo">エム・バタフライ<span class="orig" lang="en">M. Butterfly</span></p></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1996" title="同じ年のほかの映画">1996</a>
+    <div><p class="title solo">クラッシュ<span class="orig" lang="en">Crash</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/ca/?e=1990" title="物語の年">1990s</a><a class="place-tag" href="../../../ja/milieu/ca/?e=1990#map:toronto" title="トロントを舞台にした作品">トロント</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1999" title="同じ年のほかの映画">1999</a>
+    <div><p class="title solo">イグジステンズ<span class="orig" lang="en">eXistenZ</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="place-tag" href="../../../ja/milieu/virtual/#map:existenz-game" title="eXistenZを舞台にした作品">eXistenZ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">スパイダー/少年は蜘蛛にキスをする<span class="orig" lang="en">Spider</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="place-tag" href="../../../ja/milieu/gb/#map:london" title="ロンドンを舞台にした作品">ロンドン</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#2005" title="同じ年のほかの映画">2005</a>
+    <div><p class="title solo">ヒストリー・オブ・バイオレンス<span class="orig" lang="en">A History of Violence</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2000" title="物語の年">2000s</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#2007" title="同じ年のほかの映画">2007</a>
+    <div><p class="title solo">イースタン・プロミス<span class="orig" lang="en">Eastern Promises</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/gb/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/gb/?e=2000#map:london" title="ロンドンを舞台にした作品">ロンドン</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#2011" title="同じ年のほかの映画">2011</a>
+    <div><p class="title solo">危険なメソッド<span class="orig" lang="en">A Dangerous Method</span></p></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#2012" title="同じ年のほかの映画">2012</a>
+    <div><p class="title solo">コズモポリス<span class="orig" lang="en">Cosmopolis</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=2010" title="物語の年">2010s</a><a class="place-tag" href="../../../ja/milieu/us/?e=2010#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#2014" title="同じ年のほかの映画">2014</a>
+    <div><p class="title solo">マップ・トゥ・ザ・スターズ<span class="orig" lang="en">Maps to the Stars</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/us/?e=2010" title="物語の年">2010s</a><a class="place-tag" href="../../../ja/milieu/us/?e=2010#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2020s</h4>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#2022" title="同じ年のほかの映画">2022</a>
+    <div><p class="title solo">クライムズ・オブ・ザ・フューチャー<span class="orig" lang="en">Crimes of the Future</span></p></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#2024" title="同じ年のほかの映画">2024</a>
+    <div><p class="title solo">The Shrouds<button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=2020" title="物語の年">2020s</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>章 4</span>音楽と制作</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/ingmar-bergman/">イングマール・ベルイマン</a><span class="lg-sub">スウェーデン</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">狼の時刻</span></p><p class="lg-text">フェリーニやベルイマンのような映画作家になりたかったと語った</p></div><a class="lg-srcl" href="https://nitrateonline.com/1999/fexistenz.html" rel="noopener" target="_blank" title="Nitrate Online">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/federico-fellini/">フェデリコ・フェリーニ</a><span class="lg-sub">イタリア</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">道</span></p><p class="lg-text">『道』で初めて映画の力を知ったと語った</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/how-david-cronenberg-learned-power-of-cinema/" rel="noopener" target="_blank" title="Far Out Magazine">出典</a></article></div><div class="lg-self"><strong>デヴィッド・クローネンバーグ</strong><span class="lg-self-meta">カナダ ／ 1943–</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/julia-ducournau/">ジュリア・デュクルノー</a><span class="lg-sub">フランス</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film to">TITANE/チタン <small>2021</small></span></p><p class="lg-text">デュクルノーはクローネンバーグ、アルジェント、リンチを「人生の三位一体」にあたる主な映画作家に挙げ、『TITANE/チタン』では彼らを直接参照しないようにしたと語っている。</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/three-directors-julia-ducournau-calls-my-main-filmmakers/" rel="noopener" target="_blank" title="Far Out Magazine">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/tsukamoto-shinya/">塚本晋也</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-text">塚本は影響を受けた監督として黒澤明、市川崑、今村昌平、スコセッシらとともにクローネンバーグを挙げている。肉体と機械・暴力をめぐる変容の主題で語られることが多い。</p></div><a class="lg-srcl" href="https://ja.wikipedia.org/wiki/塚本晋也" rel="noopener" target="_blank" title="VICE JAPAN / 京都新聞（Wikipedia 塚本晋也 の出典注記より）">出典</a></article><details class="lg-rest"><summary>他の3人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/atom-egoyan/">アトム・エゴヤン</a><span class="lg-sub">カナダ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">作風</span></p><p class="lg-text">影響は「明らかで深い」と評される</p></div><a class="lg-srcl" href="https://thecanadianencyclopedia.ca/index.php/en/article/atom-egoyan" rel="noopener" target="_blank" title="The Canadian Encyclopedia">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/darren-aronofsky/">ダーレン・アロノフスキー</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">10代でクローネンバーグの映画に夢中になった</p></div><a class="lg-srcl" href="https://www.imdb.com/news/ni61847280/" rel="noopener" target="_blank" title="IMDb News">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/barry-jenkins/">バリー・ジェンキンス</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-text">『地下鉄道』のボディホラー要素はクローネンバーグに影響されたと語った</p></div><a class="lg-srcl" href="https://theplaylist.net/?p=422490" rel="noopener" target="_blank" title="The Playlist">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#david-cronenberg"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#surrealism" aria-expanded="true" data-n="903人中99人" data-name="超現実主義" data-go="「超現実主義」のページへ →" data-desc="夢の論理や意外な連想を使い、現実の見え方や隠れた欲望を揺さぶります。奇妙さそのものより、イメージ同士の結びつきが大切です。">超現実主義<small class="id-n">99人</small></a><a class="id-chip own" href="../../../ja/identity/#expressionism" aria-expanded="false" data-n="903人中138人" data-name="表現主義" data-go="「表現主義」のページへ →" data-desc="写実的な再現より、色彩、構図、光、演技などを変形して、人物の内面や心理を画面の形にします。">表現主義<small class="id-n">138人</small></a><a class="id-chip own" href="../../../ja/identity/#formalism" aria-expanded="false" data-n="903人中287人" data-name="映画形式" data-go="「映画形式」のページへ →" data-desc="編集、構図、カメラ、時間、語り方を前景化し、「何を描くか」だけでなく「どう見せるか」が意味をつくることを示します。">映画形式<small class="id-n">287人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">超現実主義</strong> <span class="id-desc-n">903人中99人</span><p class="id-desc-p">夢の論理や意外な連想を使い、現実の見え方や隠れた欲望を揺さぶります。奇妙さそのものより、イメージ同士の結びつきが大切です。</p><a href="../../../ja/identity/#surrealism">「超現実主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">孤高の作家</span> 特定の運動（Movement）に属さず、超現実主義・表現主義・映画形式を軸に独自の美学を築いた孤高の作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#body">身体</a><a class="setting-tag" href="../../../ja/themes/#desire">欲望</a><a class="setting-tag" href="../../../ja/themes/#control">支配</a><a class="setting-tag" href="../../../ja/themes/#paranoia">被害妄想</a><a class="setting-tag" href="../../../ja/themes/#surveillance">監視</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#dystopian">ディストピア</a><a class="setting-tag" href="../../../ja/settings/#post-apocalyptic">終末後</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>超現実主義 × 表現主義 × 被害妄想</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/david-lynch/"><span class="fp-c">アメリカ</span><strong>デヴィッド・リンチ</strong><span class="fp-o">David Lynch</span><span class="fp-s">超現実主義・表現主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/ari-aster/"><span class="fp-c">アメリカ</span><strong>アリ・アスター</strong><span class="fp-o">Ari Aster</span><span class="fp-s">超現実主義・表現主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/darren-aronofsky/"><span class="fp-c">アメリカ</span><strong>ダーレン・アロノフスキー</strong><span class="fp-o">Darren Aronofsky</span><span class="fp-s">超現実主義・表現主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1969年の世界</h4><p class="deep-lead">最初の長編を撮った年</p><div class="era-card"><span class="era-year" aria-hidden="true">1969</span><ul class="era-list deep-era"><li><a href="../../../ja/d/sam-peckinpah/">ワイルドバンチ</a><span>サム・ペキンパー</span></li><li><a href="../../../ja/d/ken-loach/">ケス</a><span>ケン・ローチ</span></li><li><a href="../../../ja/d/oshima-nagisa/">少年</a><span>大島渚</span></li><li><a href="../../../ja/d/alain-tanner/">どうなってもシャルル</a><span>アラン・タネール</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>音楽と制作</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">作曲家 · 制作会社</h4><p class="deep-lead">音楽と制作の側から知る</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">作曲家</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/search/#m=howard-shore">ハワード・ショア</a></div></div><div class="profile-tag-group"><span class="profile-label">制作会社</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/studios/#new-line">ニュー・ライン</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="david-cronenberg" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、デヴィッド・クローネンバーグと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">アトム・エゴヤン</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">アトム・エゴヤンはデヴィッド・クローネンバーグから影響を受けた：影響は「明らかで深い」と評される</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="atom-egoyan">比べる</button><a class="cmp-rec-go" href="../atom-egoyan/">監督ページ</a></div></li><li><span class="cmp-rec-n">ダリオ・アルジェント</span><span class="cmp-rec-k">国ちがい・通じる作風</span><p class="cmp-rec-why">国はちがう（カナダとイタリア）が、作風が通じる：超現実主義・表現主義・映画形式</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="dario-argento">比べる</button><a class="cmp-rec-go" href="../dario-argento/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『デヴィッド・クローネンバーグ』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>デヴィッド・クローネンバーグ</strong></li><li><a href="../../../ja/d/federico-fellini/"><span class="next-category">影響を受けた監督</span><strong>フェデリコ・フェリーニ</strong><span class="nl" lang="ja">サーカスと夢と海辺で、人生を祭りにする</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/barry-jenkins/"><span class="next-category">影響を与えた監督</span><strong>バリー・ジェンキンス</strong><span class="nl" lang="ja">闇に浮かぶ肌の艶を、詩に変える</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

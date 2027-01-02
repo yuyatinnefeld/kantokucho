@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sengoku Japan｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="The shogun&#39;s power faded and lords fought. Castles, battles and betrayal became the core of period film.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/sengoku-japan/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/sengoku-japan/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/sengoku-japan/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Sengoku Japan｜Milieu — Kantokuchō">
+<meta property="og:description" content="The shogun&#39;s power faded and lords fought. Castles, battles and betrayal became the core of period film.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/sengoku-japan/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/sengoku-japan/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../jp/">Japan</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1467</span><i></i><span>1603</span></div>
+  <h1>Sengoku Japan</h1>
+  <p class="ch-lead">The shogun&#39;s power faded and lords fought. Castles, battles and betrayal became the core of period film.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>In 1467 the Ōnin War began, centred on Kyoto. A succession dispute in the shogun&#39;s house merged with rivalry among powerful lords, and the fighting lasted ten years. After it the shogun&#39;s power weakened and regional lords fought each other. This is the Sengoku, or Warring States, period.</p><p>In 1543 Portuguese sailors reached Tanegashima and the gun came to Japan. In 1549 Francis Xavier arrived at Kagoshima and brought Christianity. The gun changed the way battles were fought and castles were built.</p><p>In 1560 Oda Nobunaga beat Imagawa Yoshimoto at Okehazama. At Nagashino in 1575 he beat the Takeda army using guns. In June 1582 Nobunaga was attacked and killed by his retainer Akechi Mitsuhide at Honnō-ji in Kyoto.</p><p>Toyotomi Hideyoshi then ruled the realm. In 1590 he brought down the Hōjō of Odawara and united the country. Tokugawa Ieyasu won at Sekigahara in 1600 and became shogun in 1603. The Edo period begins.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1467</span><span class="ch-t">The Ōnin War begins (until 1477) <a class="ch-src" href="https://en.wikipedia.org/wiki/%C5%8Cnin_War" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1543</span><span class="ch-t">Portuguese sailors reach Tanegashima and the gun arrives <a class="ch-src" href="https://en.wikipedia.org/wiki/Sengoku_period" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1560</span><span class="ch-t">Oda Nobunaga defeats Imagawa Yoshimoto at Okehazama <a class="ch-src" href="https://en.wikipedia.org/wiki/Battle_of_Okehazama" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1582</span><span class="ch-t">Oda Nobunaga dies in the Honnō-ji Incident in June <a class="ch-src" href="https://en.wikipedia.org/wiki/Honn%C5%8D-ji_Incident" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1590</span><span class="ch-t">Toyotomi Hideyoshi subdues the Hōjō of Odawara and unites the country <a class="ch-src" href="https://en.wikipedia.org/wiki/Sengoku_period" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1600</span><span class="ch-t">Tokugawa Ieyasu wins at Sekigahara <a class="ch-src" href="https://en.wikipedia.org/wiki/Battle_of_Sekigahara" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1603</span><span class="ch-t">Tokugawa Ieyasu becomes shogun <a class="ch-src" href="https://en.wikipedia.org/wiki/Tokugawa_Ieyasu" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>The Sengoku period is one of the most filmed eras of the Japanese period film. <a href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a>&#39;s <a href="../../../en/d/kurosawa-akira/#f12">Seven Samurai</a> (1954) has hired samurai defend a village from bandits. <a href="../../../en/d/kurosawa-akira/#f16">The Hidden Fortress</a> (1958) and <a href="../../../en/d/kurosawa-akira/#f24">Kagemusha</a> (1980) show the battles of the age and a lord&#39;s stand-in.</p><p>Kurosawa moved Shakespeare into the Sengoku. <a href="../../../en/d/kurosawa-akira/#f14">Throne of Blood</a> (1957) set Macbeth, and <a href="../../../en/d/kurosawa-akira/#f25">Ran</a> (1985) set King Lear, in warring-states castles and lords&#39; houses.</p><p>The era is also filmed through people caught up in the wars. <a href="../../../en/d/mizoguchi-kenji/">Kenji Mizoguchi</a>&#39;s <a href="../../../en/d/mizoguchi-kenji/#f21">Ugetsu</a> (1953) is about a potter lured by a phantom in the turmoil. <a href="../../../en/d/miyazaki-hayao/">Hayao Miyazaki</a>&#39;s <a href="../../../en/d/miyazaki-hayao/#f6">Princess Mononoke</a> (1997) is set in forests near the end of the Muromachi period. Later generations have retold the same events. <a href="../../../en/d/kitano-takeshi/">Takeshi Kitano</a>&#39;s <a href="../../../en/d/kitano-takeshi/#f18">Kubi</a> (2023) follows the days around the Honnō-ji Incident.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>10 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1586</span><a class="ch-title" href="../../../en/d/kurosawa-akira/#f12">Seven Samurai</a><span class="ch-note">At the end of the Sengoku, a village raided by bandits sends farmers to hire samurai to defend it.</span><span class="ch-who"><a href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a>　1954</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1500–1599</span><a class="ch-title" href="../../../en/d/kurosawa-akira/#f25">Ran</a><span class="ch-note">The aged Sengoku lord Hidetora announces he will divide his domain among his three sons, sowing discord in the clan.</span><span class="ch-who"><a href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a>　1985</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1578</span><a class="ch-title" href="../../../en/d/kurosawa-kiyoshi/#f29">The Samurai and the Prisoner</a><span class="ch-note">In 1578, Araki Murashige, who has turned against Oda Nobunaga, holds Arioka Castle and imprisons Kuroda Kanbei in its dungeon.</span><span class="ch-who"><a href="../../../en/d/kurosawa-kiyoshi/">Kiyoshi Kurosawa</a>　2026</span><span class="ch-where">Itami</span></li><li class="ch-card"><span class="ch-era">Set in　1573–1575</span><a class="ch-title" href="../../../en/d/kurosawa-akira/#f24">Kagemusha</a><span class="ch-note">In 1573, with Takeda Shingen&#39;s death kept secret, a thief who was to be executed is chosen as his double.</span><span class="ch-who"><a href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a>　1980</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1568–1600</span><a class="ch-title" href="../../../en/d/mizoguchi-kenji/#f21">Ugetsu</a><span class="ch-note">In war-torn Ōmi, a potter tries to get rich selling his wares and meets a woman who says she is a noble lady.</span><span class="ch-who"><a href="../../../en/d/mizoguchi-kenji/">Kenji Mizoguchi</a>　1953</span><span class="ch-where">Lake Biwa</span></li><li class="ch-card"><span class="ch-era">Set in　1582</span><a class="ch-title" href="../../../en/d/kitano-takeshi/#f18">Kubi</a><span class="ch-note">In 1582, Oda Nobunaga sets his retainers Hideyoshi and Akechi Mitsuhide against each other as events edge toward Honnō-ji.</span><span class="ch-who"><a href="../../../en/d/kitano-takeshi/">Takeshi Kitano</a>　2023</span><span class="ch-where">Kyoto</span></li></ul>
+  <details class="ch-more"><summary>Show the other 4</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1600</span><a class="ch-title" href="../../../en/d/inagaki-hiroshi/#f4">Samurai I: Musashi Miyamoto</a><span class="ch-note">In 1600, after the battle of Sekigahara, the wild young Musashi is reproved by a monk and sets out on the path of the sword.</span><span class="ch-who"><a href="../../../en/d/inagaki-hiroshi/">Hiroshi Inagaki</a>　1954</span><span class="ch-where">Sekigahara, Kyoto</span></li><li class="ch-card"><span class="ch-era">Set in　1400–1499</span><a class="ch-title" href="../../../en/d/miyazaki-hayao/#f6">Princess Mononoke</a><span class="ch-note">Late in the Muromachi period, Ashitaka, cursed by a demon, travels west for a cure and comes upon the war between forest and men.</span><span class="ch-who"><a href="../../../en/d/miyazaki-hayao/">Hayao Miyazaki</a>　1997</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1500–1599</span><a class="ch-title" href="../../../en/d/kurosawa-akira/#f14">Throne of Blood</a><span class="ch-note">In the Sengoku, two generals receive a prophecy in a forest and one grows ambitious to take the castle.</span><span class="ch-who"><a href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a>　1957</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1500–1599</span><a class="ch-title" href="../../../en/d/kurosawa-akira/#f16">The Hidden Fortress</a><span class="ch-note">Two peasants from a defeated land meet a general and a princess in disguise and agree to help them across the border.</span><span class="ch-who"><a href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a>　1958</span><span class="ch-where">Countryside</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

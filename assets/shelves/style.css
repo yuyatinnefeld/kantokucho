@@ -1,0 +1,139 @@
+/* 棚だけの部品。色と文字は directors.css を引き継ぐ。 */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 16px 0 24px; }
+.chips a { padding: 6px 14px; border: 1px solid var(--field-line); border-radius: 999px; font-size: 14px; color: var(--ink); text-decoration: none; background: var(--field); }
+.chips a:hover { border-color: var(--accent); color: var(--accent); }
+.chips a[hidden] { display: none; }
+
+.shelves { display: flex; flex-direction: column; padding-bottom: 84px; }
+.shelf { border-bottom: 1px solid var(--hair); }
+.shelf[hidden] { display: none; }
+.shelf summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 18px 0; cursor: pointer; list-style: none; }
+.shelf summary::-webkit-details-marker { display: none; }
+.shelf summary::before { content: "＋"; width: 1.2em; color: var(--gold-ink); font-size: 14px; } /* 棚の＋は金茶（切り口の＋は朱） */
+.shelf[open] summary::before { content: "－"; }
+.shelf .nm { font-family: var(--serif); font-size: 22px; }
+.shelf .alt { font-size: 13px; color: var(--sub); }
+.shelf summary small { font-size: 13px; color: var(--sub); }
+.shelf .about { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
+.shelf ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 28px; margin: 0 0 30px; padding: 0 0 0 1.6em; list-style: none; }
+.shelf li { padding: 15px 0; border-top: 1px solid var(--hair); }
+.shelf li a { color: var(--ink); font-size: 16px; }
+.shelf li a:hover { color: var(--accent); }
+.shelf li .sub { display: block; font-size: 13px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.shelf li .why { display: block; margin-top: 4px; font-family: var(--serif); font-size: 14px; line-height: 1.75; }
+@media (max-width: 640px) { .shelf ul { grid-template-columns: 1fr; padding-left: 0; } .shelf .about { padding-left: 0; } }
+
+/* 棚のテーマに合う作品 */
+.shelf li .films { display: block; margin-top: 6px; }
+.shelf li .film-t { display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border: 1px solid var(--hair); border-radius: 999px; font-size: 13px; background: var(--field); }
+.shelf li .film-t .y { margin-left: 6px; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; text-decoration: underline dotted; text-underline-offset: 2px; }
+.shelf li .film-t .orig { margin-left: 6px; font-size: 12px; color: var(--sub); }
+
+/* 切り口。畳んであり、＋で開く。上のチップから飛ぶと開く */
+.chips.cuts { padding: 20px 0 8px; }
+.cut { scroll-margin-top: 16px; border-top: 1px solid var(--ink); }
+.cut:last-child { border-bottom: 1px solid var(--ink); }
+.cut > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 20px 0; cursor: pointer; list-style: none; }
+.cut > summary::-webkit-details-marker { display: none; }
+.cut > summary::before { content: "＋"; width: 1.2em; color: var(--accent); font-size: 16px; }
+.cut[open] > summary::before { content: "－"; }
+.cut > summary h2 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 26px; }
+.cut > summary small { font-size: 13px; color: var(--sub); }
+.cut > summary .cut-lead { flex-basis: 100%; padding-left: 1.6em; font-size: 14px; color: var(--sub); }
+.cut[open] > summary { padding-bottom: 0; }
+.cut > summary + .shelf > summary { padding-top: 6px; }
+.cut .shelf { margin-left: 1.6em; }
+.cut .shelf:last-child { border-bottom: none; margin-bottom: 18px; }
+@media (max-width: 640px) { .cut > summary .cut-lead { padding-left: 0; } .cut .shelf { margin-left: 0; } }
+.shelf li .nolink { font-size: 16px; color: var(--ink); } /* サイトにいない監督（今年の受賞） */
+
+/* 枠：切り口を一枚の紙にして、中の棚は線で区切る */
+.cut, .cut:last-child, body.p-shelves .cut, body.p-shelves .cut:last-child { margin-bottom: 15px; padding: 0 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.cut > summary::before { color: var(--accent); }
+.cut .shelf:last-child { border-bottom: 0; }
+.chips a { border-color: var(--line); }
+
+/* 切り口と棚の見出しは、行を詰めてまとまりに見せる */
+.cut > summary, .shelf summary { line-height: 1.6; row-gap: 0; }
+
+/* 切り口のボタン：ふだんは灰色の縁と黒い字。マウスを乗せると縁も字も朱 */
+body.p-shelves .chips a { background: transparent; border-color: color-mix(in srgb, var(--muted) 55%, transparent); color: var(--ink); }
+body.p-shelves .chips a:hover, body.p-shelves .chips a:focus-visible { background: transparent; border-color: var(--accent); color: var(--accent); }
+
+/* 手で引いたような線のボタン：仲間ページの絞り込み（.mv-filter .cchip）と同じ作り */
+body .chips.cuts { gap: 6px; padding: 20px 0 8px; }
+body .chips.cuts a { position: relative; isolation: isolate; padding: 4px 11px; border: 0; background: transparent; font-size: 13px; --hf: var(--field); --hl: var(--line); }
+body .chips.cuts a::before, body .chips.cuts a::after { content: ''; position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--hand-pill-fill) center/100% 100% no-repeat; mask: var(--hand-pill-fill) center/100% 100% no-repeat; }
+body .chips.cuts a::before { z-index: -2; background: var(--hf); }
+body .chips.cuts a::after { z-index: -1; background: var(--hl); -webkit-mask-image: var(--hand-pill-line); mask-image: var(--hand-pill-line); }
+body.p-shelves .chips.cuts a:hover, body.p-shelves .chips.cuts a:focus-visible { background: transparent; --hl: var(--ink); color: var(--ink); }
+
+/* 棚から一本：上半分は問いだけ。結果を主役にする */
+.tonight { margin: 40px 0 56px; }
+/* 最初の質問は JS が後から描くので、描く前から高さを確保して、下の棚が押し下げられないようにする（レイアウトのずれを防ぐ）。実測は、PC 約717px・スマホ約810〜855px */
+.tonight-q { min-height: 700px; }
+.tonight-q:empty { min-height: 0; }
+@media (max-width: 700px) { .tonight-q { min-height: 800px; } }
+.tonight-step { display: flex; gap: 8px; margin: 0 0 14px; }
+.tonight-step i { width: 7px; height: 7px; border-radius: 50%; border: 1px solid var(--sub); }
+.tonight-step i.on { background: var(--sub); }
+.tonight-ask { margin: 0 0 32px; font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.5; letter-spacing: .04em; }
+.tonight-out p { margin: 0; }
+.tonight-from { font-size: 13px; letter-spacing: .08em; color: var(--sub); }
+.tonight-ctl { display: flex; }
+.tonight-ctl[hidden], .tonight-all[hidden] { display: none; }
+.tonight-link { font: inherit; font-size: 15px; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--line); padding: 0 0 2px; cursor: pointer; }
+.tonight-link:hover { color: var(--accent); border-bottom-color: currentColor; }
+.tonight-restart { color: var(--sub); }
+.tq-item { display: block; width: 100%; font: inherit; color: var(--ink); background: none; border: 0; cursor: pointer; text-align: left; }
+.tq-name { display: block; font-family: var(--serif); font-size: 24px; line-height: 1.4; }
+.tq-sub { display: block; margin-top: 4px; font-size: 13px; line-height: 1.7; color: var(--sub); }
+.tq-item:hover .tq-name, .tq-item:focus-visible .tq-name { color: var(--accent); }
+/* 問いの答え：番号つきの目次。罫線で区切るだけで、枠は付けない */
+.tq-index { border-top: 1px solid var(--ink); }
+.tq-index .tq-item { display: grid; grid-template-columns: 48px 1fr auto; align-items: baseline; gap: 4px 12px; padding: 18px 4px; border-bottom: 1px solid var(--hair); }
+.tq-no { font-family: var(--serif); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tq-index .tq-name { font-size: 28px; }
+.tq-index .tq-sub { grid-column: 2; margin-top: 0; }
+.tq-ar { grid-row: 1; grid-column: 3; justify-self: end; width: 9px; height: 9px; margin-right: 6px; border-top: 1.5px solid var(--muted); border-right: 1.5px solid var(--muted); transform: rotate(45deg); transition: transform .2s, border-color .2s; }
+.tq-index .tq-item:hover { background: var(--hover); }
+.tq-index .tq-item:hover .tq-ar { transform: translateX(5px) rotate(45deg); border-color: var(--terra); }
+@media (min-width: 900px) { .tq-index .tq-item { grid-template-columns: calc(4% + 48px) 1fr auto; padding-left: 1%; padding-right: 6%; } }
+/* 結果：上から、ひとこと（大）→ 作品名（大）→ 年 → 監督 → 棚の名前 */
+.tonight-about { margin: 0 0 22px !important; font-family: var(--serif); font-size: 28px; line-height: 1.5; color: var(--ink); }
+.tonight-why { max-width: 760px; margin: 18px 0 0 !important; padding: 2px 0 2px 20px; border-left: 3px solid var(--mustard); text-align: left; font-family: var(--serif); font-size: 16px; line-height: 1.7; color: var(--ink); }
+.tonight-film { margin: 0 0 14px !important; font-family: var(--serif); font-size: 52px; line-height: 1.25; }
+.tonight-year { font-size: 16px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.tonight-dir { margin-top: 2px !important; font-size: 17px; }
+.tonight-dir a { color: var(--link); border-bottom: 1px solid var(--line); text-decoration: none; }
+.tonight-dir a:hover { color: var(--accent); border-bottom-color: currentColor; }
+.tonight-from { margin-top: 22px !important; font-size: 13px; letter-spacing: .1em; color: var(--sub); }
+.tonight-out:not(:empty) { margin-top: 8px; padding: 28px 24px 26px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--hair); background: var(--card); }
+/* 操作：「もう一本」は塗りの大きなボタン、「はじめから」は控えめな文字リンク */
+.tonight-ctl { justify-content: flex-start; align-items: center; gap: 24px; margin-top: 26px; }
+.tonight-again { font: inherit; font-size: 17px; padding: 12px 30px; border: 0; border-radius: 999px; background: var(--accent-fill); color: var(--paper); cursor: pointer; }
+.tonight-again:hover { background: var(--terra); }
+/* 「棚をぜんぶ見る」：枠も下線もなく、小さなシェブロンだけ */
+.tonight-all { margin: 40px 0 0; }
+.tonight-all button { display: inline-flex; align-items: center; gap: 8px; font: inherit; font-size: 14px; letter-spacing: .08em; color: var(--sub); background: none; border: 0; padding: 4px 0; cursor: pointer; }
+.tonight-all .chev { width: 7px; height: 7px; margin-top: -3px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .2s; }
+.tonight-all button:hover { color: var(--accent); }
+.tonight-all button:hover .chev { transform: translateY(3px) rotate(45deg); }
+details.cut[hidden] { display: none; }
+@media (max-width: 640px) { .tonight-ask { font-size: 20px; margin-bottom: 24px; } .tonight-about { font-size: 21px; } .tonight-why { font-size: 15px; } .tonight-film { font-size: 34px; } .tq-index .tq-name { font-size: 24px; } }
+
+/* 棚ページの背景：手描きの絵を、見出しの右うしろに薄く敷く（文字の邪魔にならないように、うすく・ポインターは通す） */
+body.p-shelves .shelves-top { position: relative; isolation: isolate; }
+body.p-shelves .shelves-top::before { content: ''; position: absolute; z-index: -1; top: -20px; right: 0; width: min(55%, 560px); aspect-ratio: 1336 / 1157; background: url(../images/pic-9.svg) right top / contain no-repeat; opacity: .22; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-shelves .shelves-top::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-shelves .shelves-top::before { top: 130px; right: -12px; width: 85%; opacity: .3; } }
+/* パソコン：絵は背景にせず、文字より前に出す（はっきり見せる。ポインターは通すので、下の選択肢はそのまま押せる） */
+@media (min-width: 641px) { body.p-shelves .shelves-top::before { z-index: 1; opacity: .8; } }
+/* 絵が選択肢（.tq-index）に重なるところだけ、透けさせる（見出しまではそのまま。選択肢の文字が読めるように） */
+/* 境目（--shelf-fade）は、見出しの高さに合わせて app.js が入れる（結果の画面では見出しが低くなる） */
+@media (min-width: 641px) { body.p-shelves .shelves-top::before { -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(var(--shelf-fade, 275px) - 6px), rgba(0, 0, 0, .22) calc(var(--shelf-fade, 275px) + 24px), rgba(0, 0, 0, .22) 100%); mask-image: linear-gradient(to bottom, #000 0, #000 calc(var(--shelf-fade, 275px) - 6px), rgba(0, 0, 0, .22) calc(var(--shelf-fade, 275px) + 24px), rgba(0, 0, 0, .22) 100%); } }
+
+/* 「何で選びますか？」までは動かさず、その下の選択肢だけスクロールする（画面が低い（高さ560px未満）ときは、ふつうに流す） */
+body.p-shelves .tonight-head { padding-bottom: 6px; }
+body.p-shelves .tonight-head .tonight-ask { margin-bottom: 14px; }
+@media (min-height: 560px) { body.p-shelves .shelves-top { position: sticky; top: 0; z-index: 6; background: var(--paper); } }

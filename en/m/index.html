@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movements — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Film movements and the directors who belonged to them.">
+<link rel="canonical" href="https://kantokucho.com/en/m/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Movements — Kantokuchō">
+<meta property="og:description" content="Film movements and the directors who belonged to them.">
+<meta property="og:url" content="https://kantokucho.com/en/m/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/directors.css">
+<link rel="stylesheet" href="../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="Main"><a href="../../en/">Home</a><span class="nav-more"><a href="../../en/milieu/">Milieu</a><a href="../../en/roots/">Roots</a><a href="../../en/faves/">Faves</a><a href="../../en/m/" aria-current="page">Waves</a><a href="../../en/shelves/">Shelf</a><a href="../../en/year/">Year</a><a href="../../en/awards/">Fests</a><a href="../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../ja/m/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="page-intro moves-intro">
+  <h1>Directors who moved together.</h1>
+  <p>Film movements and groups, with the directors here who belonged to them. Tap a band or a name to open the movement.</p>
+</section>
+<div class="mv-filter" role="group" aria-label="Filter by when it began"><p class="mv-filter-lab">Filter by when it began</p><div class="cchips"><button type="button" class="cchip all" data-c="*" aria-pressed="false"><span class="e-nm">All</span><small>31</small></button><button type="button" class="cchip" data-c="pre1960" aria-pressed="false"><span class="e-nm">–59</span><small>8</small></button><button type="button" class="cchip" data-c="1960" aria-pressed="false"><span class="e-nm">60s</span><small>9</small></button><button type="button" class="cchip" data-c="1970" aria-pressed="false"><span class="e-nm">70s–80s</span><small>7</small></button><button type="button" class="cchip" data-c="1990" aria-pressed="false"><span class="e-nm">90s–</span><small>7</small></button></div></div>
+<section class="timeline" aria-label="Timeline">
+  <h2 class="rule">Timeline</h2>
+  <div class="tl-axis" aria-hidden="true"><span style="left:3.66%">1920</span><span style="left:10.98%">1940</span><span style="left:18.29%">1960</span><span style="left:42.68%">1980</span><span style="left:67.07%">2000</span><span style="left:91.46%">2020</span></div>
+<a class="tl-row" data-id="german-expressionism" data-e="pre1960" href="german-expressionism/" style="--g:#5B5B5B;--x:3.29%">
+  <span class="tl-label"><span class="nm">German Expressionism</span><span class="yrs">1919–1927</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:3.29%;width:2.93%"></span></span>
+</a>
+<a class="tl-row" data-id="soviet-montage" data-e="pre1960" href="soviet-montage/" style="--g:#A23B72;--x:5.12%">
+  <span class="tl-label"><span class="nm">Soviet Montage</span><span class="yrs">1924–1930</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:5.12%;width:2.20%"></span></span>
+</a>
+<a class="tl-row" data-id="italian-neorealism" data-e="pre1960" href="italian-neorealism/" style="--g:#6B8E23;--x:12.07%">
+  <span class="tl-label"><span class="nm">Italian Neorealism</span><span class="yrs">1943–1952</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:12.07%;width:3.30%"></span></span>
+</a>
+<a class="tl-row" data-id="indian-parallel-cinema" data-e="pre1960" href="indian-parallel-cinema/" style="--g:#D4A017;--x:15.37%">
+  <span class="tl-label"><span class="nm">Indian Parallel Cinema</span><span class="yrs">1952–1992</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:15.37%;width:41.95%"></span></span>
+</a>
+<a class="tl-row" data-id="nouvelle-vague-rive-gauche" data-e="pre1960" href="nouvelle-vague-rive-gauche/" style="--g:#5B8DB8;--x:16.46%">
+  <span class="tl-label"><span class="nm">French New Wave (Left Bank)</span><span class="yrs">1955–1965</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:16.46%;width:7.93%"></span></span>
+</a>
+<a class="tl-row" data-id="british-new-wave" data-e="pre1960" href="british-new-wave/" style="--g:#8E2C2C;--x:17.56%">
+  <span class="tl-label"><span class="nm">British New Wave</span><span class="yrs">1958–1963</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:17.56%;width:4.39%"></span></span>
+</a>
+<a class="tl-row" data-id="nouvelle-vague" data-e="pre1960" href="nouvelle-vague/" style="--g:#2E6FB7;--x:17.56%">
+  <span class="tl-label"><span class="nm">French New Wave (Right Bank)</span><span class="yrs">1958–1965</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:17.56%;width:6.83%"></span></span>
+</a>
+<a class="tl-row" data-id="japanese-new-wave" data-e="pre1960" href="japanese-new-wave/" style="--g:#D1495B;--x:17.93%">
+  <span class="tl-label"><span class="nm">Japanese New Wave</span><span class="yrs">1959–1972</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:17.93%;width:15.00%"></span></span>
+</a>
+<a class="tl-row" data-id="cinema-novo" data-e="1960" href="cinema-novo/" style="--g:#65A30D;--x:18.29%">
+  <span class="tl-label"><span class="nm">Cinema Novo</span><span class="yrs">1960–1972</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:18.29%;width:14.64%"></span></span>
+</a>
+<a class="tl-row" data-id="czech-new-wave" data-e="1960" href="czech-new-wave/" style="--g:#C97B2A;--x:20.73%">
+  <span class="tl-label"><span class="nm">Czechoslovak New Wave</span><span class="yrs">1962–1969</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:20.73%;width:8.54%"></span></span>
+</a>
+<a class="tl-row" data-id="new-german-cinema" data-e="1960" href="new-german-cinema/" style="--g:#B5523B;--x:20.73%">
+  <span class="tl-label"><span class="nm">New German Cinema</span><span class="yrs">1962–1982</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:20.73%;width:24.39%"></span></span>
+</a>
+<a class="tl-row" data-id="yugoslav-black-wave" data-e="1960" href="yugoslav-black-wave/" style="--g:#33335C;--x:21.95%">
+  <span class="tl-label"><span class="nm">Yugoslav Black Wave</span><span class="yrs">1963–1973</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:21.95%;width:12.20%"></span></span>
+</a>
+<a class="tl-row" data-id="african-cinema-dawn" data-e="1960" href="african-cinema-dawn/" style="--g:#9C6B1E;--x:21.95%">
+  <span class="tl-label"><span class="nm">The Dawn of African Cinema</span><span class="yrs">1963–1995</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:21.95%;width:39.03%"></span></span>
+</a>
+<a class="tl-row" data-id="new-hollywood" data-e="1960" href="new-hollywood/" style="--g:#C08A1E;--x:26.83%">
+  <span class="tl-label"><span class="nm">New Hollywood</span><span class="yrs">1967–1980</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:26.83%;width:15.85%"></span></span>
+</a>
+<a class="tl-row" data-id="la-rebellion" data-e="1960" href="la-rebellion/" style="--g:#8A5A3C;--x:26.83%">
+  <span class="tl-label"><span class="nm">L.A. Rebellion</span><span class="yrs">1967–1989</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:26.83%;width:26.83%"></span></span>
+</a>
+<a class="tl-row" data-id="third-cinema" data-e="1960" href="third-cinema/" style="--g:#BE123C;--x:28.05%">
+  <span class="tl-label"><span class="nm">Third Cinema</span><span class="yrs">1968–1979</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:28.05%;width:13.41%"></span></span>
+</a>
+<a class="tl-row" data-id="iranian-new-wave" data-e="1960" href="iranian-new-wave/" style="--g:#2A9D8F;--x:29.27%">
+  <span class="tl-label"><span class="nm">Iranian New Wave</span><span class="yrs">1969–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:29.27%;width:70.73%"></span></span>
+</a>
+<a class="tl-row" data-id="philippine-second-golden-age" data-e="1970" href="philippine-second-golden-age/" style="--g:#9333EA;--x:30.49%">
+  <span class="tl-label"><span class="nm">Second Golden Age of Philippine Cinema</span><span class="yrs">1970–1986</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:30.49%;width:19.51%"></span></span>
+</a>
+<a class="tl-row" data-id="australian-new-wave" data-e="1970" href="australian-new-wave/" style="--g:#C2410C;--x:30.49%">
+  <span class="tl-label"><span class="nm">Australian New Wave</span><span class="yrs">1970–1989</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:30.49%;width:23.17%"></span></span>
+</a>
+<a class="tl-row" data-id="moral-anxiety" data-e="1970" href="moral-anxiety/" style="--g:#6D597A;--x:37.80%">
+  <span class="tl-label"><span class="nm">Cinema of Moral Anxiety</span><span class="yrs">1976–1981</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:37.80%;width:6.10%"></span></span>
+</a>
+<a class="tl-row" data-id="hong-kong-new-wave" data-e="1970" href="hong-kong-new-wave/" style="--g:#E07A2E;--x:41.46%">
+  <span class="tl-label"><span class="nm">Hong Kong New Wave</span><span class="yrs">1979–1985</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:41.46%;width:7.32%"></span></span>
+</a>
+<a class="tl-row" data-id="taiwan-new-cinema" data-e="1970" href="taiwan-new-cinema/" style="--g:#1F9E89;--x:45.12%">
+  <span class="tl-label"><span class="nm">Taiwan New Cinema</span><span class="yrs">1982–1990</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:45.12%;width:9.76%"></span></span>
+</a>
+<a class="tl-row" data-id="chinese-fifth-generation" data-e="1970" href="chinese-fifth-generation/" style="--g:#B45309;--x:47.56%">
+  <span class="tl-label"><span class="nm">Chinese Fifth Generation</span><span class="yrs">1984–1993</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:47.56%;width:10.98%"></span></span>
+</a>
+<a class="tl-row" data-id="american-indies" data-e="1970" href="american-indies/" style="--g:#2F8F5B;--x:47.56%">
+  <span class="tl-label"><span class="nm">American Indie Wave</span><span class="yrs">1984–1999</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:47.56%;width:18.29%"></span></span>
+</a>
+<a class="tl-row" data-id="chinese-sixth-generation" data-e="1990" href="chinese-sixth-generation/" style="--g:#8C6D46;--x:54.88%">
+  <span class="tl-label"><span class="nm">Chinese Sixth Generation</span><span class="yrs">1990–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:54.88%;width:45.12%"></span></span>
+</a>
+<a class="tl-row" data-id="three-amigos" data-e="1990" href="three-amigos/" style="--g:#B8336A;--x:57.32%">
+  <span class="tl-label"><span class="nm">The Three Amigos</span><span class="yrs">1992–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:57.32%;width:42.68%"></span></span>
+</a>
+<a class="tl-row" data-id="dogme-95" data-e="1990" href="dogme-95/" style="--g:#0E7490;--x:60.98%">
+  <span class="tl-label"><span class="nm">Dogme 95</span><span class="yrs">1995–2005</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:60.98%;width:12.19%"></span></span>
+</a>
+<a class="tl-row" data-id="berlin-school" data-e="1990" href="berlin-school/" style="--g:#4F7C8A;--x:60.98%">
+  <span class="tl-label"><span class="nm">Berlin School</span><span class="yrs">1995–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:60.98%;width:39.02%"></span></span>
+</a>
+<a class="tl-row" data-id="new-argentine-cinema" data-e="1990" href="new-argentine-cinema/" style="--g:#4A90A4;--x:60.98%">
+  <span class="tl-label"><span class="nm">New Argentine Cinema</span><span class="yrs">1995–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:60.98%;width:39.02%"></span></span>
+</a>
+<a class="tl-row" data-id="korean-new-wave" data-e="1990" href="korean-new-wave/" style="--g:#3D5A98;--x:63.41%">
+  <span class="tl-label"><span class="nm">Korean New Wave</span><span class="yrs">1997–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:63.41%;width:36.59%"></span></span>
+</a>
+<a class="tl-row" data-id="romanian-new-wave" data-e="1990" href="romanian-new-wave/" style="--g:#7A4EAB;--x:71.95%">
+  <span class="tl-label"><span class="nm">Romanian New Wave</span><span class="yrs">2004–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:71.95%;width:28.05%"></span></span>
+</a>
+  <div class="tl-axis" aria-hidden="true"><span style="left:3.66%">1920</span><span style="left:10.98%">1940</span><span style="left:18.29%">1960</span><span style="left:42.68%">1980</span><span style="left:67.07%">2000</span><span style="left:91.46%">2020</span></div>
+  <p class="tl-note">Years are approximate. A fading bar means the movement is still going.</p>
+</section>
+<section class="moves">
+<div class="mv" id="mv-nouvelle-vague" data-e="pre1960" style="--g:#2E6FB7">
+  <a class="mv-head" href="nouvelle-vague/"><span class="gdot"></span><span class="nm">French New Wave (Right Bank)</span></a>
+  <span class="mv-meta">1958–mid 1960s · 4 directors</span>
+  <span class="mv-about">Critics took cameras into the Paris streets</span>
+  <span class="mv-names">Éric Rohmer, Jacques Rivette, Jean-Luc Godard, François Truffaut</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/francois-truffaut/#f0+">The 400 Blows</a></i> (François Truffaut, 1959)</span>
+  <a class="mv-more" href="nouvelle-vague/"><span class="sr">French New Wave (Right Bank)</span></a>
+</div>
+<div class="mv" id="mv-nouvelle-vague-rive-gauche" data-e="pre1960" style="--g:#5B8DB8">
+  <a class="mv-head" href="nouvelle-vague-rive-gauche/"><span class="gdot"></span><span class="nm">French New Wave (Left Bank)</span></a>
+  <span class="mv-meta">late 1950s–1960s · 4 directors</span>
+  <span class="mv-about">Left Bank makers who edited time and memory with a literary, documentary eye</span>
+  <span class="mv-names">Chris Marker, Alain Resnais, Agnès Varda, Jacques Demy</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/alain-resnais/#f1+">Hiroshima mon amour</a></i> (Alain Resnais, 1959)</span>
+  <a class="mv-more" href="nouvelle-vague-rive-gauche/"><span class="sr">French New Wave (Left Bank)</span></a>
+</div>
+<div class="mv" id="mv-new-german-cinema" data-e="1960" style="--g:#B5523B">
+  <a class="mv-head" href="new-german-cinema/"><span class="gdot"></span><span class="nm">New German Cinema</span></a>
+  <span class="mv-meta">1962–1982 · 5 directors</span>
+  <span class="mv-about">West German auteur cinema, born of the Oberhausen Manifesto</span>
+  <span class="mv-names">Alexander Kluge, Volker Schlöndorff, Werner Herzog, Rainer Werner Fassbinder…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/rainer-werner-fassbinder/#f18+">The Marriage of Maria Braun</a></i> (Rainer Werner Fassbinder, 1979)</span>
+  <a class="mv-more" href="new-german-cinema/"><span class="sr">New German Cinema</span></a>
+</div>
+<div class="mv" id="mv-new-hollywood" data-e="1960" style="--g:#C08A1E">
+  <a class="mv-head" href="new-hollywood/"><span class="gdot"></span><span class="nm">New Hollywood</span></a>
+  <span class="mv-meta">c. 1967–1980 · 7 directors</span>
+  <span class="mv-about">Studios weakened and young directors took control</span>
+  <span class="mv-names">Robert Altman, Francis Ford Coppola, Brian De Palma, Martin Scorsese…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/martin-scorsese/#f4+">Taxi Driver</a></i> (Martin Scorsese, 1976)</span>
+  <a class="mv-more" href="new-hollywood/"><span class="sr">New Hollywood</span></a>
+</div>
+<div class="mv" id="mv-italian-neorealism" data-e="pre1960" style="--g:#6B8E23">
+  <a class="mv-head" href="italian-neorealism/"><span class="gdot"></span><span class="nm">Italian Neorealism</span></a>
+  <span class="mv-meta">c. 1943–1952 · 5 directors</span>
+  <span class="mv-about">Postwar ruins, non-actors and real streets</span>
+  <span class="mv-names">Vittorio De Sica, Roberto Rossellini, Luchino Visconti, Pietro Germi…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/vittorio-de-sica/#f6+">Bicycle Thieves</a></i> (Vittorio De Sica, 1948)</span>
+  <a class="mv-more" href="italian-neorealism/"><span class="sr">Italian Neorealism</span></a>
+</div>
+<div class="mv" id="mv-soviet-montage" data-e="pre1960" style="--g:#A23B72">
+  <a class="mv-head" href="soviet-montage/"><span class="gdot"></span><span class="nm">Soviet Montage</span></a>
+  <span class="mv-meta">1924–1930 · 5 directors</span>
+  <span class="mv-about">Soviet directors who made meaning out of the cut</span>
+  <span class="mv-names">Vsevolod Pudovkin, Alexander Dovzhenko, Dziga Vertov, Sergei Eisenstein…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/sergei-eisenstein/#f1+">Battleship Potemkin</a></i> (Sergei Eisenstein, 1925)</span>
+  <a class="mv-more" href="soviet-montage/"><span class="sr">Soviet Montage</span></a>
+</div>
+<div class="mv" id="mv-german-expressionism" data-e="pre1960" style="--g:#5B5B5B">
+  <a class="mv-head" href="german-expressionism/"><span class="gdot"></span><span class="nm">German Expressionism</span></a>
+  <span class="mv-meta">c. 1919–1927 · 5 directors</span>
+  <span class="mv-about">Distorted sets and deep shadows giving shape to unease</span>
+  <span class="mv-names">Robert Wiene, Paul Wegener, Paul Leni, F. W. Murnau…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/robert-wiene/#f0+">The Cabinet of Dr. Caligari</a></i> (Robert Wiene, 1920)</span>
+  <a class="mv-more" href="german-expressionism/"><span class="sr">German Expressionism</span></a>
+</div>
+<div class="mv" id="mv-japanese-new-wave" data-e="pre1960" style="--g:#D1495B">
+  <a class="mv-head" href="japanese-new-wave/"><span class="gdot"></span><span class="nm">Japanese New Wave</span></a>
+  <span class="mv-meta">1959–early 1970s · 9 directors</span>
+  <span class="mv-about">Young studio directors facing politics and sex head-on, led off by Shochiku’s Oshima, Yoshida and Shinoda</span>
+  <span class="mv-names">Kaneto Shindo, Seijun Suzuki, Yasuzo Masumura, Shōhei Imamura…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/oshima-nagisa/#f1+">Cruel Story of Youth</a></i> (Nagisa Ōshima, 1960)</span>
+  <a class="mv-more" href="japanese-new-wave/"><span class="sr">Japanese New Wave</span></a>
+</div>
+<div class="mv" id="mv-taiwan-new-cinema" data-e="1970" style="--g:#1F9E89">
+  <a class="mv-head" href="taiwan-new-cinema/"><span class="gdot"></span><span class="nm">Taiwan New Cinema</span></a>
+  <span class="mv-meta">c. 1982–1990 · 7 directors</span>
+  <span class="mv-about">Everyday Taiwan and its history, in long takes</span>
+  <span class="mv-names">Chen Kun-hou, Wang Toon, Hou Hsiao-hsien, Edward Yang…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/hou-hsiao-hsien/#f8+">A City of Sadness</a></i> (Hou Hsiao-hsien, 1989)</span>
+  <a class="mv-more" href="taiwan-new-cinema/"><span class="sr">Taiwan New Cinema</span></a>
+</div>
+<div class="mv" id="mv-hong-kong-new-wave" data-e="1970" style="--g:#E07A2E">
+  <a class="mv-head" href="hong-kong-new-wave/"><span class="gdot"></span><span class="nm">Hong Kong New Wave</span></a>
+  <span class="mv-meta">1979–mid 1980s · 6 directors</span>
+  <span class="mv-about">TV-trained directors who remade Hong Kong cinema</span>
+  <span class="mv-names">John Woo, Ann Hui, Patrick Tam, Tsui Hark…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/ann-hui/#f3+">Boat People</a></i> (Ann Hui, 1982)</span>
+  <a class="mv-more" href="hong-kong-new-wave/"><span class="sr">Hong Kong New Wave</span></a>
+</div>
+<div class="mv" id="mv-chinese-sixth-generation" data-e="1990" style="--g:#8C6D46">
+  <a class="mv-head" href="chinese-sixth-generation/"><span class="gdot"></span><span class="nm">Chinese Sixth Generation</span></a>
+  <span class="mv-meta">1990s– · 5 directors</span>
+  <span class="mv-about">Urban youth and the left-behind, outside state approval</span>
+  <span class="mv-names">Zhang Yuan, Lou Ye, Wang Xiaoshuai, Wang Bing…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/jia-zhangke/#f4+">Still Life</a></i> (Jia Zhangke, 2006)</span>
+  <a class="mv-more" href="chinese-sixth-generation/"><span class="sr">Chinese Sixth Generation</span></a>
+</div>
+<div class="mv" id="mv-korean-new-wave" data-e="1990" style="--g:#3D5A98">
+  <a class="mv-head" href="korean-new-wave/"><span class="gdot"></span><span class="nm">Korean New Wave</span></a>
+  <span class="mv-meta">late 1990s– · 6 directors</span>
+  <span class="mv-about">After censorship eased, bold films about violence and society</span>
+  <span class="mv-names">Lee Chang-dong, Hong Sang-soo, Kim Ki-duk, Im Sang-soo…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/bong-joon-ho/#f1+">Memories of Murder</a></i> (Bong Joon-ho, 2003)</span>
+  <a class="mv-more" href="korean-new-wave/"><span class="sr">Korean New Wave</span></a>
+</div>
+<div class="mv" id="mv-iranian-new-wave" data-e="1960" style="--g:#2A9D8F">
+  <a class="mv-head" href="iranian-new-wave/"><span class="gdot"></span><span class="nm">Iranian New Wave</span></a>
+  <span class="mv-meta">1969– · 5 directors</span>
+  <span class="mv-about">Children and non-actors, blurring fiction and reality</span>
+  <span class="mv-names">Bahram Beyzai, Dariush Mehrjui, Abbas Kiarostami, Mohsen Makhmalbaf…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/abbas-kiarostami/#f1+">Where Is the Friend&#39;s House?</a></i> (Abbas Kiarostami, 1987)</span>
+  <a class="mv-more" href="iranian-new-wave/"><span class="sr">Iranian New Wave</span></a>
+</div>
+<div class="mv" id="mv-romanian-new-wave" data-e="1990" style="--g:#7A4EAB">
+  <a class="mv-head" href="romanian-new-wave/"><span class="gdot"></span><span class="nm">Romanian New Wave</span></a>
+  <span class="mv-meta">2004– · 5 directors</span>
+  <span class="mv-about">Long takes and dry humour on post-communist Romania</span>
+  <span class="mv-names">Cristi Puiu, Cristian Mungiu, Radu Muntean, Corneliu Porumboiu…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/cristian-mungiu/#f1+">4 Months, 3 Weeks and 2 Days</a></i> (Cristian Mungiu, 2007)</span>
+  <a class="mv-more" href="romanian-new-wave/"><span class="sr">Romanian New Wave</span></a>
+</div>
+<div class="mv" id="mv-berlin-school" data-e="1990" style="--g:#4F7C8A">
+  <a class="mv-head" href="berlin-school/"><span class="gdot"></span><span class="nm">Berlin School</span></a>
+  <span class="mv-meta">1990s– · 6 directors</span>
+  <span class="mv-about">Quiet, restrained films about present-day Germany</span>
+  <span class="mv-names">Christian Petzold, Thomas Arslan, Angela Schanelec, Maria Speth…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/christian-petzold/#f5+">Barbara</a></i> (Christian Petzold, 2012)</span>
+  <a class="mv-more" href="berlin-school/"><span class="sr">Berlin School</span></a>
+</div>
+<div class="mv" id="mv-three-amigos" data-e="1990" style="--g:#B8336A">
+  <a class="mv-head" href="three-amigos/"><span class="gdot"></span><span class="nm">The Three Amigos</span></a>
+  <span class="mv-meta">1990s– · 3 directors</span>
+  <span class="mv-about">Three Mexican friends who read each other’s scripts</span>
+  <span class="mv-names">Alfonso Cuarón, Alejandro G. Iñárritu, Guillermo del Toro</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/guillermo-del-toro/#f5+">Pan&#39;s Labyrinth</a></i> (Guillermo del Toro, 2006)</span>
+  <a class="mv-more" href="three-amigos/"><span class="sr">The Three Amigos</span></a>
+</div>
+<div class="mv" id="mv-british-new-wave" data-e="pre1960" style="--g:#8E2C2C">
+  <a class="mv-head" href="british-new-wave/"><span class="gdot"></span><span class="nm">British New Wave</span></a>
+  <span class="mv-meta">1958–1963 · 5 directors</span>
+  <span class="mv-about">Working-class towns and angry young men, shot on location</span>
+  <span class="mv-names">Jack Clayton, Lindsay Anderson, Karel Reisz, John Schlesinger…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/karel-reisz/#f0+">Saturday Night and Sunday Morning</a></i> (Karel Reisz, 1960)</span>
+  <a class="mv-more" href="british-new-wave/"><span class="sr">British New Wave</span></a>
+</div>
+<div class="mv" id="mv-czech-new-wave" data-e="1960" style="--g:#C97B2A">
+  <a class="mv-head" href="czech-new-wave/"><span class="gdot"></span><span class="nm">Czechoslovak New Wave</span></a>
+  <span class="mv-meta">1962–1969 · 4 directors</span>
+  <span class="mv-about">Young films that met the regime with irony and humour on the road to the Prague Spring</span>
+  <span class="mv-names">Věra Chytilová, Evald Schorm, Miloš Forman, Jiří Menzel</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/jiri-menzel/#f0+">Closely Watched Trains</a></i> (Jiří Menzel, 1966)</span>
+  <a class="mv-more" href="czech-new-wave/"><span class="sr">Czechoslovak New Wave</span></a>
+</div>
+<div class="mv" id="mv-african-cinema-dawn" data-e="1960" style="--g:#9C6B1E">
+  <a class="mv-head" href="african-cinema-dawn/"><span class="gdot"></span><span class="nm">The Dawn of African Cinema</span></a>
+  <span class="mv-meta">1963–1990s · 6 directors</span>
+  <span class="mv-about">After independence, Africans began filming Africa in their own languages and through their own eyes</span>
+  <span class="mv-names">Ousmane Sembène, Med Hondo, Souleymane Cissé, Djibril Diop Mambéty…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/ousmane-sembene/#f1+">Black Girl</a></i> (Ousmane Sembène, 1966)</span>
+  <a class="mv-more" href="african-cinema-dawn/"><span class="sr">The Dawn of African Cinema</span></a>
+</div>
+<div class="mv" id="mv-moral-anxiety" data-e="1970" style="--g:#6D597A">
+  <a class="mv-head" href="moral-anxiety/"><span class="gdot"></span><span class="nm">Cinema of Moral Anxiety</span></a>
+  <span class="mv-meta">1976–1981 · 3 directors</span>
+  <span class="mv-about">Polish films about people living amid the lies and compromises of the socialist state</span>
+  <span class="mv-names">Andrzej Wajda, Krzysztof Kieślowski, Agnieszka Holland</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/andrzej-wajda/#f13+">Man of Marble</a></i> (Andrzej Wajda, 1977)</span>
+  <a class="mv-more" href="moral-anxiety/"><span class="sr">Cinema of Moral Anxiety</span></a>
+</div>
+<div class="mv" id="mv-american-indies" data-e="1970" style="--g:#2F8F5B">
+  <a class="mv-head" href="american-indies/"><span class="gdot"></span><span class="nm">American Indie Wave</span></a>
+  <span class="mv-meta">1984–late 1990s · 8 directors</span>
+  <span class="mv-about">Cheap, personal films made outside the studios: the Sundance years</span>
+  <span class="mv-names">Jim Jarmusch, Joel Coen, Spike Lee, Richard Linklater…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/steven-soderbergh/#f0+">Sex, Lies, and Videotape</a></i> (Steven Soderbergh, 1989)</span>
+  <a class="mv-more" href="american-indies/"><span class="sr">American Indie Wave</span></a>
+</div>
+<div class="mv" id="mv-new-argentine-cinema" data-e="1990" style="--g:#4A90A4">
+  <a class="mv-head" href="new-argentine-cinema/"><span class="gdot"></span><span class="nm">New Argentine Cinema</span></a>
+  <span class="mv-meta">1995– · 6 directors</span>
+  <span class="mv-about">In the middle of economic crisis, everyday streets and homes, filmed on little money</span>
+  <span class="mv-names">Adolfo Aristarain, Juan José Campanella, Lucrecia Martel, Adrián Caetano…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/lucrecia-martel/#f0+">La Ciénaga</a></i> (Lucrecia Martel, 2001)</span>
+  <a class="mv-more" href="new-argentine-cinema/"><span class="sr">New Argentine Cinema</span></a>
+</div>
+<div class="mv" id="mv-la-rebellion" data-e="1960" style="--g:#8A5A3C">
+  <a class="mv-head" href="la-rebellion/"><span class="gdot"></span><span class="nm">L.A. Rebellion</span></a>
+  <span class="mv-meta">1967–1989 · 3 directors</span>
+  <span class="mv-about">Black UCLA film students who made an alternative to Hollywood&#39;s view of Black life</span>
+  <span class="mv-names">Charles Burnett, Haile Gerima, Julie Dash</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/charles-burnett/#f0+">Killer of Sheep</a></i> (Charles Burnett, 1977)</span>
+  <a class="mv-more" href="la-rebellion/"><span class="sr">L.A. Rebellion</span></a>
+</div>
+<div class="mv" id="mv-indian-parallel-cinema" data-e="pre1960" style="--g:#D4A017">
+  <a class="mv-head" href="indian-parallel-cinema/"><span class="gdot"></span><span class="nm">Indian Parallel Cinema</span></a>
+  <span class="mv-meta">1950s–c. 1990 · 6 directors</span>
+  <span class="mv-about">Auteur cinema that turned from song-and-dance spectacle to real India</span>
+  <span class="mv-names">Satyajit Ray, Mrinal Sen, Ritwik Ghatak, Shyam Benegal…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/satyajit-ray/#f0+">Pather Panchali</a></i> (Satyajit Ray, 1955)</span>
+  <a class="mv-more" href="indian-parallel-cinema/"><span class="sr">Indian Parallel Cinema</span></a>
+</div>
+<div class="mv" id="mv-yugoslav-black-wave" data-e="1960" style="--g:#33335C">
+  <a class="mv-head" href="yugoslav-black-wave/"><span class="gdot"></span><span class="nm">Yugoslav Black Wave</span></a>
+  <span class="mv-meta">early 1960s–1973 · 3 directors</span>
+  <span class="mv-about">Exposed the underside of socialist ideals with irony and sex, until it was shut down in 1973</span>
+  <span class="mv-names">Aleksandar Petrović, Dušan Makavejev, Želimir Žilnik</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/dusan-makavejev/#f2+">W.R.: Mysteries of the Organism</a></i> (Dušan Makavejev, 1971)</span>
+  <a class="mv-more" href="yugoslav-black-wave/"><span class="sr">Yugoslav Black Wave</span></a>
+</div>
+<div class="mv" id="mv-cinema-novo" data-e="1960" style="--g:#65A30D">
+  <a class="mv-head" href="cinema-novo/"><span class="gdot"></span><span class="nm">Cinema Novo</span></a>
+  <span class="mv-meta">c. 1960–1972 · 6 directors</span>
+  <span class="mv-about">“A camera in hand and an idea in the head”: Brazil’s hunger and violence on screen</span>
+  <span class="mv-names">Nelson Pereira dos Santos, Ruy Guerra, Joaquim Pedro de Andrade, Leon Hirszman…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/glauber-rocha/#f1+">Black God, White Devil</a></i> (Glauber Rocha, 1964)</span>
+  <a class="mv-more" href="cinema-novo/"><span class="sr">Cinema Novo</span></a>
+</div>
+<div class="mv" id="mv-dogme-95" data-e="1990" style="--g:#0E7490">
+  <a class="mv-head" href="dogme-95/"><span class="gdot"></span><span class="nm">Dogme 95</span></a>
+  <span class="mv-meta">1995–2005 · 5 directors</span>
+  <span class="mv-about">Handheld, natural light, real locations: a “Vow of Chastity” to strip cinema bare</span>
+  <span class="mv-names">Søren Kragh-Jacobsen, Lars von Trier, Kristian Levring, Thomas Vinterberg…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/thomas-vinterberg/#f0+">The Celebration</a></i> (Thomas Vinterberg, 1998)</span>
+  <a class="mv-more" href="dogme-95/"><span class="sr">Dogme 95</span></a>
+</div>
+<div class="mv" id="mv-australian-new-wave" data-e="1970" style="--g:#C2410C">
+  <a class="mv-head" href="australian-new-wave/"><span class="gdot"></span><span class="nm">Australian New Wave</span></a>
+  <span class="mv-meta">1970s–1980s · 6 directors</span>
+  <span class="mv-about">Revived by public funding, Australian film showed the world its land and history</span>
+  <span class="mv-names">Fred Schepisi, Bruce Beresford, Peter Weir, George Miller…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/peter-weir/#f0+">Picnic at Hanging Rock</a></i> (Peter Weir, 1975)</span>
+  <a class="mv-more" href="australian-new-wave/"><span class="sr">Australian New Wave</span></a>
+</div>
+<div class="mv" id="mv-philippine-second-golden-age" data-e="1970" style="--g:#9333EA">
+  <a class="mv-head" href="philippine-second-golden-age/"><span class="gdot"></span><span class="nm">Second Golden Age of Philippine Cinema</span></a>
+  <span class="mv-meta">1970s–1980s · 4 directors</span>
+  <span class="mv-about">Under martial law, a generation filmed Manila&#39;s poverty and power head-on</span>
+  <span class="mv-names">Ishmael Bernal, Lino Brocka, Kidlat Tahimik, Mike de Leon</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/lino-brocka/#f1+">Manila in the Claws of Light</a></i> (Lino Brocka, 1975)</span>
+  <a class="mv-more" href="philippine-second-golden-age/"><span class="sr">Second Golden Age of Philippine Cinema</span></a>
+</div>
+<div class="mv" id="mv-third-cinema" data-e="1960" style="--g:#BE123C">
+  <a class="mv-head" href="third-cinema/"><span class="gdot"></span><span class="nm">Third Cinema</span></a>
+  <span class="mv-meta">1968–1970s · 6 directors</span>
+  <span class="mv-about">Neither Hollywood nor auteur cinema: films for liberation</span>
+  <span class="mv-names">Santiago Álvarez, Fernando Birri, Julio García Espinosa, Octavio Getino…</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/fernando-solanas/#f0+">The Hour of the Furnaces</a></i> (Fernando Solanas, 1968)</span>
+  <a class="mv-more" href="third-cinema/"><span class="sr">Third Cinema</span></a>
+</div>
+<div class="mv" id="mv-chinese-fifth-generation" data-e="1970" style="--g:#B45309">
+  <a class="mv-head" href="chinese-fifth-generation/"><span class="gdot"></span><span class="nm">Chinese Fifth Generation</span></a>
+  <span class="mv-meta">1984–early 1990s · 4 directors</span>
+  <span class="mv-about">The post-Cultural Revolution Beijing Film Academy class that told stories in images</span>
+  <span class="mv-names">Zhang Yimou, Chen Kaige, Tian Zhuangzhuang, Huang Jianxin</span>
+  <span class="mv-first"><span class="lbl">Start with</span><i><a href="../d/chen-kaige/#f0+">Yellow Earth</a></i> (Chen Kaige, 1984)</span>
+  <a class="mv-more" href="chinese-fifth-generation/"><span class="sr">Chinese Fifth Generation</span></a>
+</div>
+</section>
+<nav class="mv-era-nav" aria-label="Filter by when it began" hidden><button type="button" data-tpl="← Earlier: {l}"></button><button type="button" data-tpl="Next era: {l} →"></button></nav>
+<script>
+// 年代の欄は、画面の上に張りついたときだけ紙色の面にする（ふだんは背景の絵が透ける）
+(() => {
+  const bar = document.querySelector('.mv-filter');
+  if (!bar) return;
+  const sync = () => bar.classList.toggle('stuck', bar.getBoundingClientRect().top <= 0.5);
+  window.addEventListener('scroll', sync, { passive: true });
+  sync();
+})();
+// 年代のボタン：1つだけ選べる。最初は1970〜80年代。下の「前・次の年代」は、選んだ範囲の前後へ動く。「すべて」だと全部出る
+(() => {
+  const chips = [...document.querySelectorAll('.mv-filter .cchip')];
+  const eras = chips.filter((c) => c.dataset.c !== '*');
+  const nav = document.querySelector('.mv-era-nav');
+  const [prev, next] = nav.querySelectorAll('button');
+  let sel = [(eras.find((c) => c.dataset.c === '1970') || eras[0]).dataset.c];
+  const all = () => sel[0] === '*';
+  const at = (k) => eras.findIndex((c) => c.dataset.c === k);
+  const label = (btn, c) => { btn.hidden = !c; if (c) btn.textContent = btn.dataset.tpl.replace('{l}', c.querySelector('.e-nm').textContent); };
+  const apply = (scroll) => {
+    for (const c of chips) c.setAttribute('aria-pressed', String(sel.includes(c.dataset.c)));
+    for (const el of document.querySelectorAll('.tl-row[data-e], .mv[data-e]')) el.hidden = !all() && !sel.includes(el.dataset.e);
+    nav.hidden = all();
+    if (!all()) { const ix = sel.map(at); label(prev, eras[Math.min(...ix) - 1]); label(next, eras[Math.max(...ix) + 1]); }
+    if (scroll) document.querySelector('.mv-filter').scrollIntoView({ block: 'start' });
+  };
+  for (const c of chips) c.addEventListener('click', () => {
+    const k = c.dataset.c;
+    sel = [k];
+    apply(false);
+  });
+  const go = (e) => { sel = [e.dataset.c]; apply(true); };
+  prev.addEventListener('click', () => go(eras[Math.min(...sel.map(at)) - 1]));
+  next.addEventListener('click', () => go(eras[Math.max(...sel.map(at)) + 1]));
+  apply(false);
+})();
+// 古いリンク（一覧の #<id>）は、その運動のページへ転送する
+(() => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id && document.querySelector('.tl-row[data-id="' + CSS.escape(id) + '"]')) location.replace(id + '/');
+})();
+</script>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../en/">監督帳</a></li><li><a href="../../en/milieu/">Milieu</a></li><li><a href="../../en/roots/">Roots</a></li><li><a href="../../en/faves/">Faves</a></li><li><a href="../../en/m/">Waves</a></li><li><a href="../../en/shelves/">Shelf</a></li><li><a href="../../en/identity/">Artistic identities</a></li><li><a href="../../en/genres/">Genres</a></li><li><a href="../../en/settings/">Settings</a></li><li><a href="../../en/forms/">Forms</a></li><li><a href="../../en/studios/">Studios</a></li><li><a href="../../en/themes/">Themes</a></li><li><a href="../../en/year/">Year</a></li><li><a href="../../en/awards/">Fests</a></li><li><a href="../../en/quiz/">Quiz</a></li><li><a href="../../en/watchlist/">List</a></li><li><a href="../../en/search/">Search</a></li><li><a href="../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../assets/kdata.js"></script>
+<script src="../../assets/kancho.js" data-lang="en" data-home="../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

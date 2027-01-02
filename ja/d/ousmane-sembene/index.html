@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ウスマン・センベーヌ｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="ウスマン・センベーヌ（1923–2007）。セネガルの映画監督。代表作：Black Girl、Xala、母たちの村。アフリカの言葉で、アフリカの暮らしを撮る">
+<link rel="canonical" href="https://kantokucho.com/ja/d/ousmane-sembene/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/ousmane-sembene/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/ousmane-sembene/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ウスマン・センベーヌ｜監督帳">
+<meta property="og:description" content="ウスマン・センベーヌ（1923–2007）。セネガルの映画監督。代表作：Black Girl、Xala、母たちの村。アフリカの言葉で、アフリカの暮らしを撮る">
+<meta property="og:url" content="https://kantokucho.com/ja/d/ousmane-sembene/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-1.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"ウスマン・センベーヌ","alternateName":"Ousmane Sembène","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/ousmane-sembene/","description":"ウスマン・センベーヌ（1923–2007）。セネガルの映画監督。代表作：Black Girl、Xala、母たちの村。アフリカの言葉で、アフリカの暮らしを撮る","birthDate":"1923","deathDate":"2007","nationality":"セネガル","sameAs":["https://www.wikidata.org/wiki/Q314966"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"ウスマン・センベーヌ","item":"https://kantokucho.com/ja/d/ousmane-sembene/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/ousmane-sembene/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">OUSMANE SEMBÈNE</p>
+  <div class="kan-dir-row"><h1>ウスマン・センベーヌ</h1><button type="button" class="kan-dir" data-d="ousmane-sembene" data-dja="ウスマン・センベーヌ" data-den="Ousmane Sembène" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">アフリカの言葉で、アフリカの暮らしを撮る</p>
+  <p class="director-theme-sentence" lang="ja">労働、植民地、階級、格差、腐敗などを主題に作品を手がけています。</p>
+  <figure class="director-photo p2"><img src="../../../assets/images/pic-2.svg" alt="" width="1334" height="1613" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">セネガル</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1923–2007</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約84歳†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#social">社会劇</a><a class="genre-tag" href="../../../ja/genres/#comedy">コメディ</a><a class="genre-tag" href="../../../ja/genres/#history">歴史</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f1">Black Girl</a><a href="#f4">Xala</a><a href="#f9">母たちの村</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">最高賞</span><ul class="profile-awards"><li><a class="award" href="../../../ja/awards/#carthage">金のタニト賞</a><span>1966</span><span>黒人女</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>港湾労働者から小説家へ</h3><p>フランスに移って、パリのシトロエンの工場で働いたあと、マルセイユの港で、港湾労働者として働いた。1951年に負傷し、回復のあいだに本を読みあさった。1950年に、フランス共産党に入ったとする資料もある。1960年の小説『神の木片』は、ダカール・ニジェール鉄道のストライキをもとにしている。 <a class="story-src" href="https://www.criterion.com/current/posts/4402-black-girl-self-possessed" rel="noopener">出典</a></p></section><section><h3>ゴーリキー撮影所と『黒人女』</h3><p>モスクワのゴーリキー撮影所に奨学金で行き、ウクライナの監督マルク・ドンスコイのもとで、1年学んだ（1961年とも、1962〜63年とも）。『黒人女』は、1966年（BFIは1965年）の作品で、サハラ以南のアフリカの人が、アフリカで撮り、国際的に注目された、最初の長編のひとつとされる。ジャン・ヴィゴ賞を受けた。 <a class="story-src" href="https://www.festival-cannes.com/en/2015/cannes-classics-la-noire-deblack-girl-a-look-back-at-the-origins-of-african-film/" rel="noopener">出典</a></p></section><section><h3>『母たちの村』と最期</h3><p>『母たちの村』（2004）は、カンヌの「ある視点」部門で、賞を受けた。センベーヌは、2007年6月9日に、ダカールのヨフで亡くなった。 <a class="story-src" href="https://www.festival-cannes.com/en/f/moolaade/" rel="noopener">出典</a></p></section><section><h3>『ハラ』と、映画を見せる</h3><p>『ハラ』（1975）は、題がセネガルの俗語で性的不能を指し、セネガルの長編として初めて、国際的に評価された。センベーヌは、できるだけ、ウォロフ語や、ジョラ語、バンバラ語など、土地のことばで撮った。作品がしばしば上映を禁じられても、村での上映と討論を自分で行った。『テイアロワの野営地』（1988）は、フランス軍の人種差別を描いた。 <a class="story-src" href="https://www.bfi.org.uk/features/where-begin-with-ousmane-sembene" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 10本 · 作品の説明 4本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/sn/#map:dakar" title="ダカールを舞台にした作品">ダカール</a><a class="place-tag" href="../../../ja/milieu/sn/#map:casamance" title="カザマンスを舞台にした作品">カザマンス</a><a class="place-tag" href="../../../ja/milieu/bf/#map:burkina-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></dd><dt>映画が描いた歴史</dt><dd><a class="place-tag" href="../../../ja/milieu/africa-independence/">独立のアフリカ</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1963" title="同じ年のほかの映画">1963</a>
+    <div><p class="title solo">Borom Sarret<button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">ダカールで、荷馬車の御者が、貧しさのなか、1日、客を乗せて、街を回る。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=1960#map:dakar" title="ダカールを舞台にした作品">ダカール</a><a class="place-tag chapter-tag" href="../../../ja/milieu/africa-independence/">独立のアフリカ</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1966" title="同じ年のほかの映画">1966</a>
+    <div><p class="title solo">Black Girl<a class="award" href="../../../ja/awards/#carthage">金のタニト賞</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-note">ダカールで子守りに雇われたセネガルの娘が、白人の家族とフランスに渡り、家政婦として孤立していく。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=1960#map:dakar" title="ダカールを舞台にした作品">ダカール</a><a class="place-tag chapter-tag" href="../../../ja/milieu/africa-independence/">独立のアフリカ</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1968" title="同じ年のほかの映画">1968</a>
+    <div><p class="title solo">Mandabi<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-note">ダカールの男が、パリの甥から、為替を受け取るが、受け取るための手続きに、翻弄される。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=1960" title="物語の年">1960s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=1960#map:dakar" title="ダカールを舞台にした作品">ダカール</a><a class="place-tag chapter-tag" href="../../../ja/milieu/africa-independence/">独立のアフリカ</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1971" title="同じ年のほかの映画">1971</a>
+    <div><p class="title solo">Emitaï<button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=1940" title="物語の年">1940s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=1940#map:casamance" title="カザマンスを舞台にした作品">カザマンス</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1975" title="同じ年のほかの映画">1975</a>
+    <div><p class="title solo">Xala<button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-note">独立後のダカールで、実業家が、3人目の妻との結婚式の夜に、不能になり、のろいを疑う。</span><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=1970" title="物語の年">1970s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=1970#map:dakar" title="ダカールを舞台にした作品">ダカール</a><a class="place-tag chapter-tag" href="../../../ja/milieu/africa-independence/">独立のアフリカ</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1977" title="同じ年のほかの映画">1977</a>
+    <div><p class="title solo">Ceddo<button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/?e=1890" title="物語の年">〜1890s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1987" title="同じ年のほかの映画">1987</a>
+    <div><p class="title solo">Camp de Thiaroye<button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=1940" title="物語の年">1940s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=1940#map:dakar" title="ダカールを舞台にした作品">ダカール</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1992" title="同じ年のほかの映画">1992</a>
+    <div><p class="title solo">Guelwaar</p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#2000" title="同じ年のほかの映画">2000</a>
+    <div><p class="title solo">Faat Kiné<button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/sn/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/sn/?e=2000#map:dakar" title="ダカールを舞台にした作品">ダカール</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">母たちの村<span class="orig" lang="en">Moolaadé</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/bf/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/bf/?e=2000#map:burkina-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/sergei-eisenstein/">セルゲイ・エイゼンシュテイン</a><span class="lg-sub">ソ連 ／ 参加 →</span></div><div class="lg-body"><p class="lg-text">もっとも重要な監督と考えていたのがエイゼンシュテイン。社会主義リアリズムを退け、教える力と柔らかな様式をあわせ持つ映画の言葉を求めた点が重なる</p></div><a class="lg-srcl" href="https://harvardfilmarchive.org/programs/ousmane-sembene-cinematic-revolutionary-2" rel="noopener" target="_blank" title="Harvard Film Archive（Ousmane Sembène: Cinematic Revolutionary）">出典</a></article></div><div class="lg-self"><strong>ウスマン・センベーヌ</strong><span class="lg-self-meta">セネガル ／ 1923–2007</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/cheick-oumar-sissoko/">シェイク・オマール・シソコ</a><span class="lg-sub">マリ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Borom Sarret <small>1963</small></span><span class="arr">→</span><span class="lg-film ">Mandabi <small>1968</small></span></p><p class="lg-text">パリの映画館でセンベーヌの『Borom Sarret』と『Mandabi』を見て、映画を理想を伝える手段にできると確信したと語っている。映画で民衆を啓蒙するというセンベーヌの姿勢を、自らの映画づくりの出発点にした。</p></div><a class="lg-srcl" href="https://africultures.com/fespaco-2019-la-lecon-de-cinema-de-cheick-oumar-sissoko-14971/" rel="noopener" target="_blank" title="Africultures（Fespaco 2019 シソコの映画講義）">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/akinola-davies-jr/">アキノラ・デイヴィス・ジュニア</a><span class="lg-sub">イギリス</span></div><div class="lg-body"><p class="lg-text">兄弟で見た70年代のアフリカ映画の例としてセンベーヌを挙げ、そうした場所から取り入れ、濾して使うと語った。作品名は挙げていない。</p></div><a class="lg-srcl" href="https://roughdraftatlanta.com/2026/03/20/akinola-davies-jr-explores-fatherhood-and-political-upheaval-in-my-fathers-shadow/" rel="noopener" target="_blank" title="Rough Draft Atlanta">出典</a></article><details class="lg-rest"><summary>他の6人</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/haile-gerima/">ハイレ・ゲリマ</a><span class="lg-sub">エチオピア</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Ashes and Embers</span></p><p class="lg-text">センベーヌらの考えを受け継いだ</p></div><a class="lg-srcl" href="https://proquest.com/scholarly-journals/ashes-embers-film-critical-review/docview/2166931134/se-2" rel="noopener" target="_blank" title="Ashes and Embers: Film Critical Review（ProQuest）">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/nikyatu-jusu/">ニキャトゥ・ジュス</a><span class="lg-sub">アメリカ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">作風</span></p><p class="lg-text">影響を受けた監督のひとりと語る</p></div><a class="lg-srcl" href="https://filmmakermagazine.com/?p=113217" rel="noopener" target="_blank" title="Filmmaker Magazine">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/souleymane-cisse/">スレイマン・シセ</a><span class="lg-sub">マリ</span></div><div class="lg-body"><p class="lg-text">センベーヌを映画の英雄と仰いだ</p></div><a class="lg-srcl" href="https://theconversation.com/souleymane-cisse-is-honoured-as-one-of-africas-boldest-and-most-pioneering-film-makers-205410" rel="noopener" target="_blank" title="The Conversation">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/gaston-kabore/">ガストン・カボレ</a><span class="lg-sub">ブルキナファソ</span></div><div class="lg-body"><p class="lg-text">先駆者との出会いが、アフリカが自ら語る映画を志す動機になった</p></div><a class="lg-srcl" href="https://africultures.com/masterclass-with-gaston-kabore-6656/" rel="noopener" target="_blank" title="Africultures (Masterclass with Gaston Kaboré)">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/idrissa-ouedraogo/">イドリッサ・ウエドラオゴ</a><span class="lg-sub">ブルキナファソ</span></div><div class="lg-body"><p class="lg-text">批評家はセンベーヌからの系譜に並べる</p></div><a class="lg-srcl" href="https://www.slate.fr/story/158041/cinema-disparition-idrissa-ouedraogo" rel="noopener" target="_blank" title="Slate（France）">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/moussa-toure/">ムーサ・トゥーレ</a><span class="lg-sub">セネガル</span></div><div class="lg-body"><p class="lg-text">自分の映画はセンベーヌの続きにある</p></div><a class="lg-srcl" href="https://www.lapresse.tn/2026/08/29/fifak-2026-moussa-toure-realisateur-senegalais-mon-cinema-est-fonde-sur-le-regard-le-silence-et-la-poesie/" rel="noopener" target="_blank" title="La Presse">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#ousmane-sembene"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip inherited" href="../../../ja/identity/#social-critical" aria-expanded="false" data-n="903人中365人" data-name="社会批評" data-go="「社会批評」のページへ →" data-desc="個人の経験の背後にある権力、制度、階級、格差などを問い、社会の仕組みを見えるようにします。">社会批評<small class="id-n">365人</small></a><a class="id-chip own" href="../../../ja/identity/#realism" aria-expanded="false" data-n="903人中443人" data-name="現実主義" data-go="「現実主義」のページへ →" data-desc="日常の細部、具体的な場所や社会状況、生活の手触りを観察し、理想化しすぎずに描きます。">現実主義<small class="id-n">443人</small></a><a class="id-chip inherited" href="../../../ja/identity/#humanism" aria-expanded="false" data-n="903人中379人" data-name="人間主義" data-go="「人間主義」のページへ →" data-desc="人物を社会の型だけで説明せず、一人ひとりの尊厳、弱さ、関係、選択を見つめます。">人間主義<small class="id-n">379人</small></a><a class="id-chip own" href="../../../ja/identity/#formalism" aria-expanded="true" data-n="903人中287人" data-name="映画形式" data-go="「映画形式」のページへ →" data-desc="編集、構図、カメラ、時間、語り方を前景化し、「何を描くか」だけでなく「どう見せるか」が意味をつくることを示します。">映画形式<small class="id-n">287人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">映画形式</strong> <span class="id-desc-n">903人中287人</span><p class="id-desc-p">編集、構図、カメラ、時間、語り方を前景化し、「何を描くか」だけでなく「どう見せるか」が意味をつくることを示します。</p><a href="../../../ja/identity/#formalism">「映画形式」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">拡張型</span> <a class="id-move" href="../../../ja/m/african-cinema-dawn/">アフリカ映画の夜明け</a>の基盤（社会批評・人間主義）を受け継ぎつつ、独自の現実主義・映画形式を掛け合わせた越境的作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#labor">労働</a><a class="setting-tag" href="../../../ja/themes/#colonialism">植民地</a><a class="setting-tag" href="../../../ja/themes/#class">階級</a><a class="setting-tag" href="../../../ja/themes/#inequality">格差</a><a class="setting-tag" href="../../../ja/themes/#corruption">腐敗</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#rural">農村</a><a class="setting-tag" href="../../../ja/settings/#historical">歴史的</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>社会批評 × 現実主義 × 人間主義</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/fernando-leon-de-aranoa/"><span class="fp-c">スペイン</span><strong>フェルナンド・レオン・デ・アラノア</strong><span class="fp-o">Fernando León de Aranoa</span><span class="fp-s">社会批評・現実主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/ken-loach/"><span class="fp-c">イギリス</span><strong>ケン・ローチ</strong><span class="fp-o">Ken Loach</span><span class="fp-s">社会批評・現実主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/sean-baker/"><span class="fp-c">アメリカ</span><strong>ショーン・ベイカー</strong><span class="fp-o">Sean Baker</span><span class="fp-s">社会批評・現実主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">同じ仲間</h4><p class="deep-lead">同じ運動にいる監督</p><div class="move-group" style="--g:#9C6B1E"><h5><a href="../../../ja/m/african-cinema-dawn/">アフリカ映画の夜明け</a><span>1963–1990年代</span></h5><p class="move-about">独立のあと、アフリカの人が自分たちの言葉と目でアフリカを撮りはじめた</p><ul class="move-members"><li><a href="../../../ja/d/med-hondo/">メド・オンド</a><span lang="ja">植民地に抗う人たちを、怒りの映画で撮る</span></li><li><a href="../../../ja/d/souleymane-cisse/">スレイマン・シセ</a><span lang="ja">マリの大地と神話を、光の映画にした</span></li><li><a href="../../../ja/d/djibril-diop-mambety/">ジブリル・ジオップ・マンベティ</a><span lang="ja">牛の角をつけたバイクで、ダカールを抜け出す</span></li><li><a href="../../../ja/d/haile-gerima/">ハイレ・ゲリマ</a><span lang="ja">奴隷の記憶を、いまの黒人の目で撮る</span></li><li><a href="../../../ja/d/idrissa-ouedraogo/">イドリッサ・ウエドラオゴ</a><span lang="ja">村の掟と恋を、乾いた大地で撮る</span></li></ul></div></div></section><section class="deep-block"><div class="deep-main"><h4 class="deep-t">1963年の世界</h4><p class="deep-lead">最初の長編を撮った年</p><div class="era-card"><span class="era-year" aria-hidden="true">1963</span><ul class="era-list deep-era"><li><a href="../../../ja/d/luchino-visconti/">山猫</a><span>ルキノ・ヴィスコンティ</span></li><li><a href="../../../ja/d/federico-fellini/">8½</a><span>フェデリコ・フェリーニ</span></li><li><a href="../../../ja/d/kenneth-anger/">スコーピオ・ライジング</a><span>ケネス・アンガー</span></li><li><a href="../../../ja/d/li-han-hsiang/">梁山伯と祝英台</a><span>李翰祥</span></li></ul></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="ousmane-sembene" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、ウスマン・センベーヌと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">セルゲイ・エイゼンシュテイン</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">ウスマン・センベーヌはセルゲイ・エイゼンシュテインから影響を受けた：もっとも重要な監督と考えていたのがエイゼンシュテイン。社会主義リアリズムを退け、教える力と柔らかな様式をあわせ持つ映画の言葉を求めた点が重なる</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="sergei-eisenstein">比べる</button><a class="cmp-rec-go" href="../sergei-eisenstein/">監督ページ</a></div></li><li><span class="cmp-rec-n">スパイク・リー</span><span class="cmp-rec-k">同じ棚</span><p class="cmp-rec-why">同じ棚「抵抗とは」に入り、ジャンルも通じる：ドラマ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="spike-lee">比べる</button><a class="cmp-rec-go" href="../spike-lee/">監督ページ</a></div></li><li><span class="cmp-rec-n">アスガー・ファルハーディー</span><span class="cmp-rec-k">国ちがい・通じる作風</span><p class="cmp-rec-why">国はちがう（セネガルとイラン）が、作風が通じる：社会批評・現実主義・人間主義</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="asghar-farhadi">比べる</button><a class="cmp-rec-go" href="../asghar-farhadi/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『ウスマン・センベーヌ』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>ウスマン・センベーヌ</strong></li><li><a href="../../../ja/d/sergei-eisenstein/"><span class="next-category">影響を受けた監督</span><strong>セルゲイ・エイゼンシュテイン</strong><span class="nl" lang="ja">衝突するモンタージュで、革命を組み立てる</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/cheick-oumar-sissoko/"><span class="next-category">影響を与えた監督</span><strong>シェイク・オマール・シソコ</strong><span class="nl" lang="ja">マリの王と民を、寓話のように撮る</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/souleymane-cisse/"><span class="next-category">同じ仲間</span><strong>スレイマン・シセ</strong><span class="why-detail">同じ運動：アフリカ映画の夜明け</span><span class="nl" lang="ja">マリの大地と神話を、光の映画にした</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/med-hondo/"><span class="next-category">同じ仲間</span><strong>メド・オンド</strong><span class="why-detail">同じ運動：アフリカ映画の夜明け</span><span class="nl" lang="ja">植民地に抗う人たちを、怒りの映画で撮る</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

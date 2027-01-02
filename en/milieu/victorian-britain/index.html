@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victorian Britain｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Britain became the world&#39;s greatest power, and its poverty and fogbound streets kept feeding novels and films.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/victorian-britain/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/victorian-britain/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/victorian-britain/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Victorian Britain｜Milieu — Kantokuchō">
+<meta property="og:description" content="Britain became the world&#39;s greatest power, and its poverty and fogbound streets kept feeding novels and films.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/victorian-britain/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/victorian-britain/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../gb/">UK</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1837</span><i></i><span>1901</span></div>
+  <h1>Victorian Britain</h1>
+  <p class="ch-lead">Britain became the world&#39;s greatest power, and its poverty and fogbound streets kept feeding novels and films.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>In June 1837 Victoria became queen at eighteen, and she reigned until her death in January 1901. In those sixty-four years Britain became the workshop of the world and an empire with colonies across the globe.</p><p>People poured into the industrial towns and London swelled. The Great Exhibition of 1851 showed off the wealth, while the same city had its factories, workhouses and slums in the back streets. Dickens&#39;s novels wrote about that poverty.</p><p>The vote spread step by step, as with the Reform Act of 1867. The Elementary Education Act of 1870 set up schooling for children. In 1888 the Jack the Ripper murders in Whitechapel, London, fixed the image of a city of fog and darkness.</p><p>Cinema was born in the queen&#39;s last years. Film screenings began in London in 1896, and the queen herself was recorded on film.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1837</span><span class="ch-t">Victoria becomes queen at eighteen in June <a class="ch-src" href="https://en.wikipedia.org/wiki/Queen_Victoria" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1851</span><span class="ch-t">The Great Exhibition opens in London in May (the Crystal Palace) <a class="ch-src" href="https://en.wikipedia.org/wiki/Great_Exhibition" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1867</span><span class="ch-t">The Reform Act of 1867 extends the vote to many urban working men <a class="ch-src" href="https://en.wikipedia.org/wiki/Reform_Act_1867" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1870</span><span class="ch-t">The Elementary Education Act sets up schooling for children <a class="ch-src" href="https://en.wikipedia.org/wiki/Elementary_Education_Act_1870" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1888</span><span class="ch-t">The Jack the Ripper murders take place in Whitechapel, London, from August to November <a class="ch-src" href="https://en.wikipedia.org/wiki/Whitechapel_murders" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1896</span><span class="ch-t">Film screenings begin in London <a class="ch-src" href="https://en.wikipedia.org/wiki/Cinema_of_the_United_Kingdom" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1901</span><span class="ch-t">Queen Victoria dies on 22 January <a class="ch-src" href="https://en.wikipedia.org/wiki/Queen_Victoria" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>Dickens&#39;s novels sit at the centre of Victorian film. The same story has been filmed again and again: <a href="../../../en/d/david-lean/">David Lean</a>&#39;s <a href="../../../en/d/david-lean/#f5">Oliver Twist</a> (1948), <a href="../../../en/d/carol-reed/">Carol Reed</a>&#39;s <a href="../../../en/d/carol-reed/#f16">Oliver!</a> (1968) and <a href="../../../en/d/roman-polanski/">Roman Polanski</a>&#39;s <a href="../../../en/d/roman-polanski/#f16">Oliver Twist</a> (2005). A poor child walking the back streets of foggy London is an image that novels and films of the era built.</p><p>The fogbound city also became a stage for the uncanny and for detectives. <a href="../../../en/d/billy-wilder/">Billy Wilder</a>&#39;s <a href="../../../en/d/billy-wilder/#f21">The Private Life of Sherlock Holmes</a> (1970) and <a href="../../../en/d/guy-ritchie/">Guy Ritchie</a>&#39;s <a href="../../../en/d/guy-ritchie/#f5">Sherlock Holmes</a> (2009) follow the detective. <a href="../../../en/d/jack-clayton/">Jack Clayton</a>&#39;s <a href="../../../en/d/jack-clayton/#f1">The Innocents</a> (1961) is a ghost story, and <a href="../../../en/d/christopher-nolan/">Christopher Nolan</a>&#39;s <a href="../../../en/d/christopher-nolan/#f4">The Prestige</a> (2006) pits two magicians against each other.</p><p>Later generations filmed the era as a force that binds a life. <a href="../../../en/d/roman-polanski/">Roman Polanski</a>&#39;s <a href="../../../en/d/roman-polanski/#f9">Tess</a> (1979) shows the world&#39;s gaze deciding a young woman&#39;s fate. <a href="../../../en/d/david-lynch/">David Lynch</a>&#39;s <a href="../../../en/d/david-lynch/#f1">The Elephant Man</a> (1980) shoots a man made into a sideshow in black and white. <a href="../../../en/d/mike-leigh/">Mike Leigh</a>&#39;s <a href="../../../en/d/mike-leigh/#f8">Mr. Turner</a> (2014) follows a painter&#39;s last years. <a href="../../../en/d/raoul-peck/">Raoul Peck</a>&#39;s <a href="../../../en/d/raoul-peck/#f6">The Young Karl Marx</a> (2017) follows young men around the factories of Manchester.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>20 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1884–1890</span><a class="ch-title" href="../../../en/d/david-lynch/#f1">The Elephant Man</a><span class="ch-note">In 1880s London, the surgeon Treves takes a severely disfigured man from a freak show into his hospital.</span><span class="ch-who"><a href="../../../en/d/david-lynch/">David Lynch</a>　1980</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1889</span><a class="ch-title" href="../../../en/d/roman-polanski/#f9">Tess</a><span class="ch-note">A poor farm girl, Tess, visits a wealthy family said to be her relations, meets a rich man there and sets her fate in motion.</span><span class="ch-who"><a href="../../../en/d/roman-polanski/">Roman Polanski</a>　1979</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1899</span><a class="ch-title" href="../../../en/d/jack-clayton/#f1">The Innocents</a><span class="ch-note">A governess hired to look after two orphans at a large country house begins to see presences she believes haunt the grounds.</span><span class="ch-who"><a href="../../../en/d/jack-clayton/">Jack Clayton</a>　1961</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1826–1851</span><a class="ch-title" href="../../../en/d/mike-leigh/#f8">Mr. Turner</a><span class="ch-note">In early nineteenth-century Britain, the landscape painter J.M.W. Turner travels and lives among family and friends in his late years.</span><span class="ch-who"><a href="../../../en/d/mike-leigh/">Mike Leigh</a>　2014</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1860–1869</span><a class="ch-title" href="../../../en/d/karel-reisz/#f6">The French Lieutenant&#39;s Woman</a><span class="ch-note">On the set of a film about a Victorian love affair, the present-day relationship of the two leads begins to echo the story they play.</span><span class="ch-who"><a href="../../../en/d/karel-reisz/">Karel Reisz</a>　1981</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1840–1858</span><a class="ch-title" href="../../../en/d/max-ophuls/#f6">Lola Montès</a><span class="ch-note">In a circus ring, the turbulent life of the dancer Lola Montez is told as a spectacle.</span><span class="ch-who"><a href="../../../en/d/max-ophuls/">Max Ophüls</a>　1955</span><span class="ch-where">Munich, Paris, London</span></li></ul>
+  <details class="ch-more"><summary>Show the other 14</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1843–1848</span><a class="ch-title" href="../../../en/d/raoul-peck/#f6">The Young Karl Marx</a><span class="ch-note">In the 1840s a young Karl Marx moves between Paris and Brussels, meets Friedrich Engels and shapes his ideas.</span><span class="ch-who"><a href="../../../en/d/raoul-peck/">Raoul Peck</a>　2017</span><span class="ch-where">Paris, Brussels, London, Cologne</span></li><li class="ch-card"><span class="ch-era">Set in　1866</span><a class="ch-title" href="../../../en/d/otomo-katsuhiro/#f2">Steamboy</a><span class="ch-note">In 1866 a boy from a family of steam inventors is drawn into a fight over a steam-powered sphere made by his grandfather.</span><span class="ch-who"><a href="../../../en/d/otomo-katsuhiro/">Katsuhiro Otomo</a>　2004</span><span class="ch-where">Manchester, London</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1889</span><a class="ch-title" href="../../../en/d/george-cukor/#f4">Gaslight</a><span class="ch-note">Back in a London house with her new husband, a young wife starts to doubt her own sanity as objects go missing and odd things happen.</span><span class="ch-who"><a href="../../../en/d/george-cukor/">George Cukor</a>　1944</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1900</span><a class="ch-title" href="../../../en/d/joseph-losey/#f18">The Go-Between</a><span class="ch-note">In the summer of 1900 a boy invited to a country estate becomes the messenger carrying letters between a young lady and a farmer.</span><span class="ch-who"><a href="../../../en/d/joseph-losey/">Joseph Losey</a>　1971</span><span class="ch-where">Norfolk</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1889</span><a class="ch-title" href="../../../en/d/david-lean/#f6">Hobson&#39;s Choice</a><span class="ch-note">In late-Victorian Salford, a domineering bootmaker&#39;s eldest daughter chooses his best craftsman as her husband and takes charge of the shop.</span><span class="ch-who"><a href="../../../en/d/david-lean/">David Lean</a>　1954</span><span class="ch-where">Manchester</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1889</span><a class="ch-title" href="../../../en/d/stephen-frears/#f9">Mary Reilly</a><span class="ch-note">A maid, Mary, hired in Dr Jekyll&#39;s house, begins to notice Jekyll and the mysterious Mr Hyde who comes and goes.</span><span class="ch-who"><a href="../../../en/d/stephen-frears/">Stephen Frears</a>　1996</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1899</span><a class="ch-title" href="../../../en/d/g-w-pabst/#f4">The Threepenny Opera</a><span class="ch-note">In Victorian London&#39;s underworld, the thief Mack the Knife marries a beggar-king&#39;s daughter and sets off a feud.</span><span class="ch-who"><a href="../../../en/d/g-w-pabst/">G. W. Pabst</a>　1931</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1880–1899</span><a class="ch-title" href="../../../en/d/john-ford/#f27">How Green Was My Valley</a><span class="ch-note">A man looks back on his boyhood in a Welsh mining valley, his family&#39;s life and the changes that came to work in the mines.</span><span class="ch-who"><a href="../../../en/d/john-ford/">John Ford</a>　1941</span><span class="ch-where">South Wales valleys</span></li><li class="ch-card"><span class="ch-era">Set in　1887</span><a class="ch-title" href="../../../en/d/billy-wilder/#f21">The Private Life of Sherlock Holmes</a><span class="ch-note">In London in 1887, Holmes and Watson take up a woman&#39;s request to find her missing husband.</span><span class="ch-who"><a href="../../../en/d/billy-wilder/">Billy Wilder</a>　1970</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1890–1899</span><a class="ch-title" href="../../../en/d/ernst-lubitsch/#f13">Lady Windermere&#39;s Fan</a><span class="ch-note">In London society, young Lady Windermere begins to suspect that her husband is involved with a mysterious woman.</span><span class="ch-who"><a href="../../../en/d/ernst-lubitsch/">Ernst Lubitsch</a>　1925</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1890–1899</span><a class="ch-title" href="../../../en/d/otto-preminger/#f5">The Fan</a><span class="ch-note">In London society, a wife comes to suspect her husband&#39;s tie to another woman, and rumours begin to spread.</span><span class="ch-who"><a href="../../../en/d/otto-preminger/">Otto Preminger</a>　1949</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1890–1899</span><a class="ch-title" href="../../../en/d/arnaud-desplechin/#f2">Esther Kahn</a><span class="ch-note">In 1890s London, a girl from a poor Jewish family discovers the theatre and learns about feeling as she works to become an actress.</span><span class="ch-who"><a href="../../../en/d/arnaud-desplechin/">Arnaud Desplechin</a>　2000</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1890–1899</span><a class="ch-title" href="../../../en/d/christopher-nolan/#f4">The Prestige</a><span class="ch-note">In late-Victorian London, two magicians, divided by an accident on stage, compete with tricks meant to outdo each other.</span><span class="ch-who"><a href="../../../en/d/christopher-nolan/">Christopher Nolan</a>　2006</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1891</span><a class="ch-title" href="../../../en/d/guy-ritchie/#f5">Sherlock Holmes</a><span class="ch-note">In London in 1891, Holmes and Watson chase a mystery after a man who was hanged seems to have come back from the dead.</span><span class="ch-who"><a href="../../../en/d/guy-ritchie/">Guy Ritchie</a>　2009</span><span class="ch-where">London</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

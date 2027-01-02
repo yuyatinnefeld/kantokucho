@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ヌーヴェルヴァーグ（左岸派）｜仲間｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="文学と記録の目で、時間と記憶を編集した、セーヌ左岸の作り手たち。1950年代後半–1960年代。クリス・マルケル、アラン・レネ、アニエス・ヴァルダほか、4人の監督。">
+<link rel="canonical" href="https://kantokucho.com/ja/m/nouvelle-vague-rive-gauche/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/nouvelle-vague-rive-gauche/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/nouvelle-vague-rive-gauche/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ヌーヴェルヴァーグ（左岸派）｜仲間｜監督帳">
+<meta property="og:description" content="文学と記録の目で、時間と記憶を編集した、セーヌ左岸の作り手たち。1950年代後半–1960年代。クリス・マルケル、アラン・レネ、アニエス・ヴァルダほか、4人の監督。">
+<meta property="og:url" content="https://kantokucho.com/ja/m/nouvelle-vague-rive-gauche/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/" aria-current="page">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/m/nouvelle-vague-rive-gauche/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<p class="back"><a href="../">← 仲間の一覧</a></p>
+<section class="mv-hero" style="--g:#5B8DB8">
+  <p class="en" lang="en">French New Wave (Left Bank)</p>
+  <h1><span class="gdot"></span>ヌーヴェルヴァーグ（左岸派）</h1>
+  <p class="meta"><span>1950年代後半–1960年代</span><span>4人</span><span>出典: <a href="https://en.wikipedia.org/wiki/French_New_Wave" rel="noopener">Wikipedia</a></span></p>
+  <p class="about">文学と記録の目で、時間と記憶を編集した、セーヌ左岸の作り手たち</p>
+  <p class="history">カイエ誌の批評家出身の右岸派に対し、ドキュメンタリーや短編、編集の現場から映画に入った作り手たち。文学や現代美術と近く、記憶・時間・政治を、実験的な編集や時間軸の操作で語った。</p>
+  <p class="first"><span class="lbl">まずはこの一本</span>『<a href="../../d/alain-resnais/#f1+">二十四時間の情事</a>』（<a href="../../d/alain-resnais/">アラン・レネ</a>、1959）</p>
+  <div class="mv-detail">
+    <section><h3>生まれた経緯</h3><p>右岸派が『カイエ・デュ・シネマ』の批評から出たのに対し、左岸派は、短編、記録映画、編集の仕事から映画に入った。アニエス・ヴァルダの『ラ・ポワント・クールト』（1955年）が先がけとされ、アラン・レネの『二十四時間の情事』（1959年）などが続いた。</p><p>批評家リチャード・ラウドが、パリのセーヌ左岸に集まった彼らを「左岸派」と呼んだ。作家のマルグリット・デュラスやアラン・ロブ＝グリエが、脚本で加わり、文学や現代美術に近い映画になった。</p></section>
+    <section><h3>何が新しかったか</h3><ul><li>記憶、時間、戦争の傷を、映画の主題にした。</li><li>物語を時間の順に進めず、過去と現在が混ざり合う構成にした。</li><li>文学や、現代美術の考え方を、映画の中に取り入れた。</li></ul></section>
+    <section><h3>撮影・編集の技法</h3><ul><li>時間の順に並ばない編集と、過去と現在を行き来する構成。</li><li>語りの声（ナレーション）を、映像に重ねる。クリス・マルケルの『ラ・ジュテ』は、静止画だけでできている。</li><li>長い移動撮影。『去年マリエンバートで』は、ホテルの廊下を、ゆっくりとらえる。</li><li>ジャック・ドゥミの『シェルブールの雨傘』のように、台詞をすべて歌にした作品もある。</li></ul></section>
+  </div>
+  <dl class="mv-facts"><dt>主な舞台</dt><dd><a class="setting-tag" href="../../settings/#urban">都市</a></dd><dt>撮られた街</dt><dd><a class="place-tag" href="../../milieu/fr/#map:paris" title="パリを舞台にした作品">パリ 13</a><a class="place-tag" href="../../milieu/fr/#map:nantes" title="ナントを舞台にした作品">ナント 3</a><a class="place-tag" href="../../milieu/fr/#map:france-countryside" title="田舎・地方を舞台にした作品">田舎・地方 3</a><a class="place-tag" href="../../milieu/us/#map:los-angeles" title="ロサンゼルスを舞台にした作品">ロサンゼルス 2</a><a class="place-tag" href="../../milieu/pl/#map:auschwitz" title="アウシュヴィッツを舞台にした作品">アウシュヴィッツ 1</a><a class="place-tag" href="../../milieu/realm/#map:fairytale-kingdom" title="おとぎ話の王国を舞台にした作品">おとぎ話の王国 1</a></dd></dl>
+  <p class="mv-era-go"><a href="../../milieu/paris-1965-72/"><span class="k">この運動が生まれた時代を読む</span><span class="n">68年5月のパリ</span><span class="ar" aria-hidden="true">→</span></a></p>
+</section>
+<section style="--g:#5B8DB8"><h2 class="rule">監督</h2><p class="guide">この運動の核となった表現上の個性は『<a href="../../identity/#formalism">映画形式</a>・<a href="../../identity/#poetic">詩的映画表現</a>・<a href="../../identity/#social-critical">社会批評</a>』であり、その思想は以下の監督たちへ受け継がれました</p><ul class="people"><li>
+  <p class="ft"><a href="../../d/chris-marker/#f0+">『ラ・ジュテ』</a><a class="y" href="../../year/#1962">1962</a></p>
+  <p class="line" lang="ja">写真と声だけで、記憶の時間を旅する</p>
+  <p class="who"><a href="../../d/chris-marker/">クリス・マルケル</a><span class="sub">1921–2012 · フランス</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/alain-resnais/#f0+">『夜と霧』</a><a class="y" href="../../year/#1956">1956</a></p>
+  <p class="line" lang="ja">記憶と時間をばらして、もう一度編む</p>
+  <p class="who"><a href="../../d/alain-resnais/">アラン・レネ</a><span class="sub">1922–2014 · フランス</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/agnes-varda/#f0+">『ラ・ポワント・クールト』</a><a class="y" href="../../year/#1955">1955</a></p>
+  <p class="line" lang="ja">好奇心のまま街を歩き、拾ったものを映画にする</p>
+  <p class="who"><a href="../../d/agnes-varda/">アニエス・ヴァルダ</a><span class="sub">1928–2019 · フランス</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/jacques-demy/#f0+">『ローラ』</a><a class="y" href="../../year/#1961">1961</a></p>
+  <p class="line" lang="ja">パステルの港町で、すべての台詞を歌にする</p>
+  <p class="who"><a href="../../d/jacques-demy/">ジャック・ドゥミ</a><span class="sub">1931–1990 · フランス</span></p>
+</li></ul></section>
+<section><h2 class="rule">仲間どうしの線</h2><ul class="edges"><li><a href="../../d/jacques-demy/">ジャック・ドゥミ</a><span class="arr">→</span><a href="../../d/agnes-varda/">アニエス・ヴァルダ</a><span class="what">好きな50本にドゥミ作品を複数選んだ（夫婦でもある）</span></li><li><a href="../../d/chris-marker/">クリス・マルケル</a><span class="arr">↔</span><a href="../../d/alain-resnais/">アラン・レネ</a><span class="kind kind-work">共作 ↔</span><span class="what">ふたりで共同監督した</span></li></ul></section>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

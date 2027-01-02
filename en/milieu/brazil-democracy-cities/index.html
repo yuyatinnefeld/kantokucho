@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brazil After the Dictatorship: Cities and Violence｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="After military rule ended, films began to face the violence and inequality of Rio and São Paulo head-on.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/brazil-democracy-cities/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/brazil-democracy-cities/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/brazil-democracy-cities/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Brazil After the Dictatorship: Cities and Violence｜Milieu — Kantokuchō">
+<meta property="og:description" content="After military rule ended, films began to face the violence and inequality of Rio and São Paulo head-on.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/brazil-democracy-cities/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/brazil-democracy-cities/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../br/">Brazil</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1986</span><i></i><span>2016</span></div>
+  <h1>Brazil After the Dictatorship: Cities and Violence</h1>
+  <p class="ch-lead">After military rule ended, films began to face the violence and inequality of Rio and São Paulo head-on.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>A new constitution was promulgated on 5 October 1988. In 1989 the first direct presidential election in about thirty years took place.</p><p>In March 1990 the newly inaugurated President Collor closed the state film company Embrafilme, and the number of films fell sharply. Tax incentives under a 1993 law and other measures helped production return from the mid-1990s.</p><p>Police violence in the cities repeatedly made the news. On 2 October 1992 police entered the Carandiru prison in São Paulo, and 111 inmates died. On 23 July 1993 eight street youths were shot dead in front of the Candelária church in Rio.</p><p>On 12 June 2000 a bus was hijacked in Rio and the siege was broadcast live. Lula was elected president in 2002 and took office in January 2003. In 2008 Rio began placing permanent police units in its hillside communities under the Pacifying Police Units programme. In 2016 President Rousseff was removed from office.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1988</span><span class="ch-t">On 5 October a new constitution is promulgated <a class="ch-src" href="https://en.wikipedia.org/wiki/Constitution_of_Brazil" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1990</span><span class="ch-t">In March the Collor government closes the state film company Embrafilme <a class="ch-src" href="https://en.wikipedia.org/wiki/Embrafilme" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1992</span><span class="ch-t">On 2 October 111 inmates die at Carandiru prison in São Paulo <a class="ch-src" href="https://en.wikipedia.org/wiki/Carandiru_massacre" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1993</span><span class="ch-t">On 23 July eight street youths are shot dead in front of the Candelária church in Rio <a class="ch-src" href="https://en.wikipedia.org/wiki/Candel%C3%A1ria_massacre" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">2000</span><span class="ch-t">On 12 June a bus is hijacked in Rio and the siege is broadcast live <a class="ch-src" href="https://en.wikipedia.org/wiki/Bus_174_(film)" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">2002</span><span class="ch-t">Lula is elected president (takes office in January 2003) <a class="ch-src" href="https://en.wikipedia.org/wiki/2002_Brazilian_general_election" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">2008</span><span class="ch-t">The Pacifying Police Units begin in Rio&#39;s hillside communities <a class="ch-src" href="https://en.wikipedia.org/wiki/Pacifying_Police_Unit" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">2016</span><span class="ch-t">President Rousseff is removed from office <a class="ch-src" href="https://en.wikipedia.org/wiki/Impeachment_of_Dilma_Rousseff" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>The return of production came to be called the Retomada (resumption). <a href="../../../en/d/walter-salles/">Salles</a>&#39;s <a href="../../../en/d/walter-salles/#f1">Central Station</a> (1998) follows a woman who writes letters for others at a Rio station and a boy who has lost his mother, as they travel to the northeast.</p><p>In the 2000s more works faced the violence of the streets head-on. <a href="../../../en/d/joao-moreira-salles/">João Moreira Salles</a>&#39;s <a href="../../../en/d/joao-moreira-salles/#f0">News from a Personal War</a> (1999) records police, drug dealers and residents on a Rio hillside. <a href="../../../en/d/jose-padilha/">Padilha</a>&#39;s <a href="../../../en/d/jose-padilha/#f0">Bus 174</a> (2002) traces the 2000 bus hijacking through footage and testimony.</p><p>Others filmed São Paulo. <a href="../../../en/d/beto-brant/">Brant</a>&#39;s <a href="../../../en/d/beto-brant/#f2">The Trespasser</a> (2002) is about a construction firm&#39;s partners who hire a hitman to kill a colleague. <a href="../../../en/d/anna-muylaert/">Muylaert</a>&#39;s <a href="../../../en/d/anna-muylaert/#f2">The Second Mother</a> (2015) films the unseen lines between a live-in housekeeper and the family she works for in São Paulo. The style: real events and daily life as material, and a close, handheld eye on class divides.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>23 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1990–1999</span><a class="ch-title" href="../../../en/d/walter-salles/#f1">Central Station</a><span class="ch-note">A woman who writes letters at a Rio station sets off for the northeast with a boy who has lost his mother.</span><span class="ch-who"><a href="../../../en/d/walter-salles/">Walter Salles</a>　1998</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2000–2009</span><a class="ch-title" href="../../../en/d/jose-padilha/#f0">Bus 174</a><span class="ch-note">A documentary tracing the 2000 hijacking of a Rio bus, broadcast live, through footage and testimony.</span><span class="ch-who"><a href="../../../en/d/jose-padilha/">José Padilha</a>　2002</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　1992</span><a class="ch-title" href="../../../en/d/hector-babenco/#f4">Carandiru</a><span class="ch-note">A doctor starts an AIDS-prevention programme in São Paulo&#39;s huge prison and listens to the inmates.</span><span class="ch-who"><a href="../../../en/d/hector-babenco/">Héctor Babenco</a>　2003</span><span class="ch-where">São Paulo</span></li><li class="ch-card"><span class="ch-era">Set in　1990–1999</span><a class="ch-title" href="../../../en/d/joao-moreira-salles/#f0">News from a Personal War</a><span class="ch-note">A documentary in which police, drug dealers and residents of a Rio hillside speak about the violence.</span><span class="ch-who"><a href="../../../en/d/joao-moreira-salles/">João Moreira Salles</a>　1999</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2000–2009</span><a class="ch-title" href="../../../en/d/beto-brant/#f2">The Trespasser</a><span class="ch-note">Two partners in a São Paulo construction firm hire a hitman to get rid of a third.</span><span class="ch-who"><a href="../../../en/d/beto-brant/">Beto Brant</a>　2002</span><span class="ch-where">São Paulo</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/anna-muylaert/#f2">The Second Mother</a><span class="ch-note">A live-in housekeeper in São Paulo is visited by the daughter she left behind years ago.</span><span class="ch-who"><a href="../../../en/d/anna-muylaert/">Anna Muylaert</a>　2015</span><span class="ch-where">São Paulo</span></li></ul>
+  <details class="ch-more"><summary>Show the other 17</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1984–1994</span><a class="ch-title" href="../../../en/d/asif-kapadia/#f1">Senna</a><span class="ch-note">A documentary of 1984–94, tracing the Brazilian F1 driver Ayrton Senna through archive footage.</span><span class="ch-who"><a href="../../../en/d/asif-kapadia/">Asif Kapadia</a>　2010</span><span class="ch-where">São Paulo, Monte Carlo</span></li><li class="ch-card"><span class="ch-era">Set in　1997</span><a class="ch-title" href="../../../en/d/jose-padilha/#f1">Elite Squad</a><span class="ch-note">In Rio in 1997, a special-police captain looks for a successor before his child is born.</span><span class="ch-who"><a href="../../../en/d/jose-padilha/">José Padilha</a>　2007</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2000–2009</span><a class="ch-title" href="../../../en/d/eduardo-coutinho/#f4">Edifício Master</a><span class="ch-note">A documentary of residents&#39; stories, recorded in a Copacabana apartment building in Rio.</span><span class="ch-who"><a href="../../../en/d/eduardo-coutinho/">Eduardo Coutinho</a>　2002</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2000–2009</span><a class="ch-title" href="../../../en/d/sergio-machado/#f1">Lower City</a><span class="ch-note">Two friends in the port of Salvador meet the same woman, and a love triangle forms.</span><span class="ch-who"><a href="../../../en/d/sergio-machado/">Sérgio Machado</a>　2005</span><span class="ch-where">Salvador</span></li><li class="ch-card"><span class="ch-era">Set in　2000–2009</span><a class="ch-title" href="../../../en/d/beto-brant/#f3">Delicate Crime</a><span class="ch-note">A São Paulo theatre critic meets a model with one leg and is strongly drawn to her.</span><span class="ch-who"><a href="../../../en/d/beto-brant/">Beto Brant</a>　2005</span><span class="ch-where">São Paulo</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/kleber-mendonca-filho/#f0">Neighbouring Sounds</a><span class="ch-note">Men who sell security arrive on a street in Recife, and unease spreads through the residents&#39; lives.</span><span class="ch-who"><a href="../../../en/d/kleber-mendonca-filho/">Kleber Mendonça Filho</a>　2012</span><span class="ch-where">Recife</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/sergio-machado/#f3">The Violin Teacher</a><span class="ch-note">A violinist who fails an audition takes a job teaching at a school in a poor district of São Paulo.</span><span class="ch-who"><a href="../../../en/d/sergio-machado/">Sérgio Machado</a>　2015</span><span class="ch-where">São Paulo</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/kleber-mendonca-filho/#f1">Aquarius</a><span class="ch-note">A retired music critic in an old seaside flat in Recife refuses a construction company&#39;s offer to buy it.</span><span class="ch-who"><a href="../../../en/d/kleber-mendonca-filho/">Kleber Mendonça Filho</a>　2016</span><span class="ch-where">Recife</span></li><li class="ch-card"><span class="ch-era">Set in　1971 / 1996 / 2014</span><a class="ch-title" href="../../../en/d/walter-salles/#f7">I&#39;m Still Here</a><span class="ch-note">In Brazil in 1971 under the military regime, a woman whose husband is taken away and disappears fights for the truth.</span><span class="ch-who"><a href="../../../en/d/walter-salles/">Walter Salles</a>　2024</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　1990</span><a class="ch-title" href="../../../en/d/walter-salles/#f0">Foreign Land</a><span class="ch-note">In 1990, as Brazilians&#39; savings are frozen, a young man from São Paulo travels to Portugal.</span><span class="ch-who"><a href="../../../en/d/walter-salles/">Walter Salles</a>　1995</span><span class="ch-where">São Paulo, Lisbon</span></li><li class="ch-card"><span class="ch-era">Set in　1990–1999</span><a class="ch-title" href="../../../en/d/carlos-diegues/#f8">Orfeu</a><span class="ch-note">Before Carnival in Rio, a young man from a hillside community falls in love in the pattern of the Orpheus myth.</span><span class="ch-who"><a href="../../../en/d/carlos-diegues/">Carlos Diegues</a>　1999</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　1990–1999</span><a class="ch-title" href="../../../en/d/eduardo-coutinho/#f2">Santo Forte</a><span class="ch-note">Residents of a Rio hillside speak to the camera about their faith and what they have seen.</span><span class="ch-who"><a href="../../../en/d/eduardo-coutinho/">Eduardo Coutinho</a>　1999</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2000</span><a class="ch-title" href="../../../en/d/eduardo-coutinho/#f3">Babilônia 2000</a><span class="ch-note">A documentary of residents of a Rio hillside, recorded around the turn of the year 2000.</span><span class="ch-who"><a href="../../../en/d/eduardo-coutinho/">Eduardo Coutinho</a>　2000</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2000–2009</span><a class="ch-title" href="../../../en/d/walter-salles/#f5">Linha de Passe</a><span class="ch-note">A housekeeper in São Paulo and her four sons, each looking for a way out of the life they have.</span><span class="ch-who"><a href="../../../en/d/walter-salles/">Walter Salles</a>　2008</span><span class="ch-where">São Paulo</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/jose-padilha/#f2">Elite Squad: The Enemy Within</a><span class="ch-note">A former special-police captain in a senior Rio security post faces the ties between police, politicians and militias.</span><span class="ch-who"><a href="../../../en/d/jose-padilha/">José Padilha</a>　2010</span><span class="ch-where">Rio de Janeiro</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/sergio-machado/#f2">The Two Deaths of Quincas Wateryell</a><span class="ch-note">In Salvador a man who left his family dies, and his relatives and bar friends fight over the body.</span><span class="ch-who"><a href="../../../en/d/sergio-machado/">Sérgio Machado</a>　2010</span><span class="ch-where">Salvador</span></li><li class="ch-card"><span class="ch-era">Set in　2010–2019</span><a class="ch-title" href="../../../en/d/anna-muylaert/#f3">Don&#39;t Call Me Son</a><span class="ch-note">A teenager in São Paulo learns that he was taken from another family as a baby.</span><span class="ch-who"><a href="../../../en/d/anna-muylaert/">Anna Muylaert</a>　2016</span><span class="ch-where">São Paulo</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

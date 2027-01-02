@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Cuban Revolution and After｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="From the eve of the revolution to the socialist years. Cinema filmed a changing Havana and the people left behind.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/cuban-revolution/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/cuban-revolution/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/cuban-revolution/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="The Cuban Revolution and After｜Milieu — Kantokuchō">
+<meta property="og:description" content="From the eve of the revolution to the socialist years. Cinema filmed a changing Havana and the people left behind.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/cuban-revolution/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/cuban-revolution/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../cu/">Cuba</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1953</span><i></i><span>1989</span></div>
+  <h1>The Cuban Revolution and After</h1>
+  <p class="ch-lead">From the eve of the revolution to the socialist years. Cinema filmed a changing Havana and the people left behind.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>On 26 July 1953 Fidel Castro and others attacked a barracks at Santiago de Cuba and failed. They fled to Mexico, and in 1956 returned to Cuba to begin a war in the mountains.</p><p>On 1 January 1959 the dictator Batista left the country and the revolution won. In April 1961 exiles backed by the United States landed at the Bay of Pigs and were beaten back. Around this time Castro declared the country socialist.</p><p>In October 1962 the Soviet plan to place missiles in Cuba brought the United States and the Soviet Union close to nuclear war (the Cuban Missile Crisis).</p><p>After the revolution the national film institute (ICAIC) was created and film became a state affair. In 1980 many people left by boat for the United States from the port of Mariel.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1953</span><span class="ch-t">On 26 July Castro and others attack the Moncada Barracks at Santiago de Cuba <a class="ch-src" href="https://en.wikipedia.org/wiki/Moncada_Barracks" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1959</span><span class="ch-t">On 1 January Batista leaves the country and the revolution wins. The national film institute ICAIC is created <a class="ch-src" href="https://en.wikipedia.org/wiki/Cuban_Revolution" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1961</span><span class="ch-t">In April the landing at the Bay of Pigs fails <a class="ch-src" href="https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1962</span><span class="ch-t">In October the Cuban Missile Crisis <a class="ch-src" href="https://en.wikipedia.org/wiki/Cuban_Missile_Crisis" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1980</span><span class="ch-t">Many people leave for the United States by boat from the port of Mariel <a class="ch-src" href="https://en.wikipedia.org/wiki/Mariel_boatlift" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>Film turned to both before and after the revolution. <a href="../../../en/d/carol-reed/">Reed</a>&#39;s <a href="../../../en/d/carol-reed/#f13">Our Man in Havana</a> (1959) films pre-revolutionary Havana through English eyes. <a href="../../../en/d/mikhail-kalatozov/">Kalatozov</a>&#39;s <a href="../../../en/d/mikhail-kalatozov/#f6">I Am Cuba</a> (1964), a Soviet–Cuban co-production, films pre-revolutionary Cuba with a dazzling camera. <a href="../../../en/d/francis-ford-coppola/">Coppola</a>&#39;s <a href="../../../en/d/francis-ford-coppola/#f5">The Godfather Part II</a> (1974) films Havana on the night of the revolution from the American side.</p><p>Cuban filmmakers filmed life after the revolution, doubts included. <a href="../../../en/d/tomas-gutierrez-alea/">Alea</a>&#39;s <a href="../../../en/d/tomas-gutierrez-alea/#f2">Memories of Underdevelopment</a> (1968) follows a middle-class man who stays behind, and <a href="../../../en/d/tomas-gutierrez-alea/#f5">Strawberry and Chocolate</a> (1993) follows a friendship between a student and a gay man in Havana in 1979. <a href="../../../en/d/sara-gomez/">Gómez</a>&#39;s <a href="../../../en/d/sara-gomez/#f0">One Way or Another</a> (1977) films the gap between the people of a poor neighbourhood and the revolution. The styles run through outside views of the eve of revolution, the national cinema that ICAIC supported, and doubts about the revolution.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>16 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1961–1962</span><a class="ch-title" href="../../../en/d/tomas-gutierrez-alea/#f2">Memories of Underdevelopment</a><span class="ch-note">In 1961, a middle-class man who stays on after the revolution lives watching the city and people of Havana.</span><span class="ch-who"><a href="../../../en/d/tomas-gutierrez-alea/">Tomás Gutiérrez Alea</a>　1968</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1950–1959</span><a class="ch-title" href="../../../en/d/mikhail-kalatozov/#f6">I Am Cuba</a><span class="ch-note">Traces pre-revolutionary Cuba through four stories, of a Havana girl, a sugarcane farmer, a student and others.</span><span class="ch-who"><a href="../../../en/d/mikhail-kalatozov/">Mikhail Kalatozov</a>　1964</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1979</span><a class="ch-title" href="../../../en/d/tomas-gutierrez-alea/#f5">Strawberry and Chocolate</a><span class="ch-note">In Havana in 1979, a Party-member student befriends a gay man who loves the arts.</span><span class="ch-who"><a href="../../../en/d/tomas-gutierrez-alea/">Tomás Gutiérrez Alea</a>　1993</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1970–1979</span><a class="ch-title" href="../../../en/d/sara-gomez/#f0">One Way or Another</a><span class="ch-note">In a poor neighbourhood of Havana, a woman teacher and a factory worker meet and face the gaps in their lives.</span><span class="ch-who"><a href="../../../en/d/sara-gomez/">Sara Gómez</a>　1977</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1901–1925 / 1958–1959</span><a class="ch-title" href="../../../en/d/francis-ford-coppola/#f6">The Godfather Part II</a><span class="ch-note">The film moves between the New York of the young Vito Corleone and the 1950s, when Michael runs the family organisation.</span><span class="ch-who"><a href="../../../en/d/francis-ford-coppola/">Francis Ford Coppola</a>　1974</span><span class="ch-where">New York, Sicily, Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1950–1959</span><a class="ch-title" href="../../../en/d/carol-reed/#f13">Our Man in Havana</a><span class="ch-note">In pre-revolutionary Havana, an English vacuum-cleaner salesman is recruited by an intelligence service and sends false reports.</span><span class="ch-who"><a href="../../../en/d/carol-reed/">Carol Reed</a>　1959</span><span class="ch-where">Havana</span></li></ul>
+  <details class="ch-more"><summary>Show the other 10</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1895 / 1932 / 1960</span><a class="ch-title" href="../../../en/d/humberto-solas/#f0">Lucía</a><span class="ch-note">In three eras of Cuba, three women of the same name each face love and their time.</span><span class="ch-who"><a href="../../../en/d/humberto-solas/">Humberto Solás</a>　1968</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1956</span><a class="ch-title" href="../../../en/d/fernando-perez/#f1">Hello Hemingway</a><span class="ch-note">In 1956, Larita, a 16-year-old near Havana, hopes for an American scholarship and reads Hemingway.</span><span class="ch-who"><a href="../../../en/d/fernando-perez/">Fernando Pérez</a>　1990</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1956–1958</span><a class="ch-title" href="../../../en/d/fernando-perez/#f0">Clandestinos</a><span class="ch-note">In 1956–58, two members of an underground group against Batista print leaflets and fall in love.</span><span class="ch-who"><a href="../../../en/d/fernando-perez/">Fernando Pérez</a>　1987</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1979 / 1980</span><a class="ch-title" href="../../../en/d/julian-schnabel/#f1">Before Night Falls</a><span class="ch-note">The Cuban writer Reinaldo Arenas lives in the post-revolutionary country, struggling over his writing and his freedom.</span><span class="ch-who"><a href="../../../en/d/julian-schnabel/">Julian Schnabel</a>　2000</span><span class="ch-where">Havana, New York</span></li><li class="ch-card"><span class="ch-era">Set in　1956–1959 / 1964</span><a class="ch-title" href="../../../en/d/steven-soderbergh/#f17">Che: Part One</a><span class="ch-note">In 1956, Guevara enters the Cuban mountains and fights Batista&#39;s government alongside Castro.</span><span class="ch-who"><a href="../../../en/d/steven-soderbergh/">Steven Soderbergh</a>　2008</span><span class="ch-where">Countryside, New York</span></li><li class="ch-card"><span class="ch-era">Set in　1958</span><a class="ch-title" href="../../../en/d/richard-lester/#f6">Cuba</a><span class="ch-note">In pre-revolutionary Havana, a former British major is hired to train Batista&#39;s army.</span><span class="ch-who"><a href="../../../en/d/richard-lester/">Richard Lester</a>　1979</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1958</span><a class="ch-title" href="../../../en/d/sydney-pollack/#f6">Havana</a><span class="ch-note">A gambler who comes to pre-revolutionary Havana meets a woman.</span><span class="ch-who"><a href="../../../en/d/sydney-pollack/">Sydney Pollack</a>　1990</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1960–1969</span><a class="ch-title" href="../../../en/d/tomas-gutierrez-alea/#f1">Death of a Bureaucrat</a><span class="ch-note">A family trying to recover a dead model worker&#39;s labour card from his grave runs into bureaucratic red tape.</span><span class="ch-who"><a href="../../../en/d/tomas-gutierrez-alea/">Tomás Gutiérrez Alea</a>　1966</span><span class="ch-where">Havana</span></li><li class="ch-card"><span class="ch-era">Set in　1962</span><a class="ch-title" href="../../../en/d/alfred-hitchcock/#f51">Topaz</a><span class="ch-note">In 1962, over intelligence about missiles in Cuba, a French agent follows Soviet moves.</span><span class="ch-who"><a href="../../../en/d/alfred-hitchcock/">Alfred Hitchcock</a>　1969</span><span class="ch-where">Washington D.C., Havana, Paris, Copenhagen</span></li><li class="ch-card"><span class="ch-era">Set in　1980–1989</span><a class="ch-title" href="../../../en/d/tomas-gutierrez-alea/#f4">Up to a Certain Point</a><span class="ch-note">A screenwriter making a film about the machismo of dockworkers falls in love with a woman who works at the port.</span><span class="ch-who"><a href="../../../en/d/tomas-gutierrez-alea/">Tomás Gutiérrez Alea</a>　1983</span><span class="ch-where">Havana</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

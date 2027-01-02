@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アピチャッポン・ウィーラセタクン｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="アピチャッポン・ウィーラセタクン（1970–）。タイの映画監督。代表作：トロピカル・マラディ、ブンミおじさんの森、MEMORIA メモリア。ジャングルの闇と精霊のそばで、観客を眠らせる">
+<link rel="canonical" href="https://kantokucho.com/ja/d/apichatpong-weerasethakul/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/apichatpong-weerasethakul/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/apichatpong-weerasethakul/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="アピチャッポン・ウィーラセタクン｜監督帳">
+<meta property="og:description" content="アピチャッポン・ウィーラセタクン（1970–）。タイの映画監督。代表作：トロピカル・マラディ、ブンミおじさんの森、MEMORIA メモリア。ジャングルの闇と精霊のそばで、観客を眠らせる">
+<meta property="og:url" content="https://kantokucho.com/ja/d/apichatpong-weerasethakul/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-2.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"アピチャッポン・ウィーラセタクン","alternateName":"Apichatpong Weerasethakul","jobTitle":"映画監督","url":"https://kantokucho.com/ja/d/apichatpong-weerasethakul/","description":"アピチャッポン・ウィーラセタクン（1970–）。タイの映画監督。代表作：トロピカル・マラディ、ブンミおじさんの森、MEMORIA メモリア。ジャングルの闇と精霊のそばで、観客を眠らせる","birthDate":"1970","nationality":"タイ","sameAs":["https://www.wikidata.org/wiki/Q445198"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"監督帳","item":"https://kantokucho.com/ja/"},{"@type":"ListItem","position":2,"name":"アピチャッポン・ウィーラセタクン","item":"https://kantokucho.com/ja/d/apichatpong-weerasethakul/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/d/apichatpong-weerasethakul/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en">APICHATPONG WEERASETHAKUL</p>
+  <div class="kan-dir-row"><h1>アピチャッポン・ウィーラセタクン</h1><button type="button" class="kan-dir" data-d="apichatpong-weerasethakul" data-dja="アピチャッポン・ウィーラセタクン" data-den="Apichatpong Weerasethakul" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="ja">ジャングルの闇と精霊のそばで、観客を眠らせる</p>
+  <p class="director-theme-sentence" lang="ja">自然、記憶、時間、死、夢などを主題に作品を手がけています。</p>
+  <figure class="director-photo p7"><img src="../../../assets/images/pic-7.svg" alt="" width="1043" height="1449" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>この監督から、旅に出よう。</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="監督を知る → 作品を知る → さらに深く → 次の旅へ">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">監督を知る</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">作品を知る</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">さらに深く</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">次の旅へ</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">生没</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">タイ</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1970–</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">約57歳</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">ジャンル</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../ja/genres/#drama">ドラマ</a><a class="genre-tag" href="../../../ja/genres/#fantasy">ファンタジー</a><a class="genre-tag" href="../../../ja/genres/#mystery">ミステリー</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">代表作</span><div class="profile-representative-list"><a href="#f3">トロピカル・マラディ</a><a href="#f5">ブンミおじさんの森</a><a href="#f7">MEMORIA メモリア</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">最高賞</span><ul class="profile-awards"><li><a class="award" href="../../../ja/awards/#cannes">パルム・ドール</a><span>2010</span><span>ブンミおじさんの森</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>建築から映画へ</h3><p>コンケン大学で建築を学び、のちに、シカゴ美術館附属美術大学で、映画制作の美術修士号（MFA）を取った。学位の年は、学士が1994年、修士が1997年。シカゴでは、専攻と学校を変えた。『真昼の不思議な物体』（2000）が、最初の長編で、短編の実験から育った、最も控えめな長編とされる。 <a class="story-src" href="https://www.sensesofcinema.com/2018/great-directors/apichatpong-weerasethakul/" rel="noopener">出典</a></p></section><section><h3>眠りと夢</h3><p>『ブンミおじさんの森』の前から、村人たちの眠りを記録する活動を始めた。本人は、よく夢を書きとめた、と話している。眠りは、現実に向きあえないとき、別の現実を探す手段だとも言う。『光の墓』（2015）は、故郷のコーンケーンで、すべて撮った、ホームムービーのような映画で、「初めての映画のように」撮ったと話している。 <a class="story-src" href="https://www.festival-cannes.com/en/2015/un-certain-regard-cemetery-of-splendour-interview-with-apichatpong-weerasethakul/" rel="noopener">出典</a></p></section><section><h3>『ブンミおじさんの森』</h3><p>『ブンミおじさんの森』は、2010年のカンヌで、パルム・ドールを受けた。「プリミティブ」という、複数のメディアにまたがる美術企画の一部として作られた。関連する短編『Phantoms of Nabua』（2009）は、1965年に、タイ軍が、ラオス国境近くのナブアの村で、共産主義の共感者を殺した、暴力の出来事を描く。 <a class="story-src" href="https://www.criterion.com/current/posts/8091-apichatpong-weerasethakul-s-cinema-of-now" rel="noopener">出典</a></p></section><section><h3>『光の墓』と『メモリア』</h3><p>『光の墓』（2015）は、眠り病にかかった兵士のための、一時的な診療所を舞台に、2人の女性のボランティアを中心に描く。『メモリア』（2021）は、コロンビアで撮った、タイの外での初の長編で、ティルダ・スウィントンが出て、カンヌの審査員賞を、ナダヴ・ラピドの『Ahed’s Knee』と分けた。 <a class="story-src" href="https://www.festival-cannes.com/en/2015/un-certain-regard-cemetery-of-splendour-interview-with-apichatpong-weerasethakul/" rel="noopener">出典</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">作品でたどる</h3>
+    <div class="deep-lead"><span>作品とフィルモグラフィー · 8本 ·</span><details class="work-scope"><summary><span>監督した長編を載せています</span><i class="work-scope-q" role="img" aria-label="この一覧について">?</i></summary><p>短編・オムニバスの一編・テレビ作品は載せません（短編を中心に撮る監督をのぞく）。脚本・原案・製作・総合監督だけで関わった作品も載せません。</p></details></div>
+    
+    <dl class="works-facts"><dt>舞台</dt><dd><a class="place-tag" href="../../../ja/milieu/th/#map:khon-kaen" title="コーンケンを舞台にした作品">コーンケン</a><a class="place-tag" href="../../../ja/milieu/th/#map:thailand-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a><a class="place-tag" href="../../../ja/milieu/co/#map:bogota" title="ボゴタを舞台にした作品">ボゴタ</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#2000" title="同じ年のほかの映画">2000</a>
+    <div><p class="title solo">真昼の不思議な物体<span class="orig" lang="en">Mysterious Object at Noon</span></p></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#2002" title="同じ年のほかの映画">2002</a>
+    <div><p class="title solo">ブリスフリー・ユアーズ<span class="orig" lang="en">Blissfully Yours</span></p></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#2003" title="同じ年のほかの映画">2003</a>
+    <div><p class="title solo">アイアン・プッシーの大冒険<span class="orig" lang="en">The Adventure of Iron Pussy</span><span class="co">共同監督： Michael Shaowanasai</span></p></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#2004" title="同じ年のほかの映画">2004</a>
+    <div><p class="title solo">トロピカル・マラディ<span class="orig" lang="en">Tropical Malady</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/th/?e=2000" title="物語の年">2000s</a><a class="place-tag" href="../../../ja/milieu/th/?e=2000#map:thailand-countryside" title="田舎・地方を舞台にした作品">田舎・地方</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#2006" title="同じ年のほかの映画">2006</a>
+    <div><p class="title solo">世紀の光<span class="orig" lang="en">Syndromes and a Century</span></p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#2010" title="同じ年のほかの映画">2010</a>
+    <div><p class="title solo">ブンミおじさんの森<span class="orig" lang="en">Uncle Boonmee Who Can Recall His Past Lives</span><a class="award" href="../../../ja/awards/#cannes">パルム・ドール</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="place-tag" href="../../../ja/milieu/th/#map:khon-kaen" title="コーンケンを舞台にした作品">コーンケン</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#2015" title="同じ年のほかの映画">2015</a>
+    <div><p class="title solo">光りの墓<span class="orig" lang="en">Cemetery of Splendour</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/th/?e=2010" title="物語の年">2010s</a><a class="place-tag" href="../../../ja/milieu/th/?e=2010#map:khon-kaen" title="コーンケンを舞台にした作品">コーンケン</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2020s</h4>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#2021" title="同じ年のほかの映画">2021</a>
+    <div><p class="title solo">MEMORIA メモリア<span class="orig" lang="en">Memoria</span><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="作品の説明と、舞台・時代を見る" title="作品の説明と、舞台・時代を見る">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">舞台</span><a class="era-tag" href="../../../ja/milieu/co/?e=2020" title="物語の年">2020s</a><a class="place-tag" href="../../../ja/milieu/co/?e=2020#map:bogota" title="ボゴタを舞台にした作品">ボゴタ</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="章の目次"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>章 1</span>系譜</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>章 2</span>作家性</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>章 3</span>仲間と時代</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>系譜</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">他の監督から受け継いだもの</h4><div id="lineage"><section class="lg-map" aria-label="他の監督から受け継いだもの"><div class="lg-col lg-in"><h5 class="lg-col-h">影響を受けた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/oshima-nagisa/">大島渚</a><span class="lg-sub">日本</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">少年 <small>1969</small></span></p><p class="lg-text">自ら選んだ特集に、大島渚の少年を入れた。</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/8137-apichatpong-weerasethakul-selects" rel="noopener" target="_blank" title="Criterion">出典</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/chantal-akerman/">シャンタル・アケルマン</a><span class="lg-sub">ベルギー</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">囚われの女 <small>2000</small></span></p><p class="lg-text">自ら選んだ特集に、アケルマンの囚われの女を入れた。</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/8137-apichatpong-weerasethakul-selects" rel="noopener" target="_blank" title="Criterion">出典</a></article><details class="lg-rest"><summary>他の1人</summary><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/abbas-kiarostami/">アッバス・キアロスタミ</a><span class="lg-sub">イラン</span></div><div class="lg-body"><p class="lg-text">キアロスタミやツァイ・ミンリャンの後を追っていると語る。ただし、誰かのように撮るのが健全かは分からないとも述べている。</p></div><a class="lg-srcl" href="https://www.screenslate.com/articles/freedom-different-way-interview-apichatpong-weerasethakul" rel="noopener" target="_blank" title="Screen Slate">出典</a></article></details></div><div class="lg-self"><strong>アピチャッポン・ウィーラセタクン</strong><span class="lg-self-meta">タイ ／ 1970–</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">影響を与えた監督</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/aditya-assarat/">アディティヤ・アサラット</a><span class="lg-sub">タイ</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">ワンダフル・タウン</span></p><p class="lg-text">アピチャッポンの影響がはっきり見えると評される</p></div><a class="lg-srcl" href="https://mubi.com/en/notebook/posts/now-in-theaters-wonderful-town-assarat-thailand" rel="noopener" target="_blank" title="MUBI Notebook">出典</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/anocha-suwichakornpong/">アノーチャ・スウィチャーゴーンポン</a><span class="lg-sub">タイ</span></div><div class="lg-body"><p class="lg-text">批評家は、アピチャッポンの流れに置く</p></div><a class="lg-srcl" href="https://www.filmcomment.com/locarno-interview-anocha-suwichakornpong/" rel="noopener" target="_blank" title="Film Comment">出典</a></article><details class="lg-rest"><summary>他の1人</summary><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../ja/d/davy-chou/">ダヴィ・シュー</a><span class="lg-sub">カンボジア</span></div><div class="lg-body"><p class="lg-text">自分を刺激した、近代アジア映画の作家として名前を挙げた</p></div><a class="lg-srcl" href="https://www.festival-cannes.com/en/2023/encounter-with-davy-chou-member-of-the-un-certain-regard-jury/" rel="noopener" target="_blank" title="Festival de Cannes">出典</a></article></details></div></section><a class="lg-go" href="../../../ja/roots/?graph=1#apichatpong-weerasethakul"><strong>系譜の図で、もっとたどる</strong><span>気になったら、系譜ページで、この監督の前後の線を図で見られます。</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>作家性</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">表現上の個性</span><div class="id-chips"><a class="id-chip own" href="../../../ja/identity/#poetic" aria-expanded="false" data-n="903人中252人" data-name="詩的映画表現" data-go="「詩的映画表現」のページへ →" data-desc="筋の説明だけに頼らず、映像、音、時間のリズムや反復するイメージから、感覚的な意味を生みます。">詩的映画表現<small class="id-n">252人</small></a><a class="id-chip own" href="../../../ja/identity/#surrealism" aria-expanded="true" data-n="903人中99人" data-name="超現実主義" data-go="「超現実主義」のページへ →" data-desc="夢の論理や意外な連想を使い、現実の見え方や隠れた欲望を揺さぶります。奇妙さそのものより、イメージ同士の結びつきが大切です。">超現実主義<small class="id-n">99人</small></a><a class="id-chip own" href="../../../ja/identity/#minimalism" aria-expanded="false" data-n="903人中104人" data-name="ミニマリズム" data-go="「ミニマリズム」のページへ →" data-desc="説明や演出を抑え、沈黙、反復、長い時間、余白、簡素な構図に意味を担わせます。">ミニマリズム<small class="id-n">104人</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">超現実主義</strong> <span class="id-desc-n">903人中99人</span><p class="id-desc-p">夢の論理や意外な連想を使い、現実の見え方や隠れた欲望を揺さぶります。奇妙さそのものより、イメージ同士の結びつきが大切です。</p><a href="../../../ja/identity/#surrealism">「超現実主義」のページへ →</a></div>
+    <p class="style-sentence"><span class="style-pos">孤高の作家</span> 特定の運動（Movement）に属さず、詩的映画表現・超現実主義・ミニマリズムを軸に独自の美学を築いた孤高の作家</p>
+    <details class="deep-more style-fold" open><summary>すべて見る</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">テーマ</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/themes/#nature">自然</a><a class="setting-tag" href="../../../ja/themes/#memory">記憶</a><a class="setting-tag" href="../../../ja/themes/#time">時間</a><a class="setting-tag" href="../../../ja/themes/#death">死</a><a class="setting-tag" href="../../../ja/themes/#dream">夢</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">世界観</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../ja/settings/#rural">農村</a><a class="setting-tag" href="../../../ja/settings/#urban">都市</a><a class="setting-tag" href="../../../ja/settings/#wilderness">荒野・砂漠</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">同じ指紋の監督<small>詩的映画表現 × 記憶 × 時間</small></h4><p class="fp-lead">影響の線ではなく、同じタグが重なる監督。時代も国もちがっても、同じことを撮っている人たち。</p><div class="fp-grid"><a class="fp-card" href="../../../ja/d/andrei-tarkovsky/"><span class="fp-c">ソ連</span><strong>アンドレイ・タルコフスキー</strong><span class="fp-o">Andrei Tarkovsky</span><span class="fp-s">詩的映画表現・超現実主義 が重なる →</span></a><a class="fp-card" href="../../../ja/d/david-lowery/"><span class="fp-c">アメリカ</span><strong>デヴィッド・ロウリー</strong><span class="fp-o">David Lowery</span><span class="fp-s">詩的映画表現・ミニマリズム が重なる →</span></a><a class="fp-card" href="../../../ja/d/bi-gan/"><span class="fp-c">中国</span><strong>ビー・ガン</strong><span class="fp-o">Bi Gan</span><span class="fp-s">詩的映画表現・超現実主義 が重なる →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>仲間と時代</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">2000年の世界</h4><p class="deep-lead">最初の長編を撮った年</p><div class="era-card"><span class="era-year" aria-hidden="true">2000</span><ul class="era-list deep-era"><li><a href="../../../ja/d/wong-kar-wai/">花様年華</a><span>ウォン・カーウァイ</span></li><li><a href="../../../ja/d/edward-yang/">ヤンヤン 夏の想い出</a><span>エドワード・ヤン</span></li><li><a href="../../../ja/d/lars-von-trier/">ダンサー・イン・ザ・ダーク</a><span>ラース・フォン・トリアー</span></li><li><a href="../../../ja/d/ang-lee/">グリーン・デスティニー</a><span>アン・リー</span></li></ul></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="apichatpong-weerasethakul" data-lang="ja" data-t="{&quot;heading&quot;:&quot;並べて比べる&quot;,&quot;lead&quot;:&quot;監督を一人選ぶと、アピチャッポン・ウィーラセタクンと並べて比べられます。&quot;,&quot;find&quot;:&quot;監督を探す&quot;,&quot;none&quot;:&quot;見つかりません&quot;,&quot;clear&quot;:&quot;選びなおす&quot;,&quot;lede&quot;:&quot;緑のタグは、選んだ全員に共通。黄色のタグは、一部の人に共通です。&quot;,&quot;rows&quot;:[&quot;国・生年&quot;,&quot;ジャンル&quot;,&quot;形式&quot;,&quot;テーマ&quot;,&quot;表現上の個性&quot;,&quot;世界観&quot;,&quot;代表作品&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">比べると面白い監督</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">アッバス・キアロスタミ</span><span class="cmp-rec-k">師弟</span><p class="cmp-rec-why">アピチャッポン・ウィーラセタクンはアッバス・キアロスタミから影響を受けた：自分もキアロスタミやツァイ・ミンリャンの後を追っていると語った</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="abbas-kiarostami">比べる</button><a class="cmp-rec-go" href="../abbas-kiarostami/">監督ページ</a></div></li><li><span class="cmp-rec-n">デヴィッド・リンチ</span><span class="cmp-rec-k">同じ棚</span><p class="cmp-rec-why">同じ棚「夢うつつ」に入り、ジャンルも通じる：ドラマ</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="david-lynch">比べる</button><a class="cmp-rec-go" href="../david-lynch/">監督ページ</a></div></li><li><span class="cmp-rec-n">ペンエーグ・ラッタナルアーン</span><span class="cmp-rec-k">同世代・ちがう作風</span><p class="cmp-rec-why">同じタイ、1960年代生まれ。夢・ドラマを撮るが、作風のタグは重ならない（詩的映画表現・超現実主義／不条理主義・実存主義）</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="pen-ek-ratanaruang">比べる</button><a class="cmp-rec-go" href="../pen-ek-ratanaruang/">監督ページ</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">次に会う監督</h3>
+      <p class="next-lead">『アピチャッポン・ウィーラセタクン』から、次に進む道を選びます。</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">いま</span><strong>アピチャッポン・ウィーラセタクン</strong></li><li><a href="../../../ja/d/abbas-kiarostami/"><span class="next-category">影響を受けた監督</span><strong>アッバス・キアロスタミ</strong><span class="nl" lang="ja">ジグザグの坂道を、車の窓から見つめる</span><span class="next-go">会いに行く</span></a></li><li><a href="../../../ja/d/anocha-suwichakornpong/"><span class="next-category">影響を与えた監督</span><strong>アノーチャ・スウィチャーゴーンポン</strong><span class="nl" lang="ja">タイの歴史の傷を、時間をずらして語る</span><span class="next-go">会いに行く</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

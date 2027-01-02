@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ancient Rome｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="A city-state became an empire of the Mediterranean. Film has shot its slaves, emperors and gladiators since the start.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/ancient-rome/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/ancient-rome/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/ancient-rome/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Ancient Rome｜Milieu — Kantokuchō">
+<meta property="og:description" content="A city-state became an empire of the Mediterranean. Film has shot its slaves, emperors and gladiators since the start.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/ancient-rome/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/ancient-rome/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../it/">Italy</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>218 BC</span><i></i><span>476</span></div>
+  <h1>Ancient Rome</h1>
+  <p class="ch-lead">A city-state became an empire of the Mediterranean. Film has shot its slaves, emperors and gladiators since the start.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>From the third century BC, Rome fought Carthage, across the Mediterranean, in the Punic Wars. In 218 BC the Carthaginian general Hannibal crossed the Alps with elephants and invaded Italy. Rome won and became master of the Mediterranean.</p><p>The end of the Republic was a time of turmoil. In 73 BC the gladiator Spartacus led a revolt, and on 15 March 44 BC the dictator Caesar was assassinated in the Senate. In 27 BC Caesar&#39;s adopted son Octavian received the title Augustus, and Rome became an empire.</p><p>Imperial Rome built roads and aqueducts across a vast territory and held gladiator fights in its arenas. In July of 64 a great fire broke out in Rome, and Emperor Nero is said to have put the blame on the Christians. In 180 the emperor Marcus Aurelius died and the state entered a long decline.</p><p>In 476 the last emperor of the Western Roman Empire was deposed, and the empire in the west came to an end.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">218 BC</span><span class="ch-t">The Carthaginian general Hannibal crosses the Alps and invades Italy (Second Punic War) <a class="ch-src" href="https://en.wikipedia.org/wiki/Second_Punic_War" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">73 BC</span><span class="ch-t">The gladiator Spartacus leads a revolt (until 71 BC) <a class="ch-src" href="https://en.wikipedia.org/wiki/Third_Servile_War" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">44 BC</span><span class="ch-t">Caesar is assassinated in the Senate on 15 March <a class="ch-src" href="https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">30 BC</span><span class="ch-t">Cleopatra dies and Egypt becomes a Roman province <a class="ch-src" href="https://en.wikipedia.org/wiki/Cleopatra" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">27 BC</span><span class="ch-t">Octavian receives the title Augustus and the empire begins <a class="ch-src" href="https://en.wikipedia.org/wiki/Augustus" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">64</span><span class="ch-t">A great fire breaks out in Rome in July, and Nero is said to have blamed the Christians <a class="ch-src" href="https://en.wikipedia.org/wiki/Great_Fire_of_Rome" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">180</span><span class="ch-t">Emperor Marcus Aurelius dies <a class="ch-src" href="https://en.wikipedia.org/wiki/Marcus_Aurelius" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">476</span><span class="ch-t">The last emperor of the Western Roman Empire is deposed <a class="ch-src" href="https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>Ancient Rome has been the stage of big pictures since the early days of cinema. <a href="../../../en/d/giovanni-pastrone/">Giovanni Pastrone</a>&#39;s <a href="../../../en/d/giovanni-pastrone/#f1">Cabiria</a> (1914) follows the fate of an abducted girl against the Punic Wars, and its tracking shots and huge sets influenced later historical epics. <a href="../../../en/d/cecil-b-demille/">Cecil B. DeMille</a>&#39;s <a href="../../../en/d/cecil-b-demille/#f4">The Sign of the Cross</a> (1932) shows the fire of Rome and the persecution of the Christians.</p><p>The 1950s and 60s were the age of the Hollywood historical epic: <a href="../../../en/d/mervyn-leroy/">Mervyn LeRoy</a>&#39;s <a href="../../../en/d/mervyn-leroy/#f9">Quo Vadis</a> (1951), <a href="../../../en/d/william-wyler/">William Wyler</a>&#39;s <a href="../../../en/d/william-wyler/#f7">Ben-Hur</a> (1959), <a href="../../../en/d/stanley-kubrick/">Stanley Kubrick</a>&#39;s <a href="../../../en/d/stanley-kubrick/#f4">Spartacus</a> (1960), <a href="../../../en/d/joseph-l-mankiewicz/">Joseph L. Mankiewicz</a>&#39;s <a href="../../../en/d/joseph-l-mankiewicz/#f5">Cleopatra</a> (1963) and <a href="../../../en/d/anthony-mann/">Anthony Mann</a>&#39;s <a href="../../../en/d/anthony-mann/#f10">The Fall of the Roman Empire</a> (1964). In the same years Italy turned out peplum films (sword-and-sandal), in which strongmen such as Hercules took the lead.</p><p>Later generations looked at the age again. <a href="../../../en/d/federico-fellini/">Federico Fellini</a>&#39;s <a href="../../../en/d/federico-fellini/#f9">Fellini Satyricon</a> (1969) films a dreamlike Rome from an ancient Roman novel. <a href="../../../en/d/ridley-scott/">Ridley Scott</a>&#39;s <a href="../../../en/d/ridley-scott/#f10">Gladiator</a> (2000) is set in Rome in the year 180, where a betrayed general becomes a gladiator. A sequel, <a href="../../../en/d/ridley-scott/#f28">Gladiator II</a>, followed in 2024.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>13 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/stanley-kubrick/#f4">Spartacus</a><span class="ch-note">In the first century BC, the slave Spartacus, trained in a gladiator school, leads a revolt with his fellows against Rome.</span><span class="ch-who"><a href="../../../en/d/stanley-kubrick/">Stanley Kubrick</a>　1960</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/william-wyler/#f7">Ben-Hur</a><span class="ch-note">In Roman-ruled Jerusalem, the Jewish prince Ben-Hur is betrayed by his old friend, a Roman officer, and sent to row in a galley.</span><span class="ch-who"><a href="../../../en/d/william-wyler/">William Wyler</a>　1959</span><span class="ch-where">Jerusalem, Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/ridley-scott/#f10">Gladiator</a><span class="ch-note">In the year 180, a Roman general betrayed and enslaved stands in the arena as a gladiator and vows revenge.</span><span class="ch-who"><a href="../../../en/d/ridley-scott/">Ridley Scott</a>　2000</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/federico-fellini/#f9">Fellini Satyricon</a><span class="ch-note">In Nero&#39;s age, two young men fall out over a beautiful boy and set off on a dreamlike, dissolute wandering.</span><span class="ch-who"><a href="../../../en/d/federico-fellini/">Federico Fellini</a>　1969</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/joseph-l-mankiewicz/#f5">Cleopatra</a><span class="ch-note">The Egyptian queen Cleopatra allies herself with Caesar and, after his death, with Antony, and stands up to Rome.</span><span class="ch-who"><a href="../../../en/d/joseph-l-mankiewicz/">Joseph L. Mankiewicz</a>　1963</span><span class="ch-where">Alexandria, Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/giovanni-pastrone/#f1">Cabiria</a><span class="ch-note">During the Second Punic War, a girl, Cabiria, caught in an eruption in Sicily is abducted and sold in Carthage.</span><span class="ch-who"><a href="../../../en/d/giovanni-pastrone/">Giovanni Pastrone</a>　1914</span><span class="ch-where">Sicily, Carthage</span></li></ul>
+  <details class="ch-more"><summary>Show the other 7</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/mervyn-leroy/#f9">Quo Vadis</a><span class="ch-note">In Nero&#39;s Rome, the commander Vinicius falls in love with a Christian girl, Lygia, and is drawn into the persecution.</span><span class="ch-who"><a href="../../../en/d/mervyn-leroy/">Mervyn LeRoy</a>　1951</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/cecil-b-demille/#f4">The Sign of the Cross</a><span class="ch-note">After the fire of Rome, Nero blames the Christians, and the prefect Marcus is drawn to a captured young woman.</span><span class="ch-who"><a href="../../../en/d/cecil-b-demille/">Cecil B. DeMille</a>　1932</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/cecil-b-demille/#f5">Cleopatra</a><span class="ch-note">From her meeting with the Roman general Caesar, the Egyptian queen Cleopatra is drawn into a whirl of love and politics.</span><span class="ch-who"><a href="../../../en/d/cecil-b-demille/">Cecil B. DeMille</a>　1934</span><span class="ch-where">Alexandria, Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/joseph-l-mankiewicz/#f2">Julius Caesar</a><span class="ch-note">In Rome in 44 BC, senators who fear Caesar&#39;s dictatorship bring his friend Brutus into a plot to assassinate him.</span><span class="ch-who"><a href="../../../en/d/joseph-l-mankiewicz/">Joseph L. Mankiewicz</a>　1953</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/anthony-mann/#f10">The Fall of the Roman Empire</a><span class="ch-note">In 180, on the frontier, the aged emperor Marcus Aurelius tries to settle his successor and a struggle for power begins.</span><span class="ch-who"><a href="../../../en/d/anthony-mann/">Anthony Mann</a>　1964</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/jerzy-kawalerowicz/#f16">Quo Vadis</a><span class="ch-note">In Nero&#39;s Rome, the patrician Vinicius falls for a hostage, Lygia, and enters the world of persecuted Christians.</span><span class="ch-who"><a href="../../../en/d/jerzy-kawalerowicz/">Jerzy Kawalerowicz</a>　2001</span><span class="ch-where">Rome</span></li><li class="ch-card"><span class="ch-era">Set in　0</span><a class="ch-title" href="../../../en/d/ridley-scott/#f28">Gladiator II</a><span class="ch-note">Some sixteen years after Gladiator, a captured young man steps into the Roman arena as a gladiator and faces its rulers.</span><span class="ch-who"><a href="../../../en/d/ridley-scott/">Ridley Scott</a>　2024</span><span class="ch-where">Rome</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

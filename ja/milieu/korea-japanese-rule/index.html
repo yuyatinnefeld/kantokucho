@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本の植民地時代｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="1910年の韓国併合から、1945年の解放まで。抵抗、スパイ、詩人、そして最後の皇女が、映画に描かれてきた。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/korea-japanese-rule/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/korea-japanese-rule/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/korea-japanese-rule/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="日本の植民地時代｜舞台｜監督帳">
+<meta property="og:description" content="1910年の韓国併合から、1945年の解放まで。抵抗、スパイ、詩人、そして最後の皇女が、映画に描かれてきた。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/korea-japanese-rule/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/korea-japanese-rule/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../kr/">韓国</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1910</span><i></i><span>1945</span></div>
+  <h1>日本の植民地時代</h1>
+  <p class="ch-lead">1910年の韓国併合から、1945年の解放まで。抵抗、スパイ、詩人、そして最後の皇女が、映画に描かれてきた。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>ソウルは「京城」と呼ばれ、電車や百貨店、カフェが並ぶ、近代の都市になった。一方で、学校では日本語での教育が広がり、1930年代の終わりには、朝鮮人に日本式の名前を名のらせる政策も進められた。</p><p>仕事や自由を求めて、多くの人が、満洲、上海、東京、シベリアへ渡った。映画の世界でも、朝鮮人の手による最初期の作品のひとつ『アリラン』（1926）が、植民地の悲しみを描いたと伝えられる。戦争が深まると、映画は、統治の宣伝にも使われるようになった。</p><p>この時代は、解放から80年たった今も、ひとつの見方では語れない。抵抗した人、耐えた人、協力した人が、同じ町に暮らしていた。のちの映画が、スパイや密告、そして偽りの名前を、よく描くのは、そのためかもしれない。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1910</span><span class="ch-t">日本が韓国を併合する <a class="ch-src" href="https://en.wikipedia.org/wiki/Korea_under_Japanese_rule" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1919</span><span class="ch-t">3月1日、三・一運動が始まる。上海に臨時政府がつくられる <a class="ch-src" href="https://en.wikipedia.org/wiki/March_1st_Movement" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1923</span><span class="ch-t">関東大震災のあと、朝鮮人が殺される <a class="ch-src" href="https://en.wikipedia.org/wiki/Kant%C5%8D_massacre" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1945</span><span class="ch-t">8月15日、日本が降伏し、朝鮮半島が解放される <a class="ch-src" href="https://en.wikipedia.org/wiki/Korea_under_Japanese_rule" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>この時代の抵抗は、のちの世代の娯楽映画になった。<a href="../../../ja/d/choi-dong-hoon/">チェ・ドンフン</a>の<a href="../../../ja/d/choi-dong-hoon/#f4">『暗殺』</a>（2015）は、1933年に、上海の臨時政府が送った狙撃隊を描く。<a href="../../../ja/d/kim-jee-woon/">キム・ジウン</a>の<a href="../../../ja/d/kim-jee-woon/#f7">『密偵』</a>（2016）は、独立運動と、日本の警察の、駆け引きの話だ。</p><p><a href="../../../ja/d/lee-joon-ik/">イ・ジュニク</a>は、実在の人物を撮った。<a href="../../../ja/d/lee-joon-ik/#f5">『Dongju: The Portrait of a Poet』</a>（2016）は詩人ユン・ドンジュ、<a href="../../../ja/d/lee-joon-ik/#f6">『Anarchist from Colony』</a>（2017）は、東京のアナキスト、朴烈の話だ。<a href="../../../ja/d/hur-jin-ho/">ホ・ジノ</a>の<a href="../../../ja/d/hur-jin-ho/#f6">『ラスト・プリンセス』</a>（2016）は、最後の皇女、徳恵翁主を描く。</p><p><a href="../../../ja/d/park-chan-wook/">パク・チャヌク</a>の<a href="../../../ja/d/park-chan-wook/#f10">『お嬢さん』</a>（2016）は、この時代を、詐欺と恋の物語の舞台にした。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>6本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1930–1939</span><a class="ch-title" href="../../../ja/d/park-chan-wook/#f10">お嬢さん</a><span class="ch-note">日本統治下の1930年代の朝鮮。スリの娘が、侍女として、日本人の令嬢の屋敷に入り、詐欺師の企みに加わる。</span><span class="ch-who"><a href="../../../ja/d/park-chan-wook/">パク・チャヌク</a>　2016</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1920–1929</span><a class="ch-title" href="../../../ja/d/kim-jee-woon/#f7">密偵</a><span class="ch-note">1920年代の日本統治下の朝鮮で、朝鮮人の警部が、抗日組織に近づき、自分の立場を、揺らがせる。</span><span class="ch-who"><a href="../../../ja/d/kim-jee-woon/">キム・ジウン</a>　2016</span><span class="ch-where">ソウル、上海</span></li><li class="ch-card"><span class="ch-era">物語の年　1933–1934</span><a class="ch-title" href="../../../ja/d/choi-dong-hoon/#f4">暗殺</a><span class="ch-note">1933年。上海の臨時政府が、日本の司令官と親日派の暗殺のため、3人の狙撃隊を、ソウルに送りこむ。</span><span class="ch-who"><a href="../../../ja/d/choi-dong-hoon/">チェ・ドンフン</a>　2015</span><span class="ch-where">上海、ソウル</span></li><li class="ch-card"><span class="ch-era">物語の年　1935–1945</span><a class="ch-title" href="../../../ja/d/lee-joon-ik/#f5">Dongju: The Portrait of a Poet</a><span class="ch-note">日本の統治下、満洲で育った詩人ユン・ドンジュが、従兄弟の宋夢奎とともに、ソウルから日本へ留学する。</span><span class="ch-who"><a href="../../../ja/d/lee-joon-ik/">イ・ジュニク</a>　2016</span><span class="ch-where">延辺、ソウル、東京、福岡</span></li><li class="ch-card"><span class="ch-era">物語の年　1925–1945</span><a class="ch-title" href="../../../ja/d/hur-jin-ho/#f6">ラスト・プリンセス 大韓帝国最後の皇女</a><span class="ch-note">朝鮮最後の王女、徳恵翁主が、13歳で日本に連れていかれ、植民地時代を、日本で過ごす。</span><span class="ch-who"><a href="../../../ja/d/hur-jin-ho/">ホ・ジノ</a>　2016</span><span class="ch-where">ソウル、東京</span></li><li class="ch-card"><span class="ch-era">物語の年　1928–1948</span><a class="ch-title" href="../../../ja/d/kang-je-gyu/#f3">マイウェイ 12,000キロの真実</a><span class="ch-who"><a href="../../../ja/d/kang-je-gyu/">カン・ジェギュ</a>　2011</span><span class="ch-where">ソウル、満洲、ロンドン</span></li></ul>
+  
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

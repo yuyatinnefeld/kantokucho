@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仲間｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="映画運動と、そこにいた監督たち。">
+<link rel="canonical" href="https://kantokucho.com/ja/m/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="仲間｜監督帳">
+<meta property="og:description" content="映画運動と、そこにいた監督たち。">
+<meta property="og:url" content="https://kantokucho.com/ja/m/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/directors.css">
+<link rel="stylesheet" href="../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../ja/milieu/">舞台</a><a href="../../ja/roots/">源流</a><a href="../../ja/faves/">推し</a><a href="../../ja/m/" aria-current="page">仲間</a><a href="../../ja/shelves/">棚</a><a href="../../ja/year/">同年</a><a href="../../ja/awards/">映画祭</a><a href="../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../en/m/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="page-intro moves-intro">
+  <h1>同じ時代を、一緒に動いた監督たち。</h1>
+  <p>映画の運動やグループと、そこにいた監督。帯や名前を押すと、その運動のページが開きます。</p>
+</section>
+<div class="mv-filter" role="group" aria-label="始まった時代で絞りこむ"><p class="mv-filter-lab">始まった時代で絞りこむ</p><div class="cchips"><button type="button" class="cchip all" data-c="*" aria-pressed="false"><span class="e-nm">すべて</span><small>31</small></button><button type="button" class="cchip" data-c="pre1960" aria-pressed="false"><span class="e-nm">–59</span><small>8</small></button><button type="button" class="cchip" data-c="1960" aria-pressed="false"><span class="e-nm">60s</span><small>9</small></button><button type="button" class="cchip" data-c="1970" aria-pressed="false"><span class="e-nm">70s–80s</span><small>7</small></button><button type="button" class="cchip" data-c="1990" aria-pressed="false"><span class="e-nm">90s–</span><small>7</small></button></div></div>
+<section class="timeline" aria-label="時代の帯">
+  <h2 class="rule">時代の帯</h2>
+  <div class="tl-axis" aria-hidden="true"><span style="left:3.66%">1920</span><span style="left:10.98%">1940</span><span style="left:18.29%">1960</span><span style="left:42.68%">1980</span><span style="left:67.07%">2000</span><span style="left:91.46%">2020</span></div>
+<a class="tl-row" data-id="german-expressionism" data-e="pre1960" href="german-expressionism/" style="--g:#5B5B5B;--x:3.29%">
+  <span class="tl-label"><span class="nm">ドイツ表現主義</span><span class="yrs">1919–1927</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:3.29%;width:2.93%"></span></span>
+</a>
+<a class="tl-row" data-id="soviet-montage" data-e="pre1960" href="soviet-montage/" style="--g:#A23B72;--x:5.12%">
+  <span class="tl-label"><span class="nm">ソビエト・モンタージュ</span><span class="yrs">1924–1930</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:5.12%;width:2.20%"></span></span>
+</a>
+<a class="tl-row" data-id="italian-neorealism" data-e="pre1960" href="italian-neorealism/" style="--g:#6B8E23;--x:12.07%">
+  <span class="tl-label"><span class="nm">ネオレアリズモ</span><span class="yrs">1943–1952</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:12.07%;width:3.30%"></span></span>
+</a>
+<a class="tl-row" data-id="indian-parallel-cinema" data-e="pre1960" href="indian-parallel-cinema/" style="--g:#D4A017;--x:15.37%">
+  <span class="tl-label"><span class="nm">インドのパラレル・シネマ</span><span class="yrs">1952–1992</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:15.37%;width:41.95%"></span></span>
+</a>
+<a class="tl-row" data-id="nouvelle-vague-rive-gauche" data-e="pre1960" href="nouvelle-vague-rive-gauche/" style="--g:#5B8DB8;--x:16.46%">
+  <span class="tl-label"><span class="nm">ヌーヴェルヴァーグ（左岸派）</span><span class="yrs">1955–1965</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:16.46%;width:7.93%"></span></span>
+</a>
+<a class="tl-row" data-id="british-new-wave" data-e="pre1960" href="british-new-wave/" style="--g:#8E2C2C;--x:17.56%">
+  <span class="tl-label"><span class="nm">イギリス・ニューウェーブ</span><span class="yrs">1958–1963</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:17.56%;width:4.39%"></span></span>
+</a>
+<a class="tl-row" data-id="nouvelle-vague" data-e="pre1960" href="nouvelle-vague/" style="--g:#2E6FB7;--x:17.56%">
+  <span class="tl-label"><span class="nm">ヌーヴェルヴァーグ（右岸派）</span><span class="yrs">1958–1965</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:17.56%;width:6.83%"></span></span>
+</a>
+<a class="tl-row" data-id="japanese-new-wave" data-e="pre1960" href="japanese-new-wave/" style="--g:#D1495B;--x:17.93%">
+  <span class="tl-label"><span class="nm">日本ヌーヴェルヴァーグ</span><span class="yrs">1959–1972</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:17.93%;width:15.00%"></span></span>
+</a>
+<a class="tl-row" data-id="cinema-novo" data-e="1960" href="cinema-novo/" style="--g:#65A30D;--x:18.29%">
+  <span class="tl-label"><span class="nm">シネマ・ノーヴォ</span><span class="yrs">1960–1972</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:18.29%;width:14.64%"></span></span>
+</a>
+<a class="tl-row" data-id="czech-new-wave" data-e="1960" href="czech-new-wave/" style="--g:#C97B2A;--x:20.73%">
+  <span class="tl-label"><span class="nm">チェコ・ヌーヴェルヴァーグ</span><span class="yrs">1962–1969</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:20.73%;width:8.54%"></span></span>
+</a>
+<a class="tl-row" data-id="new-german-cinema" data-e="1960" href="new-german-cinema/" style="--g:#B5523B;--x:20.73%">
+  <span class="tl-label"><span class="nm">ニュー・ジャーマン・シネマ</span><span class="yrs">1962–1982</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:20.73%;width:24.39%"></span></span>
+</a>
+<a class="tl-row" data-id="yugoslav-black-wave" data-e="1960" href="yugoslav-black-wave/" style="--g:#33335C;--x:21.95%">
+  <span class="tl-label"><span class="nm">ユーゴスラビア・ブラック・ウェーブ</span><span class="yrs">1963–1973</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:21.95%;width:12.20%"></span></span>
+</a>
+<a class="tl-row" data-id="african-cinema-dawn" data-e="1960" href="african-cinema-dawn/" style="--g:#9C6B1E;--x:21.95%">
+  <span class="tl-label"><span class="nm">アフリカ映画の夜明け</span><span class="yrs">1963–1995</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:21.95%;width:39.03%"></span></span>
+</a>
+<a class="tl-row" data-id="new-hollywood" data-e="1960" href="new-hollywood/" style="--g:#C08A1E;--x:26.83%">
+  <span class="tl-label"><span class="nm">ニュー・ハリウッド</span><span class="yrs">1967–1980</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:26.83%;width:15.85%"></span></span>
+</a>
+<a class="tl-row" data-id="la-rebellion" data-e="1960" href="la-rebellion/" style="--g:#8A5A3C;--x:26.83%">
+  <span class="tl-label"><span class="nm">L.A.リベリオン</span><span class="yrs">1967–1989</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:26.83%;width:26.83%"></span></span>
+</a>
+<a class="tl-row" data-id="third-cinema" data-e="1960" href="third-cinema/" style="--g:#BE123C;--x:28.05%">
+  <span class="tl-label"><span class="nm">第三の映画</span><span class="yrs">1968–1979</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:28.05%;width:13.41%"></span></span>
+</a>
+<a class="tl-row" data-id="iranian-new-wave" data-e="1960" href="iranian-new-wave/" style="--g:#2A9D8F;--x:29.27%">
+  <span class="tl-label"><span class="nm">イラン・ニューウェーブ</span><span class="yrs">1969–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:29.27%;width:70.73%"></span></span>
+</a>
+<a class="tl-row" data-id="philippine-second-golden-age" data-e="1970" href="philippine-second-golden-age/" style="--g:#9333EA;--x:30.49%">
+  <span class="tl-label"><span class="nm">フィリピン映画 第二黄金期</span><span class="yrs">1970–1986</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:30.49%;width:19.51%"></span></span>
+</a>
+<a class="tl-row" data-id="australian-new-wave" data-e="1970" href="australian-new-wave/" style="--g:#C2410C;--x:30.49%">
+  <span class="tl-label"><span class="nm">オーストラリア・ニューウェーブ</span><span class="yrs">1970–1989</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:30.49%;width:23.17%"></span></span>
+</a>
+<a class="tl-row" data-id="moral-anxiety" data-e="1970" href="moral-anxiety/" style="--g:#6D597A;--x:37.80%">
+  <span class="tl-label"><span class="nm">道徳的不安の映画</span><span class="yrs">1976–1981</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:37.80%;width:6.10%"></span></span>
+</a>
+<a class="tl-row" data-id="hong-kong-new-wave" data-e="1970" href="hong-kong-new-wave/" style="--g:#E07A2E;--x:41.46%">
+  <span class="tl-label"><span class="nm">香港ニューウェーブ</span><span class="yrs">1979–1985</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:41.46%;width:7.32%"></span></span>
+</a>
+<a class="tl-row" data-id="taiwan-new-cinema" data-e="1970" href="taiwan-new-cinema/" style="--g:#1F9E89;--x:45.12%">
+  <span class="tl-label"><span class="nm">台湾ニューシネマ</span><span class="yrs">1982–1990</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:45.12%;width:9.76%"></span></span>
+</a>
+<a class="tl-row" data-id="chinese-fifth-generation" data-e="1970" href="chinese-fifth-generation/" style="--g:#B45309;--x:47.56%">
+  <span class="tl-label"><span class="nm">中国第五世代</span><span class="yrs">1984–1993</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:47.56%;width:10.98%"></span></span>
+</a>
+<a class="tl-row" data-id="american-indies" data-e="1970" href="american-indies/" style="--g:#2F8F5B;--x:47.56%">
+  <span class="tl-label"><span class="nm">アメリカ・インディーズ</span><span class="yrs">1984–1999</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:47.56%;width:18.29%"></span></span>
+</a>
+<a class="tl-row" data-id="chinese-sixth-generation" data-e="1990" href="chinese-sixth-generation/" style="--g:#8C6D46;--x:54.88%">
+  <span class="tl-label"><span class="nm">中国第六世代</span><span class="yrs">1990–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:54.88%;width:45.12%"></span></span>
+</a>
+<a class="tl-row" data-id="three-amigos" data-e="1990" href="three-amigos/" style="--g:#B8336A;--x:57.32%">
+  <span class="tl-label"><span class="nm">スリー・アミーゴス</span><span class="yrs">1992–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:57.32%;width:42.68%"></span></span>
+</a>
+<a class="tl-row" data-id="dogme-95" data-e="1990" href="dogme-95/" style="--g:#0E7490;--x:60.98%">
+  <span class="tl-label"><span class="nm">ドグマ95</span><span class="yrs">1995–2005</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar" style="left:60.98%;width:12.19%"></span></span>
+</a>
+<a class="tl-row" data-id="berlin-school" data-e="1990" href="berlin-school/" style="--g:#4F7C8A;--x:60.98%">
+  <span class="tl-label"><span class="nm">ベルリン派</span><span class="yrs">1995–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:60.98%;width:39.02%"></span></span>
+</a>
+<a class="tl-row" data-id="new-argentine-cinema" data-e="1990" href="new-argentine-cinema/" style="--g:#4A90A4;--x:60.98%">
+  <span class="tl-label"><span class="nm">新しいアルゼンチン映画</span><span class="yrs">1995–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:60.98%;width:39.02%"></span></span>
+</a>
+<a class="tl-row" data-id="korean-new-wave" data-e="1990" href="korean-new-wave/" style="--g:#3D5A98;--x:63.41%">
+  <span class="tl-label"><span class="nm">韓国ニューウェーブ</span><span class="yrs">1997–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:63.41%;width:36.59%"></span></span>
+</a>
+<a class="tl-row" data-id="romanian-new-wave" data-e="1990" href="romanian-new-wave/" style="--g:#7A4EAB;--x:71.95%">
+  <span class="tl-label"><span class="nm">ルーマニア・ニューウェーブ</span><span class="yrs">2004–</span></span>
+  <span class="tl-track"><i style="left:3.66%"></i><i style="left:10.98%"></i><i style="left:18.29%"></i><i style="left:42.68%"></i><i style="left:67.07%"></i><i style="left:91.46%"></i><span class="tl-bar open" style="left:71.95%;width:28.05%"></span></span>
+</a>
+  <div class="tl-axis" aria-hidden="true"><span style="left:3.66%">1920</span><span style="left:10.98%">1940</span><span style="left:18.29%">1960</span><span style="left:42.68%">1980</span><span style="left:67.07%">2000</span><span style="left:91.46%">2020</span></div>
+  <p class="tl-note">年はおおよそです。右へ薄れていく帯は、今も続いている運動です。</p>
+</section>
+<section class="moves">
+<div class="mv" id="mv-nouvelle-vague" data-e="pre1960" style="--g:#2E6FB7">
+  <a class="mv-head" href="nouvelle-vague/"><span class="gdot"></span><span class="nm">ヌーヴェルヴァーグ（右岸派）</span><span class="alt" lang="en">French New Wave (Right Bank)</span></a>
+  <span class="mv-meta">1958–1960年代半ば · 4人</span>
+  <span class="mv-about">批評家たちがカメラを持って街に出た、パリの若い映画</span>
+  <span class="mv-names">エリック・ロメール、ジャック・リヴェット、ジャン＝リュック・ゴダール、フランソワ・トリュフォー</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/francois-truffaut/#f0+">大人は判ってくれない</a>』（フランソワ・トリュフォー、1959）</span>
+  <a class="mv-more" href="nouvelle-vague/"><span class="sr">ヌーヴェルヴァーグ（右岸派）</span></a>
+</div>
+<div class="mv" id="mv-nouvelle-vague-rive-gauche" data-e="pre1960" style="--g:#5B8DB8">
+  <a class="mv-head" href="nouvelle-vague-rive-gauche/"><span class="gdot"></span><span class="nm">ヌーヴェルヴァーグ（左岸派）</span><span class="alt" lang="en">French New Wave (Left Bank)</span></a>
+  <span class="mv-meta">1950年代後半–1960年代 · 4人</span>
+  <span class="mv-about">文学と記録の目で、時間と記憶を編集した、セーヌ左岸の作り手たち</span>
+  <span class="mv-names">クリス・マルケル、アラン・レネ、アニエス・ヴァルダ、ジャック・ドゥミ</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/alain-resnais/#f1+">二十四時間の情事</a>』（アラン・レネ、1959）</span>
+  <a class="mv-more" href="nouvelle-vague-rive-gauche/"><span class="sr">ヌーヴェルヴァーグ（左岸派）</span></a>
+</div>
+<div class="mv" id="mv-new-german-cinema" data-e="1960" style="--g:#B5523B">
+  <a class="mv-head" href="new-german-cinema/"><span class="gdot"></span><span class="nm">ニュー・ジャーマン・シネマ</span><span class="alt" lang="en">New German Cinema</span></a>
+  <span class="mv-meta">1962–1982 · 5人</span>
+  <span class="mv-about">オーバーハウゼン宣言から始まった、戦後西ドイツの作家の映画</span>
+  <span class="mv-names">アレクサンダー・クルーゲ、フォルカー・シュレンドルフ、ヴェルナー・ヘルツォーク、ライナー・ヴェルナー・ファスビンダー…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/rainer-werner-fassbinder/#f18+">マリア・ブラウンの結婚</a>』（ライナー・ヴェルナー・ファスビンダー、1979）</span>
+  <a class="mv-more" href="new-german-cinema/"><span class="sr">ニュー・ジャーマン・シネマ</span></a>
+</div>
+<div class="mv" id="mv-new-hollywood" data-e="1960" style="--g:#C08A1E">
+  <a class="mv-head" href="new-hollywood/"><span class="gdot"></span><span class="nm">ニュー・ハリウッド</span><span class="alt" lang="en">New Hollywood</span></a>
+  <span class="mv-meta">1967–1980頃 · 7人</span>
+  <span class="mv-about">撮影所の力が弱まり、若い監督が主導権を握った時代</span>
+  <span class="mv-names">ロバート・アルトマン、フランシス・フォード・コッポラ、ブライアン・デ・パルマ、マーティン・スコセッシ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/martin-scorsese/#f4+">タクシードライバー</a>』（マーティン・スコセッシ、1976）</span>
+  <a class="mv-more" href="new-hollywood/"><span class="sr">ニュー・ハリウッド</span></a>
+</div>
+<div class="mv" id="mv-italian-neorealism" data-e="pre1960" style="--g:#6B8E23">
+  <a class="mv-head" href="italian-neorealism/"><span class="gdot"></span><span class="nm">ネオレアリズモ</span><span class="alt" lang="en">Italian Neorealism</span></a>
+  <span class="mv-meta">1943–1952頃 · 5人</span>
+  <span class="mv-about">戦後の廃墟で、素人の役者と街そのものを撮った</span>
+  <span class="mv-names">ヴィットリオ・デ・シーカ、ロベルト・ロッセリーニ、ルキノ・ヴィスコンティ、ピエトロ・ジェルミ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/vittorio-de-sica/#f6+">自転車泥棒</a>』（ヴィットリオ・デ・シーカ、1948）</span>
+  <a class="mv-more" href="italian-neorealism/"><span class="sr">ネオレアリズモ</span></a>
+</div>
+<div class="mv" id="mv-soviet-montage" data-e="pre1960" style="--g:#A23B72">
+  <a class="mv-head" href="soviet-montage/"><span class="gdot"></span><span class="nm">ソビエト・モンタージュ</span><span class="alt" lang="en">Soviet Montage</span></a>
+  <span class="mv-meta">1924–1930 · 5人</span>
+  <span class="mv-about">映像のつなぎ方で意味を生む、と考えたソ連の監督たち</span>
+  <span class="mv-names">フセヴォロド・プドフキン、アレクサンドル・ドヴジェンコ、ジガ・ヴェルトフ、セルゲイ・エイゼンシュテイン…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/sergei-eisenstein/#f1+">戦艦ポチョムキン</a>』（セルゲイ・エイゼンシュテイン、1925）</span>
+  <a class="mv-more" href="soviet-montage/"><span class="sr">ソビエト・モンタージュ</span></a>
+</div>
+<div class="mv" id="mv-german-expressionism" data-e="pre1960" style="--g:#5B5B5B">
+  <a class="mv-head" href="german-expressionism/"><span class="gdot"></span><span class="nm">ドイツ表現主義</span><span class="alt" lang="en">German Expressionism</span></a>
+  <span class="mv-meta">1919–1927頃 · 5人</span>
+  <span class="mv-about">歪んだセットと濃い影で、心の不安を形にした</span>
+  <span class="mv-names">ロベルト・ヴィーネ、パウル・ヴェゲナー、パウル・レニ、F・W・ムルナウ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/robert-wiene/#f0+">カリガリ博士</a>』（ロベルト・ヴィーネ、1920）</span>
+  <a class="mv-more" href="german-expressionism/"><span class="sr">ドイツ表現主義</span></a>
+</div>
+<div class="mv" id="mv-japanese-new-wave" data-e="pre1960" style="--g:#D1495B">
+  <a class="mv-head" href="japanese-new-wave/"><span class="gdot"></span><span class="nm">日本ヌーヴェルヴァーグ</span><span class="alt" lang="en">Japanese New Wave</span></a>
+  <span class="mv-meta">1959–1970年代初め · 9人</span>
+  <span class="mv-about">撮影所の若手が、政治と性を正面から撮った。口火を切ったのは松竹の大島・吉田・篠田（松竹ヌーヴェルヴァーグ）</span>
+  <span class="mv-names">新藤兼人、鈴木清順、増村保造、今村昌平…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/oshima-nagisa/#f1+">青春残酷物語</a>』（大島渚、1960）</span>
+  <a class="mv-more" href="japanese-new-wave/"><span class="sr">日本ヌーヴェルヴァーグ</span></a>
+</div>
+<div class="mv" id="mv-taiwan-new-cinema" data-e="1970" style="--g:#1F9E89">
+  <a class="mv-head" href="taiwan-new-cinema/"><span class="gdot"></span><span class="nm">台湾ニューシネマ</span><span class="alt" lang="en">Taiwan New Cinema</span></a>
+  <span class="mv-meta">1982–1990頃 · 7人</span>
+  <span class="mv-about">台湾の普通の暮らしと歴史を、長回しで見つめた</span>
+  <span class="mv-names">チェン・クンホウ、ワン・トン、ホウ・シャオシェン、エドワード・ヤン…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/hou-hsiao-hsien/#f8+">悲情城市</a>』（ホウ・シャオシェン、1989）</span>
+  <a class="mv-more" href="taiwan-new-cinema/"><span class="sr">台湾ニューシネマ</span></a>
+</div>
+<div class="mv" id="mv-hong-kong-new-wave" data-e="1970" style="--g:#E07A2E">
+  <a class="mv-head" href="hong-kong-new-wave/"><span class="gdot"></span><span class="nm">香港ニューウェーブ</span><span class="alt" lang="en">Hong Kong New Wave</span></a>
+  <span class="mv-meta">1979–1980年代半ば · 6人</span>
+  <span class="mv-about">テレビ局で育った監督たちが、香港映画を作り変えた</span>
+  <span class="mv-names">ジョン・ウー、アン・ホイ、パトリック・タム、ツイ・ハーク…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/ann-hui/#f3+">望郷 ボートピープル</a>』（アン・ホイ、1982）</span>
+  <a class="mv-more" href="hong-kong-new-wave/"><span class="sr">香港ニューウェーブ</span></a>
+</div>
+<div class="mv" id="mv-chinese-sixth-generation" data-e="1990" style="--g:#8C6D46">
+  <a class="mv-head" href="chinese-sixth-generation/"><span class="gdot"></span><span class="nm">中国第六世代</span><span class="alt" lang="en">Chinese Sixth Generation</span></a>
+  <span class="mv-meta">1990年代– · 5人</span>
+  <span class="mv-about">国の許可の外で、都市の若者や取り残された人を撮った</span>
+  <span class="mv-names">チャン・ユアン、ロウ・イエ、ワン・シャオシュアイ、ワン・ビン…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/jia-zhangke/#f4+">長江哀歌</a>』（ジャ・ジャンクー、2006）</span>
+  <a class="mv-more" href="chinese-sixth-generation/"><span class="sr">中国第六世代</span></a>
+</div>
+<div class="mv" id="mv-korean-new-wave" data-e="1990" style="--g:#3D5A98">
+  <a class="mv-head" href="korean-new-wave/"><span class="gdot"></span><span class="nm">韓国ニューウェーブ</span><span class="alt" lang="en">Korean New Wave</span></a>
+  <span class="mv-meta">1990年代後半– · 6人</span>
+  <span class="mv-about">検閲が緩んだあと、暴力と社会を大胆に撮った</span>
+  <span class="mv-names">イ・チャンドン、ホン・サンス、キム・ギドク、イム・サンス…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/bong-joon-ho/#f1+">殺人の追憶</a>』（ポン・ジュノ、2003）</span>
+  <a class="mv-more" href="korean-new-wave/"><span class="sr">韓国ニューウェーブ</span></a>
+</div>
+<div class="mv" id="mv-iranian-new-wave" data-e="1960" style="--g:#2A9D8F">
+  <a class="mv-head" href="iranian-new-wave/"><span class="gdot"></span><span class="nm">イラン・ニューウェーブ</span><span class="alt" lang="en">Iranian New Wave</span></a>
+  <span class="mv-meta">1969– · 5人</span>
+  <span class="mv-about">子どもや素人を使い、虚構と現実の境目を撮った</span>
+  <span class="mv-names">バフラム・ベイザイ、ダリウシュ・メールジュイ、アッバス・キアロスタミ、モフセン・マフマルバフ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/abbas-kiarostami/#f1+">友だちのうちはどこ？</a>』（アッバス・キアロスタミ、1987）</span>
+  <a class="mv-more" href="iranian-new-wave/"><span class="sr">イラン・ニューウェーブ</span></a>
+</div>
+<div class="mv" id="mv-romanian-new-wave" data-e="1990" style="--g:#7A4EAB">
+  <a class="mv-head" href="romanian-new-wave/"><span class="gdot"></span><span class="nm">ルーマニア・ニューウェーブ</span><span class="alt" lang="en">Romanian New Wave</span></a>
+  <span class="mv-meta">2004– · 5人</span>
+  <span class="mv-about">長回しと乾いた笑いで、体制崩壊後の国を撮る</span>
+  <span class="mv-names">クリスティ・プイユ、クリスティアン・ムンジウ、ラドゥ・ムンテアン、コルネリュ・ポルンボイュ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/cristian-mungiu/#f1+">4ヶ月、3週と2日</a>』（クリスティアン・ムンジウ、2007）</span>
+  <a class="mv-more" href="romanian-new-wave/"><span class="sr">ルーマニア・ニューウェーブ</span></a>
+</div>
+<div class="mv" id="mv-berlin-school" data-e="1990" style="--g:#4F7C8A">
+  <a class="mv-head" href="berlin-school/"><span class="gdot"></span><span class="nm">ベルリン派</span><span class="alt" lang="en">Berlin School</span></a>
+  <span class="mv-meta">1990年代– · 6人</span>
+  <span class="mv-about">説明を抑え、今のドイツの空気を静かに撮る</span>
+  <span class="mv-names">クリスティアン・ペッツォルト、トーマス・アルスラン、アンゲラ・シャーネレク、マリア・シュペート…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/christian-petzold/#f5+">東ベルリンから来た女</a>』（クリスティアン・ペッツォルト、2012）</span>
+  <a class="mv-more" href="berlin-school/"><span class="sr">ベルリン派</span></a>
+</div>
+<div class="mv" id="mv-three-amigos" data-e="1990" style="--g:#B8336A">
+  <a class="mv-head" href="three-amigos/"><span class="gdot"></span><span class="nm">スリー・アミーゴス</span><span class="alt" lang="en">The Three Amigos</span></a>
+  <span class="mv-meta">1990年代– · 3人</span>
+  <span class="mv-about">友人として互いの脚本を読み合う、メキシコの3人</span>
+  <span class="mv-names">アルフォンソ・キュアロン、アレハンドロ・G・イニャリトゥ、ギレルモ・デル・トロ</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/guillermo-del-toro/#f5+">パンズ・ラビリンス</a>』（ギレルモ・デル・トロ、2006）</span>
+  <a class="mv-more" href="three-amigos/"><span class="sr">スリー・アミーゴス</span></a>
+</div>
+<div class="mv" id="mv-british-new-wave" data-e="pre1960" style="--g:#8E2C2C">
+  <a class="mv-head" href="british-new-wave/"><span class="gdot"></span><span class="nm">イギリス・ニューウェーブ</span><span class="alt" lang="en">British New Wave</span></a>
+  <span class="mv-meta">1958–1963 · 5人</span>
+  <span class="mv-about">労働者の町と怒れる若者を、ロケで撮った</span>
+  <span class="mv-names">ジャック・クレイトン、リンゼイ・アンダーソン、カレル・ライス、ジョン・シュレシンジャー…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/karel-reisz/#f0+">土曜の夜と日曜の朝</a>』（カレル・ライス、1960）</span>
+  <a class="mv-more" href="british-new-wave/"><span class="sr">イギリス・ニューウェーブ</span></a>
+</div>
+<div class="mv" id="mv-czech-new-wave" data-e="1960" style="--g:#C97B2A">
+  <a class="mv-head" href="czech-new-wave/"><span class="gdot"></span><span class="nm">チェコ・ヌーヴェルヴァーグ</span><span class="alt" lang="en">Czechoslovak New Wave</span></a>
+  <span class="mv-meta">1962–1969 · 4人</span>
+  <span class="mv-about">「プラハの春」へ向かう空気の中で、皮肉と笑いで体制を描いた若い映画</span>
+  <span class="mv-names">ヴェラ・ヒティロヴァ、エヴァルト・ショルム、ミロス・フォアマン、イジー・メンツェル</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/jiri-menzel/#f0+">厳重に監視された列車</a>』（イジー・メンツェル、1966）</span>
+  <a class="mv-more" href="czech-new-wave/"><span class="sr">チェコ・ヌーヴェルヴァーグ</span></a>
+</div>
+<div class="mv" id="mv-african-cinema-dawn" data-e="1960" style="--g:#9C6B1E">
+  <a class="mv-head" href="african-cinema-dawn/"><span class="gdot"></span><span class="nm">アフリカ映画の夜明け</span><span class="alt" lang="en">The Dawn of African Cinema</span></a>
+  <span class="mv-meta">1963–1990年代 · 6人</span>
+  <span class="mv-about">独立のあと、アフリカの人が自分たちの言葉と目でアフリカを撮りはじめた</span>
+  <span class="mv-names">ウスマン・センベーヌ、メド・オンド、スレイマン・シセ、ジブリル・ジオップ・マンベティ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/ousmane-sembene/#f1+">黒人女</a>』（ウスマン・センベーヌ、1966）</span>
+  <a class="mv-more" href="african-cinema-dawn/"><span class="sr">アフリカ映画の夜明け</span></a>
+</div>
+<div class="mv" id="mv-moral-anxiety" data-e="1970" style="--g:#6D597A">
+  <a class="mv-head" href="moral-anxiety/"><span class="gdot"></span><span class="nm">道徳的不安の映画</span><span class="alt" lang="en">Cinema of Moral Anxiety</span></a>
+  <span class="mv-meta">1976–1981 · 3人</span>
+  <span class="mv-about">社会主義ポーランドの、うそと妥協の中で生きる人を見つめた映画</span>
+  <span class="mv-names">アンジェイ・ワイダ、クシシュトフ・キェシロフスキ、アグニエシュカ・ホランド</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/andrzej-wajda/#f13+">大理石の男</a>』（アンジェイ・ワイダ、1977）</span>
+  <a class="mv-more" href="moral-anxiety/"><span class="sr">道徳的不安の映画</span></a>
+</div>
+<div class="mv" id="mv-american-indies" data-e="1970" style="--g:#2F8F5B">
+  <a class="mv-head" href="american-indies/"><span class="gdot"></span><span class="nm">アメリカ・インディーズ</span><span class="alt" lang="en">American Indie Wave</span></a>
+  <span class="mv-meta">1984–1990年代末 · 8人</span>
+  <span class="mv-about">撮影所の外で、安く、自分の声で撮った。サンダンスの時代</span>
+  <span class="mv-names">ジム・ジャームッシュ、ジョエル・コーエン、スパイク・リー、リチャード・リンクレイター…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/steven-soderbergh/#f0+">セックスと嘘とビデオテープ</a>』（スティーヴン・ソダーバーグ、1989）</span>
+  <a class="mv-more" href="american-indies/"><span class="sr">アメリカ・インディーズ</span></a>
+</div>
+<div class="mv" id="mv-new-argentine-cinema" data-e="1990" style="--g:#4A90A4">
+  <a class="mv-head" href="new-argentine-cinema/"><span class="gdot"></span><span class="nm">新しいアルゼンチン映画</span><span class="alt" lang="en">New Argentine Cinema</span></a>
+  <span class="mv-meta">1995– · 6人</span>
+  <span class="mv-about">経済危機のさなか、街と家の日常を少ないお金で見つめた</span>
+  <span class="mv-names">アドルフォ・アリスタライン、フアン・ホセ・カンパネラ、ルクレシア・マルテル、アドリアン・カエターノ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/lucrecia-martel/#f0+">沼地という名の町</a>』（ルクレシア・マルテル、2001）</span>
+  <a class="mv-more" href="new-argentine-cinema/"><span class="sr">新しいアルゼンチン映画</span></a>
+</div>
+<div class="mv" id="mv-la-rebellion" data-e="1960" style="--g:#8A5A3C">
+  <a class="mv-head" href="la-rebellion/"><span class="gdot"></span><span class="nm">L.A.リベリオン</span><span class="alt" lang="en">L.A. Rebellion</span></a>
+  <span class="mv-meta">1967–1989 · 3人</span>
+  <span class="mv-about">UCLAの黒人学生たちが、ハリウッドと違う黒人の映画を撮った</span>
+  <span class="mv-names">チャールズ・バーネット、ハイレ・ゲリマ、ジュリー・ダッシュ</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/charles-burnett/#f0+">キラー・オブ・シープ</a>』（チャールズ・バーネット、1977）</span>
+  <a class="mv-more" href="la-rebellion/"><span class="sr">L.A.リベリオン</span></a>
+</div>
+<div class="mv" id="mv-indian-parallel-cinema" data-e="pre1960" style="--g:#D4A017">
+  <a class="mv-head" href="indian-parallel-cinema/"><span class="gdot"></span><span class="nm">インドのパラレル・シネマ</span><span class="alt" lang="en">Indian Parallel Cinema</span></a>
+  <span class="mv-meta">1950年代–1990年頃 · 6人</span>
+  <span class="mv-about">歌と踊りの大作に背を向け、現実のインドを撮った作家の映画</span>
+  <span class="mv-names">サタジット・レイ、ムリナール・セーン、リトウィック・ガタック、シャーム・ベネガル…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/satyajit-ray/#f0+">大地のうた</a>』（サタジット・レイ、1955）</span>
+  <a class="mv-more" href="indian-parallel-cinema/"><span class="sr">インドのパラレル・シネマ</span></a>
+</div>
+<div class="mv" id="mv-yugoslav-black-wave" data-e="1960" style="--g:#33335C">
+  <a class="mv-head" href="yugoslav-black-wave/"><span class="gdot"></span><span class="nm">ユーゴスラビア・ブラック・ウェーブ</span><span class="alt" lang="en">Yugoslav Black Wave</span></a>
+  <span class="mv-meta">1960年代初め–1973 · 3人</span>
+  <span class="mv-about">社会主義の建前の裏を、皮肉と性で暴いた。1973年に締め出された</span>
+  <span class="mv-names">アレクサンダル・ペトロヴィッチ、ドゥシャン・マカヴェイエフ、ジェリミール・ジルニク</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/dusan-makavejev/#f2+">WR：オルガニズムの神秘</a>』（ドゥシャン・マカヴェイエフ、1971）</span>
+  <a class="mv-more" href="yugoslav-black-wave/"><span class="sr">ユーゴスラビア・ブラック・ウェーブ</span></a>
+</div>
+<div class="mv" id="mv-cinema-novo" data-e="1960" style="--g:#65A30D">
+  <a class="mv-head" href="cinema-novo/"><span class="gdot"></span><span class="nm">シネマ・ノーヴォ</span><span class="alt" lang="en">Cinema Novo</span></a>
+  <span class="mv-meta">1960–1972頃 · 6人</span>
+  <span class="mv-about">「カメラを手に、頭にアイデアを」。ブラジルの飢えと暴力を撮った</span>
+  <span class="mv-names">ネルソン・ペレイラ・ドス・サントス、ルイ・ゲハ、ジョアキン・ペドロ・デ・アンドラーデ、レオン・イルスマン…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/glauber-rocha/#f1+">黒い神と白い悪魔</a>』（グラウベル・ローシャ、1964）</span>
+  <a class="mv-more" href="cinema-novo/"><span class="sr">シネマ・ノーヴォ</span></a>
+</div>
+<div class="mv" id="mv-dogme-95" data-e="1990" style="--g:#0E7490">
+  <a class="mv-head" href="dogme-95/"><span class="gdot"></span><span class="nm">ドグマ95</span><span class="alt" lang="en">Dogme 95</span></a>
+  <span class="mv-meta">1995–2005 · 5人</span>
+  <span class="mv-about">手持ち・自然光・ロケだけ。「純潔の誓い」で映画を素に戻そうとした</span>
+  <span class="mv-names">セーアン・クラウ・ヤコブセン、ラース・フォン・トリアー、クリスチャン・レヴリング、トマス・ヴィンターベア…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/thomas-vinterberg/#f0+">セレブレーション</a>』（トマス・ヴィンターベア、1998）</span>
+  <a class="mv-more" href="dogme-95/"><span class="sr">ドグマ95</span></a>
+</div>
+<div class="mv" id="mv-australian-new-wave" data-e="1970" style="--g:#C2410C">
+  <a class="mv-head" href="australian-new-wave/"><span class="gdot"></span><span class="nm">オーストラリア・ニューウェーブ</span><span class="alt" lang="en">Australian New Wave</span></a>
+  <span class="mv-meta">1970年代〜80年代 · 6人</span>
+  <span class="mv-about">国の支援でよみがえった映画が、オーストラリアの大地と歴史を世界に見せた</span>
+  <span class="mv-names">フレッド・スケピシ、ブルース・ベレスフォード、ピーター・ウィアー、ジョージ・ミラー…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/peter-weir/#f0+">ピクニック at ハンギング・ロック</a>』（ピーター・ウィアー、1975）</span>
+  <a class="mv-more" href="australian-new-wave/"><span class="sr">オーストラリア・ニューウェーブ</span></a>
+</div>
+<div class="mv" id="mv-philippine-second-golden-age" data-e="1970" style="--g:#9333EA">
+  <a class="mv-head" href="philippine-second-golden-age/"><span class="gdot"></span><span class="nm">フィリピン映画 第二黄金期</span><span class="alt" lang="en">Second Golden Age of Philippine Cinema</span></a>
+  <span class="mv-meta">1970〜80年代 · 4人</span>
+  <span class="mv-about">戒厳令下のマニラで、貧困と権力を真正面から撮った世代</span>
+  <span class="mv-names">イシュマエル・ベルナル、リノ・ブロッカ、キドラット・タヒミック、マイク・デ・レオン</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/lino-brocka/#f1+">マニラ・光る爪</a>』（リノ・ブロッカ、1975）</span>
+  <a class="mv-more" href="philippine-second-golden-age/"><span class="sr">フィリピン映画 第二黄金期</span></a>
+</div>
+<div class="mv" id="mv-third-cinema" data-e="1960" style="--g:#BE123C">
+  <a class="mv-head" href="third-cinema/"><span class="gdot"></span><span class="nm">第三の映画</span><span class="alt" lang="en">Third Cinema</span></a>
+  <span class="mv-meta">1968〜70年代 · 6人</span>
+  <span class="mv-about">ハリウッドでも作家映画でもない、解放のための映画</span>
+  <span class="mv-names">サンティアゴ・アルバレス、フェルナンド・ビッリ、フリオ・ガルシア・エスピノサ、オクタビオ・ヘティノ…</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/fernando-solanas/#f0+">燃えたぎる時</a>』（フェルナンド・ソラナス、1968）</span>
+  <a class="mv-more" href="third-cinema/"><span class="sr">第三の映画</span></a>
+</div>
+<div class="mv" id="mv-chinese-fifth-generation" data-e="1970" style="--g:#B45309">
+  <a class="mv-head" href="chinese-fifth-generation/"><span class="gdot"></span><span class="nm">中国第五世代</span><span class="alt" lang="en">Chinese Fifth Generation</span></a>
+  <span class="mv-meta">1984〜90年代前半 · 4人</span>
+  <span class="mv-about">文革後の北京電影学院から出た、映像で語る世代</span>
+  <span class="mv-names">チャン・イーモウ、チェン・カイコー、ティエン・チュアンチュアン、ホアン・チェンシン</span>
+  <span class="mv-first"><span class="lbl">まずはこの一本</span>『<a href="../d/chen-kaige/#f0+">黄色い大地</a>』（チェン・カイコー、1984）</span>
+  <a class="mv-more" href="chinese-fifth-generation/"><span class="sr">中国第五世代</span></a>
+</div>
+</section>
+<nav class="mv-era-nav" aria-label="始まった時代で絞りこむ" hidden><button type="button" data-tpl="← 前の年代：{l}"></button><button type="button" data-tpl="次の年代：{l} →"></button></nav>
+<script>
+// 年代の欄は、画面の上に張りついたときだけ紙色の面にする（ふだんは背景の絵が透ける）
+(() => {
+  const bar = document.querySelector('.mv-filter');
+  if (!bar) return;
+  const sync = () => bar.classList.toggle('stuck', bar.getBoundingClientRect().top <= 0.5);
+  window.addEventListener('scroll', sync, { passive: true });
+  sync();
+})();
+// 年代のボタン：1つだけ選べる。最初は1970〜80年代。下の「前・次の年代」は、選んだ範囲の前後へ動く。「すべて」だと全部出る
+(() => {
+  const chips = [...document.querySelectorAll('.mv-filter .cchip')];
+  const eras = chips.filter((c) => c.dataset.c !== '*');
+  const nav = document.querySelector('.mv-era-nav');
+  const [prev, next] = nav.querySelectorAll('button');
+  let sel = [(eras.find((c) => c.dataset.c === '1970') || eras[0]).dataset.c];
+  const all = () => sel[0] === '*';
+  const at = (k) => eras.findIndex((c) => c.dataset.c === k);
+  const label = (btn, c) => { btn.hidden = !c; if (c) btn.textContent = btn.dataset.tpl.replace('{l}', c.querySelector('.e-nm').textContent); };
+  const apply = (scroll) => {
+    for (const c of chips) c.setAttribute('aria-pressed', String(sel.includes(c.dataset.c)));
+    for (const el of document.querySelectorAll('.tl-row[data-e], .mv[data-e]')) el.hidden = !all() && !sel.includes(el.dataset.e);
+    nav.hidden = all();
+    if (!all()) { const ix = sel.map(at); label(prev, eras[Math.min(...ix) - 1]); label(next, eras[Math.max(...ix) + 1]); }
+    if (scroll) document.querySelector('.mv-filter').scrollIntoView({ block: 'start' });
+  };
+  for (const c of chips) c.addEventListener('click', () => {
+    const k = c.dataset.c;
+    sel = [k];
+    apply(false);
+  });
+  const go = (e) => { sel = [e.dataset.c]; apply(true); };
+  prev.addEventListener('click', () => go(eras[Math.min(...sel.map(at)) - 1]));
+  next.addEventListener('click', () => go(eras[Math.max(...sel.map(at)) + 1]));
+  apply(false);
+})();
+// 古いリンク（一覧の #<id>）は、その運動のページへ転送する
+(() => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  if (id && document.querySelector('.tl-row[data-id="' + CSS.escape(id) + '"]')) location.replace(id + '/');
+})();
+</script>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../ja/">監督帳</a></li><li><a href="../../ja/milieu/">舞台</a></li><li><a href="../../ja/roots/">源流</a></li><li><a href="../../ja/faves/">推し</a></li><li><a href="../../ja/m/">仲間</a></li><li><a href="../../ja/shelves/">棚</a></li><li><a href="../../ja/identity/">表現上の個性</a></li><li><a href="../../ja/genres/">ジャンル</a></li><li><a href="../../ja/settings/">世界観</a></li><li><a href="../../ja/forms/">形式</a></li><li><a href="../../ja/studios/">制作会社</a></li><li><a href="../../ja/themes/">テーマ</a></li><li><a href="../../ja/year/">同年</a></li><li><a href="../../ja/awards/">映画祭</a></li><li><a href="../../ja/quiz/">クイズ</a></li><li><a href="../../ja/watchlist/">観帳</a></li><li><a href="../../ja/search/">さがす</a></li><li><a href="../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../assets/kdata.js"></script>
+<script src="../../assets/kancho.js" data-lang="ja" data-home="../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

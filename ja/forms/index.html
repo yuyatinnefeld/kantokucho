@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>形式｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="映画の作り方から、監督をたどります。記録映画、アニメーション、実験映画、サイレント。">
+<link rel="canonical" href="https://kantokucho.com/ja/forms/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/forms/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/forms/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="形式｜監督帳">
+<meta property="og:description" content="映画の作り方から、監督をたどります。記録映画、アニメーション、実験映画、サイレント。">
+<meta property="og:url" content="https://kantokucho.com/ja/forms/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/directors.css">
+
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../ja/" aria-current="page" lang="ja">監督帳</a><span class="nav-more"><a href="../../ja/milieu/">舞台</a><a href="../../ja/roots/">源流</a><a href="../../ja/faves/">推し</a><a href="../../ja/m/">仲間</a><a href="../../ja/shelves/">棚</a><a href="../../ja/year/">同年</a><a href="../../ja/awards/">映画祭</a><a href="../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../en/forms/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="page-intro tag-guide-intro">
+  <h1>形式</h1>
+  <p>映画の作り方から、監督をたどります。記録映画、アニメーション、実験映画、サイレント。</p>
+  <p class="tag-guide-note">ジャンルは物語の型、形式は映画の作り方です。ひとりの監督が、両方にあてはまることもあります。</p>
+  <nav class="tag-guide-index" aria-label="形式の一覧"><a href="#animation">アニメーション</a><a href="#silent">サイレント</a><a href="#documentary">記録映画</a><a href="#experimental">実験映画</a></nav>
+</section>
+<div class="tag-guide-list"><section class="tag-guide-entry" id="animation">
+  <div class="tag-guide-entry-heading"><h2>アニメーション</h2><span>19人</span></div>
+  <div class="tag-guide-explanation">
+    <p>絵や人形、CG を一コマずつ動かしてつくる映画。</p><p><strong>見どころ</strong>実写では撮れない動きと世界、線や色がつくる感情。</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">監督を見る</span><span class="tag-guide-toggle-hide">監督を隠す</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/ari-folman/">アリ・フォルマン</a></li><li><a href="../d/ugo-bienvenu/">ウーゴ・ビアンヴニュ</a></li><li><a href="../d/walt-disney/">ウォルト・ディズニー</a></li><li><a href="../d/chang-yi/">チャン・イー</a></li><li><a href="../d/norman-mclaren/">ノーマン・マクラーレン</a></li><li><a href="../d/paul-grimault/">ポール・グリモー</a></li><li><a href="../d/marjane-satrapi/">マルジャン・サトラピ</a></li><li><a href="../d/jonas-poher-rasmussen/">ヨナス・ポヘール・ラスムッセン</a></li><li><a href="../d/lotte-reiniger/">ロッテ・ライニガー</a></li><li><a href="../d/anno-hideaki/">庵野秀明</a></li><li><a href="../d/oshii-mamoru/">押井守</a></li><li><a href="../d/miyazaki-hayao/">宮崎駿</a></li><li><a href="../d/takahata-isao/">高畑勲</a></li><li><a href="../d/kon-satoshi/">今敏</a></li><li><a href="../d/hosoda-mamoru/">細田守</a></li><li><a href="../d/shinkai-makoto/">新海誠</a></li><li><a href="../d/otomo-katsuhiro/">大友克洋</a></li><li><a href="../d/katabuchi-sunao/">片渕須直</a></li><li><a href="../d/kadowaki-kohei/">門脇康平</a></li></ul>
+</details>
+</section>
+<section class="tag-guide-entry" id="silent">
+  <div class="tag-guide-entry-heading"><h2>サイレント</h2><span>33人</span></div>
+  <div class="tag-guide-explanation">
+    <p>音声が入る前の時代に、おもに撮られた映画。</p><p><strong>見どころ</strong>台詞なしで伝える表情・身ぶり・編集の力。映画の文法が生まれた時代。</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">監督を見る</span><span class="tag-guide-toggle-hide">監督を隠す</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/d-w-griffith/">D・W・グリフィス</a></li><li><a href="../d/f-w-murnau/">F・W・ムルナウ</a></li><li><a href="../d/abel-gance/">アベル・ガンス</a></li><li><a href="../d/alice-guy-blache/">アリス・ギイ＝ブラシェ</a></li><li><a href="../d/alexander-dovzhenko/">アレクサンドル・ドヴジェンコ</a></li><li><a href="../d/walter-ruttmann/">ヴァルター・ルットマン</a></li><li><a href="../d/victor-sjostrom/">ヴィクトル・シェストレム</a></li><li><a href="../d/erich-von-stroheim/">エリッヒ・フォン・シュトロハイム</a></li><li><a href="../d/carl-theodor-dreyer/">カール・テオドア・ドライヤー</a></li><li><a href="../d/dziga-vertov/">ジガ・ヴェルトフ</a></li><li><a href="../d/jean-epstein/">ジャン・エプスタン</a></li><li><a href="../d/giovanni-pastrone/">ジョヴァンニ・パストローネ</a></li><li><a href="../d/georges-melies/">ジョルジュ・メリエス</a></li><li><a href="../d/sun-yu/">スン・ユー</a></li><li><a href="../d/sergei-eisenstein/">セルゲイ・エイゼンシュテイン</a></li><li><a href="../d/charlie-chaplin/">チャールズ・チャップリン</a></li><li><a href="../d/cai-chusheng/">ツァイ・チューション</a></li><li><a href="../d/paul-wegener/">パウル・ヴェゲナー</a></li><li><a href="../d/paul-leni/">パウル・レニ</a></li><li><a href="../d/buster-keaton/">バスター・キートン</a></li><li><a href="../d/harold-lloyd/">ハロルド・ロイド</a></li><li><a href="../d/vsevolod-pudovkin/">フセヴォロド・プドフキン</a></li><li><a href="../d/fritz-lang/">フリッツ・ラング</a></li><li><a href="../d/mauritz-stiller/">マウリッツ・スティッレル</a></li><li><a href="../d/max-linder/">マックス・ランデール</a></li><li><a href="../d/man-ray/">マン・レイ</a></li><li><a href="../d/louis-feuillade/">ルイ・フイヤード</a></li><li><a href="../d/lev-kuleshov/">レフ・クレショフ</a></li><li><a href="../d/lotte-reiniger/">ロッテ・ライニガー</a></li><li><a href="../d/robert-j-flaherty/">ロバート・フラハティ</a></li><li><a href="../d/robert-wiene/">ロベルト・ヴィーネ</a></li><li><a href="../d/ito-daisuke/">伊藤大輔</a></li><li><a href="../d/kinugasa-teinosuke/">衣笠貞之助</a></li></ul>
+</details>
+</section>
+<section class="tag-guide-entry" id="documentary">
+  <div class="tag-guide-entry-heading"><h2>記録映画</h2><span>43人</span></div>
+  <div class="tag-guide-explanation">
+    <p>現実の人や出来事を記録し、そこから語る映画。</p><p><strong>見どころ</strong>撮る人と撮られる人の距離、編集や構成が真実をどう形づくるか。</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">監督を見る</span><span class="tag-guide-toggle-hide">監督を隠す</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/asif-kapadia/">アシフ・カパディア</a></li><li><a href="../d/walter-ruttmann/">ヴァルター・ルットマン</a></li><li><a href="../d/victor-kossakovsky/">ヴィクトル・コサコフスキー</a></li><li><a href="../d/eduardo-coutinho/">エドゥアルド・コウチーニョ</a></li><li><a href="../d/errol-morris/">エロール・モリス</a></li><li><a href="../d/omar-amiralay/">オマル・アミラレイ</a></li><li><a href="../d/chris-marker/">クリス・マルケル</a></li><li><a href="../d/claude-lanzmann/">クロード・ランズマン</a></li><li><a href="../d/santiago-alvarez/">サンティアゴ・アルバレス</a></li><li><a href="../d/jennie-livingston/">ジェニー・リヴィングストン</a></li><li><a href="../d/dziga-vertov/">ジガ・ヴェルトフ</a></li><li><a href="../d/jacques-yves-cousteau/">ジャック＝イヴ・クストー</a></li><li><a href="../d/jean-rouch/">ジャン・ルーシュ</a></li><li><a href="../d/jean-marie-straub/">ジャン＝マリー・ストローブ</a></li><li><a href="../d/gianfranco-rosi/">ジャンフランコ・ロージ</a></li><li><a href="../d/zhu-shengze/">ジュー・ションゾー</a></li><li><a href="../d/joao-moreira-salles/">ジョアン・モレイラ・サレス</a></li><li><a href="../d/joshua-oppenheimer/">ジョシュア・オッペンハイマー</a></li><li><a href="../d/jocelyne-saab/">ジョスリーヌ・サーブ</a></li><li><a href="../d/jonas-mekas/">ジョナス・メカス</a></li><li><a href="../d/sergei-loznitsa/">セルゲイ・ロズニツァ</a></li><li><a href="../d/nicolas-philibert/">ニコラ・フィリベール</a></li><li><a href="../d/patricio-guzman/">パトリシオ・グスマン</a></li><li><a href="../d/patrick-keiller/">パトリック・キーラー</a></li><li><a href="../d/harun-farocki/">ハルーン・ファロッキ</a></li><li><a href="../d/fernando-solanas/">フェルナンド・ソラナス</a></li><li><a href="../d/fernando-birri/">フェルナンド・ビッリ</a></li><li><a href="../d/frederick-wiseman/">フレデリック・ワイズマン</a></li><li><a href="../d/michael-moore/">マイケル・ムーア</a></li><li><a href="../d/maite-alberdi/">マイテ・アルベルディ</a></li><li><a href="../d/mikhail-romm/">ミハイル・ロンム</a></li><li><a href="../d/jonas-poher-rasmussen/">ヨナス・ポヘール・ラスムッセン</a></li><li><a href="../d/lionel-rogosin/">ライオネル・ロゴシン</a></li><li><a href="../d/raoul-peck/">ラウル・ペック</a></li><li><a href="../d/rithy-panh/">リティ・パニュ</a></li><li><a href="../d/raymond-depardon/">レイモン・ドゥパルドン</a></li><li><a href="../d/laura-poitras/">ローラ・ポイトラス</a></li><li><a href="../d/robert-j-flaherty/">ロバート・フラハティ</a></li><li><a href="../d/wang-bing/">ワン・ビン</a></li><li><a href="../d/hara-kazuo/">原一男</a></li><li><a href="../d/ogawa-shinsuke/">小川紳介</a></li><li><a href="../d/soda-kazuhiro/">想田和弘</a></li><li><a href="../d/tsuchimoto-noriaki/">土本典昭</a></li></ul>
+</details>
+</section>
+<section class="tag-guide-entry" id="experimental">
+  <div class="tag-guide-entry-heading"><h2>実験映画</h2><span>19人</span></div>
+  <div class="tag-guide-explanation">
+    <p>物語や映画の約束ごとから離れ、映像そのものを探る映画。</p><p><strong>見どころ</strong>見慣れた時間・空間のつなぎ方がどう壊され、組み替えられるか。</p>
+  </div>
+  <details class="tag-guide-directors-disclosure">
+  <summary><span class="tag-guide-toggle-show">監督を見る</span><span class="tag-guide-toggle-hide">監督を隠す</span></summary>
+  <ul class="tag-guide-directors"><li><a href="../d/alexander-hackenschmied/">アレクサンダー・ハッケンシュミード</a></li><li><a href="../d/walter-ruttmann/">ヴァルター・ルットマン</a></li><li><a href="../d/amos-poe/">エイモス・ポー</a></li><li><a href="../d/chris-marker/">クリス・マルケル</a></li><li><a href="../d/kenneth-anger/">ケネス・アンガー</a></li><li><a href="../d/jean-marie-straub/">ジャン＝マリー・ストローブ</a></li><li><a href="../d/julio-bressane/">ジュリオ・ブレッサーネ</a></li><li><a href="../d/jonas-mekas/">ジョナス・メカス</a></li><li><a href="../d/stan-brakhage/">スタン・ブラケージ</a></li><li><a href="../d/daniele-huillet/">ダニエル・ユイレ</a></li><li><a href="../d/derek-jarman/">デレク・ジャーマン</a></li><li><a href="../d/norman-mclaren/">ノーマン・マクラーレン</a></li><li><a href="../d/patrick-keiller/">パトリック・キーラー</a></li><li><a href="../d/harun-farocki/">ハルーン・ファロッキ</a></li><li><a href="../d/michael-snow/">マイケル・スノウ</a></li><li><a href="../d/maya-deren/">マヤ・デレン</a></li><li><a href="../d/man-ray/">マン・レイ</a></li><li><a href="../d/terayama-shuji/">寺山修司</a></li><li><a href="../d/matsumoto-toshio/">松本俊夫</a></li></ul>
+</details>
+</section></div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../ja/">監督帳</a></li><li><a href="../../ja/milieu/">舞台</a></li><li><a href="../../ja/roots/">源流</a></li><li><a href="../../ja/faves/">推し</a></li><li><a href="../../ja/m/">仲間</a></li><li><a href="../../ja/shelves/">棚</a></li><li><a href="../../ja/identity/">表現上の個性</a></li><li><a href="../../ja/genres/">ジャンル</a></li><li><a href="../../ja/settings/">世界観</a></li><li><a href="../../ja/forms/">形式</a></li><li><a href="../../ja/studios/">制作会社</a></li><li><a href="../../ja/themes/">テーマ</a></li><li><a href="../../ja/year/">同年</a></li><li><a href="../../ja/awards/">映画祭</a></li><li><a href="../../ja/quiz/">クイズ</a></li><li><a href="../../ja/watchlist/">観帳</a></li><li><a href="../../ja/search/">さがす</a></li><li><a href="../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../assets/kdata.js"></script>
+<script src="../../assets/kancho.js" data-lang="ja" data-home="../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

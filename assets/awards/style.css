@@ -1,0 +1,48 @@
+/* 映画祭ページだけの部品。カードの共通部分は sites/entries/style.css。 */
+
+.wins { margin: 6px 0 0; padding: 0; list-style: none; font-size: 13px; }
+.wins li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 5px 0; border-bottom: 1px solid var(--hair); }
+.wins .wy { width: 3em; color: var(--sub); font-variant-numeric: tabular-nums; }
+.wins .ww a { color: var(--ink); }
+.wins .ww a:hover { color: var(--accent); }
+.wins .wt { color: var(--sub); }
+.wins .wt::before { content: "『"; } .wins .wt::after { content: "』"; }
+.wins .wp { font-size: 12px; color: var(--gold-ink); }
+.wnone { margin: 6px 0 0; font-size: 13px; color: var(--sub); }
+html:lang(en) .wins .wt::before { content: "“"; } html:lang(en) .wins .wt::after { content: "”"; }
+
+/* 番外編：本編より小さめ */
+.extra-lead { margin: 15px 0 0; font-size: 13px; color: var(--sub); }
+.entry.mini h3 { font-size: 18px; }
+.entry.mini .about { font-size: 14px; }
+.alumni { margin: 8px 0 0; font-size: 13px; }
+.alumni .lbl { margin-right: 8px; font-size: 13px; color: var(--sub); }
+.alumni a { color: var(--ink); }
+.alumni a:hover { color: var(--accent); }
+.alumni .asrc { display: block; margin-top: 2px; font-size: 12px; color: var(--sub); }
+.alumni .asrc a { color: var(--sub); }
+/* 歴代の最高賞。このサイトの監督の行だけ太字 */
+.wins li.ours .ww, .wins li.ours .wt { font-weight: 600; }
+
+/* 受賞一覧の監督リンク：墨のまま、点線の下線でリンクとわかるように */
+.wins .ww a { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px; }
+/* 特別賞（スペシャル・パルムドールなど）：最高賞と混ざらないよう、金茶の印と左の線で分ける */
+.wins li.special { padding-left: 8px; border-left: 2px solid var(--gold-ink); }
+.wins li.special .wy { color: var(--gold-ink); }
+.wins .wsp { font-size: 12px; color: var(--gold-ink); border: 1px solid rgba(138, 106, 31, .45); border-radius: 2px; padding: 0 5px; line-height: 1.9; }
+.wins .wtk { display: inline-flex; align-items: center; gap: 6px; min-width: 0; }
+.wins .kan { flex: none; }
+
+/* カードの顔：線画を上に、名前と場所は中央に */
+.entry:not(.mini) .motif { display: block; width: 56px; height: 56px; margin: 0 auto 16px; fill: none; stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* 映画祭ページの背景：大きな手描きの絵を、右上にうすく敷く（ナビの後ろまで入ってよい。スクロールしても動かない） */
+body.p-awards::before { content: ''; position: fixed; z-index: -1; top: 38%; left: 50%; transform: translate(-50%, -50%); width: min(82vw, 960px); aspect-ratio: 1753 / 837; background: url(../images/pic-11.svg) center / contain no-repeat; opacity: .2; mix-blend-mode: multiply; pointer-events: none; }
+:root[data-theme="dark"] body.p-awards::before { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
+@media (max-width: 640px) { body.p-awards::before, :root[data-theme="dark"] body.p-awards::before { top: 40px; transform: translate3d(-50%, 0, 0); will-change: transform; mix-blend-mode: normal; width: 90vw; opacity: .14; } } /* スマホ：ブレンドを外し、独立した層にして、スクロールでも動かないようにする */
+
+/* ページ内ジャンプのボタン：面を50%透明にして、背景の絵を透かす（ホバーは、これまでどおり） */
+:root body.p-awards .jumps a { --hf: color-mix(in srgb, var(--field) 50%, transparent); }
+
+/* 映画祭のカード：面を30%透明にして、背景の絵を透かす */
+body.p-awards .entry { background: color-mix(in srgb, color-mix(in srgb, var(--tint, var(--card)) 13%, var(--card)) 70%, transparent); }

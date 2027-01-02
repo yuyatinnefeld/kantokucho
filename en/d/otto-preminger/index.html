@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otto Preminger — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Otto Preminger (1905–1986), film director from USA. Known for Laura, Anatomy of a Murder. With a cold eye, taking on law, desire and forbidden subjects">
+<link rel="canonical" href="https://kantokucho.com/en/d/otto-preminger/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/otto-preminger/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/otto-preminger/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Otto Preminger — Kantokuchō">
+<meta property="og:description" content="Otto Preminger (1905–1986), film director from USA. Known for Laura, Anatomy of a Murder. With a cold eye, taking on law, desire and forbidden subjects">
+<meta property="og:url" content="https://kantokucho.com/en/d/otto-preminger/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-6.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Otto Preminger","alternateName":"オットー・プレミンジャー","jobTitle":"Film director","url":"https://kantokucho.com/en/d/otto-preminger/","description":"Otto Preminger (1905–1986), film director from USA. Known for Laura, Anatomy of a Murder. With a cold eye, taking on law, desire and forbidden subjects","birthDate":"1905","deathDate":"1986","nationality":"USA","sameAs":["https://www.wikidata.org/wiki/Q52997"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kantokuchō","item":"https://kantokucho.com/en/"},{"@type":"ListItem","position":2,"name":"Otto Preminger","item":"https://kantokucho.com/en/d/otto-preminger/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../../en/milieu/">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/d/otto-preminger/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en" lang="ja">OTTO PREMINGER</p>
+  <div class="kan-dir-row"><h1>Otto Preminger</h1><button type="button" class="kan-dir" data-d="otto-preminger" data-dja="オットー・プレミンジャー" data-den="Otto Preminger" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="en">With a cold eye, taking on law, desire and forbidden subjects</p>
+  <p class="director-theme-sentence" lang="en">Their work explores themes such as morality, guilt, corruption, power, and desire.</p>
+  <figure class="director-photo p5"><img src="../../../assets/images/pic-5.svg" alt="" width="1254" height="1100" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>Start your journey.</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="Profile → Filmography → Go deeper → Next Journey">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">Profile</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">Filmography</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">Go deeper</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">Next Journey</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">Born</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">USA</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1905–1986</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">About 81 years old†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">Genre</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/genres/#drama">Drama</a><a class="genre-tag" href="../../../en/genres/#thriller">Thriller</a><a class="genre-tag" href="../../../en/genres/#crime">Crime</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">Essential films</span><div class="profile-representative-list"><a href="#f0">Laura</a><a href="#f16">Anatomy of a Murder</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">Top prizes</span><ul class="profile-awards"><li><a class="award" href="../../../en/awards/#locarno">Golden Leopard</a><span>1955</span><span>Carmen Jones</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>From the Vienna stage</h3><p>One source says Preminger was born in 1905 in Vienna, joined Max Reinhardt’s company at 17, and later took over Reinhardt’s theatre on his retirement; he studied law in Vienna, then pursued acting at the Theater in der Josefstadt, Reinhardt’s local base, and arrived in Hollywood in 1936 to direct for 20th Century-Fox. <a class="story-src" href="https://www.sensesofcinema.com/2002/great-directors/preminger/" rel="noopener">Source</a></p></section><section><h3>Trumbos credit and a tyrant on set</h3><p>He helped to bust the blacklist by crediting Dalton Trumbo as screenwriter on 1960’s Exodus, and was known for his strict control on the set, which many of his actors disliked, yet many chose to work with him several more times. <a class="story-src" href="https://www.criterion.com/current/posts/2952-otto-preminger-his-way" rel="noopener">Source</a></p></section><section><h3>Taking over Laura</h3><p>Preminger was assigned to the Vera Caspary adaptation of Laura, and Zanuck found a director in Rouben Mamoulian, but after the rushes disappointed he fired Mamoulian about two weeks into production (accounts differ on the timing) and made Preminger the director, who threw out everything Mamoulian had done, including the costumes, sets and cinematographer. <a class="story-src" href="https://www.sensesofcinema.com/2002/great-directors/preminger/" rel="noopener">Source</a></p></section><section><h3>Defying the censors</h3><p>Preminger flouted Hollywood censorship again by filming The Man with the Golden Arm (1955), Nelson Algren’s novel about a heroin addict, and Criterion notes he released it to a profit without Code approval. His Production Code dispute over Anatomy of a Murder (1959) was narrower: despite its frank treatment of a rape trial, it was granted a certificate of approval after the producers agreed to several minor deletions. <a class="story-src" href="https://www.criterion.com/current/posts/2155-anatomy-of-a-murder-atomization-of-a-murder" rel="noopener">Source</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">Explore works</h3>
+    <div class="deep-lead"><span>Works and filmography · 29 · Not a complete list · Film notes: 7 ·</span><details class="work-scope"><summary><span>Feature films directed by this director</span><i class="work-scope-q" role="img" aria-label="About this list">?</i></summary><p>Short films, omnibus segments and TV works are not listed (except for directors who mainly make shorts). Films credited only for writing, story, production or as general (supervising) director are not listed either.</p></details></div>
+    
+    <dl class="works-facts"><dt>Set in</dt><dd><a class="place-tag" href="../../../en/milieu/us/#map:new-york" title="Films set in New York">New York</a><a class="place-tag" href="../../../en/milieu/gb/#map:london" title="Films set in London">London</a><a class="place-tag" href="../../../en/milieu/us/#map:los-angeles" title="Films set in Los Angeles">Los Angeles</a><a class="place-tag" href="../../../en/milieu/us/#map:washington-dc" title="Films set in Washington D.C.">Washington D.C.</a><a class="place-tag" href="../../../en/milieu/us/#map:philadelphia" title="Films set in Philadelphia">Philadelphia</a><a class="place-tag" href="../../../en/milieu/us/#map:chicago" title="Films set in Chicago">Chicago</a><a class="place-tag" href="../../../en/milieu/fr/#map:france-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/us/#map:upper-peninsula" title="Films set in Upper Peninsula">Upper Peninsula</a><a class="place-tag" href="../../../en/milieu/us/#map:hawaii" title="Films set in Hawaii">Hawaii</a><a class="place-tag" href="../../../en/milieu/us/#map:georgia-us" title="Films set in Georgia (US)">Georgia (US)</a><a class="place-tag" href="../../../en/milieu/us/#map:san-francisco" title="Films set in San Francisco">San Francisco</a></dd><dt>Film Histories</dt><dd><a class="place-tag" href="../../../en/milieu/victorian-britain/">Victorian Britain</a><a class="place-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a><a class="place-tag" href="../../../en/milieu/prohibition-jazz-age/">Prohibition and the Jazz Age</a><a class="place-tag" href="../../../en/milieu/postwar-swinging-britain/">From Postwar Austerity to Swinging London</a><a class="place-tag" href="../../../en/milieu/los-angeles-red-scare/">The Red Scare and Hollywood</a><a class="place-tag" href="../../../en/milieu/civil-rights-jim-crow/">The Civil Rights Movement and Jim Crow</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1940s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1944" title="Other films from this year">1944</a>
+    <div><p class="title solo">Laura<button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/us/?e=1940#map:new-york" title="Films set in New York">New York</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1945" title="Other films from this year">1945</a>
+    <div><p class="title solo">Fallen Angel<button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1940" title="Story year">1940s</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1946" title="Other films from this year">1946</a>
+    <div><p class="title solo">Centennial Summer<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-note">In Philadelphia in 1876, on the eve of the centennial exposition, two sisters in a family meet a Frenchman.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/us/?e=1890#map:philadelphia" title="Films set in Philadelphia">Philadelphia</a><a class="place-tag chapter-tag" href="../../../en/milieu/american-frontier-civil-war/">The Civil War and the Western Frontier</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1947" title="Other films from this year">1947</a>
+    <div><p class="title solo">Forever Amber<button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1890#map:london" title="Films set in London">London</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1947" title="Other films from this year">1947</a>
+    <div><p class="title solo">Daisy Kenyon<button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/us/?e=1940#map:new-york" title="Films set in New York">New York</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1949" title="Other films from this year">1949</a>
+    <div><p class="title solo">The Fan<button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-note">In London society, a wife comes to suspect her husband&#39;s tie to another woman, and rumours begin to spread.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1890#map:london" title="Films set in London">London</a><a class="place-tag chapter-tag" href="../../../en/milieu/victorian-britain/">Victorian Britain</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1950s</h4>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1950" title="Other films from this year">1950</a>
+    <div><p class="title solo">Whirlpool<button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-note">A psychoanalyst&#39;s wife is caught shoplifting. A hypnotist saves her from scandal, then begins seeing her for sessions.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/us/?e=1950#map:los-angeles" title="Films set in Los Angeles">Los Angeles</a><a class="place-tag chapter-tag" href="../../../en/milieu/los-angeles-red-scare/">The Red Scare and Hollywood</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1950" title="Other films from this year">1950</a>
+    <div><p class="title solo">Where the Sidewalk Ends<button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/us/?e=1950#map:new-york" title="Films set in New York">New York</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1953" title="Other films from this year">1953</a>
+    <div><p class="title solo">The Moon Is Blue<button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/us/?e=1950#map:new-york" title="Films set in New York">New York</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1953" title="Other films from this year">1953</a>
+    <div><p class="title solo">Angel Face<button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-note">An ambulance driver meets an heiress on a call. Her engineered meetings draw him from his girlfriend to a chauffeur&#39;s job at her estate.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/us/?e=1950#map:los-angeles" title="Films set in Los Angeles">Los Angeles</a><a class="place-tag chapter-tag" href="../../../en/milieu/los-angeles-red-scare/">The Red Scare and Hollywood</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1954" title="Other films from this year">1954</a>
+    <div><p class="title solo">Carmen Jones<a class="award" href="../../../en/awards/#locarno">Golden Leopard</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1950" title="Story year">1950s</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1954" title="Other films from this year">1954</a>
+    <div><p class="title solo">River of No Return<button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1955" title="Other films from this year">1955</a>
+    <div><p class="title solo">The Man with the Golden Arm<button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/us/?e=1950#map:chicago" title="Films set in Chicago">Chicago</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1955" title="Other films from this year">1955</a>
+    <div><p class="title solo">The Court-Martial of Billy Mitchell<button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-note">In 1925 General Billy Mitchell, who has publicly criticised the military leadership over air power, is court-martialled.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/us/?e=1920#map:washington-dc" title="Films set in Washington D.C.">Washington D.C.</a><a class="place-tag chapter-tag" href="../../../en/milieu/prohibition-jazz-age/">Prohibition and the Jazz Age</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1957" title="Other films from this year">1957</a>
+    <div><p class="title solo">Saint Joan<button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1958" title="Other films from this year">1958</a>
+    <div><p class="title solo">Bonjour Tristesse<button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/fr/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/fr/?e=1950#map:france-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1959" title="Other films from this year">1959</a>
+    <div><p class="title solo">Anatomy of a Murder<button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/us/?e=1950#map:upper-peninsula" title="Films set in Upper Peninsula">Upper Peninsula</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1959" title="Other films from this year">1959</a>
+    <div><p class="title solo">Porgy and Bess</p></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1960" title="Other films from this year">1960</a>
+    <div><p class="title solo">Exodus<button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1940" title="Story year">1940s</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1962" title="Other films from this year">1962</a>
+    <div><p class="title solo">Advise &amp; Consent<button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/us/?e=1960#map:washington-dc" title="Films set in Washington D.C.">Washington D.C.</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#1963" title="Other films from this year">1963</a>
+    <div><p class="title solo">The Cardinal<button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1920" title="Story year">1910s–1930s</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#1965" title="Other films from this year">1965</a>
+    <div><p class="title solo">Bunny Lake Is Missing<button type="button" class="finfo" aria-expanded="false" aria-controls="fi21" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi21" role="note" hidden><span class="finfo-note">An American mother in London finds her daughter gone from nursery school and is told no one has seen the child.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1960#map:london" title="Films set in London">London</a><a class="place-tag chapter-tag" href="../../../en/milieu/postwar-swinging-britain/">From Postwar Austerity to Swinging London</a></span></div></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#1965" title="Other films from this year">1965</a>
+    <div><p class="title solo">In Harm&#39;s Way<button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/us/?e=1940#map:hawaii" title="Films set in Hawaii">Hawaii</a></span></div></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#1967" title="Other films from this year">1967</a>
+    <div><p class="title solo">Hurry Sundown<button type="button" class="finfo" aria-expanded="false" aria-controls="fi23" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi23" role="note" hidden><span class="finfo-note">In Georgia, an ambitious landowner tries to acquire land held by Black and white neighbours, deepening the town&#39;s racial divide.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/us/?e=1960#map:georgia-us" title="Films set in Georgia (US)">Georgia (US)</a><a class="place-tag chapter-tag" href="../../../en/milieu/civil-rights-jim-crow/">The Civil Rights Movement and Jim Crow</a></span></div></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#1968" title="Other films from this year">1968</a>
+    <div><p class="title solo">Skidoo<button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1960" title="Story year">1960s</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#1970" title="Other films from this year">1970</a>
+    <div><p class="title solo">Tell Me That You Love Me, Junie Moon<button type="button" class="finfo" aria-expanded="false" aria-controls="fi25" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi25" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/us/?e=1970#map:san-francisco" title="Films set in San Francisco">San Francisco</a></span></div></div>
+  </article>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#1971" title="Other films from this year">1971</a>
+    <div><p class="title solo">Such Good Friends<button type="button" class="finfo" aria-expanded="false" aria-controls="fi26" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi26" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/us/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/us/?e=1970#map:new-york" title="Films set in New York">New York</a></span></div></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#1975" title="Other films from this year">1975</a>
+    <div><p class="title solo">Rosebud<button type="button" class="finfo" aria-expanded="false" aria-controls="fi27" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi27" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1970" title="Story year">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#1979" title="Other films from this year">1979</a>
+    <div><p class="title solo">The Human Factor<button type="button" class="finfo" aria-expanded="false" aria-controls="fi28" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi28" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/gb/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/gb/?e=1970#map:london" title="Films set in London">London</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="Chapters"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>Ch. 1</span>Lineage</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>Ch. 2</span>Style</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>Ch. 3</span>Music &amp; production</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>Lineage</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Inherited from other directors</h4><div id="lineage"><section class="lg-map" aria-label="Inherited from other directors"><div class="lg-col lg-in"><h5 class="lg-col-h">Influenced by</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/john-g-avildsen/">John G. Avildsen</a><span class="lg-sub">USA ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Hurry Sundown</span></p><p class="lg-text">Worked as his assistant director</p></div><a class="lg-srcl" href="https://www.dga.org/Craft/VisualHistory/Interviews/John-Avildsen" rel="noopener" target="_blank" title="DGA">Source</a></article></div><div class="lg-self"><strong>Otto Preminger</strong><span class="lg-self-meta">USA ／ 1905–1986</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">Influenced</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/christian-petzold/">Christian Petzold</a><span class="lg-sub">Germany</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Laura <small>1944</small></span><span class="arr">→</span><span class="lg-film to">Miroirs No. 3 <small>2025</small></span></p><p class="lg-text">Petzold says he wanted to make a movie like Laura, but from Laura&#39;s point of view; the heroine&#39;s name comes from it.</p></div><a class="lg-srcl" href="https://www.bfi.org.uk/interviews/christian-petzold-influences-miroirs-no-3" rel="noopener" target="_blank" title="BFI（Christian Petzold shares 8 influences on Miroirs No. 3）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/billy-wilder/">Billy Wilder</a><span class="lg-sub">USA ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Stalag 17</span></p><p class="lg-text">Acted in it</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Stalag_17" rel="noopener" target="_blank" title="Wikipedia（Stalag 17）">Source</a></article><details class="lg-rest"><summary>1 more</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/justine-triet/">Justine Triet</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Anatomy of a Murder</span></p><p class="lg-text">Drew on it for Anatomy of a Fall</p></div><a class="lg-srcl" href="https://www.screendaily.com/features/ai-in-screenwriting-tools-and-trends/5189010.article" rel="noopener" target="_blank" title="Screen Daily">Source</a></article></details></div></section><a class="lg-go" href="../../../en/roots/?graph=1#otto-preminger"><strong>See the family tree</strong><span>Curious? Follow these lines on the Roots map, back and forward.</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>Style</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">Artistic identity</span><div class="id-chips"><a class="id-chip own" href="../../../en/identity/#social-critical" aria-expanded="false" data-n="365 of 903 directors" data-name="Social Criticism" data-go="About “Social Criticism”" data-desc="Looks behind individual experience to question power, institutions, class, and inequality, making social structures visible.">Social Criticism<small class="id-n">365</small></a><a class="id-chip own" href="../../../en/identity/#realism" aria-expanded="false" data-n="443 of 903 directors" data-name="Realism" data-go="About “Realism”" data-desc="Observes everyday detail, specific places, and social conditions, portraying lived experience without over-idealizing it.">Realism<small class="id-n">443</small></a><a class="id-chip own" href="../../../en/identity/#formalism" aria-expanded="true" data-n="287 of 903 directors" data-name="Formalism" data-go="About “Formalism”" data-desc="Foregrounds editing, composition, camera, duration, and narration to show that how a film presents something shapes its meaning.">Formalism<small class="id-n">287</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">Formalism</strong> <span class="id-desc-n">287 of 903 directors</span><p class="id-desc-p">Foregrounds editing, composition, camera, duration, and narration to show that how a film presents something shapes its meaning.</p><a href="../../../en/identity/#formalism">About “Formalism”</a></div>
+    <p class="style-sentence"><span class="style-pos">Lone auteur</span> A solitary writer who belonged to no movement and built an aesthetic of their own around Social Criticism, Realism, Formalism</p>
+    <details class="deep-more style-fold" open><summary>See all</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">Themes</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/themes/#morality">Morality</a><a class="setting-tag" href="../../../en/themes/#guilt">Guilt</a><a class="setting-tag" href="../../../en/themes/#corruption">Corruption</a><a class="setting-tag" href="../../../en/themes/#power">Power</a><a class="setting-tag" href="../../../en/themes/#desire">Desire</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">Setting</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/settings/#urban">Urban</a><a class="setting-tag" href="../../../en/settings/#interior">Interiors</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">Directors with the same fingerprint<small>Social Criticism × Realism × Formalism</small></h4><p class="fp-lead">Not a line of influence: directors who share these tags, across eras and countries.</p><div class="fp-grid"><a class="fp-card" href="../../../en/d/oliver-stone/"><span class="fp-c">USA</span><strong>Oliver Stone</strong><span class="fp-o">オリバー・ストーン</span><span class="fp-s">Shares Social Criticism, Realism →</span></a><a class="fp-card" href="../../../en/d/martin-scorsese/"><span class="fp-c">USA</span><strong>Martin Scorsese</strong><span class="fp-o">マーティン・スコセッシ</span><span class="fp-s">Shares Social Criticism, Realism →</span></a><a class="fp-card" href="../../../en/d/steven-soderbergh/"><span class="fp-c">USA</span><strong>Steven Soderbergh</strong><span class="fp-o">スティーヴン・ソダーバーグ</span><span class="fp-s">Shares Social Criticism, Realism →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">3</span><h3>Music &amp; production</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Composers · Studios</h4><p class="deep-lead">Who scored and who produced</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">Studio</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/studios/#fox">20th Century Studios</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="otto-preminger" data-lang="en" data-t="{&quot;heading&quot;:&quot;Compare side by side&quot;,&quot;lead&quot;:&quot;Pick one director to set beside Otto Preminger.&quot;,&quot;find&quot;:&quot;Search a director&quot;,&quot;none&quot;:&quot;No match&quot;,&quot;clear&quot;:&quot;Clear&quot;,&quot;lede&quot;:&quot;Green tags are shared by every pick; yellow tags by some of them.&quot;,&quot;rows&quot;:[&quot;Country · born&quot;,&quot;Genre&quot;,&quot;Form&quot;,&quot;Themes&quot;,&quot;Artistic identity&quot;,&quot;Setting&quot;,&quot;Key films&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">Worth comparing</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">Billy Wilder</span><span class="cmp-rec-k">Master and pupil</span><p class="cmp-rec-why">Billy Wilder was influenced by Otto Preminger: Acted in it</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="billy-wilder">Compare</button><a class="cmp-rec-go" href="../billy-wilder/">Director page</a></div></li><li><span class="cmp-rec-n">Nicholas Ray</span><span class="cmp-rec-k">Same era, different manner</span><p class="cmp-rec-why">Both USA, born in the 1900s. They share Morality, Drama, but their manners (Social Criticism, Realism / Expressionism, Existentialism) do not overlap</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="nicholas-ray">Compare</button><a class="cmp-rec-go" href="../nicholas-ray/">Director page</a></div></li><li><span class="cmp-rec-n">Oliver Stone</span><span class="cmp-rec-k">Across generations</span><p class="cmp-rec-why">Both USA, 41 years apart, and both film Morality, Guilt, Corruption</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="oliver-stone">Compare</button><a class="cmp-rec-go" href="../oliver-stone/">Director page</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">Who to meet next</h3>
+      <p class="next-lead">Choose where to go next from Otto Preminger.</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">You are here</span><strong>Otto Preminger</strong></li><li><a href="../../../en/d/john-g-avildsen/"><span class="next-category">Influenced by</span><strong>John G. Avildsen</strong><span class="nl" lang="en">Stories of underdogs getting back up</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/justine-triet/"><span class="next-category">Influenced</span><strong>Justine Triet</strong><span class="nl" lang="en">Pitting a couple&#39;s arguments against each other like a trial</span><span class="next-go">Go to the page</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingmar Bergman — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Ingmar Bergman (1918–2007), film director from Sweden. Known for The Seventh Seal, Wild Strawberries, Persona. The silence of God and a married couple&#39;s face…">
+<link rel="canonical" href="https://kantokucho.com/en/d/ingmar-bergman/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/ingmar-bergman/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/ingmar-bergman/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Ingmar Bergman — Kantokuchō">
+<meta property="og:description" content="Ingmar Bergman (1918–2007), film director from Sweden. Known for The Seventh Seal, Wild Strawberries, Persona. The silence of God and a married couple&#39;s face…">
+<meta property="og:url" content="https://kantokucho.com/en/d/ingmar-bergman/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-8.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ingmar Bergman","alternateName":"イングマール・ベルイマン","jobTitle":"Film director","url":"https://kantokucho.com/en/d/ingmar-bergman/","description":"Ingmar Bergman (1918–2007), film director from Sweden. Known for The Seventh Seal, Wild Strawberries, Persona. The silence of God and a married couple's face…","birthDate":"1918","deathDate":"2007","nationality":"Sweden","sameAs":["https://www.wikidata.org/wiki/Q7546"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kantokuchō","item":"https://kantokucho.com/en/"},{"@type":"ListItem","position":2,"name":"Ingmar Bergman","item":"https://kantokucho.com/en/d/ingmar-bergman/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../../en/milieu/">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/d/ingmar-bergman/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en" lang="ja">INGMAR BERGMAN</p>
+  <div class="kan-dir-row"><h1>Ingmar Bergman</h1><button type="button" class="kan-dir" data-d="ingmar-bergman" data-dja="イングマール・ベルイマン" data-den="Ingmar Bergman" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="en">The silence of God and a married couple&#39;s faces, in northern light</p>
+  <p class="director-theme-sentence" lang="en">Their work explores themes such as religion, morality, identity, death, and relationships.</p>
+  <figure class="director-photo p7"><img src="../../../assets/images/pic-7.svg" alt="" width="1043" height="1449" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>Start your journey.</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="Profile → Filmography → Go deeper → Next Journey">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">Profile</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">Filmography</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">Go deeper</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">Next Journey</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">Born</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">Sweden</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1918–2007</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">About 89 years old†</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">Genre</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/genres/#drama">Drama</a><a class="genre-tag" href="../../../en/genres/#romance">Romance</a><a class="genre-tag" href="../../../en/genres/#comedy">Comedy</a><a class="genre-tag" href="../../../en/genres/#fantasy">Fantasy</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">Essential films</span><div class="profile-representative-list"><a href="#f12">The Seventh Seal</a><a href="#f13">Wild Strawberries</a><a href="#f22">Persona</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">Top prizes</span><ul class="profile-awards"><li><a class="award" href="../../../en/awards/#berlin">Golden Bear</a><span>1958</span><span>Wild Strawberries</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>A pastor’s son</h3><p>He was born in Uppsala on 14 July 1918. His father, Erik, was a Lutheran minister who later became chaplain to the King of Sweden. In the devout, strict household he was, by his own account, punished by being locked in a cupboard. He found escape in cinema from early childhood, recalling that he knew from its shape and weight that a Christmas parcel held a film projector, and he built a puppet theater. In 1940 he broke with his parents and left school to pursue his artistic ambitions. <a class="story-src" href="https://www.tcm.com/articles/featured-directors/60367/ingmar-bergman-bio" rel="noopener">Source</a></p></section><section><h3>Settling on Fårö</h3><p>In 1960 he went looking for a location for Through a Glass Darkly, was drawn to the rough Nordic austerity of the island of Fårö and decided to live there. Many of his films from 1961 onward were shot there, and he died at his home on Fårö in 2007. <a class="story-src" href="https://www.ingmarbergman.se/en/ingmar-bergman-filmmaker" rel="noopener">Source</a></p></section><section><h3>Retiring from film</h3><p>He declared a retirement from cinema after Fanny and Alexander. A July 2004 report in Dagens Nyheter said he had decided to retire from the theatre, saying after his 2002 staging of Ghosts, “this must be it”. He died on Fårö on 30 July 2007. <a class="story-src" href="https://www.upi.com/Entertainment_News/2004/07/20/Ingmar-Bergman-ends-theater-career/23821090343011/" rel="noopener">Source</a></p></section><section><h3>On the stage</h3><p>Alongside film he directed for the stage, centred on Stockholm’s Royal Dramatic Theatre (Dramaten): his first play there in 1951, his last in 2002. He headed the theatre from 1963 to 1966 and also served as leading director of the Residenztheater in Munich. <a class="story-src" href="https://www.ingmarbergman.se/en/node/74" rel="noopener">Source</a></p></section><section><h3>Nykvist and the close-up</h3><p>From 1961 Sven Nykvist replaced Gunnar Fischer as his cinematographer. The films they made together, such as Winter Light and The Silence, were built on close-ups, intimate conversations and wordless sequences. Persona (1966) starred Bibi Andersson and Liv Ullmann and is one of the films Bergman considered most important. <a class="story-src" href="https://snl.no/Ingmar_Bergman" rel="noopener">Source</a></p></section><section><h3>A repertory company</h3><p>A company of actors appeared in his films and on stage: Harriet Andersson, Bibi Andersson, Liv Ullmann, Gunnar Björnstrand, Erland Josephson, Ingrid Thulin, Gunnel Lindblom and Max von Sydow. <a class="story-src" href="https://www.ingmarbergman.se/en/node/74" rel="noopener">Source</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">Explore works</h3>
+    <div class="deep-lead"><span>Works and filmography · 34 · Not a complete list · Film notes: 1 ·</span><details class="work-scope"><summary><span>Feature films directed by this director</span><i class="work-scope-q" role="img" aria-label="About this list">?</i></summary><p>Short films, omnibus segments and TV works are not listed (except for directors who mainly make shorts). Films credited only for writing, story, production or as general (supervising) director are not listed either.</p></details></div>
+    
+    <dl class="works-facts"><dt>Set in</dt><dd><a class="place-tag" href="../../../en/milieu/se/#map:sweden-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/se/#map:stockholm" title="Films set in Stockholm">Stockholm</a><a class="place-tag" href="../../../en/milieu/se/#map:faro" title="Films set in Fårö">Fårö</a><a class="place-tag" href="../../../en/milieu/se/#map:gothenburg" title="Films set in Gothenburg">Gothenburg</a><a class="place-tag" href="../../../en/milieu/se/#map:lund" title="Films set in Lund">Lund</a><a class="place-tag" href="../../../en/milieu/realm/#map:fairytale-kingdom" title="Films set in Fairy-tale kingdom">Fairy-tale kingdom</a><a class="place-tag" href="../../../en/milieu/de/#map:berlin" title="Films set in Berlin">Berlin</a><a class="place-tag" href="../../../en/milieu/no/#map:norway-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/se/#map:uppsala" title="Films set in Uppsala">Uppsala</a></dd><dt>Film Histories</dt><dd><a class="place-tag" href="../../../en/milieu/weimar-nazi-germany/">From Weimar to the Nazis</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1940s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1946" title="Other films from this year">1946</a>
+    <div><p class="title solo">Crisis<button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/se/?e=1940#map:sweden-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/se/?e=1940#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1948" title="Other films from this year">1948</a>
+    <div><p class="title solo">Port of Call<button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/se/?e=1940#map:gothenburg" title="Films set in Gothenburg">Gothenburg</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1948" title="Other films from this year">1948</a>
+    <div><p class="title solo">Prison<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1940" title="Story year">1940s</a><a class="place-tag" href="../../../en/milieu/se/?e=1940#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1950s</h4>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1950" title="Other films from this year">1950</a>
+    <div><p class="title solo">To Joy<button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1950" title="Story year">1950s</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1950" title="Other films from this year">1950</a>
+    <div><p class="title solo">Thirst<button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1940" title="Story year">1940s</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1951" title="Other films from this year">1951</a>
+    <div><p class="title solo">Summer Interlude<button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/se/?e=1950#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1952" title="Other films from this year">1952</a>
+    <div><p class="title solo">Secrets of Women<button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1950" title="Story year">1950s</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1953" title="Other films from this year">1953</a>
+    <div><p class="title solo">Summer with Monika<button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/se/?e=1950#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1953" title="Other films from this year">1953</a>
+    <div><p class="title solo">Sawdust and Tinsel<button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1920" title="Story year">1900s</a><a class="place-tag" href="../../../en/milieu/se/?e=1920#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#1954" title="Other films from this year">1954</a>
+    <div><p class="title solo">A Lesson in Love<button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1950" title="Story year">1950s</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#1955" title="Other films from this year">1955</a>
+    <div><p class="title solo">Smiles of a Summer Night<button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1920" title="Story year">1900s</a><a class="place-tag" href="../../../en/milieu/se/?e=1920#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#1955" title="Other films from this year">1955</a>
+    <div><p class="title solo">Dreams<button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/se/?e=1950#map:gothenburg" title="Films set in Gothenburg">Gothenburg</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#1957" title="Other films from this year">1957</a>
+    <div><p class="title solo">The Seventh Seal<button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/se/?e=1890#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#1957" title="Other films from this year">1957</a>
+    <div><p class="title solo">Wild Strawberries<a class="award" href="../../../en/awards/#berlin">Golden Bear</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/se/?e=1950#map:stockholm" title="Films set in Stockholm">Stockholm</a><a class="place-tag" href="../../../en/milieu/se/?e=1950#map:lund" title="Films set in Lund">Lund</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#1958" title="Other films from this year">1958</a>
+    <div><p class="title solo">The Magician<button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/se/?e=1890#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#1958" title="Other films from this year">1958</a>
+    <div><p class="title solo">Brink of Life<button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1950" title="Story year">1950s</a><a class="place-tag" href="../../../en/milieu/se/?e=1950#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1960s</h4>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#1960" title="Other films from this year">1960</a>
+    <div><p class="title solo">The Virgin Spring<button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/se/?e=1890#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#1960" title="Other films from this year">1960</a>
+    <div><p class="title solo">The Devil&#39;s Eye</p></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#1961" title="Other films from this year">1961</a>
+    <div><p class="title solo">Through a Glass Darkly<button type="button" class="finfo" aria-expanded="false" aria-controls="fi18" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi18" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/se/?e=1960#map:faro" title="Films set in Fårö">Fårö</a></span></div></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#1963" title="Other films from this year">1963</a>
+    <div><p class="title solo">Winter Light<button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/se/?e=1960#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#1963" title="Other films from this year">1963</a>
+    <div><p class="title solo">The Silence<button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1960" title="Story year">1960s</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#1964" title="Other films from this year">1964</a>
+    <div><p class="title solo">All These Women</p></div>
+  </article>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#1966" title="Other films from this year">1966</a>
+    <div><p class="title solo">Persona<button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/se/?e=1960#map:faro" title="Films set in Fårö">Fårö</a></span></div></div>
+  </article>
+  <article class="film" id="f23">
+    <a class="year" href="../../year/#1968" title="Other films from this year">1968</a>
+    <div><p class="title solo">Hour of the Wolf</p></div>
+  </article>
+  <article class="film" id="f24">
+    <a class="year" href="../../year/#1968" title="Other films from this year">1968</a>
+    <div><p class="title solo">Shame<button type="button" class="finfo" aria-expanded="false" aria-controls="fi24" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi24" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="place-tag" href="../../../en/milieu/se/#map:faro" title="Films set in Fårö">Fårö</a></span></div></div>
+  </article>
+  <article class="film" id="f25">
+    <a class="year" href="../../year/#1969" title="Other films from this year">1969</a>
+    <div><p class="title solo">The Passion of Anna<button type="button" class="finfo" aria-expanded="false" aria-controls="fi25" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi25" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1960" title="Story year">1960s</a><a class="place-tag" href="../../../en/milieu/se/?e=1960#map:faro" title="Films set in Fårö">Fårö</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1970s</h4>
+  <article class="film" id="f26">
+    <a class="year" href="../../year/#1971" title="Other films from this year">1971</a>
+    <div><p class="title solo">The Touch<button type="button" class="finfo" aria-expanded="false" aria-controls="fi26" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi26" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1970" title="Story year">1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f27">
+    <a class="year" href="../../year/#1972" title="Other films from this year">1972</a>
+    <div><p class="title solo">Cries and Whispers<button type="button" class="finfo" aria-expanded="false" aria-controls="fi27" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi27" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1890" title="Story year">≤1890s</a><a class="place-tag" href="../../../en/milieu/se/?e=1890#map:sweden-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f28">
+    <a class="year" href="../../year/#1973" title="Other films from this year">1973</a>
+    <div><p class="title solo">Scenes from a Marriage<button type="button" class="finfo" aria-expanded="false" aria-controls="fi28" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi28" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/se/?e=1970#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+  <article class="film" id="f29">
+    <a class="year" href="../../year/#1975" title="Other films from this year">1975</a>
+    <div><p class="title solo">The Magic Flute<button type="button" class="finfo" aria-expanded="false" aria-controls="fi29" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi29" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/realm/?e=0" title="Story year">Past</a><a class="place-tag" href="../../../en/milieu/realm/?e=0#map:fairytale-kingdom" title="Films set in Fairy-tale kingdom">Fairy-tale kingdom</a></span></div></div>
+  </article>
+  <article class="film" id="f30">
+    <a class="year" href="../../year/#1976" title="Other films from this year">1976</a>
+    <div><p class="title solo">Face to Face<button type="button" class="finfo" aria-expanded="false" aria-controls="fi30" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi30" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/se/?e=1970#map:stockholm" title="Films set in Stockholm">Stockholm</a></span></div></div>
+  </article>
+  <article class="film" id="f31">
+    <a class="year" href="../../year/#1977" title="Other films from this year">1977</a>
+    <div><p class="title solo">The Serpent&#39;s Egg<button type="button" class="finfo" aria-expanded="false" aria-controls="fi31" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi31" role="note" hidden><span class="finfo-note">In Berlin in 1923, amid hyperinflation, a former circus performer begins investigating a series of unexplained deaths.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/de/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/de/?e=1920#map:berlin" title="Films set in Berlin">Berlin</a><a class="place-tag chapter-tag" href="../../../en/milieu/weimar-nazi-germany/">From Weimar to the Nazis</a></span></div></div>
+  </article>
+  <article class="film" id="f32">
+    <a class="year" href="../../year/#1978" title="Other films from this year">1978</a>
+    <div><p class="title solo">Autumn Sonata<button type="button" class="finfo" aria-expanded="false" aria-controls="fi32" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi32" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/no/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/no/?e=1970#map:norway-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f33">
+    <a class="year" href="../../year/#1982" title="Other films from this year">1982</a>
+    <div><p class="title solo">Fanny and Alexander<button type="button" class="finfo" aria-expanded="false" aria-controls="fi33" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi33" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/se/?e=1920" title="Story year">1900s</a><a class="place-tag" href="../../../en/milieu/se/?e=1920#map:uppsala" title="Films set in Uppsala">Uppsala</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="Chapters"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>Ch. 1</span>Lineage</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>Ch. 2</span>Style</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>Lineage</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Inherited from other directors</h4><div id="lineage"><section class="lg-map" aria-label="Inherited from other directors"><div class="lg-col lg-in"><h5 class="lg-col-h">Influenced by</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/robert-bresson/">Robert Bresson</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Diary of a Country Priest <small>1951</small></span><span class="arr">→</span><span class="lg-film to">Winter Light <small>1963</small></span></p><p class="lg-text">Bergman says Winter Light was very much influenced by Diary of a Country Priest.</p></div><a class="lg-srcl" href="https://ingmarbergman.se/en/node/17454" rel="noopener" target="_blank" title="ingmarbergman.se（Film history according to Bergman）">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/carl-theodor-dreyer/">Carl Theodor Dreyer</a><span class="lg-sub">Denmark</span></div><div class="lg-body"><p class="lg-text">Asked whether he liked Dreyer&#39;s films, Bergman answered, in a protesting way, and said some of his pictures had infected him.</p></div><a class="lg-srcl" href="https://thefilmstage.com/news/ingmar-bergmans-favorite-films/" rel="noopener" target="_blank" title="The Film Stage（Ingmar Bergman&#39;s favorite films）">Source</a></article><details class="lg-rest"><summary>2 more</summary><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/andrei-tarkovsky/">Andrei Tarkovsky</a><span class="lg-sub">Soviet Union</span></div><div class="lg-body"><p class="lg-text">Bergman says that someone was expressing what he had always wanted to say without knowing how, and that he felt encouraged and stimulated.</p></div><a class="lg-srcl" href="https://thefilmstage.com/news/ingmar-bergmans-favorite-films/" rel="noopener" target="_blank" title="The Film Stage（Ingmar Bergman&#39;s favorite films）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/victor-sjostrom/">Victor Sjöström</a><span class="lg-sub">Sweden ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Wild Strawberries</span></p><p class="lg-text">Played the lead</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Wild_Strawberries_(film)" rel="noopener" target="_blank" title="Wikipedia（Wild Strawberries）">Source</a></article></details></div><div class="lg-self"><strong>Ingmar Bergman</strong><span class="lg-self-meta">Sweden ／ 1918–2007</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">Influenced</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/woody-allen/">Woody Allen</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Cries and Whispers <small>1972</small></span><span class="arr">→</span><span class="lg-film ">Wild Strawberries <small>1957</small></span><span class="arr">→</span><span class="lg-film to">Interiors <small>1978</small></span></p><p class="lg-text">Interiors (1978) is a Bergman-style family drama read as an American take on Cries and Whispers, though some critics derided it as a ponderous Bergman rip-off.</p></div><a class="lg-srcl" href="https://www.wikipedia.com/wiki/Interiors" rel="noopener" target="_blank" title="Wikipedia: Interiors">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/arnaud-desplechin/">Arnaud Desplechin</a><span class="lg-sub">France</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Fanny and Alexander <small>1982</small></span><span class="arr">→</span><span class="lg-film to">A Christmas Tale <small>2008</small></span></p><p class="lg-text">He calls Fanny and Alexander a film he knows by heart, and A Christmas Tale (2008) is discussed alongside it as a family drama.</p></div><a class="lg-srcl" href="https://www.criterion.com/current/posts/859" rel="noopener" target="_blank" title="Criterion">Source</a></article><details class="lg-rest"><summary>17 more</summary><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/margarethe-von-trotta/">Margarethe von Trotta</a><span class="lg-sub">Germany ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The Seventh Seal <small>1957</small></span></p><p class="lg-text">The Seventh Seal is presented as her gateway into cinema.</p></div><a class="lg-srcl" href="https://films.criterionchannel.com/current/posts/6047-margarethe-von-trotta-found-her-cinema-gateway-in-the-seventh-seal" rel="noopener" target="_blank" title="Criterion Channel（Under the Influence）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/ang-lee/">Ang Lee</a><span class="lg-sub">Taiwan</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The Virgin Spring <small>1960</small></span></p><p class="lg-text">Lee says The Virgin Spring, the first R-rated film he saw, at 18 in Taiwan, changed his life; his favourite Bergman is Persona.</p></div><a class="lg-srcl" href="https://editorial.rottentomatoes.com/article/five-favourite-films-with-ang-lee" rel="noopener" target="_blank" title="Rotten Tomatoes">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/robert-eggers/">Robert Eggers</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Fanny and Alexander <small>1982</small></span></p><p class="lg-text">He lists Fanny and Alexander among his five favourite films and says Murnau is neck and neck with Bergman as his favourite director.</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/robert-eggers-names-his-favourite-director-of-all-time/" rel="noopener" target="_blank" title="Far Out">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/andrey-zvyagintsev/">Andrey Zvyagintsev</a><span class="lg-sub">Russia</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Scenes from a Marriage <small>1973</small></span><span class="arr">→</span><span class="lg-film to">Loveless <small>2017</small></span></p><p class="lg-text">Says he wanted Loveless to run parallel to Scenes from a Marriage, in another era with other characters</p></div><a class="lg-srcl" href="https://emanuellevy.com/review/featured-review/loveless-interview-with-russian-director-zvyagintsev-about-his-oscar-nominated-film/" rel="noopener" target="_blank" title="Emanuel Levy（本人の文章）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/alf-sjoberg/">Alf Sjöberg</a><span class="lg-sub">Sweden ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Torment</span></p><p class="lg-text">The young Bergman wrote the screenplay, which Sjöberg directed</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Torment_(1944_film)" rel="noopener" target="_blank" title="Wikipedia（Torment）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/leopoldo-torre-nilsson/">Leopoldo Torre Nilsson</a><span class="lg-sub">Argentina</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The House of the Angel</span></p><p class="lg-text">Often compared to Bergman at Cannes</p></div><a class="lg-srcl" href="https://www.iluzjon.fn.org.pl/filmy/info/7714/dom-aniola.html" rel="noopener" target="_blank" title="Timeless Film Festival Warsaw">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/david-cronenberg/">David Cronenberg</a><span class="lg-sub">Canada</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Hour of the Wolf</span></p><p class="lg-text">Wanted to be a filmmaker in the mould of Fellini or Bergman</p></div><a class="lg-srcl" href="https://nitrateonline.com/1999/fexistenz.html" rel="noopener" target="_blank" title="Nitrate Online">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/bille-august/">Bille August</a><span class="lg-sub">Denmark ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">The Best Intentions</span></p><p class="lg-text">Directed Bergman&#39;s screenplay</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/The_Best_Intentions" rel="noopener" target="_blank" title="Wikipedia（The Best Intentions）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/michael-winterbottom/">Michael Winterbottom</a><span class="lg-sub">UK</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">A documentary on Bergman</span></p><p class="lg-text">Began his TV directing career with a documentary about Bergman</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Michael_Winterbottom" rel="noopener" target="_blank" title="Wikipedia（Michael Winterbottom）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/lynne-ramsay/">Lynne Ramsay</a><span class="lg-sub">UK</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Persona</span></p><p class="lg-text">Put Persona at the top of her 50 favourites</p></div><a class="lg-srcl" href="https://faroutmagazine.co.uk/lynne-ramsay-50-favourite-films/" rel="noopener" target="_blank" title="Far Out Magazine">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/ari-aster/">Ari Aster</a><span class="lg-sub">USA</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Cries and Whispers</span></p><p class="lg-text">Screened Cries and Whispers for the crew while making Hereditary</p></div><a class="lg-srcl" href="https://www.criterion.com/current/top-10-lists/339-ari-asters-top-10" rel="noopener" target="_blank" title="The Criterion Collection">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/andrzej-wajda/">Andrzej Wajda</a><span class="lg-sub">Poland ／ Worked on →</span></div><div class="lg-body"><p class="lg-text">Says he was influenced at once by Bergman, Kurosawa and Fellini in his formative years</p></div><a class="lg-srcl" href="https://www.webofstories.com/play/13723" rel="noopener" target="_blank" title="Web of Stories（Andrzej Wajda）">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/jan-troell/">Jan Troell</a><span class="lg-sub">Sweden</span></div><div class="lg-body"><p class="lg-text">A fellow Swedish filmmaker; Troell says Bergman&#39;s films inspired him</p></div><a class="lg-srcl" href="https://filmcomment.com/blog/interview-jan-troell" rel="noopener" target="_blank" title="Film Comment (Jan Troell interview)">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/krzysztof-kieslowski/">Krzysztof Kieślowski</a><span class="lg-sub">Poland</span></div><div class="lg-body"><p class="lg-text">Wrote that Bergman and Fellini had achieved cinema&#39;s miracle</p></div><a class="lg-srcl" href="https://pressto.amu.edu.pl/index.php/i/article/download/18605/18361/" rel="noopener" target="_blank" title="Interdisciplinary Contexts (AMU)">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/asghar-farhadi/">Asghar Farhadi</a><span class="lg-sub">Iran</span></div><div class="lg-body"><p class="lg-text">Watched Bergman in his student years</p></div><a class="lg-srcl" href="https://www.screendaily.com/news/farhadi--my-films-dont-represent-all-of-iran/5046949.article" rel="noopener" target="_blank" title="Screen Daily">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/jasmila-zbanic/">Jasmila Žbanić</a><span class="lg-sub">Bosnia and Herzegovina</span></div><div class="lg-body"><p class="lg-text">Named him first among the directors she loves</p></div><a class="lg-srcl" href="https://www.indiewire.com/features/general/indiewire-interview-jasmila-zbanic-director-of-grbavica-the-land-of-my-dreams-75117/" rel="noopener" target="_blank" title="indieWIRE（2007年のインタビュー）">Source</a></article><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/joachim-trier/">Joachim Trier</a><span class="lg-sub">Norway</span></div><div class="lg-body"><p class="lg-text">The family drama of Sentimental Value</p></div><a class="lg-srcl" href="https://www.wikidata.org/wiki/Q130284179" rel="noopener" target="_blank" title="Wikidata">Source</a></article></details></div></section><a class="lg-go" href="../../../en/roots/?graph=1#ingmar-bergman"><strong>See the family tree</strong><span>Curious? Follow these lines on the Roots map, back and forward.</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>Style</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">Artistic identity</span><div class="id-chips"><a class="id-chip own" href="../../../en/identity/#existentialism" aria-expanded="false" data-n="155 of 903 directors" data-name="Existentialism" data-go="About “Existentialism”" data-desc="Asks what people choose in a world without ready-made answers, and how they take responsibility for those choices.">Existentialism<small class="id-n">155</small></a><a class="id-chip own" href="../../../en/identity/#humanism" aria-expanded="false" data-n="379 of 903 directors" data-name="Humanism" data-go="About “Humanism”" data-desc="Rather than reducing people to social types, it attends to individual dignity, vulnerability, relationships, and choices.">Humanism<small class="id-n">379</small></a><a class="id-chip own" href="../../../en/identity/#minimalism" aria-expanded="true" data-n="104 of 903 directors" data-name="Minimalism" data-go="About “Minimalism”" data-desc="Limits explanation and display, allowing silence, repetition, duration, negative space, and spare composition to carry meaning.">Minimalism<small class="id-n">104</small></a><a class="id-chip own" href="../../../en/identity/#expressionism" aria-expanded="false" data-n="138 of 903 directors" data-name="Expressionism" data-go="About “Expressionism”" data-desc="Rather than reproduce appearances, it reshapes color, composition, light, or performance to give inner states a visible form.">Expressionism<small class="id-n">138</small></a><a class="id-chip own" href="../../../en/identity/#formalism" aria-expanded="false" data-n="287 of 903 directors" data-name="Formalism" data-go="About “Formalism”" data-desc="Foregrounds editing, composition, camera, duration, and narration to show that how a film presents something shapes its meaning.">Formalism<small class="id-n">287</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">Minimalism</strong> <span class="id-desc-n">104 of 903 directors</span><p class="id-desc-p">Limits explanation and display, allowing silence, repetition, duration, negative space, and spare composition to carry meaning.</p><a href="../../../en/identity/#minimalism">About “Minimalism”</a></div>
+    <p class="style-sentence"><span class="style-pos">Lone auteur</span> A solitary writer who belonged to no movement and built an aesthetic of their own around Existentialism, Humanism, Minimalism, Expressionism, Formalism</p>
+    <details class="deep-more style-fold" open><summary>See all</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">Themes</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/themes/#religion">Religion</a><a class="setting-tag" href="../../../en/themes/#morality">Morality</a><a class="setting-tag" href="../../../en/themes/#identity">Identity</a><a class="setting-tag" href="../../../en/themes/#death">Death</a><a class="setting-tag" href="../../../en/themes/#relationship">Relationships</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">Setting</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/settings/#rural">Rural</a><a class="setting-tag" href="../../../en/settings/#coastal">Coastal</a><a class="setting-tag" href="../../../en/settings/#historical">Historical</a><a class="setting-tag" href="../../../en/settings/#interior">Interiors</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">Directors with the same fingerprint<small>Humanism × Formalism × Identity</small></h4><p class="fp-lead">Not a line of influence: directors who share these tags, across eras and countries.</p><div class="fp-grid"><a class="fp-card" href="../../../en/d/carl-theodor-dreyer/"><span class="fp-c">Denmark</span><strong>Carl Theodor Dreyer</strong><span class="fp-o">カール・テオドア・ドライヤー</span><span class="fp-s">Shares Existentialism, Humanism →</span></a><a class="fp-card" href="../../../en/d/robert-bresson/"><span class="fp-c">France</span><strong>Robert Bresson</strong><span class="fp-o">ロベール・ブレッソン</span><span class="fp-s">Shares Existentialism, Humanism →</span></a><a class="fp-card" href="../../../en/d/pedro-almodovar/"><span class="fp-c">Spain</span><strong>Pedro Almodóvar</strong><span class="fp-o">ペドロ・アルモドバル</span><span class="fp-s">Shares Humanism, Expressionism →</span></a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="ingmar-bergman" data-lang="en" data-t="{&quot;heading&quot;:&quot;Compare side by side&quot;,&quot;lead&quot;:&quot;Pick one director to set beside Ingmar Bergman.&quot;,&quot;find&quot;:&quot;Search a director&quot;,&quot;none&quot;:&quot;No match&quot;,&quot;clear&quot;:&quot;Clear&quot;,&quot;lede&quot;:&quot;Green tags are shared by every pick; yellow tags by some of them.&quot;,&quot;rows&quot;:[&quot;Country · born&quot;,&quot;Genre&quot;,&quot;Form&quot;,&quot;Themes&quot;,&quot;Artistic identity&quot;,&quot;Setting&quot;,&quot;Key films&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">Worth comparing</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">Andrzej Wajda</span><span class="cmp-rec-k">Master and pupil</span><p class="cmp-rec-why">Andrzej Wajda was influenced by Ingmar Bergman: Says he was influenced at once by Bergman, Kurosawa and Fellini in his formative years</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="andrzej-wajda">Compare</button><a class="cmp-rec-go" href="../andrzej-wajda/">Director page</a></div></li><li><span class="cmp-rec-n">Hirokazu Kore-eda</span><span class="cmp-rec-k">Same shelf</span><p class="cmp-rec-why">On the same shelf, ‘What is death’, and both work in Drama</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="koreeda-hirokazu">Compare</button><a class="cmp-rec-go" href="../koreeda-hirokazu/">Director page</a></div></li><li><span class="cmp-rec-n">Carl Theodor Dreyer</span><span class="cmp-rec-k">Across borders</span><p class="cmp-rec-why">Different countries (Sweden and Denmark), but the manner meets: Existentialism, Humanism, Minimalism</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="carl-theodor-dreyer">Compare</button><a class="cmp-rec-go" href="../carl-theodor-dreyer/">Director page</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">Who to meet next</h3>
+      <p class="next-lead">Choose where to go next from Ingmar Bergman.</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">You are here</span><strong>Ingmar Bergman</strong></li><li><a href="../../../en/d/andrei-tarkovsky/"><span class="next-category">Influenced by</span><strong>Andrei Tarkovsky</strong><span class="nl" lang="en">Returning to the house of memory through long takes of water, fire and wind</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/joachim-trier/"><span class="next-category">Influenced</span><strong>Joachim Trier</strong><span class="nl" lang="en">Quietly watching young people and families lost in Oslo</span><span class="next-go">Go to the page</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

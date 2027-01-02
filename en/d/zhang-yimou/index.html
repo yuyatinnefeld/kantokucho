@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zhang Yimou — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Zhang Yimou (1951–), film director from China. Known for Red Sorghum, Raise the Red Lantern, To Live. The strength of Chinese women, in red">
+<link rel="canonical" href="https://kantokucho.com/en/d/zhang-yimou/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/d/zhang-yimou/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/d/zhang-yimou/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="Zhang Yimou — Kantokuchō">
+<meta property="og:description" content="Zhang Yimou (1951–), film director from China. Known for Red Sorghum, Raise the Red Lantern, To Live. The strength of Chinese women, in red">
+<meta property="og:url" content="https://kantokucho.com/en/d/zhang-yimou/">
+<meta property="og:image" content="https://kantokucho.com/assets/og/og-1.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Zhang Yimou","alternateName":"チャン・イーモウ","jobTitle":"Film director","url":"https://kantokucho.com/en/d/zhang-yimou/","description":"Zhang Yimou (1951–), film director from China. Known for Red Sorghum, Raise the Red Lantern, To Live. The strength of Chinese women, in red","birthDate":"1951","nationality":"China","sameAs":["https://www.wikidata.org/wiki/Q55430"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kantokuchō","item":"https://kantokucho.com/en/"},{"@type":"ListItem","position":2,"name":"Zhang Yimou","item":"https://kantokucho.com/en/d/zhang-yimou/"}]}</script>
+</head>
+<body class="p-directors">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/" aria-current="page">Home</a><span class="nav-more"><a href="../../../en/milieu/">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/d/zhang-yimou/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<section class="hero has-photo">
+  <p class="en" lang="ja">ZHANG YIMOU</p>
+  <div class="kan-dir-row"><h1>Zhang Yimou</h1><button type="button" class="kan-dir" data-d="zhang-yimou" data-dja="チャン・イーモウ" data-den="Zhang Yimou" aria-pressed="false" hidden>＋</button></div>
+  <p class="director-line" lang="en">The strength of Chinese women, in red</p>
+  <p class="director-theme-sentence" lang="en">Their work explores themes such as power, honor, social conflict, and love.</p>
+  <figure class="director-photo p6"><img src="../../../assets/images/pic-6.svg" alt="" width="1409" height="1089" loading="lazy" decoding="async"></figure>
+</section>
+<h2 class="dir-journey"><span>Start your journey.</span></h2>
+<ol class="dir-steps dir-steps-4" aria-label="Profile → Filmography → Go deeper → Next Journey">
+  <li><button type="button" class="dir-step" data-panel="know" aria-expanded="false" aria-controls="know"><span class="dir-step-n">1</span><span class="dir-step-t">Profile</span></button></li><li><button type="button" class="dir-step" data-panel="works" aria-expanded="false" aria-controls="works"><span class="dir-step-n">2</span><span class="dir-step-t">Filmography</span></button></li><li><button type="button" class="dir-step" data-panel="deeper" aria-expanded="false" aria-controls="deeper"><span class="dir-step-n">3</span><span class="dir-step-t">Go deeper</span></button></li><li><button type="button" class="dir-step" data-panel="next" aria-expanded="false" aria-controls="next"><span class="dir-step-n">4</span><span class="dir-step-t">Next Journey</span></button></li>
+</ol>
+<div class="dir-panels">
+  <section class="dir-panel" id="know" hidden>
+    <div class="profile-facts"><div class="profile-detail profile-metadata">
+    <span class="profile-label">Born</span>
+    <div class="profile-meta-primary">
+      <span class="profile-meta-value">China</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span>
+      <span class="profile-meta-value">1951–</span>
+      <span class="profile-meta-separator" aria-hidden="true">·</span><span class="profile-meta-age">About 76 years old</span>
+    </div>
+  </div><div class="profile-detail profile-genre-detail">
+    <div><span class="profile-label">Genre</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/genres/#drama">Drama</a><a class="genre-tag" href="../../../en/genres/#history">History</a><a class="genre-tag" href="../../../en/genres/#romance">Romance</a><a class="genre-tag" href="../../../en/genres/#epic">Epic</a><a class="genre-tag" href="../../../en/genres/#war">War</a></div></div>
+    
+    <div class="profile-essential"><span class="profile-label">Essential films</span><div class="profile-representative-list"><a href="#f0">Red Sorghum</a><a href="#f2">Raise the Red Lantern</a><a href="#f4">To Live</a></div></div>
+    <div class="profile-awards-block"><span class="profile-label">Top prizes</span><ul class="profile-awards"><li><a class="award" href="../../../en/awards/#berlin">Golden Bear</a><span>1988</span><span>Red Sorghum</span></li><li><a class="award" href="../../../en/awards/#venice">Golden Lion</a><span>1992</span><span>The Story of Qiu Ju</span></li><li><a class="award" href="../../../en/awards/#venice">Golden Lion</a><span>1999</span><span>Not One Less</span></li></ul></div>
+  </div></div><div class="dir-story"><section><h3>Chen Kaige’s cinematographer</h3><p>Zhang Yimou was Chen Kaige’s classmate and served as cinematographer on Chen’s debut Yellow Earth, and together they set about exploring how the image might complicate a script’s explicit meanings; his own directorial debut, Red Sorghum (1987), was three years away. <a class="story-src" href="https://www.sensesofcinema.com/2015/cteq/framing-the-heavy-weight-of-history-yellow-earth/" rel="noopener">Source</a></p></section><section><h3>Gong Li and red</h3><p>Red Sorghum launched Gong Li’s acting career, and color is central to Zhang’s style: one critic argues he encodes gender through color, the red of yang dominating the wedding sedan, the wild sorghum, the sorghum wine that supports Jiu’er’s family and the fire that consumes her at the end, while another notes that in his early-1990s films with Gong Li brilliant reds, yellows and greens heighten the earthy melodrama and are their main draw. <a class="story-src" href="https://www.sensesofcinema.com/2002/great-directors/zhang/" rel="noopener">Source</a></p></section><section><h3>Bans and the Beijing Olympics</h3><p>Both Ju Dou and Raise the Red Lantern were banned in China until he made a Communist Party-approved film on a contemporary theme, The Story of Qiu Ju (1992). He later staged the opening and closing ceremonies of the 2008 Beijing Summer Olympics, and critics divided over whether this made him an establishment figure, given his earlier films had been censored at home. <a class="story-src" href="https://www.sensesofcinema.com/2015/cteq/ju-dou-zhang-yimous/" rel="noopener">Source</a></p></section><section><h3>Gu Changwei</h3><p>Gu Changwei was born in Xi’an in 1957 and graduated from the Beijing Film Academy’s class of 1982. He was the main cinematographer on the early films of his classmates Chen Kaige and Zhang Yimou, and in 1987 he shot both Chen’s King of the Children and Zhang’s Red Sorghum. With Zhang he made Red Sorghum (1987), Codename Cougar (1989) and Ju Dou (1990). <a class="story-src" href="https://en.wikipedia.org/wiki/Gu_Changwei" rel="noopener">Source</a></p></section></div>
+  </section>
+  <section class="dir-panel" id="works" hidden>
+    <div class="works-panel">
+    <h3 class="works-t">Explore works</h3>
+    <div class="deep-lead"><span>Works and filmography · 23 · Not a complete list · Film notes: 12 ·</span><details class="work-scope"><summary><span>Feature films directed by this director</span><i class="work-scope-q" role="img" aria-label="About this list">?</i></summary><p>Short films, omnibus segments and TV works are not listed (except for directors who mainly make shorts). Films credited only for writing, story, production or as general (supervising) director are not listed either.</p></details></div>
+    
+    <dl class="works-facts"><dt>Set in</dt><dd><a class="place-tag" href="../../../en/milieu/cn/#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag" href="../../../en/milieu/cn/#map:shaanxi" title="Films set in Shaanxi">Shaanxi</a><a class="place-tag" href="../../../en/milieu/cn/#map:shanghai" title="Films set in Shanghai">Shanghai</a><a class="place-tag" href="../../../en/milieu/cn/#map:beijing" title="Films set in Beijing">Beijing</a><a class="place-tag" href="../../../en/milieu/cn/#map:nanjing" title="Films set in Nanjing">Nanjing</a></dd><dt>Film Histories</dt><dd><a class="place-tag" href="../../../en/milieu/china-late-qing-republic/">China</a><a class="place-tag" href="../../../en/milieu/china-mao-upheaval/">Mao&#39;s China in Upheaval</a><a class="place-tag" href="../../../en/milieu/china-reform-opening/">Reform and Opening in China</a></dd></dl>
+    
+<section class="filmography-era">
+  <h4 class="filmography-label">1980s</h4>
+  <article class="film" id="f0">
+    <a class="year" href="../../year/#1987" title="Other films from this year">1987</a>
+    <div><p class="title solo">Red Sorghum<a class="award" href="../../../en/awards/#berlin">Golden Bear</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi0" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi0" role="note" hidden><span class="finfo-note">In a 1930s Shandong distillery village, a young bride runs the wine-making business until the Japanese invasion engulfs the sorghum fields.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1930#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">1990s</h4>
+  <article class="film" id="f1">
+    <a class="year" href="../../year/#1990" title="Other films from this year">1990</a>
+    <div><p class="title solo">Ju Dou<button type="button" class="finfo" aria-expanded="false" aria-controls="fi1" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi1" role="note" hidden><span class="finfo-note">The young wife of a dyer falls in love with her husband’s nephew, and their affair brings tragedy on the household.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1920#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+  <article class="film" id="f2">
+    <a class="year" href="../../year/#1991" title="Other films from this year">1991</a>
+    <div><p class="title solo">Raise the Red Lantern<button type="button" class="finfo" aria-expanded="false" aria-controls="fi2" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi2" role="note" hidden><span class="finfo-note">In 1920s China, a young woman who left university becomes a rich man’s fourth wife and is drawn into the contest for his favour.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1920" title="Story year">1920s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1920#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+  <article class="film" id="f3">
+    <a class="year" href="../../year/#1992" title="Other films from this year">1992</a>
+    <div><p class="title solo">The Story of Qiu Ju<a class="award" href="../../../en/awards/#venice">Golden Lion</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi3" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi3" role="note" hidden><span class="finfo-note">After the village chief kicks her husband, Qiu Ju keeps taking her complaint to the authorities, seeking an apology.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1990" title="Story year">1990s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1990#map:shaanxi" title="Films set in Shaanxi">Shaanxi</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-reform-opening/">Reform and Opening in China</a></span></div></div>
+  </article>
+  <article class="film" id="f4">
+    <a class="year" href="../../year/#1994" title="Other films from this year">1994</a>
+    <div><p class="title solo">To Live<button type="button" class="finfo" aria-expanded="false" aria-controls="fi4" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi4" role="note" hidden><span class="finfo-note">A man who lost everything gambling lives through the civil war to the Cultural Revolution with his family.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1940" title="Story year">1940s–1970s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1940#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+  <article class="film" id="f5">
+    <a class="year" href="../../year/#1995" title="Other films from this year">1995</a>
+    <div><p class="title solo">Shanghai Triad<button type="button" class="finfo" aria-expanded="false" aria-controls="fi5" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi5" role="note" hidden><span class="finfo-note">In 1930s Shanghai, a country boy becomes the attendant of a gang boss’s mistress.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1930#map:shanghai" title="Films set in Shanghai">Shanghai</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+  <article class="film" id="f6">
+    <a class="year" href="../../year/#1997" title="Other films from this year">1997</a>
+    <div><p class="title solo">Keep Cool<button type="button" class="finfo" aria-expanded="false" aria-controls="fi6" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi6" role="note" hidden><span class="finfo-note">A young man in Beijing rushes around the city to win a woman&#39;s heart.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1990" title="Story year">1990s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1990#map:beijing" title="Films set in Beijing">Beijing</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-reform-opening/">Reform and Opening in China</a></span></div></div>
+  </article>
+  <article class="film" id="f7">
+    <a class="year" href="../../year/#1999" title="Other films from this year">1999</a>
+    <div><p class="title solo">Not One Less<a class="award" href="../../../en/awards/#venice">Golden Lion</a><button type="button" class="finfo" aria-expanded="false" aria-controls="fi7" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi7" role="note" hidden><span class="finfo-note">A 13-year-old becomes a substitute teacher at a mountain school and goes to the city to find a pupil who left.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1990" title="Story year">1990s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1990#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-reform-opening/">Reform and Opening in China</a></span></div></div>
+  </article>
+  <article class="film" id="f8">
+    <a class="year" href="../../year/#1999" title="Other films from this year">1999</a>
+    <div><p class="title solo">The Road Home<button type="button" class="finfo" aria-expanded="false" aria-controls="fi8" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi8" role="note" hidden><span class="finfo-note">The story of a country girl and a young teacher falling in love; after the teacher’s death, their son returns from the city for the funeral.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1950" title="Story year">1950s</a><a class="era-tag" href="../../../en/milieu/cn/?e=1950" title="Story year">1990s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1950#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-reform-opening/">Reform and Opening in China</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2000s</h4>
+  <article class="film" id="f9">
+    <a class="year" href="../../year/#2000" title="Other films from this year">2000</a>
+    <div><p class="title solo">Happy Times<button type="button" class="finfo" aria-expanded="false" aria-controls="fi9" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi9" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=2000" title="Story year">2000s</a></span></div></div>
+  </article>
+  <article class="film" id="f10">
+    <a class="year" href="../../year/#2002" title="Other films from this year">2002</a>
+    <div><p class="title solo">Hero<button type="button" class="finfo" aria-expanded="false" aria-controls="fi10" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi10" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=0" title="Story year">Past</a><a class="place-tag" href="../../../en/milieu/cn/?e=0#map:china-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f11">
+    <a class="year" href="../../year/#2004" title="Other films from this year">2004</a>
+    <div><p class="title solo">House of Flying Daggers<button type="button" class="finfo" aria-expanded="false" aria-controls="fi11" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi11" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=0" title="Story year">Past</a><a class="place-tag" href="../../../en/milieu/cn/?e=0#map:china-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f12">
+    <a class="year" href="../../year/#2005" title="Other films from this year">2005</a>
+    <div><p class="title solo">Riding Alone for Thousands of Miles<button type="button" class="finfo" aria-expanded="false" aria-controls="fi12" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi12" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=2000" title="Story year">2000s</a></span></div></div>
+  </article>
+  <article class="film" id="f13">
+    <a class="year" href="../../year/#2006" title="Other films from this year">2006</a>
+    <div><p class="title solo">Curse of the Golden Flower<button type="button" class="finfo" aria-expanded="false" aria-controls="fi13" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi13" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=0" title="Story year">Past</a><a class="place-tag" href="../../../en/milieu/cn/?e=0#map:china-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f14">
+    <a class="year" href="../../year/#2009" title="Other films from this year">2009</a>
+    <div><p class="title solo">A Simple Noodle Story<button type="button" class="finfo" aria-expanded="false" aria-controls="fi14" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi14" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="place-tag" href="../../../en/milieu/cn/#map:china-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2010s</h4>
+  <article class="film" id="f15">
+    <a class="year" href="../../year/#2010" title="Other films from this year">2010</a>
+    <div><p class="title solo">Under the Hawthorn Tree<button type="button" class="finfo" aria-expanded="false" aria-controls="fi15" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi15" role="note" hidden><span class="finfo-note">In the 1970s a schoolgirl sent to the countryside meets a young man on a geological survey.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1970#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-mao-upheaval/">Mao&#39;s China in Upheaval</a></span></div></div>
+  </article>
+  <article class="film" id="f16">
+    <a class="year" href="../../year/#2011" title="Other films from this year">2011</a>
+    <div><p class="title solo">The Flowers of War<button type="button" class="finfo" aria-expanded="false" aria-controls="fi16" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi16" role="note" hidden><span class="finfo-note">In Nanjing in 1937, an American man tries to protect schoolgirls and prostitutes who have taken refuge in a church.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1930" title="Story year">1930s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1930#map:nanjing" title="Films set in Nanjing">Nanjing</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-late-qing-republic/">China</a></span></div></div>
+  </article>
+  <article class="film" id="f17">
+    <a class="year" href="../../year/#2014" title="Other films from this year">2014</a>
+    <div><p class="title solo">Coming Home<button type="button" class="finfo" aria-expanded="false" aria-controls="fi17" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi17" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1960" title="Story year">1960s–1970s</a></span></div></div>
+  </article>
+  <article class="film" id="f18">
+    <a class="year" href="../../year/#2015" title="Other films from this year">2015</a>
+    <div><p class="title solo">Yang Guifei</p></div>
+  </article>
+  <article class="film" id="f19">
+    <a class="year" href="../../year/#2016" title="Other films from this year">2016</a>
+    <div><p class="title solo">The Great Wall<button type="button" class="finfo" aria-expanded="false" aria-controls="fi19" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi19" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="place-tag" href="../../../en/milieu/cn/#map:china-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f20">
+    <a class="year" href="../../year/#2018" title="Other films from this year">2018</a>
+    <div><p class="title solo">Shadow<button type="button" class="finfo" aria-expanded="false" aria-controls="fi20" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi20" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=0" title="Story year">Past</a><a class="place-tag" href="../../../en/milieu/cn/?e=0#map:china-countryside" title="Films set in Countryside">Countryside</a></span></div></div>
+  </article>
+  <article class="film" id="f21">
+    <a class="year" href="../../year/#2019" title="Other films from this year">2019</a>
+    <div><p class="title solo">One Second<button type="button" class="finfo" aria-expanded="false" aria-controls="fi21" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi21" role="note" hidden><span class="finfo-note">In the late Cultural Revolution, in a town in the northwest, a man who has escaped a labour camp chases a reel of newsreel film.</span><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/cn/?e=1970" title="Story year">1970s</a><a class="place-tag" href="../../../en/milieu/cn/?e=1970#map:china-countryside" title="Films set in Countryside">Countryside</a><a class="place-tag chapter-tag" href="../../../en/milieu/china-mao-upheaval/">Mao&#39;s China in Upheaval</a></span></div></div>
+  </article>
+</section>
+<section class="filmography-era">
+  <h4 class="filmography-label">2020s</h4>
+  <article class="film" id="f22">
+    <a class="year" href="../../year/#2023" title="Other films from this year">2023</a>
+    <div><p class="title solo">Full River Red<button type="button" class="finfo" aria-expanded="false" aria-controls="fi22" aria-label="Show this film’s note, setting and era" title="Show this film’s note, setting and era">＋</button></p><div class="finfo-pop finfo-inline" id="fi22" role="note" hidden><span class="finfo-tags"><span class="film-places-l">Milieu</span><a class="era-tag" href="../../../en/milieu/?e=1890" title="Story year">≤1890s</a></span></div></div>
+  </article>
+</section>
+  </div>
+  </section>
+  <section class="dir-panel" id="deeper" hidden>
+    <div class="ch-wrap"><nav class="ch-toc" aria-label="Chapters"><a class="ch-link on" href="#ch-lineage" data-ch="ch-lineage"><span>Ch. 1</span>Lineage</a><a class="ch-link" href="#ch-style" data-ch="ch-style"><span>Ch. 2</span>Style</a><a class="ch-link" href="#ch-era" data-ch="ch-era"><span>Ch. 3</span>Peers &amp; era</a><a class="ch-link" href="#ch-crew" data-ch="ch-crew"><span>Ch. 4</span>Music &amp; production</a></nav><div class="ch-main"><section class="ch" id="ch-lineage"><header class="ch-h"><span class="ch-n">1</span><h3>Lineage</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Inherited from other directors</h4><div id="lineage"><section class="lg-map" aria-label="Inherited from other directors"><div class="lg-col lg-in"><h5 class="lg-col-h">Influenced by</h5><article class="lg-row"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/kurosawa-akira/">Akira Kurosawa</a><span class="lg-sub">Japan</span></div><div class="lg-body"><p class="lg-text">Zhang writes that Kurosawa&#39;s films influenced him greatly with their realism and concern for the common people, and that Kurosawa&#39;s great lesson for Asian filmmakers is to keep their own Chinese character and style.</p></div><a class="lg-srcl" href="https://time.com/archive/6955518/akira-kurosawa-2/" rel="noopener" target="_blank" title="TIME（Akira Kurosawa、張藝謀の寄稿）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/chen-kaige/">Chen Kaige</a><span class="lg-sub">China ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Yellow Earth</span></p><p class="lg-text">Shot the film as cinematographer</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Chen_Kaige" rel="noopener" target="_blank" title="Wikipedia（Chen Kaige）">Source</a></article></div><div class="lg-self"><strong>Zhang Yimou</strong><span class="lg-self-meta">China ／ 1951–</span></div><div class="lg-col lg-out"><h5 class="lg-col-h">Influenced</h5><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/wu-tianming/">Wu Tianming</a><span class="lg-sub">China ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Old Well</span></p><p class="lg-text">Shot and starred in the film</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Wu_Tianming" rel="noopener" target="_blank" title="Wikipedia（Wu Tianming）">Source</a></article><article class="lg-row traced"><div class="lg-who-box"><a class="lg-who" href="../../../en/d/jiang-wen/">Jiang Wen</a><span class="lg-sub">China ／ Worked on →</span></div><div class="lg-body"><p class="lg-trail"><span class="lg-film ">Red Sorghum</span></p><p class="lg-text">Starred in Zhang Yimou&#39;s film</p></div><a class="lg-srcl" href="https://en.wikipedia.org/wiki/Red_Sorghum_(film)" rel="noopener" target="_blank" title="Wikipedia（Red Sorghum）">Source</a></article></div></section><a class="lg-go" href="../../../en/roots/?graph=1#zhang-yimou"><strong>See the family tree</strong><span>Curious? Follow these lines on the Roots map, back and forward.</span></a></div></div></section></section><section class="ch" id="ch-style"><header class="ch-h"><span class="ch-n">2</span><h3>Style</h3></header><section class="deep-block"><div class="deep-main"><div class="style-body"><div class="profile-tag-group"><span class="profile-label">Artistic identity</span><div class="id-chips"><a class="id-chip own" href="../../../en/identity/#expressionism" aria-expanded="true" data-n="138 of 903 directors" data-name="Expressionism" data-go="About “Expressionism”" data-desc="Rather than reproduce appearances, it reshapes color, composition, light, or performance to give inner states a visible form.">Expressionism<small class="id-n">138</small></a><a class="id-chip own" href="../../../en/identity/#realism" aria-expanded="false" data-n="443 of 903 directors" data-name="Realism" data-go="About “Realism”" data-desc="Observes everyday detail, specific places, and social conditions, portraying lived experience without over-idealizing it.">Realism<small class="id-n">443</small></a><a class="id-chip inherited" href="../../../en/identity/#formalism" aria-expanded="false" data-n="287 of 903 directors" data-name="Formalism" data-go="About “Formalism”" data-desc="Foregrounds editing, composition, camera, duration, and narration to show that how a film presents something shapes its meaning.">Formalism<small class="id-n">287</small></a><a class="id-chip inherited" href="../../../en/identity/#social-critical" aria-expanded="false" data-n="365 of 903 directors" data-name="Social Criticism" data-go="About “Social Criticism”" data-desc="Looks behind individual experience to question power, institutions, class, and inequality, making social structures visible.">Social Criticism<small class="id-n">365</small></a></div></div>
+    <div class="id-desc"><strong class="id-desc-t">Expressionism</strong> <span class="id-desc-n">138 of 903 directors</span><p class="id-desc-p">Rather than reproduce appearances, it reshapes color, composition, light, or performance to give inner states a visible form.</p><a href="../../../en/identity/#expressionism">About “Expressionism”</a></div>
+    <p class="style-sentence"><span class="style-pos">Expander</span> A crossover writer who inherited the foundation of <a class="id-move" href="../../../en/m/chinese-fifth-generation/">Chinese Fifth Generation</a> (Formalism, Social Criticism) and combined it with a style of their own: Expressionism, Realism</p>
+    <details class="deep-more style-fold" open><summary>See all</summary><div class="style-fold-body"><div class="profile-tag-group"><span class="profile-label">Themes</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/themes/#power">Power</a><a class="setting-tag" href="../../../en/themes/#honor">Honor</a><a class="setting-tag" href="../../../en/themes/#social-conflict">Social conflict</a><a class="setting-tag" href="../../../en/themes/#love">Love</a></div></div>
+    <div class="profile-tag-group"><span class="profile-label">Setting</span><div class="profile-tags profile-themes"><a class="setting-tag" href="../../../en/settings/#historical">Historical</a><a class="setting-tag" href="../../../en/settings/#rural">Rural</a><a class="setting-tag" href="../../../en/settings/#urban">Urban</a><a class="setting-tag" href="../../../en/settings/#war-torn">War-torn</a></div></div></div></details>
+    <div class="fp-peers"><h4 class="fp-h">Directors with the same fingerprint<small>Formalism × Social Criticism × Honor</small></h4><p class="fp-lead">Not a line of influence: directors who share these tags, across eras and countries.</p><div class="fp-grid"><a class="fp-card" href="../../../en/d/fukasaku-kinji/"><span class="fp-c">Japan</span><strong>Kinji Fukasaku</strong><span class="fp-o">深作欣二</span><span class="fp-s">Shares Expressionism, Realism →</span></a><a class="fp-card" href="../../../en/d/sergei-eisenstein/"><span class="fp-c">Soviet Union</span><strong>Sergei Eisenstein</strong><span class="fp-o">セルゲイ・エイゼンシュテイン</span><span class="fp-s">Shares Expressionism, Formalism →</span></a><a class="fp-card" href="../../../en/d/john-ford/"><span class="fp-c">USA</span><strong>John Ford</strong><span class="fp-o">ジョン・フォード</span><span class="fp-s">Shares Realism, Formalism →</span></a></div></div></div></div></section></section><section class="ch minor" id="ch-era"><header class="ch-h"><span class="ch-n">3</span><h3>Peers &amp; era</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Same movement</h4><p class="deep-lead">Other directors in the same movement</p><div class="move-group" style="--g:#B45309"><h5><a href="../../../en/m/chinese-fifth-generation/">Chinese Fifth Generation</a><span>1984–early 1990s</span></h5><p class="move-about">The post-Cultural Revolution Beijing Film Academy class that told stories in images</p><ul class="move-members"><li><a href="../../../en/d/chen-kaige/">Chen Kaige</a><span lang="en">Peking opera and turbulent China, filmed in splendour</span></li><li><a href="../../../en/d/tian-zhuangzhuang/">Tian Zhuangzhuang</a><span lang="en">Quietly filming the frontier and the wounds of an era</span></li><li><a href="../../../en/d/huang-jianxin/">Huang Jianxin</a><span lang="en">Filming bureaucratic absurdity with dry laughter</span></li></ul></div></div></section><section class="deep-block"><div class="deep-main"><h4 class="deep-t">The world in 1951</h4><p class="deep-lead">The year they were born</p><div class="era-card"><span class="era-year" aria-hidden="true">1951</span><ul class="era-list deep-era"><li><a href="../../../en/d/jean-renoir/">The River</a><span>Jean Renoir</span></li><li><a href="../../../en/d/alf-sjoberg/">Miss Julie</a><span>Alf Sjöberg</span></li><li><a href="../../../en/d/vittorio-de-sica/">Miracle in Milan</a><span>Vittorio De Sica</span></li><li><a href="../../../en/d/ozu-yasujiro/">Early Summer</a><span>Yasujirō Ozu</span></li></ul></div></div></section></section><section class="ch minor" id="ch-crew"><header class="ch-h"><span class="ch-n">4</span><h3>Music &amp; production</h3></header><section class="deep-block"><div class="deep-main"><h4 class="deep-t">Composers · Studios</h4><p class="deep-lead">Who scored and who produced</p><div class="crew-body"><div class="profile-tag-group"><span class="profile-label">Composer</span><div class="profile-tags profile-genres"><a class="genre-tag" href="../../../en/search/#m=zhao-jiping">Zhao Jiping</a></div></div></div></div></section></section></div></div>
+  </section>
+  <section class="dir-panel" id="next" hidden>
+  <section class="dir-compare" id="dirCompare" data-id="zhang-yimou" data-lang="en" data-t="{&quot;heading&quot;:&quot;Compare side by side&quot;,&quot;lead&quot;:&quot;Pick one director to set beside Zhang Yimou.&quot;,&quot;find&quot;:&quot;Search a director&quot;,&quot;none&quot;:&quot;No match&quot;,&quot;clear&quot;:&quot;Clear&quot;,&quot;lede&quot;:&quot;Green tags are shared by every pick; yellow tags by some of them.&quot;,&quot;rows&quot;:[&quot;Country · born&quot;,&quot;Genre&quot;,&quot;Form&quot;,&quot;Themes&quot;,&quot;Artistic identity&quot;,&quot;Setting&quot;,&quot;Key films&quot;]}">
+      <div class="cmp-rec"><h3 class="cmp-rec-h">Worth comparing</h3><ul class="cmp-rec-list"><li><span class="cmp-rec-n">Chen Kaige</span><span class="cmp-rec-k">Master and pupil</span><p class="cmp-rec-why">Zhang Yimou was influenced by Chen Kaige: Shot the film as cinematographer</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="chen-kaige">Compare</button><a class="cmp-rec-go" href="../chen-kaige/">Director page</a></div></li><li><span class="cmp-rec-n">Jiang Wen</span><span class="cmp-rec-k">Same era, different manner</span><p class="cmp-rec-why">Both China, born in the 1950s. They share Power, History, but their manners (Expressionism, Realism / Absurdism, Surrealism) do not overlap</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="jiang-wen">Compare</button><a class="cmp-rec-go" href="../jiang-wen/">Director page</a></div></li><li><span class="cmp-rec-n">Kinji Fukasaku</span><span class="cmp-rec-k">Across borders</span><p class="cmp-rec-why">Different countries (China and Japan), but the manner meets: Expressionism, Realism, Formalism</p><div class="cmp-rec-btns"><button type="button" class="cmp-rec-go" data-id="fukasaku-kinji">Compare</button><a class="cmp-rec-go" href="../fukasaku-kinji/">Director page</a></div></li></ul></div>
+    </section>
+    <section class="dir-next" id="journey">
+      <h3 class="cmp-rec-h">Who to meet next</h3>
+      <p class="next-lead">Choose where to go next from Zhang Yimou.</p>
+      <ol class="next-recommendations"><li class="next-now"><span class="next-category">You are here</span><strong>Zhang Yimou</strong></li><li><a href="../../../en/d/chen-kaige/"><span class="next-category">Influenced by</span><strong>Chen Kaige</strong><span class="nl" lang="en">Peking opera and turbulent China, filmed in splendour</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/wu-tianming/"><span class="next-category">Influenced</span><strong>Wu Tianming</strong><span class="nl" lang="en">In Xi&#39;an, launched the Fifth Generation</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/tian-zhuangzhuang/"><span class="next-category">Same movement</span><strong>Tian Zhuangzhuang</strong><span class="why-detail">Movement: Chinese Fifth Generation</span><span class="nl" lang="en">Quietly filming the frontier and the wounds of an era</span><span class="next-go">Go to the page</span></a></li><li><a href="../../../en/d/huang-jianxin/"><span class="next-category">Same movement</span><strong>Huang Jianxin</strong><span class="why-detail">Movement: Chinese Fifth Generation</span><span class="nl" lang="en">Filming bureaucratic absurdity with dry laughter</span><span class="next-go">Go to the page</span></a></li></ol>
+    </section>
+  </section>
+</div>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+<script>
+// URL の #f番号 で作品へ来たときは、折りたたみを開いてから、その作品まで進む
+(function () {
+  function go() { var h = location.hash.slice(1), pick = /^f\d+\+?$/.test(h); if (pick) h = h.replace('+', ''); var el = h && document.getElementById(h); if (!el) return; var p = el.closest('details'); if (p && !p.open) { p.open = true; el.scrollIntoView(); } if (pick) { el.scrollIntoView({ block: 'center' }); var b = el.querySelector('button.finfo'); if (b && b.getAttribute('aria-expanded') !== 'true') b.click(); } }
+  go(); window.addEventListener('hashchange', go);
+  // 作品への番号つきリンク（#f3 と #f3+）は、作品の＋まで開く。＋のハンドラがそろってから押す
+  if (/^#f\d+\+?$/.test(location.hash)) window.addEventListener('load', go);
+  // 表現上の個性のチップ：押すと説明が開く。もう一度押すと閉じる
+  document.querySelectorAll('.style-body').forEach(function (body) {
+    var panel = body.querySelector('.id-desc');
+    if (!panel) return;
+    body.addEventListener('click', function (ev) {
+      var chip = ev.target.closest && ev.target.closest('a.id-chip');
+      if (!chip || !chip.hasAttribute('data-desc')) return;
+      ev.preventDefault();
+      var wasOpen = chip.getAttribute('aria-expanded') === 'true';
+      body.querySelectorAll('a.id-chip').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      if (wasOpen) { panel.hidden = true; return; }
+      chip.setAttribute('aria-expanded', 'true');
+      panel.querySelector('.id-desc-t').textContent = chip.getAttribute('data-name');
+      panel.querySelector('.id-desc-n').textContent = chip.getAttribute('data-n');
+      panel.querySelector('.id-desc-p').textContent = chip.getAttribute('data-desc');
+      var go = panel.querySelector('a');
+      go.href = chip.getAttribute('href');
+      go.textContent = chip.getAttribute('data-go');
+      panel.hidden = false;
+    });
+  });
+  // 作家性のタグは、スマホでは閉じておく（広い画面にしたら開く）
+  var fold = document.querySelector('.style-fold');
+  if (fold) {
+    var mq = window.matchMedia('(max-width: 640px)');
+    var syncFold = function () { fold.open = !mq.matches; };
+    syncFold();
+    if (mq.addEventListener) mq.addEventListener('change', syncFold); else mq.addListener(syncFold);
+  }
+  // 並べて比べる：監督を一人選ぶと、この監督と、タグを行ごとに並べる
+  var box = document.getElementById('dirCompare');
+  if (box && window.KDATA) {
+    var T = JSON.parse(box.getAttribute('data-t')), me = box.getAttribute('data-id'), L = box.getAttribute('data-lang');
+    var li = L === 'ja' ? 0 : 1;
+    var el = function (tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    var out = el('div', 'cmp-out');
+    box.appendChild(out);
+    var C = null, J = null;
+    var norm = function (x) { return x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var nm = function (id) { var d = C.byId[id]; return d.name[L] || d.name.ja || d.name.en; };
+    var load = function () { return C ? Promise.resolve() : Promise.all([KDATA.core(), KDATA.tags()]).then(function (r) { C = r[0]; J = r[1]; }); };
+    var loadFilms = function (ids) { return KDATA.detail(ids); };
+    var show = function (other) {
+      out.textContent = '';
+      var ids = [me, other], K = [['g', 0], ['f', 1], ['t', 2], ['i', 3], ['s', 4]];
+      var tg = function (id, k) { return (J.d[id] && J.d[id][k]) || []; };
+      var lab = function (c, id) { var v = J.labels[c] && J.labels[c][id]; return v ? v[li] : id; };
+      var tbl = el('table', 'cmp-table'), head = el('tr'); head.appendChild(el('th'));
+      ids.forEach(function (id) { var th = el('th', 'who'); if (C.byId[id].hasPage && id !== me) { var a = el('a', null, nm(id)); a.href = '../' + id + '/'; th.appendChild(a); } else th.textContent = nm(id); head.appendChild(th); });
+      tbl.appendChild(head);
+      var row = function (label, fn) { var tr = el('tr'); tr.appendChild(el('th', 'rowh', label)); ids.forEach(function (id) { var td = el('td'); fn(td, id); tr.appendChild(td); }); tbl.appendChild(tr); };
+      row(T.rows[0], function (td, id) { var d = C.byId[id]; td.textContent = [d.country ? (d.country[L] || d.country.ja) : '', d.born ? d.born + '–' + (d.died || '') : ''].filter(Boolean).join(' · '); });
+      K.forEach(function (k, i) {
+        if (!ids.some(function (id) { return tg(id, k[1]).length; })) return;
+        row(T.rows[i + 1], function (td, id) { tg(id, k[1]).forEach(function (x) { var both = tg(ids[0], k[1]).indexOf(x) >= 0 && tg(ids[1], k[1]).indexOf(x) >= 0; td.appendChild(el('span', 'cmp-tag' + (both ? ' all' : ''), lab(k[0], x))); }); });
+      });
+      var wrap = el('div', 'cmp-wrap'); wrap.appendChild(tbl);
+      var clear = el('button', 'cmp-clear', T.clear); clear.type = 'button'; clear.addEventListener('click', function () { out.textContent = ''; });
+      out.appendChild(wrap); out.appendChild(clear);
+    };
+    // 比べると面白い監督の候補：押すと、その監督と並べる。表を出しているあいだは、候補をかくす
+    var recBox = box.querySelector('.cmp-rec');
+    if (recBox) {
+      recBox.querySelectorAll('button[data-id]').forEach(function (b) {
+        b.addEventListener('click', function () { var id = b.getAttribute('data-id'); load().then(function () { return loadFilms([me, id]); }).then(function () { show(id); recBox.hidden = true; }); });
+      });
+      var clr = out; new MutationObserver(function () { if (!out.firstChild) recBox.hidden = false; }).observe(clr, { childList: true });
+    }
+  }
+  // 章の目次：いま見ている章を強調する
+  (function () {
+    var links = document.querySelectorAll('.ch-link');
+    if (!links.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-ch') === e.target.id); }); });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    document.querySelectorAll('.ch').forEach(function (s) { io.observe(s); });
+  })();
+  // 道しるべ：押した1つの中身だけを出す（別のを押すと切り替わる。もう一度押すと閉じる）
+  var stepBtns = Array.prototype.slice.call(document.querySelectorAll('.dir-step'));
+  function showPanel(id) {
+    stepBtns.forEach(function (b) {
+      var on = b.getAttribute('data-panel') === id;
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      var p = document.getElementById(b.getAttribute('data-panel'));
+      if (p) p.hidden = !on;
+    });
+  }
+  stepBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-panel');
+      var closing = b.getAttribute('aria-expanded') === 'true';
+      showPanel(closing ? '' : id);
+      // 開いた中身へスクロールする（スマホは道しるべが縦に並ぶので、中身は画面の下のほうに出る）
+      var p = !closing && document.getElementById(id);
+      if (p) {
+        var far = window.matchMedia('(max-width: 640px)').matches || p.getBoundingClientRect().top > window.innerHeight * 0.6;
+        if (far) p.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+      }
+    });
+  });
+  // 最初は、すべて閉じておく。#lineage のようなハッシュ付きのリンクで来たときだけ、その項目の入っている段を開く
+  var hashEl = location.hash.length > 1 && document.getElementById(location.hash.slice(1).replace(/^(f\d+)\+?$/, '$1'));
+  var hashPanel = hashEl && hashEl.closest('.dir-panel');
+  if (hashPanel) { showPanel(hashPanel.id); hashEl.scrollIntoView(); }
+})();
+</script>
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

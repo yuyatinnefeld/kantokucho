@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ドイツ表現主義｜仲間｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="歪んだセットと濃い影で、心の不安を形にした。1919–1927頃。ロベルト・ヴィーネ、パウル・ヴェゲナー、パウル・レニほか、5人の監督。">
+<link rel="canonical" href="https://kantokucho.com/ja/m/german-expressionism/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/german-expressionism/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/german-expressionism/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ドイツ表現主義｜仲間｜監督帳">
+<meta property="og:description" content="歪んだセットと濃い影で、心の不安を形にした。1919–1927頃。ロベルト・ヴィーネ、パウル・ヴェゲナー、パウル・レニほか、5人の監督。">
+<meta property="og:url" content="https://kantokucho.com/ja/m/german-expressionism/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/" aria-current="page">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/m/german-expressionism/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<p class="back"><a href="../">← 仲間の一覧</a></p>
+<section class="mv-hero" style="--g:#5B5B5B">
+  <p class="en" lang="en">German Expressionism</p>
+  <h1><span class="gdot"></span>ドイツ表現主義</h1>
+  <p class="meta"><span>1919–1927頃</span><span>5人</span><span>出典: <a href="https://en.wikipedia.org/wiki/German_Expressionism" rel="noopener">Wikipedia</a></span></p>
+  <p class="about">歪んだセットと濃い影で、心の不安を形にした</p>
+  <p class="history">第一次大戦後のワイマール期、絵画や舞台で広がった表現主義が、映画にも強い影響を与えた。歪んだ空間、強い影、様式化した演技で、人物の心理や不安を背景そのものに映し出した。</p>
+  <p class="first"><span class="lbl">まずはこの一本</span>『<a href="../../d/robert-wiene/#f0+">カリガリ博士</a>』（<a href="../../d/robert-wiene/">ロベルト・ヴィーネ</a>、1920）</p>
+  <div class="mv-detail">
+    <section><h3>生まれた経緯</h3><p>第一次世界大戦のあとのワイマール共和国では、敗戦と混乱のなか、絵画や舞台で広がった表現主義が、映画にも入ってきた。国策に近い大手会社ウーファ（UFA）の撮影所が、新しい映像表現を支えた。</p><p>『カリガリ博士』（1920年）がその代表とされる。ムルナウの『吸血鬼ノスフェラトゥ』（1922年）、ラングの『メトロポリス』（1927年）などが続いた。</p></section>
+    <section><h3>何が新しかったか</h3><ul><li>背景そのものが、人物の不安や恐れを映す、心理の風景になった。</li><li>現実の写しではなく、内面の姿を、様式化した映像で見せた。</li><li>怪物、狂気、都市への恐れなど、のちのホラーやフィルム・ノワールにつながる主題を開いた。</li></ul></section>
+    <section><h3>撮影・編集の技法</h3><ul><li>歪んだ遠近法の、描かれたセット。</li><li>強い明暗の照明と、長い影。</li><li>誇張した、様式的な演技。</li><li>ムルナウの『最後の人』のように、カメラを自由に動かす撮影も生まれた。</li></ul></section>
+  </div>
+  <dl class="mv-facts"><dt>主な舞台</dt><dd><a class="setting-tag" href="../../settings/#urban">都市</a><a class="setting-tag" href="../../settings/#dystopian">ディストピア</a></dd><dt>撮られた街</dt><dd><a class="place-tag" href="../../milieu/de/#map:berlin" title="ベルリンを舞台にした作品">ベルリン 5</a><a class="place-tag" href="../../milieu/us/#map:new-york" title="ニューヨークを舞台にした作品">ニューヨーク 3</a><a class="place-tag" href="../../milieu/cz/#map:prague" title="プラハを舞台にした作品">プラハ 3</a><a class="place-tag" href="../../milieu/gb/#map:london" title="ロンドンを舞台にした作品">ロンドン 3</a><a class="place-tag" href="../../milieu/fiction/#map:eschnapur" title="エシュナプールを舞台にした作品">エシュナプール 2</a><a class="place-tag" href="../../milieu/de/#map:germany-countryside" title="田舎・地方を舞台にした作品">田舎・地方 2</a></dd></dl>
+  <p class="mv-era-go"><a href="../../milieu/weimar-nazi-germany/"><span class="k">この運動が生まれた時代を読む</span><span class="n">ワイマールからナチスへ</span><span class="ar" aria-hidden="true">→</span></a></p>
+</section>
+<section style="--g:#5B5B5B"><h2 class="rule">監督</h2><p class="guide">この運動の核となった表現上の個性は『<a href="../../identity/#expressionism">表現主義</a>・<a href="../../identity/#surrealism">超現実主義</a>・<a href="../../identity/#formalism">映画形式</a>』であり、その思想は以下の監督たちへ受け継がれました</p><ul class="people"><li>
+  <p class="ft"><a href="../../d/robert-wiene/#f0+">『カリガリ博士』</a><a class="y" href="../../year/#1920">1920</a></p>
+  <p class="line" lang="ja">歪んだ書き割りの中に、狂人の目で街を描く</p>
+  <p class="who"><a href="../../d/robert-wiene/">ロベルト・ヴィーネ</a><span class="sub">1873–1938 · ドイツ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/paul-wegener/#f2+">『The Pied Piper of Hamelin』</a><a class="y" href="../../year/#1918">1918</a></p>
+  <p class="line" lang="ja">土くれの巨人ゴーレムを、自ら演じて撮る</p>
+  <p class="who"><a href="../../d/paul-wegener/">パウル・ヴェゲナー</a><span class="sub">1874–1948 · ドイツ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/paul-leni/#f0+">『裏町の怪老窟』</a><a class="y" href="../../year/#1924">1924</a></p>
+  <p class="line" lang="ja">美術家の目で、影と蝋人形の怖さを撮る</p>
+  <p class="who"><a href="../../d/paul-leni/">パウル・レニ</a><span class="sub">1885–1929 · ドイツ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/f-w-murnau/#f0+">『The Boy in Blue』</a><a class="y" href="../../year/#1919">1919</a></p>
+  <p class="line" lang="ja">吸血鬼も夜明けも、動くカメラで撮った</p>
+  <p class="who"><a href="../../d/f-w-murnau/">F・W・ムルナウ</a><span class="sub">1888–1931 · ドイツ</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/fritz-lang/#f0+">『Halbblut』</a><a class="y" href="../../year/#1919">1919</a></p>
+  <p class="line" lang="ja">群衆と犯罪と機械を、影の構図で組み上げる</p>
+  <p class="who"><a href="../../d/fritz-lang/">フリッツ・ラング</a><span class="sub">1890–1976 · オーストリア</span></p>
+</li></ul></section>
+<section><h2 class="rule">仲間どうしの線</h2><ul class="edges"><li><a href="../../d/paul-wegener/">パウル・ヴェゲナー</a><span class="arr">→</span><a href="../../d/f-w-murnau/">F・W・ムルナウ</a><span class="what">ゴーレムの影響がムルナウのファウストに及んだ</span></li></ul></section>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

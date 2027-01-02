@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The First World War｜Milieu — Kantokuchō</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="Trenches, mud and orders. For four years of war, cinema has filmed the soldiers at the front, and those who waited at home.">
+<link rel="canonical" href="https://kantokucho.com/en/milieu/world-war-one/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/world-war-one/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/world-war-one/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="The First World War｜Milieu — Kantokuchō">
+<meta property="og:description" content="Trenches, mud and orders. For four years of war, cinema has filmed the soldiers at the front, and those who waited at home.">
+<meta property="og:url" content="https://kantokucho.com/en/milieu/world-war-one/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="Main"><a href="../../../en/">Home</a><span class="nav-more"><a href="../../../en/milieu/" aria-current="page">Milieu</a><a href="../../../en/roots/">Roots</a><a href="../../../en/faves/">Faves</a><a href="../../../en/m/">Waves</a><a href="../../../en/shelves/">Shelf</a><a href="../../../en/year/">Year</a><a href="../../../en/awards/">Fests</a><a href="../../../en/watchlist/">List</a></span><button type="button" class="nav-btn" aria-label="Menu" title="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><a class="lang" href="../../../ja/milieu/world-war-one/" hreflang="ja" lang="ja" data-lang="ja">JP</a><span class="lang-cur" aria-current="true">EN</span></span><span class="tools"><a class="search-btn" href="../../../en/search/" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="Dark mode" title="Dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../en/about/" aria-label="About" title="About">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">Back to Milieu</a> ・ <a href="../fr/">France</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1914</span><i></i><span>1918</span></div>
+  <h1>The First World War</h1>
+  <p class="ch-lead">Trenches, mud and orders. For four years of war, cinema has filmed the soldiers at the front, and those who waited at home.</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>The air then</h2><p>On 28 June 1914 the Austrian heir and his wife were killed in Sarajevo. From late July into August, Austria, Germany, Russia, France and Britain entered the war one after another. The German army invaded France through Belgium and was halted at the Battle of the Marne in September.</p><p>After that, the Western Front was joined by trenches from the Swiss border to the North Sea. In 1916, at Verdun and on the Somme, hundreds of thousands of soldiers were killed or wounded. In 1915 Italy joined the Allies and fought Austria in the Alpine mountains.</p><p>In 1917 parts of the French army mutinied, and in April the United States entered the war. In March 1918 the German army launched a major offensive but was pushed back by the Allies. An armistice was signed on 11 November, and the war ended.</p><p>From early in the war, films were also used as national propaganda. After the war, the soldiers who came home, and those who did not, became a theme of cinema again and again.</p></section>
+    <section class="ch-time"><h2>Timeline</h2><ol><li><span class="ch-y">1914</span><span class="ch-t">On 28 June the heir and his wife are killed in Sarajevo. In August Germany invades France and is halted at the Marne in September <a class="ch-src" href="https://en.wikipedia.org/wiki/First_Battle_of_the_Marne" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1915</span><span class="ch-t">In May Italy enters the war on the Allied side <a class="ch-src" href="https://en.wikipedia.org/wiki/World_War_I" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1916</span><span class="ch-t">From February, the Battle of Verdun. From 1 July, the Battle of the Somme <a class="ch-src" href="https://en.wikipedia.org/wiki/Battle_of_Verdun" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1917</span><span class="ch-t">In April the United States enters the war. Parts of the French army mutiny after the Nivelle offensive <a class="ch-src" href="https://en.wikipedia.org/wiki/Nivelle_offensive" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li><li><span class="ch-y">1918</span><span class="ch-t">On 11 November an armistice is signed and the fighting ends <a class="ch-src" href="https://en.wikipedia.org/wiki/Armistice_of_11_November_1918" rel="noopener" target="_blank" aria-label="Sources">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>Currents in film</h2><p>Film has turned to this war both at the time and in later generations. <a href="../../../en/d/king-vidor/">Vidor</a>&#39;s <a href="../../../en/d/king-vidor/#f0">The Big Parade</a> (1925) filmed the story of an American young man going to the French front right after the war. <a href="../../../en/d/jean-renoir/">Renoir</a>&#39;s <a href="../../../en/d/jean-renoir/#f12">La Grande Illusion</a> (1937) questioned the line dividing enemy and ally in a prisoner-of-war camp. <a href="../../../en/d/stanley-kubrick/">Kubrick</a>&#39;s <a href="../../../en/d/stanley-kubrick/#f3">Paths of Glory</a> (1957) films the orders and trial of the French army, and <a href="../../../en/d/mario-monicelli/">Monicelli</a>&#39;s <a href="../../../en/d/mario-monicelli/#f1">The Great War</a> (1959) films Italian conscripts with comedy.</p><p>It is still being filmed in the 21st century. <a href="../../../en/d/jean-pierre-jeunet/">Jeunet</a>&#39;s <a href="../../../en/d/jean-pierre-jeunet/#f4">A Very Long Engagement</a> (2004) follows a woman searching for a fiancé presumed dead, <a href="../../../en/d/steven-spielberg/">Spielberg</a>&#39;s <a href="../../../en/d/steven-spielberg/#f25">War Horse</a> (2011) follows one horse sent to the front, and <a href="../../../en/d/sam-mendes/">Mendes</a>&#39;s <a href="../../../en/d/sam-mendes/#f5">1917</a> (2019) follows one soldier&#39;s run with a message, staged to look like a single long take. The styles run through army orders and trials, the eyes of prisoners and civilians, and stories of waiting for those who do not return.</p></section>
+  
+  <div class="ch-head"><h2>Films set in these years</h2><span>23 films</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1916</span><a class="ch-title" href="../../../en/d/stanley-kubrick/#f3">Paths of Glory</a><span class="ch-note">In 1916, after a reckless attack ordered on the French army fails, soldiers are brought before a court martial.</span><span class="ch-who"><a href="../../../en/d/stanley-kubrick/">Stanley Kubrick</a>　1957</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1917</span><a class="ch-title" href="../../../en/d/sam-mendes/#f5">1917</a><span class="ch-note">In April 1917, two British soldiers are ordered to carry word to a unit at the front to call off an attack.</span><span class="ch-who"><a href="../../../en/d/sam-mendes/">Sam Mendes</a>　2019</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1916</span><a class="ch-title" href="../../../en/d/jean-renoir/#f12">La Grande Illusion</a><span class="ch-note">In 1916, French officers taken prisoner by the German army try to escape from a prison camp.</span><span class="ch-who"><a href="../../../en/d/jean-renoir/">Jean Renoir</a>　1937</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1917–1920</span><a class="ch-title" href="../../../en/d/jean-pierre-jeunet/#f4">A Very Long Engagement</a><span class="ch-note">A young woman whose fiancé is said to have died in the trenches believes he is alive and searches for him.</span><span class="ch-who"><a href="../../../en/d/jean-pierre-jeunet/">Jean-Pierre Jeunet</a>　2004</span><span class="ch-where">Paris, The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1917–1918</span><a class="ch-title" href="../../../en/d/king-vidor/#f0">The Big Parade</a><span class="ch-note">In 1917 a young man from a wealthy family joins the American army and meets a girl in a French village.</span><span class="ch-who"><a href="../../../en/d/king-vidor/">King Vidor</a>　1925</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1915–1918</span><a class="ch-title" href="../../../en/d/mario-monicelli/#f1">The Great War</a><span class="ch-note">In 1915, two lazy men conscripted into the Italian army are sent to the front.</span><span class="ch-who"><a href="../../../en/d/mario-monicelli/">Mario Monicelli</a>　1959</span><span class="ch-where">Countryside</span></li></ul>
+  <details class="ch-more"><summary>Show the other 17</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">Set in　1913–1914</span><a class="ch-title" href="../../../en/d/michael-haneke/#f9">The White Ribbon</a><span class="ch-note">In 1913, in a village in northern Germany, inexplicable incidents follow one after another and villagers grow suspicious.</span><span class="ch-who"><a href="../../../en/d/michael-haneke/">Michael Haneke</a>　2009</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1917–1918</span><a class="ch-title" href="../../../en/d/william-a-wellman/#f0">Wings</a><span class="ch-note">Two young men become fighter pilots and head for the war in the skies over France.</span><span class="ch-who"><a href="../../../en/d/william-a-wellman/">William A. Wellman</a>　1927</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1918–1919</span><a class="ch-title" href="../../../en/d/brady-corbet/#f0">The Childhood of a Leader</a><span class="ch-note">In 1918, in a house in France, a young American diplomat&#39;s son gives his family and tutors trouble.</span><span class="ch-who"><a href="../../../en/d/brady-corbet/">Brady Corbet</a>　2015</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1912–1918</span><a class="ch-title" href="../../../en/d/steven-spielberg/#f25">War Horse</a><span class="ch-note">A boy from an English farm goes to look in France for his horse, which was sold to the army.</span><span class="ch-who"><a href="../../../en/d/steven-spielberg/">Steven Spielberg</a>　2011</span><span class="ch-where">Countryside, The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1914</span><a class="ch-title" href="../../../en/d/erich-von-stroheim/#f3">Merry-Go-Round</a><span class="ch-note">Vienna, 1914. A court count is ordered to engage the War Minister&#39;s daughter, but falls for an organ-grinder at the amusement park.</span><span class="ch-who"><a href="../../../en/d/erich-von-stroheim/">Erich von Stroheim</a>　1923</span><span class="ch-where">Vienna</span></li><li class="ch-card"><span class="ch-era">Set in　1914</span><a class="ch-title" href="../../../en/d/erich-von-stroheim/#f6">The Wedding March</a><span class="ch-note">In Vienna in 1914, a young aristocrat pressed into a marriage for money meets a tavern girl.</span><span class="ch-who"><a href="../../../en/d/erich-von-stroheim/">Erich von Stroheim</a>　1928</span><span class="ch-where">Vienna</span></li><li class="ch-card"><span class="ch-era">Set in　1914–1918 / 1940</span><a class="ch-title" href="../../../en/d/mervyn-leroy/#f4">Waterloo Bridge</a><span class="ch-note">On Waterloo Bridge in London, a British army officer meets a ballet dancer.</span><span class="ch-who"><a href="../../../en/d/mervyn-leroy/">Mervyn LeRoy</a>　1940</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1914</span><a class="ch-title" href="../../../en/d/charlie-chaplin/#f8">Limelight</a><span class="ch-note">In London in 1914, a fading comic actor saves a ballerina who has tried to take her own life.</span><span class="ch-who"><a href="../../../en/d/charlie-chaplin/">Charlie Chaplin</a>　1952</span><span class="ch-where">London</span></li><li class="ch-card"><span class="ch-era">Set in　1914–1918</span><a class="ch-title" href="../../../en/d/d-w-griffith/#f4">Hearts of the World</a><span class="ch-note">In 1914, two young people in a French village are caught up in the German invasion.</span><span class="ch-who"><a href="../../../en/d/d-w-griffith/">D. W. Griffith</a>　1918</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1914–1918</span><a class="ch-title" href="../../../en/d/john-ford/#f2">Four Sons</a><span class="ch-note">In 1914, in a village in southern Germany, a mother and her four sons face the war.</span><span class="ch-who"><a href="../../../en/d/john-ford/">John Ford</a>　1928</span><span class="ch-where">Countryside, New York</span></li><li class="ch-card"><span class="ch-era">Set in　1914–1918</span><a class="ch-title" href="../../../en/d/howard-hawks/#f8">Today We Live</a><span class="ch-note">In Kent, an English girl&#39;s estate is bought by an American who falls for her. She is engaged; her brother goes to war as a naval officer.</span><span class="ch-who"><a href="../../../en/d/howard-hawks/">Howard Hawks</a>　1933</span><span class="ch-where">Countryside, The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1914–1918</span><a class="ch-title" href="../../../en/d/howard-hawks/#f13">The Road to Glory</a><span class="ch-note">France, World War I. A commander who values strategy over lives and an officer appalled by his decisions fall for the same nurse.</span><span class="ch-who"><a href="../../../en/d/howard-hawks/">Howard Hawks</a>　1936</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1915–1918</span><a class="ch-title" href="../../../en/d/howard-hawks/#f3">The Dawn Patrol</a><span class="ch-note">A British flying squadron drinks nightly to cope with the war. Its star pilots resent the commander who sends raw recruits up in bad planes.</span><span class="ch-who"><a href="../../../en/d/howard-hawks/">Howard Hawks</a>　1930</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1916–1917</span><a class="ch-title" href="../../../en/d/francesco-rosi/#f7">Many Wars Ago</a><span class="ch-note">Alpine Front, 1916–17. Italian infantry pinned in trenches are ordered by an unpopular general to retake a height by frontal assault.</span><span class="ch-who"><a href="../../../en/d/francesco-rosi/">Francesco Rosi</a>　1970</span><span class="ch-where">Countryside</span></li><li class="ch-card"><span class="ch-era">Set in　1916–1918</span><a class="ch-title" href="../../../en/d/howard-hawks/#f17">Sergeant York</a><span class="ch-note">In 1916, a young man in the Tennessee hills is torn between his faith and military service.</span><span class="ch-who"><a href="../../../en/d/howard-hawks/">Howard Hawks</a>　1941</span><span class="ch-where">Tennessee, The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1916–1918</span><a class="ch-title" href="../../../en/d/roger-corman/#f33">Von Richthofen and Brown</a><span class="ch-note">The German ace known as the Red Baron and a Canadian pilot face each other in the skies over France.</span><span class="ch-who"><a href="../../../en/d/roger-corman/">Roger Corman</a>　1971</span><span class="ch-where">The Western Front</span></li><li class="ch-card"><span class="ch-era">Set in　1917</span><a class="ch-title" href="../../../en/d/joseph-losey/#f13">King &amp; Country</a><span class="ch-note">In 1917 at the Passchendaele front, a soldier accused of desertion is assigned a defending officer.</span><span class="ch-who"><a href="../../../en/d/joseph-losey/">Joseph Losey</a>　1964</span><span class="ch-where">The Western Front</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="All pages"><ul><li><a href="../../../en/">監督帳</a></li><li><a href="../../../en/milieu/">Milieu</a></li><li><a href="../../../en/roots/">Roots</a></li><li><a href="../../../en/faves/">Faves</a></li><li><a href="../../../en/m/">Waves</a></li><li><a href="../../../en/shelves/">Shelf</a></li><li><a href="../../../en/identity/">Artistic identities</a></li><li><a href="../../../en/genres/">Genres</a></li><li><a href="../../../en/settings/">Settings</a></li><li><a href="../../../en/forms/">Forms</a></li><li><a href="../../../en/studios/">Studios</a></li><li><a href="../../../en/themes/">Themes</a></li><li><a href="../../../en/year/">Year</a></li><li><a href="../../../en/awards/">Fests</a></li><li><a href="../../../en/quiz/">Quiz</a></li><li><a href="../../../en/watchlist/">List</a></li><li><a href="../../../en/search/">Search</a></li><li><a href="../../../en/about/">About</a></li></ul></nav>
+  
+  <p><a href="../../../en/about/#contact">Contact</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("en");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="en" data-home="../../../en/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

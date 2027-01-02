@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メキシコ革命｜舞台｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="大地と、パンと、権力をめぐる10年。馬と銃と、女たちの台所まで、映画は、革命の日々を、何度もよみがえらせてきた。">
+<link rel="canonical" href="https://kantokucho.com/ja/milieu/mexican-revolution/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/milieu/mexican-revolution/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/milieu/mexican-revolution/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="メキシコ革命｜舞台｜監督帳">
+<meta property="og:description" content="大地と、パンと、権力をめぐる10年。馬と銃と、女たちの台所まで、映画は、革命の日々を、何度もよみがえらせてきた。">
+<meta property="og:url" content="https://kantokucho.com/ja/milieu/mexican-revolution/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/places/style.css">
+</head>
+<body class="p-places">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/" aria-current="page">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/milieu/mexican-revolution/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<div class="ch-page">
+  <p class="ch-crumb"><a href="../">舞台へ戻る</a> ・ <a href="../mx/">メキシコ</a></p>
+  <div class="ch-years-big" aria-hidden="true"><span>1910</span><i></i><span>1920</span></div>
+  <h1>メキシコ革命</h1>
+  <p class="ch-lead">大地と、パンと、権力をめぐる10年。馬と銃と、女たちの台所まで、映画は、革命の日々を、何度もよみがえらせてきた。</p>
+  <div class="ch-cols">
+    <section class="ch-air"><h2>当時の空気</h2><p>1876年から、ポルフィリオ・ディアスが、30年以上、メキシコを治めた。1910年11月20日、フランシスコ・マデロが武装蜂起を呼びかけ、革命がはじまった。ディアスは、1911年5月に辞任した。</p><p>1913年2月、軍のウエルタ将軍らが、クーデターを起こし、マデロ大統領が殺された。これに対し、北のパンチョ・ビリャ、南のエミリアーノ・サパタなど、各地の指導者が戦った。</p><p>1917年2月5日に、新しい憲法が公布された。土地や労働の権利を定めた憲法として、知られる。</p><p>1919年4月10日にサパタが暗殺され、1920年には、オブレゴンが大統領になった。革命は、そのあとも、映画や小説で、くりかえし語られた。</p></section>
+    <section class="ch-time"><h2>年表</h2><ol><li><span class="ch-y">1910</span><span class="ch-t">11月20日、マデロが武装蜂起を呼びかけ、革命がはじまる <a class="ch-src" href="https://en.wikipedia.org/wiki/Francisco_I._Madero" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1911</span><span class="ch-t">5月、ディアスが辞任する <a class="ch-src" href="https://en.wikipedia.org/wiki/Mexican_Revolution" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1913</span><span class="ch-t">2月、ウエルタのクーデターで、マデロが殺される <a class="ch-src" href="https://en.wikipedia.org/wiki/Francisco_I._Madero" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1917</span><span class="ch-t">2月5日、新しい憲法が公布される <a class="ch-src" href="https://en.wikipedia.org/wiki/Constitution_of_Mexico" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li><li><span class="ch-y">1919</span><span class="ch-t">4月10日、サパタが暗殺される <a class="ch-src" href="https://en.wikipedia.org/wiki/Emiliano_Zapata" rel="noopener" target="_blank" aria-label="出典">↗</a></span></li></ol></section>
+  </div>
+  <section class="ch-after"><h2>映画の流れ</h2><p>革命はすでに、同時代のカメラに撮られていた。パンチョ・ビリャは、アメリカの映画会社と契約して、戦闘の撮影を許したと伝えられる。</p><p>のちに、メキシコ映画は1930年代から50年代の「黄金時代」を迎えた。革命を題材にした「革命映画」、牧場を舞台にした「ランチェーラ」の歌と喜劇、メロドラマが量産された。作風は、強い陰影、広い空と土地の映像、歌と英雄の物語。</p></section>
+  
+  <div class="ch-head"><h2>この時代を描いた作品</h2><span>11本</span></div>
+  <ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1909–1919</span><a class="ch-title" href="../../../ja/d/elia-kazan/#f7">革命児サパタ</a><span class="ch-note">メキシコ革命で、農民の指導者エミリアーノ・サパタが、大統領と対立し、やがて、権力と向き合う。</span><span class="ch-who"><a href="../../../ja/d/elia-kazan/">エリア・カザン</a>　1952</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1910–1919</span><a class="ch-title" href="../../../ja/d/alfonso-arau/#f1">Like Water for Chocolate</a><span class="ch-note">メキシコ革命のころ、末娘は結婚を許されず、料理に思いをこめて、姉の夫への愛を伝える。</span><span class="ch-who"><a href="../../../ja/d/alfonso-arau/">アルフォンソ・アラウ</a>　1992</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1910–1919</span><a class="ch-title" href="../../../ja/d/luis-puenzo/#f1">Old Gringo</a><span class="ch-note">メキシコ革命のさなか、米国の老作家が、革命軍に加わり、将軍と米国人の女性教師の関係に、巻き込まれる。</span><span class="ch-who"><a href="../../../ja/d/luis-puenzo/">ルイス・プエンソ</a>　1989</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1913–1914</span><a class="ch-title" href="../../../ja/d/fernando-de-fuentes/#f0">El compadre Mendoza</a><span class="ch-note">メキシコ革命で、地主のメンドーサが、革命軍と政府軍の両方に取り入ろうとして、友を裏切る。</span><span class="ch-who"><a href="../../../ja/d/fernando-de-fuentes/">フェルナンド・デ・フエンテス</a>　1934</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1914–1915</span><a class="ch-title" href="../../../ja/d/fernando-de-fuentes/#f1">Vámonos con Pancho Villa</a><span class="ch-note">メキシコ革命で、6人の仲間が、パンチョ・ビリャの軍に加わり、戦いのなかで、1人ずつ倒れていく。</span><span class="ch-who"><a href="../../../ja/d/fernando-de-fuentes/">フェルナンド・デ・フエンテス</a>　1936</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1913</span><a class="ch-title" href="../../../ja/d/sam-peckinpah/#f1">ワイルドバンチ</a><span class="ch-note">1913年、テキサスとメキシコの国境で、年老いた無法者たちが、最後の強盗のあと、追手と闘う。</span><span class="ch-who"><a href="../../../ja/d/sam-peckinpah/">サム・ペキンパー</a>　1969</span><span class="ch-where">田舎・地方、テキサス</span></li></ul>
+  <details class="ch-more"><summary>残りの5本を見る</summary><ul class="ch-cards"><li class="ch-card"><span class="ch-era">物語の年　1910–1919</span><a class="ch-title" href="../../../ja/d/damiano-damiani/#f1">群盗荒野を裂く</a><span class="ch-note">メキシコ革命のさなか、列車を襲う野盗団の首領が、謎めいたアメリカ人の青年と行動をともにする。</span><span class="ch-who"><a href="../../../ja/d/damiano-damiani/">ダミアーノ・ダミアーニ</a>　1966</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1910–1919</span><a class="ch-title" href="../../../ja/d/sergio-corbucci/#f4">豹/ジャガー</a><span class="ch-note">メキシコ革命のさなか、ポーランド人の傭兵が、貧しい農民と組み、鉱山を襲う計画を立てる。</span><span class="ch-who"><a href="../../../ja/d/sergio-corbucci/">セルジオ・コルブッチ</a>　1968</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1910–1919</span><a class="ch-title" href="../../../ja/d/emilio-fernandez/#f1">Enamorada</a><span class="ch-note">メキシコ革命のさなか、将軍が、町に入り、そこで出会った、気位の高い娘と、恋に落ちる。</span><span class="ch-who"><a href="../../../ja/d/emilio-fernandez/">エミリオ・フェルナンデス</a>　1946</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1910–1919</span><a class="ch-title" href="../../../ja/d/alfonso-arau/#f4">Zapata: El sueño del héroe</a><span class="ch-note">ディアス独裁から革命へ。サパタの生涯を、歴史の教科書ではなく、寓話として描く。</span><span class="ch-who"><a href="../../../ja/d/alfonso-arau/">アルフォンソ・アラウ</a>　2004</span><span class="ch-where">田舎・地方</span></li><li class="ch-card"><span class="ch-era">物語の年　1913</span><a class="ch-title" href="../../../ja/d/sergio-leone/#f5">夕陽のギャングたち</a><span class="ch-note">メキシコ革命のさなか、アイルランド人の爆破の専門家と、盗賊の男が、手を組み、革命に、巻き込まれていく。</span><span class="ch-who"><a href="../../../ja/d/sergio-leone/">セルジオ・レオーネ</a>　1971</span><span class="ch-where">田舎・地方</span></li></ul></details>
+</div>
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

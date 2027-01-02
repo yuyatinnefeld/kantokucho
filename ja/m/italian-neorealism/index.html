@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ネオレアリズモ｜仲間｜監督帳</title>
+<script>
+(function () {
+  var root = document.documentElement;
+  function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
+  var chosen = saved();
+  function apply() {
+    var dark = chosen === 'dark';
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var b = document.querySelector('.theme-btn');
+    if (b) b.setAttribute('aria-pressed', String(dark));
+  }
+  apply();
+  window.addEventListener('storage', function (e) { if (e.key === 'theme') { chosen = e.newValue; apply(); } });
+  window.addEventListener('pageshow', function () { chosen = saved() || chosen; apply(); });
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.theme-btn')) return;
+    chosen = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', chosen); } catch (x) {}
+    apply();
+  });
+})();
+</script>
+<script>
+(function () {
+  var root = document.documentElement, open = false, y0 = 0;
+  function apply() {
+    root.setAttribute('data-nav', open ? 'open' : 'closed');
+    var b = document.querySelector('.nav-btn');
+    if (b) b.setAttribute('aria-expanded', String(open));
+  }
+  function close() { if (!open) return; open = false; apply(); }
+  apply();
+  document.addEventListener('DOMContentLoaded', apply);
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.nav-btn')) { open = !open; y0 = window.pageYOffset; apply(); return; }
+    close();
+  });
+  window.addEventListener('scroll', function () { if (open && Math.abs(window.pageYOffset - y0) > 40) close(); }, { passive: true });
+})();
+</script>
+<meta name="description" content="戦後の廃墟で、素人の役者と街そのものを撮った。1943–1952頃。ヴィットリオ・デ・シーカ、ロベルト・ロッセリーニ、ルキノ・ヴィスコンティほか、5人の監督。">
+<link rel="canonical" href="https://kantokucho.com/ja/m/italian-neorealism/">
+<link rel="alternate" hreflang="en" href="https://kantokucho.com/en/m/italian-neorealism/">
+<link rel="alternate" hreflang="ja" href="https://kantokucho.com/ja/m/italian-neorealism/">
+<link rel="alternate" hreflang="x-default" href="https://kantokucho.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta property="og:site_name" content="監督帳">
+<meta property="og:title" content="ネオレアリズモ｜仲間｜監督帳">
+<meta property="og:description" content="戦後の廃墟で、素人の役者と街そのものを撮った。1943–1952頃。ヴィットリオ・デ・シーカ、ロベルト・ロッセリーニ、ルキノ・ヴィスコンティほか、5人の監督。">
+<meta property="og:url" content="https://kantokucho.com/ja/m/italian-neorealism/">
+<meta property="og:image" content="https://kantokucho.com/assets/og.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Klee+One:wght@600&display=swap"></noscript>
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/directors.css">
+<link rel="stylesheet" href="../../../assets/movements/style.css">
+</head>
+<body class="p-movements">
+<header class="top">
+  <nav aria-label="メイン"><a href="../../../ja/" lang="ja">監督帳</a><span class="nav-more"><a href="../../../ja/milieu/">舞台</a><a href="../../../ja/roots/">源流</a><a href="../../../ja/faves/">推し</a><a href="../../../ja/m/" aria-current="page">仲間</a><a href="../../../ja/shelves/">棚</a><a href="../../../ja/year/">同年</a><a href="../../../ja/awards/">映画祭</a><a href="../../../ja/watchlist/">観帳</a></span><button type="button" class="nav-btn" aria-label="メニュー" title="メニュー" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path class="i-plus" d="M12 5v14M5 12h14"/><path class="i-x" d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button><span class="langs"><span class="lang-cur" aria-current="true">JP</span><a class="lang" href="../../../en/m/italian-neorealism/" hreflang="en" lang="en" data-lang="en">EN</a></span><span class="tools"><a class="search-btn" href="../../../ja/search/" aria-label="さがす" title="さがす"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="M15 15l5 5"/></svg></a><button type="button" class="theme-btn" aria-label="ダークモード" title="ダークモード" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="help-btn" href="../../../ja/about/" aria-label="このサイトについて" title="このサイトについて">?</a></span></nav>
+</header>
+<div class="wrap">
+
+<p class="back"><a href="../">← 仲間の一覧</a></p>
+<section class="mv-hero" style="--g:#6B8E23">
+  <p class="en" lang="en">Italian Neorealism</p>
+  <h1><span class="gdot"></span>ネオレアリズモ</h1>
+  <p class="meta"><span>1943–1952頃</span><span>5人</span><span>出典: <a href="https://en.wikipedia.org/wiki/Italian_neorealism" rel="noopener">Wikipedia</a></span></p>
+  <p class="about">戦後の廃墟で、素人の役者と街そのものを撮った</p>
+  <p class="history">ファシズム崩壊後の物資不足と社会の混乱のなか、スタジオを離れて人々の暮らしを撮る必要から生まれた。実際の街や素人の出演者を用い、貧困や労働を飾らず描くことで、物語映画と社会の現実を近づけた。</p>
+  <p class="first"><span class="lbl">まずはこの一本</span>『<a href="../../d/vittorio-de-sica/#f6+">自転車泥棒</a>』（<a href="../../d/vittorio-de-sica/">ヴィットリオ・デ・シーカ</a>、1948）</p>
+  <div class="mv-detail">
+    <section><h3>生まれた経緯</h3><p>第二次世界大戦の末、ファシズムが崩れたイタリアでは、チネチッタ撮影所が被害を受け、撮影所での撮影がむずかしかった。物資不足と社会の混乱のなかで、監督たちは街へ出て、人々の暮らしを撮った。ヴィスコンティの『郷愁』（1943年）が、先がけとされる。</p><p>ロッセリーニの『無防備都市』（1945年）、『戦火のかなた』（1946年）、デ・シーカの『自転車泥棒』（1948年）が、世界に知られ、各国の映画に大きな影響を与えた。</p></section>
+    <section><h3>何が新しかったか</h3><ul><li>戦争の傷あとと、貧しさや失業を、飾らずに、物語の中心においた。</li><li>主人公は、スターではなく、ふつうの労働者や、子どもだった。</li><li>すっきり解決しない、開かれた結末を、恐れなかった。</li></ul></section>
+    <section><h3>撮影・編集の技法</h3><ul><li>撮影所を離れた、現地ロケと、自然光。</li><li>素人の俳優を使うことが多かった。</li><li>音は、あとから録音して重ねることが多かった。</li><li>長めのショットと、日常の時間の流れをそのまま見せる演出。</li></ul></section>
+  </div>
+  <dl class="mv-facts"><dt>主な舞台</dt><dd><a class="setting-tag" href="../../settings/#war-torn">戦禍</a><a class="setting-tag" href="../../settings/#urban">都市</a></dd><dt>撮られた街</dt><dd><a class="place-tag" href="../../milieu/it/#map:rome" title="ローマを舞台にした作品">ローマ 18</a><a class="place-tag" href="../../milieu/it/#map:italy-countryside" title="田舎・地方を舞台にした作品">田舎・地方 13</a><a class="place-tag" href="../../milieu/it/#map:naples" title="ナポリを舞台にした作品">ナポリ 6</a><a class="place-tag" href="../../milieu/it/#map:sicily" title="シチリアを舞台にした作品">シチリア 4</a><a class="place-tag" href="../../milieu/it/#map:venice" title="ヴェネツィアを舞台にした作品">ヴェネツィア 3</a><a class="place-tag" href="../../milieu/it/#map:milan" title="ミラノを舞台にした作品">ミラノ 3</a></dd></dl>
+  <p class="mv-era-go"><a href="../../milieu/fascist-italy/"><span class="k">この運動が生まれた時代を読む</span><span class="n">ファシズムのイタリア</span><span class="ar" aria-hidden="true">→</span></a></p>
+</section>
+<section style="--g:#6B8E23"><h2 class="rule">監督</h2><p class="guide">この運動の核となった表現上の個性は『<a href="../../identity/#realism">現実主義</a>・<a href="../../identity/#humanism">人間主義</a>・<a href="../../identity/#social-critical">社会批評</a>』であり、その思想は以下の監督たちへ受け継がれました</p><ul class="people"><li>
+  <p class="ft"><a href="../../d/vittorio-de-sica/#f1+">『金曜日のテレーザ』</a><a class="y" href="../../year/#1941">1941</a></p>
+  <p class="line" lang="ja">自転車一台を失う父子に、戦後を見る</p>
+  <p class="who"><a href="../../d/vittorio-de-sica/">ヴィットリオ・デ・シーカ</a><span class="sub">1901–1974 · イタリア</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/roberto-rossellini/#f0+">『白い船』</a><a class="y" href="../../year/#1941">1941</a></p>
+  <p class="line" lang="ja">戦後の瓦礫の街に、カメラを持ち出す</p>
+  <p class="who"><a href="../../d/roberto-rossellini/">ロベルト・ロッセリーニ</a><span class="sub">1906–1977 · イタリア</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/luchino-visconti/#f0+">『郵便配達は二度ベルを鳴らす』</a><a class="y" href="../../year/#1943">1943</a></p>
+  <p class="line" lang="ja">没落する貴族の館を、オペラのように飾る</p>
+  <p class="who"><a href="../../d/luchino-visconti/">ルキノ・ヴィスコンティ</a><span class="sub">1906–1976 · イタリア</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/pietro-germi/#f0+">『法の名において』</a><a class="y" href="../../year/#1948">1948</a></p>
+  <p class="line" lang="ja">シチリアの掟と離婚劇を、苦い笑いで撮る</p>
+  <p class="who"><a href="../../d/pietro-germi/">ピエトロ・ジェルミ</a><span class="sub">1914–1974 · イタリア</span></p>
+</li>
+<li>
+  <p class="ft"><a href="../../d/giuseppe-de-santis/#f0+">『荒野の抱擁』</a><a class="y" href="../../year/#1947">1947</a></p>
+  <p class="line" lang="ja">田んぼで働く女たちを、熱く大衆的に撮る</p>
+  <p class="who"><a href="../../d/giuseppe-de-santis/">ジュゼッペ・デ・サンティス</a><span class="sub">1917–1997 · イタリア</span></p>
+</li></ul></section>
+<section><h2 class="rule">仲間どうしの線</h2><ul class="edges"><li><a href="../../d/luchino-visconti/">ルキノ・ヴィスコンティ</a><span class="arr">→</span><a href="../../d/giuseppe-de-santis/">ジュゼッペ・デ・サンティス</a><span class="kind kind-work">参加 →</span><span class="what">ヴィスコンティの第1作の脚本に加わった</span></li></ul></section>
+
+</div>
+<footer class="foot">
+  <nav class="sitemap" aria-label="このサイトのページ"><ul><li><a href="../../../ja/">監督帳</a></li><li><a href="../../../ja/milieu/">舞台</a></li><li><a href="../../../ja/roots/">源流</a></li><li><a href="../../../ja/faves/">推し</a></li><li><a href="../../../ja/m/">仲間</a></li><li><a href="../../../ja/shelves/">棚</a></li><li><a href="../../../ja/identity/">表現上の個性</a></li><li><a href="../../../ja/genres/">ジャンル</a></li><li><a href="../../../ja/settings/">世界観</a></li><li><a href="../../../ja/forms/">形式</a></li><li><a href="../../../ja/studios/">制作会社</a></li><li><a href="../../../ja/themes/">テーマ</a></li><li><a href="../../../ja/year/">同年</a></li><li><a href="../../../ja/awards/">映画祭</a></li><li><a href="../../../ja/quiz/">クイズ</a></li><li><a href="../../../ja/watchlist/">観帳</a></li><li><a href="../../../ja/search/">さがす</a></li><li><a href="../../../ja/about/">このサイトについて</a></li></ul></nav>
+  
+  <p><a href="../../../ja/about/#contact">お問い合わせ</a></p>
+</footer>
+<script>
+// 選んだ言語を覚えておく（トップの / に来たとき、その言語へ案内するため）。保存できない環境では何もしない。
+(function () {
+  function save(l) { try { localStorage.setItem('lang', l); } catch (e) {} }
+  save("ja");
+  var a = document.querySelector('a.lang');
+  if (a) a.addEventListener('click', function () { save(a.getAttribute('data-lang')); });
+})();
+</script>
+<script src="../../../assets/kdata.js"></script>
+<script src="../../../assets/kancho.js" data-lang="ja" data-home="../../../ja/" defer></script>
+
+<script data-goatcounter="https://kantokucho.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
